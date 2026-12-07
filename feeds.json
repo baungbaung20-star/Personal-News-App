@@ -1,0 +1,12 @@
+[
+  {"id": "bbc", "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/rss.xml", "category": "world", "limit": 10},
+  {"id": "aljazeera", "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "category": "world", "limit": 10},
+  {"id": "bbc-tech", "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml", "category": "tech", "limit": 8},
+  {"id": "bbc-sci", "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", "category": "science", "limit": 8},
+  {"id": "voa-tech", "name": "VOA", "url": "https://www.voanews.com/api/zyritl-vomx-tpettmq", "category": "tech", "limit": 6},
+  {"id": "voa-sci", "name": "VOA", "url": "https://www.voanews.com/api/ztbopl-vomx-tpekvmm", "category": "science", "limit": 6},
+  {"id": "ars", "name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "category": "tech", "limit": 8},
+  {"id": "verge", "name": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "category": "tech", "limit": 8},
+  {"id": "techcrunch", "name": "TechCrunch", "url": "https://techcrunch.com/feed/", "category": "tech", "limit": 8},
+  {"id": "nasa", "name": "NASA", "url": "https://www.nasa.gov/news-release/feed/", "category": "science", "limit": 6}
+]
