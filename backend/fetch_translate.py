@@ -201,7 +201,7 @@ def call_gemini(body, api_key, model):
             with urllib.request.urlopen(req, timeout=90) as resp:
                 return json.loads(resp.read())
         except urllib.error.HTTPError as err:
-            detail = err.read().decode("utf-8", "replace")[:300]
+            detail = err.read().decode("utf-8", "replace")[:1500]
             if err.code in (429, 500, 503) and attempt < 3:
                 time.sleep(15 * attempt)
                 continue
@@ -264,7 +264,7 @@ def load_existing(path):
 
 
 def build(feeds, existing, fetch, translate, now=None, log=print, translate_enabled=True):
-    """(အားလုံးသော သတင်းစာရင်း, အသစ်ထည့်သော အရေအတွက်) ကို ပြန်ပေးသည်။"""
+    """(အားလုံးသော သတင်းစာရင်း, အသစ်ထည့်သော အရေအတွက်, ဘာသာပြန်ရန် ကြိုးစားသော အရေအတွက်) ကို ပြန်ပေးသည်။"""
     now = now or datetime.now(timezone.utc)
     oldest = now - timedelta(days=MAX_AGE_DAYS)
     known_ids = {a["id"] for a in existing}
@@ -321,7 +321,7 @@ def build(feeds, existing, fetch, translate, now=None, log=print, translate_enab
 
     merged = existing + added
     merged.sort(key=lambda a: str(a.get("published", "")), reverse=True)
-    return merged[:MAX_ARTICLES], len(added)
+    return merged[:MAX_ARTICLES], len(added), len(queue)
 
 
 def write_atomic(path, payload):
@@ -369,7 +369,7 @@ def main(argv=None):
 
     existing = load_existing(OUT_FILE)
     translate = make_gemini_translator(api_key, model) if api_key else None
-    articles, added = build(
+    articles, added, attempted = build(
         feeds,
         existing,
         fetch_url,
@@ -381,6 +381,13 @@ def main(argv=None):
         print("dry-run: ဖိုင် မရေးပါ")
         return 0
     if added == 0:
+        if attempted > 0:
+            # ဘာသာပြန်စရာ ရှိပါလျက် တစ်ပုဒ်မှ မရခဲ့ -> run ကို ✗ (fail) ပြပြီး log ကို ကြည့်ရန်
+            print(
+                f"အမှား: သတင်း {attempted} ပုဒ် ဘာသာပြန်ရန် ကြိုးစားသော်လည်း တစ်ပုဒ်မှ မရပါ။ အပေါ်က Gemini error ကို ကြည့်ပါ။",
+                file=sys.stderr,
+            )
+            return 1
         print("သတင်းအသစ် မရှိ၊ news.json မပြောင်းပါ")
         return 0
 

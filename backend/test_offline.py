@@ -96,7 +96,7 @@ def main():
     # build
     logs = []
     existing = [{"id": "old-1", "title_my": "အဟောင်း", "url": "https://x/old", "published": "2026-12-07T00:00:00Z"}]
-    arts, added = ft.build(FEEDS, existing, fake_fetch, fake_translate, now=NOW, log=logs.append)
+    arts, added, _ = ft.build(FEEDS, existing, fake_fetch, fake_translate, now=NOW, log=logs.append)
     ids = [a["id"] for a in arts]
     check(added == 3, f"အသစ် ၃ ပုဒ် (dedupe + အဟောင်းကျော် + feed ပျက်ကျော်) -> {added}")
     check(len(ids) == len(set(ids)), "id မထပ်")
@@ -107,14 +107,14 @@ def main():
     check("summary_en" not in top, "အင်္ဂလိပ် summary မသိမ်း")
 
     # ထပ်run: ရှိပြီးသားကို ထပ်မဘာသာပြန်
-    arts2, added2 = ft.build(FEEDS, arts, fake_fetch, fake_translate, now=NOW, log=lambda m: None)
+    arts2, added2, _ = ft.build(FEEDS, arts, fake_fetch, fake_translate, now=NOW, log=lambda m: None)
     check(added2 == 0 and len(arts2) == len(arts), "ဒုတိယ run တွင် ထပ်မပြန်")
 
     # quota ပြည့်လျှင် ရပ်
     def quota(_items):
         raise ft.QuotaError("429")
 
-    arts3, added3 = ft.build(FEEDS, [], fake_fetch, quota, now=NOW, log=lambda m: None)
+    arts3, added3, _ = ft.build(FEEDS, [], fake_fetch, quota, now=NOW, log=lambda m: None)
     check(added3 == 0 and arts3 == [], "quota ပြည့်လျှင် ဘာမှမထည့်၊ မပျက်")
 
     # မြန်မာစာမပါသော ရလဒ် ပယ်
@@ -126,7 +126,7 @@ def main():
 
     # cap နှင့် ဖိုင်ရေးခြင်း
     many = [{"id": f"x{i}", "published": f"2026-11-{(i % 28) + 1:02d}T00:00:00Z", "url": f"https://x/{i}"} for i in range(400)]
-    capped, _ = ft.build([], many, fake_fetch, fake_translate, now=NOW, log=lambda m: None)
+    capped, _, _ = ft.build([], many, fake_fetch, fake_translate, now=NOW, log=lambda m: None)
     check(len(capped) == ft.MAX_ARTICLES, "အများဆုံး ၃၀၀ ထက် မကျော်")
 
     with tempfile.TemporaryDirectory() as d:
