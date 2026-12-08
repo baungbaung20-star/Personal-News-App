@@ -1,4 +1,405 @@
 {
-  "updated": "",
-  "articles": []
+ "updated": "2026-12-08T00:06:16Z",
+ "articles": [
+  {
+   "id": "a-7d75e0d7e69a0b",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+   "title_my": "အတည်ပြုချက်- Acer နှင့် Best Buy တို့၏ ဒေါ်လာ ၁,၃၀၀ တန် ဂိမ်းလက်ကိုင်ကွန်ပျူတာ ဈေးနှုန်းမှာ အမှန်ဖြစ်ရန် မကောင်းလောက်အောင် ကောင်းနေခဲ့သည်",
+   "summary_my": "Acer ၏ Predator Atlas 8 ပထမအသုတ် တင်ပို့မှုများကိုသာ ယင်းဈေးနှုန်းဖြင့် ရောင်းချခဲ့ခြင်းဖြစ်ပြီး လက်ငင်းဆိုသလို ကုန်သွားခဲ့ပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+   "published": "2026-12-07T23:51:17Z"
+  },
+  {
+   "id": "a-615c88c041f5d6",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Here are the first photos from NASA’s new Roman Space Telescope",
+   "title_my": "NASA ၏ Roman Space Telescope အသစ်မှ ပထမဆုံးဓာတ်ပုံများ",
+   "summary_my": "ဂြိုဟ်တုပတ်လမ်းပြင်ပရှိ ဂြိုဟ်များ၊ အမည်းစက်ဒြပ်ထုနှင့် အမည်းစက်စွမ်းအင်တို့ကို လေ့လာရန် သြဂုတ်လက လွှတ်တင်ခဲ့သော Nancy Grace Roman Space Telescope မှ ပထမဆုံး ပုံခုနစ်ပုံကို NASA က ထုတ်ပြန်ခဲ့သည်။ ယင်းတို့တွင် နို့စို့တန်း ဂလက်ဆီ၏ ဗဟိုချက်ကို ရိုက်ကူးထားသည့် ၁၀ ဂစ်ဂါပစ်ဆယ် ပုံနှင့် Carina Nebula Complex တို့ ပါဝင်သည်။",
+   "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+   "published": "2026-12-07T23:46:01Z"
+  },
+  {
+   "id": "a-c0da1309af4570",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "VAR dominates narrative in cup final dress rehearsal",
+   "title_my": "ဖလားဗိုလ်လုပွဲအတွက် နောက်ဆုံးပြင်ဆင်မှုတွင် VAR ဆုံးဖြတ်ချက်များ လွှမ်းမိုးနေ",
+   "summary_my": "စကော့တလန်လိဂ်ဖလား ဗိုလ်လုပွဲအကြို စမ်းသပ်ပွဲတွင် Rangers အသင်းက Hibernian အသင်းကို အနိုင်ရရှိခဲ့ပြီး Easter Road ရှိ အဓိက ဆုံးဖြတ်ချက်များအပေါ် လူတိုင်းက အာရုံစိုက်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno",
+   "published": "2026-12-07T23:37:34Z"
+  },
+  {
+   "id": "a-d3ffce54da1b70",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+   "title_my": "Huang ၏ ဖောက်ပြန်မှုအကြောင်းကို သိရှိရခြင်းမှာ 'ကောင်းမွန်သည့်ကိစ္စမဟုတ်' ဟု Nvidia ၏ ထိပ်တန်းရှေ့နေက ပြောကြား",
+   "summary_my": "Jensen Huang ၏ ဖောက်ပြန်မှုနှင့် ပတ်သက်၍ Nvidia ၏ ထိပ်တန်းရှေ့နေ Tim Teter သည် ပြီးခဲ့သည့်အပတ်က ကွန်ဂရက်လွှတ်တော်တွင် မေးမြန်းစစ်ဆေးခြင်း ခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+   "published": "2026-12-07T23:31:46Z"
+  },
+  {
+   "id": "a-8927bb168b44bf",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
+   "title_my": "Avengers: Doomsday ဇာတ်ကားမှ သရုပ်ဆောင်များ UK ပရိသတ်ပွဲတွင် ဇာတ်လမ်းအပေါက်မဖောက်ဘဲ နေထိုင်",
+   "summary_my": "Florence Pugh၊ Robert Downey Jr နှင့် Pedro Pascal တို့သည် \"မည်းနားသော ကာပက်\" ပေါ်တွင် ပါဝင်ခဲ့ကြသည့် အခြားသောကြယ်ပွင့်များထဲတွင် ဇာတ်လမ်းနှင့်ပတ်သက်၍ တစ်ခွန်းမှ မဟဘဲ နေခဲ့ကြသည့် သရုပ်ဆောင်များ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqy4j193jz18o",
+   "published": "2026-12-07T23:30:17Z"
+  },
+  {
+   "id": "a-edb551cdb0a035",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "More than 100 states pledge to uphold rules of war at Jordan conference",
+   "title_my": "ဂျော်ဒန်နိုင်ငံတွင် ပြုလုပ်သည့်ညီလာခံ၌ နိုင်ငံပေါင်း ၁၀၀ ကျော် စစ်ပွဲဆိုင်ရာ စည်းမျဉ်းများကို လိုက်နာရန် ကတိပြု",
+   "summary_my": "စစ်ပွဲစည်းမျဉ်းများကို လိုက်နာရေး ကြေညာချက်ကို လက်မှတ်ရေးထိုးသည့် နိုင်ငံပေါင်း ၁၃၃ နိုင်ငံစာရင်းတွင် မြန်မာနိုင်ငံနှင့် အစ္စရေးနိုင်ငံတို့ မပါဝင်ပေ။",
+   "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+   "published": "2026-12-07T23:28:56Z"
+  },
+  {
+   "id": "a-b9c85b8a188201",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Instinct and DoorDash team up for agent-led deliveries",
+   "title_my": "အေဂျင်စီမှ ဦးဆောင်သည့် ပို့ဆောင်မှုများအတွက် Instinct နှင့် DoorDash ပူးပေါင်း",
+   "summary_my": "AI က သင့်အတွက် ဘူရီတို (burrito) အစားအစာကို မှာယူပေးစေလိုပါသလား။ Instinct နှင့် DoorDash တို့အကြား အသစ်ပူးပေါင်းမှုသည် အစားအစာ ပို့ဆောင်ရေးတွင် အလိုအလျောက်စနစ်အသစ်ကို ပلبိုးလာနိုင်ချေရှိသည်။",
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "published": "2026-12-07T23:21:34Z"
+  },
+  {
+   "id": "a-db18deee500711",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "MPs back Burnham's EU reset bill as Brexit divisions return",
+   "title_my": "ဘရက်ဇစ် အငြင်းပွားမှုများ ပြန်လည်ပေါ်ပေါက်လာချိန်တွင် Burnham ၏ EU ပြန်လည်ဆက်ဆံရေး ဥပဒေကြမ်းကို MP များ ထောက်ခံ",
+   "summary_my": "ဝန်ကြီးချုပ်က ပြီးခဲ့သည့်လက ထፋ်ပြခဲ့သော သဘောတူညီချက်များကို အကောင်အထည်ဖော်မည့် ဥပဒေကြမ်းကို အမတ်များက အတည်ပြုပေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo",
+   "published": "2026-12-07T23:15:11Z"
+  },
+  {
+   "id": "a-fe97bc12234f2c",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s Roman Space Telescope First Images Revealed",
+   "title_my": "NASA ၏ Roman Space Telescope ၏ ပထမဆုံး ပုံရိပ်များကို ထုတ်ဖော်ပြသ",
+   "summary_my": "NASA ၏ အုပ်ချုပ်ရေးမှူး Jared Isaacman သည် ၂၀၂၆ ခုနှစ် ဒီဇင်ဘာ ၇ ရက်နေ့က American Geophysical Union (AGU) ပရိသတ်အား NASA ၏ Nancy Grace Roman Space Telescope မှ ပထမဆုံး ပုံရိပ်များထဲမှ တစ်ခုကို ပြသခဲ့သည်။ Carina Nebula ၏ ဘီလီယံနှင့်ချီသော ပิกเซลရှိသည့် ထိုပုံရိပ်က Roman အနေဖြင့် စကြဝဠာမြင်ကွင်းများကို အကြီးမားဆုံးနှင့် အသေးစိတ်ကျဆုံးပုံစံများဖြင့် မည်ကဲ့သို့ ဖမ်းယူနိုင်ကြောင်း ပြသနေသည်။",
+   "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+   "published": "2026-12-07T23:12:16Z"
+  },
+  {
+   "id": "a-9ed78abba355af",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "AI told the BBC how to build and detonate a bomb",
+   "title_my": "ပိုက်ဗုံးတစ်လုံးကို မည်သို့တည်ဆောက်ရမည်နှင့် ဖောက်ခွဲရမည်ကို AI က BBC သို့ ပြောပြ",
+   "summary_my": "AI ကိုအသုံးပြု၍ ပိုက်ဗုံးတစ်လုံးအား မည်သို့ပြုလုပ်ရမည်နှင့် ဖောက်ခွဲရမည်ဟူသော အဆင့်ဆင့်အသေးစိတ်အချက်အလက်များကို BBC ၏ စုံစမ်းစစ်ဆေးမှုတစ်ခုတွင် တွေ့ရှိခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo",
+   "published": "2026-12-07T23:02:57Z"
+  },
+  {
+   "id": "a-cff50148333d04",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+   "title_my": "ဒီမိုကရက်တစ်ပါတီနှင့် ဘတ်ဂျက်အငြင်းပွားမှုကြောင့် ယူကရိန်းအကူအညီနှင့် စစ်ဘက်ဆိုင်ရာ အပြောင်းအလဲများကို Trump ခြိမ်းခြောက်",
+   "summary_my": "လာမည့်ဘတ်ဂျက်ဆွေးနွေးပွဲများတွင် ဒီမိုကရက်တစ်ပါတီဝင်များက အီရန်စစ်ပွဲအတွက် ရန်ပုံငွေပံ့ပိုးမှုကို ဆိုင်းငံ့ထားရန် ကြိုးပွားမည်ဟု အရိပ်အမြွက်ပြသခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+   "published": "2026-12-07T22:59:50Z"
+  },
+  {
+   "id": "a-c2779c84a218d8",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "AI told the BBC how to build and detonate a bomb",
+   "title_my": "ပိုက်ဗုံးတစ်လုံးကို မည်သို့တည်ဆောက်ရမည်နှင့် ဖောက်ခွဲရမည်ကို AI က BBC သို့ ပြောပြ",
+   "summary_my": "AI ကိုအသုံးပြု၍ ပိုက်ဗုံးတစ်လုံးအား မည်သို့ပြုလုပ်ရမည်နှင့် ဖောက်ခွဲရမည်ဟူသော အဆင့်ဆင့်အသေးစိတ်အချက်အလက်များကို BBC ၏ စုံစမ်းစစ်ဆေးမှုတစ်ခုတွင် တွေ့ရှိခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo",
+   "published": "2026-12-07T22:59:23Z"
+  },
+  {
+   "id": "a-aca7ea4934ac5b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "I'm A Celebrity 2026 winner crowned in series final",
+   "title_my": "I'm A Celebrity 2026 ပြိုင်ပွဲ၏ နောက်ဆုံးဗိုလ်လုပွဲတွင် အနိုင်ရရှိသူကို ထజ్မြှောက်",
+   "summary_my": "တောတွင်းဘုရင် သို့မဟုတ် ဘုရင်မအဖြစ် သရဖူဆောင်းနိုင်ရန် Leigh Francis၊ Chloe Burrows နှင့် Wayne Rooneyတို့ အပြိုင်အဆိုင် ယှဉ်ပြိုင်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o",
+   "published": "2026-12-07T22:47:03Z"
+  },
+  {
+   "id": "a-b3d9864494c0c3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?",
+   "title_my": "၂၀၂၈ ခုနှစ်တွင် Chuck Schumer အနားယူခြင်းက ဒီမိုကရက်များအတွက် ဘﺎကို ဆိုလိုသနည်း။",
+   "summary_my": "အသက် ၇၆ နှစ်အရွယ်ရှိသူ၏ ကြေညာချက်သည် ကွန်ဂရက်လွှတ်တော် ရွေးကောက်ပွဲများတွင် သမိုင်းဝင်အနိုင်ရရှိမှုတစ်ရပ်ကို ဦးဆောင်ကူညီပေးခဲ့ပြီး ရက်သတ္တပတ်အနည်းငယ်အကြာတွင် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss",
+   "published": "2026-12-07T22:33:06Z"
+  },
+  {
+   "id": "a-4bb76ab883e9d9",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Recovered files expose years of bar exam tampering in Arkansas",
+   "title_my": "Arkansas ပြည်နယ်တွင် ရှေးဟောင်းဥပဒေစာမေးပွဲ အလွဲသုံးစားလုပ်မှုများကို နှစ်ပေါင်းများစွာကြာ သိမ်းဆည်းရမိသည့် ဖိုင်များက ဖော်ထုတ်",
+   "summary_my": "အလွဲသုံးစားလုပ်သည်ဟု စွပ်စွဲခံရမှုများသည် ၅ နှစ်တိုင်တိုင် ဖြစ်ပွားခဲ့သည်။",
+   "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+   "published": "2026-12-07T22:30:19Z"
+  },
+  {
+   "id": "a-7cefd60b06a1b1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Seven key questions about the UK's social media ban for under-16s",
+   "title_my": "ယူကေ၏ အသက် ၁၆ နှစ်အောက် လူမှုကွန်ရက်သုံးခွင့် ပိတ်ပင်မှုနှင့်ပတ်သက်၍ အဓိက မေးခွန်းခုနစ်ခု",
+   "summary_my": "လူမှုကွန်ရက်သုံးခွင့် ပိတ်ပင်မှုသည် မည်သည့်အချိန်တွင် စတင်မည်နည်း၊ မည်သည်တို့ ပါဝင်မည်နည်း၊ အသက်စစ်ဆေးခြင်းများ မည်သို့ လုပ်ဆောင်မည်နည်း စသည့် မေးခွန်းများကို ဖြေကြားထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo",
+   "published": "2026-12-07T22:30:14Z"
+  },
+  {
+   "id": "a-5b791b69acb654",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "UK social media ban for under-16s to start on 26 May",
+   "title_my": "အသက် ၁၆ နှစ်အောက်များအတွက် ယူကေ၏ ဆိုရှယ်မီဒီယာသုံးစွဲခွင့်ပိတ်ပင်မှုကို မေလ ၂၆ ရက်တွင် စတင်မည်",
+   "summary_my": "YouTube၊ Facebook၊ Instagram၊ Snapchat နှင့် TikTok တို့အပါအဝင် ဝန်ဆောင်မှုပေါင်း ၂၀၀ ခန့်သည် ဤပိတ်ပင်မှုသတ်မှတ်ချက်နှင့် ကိုက်ညီနိုင်သည်ဟု အစိုးရက ခန့်မှန်းထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
+   "published": "2026-12-07T22:30:03Z"
+  },
+  {
+   "id": "a-091f6668511371",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: What we know about UK's under-16s social media ban",
+   "title_my": "ဗီဒီယိုကြည့်ရှုရန် - ယူကေ၏ အသက် ၁၆ နှစ်အောက် ဆိုရှယ်မီဒီယာပိတ်ပင်မှုနှင့်ပတ်သက်၍ ကျွန်ုပ်တို့ သိရှိထားသမျှ",
+   "summary_my": "၂၀၂၇ ခုနှစ် မေလတွင် ဤပိတ်ပင်မှုကို အာဏာတည်စေသည့်အခါ မည်သို့လုပ်ဆောင်မည်ကို BBC ၏ နည်းပညာအယ်ဒီတာ Zoe Kleinman က ရှင်းပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o",
+   "published": "2026-12-07T22:27:46Z"
+  },
+  {
+   "id": "a-de53a97cdba821",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Former England captain Knight retires from cricket",
+   "title_my": "အင်္ဂလန်အသင်းခေါင်းဆောင်ဟောင်း Knight က କရစ်ကက်အားကစားမှ အနားယူ",
+   "summary_my": "အင်္ဂလန်အသင်းခေါင်းဆောင်ဟောင်း Heather Knight သည် နိုင်ငံတကာပွဲများမှ ယခုနှစ်အစောပိုင်းတွင် အနားယူခဲ့ပြီးနောက် Women's Big Bash League ပြီးဆုံးချိန်တွင် က੍ਰစ်ကက်အားကစားမှ အနားယူကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo",
+   "published": "2026-12-07T22:09:33Z"
+  },
+  {
+   "id": "a-83d27832c8c03f",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+   "title_my": "ဝိတ်ကျဆေးသစ် retatrutide သည် ယှဉ်ပြိုင်စမ်းသပ်မှုများအရ အစွမ်းအထက်ဆုံးဖြစ်ကြောင်း အတည်ပြု",
+   "summary_my": "retatrutide သုံးစွဲသူများသည် ကိုယ်အလေးချိန် ၂၉ ရာခိုင်နှုန်းအထိ ကျဆင်းခဲ့ပြီး tirzepatide သုံးစွဲသူများမှာမူ ၂၃.၅ ရာခိုင်နှုန်းသာ ကျဆင်းခဲ့သည်။",
+   "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+   "published": "2026-12-07T22:07:54Z"
+  },
+  {
+   "id": "a-b5fdd8ebbb2f4e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Lebanese army fires tear gas at Hezbollah supporters",
+   "title_my": "လက်ဘနွန်စစ်တပ်က ဟစ်ဘိုလာထောက်ခံသူများကို မျက်ရည်ယိုဗုံးဖြင့် ပစ်ခတ်",
+   "summary_my": "လက်ဘနွန်စစ်တပ်သည် Martyrs' Square ရှိ လမ်းကိုပိတ်ဆို့ဆန္ဒပြခဲ့ကြသည့် ဆန္ဒပြသူများကို မျက်ရည်ယိုဗုံးဖြင့် ပစ်ခတ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
+   "published": "2026-12-07T22:06:12Z"
+  },
+  {
+   "id": "a-2882dcf775b541",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Verge’s 2026 fitness and wellness gift guide",
+   "title_my": "The Verge ၏ ၂၀၂૬ ခုနှစ် ကျန်းမာရေးနှင့် ကိုယ်ခန္ဓာကြံ့ခိုင်ရေး လက်ဆောင်လမ်းညွှန်",
+   "summary_my": "ကျွန်ုပ်တို့၏ ကျန်းမာရေးနှင့် ကြံ့ခိုင်ရေးကို ပိုမိုသတိပြုမိလာစေရန် အားလုံးတွင် အကူအညီလိုအပ်ချက် ရှိနေနိုင်ပါသည်။ အားလပ်ရက်များသည် ကိုယ်စိတ်ကျန်းမာရေးကို အာရုံစိုက်ရန် အကြောင်းရင်းများစွာကို ပေးစွမ်းပြီး ကောင်းမွန်သောလက်ဆောင်တစ်ခုသည် ဝါသနာအသစ်တစ်ခုကို စတင်ရန် သို့မဟုတ် ကျန်းမာရေးနှင့်ညီညွတ်သော အလေ့အထများကို အထောက်အကူပြုရန် အကောင်းဆုံးဖြစ်ပေသည်။",
+   "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+   "published": "2026-12-07T22:04:32Z"
+  },
+  {
+   "id": "a-f90aa1033cfe82",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Nvidia investor sues board for damage caused by rehiring Huang",
+   "title_my": "Nvidia ရင်းနှီးမြှုပ်နှံသူက Huang ကို ပြန်လည်ခန့်အပ်ခြင်းကြောင့် ဖြစ်ပေါ်လာသည့် ထိခိုက်ပျက်စီးမှုများအတွက် ဒါရိုက်တာအဖွဲ့ကို တရားစွဲဆို",
+   "summary_my": "Alice Huang နှင့် ဆက်ဆံရေးကို ဖုံးကွယ်ထားခြင်းဖြင့် Huang သည် ၎င်း၏ တာဝန်ဝတ္တရားများကို ဖောက်ဖျက်ခဲ့ကြောင်းလည်း တရားစွဲဆိုချက်တွင် ဖော်ပြထားသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss",
+   "published": "2026-12-07T21:56:22Z"
+  },
+  {
+   "id": "a-c1eebd2ccb1c4c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
+   "title_my": "မက္ကဆီကိုတွင် ‘အာဏာရပါတီကို အသာစီးပေးသည့်’ ရွေးကောက်ပွဲစည်းမျဉ်းများကို ထောင်နှင့်ချီ၍ ဆန္ဒပြ",
+   "summary_my": "မက္ကဆီကိုစီးတီးနှင့် အခြားမြို့များတွင် ရွေးကောက်ပွဲစည်းမျဉ်းများကို တနိုင်ငံလုံးအတိုင်းအတာဖြင့် ဆန့်ကျင်ဆန္ဒပြရန် လူထောင်ပေါင်းများစွာ လမ်းမပေါ်ထွက်ခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+   "published": "2026-12-07T21:54:10Z"
+  },
+  {
+   "id": "a-b8f4e731b21d46",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+   "title_my": "Allstate ၏ အမှုဆောင်အရာရှိချုပ်က ကျယ်ပြန့်သော နည်းပညာပြတ်တောက်မှုသည် 'လိုအပ်ပြီး' 'ရည်ရွယ်ချက်ရှိရှိ' ပြုလုပ်ခဲ့ခြင်းဖြစ်သည်ဟု ဆို",
+   "summary_my": "TechCrunch မှ ရရှိခဲ့သော အတွင်းရေးဗီဒီယိုတစ်ခုတွင် Allstate ၏ ခေါင်းဆောင်ပိုင်းက လုံခြုံရေးခြိမ်းခြောက်မှုများကို ဆွေးနွေးခဲ့ကြသော်လည်း ဆိုက်ဘာတိုက်ခိုက်ခံရကြောင်း အတည်ပြုရန်မူ မပြောခဲ့ပေ။",
+   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "published": "2026-12-07T21:52:18Z"
+  },
+  {
+   "id": "a-7a9d1b859a924e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Nasa publishes first images of the Universe from new space telescope",
+   "title_my": "နာဆာက အာကာသ టెလက်စကုပ်အသစ်မှ စကြာဝဠာ၏ ပထမဆုံးပုံများကို ထုတ်ပြန်",
+   "summary_my": "နာဆာ၏ အလွန်အစွမ်းထက်သော Nancy Grace Roman တေလက်စကုပ်မှ ရိုက်ကူးခဲ့သည့် ကျွန်ုပ်တို့၏ စကြာဝဠာဆိုင်ရာ ပထမဆုံးဓာတ်ပုံများကို ကြည့်ရှုပါ။",
+   "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+   "published": "2026-12-07T21:42:06Z"
+  },
+  {
+   "id": "a-3328bd51c266f4",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "California orders wireless carriers to publish accurate signal strength maps",
+   "title_my": "ကယ်လီဖိုးနီးယားက ကြိုးမဲ့ဆက်သွယ်ရေးကုမ္ပဏီများကို တိကျသည့် အချက်ပြစွမ်းအား မြေပုံများ ထုတ်ပြန်ရန် အမိန့်ပေး",
+   "summary_my": "AT&T၊ Verizon နှင့် T-Mobile တို့သည် ၎င်းတို့၏ အတွင်းရေး ကွန်ရက်လွှမ်းခြုံမှု အချက်အလက်များကို လျှို့ဝှက်ထားလိုကြသည်။",
+   "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+   "published": "2026-12-07T21:41:12Z"
+  },
+  {
+   "id": "a-7f0a590f4bbd1e",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Verge’s favorite holiday gifts that cost $50 or less",
+   "title_my": "ဒေါ်လာ ၅၀ သို့မဟုတ် ထိုအောက်သာ ကျသင့်မည့် The Verge ၏ အကြိုက်ဆုံး အားလပ်ရက် လက်ဆောင်များ",
+   "summary_my": "စျေးဝယ်ရာသီတွင် သူငယ်ချင်း သို့မဟုတ် ချစ်ခင်ရသူတစ်ဦးအတွက် သုံးစွဲရန် ဒေါ်လာ ၅၀ ရှိသော်လည်း ဘာဝယ်ရမည်ကို မသေချာဖြစ်နေပါသလား။ ဤစျေးနှုန်းအပိုင်းအခြားသည် တတ်နိုင်သော ဆက်စပ်ပစ္စည်းများနှင့် တန်ဖိုးကြီးပစ္စည်းများကြားတွင် ရှိနေသဖြင့် ဝယ်ယူရန် ခက်ခဲနိုင်သော်လည်း ရွေးချယ်စရာကောင်းများစွာ ရှိနေပါသည်။",
+   "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+   "published": "2026-12-07T21:27:55Z"
+  },
+  {
+   "id": "a-9b4ea3bd6d9095",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "title_my": "ဘေဂျင်း ထိန်းသိမ်းရေးအဖွဲ့များနှင့် Nvidia ၏ လျှို့ဝှက်သဘောတူညီချက်က တရုတ် AI ဓာတ်ခွဲခန်းများကို မှီုမီနိုင်စေရန် ကူညီပေးခဲ့",
+   "summary_my": "DeepSeek က ၂၀၂၄ ခုနှစ်တွင် နယ်နိမိတ်ကျော်လွန်သော LLM တစ်ခုကို လေ့ကျင့်သင်ကြားရန်အတွက် Nvidia နှင့် တရုတ်အစိုးရတို့ကြား လျှို့ဝှက်သဘောတူညီချက်ပါ နည်းပညာကို အသုံးပြုခဲ့သည်ဟု ဆိုသည်။",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "published": "2026-12-07T21:23:35Z"
+  },
+  {
+   "id": "a-efcbbc1356676f",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "title_my": "Huang ၏ ဖောက်ပြန်မှုကြောင့် ငွေကြေးဆိုင်ရာ အစီရင်ခံစာ တင်သွင်းမှု ကြန့်ကြာသွားပြီး Nvidia ရှယ်ယာများ ဆက်လက် ကျဆင်း",
+   "summary_my": "Huang ၏ ဖောက်ပြန်မှုနှင့်စပ်လျဉ်း၍ ငွေကြေးဆိုင်ရာ အစီရင်ခံတင်ပြမှုကို ထိန်းချုပ်ရာတွင် အတွင်းပိုင်း အားနည်းချက်များကို တွေ့ရှိခဲ့ကြောင်း Nvidia က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
+   "published": "2026-12-07T21:16:30Z"
+  },
+  {
+   "id": "a-49ba14f0649e16",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli cruise ship faces pro-Palestinian protests in Italy",
+   "title_my": "အစ္စရေး အပျော်စီးသင်္ဘော အီတလီနိုင်ငံတွင် ပါလက်စတိုင်းလိုလားသူများ၏ ဆန္ဒပြမှုများနှင့် ရင်ဆိုင်ရ",
+   "summary_my": "ခရီးသွား ၁,၅၀၀ ခန့် တင်ဆောင်လာသော အစ္စရေး အပျော်စီးသင်္ဘောတစ်စင်းသည် အီတလီနိုင်ငံ ကာတာနီယာမြို့တွင် ဆန့်ကျင်ဘက် ကြွေးကြော်သံများနှင့် ဆန္ဒပြမှုများနှင့် ကြုံတွေ့ခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
+   "published": "2026-12-07T21:14:02Z"
+  },
+  {
+   "id": "a-fb014e2ceff166",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+   "title_my": "လက်ဘနွန်တွင် ဆန္ဒပြမှုများ ဆက်လက်ဖြစ်ပွားနေပြီး ဟဇ်ဘိုလာကို ထောက်ခံသူများ လမ်းပိတ်ဆို့ကာ တာယာများ မီးရှို့",
+   "summary_my": "ဟဇ်ဘိုလာ၏ လွှမ်းမိုးမှုကို အဆုံးသတ်ရန် လက်ဘနွန်က ကြိုးပမ်းနေချိန်တွင် ဘေရွတ်မြို့၏ လမ်းမများပေါ်၌ နိုင်ငံရေးနှင့် တရားဥပဒေဆိုင်ရာ တိုက်ပွဲများ ဖြစ်ပွားနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+   "published": "2026-12-07T21:11:38Z"
+  },
+  {
+   "id": "a-e21c327b9668ef",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+   "title_my": "Fitbit Edge သည် ယခုအခါ သင်အိပ်ပျော်နေချိန်တွင် မျက်နှာပြင်ကို အလိုအလျောက် ပိတ်သွားမည်ဖြစ်သည်",
+   "summary_my": "Fitbit Edge သည် သင်အိပ်ပျော်နေကြောင်း သိရှိသောအခါ ခေါ်ဆိုမှုများ၊ အကြောင်းကြားချက်များနှင့် tilt-to-wake လုပ်ဆောင်ချက်တို့ကို အလိုအလျောက် ပိတ်ကာ မျက်နှာပြင်ကို ပိတ်သွားမည်ဖြစ်သည်။ \"Auto bedtime mode\" သည် Pixel Watch 3 တွင် စတင်ပေါ်ပေါက်ခဲ့ပြီး သီးသန့်အိပ်စက်ချိန်ဇယားဆွဲရန် သို့မဟုတ် ဆက်တင်များကို ချိန်ညှိရန်မလိုဘဲ အိပ်စက်နိုင်စေမည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
+   "published": "2026-12-07T21:06:34Z"
+  },
+  {
+   "id": "a-17124ffe56ba95",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UK police probe packages sent to barracks, Ireland links suspected",
+   "title_my": "ဗြိတိန်ရဲတပ်ဖွဲ့က စစ်တပ်စခန်းများသို့ ပို့ဆောင်ခဲ့သည့် ပါဆယ်ထုပ်များကို စုံစမ်းစစ်ဆေးနေပြီး အိုင်ယာလန်နှင့် ဆက်နွှယ်မှုရှိနိုင်သည်ဟု သံသယရှိ",
+   "summary_my": "ယခုတလော မြောက်အိုင်ယာလန်တွင် စာတိုက်မှတစ်ဆင့် ပို့ဆောင်ခဲ့သော ဖောက်ခွဲရေးပစ္စည်းများနှင့် ပုံစံတူ ပါဆယ်ထုပ်များဖြစ်သဖြင့် သူပုန်အဖွဲ့များ ပါဝင်ပတ်သက်နေသည်ဟူသော သံသယများ ထွက်ပေါ်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss",
+   "published": "2026-12-07T20:57:40Z"
+  },
+  {
+   "id": "a-478324e8edc493",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+   "title_my": "ကျူးဘားနိုင်ငံတွင် စွန့်စားပျံသန်းပြီးနောက် ဖလอริดาတွင် လေယာဉ်ပျက်ကျခဲ့သော ကနေဒါလေယာဉ်မှူးကို ရှာဖွေလျက်ရှိ",
+   "summary_my": "ကနေဒါလေယာဉ်မှူးတစ်ဦးသည် ကျူးဘားနိုင်ငံပေါ်တွင် လက်ကမ်းစာစောင်များ ကြဲချခဲ့ပြီးနောက် အာဏာပိုင်များကို ရှောင်တိမ်းခဲ့ပြီး အမေရိကန်နိုင်ငံ ဖလอริดาပြည်နယ်တွင် ရက်ပိုင်းအတွင်း လေယာဉ်နှစ်ကြိမ် ပျက်ကျခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss",
+   "published": "2026-12-07T20:47:43Z"
+  },
+  {
+   "id": "a-db9b358c514495",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+   "title_my": "နာဆာက Nancy Grace Roman အာကာသ တယ်လီစကုပ်မှ ပထမဆုံး ပုံများကို ထုတ်ပြန်",
+   "summary_my": "နာဆာ၏ Nancy Grace Roman အာကာသ တယ်လီစကုပ်မှ အသစ်တွေ့ရှိရသည့် ရှုမြင်ချက်ခုနစ်ခုက စကြဝဠာကို မြင့်မားသော ရုပ်ထွက်ဖြင့် လျင်မြန်စွာ စူးစမ်းလေ့လာနိုင်စွမ်းကို ပြသနေပြီး ကျွန်ုပ်တို့၏ ဆိုလာစနစ်အပြင်ဘက်ရှိ ဂြိုလ်များကို တိုက်ရိုက်ပုံဖော်ရန် နောက်ဆုံးတွင် အသုံးပြုမည့် နည်းပညာအသစ်များကို သက်သေပြနေသည်။ ဤပထမဆုံး ပုံများကို တနင်္လာနေ့က ဆန်ဖရန်စက}}(\"San Francisco\") မြို့တွင် ကျင်းပပြုလုပ်သော American Geophysical Union နှစ်ပတ်လည် အစည်းအဝေးတွင် ထုတ်ဖော်ပြသခဲ့သည်။",
+   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "published": "2026-12-07T20:37:09Z"
+  },
+  {
+   "id": "a-d0da4563dcab70",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+   "title_my": "နာဆာ၏ Roman တယ်လီစကုပ် ရိုက်ကူးထားသော Orion နက်ဗျူလာ ပုံတွင် ကျယ်ပြန့်သော ကြယ်သစ်များ ဖွံ့ဖြိုးမှုကို ပြသနေ",
+   "summary_my": "Roman ၏ Orion ပုံကို လေ့လာခြင်းဖြင့် ယခင် တယ်လီစကုပ်များမှ အသေးစား မြင်ကွင်းများကို နက်ဗျူလာတစ်ခုလုံးသို့ ချဲ့ထွင်ကာ ကြယ်စက်ရုံ၏ အစွန်အဖျား ဂေဟစနစ်ကို ကြည်လင်ပြတ်သားသော အသေးစိတ်အချက်အလက်များဖြင့် မည်ကဲ့သို့ ဖော်ပြသည်ကို လေ့လာပါ။",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+   "published": "2026-12-07T20:36:30Z"
+  },
+  {
+   "id": "a-cfb36465f7e343",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+   "title_my": "နာဆာ၏ Roman တယ်လီစကုပ်က နဂါးငွေ့တန်း၏ အဓိကနေရာဖြစ်သော ဧရာမ မည်းမှောင်သောတွင်းနက်၏ တည်နေရာကို ဖော်ပြ",
+   "summary_my": "နာဆာ၏ Nancy Grace Roman အာကာသ တယ်လီစကုပ်မှ ရိုက်ကူးထားသော ပုံအသစ်တစ်ခုတွင် ကျွန်ုပ်တို့၏ ခရုပတ်ပုံစံ გယ်လက်ဆီကို ဘေးတိုက်မြင်တွေ့ရသည့် နဂါးငွေ့တန်း၏ အစိတ်အပိုင်းကြီးကို ပြသထားသည်။ တနင်္လာနေ့က ထုတ်ပြန်ခဲ့သော ဤဓာတ်ပုံပေါင်းစပ်မှုသည် ဂြိုလ်အမျိုးမျိုးကို ရှာဖွေရာတွင် Roman တယ်လီစကုပ်က နောင်တွင် ရိုက်ကူးမည့် နဂါးငွေ့တန်း ရုပ်ရှင်များအတွက် မှတ်တမ်းဓာတ်ပုံတစ်ပုံ ဖြစ်သည်။",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+   "published": "2026-12-07T20:36:13Z"
+  },
+  {
+   "id": "a-d95b39488b37d2",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+   "title_my": "နာဆာ၏ Roman တယ်လီစကုပ်က အဝေးရောက် ဂယ်လက်ဆီအုပ်စုအတွင်းရှိနေသော အာကာသ ကွန်ဖက်တီများကို ဖော်ပြ",
+   "summary_my": "ဓာတ်ပုံတစ်ပုံတည်းဖြင့်ပင် Roman တယ်လီစကုပ်သည် လင်းနှစ်သန်း ၈၀၀ ကျော် ကွာဝေးသော ဂယ်လက်ဆီအုပ်စုဖြစ်သည့် Abell 3128 ၏ အလွန်ကြွယ်ဝသော ရှုမြင်ချက်အသစ်ကို ဖော်ပြခဲ့သည်။",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+   "published": "2026-12-07T20:34:40Z"
+  },
+  {
+   "id": "a-59066b94a3f768",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+   "title_my": "ပုံအသစ်တစ်ခုတည်းတွင်ပင် နာဆာ၏ Roman တယ်လီစကုပ်က အပြောင်းအလဲဖြစ်နေသော ဂယ်လက်ဆီကို ရိုက်ကူးနိုင်ခဲ့",
+   "summary_my": "Fornax Cluster ၏ အစွန်အဖျားတွင် ဂယ်လက်ဆီအသစ်တစ်ခုသည် ဤ Roman ပုံတွင် အာကာသအိမ်နီးချင်းများဆီသို့ မငြိမ်မသက် ရွေ့ပြောင်းနေသည့် လက္ခဏာများကို ပြသနေသည်။",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+   "published": "2026-12-07T20:32:40Z"
+  }
+ ]
 }
