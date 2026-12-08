@@ -9,7 +9,7 @@ Godot app က GitHub Pages ပေါ်က ဒီဖိုင်ကို ဖတ
 2. Gemini API key ယူပါ: https://aistudio.google.com/apikey (အခမဲ့ tier ရှိသည်)။
 3. Repo → **Settings → Secrets and variables → Actions → New repository secret**
    - Name: `GEMINI_API_KEY`  Value: သင့် key
-4. (လိုလျှင်) **Variables** tab တွင် `GEMINI_MODEL` ထည့်ပါ။ မထည့်လျှင် `gemini-2.5-flash` ကို သုံးမည်။
+4. (လိုလျှင်) **Variables** tab တွင် `GEMINI_MODEL` ထည့်ပါ။ မထည့်လျှင် `gemini-3.5-flash-lite` ကို သုံးမည်။
    Model နာမည်များ ပြောင်းတတ်သဖြင့် AI Studio တွင် လက်ရှိ အခမဲ့ရသော model ကို စစ်ပါ။
 5. Repo → **Settings → Pages** → Source: *Deploy from a branch* → Branch: `main`, folder: `/docs`
 6. Repo → **Actions → Update news → Run workflow** ကို တစ်ခါ နှိပ်ပြီး စမ်းပါ။

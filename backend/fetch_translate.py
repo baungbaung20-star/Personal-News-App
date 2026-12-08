@@ -362,7 +362,7 @@ def main(argv=None):
         return 1 if bad == len(feeds) else 0
 
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    model = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-2.5-flash"
+    model = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite"
     if not api_key and not args.dry_run:
         print("GEMINI_API_KEY မရှိပါ။ GitHub Secrets ထဲ ထည့်ပါ။", file=sys.stderr)
         return 1
