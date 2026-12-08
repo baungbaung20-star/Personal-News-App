@@ -20,7 +20,8 @@
    "title_my": "Inco AI သည် AI ကိုယ်စားလှယ်များကို အသုံးပြု၍ AI inference ကို အမြန်နှုန်းမြှင့်တင်လို",
    "summary_my": "ရန်ပုံငွေ ဒေါ်လာ ၄၅ သန်း ရရှိထားသည့် ခြောက်လသက်တမ်းရှိ Startup ကုမ္ပဏီ Inco သည် အခြား AI များကို ပိုမိုမြန်ဆန်စေရန် AI ကိုယ်စားလှယ်များကို အသုံးပြုသည်။",
    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-   "published": "2026-12-08T11:00:00Z"
+   "published": "2026-12-08T11:00:00Z",
+   "has_body": true
   },
   {
    "id": "a-b5e461a5cd847a",
@@ -30,7 +31,8 @@
    "title_my": "လစ်သီယမ်အိုင်းယွန်း ဘက်ထရီများကို ဖယ်ထုတ်ပါ။ အပူစွမ်းအင်သုံး ဘက်ထရီများ ခေတ်စားလာနေသည်။",
    "summary_my": "EarthEn ၏ အပူစွမ်းအင်သုံး ဘက်ထရီများသည် လစ်သီယမ်အိုင်းယွန်း ဘက်ထရီများနှင့် ယှဉ်ပြိုင်နိုင်သော ဈေးနှုန်းဖြင့် စက်မှုလုပ်ငန်းများနှင့် ဒေတာစင်တာများကို စွမ်းအင်ပေးနိုင်သည်ဟု ဆိုသည်။",
    "url": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/",
-   "published": "2026-12-08T11:00:00Z"
+   "published": "2026-12-08T11:00:00Z",
+   "has_body": true
   },
   {
    "id": "a-aec94118dea8ea",
@@ -41,7 +43,7 @@
    "summary_my": "ရှက်တလန်မှ ကာမေးကယ် ဂျွန် ဝီလျံဆန်သည် ၂၀၁၄ ခုနှစ်နှင့် ၂၀၂၂ ခုနှစ်အတွင်း အဆိုပါ ရာဇဝတ်မှုများကို ကျူးလွန်ခဲ့ကြောင်း ပြစ်မှုထင်ရှား တွေ့ရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo",
    "published": "2026-12-08T10:41:02Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-b849648a0837e1",
@@ -51,7 +53,8 @@
    "title_my": "'ငါ့ကိုယ်ငါ ပုပ်နေတဲ့အာလူးလို ခံစားရတယ်' - ဒဏ်ရာနှင့်ပတ်သက်ပြီး Crowley ပြောကြား",
    "summary_my": "အိုင်ယာလန်နှင့် Munster အသင်း၏ fly-half Jack Crowley က သူ၏ ပွဲပြန်ကစားမည့် အချိန်ဇယားအတိအကျ မရှိသေးကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq36grz0z189o",
-   "published": "2026-12-08T10:37:54Z"
+   "published": "2026-12-08T10:37:54Z",
+   "body_tries": 1
   },
   {
    "id": "a-781e78a3cc4338",
@@ -62,7 +65,7 @@
    "summary_my": "အစ္စရေး၏ အစွန်းရောက် သွန်သ်အော့သိုဒေါ့စ် ယူနိုက်တက် တိုရာ ဂျူဒိုင်းဇမ် ပါတီသည် ၎င်း၏အစိုးရတွင် ပါဝင်ရန်အတွက် ဂါဒီ အီစင်ကော့နှင့် ဆွေးနွေးလျက်ရှိသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
    "published": "2026-12-08T10:35:51Z",
-   "body_tries": 2
+   "body_skip": true
   },
   {
    "id": "a-aaf7eebdd83a2a",
@@ -73,7 +76,7 @@
    "summary_my": "ဒီဇင်ဘာ ၁၁ ရက် နောက်ဆုံးထား၍ ဘတ်ဂျက်သဘောတူညီချက်ရရှိရန် ဒီမိုကရက်နှင့် ရီပတ်ဘလစ်ကန်တို့အပေါ် ဖိအားပေးရန် ရည်ရွယ်ခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
    "published": "2026-12-08T10:21:37Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-aebc36787344f8",
@@ -95,7 +98,7 @@
    "summary_my": "အိန္ဒိယနိုင်ငံသား ကီရန် ကော် သည် အစိုးရက ပြည်နှင်ဒဏ်ပေးရန် ဆောင်ရွက်နေစဉ် လူဝင်မှုကြီးကြပ်ရေးဆိုင်ရာ ကြားနာမှုကို ရင်ဆိုင်ရမည် ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o",
    "published": "2026-12-08T10:01:52Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-9cffe4db4dc2d2",
@@ -106,7 +109,7 @@
    "summary_my": "တင်းမာမှုများ မြင့်တက်နေချိန်တွင် အိမ်နီးချင်း နှစ်နိုင်ငံသည် အနာဂတ်နှင့်ပတ်သက်၍ ဆွေးနွေးနိုင်ခြင်းမရှိသေးသော်လည်း ဤနှစ် ၃၀ သက်တမ်းရှိ စာချုပ်သည် ယခုအပတ်တွင် သက်တမ်းကုန်ဆုံးတော့မည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
    "published": "2026-12-08T09:43:52Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-e6c4b7f18f0e5f",
@@ -128,7 +131,7 @@
    "summary_my": "အမေရိကန် စတော့အိတ်ချ်ငါးခုသည် တစ်ပတ်လျှင် ငါးရက်၊ တစ်ရက်လျှင် ၂၃ နာရီအထိ အရောင်းအဝယ်ပြုလုပ်နိုင်ရန် လုပ်ဆောင်နေကြသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
    "published": "2026-12-08T09:19:49Z",
-   "body_tries": 2
+   "body_skip": true
   },
   {
    "id": "a-379c58dccf2764",
@@ -138,7 +141,8 @@
    "title_my": "Sandpapergate အရှုပ်တော်ပုံသည် ဘယ်သောအခါမှ ဖြေရှင်းနိုင်မည် မဟုတ်ပေ - Cummins",
    "summary_my": "သြစတြေးလျအသင်းခေါင်းဆောင် Pat Cummins က ၂၀၁၈ ခုနှစ် ဘောလုံးအတုလုပ်မှု အရှုပ်တော်ပုံနှင့် ဆက်စပ်နေသူများသည် ရှေ့ဆက်သွားကြရန် လိုအပ်သည်ဟု ယုံကြည်သည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo",
-   "published": "2026-12-08T09:17:03Z"
+   "published": "2026-12-08T09:17:03Z",
+   "has_body": true
   },
   {
    "id": "a-b74a3f7297fe75",
