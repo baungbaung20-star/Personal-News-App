@@ -1,6 +1,189 @@
 {
- "updated": "2026-12-08T21:01:16Z",
+ "updated": "2026-12-08T23:09:52Z",
  "articles": [
+  {
+   "id": "a-4207a7e95a73c4",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+   "title_my": "ရိုဘော့တစ်စတပ်အိတ် Mecka သည် နောက်ဆုံးရန်ပုံငွေအပြီး ၂ လအကြာတွင် ကုမ္ပဏီတန်ဖိုး ၁.၄ ဘီလီယံဒေါ်လာဖြင့် ရန်ပုံငွေ ၁၂၆ သန်း ရရှိခဲ့",
+   "summary_my": "AI ဓာတ်ခွဲခန်းများ ရိုဘော့တစ်များကို ပိုမိုကောင်းမွန်စွာ ဒီဇိုင်းထုတ်နိုင်ရန် ကူညီပေးသည့် ဒေတာများကို ရောင်းချပေးနေသော Mecka သည် ရန်ပုံငွေရှာဖွေမှုများကို အရှိန်အဟုန်မြှင့်လုပ်ဆောင်နေသည်။",
+   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+   "published": "2026-12-08T22:54:27Z",
+   "has_body": true
+  },
+  {
+   "id": "a-797e3e7eedfd89",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Skydance’s co-CEO thinks it could be as big as YouTube",
+   "title_my": "Skydance ၏ တွဲဖက်စီအီးအိုက ၎င်းတို့သည် YouTube လောက် ကြီးမားလာနိုင်သည်ဟု ယုံကြည်နေ",
+   "summary_my": "Skydance တွဲဖက်စီအီးအို Ynon Kreiz က မကြာသေးမီက ပေါင်းစည်းခဲ့သော ကုမ္ပဏီသည် YouTube ၏ ကြည့်ရှုသူအရေအတွက်နှင့် ရင်ဘောင်တန်းနိုင်မည်ဟု ယုံကြည်ကြောင်း ပြောကြားခဲ့သည်။ အင်္ဂါနေ့ကပြုလုပ်သော UBS Global Media and Communications Conference တွင် Kreiz က ၎င်းတို့အနေဖြင့် YouTube နှင့် ယှဉ်ပြိုင်နိုင်မည်ဟု ယုံကြည်ကြောင်း ပြောကြားခဲ့သည်ဟု The Hollywood Reporter က ဖော်ပြခဲ့သည်။",
+   "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+   "published": "2026-12-08T22:37:20Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6de5660458fab5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
+   "title_my": "ပါလက်စတိုင်းလိုလားသော တက်ကြွလှုပ်ရှားသူတစ်ဦး အစ္စရေးကို လက်နက်တင်သွင်းသည့် စက်ရုံမှ မှန်များကို ရိုက်ခွဲ",
+   "summary_my": "People Against Genocide အဖွဲ့မှ တက်ကြွလှုပ်ရှားသူတစ်ဦးသည် ကြိုးတပ်ထားသော တူဖြင့် လန်ဒန်မြို့ရှိ စက်ရုံ၏ မှန်များကို ရိုက်ခွဲခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
+   "published": "2026-12-08T22:23:32Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-90c52665da1961",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+   "title_my": "Nvidia ၏ AI ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ လွှဲပြောင်းပေးရန် လုပ်ဆောင်နေသည်ဟုစွပ်စွဲခံထားရသော စီအီးအိုမှာ မည်သူနည်း",
+   "summary_my": "တရားစွဲဆိုချက်တွင် Alice Huang ယခင်ကဦးဆောင်ခဲ့သော Megaspeed ကုမ္ပဏီသည် Nvidia နည်းပညာများကို တရုတ်နိုင်ငံသို့ လွှဲပြောင်းပေးရန် ကူညီခဲ့သည်ဟု စွပ်စွဲထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
+   "published": "2026-12-08T22:18:21Z",
+   "has_body": true
+  },
+  {
+   "id": "a-716f1c14c203a2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Louise Minchin says she had toe amputations after Arctic challenge",
+   "title_my": "အာတိတ်စိန်ခေါ်မှုပြီးနောက် ခြေချောင်းများကို ဖြတ်တောက်ခဲ့ရကြောင်း Louise Minchin ပြောကြား",
+   "summary_my": "အဆိုပါ ရုပ်သံတင်ဆက်သူက ရေခဲကိုက်ခံရခြင်းကြောင့် ပြုလုပ်ခဲ့ရသော ခွဲစိတ်မှုကြောင့် ပုံမှန်လုပ်ငန်းဆောင်တာများကို ሳምንታትကြာအောင် မလုပ်ဆောင်နိုင်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo",
+   "published": "2026-12-08T22:15:19Z",
+   "has_body": true
+  },
+  {
+   "id": "a-4d1623d07404eb",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+   "title_my": "လမျက်နှာပြင်စခန်း အခြေချရာတည်ဆောက်ရန်နှင့် လွှတ်တင်ရန် NASA နှင့် အီတလီအာကာသအေဂျင်စီတို့ ပူးပေါင်း",
+   "summary_my": "ယခုနှစ်အစောပိုင်းတွင် လမျက်နှာပြင်စခန်းကို ကြေညာပြီးနောက် ပထမဆုံးအဓိကပူးပေါင်းဆောင်ရွက်မှုအဖြစ် NASA သည် အီတလီအာကာသအေဂျင်စီ (ASI) နှင့် လပေါ်တွင် လူနေထိုင်နိုင်သည့် မော်ဂျူးတစ်ခုကို ဒီဇိုင်းဆွဲရန်နှင့် တည်ဆောက်ရန် အင်္ဂါနေ့က သဘောတူစာချုပ်ချုပ်ဆိုခဲ့သည်။ NASA ၏ အုပ်ချုပ်ရေးမှူး Jared Isaacman နှင့် ASI ၏ အထူးကမက္ကထ်နှင့် သံအမတ် Mario Cospito တို့က အီတလီအာကာသနေ့တွင် အဆိုပါသဘောတူစာချုပ်ကို လက်မှတ်ရေးထိုးခဲ့သည်။",
+   "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+   "published": "2026-12-08T22:09:10Z",
+   "has_body": true
+  },
+  {
+   "id": "a-370416f07cf0ca",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "December 2026 Satellite Puzzler",
+   "title_my": "၂၀၂၆ ခုနှစ် ဒီဇင်ဘာလ ဂြိုဟ်တုပဟေဠိ",
+   "summary_my": "သင်၏စိန်ခေါ်မှုမှာ ဤဂြိုဟ်တုဓာတ်ပုံ၏ တည်နေရာနှင့် မည်သည့်အတွက်ကြောင့် စိတ်ဝင်စားစရာကောင်းသည်ကို ကျွန်ုပ်တို့အား ပြောပြရန်ဖြစ်သည်။",
+   "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+   "published": "2026-12-08T22:08:54Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e94cbfe6967488",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "title_my": "အင်တာနက်လုံခြုံရေးကို ဖောက်ထွင်းနိုင်သည့် ဆိုက်ဘာလုံခြုံရေးသုတေသနပြုလုပ်ခြင်းမှ Claude ကို Anthropic က ပိတ်ပင်",
+   "summary_my": "Anthropic သည် အင်တာနက်လုံခြုံရေး၏ ကျောရိုးဖြစ်သော ကုဒ်ဝှက်စနစ်ကို ချိုးဖောက်ရန်အတွက် နည်းလမ်းအသစ်များ သို့မဟုတ် ပိုမိုကောင်းမွန်သောနည်းလမ်းများကို တီထွင်ခြင်းမှ Claude ကို ယခုအခါတွင် တားဆီးတော့မည်ဖြစ်သည်။ ၎င်း၏ AI မော်ဂျူးများသည် ကုဒ်ဝှက်စနစ်တွင် အားနည်းချက်များကို ရှာဖွေတွေ့ရှိစေခဲ့သည့် မကြာသေးမီက တိုးတက်မှုများကို တုံ့ပြန်သည့်အနေဖြင့် ၎င်း၏အသုံးပြုမှုဆိုင်ရာ မူဝါဒကို အပ်ဒိတ်လုပ်နေကြောင်း Anthropic က ၎င်း၏ကြေညာချက်တွင် ဖော်ပြထားသည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "published": "2026-12-08T21:31:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ff0f9b108fe8c7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Beijing residents react to NYC subway killing of Chinese immigrant",
+   "title_my": "နယူးယောက်မြို့ မြေအောက်ရထားတွင် တရုတ်လူမျိုး ရွှေ့ပြောင်းနေထိုင်သူ သတ်ဖြတ်ခံရမှုအပေါ် ဘေဂျင်းမြို့ခံများ တုံ့ပြန်",
+   "summary_my": "တရုတ်လူမျိုး ရွှေ့ပြောင်းနေထိုင်သူတစ်ဦး အရိုက်ခံရပြီး သေဆုံးသွားခဲ့ရပြီးနောက် ဘေဂျင်းမြို့ခံများက အမေရိကန်ပြည်ထောင်စုရှိ ခွဲခြားဆက်ဆံမှုများနှင့် ပတ်သက်၍ စိုးရိမ်ကြောင်း ထုတ်ဖော်ပြောဆိုခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
+   "published": "2026-12-08T21:27:41Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-e7d39140dfd90d",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Vevo is shutting down in 2027",
+   "title_my": "Vevo သည် ၂၀၂၇ ခုနှစ်တွင် ရပ်တန့်မည်",
+   "summary_my": "အနုပညာရှင်များ၏ တေးသီချင်းဗီဒီယိုများကို ၎င်းတို့၏ တရားဝင် YouTube ချန်နယ်များမှတစ်ဆင့် ဆက်လက်ကြည့်ရှုနိုင်မည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+   "published": "2026-12-08T21:26:35Z",
+   "has_body": true
+  },
+  {
+   "id": "a-0ddbb4ba87da37",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Apple’s robot HomeView may launch next year",
+   "title_my": "Apple ၏ HomeView ရိုဘော့ကို နောင်နှစ်တွင် စတင်ထုတ်လုပ်နိုင်",
+   "summary_my": "Apple သည် ယခုနှစ်အစောပိုင်းတွင် HomeView စမတ်ဒိတ်စပလေးကို ထုတ်လုပ်ခဲ့ပြီး ၂၀၂၇ ခုနှစ်တွင် ရိုဘော့ဗားရှင်းကို ထုတ်လုပ်ရန် စီစဉ်နေကြောင်း Bloomberg က ဖော်ပြခဲ့သည်။ ကောလာဟလထွက်နေသော ရိုဘော့ဗားရှင်းတွင် လက်ရှိရှိနှင့်ပြီးသား HomeView နှင့် ဒီဇိုင်းပိုင်းဆိုင်ရာ အစိတ်အပိုင်းများကို မျှဝေသုံးစွဲထားမည်ဖြစ်သော်လည်း လှုပ်ရှားနိုင်သော ရိုဘော့လက်တံနှင့် ချိတ်ဆက်ထားသည့် ၉ လက်မ ထောင့်မှန်စတုဂံပုံစံ စခရင်တစ်ခု ပါရှိမည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+   "published": "2026-12-08T21:25:51Z",
+   "has_body": true
+  },
+  {
+   "id": "a-060f092dad1581",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Making sense of Silicon Valley’s fears of broken web encryption",
+   "title_my": "ဆီလီကွန်ဗေလီ၏ ဝဘ်စာမျက်နှာ ကုဒ်ဝှက်စနစ် ကျိုးပေါက်မည်ကို စိုးရိမ်နေမှုများကို သုံးသပ်ခြင်း",
+   "summary_my": "သတင်းအချက်အလက် ညံ့ဖျင်းမှုနှင့် လေဟာနယ်ဖြစ်နေမှုတို့ကြောင့် အွန်လိုင်းကုဒ်ဝှက်စနစ် ကျိုးပေါက်သွားပြီဆိုသည့် စိုးရိမ်ပူပန်မှုများ ပျံ့နှံ့သွားခဲ့သည်။ ခြိမ်းခြောက်မှုမှာ ပိုမိုရှုပ်ထွေးပြီး ဖြစ်လာရန် အချိန်အတိုင်းအတာတစ်ခုအထိ လိုအပ်ဦးမည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+   "published": "2026-12-08T21:20:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-7a6321cafe551f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+   "title_my": "ဥရောပ၏ စွမ်းအင်အကျပ်အတည်းကြားတွင် ပြင်သစ်နိုင်ငံက နူကလီးယားစွမ်းအင်အပေါ် ဘီလီယံနှင့်ချီ၍ အဘယ်ကြောင့် ရင်းနှီးမြှုပ်နှံနေသနည်း",
+   "summary_my": "မက်ခရွန်သည် ပြင်သစ်နိုင်ငံ၏ ရုပ်ကြွင်းလောင်စာအပေါ် မှီခိုအားထားမှုကို လျှော့ချလိုသော်လည်း ပထမဆုံးသော ဓာတ်ပေါင်းဖိုအသစ် ရရှိရန် ဆယ်စုနှစ်တစ်ခုကျော် လိုအပ်ဦးမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+   "published": "2026-12-08T21:09:23Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f5ae3a52a70b01",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "French government faces no-confidence vote over budget provision",
+   "title_my": "ပြင်သစ်အစိုးရသည် ဘတ်ဂျက်ပြဋ္ဌာန်းချက်ကြောင့် အစိုးရကိုယုံကြည်ကြောင်းမရှိကြောင်း အဆိုတင်သွင်းမှုကို ရင်ဆိုင်နေရ",
+   "summary_my": "ယခုလုပ်ရပ်သည် ဝန်ကြီးချုပ် Lecornu က နှစ်မကုန်မီ ဘတ်ဂျက်များကို အတင်းအကျပ် အတည်ပြုစေရန် မျှော်လင့်ထားသည့် လုပ်ဆောင်ချက်များထဲမှ ပထမဆုံးအကြိမ် ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
+   "published": "2026-12-08T21:03:36Z"
+  },
+  {
+   "id": "a-b3544c88f6f371",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA Selects First Vendors for Space Weather Constellation",
+   "title_my": "အာကာသ ရာသီဥတုကွန်ရက်အတွက် ပထမဆုံး ရောင်းချသူများကို NASA ရွေးချယ်",
+   "summary_my": "NASA ၏ ပြင်ဆင်ထားသော Geospace Dynamics Constellation မစ်ရှင်နှင့် လက်တွဲဆောင်ရွက်မည့် ပထမဆုံး ရောင်းချသူများမှာ Rocket Lab နှင့် Impulse Space တို့ဖြစ်ကြောင်း အေဂျင်စီက အင်္ဂါနေ့တွင် ကြေညာခဲ့သည်။ Sword နှင့် Shield ဟုခေါ်သော အပြန်အလှန် ဖြည့်စွက်ပေးမည့် ပရောဂျက်နှစ်ခုသည် အလွန်နိမ့်သော ကမ္ဘာ့ပတ်လမ်းကြောင်းတွင် ဖြစ်ပေါ်လာသည့် အာကာသရာသီဥတု၏ တိုင်းတာမှုများကို ပြုလုပ်သွားမည်ဖြစ်သည်။",
+   "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+   "published": "2026-12-08T21:00:31Z"
+  },
+  {
+   "id": "a-c4947bb1eb0a25",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Tech Life",
+   "title_my": "နည်းပညာဘဝ",
+   "summary_my": "AI သည် ယူကရိန်းပြည်သူများအတွက် မရှိမဖြစ်လိုအပ်သော အစိုးရဝန်ဆောင်မှုများကို ပံ့ပိုးပေးရာတွင် အထောက်အကူဖြစ်စေသည်။",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz",
+   "published": "2026-12-08T21:00:00Z"
+  },
+  {
+   "id": "a-c5c28b53722d41",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "McLaren seek to overturn Norris penalty which cost team £7.7m",
+   "title_my": "အသင်းအတွက် ပေါင် ၇ ဒသမ ၇ သန်း ဆုံးရှုံးစေခဲ့သော နောရစ်၏ ဒဏ်ကြေးကို မက်လာရင် ပြန်လည်ပြင်ဆင်ပေးရန် တောင်းဆို",
+   "summary_my": "တနင်္ဂနွေနေ့က ကျင်းပခဲ့သော အဘူဒါဘီ ဂရန်းပရစ်ပြိုင်ပွဲတွင် လန်ဒို နောရစ်အပေါ် ချမှတ်ခဲ့သော ဒဏ်ကြေးကို ပြန်လည်ပြင်ဆင်ပေးရန် မက်လာရင်က တရားဝင် ကြိုးပမ်းနေပြီဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o",
+   "published": "2026-12-08T20:53:55Z"
+  },
   {
    "id": "a-7c2a446685bfdb",
    "source": "BBC News",
@@ -187,6 +370,16 @@
    "published": "2026-12-08T19:51:10Z"
   },
   {
+   "id": "a-0bf069548f1565",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Edwardian building to be replaced by 'glass box'",
+   "title_my": "အက်ဒေါ့ဘန်ခေတ် အဆောက်အအုံကို 'ဖန်သေတ္တာ' ဖြင့် အစားထိုးမည်",
+   "summary_my": "ဖန်ချာ့ချ်လမ်း အမှတ် ၆၈ ကို ထိန်းသိမ်းရန် ကမ်ပိန်းကို သမိုင်းဝင်အမွေအနှစ်အဖွဲ့များက ထደခံပေးလျက်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6lywpvvde47o",
+   "published": "2026-12-08T19:47:35Z"
+  },
+  {
    "id": "a-0c74f7b722d83b",
    "source": "TechCrunch",
    "category": "tech",
@@ -225,6 +418,16 @@
    "summary_my": "အစုလိုက်အပြုံလိုက် တရားစွဲဆိုမှုတစ်ခုတွင် တတိယနိုင်ငံသို့ ပြည်နှင်ဒဏ်ပေးသည့် လုပ်ငန်းစဉ်နှင့် ပတ်သက်၍ ဗုဒ္ဓဟူးနေ့တွင် တရားရုံးချုပ်က လျှောက်လဲချက်များကို ကြားနာမည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
    "published": "2026-12-08T19:39:18Z"
+  },
+  {
+   "id": "a-2de4218b3d77de",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Girl says Southport attack bravery medal is 'bittersweet'",
+   "title_my": "ဆောက်သ်ပို့ တိုက်ခိုက်မှုတွင် ရဲစွမ်းသတ္တိပြောင်မြောက်မှု ဆုတံဆိပ်ရရှိခြင်းမှာ 'ချိုမြိန်မှုနှင့် ခါးသီးမှု' တို့ ရောစပ်နေသည်ဟု မိန်းကလေးငယ်က ဆို",
+   "summary_my": "ဆောက်သ်ပို့ တိုက်ခိုက်မှုအတွင်း အခြားသူများကို ဘေးကင်းရာသို့ ကူညီရွှေ့ပြောင်းပေးခဲ့သော မိန်းကလေးငယ်က အသက်ရှင်လွတ်မြောက်လာသူအားလုံးသည် ဂုဏ်ပြုခံထိုက်သည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqrlgpxd1rw8o",
+   "published": "2026-12-08T19:27:00Z"
   },
   {
    "id": "a-6f4cdc2f505382",
@@ -415,6 +618,76 @@
    "summary_my": "Canva သည် တိုးတက်မှု နှေးကွေးသွားပြီးနောက် ၎င်း၏ Cora အကူအညီပေးသူဖြင့် သုံးစွဲသူ ပိုမိုဆွဲဆောင်နိုင်ရန် မျှော်လင့်နေသည်။",
    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
    "published": "2026-12-08T18:00:00Z"
+  },
+  {
+   "id": "a-2856f9b624bb40",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+   "title_my": "AI ဒေတာစင်တာများက မော်တော်ယာဉ်ထုတ်လုပ်သူများ လိုအပ်သော ချစ်ပ်ပြားများကို ဝါးမြိုနေသဖြင့် ကားဈေးနှုန်းများ မြင့်တက်လာမည်",
+   "summary_my": "မမ်မိုရီချစ်ပ်ပြားရှားပါးမှုသည် မော်တော်ယာဉ်ထုတ်လုပ်သူများထံ ကျရောက်လာသဖြင့် ကားဝယ်ယူသူများ အခက်အခဲကြုံတွေ့ရန် ပြင်ဆင်နေကြရသည်။",
+   "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+   "published": "2026-12-08T17:53:05Z"
+  },
+  {
+   "id": "a-6da5f385dba837",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+   "title_my": "နာဆာ၏ ပါဆီဗီးယား ရိုဗာသည် ကျောက်တုံးများပြည့်နှက်နေသော 'အီဒူဘီ' ဒေသကို လေ့လာလျက်ရှိ",
+   "summary_my": "နာဆာ၏ ပါဆီဗီးယား မာ့စ် ရိုဗာသည် \"အီဒူဘီ\" ဟု အမည်ပေးထားသော ကျောက်ဆောင်ထူထပ်သည့် ဒေသကို ရိုက်ကူးထားသည့် ပုံရိပ်များကို ပေးပို့ခဲ့သည်။",
+   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+   "published": "2026-12-08T17:50:34Z"
+  },
+  {
+   "id": "a-f914bf3918cd1e",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "World on borrowed time with AI safety, Microsoft warns",
+   "title_my": "AI ဘေးကင်းရေးနှင့် ပတ်သက်၍ အချိန်ကုန်လွန်တော့မည်ဖြစ်ကြောင်း မိုက်ခရိုဆော့ဖ် သတိပေး",
+   "summary_my": "ကမ္ဘာကြီးအနေဖြင့် \"အမှန်တကယ် ဆိုးရွားပြင်းထန်သည့် အရာတစ်ခု\" ဖြစ်လာသည်အထိ စောင့်မနေသင့်ကြောင်း မိုက်ခရိုဆော့ဖ် ဥက္ကဋ္ဌ ဘရက်ဒ် စမစ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+   "published": "2026-12-08T17:47:05Z"
+  },
+  {
+   "id": "a-7d8a393b1d315d",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "A tale of two production designs: Ramayana and Whalefall",
+   "title_my": "ထုတ်လုပ်မှုဒီဇိုင်းနှစ်ခု၏ ဇာတ်ကြောင်းများ - ရာမာယဏ နှင့် ဝေလငါးသေဆုံးမှု",
+   "summary_my": "ထုတ်လုပ်မှုဒီဇိုင်နာ ရမ်ဆေး အဲဗရီသည် ကမ္ဘာနှစ်ခုကို အသက်ဝင်လာစေရန် ဖန်တီးရာတွင် အလွန်ကွဲပြားခြားနားသော စိန်ခေါ်မှုများနှင့် ရင်ဆိုင်ခဲ့ရသည်။",
+   "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+   "published": "2026-12-08T17:42:47Z"
+  },
+  {
+   "id": "a-14abea20273227",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+   "title_my": "သတိပေးချက် - ကျွန်ုပ်တို့၏ နှစ်ပတ်လည် ပရဟိတ ရန်ပုံငွေ အစီအစဉ်တွင် ပံ့ပိုးကူညီပြီး လက်ဆောင်ပစ္စည်းများ ရယူပါ",
+   "summary_my": "ရက်ပိုင်းအတွင်း အမေရိကန်ဒေါ်လာ ၉,၀၀၀ နီးပါး ရရှိထားပြီးဖြစ်သော ပရဟိတရန်ပုံငွေ ရရှိရေးအတွက် ဝိုင်းဝန်းကူညီပေးကြပါ။",
+   "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+   "published": "2026-12-08T17:23:27Z"
+  },
+  {
+   "id": "a-a804024bf042b7",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Social media ban will be 'emergency brake' for online harm to children, government says",
+   "title_my": "လူမှုကွန်ရက်ပိတ်ပင်မှုသည် ကလေးများအပေါ် အွန်လိုင်းအန္တရာယ်အတွက် 'အရေးပေါ်ဘရိတ်' ဖြစ်လာမည်ဟု အစိုးရပြော",
+   "summary_my": "အသက် ၁၆ နှစ်အောက် ကလေးများအတွက် ကန့်သတ်ချက်များသည် မေလတွင် စတင်အធုံးတည်မည်ဖြစ်ပြီး Instagram၊ TikTok နှင့် YouTube အပါအဝင် လူကြိုက်များသော ပလက်ဖောင်းများစွာအပေါ် သက်ရောက်မှုရှိမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo",
+   "published": "2026-12-08T17:14:28Z"
+  },
+  {
+   "id": "a-0cd37ddf4d6b2c",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Huge clouds of river foam 'occurred naturally'",
+   "title_my": "မြစ်ရေမြှုပ်ထွက်သည့် ကြီးမားသောတိမ်တိုက်များသည် 'သဘာဝအလျောက် ဖြစ်ပေါ်ခဲ့ခြင်း' ဖြစ်သည်",
+   "summary_my": "ယင်းသည် ရေလမ်းကြောင်း၏ တူညီသောအပိုင်းရှိ ရေမှော်ပင်များနှင့် ပတ်သက်၍ စိုးရိမ်မှုများ မြင့်တက်ခဲ့ပြီးနောက် ဖြစ်ပေါ်လာခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo",
+   "published": "2026-12-08T16:16:32Z"
   },
   {
    "id": "a-07e72990801bf8",
