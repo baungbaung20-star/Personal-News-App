@@ -1,6 +1,421 @@
 {
- "updated": "2026-12-08T11:13:37Z",
+ "updated": "2026-12-08T21:01:16Z",
  "articles": [
+  {
+   "id": "a-7c2a446685bfdb",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "MPs approve initial £3bn to begin revamp of Parliament",
+   "title_my": "ပါလီမန် ပြန်လည်မွမ်းမံရန် ပထမအဆင့် ပေါင် ၃ ဘီလီယံကို လွှတ်တော်ကိုယ်စားလှယ်များ အတည်ပြု",
+   "summary_my": "ပါလီမန်ကို ရေရှည်နှင့် ပိုမိုကုန်ကျစရိတ်များစွာဖြင့် ပြန်လည်ပြုပြင်မည့် အစီအစဉ်များနှင့် ပတ်သက်၍ ၂၀၃၀ ပြည့်နှစ်တွင် ဆုံးဖြတ်ချက်ချရန် မျှော်လင့်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o",
+   "published": "2026-12-08T20:35:24Z",
+   "has_body": true
+  },
+  {
+   "id": "a-be4c144508ab5b",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Brand-new PS5 games can ship on disc in 2028",
+   "title_my": "အသစ်စက်စက် PS5 ဂိမ်းများကို ၂၀၂၈ ခုနှစ်အထိ ဒစ်ခ်များဖြင့် တင်ပို့နိုင်မည်",
+   "summary_my": "ဂိမ်းအသစ်များအတွက် PlayStation ဒစ်ခ်များ ထုတ်လုပ်မှုကို ၂၀၂၈ ခုနှစ် ဇန်နဝါရီလမှစတင်၍ ရပ်တန့်မည်ဖြစ်ကြောင်း ဆိုနီက ဇူလိုင်လတွင် ကြေညာခဲ့ပြီး ဂိမ်းထုတ်ဝေသူများသည် ဒစ်ခ်မှာယူမှုများကို ၂၀၂၇ ခုနှစ် ဒီဇင်ဘာလ ၁ ရက်နေ့ နောက်ဆုံးထား၍ တင်သွင်းရမည်ဖြစ်ကြောင်း Game File က ဖော်ပြခဲ့သည်။",
+   "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+   "published": "2026-12-08T20:34:50Z",
+   "has_body": true
+  },
+  {
+   "id": "a-1091bc234f020e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
+   "title_my": "ဆစ်ခ်-ကနေဒံယင်းတို့၏ စိုးရိမ်မှုများအကြား မိုဒီ၏ တိုရွန်တို လူထုစုဝေးပွဲသို့ တက်ရောက်မှုနှင့်ပတ်သက်၍ ကာနီက တိတ်ဆိတ်နေဆဲ",
+   "summary_my": "ကနေဒါနိုင်ငံရှိ ဆစ်ခ်အသိုက်အဝန်းက မိုဒီ၏ ခရီးစဉ်ကို ရှုတ်ချခဲ့ပြီး ကာနီ၏ သံတမန်ရေးရာချဉ်းကပ်မှုကို အခြေခံအခွင့်အရေးများအပေါ် သစ္စာဖောက်ဖျမှုတစ်ခုဟု ခေါ်ဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
+   "published": "2026-12-08T20:33:18Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ca039f23cbf95d",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "title_my": "ကောင်းမွန်သော လုပ်ဖော်ကိုင်ဖက်များ ဖြစ်လာစေရန် AI အေဂျင်များအား သင်ကြားပေးရန် Concept က ရန်ပုံငွေ ဒေါ်လာ ၁၈ သန်း ရရှိ",
+   "summary_my": "ဝန်ထမ်းတစ်ဦး ကုမ္ပဏီတစ်ခုသို့ ဝင်ရောက်လာသောအခါ ကုမ္ပဏီ၏ မစ်ရှင်၊ ပန်းတိုင်များနှင့် လုပ်ငန်းတွင်းရှိ ၎င်းတို့၏ အခန်းကဏ္ဍကို နားလည်ကြကြောင်း Kong က TechCrunch သို့ ပြောကြားခဲ့သည်။ ယနေ့ခေတ် အေဂျင်များတွင် ဤအချက်မှာ အဓိက လိုအပ်နေသေးသော ကွင်းဆက်တစ်ခုဖြစ်သည်ဟု ၎င်းတို့က ယူဆကြသည်။",
+   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "published": "2026-12-08T20:32:13Z",
+   "has_body": true
+  },
+  {
+   "id": "a-9a6750c3cb52b2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+   "title_my": "အီရန်၏ LNG သယ်ယူပို့ဆောင်ရေးသင်္ဘောအပေါ် တိုက်ခိုက်မှုအပြီးတွင် ကာတာအနေဖြင့် ကြားဝင်စေ့စပ်ပေးနိုင်ဆဲ ဖြစ်ပါသလား",
+   "summary_my": "အီရန်က ကာတာ၏ LNG သင်္ဘောကို တိုက်ခိုက်ခဲ့ပြီးနောက် အစွန်းရောက်ဝါဒီများ အသာစီးရလာနေကြောင်း လေ့လာသုံးသပ်သူ အဗ္ဗဒူလာ အယ်လ်-အိုတိုင်ဘီက သတိပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+   "published": "2026-12-08T20:32:03Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-f496d4dac33404",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+   "title_my": "ဘက်ထရီ၊ MagSafe နှင့် ရပ်ခံခုံတို့ပါရှိသည့် Mophie ၏ Juice Pack Extreme သည် အရာရာကို လုပ်ဆောင်ပေးနိုင်သော iPhone အိတ်ဖြစ်",
+   "summary_my": "Mophie ၏ နာမည်ကြီး Juice Pack သည် ၂၀၂၄ ခုနှစ်တွင် ပြန်လည်ရောက်ရှိလာစဉ်က အပြောင်းအလဲ အနည်းငယ်သာ ရှိခဲ့ပြီး iPhone ၏ သုံးစွဲချိန်ကို တိုးမြှင့်ပေးသည့် ဘက်ထရီအဖုပါသော ရိုးရှင်းသည့် အနက်ရောင် ဘမ်ဘာတစ်ခုသာ ဖြစ်ခဲ့သည်။ ယခုအခါတွင် ၎င်းသည် တပ်ဆင်ပါရှိပြီးသား ရပ်ခံခုံ၊ ပိုမိုကောင်းမွန်သော ሌนစ်ကာကွယ်မှု၊ ပိုမိုကြီးမားသည့် ဘက်ထရီနှင့် သံလိုက်ကွင်းစသည့် အင်္ဂါရပ်အသစ်များပါရှိသည့် Juice Pack Extreme ဖြင့် နောက်တစ်ဆင့်သို့ တိုးတက်လာပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+   "published": "2026-12-08T20:31:25Z",
+   "has_body": true
+  },
+  {
+   "id": "a-5a9da4e50d429e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+   "title_my": "ပေါက်ကွဲစေတတ်သော ပစ္စည်းများအမှုနှင့်ပတ်သက်၍ လက်ဘနွန်တွင် တစ်နိုင်ငံလုံးအတိုင်းအတာဖြင့် သပိတ်မှောက်ရန် ဟစ်ဇ်ဘိုလာ တိုက်တွန်း",
+   "summary_my": "တရားရုံး၏ ውצ္ဆေဒဆုံးဖြတ်ချက်အပေါ် 'နောက်ကြောင်းပြန်လှည့်စရာမရှိ' ကြောင်း သမ္မတ ဂျိုးဇက် အွန်က ပြောကြားခဲ့ပြီးနောက် အဆိုပါအဖွဲ့က ဗုဒ္ဓဟူးနေ့တွင် ဆန္ဒပြရန် တိုက်တွန်းခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+   "published": "2026-12-08T20:29:18Z",
+   "has_body": true
+  },
+  {
+   "id": "a-9f2dbdd353b29f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Prince William serves beers at Christmas market in Birmingham",
+   "title_my": "ဘာမင်ဂမ်ရှိ ခရစ္စမတ်ဈေးတွင် မင်းသား ဝီလျံ ဘียร์လိုက်လံ တည်ခ。「",
+   "summary_my": "ဝေလမင်းသားသည် အင်္ဂါနေ့က အဆိုပါမြို့ရှိ ဖရန့်ဖတ် ခရစ္စမတ်ဈေးသို့ သွားရောက်လည်ပတ်စဉ် ဘียร์ပုလင်းများကို ကိုယ်တိုင် ဝေငှပေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/ck62pdv97z9eo",
+   "published": "2026-12-08T20:21:34Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-a4c88935305072",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jewish student disrupts AfD vote in German state parliament",
+   "title_my": "ဂျာမန်ပြည်နယ်လွှတ်တော်တွင် AfD မဲခွဲမှုကို ဂျူးကျောင်းသားတစ်ဦး နှောင့်ယှက်ဟန့်တား",
+   "summary_my": "ဂျာမနီနိုင်ငံ ဂျူးကျောင်းသားများသမဂ္ဂဥက္ကဋ္ဌသည် ဆက်ဆွန်-အန်ဟಾလ்த் ပြည်နယ်ဝန်ကြီးချုပ်ရွေးချယ်သည့် မဲခွဲမှုကို နှောင့်ယှက်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
+   "published": "2026-12-08T20:20:39Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-8d2ae22c554b19",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "US government loosens block on wind power approvals",
+   "title_my": "လေအားလျှပ်စစ် အတည်ပြုချက်များအပေါ် ပိတ်ပင်မှုကို အမေရိကန်အစိုးရ လျှော့ချ",
+   "summary_my": "לט-သစ် အခြေခံအဆောက်အအုံဆိုင်ရာ ဥပဒေသည် အတည်ပြုချက်များကို တွန်းအားပေးနေဖွယ်ရှိသည်။",
+   "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+   "published": "2026-12-08T20:14:43Z",
+   "has_body": true
+  },
+  {
+   "id": "a-cc13536b529a3f",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "title_my": "စိတ်ဝင်စားစရာ အချက် - S&P 500 တွင် Enron နေရာကို Nvidia က အစားထိုးဝင်ရောက်",
+   "summary_my": "Nvidia ၏ အရှုပ်တော်ပုံကို အတိတ်က Enron အရှုပ်တော်ပုံနှင့် နှိုင်းယှဉ်သူများအတွက် ကုမ္ပဏီနှစ်ခုကြား စိတ်ဝင်စားဖွယ် ဆက်စပ်မှုတစ်ခု ရှိနေသည်။",
+   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+   "published": "2026-12-08T20:08:46Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ff7936bf4a5306",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "AOC puts White House ambitions on hold with safer bet on Senate run",
+   "title_my": "အိုအေစီသည် ဆီးနိတ်အမတ်နေရာအတွက် ပိုမိုလုံခြုံသော ရွေးချယ်မှုဖြင့် အိမ်ဖြူတော် ရည်မှန်းချက်များကို ဆိုင်းငံ့လိုက်သည်",
+   "summary_my": "ဆီးနိတ်အတွက် လောင်းကြေးထပ်ခြင်းသည် လောင်းကစားတစ်ရပ်ဖြစ်သော်လည်း သူမ၏ နိုင်ငံရေးတွက်ချက်မှုများကို မြင်သာစေပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno",
+   "published": "2026-12-08T20:07:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ffe6e286438975",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+   "title_my": "ယူတားပြည်နယ် လောင်းကစားဥပဒေများကို အထက်တန်းအစိုးရက ပိတ်ပင်၍မရကြောင်း Kalshi အမှုတွင် အမေရိကန်တရားသူကြီး အမိန့်ချ",
+   "summary_my": "Kalshi နှင့် အမေရိကန်အစိုးရတို့၏ တရားစွဲဆိုမှုများရှိသော်လည်း ယူတားပြည်နယ်၏ လောင်းကစားပိတ်ပင်မှု ဆက်လက်တည်ရှိနေသည်။",
+   "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+   "published": "2026-12-08T20:04:38Z",
+   "has_body": true
+  },
+  {
+   "id": "a-90d9e508f20f2c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Woman dies after brick thrown at bus on Teesside",
+   "title_my": "Teesside တွင် ဘတ်စ်ကားပေါ်သို့ အုတ်ခဲပစ်ချခံရမှုကြောင့် အမျိုးသမီးတစ်ဦး သေဆုံး",
+   "summary_my": "စနေနေ့ညက ယာဉ်သွားစဉ် အသက် ၆၉ နှစ်အရွယ် အမျိုးသမီး ထגעမိခဲ့ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o",
+   "published": "2026-12-08T20:03:18Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6e5daaebf4abc5",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+   "title_my": "တက္ကဆပ်ဖောက်သည်များအတွက် ပို့ဆောင်ရေးရိုဘော့များကို Amazon ကုမ္ပဏီ ထပ်မံထုတ်သုံး",
+   "summary_my": "Amazon ၏ ပို့ဆောင်ရေးရိုဘော့အသစ်များသည် ရိုဘော့များနှင့် ဒရုန်းလုပ်ငန်းများဆီသို့ ပိုမိုကျယ်ပြန့်စွာ တိုးချဲ့လာခြင်း၏ တစ်စိတ်တစ်ပိုင်းဖြစ်သည်။",
+   "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+   "published": "2026-12-08T19:53:50Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ad48e32989a7c2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
+   "title_my": "ကျွန်မ အသက် ၁၄ နှစ်သာ ရှိသေးသည်။ ကျွန်မကို မုဒိမ်းကျင့်သည်ဟု စွပ်စွဲခံရသူက လိင်ဆက်ဆံရန် သဘောတူခဲ့ကြောင်း မည်သို့ အောင်မြင်စွာ ထုချေနိုင်ခဲ့သနည်း",
+   "summary_my": "အသက် ၃၀ ကျော်အရွယ် အမျိုးသားတစ်ဦးအား လိင်ပိုင်းဆိုင်ရာ လုပ်ဆောင်မှုများကို သဘောတူခဲ့သည်ဟု ထုချေခွင့်ပြုခဲ့ခြင်းကြောင့် ဥပဒေက သူမကို ကျရှုံးစေခဲ့သည်ဟု Sadie က ပြောကြားခဲ့သည်။ အစိုးရကလည်း ယခုအခါ ဥပဒေပြောင်းလဲတော့မည်ဟု ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo",
+   "published": "2026-12-08T19:53:16Z"
+  },
+  {
+   "id": "a-e85902899c6c7d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
+   "title_my": "နယူးယောက်မြို့တော်ဝန် ဇိုဟရန် မမ်ဒါနီက အများပြည်သူဆိုင်ရာ အစီအစဉ်များကို ရန်ပုံငွေထောက်ပံ့ရန် ရဲတင်းသော အခွန်အစီအစဉ်ကို ထုတ်ဖော်ပြသ",
+   "summary_my": "နယူးယောက်မြို့တွင် ကလေးထိန်းသိမ်းရေးနှင့် ဘတ်စ်ကားများကို အခမဲ့ စီးနွှဲနိုင်ရန်အတွက် မမ်ဒါနီက သူဌေးကြီးများနှင့် စီးပွားရေးလုပ်ငန်းများအပေါ် အခွန်တိုးမြှင့်ကောက်ခံရန် အဆိုပြုထားသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
+   "published": "2026-12-08T19:51:10Z"
+  },
+  {
+   "id": "a-0c74f7b722d83b",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "title_my": "ကျယ်ကျယ်ပြန့်ပြန့် အသုံးပြုနေသည့် ကုဒ်ဝှက်စနစ်ပါ အားနည်းချက်များကို လေ့လာရှာဖွေရန် Claude ကို အသုံးပြုခြင်းအား Anthropic တားမြစ်",
+   "summary_my": "အသုံးများသော ကုဒ်ဝှက်စနစ် အယ်လဂိုရီသမ်များကို ဖောက်ထွင်းရန် နည်းလမ်းများကို Claude အသုံးပြုသူများ ရှာဖွေခြင်းမှ တားဆီးရန် ဒီဇိုင်းထုတ်ထားသော ကာကွယ်မှုများကို Anthropic က ထည့်သွင်းခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "published": "2026-12-08T19:45:07Z"
+  },
+  {
+   "id": "a-a128a6e40500ce",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "title_my": "AI မော်ဒယ်များသည် လူသားများ နားမလည်သော \"ဘာသာစကား\" ကို အသုံးပြု၍ အပြန်အလှန် ဆွေးနွေးနေကြသည်ဟု Microsoft ဥက္ကဋ္ဌ ပြောကြား",
+   "summary_my": "အလွန်အမင်း အန္တရာယ်ရှိသည်ဟု ယူဆရသော မော်ဒယ်များကို မထုတ်လုပ်မီ စမ်းသပ်ခြင်း သို့မဟုတ် ရပ်ဆိုင်းခြင်းတို့ကို အရာရှိက အကြံပြုထားသည်။",
+   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "published": "2026-12-08T19:44:47Z"
+  },
+  {
+   "id": "a-a2c35f269a2ed2",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "title_my": "Megaspeed သည် Nvidia ချစ်ပ်ပြားများကို တရားမဝင် မှောင်ခိုတင်သွင်းမှုနှင့် ပတ်သက်နေကြောင်း တရားရေးဌာန ပြောကြား",
+   "summary_my": "အမေရိကန် တရားရေးဌာန၏ အဆိုအရ တရုတ်နည်းပညာ အလုပ်အမှုဆောင်တစ်ဦးသည် Nvidia ၏ အစွမ်းထက် AI ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ လွှဲပြောင်းပေးရန် Megaspeed ကိုယ်စား လုပ်ဆောင်ခဲ့ကြောင်း သိရသည်။",
+   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "published": "2026-12-08T19:40:46Z"
+  },
+  {
+   "id": "a-7ee6f57bf2af14",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What are Trump’s third-country deportations, and are they legal?",
+   "title_my": "ထရမ့်၏ တတိယနိုင်ငံသို့ ပြည်နှင်ဒဏ်ပေးခြင်းဆိုသည်မှာ အဘယ်နည်း၊ ၎င်းတို့သည် တရားဝင်မှု ရှိပါသလား။",
+   "summary_my": "အစုလိုက်အပြုံလိုက် တရားစွဲဆိုမှုတစ်ခုတွင် တတိယနိုင်ငံသို့ ပြည်နှင်ဒဏ်ပေးသည့် လုပ်ငန်းစဉ်နှင့် ပတ်သက်၍ ဗုဒ္ဓဟူးနေ့တွင် တရားရုံးချုပ်က လျှောက်လဲချက်များကို ကြားနာမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
+   "published": "2026-12-08T19:39:18Z"
+  },
+  {
+   "id": "a-6f4cdc2f505382",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Vampire Survivors is joining Netflix’s TV games lineup",
+   "title_my": "Vampire Survivors သည် Netflix ၏ တီဗီဂိမ်းစာရင်းတွင် ပါဝင်လာ",
+   "summary_my": "ဖုန်းကို ထိန်းချုပ်ကိရိယာအဖြစ် အသုံးပြုကာ တီဗီတွင် ကစားနိုင်သည့် ဂိမ်းစာရင်းသို့ Vampire Survivors ကို Netflix က ထည့်သွင်းနေသည်။",
+   "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+   "published": "2026-12-08T19:23:46Z"
+  },
+  {
+   "id": "a-6bc4b238dcdaa9",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "title_my": "သတင်းများကို အချိန်နှင့်တပြေးညီ ခိုးယူခြင်းမှ Grok ကို တားဆီးရန် New York Times က SpaceX ကို တရားစွဲဆို",
+   "summary_my": "NYT သည် ၎င်း၏ ဆောင်းပါးများကို လေ့ကျင့်သင်ကြားထားသော Grok မော်ဒယ်များအားလုံးကို ဖျက်ဆီးပစ်ရန် လိုလားနေသည်။",
+   "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "published": "2026-12-08T19:22:29Z"
+  },
+  {
+   "id": "a-7dbd49c306c393",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Batman and Daredevil comic book author Frank Miller dies at 69",
+   "title_my": "Batman နှင့် Daredevil ရုပ်ပြစာအုပ် ရေးသားသူ ဖရန့် မီလာ အသက် ၆၉ နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "Sin City နှင့် 300 အပါအဝင် ကျော်ကြားသော ရုပ်ပြစာအုပ်များကြောင့် လူသိများသော မီလာသည် နှလုံးသွေးကြောဆိုင်ရာ ရောဂါဖြင့် ကွယ်လွန်သွားခဲ့ကြောင်း မိသားစုက ထုတ်ပြန်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
+   "published": "2026-12-08T19:15:56Z"
+  },
+  {
+   "id": "a-fceb2a6796322e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Syrians celebrate two years since ouster of Assad dynasty",
+   "title_my": "အာဆတ်မင်းဆက် ပြုတ်ကျခဲ့သည့် နှစ်နှစ်ပြည့် အထိမ်းအမှတ်ကို ဆီးရီးယားပြည်သူများ ဆင်နွှဲ",
+   "summary_my": "နိုင်ငံတကာ၏ ရင်းနှီးမြှုပ်နှံမှု ကတိကဝတ်များ မပြည့်ဝသေးသည့်အတွက် ဆီးရီးယားပြည်သူများသည် ဆင်းရဲမွဲတေမှုနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+   "published": "2026-12-08T19:08:48Z"
+  },
+  {
+   "id": "a-ea09690b8ed6d5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US surveillance agency pledges to work with AI firms against foreign actors",
+   "title_my": "နိုင်ငံခြား အန္တရာယ်ပြုသူများကို ရင်ဆိုင်ရန် AI ကုမ္ပဏီများနှင့် ပူးပေါင်းဆောင်ရွက်မည်ဟု အမေရိကန် ထောက်လှမ်းရေးအေဂျင်စီ ကတိပြု",
+   "summary_my": "အမေရိကန် အမျိုးသားလုံခြုံရေးအေဂျင်စီသည် AI သင်္ကေတဝှက်နည်းပညာ သုတေသနအပေါ် ကန့်သတ်ချက်များ ပြုလုပ်ရန် ကြိုးပမ်းနေသည်ဆိုသည့် သတင်းများကို လျှော့ချပြောဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
+   "published": "2026-12-08T19:06:37Z"
+  },
+  {
+   "id": "a-2e63f81defa5a4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Arsenal vs Real Madrid: Champions League – Teams, predictions, lineups, TV",
+   "title_my": "အာဆင်နယ် နှင့် ရီးယဲလ်မက်ဒရစ် - ချန်ပီယံလိဂ် အသင်းများ၊ ခန့်မှန်းချက်များ၊ ပွဲထွက်စာရင်းနှင့် တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "စံချိန်တင် ၁၅ ကြိမ်မြောက် ချန်ပီယံ ရီးယဲလ်မက်ဒရစ်အသင်းသည် ဗုဒ္ဓဟူးနေ့ UCL ပွဲစဉ်တွင် ပရီးမီးယားလိဂ်အသင်း အာဆင်နယ်နှင့် ရင်ဆိုင်ရန် လန်ဒန်သို့ သွားရောက်မည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
+   "published": "2026-12-08T19:03:05Z"
+  },
+  {
+   "id": "a-4b096162c5b8d5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+   "title_my": "Megaspeed နှင့် ဆက်နွှယ်နေသည့် အမှုဆောင်တစ်ဦးကို ဘီလီယံနှင့်ချီ တန်ကြေးရှိသော Nvidia ချစ်ပ်များကို တရုတ်သို့ လမ်းလွှဲပို့ဆောင်မှုဖြင့် တရားစွဲဆို",
+   "summary_my": "Megaspeed သည် Nvidia နှင့် ပတ်သက်၍ ဖြစ်ပွားနေသော သတင်းဆိုး၏ ဗဟိုချက်တွင် ရှိနေသည့် စင်ကာပူ ကုမ္ပဏီတစ်ခုဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+   "published": "2026-12-08T18:58:15Z"
+  },
+  {
+   "id": "a-21e46bc44c898a",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "A data center trade group set new standards for companies",
+   "title_my": "ဒေတာစင်တာ ကုန်သွယ်ရေးအဖွဲ့တစ်ခုက ကုမ္ပဏီများအတွက် စံချိန်စံညွှန်းသစ်များ သတ်မှတ်",
+   "summary_my": "Data Center Coalition သည် အဖွဲ့ဝင်များ လိုက်နာရမည့် စံချိန်စံညွှန်း ၆ ခုကို ထုတ်ပြန်ခဲ့ပြီး၊ ယင်းမှာ အမေရိကန်တစ်ဝှမ်းရှိ လူမှုအသိုင်းအဝိုင်းများတွင် ဒေတာစင်တာများကြောင့် ဖြစ်ပေါ်လာသော မကျေနပ်မှုများကို တုံ့ပြန်ရန် လုပ်ဆောင်သည့် အခြားခြေလှမ်းတစ်ခု ဖြစ်သည်။ အဆိုပါ မဟာမိတ်အဖွဲ့တွင် Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave နှင့် အခြားကုမ္ပဏီများ ပါဝင်သည်။",
+   "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+   "published": "2026-12-08T18:46:52Z"
+  },
+  {
+   "id": "a-529b2b7f49826e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+   "title_my": "အိုင်ဆန်ကော့၏ 'ဘေးဒုက္ခအစိုးရ' ကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲကို ဦးဆောင်မည်ဟု နေတန်ယာဟူး ကတိပြု",
+   "summary_my": "နေတန်ယာဟူးက အိုင်ဆန်ကော့၏ အစိုးရဖွဲ့စည်းမှုကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲကို ကနက်ဆက် လွှတ်တော်အပြင်ပန်းတွင် ပြုလုပ်ရန် ထောက်ခံသူများကို တိုက်တွန်းထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
+   "published": "2026-12-08T18:41:49Z"
+  },
+  {
+   "id": "a-a63c72199be577",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "School trust fined £140k for Russia sanction breach",
+   "title_my": "ရုရှား အရေးယူပိတ်ဆို့မှုကို ချိုးဖောက်မှုကြောင့် ကျောင်းထရပ်စ်အဖွဲ့အား ပေါင် ၁၄၀,၀၀၀ ဒဏ်ရိုက်",
+   "summary_my": "ခရိုဒွန်ရှိ Royal Russell School ကို စီမံခန့်ခွဲနေသည့် ထရပ်စ်အဖွဲ့သည် မရည်ရွယ်ဘဲ စည်းမျဉ်းများကို ချိုးဖောက်ခဲ့မိခြင်း ဖြစ်သည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmlydpzl2d5go",
+   "published": "2026-12-08T18:32:59Z"
+  },
+  {
+   "id": "a-4904b6c2b0b1d7",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "title_my": "လူသားထုသည် AI ကို ထိန်းချုပ်ခွင့် လွတ်သွားပြီဖြစ်၍ အရေးယူဆောင်ရွက်ရမည့်အချိန် ရောက်ပြီဟု Microsoft ပြောကြား",
+   "summary_my": "Microsoft ဥက္ကဋ္ဌ Brad Smith က ကျွန်ုပ်တို့ ဖန်တီးထားသည့် AI အပေါ် လူသားထုသည် စုပေါင်း၍ ထိန်းချုပ်ခွင့် လွတ်သွားခဲ့ပြီဟု ဝါရှင်တန်ဒီစီ၌ စုဝေးနေသူများကို သတိပေးခဲ့သည်။ လွှတ်တော်၏ အာဏာချိန်ခွင်လျှာ ပြောင်းလဲလာသည်နှင့်အမျှ တုံ့ပြန်မှုအနေဖြင့် လျင်မြန်သော ဥပဒေပြုရေး ဆောင်ရွက်ချက်များ ရှိသင့်သည်ဟု သူက ပြောကြားခဲ့သည်။",
+   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "published": "2026-12-08T18:21:20Z"
+  },
+  {
+   "id": "a-b1a08922850e5d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Klitschko predicts victory for 'powerhouse' Joshua",
+   "title_my": "ကလစ်ချ်ကိုက 'ခွန်အားကြီး' ဂျော့ရှူးဝါ အနိုင်ရမည်ဟု ခန့်မှန်း",
+   "summary_my": "သောကြာနေ့ ကားဒစ်ဖ်တွင် ကျင်းပမည့် ၎င်းတို့နှစ်ဦး၏ အလွန်မျှော်လင့်ထားကြသော ထိုးသတ်ပွဲ၌ အန်သိုနီ ဂျော့ရှူးဝါက တိုင်ဆန် ဖျူရီကို အနိုင်ရရှိမည်ဟု ဗလာဒီမီယာ ကလစ်ချ်ကိုက ထောက်ခံပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no",
+   "published": "2026-12-08T18:20:50Z"
+  },
+  {
+   "id": "a-ae2278cc006994",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Neglect arrests after child's body found in pond",
+   "title_my": "ရေကန်အတွင်း ကလေးအလောင်းတွေ့ရှိပြီးနောက် ပေါ့ဆမှုဖြင့် ဖမ်းဆီးမှုများပြုလုပ်",
+   "summary_my": "ဂေးဖို့ဒ်တွင် ကလေးတစ်ဦး၏ အလောင်းကို တွေ့ရှိခဲ့ပြီးနောက် ပေါ့ဆမှု သံသယဖြင့် အမျိုးသားတစ်ဦးနှင့် အမျိုးသမီးတစ်ဦးတို့ကို ဖမ်းဆီးလိုက်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c63eg247jdw7o",
+   "published": "2026-12-08T18:15:31Z"
+  },
+  {
+   "id": "a-cb2805b3c93e4c",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+   "title_my": "Xbox က GTA VI ကို စက်ပစ္စည်း မလိုဘဲ Samsung စမတ်တီဗီများသို့ ယူဆောင်လာ",
+   "summary_my": "Microsoft သည် Xbox Cloud Gaming တွင် Grand Theft Auto VI ကို သုံးစွဲနိုင်ခွင့်အား Samsung စမတ်တီဗီများသို့ ယနေ့ တိုးချဲ့ပေးနေသည်။ ယခုအခါ Samsung စမတ်တီဗီ သန်းပေါင်းများစွာသည် Xbox One သို့မဟုတ် Xbox Series S / X စက်ပစ္စည်း ပိုင်ဆိုင်ရန် မလိုဘဲ GTA VI ကို တိုက်ရိုက်ထုတ်လွှင့်ကစားနိုင်တော့မည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+   "published": "2026-12-08T18:14:38Z"
+  },
+  {
+   "id": "a-9e5253bccfa883",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+   "title_my": "NASA ၏ Perseverance က ‘Singing Canyon’ ၏ အလွှာလိုက် တောင်စောင်းများကို ရိုက်ကူးပြသ",
+   "summary_my": "NASA ၏ Perseverance အင်္ဂါဂြိုဟ်သွား ယာဉ်သည် “Singing Canyon” ဟု အမည်ပြောင်ပေးထားသည့် ဧရိယာ၏ အလွှာလိုက် တောင်စောင်းများဆီသို့ ဦးတည်ရိုက်ကူးထားသော ဤဓာတ်ပုံပေါင်းစပ်ကွက်ကို ရိုက်ကူးခဲ့သည်။ ပိုမိုမည်းမှောင်ပြီး လေလှိုင်းထနေသည့် အောက်ဘက်တောင်စောင်း၏ ဘယ်ဘက်အောက်ခြေတွင် Perseverance ၏ ကွေးညွှတ်နေသော ဘီးရာတစ်စုံကို မြင်တွေ့ရပြီး၊ ထိုအထက်တွင် ကျယ်ပြန့်မြင့်တက်နေသော တောင်ကုန်းစောင်းအတိုင်း အရောင်ဖျော့သော ကျောက်ဆောင်များနှင့် ကျောက်တုံးကြီးများ တည်ရှိနေသည်ကို တွေ့ရသည်။",
+   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+   "published": "2026-12-08T18:04:11Z"
+  },
+  {
+   "id": "a-ccbd5e3cd6876c",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "title_my": "သတင်းများကို အကြောင်းအရာအလိုက် စီစဉ်ပေးရန် AI အသုံးပြုထားသည့် သတင်းဖတ်အက်ပ်ကို Quiver စတင်မိတ်ဆက်",
+   "summary_my": "Quiver ၏ အက်ပ်သစ်သည် သတင်းများ၊ ပေါ့ဒ်ကတ်စ်များ၊ ဗီဒီယိုများနှင့် ဆိုရှယ်မီဒီယာ ပို့စ်များကို တိုင်းမ်လိုင်းတစ်ခုတည်းအတွင်းသို့ ယူဆောင်ပေးထားပြီး အကြောင်းအရာအလိုက် စစ်ထုတ်ရာတွင် ကူညီပေးရန် စက်တွင်း AI ကို အသုံးပြုထားသည်။",
+   "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "published": "2026-12-08T18:04:02Z"
+  },
+  {
+   "id": "a-6df8c2adbdca2e",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+   "title_my": "နေအဖွဲ့အစည်း၏ အစွန်အဖျားရှိ တည်ဆောက်ပုံအသစ်များကို NASA ၏ IMAP က ဖော်ထုတ်ပြသ",
+   "summary_my": "NASA ၏ IMAP မစ်ရှင်၏ ပထမခြောက်လမှ ရလဒ်များသည် ဟီလီယိုစဖီးယား ၏ ပုံသဏ္ဌာန်နှင့် ပတ်သက်သည့် တည်ဆောက်ပုံအသစ်များနှင့် အသေးစိတ်အချက်အလက်များကို ဖော်ပြပေးနေသည်။ ဟီလီယိုစဖီးယားဆိုသည်မှာ စက္ကဝါအတွင်း ပြည့်နှက်နေသော DNA ကို ပျက်စီးစေသည့် ဓာတ်ရောင်ခြည်များနှင့် အမှုန်များဘေးမှ ကျွန်ုပ်တို့၏ နေအဖွဲ့အစည်းကို ကာကွယ်ပေးသည့် နေမှ ဖန်တီးထားသော လေအိတ်ပုံစံ အမြှုပ်ကြီး ဖြစ်သည်။",
+   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+   "published": "2026-12-08T18:00:51Z"
+  },
+  {
+   "id": "a-e76e2cccc9cdb5",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Canva’s new AI agent can design across its entire platform",
+   "title_my": "Canva ၏ AI အေးဂျင့်သစ်သည် ၎င်း၏ ပလက်ဖောင်းတစ်ခုလုံးတွင် ဒီဇိုင်းဆွဲပေးနိုင်",
+   "summary_my": "Canva သည် ပိုမိုကောင်းမွန်သော ဒီဇိုင်းများကို ပိုမိုထိရောက်စွာ ဖန်တီးနိုင်စေရန် ၎င်း၏ ဖော်မတ်များနှင့် ကိရိယာများကို ပိုမိုနက်ရှိုင်းစွာ နားလည်သည့် AI အေးဂျင့်သစ်တစ်ခုဖြင့် ၎င်း၏ ပလက်ဖောင်းကို အဆင့်မြှင့်တင်နေကြောင်း ပြောကြားခဲ့သည်။ Cora ဟုခေါ်သော အဆိုပါ AI အေးဂျင့်သည် ပရက်စင်းတေးရှင်းများ၊ ဒေတာစာရွက်များ၊ ဝဘ်ဆိုက်များ၊ ဆိုရှယ်မီဒီယာ ပို့စ်များ၊ ဗီဒီယိုများနှင့် အခြားအရာများကို ဖန်တီးရန် Canva ၏ ဖန်တီးမှုကိရိယာအစုံကို အသုံးပြုသည်။",
+   "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+   "published": "2026-12-08T18:00:00Z"
+  },
+  {
+   "id": "a-fe45116b5387f0",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "title_my": "ဝန်ထမ်းလျှော့ချမှုများနှင့် တိုးတက်မှု နှေးကွေးသွားပြီးနောက် Canva က AI အကူအညီပေးသူအသစ် Cora ကို စတင်လိုက်ပြီဖြစ်",
+   "summary_my": "Canva သည် တိုးတက်မှု နှေးကွေးသွားပြီးနောက် ၎င်း၏ Cora အကူအညီပေးသူဖြင့် သုံးစွဲသူ ပိုမိုဆွဲဆောင်နိုင်ရန် မျှော်လင့်နေသည်။",
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "published": "2026-12-08T18:00:00Z"
+  },
   {
    "id": "a-07e72990801bf8",
    "source": "BBC News",
