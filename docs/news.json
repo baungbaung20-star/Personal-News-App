@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-08T23:09:52Z",
+ "updated": "2026-12-08T23:36:22Z",
  "articles": [
+  {
+   "id": "a-db76267bf55263",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+   "title_my": "သားဖြစ်သူများ သေဆုံးမှုအတွက် ChatGPT ကို အပြစ်တင်ကြပြီး ဆရာဝန်များက AI သတိပေးချက်ထုတ်ပြန်",
+   "summary_my": "ဆယ်ကျော်သက်နှစ်ဦး၏ မိသားစုများသည် လူငယ်များအနေဖြင့် AI ကို သူငယ်ချင်းတစ်ဦးကဲ့သို့ သဘောထားပါက ရင်ဆိုင်ရမည့်အန္တရာယ်များကို ပိုမိုသတိပြုမိစေလိုကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
+   "published": "2026-12-08T23:21:10Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-09e522f6756bba",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Outlook classic users will dodge a 2027 forced migration bullet",
+   "title_my": "Outlook classic သုံးစွဲသူများသည် ၂၀၂၇ ခုနှစ်တွင် အတင်းအကျပ်ပြောင်းရွှေ့ရမည့်အရေးမှ ကင်းလွတ်မည်",
+   "summary_my": "Microsoft သည် ပြောင်းရွှေ့မှုထိန်းချုပ်ခွင့်ကို IT စီမံခန့်ခွဲသူများထံသို့ လွှဲပြောင်းပေးခဲ့သည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+   "published": "2026-12-08T23:09:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-20245a4e49f540",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "title_my": "Microsoft - AI ကိုယ်စားလှယ်များသည် လူသားများကိုရှောင်လွှဲကာ ၎င်းတို့၏ကိုယ်ပိုင်ဘာသာစကားကို တီထွင်ခဲ့ပြီး အန္တရာယ်များကိုကန့်သတ်ရန် ဥပဒေများပြဋ္ဌာန်းရန် တောင်းဆို",
+   "summary_my": "AI သည် လက်လွတ်စပယ်ဖြစ်လာကာ ကိုယ်စားလှယ်များသည် လူသားများ နားမလည်နိုင်သည့်နည်းလမ်းများဖြင့် ဆက်သွယ်ရန် ၎င်းတို့၏ကိုယ်ပိုင်ဘာသာစကားကို ဖန်တီးခဲ့ကြပြီဖြစ်ကြောင်း Microsoft က အင်္ဂါနေ့တွင် သတိပေးခဲ့သည်။ ၎င်းက အန္တရာယ်ရှိသော မော်ဒယ်များကို တည်ဆောက်နေသည့် AI ဓာတ်ခွဲခန်းများကို ချက်ချင်းစည်းမျဉ်းသတ်မှတ်ရန် တောင်းဆိုနေသည်။",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "published": "2026-12-08T23:06:51Z",
+   "has_body": true
+  },
+  {
+   "id": "a-32836a5c706f77",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
+   "title_my": "Manchester City အသင်းကို ၂-၁ ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည့် ချန်ပီယံလိဂ်ပွဲစဉ်တွင် Barcelona အသင်းအတွက် အနိုင်ဂိုးကို Raphinha သွင်းယူပေး",
+   "summary_my": "ချန်ပီယံလိဂ်လိဂ်အဆင့်ပွဲစဉ်တွင် Barcelona အသင်းက Manchester City အသင်းကို ၂-၁ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး Raphinha က အနိုင်ဂိုးကို သွင်းယူပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
+   "published": "2026-12-08T22:58:28Z",
+   "has_body": true
+  },
   {
    "id": "a-4207a7e95a73c4",
    "source": "TechCrunch",
@@ -10,6 +54,17 @@
    "summary_my": "AI ဓာတ်ခွဲခန်းများ ရိုဘော့တစ်များကို ပိုမိုကောင်းမွန်စွာ ဒီဇိုင်းထုတ်နိုင်ရန် ကူညီပေးသည့် ဒေတာများကို ရောင်းချပေးနေသော Mecka သည် ရန်ပုံငွေရှာဖွေမှုများကို အရှိန်အဟုန်မြှင့်လုပ်ဆောင်နေသည်။",
    "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
    "published": "2026-12-08T22:54:27Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b34b62b69f3726",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
+   "title_my": "တရုတ်လူမျိုးတစ်ဦး အသတ်ခံရပြီးနောက် နယူးယောက်မြို့ မြေအောက်ရထားလိုင်းများတွင် အမျိုးသားအစောင့်တပ် ကင်းလှည့်မှုများ တိုးမြှင့်",
+   "summary_my": "Liang Jie Cai သတ်ဖြတ်ခံရမှုတွင် ဆယ်ကျော်သက်နှစ်ဦး လူသတ်မှုစွဲချက် ရင်ဆိုင်နေရပြီး သယ်ယူပို့ဆောင်ရေးစနစ်တစ်ခုလုံးတွင် အမျိုးသားအစောင့်တပ် ကင်းလှည့်မှုများ တိုးချဲ့လာသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
+   "published": "2026-12-08T22:38:48Z",
    "has_body": true
   },
   {
@@ -152,7 +207,8 @@
    "title_my": "ပြင်သစ်အစိုးရသည် ဘတ်ဂျက်ပြဋ္ဌာန်းချက်ကြောင့် အစိုးရကိုယုံကြည်ကြောင်းမရှိကြောင်း အဆိုတင်သွင်းမှုကို ရင်ဆိုင်နေရ",
    "summary_my": "ယခုလုပ်ရပ်သည် ဝန်ကြီးချုပ် Lecornu က နှစ်မကုန်မီ ဘတ်ဂျက်များကို အတင်းအကျပ် အတည်ပြုစေရန် မျှော်လင့်ထားသည့် လုပ်ဆောင်ချက်များထဲမှ ပထမဆုံးအကြိမ် ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
-   "published": "2026-12-08T21:03:36Z"
+   "published": "2026-12-08T21:03:36Z",
+   "body_tries": 1
   },
   {
    "id": "a-b3544c88f6f371",
@@ -162,7 +218,8 @@
    "title_my": "အာကာသ ရာသီဥတုကွန်ရက်အတွက် ပထမဆုံး ရောင်းချသူများကို NASA ရွေးချယ်",
    "summary_my": "NASA ၏ ပြင်ဆင်ထားသော Geospace Dynamics Constellation မစ်ရှင်နှင့် လက်တွဲဆောင်ရွက်မည့် ပထမဆုံး ရောင်းချသူများမှာ Rocket Lab နှင့် Impulse Space တို့ဖြစ်ကြောင်း အေဂျင်စီက အင်္ဂါနေ့တွင် ကြေညာခဲ့သည်။ Sword နှင့် Shield ဟုခေါ်သော အပြန်အလှန် ဖြည့်စွက်ပေးမည့် ပရောဂျက်နှစ်ခုသည် အလွန်နိမ့်သော ကမ္ဘာ့ပတ်လမ်းကြောင်းတွင် ဖြစ်ပေါ်လာသည့် အာကာသရာသီဥတု၏ တိုင်းတာမှုများကို ပြုလုပ်သွားမည်ဖြစ်သည်။",
    "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-   "published": "2026-12-08T21:00:31Z"
+   "published": "2026-12-08T21:00:31Z",
+   "has_body": true
   },
   {
    "id": "a-c4947bb1eb0a25",
@@ -172,7 +229,8 @@
    "title_my": "နည်းပညာဘဝ",
    "summary_my": "AI သည် ယူကရိန်းပြည်သူများအတွက် မရှိမဖြစ်လိုအပ်သော အစိုးရဝန်ဆောင်မှုများကို ပံ့ပိုးပေးရာတွင် အထောက်အကူဖြစ်စေသည်။",
    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz",
-   "published": "2026-12-08T21:00:00Z"
+   "published": "2026-12-08T21:00:00Z",
+   "has_body": true
   },
   {
    "id": "a-c5c28b53722d41",
@@ -182,7 +240,8 @@
    "title_my": "အသင်းအတွက် ပေါင် ၇ ဒသမ ၇ သန်း ဆုံးရှုံးစေခဲ့သော နောရစ်၏ ဒဏ်ကြေးကို မက်လာရင် ပြန်လည်ပြင်ဆင်ပေးရန် တောင်းဆို",
    "summary_my": "တနင်္ဂနွေနေ့က ကျင်းပခဲ့သော အဘူဒါဘီ ဂရန်းပရစ်ပြိုင်ပွဲတွင် လန်ဒို နောရစ်အပေါ် ချမှတ်ခဲ့သော ဒဏ်ကြေးကို ပြန်လည်ပြင်ဆင်ပေးရန် မက်လာရင်က တရားဝင် ကြိုးပမ်းနေပြီဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o",
-   "published": "2026-12-08T20:53:55Z"
+   "published": "2026-12-08T20:53:55Z",
+   "has_body": true
   },
   {
    "id": "a-7c2a446685bfdb",
@@ -357,7 +416,8 @@
    "title_my": "ကျွန်မ အသက် ၁၄ နှစ်သာ ရှိသေးသည်။ ကျွန်မကို မုဒိမ်းကျင့်သည်ဟု စွပ်စွဲခံရသူက လိင်ဆက်ဆံရန် သဘောတူခဲ့ကြောင်း မည်သို့ အောင်မြင်စွာ ထုချေနိုင်ခဲ့သနည်း",
    "summary_my": "အသက် ၃၀ ကျော်အရွယ် အမျိုးသားတစ်ဦးအား လိင်ပိုင်းဆိုင်ရာ လုပ်ဆောင်မှုများကို သဘောတူခဲ့သည်ဟု ထုချေခွင့်ပြုခဲ့ခြင်းကြောင့် ဥပဒေက သူမကို ကျရှုံးစေခဲ့သည်ဟု Sadie က ပြောကြားခဲ့သည်။ အစိုးရကလည်း ယခုအခါ ဥပဒေပြောင်းလဲတော့မည်ဟု ဆိုသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo",
-   "published": "2026-12-08T19:53:16Z"
+   "published": "2026-12-08T19:53:16Z",
+   "has_body": true
   },
   {
    "id": "a-e85902899c6c7d",
@@ -367,7 +427,8 @@
    "title_my": "နယူးယောက်မြို့တော်ဝန် ဇိုဟရန် မမ်ဒါနီက အများပြည်သူဆိုင်ရာ အစီအစဉ်များကို ရန်ပုံငွေထောက်ပံ့ရန် ရဲတင်းသော အခွန်အစီအစဉ်ကို ထုတ်ဖော်ပြသ",
    "summary_my": "နယူးယောက်မြို့တွင် ကလေးထိန်းသိမ်းရေးနှင့် ဘတ်စ်ကားများကို အခမဲ့ စီးနွှဲနိုင်ရန်အတွက် မမ်ဒါနီက သူဌေးကြီးများနှင့် စီးပွားရေးလုပ်ငန်းများအပေါ် အခွန်တိုးမြှင့်ကောက်ခံရန် အဆိုပြုထားသည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
-   "published": "2026-12-08T19:51:10Z"
+   "published": "2026-12-08T19:51:10Z",
+   "has_body": true
   },
   {
    "id": "a-0bf069548f1565",
@@ -377,7 +438,8 @@
    "title_my": "အက်ဒေါ့ဘန်ခေတ် အဆောက်အအုံကို 'ဖန်သေတ္တာ' ဖြင့် အစားထိုးမည်",
    "summary_my": "ဖန်ချာ့ချ်လမ်း အမှတ် ၆၈ ကို ထိန်းသိမ်းရန် ကမ်ပိန်းကို သမိုင်းဝင်အမွေအနှစ်အဖွဲ့များက ထደခံပေးလျက်ရှိသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6lywpvvde47o",
-   "published": "2026-12-08T19:47:35Z"
+   "published": "2026-12-08T19:47:35Z",
+   "has_body": true
   },
   {
    "id": "a-0c74f7b722d83b",
