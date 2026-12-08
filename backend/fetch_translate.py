@@ -26,11 +26,13 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 FEEDS_FILE = ROOT / "feeds.json"
 OUT_FILE = ROOT.parent / "docs" / "news.json"
+ARTICLES_DIR = ROOT.parent / "docs" / "articles"  # သတင်းတစ်ပုဒ်ကို ဖိုင်တစ်ခု (စာအပြည့်အစုံ)
 
 MAX_ARTICLES = 300  # news.json ထဲ ထားမည့် အများဆုံး အရေအတွက်
 MAX_NEW_PER_RUN = 40  # run တစ်ခါလျှင် ဘာသာပြန်မည့် အများဆုံး အရေအတွက်
@@ -38,6 +40,21 @@ BATCH_SIZE = 8  # Gemini request တစ်ခုတွင် ပါမည့် 
 MAX_AGE_DAYS = 3  # ဒီထက်ဟောင်းသော သတင်းကို မယူပါ
 SUMMARY_CHARS = 500  # ဘာသာမပြန်ခင် အကျဉ်းချုပ်ကို ဒီအရှည်အထိ ဖြတ်သည်
 USER_AGENT = "MyanmarNewsReader/1.0 (personal RSS reader project)"
+
+# --- စာအပြည့်အစုံ (full text) ဆိုင်ရာ ကန့်သတ်ချက်များ ---
+MAX_FULL_PER_RUN = 12  # run တစ်ခါလျှင် စာအပြည့်ဘာသာပြန်မည့် အများဆုံး (Gemini quota ချွေတာရန်)
+MAX_PAGE_FETCH_PER_RUN = 30  # run တစ်ခါလျှင် သတင်းစာမျက်နှာ ဆွဲမည့် အများဆုံး
+BODY_KEEP = 120  # နောက်ဆုံး ၁၂၀ ပုဒ်အတွက်သာ စာအပြည့်အစုံ သိမ်းသည် (အဟောင်းကို ဖျက်)
+MAX_BODY_CHARS = 4000  # ဘာသာမပြန်ခင် မူရင်းစာကို ဒီအရှည်အထိ ဖြတ်သည်
+MIN_BODY_CHARS = 400  # ဒီထက်တိုလျှင် "ဆွဲမရ" ဟု သတ်မှတ် (paywall, bot ပိတ်ထား စသည်)
+BODY_SLEEP_SECONDS = 4  # Gemini request များကြား နားချိန် (rate limit ကာကွယ်ရန်)
+BROWSER_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+)
+BOILER_RE = re.compile(
+    r"(?i)\b(subscribe|sign up|newsletter|cookies?|all rights reserved|follow us|advertisement)\b"
+)
 
 MYANMAR_RE = re.compile(r"[က-႟]")
 TAG_RE = re.compile(r"<[^>]+>")
@@ -341,6 +358,228 @@ def write_atomic(path, payload):
 # ------------------------------------------------------------------------ main
 
 
+def load_updated(path):
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return str(data.get("updated", ""))
+    except (OSError, ValueError, AttributeError):
+        return ""
+
+
+# ------------------------------------------------------- full text (စာအပြည့်အစုံ)
+
+
+class _TextExtractor(HTMLParser):
+    """HTML မှ အဓိကစာပိုဒ် (<p>, <h2>, <h3>) များကို ထုတ်ယူသည်။ menu, ကြော်ငြာ စသည် ကျော်သည်။"""
+
+    SKIP = {
+        "script", "style", "nav", "footer", "aside", "header",
+        "form", "noscript", "svg", "figure", "iframe", "button",
+    }
+    BLOCK = {"p", "h2", "h3"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.skip = 0
+        self.article = 0
+        self.buf = None
+        self.heading = False
+        self.all_paras = []
+        self.article_paras = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIP:
+            self.skip += 1
+            return
+        if self.skip:
+            return
+        if tag in ("article", "main"):
+            self.article += 1
+        elif tag in self.BLOCK:
+            self.flush()
+            self.buf = []
+            self.heading = tag != "p"
+        elif tag == "br" and self.buf is not None:
+            self.buf.append(" ")
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP:
+            if self.skip:
+                self.skip -= 1
+            return
+        if self.skip:
+            return
+        if tag in ("article", "main"):
+            if self.article:
+                self.article -= 1
+        elif tag in self.BLOCK:
+            self.flush()
+
+    def handle_data(self, data):
+        if self.buf is not None and not self.skip:
+            self.buf.append(data)
+
+    def flush(self):
+        if self.buf is None:
+            return
+        text = SPACE_RE.sub(" ", "".join(self.buf)).strip()
+        self.buf = None
+        if len(text) >= (3 if self.heading else 40):
+            self.all_paras.append(text)
+            if self.article:
+                self.article_paras.append(text)
+
+
+def extract_article(html_text):
+    """စာပိုဒ်စာရင်း ပြန်ပေးသည်။ စာမလုံလောက်ရင် [] (= ဆွဲမရ) ပြန်သည်။"""
+    parser = _TextExtractor()
+    try:
+        parser.feed(html_text)
+        parser.close()
+    except Exception:
+        pass
+    parser.flush()
+
+    paras = parser.article_paras
+    if sum(len(p) for p in paras) < MIN_BODY_CHARS:
+        paras = parser.all_paras
+
+    out, seen, total = [], set(), 0
+    for p in paras:
+        if p in seen or (len(p) < 200 and BOILER_RE.search(p)):
+            continue
+        seen.add(p)
+        if out and total + len(p) > MAX_BODY_CHARS:
+            break
+        out.append(p[:MAX_BODY_CHARS])
+        total += len(out[-1])
+    return out if total >= MIN_BODY_CHARS else []
+
+
+def fetch_page(url):
+    req = urllib.request.Request(
+        url, headers={"User-Agent": BROWSER_UA, "Accept": "text/html,application/xhtml+xml"}
+    )
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        raw = resp.read(3_000_000)
+        charset = resp.headers.get_content_charset() or "utf-8"
+    try:
+        return raw.decode(charset, "replace")
+    except LookupError:
+        return raw.decode("utf-8", "replace")
+
+
+BODY_PROMPT = (
+    "You are a professional news translator. Below is a JSON array containing the "
+    "paragraphs of one English news article. Translate every paragraph into natural "
+    "Burmese (Myanmar language).\n"
+    "Rules:\n"
+    "- Use standard Myanmar Unicode. NEVER use Zawgyi encoding.\n"
+    "- Translate faithfully. Do not add facts, opinions, or explanations. Do not summarize.\n"
+    "- Keep numbers accurate. Write names of people, organizations and places in a form "
+    "Burmese readers recognize (transliterate when a common Burmese form exists, otherwise "
+    "keep the Latin spelling). Keep well-known tech terms such as AI, iPhone, Windows in "
+    "Latin letters.\n"
+    "- Return a JSON array of strings: the translation of each paragraph, in the same "
+    "order and with the same number of items as the input.\n\n"
+    "Paragraphs:\n"
+)
+
+BODY_SCHEMA = {"type": "ARRAY", "items": {"type": "STRING"}}
+
+
+def make_gemini_body_translator(api_key, model):
+    def translate(paragraphs):
+        body = {
+            "contents": [
+                {"parts": [{"text": BODY_PROMPT + json.dumps(paragraphs, ensure_ascii=False)}]}
+            ],
+            "generationConfig": {
+                "temperature": 0.2,
+                "responseMimeType": "application/json",
+                "responseSchema": BODY_SCHEMA,
+            },
+        }
+        resp = call_gemini(body, api_key, model)
+        text = resp["candidates"][0]["content"]["parts"][0]["text"]
+        out = [s.strip() for s in json.loads(text) if isinstance(s, str) and s.strip()]
+        burmese = sum(1 for s in out if MYANMAR_RE.search(s))
+        if not out or burmese * 2 < len(out):
+            raise RuntimeError("ဘာသာပြန်ရလဒ်တွင် မြန်မာစာ မလုံလောက်ပါ")
+        return out
+
+    return translate
+
+
+def build_bodies(
+    articles,
+    articles_dir,
+    fetch_page_fn,
+    translate_body,
+    log=print,
+    sleep_seconds=BODY_SLEEP_SECONDS,
+):
+    """စာအပြည့်အစုံ မရှိသေးသော သတင်းများ (အသစ်ဆုံးအရင်) ကို ဆွဲ၊ ဘာသာပြန်၊ ဖိုင်သိမ်းသည်။
+    articles စာရင်းကို တိုက်ရိုက်ပြင်သည် (has_body, body_tries)။ ပြောင်းလဲမှု ရှိလျှင် True။"""
+    changed = False
+    keep = articles[:BODY_KEEP]
+    translated_count = 0
+    fetched = 0
+
+    for art in keep:
+        if translated_count >= MAX_FULL_PER_RUN or fetched >= MAX_PAGE_FETCH_PER_RUN:
+            break
+        if art.get("has_body") or art.get("body_tries", 0) >= 2:
+            continue
+
+        fetched += 1
+        try:
+            paragraphs = extract_article(fetch_page_fn(art["url"]))
+        except Exception as err:
+            log(f"[body-fetch-fail] {art['id']}: {type(err).__name__}: {err}")
+            art["body_tries"] = art.get("body_tries", 0) + 1
+            changed = True
+            continue
+        if not paragraphs:
+            log(f"[body-unreadable] {art['id']}: စာမလုံလောက် (paywall/bot ပိတ်ထား?) {art['url']}")
+            art["body_tries"] = 2  # ထပ်မကြိုးစားတော့ပါ
+            changed = True
+            continue
+
+        try:
+            translated = translate_body(paragraphs)
+        except QuotaError as err:
+            log(f"[quota] Gemini quota ပြည့်နေသည်၊ စာအပြည့်ဘာသာပြန်ခြင်း ရပ်သည်: {err}")
+            break
+        except Exception as err:
+            log(f"[body-translate-fail] {art['id']}: {type(err).__name__}: {err}")
+            art["body_tries"] = art.get("body_tries", 0) + 1
+            translated_count += 1
+            changed = True
+            continue
+
+        write_atomic(articles_dir / f"{art['id']}.json", {"id": art["id"], "paragraphs": translated})
+        art["has_body"] = True
+        art.pop("body_tries", None)
+        translated_count += 1
+        changed = True
+        log(f"[body-ok] {art['id']}: {len(paragraphs)} paragraphs ({art['source']})")
+        if sleep_seconds:
+            time.sleep(sleep_seconds)
+
+    # အဟောင်းများ ရှင်းလင်းခြင်း: နောက်ဆုံး BODY_KEEP ပုဒ်ထဲမှ has_body ရှိသည့် ဖိုင်သာ ထား
+    for art in articles[BODY_KEEP:]:
+        if art.pop("has_body", None):
+            changed = True
+    wanted = {a["id"] for a in keep if a.get("has_body")}
+    if articles_dir.exists():
+        for f in articles_dir.glob("*.json"):
+            if f.stem not in wanted:
+                f.unlink()
+                changed = True
+    return changed
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--check", action="store_true", help="feed တစ်ခုချင်း စစ်ရုံ")
@@ -388,12 +627,28 @@ def main(argv=None):
                 file=sys.stderr,
             )
             return 1
-        print("သတင်းအသစ် မရှိ၊ news.json မပြောင်းပါ")
+        # ဘာသာပြန်စရာ သတင်းအသစ် မရှိသည့်အခါ၊ စာအပြည့်အစုံ အပိုင်းကို ဆက်လုပ်မည်။
+
+    body_changed = False
+    if api_key:
+        body_changed = build_bodies(
+            articles,
+            ARTICLES_DIR,
+            fetch_page,
+            make_gemini_body_translator(api_key, model),
+        )
+
+    if added == 0 and not body_changed:
+        print("အပြောင်းအလဲ မရှိ၊ ဖိုင်မရေးပါ")
         return 0
 
-    updated = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    if added > 0:
+        updated = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    else:
+        updated = load_updated(OUT_FILE)  # စာအပြည့်ထည့်ရုံဆိုလျှင် "နောက်ဆုံးအပ်ဒိတ်" မပြောင်း
     write_atomic(OUT_FILE, {"updated": updated, "articles": articles})
-    print(f"news.json ရေးပြီး: {len(articles)} articles ({added} new)")
+    with_body = sum(1 for a in articles if a.get("has_body"))
+    print(f"news.json ရေးပြီး: {len(articles)} articles ({added} new, {with_body} with full text)")
     return 0
 
 

@@ -138,6 +138,87 @@ def main():
         path.write_text(json.dumps({"mock": True, "articles": [{"id": "mock-1"}]}), encoding="utf-8")
         check(ft.load_existing(path) == [], "mock data ကို လျစ်လျူရှု")
 
+    # ---------------------------------------------------------- စာအပြည့်အစုံ
+    para = "This is a long enough paragraph of article text used for testing the extractor. " * 2
+    page = (
+        "<html><head><script>var x='<p>should not appear but is long enough to be a paragraph</p>';</script></head>"
+        "<body><nav><p>Menu paragraph that is long enough to be counted if it is not skipped properly</p></nav>"
+        "<header><h1>Site</h1></header>"
+        "<article><h2>Subheading here</h2>"
+        + "".join(f"<p>{para} Number {i}. <a href='x'>link</a> tail.</p>" for i in range(4))
+        + "<p>Subscribe to our newsletter today and get the best stories first!</p>"
+        "<aside><p>Related story paragraph that is long enough to be counted if not skipped properly</p></aside>"
+        "</article><footer><p>Footer paragraph that is long enough to be counted if not skipped properly ok</p></footer>"
+        "</body></html>"
+    )
+    paras = ft.extract_article(page)
+    check(bool(paras) and paras[0] == "Subheading here", "heading ပါ၊ script/nav/header မပါ")
+    check(len(paras) == 5, f"စာပိုဒ် ၅ ခု (heading + p ၄) -> {len(paras)}")
+    check(
+        all(w not in p for p in paras for w in ("Menu", "Footer", "Related", "should not appear")),
+        "nav/footer/aside/script ကျော်",
+    )
+    check(all("Subscribe" not in p for p in paras), "boilerplate စာကြောင်း ဖယ်")
+    check("link" in paras[1] and "tail." in paras[1], "inline <a> အတွင်းစာ ပါ")
+    check(ft.extract_article("<html><body><p>short</p></body></html>") == [], "စာတိုလွန်း -> [] (ဆွဲမရ)")
+
+    calls = []
+
+    def stub_body(ps):
+        calls.append(len(ps))
+        return ["မြန်မာ " + p for p in ps]
+
+    def page_for(url):
+        if url.endswith("/err"):
+            raise OSError("HTTP 403")
+        if url.endswith("/short"):
+            return "<html><body><p>Please enable JavaScript.</p></body></html>"
+        return page
+
+    def art(i, url=None, **extra):
+        a = {"id": f"a{i}", "url": url or f"https://s/{i}", "source": "S", "published": "2026-12-08T00:00:00Z"}
+        a.update(extra)
+        return a
+
+    with tempfile.TemporaryDirectory() as d:
+        adir = Path(d) / "articles"
+        ft.write_atomic(adir / "a5.json", {"id": "a5", "paragraphs": ["x"]})
+        ft.write_atomic(adir / "orphan.json", {"id": "orphan", "paragraphs": ["x"]})
+        arts = [art(1), art(2, "https://s/short"), art(3, "https://s/err"), art(4), art(5, has_body=True)]
+        changed = ft.build_bodies(arts, adir, page_for, stub_body, log=lambda m: None, sleep_seconds=0)
+        check(changed, "ပြောင်းလဲမှု ရှိကြောင်း ပြန်")
+        check(arts[0].get("has_body") and (adir / "a1.json").exists(), "a1: စာအပြည့်ဖိုင် ရေးပြီး")
+        saved = json.loads((adir / "a1.json").read_text(encoding="utf-8"))
+        check(saved["paragraphs"][0].startswith("မြန်မာ"), "ဖိုင်ထဲ မြန်မာစာ UTF-8")
+        check(arts[1].get("body_tries") == 2 and not arts[1].get("has_body"), "a2: ဆွဲမရ -> ထပ်မကြိုးစား")
+        check(arts[2].get("body_tries") == 1, "a3: fetch error -> ၁ ကြိမ်မှတ်")
+        check(arts[3].get("has_body"), "a4: အောင်မြင်")
+        check((adir / "a5.json").exists() and not (adir / "orphan.json").exists(), "ဖိုင်မဲ့ orphan ဖျက်၊ a5 ထား")
+        n_calls = len(calls)
+        ft.build_bodies(arts, adir, page_for, stub_body, log=lambda m: None, sleep_seconds=0)
+        check(len(calls) == n_calls, "ဒုတိယ run: ရှိပြီးသားကို ထပ်မပြန်")
+        check(arts[2].get("body_tries") == 2, "a3: ဒုတိယအကြိမ်ပါ မရလျှင် ရပ်")
+
+        # quota ပြည့်လျှင် ရပ်
+        def quota_body(_ps):
+            raise ft.QuotaError("429")
+
+        q = [art(11), art(12)]
+        ft.build_bodies(q, adir, page_for, quota_body, log=lambda m: None, sleep_seconds=0)
+        check(not q[0].get("has_body") and not q[0].get("body_tries"), "quota: ဘာမှမမှတ် (နောက်မှ ပြန်ကြိုးစား)")
+
+        # run တစ်ခါ အများဆုံး ကန့်သတ်ချက်
+        many = [art(100 + i) for i in range(30)]
+        ft.build_bodies(many, adir, page_for, stub_body, log=lambda m: None, sleep_seconds=0)
+        done = sum(1 for a in many if a.get("has_body"))
+        check(done == ft.MAX_FULL_PER_RUN, f"run တစ်ခါ စာအပြည့် {ft.MAX_FULL_PER_RUN} ပုဒ်သာ -> {done}")
+
+        # BODY_KEEP ကျော်သော အဟောင်းများ ရှင်းလင်း
+        old = [art(200 + i, body_tries=2) for i in range(ft.BODY_KEEP)] + [art(900, has_body=True)]
+        ft.write_atomic(adir / "a900.json", {"id": "a900", "paragraphs": ["x"]})
+        ft.build_bodies(old, adir, page_for, stub_body, log=lambda m: None, sleep_seconds=0)
+        check(not old[-1].get("has_body") and not (adir / "a900.json").exists(), "အဟောင်း၏ flag နှင့် ဖိုင် ဖျက်")
+
     print("\nအားလုံး အောင်မြင်")
 
 
