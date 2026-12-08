@@ -235,6 +235,38 @@ def main():
         ft.build_bodies(old, adir, page_for, stub_body, log=lambda m: None, sleep_seconds=0)
         check(not old[-1].get("has_body") and not (adir / "a900.json").exists(), "အဟောင်း၏ flag နှင့် ဖိုင် ဖျက်")
 
+    # ---------------------------------------------------- model fallback
+    used = []
+    real_call = ft.call_gemini
+
+    def fake_call(body, api_key, model):
+        used.append(model)
+        if model == "busy":
+            raise ft.OverloadError("503")
+        if model == "gone":
+            raise ft.ModelNotFoundError("404")
+        return {"ok": model}
+
+    ft.call_gemini = fake_call
+    ft.list_models = lambda key: ["busy", "good-flash"]
+    try:
+        chain = ft.ModelChain(["busy", "gone", "good", "busy"], )
+        out = chain.call({}, "k", log=lambda m: None)
+        check(out == {"ok": "good"} and used == ["busy", "gone", "good"], "503/404 -> နောက် model သို့ ပြောင်း")
+        used.clear()
+        chain.call({}, "k", log=lambda m: None)
+        check(used == ["good"], "အလုပ်လုပ်သော model ပေါ်တွင် ဆက်နေ (ပြန်မကြိုးစား)")
+        dead = ft.ModelChain(["busy", "gone"])
+        raised = False
+        try:
+            dead.call({}, "k", log=lambda m: None)
+        except ft.QuotaError:
+            raised = True
+        check(raised, "model အားလုံးပျက်လျှင် QuotaError (run ရပ်၊ နောက်မှ ဆက်)")
+        check(ft.ModelChain(["a", "a", "b", ""]).models == ["a", "b"], "model စာရင်း ထပ်/ဗလာ ဖယ်")
+    finally:
+        ft.call_gemini = real_call
+
     print("\nအားလုံး အောင်မြင်")
 
 

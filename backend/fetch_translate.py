@@ -50,6 +50,8 @@ MIN_BODY_CHARS = 400  # ဒီထက်တိုလျှင် "ဆွဲမရ
 BODY_SLEEP_SECONDS = 4  # Gemini request များကြား နားချိန် (rate limit ကာကွယ်ရန်)
 MAX_BODY_SECONDS = 420  # စာအပြည့်အစုံ အပိုင်းကို ဒီစက္ကန့်ထက် မကြာစေရန် (workflow timeout မတိုင်ခင်)
 MAX_BODY_TRIES = 3  # ယာယီအမှား (network, Gemini ရလဒ်ညံ့) အတွက် ကြိုးစားခွင့် အကြိမ်ရေ
+GEMINI_ATTEMPTS = 2  # model တစ်ခုချင်းကို ကြိုးစားမည့် အကြိမ်ရေ (ပြီးလျှင် နောက် model သို့ပြောင်း)
+DEFAULT_FALLBACK_MODELS = "gemini-3.5-flash"
 BROWSER_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -69,6 +71,10 @@ class QuotaError(Exception):
 
 class OverloadError(QuotaError):
     """Gemini ယာယီ ပြည့်ကျပ်နေသောအခါ (503/500)။ နောက် run တွင် ပြန်ကြိုးစားရန်။"""
+
+
+class ModelNotFoundError(Exception):
+    """model နာမည် မရှိ/မသုံးခွင့်ရှိ (404)"""
 
 
 # ---------------------------------------------------------------- feed parsing
@@ -214,7 +220,7 @@ RESPONSE_SCHEMA = {
 def call_gemini(body, api_key, model):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     data = json.dumps(body).encode("utf-8")
-    for attempt in (1, 2, 3):
+    for attempt in range(1, GEMINI_ATTEMPTS + 1):
         req = urllib.request.Request(
             url,
             data=data,
@@ -225,9 +231,11 @@ def call_gemini(body, api_key, model):
                 return json.loads(resp.read())
         except urllib.error.HTTPError as err:
             detail = err.read().decode("utf-8", "replace")[:1500]
-            if err.code in (429, 500, 503) and attempt < 3:
-                time.sleep(15 * attempt)
+            if err.code in (429, 500, 503) and attempt < GEMINI_ATTEMPTS:
+                time.sleep(8 * attempt)
                 continue
+            if err.code == 404:
+                raise ModelNotFoundError(detail)
             if err.code == 429:
                 raise QuotaError(detail)
             if err.code in (500, 503):
@@ -236,7 +244,57 @@ def call_gemini(body, api_key, model):
     raise RuntimeError("Gemini request failed")
 
 
+def list_models(api_key):
+    """သုံးလို့ရသော Gemini model နာမည်များ (log ထဲပြရန်)။"""
+    req = urllib.request.Request(
+        "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+        headers={"x-goog-api-key": api_key},
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        data = json.loads(resp.read())
+    return [m["name"].split("/", 1)[-1] for m in data.get("models", []) if "name" in m]
+
+
+class ModelChain:
+    """model စာရင်း။ ပထမ model ပြည့်ကျပ်/မရှိလျှင် နောက် model သို့ ပြောင်းပြီး ဆက်သုံးသည်။"""
+
+    def __init__(self, models):
+        self.models = list(dict.fromkeys(m for m in models if m))
+        self.index = 0
+        self._listed = False
+
+    def call(self, body, api_key, log=print):
+        last = None
+        while self.index < len(self.models):
+            model = self.models[self.index]
+            try:
+                return call_gemini(body, api_key, model)
+            except (QuotaError, ModelNotFoundError) as err:
+                last = err
+                log(f"[model] {model} မသုံးနိုင် ({type(err).__name__})၊ နောက် model သို့ ပြောင်းသည်")
+                self.index += 1
+                self._log_available(api_key, log)
+        # model အားလုံး မသုံးနိုင်တော့ -> QuotaError ဖြင့် ရပ် (ကြိုးစားခွင့်မလျှော့၊ နောက် run တွင် ပြန်ကြိုးစား)
+        raise QuotaError(f"model အားလုံး မသုံးနိုင်ပါ: {str(last)[:200]}")
+
+    def _log_available(self, api_key, log):
+        if self._listed:
+            return
+        self._listed = True
+        try:
+            names = [n for n in list_models(api_key) if "flash" in n or "pro" in n]
+            log("[model] သုံးလို့ရသော model များ: " + ", ".join(sorted(names)[:25]))
+        except Exception as err:  # စာရင်းမရလည်း ဆက်သွားရန်
+            log(f"[model] model စာရင်း မရပါ: {type(err).__name__}")
+
+
+def _as_chain(model):
+    return model if isinstance(model, ModelChain) else ModelChain([model])
+
+
 def make_gemini_translator(api_key, model):
+    chain = _as_chain(model)
+
     def translate(items):
         payload = [
             {"n": i, "title": it["title_en"], "summary": it["summary_en"]}
@@ -252,7 +310,7 @@ def make_gemini_translator(api_key, model):
                 "responseSchema": RESPONSE_SCHEMA,
             },
         }
-        resp = call_gemini(body, api_key, model)
+        resp = chain.call(body, api_key)
         text = resp["candidates"][0]["content"]["parts"][0]["text"]
         result = {}
         for row in json.loads(text):
@@ -497,6 +555,8 @@ BODY_SCHEMA = {"type": "ARRAY", "items": {"type": "STRING"}}
 
 
 def make_gemini_body_translator(api_key, model):
+    chain = _as_chain(model)
+
     def translate(paragraphs):
         body = {
             "contents": [
@@ -508,7 +568,7 @@ def make_gemini_body_translator(api_key, model):
                 "responseSchema": BODY_SCHEMA,
             },
         }
-        resp = call_gemini(body, api_key, model)
+        resp = chain.call(body, api_key)
         text = resp["candidates"][0]["content"]["parts"][0]["text"]
         out = [s.strip() for s in json.loads(text) if isinstance(s, str) and s.strip()]
         burmese = sum(1 for s in out if MYANMAR_RE.search(s))
@@ -619,6 +679,9 @@ def main(argv=None):
 
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     model = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite"
+    fallback_text = os.environ.get("GEMINI_FALLBACK_MODELS", "").strip() or DEFAULT_FALLBACK_MODELS
+    # ပထမ model ပြည့်ကျပ်လျှင် ဒီစာရင်းအတိုင်း ဆက်သုံး
+    model = ModelChain([model] + [m.strip() for m in fallback_text.split(",")])
     if not api_key and not args.dry_run:
         print("GEMINI_API_KEY မရှိပါ။ GitHub Secrets ထဲ ထည့်ပါ။", file=sys.stderr)
         return 1
