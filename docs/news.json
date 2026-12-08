@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-08T08:42:37Z",
+ "updated": "2026-12-08T10:57:51Z",
  "articles": [
+  {
+   "id": "a-aec94118dea8ea",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Police officer who raped girl and woman in Shetland jailed for nine years",
+   "title_my": "ရှက်တလန်တွင် မိန်းကလေးငယ်နှင့် အမျိုးသမီးတစ်ဦးတို့ကို မုဒိမ်းကျင့်ခဲ့သည့် ရဲအရာရှိကို ထောင်ဒဏ် ၉ နှစ် ချမှတ်",
+   "summary_my": "ရှက်တလန်မှ ကာမေးကယ် ဂျွန် ဝီလျံဆန်သည် ၂၀၁၄ ခုနှစ်နှင့် ၂၀၂၂ ခုနှစ်အတွင်း အဆိုပါ ရာဇဝတ်မှုများကို ကျူးလွန်ခဲ့ကြောင်း ပြစ်မှုထင်ရှား တွေ့ရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo",
+   "published": "2026-12-08T10:41:02Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-781e78a3cc4338",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How Israel’s ultra-Orthodox parties hold spotlight in new government",
+   "title_my": "အစ္စရေး၏ အစွန်းရောက် သွန်သ်အော့သိုဒေါ့စ် ပါတီများသည် အစိုးရသစ်တွင် မည်သို့ အဓိကနေရာမှ ပါဝင်နေကြပုံ",
+   "summary_my": "အစ္စရေး၏ အစွန်းရောက် သွန်သ်အော့သိုဒေါ့စ် ယူနိုက်တက် တိုရာ ဂျူဒိုင်းဇမ် ပါတီသည် ၎င်း၏အစိုးရတွင် ပါဝင်ရန်အတွက် ဂါဒီ အီစင်ကော့နှင့် ဆွေးနွေးလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
+   "published": "2026-12-08T10:35:51Z",
+   "body_tries": 2
+  },
+  {
+   "id": "a-aaf7eebdd83a2a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "title_my": "အမေရိကန်အစိုးရ ရပ်ဆိုင်းသွားပါက ဥရောပမှ တပ်များကို ရုပ်သိမ်းရန်နှင့် ယူကရိန်းအကူအညီများကို ရပ်တန့်ရန် ပင်တဂွန် ပြင်ဆင်နေ",
+   "summary_my": "ဒီဇင်ဘာ ၁၁ ရက် နောက်ဆုံးထား၍ ဘတ်ဂျက်သဘောတူညီချက်ရရှိရန် ဒီမိုကရက်နှင့် ရီပတ်ဘလစ်ကန်တို့အပေါ် ဖိအားပေးရန် ရည်ရွယ်ခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+   "published": "2026-12-08T10:21:37Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-aebc36787344f8",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+   "title_my": "ဂျာမနီ အစွန်းရောက် လက်ယာယွန် AfD ပါတီသည် အရှေ့ပိုင်းပြည်နယ် လွှတ်တော်အမတ်များ၏ အဆုံးအဖြတ်ပေးမည့် မဲခွဲဆုံးဖြတ်မှုကြောင့် အာဏာနှင့် နီးစပ်လာ",
+   "summary_my": "ဆာဆိုနီ-အန်ဟောလ်တွင် ၎င်းတို့၏ ပထမဆုံး ဒေသန္တရအစိုးရကို AfD က ဖွဲ့စည်းခြင်းမပြုနိုင်ရန် ပြိုင်ဘက်များက အပြင်းအထန် တားဆီးနေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+   "published": "2026-12-08T10:06:54Z",
+   "has_body": true
+  },
+  {
+   "id": "a-60dc5b466439d2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
+   "title_my": "နိုဝက် အသတ်ခံရမှု ကျူးလွန်သူ၏ မိခင်ကို ထောင်ဒဏ်မှ စောစီးစွာ လွတ်မြောက်လာပြီးနောက် လူဝင်မှုကြီးကြပ်ရေး ဥပဒေဖြင့် ဖမ်းဆီးထိန်းသိမ်း",
+   "summary_my": "အိန္ဒိယနိုင်ငံသား ကီရန် ကော် သည် အစိုးရက ပြည်နှင်ဒဏ်ပေးရန် ဆောင်ရွက်နေစဉ် လူဝင်မှုကြီးကြပ်ရေးဆိုင်ရာ ကြားနာမှုကို ရင်ဆိုင်ရမည် ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o",
+   "published": "2026-12-08T10:01:52Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-9cffe4db4dc2d2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
+   "title_my": "ရေစာချုပ် သက်တမ်းကုန်ဆုံးတော့မည်ဖြစ်ရာ ဘင်္ဂလားဒေ့ရှ်နှင့် အိန္ဒိယတို့ ဂင်္ဂါမြစ် အကျပ်အတည်းနှင့် ရင်ဆိုင်နေရ",
+   "summary_my": "တင်းမာမှုများ မြင့်တက်နေချိန်တွင် အိမ်နီးချင်း နှစ်နိုင်ငံသည် အနာဂတ်နှင့်ပတ်သက်၍ ဆွေးနွေးနိုင်ခြင်းမရှိသေးသော်လည်း ဤနှစ် ၃၀ သက်တမ်းရှိ စာချုပ်သည် ယခုအပတ်တွင် သက်တမ်းကုန်ဆုံးတော့မည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
+   "published": "2026-12-08T09:43:52Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-e6c4b7f18f0e5f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Could AI unlock your digital secrets? What’s at stake",
+   "title_my": "AI သည် သင်၏ ဒစ်ဂျစ်တယ် လျှို့ဝှက်ချက်များကို ဖော်ထုတ်နိုင်မည်လော နှင့် မည်သည့်အရာများ အရေးပါနေသနည်း",
+   "summary_my": "လတ်တလော AI ၏ အကူအညီဖြင့် တွေ့ရှိချက်များသည် အနာဂတ်တွင် သင့်ဒေတာ မည်မျှလုံခြုံမည်ဆိုသည့် မေးခွန်းများကို ထතුထောင်လာစေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss",
+   "published": "2026-12-08T09:23:03Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f97e491b3fb6c9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Wall Street extends trading hours in appeal to international investors",
+   "title_my": "နိုင်ငံတကာ ရင်းနှီးမြှုပ်နှံသူများကို ဆွဲဆောင်ရန်အတွက် ဝေါစထ്രീတ်သည် အရောင်းအဝယ်ချိန်ကို တိုးမြှင့်",
+   "summary_my": "အမေရိကန် စတော့အိတ်ချ်ငါးခုသည် တစ်ပတ်လျှင် ငါးရက်၊ တစ်ရက်လျှင် ၂၃ နာရီအထိ အရောင်းအဝယ်ပြုလုပ်နိုင်ရန် လုပ်ဆောင်နေကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
+   "published": "2026-12-08T09:19:49Z",
+   "body_tries": 2
+  },
+  {
+   "id": "a-2053750eeabbc7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gunmen storm hospital in bid to free suspected Brazilian crime boss",
+   "title_my": "ဘရာဇီး ရာဇဝတ်မှုဂိုဏ်းခေါင်းဆောင်ဟု သံသယရှိသူကို ကယ်ထုတ်ရန် သေနတ်သမားများ ဆေးရုံကို ဝင်ရောက်စီးနွှင်း",
+   "summary_my": "သေနတ်သမား ၃၂ ဦးခန့်၏ ဝင်ရောက်စီးနွှင်းမှုကို ဘိုလီးဗီးယား ရဲတပ်ဖွဲ့က ပြန်လည်ခုခံခဲ့ပြီး ယင်းတိုက်ခိုက်မှုတွင် လုံခြုံရေးအစောင့် နှစ်ဦး ဒဏ်ရာရရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss",
+   "published": "2026-12-08T07:50:11Z",
+   "body_tries": 2
+  },
   {
    "id": "a-72a2a2a8511555",
    "source": "BBC News",
@@ -9,7 +108,8 @@
    "title_my": "ပြောင်းလဲစေရန် బలవంత့ပြုသည့် ကျင့်စဉ်များကို တားမြစ်ပိတ်ပင်ရေးသည် ကြာမြင့်စွာ စောင့်ဆိုင်းခဲ့ရသော်လည်း ၎င်းတွင် မည်သည့်အရာများ ပါဝင်သင့်သည်နှင့် ပတ်သက်၍ အဘယ်ကြောင့် အငြင်းပွားနေကြသနည်း။",
    "summary_my": "အကယ်၍ အဆိုပါကျင့်စဉ်များကို တားမြစ်ခြင်းသည် ဥပဒေဖြစ်လာပါက ပြစ်မှုကျူးလွန်သူများသည် ထောင်ဒဏ် ငါးနှစ်အထိ ကျခံရနိုင်ပါသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o",
-   "published": "2026-12-08T07:42:47Z"
+   "published": "2026-12-08T07:42:47Z",
+   "has_body": true
   },
   {
    "id": "a-eabd702523f52e",
@@ -19,7 +119,8 @@
    "title_my": "ပါလက်စတိုင်း အပတ်စဉ် သုံးသပ်ချက် - အိုင်စင်ကော့က နယ်မြေချဲ့ထွင်သူများ၏ တိုက်ခိုက်မှုများကြားတွင် မဟာမိတ်အသစ်ဖွဲ့မည်ဟု ကြေညာ",
    "summary_my": "ဂါဒီ အိုင်စင်ကော့၏ အစိုးရဖွဲ့စည်းရန် ကြိုးပမ်းမှုသည် အစ္စရေး၏ အနာဂတ်နှင့်ပတ်သက်၍ ဖြေဆိုရခက်သော မေးခွန်းများစွာကို ထွက်ပေါ်စေခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
-   "published": "2026-12-08T07:28:35Z"
+   "published": "2026-12-08T07:28:35Z",
+   "body_tries": 1
   },
   {
    "id": "a-5263b1aade398c",
@@ -29,7 +130,8 @@
    "title_my": "လက်လီရောင်းချရေး ကုမ္ပဏီကြီး Woolworths ၏ ဝက်ဘ်ဆိုက်များသည် ဆိုက်ဘာတိုက်ခိုက်ခံရသည်ဟု သံသယရှိရသည့် ဖြစ်စဉ်အသစ်တစ်ခုနောက်ပိုင်းတွင် အလုပ်မလုပ်တော့",
    "summary_my": "သြစတြေးလျ ကုမ္ပဏီကြီးတစ်ခု၏ ဖောက်သည် ၁၄ သန်း၏ အချက်အလက်များပါရှိသော ဒေတာဘေ့စ်တစ်ခု ဖောက်ထွင်းခံရကြောင်း ပြောကြားပြီး ရက်ပိုင်းအကြာတွင် ယခုကဲ့သို့ ဖြစ်ပွားခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
-   "published": "2026-12-08T06:52:29Z"
+   "published": "2026-12-08T06:52:29Z",
+   "body_tries": 1
   },
   {
    "id": "a-6f71e7d21e9008",
@@ -39,7 +141,8 @@
    "title_my": "ပိုချက်တီနို၏ တိုက်စစ်ကစားကွက်သည် အချိန်ယူရဦးမည်ဖြစ်သော်လည်း ကနဦးလက္ခဏာရပ်များမှာ အထင်ကြီးလောက်စရာ ဖြစ်နေသည်",
    "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်း၏ Coventry အသင်းအပေါ် ပရီးမီးယားလိဂ်နိုင်ပွဲသည် မော်ရီစီယို ပိုချက်တီနို လက်ထက်တွင် အကောင်းဆုံး စွမ်းဆောင်ရည်ဖြစ်ပြီး သူ ဘာတွေ ကွာခြားအောင် လုပ်ဆောင်ခဲ့သနည်း။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo",
-   "published": "2026-12-08T06:50:32Z"
+   "published": "2026-12-08T06:50:32Z",
+   "has_body": true
   },
   {
    "id": "a-45c29a3560d4fa",
@@ -49,7 +152,8 @@
    "title_my": "ရေစနစ်များအပေါ် တိုက်ခိုက်မှုများသည် ယခုအခါ စစ်ပွဲ၏ သာမန်လက္ခဏာရပ်တစ်ခု ဖြစ်လာနေသည်",
    "summary_my": "နိုင်ငံတကာ ဥပဒေကို လိုက်နာရန်နှင့် စစ်ပွဲအတွင်း ရေအရင်းအမြစ် အဆောက်အအုံများကို ပစ်မှတ်ထားခြင်း ရပ်တန့်ရန် အရေးပေါ် အစီအမံများ လိုအပ်နေပါသည်။",
    "url": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
-   "published": "2026-12-08T06:46:53Z"
+   "published": "2026-12-08T06:46:53Z",
+   "body_tries": 1
   },
   {
    "id": "a-cdb542d0200f24",
@@ -59,7 +163,8 @@
    "title_my": "ကယ်လီဖိုးနီးယား တောမီးရှို့သူကို ထောင်ဒဏ် ၃၄ နှစ်မှ တစ်သက်တစ်ကျွန်းအထိ ပြစ်ဒဏ်ချမှတ်",
    "summary_my": "တရားသူကြီးသည် ပြစ်မှုသုံးကြိမ်မြောက် ကျူးလွန်ပါက ပြင်းထန်စွာ အပြစ်ပေးသည့် ဥပဒေအရ ပြည်နယ်၏ တောမီးရှို့မှု ဖြစ်ရပ်တစ်ခုအတွက် အပြင်းထန်ဆုံး ပြစ်ဒဏ်များထဲမှ တစ်ခုကို ချမှတ်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
-   "published": "2026-12-08T06:38:08Z"
+   "published": "2026-12-08T06:38:08Z",
+   "has_body": true
   },
   {
    "id": "a-6f30154dd7804d",
