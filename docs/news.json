@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-08T10:57:51Z",
+ "updated": "2026-12-08T11:13:37Z",
  "articles": [
+  {
+   "id": "a-07e72990801bf8",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "'Serious concerns' over drone factory expansion plans",
+   "title_my": "ဒရုန်းစက်ရုံ တိုးချဲ့မည့်အစီအစဉ်အပေါ် 'ပြင်းထန်သော စိုးရိမ်မှုများ' ရှိနေ",
+   "summary_my": "Semley ဒေသခံအချို့က စစ်ဘက်သုံးဒရုန်းစက်ရုံ တိုးချဲ့မည့်အစီအစဉ်များကြောင့် ၎င်းတို့၏ လုံခြုံရေးအတွက် စိုးရိမ်နေကြသည်ဟု ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo",
+   "published": "2026-12-08T11:07:32Z",
+   "has_body": true
+  },
+  {
+   "id": "a-d225005933e13f",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "title_my": "Inco AI သည် AI ကိုယ်စားလှယ်များကို အသုံးပြု၍ AI inference ကို အမြန်နှုန်းမြှင့်တင်လို",
+   "summary_my": "ရန်ပုံငွေ ဒေါ်လာ ၄၅ သန်း ရရှိထားသည့် ခြောက်လသက်တမ်းရှိ Startup ကုမ္ပဏီ Inco သည် အခြား AI များကို ပိုမိုမြန်ဆန်စေရန် AI ကိုယ်စားလှယ်များကို အသုံးပြုသည်။",
+   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "published": "2026-12-08T11:00:00Z"
+  },
+  {
+   "id": "a-b5e461a5cd847a",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Move other lithium-ion. Thermal batteries are heating up.",
+   "title_my": "လစ်သီယမ်အိုင်းယွန်း ဘက်ထရီများကို ဖယ်ထုတ်ပါ။ အပူစွမ်းအင်သုံး ဘက်ထရီများ ခေတ်စားလာနေသည်။",
+   "summary_my": "EarthEn ၏ အပူစွမ်းအင်သုံး ဘက်ထရီများသည် လစ်သီယမ်အိုင်းယွန်း ဘက်ထရီများနှင့် ယှဉ်ပြိုင်နိုင်သော ဈေးနှုန်းဖြင့် စက်မှုလုပ်ငန်းများနှင့် ဒေတာစင်တာများကို စွမ်းအင်ပေးနိုင်သည်ဟု ဆိုသည်။",
+   "url": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/",
+   "published": "2026-12-08T11:00:00Z"
+  },
   {
    "id": "a-aec94118dea8ea",
    "source": "BBC News",
@@ -11,6 +42,16 @@
    "url": "https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo",
    "published": "2026-12-08T10:41:02Z",
    "body_tries": 1
+  },
+  {
+   "id": "a-b849648a0837e1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'I felt like a rotten potato' - Crowley on injury",
+   "title_my": "'ငါ့ကိုယ်ငါ ပုပ်နေတဲ့အာလူးလို ခံစားရတယ်' - ဒဏ်ရာနှင့်ပတ်သက်ပြီး Crowley ပြောကြား",
+   "summary_my": "အိုင်ယာလန်နှင့် Munster အသင်း၏ fly-half Jack Crowley က သူ၏ ပွဲပြန်ကစားမည့် အချိန်ဇယားအတိအကျ မရှိသေးကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq36grz0z189o",
+   "published": "2026-12-08T10:37:54Z"
   },
   {
    "id": "a-781e78a3cc4338",
@@ -88,6 +129,76 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
    "published": "2026-12-08T09:19:49Z",
    "body_tries": 2
+  },
+  {
+   "id": "a-379c58dccf2764",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Sandpapergate may never be resolved - Cummins",
+   "title_my": "Sandpapergate အရှုပ်တော်ပုံသည် ဘယ်သောအခါမှ ဖြေရှင်းနိုင်မည် မဟုတ်ပေ - Cummins",
+   "summary_my": "သြစတြေးလျအသင်းခေါင်းဆောင် Pat Cummins က ၂၀၁၈ ခုနှစ် ဘောလုံးအတုလုပ်မှု အရှုပ်တော်ပုံနှင့် ဆက်စပ်နေသူများသည် ရှေ့ဆက်သွားကြရန် လိုအပ်သည်ဟု ယုံကြည်သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo",
+   "published": "2026-12-08T09:17:03Z"
+  },
+  {
+   "id": "a-b74a3f7297fe75",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "NewJeans to return as duo after bruising battle with record label",
+   "title_my": "စံချိန်တင်တွေနှင့် ခါးသီးသောတိုက်ပွဲအပြီးတွင် NewJeans သည် အတွဲလိုက်အဖြစ် ပြန်လည်ရောက်ရှိလာမည်",
+   "summary_my": "မူလအဖွဲ့ဝင်ငါးဦးအနက် နှစ်ဦးသာလျှင် NewJeans အဖြစ် တေးစီးရီးအသစ်ကို ဖြန့်ချိမည်ဖြစ်ကြောင်း Ador တေးသံသွင်းကုမ္ပဏီက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o",
+   "published": "2026-12-08T09:07:06Z"
+  },
+  {
+   "id": "a-674b598f934cea",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "The Gambia shows why Africa must change more than its presidents",
+   "title_my": "သမ္မတများကို ပြောင်းလဲခြင်းထက် အာဖရိကသည် ပိုမိုပြောင်းလဲရမည့်အကြောင်းရင်းကို ဂမ်ဘီယာက ပြသနေ",
+   "summary_my": "Barrow ၏ ရွေးကောက်ပွဲအနိုင်ရရှိမှုသည် အာဏာရှင်စနစ်၏ အဆောက်အအုံများကို ချန်လှပ်ထားခဲ့သော ဒီမိုကရေစီ အကူးအပြောင်းကာလ၏ အန္တရာယ်များကို ဖော်ပြနေသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/8/the-gambia-shows-why-africa-must-change-more-than-its-presidents?traffic_source=rss",
+   "published": "2026-12-08T08:37:24Z"
+  },
+  {
+   "id": "a-090cc8279699ad",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Brazil proposes tax on Big Tech companies",
+   "title_my": "ဘရာဇီးနိုင်ငံက Big Tech ကုမ္ပဏီများအပေါ် အခွန်ကောက်ခံရန် အဆိုပြု",
+   "summary_my": "သမ္မတ Lula da Silva ၏ အစိုးရသည် ဝင်ငွေရှာဖွေခြင်း၊ အသုံးစရိတ်လျှော့ချခြင်းတို့ဖြင့် ဘဏ္ဍာရေးဆိုင်ရာ စိုးရိမ်မှုများကို ဖြေရှင်းရန် ရည်ရွယ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
+   "published": "2026-12-08T08:30:43Z"
+  },
+  {
+   "id": "a-fb5b1298561b9b",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+   "title_my": "APOD: ဒီဇင်ဘာ ၈၊ ၂၀၂၆ – Roman Space Telescope မှ Carina Nebula Complex",
+   "summary_my": "ယနေ့အတွက် NASA ၏ နက္ခတ္တဗေဒ ပုံရိပ် (APOD) တွင် စကြဝဠာ၏ စိတ်ဝင်စားဖွယ်ရာ ရုပ်ပုံနှင့်အတူ ပညာရှင်များ၏ အကျဉ်းချုပ် ရှင်းလင်းချက်ကို ဖော်ပြထားသည်။",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+   "published": "2026-12-08T08:16:43Z"
+  },
+  {
+   "id": "a-7aafea098f04a8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Afghanistan says at least three soldiers killed in Pakistani strike",
+   "title_my": "ပါကစ္စတန်တို့၏ လေကြောင်းတိုက်ခိုက်မှုကြောင့် စစ်သားအနည်းဆုံး သုံးဦး သေဆုံးကြောင်း အာဖဂန်နစ္စတန် ပြောကြား",
+   "summary_my": "တနင်္လာနေ့က အာဖဂန်နစ္စတန်နိုင်ငံ နီမရို့ဇ်ပြည်နယ်အတွင်း ပါကစ္စတန်၏ လေကြောင်းတိုက်ခိုက်မှုကြောင့် စစ်သားအနည်းဆုံး သုံးဦး သေဆုံးခဲ့ကြောင်း ကဘူးလ်က ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+   "published": "2026-12-08T08:00:47Z"
+  },
+  {
+   "id": "a-88e92fedfe622f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+   "title_my": "အင်ဒိုနီးရှားနိုင်ငံ၊ ပါပူဝါရှိ အဓိကရုဏ်းဖြစ်ပွားရာ မြို့မှ လူ ၃,၆၀၀ ကျော်ကို ဘေးလွတ်ရာသို့ ရွှေ့ပြောင်း",
+   "summary_my": "ပြီးခဲ့သည့် အပတ်က ကျောင်းသားဆန္ဒပြပွဲများ အကြမ်းဖက်မှုအဖြစ်သို့ ပြောင်းလဲသွားခဲ့ရာ လူ ၆၀ ကျော် သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+   "published": "2026-12-08T07:51:31Z"
   },
   {
    "id": "a-2053750eeabbc7",
