@@ -48,6 +48,8 @@ BODY_KEEP = 120  # နောက်ဆုံး ၁၂၀ ပုဒ်အတွ�
 MAX_BODY_CHARS = 4000  # ဘာသာမပြန်ခင် မူရင်းစာကို ဒီအရှည်အထိ ဖြတ်သည်
 MIN_BODY_CHARS = 400  # ဒီထက်တိုလျှင် "ဆွဲမရ" ဟု သတ်မှတ် (paywall, bot ပိတ်ထား စသည်)
 BODY_SLEEP_SECONDS = 4  # Gemini request များကြား နားချိန် (rate limit ကာကွယ်ရန်)
+MAX_BODY_SECONDS = 420  # စာအပြည့်အစုံ အပိုင်းကို ဒီစက္ကန့်ထက် မကြာစေရန် (workflow timeout မတိုင်ခင်)
+MAX_BODY_TRIES = 3  # ယာယီအမှား (network, Gemini ရလဒ်ညံ့) အတွက် ကြိုးစားခွင့် အကြိမ်ရေ
 BROWSER_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -63,6 +65,10 @@ SPACE_RE = re.compile(r"\s+")
 
 class QuotaError(Exception):
     """Gemini free quota ပြည့်သွားသောအခါ"""
+
+
+class OverloadError(QuotaError):
+    """Gemini ယာယီ ပြည့်ကျပ်နေသောအခါ (503/500)။ နောက် run တွင် ပြန်ကြိုးစားရန်။"""
 
 
 # ---------------------------------------------------------------- feed parsing
@@ -224,6 +230,8 @@ def call_gemini(body, api_key, model):
                 continue
             if err.code == 429:
                 raise QuotaError(detail)
+            if err.code in (500, 503):
+                raise OverloadError(detail)
             raise RuntimeError(f"Gemini HTTP {err.code}: {detail}")
     raise RuntimeError("Gemini request failed")
 
@@ -518,18 +526,26 @@ def build_bodies(
     translate_body,
     log=print,
     sleep_seconds=BODY_SLEEP_SECONDS,
+    max_seconds=MAX_BODY_SECONDS,
 ):
     """စာအပြည့်အစုံ မရှိသေးသော သတင်းများ (အသစ်ဆုံးအရင်) ကို ဆွဲ၊ ဘာသာပြန်၊ ဖိုင်သိမ်းသည်။
-    articles စာရင်းကို တိုက်ရိုက်ပြင်သည် (has_body, body_tries)။ ပြောင်းလဲမှု ရှိလျှင် True။"""
+    articles စာရင်းကို တိုက်ရိုက်ပြင်သည် (has_body, body_skip, body_tries)။ ပြောင်းလဲမှု ရှိလျှင် True။
+    - body_skip: စာထုတ်မရသော စာမျက်နှာ (paywall, video စသည်) -> ထပ်မကြိုးစားတော့
+    - body_tries: ယာယီအမှား အကြိမ်ရေ။ MAX_BODY_TRIES ရောက်လျှင် လက်လျှော့
+    - Gemini quota/ပြည့်ကျပ်မှု ဖြစ်လျှင် ဘာမှမမှတ်ဘဲ ရပ်ပြီး နောက် run တွင် ဆက်"""
     changed = False
     keep = articles[:BODY_KEEP]
     translated_count = 0
     fetched = 0
+    started = time.monotonic()
 
     for art in keep:
         if translated_count >= MAX_FULL_PER_RUN or fetched >= MAX_PAGE_FETCH_PER_RUN:
             break
-        if art.get("has_body") or art.get("body_tries", 0) >= 2:
+        if time.monotonic() - started > max_seconds:
+            log("[body-time] အချိန်ကန့်သတ်ချက် ပြည့်သွားသဖြင့် ရပ်သည်၊ နောက် run တွင် ဆက်မည်")
+            break
+        if art.get("has_body") or art.get("body_skip") or art.get("body_tries", 0) >= MAX_BODY_TRIES:
             continue
 
         fetched += 1
@@ -542,14 +558,15 @@ def build_bodies(
             continue
         if not paragraphs:
             log(f"[body-unreadable] {art['id']}: စာမလုံလောက် (paywall/bot ပိတ်ထား?) {art['url']}")
-            art["body_tries"] = 2  # ထပ်မကြိုးစားတော့ပါ
+            art["body_skip"] = True  # ထပ်မကြိုးစားတော့ပါ
+            art.pop("body_tries", None)
             changed = True
             continue
 
         try:
             translated = translate_body(paragraphs)
         except QuotaError as err:
-            log(f"[quota] Gemini quota ပြည့်နေသည်၊ စာအပြည့်ဘာသာပြန်ခြင်း ရပ်သည်: {err}")
+            log(f"[quota] Gemini quota/ပြည့်ကျပ်မှုကြောင့် စာအပြည့်ဘာသာပြန်ခြင်း ရပ်သည်၊ နောက် run တွင် ဆက်မည်: {str(err)[:120]}")
             break
         except Exception as err:
             log(f"[body-translate-fail] {art['id']}: {type(err).__name__}: {err}")

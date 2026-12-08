@@ -190,14 +190,30 @@ def main():
         check(arts[0].get("has_body") and (adir / "a1.json").exists(), "a1: စာအပြည့်ဖိုင် ရေးပြီး")
         saved = json.loads((adir / "a1.json").read_text(encoding="utf-8"))
         check(saved["paragraphs"][0].startswith("မြန်မာ"), "ဖိုင်ထဲ မြန်မာစာ UTF-8")
-        check(arts[1].get("body_tries") == 2 and not arts[1].get("has_body"), "a2: ဆွဲမရ -> ထပ်မကြိုးစား")
+        check(arts[1].get("body_skip") and not arts[1].get("has_body"), "a2: ဆွဲမရ -> body_skip (ထပ်မကြိုးစား)")
         check(arts[2].get("body_tries") == 1, "a3: fetch error -> ၁ ကြိမ်မှတ်")
         check(arts[3].get("has_body"), "a4: အောင်မြင်")
         check((adir / "a5.json").exists() and not (adir / "orphan.json").exists(), "ဖိုင်မဲ့ orphan ဖျက်၊ a5 ထား")
         n_calls = len(calls)
         ft.build_bodies(arts, adir, page_for, stub_body, log=lambda m: None, sleep_seconds=0)
         check(len(calls) == n_calls, "ဒုတိယ run: ရှိပြီးသားကို ထပ်မပြန်")
-        check(arts[2].get("body_tries") == 2, "a3: ဒုတိယအကြိမ်ပါ မရလျှင် ရပ်")
+        check(arts[2].get("body_tries") == 2, "a3: ဒုတိယအကြိမ် မရလျှင် ၂ ဟုမှတ် (၃ ကြိမ်အထိ ကြိုးစား)")
+        ft.build_bodies(arts, adir, page_for, stub_body, log=lambda m: None, sleep_seconds=0)
+        ft.build_bodies(arts, adir, page_for, stub_body, log=lambda m: None, sleep_seconds=0)
+        check(arts[2].get("body_tries") == ft.MAX_BODY_TRIES, "a3: ၃ ကြိမ်ပြည့်ပြီး လက်လျှော့")
+
+        # Gemini ယာယီ ပြည့်ကျပ် (503) -> ကြိုးစားခွင့် မလျှော့၊ ရပ်ပြီး နောက်မှ ဆက်
+        def overload_body(_ps):
+            raise ft.OverloadError("503")
+
+        o = [art(21), art(22)]
+        ft.build_bodies(o, adir, page_for, overload_body, log=lambda m: None, sleep_seconds=0)
+        check(not o[0].get("body_tries") and not o[1].get("body_tries"), "503: body_tries မတိုး၊ ရပ်")
+
+        # အချိန်ကန့်သတ်ချက် ကျော်လျှင် ရပ်
+        t = [art(31), art(32)]
+        ft.build_bodies(t, adir, page_for, stub_body, log=lambda m: None, sleep_seconds=0, max_seconds=-1)
+        check(not t[0].get("has_body"), "အချိန်ကန့်သတ်ချက် ကျော်လျှင် မစတင်")
 
         # quota ပြည့်လျှင် ရပ်
         def quota_body(_ps):
@@ -214,7 +230,7 @@ def main():
         check(done == ft.MAX_FULL_PER_RUN, f"run တစ်ခါ စာအပြည့် {ft.MAX_FULL_PER_RUN} ပုဒ်သာ -> {done}")
 
         # BODY_KEEP ကျော်သော အဟောင်းများ ရှင်းလင်း
-        old = [art(200 + i, body_tries=2) for i in range(ft.BODY_KEEP)] + [art(900, has_body=True)]
+        old = [art(200 + i, body_skip=True) for i in range(ft.BODY_KEEP)] + [art(900, has_body=True)]
         ft.write_atomic(adir / "a900.json", {"id": "a900", "paragraphs": ["x"]})
         ft.build_bodies(old, adir, page_for, stub_body, log=lambda m: None, sleep_seconds=0)
         check(not old[-1].get("has_body") and not (adir / "a900.json").exists(), "အဟောင်း၏ flag နှင့် ဖိုင် ဖျက်")
