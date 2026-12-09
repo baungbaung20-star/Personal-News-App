@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-09T12:33:50Z",
+ "updated": "2026-12-09T13:02:53Z",
  "articles": [
+  {
+   "id": "a-84575b018dbd40",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah and Amal divided on antigovernment protests, but alliance remains",
+   "title_my": "ဟစ်ဇ်ဘိုလာနှင့် အာမားလ်တို့ အစိုးရဆန့်ကျင်ရေး ဆန္ဒပြပွဲများအပေါ် သဘောထားကွဲလွဲသော်လည်း မဟာမိတ်အဖြစ် ဆက်လက်တည်ရှိ",
+   "summary_my": "အာမားလ်အဖွဲ့၏ ခေါင်းဆောင် နာဘီး ဘာရီသည် လေဘနွန်အစိုးရနှင့် ဟစ်ဇ်ဘိုလာ မဟာမိတ်အဖွဲ့ကြားတွင် နှစ်ဖက်စလုံး၌ ခြေတစ်ဖက်စီ ရပ်တည်နေသည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/9/hezbollah-and-amal-divided-on-anti-government-protests-but-alliance-remains?traffic_source=rss",
+   "published": "2026-12-09T12:43:49Z"
+  },
+  {
+   "id": "a-771a1c4bed5152",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Footballer Christian Eriksen retires five years after on-field cardiac arrest",
+   "title_my": "ဘောလုံးသမား ခရစ်စတီယန် အဲရစ်ဆင် ကွင်းအတွင်း နှလုံးရပ်တန့်မှုဖြစ်ပွားခဲ့ပြီး ငါးနှစ်အကြာတွင် အနားယူ",
+   "summary_my": "တော့တင်ဟမ်၊ ဘရန့်ဖို့ဒ်နှင့် မန်ချက်စတာ ယူနိုက်တက် ကွင်းလယ်လူဟောင်း ခရစ်စတီယန် အဲရစ်ဆင်သည် အသက် ၃၄ နှစ်တွင် ကြေးစားဘောလုံးသမားဘဝမှ အနားယူခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o",
+   "published": "2026-12-09T12:31:18Z"
+  },
+  {
+   "id": "a-403c65e76556c3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
+   "title_my": "ဟစ်ဇ်ဘိုလာနှင့် လေဘနွန်နိုင်ငံတော်- ၂၀၀၈ ခုနှစ်နောက်ပိုင်း အဓိက ပဋိပက္ခဖြစ်စဉ်များ",
+   "summary_my": "လေဘနွန်တစ်ဝန်း လက်ရှိ ဖြစ်ပွားနေသော ဆန္ဒပြပွဲများဆီသို့ ဦးတည်စေခဲ့သည့် အဖြစ်အပျက်များ၏ အချိန်မှတ်တမ်း ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
+   "published": "2026-12-09T12:29:22Z"
+  },
+  {
+   "id": "a-b2cc28578b75d9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cummins booed as Australia score 294-6 in first Test against New Zealand",
+   "title_my": "နယူးဇီလန်နှင့် ပထမအကြိမ် တက်စ်ပွဲစဉ်တွင် ဩစတြေးလျက ၂၉၄-၆ ဖြင့် ရမှတ်ရရှိချိန်၌ ကာမင်းစ် လှောင်ပြောင်ခံရ",
+   "summary_my": "ပါးသ်မြို့၌ ပြုလုပ်သော နယူးဇီလန်နှင့် ပထမအကြိမ် တက်စ်ပွဲစဉ်တွင် ဂျက် ကလေးတန်က မရှုံးနိမ့်ဘဲ ရာပြည့်မှတ် ရယူနိုင်ခဲ့ချိန်၌ ပတ်တ် ကာမင်းစ်မှာ လှောင်ပြောင်ခံခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/cummins-booed-as-australia-score-294-6-in-first-test-against-new-zealand?traffic_source=rss",
+   "published": "2026-12-09T12:26:21Z"
+  },
+  {
+   "id": "a-dfddb0cd1c9689",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran orders one-day shutdown to curb flu surge and fuel shortages",
+   "title_my": "တုပ်ကွေးကူးစက်မှု မြင့်တက်ခြင်းနှင့် လောင်စာဆီ ပြတ်လပ်မှုကို ထိန်းချုပ်ရန် အီရန်က တစ်ရက်တာ ပိတ်သိမ်းရန် အမိန့်ထုတ်",
+   "summary_my": "တုပ်ကွေးကူးစက်မှု မြင့်တက်လာခြင်းနှင့် ဆောင်းရာသီ လောင်စာဆီ ပြတ်လပ်မှုများက ကြပ်တည်းနေသော စီးပွားရေးကို စိန်ခေါ်နေသဖြင့် အီရန်သည် ရုံးများကို တစ်ရက်တာ ပိတ်ထားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages?traffic_source=rss",
+   "published": "2026-12-09T12:22:26Z"
+  },
   {
    "id": "a-2c24c2ce0337aa",
    "source": "TechCrunch",
@@ -1274,8 +1324,7 @@
    "title_my": "အာတိတ်စိန်ခေါ်မှုပြီးနောက် ခြေချောင်းများကို ဖြတ်တောက်ခဲ့ရကြောင်း Louise Minchin ပြောကြား",
    "summary_my": "အဆိုပါ ရုပ်သံတင်ဆက်သူက ရေခဲကိုက်ခံရခြင်းကြောင့် ပြုလုပ်ခဲ့ရသော ခွဲစိတ်မှုကြောင့် ပုံမှန်လုပ်ငန်းဆောင်တာများကို ሳምንታትကြာအောင် မလုပ်ဆောင်နိုင်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo",
-   "published": "2026-12-08T22:15:19Z",
-   "has_body": true
+   "published": "2026-12-08T22:15:19Z"
   },
   {
    "id": "a-3ff8ffa82ea019",
@@ -1285,8 +1334,7 @@
    "title_my": "Trump ၏ Lincoln Memorial လမ်းလျှောက်နေရာ အဆိုပြုချက်သည် သမိုင်းဝင် DC အစီအစဉ်နှင့် မည်သို့ နှိုင်းယှဉ်နိုင်သနည်း",
    "summary_my": "သမ္မတ Trump သည် ဝါရှင်တန်ဒီစီတွင် အဆိုပြုထားသည့် လမ်းလျှောက်နေရာနှင့် ပတ်သက်၍ AI ဖြင့် ဖန်တီးထားသော ပုံများစွာကို တင်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po",
-   "published": "2026-12-08T22:09:55Z",
-   "has_body": true
+   "published": "2026-12-08T22:09:55Z"
   },
   {
    "id": "a-4d1623d07404eb",
@@ -1296,8 +1344,7 @@
    "title_my": "လမျက်နှာပြင်စခန်း အခြေချရာတည်ဆောက်ရန်နှင့် လွှတ်တင်ရန် NASA နှင့် အီတလီအာကာသအေဂျင်စီတို့ ပူးပေါင်း",
    "summary_my": "ယခုနှစ်အစောပိုင်းတွင် လမျက်နှာပြင်စခန်းကို ကြေညာပြီးနောက် ပထမဆုံးအဓိကပူးပေါင်းဆောင်ရွက်မှုအဖြစ် NASA သည် အီတလီအာကာသအေဂျင်စီ (ASI) နှင့် လပေါ်တွင် လူနေထိုင်နိုင်သည့် မော်ဂျူးတစ်ခုကို ဒီဇိုင်းဆွဲရန်နှင့် တည်ဆောက်ရန် အင်္ဂါနေ့က သဘောတူစာချုပ်ချုပ်ဆိုခဲ့သည်။ NASA ၏ အုပ်ချုပ်ရေးမှူး Jared Isaacman နှင့် ASI ၏ အထူးကမက္ကထ်နှင့် သံအမတ် Mario Cospito တို့က အီတလီအာကာသနေ့တွင် အဆိုပါသဘောတူစာချုပ်ကို လက်မှတ်ရေးထိုးခဲ့သည်။",
    "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-   "published": "2026-12-08T22:09:10Z",
-   "has_body": true
+   "published": "2026-12-08T22:09:10Z"
   },
   {
    "id": "a-370416f07cf0ca",
@@ -1307,8 +1354,7 @@
    "title_my": "၂၀၂၆ ခုနှစ် ဒီဇင်ဘာလ ဂြိုဟ်တုပဟေဠိ",
    "summary_my": "သင်၏စိန်ခေါ်မှုမှာ ဤဂြိုဟ်တုဓာတ်ပုံ၏ တည်နေရာနှင့် မည်သည့်အတွက်ကြောင့် စိတ်ဝင်စားစရာကောင်းသည်ကို ကျွန်ုပ်တို့အား ပြောပြရန်ဖြစ်သည်။",
    "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
-   "published": "2026-12-08T22:08:54Z",
-   "has_body": true
+   "published": "2026-12-08T22:08:54Z"
   },
   {
    "id": "a-e94cbfe6967488",
@@ -1318,8 +1364,7 @@
    "title_my": "အင်တာနက်လုံခြုံရေးကို ဖောက်ထွင်းနိုင်သည့် ဆိုက်ဘာလုံခြုံရေးသုတေသနပြုလုပ်ခြင်းမှ Claude ကို Anthropic က ပိတ်ပင်",
    "summary_my": "Anthropic သည် အင်တာနက်လုံခြုံရေး၏ ကျောရိုးဖြစ်သော ကုဒ်ဝှက်စနစ်ကို ချိုးဖောက်ရန်အတွက် နည်းလမ်းအသစ်များ သို့မဟုတ် ပိုမိုကောင်းမွန်သောနည်းလမ်းများကို တီထွင်ခြင်းမှ Claude ကို ယခုအခါတွင် တားဆီးတော့မည်ဖြစ်သည်။ ၎င်း၏ AI မော်ဂျူးများသည် ကုဒ်ဝှက်စနစ်တွင် အားနည်းချက်များကို ရှာဖွေတွေ့ရှိစေခဲ့သည့် မကြာသေးမီက တိုးတက်မှုများကို တုံ့ပြန်သည့်အနေဖြင့် ၎င်း၏အသုံးပြုမှုဆိုင်ရာ မူဝါဒကို အပ်ဒိတ်လုပ်နေကြောင်း Anthropic က ၎င်း၏ကြေညာချက်တွင် ဖော်ပြထားသည်။",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-   "published": "2026-12-08T21:31:00Z",
-   "has_body": true
+   "published": "2026-12-08T21:31:00Z"
   },
   {
    "id": "a-ff0f9b108fe8c7",
