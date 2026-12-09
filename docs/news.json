@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T00:03:40Z",
+ "updated": "2026-12-09T00:35:22Z",
  "articles": [
+  {
+   "id": "a-7d7d8e41ed2a87",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+   "title_my": "Barca ကို ရှုံးနိမ့်ခြင်းက Man City အသင်း နောက်ကျကျန်ခဲ့ပုံကို ပြသနေပြီး ပို၍ပင် နောက်ကျကျန်သွားနိုင်သည်",
+   "summary_my": "ချန်ပီယံလိဂ်တွင် Barcelona အသင်းကို ရှုံးနိမ့်ခဲ့ခြင်းက Manchester City အသင်းသည် ဥရောပ၏ ထိပ်တန်းအသင်းများနောက်တွင် မည်မျှရောက်နေသည်ကို မီးမောင်းထိုးပြနေပြီး ငွေကြေးဆိုင်ရာ စည်းကမ်းဖောက်ဖျက်မှု အယူခံဝင်ဆုံးဖြတ်ချက်အပေါ် မူတည်၍ ဤကွာဟချက် ပိုမိုကြီးမားလာနိုင်ပါသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo",
+   "published": "2026-12-09T00:07:34Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b70937ff5196fb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
+   "title_my": "ဆိပ်ကမ်းများ၊ ရွှေနှင့် လျှပ်စစ်မီး - အာဖရိကတွင် UAE ၏ ကျယ်ပြန့်လာသည့် အခန်းကဏ္ဍ",
+   "summary_my": "အာရပ်စော်ဘွားများပြည်ထောင်စု (UAE) ၏ ရင်းနှီးမြှုပ်နှံမှုများနှင့် လုံခြုံရေး မိတ်ဖက်ပြုမှုများသည် မဟာမိတ်ဆက်ဆံရေးများကို ပြန်လည်ပုံဖော်နေပြီး နိုင်ငံတော် အချုပ်အခြာအာဏာနှင့် ပတ်သက်၍ မေးခွန်းထုတ်စရာများ ဖြစ်လာစေပါသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
+   "published": "2026-12-09T00:02:21Z",
+   "has_body": true
+  },
   {
    "id": "a-c7a7e5ea46b528",
    "source": "BBC News",
@@ -10,6 +32,28 @@
    "summary_my": "သန့်စင်ဆေးအဖြစ် ရာစုနှစ်ပေါင်းများစွာ အသုံးပြုခဲ့ပြီးနောက် နာမည်ထွက်စ ကုမ္ပဏီများသည် soapnuts များကို စီးပွားဖြစ် အတိုင်းအတာဖြင့် အသုံးပြုလိုနေကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro",
    "published": "2026-12-09T00:00:08Z",
+   "has_body": true
+  },
+  {
+   "id": "a-3c720250fce4ef",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း - အမေရိကန်က ပိတ်ဆို့မှုများ တင်းကျပ်၊ ဟူဒီဒုံးကျည် ရီယက်မြို့ရှိ တာဝါကျောင်းကို ထိမှန်",
+   "summary_my": "ဟူဒီတို့က ဆော်ဒီအာရပ်နိုင်ငံဆီသို့ ပဲ့ထိန်းဒုံးကျည်များနှင့် ခရုစ်ဒုံးကျည်များဖြင့် ပစ်ခတ်ခဲ့ပြီး ရီယက်မြို့ရှိ တာဝါကျောင်းတစ်ခုကို ထိမှန်ခဲ့ချိန်တွင် အမေရိကန်က အီရန်အပေါ် ပိတ်ဆို့မှုအသစ်များ ချမှတ်လိုက်သည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+   "published": "2026-12-09T00:00:00Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-7b21cd4b1456c0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany",
+   "title_my": "ဂျာမနီနိုင်ငံတွင် ချန်ပီယံလိဂ်ပွဲစဉ်အဖြစ် Slavia Prague က Bayern Munich ကို ၅-၃ ဂုဏ်ဖြင့် အံ့အားသင့်ဖွယ် အနိုင်ယူ",
+   "summary_my": "Slavia အသင်းသည် ဘာဘေးရီးယန်းကုမ္ပဏီကြီး၏ အိမ်ကွင်းတွင် ၂၀၁၃ ခုနှစ်နောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် လိဂ် သို့မဟုတ် အုပ်စုအဆင့် ရှုံးပွဲကို ကြုံတွေ့စေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss",
+   "published": "2026-12-08T23:57:03Z",
    "has_body": true
   },
   {
@@ -53,7 +97,8 @@
    "title_my": "Burnham ၏ Man City နှင့် ပတ်သက်သော ထုတ်ဖော်ပြောဆိုမှုများ အစည်းအဝေးများ လွတ်သွားမည်ကို စိုးရိမ်မှုကြောင့် ကြန့်ကြာနေ",
    "summary_my": "ဝန်ကြီးချုပ်၏ အဆိုပါကလပ်အသင်းနှင့် ဆက်ဆံမှုအချို့ ကျန်ရှိနေသေးသည်ဟူသော စိုးရိမ်မှုများက ထုတ်ပြန်မှုကို နှောင့်နှေးစေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo",
-   "published": "2026-12-08T23:49:11Z"
+   "published": "2026-12-08T23:49:11Z",
+   "has_body": true
   },
   {
    "id": "a-945dede94a5e92",
@@ -63,7 +108,8 @@
    "title_my": "နယူးယောက် မြေအောက်ရထား ရိုက်နှက်မှုတွင် လူသတ်မှုဖြင့် စွဲချက်တင်ခံထားရသော ဆယ်ကျော်သက်နှစ်ဦး ကံကြမ္မာ အဘယ်ကြောင့် များစွာ ကွာခြားနိုင်သနည်း",
    "summary_my": "బాధిသူ၏ လည်ပင်းကို နင်းခဲ့သည်ဟု စွပ်စွဲခံထားရသော ကောင်လေးသည် တွဲဖက်စွပ်စွဲခံရသူထက် အချိန်အများကြီးစော၍ လွတ်မြောက်လာနိုင်ချေရှိသည်။",
    "url": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo",
-   "published": "2026-12-08T23:30:37Z"
+   "published": "2026-12-08T23:30:37Z",
+   "has_body": true
   },
   {
    "id": "a-b9663a9ab3df5d",
@@ -73,7 +119,8 @@
    "title_my": "ဆိုးရွားသော သန်ကောင်များ ပါဝင်နေသည့် ဝက်ဝံသား သုပ်ကို စားသုံးမိပြီးနောက် လူနာ ICU သို့ ရောက်ရှိ",
    "summary_my": "ဝက်ဝံ၊ လူနှင့် သန်ကောင်များ ယှဉ်ပြိုင်မှုတွင် သန်ကောင်များက ပို၍ ဆိုးရွားသော အခြေအနေတွင် ရှိနေသည်။",
    "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
-   "published": "2026-12-08T23:27:28Z"
+   "published": "2026-12-08T23:27:28Z",
+   "has_body": true
   },
   {
    "id": "a-db76267bf55263",
@@ -84,7 +131,7 @@
    "summary_my": "ဆယ်ကျော်သက်နှစ်ဦး၏ မိသားစုများသည် လူငယ်များအနေဖြင့် AI ကို သူငယ်ချင်းတစ်ဦးကဲ့သို့ သဘောထားပါက ရင်ဆိုင်ရမည့်အန္တရာယ်များကို ပိုမိုသတိပြုမိစေလိုကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
    "published": "2026-12-08T23:21:10Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-09e522f6756bba",
@@ -193,7 +240,8 @@
    "title_my": "Trump ၏ Lincoln Memorial လမ်းလျှောက်နေရာ အဆိုပြုချက်သည် သမိုင်းဝင် DC အစီအစဉ်နှင့် မည်သို့ နှိုင်းယှဉ်နိုင်သနည်း",
    "summary_my": "သမ္မတ Trump သည် ဝါရှင်တန်ဒီစီတွင် အဆိုပြုထားသည့် လမ်းလျှောက်နေရာနှင့် ပတ်သက်၍ AI ဖြင့် ဖန်တီးထားသော ပုံများစွာကို တင်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po",
-   "published": "2026-12-08T22:09:55Z"
+   "published": "2026-12-08T22:09:55Z",
+   "has_body": true
   },
   {
    "id": "a-4d1623d07404eb",
@@ -292,7 +340,7 @@
    "summary_my": "ယခုလုပ်ရပ်သည် ဝန်ကြီးချုပ် Lecornu က နှစ်မကုန်မီ ဘတ်ဂျက်များကို အတင်းအကျပ် အတည်ပြုစေရန် မျှော်လင့်ထားသည့် လုပ်ဆောင်ချက်များထဲမှ ပထမဆုံးအကြိမ် ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
    "published": "2026-12-08T21:03:36Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-b3544c88f6f371",
@@ -533,7 +581,8 @@
    "title_my": "ကျယ်ကျယ်ပြန့်ပြန့် အသုံးပြုနေသည့် ကုဒ်ဝှက်စနစ်ပါ အားနည်းချက်များကို လေ့လာရှာဖွေရန် Claude ကို အသုံးပြုခြင်းအား Anthropic တားမြစ်",
    "summary_my": "အသုံးများသော ကုဒ်ဝှက်စနစ် အယ်လဂိုရီသမ်များကို ဖောက်ထွင်းရန် နည်းလမ်းများကို Claude အသုံးပြုသူများ ရှာဖွေခြင်းမှ တားဆီးရန် ဒီဇိုင်းထုတ်ထားသော ကာကွယ်မှုများကို Anthropic က ထည့်သွင်းခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "published": "2026-12-08T19:45:07Z"
+   "published": "2026-12-08T19:45:07Z",
+   "has_body": true
   },
   {
    "id": "a-a128a6e40500ce",
@@ -543,7 +592,8 @@
    "title_my": "AI မော်ဒယ်များသည် လူသားများ နားမလည်သော \"ဘာသာစကား\" ကို အသုံးပြု၍ အပြန်အလှန် ဆွေးနွေးနေကြသည်ဟု Microsoft ဥက္ကဋ္ဌ ပြောကြား",
    "summary_my": "အလွန်အမင်း အန္တရာယ်ရှိသည်ဟု ယူဆရသော မော်ဒယ်များကို မထုတ်လုပ်မီ စမ်းသပ်ခြင်း သို့မဟုတ် ရပ်ဆိုင်းခြင်းတို့ကို အရာရှိက အကြံပြုထားသည်။",
    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-   "published": "2026-12-08T19:44:47Z"
+   "published": "2026-12-08T19:44:47Z",
+   "has_body": true
   },
   {
    "id": "a-a2c35f269a2ed2",
@@ -553,7 +603,8 @@
    "title_my": "Megaspeed သည် Nvidia ချစ်ပ်ပြားများကို တရားမဝင် မှောင်ခိုတင်သွင်းမှုနှင့် ပတ်သက်နေကြောင်း တရားရေးဌာန ပြောကြား",
    "summary_my": "အမေရိကန် တရားရေးဌာန၏ အဆိုအရ တရုတ်နည်းပညာ အလုပ်အမှုဆောင်တစ်ဦးသည် Nvidia ၏ အစွမ်းထက် AI ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ လွှဲပြောင်းပေးရန် Megaspeed ကိုယ်စား လုပ်ဆောင်ခဲ့ကြောင်း သိရသည်။",
    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-   "published": "2026-12-08T19:40:46Z"
+   "published": "2026-12-08T19:40:46Z",
+   "has_body": true
   },
   {
    "id": "a-7ee6f57bf2af14",
