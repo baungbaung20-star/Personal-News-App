@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-09T20:32:36Z",
+ "updated": "2026-12-09T21:02:57Z",
  "articles": [
+  {
+   "id": "a-dfabe622bb0ad8",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Just how shady is Trump’s Nvidia stock?",
+   "title_my": "Trump ၏ Nvidia ရှယ်ယာများက မည်မျှအထိ သံသယဖြစ်ဖွယ် ကောင်းနေသနည်း။",
+   "summary_my": "နိုဝင်ဘာလနှောင်းပိုင်းတွင် Jensen Huang သည် Nvidia ၏ စီအီးအိုအဖြစ် ပြန်လည်ခန့်အပ်ခံရပြီးနောက် စတော့ဈေးကွက် ချက်ချင်းမြင့်တက်လာခဲ့ပြီး သမ္မတ Donald Trump ၏ ရင်းနှီးမြှုပ်နှံမှုအစုစုလည်း ဖြစ်နိုင်ချေရှိသည်။ Trump သည် Huang ထွက်ခွာသွားပြီးနောက် ဖြစ်ပေါ်လာသော ဈေးကွက်မတည်ငြိမ်မှုများကြောင့် အမေရိကန်ဒေါ်လာ ၁၀၄ သန်းအထိ ဆုံးရှုံးမှုများနှင့် ရင်ဆိုင်ခဲ့ရသည်ဟု သတင်းထွက်ပေါ်ခဲ့သည်။",
+   "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+   "published": "2026-12-09T21:00:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-c8daf44ca4b775",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "title_my": "အထက်လွှတ်တော်အမတ် Hawley သည် ရီပப்လිකန်တစ်ဦး၏ ပထမဆုံးအကြိမ်အဖြစ် ဒေတာစင်တာ ဆောက်လုပ်မှုရပ်ဆိုင်းရေး ဥပဒေကြမ်းကို တင်သွင်း",
+   "summary_my": "ကြားဖြတ်ရွေးကောက်ပွဲများတွင် ဒေတာစင်တာများသည် မဲဆန္ဒရှင်များကြား မည်မျှလူကြိုက်မရှိကြောင်း ပြသခဲ့ပြီးနောက် ရီပப்လිකန်ဥပဒေပြုအမတ်များသည် မဲဆန္ဒရှင်များ၏ ဖိအားကို ပိုမိုရင်ဆိုင်ရဖွယ်ရှိသည်။",
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "published": "2026-12-09T20:53:13Z",
+   "has_body": true
+  },
+  {
+   "id": "a-23e4b2a37d905c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Peter McDougall: The screenwriter who chronicled Scotland's hard men",
+   "title_my": "Peter McDougall: စကော့တလန်၏ ရဲတင်းကြမ်းတမ်းသော လူသားများအကြောင်း ရေးသားခဲ့သည့် ရုပ်ရှင်ဇာတ်ညွှန်းရေးဆရာ",
+   "summary_my": "Greenock တွင် မွေးဖွားခဲ့သော အဆိုပါစာရေးဆရာသည် ၁၉၇၀ ပြည့်လွန်နှစ်များက BBC တွင် ထိမိသည့်ဇာတ်လမ်းတွဲများဖြင့် နာမည်ကျော်ကြားလာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cvgm3qvgl8eo",
+   "published": "2026-12-09T20:51:51Z"
+  },
+  {
+   "id": "a-392643fba33187",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What a US soldier’s Maduro betting trial could mean for prediction markets",
+   "title_my": "အမေရိကန်စစ်သားတစ်ဦး၏ Maduro နှင့်ပတ်သက်သော လောင်းကစားမှုဆိုင်ရာ တရားစွဲဆိုခံရမှုက ခန့်မှန်းဈေးကွက်များအတွက် ဘာကိုဆိုလိုသနည်း။",
+   "summary_my": "အမေရိကန်စစ်သားတစ်ဦးသည် Polymarket မှတစ်ဆင့် Maduro ဖမ်းဆီးခံရမှုအတွက် အမေရိကန်ဒေါ်လာ ၄၀၀,၀၀၀ ကျော်ကို အတွင်းသိသတင်းသုံးစားခွင့်ဖြင့် တရားမဝင် ရယူခဲ့သည်ဆိုသော စွဲချက်များနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
+   "published": "2026-12-09T20:37:18Z"
+  },
+  {
+   "id": "a-44aed5a88bdf91",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Google will spin up quantum computer at MIT in 2028",
+   "title_my": "Google သည် ၂၀၂၈ ခုနှစ်တွင် MIT ၌ ကျွမ်တမ်ကွန်ပျူတာကို စတင်လည်ပတ်မည်",
+   "summary_my": "Google သည် MIT အတွက် အဆိုပါကွန်ပျူတာကို တည်ဆောက်ရန်နှင့် လည်ပတ်ပေးရန်အတွက် လျှို့ဝှက်ထားသော ငွေကြေးပမာဏကို ရရှိနေသည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+   "published": "2026-12-09T20:36:12Z"
+  },
+  {
+   "id": "a-b8d97a97ed48ea",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Verge’s 2026 gift guide for dads",
+   "title_my": "ဖခင်များအတွက် The Verge ၏ ၂၀၂૬ လက်ဆောင်လမ်းညွှန်",
+   "summary_my": "ဖခင်ဖြစ်သူအား ပုံမှန်ဆင်မြန်းသည့် တိုင်ကီ၊ အရက်ထည့်သည့်ဘူး သို့မဟုတ် မုတ်ဆိတ်ရိတ်ပစ္စည်းများ ရိုးရိုးရှင်းရှင်း လက်ဆောင်ပေးနိုင်သည့် ခေတ်ကုန်သွားပြီဖြစ်သည်။ ဖခင်များအတွက် အထူးခြားဆုံးနှင့် မှတ်မိလောက်စရာ လက်ဆောင်တစ်ခုကို ရှာဖွေနိုင်ရန် ကျွန်ုပ်တို့က လမ်းညွှန်ပေးသွားမည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+   "published": "2026-12-09T20:30:00Z"
+  },
   {
    "id": "a-a37b336298a13c",
    "source": "Ars Technica",
@@ -98,6 +160,16 @@
    "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
    "published": "2026-12-09T19:47:42Z",
    "has_body": true
+  },
+  {
+   "id": "a-472a7ef3b21445",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+   "title_my": "NASA ၏ Chandra က စံချိန်တင် မည်းမှောင်သောတွင်းစုံတွဲကို အတည်ပြု",
+   "summary_my": "ဗုဒ္ဓဟူးနေ့တွင် ထုတ်ဝေခဲ့သော သုတေသနအသစ်အရ နက္ခတ္ตဗေဒပညာရှင်များသည် NASA ၏ Chandra X-ray ရာသီဥတုစောင့်ကြည့်စက်ကို အသုံးပြု၍ စကြဝဠာအစောပိုင်းကာလအတွင်း အနီးကပ်ဆုံး လှည့်ပတ်နေသည့် ဧရာမမည်းမှောင်သောတွင်းစုံတွဲအတွက် တိုက်ရိုက်အထောက်အထားများကို ရှာဖွေတွေ့ရှိခဲ့သည်။ အဆိုပါ စကြဝဠာဧရာမများမှာ အလွန်အမင်း ကွာဟချက် အလင်းနှစ် ၅၇၀ သာ ကွာဝေးပုံရပြီး ၎င်းသည် အကွာအဝေးတစ်ခုတည်းတွင် အတည်ပြုထားသော မည်းမှောင်သောတွင်းစုံတွဲများအနက် အသေးငယ်ဆုံး ကွာဟချက်ဖြစ်သည်။",
+   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+   "published": "2026-12-09T19:46:11Z"
   },
   {
    "id": "a-c61286beeae759",
@@ -2981,76 +3053,6 @@
    "summary_my": "ခရိုဒွန်ရှိ Royal Russell School ကို စီမံခန့်ခွဲနေသည့် ထရပ်စ်အဖွဲ့သည် မရည်ရွယ်ဘဲ စည်းမျဉ်းများကို ချိုးဖောက်ခဲ့မိခြင်း ဖြစ်သည်ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmlydpzl2d5go",
    "published": "2026-12-08T18:32:59Z"
-  },
-  {
-   "id": "a-4904b6c2b0b1d7",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-   "title_my": "လူသားထုသည် AI ကို ထိန်းချုပ်ခွင့် လွတ်သွားပြီဖြစ်၍ အရေးယူဆောင်ရွက်ရမည့်အချိန် ရောက်ပြီဟု Microsoft ပြောကြား",
-   "summary_my": "Microsoft ဥက္ကဋ္ဌ Brad Smith က ကျွန်ုပ်တို့ ဖန်တီးထားသည့် AI အပေါ် လူသားထုသည် စုပေါင်း၍ ထိန်းချုပ်ခွင့် လွတ်သွားခဲ့ပြီဟု ဝါရှင်တန်ဒီစီ၌ စုဝေးနေသူများကို သတိပေးခဲ့သည်။ လွှတ်တော်၏ အာဏာချိန်ခွင်လျှာ ပြောင်းလဲလာသည်နှင့်အမျှ တုံ့ပြန်မှုအနေဖြင့် လျင်မြန်သော ဥပဒေပြုရေး ဆောင်ရွက်ချက်များ ရှိသင့်သည်ဟု သူက ပြောကြားခဲ့သည်။",
-   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-   "published": "2026-12-08T18:21:20Z"
-  },
-  {
-   "id": "a-b1a08922850e5d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Klitschko predicts victory for 'powerhouse' Joshua",
-   "title_my": "ကလစ်ချ်ကိုက 'ခွန်အားကြီး' ဂျော့ရှူးဝါ အနိုင်ရမည်ဟု ခန့်မှန်း",
-   "summary_my": "သောကြာနေ့ ကားဒစ်ဖ်တွင် ကျင်းပမည့် ၎င်းတို့နှစ်ဦး၏ အလွန်မျှော်လင့်ထားကြသော ထိုးသတ်ပွဲ၌ အန်သိုနီ ဂျော့ရှူးဝါက တိုင်ဆန် ဖျူရီကို အနိုင်ရရှိမည်ဟု ဗလာဒီမီယာ ကလစ်ချ်ကိုက ထောက်ခံပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no",
-   "published": "2026-12-08T18:20:50Z"
-  },
-  {
-   "id": "a-ae2278cc006994",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Neglect arrests after child's body found in pond",
-   "title_my": "ရေကန်အတွင်း ကလေးအလောင်းတွေ့ရှိပြီးနောက် ပေါ့ဆမှုဖြင့် ဖမ်းဆီးမှုများပြုလုပ်",
-   "summary_my": "ဂေးဖို့ဒ်တွင် ကလေးတစ်ဦး၏ အလောင်းကို တွေ့ရှိခဲ့ပြီးနောက် ပေါ့ဆမှု သံသယဖြင့် အမျိုးသားတစ်ဦးနှင့် အမျိုးသမီးတစ်ဦးတို့ကို ဖမ်းဆီးလိုက်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c63eg247jdw7o",
-   "published": "2026-12-08T18:15:31Z"
-  },
-  {
-   "id": "a-cb2805b3c93e4c",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
-   "title_my": "Xbox က GTA VI ကို စက်ပစ္စည်း မလိုဘဲ Samsung စမတ်တီဗီများသို့ ယူဆောင်လာ",
-   "summary_my": "Microsoft သည် Xbox Cloud Gaming တွင် Grand Theft Auto VI ကို သုံးစွဲနိုင်ခွင့်အား Samsung စမတ်တီဗီများသို့ ယနေ့ တိုးချဲ့ပေးနေသည်။ ယခုအခါ Samsung စမတ်တီဗီ သန်းပေါင်းများစွာသည် Xbox One သို့မဟုတ် Xbox Series S / X စက်ပစ္စည်း ပိုင်ဆိုင်ရန် မလိုဘဲ GTA VI ကို တိုက်ရိုက်ထုတ်လွှင့်ကစားနိုင်တော့မည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-   "published": "2026-12-08T18:14:38Z"
-  },
-  {
-   "id": "a-9e5253bccfa883",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-   "title_my": "NASA ၏ Perseverance က ‘Singing Canyon’ ၏ အလွှာလိုက် တောင်စောင်းများကို ရိုက်ကူးပြသ",
-   "summary_my": "NASA ၏ Perseverance အင်္ဂါဂြိုဟ်သွား ယာဉ်သည် “Singing Canyon” ဟု အမည်ပြောင်ပေးထားသည့် ဧရိယာ၏ အလွှာလိုက် တောင်စောင်းများဆီသို့ ဦးတည်ရိုက်ကူးထားသော ဤဓာတ်ပုံပေါင်းစပ်ကွက်ကို ရိုက်ကူးခဲ့သည်။ ပိုမိုမည်းမှောင်ပြီး လေလှိုင်းထနေသည့် အောက်ဘက်တောင်စောင်း၏ ဘယ်ဘက်အောက်ခြေတွင် Perseverance ၏ ကွေးညွှတ်နေသော ဘီးရာတစ်စုံကို မြင်တွေ့ရပြီး၊ ထိုအထက်တွင် ကျယ်ပြန့်မြင့်တက်နေသော တောင်ကုန်းစောင်းအတိုင်း အရောင်ဖျော့သော ကျောက်ဆောင်များနှင့် ကျောက်တုံးကြီးများ တည်ရှိနေသည်ကို တွေ့ရသည်။",
-   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-   "published": "2026-12-08T18:04:11Z"
-  },
-  {
-   "id": "a-ccbd5e3cd6876c",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-   "title_my": "သတင်းများကို အကြောင်းအရာအလိုက် စီစဉ်ပေးရန် AI အသုံးပြုထားသည့် သတင်းဖတ်အက်ပ်ကို Quiver စတင်မိတ်ဆက်",
-   "summary_my": "Quiver ၏ အက်ပ်သစ်သည် သတင်းများ၊ ပေါ့ဒ်ကတ်စ်များ၊ ဗီဒီယိုများနှင့် ဆိုရှယ်မီဒီယာ ပို့စ်များကို တိုင်းမ်လိုင်းတစ်ခုတည်းအတွင်းသို့ ယူဆောင်ပေးထားပြီး အကြောင်းအရာအလိုက် စစ်ထုတ်ရာတွင် ကူညီပေးရန် စက်တွင်း AI ကို အသုံးပြုထားသည်။",
-   "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-   "published": "2026-12-08T18:04:02Z"
-  },
-  {
-   "id": "a-6df8c2adbdca2e",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-   "title_my": "နေအဖွဲ့အစည်း၏ အစွန်အဖျားရှိ တည်ဆောက်ပုံအသစ်များကို NASA ၏ IMAP က ဖော်ထုတ်ပြသ",
-   "summary_my": "NASA ၏ IMAP မစ်ရှင်၏ ပထမခြောက်လမှ ရလဒ်များသည် ဟီလီယိုစဖီးယား ၏ ပုံသဏ္ဌာန်နှင့် ပတ်သက်သည့် တည်ဆောက်ပုံအသစ်များနှင့် အသေးစိတ်အချက်အလက်များကို ဖော်ပြပေးနေသည်။ ဟီလီယိုစဖီးယားဆိုသည်မှာ စက္ကဝါအတွင်း ပြည့်နှက်နေသော DNA ကို ပျက်စီးစေသည့် ဓာတ်ရောင်ခြည်များနှင့် အမှုန်များဘေးမှ ကျွန်ုပ်တို့၏ နေအဖွဲ့အစည်းကို ကာကွယ်ပေးသည့် နေမှ ဖန်တီးထားသော လေအိတ်ပုံစံ အမြှုပ်ကြီး ဖြစ်သည်။",
-   "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-   "published": "2026-12-08T18:00:51Z"
   }
  ]
 }
