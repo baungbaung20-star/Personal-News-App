@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T08:32:02Z",
+ "updated": "2026-12-09T09:03:43Z",
  "articles": [
+  {
+   "id": "a-e963458094c1cd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "India quarantines over 400 people after Nipah outbreak deaths",
+   "title_my": "နီပါဗိုင်းရပ်စ် ဖြစ်ပွားမှုကြောင့် သေဆုံးသူများရှိလာပြီးနောက် အိန္ဒိယနိုင်ငံတွင် လူ ၄၀၀ ကျော်ကို Quarantine လုပ်ထား",
+   "summary_my": "ဗိုင်းရပ်စ်ကူးစက်ခံရပြီး လူလေးဦး သေဆုံးသွားခဲ့ပြီးနောက် တောင်ပိုင်းအိန္ဒိယနိုင်ငံရှိ ကျန်းမာရေးအရာရှိများသည် စစ်ဆေးမှုများနှင့် သန့်ရှင်းရေးလုပ်ငန်းများကို တိုးမြှင့်လုပ်ဆောင်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss",
+   "published": "2026-12-09T08:35:14Z",
+   "has_body": true
+  },
+  {
+   "id": "a-2a16595182f0e1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Hacking suspects face online curbs in UK cyber crime action plan",
+   "title_my": "ယူကေ ဆိုက်ဘာရာဇဝတ်မှု တိုက်ဖျက်ရေးအစီအစဉ်အရ ဟက်ကာသံသယရှိသူများသည် အွန်လိုင်းကန့်သတ်ချက်များ နှင့် ရင်ဆိုင်ရမည်",
+   "summary_my": "Cyber Risk Orders များအနေဖြင့် Anti-Social Behaviour Orders များကဲ့သို့ လုပ်ဆောင်နိုင်သော်လည်း အစိုးရအနေဖြင့် ၎င်းတို့၏ Cyber Action Plan ၏ တစ်စိတ်တစ်ပိုင်းအဖြစ် အသေးစိတ်အချက်အလက်များကို ပေးရန် ရှိသေးသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo",
+   "published": "2026-12-09T08:31:36Z",
+   "has_body": true
+  },
   {
    "id": "a-f77962e8275ddf",
    "source": "BBC News",
@@ -10,6 +32,28 @@
    "summary_my": "ဘတ်စ်ကားပေါ်သို့ အုတ်ခဲဖြင့် ပစ်ပေါက်ခဲ့မှုကြောင့် အမျိုးသမီးတစ်ဦး သေဆုံးခဲ့ပြီးနောက် ဆယ်ကျော်သက်သုံးဦးကို လူသတ်မှုဖြင့် တရားစွဲဆိုထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo",
    "published": "2026-12-09T08:27:20Z",
+   "has_body": true
+  },
+  {
+   "id": "a-5ad7abeb7fd174",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Netanyahu’s toxic legacy will haunt Israel for years to come",
+   "title_my": "နေတန်ယာဟု၏ ဆိုးရွားသော အမွေအနှစ်သည် இஸ்ரேல்နိုင်ငံကို နောင်နှစ်ပေါင်းများစွာတိုင်အောင် ခြောက်လှန့်နေလိမ့်မည်",
+   "summary_my": "अतिညာဏ်စွန်းရောက်များ ပေါ်ပေါက်လာခြင်းမှသည် ဂါဇာကမ်းမြောင်ဒေသအပေါ် ကျူးလွန်ခဲ့သော လူမျိုးတုံးသတ်ဖြတ်မှုအထိ နေတန်ယာဟုသည် အလွန်အမင်း ပြောင်းလဲသွားခဲ့သော နိုင်ငံတစ်နိုင်ငံကို ချန်ထားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/netanyahus-toxic-legacy-will-haunt-israel-for-years-to-come?traffic_source=rss",
+   "published": "2026-12-09T08:26:31Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6ca4b4d8ff2c5d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "How Bellingham is building a brand beyond the game",
+   "title_my": "ဘယ်လင်ဂမ်သည် ဘောလုံးလောကထက် ကျော်လွန်၍ ကိုယ်ပိုင် Brand တစ်ခုကို မည်ကဲ့သို့ တည်ဆောက်နေသနည်း",
+   "summary_my": "ဂျုដ် ဘယ်လင်ဂမ်သည် သူ၏ ဘောလုံးဂုဏ်သတင်းနှင့် ရနိုင်သလောက် အလားတူအရေးပါလာသည့် စီးပွားရေးဆိုင်ရာ အမှတ်တံဆိပ်တစ်ခုကို တည်ထောင်လျက်ရှိသည်။ သို့ဖြစ်ပါက သူ၏ Brand Bellingham သည် မည်မျှအထိ ကြီးမားလာနိုင်မည်နည်း။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o",
+   "published": "2026-12-09T08:26:17Z",
    "has_body": true
   },
   {
@@ -24,6 +68,17 @@
    "has_body": true
   },
   {
+   "id": "a-5323fadd3aab88",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "What xG tells us about how well Premier League teams are playing",
+   "title_my": "ပရီးမီးယားလိဂ်အသင်းများ မည်မျှ ကောင်းမွန်စွာ ကစားနေကြသည်ကို xG က ကျွန်ုပ်တို့အား မည်သို့ဖော်ပြနေသနည်း",
+   "summary_my": "မည်သည့်အသင်းများသည် အမှန်တကယ် ကောင်းမွန်စွာ ကစားနေကြပြီး မည်သည့်အသင်းများ တန်းဆင်းရမည့်အရေးနှင့် ရင်ဆိုင်နေရသနည်း။ BBC Sport သည် ၎င်းကိုသိရှိရန် ပရီးမီးယားလိဂ်ရှိ xG ကို လေ့လာသုံးသပ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o",
+   "published": "2026-12-09T08:24:05Z",
+   "has_body": true
+  },
+  {
    "id": "a-248b8d48f33c93",
    "source": "BBC News",
    "category": "world",
@@ -33,6 +88,17 @@
    "url": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o",
    "published": "2026-12-09T08:17:28Z",
    "has_body": true
+  },
+  {
+   "id": "a-99485b2510d970",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
+   "title_my": "ဗြိတိသုလယ်ပါလက်စတိုင်း ရုပ်ရှင်ဒါရိုက်တာသည် အကောင်းဆုံးဗြိတိသုတိုတောင်းသောရုပ်ရှင်ဆုကို ဂါဇာသို့ ပူဇော်ကပ်လှူ",
+   "summary_my": "ဗြိတိသုလယ်ပါလက်စတိုင်း ရုပ်ရှင်ဒါရိုက်တာ Said Zagha သည် BIFA တွင် Coyotes ရုပ်ရှင်အတွက် အကောင်းဆုံးဗြိတိသုတိုတောင်းသောရုပ်ရှင်ဆုကို ဂါဇာသို့ ပူဇော်အပ်နှံခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
+   "published": "2026-12-09T08:09:37Z",
+   "body_skip": true
   },
   {
    "id": "a-505fd00ef66088",
@@ -1263,8 +1329,7 @@
    "title_my": "Batman နှင့် Daredevil ရုပ်ပြစာအုပ် ရေးသားသူ ဖရန့် မီလာ အသက် ၆၉ နှစ်တွင် ကွယ်လွန်",
    "summary_my": "Sin City နှင့် 300 အပါအဝင် ကျော်ကြားသော ရုပ်ပြစာအုပ်များကြောင့် လူသိများသော မီလာသည် နှလုံးသွေးကြောဆိုင်ရာ ရောဂါဖြင့် ကွယ်လွန်သွားခဲ့ကြောင်း မိသားစုက ထုတ်ပြန်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
-   "published": "2026-12-08T19:15:56Z",
-   "has_body": true
+   "published": "2026-12-08T19:15:56Z"
   },
   {
    "id": "a-fceb2a6796322e",
@@ -1274,8 +1339,7 @@
    "title_my": "အာဆတ်မင်းဆက် ပြုတ်ကျခဲ့သည့် နှစ်နှစ်ပြည့် အထိမ်းအမှတ်ကို ဆီးရီးယားပြည်သူများ ဆင်နွှဲ",
    "summary_my": "နိုင်ငံတကာ၏ ရင်းနှီးမြှုပ်နှံမှု ကတိကဝတ်များ မပြည့်ဝသေးသည့်အတွက် ဆီးရီးယားပြည်သူများသည် ဆင်းရဲမွဲတေမှုနှင့် ရင်ဆိုင်နေရသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
-   "published": "2026-12-08T19:08:48Z",
-   "has_body": true
+   "published": "2026-12-08T19:08:48Z"
   },
   {
    "id": "a-ea09690b8ed6d5",
@@ -1285,8 +1349,7 @@
    "title_my": "နိုင်ငံခြား အန္တရာယ်ပြုသူများကို ရင်ဆိုင်ရန် AI ကုမ္ပဏီများနှင့် ပူးပေါင်းဆောင်ရွက်မည်ဟု အမေရိကန် ထောက်လှမ်းရေးအေဂျင်စီ ကတိပြု",
    "summary_my": "အမေရိကန် အမျိုးသားလုံခြုံရေးအေဂျင်စီသည် AI သင်္ကေတဝှက်နည်းပညာ သုတေသနအပေါ် ကန့်သတ်ချက်များ ပြုလုပ်ရန် ကြိုးပမ်းနေသည်ဆိုသည့် သတင်းများကို လျှော့ချပြောဆိုခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
-   "published": "2026-12-08T19:06:37Z",
-   "has_body": true
+   "published": "2026-12-08T19:06:37Z"
   },
   {
    "id": "a-2e63f81defa5a4",
@@ -1296,8 +1359,7 @@
    "title_my": "အာဆင်နယ် နှင့် ရီးယဲလ်မက်ဒရစ် - ချန်ပီယံလိဂ် အသင်းများ၊ ခန့်မှန်းချက်များ၊ ပွဲထွက်စာရင်းနှင့် တိုက်ရိုက်ထုတ်လွှင့်မှု",
    "summary_my": "စံချိန်တင် ၁၅ ကြိမ်မြောက် ချန်ပီယံ ရီးယဲလ်မက်ဒရစ်အသင်းသည် ဗုဒ္ဓဟူးနေ့ UCL ပွဲစဉ်တွင် ပရီးမီးယားလိဂ်အသင်း အာဆင်နယ်နှင့် ရင်ဆိုင်ရန် လန်ဒန်သို့ သွားရောက်မည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
-   "published": "2026-12-08T19:03:05Z",
-   "has_body": true
+   "published": "2026-12-08T19:03:05Z"
   },
   {
    "id": "a-4b096162c5b8d5",
@@ -1307,8 +1369,7 @@
    "title_my": "Megaspeed နှင့် ဆက်နွှယ်နေသည့် အမှုဆောင်တစ်ဦးကို ဘီလီယံနှင့်ချီ တန်ကြေးရှိသော Nvidia ချစ်ပ်များကို တရုတ်သို့ လမ်းလွှဲပို့ဆောင်မှုဖြင့် တရားစွဲဆို",
    "summary_my": "Megaspeed သည် Nvidia နှင့် ပတ်သက်၍ ဖြစ်ပွားနေသော သတင်းဆိုး၏ ဗဟိုချက်တွင် ရှိနေသည့် စင်ကာပူ ကုမ္ပဏီတစ်ခုဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-   "published": "2026-12-08T18:58:15Z",
-   "has_body": true
+   "published": "2026-12-08T18:58:15Z"
   },
   {
    "id": "a-21e46bc44c898a",
@@ -1318,8 +1379,7 @@
    "title_my": "ဒေတာစင်တာ ကုန်သွယ်ရေးအဖွဲ့တစ်ခုက ကုမ္ပဏီများအတွက် စံချိန်စံညွှန်းသစ်များ သတ်မှတ်",
    "summary_my": "Data Center Coalition သည် အဖွဲ့ဝင်များ လိုက်နာရမည့် စံချိန်စံညွှန်း ၆ ခုကို ထုတ်ပြန်ခဲ့ပြီး၊ ယင်းမှာ အမေရိကန်တစ်ဝှမ်းရှိ လူမှုအသိုင်းအဝိုင်းများတွင် ဒေတာစင်တာများကြောင့် ဖြစ်ပေါ်လာသော မကျေနပ်မှုများကို တုံ့ပြန်ရန် လုပ်ဆောင်သည့် အခြားခြေလှမ်းတစ်ခု ဖြစ်သည်။ အဆိုပါ မဟာမိတ်အဖွဲ့တွင် Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave နှင့် အခြားကုမ္ပဏီများ ပါဝင်သည်။",
    "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-   "published": "2026-12-08T18:46:52Z",
-   "has_body": true
+   "published": "2026-12-08T18:46:52Z"
   },
   {
    "id": "a-529b2b7f49826e",
