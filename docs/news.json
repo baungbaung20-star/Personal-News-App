@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-09T17:03:22Z",
+ "updated": "2026-12-09T17:33:00Z",
  "articles": [
+  {
+   "id": "a-b132dc02aa7219",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Businesses told to patch systems over vulnerability in Microsoft software",
+   "title_my": "Microsoft ဆော့ဖ်ဝဲလ်ရှိ အားနည်းချက်ကြောင့် စနစ်များကို အမြန်ပြင်ဆင်ကြရန် စီးပွားရေးလုပ်ငန်းများကို သတိပေး",
+   "summary_my": "အဆိုပါအားနည်းချက်ကြောင့် ဆိုးရွားသူများသည် ကွန်ပျူတာပေါ်တွင် ကုဒ်များကို အဝေးမှနေ၍ လုပ်ဆောင်နိုင်ခြေရှိကြောင်း NCSC က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
+   "published": "2026-12-09T17:24:48Z",
+   "has_body": true
+  },
+  {
+   "id": "a-0b7f126865cfa2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Police reveal name of boy, 4, found dead in pond",
+   "title_my": "ရေကန်အတွင်း သေဆုံးနေတွေ့ရသည့် အသက် ၄ နှစ်အရွယ် ကလေးငယ်၏အမည်ကို ရဲတပ်ဖွဲ့က ထုတ်ဖော်",
+   "summary_my": "ပေါ့ဆမှုဖြင့် ဖမ်းဆီးခံထားရသော အမျိုးသားတစ်ဦးနှင့် အမျိုးသမီးတစ်ဦးကို ရဲတပ်ဖွဲ့က ဆက်လက်ထိန်းသိမ်းထားမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwzd92eprdr7o",
+   "published": "2026-12-09T17:18:30Z",
+   "has_body": true
+  },
+  {
+   "id": "a-fca44c82ec8573",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Decade of acrimony spills out at chaotic Fury-AJ news conference",
+   "title_my": "ရှုပ်ထွေးပွေလီလှသည့် Fury နှင့် AJ သတင်းစာရှင်းလင်းပွဲတွင် ဆယ်စုနှစ်ကြာ ရန်ငြိုးများ ပေါ်ထွက်လာ",
+   "summary_my": "ဒင်္ဂါးပြားလှည့်ခြင်း၊ မိနစ် ၂၀ ကြာ အဆက်မပြတ် ငြင်းခုန်ခြင်းနှင့် ဆယ်စုနှစ်နှင့်ချီသည့် မကျေနပ်ချက်များ ထွက်ပေါ်လာကာ Tyson Fury နှင့် Anthony Joshua တို့၏ နောက်ဆုံးသတင်းစာရှင်းလင်းပွဲသည် ရှုပ်ထွေးမှုများဖြင့် ပြီးဆုံးသွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o",
+   "published": "2026-12-09T17:18:01Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ba6669d757baff",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Norwich boss Clement diagnosed with cancer",
+   "title_my": "Norwich အသင်းနည်းပြ Clement တွင် ကင်ဆာရောဂါဖြစ်ပွားနေကြောင်း စစ်ဆေးတွေ့ရှိ",
+   "summary_my": "Norwich City အသင်း၏ მთავားနည်းပြ Philippe Clement တွင် ပန်ကရိယကင်ဆာရောဂါ ဖြစ်ပွားနေကြောင်း ကြေညာခဲ့ပြီး Championship ကလပ်အသင်းမှ ခွင့်ရှည်ယူမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo",
+   "published": "2026-12-09T17:14:35Z",
+   "has_body": true
+  },
   {
    "id": "a-ad7824c4b950c8",
    "source": "TechCrunch",
@@ -10,6 +54,36 @@
    "summary_my": "General Catalyst နှင့် a16z တို့၏ ပံ့ပိုးကူညီမှု ရရှိထားသည့် Hercules သည် စီးပွားရေးလုပ်ငန်းများအနေဖြင့် အဆင်သင့်သုံး ဆော့ဖ်ဝဲလ်များကို AI ဖြင့် ဖန်တီးထားသော စိတ်ကြိုက် အပလီကေးရှင်းများဖြင့် အစားထိုးနိုင်ရန် ကူညီပေးဖို့ ရည်ရွယ်ထားသည်။",
    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
    "published": "2026-12-09T17:00:00Z"
+  },
+  {
+   "id": "a-c7eb087c431a5f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "The 1980s in the Arab World: Politics, Economy and Society",
+   "title_my": "အာရပ်ကမ္ဘာ၏ ၁၉၈၀ ပြည့်လွန်နှစ်များ- နိုင်ငံရေး၊ စီးပွားရေးနှင့် လူမှုရေး",
+   "summary_my": "အာရပ်ကမ္ဘာအတွက် အရေးပါသော ဆယ်စုနှစ်တစ်ခုဖြစ်ပြီး စစ်ပွဲများ၊ အစ္စလာမ်လှုပ်ရှားမှုအသစ်များနှင့် လူမှုရေးပြောင်းလဲမှုများ ဖြစ်ပေါ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss",
+   "published": "2026-12-09T17:00:00Z"
+  },
+  {
+   "id": "a-9fd40fa80f4f6c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Arsenal vs Real Madrid LIVE: UEFA Champions League",
+   "title_my": "Arsenal နှင့် Real Madrid တိုက်ရိုက်ပွဲစဉ်- UEFA Champions League",
+   "summary_my": "Kylian Mbappe ဦးဆောင်သည့် ကျွန်ုပ်တို့၏ စာသားမှတ်ချက်ပေးလွှင့်မှုမှတစ်ဆင့် တိုက်ရိုက်ပွဲကြိုတင်ပြင်ဆင်မှုများနှင့် အသင်းသတင်းများကို လိုက်ပါကြည့်ရှုပါ။",
+   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss",
+   "published": "2026-12-09T16:59:56Z"
+  },
+  {
+   "id": "a-fd3e0b8e871d44",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UN rights chief renews call for tighter AI regulation",
+   "title_my": "AI စည်းမျဉ်းများကို ပိုမိုတင်းပ်ရန် ကုလသမဂ္ဂ လူ့အခွင့်အရေးအကြီးအကဲ တိုက်တွန်း",
+   "summary_my": "ကုလသမဂ္ဂ လူ့အခွင့်အရေးအကြီးအကဲ Volker Turk သည် အတုဉာဏ်ရည် (AI) အသုံးပြုမှုအပေါ် စည်းမျဉ်းစည်းကမ်းများ ပိုမိုတင်းပ်ကျပ်ရန် တိုက်တွန်းခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/un-rights-chief-renews-call-for-tighter-ai-regulation?traffic_source=rss",
+   "published": "2026-12-09T16:59:44Z"
   },
   {
    "id": "a-685cf097a87cd0",
@@ -30,6 +104,16 @@
    "summary_my": "ဖက်ဒရယ်ဆက်သွယ်ရေးကော်မရှင်နှင့် အဓိက မိုဘိုင်းဆက်သွယ်ရေးလုပ်ငန်းရှင်များအားလုံးသည် 6G ဟုခေါ်သော နောက်ထပ် ကြိုးမဲ့ဆက်သွယ်ရေး အဆင့်မြှင့်တင်မှုအတွက် ထောက်ခံအားပေးမှုများ စတင်စည်းရုံးနေပြီဖြစ်သည်။ ဗုဒ္ဓဟူးနေ့တွင် FCC ကော်မရှင်နာ Olivia Trusty က ကြိုးမဲ့ဆက်သွယ်ရေးလုပ်ငန်းရှင်များ၊ ဂြိုဟ်တုအော်ပရေတာများ၊ ချစ်ပ်ထုတ်လုပ်သူများ၊ တက္ကသိုလ်များနှင့် သုတေသီများကို 6G ဆိုင်ရာ အကြံပြုချက်များ မျှဝေရန် ဖိတ်ခေါ်သည့် \"6G Now Innovation Series\" သစ်ကို ကြေညာခဲ့သည်။",
    "url": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle",
    "published": "2026-12-09T16:59:24Z"
+  },
+  {
+   "id": "a-eb45a55d556038",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch the moment iconic dress sells",
+   "title_my": "နာမည်ကျော်ဂါဝန် ရောင်းချရသည့် အချိန်အခိုက်အတໍ့်ကို ကြည့်ရှုပါ",
+   "summary_my": "ထိုလက်ပြတ်ညနေခင်းဝတ်စုံကို မင်းသမီးက ၁၉၉۴ ခုနှစ်တွင် ညစာစားပွဲတစ်ခုအတွက် ဝတ်ဆင်ခဲ့ပြီး၊ ယင်းနောက် မင်းသားချားလ်စ်က ၎င်းတို့၏အိမ်ထောင်ရေး ဖောက်ပြန်မှုကို ဝန်ခံခဲ့ပြီး နာရီပိုင်းအကြာတွင် ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo",
+   "published": "2026-12-09T16:55:04Z"
   },
   {
    "id": "a-774200f6cf46cc",
@@ -160,6 +244,36 @@
    "summary_my": "OPEC Plus ဆယ်နှစ်ပြည့်ချိန်တွင် ဖြစ်ပေါ်လာနိုင်သည့် ရေနံပိုလျှံမှုနှင့် အမေရိကန်နှင့် တရုတ်တို့၏ လွှမ်းမိုးမှု တိုးတက်လာခြင်းတို့က ကမ္ဘာ့စွမ်းအင်ဈေးကွက်များကို ပုံစံသစ် ပြောင်းလဲစေနိုင်သည်။",
    "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss",
    "published": "2026-12-09T15:41:33Z"
+  },
+  {
+   "id": "a-3a82ddd708cec9",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+   "title_my": "နာဆာ၏ EXCITE ပူဖောင်းမစ်ရှင် အန္တာတိကသို့ ပျံသန်းရန် အဆင်သင့်ဖြစ်နေပြီ",
+   "summary_my": "နာဆာ၏ EXCITE သိပ္ပံနည်းကျ ပူဖောင်းမစ်ရှင်သည် အန္တာတိကမှ ရက်ပေါင်းများစွာ ပျံသန်းရန်အတွက် ပြင်ဆင်မှုများကို ပြီးစီးခဲ့ပြီဖြစ်သည်။",
+   "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+   "published": "2026-12-09T15:37:07Z"
+  },
+  {
+   "id": "a-34161a5ced7e06",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sweden voted left. So why does the far right still hold the keys?",
+   "title_my": "ဆွီဒင်သည် ဘယ်ဘက်ကို မဲပေးခဲ့သည်။ သို့သော် အစွန်းရောက်လက်ယာဝါဒီများက အဘယ်ကြောင့် သော့ချက်ကို ဆုပ်ကိုင်ထားဆဲဖြစ်သနည်း။",
+   "summary_my": "ဆွီဒင်မှသည် စပိန်နှင့် ဂျာမနီအထိ၊ ပင်မရေစီးကြောင်းပါတီများသည် အာဏာရရန်အတွက် အစွန်းရောက်လက်ယာဝါဒီများဘက်သို့ လှည့်လာကြသည်ဟု လေ့လာသုံးသပ်သူများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/9/sweden-voted-left-so-why-does-the-far-right-still-hold-the-keys?traffic_source=rss",
+   "published": "2026-12-09T15:30:53Z"
+  },
+  {
+   "id": "a-95fe2667f9b3ee",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Denmark’s Christian Eriksen retires from professional football at 34",
+   "title_my": "ဒိန်းမတ်ကစားသမား ခရစ်ရှန် အီရီဆင် အသက် ၃၄ နှစ်တွင် ပရော်ဖက်ရှင်နယ်ဘောလုံးလောကမှ အနားယူ",
+   "summary_my": "ဒိန်းမတ်ကွင်းလယ်လူ ခရစ်ရှန် အီရီဆင်သည် ပရော်ဖက်ရှင်နယ်ဘောလုံးလောကမှ အနားယူမည်ဖြစ်ကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss",
+   "published": "2026-12-09T15:27:16Z"
   },
   {
    "id": "a-d93de1f78eaf76",
@@ -1159,8 +1273,7 @@
    "title_my": "ဓာတ်ပုံများ - ဟစ်ဇ်ဘိုလာအဖွဲ့က တနိုင်ငံလုံး အလုပ်ပိတ်ရန် တိုက်တွန်းသဖြင့် ဘေရွတ်မြို့တွင် လမ်းများပိတ်ဆို့",
    "summary_my": "တရားရေးဆိုင်ရာ စစ်ဆေးမှုများကို အဆိုပါအဖွဲ့က ကန့်ကွက်ဆန္ဒပြခြင်းကြောင့် ဘေရွတ်မြို့ရှိ လမ်းများ ပိတ်ဆို့ရပ်တန့်ကုန်ပြီး လက်ဘနွန်တွင် ပိုမိုကျယ်ပြန့်သော မငြိမ်မသက်မှုများ ဖြစ်လာမည်ကို စိုးရိမ်နေကြသည်။",
    "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
-   "published": "2026-12-09T07:37:51Z",
-   "has_body": true
+   "published": "2026-12-09T07:37:51Z"
   },
   {
    "id": "a-6f96392c8220cd",
@@ -1181,8 +1294,7 @@
    "title_my": "ယင်း၏ ဘက်ဟိုးစက်များကို ရုရှားသို့ တင်ပို့ရောင်းချနေသည်ဟူသော စွပ်စွဲချက်များကြောင့် JCB အကြီးအကဲကို လွှတ်တော်အမတ်များရှေ့မှောက် ခေါ်ယူစစ်ဆေး",
    "summary_my": "ကုမ္ပဏီက ရုရှား၏ ယူကရိန်းစစ်ပွဲကို ဆန့်ကျင်ကြောင်းနှင့် 'ဥပဒေ၏ စာသားနှင့် စွမ်းပကားအတိုင်း' လုပ်ဆောင်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
-   "published": "2026-12-09T07:34:38Z",
-   "has_body": true
+   "published": "2026-12-09T07:34:38Z"
   },
   {
    "id": "a-a5c48f946aa6aa",
@@ -1192,8 +1304,7 @@
    "title_my": "ကမ္ဘာ့နံပါတ်တစ်ဖြစ်လာရန် ရည်မှန်းထားသော အထိုင်း ပါကစ္စတန် စကွက်ရှ် အားကစားသမား",
    "summary_my": "မွေးရာပါ အကြားအာဏာနှင့် စကားပြောစွမ်းရည် လုံးဝမရှိသူ ဆာနာ ဘာဟာဒါသည် ကမ္ဘာ့အဆင့်သတ်မှတ်ချက် ၁၅၁ အထိ ရောက်ရှိခဲ့ဖူးသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/9/deaf-pakistani-squash-player-sana-bahadar-aiming-to-be-world-no-1?traffic_source=rss",
-   "published": "2026-12-09T07:30:38Z",
-   "has_body": true
+   "published": "2026-12-09T07:30:38Z"
   },
   {
    "id": "a-11e8ac35c4cc99",
@@ -1203,8 +1314,7 @@
    "title_my": "စပရင့်ပြိုင်ပွဲ ပိုများလာပြီး အင်ဂျင်ပိုင်း ပြင်ဆင်မှုများပါဝင်လာမည့် ၂၀၂၇ ခုနှစ် F1 ၏ အသစ်အဆန်းများ",
    "summary_my": "၂၀၂၆ ရာသီ ပြီးဆုံးသွားပြီဖြစ်ရာ ဘီဘီစီ စပို့စ်က လာမည့်နှစ် F1 တွင် စပရင့်ပြိုင်ပွဲ ပိုမိုပါဝင်လာခြင်းနှင့် ပေါ်တူဂီနှင့် အစ္စတန်ဘူလ်တို့ ပြန်လည်ပါဝင်လာခြင်းအပါအဝင် အဘယ်အရာများ မျှော်လင့်ရမည်ကို ဖော်ပြထားသည်။",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o",
-   "published": "2026-12-09T07:27:48Z",
-   "has_body": true
+   "published": "2026-12-09T07:27:48Z"
   },
   {
    "id": "a-ce4e372dc790a7",
@@ -1225,8 +1335,7 @@
    "title_my": "ဆီးရီးယားတော်လှန်ရေး နှစ်နှစ်ပြည့်ကို ကျင်းပခဲ့ကြသော်လည်း ကြီးမားသော စိန်ခေါ်မှုများ ကျန်ရှိနေဆဲ",
    "summary_my": "သမ္မတဟောင်း ဘာရှာ အယ်လ်-အာဆတ် ဆီးရီးယားနိုင်ငံမှ ထွက်ပြေးတိမ်းရှောင်သွားခဲ့သည်မှာ နှစ်နှစ်ပြည့်မြောက်ခြင်းကို လူထုက ကျင်းပခဲ့ကြသော်လည်း အဓိက အတားအဆီးများ ကျန်ရှိနေဆဲဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss",
-   "published": "2026-12-09T07:21:34Z",
-   "has_body": true
+   "published": "2026-12-09T07:21:34Z"
   },
   {
    "id": "a-26a3a74ad90217",
@@ -1247,8 +1356,7 @@
    "title_my": "Gukesh အပေါ် လူမျိုးရေးခွဲခြားသည့် မှတ်ချက်ပေးခဲ့ခြင်းအတွက် စပိန်နိုင်ငံရေးသုံးသပ်သူ တောင်းပန်",
    "summary_my": "Chess.com ၏ စပိန်နိုင်ငံရေးသုံးသပ်သူသည် အိန္ဒိယလေသံကို လှောင်ပြောင်ပုံစံဖြင့် အသုံးပြုခဲ့ပြီးနောက် လူမျိုးရေးခွဲခြားမှုဖြင့် စွပ်စွဲခံခဲ့ရသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/9/chesscom-spanish-commentator-racist-remark-gukesh-dommaraju-india-world-championship?traffic_source=rss",
-   "published": "2026-12-09T06:49:20Z",
-   "has_body": true
+   "published": "2026-12-09T06:49:20Z"
   },
   {
    "id": "a-fbbc329f961407",
@@ -1258,8 +1366,7 @@
    "title_my": "တောင်ကိုရီးယား အာဏာရပါတီက တရားသူကြီးချုပ်ကို စွပ်စွဲပြစ်တင်ရန် အဆိုတင်သွင်း",
    "summary_my": "ဒီမိုကเรစီပါတီက တရားရုံးချုပ် တရားသူကြီးချုပ် Jo Hee-de ကို ဖွဲ့စည်းပုံအခြေခံဥပဒေ ချိုးဖောက်မှုများဖြင့် စွပ်စွဲထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss",
-   "published": "2026-12-09T06:46:52Z",
-   "has_body": true
+   "published": "2026-12-09T06:46:52Z"
   },
   {
    "id": "a-96cadd81577b04",
@@ -2970,116 +3077,6 @@
    "summary_my": "လာမည့်ဘတ်ဂျက်ဆွေးနွေးပွဲများတွင် ဒီမိုကရက်တစ်ပါတီဝင်များက အီရန်စစ်ပွဲအတွက် ရန်ပုံငွေပံ့ပိုးမှုကို ဆိုင်းငံ့ထားရန် ကြိုးပွားမည်ဟု အရိပ်အမြွက်ပြသခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
    "published": "2026-12-07T22:59:50Z"
-  },
-  {
-   "id": "a-c2779c84a218d8",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "AI told the BBC how to build and detonate a bomb",
-   "title_my": "ပိုက်ဗုံးတစ်လုံးကို မည်သို့တည်ဆောက်ရမည်နှင့် ဖောက်ခွဲရမည်ကို AI က BBC သို့ ပြောပြ",
-   "summary_my": "AI ကိုအသုံးပြု၍ ပိုက်ဗုံးတစ်လုံးအား မည်သို့ပြုလုပ်ရမည်နှင့် ဖောက်ခွဲရမည်ဟူသော အဆင့်ဆင့်အသေးစိတ်အချက်အလက်များကို BBC ၏ စုံစမ်းစစ်ဆေးမှုတစ်ခုတွင် တွေ့ရှိခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo",
-   "published": "2026-12-07T22:59:23Z"
-  },
-  {
-   "id": "a-aca7ea4934ac5b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "I'm A Celebrity 2026 winner crowned in series final",
-   "title_my": "I'm A Celebrity 2026 ပြိုင်ပွဲ၏ နောက်ဆုံးဗိုလ်လုပွဲတွင် အနိုင်ရရှိသူကို ထజ్မြှောက်",
-   "summary_my": "တောတွင်းဘုရင် သို့မဟုတ် ဘုရင်မအဖြစ် သရဖူဆောင်းနိုင်ရန် Leigh Francis၊ Chloe Burrows နှင့် Wayne Rooneyတို့ အပြိုင်အဆိုင် ယှဉ်ပြိုင်ခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o",
-   "published": "2026-12-07T22:47:03Z"
-  },
-  {
-   "id": "a-b3d9864494c0c3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?",
-   "title_my": "၂၀၂၈ ခုနှစ်တွင် Chuck Schumer အနားယူခြင်းက ဒီမိုကရက်များအတွက် ဘﺎကို ဆိုလိုသနည်း။",
-   "summary_my": "အသက် ၇၆ နှစ်အရွယ်ရှိသူ၏ ကြေညာချက်သည် ကွန်ဂရက်လွှတ်တော် ရွေးကောက်ပွဲများတွင် သမိုင်းဝင်အနိုင်ရရှိမှုတစ်ရပ်ကို ဦးဆောင်ကူညီပေးခဲ့ပြီး ရက်သတ္တပတ်အနည်းငယ်အကြာတွင် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss",
-   "published": "2026-12-07T22:33:06Z"
-  },
-  {
-   "id": "a-4bb76ab883e9d9",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Recovered files expose years of bar exam tampering in Arkansas",
-   "title_my": "Arkansas ပြည်နယ်တွင် ရှေးဟောင်းဥပဒေစာမေးပွဲ အလွဲသုံးစားလုပ်မှုများကို နှစ်ပေါင်းများစွာကြာ သိမ်းဆည်းရမိသည့် ဖိုင်များက ဖော်ထုတ်",
-   "summary_my": "အလွဲသုံးစားလုပ်သည်ဟု စွပ်စွဲခံရမှုများသည် ၅ နှစ်တိုင်တိုင် ဖြစ်ပွားခဲ့သည်။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
-   "published": "2026-12-07T22:30:19Z"
-  },
-  {
-   "id": "a-7cefd60b06a1b1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Seven key questions about the UK's social media ban for under-16s",
-   "title_my": "ယူကေ၏ အသက် ၁၆ နှစ်အောက် လူမှုကွန်ရက်သုံးခွင့် ပိတ်ပင်မှုနှင့်ပတ်သက်၍ အဓိက မေးခွန်းခုနစ်ခု",
-   "summary_my": "လူမှုကွန်ရက်သုံးခွင့် ပိတ်ပင်မှုသည် မည်သည့်အချိန်တွင် စတင်မည်နည်း၊ မည်သည်တို့ ပါဝင်မည်နည်း၊ အသက်စစ်ဆေးခြင်းများ မည်သို့ လုပ်ဆောင်မည်နည်း စသည့် မေးခွန်းများကို ဖြေကြားထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo",
-   "published": "2026-12-07T22:30:14Z"
-  },
-  {
-   "id": "a-5b791b69acb654",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "UK social media ban for under-16s to start on 26 May",
-   "title_my": "အသက် ၁၆ နှစ်အောက်များအတွက် ယူကေ၏ ဆိုရှယ်မီဒီယာသုံးစွဲခွင့်ပိတ်ပင်မှုကို မေလ ၂၆ ရက်တွင် စတင်မည်",
-   "summary_my": "YouTube၊ Facebook၊ Instagram၊ Snapchat နှင့် TikTok တို့အပါအဝင် ဝန်ဆောင်မှုပေါင်း ၂၀၀ ခန့်သည် ဤပိတ်ပင်မှုသတ်မှတ်ချက်နှင့် ကိုက်ညီနိုင်သည်ဟု အစိုးရက ခန့်မှန်းထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
-   "published": "2026-12-07T22:30:03Z"
-  },
-  {
-   "id": "a-091f6668511371",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: What we know about UK's under-16s social media ban",
-   "title_my": "ဗီဒီယိုကြည့်ရှုရန် - ယူကေ၏ အသက် ၁၆ နှစ်အောက် ဆိုရှယ်မီဒီယာပိတ်ပင်မှုနှင့်ပတ်သက်၍ ကျွန်ုပ်တို့ သိရှိထားသမျှ",
-   "summary_my": "၂၀၂၇ ခုနှစ် မေလတွင် ဤပိတ်ပင်မှုကို အာဏာတည်စေသည့်အခါ မည်သို့လုပ်ဆောင်မည်ကို BBC ၏ နည်းပညာအယ်ဒီတာ Zoe Kleinman က ရှင်းပြထားသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o",
-   "published": "2026-12-07T22:27:46Z"
-  },
-  {
-   "id": "a-de53a97cdba821",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Former England captain Knight retires from cricket",
-   "title_my": "အင်္ဂလန်အသင်းခေါင်းဆောင်ဟောင်း Knight က କရစ်ကက်အားကစားမှ အနားယူ",
-   "summary_my": "အင်္ဂလန်အသင်းခေါင်းဆောင်ဟောင်း Heather Knight သည် နိုင်ငံတကာပွဲများမှ ယခုနှစ်အစောပိုင်းတွင် အနားယူခဲ့ပြီးနောက် Women's Big Bash League ပြီးဆုံးချိန်တွင် က੍ਰစ်ကက်အားကစားမှ အနားယူကြောင်း ကြေညာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo",
-   "published": "2026-12-07T22:09:33Z"
-  },
-  {
-   "id": "a-83d27832c8c03f",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
-   "title_my": "ဝိတ်ကျဆေးသစ် retatrutide သည် ယှဉ်ပြိုင်စမ်းသပ်မှုများအရ အစွမ်းအထက်ဆုံးဖြစ်ကြောင်း အတည်ပြု",
-   "summary_my": "retatrutide သုံးစွဲသူများသည် ကိုယ်အလေးချိန် ၂၉ ရာခိုင်နှုန်းအထိ ကျဆင်းခဲ့ပြီး tirzepatide သုံးစွဲသူများမှာမူ ၂၃.၅ ရာခိုင်နှုန်းသာ ကျဆင်းခဲ့သည်။",
-   "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
-   "published": "2026-12-07T22:07:54Z"
-  },
-  {
-   "id": "a-b5fdd8ebbb2f4e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lebanese army fires tear gas at Hezbollah supporters",
-   "title_my": "လက်ဘနွန်စစ်တပ်က ဟစ်ဘိုလာထောက်ခံသူများကို မျက်ရည်ယိုဗုံးဖြင့် ပစ်ခတ်",
-   "summary_my": "လက်ဘနွန်စစ်တပ်သည် Martyrs' Square ရှိ လမ်းကိုပိတ်ဆို့ဆန္ဒပြခဲ့ကြသည့် ဆန္ဒပြသူများကို မျက်ရည်ယိုဗုံးဖြင့် ပစ်ခတ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
-   "published": "2026-12-07T22:06:12Z"
-  },
-  {
-   "id": "a-2882dcf775b541",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Verge’s 2026 fitness and wellness gift guide",
-   "title_my": "The Verge ၏ ၂၀၂૬ ခုနှစ် ကျန်းမာရေးနှင့် ကိုယ်ခန္ဓာကြံ့ခိုင်ရေး လက်ဆောင်လမ်းညွှန်",
-   "summary_my": "ကျွန်ုပ်တို့၏ ကျန်းမာရေးနှင့် ကြံ့ခိုင်ရေးကို ပိုမိုသတိပြုမိလာစေရန် အားလုံးတွင် အကူအညီလိုအပ်ချက် ရှိနေနိုင်ပါသည်။ အားလပ်ရက်များသည် ကိုယ်စိတ်ကျန်းမာရေးကို အာရုံစိုက်ရန် အကြောင်းရင်းများစွာကို ပေးစွမ်းပြီး ကောင်းမွန်သောလက်ဆောင်တစ်ခုသည် ဝါသနာအသစ်တစ်ခုကို စတင်ရန် သို့မဟုတ် ကျန်းမာရေးနှင့်ညီညွတ်သော အလေ့အထများကို အထောက်အကူပြုရန် အကောင်းဆုံးဖြစ်ပေသည်။",
-   "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
-   "published": "2026-12-07T22:04:32Z"
   }
  ]
 }
