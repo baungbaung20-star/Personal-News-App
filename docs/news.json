@@ -1,6 +1,77 @@
 {
- "updated": "2026-12-09T21:02:57Z",
+ "updated": "2026-12-09T21:30:57Z",
  "articles": [
+  {
+   "id": "a-c7911a7a983e36",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+   "title_my": "ပထမဆုံးအကြိမ် အပိုင်းကို ကြည့်ရှုခြင်း - ထွက်ပေါ်လာသည့် နဂါး၊ သရဲနှင့် စုန်းမတို့အကြောင်း ရယ်စရာဟာသဇာတ်လမ်း",
+   "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
+   "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
+   "published": "2026-12-25T15:36:25Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-26b38cf09821a6",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Liverpool v Porto: Champions League – live",
+   "title_my": "လီဗာပူးနှင့် ပေါ်တို - ချန်ပီယံလိဂ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "ဂရင်းနစ်စံတော်ချိန် ည 8 နာရီပွဲစတင်ချိန်မှစ၍ မိနစ်ပိုင်းအလိုက် သတင်းများကို တိုက်ရိုက်တင်ဆက်ပေးနေပါသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/09/liverpool-v-porto-champions-league-live",
+   "published": "2026-12-09T21:25:58Z"
+  },
+  {
+   "id": "a-0e794b07d422ac",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Arsenal v Real Madrid: Champions League – live",
+   "title_my": "အာဆင်နယ်နှင့် ရီးရဲလ်မက်ဒริด - ချန်ပီယံလိဂ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "ဂရင်းနစ်စံတော်ချိန် ည 8 နာရီပွဲစတင်ချိန်မှစ၍ မိနစ်ပိုင်းအလိုက် တိုက်ရိုက်တင်ဆက်မှုများကို ကြည့်ရှုပါ။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
+   "published": "2026-12-09T21:25:47Z"
+  },
+  {
+   "id": "a-317c41325a6a8f",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "title_my": "ရိုဘော့များကို အလုပ်လုပ်စေသည့် AI ကို လေ့လာရန် ရန်ပုံငွေ အမေရိကန်ဒေါ်လာ သန်း 30 ဖြင့် World Mechanics စတင်တည်ထောင်",
+   "summary_my": "မွေးစား AI နည်းပညာက ရုပ်ဝတ္ထုလောကကို မည်သို့နားလည်သလဲဆိုသည်ကို လေ့လာရန် နူရယ်လ်ကွန်ရက်အတွင်းပိုင်းအထိ နက်နက်နဲနဲ လေ့လာသွားမည်ဖြစ်ကြောင်း ဓာတ်ခွဲခန်းသစ်က ဆိုသည်။",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+   "published": "2026-12-09T21:17:22Z"
+  },
+  {
+   "id": "a-e5726087fcaabd",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+   "title_my": "Nvidia ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ တရားမဝင်တင်ပို့ရာတွင် အဲလစ် ဟွမ် ပါဝင်ပတ်သက်သည်ဟု ယူဆရမှုများကို ဖော်ပြထားသည့် စာသားများ ထွက်ပေါ်လာ",
+   "summary_my": "ယင်းသည် Nvidia ချစ်ပ် မှောင်ခိုကူးသူများကို အမေရိကန်က ပထမဆုံးအကြိမ် တရားစွဲဆိုမှု ဖြစ်သည်။",
+   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+   "published": "2026-12-09T21:15:28Z"
+  },
+  {
+   "id": "a-83677bd9f462f7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "title_my": "အမေရိကန် ဖက်ဒရယ်ကြိုးကိုင်ဘဏ်က အတိုးနှုန်းကို တိုးမြှင့်လိုက်ပြီး 2027 ခုနှစ်တွင်လည်း ထပ်မံတိုးမြှင့်ရန် ရှိသည်ဟု အရိပ်အမြွက်ပြ",
+   "summary_my": "ထရမ့်က အတိုးနှုန်း မြင့်မားခြင်းသည် အလွန်တရာ မမျှတကြောင်းနှင့် အတိုးနှုန်း လျှော့ချခြင်းက အစိုးရ၏ ကြွေးမြီဆပ်ရန်အတွက် အထောက်အကူဖြစ်စေမည်ဟု ပြောကြားပြီးနောက် ယခုကဲ့သို့ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+   "published": "2026-12-09T21:02:37Z"
+  },
+  {
+   "id": "a-1d217e86e6cd44",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
+   "title_my": "ထရမ့်၏ ဆိုက်ဘာရေးရာ အကြံပေးအဖြစ် ရွေးချယ်ခံရသူသည် ဒေါ်လာ 7 ဘီလီယံတန်ဖိုးရှိ သဘောတူညီချက်ကို မကြေညာမီ Oracle ရှယ်ယာများကို ဝယ်ယူခဲ့",
+   "summary_my": "အမေရိကန် သမ္မတ ထရမ့်၏ ဆိုက်ဘာညွှန်ကြားရေးမှူးအဖြစ် အဆိုပြုခံရသူ Kirsten Davies သည် ဒေါ်လာ 7 ဘီလီယံနီးပါးရှိ သဘောတူညီချက်ကို မကြေညာမီ လများစွာကတည်းက Oracle ရှယ်ယာများကို ဝယ်ယူခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
+   "published": "2026-12-09T21:00:51Z"
+  },
   {
    "id": "a-dfabe622bb0ad8",
    "source": "The Verge",
@@ -11,6 +82,16 @@
    "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
    "published": "2026-12-09T21:00:00Z",
    "has_body": true
+  },
+  {
+   "id": "a-4274739b91b925",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Bai makes history with victory over Wu at Shoot Out",
+   "title_my": "ရှုအောက်ပြိုင်ပွဲတွင် ဝူကို အနိုင်ယူ၍ သမိုင်းသစ် ရေးထိုးလိုက်သည့် ဘိုင်",
+   "summary_my": "ဘိုင်ယူလူးသည် ရှုအောက်ပြိုင်ပွဲတွင် ဝူယီဇီကို အနိုင်ယူကာ အဆင့်သတ်မှတ်ပွဲစဉ်တစ်ခု၌ ကမ္ဘာ့အဆင့်တစ် သို့မဟုတ် ကမ္ဘာ့ချန်ပီယံကို အနိုင်ယူနိုင်သည့် ပထမဆုံး အမျိုးသမီးကစားသမားအဖြစ် မှတ်တမ်းဝင်သွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/snooker/articles/c6205259dgr3o",
+   "published": "2026-12-09T20:58:16Z"
   },
   {
    "id": "a-c8daf44ca4b775",
@@ -2973,86 +3054,6 @@
    "summary_my": "Sin City နှင့် 300 အပါအဝင် ကျော်ကြားသော ရုပ်ပြစာအုပ်များကြောင့် လူသိများသော မီလာသည် နှလုံးသွေးကြောဆိုင်ရာ ရောဂါဖြင့် ကွယ်လွန်သွားခဲ့ကြောင်း မိသားစုက ထုတ်ပြန်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
    "published": "2026-12-08T19:15:56Z"
-  },
-  {
-   "id": "a-fceb2a6796322e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Syrians celebrate two years since ouster of Assad dynasty",
-   "title_my": "အာဆတ်မင်းဆက် ပြုတ်ကျခဲ့သည့် နှစ်နှစ်ပြည့် အထိမ်းအမှတ်ကို ဆီးရီးယားပြည်သူများ ဆင်နွှဲ",
-   "summary_my": "နိုင်ငံတကာ၏ ရင်းနှီးမြှုပ်နှံမှု ကတိကဝတ်များ မပြည့်ဝသေးသည့်အတွက် ဆီးရီးယားပြည်သူများသည် ဆင်းရဲမွဲတေမှုနှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
-   "published": "2026-12-08T19:08:48Z"
-  },
-  {
-   "id": "a-ea09690b8ed6d5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US surveillance agency pledges to work with AI firms against foreign actors",
-   "title_my": "နိုင်ငံခြား အန္တရာယ်ပြုသူများကို ရင်ဆိုင်ရန် AI ကုမ္ပဏီများနှင့် ပူးပေါင်းဆောင်ရွက်မည်ဟု အမေရိကန် ထောက်လှမ်းရေးအေဂျင်စီ ကတိပြု",
-   "summary_my": "အမေရိကန် အမျိုးသားလုံခြုံရေးအေဂျင်စီသည် AI သင်္ကေတဝှက်နည်းပညာ သုတေသနအပေါ် ကန့်သတ်ချက်များ ပြုလုပ်ရန် ကြိုးပမ်းနေသည်ဆိုသည့် သတင်းများကို လျှော့ချပြောဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
-   "published": "2026-12-08T19:06:37Z"
-  },
-  {
-   "id": "a-2e63f81defa5a4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Arsenal vs Real Madrid: Champions League – Teams, predictions, lineups, TV",
-   "title_my": "အာဆင်နယ် နှင့် ရီးယဲလ်မက်ဒရစ် - ချန်ပီယံလိဂ် အသင်းများ၊ ခန့်မှန်းချက်များ၊ ပွဲထွက်စာရင်းနှင့် တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "စံချိန်တင် ၁၅ ကြိမ်မြောက် ချန်ပီယံ ရီးယဲလ်မက်ဒရစ်အသင်းသည် ဗုဒ္ဓဟူးနေ့ UCL ပွဲစဉ်တွင် ပရီးမီးယားလိဂ်အသင်း အာဆင်နယ်နှင့် ရင်ဆိုင်ရန် လန်ဒန်သို့ သွားရောက်မည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
-   "published": "2026-12-08T19:03:05Z"
-  },
-  {
-   "id": "a-4b096162c5b8d5",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-   "title_my": "Megaspeed နှင့် ဆက်နွှယ်နေသည့် အမှုဆောင်တစ်ဦးကို ဘီလီယံနှင့်ချီ တန်ကြေးရှိသော Nvidia ချစ်ပ်များကို တရုတ်သို့ လမ်းလွှဲပို့ဆောင်မှုဖြင့် တရားစွဲဆို",
-   "summary_my": "Megaspeed သည် Nvidia နှင့် ပတ်သက်၍ ဖြစ်ပွားနေသော သတင်းဆိုး၏ ဗဟိုချက်တွင် ရှိနေသည့် စင်ကာပူ ကုမ္ပဏီတစ်ခုဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-   "published": "2026-12-08T18:58:15Z"
-  },
-  {
-   "id": "a-21e46bc44c898a",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "A data center trade group set new standards for companies",
-   "title_my": "ဒေတာစင်တာ ကုန်သွယ်ရေးအဖွဲ့တစ်ခုက ကုမ္ပဏီများအတွက် စံချိန်စံညွှန်းသစ်များ သတ်မှတ်",
-   "summary_my": "Data Center Coalition သည် အဖွဲ့ဝင်များ လိုက်နာရမည့် စံချိန်စံညွှန်း ၆ ခုကို ထုတ်ပြန်ခဲ့ပြီး၊ ယင်းမှာ အမေရိကန်တစ်ဝှမ်းရှိ လူမှုအသိုင်းအဝိုင်းများတွင် ဒေတာစင်တာများကြောင့် ဖြစ်ပေါ်လာသော မကျေနပ်မှုများကို တုံ့ပြန်ရန် လုပ်ဆောင်သည့် အခြားခြေလှမ်းတစ်ခု ဖြစ်သည်။ အဆိုပါ မဟာမိတ်အဖွဲ့တွင် Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave နှင့် အခြားကုမ္ပဏီများ ပါဝင်သည်။",
-   "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-   "published": "2026-12-08T18:46:52Z"
-  },
-  {
-   "id": "a-529b2b7f49826e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
-   "title_my": "အိုင်ဆန်ကော့၏ 'ဘေးဒုက္ခအစိုးရ' ကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲကို ဦးဆောင်မည်ဟု နေတန်ယာဟူး ကတိပြု",
-   "summary_my": "နေတန်ယာဟူးက အိုင်ဆန်ကော့၏ အစိုးရဖွဲ့စည်းမှုကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲကို ကနက်ဆက် လွှတ်တော်အပြင်ပန်းတွင် ပြုလုပ်ရန် ထောက်ခံသူများကို တိုက်တွန်းထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
-   "published": "2026-12-08T18:41:49Z"
-  },
-  {
-   "id": "a-b380659ff84d22",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Why are data centres such a big deal in Scotland?",
-   "title_my": "စကော့တလန်နိုင်ငံတွင် ဒေတာစင်တာများသည် အဘယ်ကြောင့် ဤမျှအရေးပါနေသနည်း။",
-   "summary_my": "စကော့တလန်နိုင်ငံတွင် ဧရာမဒေတာစင်တာ အနည်းဆုံး ၂၁ ခုကို တည်ဆောက်ရန် စီစဉ်ထားရာ လှုပ်ရှားဆောင်ရွက်သူများအတွက် သိသာထင်ရှားသော စိုးရိမ်ပူပန်မှုများကို ဖြစ်ပေါ်စေနေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o",
-   "published": "2026-12-08T18:33:33Z"
-  },
-  {
-   "id": "a-a63c72199be577",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "School trust fined £140k for Russia sanction breach",
-   "title_my": "ရုရှား အရေးယူပိတ်ဆို့မှုကို ချိုးဖောက်မှုကြောင့် ကျောင်းထရပ်စ်အဖွဲ့အား ပေါင် ၁၄၀,၀၀၀ ဒဏ်ရိုက်",
-   "summary_my": "ခရိုဒွန်ရှိ Royal Russell School ကို စီမံခန့်ခွဲနေသည့် ထရပ်စ်အဖွဲ့သည် မရည်ရွယ်ဘဲ စည်းမျဉ်းများကို ချိုးဖောက်ခဲ့မိခြင်း ဖြစ်သည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmlydpzl2d5go",
-   "published": "2026-12-08T18:32:59Z"
   }
  ]
 }
