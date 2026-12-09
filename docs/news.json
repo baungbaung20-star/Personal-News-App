@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T19:20:03Z",
+ "updated": "2026-12-09T19:32:55Z",
  "articles": [
+  {
+   "id": "a-5d93c3fbfd5ac9",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+   "title_my": "Backblaze ဖောက်သည်တစ်ဦးက အသုံးပြုသူ၏ဖိုင်အမည်များကို LinkedIn သို့ ပို့ပေးသော ခြေရာခံပစ်ဇယ်ကို တွေ့ရှိခဲ့",
+   "summary_my": "Backblaze သည် ၂၀၂၁ ခုနှစ်တွင် ဝဘ်ဆိုက်စာမျက်နှာအချို့၌ Facebook ပစ်ဇယ်ကို မတော်တဆ ထည့်သွင်းခဲ့သည်။",
+   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+   "published": "2026-12-09T19:24:38Z",
+   "has_body": true
+  },
+  {
+   "id": "a-027b602ddb72b4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'",
+   "title_my": "ဘွန်း (Bond) ဇာတ်ရုပ်နှင့် ပတ်သက်၍ Robert Pattinson က 'ကျွန်တော်က Batman ကို ရိုက်ကူးနေရလို့ ဒါကို အမှန်တကယ်လို့ မခံစားရသေးပါဘူး' ဟု ဆို",
+   "summary_my": "Batman မှသည် Bond သို့ ကူးပြောင်းရခြင်းမှာ \"ကျွန်တော့်စိတ်ကူးယဉ်ဆန်မှုကို ကျော်လွန်နေပါသည်\" ဟု ယင်းသရုပ်ဆောင်က BBC သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c98r78z3dx3po",
+   "published": "2026-12-09T19:21:53Z",
+   "has_body": true
+  },
   {
    "id": "a-c816306ff2276a",
    "source": "Ars Technica",
@@ -24,6 +46,26 @@
    "body_tries": 1
   },
   {
+   "id": "a-60d522a483a61c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US Federal Reserve raises interest rates in final meeting of the year",
+   "title_my": "ယူအက်စ် ဖက်ဒရယ် ရာသ်ဗား (US Federal Reserve) သည် ယခုနှစ်၏ နောက်ဆုံးအစည်းအဝေးတွင် အတိုးနှုန်းများကို တိုးမြှင့်လိုက်",
+   "summary_my": "အဆိုပါ ဆုံးဖြတ်ချက်သည် အတိုးနှုန်းများကို လျှော့ချရန် အိမ်ဖြူတော်၏ ပြောဆိုဖိအားပေးမှုများ မြင့်တက်လာချိန်တွင် ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
+   "published": "2026-12-09T19:07:51Z"
+  },
+  {
+   "id": "a-5ea45d2b3bec6d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison",
+   "title_my": "အလွန်အမင်း ဝါဒဖြန့်ချိရေး ပါတီခေါင်းဆောင်ဟောင်း Jeffrey Donaldson ထောင်တွင်း၌ တိုက်ခိုက်ခံရပြီးနောက် စစ်ဆေးမှုများ ပြုလုပ်နေ",
+   "summary_my": "Jeffrey Donaldson သည် အောက်တိုဘာလတွင် အမျိုးသမီးနှစ်ဦး ကလေးဘဝက လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားလုပ်မှု ၁၈ မှုဖြင့် ထောင်ဒဏ် ၁၅ နှစ် ချမှတ်ခံထားရသူ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo",
+   "published": "2026-12-09T19:07:38Z"
+  },
+  {
    "id": "a-4afd555176a354",
    "source": "BBC News",
    "category": "world",
@@ -44,6 +86,16 @@
    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
    "published": "2026-12-09T19:00:00Z",
    "has_body": true
+  },
+  {
+   "id": "a-13e0d491798b40",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
+   "title_my": "တပ်ဖွဲ့များနှင့် ယူကရိန်းအကူအညီ ခြိမ်းခြောက်မှုများကို ရူဘီယို (Rubio) ထောက်ခံ - 'လုံးဝ အဓိပ္ပာယ်ရှိပါတယ်'",
+   "summary_my": "အမေရိကန်၏ ထိပ်တန်းသံတမန်က နိုင်ငံတော် ရပ်ဆိုင်းမည့်အရေးနှင့် ရင်ဆိုင်နေရချိန်တွင် သမ္မတ Donald Trump ၏ ပြောဆိုချက်များကို ထပ်လောင်း အတည်ပြုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
+   "published": "2026-12-09T18:52:51Z"
   },
   {
    "id": "a-cd02d9a0d5dd6d",
@@ -1188,8 +1240,7 @@
    "title_my": "ဟဇ်ဘိုလာ ဆန္ဒပြမှု ကိုးရက်မြောက်နှင့် အကြီးမားဆုံးနေ့ အပြီးတွင် ဘေရုတ် လမ်းများ ပြန်ဖွင့်",
    "summary_my": "ဗုဒ္ဓဟူးနေ့သည် ပြီးခဲ့သည့်သီတင်းပတ်က ဟဇ်ဘိုလာ ထောက်ခံသူများ ဆန္ဒပြပွဲများ စတင်ခဲ့ပြီးနောက် အကြီးမားဆုံး လှုပ်ရှားမှုနေ့ ဖြစ်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss",
-   "published": "2026-12-09T11:41:07Z",
-   "has_body": true
+   "published": "2026-12-09T11:41:07Z"
   },
   {
    "id": "a-343f9e5965da36",
@@ -1199,8 +1250,7 @@
    "title_my": "နီပေါ - သဘာဝဘေးအန္တရာယ်အပြီး ပြန်လည်ထူထောင်ရေး",
    "summary_my": "ရေခဲနှင့် ကျောက်ပြိုမှုကြောင့် ရေကြီးမှုများဖြစ်ပေါ်ကာ နီပေါကျေးရွာများ ပျက်စီးခဲ့ရသည်။ အယ်လ်ဂျာဇီးရားက ပြန်လည်ရုန်းကန်နေရသည့် အသိုက်အဝန်းတစ်ခုထံ သွားရောက်လေ့လာခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/9/nepal-rebuilding-after-disaster?traffic_source=rss",
-   "published": "2026-12-09T11:36:42Z",
-   "has_body": true
+   "published": "2026-12-09T11:36:42Z"
   },
   {
    "id": "a-7465da22485fc7",
@@ -1221,8 +1271,7 @@
    "title_my": "ရှားပါးသော dormouse ကြွက်ငယ်များ၏ ကျင်ရာအသစ်များကို ဖော်ထုတ်နိုင်ခဲ့သည့် သေးငယ်သော ခြေရာများ",
    "summary_my": "စေတနာ့ဝန်ထမ်း ၃၀ ကျော်သည် Gower Peninsula တွင် ထိုအမွှေးပွသတ္တဝါ၏ လက္ခဏာများကို ရှာဖွေရန် ခြောက်လကြာ အချိန်ယူခဲ့ကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o",
-   "published": "2026-12-09T11:25:28Z",
-   "has_body": true
+   "published": "2026-12-09T11:25:28Z"
   },
   {
    "id": "a-b66b781a1bdcd4",
@@ -2757,6 +2806,16 @@
    "published": "2026-12-08T18:41:49Z"
   },
   {
+   "id": "a-b380659ff84d22",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Why are data centres such a big deal in Scotland?",
+   "title_my": "စကော့တလန်နိုင်ငံတွင် ဒေတာစင်တာများသည် အဘယ်ကြောင့် ဤမျှအရေးပါနေသနည်း။",
+   "summary_my": "စကော့တလန်နိုင်ငံတွင် ဧရာမဒေတာစင်တာ အနည်းဆုံး ၂၁ ခုကို တည်ဆောက်ရန် စီစဉ်ထားရာ လှုပ်ရှားဆောင်ရွက်သူများအတွက် သိသာထင်ရှားသော စိုးရိမ်ပူပန်မှုများကို ဖြစ်ပေါ်စေနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o",
+   "published": "2026-12-08T18:33:33Z"
+  },
+  {
    "id": "a-a63c72199be577",
    "source": "BBC News",
    "category": "world",
@@ -2985,67 +3044,6 @@
    "summary_my": "အစ္စရေး၏ အစွန်းရောက် သွန်သ်အော့သိုဒေါ့စ် ယူနိုက်တက် တိုရာ ဂျူဒိုင်းဇမ် ပါတီသည် ၎င်း၏အစိုးရတွင် ပါဝင်ရန်အတွက် ဂါဒီ အီစင်ကော့နှင့် ဆွေးနွေးလျက်ရှိသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
    "published": "2026-12-08T10:35:51Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-aaf7eebdd83a2a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "title_my": "အမေရိကန်အစိုးရ ရပ်ဆိုင်းသွားပါက ဥရောပမှ တပ်များကို ရုပ်သိမ်းရန်နှင့် ယူကရိန်းအကူအညီများကို ရပ်တန့်ရန် ပင်တဂွန် ပြင်ဆင်နေ",
-   "summary_my": "ဒီဇင်ဘာ ၁၁ ရက် နောက်ဆုံးထား၍ ဘတ်ဂျက်သဘောတူညီချက်ရရှိရန် ဒီမိုကရက်နှင့် ရီပတ်ဘလစ်ကန်တို့အပေါ် ဖိအားပေးရန် ရည်ရွယ်ခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-   "published": "2026-12-08T10:21:37Z"
-  },
-  {
-   "id": "a-aebc36787344f8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
-   "title_my": "ဂျာမနီ အစွန်းရောက် လက်ယာယွန် AfD ပါတီသည် အရှေ့ပိုင်းပြည်နယ် လွှတ်တော်အမတ်များ၏ အဆုံးအဖြတ်ပေးမည့် မဲခွဲဆုံးဖြတ်မှုကြောင့် အာဏာနှင့် နီးစပ်လာ",
-   "summary_my": "ဆာဆိုနီ-အန်ဟောလ်တွင် ၎င်းတို့၏ ပထမဆုံး ဒေသန္တရအစိုးရကို AfD က ဖွဲ့စည်းခြင်းမပြုနိုင်ရန် ပြိုင်ဘက်များက အပြင်းအထန် တားဆီးနေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
-   "published": "2026-12-08T10:06:54Z"
-  },
-  {
-   "id": "a-60dc5b466439d2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
-   "title_my": "နိုဝက် အသတ်ခံရမှု ကျူးလွန်သူ၏ မိခင်ကို ထောင်ဒဏ်မှ စောစီးစွာ လွတ်မြောက်လာပြီးနောက် လူဝင်မှုကြီးကြပ်ရေး ဥပဒေဖြင့် ဖမ်းဆီးထိန်းသိမ်း",
-   "summary_my": "အိန္ဒိယနိုင်ငံသား ကီရန် ကော် သည် အစိုးရက ပြည်နှင်ဒဏ်ပေးရန် ဆောင်ရွက်နေစဉ် လူဝင်မှုကြီးကြပ်ရေးဆိုင်ရာ ကြားနာမှုကို ရင်ဆိုင်ရမည် ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o",
-   "published": "2026-12-08T10:01:52Z"
-  },
-  {
-   "id": "a-9cffe4db4dc2d2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
-   "title_my": "ရေစာချုပ် သက်တမ်းကုန်ဆုံးတော့မည်ဖြစ်ရာ ဘင်္ဂလားဒေ့ရှ်နှင့် အိန္ဒိယတို့ ဂင်္ဂါမြစ် အကျပ်အတည်းနှင့် ရင်ဆိုင်နေရ",
-   "summary_my": "တင်းမာမှုများ မြင့်တက်နေချိန်တွင် အိမ်နီးချင်း နှစ်နိုင်ငံသည် အနာဂတ်နှင့်ပတ်သက်၍ ဆွေးနွေးနိုင်ခြင်းမရှိသေးသော်လည်း ဤနှစ် ၃၀ သက်တမ်းရှိ စာချုပ်သည် ယခုအပတ်တွင် သက်တမ်းကုန်ဆုံးတော့မည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
-   "published": "2026-12-08T09:43:52Z"
-  },
-  {
-   "id": "a-e6c4b7f18f0e5f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Could AI unlock your digital secrets? What’s at stake",
-   "title_my": "AI သည် သင်၏ ဒစ်ဂျစ်တယ် လျှို့ဝှက်ချက်များကို ဖော်ထုတ်နိုင်မည်လော နှင့် မည်သည့်အရာများ အရေးပါနေသနည်း",
-   "summary_my": "လတ်တလော AI ၏ အကူအညီဖြင့် တွေ့ရှိချက်များသည် အနာဂတ်တွင် သင့်ဒေတာ မည်မျှလုံခြုံမည်ဆိုသည့် မေးခွန်းများကို ထතුထောင်လာစေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss",
-   "published": "2026-12-08T09:23:03Z"
-  },
-  {
-   "id": "a-f97e491b3fb6c9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Wall Street extends trading hours in appeal to international investors",
-   "title_my": "နိုင်ငံတကာ ရင်းနှီးမြှုပ်နှံသူများကို ဆွဲဆောင်ရန်အတွက် ဝေါစထ്രീတ်သည် အရောင်းအဝယ်ချိန်ကို တိုးမြှင့်",
-   "summary_my": "အမေရိကန် စတော့အိတ်ချ်ငါးခုသည် တစ်ပတ်လျှင် ငါးရက်၊ တစ်ရက်လျှင် ၂၃ နာရီအထိ အရောင်းအဝယ်ပြုလုပ်နိုင်ရန် လုပ်ဆောင်နေကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
-   "published": "2026-12-08T09:19:49Z",
    "body_skip": true
   }
  ]
