@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-09T02:02:18Z",
+ "updated": "2026-12-09T02:34:07Z",
  "articles": [
+  {
+   "id": "a-71c8ce99fc6bd5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'It took over my brain': The hidden impact of neighbour noise",
+   "title_my": "‘ကျွန်ုပ်၏ ဦးနှောက်ကို လွှမ်းမိုးသွားသည်’ - အိမ်နီးနားချင်း ဆူညံသံများ၏ ဖုံးကွယ်ထားသော သက်ရောက်မှု",
+   "summary_my": "လွန်ခဲ့သော ငါးနှစ်အတွင်း ဆူညံသံဆိုင်ရာ ပြစ်မှုများဖြင့် လူ ၃၄၀ ကျော် တရားစွဲဆိုခံခဲ့ရကြောင်း စုံစမ်းစစ်ဆေးမှုတစ်ခုက ဖော်ပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y5y1y70wko",
+   "published": "2026-12-09T02:08:18Z",
+   "has_body": true
+  },
+  {
+   "id": "a-9abd3a4aef3d13",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+   "title_my": "အမေရိကန် တရားရုံးချုပ်က အရီဇိုးနားပြည်နယ်၏ နိုင်ငံသားဖြစ်မှု သက်သေပြရန် မဲဆန္ဒရှင် တောင်းဆိုချက်များကို စဉ်းစားသုံးသပ်နေ",
+   "summary_my": "ဒီမိုကရက်တစ်နှင့် ရီပப்ลิကန်များအကြား အဆိုပါ တောင်းဆိုချက်များနှင့် ပတ်သက်၍ အငြင်းပွားလျက်ရှိပြီး အချို့အဖွဲ့အسازများက အရည်အချင်းပြည့်မီသော မဲဆန္ဒရှင်များ မဲပေးပိုင်ခွင့် ဆုံးရှုံးနိုင်ချေရှိသည်ဟု သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+   "published": "2026-12-09T02:08:01Z",
+   "has_body": true
+  },
+  {
+   "id": "a-3f923aced736d2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+   "title_my": "စီးပွားရေးဆိုင်ရာ ‘စစ်ဆေးတွက်ချက်မှု’ တစ်ခုလော။ အမေရိကန် ဘဏ္ဍာရေးဌာနမှ Bessent က အီရန်အပေါ် ပိတ်ဆို့မှုအသစ်များ ကြေညာ",
+   "summary_my": "ဘဏ္ဍာရေးဝန်ကြီးဌာနသည် Economic Outcast စစ်ဆင်ရေး၏ တစ်စိတ်တစ်ပိုင်းအနေဖြင့် သင်္ဘောကုမ္ပဏီများ၊ လူပုဂ္ဂိုလ်များနှင့် ရေနံတင်သင်္ဘောနှစ်စင်းတို့ကို ပစ်မှတ်ထားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+   "published": "2026-12-09T02:02:52Z",
+   "has_body": true
+  },
+  {
+   "id": "a-369c5de7936d27",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
+   "title_my": "ရီယတ်မြို့ရှိ Kingdom Tower အပေါ် ဟူသီတို့၏ တိုက်ခိုက်မှုကြောင့် လူ ၁၃ ဦး ဒဏ်ရာရပြီး နေရာပျက်စီး",
+   "summary_my": "ဟူသီတို့က Kingdom Tower သည် တရားဝင် ပစ်မှတ်ဖြစ်သည်ဟုဆိုကာ ရီယတ်မြို့ကို မတိုက်ခိုက်မီ လူများကို ဘေးလွတ်ရာသို့ ရှောင်တိမ်းရန် သတိပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+   "published": "2026-12-09T02:02:32Z",
+   "has_body": true
+  },
+  {
+   "id": "a-401c50e55509e1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Brazilian crime boss expelled by Bolivia after hospital shootout",
+   "title_my": "ဆေးရုံတွင် သေနတ်ဖြင့် အပြန်အလှန် ပစ်ခတ်မှုဖြစ်ပွားပြီးနောက် ဘိုလီးဗီးယားမှ ဘရာဇီးရာဇဝတ်ဂိုဏ်းခေါင်းဆောင်ကို နှင်ထုတ်",
+   "summary_my": "ဘိုလီးဗီးယားသည် ရဲတင်းပြတ်သားသော ဆေးရုံပစ်ခတ်မှုဖြစ်ပွားပြီးနောက် တစ်ရက်အကြာတွင် ဘရာဇီးရာဇဝတ်ဂိုဏ်းခေါင်းဆောင်ဟုစွပ်စွဲခံရသူ Engir Junior de Almeida Maia ကို နိုင်ငံမှ နှင်ထုတ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss",
+   "published": "2026-12-09T01:55:43Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-a1d631bfeb9fb8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US says Iran’s economic collapse in ‘acceleration phase’",
+   "title_my": "အီရန်၏ စီးပွားရေးပြိုလဲမှုမှာ ‘အရှိန်မြှင့်တင်သည့် အဆင့်’ တွင် ရှိနေပြီဟု အမေရိကန်ဆို",
+   "summary_my": "အမေရိကန်ဘဏ္ဍာရေးဝန်ကြီး Scott Bessent က ကမ္ဘာကြီးသည် အီရန်ရေနံမပါဘဲ ရပ်တည်နိုင်သည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "published": "2026-12-09T01:54:20Z",
+   "body_skip": true
+  },
   {
    "id": "a-c1fd33ac270312",
    "source": "Al Jazeera",
@@ -933,7 +999,8 @@
    "title_my": "ရေကန်အတွင်း ကလေးအလောင်းတွေ့ရှိပြီးနောက် ပေါ့ဆမှုဖြင့် ဖမ်းဆီးမှုများပြုလုပ်",
    "summary_my": "ဂေးဖို့ဒ်တွင် ကလေးတစ်ဦး၏ အလောင်းကို တွေ့ရှိခဲ့ပြီးနောက် ပေါ့ဆမှု သံသယဖြင့် အမျိုးသားတစ်ဦးနှင့် အမျိုးသမီးတစ်ဦးတို့ကို ဖမ်းဆီးလိုက်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c63eg247jdw7o",
-   "published": "2026-12-08T18:15:31Z"
+   "published": "2026-12-08T18:15:31Z",
+   "has_body": true
   },
   {
    "id": "a-cb2805b3c93e4c",
@@ -943,7 +1010,8 @@
    "title_my": "Xbox က GTA VI ကို စက်ပစ္စည်း မလိုဘဲ Samsung စမတ်တီဗီများသို့ ယူဆောင်လာ",
    "summary_my": "Microsoft သည် Xbox Cloud Gaming တွင် Grand Theft Auto VI ကို သုံးစွဲနိုင်ခွင့်အား Samsung စမတ်တီဗီများသို့ ယနေ့ တိုးချဲ့ပေးနေသည်။ ယခုအခါ Samsung စမတ်တီဗီ သန်းပေါင်းများစွာသည် Xbox One သို့မဟုတ် Xbox Series S / X စက်ပစ္စည်း ပိုင်ဆိုင်ရန် မလိုဘဲ GTA VI ကို တိုက်ရိုက်ထုတ်လွှင့်ကစားနိုင်တော့မည်ဖြစ်သည်။",
    "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-   "published": "2026-12-08T18:14:38Z"
+   "published": "2026-12-08T18:14:38Z",
+   "has_body": true
   },
   {
    "id": "a-9e5253bccfa883",
@@ -953,7 +1021,8 @@
    "title_my": "NASA ၏ Perseverance က ‘Singing Canyon’ ၏ အလွှာလိုက် တောင်စောင်းများကို ရိုက်ကူးပြသ",
    "summary_my": "NASA ၏ Perseverance အင်္ဂါဂြိုဟ်သွား ယာဉ်သည် “Singing Canyon” ဟု အမည်ပြောင်ပေးထားသည့် ဧရိယာ၏ အလွှာလိုက် တောင်စောင်းများဆီသို့ ဦးတည်ရိုက်ကူးထားသော ဤဓာတ်ပုံပေါင်းစပ်ကွက်ကို ရိုက်ကူးခဲ့သည်။ ပိုမိုမည်းမှောင်ပြီး လေလှိုင်းထနေသည့် အောက်ဘက်တောင်စောင်း၏ ဘယ်ဘက်အောက်ခြေတွင် Perseverance ၏ ကွေးညွှတ်နေသော ဘီးရာတစ်စုံကို မြင်တွေ့ရပြီး၊ ထိုအထက်တွင် ကျယ်ပြန့်မြင့်တက်နေသော တောင်ကုန်းစောင်းအတိုင်း အရောင်ဖျော့သော ကျောက်ဆောင်များနှင့် ကျောက်တုံးကြီးများ တည်ရှိနေသည်ကို တွေ့ရသည်။",
    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-   "published": "2026-12-08T18:04:11Z"
+   "published": "2026-12-08T18:04:11Z",
+   "has_body": true
   },
   {
    "id": "a-ccbd5e3cd6876c",
@@ -963,7 +1032,8 @@
    "title_my": "သတင်းများကို အကြောင်းအရာအလိုက် စီစဉ်ပေးရန် AI အသုံးပြုထားသည့် သတင်းဖတ်အက်ပ်ကို Quiver စတင်မိတ်ဆက်",
    "summary_my": "Quiver ၏ အက်ပ်သစ်သည် သတင်းများ၊ ပေါ့ဒ်ကတ်စ်များ၊ ဗီဒီယိုများနှင့် ဆိုရှယ်မီဒီယာ ပို့စ်များကို တိုင်းမ်လိုင်းတစ်ခုတည်းအတွင်းသို့ ယူဆောင်ပေးထားပြီး အကြောင်းအရာအလိုက် စစ်ထုတ်ရာတွင် ကူညီပေးရန် စက်တွင်း AI ကို အသုံးပြုထားသည်။",
    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-   "published": "2026-12-08T18:04:02Z"
+   "published": "2026-12-08T18:04:02Z",
+   "has_body": true
   },
   {
    "id": "a-6df8c2adbdca2e",
@@ -973,7 +1043,8 @@
    "title_my": "နေအဖွဲ့အစည်း၏ အစွန်အဖျားရှိ တည်ဆောက်ပုံအသစ်များကို NASA ၏ IMAP က ဖော်ထုတ်ပြသ",
    "summary_my": "NASA ၏ IMAP မစ်ရှင်၏ ပထမခြောက်လမှ ရလဒ်များသည် ဟီလီယိုစဖီးယား ၏ ပုံသဏ္ဌာန်နှင့် ပတ်သက်သည့် တည်ဆောက်ပုံအသစ်များနှင့် အသေးစိတ်အချက်အလက်များကို ဖော်ပြပေးနေသည်။ ဟီလီယိုစဖီးယားဆိုသည်မှာ စက္ကဝါအတွင်း ပြည့်နှက်နေသော DNA ကို ပျက်စီးစေသည့် ဓာတ်ရောင်ခြည်များနှင့် အမှုန်များဘေးမှ ကျွန်ုပ်တို့၏ နေအဖွဲ့အစည်းကို ကာကွယ်ပေးသည့် နေမှ ဖန်တီးထားသော လေအိတ်ပုံစံ အမြှုပ်ကြီး ဖြစ်သည်။",
    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-   "published": "2026-12-08T18:00:51Z"
+   "published": "2026-12-08T18:00:51Z",
+   "has_body": true
   },
   {
    "id": "a-e76e2cccc9cdb5",
@@ -983,7 +1054,8 @@
    "title_my": "Canva ၏ AI အေးဂျင့်သစ်သည် ၎င်း၏ ပလက်ဖောင်းတစ်ခုလုံးတွင် ဒီဇိုင်းဆွဲပေးနိုင်",
    "summary_my": "Canva သည် ပိုမိုကောင်းမွန်သော ဒီဇိုင်းများကို ပိုမိုထိရောက်စွာ ဖန်တီးနိုင်စေရန် ၎င်း၏ ဖော်မတ်များနှင့် ကိရိယာများကို ပိုမိုနက်ရှိုင်းစွာ နားလည်သည့် AI အေးဂျင့်သစ်တစ်ခုဖြင့် ၎င်း၏ ပလက်ဖောင်းကို အဆင့်မြှင့်တင်နေကြောင်း ပြောကြားခဲ့သည်။ Cora ဟုခေါ်သော အဆိုပါ AI အေးဂျင့်သည် ပရက်စင်းတေးရှင်းများ၊ ဒေတာစာရွက်များ၊ ဝဘ်ဆိုက်များ၊ ဆိုရှယ်မီဒီယာ ပို့စ်များ၊ ဗီဒီယိုများနှင့် အခြားအရာများကို ဖန်တီးရန် Canva ၏ ဖန်တီးမှုကိရိယာအစုံကို အသုံးပြုသည်။",
    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-   "published": "2026-12-08T18:00:00Z"
+   "published": "2026-12-08T18:00:00Z",
+   "has_body": true
   },
   {
    "id": "a-fe45116b5387f0",
@@ -993,7 +1065,8 @@
    "title_my": "ဝန်ထမ်းလျှော့ချမှုများနှင့် တိုးတက်မှု နှေးကွေးသွားပြီးနောက် Canva က AI အကူအညီပေးသူအသစ် Cora ကို စတင်လိုက်ပြီဖြစ်",
    "summary_my": "Canva သည် တိုးတက်မှု နှေးကွေးသွားပြီးနောက် ၎င်း၏ Cora အကူအညီပေးသူဖြင့် သုံးစွဲသူ ပိုမိုဆွဲဆောင်နိုင်ရန် မျှော်လင့်နေသည်။",
    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-   "published": "2026-12-08T18:00:00Z"
+   "published": "2026-12-08T18:00:00Z",
+   "has_body": true
   },
   {
    "id": "a-2856f9b624bb40",
@@ -1003,7 +1076,8 @@
    "title_my": "AI ဒေတာစင်တာများက မော်တော်ယာဉ်ထုတ်လုပ်သူများ လိုအပ်သော ချစ်ပ်ပြားများကို ဝါးမြိုနေသဖြင့် ကားဈေးနှုန်းများ မြင့်တက်လာမည်",
    "summary_my": "မမ်မိုရီချစ်ပ်ပြားရှားပါးမှုသည် မော်တော်ယာဉ်ထုတ်လုပ်သူများထံ ကျရောက်လာသဖြင့် ကားဝယ်ယူသူများ အခက်အခဲကြုံတွေ့ရန် ပြင်ဆင်နေကြရသည်။",
    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-   "published": "2026-12-08T17:53:05Z"
+   "published": "2026-12-08T17:53:05Z",
+   "has_body": true
   },
   {
    "id": "a-6da5f385dba837",
@@ -1287,8 +1361,7 @@
    "title_my": "ပြောင်းလဲစေရန် బలవంత့ပြုသည့် ကျင့်စဉ်များကို တားမြစ်ပိတ်ပင်ရေးသည် ကြာမြင့်စွာ စောင့်ဆိုင်းခဲ့ရသော်လည်း ၎င်းတွင် မည်သည့်အရာများ ပါဝင်သင့်သည်နှင့် ပတ်သက်၍ အဘယ်ကြောင့် အငြင်းပွားနေကြသနည်း။",
    "summary_my": "အကယ်၍ အဆိုပါကျင့်စဉ်များကို တားမြစ်ခြင်းသည် ဥပဒေဖြစ်လာပါက ပြစ်မှုကျူးလွန်သူများသည် ထောင်ဒဏ် ငါးနှစ်အထိ ကျခံရနိုင်ပါသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o",
-   "published": "2026-12-08T07:42:47Z",
-   "has_body": true
+   "published": "2026-12-08T07:42:47Z"
   },
   {
    "id": "a-eabd702523f52e",
