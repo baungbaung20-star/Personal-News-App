@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:33:57Z",
+ "updated": "2026-12-09T22:02:02Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,76 @@
    "body_skip": true
   },
   {
+   "id": "a-4d84c35cc4ae21",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Dune: Part Three ends the trilogy in breathtaking form",
+   "title_my": "Dune: Part Three သည် ရင်သပ်ရှုမောဖွယ်ကောင်းသော ပုံစံဖြင့် သုံးပိုင်းတွဲဇာတ်လမ်းကို အဆုံးသတ်လိုက်သည်",
+   "summary_my": "Denis Villeneuve သည် ဖရန့်ဟာဘတ်၏ စိတ်ကူးယဉ်ကမ္ဘာကို ရုပ်ရှင်ပီပီသသနှင့် ဆွဲဆောင်မှုရှိရှိဖြင့် ယခင်ဇာတ်ကားများကဲ့သို့ပင် ဖန်တီးပြနိုင်ခဲ့သည်။",
+   "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+   "published": "2026-12-09T22:00:00Z"
+  },
+  {
+   "id": "a-38ad06f368a757",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'Arsenal absolutely stunned!' Real Madrid score twice inside four minutes",
+   "title_my": "အာဆင်နယ်အသင်း အံ့သြသွားပြီဖြစ်ပြီး ရီးရဲလ်မက်ဒ్రిက မိနစ် 4 အတွင်း 2 ဂိုးသွင်းယူ",
+   "summary_my": "ချန်ပီယံလိဂ်ပွဲစဉ်တွင် ရီးရဲလ်မက်ဒ్రిက အာဆင်နယ်ကို ရင်ဆိုင်ကစားရာတွင် ကီလီယန်အမ်ဘာပေးနှင့် ယန်ဒီယိုမန်ဒီတို့က ပွဲချိန်ပထမ 4 မိနစ်အတွင်းမှာပင် 2 ဂိုးသွင်းယူခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cx4gnvn9ddzro",
+   "published": "2026-12-09T21:59:44Z"
+  },
+  {
+   "id": "a-92b5534ef01ce3",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA Awards Moon Base Transportation Engineering Support Contract",
+   "title_my": "နာဆာသည် လကမ္ဘာအခြေစိုက်စခန်း သယ်ယူပို့ဆောင်ရေး အင်ဂျင်နီယာပံ့ပိုးမှု စာချုပ်ကို ချီးမြှင့်",
+   "summary_my": "နာဆာသည် ဖလော်ရီဒါရှိ ကနေဒီ အာကာသစခန်းရှိ လကမ္ဘာအခြေစိုက်စခန်း သယ်ယူပို့ဆောင်ရေးရုံးအတွက် အင်ဂျင်နီယာနှင့် မစ်ရှင်လုပ်ငန်းဆောင်တာများကို ပံ့ပိုးပေးရန် a.i. solutions ကုမ္ပဏီကို ရွေးချယ်ခဲ့သည်။",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+   "published": "2026-12-09T21:58:09Z"
+  },
+  {
+   "id": "a-a35c6239759130",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
+   "title_my": "ဘီဘီစီ၏ ရန်ပုံငွေ အကျပ်အတည်း: ၎င်းလိုချင်သော သဘောတူညီချက်ကို ရယူနိုင်ဦးမည်လား",
+   "summary_my": "ပြီးခဲ့သည့်တစ်ပတ်သည် ဘီဘီစီအတွက် တကယ့်ကို အရေးပါသော ခြိမ်းခြောက်မှုတစ်ခု ဖြစ်လာခဲ့ကြောင်း ကေတီ ရက်ဇယ်က ရေးသားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o",
+   "published": "2026-12-09T21:52:36Z"
+  },
+  {
+   "id": "a-f07f7bbefc876d",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Pediatricians say more babies should get extra measles shot as outbreaks rage",
+   "title_my": "ဝက်သက်ရောဂါများ ဖြစ်ပွားနေချိန်တွင် ရင်သွေးငယ်များ ပိုမိုများပြားစွာ ဝက်သက်ကာကွယ်ဆေး ထပ်ဆောင်းထိုးသင့်သည်ဟု ကလေးအထူးကုဆရာဝန်များ ပြောကြား",
+   "summary_my": "အချို့သော အခြေအနေများတွင် အသက် 6 လမှ 11 လကြားရှိ ရင်သွေးငယ်များအတွက် ပထမအကြိမ် ကာကွယ်ဆေးထိုးရန် အကြံပြုထားသည်။",
+   "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+   "published": "2026-12-09T21:49:28Z"
+  },
+  {
+   "id": "a-151246065bbc30",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "title_my": "Nvidia သည် ၎င်း၏ ዋናအုပ်ချုပ်ရေးမှူး Jensen Huang ၏ လစာကို 1 ဒေါ်လာသို့ လျှော့ချလိုက်သည်",
+   "summary_my": "ဗုဒ္ဓဟူးနေ့ ရုံပိတ်ချိန်နောက်ပိုင်း ထုတ်ပြန်ခဲ့သော 8-K ကြေညာချက်တွင် ကုမ္ပဏီက ၎င်း၏ ዋናအုပ်ချုပ်ရေးမှူး Jensen Huang ၏ လစာကို ဘဏ္ဍာနှစ်ကုန်အထိ 1 ဒေါ်လာသို့ လျှော့ချမည်ဖြစ်ကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "published": "2026-12-09T21:48:56Z"
+  },
+  {
+   "id": "a-d69fe83d1e8715",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+   "title_my": "Ultrahuman နှင့် စမတ်လက်စွပ် ပြိုင်ဆိုင်မှုတွင် Oura သည် အမေရိကန် မူပိုင်ခွင့် အတားအဆီးနှင့် ရင်ဆိုင်နေရ",
+   "summary_my": "အမေရိကန် မူပိုင်ခွင့်ရုံး၏ အခြေခံဆုံးဖြတ်ချက်တစ်ခုသည် Oura ကို ဆန့်ကျင်ဘက်ဖြစ်စေခဲ့သော်လည်း Ultrahuman ၏ Ring Air ကို အမေရိကန်သို့ တင်သွင်းမှု တားမြစ်ချက်ကို အလိုအလျောက် ပယ်ဖျက်သွားမည် မဟုတ်ပေ။",
+   "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+   "published": "2026-12-09T21:43:58Z"
+  },
+  {
    "id": "a-7796faca1cad6e",
    "source": "CNBC",
    "category": "business",
@@ -22,6 +92,16 @@
    "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
    "published": "2026-12-09T21:30:32Z",
    "has_body": true
+  },
+  {
+   "id": "a-24d7a34bad2243",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+   "title_my": "Spaceballs: The New One ရုပ်ရှင်ကြော်ငြာအသစ်တွင် Star Wars၊ Dune နှင့် Avatar တို့ကို လှောင်ပြောင်ထား",
+   "summary_my": "ဝီလျံဂစ်ဘ်ဆင်၏ နာမည်ကျော် ဝတ္ထုကို အခြေခံထားသည့် Apple TV ၏ Neuromancer ရုပ်ရှင်အသစ်အတွက် ကြော်ငြာကိုလည်း ပြသခဲ့သည်။",
+   "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+   "published": "2026-12-09T21:29:30Z"
   },
   {
    "id": "a-26b38cf09821a6",
@@ -55,6 +135,16 @@
    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
    "published": "2026-12-09T21:17:22Z",
    "has_body": true
+  },
+  {
+   "id": "a-950960376221d2",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "title_my": "World Mechanics က ရոโบติกကို အားဖြည့်ပေးမည့် AI ကို စူးစမ်းရန် ရန်ပုံငွေ အမေရိကန်ဒေါ်လာ သန်း ၃၀ ဖြင့် စတင်",
+   "summary_my": "ဂျင်နရေทีฟ AI သည် ရုပ်ဝတ္ထုကမ္ဘာကို မည်သို့နားလည်ကြောင်း သိရှိနိုင်ရန် အာရုံကြောကွန်ရက်များကို အနီးကပ် လေ့လာသွားမည်ဟု နီယိုလက်ပ်က ပြောကြားခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "published": "2026-12-09T21:17:22Z"
   },
   {
    "id": "a-e5726087fcaabd",
@@ -141,6 +231,16 @@
    "summary_my": "Greenock တွင် မွေးဖွားခဲ့သော အဆိုပါစာရေးဆရာသည် ၁၉၇၀ ပြည့်လွန်နှစ်များက BBC တွင် ထိမိသည့်ဇာတ်လမ်းတွဲများဖြင့် နာမည်ကျော်ကြားလာခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cvgm3qvgl8eo",
    "published": "2026-12-09T20:51:51Z"
+  },
+  {
+   "id": "a-6e3051d6050f68",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+   "title_my": "NASA က ရက်သတ္တပတ်နှင့် လပိုင်းများအတွက် ရာသီဥတု မော်ဒယ်များကို အဆင့်မြှင့်တင်",
+   "summary_my": "NASA ၏ အသစ်အဆင့်မြှင့်တင်ထားသော မော်ဒယ်စနစ်သည် ဂြိုဟ်တု လေ့လာချက်များနှင့် ခေတ်မီလေထု-သမုဒ္ဒရာ မော်ဒယ်ကို အသုံးပြု၍ ရာသီဥတုဆိုင်ရာ ဗဟုသုတ అంతరကို ဖြည့်ဆည်းပေးရန် ကူညီပေးသည်။",
+   "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+   "published": "2026-12-09T20:41:16Z"
   },
   {
    "id": "a-392643fba33187",
@@ -1143,8 +1243,7 @@
    "title_my": "အင်ဒရူး တိတ် အပေါ် ဆယ်ကျော်သက်တစ်ဦးအပေါ် လိင်ပိုင်းဆိုင်ရာ ပြစ်မှုကျူးလွန်မှုဖြင့် စွဲချက်တင်",
    "summary_my": "အင်ဒရူး တိတ် သည် ၂၀၁၂ ခုနှစ်က အသက် ၁၅ နှစ်အရွယ် မိန်းကလေးငယ်တစ်ဦးနှင့် လိင်ပိုင်းဆိုင်ရာ လုပ်ရပ်များ ပြုလုပ်ခဲ့မှုဖြင့် ပြစ်မှုလေးခုဖြင့် စွဲချက်တင်ခံထားရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo",
-   "published": "2026-12-09T15:26:57Z",
-   "has_body": true
+   "published": "2026-12-09T15:26:57Z"
   },
   {
    "id": "a-dce2acad49b244",
@@ -1154,8 +1253,7 @@
    "title_my": "AI agents များအတွက် ဖုန်းနံပါတ်များ ပေးဆောင်ရန် AgentPhone က ရန်ပုံငွေ အမေရိကန်ဒေါ်လာ ၄.၅ သန်း ရရှိ",
    "summary_my": "YC ၏ ထောက်ပံ့မှုရထားသော အဆိုပါ စတင်တည်ထောင်ခစဲုကုမ္ပဏီသည် AI agents များအား ၎င်းတို့၏ကိုယ်ပိုင်ဖုန်းနံပါတ်များ ရယူကာ မက်ဆေ့ချ်ပို့သည့် ပလပ်ဖောင်းအမျိုးမျိုးမှတစ်ဆင့် ဆက်သွယ်နိုင်စေသည်။",
    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-   "published": "2026-12-09T15:25:26Z",
-   "has_body": true
+   "published": "2026-12-09T15:25:26Z"
   },
   {
    "id": "a-a8d5ae766890bc",
@@ -2958,109 +3056,6 @@
    "summary_my": "AI သည် ယူကရိန်းပြည်သူများထံသို့ မရှိမဖြစ်လိုအပ်သော အစိုးရဝန်ဆောင်မှုများကို ပံ့ပိုးပေးရာတွင် အထောက်အကူဖြစ်စေသည်။",
    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
    "published": "2026-12-08T21:00:00Z"
-  },
-  {
-   "id": "a-c5c28b53722d41",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "McLaren seek to overturn Norris penalty which cost team £7.7m",
-   "title_my": "အသင်းအတွက် ပေါင် ၇ ဒသမ ၇ သန်း ဆုံးရှုံးစေခဲ့သော နောရစ်၏ ဒဏ်ကြေးကို မက်လာရင် ပြန်လည်ပြင်ဆင်ပေးရန် တောင်းဆို",
-   "summary_my": "တနင်္ဂနွေနေ့က ကျင်းပခဲ့သော အဘူဒါဘီ ဂရန်းပရစ်ပြိုင်ပွဲတွင် လန်ဒို နောရစ်အပေါ် ချမှတ်ခဲ့သော ဒဏ်ကြေးကို ပြန်လည်ပြင်ဆင်ပေးရန် မက်လာရင်က တရားဝင် ကြိုးပမ်းနေပြီဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o",
-   "published": "2026-12-08T20:53:55Z"
-  },
-  {
-   "id": "a-7c2a446685bfdb",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "MPs approve initial £3bn to begin revamp of Parliament",
-   "title_my": "ပါလီမန် ပြန်လည်မွမ်းမံရန် ပထမအဆင့် ပေါင် ၃ ဘီလီယံကို လွှတ်တော်ကိုယ်စားလှယ်များ အတည်ပြု",
-   "summary_my": "ပါလီမန်ကို ရေရှည်နှင့် ပိုမိုကုန်ကျစရိတ်များစွာဖြင့် ပြန်လည်ပြုပြင်မည့် အစီအစဉ်များနှင့် ပတ်သက်၍ ၂၀၃၀ ပြည့်နှစ်တွင် ဆုံးဖြတ်ချက်ချရန် မျှော်လင့်ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o",
-   "published": "2026-12-08T20:35:24Z"
-  },
-  {
-   "id": "a-be4c144508ab5b",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Brand-new PS5 games can ship on disc in 2028",
-   "title_my": "အသစ်စက်စက် PS5 ဂိမ်းများကို ၂၀၂၈ ခုနှစ်အထိ ဒစ်ခ်များဖြင့် တင်ပို့နိုင်မည်",
-   "summary_my": "ဂိမ်းအသစ်များအတွက် PlayStation ဒစ်ခ်များ ထုတ်လုပ်မှုကို ၂၀၂၈ ခုနှစ် ဇန်နဝါရီလမှစတင်၍ ရပ်တန့်မည်ဖြစ်ကြောင်း ဆိုနီက ဇူလိုင်လတွင် ကြေညာခဲ့ပြီး ဂိမ်းထုတ်ဝေသူများသည် ဒစ်ခ်မှာယူမှုများကို ၂၀၂၇ ခုနှစ် ဒီဇင်ဘာလ ၁ ရက်နေ့ နောက်ဆုံးထား၍ တင်သွင်းရမည်ဖြစ်ကြောင်း Game File က ဖော်ပြခဲ့သည်။",
-   "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
-   "published": "2026-12-08T20:34:50Z"
-  },
-  {
-   "id": "a-1091bc234f020e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
-   "title_my": "ဆစ်ခ်-ကနေဒံယင်းတို့၏ စိုးရိမ်မှုများအကြား မိုဒီ၏ တိုရွန်တို လူထုစုဝေးပွဲသို့ တက်ရောက်မှုနှင့်ပတ်သက်၍ ကာနီက တိတ်ဆိတ်နေဆဲ",
-   "summary_my": "ကနေဒါနိုင်ငံရှိ ဆစ်ခ်အသိုက်အဝန်းက မိုဒီ၏ ခရီးစဉ်ကို ရှုတ်ချခဲ့ပြီး ကာနီ၏ သံတမန်ရေးရာချဉ်းကပ်မှုကို အခြေခံအခွင့်အရေးများအပေါ် သစ္စာဖောက်ဖျမှုတစ်ခုဟု ခေါ်ဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
-   "published": "2026-12-08T20:33:18Z"
-  },
-  {
-   "id": "a-ca039f23cbf95d",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Concept raises $18M to teach AI agents how to be good coworkers",
-   "title_my": "ကောင်းမွန်သော လုပ်ဖော်ကိုင်ဖက်များ ဖြစ်လာစေရန် AI အေဂျင်များအား သင်ကြားပေးရန် Concept က ရန်ပုံငွေ ဒေါ်လာ ၁၈ သန်း ရရှိ",
-   "summary_my": "ဝန်ထမ်းတစ်ဦး ကုမ္ပဏီတစ်ခုသို့ ဝင်ရောက်လာသောအခါ ကုမ္ပဏီ၏ မစ်ရှင်၊ ပန်းတိုင်များနှင့် လုပ်ငန်းတွင်းရှိ ၎င်းတို့၏ အခန်းကဏ္ဍကို နားလည်ကြကြောင်း Kong က TechCrunch သို့ ပြောကြားခဲ့သည်။ ယနေ့ခေတ် အေဂျင်များတွင် ဤအချက်မှာ အဓိက လိုအပ်နေသေးသော ကွင်းဆက်တစ်ခုဖြစ်သည်ဟု ၎င်းတို့က ယူဆကြသည်။",
-   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-   "published": "2026-12-08T20:32:13Z"
-  },
-  {
-   "id": "a-9a6750c3cb52b2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
-   "title_my": "အီရန်၏ LNG သယ်ယူပို့ဆောင်ရေးသင်္ဘောအပေါ် တိုက်ခိုက်မှုအပြီးတွင် ကာတာအနေဖြင့် ကြားဝင်စေ့စပ်ပေးနိုင်ဆဲ ဖြစ်ပါသလား",
-   "summary_my": "အီရန်က ကာတာ၏ LNG သင်္ဘောကို တိုက်ခိုက်ခဲ့ပြီးနောက် အစွန်းရောက်ဝါဒီများ အသာစီးရလာနေကြောင်း လေ့လာသုံးသပ်သူ အဗ္ဗဒူလာ အယ်လ်-အိုတိုင်ဘီက သတိပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
-   "published": "2026-12-08T20:32:03Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-f496d4dac33404",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
-   "title_my": "ဘက်ထရီ၊ MagSafe နှင့် ရပ်ခံခုံတို့ပါရှိသည့် Mophie ၏ Juice Pack Extreme သည် အရာရာကို လုပ်ဆောင်ပေးနိုင်သော iPhone အိတ်ဖြစ်",
-   "summary_my": "Mophie ၏ နာမည်ကြီး Juice Pack သည် ၂၀၂၄ ခုနှစ်တွင် ပြန်လည်ရောက်ရှိလာစဉ်က အပြောင်းအလဲ အနည်းငယ်သာ ရှိခဲ့ပြီး iPhone ၏ သုံးစွဲချိန်ကို တိုးမြှင့်ပေးသည့် ဘက်ထရီအဖုပါသော ရိုးရှင်းသည့် အနက်ရောင် ဘမ်ဘာတစ်ခုသာ ဖြစ်ခဲ့သည်။ ယခုအခါတွင် ၎င်းသည် တပ်ဆင်ပါရှိပြီးသား ရပ်ခံခုံ၊ ပိုမိုကောင်းမွန်သော ሌนစ်ကာကွယ်မှု၊ ပိုမိုကြီးမားသည့် ဘက်ထရီနှင့် သံလိုက်ကွင်းစသည့် အင်္ဂါရပ်အသစ်များပါရှိသည့် Juice Pack Extreme ဖြင့် နောက်တစ်ဆင့်သို့ တိုးတက်လာပြီဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
-   "published": "2026-12-08T20:31:25Z"
-  },
-  {
-   "id": "a-5a9da4e50d429e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah urges nationwide strike in Lebanon over explosives case",
-   "title_my": "ပေါက်ကွဲစေတတ်သော ပစ္စည်းများအမှုနှင့်ပတ်သက်၍ လက်ဘနွန်တွင် တစ်နိုင်ငံလုံးအတိုင်းအတာဖြင့် သပိတ်မှောက်ရန် ဟစ်ဇ်ဘိုလာ တိုက်တွန်း",
-   "summary_my": "တရားရုံး၏ ውצ္ဆေဒဆုံးဖြတ်ချက်အပေါ် 'နောက်ကြောင်းပြန်လှည့်စရာမရှိ' ကြောင်း သမ္မတ ဂျိုးဇက် အွန်က ပြောကြားခဲ့ပြီးနောက် အဆိုပါအဖွဲ့က ဗုဒ္ဓဟူးနေ့တွင် ဆန္ဒပြရန် တိုက်တွန်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
-   "published": "2026-12-08T20:29:18Z"
-  },
-  {
-   "id": "a-9f2dbdd353b29f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Prince William serves beers at Christmas market in Birmingham",
-   "title_my": "ဘာမင်ဂမ်ရှိ ခရစ္စမတ်ဈေးတွင် မင်းသား ဝီလျံ ဘียร์လိုက်လံ တည်ခ。「",
-   "summary_my": "ဝေလမင်းသားသည် အင်္ဂါနေ့က အဆိုပါမြို့ရှိ ဖရန့်ဖတ် ခရစ္စမတ်ဈေးသို့ သွားရောက်လည်ပတ်စဉ် ဘียร์ပုလင်းများကို ကိုယ်တိုင် ဝေငှပေးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/ck62pdv97z9eo",
-   "published": "2026-12-08T20:21:34Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-a4c88935305072",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Jewish student disrupts AfD vote in German state parliament",
-   "title_my": "ဂျာမန်ပြည်နယ်လွှတ်တော်တွင် AfD မဲခွဲမှုကို ဂျူးကျောင်းသားတစ်ဦး နှောင့်ယှက်ဟန့်တား",
-   "summary_my": "ဂျာမနီနိုင်ငံ ဂျူးကျောင်းသားများသမဂ္ဂဥက္ကဋ္ဌသည် ဆက်ဆွန်-အန်ဟಾလ்த் ပြည်နယ်ဝန်ကြီးချုပ်ရွေးချယ်သည့် မဲခွဲမှုကို နှောင့်ယှက်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
-   "published": "2026-12-08T20:20:39Z",
-   "body_skip": true
   }
  ]
 }
