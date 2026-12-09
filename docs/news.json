@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-09T09:03:43Z",
+ "updated": "2026-12-09T09:32:14Z",
  "articles": [
+  {
+   "id": "a-b7e109f39b0ad1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
+   "title_my": "အမေရိကန် စစ်ပွဲကာလအတွင်း အီရန်နိုင်ငံခြားရေးဝန်ကြီး အာရာချီ အီရတ်သို့ သွားရောက် - အဘယ်ကြောင့် အရေးပါသနည်း",
+   "summary_my": "ဘაღဒတ်မြို့သို့ ရောက်ရှိနေသော အာရာချီသည် နယ်စပ်ကုန်သွယ်ရေးနှင့် လက်နက်ကိုင်အုပ်စုများနှင့် ပတ်သက်၍ အီရတ်အပေါ် အမေရိကန်၏ ဖိအားပေးမှုကို တွန်းလှန်ရန် ကြိုးပမ်းနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
+   "published": "2026-12-09T09:15:54Z",
+   "has_body": true
+  },
+  {
+   "id": "a-eaaaf5936a65fb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
+   "title_my": "အချုပ်အာဏာ ပြန်လည်ရရှိရန် အီရတ်၏ ကြိုးပမ်းမှုသည် တူရကီနှင့် အီရန်တို့ကို ကွဲပြားစေ",
+   "summary_my": "အန်ကာရာက ပိုမိုအားကောင်းလာသော ဘაღဒတ်တွင် အခွင့်အလမ်းများကို မြင်တွေ့နေရပြီး တီဟီရန်ကမူ ዋရှင်တန်ထံတွင် သြဇာအာဏာ ဆုံးရှုံးရမည်ကို စိုးရိမ်နေသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss",
+   "published": "2026-12-09T09:06:06Z",
+   "has_body": true
+  },
+  {
+   "id": "a-a536c7410d3801",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Spotify is cutting 5 percent of its global workforce",
+   "title_my": "Spotify သည် ၎င်း၏ ကမ္ဘာတစ်ဝှမ်း ဝန်ထမ်း ၅ ရာခိုင်နှုန်းကို လျှော့ချမည်",
+   "summary_my": "Spotify သည် ၎င်း၏ ကမ္ဘာတစ်ဝှမ်း ဝန်ထမ်းဦးရေ၏ ၅ ရာခိုင်နှုန်းခန့်ရှိသော ဝန်ထမ်း ၄၀၀ ခန့်ကို အလုပ်မှထုတ်ပယ်မည်ဖြစ်ကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+   "published": "2026-12-09T09:03:19Z",
+   "has_body": true
+  },
   {
    "id": "a-e963458094c1cd",
    "source": "Al Jazeera",
@@ -1296,8 +1329,7 @@
    "title_my": "ဆောက်သ်ပို့ တိုက်ခိုက်မှုတွင် ရဲစွမ်းသတ္တိပြောင်မြောက်မှု ဆုတံဆိပ်ရရှိခြင်းမှာ 'ချိုမြိန်မှုနှင့် ခါးသီးမှု' တို့ ရောစပ်နေသည်ဟု မိန်းကလေးငယ်က ဆို",
    "summary_my": "ဆောက်သ်ပို့ တိုက်ခိုက်မှုအတွင်း အခြားသူများကို ဘေးကင်းရာသို့ ကူညီရွှေ့ပြောင်းပေးခဲ့သော မိန်းကလေးငယ်က အသက်ရှင်လွတ်မြောက်လာသူအားလုံးသည် ဂုဏ်ပြုခံထိုက်သည်ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqrlgpxd1rw8o",
-   "published": "2026-12-08T19:27:00Z",
-   "has_body": true
+   "published": "2026-12-08T19:27:00Z"
   },
   {
    "id": "a-6f4cdc2f505382",
@@ -1307,8 +1339,7 @@
    "title_my": "Vampire Survivors သည် Netflix ၏ တီဗီဂိမ်းစာရင်းတွင် ပါဝင်လာ",
    "summary_my": "ဖုန်းကို ထိန်းချုပ်ကိရိယာအဖြစ် အသုံးပြုကာ တီဗီတွင် ကစားနိုင်သည့် ဂိမ်းစာရင်းသို့ Vampire Survivors ကို Netflix က ထည့်သွင်းနေသည်။",
    "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
-   "published": "2026-12-08T19:23:46Z",
-   "has_body": true
+   "published": "2026-12-08T19:23:46Z"
   },
   {
    "id": "a-6bc4b238dcdaa9",
@@ -1318,8 +1349,7 @@
    "title_my": "သတင်းများကို အချိန်နှင့်တပြေးညီ ခိုးယူခြင်းမှ Grok ကို တားဆီးရန် New York Times က SpaceX ကို တရားစွဲဆို",
    "summary_my": "NYT သည် ၎င်း၏ ဆောင်းပါးများကို လေ့ကျင့်သင်ကြားထားသော Grok မော်ဒယ်များအားလုံးကို ဖျက်ဆီးပစ်ရန် လိုလားနေသည်။",
    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-   "published": "2026-12-08T19:22:29Z",
-   "has_body": true
+   "published": "2026-12-08T19:22:29Z"
   },
   {
    "id": "a-7dbd49c306c393",
