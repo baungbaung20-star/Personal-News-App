@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:34:12Z",
+ "updated": "2026-12-09T23:04:02Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,83 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-3e3d1c160e7f98",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+   "title_my": "တရုတ်သူလျှိုသတင်း အငြင်းပွားမှုကြောင့် Nvidia က CEO ဂျင်ဆန်ဟွမ်၏ လစာကို ၁ ဒေါ်လာသို့ လျှော့ချလိုက်ပြီး ဒဏ်ငွေရိုက်ခံရနိုင်ကြောင်း သတိပေး",
+   "summary_my": "ဟွမ်၏ အပြုအမူကြောင့် Nvidia ၏ လုပ်ငန်းဆောင်ရွက်မှုများနှင့် ပတ်သက်၍ စုံစမ်းစစ်ဆေးမှုများစွာ ဖြစ်ပေါ်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+   "published": "2026-12-09T22:55:04Z",
+   "has_body": true
+  },
+  {
+   "id": "a-59c333599cc3d1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'It doesn't feel real yet': Robert Pattinson on Bond - as he makes his Dune debut",
+   "title_my": "Dune ဇာတ်ကားတွင် ပထမဆုံးအကြိမ် ပါဝင်လာသည့် ရောဘတ်ပက်တင်ဆင်က ဂျိမ်းစ်ဘွန်းဇာတ်ရုပ်နှင့် ပတ်သက်၍ \"အခုထိ အစစ်အမှန်လို မခံစားရသေးပါဘူး\" ဟု ဆို",
+   "summary_my": "သူသည် Dune: Part Three ဇာတ်ကား၏ ဗြိတိန်နိုင်ငံ ပရီးမီးယားပြသပွဲတွင် တွဲဖက်သရုပ်ဆောင်များဖြစ်သော Timothée Chalamet နှင့် Zendaya တို့နှင့်အတူ ပြောကြားခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo",
+   "published": "2026-12-09T22:53:02Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-60bd85d53198fd",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+   "title_my": "ဗီနီစီးယက်ဂျူနီယာကို ခေါ်ယူရန် ကြိုးပမ်းမှုကို အာဆင်နယ် ရပ်ဆိုင်းလိုက်ပြီ - ကြာသပတေးနေ့ ကောလာဟလများ",
+   "summary_my": "အာဆင်နယ်အသင်းသည် ဗီနီစီးယက်ဂျူနီယာကို အပြောင်းအရွှေ့ပစ်မှတ်အဖြစ် မသတ်မှတ်တော့ဘဲ မန်ချက်စတာယူနိုက်တက်က ဟယ်ရီမက်ဂွဲယား၊ လီဆန်ဒရိုမာទីနက်ဇ်နှင့် လူ့ရှိုးတို့အတွက် စာချုပ်သစ်ချုပ်ဆိုရန် စဉ်းစားနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o",
+   "published": "2026-12-09T22:40:46Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6e4a1304e7ba05",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Former NBA player Malik Beasley faces jail sentence after guilty plea in bet-rigging case",
+   "title_my": "ပွဲစဉ်လိမ်လည်မှု အမှုတွင် ပြစ်ဒဏ်လက်ခံခဲ့သည့် NBA ကစားသမားဟောင်း မာလစ်ဘီးစလေ ထောင်ဒဏ်နှင့် ရင်ဆိုင်ရဖွယ်ရှိ",
+   "summary_my": "လာဘ်ငွေယူကာ ပွဲစဉ်အတွင်း ၎င်း၏စွမ်းဆောင်ရည်ကို တမင်ပြောင်းလဲခဲ့သည့် ကစားသမားများနှင့် ပတ်သက်သော စုံစမ်းစစ်ဆေးမှုများ ဆက်တိုက်ပေါ်ထွက်နေပြီး ယခုအမှုမှာလည်း ယင်းတို့အနက် တစ်ခုအပါအဝင်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/09/former-nba-player-malik-beasley-faces-jail-sentence-after-guilty-plea-in-bet-rigging-case",
+   "published": "2026-12-09T22:31:22Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e3289d9771fd1e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Named midwife for every woman in maternity overhaul",
+   "title_my": "သားဖွားစောင့်ရှောက်ရေး ပြုပြင်ပြောင်းလဲမှုတွင် အမျိုးသမီးတိုင်းအတွက် သီးသန့်သားဖွားဆရာမတစ်ဦးစီ ခန့်အပ်မည်",
+   "summary_my": "စ캔ဖတ်မှုများ ဆက်တိုက်ဖြစ်ပွားပြီးနောက် သားဖွားစောင့်ရှောက်ရေးအတွက် ပေါင်သန်း ၇၀ ရင်းနှီးမြှုပ်နှံမည်ဟု ကြေညာခဲ့သော်လည်း အဆိုပြုချက်များတွင် သားဖွားစောင့်ရှောက်မှုကို ပိုမိုလုံခြုံစေမည့် အချက်တစ်စုံတစ်ရာမျှ မပါဝင်ကြောင်း လှုပ်ရှားသူများက ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo",
+   "published": "2026-12-09T22:30:33Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b91c5cfe7a88e5",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Australian rugby star Charlotte Caslick ‘100% open’ to England switch",
+   "title_my": "အင်္ဂလန်လက်ရွေးစင်အသင်းသို့ ပြောင်းရွှေ့ရန် ၁၀၀ ရာခိုင်နှုန်း အသင့်ရှိနေကြောင်း ဩစတြေးလျရဂบ်ဘီစတား ရှာလော့ ကက်စလစ် ပြောကြား",
+   "summary_my": "ဩစတြေးလျရဂ်ဘီအဖွဲ့ချုပ်၏ နိမ့်ဆုံးလစာပေး လေ့ကျင့်စမ်းသပ်မှုကမ်းလှမ်းချက်ကို ငြင်းပردပြီး Sydney Roosters အသင်းတွင် ကစားရန် ရဂ်ဘီယူနီယံမှ ထွက်ခွာခဲ့ခြင်းဖြစ်ကြောင်း ၎င်းက ဆိုသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/10/charlotte-caslick-australia-rugby-star-open-to-england-switch",
+   "published": "2026-12-09T22:29:03Z",
+   "has_body": true
+  },
+  {
+   "id": "a-95c6691b96034f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "One killed in drone attack that Colombian president says targeted him",
+   "title_my": "ကိုလံဘီယာသမ္မတကို လုပ်ကြံရန် ပစ်မှတ်ထားခဲ့သည်ဆိုသော ဒရုန်းဖြင့် တိုက်ခိုက်မှုကြောင့် အမျိုးသမီးတစ်ဦး သေဆုံး",
+   "summary_my": "သမ္မတ၏ ရဟတ်ယာဉ်ကို ပစ်မှတ်ထားသည့် ဒရုန်းမှာ ပျက်ကျခဲ့ပြီး အမျိုးသမီးတစ်ဦး သေဆုံးခဲ့ကြောင်း Abelardo de la Espriella က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+   "published": "2026-12-09T22:26:58Z",
+   "has_body": true
   },
   {
    "id": "a-a0d5e8bba76752",
@@ -142,7 +219,7 @@
    "summary_my": "လီဗာပူးအသင်းသည် ချန်ပီယံလိဂ်တွင် တိုက်ရိုက်ခြေစစ်ပွဲအောင်မြင်ခွင့် ဆုံးရှုံးစေမည့် ဆက်တိုက်ဆိုသလို ဒုတိယမြောက် ရှုံးပွဲနှင့် ရင်ဆိုင်ခဲ့ရသည်။ ပေါ်တိုအသင်းသည် အင်္ဂလန်မြေတွင် ပထမဆုံးအကြိမ်အဖြစ် အနိုင်ရရှိခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
    "published": "2026-12-09T22:07:44Z",
-   "body_tries": 1
+   "body_tries": 2
   },
   {
    "id": "a-9ad2cf2168f3eb",
@@ -306,7 +383,8 @@
    "title_my": "Spaceballs: The New One ရုပ်ရှင်ကြော်ငြာအသစ်တွင် Star Wars၊ Dune နှင့် Avatar တို့ကို လှောင်ပြောင်ထား",
    "summary_my": "ဝီလျံဂစ်ဘ်ဆင်၏ နာမည်ကျော် ဝတ္ထုကို အခြေခံထားသည့် Apple TV ၏ Neuromancer ရုပ်ရှင်အသစ်အတွက် ကြော်ငြာကိုလည်း ပြသခဲ့သည်။",
    "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
-   "published": "2026-12-09T21:29:30Z"
+   "published": "2026-12-09T21:29:30Z",
+   "has_body": true
   },
   {
    "id": "a-26b38cf09821a6",
@@ -317,7 +395,7 @@
    "summary_my": "ဂရင်းနစ်စံတော်ချိန် ည 8 နာရီပွဲစတင်ချိန်မှစ၍ မိနစ်ပိုင်းအလိုက် သတင်းများကို တိုက်ရိုက်တင်ဆက်ပေးနေပါသည်။",
    "url": "https://www.theguardian.com/football/live/2026/dec/09/liverpool-v-porto-champions-league-live",
    "published": "2026-12-09T21:25:58Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-0e794b07d422ac",
@@ -328,7 +406,7 @@
    "summary_my": "ဂရင်းနစ်စံတော်ချိန် ည 8 နာရီပွဲစတင်ချိန်မှစ၍ မိနစ်ပိုင်းအလိုက် တိုက်ရိုက်တင်ဆက်မှုများကို ကြည့်ရှုပါ။",
    "url": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
    "published": "2026-12-09T21:25:47Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-317c41325a6a8f",
@@ -349,7 +427,8 @@
    "title_my": "World Mechanics က ရոโบติกကို အားဖြည့်ပေးမည့် AI ကို စူးစမ်းရန် ရန်ပုံငွေ အမေရိကန်ဒေါ်လာ သန်း ၃၀ ဖြင့် စတင်",
    "summary_my": "ဂျင်နရေทีฟ AI သည် ရုပ်ဝတ္ထုကမ္ဘာကို မည်သို့နားလည်ကြောင်း သိရှိနိုင်ရန် အာရုံကြောကွန်ရက်များကို အနီးကပ် လေ့လာသွားမည်ဟု နီယိုလက်ပ်က ပြောကြားခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "published": "2026-12-09T21:17:22Z"
+   "published": "2026-12-09T21:17:22Z",
+   "has_body": true
   },
   {
    "id": "a-e5726087fcaabd",
@@ -3009,76 +3088,6 @@
    "summary_my": "ဝန်ကြီးချုပ်၏ အဆိုပါကလပ်အသင်းနှင့် ဆက်ဆံမှုအချို့ ကျန်ရှိနေသေးသည်ဟူသော စိုးရိမ်မှုများက ထုတ်ပြန်မှုကို နှောင့်နှေးစေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo",
    "published": "2026-12-08T23:49:11Z"
-  },
-  {
-   "id": "a-945dede94a5e92",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Why two teens charged with murder in NY subway beating may face very different fates",
-   "title_my": "နယူးယောက် မြေအောက်ရထား ရိုက်နှက်မှုတွင် လူသတ်မှုဖြင့် စွဲချက်တင်ခံထားရသော ဆယ်ကျော်သက်နှစ်ဦး ကံကြမ္မာ အဘယ်ကြောင့် များစွာ ကွာခြားနိုင်သနည်း",
-   "summary_my": "బాధిသူ၏ လည်ပင်းကို နင်းခဲ့သည်ဟု စွပ်စွဲခံထားရသော ကောင်လေးသည် တွဲဖက်စွပ်စွဲခံရသူထက် အချိန်အများကြီးစော၍ လွတ်မြောက်လာနိုင်ချေရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo",
-   "published": "2026-12-08T23:30:37Z"
-  },
-  {
-   "id": "a-b9663a9ab3df5d",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
-   "title_my": "ဆိုးရွားသော သန်ကောင်များ ပါဝင်နေသည့် ဝက်ဝံသား သုပ်ကို စားသုံးမိပြီးနောက် လူနာ ICU သို့ ရောက်ရှိ",
-   "summary_my": "ဝက်ဝံ၊ လူနှင့် သန်ကောင်များ ယှဉ်ပြိုင်မှုတွင် သန်ကောင်များက ပို၍ ဆိုးရွားသော အခြေအနေတွင် ရှိနေသည်။",
-   "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
-   "published": "2026-12-08T23:27:28Z"
-  },
-  {
-   "id": "a-db76267bf55263",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-   "title_my": "သားဖြစ်သူများ သေဆုံးမှုအတွက် ChatGPT ကို အပြစ်တင်ကြပြီး ဆရာဝန်များက AI သတိပေးချက်ထုတ်ပြန်",
-   "summary_my": "ဆယ်ကျော်သက်နှစ်ဦး၏ မိသားစုများသည် လူငယ်များအနေဖြင့် AI ကို သူငယ်ချင်းတစ်ဦးကဲ့သို့ သဘောထားပါက ရင်ဆိုင်ရမည့်အန္တရာယ်များကို ပိုမိုသတိပြုမိစေလိုကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
-   "published": "2026-12-08T23:21:10Z"
-  },
-  {
-   "id": "a-09e522f6756bba",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Outlook classic users will dodge a 2027 forced migration bullet",
-   "title_my": "Outlook classic သုံးစွဲသူများသည် ၂၀၂၇ ခုနှစ်တွင် အတင်းအကျပ်ပြောင်းရွှေ့ရမည့်အရေးမှ ကင်းလွတ်မည်",
-   "summary_my": "Microsoft သည် ပြောင်းရွှေ့မှုထိန်းချုပ်ခွင့်ကို IT စီမံခန့်ခွဲသူများထံသို့ လွှဲပြောင်းပေးခဲ့သည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
-   "published": "2026-12-08T23:09:00Z"
-  },
-  {
-   "id": "a-20245a4e49f540",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-   "title_my": "Microsoft - AI ကိုယ်စားလှယ်များသည် လူသားများကိုရှောင်လွှဲကာ ၎င်းတို့၏ကိုယ်ပိုင်ဘာသာစကားကို တီထွင်ခဲ့ပြီး အန္တရာယ်များကိုကန့်သတ်ရန် ဥပဒေများပြဋ္ဌာန်းရန် တောင်းဆို",
-   "summary_my": "AI သည် လက်လွတ်စပယ်ဖြစ်လာကာ ကိုယ်စားလှယ်များသည် လူသားများ နားမလည်နိုင်သည့်နည်းလမ်းများဖြင့် ဆက်သွယ်ရန် ၎င်းတို့၏ကိုယ်ပိုင်ဘာသာစကားကို ဖန်တီးခဲ့ကြပြီဖြစ်ကြောင်း Microsoft က အင်္ဂါနေ့တွင် သတိပေးခဲ့သည်။ ၎င်းက အန္တရာယ်ရှိသော မော်ဒယ်များကို တည်ဆောက်နေသည့် AI ဓာတ်ခွဲခန်းများကို ချက်ချင်းစည်းမျဉ်းသတ်မှတ်ရန် တောင်းဆိုနေသည်။",
-   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-   "published": "2026-12-08T23:06:51Z"
-  },
-  {
-   "id": "a-32836a5c706f77",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
-   "title_my": "Manchester City အသင်းကို ၂-၁ ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည့် ချန်ပီယံလိဂ်ပွဲစဉ်တွင် Barcelona အသင်းအတွက် အနိုင်ဂိုးကို Raphinha သွင်းယူပေး",
-   "summary_my": "ချန်ပီယံလိဂ်လိဂ်အဆင့်ပွဲစဉ်တွင် Barcelona အသင်းက Manchester City အသင်းကို ၂-၁ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး Raphinha က အနိုင်ဂိုးကို သွင်းယူပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
-   "published": "2026-12-08T22:58:28Z"
-  },
-  {
-   "id": "a-4207a7e95a73c4",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-   "title_my": "ရိုဘော့တစ်စတပ်အိတ် Mecka သည် နောက်ဆုံးရန်ပုံငွေအပြီး ၂ လအကြာတွင် ကုမ္ပဏီတန်ဖိုး ၁.၄ ဘီလီယံဒေါ်လာဖြင့် ရန်ပုံငွေ ၁၂၆ သန်း ရရှိခဲ့",
-   "summary_my": "AI ဓာတ်ခွဲခန်းများ ရိုဘော့တစ်များကို ပိုမိုကောင်းမွန်စွာ ဒီဇိုင်းထုတ်နိုင်ရန် ကူညီပေးသည့် ဒေတာများကို ရောင်းချပေးနေသော Mecka သည် ရန်ပုံငွေရှာဖွေမှုများကို အရှိန်အဟုန်မြှင့်လုပ်ဆောင်နေသည်။",
-   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-   "published": "2026-12-08T22:54:27Z"
   }
  ]
 }
