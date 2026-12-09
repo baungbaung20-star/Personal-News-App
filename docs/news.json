@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T05:02:05Z",
+ "updated": "2026-12-09T05:22:54Z",
  "articles": [
+  {
+   "id": "a-c7dc01ac33c54e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Nancy Pelosi bids farewell to the House",
+   "title_my": "နန်စီပီလိုစီ အောက်လွှတ်တော်မှ နုတ်ထွက်နှုတ်ဆက်",
+   "summary_my": "နန်စီပီလိုစီသည် ကွန်ဂရက်လွှတ်တော်တွင် နှစ်ပေါင်း ၄၀ နီးပါး တာဝန်ထမ်းဆောင်ခဲ့ပြီးနောက် နှုတ်ဆက်မိန့်ခွန်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss",
+   "published": "2026-12-09T05:07:49Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-4e5330bcc3483c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "EU set to unveil ‘kill switch’ in case of trade war with China",
+   "title_my": "တရုတ်နှင့် ကုန်သွယ်ရေးစစ်ပွဲဖြစ်လာပါက အသုံးပြုရန် 'ရပ်တန့်ရေးခလုတ်' တစ်ရပ်ကို EU ထုတ်ဖော်မည်",
+   "summary_my": "ဘရပ်ဆែលမြို့သည် တရုတ်နိုင်ငံအပေါ် မှီခိုအားထားမှုကို လျှော့ချရန်အတွက် ပိုမိုမြန်ဆန်သော တင်သွင်းမှုပိတ်ပင်ချက်များနှင့် ထောက်ပံ့ရေးကွင်းဆက် စည်းမျဉ်းများကို ပြင်ဆင်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+   "published": "2026-12-09T04:45:03Z",
+   "has_body": true
+  },
   {
    "id": "a-bfa24276458794",
    "source": "BBC News",
@@ -1307,8 +1329,7 @@
    "title_my": "နိုဝက် အသတ်ခံရမှု ကျူးလွန်သူ၏ မိခင်ကို ထောင်ဒဏ်မှ စောစီးစွာ လွတ်မြောက်လာပြီးနောက် လူဝင်မှုကြီးကြပ်ရေး ဥပဒေဖြင့် ဖမ်းဆီးထိန်းသိမ်း",
    "summary_my": "အိန္ဒိယနိုင်ငံသား ကီရန် ကော် သည် အစိုးရက ပြည်နှင်ဒဏ်ပေးရန် ဆောင်ရွက်နေစဉ် လူဝင်မှုကြီးကြပ်ရေးဆိုင်ရာ ကြားနာမှုကို ရင်ဆိုင်ရမည် ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o",
-   "published": "2026-12-08T10:01:52Z",
-   "has_body": true
+   "published": "2026-12-08T10:01:52Z"
   },
   {
    "id": "a-9cffe4db4dc2d2",
@@ -1318,8 +1339,7 @@
    "title_my": "ရေစာချုပ် သက်တမ်းကုန်ဆုံးတော့မည်ဖြစ်ရာ ဘင်္ဂလားဒေ့ရှ်နှင့် အိန္ဒိယတို့ ဂင်္ဂါမြစ် အကျပ်အတည်းနှင့် ရင်ဆိုင်နေရ",
    "summary_my": "တင်းမာမှုများ မြင့်တက်နေချိန်တွင် အိမ်နီးချင်း နှစ်နိုင်ငံသည် အနာဂတ်နှင့်ပတ်သက်၍ ဆွေးနွေးနိုင်ခြင်းမရှိသေးသော်လည်း ဤနှစ် ၃၀ သက်တမ်းရှိ စာချုပ်သည် ယခုအပတ်တွင် သက်တမ်းကုန်ဆုံးတော့မည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
-   "published": "2026-12-08T09:43:52Z",
-   "has_body": true
+   "published": "2026-12-08T09:43:52Z"
   },
   {
    "id": "a-e6c4b7f18f0e5f",
