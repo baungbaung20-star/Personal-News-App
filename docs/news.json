@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-09T10:07:29Z",
+ "updated": "2026-12-09T10:34:19Z",
  "articles": [
+  {
+   "id": "a-8c1e18f79ebcc7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Boos for Australia captain Cummins as Clayton makes century on debut",
+   "title_my": "ပထမဆုံးအကြိမ် ပွဲဦးထွက်တွင် ရာစုနှစ်ဝက် သွင်းယူခဲ့သော Clayton ကြောင့် ဩစတြေးလျအသင်းခေါင်းဆောင် Cummins အား ပရိသတ်အချို့ ကန့်ကွက်ရှုတ်ချ",
+   "summary_my": "သဲစက္ကူအလွှာအရှုပ်တော်ပုံ ပြန်လည်ပေါ်ပေါက်လာပြီးနောက် ပထမဆုံးအကြိမ် ပါဝင်လာသည့် နယူးဇီလန်နှင့် ပထမဆုံး တੈစ်ပွဲစဉ်တွင် အသင်းခေါင်းဆောင် Pat Cummins သည် ဩစတြေးလျပရိသတ်အချို့၏ ကန့်ကွက်ရှုတ်ချမှုကို ခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko",
+   "published": "2026-12-09T10:20:57Z",
+   "has_body": true
+  },
+  {
+   "id": "a-aabf539e8e589e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why Pakistan is battling a wheat crisis despite being a major producer",
+   "title_my": "အဓိကထုတ်လုပ်သူဖြစ်သော်လည်း ပါကစ္စတန်နိုင်ငံအနေဖြင့် ഗോధుമ (ဂေါဓုံ) အကျပ်အတည်းနှင့် ရင်ဆိုင်နေရသည့် အကြောင်းရင်း",
+   "summary_my": "စပါးသိမ်းဆည်းမှု ပိုမိုများပြားခဲ့သော်လည်း ပါကစ္စတန်နိုင်ငံသည် မုန့်ညက်ဈေးနှုန်း မြင့်တက်လာခြင်း၊ သီးနှံအရံပစ္စည်းများ လျော့နည်းလာခြင်းနှင့် တင်သွင်းမှုအပေါ် မှီခိုအားထားရမှု မြင့်မားလာခြင်းတို့နှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/why-pakistan-is-battling-a-wheat-crisis-despite-being-a-major-producer?traffic_source=rss",
+   "published": "2026-12-09T10:03:46Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6d0c4d8eefc88b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Boy, 14, denied mental health support before murder",
+   "title_my": "လူသတ်မှုမကျူးလွန်မီက အသက် ၁၄ နှစ်အရွယ် ယောကျ်ားလေးတစ်ဦး စိတ်ကျန်းမာရေး အထောက်အပံ့ ရရှိရန် ငြင်းပယ်ခံခဲ့ရ",
+   "summary_my": "အကြမ်းဖက်သည့် ကလေးငယ်များကို ကိုင်တွယ်ရာတွင် သက်ဆိုင်ရာ အဖွဲ့အစည်းများသည် မျှော်လင့်ထားသည့်အတိုင်း အမြဲတမ်း နီးကပ်စွာ ပူးပေါင်းဆောင်ရွက်ခြင်း မရှိကြောင်း သုံးသပ်ချက်တစ်ခုတွင် တွေ့ရှိခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmx201pdjvevo",
+   "published": "2026-12-09T10:00:04Z",
+   "has_body": true
+  },
   {
    "id": "a-cfcc89e9d030d4",
    "source": "TechCrunch",
@@ -32,7 +65,7 @@
    "summary_my": "သင်္ချာသဘောတရားဆန်ပြီး စက်များသာ နားလည်သည့် ထိုဘာသာစကားသည် လူသားတို့၏ နားလည်နိုင်စွမ်းထက် ကျော်လွန်နေသဖြင့် ကြီးကြပ်ကွပ်ကဲရန် အလွန်ခက်ခဲစေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
    "published": "2026-12-09T09:33:43Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-172a79f22bcd58",
@@ -1296,8 +1329,7 @@
    "title_my": "Teesside တွင် ဘတ်စ်ကားပေါ်သို့ အုတ်ခဲပစ်ချခံရမှုကြောင့် အမျိုးသမီးတစ်ဦး သေဆုံး",
    "summary_my": "စနေနေ့ညက ယာဉ်သွားစဉ် အသက် ၆၉ နှစ်အရွယ် အမျိုးသမီး ထגעမိခဲ့ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o",
-   "published": "2026-12-08T20:03:18Z",
-   "has_body": true
+   "published": "2026-12-08T20:03:18Z"
   },
   {
    "id": "a-6e5daaebf4abc5",
@@ -1307,8 +1339,7 @@
    "title_my": "တက္ကဆပ်ဖောက်သည်များအတွက် ပို့ဆောင်ရေးရိုဘော့များကို Amazon ကုမ္ပဏီ ထပ်မံထုတ်သုံး",
    "summary_my": "Amazon ၏ ပို့ဆောင်ရေးရိုဘော့အသစ်များသည် ရိုဘော့များနှင့် ဒရုန်းလုပ်ငန်းများဆီသို့ ပိုမိုကျယ်ပြန့်စွာ တိုးချဲ့လာခြင်း၏ တစ်စိတ်တစ်ပိုင်းဖြစ်သည်။",
    "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-   "published": "2026-12-08T19:53:50Z",
-   "has_body": true
+   "published": "2026-12-08T19:53:50Z"
   },
   {
    "id": "a-ad48e32989a7c2",
@@ -1318,8 +1349,7 @@
    "title_my": "ကျွန်မ အသက် ၁၄ နှစ်သာ ရှိသေးသည်။ ကျွန်မကို မုဒိမ်းကျင့်သည်ဟု စွပ်စွဲခံရသူက လိင်ဆက်ဆံရန် သဘောတူခဲ့ကြောင်း မည်သို့ အောင်မြင်စွာ ထုချေနိုင်ခဲ့သနည်း",
    "summary_my": "အသက် ၃၀ ကျော်အရွယ် အမျိုးသားတစ်ဦးအား လိင်ပိုင်းဆိုင်ရာ လုပ်ဆောင်မှုများကို သဘောတူခဲ့သည်ဟု ထုချေခွင့်ပြုခဲ့ခြင်းကြောင့် ဥပဒေက သူမကို ကျရှုံးစေခဲ့သည်ဟု Sadie က ပြောကြားခဲ့သည်။ အစိုးရကလည်း ယခုအခါ ဥပဒေပြောင်းလဲတော့မည်ဟု ဆိုသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo",
-   "published": "2026-12-08T19:53:16Z",
-   "has_body": true
+   "published": "2026-12-08T19:53:16Z"
   },
   {
    "id": "a-e85902899c6c7d",
