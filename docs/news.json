@@ -1,6 +1,79 @@
 {
- "updated": "2026-12-09T15:02:11Z",
+ "updated": "2026-12-09T15:33:40Z",
  "articles": [
+  {
+   "id": "a-d93de1f78eaf76",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Andrew Tate charged with sexual offences against teenager",
+   "title_my": "အင်ဒရူး တိတ် အပေါ် ဆယ်ကျော်သက်တစ်ဦးအပေါ် လိင်ပိုင်းဆိုင်ရာ ပြစ်မှုကျူးလွန်မှုဖြင့် စွဲချက်တင်",
+   "summary_my": "အင်ဒရူး တိတ် သည် ၂၀၁၂ ခုနှစ်က အသက် ၁၅ နှစ်အရွယ် မိန်းကလေးငယ်တစ်ဦးနှင့် လိင်ပိုင်းဆိုင်ရာ လုပ်ရပ်များ ပြုလုပ်ခဲ့မှုဖြင့် ပြစ်မှုလေးခုဖြင့် စွဲချက်တင်ခံထားရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo",
+   "published": "2026-12-09T15:26:57Z",
+   "has_body": true
+  },
+  {
+   "id": "a-dce2acad49b244",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "title_my": "AI agents များအတွက် ဖုန်းနံပါတ်များ ပေးဆောင်ရန် AgentPhone က ရန်ပုံငွေ အမေရိကန်ဒေါ်လာ ၄.၅ သန်း ရရှိ",
+   "summary_my": "YC ၏ ထောက်ပံ့မှုရထားသော အဆိုပါ စတင်တည်ထောင်ခစဲုကုမ္ပဏီသည် AI agents များအား ၎င်းတို့၏ကိုယ်ပိုင်ဖုန်းနံပါတ်များ ရယူကာ မက်ဆေ့ချ်ပို့သည့် ပလပ်ဖောင်းအမျိုးမျိုးမှတစ်ဆင့် ဆက်သွယ်နိုင်စေသည်။",
+   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "published": "2026-12-09T15:25:26Z",
+   "has_body": true
+  },
+  {
+   "id": "a-a8d5ae766890bc",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Activist disrupts defence contractors forum over ‘US war machine’",
+   "title_my": "‘အမေရိကန် စစ်လက်နက်စက်ရုံ’ ကိစ္စကြောင့် ကာကွယ်ရေး ကန်ထရိုက်တာများ ဖိုရမ်ကို တက်ကြွလှုပ်ရှားသူ တစ်ဦး နှောင့်ယှက်",
+   "summary_my": "စစ်ပွဲဆန့်ကျင်ရေး အဖွဲ့အစည်းတစ်ခုဖြစ်သော CODEPINK မှ ဆန္ဒပြသူတစ်ဦးသည် အမေရိကန် အရာရှိများနှင့် လက်နက်လုပ်ငန်း ကျွမ်းကျင်သူများပါဝင်သော ဆွေးနွေးပွဲအဖွဲ့ကို မေးခွန်းထုတ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/activist-disrupts-defence-contractors-forum-over-us-war?traffic_source=rss",
+   "published": "2026-12-09T15:22:45Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-51998ce4b227c6",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Chiding EPA, scientists say it’s clear climate change impacts health",
+   "title_my": "EPA ကို သတိပေးလျက် ရာသီဥတုပြောင်းလဲမှုသည် ကျန်းမာရေးကို ထိခိုက်စေကြောင်း သိပ္ပံပညာရှင်များ ပြောကြား",
+   "summary_my": "ဓာတ်ငွေ့ထုတ်လွှတ်မှုများသည် \"လူသားတို့၏ကျန်းမာရေးအတွက် ငြင်းမရနိုင်သော အန္တရာယ်\" တစ်ခုဖြစ်ကြောင်း သုံးသပ်ချက်တွင် ဖော်ပြထားသည်။",
+   "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+   "published": "2026-12-09T15:13:00Z"
+  },
+  {
+   "id": "a-91de4ef7cdd87f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Dani Alves’s rape conviction reversal confirmed by Spanish Supreme Court",
+   "title_my": "ဒန်နီ အယ်ဗက်စ်၏ အဓမ္မပြုကျင့်မှု အပြစ်ပေးခံရခြင်းကို ပြန်လည်ပြင်ဆင်မှုကို စပိန်တရားရုံးချုပ်က အတည်ပြု",
+   "summary_my": "ဘရာဇီးဘောလုံးသမားအား \"ပြစ်မှုထင်ရှားစီရင်ရန် လုံလောက်သော အထောက်အထား\" ရှိသည်ဟူသော အကြောင်းပြချက်ဖြင့် စပိန်နိုင်ငံ၏ အမြင့်ဆုံးတရားရုံးက ယခင်ဆုံးဖြတ်ချက်ကို ပြောင်းလဲခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
+   "published": "2026-12-09T15:08:01Z"
+  },
+  {
+   "id": "a-1d90d352dc5951",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Massive fire torches 21 warehouses in Indonesia",
+   "title_my": "အင်ဒိုနီးရှားတွင် အကြီးစား မီးလောင်မှုကြောင့် ဂိုဒေါင် ၂၁ လုံး မီးလောင်ပြာကျ",
+   "summary_my": "ဂိုဒေါင်နံရံများ ပြိုကျလာနိုင်သည့် အခြေအနေများကြောင့် အင်ဒိုနီးရှား မီးသတ်သမားများသည် ကြီးမားသော မီးလောင်မှုကို ရင်ဆိုင်ရန် စက်ရုပ်တစ်ရုပ်ကို အသုံးပြုခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/massive-fire-torches-21-warehouses-in-indonesia?traffic_source=rss",
+   "published": "2026-12-09T15:05:15Z"
+  },
+  {
+   "id": "a-3a1a5401338e95",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "US Federal Reserve expected to raise rates as Trump demands a cut - here's what it means",
+   "title_my": "ထရမ့်က အတိုးနှုန်း လျှော့ချရန် တောင်းဆိုနေချိန်တွင် အမေရိကန် ဖက်ဒရယ် ရာဇဝတ်ဘဏ်က အတိုးနှုန်း မြှင့်တင်ရန် မျှော်လင့်ရ - ဤအရာက ဘာကိုဆိုလိုသနည်း",
+   "summary_my": "ဖက်ဒရယ် ရာဇဝတ်ဘဏ်၏ အတိုးနှုန်း ဆုံးဖြတ်ချက်များသည် အိမ်ချေးငွေမှသည် ကားချေးငွေအထိ အရာအားလုံးအပေါ် သက်ရောက်မှုရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
+   "published": "2026-12-09T15:05:02Z"
+  },
   {
    "id": "a-345362b95bb625",
    "source": "The Verge",
@@ -30,6 +103,16 @@
    "summary_my": "Polymarket တွင် စစ်ရေးလှုပ်ရှားမှုများအပေါ် လောင်းကစားခြင်းဖြင့် အထူးတပ်ဖွဲ့ဝင် စစ်သားတစ်ဦးသည် အတွင်းသိသတင်းဖြင့် ရောင်းဝယ်ဖောက်ကားမှု ဥပဒေများကို ချိုးဖောက်ခဲ့ခြင်း ရှိမရှိကို ဂျူရီလူကြီးများက ဆုံးဖြတ်မည်ဖြစ်သည်။",
    "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
    "published": "2026-12-09T14:58:49Z"
+  },
+  {
+   "id": "a-a9b21c0eb0637e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Megaspeed denies ties to Chinese businessman accused in Nvidia scandal",
+   "title_my": "Nvidia အရှုပ်တော်ပုံတွင် စွပ်စွဲခံထားရသော တရုတ်လုပ်ငန်းရှင်နှင့် ဆက်နွှယ်မှုရှိသည်ဆိုခြင်းကို Megaspeed ငြင်းဆို",
+   "summary_my": "စင်ကာပူအခြေစိုက် Megaspeed သည် ရှောက် (Shao) နှင့် ၎င်း၏ လုပ်ငန်းဆောင်ရွက်မှုများကို ချိတ်ဆက်ထားသည်ဟူသော စွပ်စွဲချက်များကို ငြင်းဆိုထားပြီး ၎င်းအပေါ် တရားဥပဒေအရ အရေးယူပိုင်ခွင့်ကို ဆက်လက်ထိန်းသိမ်းထားသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+   "published": "2026-12-09T14:54:41Z"
   },
   {
    "id": "a-05125ffca7f30d",
@@ -82,6 +165,46 @@
    "published": "2026-12-09T14:19:12Z"
   },
   {
+   "id": "a-db1d009f4a6f3c",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Vevo is shutting down",
+   "title_my": "Vevo ရပ်ဆိုင်းတော့မည်",
+   "summary_my": "YouTube တွင် ကျော်ကြားခဲ့သော ဂီတဗီဒီယိုဖြန့်ချိရေးပလက်ဖောင်း Vevo သည် ၁၇ နှစ်အကြာတွင် လုပ်ငန်းများရပ်ဆိုင်းတော့မည်ဖြစ်ကြောင်း Billboard က ဖော်ပြခဲ့သည်။ ၎င်းတို့၏ ရောင်းချမှုနှင့် ဗီဒီယိုလုပ်ငန်းများကို ၂၀၂၇ ခုနှစ် မတ်လ ၃၀ ရက်နေ့တွင် အဆုံးသတ်မည်ဖြစ်သော်လည်း ဗီဒီယိုများကို YouTube တွင် ဆက်လက်ထားရှိမည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027",
+   "published": "2026-12-09T14:15:53Z"
+  },
+  {
+   "id": "a-1eae198bb87cc9",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Please keep the secrets of Avengers: Doomsday', directors tell fans",
+   "title_my": "'Avengers: Doomsday ၏ လျှို့ဝှက်ချက်များကို ထိန်းသိမ်းပေးကြပါရန်' ဒါရိုက်တာများက ပရိသတ်များကို မေတ္တာရပ်ခံ",
+   "summary_my": "Marvel Cinematic Universe ၏ နောက်ဆုံးထွက်ရုပ်ရှင်နှင့်ပတ်သက်၍ လျှို့ဝှက်ချက်များကို မပေါက်ကြားစေရန် Russo ညီအစ်ကိုများက ပရိသတ်များကို တောင်းဆိုထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3x291kjrwqpo",
+   "published": "2026-12-09T14:13:06Z"
+  },
+  {
+   "id": "a-1e08f3260d2dc1",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Spotify added a new catalog of unlimited audiobooks",
+   "title_my": "Spotify တွင် အကန့်အသတ်မရှိ နားဆင်နိုင်သည့် အသံစာအုပ်အသစ်များကို ထည့်သွင်းပေးလိုက်ပြီ",
+   "summary_my": "USA Today ၏ ဖော်ပြချက်အရ လစဉ် နားဆင်ချိန် တိုးမြှင့်ရန် Audiobooks Plus ကို ငွေပေးသွင်းထားသည့် Spotify အသုံးပြုသူများသည် ခေါင်းစဉ်ပေါင်း ၁၀,၀၀၀ ကျော်ပါဝင်သည့် Unlimited Listening Catalog ကို လစဉ်ခွဲတမ်းထဲတွင် မပါဝင်ဘဲ အသုံးပြုနိုင်ပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers",
+   "published": "2026-12-09T14:09:16Z"
+  },
+  {
+   "id": "a-4d9cc511036b3d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+   "title_my": "အစွန်းရောက် ဂျူးဘာသာဝင်ပါတီနှင့် သဘောတူညီချက်ရရှိပြီးနောက် အစ္စရေးမှ Eisenkot က မဲခွဲဆုံးဖြတ်မှုအတွက် ညွန့်ပေါင်းအဖွဲ့ကို ချဲ့ထွင်",
+   "summary_my": "အတိုက်အခံခေါင်းဆောင်သည် ဝန်ကြီးချုပ် Benjamin Netanyahu နေရာတွင် အစားထိုးရန် ကြာသပတေးနေ့တွင် ပြုလုပ်ရန် စီစဉ်ထားသော ယုံကြည်မှုမဲခွဲဆုံးဖြတ်မှုတွင် ရိုးရိုးအများစုဆန္ဒမဲ လိုအပ်နေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+   "published": "2026-12-09T14:04:52Z"
+  },
+  {
    "id": "a-6bcf2ae2b30782",
    "source": "The Verge",
    "category": "tech",
@@ -121,6 +244,56 @@
    "summary_my": "Rivian သည် Tesla ၏ Full Self-Driving ဆော့ဖ်ဝဲအတွက် ဆွဲဆောင်မှုရှိသော አማራጭတစ်ခုကို စတင်မိတ်ဆက်မည်ဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
    "published": "2026-12-09T14:00:00Z"
+  },
+  {
+   "id": "a-f3fb17a67fd105",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Great, now OLED owners have to worry about edge rot, too",
+   "title_my": "ကောင်းလိုက်တာ၊ အခုဆိုရင် OLED ပိုင်ရှင်တွေအနေနဲ့ အစွန်းပိုင်းပျက်စီးမှုကိုလည်း စိုးရိမ်ရတော့မယ်",
+   "summary_my": "အကောင်းဆုံး ရုပ်ထွက်အရည်အသွေးကို ရရှိလိုသူများအတွက် OLED TV များကို ကျွမ်းကျင်သူများက ကြာရှည်စွာ အကြံပြုခဲ့ကြသည်။ သို့သော် ၎င်းတို့သည် ဖန်သားပြင်ပေါ်ရှိ ရုပ်ပုံသေများ ကပ်ငြိနေတတ်သည့် ပြဿနာကိုလည်း ခံနိုင်ရည်အား နည်းပါးသည်။",
+   "url": "https://www.theverge.com/tech/1052468/oled-edge-rot-rtings-longevity-test",
+   "published": "2026-12-09T14:00:00Z"
+  },
+  {
+   "id": "a-fc919dff8b7af5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Thousands of families to receive £10 a week in Welsh government trial",
+   "title_my": "ဝေလအစိုးရ၏ စမ်းသပ်မှုအဖြစ် မိသားစုပေါင်း ထောင်နှင့်ချီ၍ တစ်ပတ်လျှင် ပေါင် ၁၀ ရရှိမည်",
+   "summary_my": "ဝေလအစိုးရသည် အသက်ခြောက်နှစ်အောက် ကလေး ၁၅,၀၀၀ ၏ မိဘများကို အဆိုပါငွေ ပံ့ပိုးပေးလိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6n90pp09jx0o",
+   "published": "2026-12-09T13:53:07Z"
+  },
+  {
+   "id": "a-a9eea9ce882578",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Tyson Fury vs Anthony Joshua – Start time, prize money, predictions",
+   "title_my": "Tyson Fury နှင့် Anthony Joshua တို့၏ ပွဲ - စတင်မည့်အချိန်၊ ဆုကြေးငွေနှင့် ခန့်မှန်းချက်များ",
+   "summary_my": "ဝေလနိုင်ငံ၊ Cardiff မြို့တွင် ကျင်းပမည့် ကမ္ဘာ့ချန်ပီယံဟောင်းများဖြစ်ကြသော Fury နှင့် Joshuaတို့၏ အလေးစားရဆုံး လက်ဝှေ့ပွဲစဉ်အကြောင်း သိသင့်သည်များ ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/tyson-fury-anthony-joshua-fight-start-time-predictions-netflix-boxing?traffic_source=rss",
+   "published": "2026-12-09T13:51:48Z"
+  },
+  {
+   "id": "a-44cd991b1e03d9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel’s Knesset repeals Netanyahu-backed law on judicial appointments",
+   "title_my": "အစ္စရေးလွှတ်တော်က Netanyahu ကိုယ်တိုင် ကျောထောက်နောက်ခံပေးထားသည့် တရားသူကြီးခန့်အပ်မှုဆိုင်ရာ ဥပဒေကို ဖျက်သိမ်း",
+   "summary_my": "အစ္စရေးလွှတ်တော်သည် ဝန်ကြီးချုပ် Benjamin Netanyahu မိတ်ဆက်ခဲ့သော အဓိက အစီအမံတစ်ရပ်ကို ပြန်လည်ရုပ်သိမ်းသည့် ဥပဒေကြမ်းကို အတည်ပြုလိုက်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss",
+   "published": "2026-12-09T13:51:15Z"
+  },
+  {
+   "id": "a-eb9f3f97fd41ab",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Defending the Amazon: Indigenous guardians fighting for world’s ‘lungs’",
+   "title_my": "အမေဇုံကို ကာကွယ်ခြင်း - ကမ္ဘာ့အဆုတ်အတွက် တိုက်ပွဲဝင်နေကြသည့် တိုင်းရင်းသားစောင့်ရှောက်သူများ",
+   "summary_my": "အိုလင်ပီယို ဂူဝါဂျာရာသည် ဘရာဇီးနိုင်ငံရှိ အမေဇုံဒေသတွင် တရားမဝင် သစ်ခုတ်သမားများကို တိုင်းရင်းသား တိုက်ခိုက်ရေးသမားများ ဦးဆောင်၍ ခုခံနေသည်။ အယ်လ်ဂျာဇီးယားက ၎င်းတို့၏ လှုပ်ရှားမှုကို လိုက်လံ မှတ်တမ်းတင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/9/defending-the-amazon-indigenous-guardians-fighting-for-worlds-lungs?traffic_source=rss",
+   "published": "2026-12-09T13:40:11Z"
   },
   {
    "id": "a-c1d6c5a1737720",
@@ -1112,8 +1285,7 @@
    "title_my": "ဟူသီတို့၏ ဒုံးကျည် ရီယာ့ဒ်မိုးမျှော်တိုက်ကို ထိမှန်သဖြင့် အနည်းဆုံး ၁၃ ဦး ဒဏ်ရာရရှိကြောင်း ဆော်ဒီအရာရှိများ ပြောကြား",
    "summary_my": "ယီမင်နိုင်ငံရှိ အီရန်ကျောထောက်နောက်ခံပြု ဟူသီသူပုန်များသည် အင်္ဂါနေ့ညက တိုက်ခိုက်မှုမပြုလုပ်မီ Kingdom Tower ကို တိုက်ခိုက်ရန် ပြင်ဆင်နေကြောင်း သတိပေးခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-   "published": "2026-12-09T02:56:05Z",
-   "has_body": true
+   "published": "2026-12-09T02:56:05Z"
   },
   {
    "id": "a-71c8ce99fc6bd5",
@@ -1123,8 +1295,7 @@
    "title_my": "‘ကျွန်ုပ်၏ ဦးနှောက်ကို လွှမ်းမိုးသွားသည်’ - အိမ်နီးနားချင်း ဆူညံသံများ၏ ဖုံးကွယ်ထားသော သက်ရောက်မှု",
    "summary_my": "လွန်ခဲ့သော ငါးနှစ်အတွင်း ဆူညံသံဆိုင်ရာ ပြစ်မှုများဖြင့် လူ ၃၄၀ ကျော် တရားစွဲဆိုခံခဲ့ရကြောင်း စုံစမ်းစစ်ဆေးမှုတစ်ခုက ဖော်ပြခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm5y5y1y70wko",
-   "published": "2026-12-09T02:08:18Z",
-   "has_body": true
+   "published": "2026-12-09T02:08:18Z"
   },
   {
    "id": "a-9abd3a4aef3d13",
@@ -1134,8 +1305,7 @@
    "title_my": "အမေရိကန် တရားရုံးချုပ်က အရီဇိုးနားပြည်နယ်၏ နိုင်ငံသားဖြစ်မှု သက်သေပြရန် မဲဆန္ဒရှင် တောင်းဆိုချက်များကို စဉ်းစားသုံးသပ်နေ",
    "summary_my": "ဒီမိုကရက်တစ်နှင့် ရီပப்ลิကန်များအကြား အဆိုပါ တောင်းဆိုချက်များနှင့် ပတ်သက်၍ အငြင်းပွားလျက်ရှိပြီး အချို့အဖွဲ့အسازများက အရည်အချင်းပြည့်မီသော မဲဆန္ဒရှင်များ မဲပေးပိုင်ခွင့် ဆုံးရှုံးနိုင်ချေရှိသည်ဟု သတိပေးထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
-   "published": "2026-12-09T02:08:01Z",
-   "has_body": true
+   "published": "2026-12-09T02:08:01Z"
   },
   {
    "id": "a-809c20e3f6eade",
@@ -1145,8 +1315,7 @@
    "title_my": "Perseverance အပ်ဒိတ်: ခွာသံကြားသည့်အခါ မြင်းကျားများကို တွေးပါ",
    "summary_my": "ယခုနှစ် မတ်လတွင် Perseverance ရိုဗာသည် \"Arathusa\" ကျောက် outcrops ပေါ်ရှိ သေးငယ်သော အမှုန်များတွင် အစင်းကြောင်းများကို တွေ့ရှိခဲ့သည်။ ၎င်းသည် \"Lac de Charmes\" ဒေသကို လေ့လာ exploration လုပ်နေစဉ်အတွင်း Remote Micro-Imager ကို အသုံးပြု၍ Arathusa ကို စူးစမ်းလေ့လာနေခြင်း ဖြစ်သည်။",
    "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-   "published": "2026-12-09T02:03:37Z",
-   "has_body": true
+   "published": "2026-12-09T02:03:37Z"
   },
   {
    "id": "a-3f923aced736d2",
@@ -1156,8 +1325,7 @@
    "title_my": "စီးပွားရေးဆိုင်ရာ ‘စစ်ဆေးတွက်ချက်မှု’ တစ်ခုလော။ အမေရိကန် ဘဏ္ဍာရေးဌာနမှ Bessent က အီရန်အပေါ် ပိတ်ဆို့မှုအသစ်များ ကြေညာ",
    "summary_my": "ဘဏ္ဍာရေးဝန်ကြီးဌာနသည် Economic Outcast စစ်ဆင်ရေး၏ တစ်စိတ်တစ်ပိုင်းအနေဖြင့် သင်္ဘောကုမ္ပဏီများ၊ လူပုဂ္ဂိုလ်များနှင့် ရေနံတင်သင်္ဘောနှစ်စင်းတို့ကို ပစ်မှတ်ထားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
-   "published": "2026-12-09T02:02:52Z",
-   "has_body": true
+   "published": "2026-12-09T02:02:52Z"
   },
   {
    "id": "a-369c5de7936d27",
@@ -1167,8 +1335,7 @@
    "title_my": "ရီယတ်မြို့ရှိ Kingdom Tower အပေါ် ဟူသီတို့၏ တိုက်ခိုက်မှုကြောင့် လူ ၁၃ ဦး ဒဏ်ရာရပြီး နေရာပျက်စီး",
    "summary_my": "ဟူသီတို့က Kingdom Tower သည် တရားဝင် ပစ်မှတ်ဖြစ်သည်ဟုဆိုကာ ရီယတ်မြို့ကို မတိုက်ခိုက်မီ လူများကို ဘေးလွတ်ရာသို့ ရှောင်တိမ်းရန် သတိပေးခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-   "published": "2026-12-09T02:02:32Z",
-   "has_body": true
+   "published": "2026-12-09T02:02:32Z"
   },
   {
    "id": "a-401c50e55509e1",
@@ -1200,8 +1367,7 @@
    "title_my": "ဗilla အသင်းနှင့် သရေကျပြီးနောက် ၎င်းတို့၏ 'အဆိုးဆုံး ပွဲစဉ်များထဲမှ တစ်ခု' ဟု လူးဝစ် အင်းရစ်ကွက် ပြောကြား",
    "summary_my": "ချန်ပီယံလိဂ်လိဂ်အဆင့်ပွဲစဉ်တွင် လက်ရှိချန်ပီယံ ပါရီစိန့်ဂျာမန်အသင်းသည် အက်စတွန်ဗီလာအသင်းနှင့် ၁-၁ ဂိုးဖြင့် သရေကျခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss",
-   "published": "2026-12-09T01:36:16Z",
-   "has_body": true
+   "published": "2026-12-09T01:36:16Z"
   },
   {
    "id": "a-ead00757a309b7",
@@ -1211,8 +1377,7 @@
    "title_my": "ချန်ပီယံလိဂ်အမှတ်ရရန် လက်ပ်ဇิกအသင်း၏ တိုက်စစ်ကို မန်ချက်စတာ ယူနိုက်တက် ကျော်ဖြတ်နိုင်ခဲ့",
    "summary_my": "အိုးလ်ထရပ်ဖို့ဒ်ကွင်းတွင် ယှဉ်ပြိုင်ကစားသည့် UEFA ချန်ပီယံလိဂ် လีกအဆင့်ပွဲစဉ်၌ မန်ချက်စတာ ယူနိုက်တက်နှင့် RB လက်ပ်ဇิกအသင်းတို့ ၁-၁ ဂိုးဖြင့် သရေကျခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss",
-   "published": "2026-12-09T01:35:44Z",
-   "has_body": true
+   "published": "2026-12-09T01:35:44Z"
   },
   {
    "id": "a-e52107b51d3f3a",
@@ -1222,8 +1387,7 @@
    "title_my": "ဟက်ကာရန်ကြောက်ရွံ့မှုများကြောင့် Anthropic သည် Claude AI မော်ဒယ်အသစ်များကို ကန့်သတ်လိုက်",
    "summary_my": "အင်္ဂါနေ့တွင် Microsoft ဥက္ကဋ္ဌ Brad Smith က ကမ္ဘာကြီးသည် အချိန်ဆွဲနေရဆဲဖြစ်ကြောင်း ပြောကြားခဲ့ပြီး AI ၏ အန္တရာယ်များကို ဖြေရှင်းရန် ကမ္ဘာလုံးဆိုင်ရာ အရေးယူဆောင်ရွက်မှုများ ပြုလုပ်ရန် တောင်းဆိုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-   "published": "2026-12-09T01:28:15Z",
-   "has_body": true
+   "published": "2026-12-09T01:28:15Z"
   },
   {
    "id": "a-23b923f543db70",
@@ -1244,8 +1408,7 @@
    "title_my": "မူးယစ်ဆေးဝါးသယ်သည်ဟုစွပ်စွဲခံရသော ရေယာဉ်များအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများကို 'လူသတ်မှုကြီး' အဖြစ် လူ့အခွင့်အရေးအဖွဲ့များ ပြင်းထန်စွာ ရှုတ်ချ",
    "summary_my": "လက်တင်အမေရိက ကမ်းရိုးတန်းအပြင်ဘက်တွင် အမေရိကန်၏ တိုက်ခိုက်မှုများကြောင့် သေဆုံးသူအရေအတွက် ၂၅၀ ကျော်လွန်လာခြင်းကြောင့် တာဝန်ခံမှုရှိစေရန် ထောက်ခံသူများက တောင်းဆိုခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
-   "published": "2026-12-09T01:23:42Z",
-   "has_body": true
+   "published": "2026-12-09T01:23:42Z"
   },
   {
    "id": "a-f93b678dbae6c3",
@@ -1255,8 +1418,7 @@
    "title_my": "Temes မြစ်၏ ညစ်ညမ်းမှုသန့်စင်ရေးပြောဆိုချက်အပေါ် E.coli ပမာဏက သံသယဖြစ်ဖွယ်ဖြစ်စေ",
    "summary_my": "Thames မြစ်တစ်လျှောက်တွင် ပြုလုပ်ခဲ့သော ရေညစ်ညမ်းမှုစစ်ဆေးချက်များအရ လွန်ခဲ့သောတစ်နှစ်အတွင်း E.coli ပမာဏ မြင့်တက်လာသည်ကို ပြသနေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo",
-   "published": "2026-12-09T01:21:51Z",
-   "has_body": true
+   "published": "2026-12-09T01:21:51Z"
   },
   {
    "id": "a-16175dff6dc43e",
@@ -1266,8 +1428,7 @@
    "title_my": "ဒေသန္တရအစိုးရ ပြန်လည်ဖွဲ့စည်းမှုကြောင့် ငွေကြေးသန်းပေါင်းများစွာ ကုန်ကျခဲ့ပြီး ဆုံးဖြတ်ချက်များ နှောင့်နှေးခဲ့ရကြောင်း ကောင်စီများ ပြောကြား",
    "summary_my": "ခေတ္တရပ်ဆိုင်းထားသော အစီအစဉ်များအရ လက်ရှိခရိုင်နှင့် မြို့နယ်ကောင်စီစနစ်ကို ဒေသအများအပြားတွင် တစ်ပေါင်းတည်းအုပ်ချုပ်သော အာဏာပိုင်များဖြင့် အစားထိုးမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo",
-   "published": "2026-12-09T01:18:02Z",
-   "has_body": true
+   "published": "2026-12-09T01:18:02Z"
   },
   {
    "id": "a-aeff8e1b76d6cd",
@@ -1288,8 +1449,7 @@
    "title_my": "တက္ကသိုလ်များ ပိုမိုပြိုလဲနိုင်ချေရှိကြောင်း အစီရင်ခံစာက ဖော်ပြ",
    "summary_my": "အမျိုးသားစာရင်းစစ်ရုံး၏ အဆိုအရ ကျောင်းသား ၄၄,၀၀၀ သည် တစ်နှစ်အတွင်း ပိတ်သိမ်းသွားနိုင်ချေရှိသော တက္ကသိုလ်များတွင် ရှိနေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o",
-   "published": "2026-12-09T01:14:35Z",
-   "has_body": true
+   "published": "2026-12-09T01:14:35Z"
   },
   {
    "id": "a-c7cfbfbeec4982",
@@ -2933,176 +3093,6 @@
    "summary_my": "နာဆာ၏ Nancy Grace Roman အာကာသ တယ်လီစကုပ်မှ ရိုက်ကူးထားသော ပုံအသစ်တစ်ခုတွင် ကျွန်ုပ်တို့၏ ခရုပတ်ပုံစံ გယ်လက်ဆီကို ဘေးတိုက်မြင်တွေ့ရသည့် နဂါးငွေ့တန်း၏ အစိတ်အပိုင်းကြီးကို ပြသထားသည်။ တနင်္လာနေ့က ထုတ်ပြန်ခဲ့သော ဤဓာတ်ပုံပေါင်းစပ်မှုသည် ဂြိုလ်အမျိုးမျိုးကို ရှာဖွေရာတွင် Roman တယ်လီစကုပ်က နောင်တွင် ရိုက်ကူးမည့် နဂါးငွေ့တန်း ရုပ်ရှင်များအတွက် မှတ်တမ်းဓာတ်ပုံတစ်ပုံ ဖြစ်သည်။",
    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
    "published": "2026-12-07T20:36:13Z"
-  },
-  {
-   "id": "a-d95b39488b37d2",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-   "title_my": "နာဆာ၏ Roman တယ်လီစကုပ်က အဝေးရောက် ဂယ်လက်ဆီအုပ်စုအတွင်းရှိနေသော အာကာသ ကွန်ဖက်တီများကို ဖော်ပြ",
-   "summary_my": "ဓာတ်ပုံတစ်ပုံတည်းဖြင့်ပင် Roman တယ်လီစကုပ်သည် လင်းနှစ်သန်း ၈၀၀ ကျော် ကွာဝေးသော ဂယ်လက်ဆီအုပ်စုဖြစ်သည့် Abell 3128 ၏ အလွန်ကြွယ်ဝသော ရှုမြင်ချက်အသစ်ကို ဖော်ပြခဲ့သည်။",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-   "published": "2026-12-07T20:34:40Z"
-  },
-  {
-   "id": "a-59066b94a3f768",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-   "title_my": "ပုံအသစ်တစ်ခုတည်းတွင်ပင် နာဆာ၏ Roman တယ်လီစကုပ်က အပြောင်းအလဲဖြစ်နေသော ဂယ်လက်ဆီကို ရိုက်ကူးနိုင်ခဲ့",
-   "summary_my": "Fornax Cluster ၏ အစွန်အဖျားတွင် ဂယ်လက်ဆီအသစ်တစ်ခုသည် ဤ Roman ပုံတွင် အာကာသအိမ်နီးချင်းများဆီသို့ မငြိမ်မသက် ရွေ့ပြောင်းနေသည့် လက္ခဏာများကို ပြသနေသည်။",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-   "published": "2026-12-07T20:32:40Z"
-  },
-  {
-   "id": "a-0cfcabea1c6422",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Amazon’s Echo Time is back down to its Black Friday price",
-   "title_my": "Amazon ၏ Echo Time သည် Black Friday ဈေးနှုန်းသို့ ပြန်လည်ရောက်ရှိလာ",
-   "summary_my": "Amazon သည် ၎င်း၏ Echo စမတ်စပီကာများနှင့် ဒေတာပြသမှုများအတွက် Black Friday ဈေးလျှော့မှုများကို ပြန်လည်ယူဆောင်လာခဲ့ပြီး Echo Spot စမတ်နှိုးစက်နာရီ၊ နောက်ဆုံးပေါ် Echo Show 8 နှင့် အခြား Alexa အသုံးပြုနိုင်သော ကိရိယာများအတွက် ၅၉ ရာခိုင်နှုန်းအထိ လျှော့ချပေးထားသည်။",
-   "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-   "published": "2026-12-07T20:22:14Z"
-  },
-  {
-   "id": "a-9c635c989ec3f5",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Suno wants to redefine what counts as AI-generated music with new label",
-   "title_my": "Suno သည် တ-ဆွေသစ်တံဆိပ်အသစ်ဖြင့် AI ဖြင့်ဖန်တီးထားသော တေးဂီတကို အဓိပ္ပာယ်ပြန်ဖွင့်လိုသည်",
-   "summary_my": "တံဆိပ်အသစ်သည် ဖန်တီးမှုလုပ်ငန်းစဉ်တွင် AI ကို အသုံးမပြုခဲ့ခြင်း (သို့မဟုတ်) အနည်းငယ်သာ အသုံးပြုခဲ့ခြင်းကို မပြပေ။",
-   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-   "published": "2026-12-07T20:00:00Z"
-  },
-  {
-   "id": "a-c6efc0618c9c44",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Kindle books are getting author commentaries",
-   "title_my": "Kindle စာအုပ်များတွင် စာရေးဆရာ၏ မှတ်ချက်များကို ထည့်သွင်းပေးနေပြီ",
-   "summary_my": "Amazon ၏ Author Notes အင်္ဂါရပ်အသစ်သည် Kindle စာအုပ်များထဲတွင် စာရေးဆရာ၏ အကြိုက်ဆုံးကိုးကားချက်များ သို့မဟုတ် ဇာတ်ကွက်တစ်ခုအတွက် လှုံ့ဆော်မှုစသည့် မှတ်ချက်များကို ပြသပေးသည်။",
-   "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-   "published": "2026-12-07T19:58:19Z"
-  },
-  {
-   "id": "a-f23d278f39f8dd",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-   "title_my": "קוွမ်တမ်စိန် မိုက်ခရိုစကုပ်ကို တွေ့ဆုံပါ - ၎င်းသည် မကြာမီ သင့်ဦးနှောက်အတွင်းပိုင်းကို ကြည့်ရှုနိုင်မည်ဖြစ်သည်။",
-   "summary_my": "Lucid Matter သည် ဦးနှောက်အတွင်းရှိ လျှပ်စစ်အချက်ပြမှုများကို မကြုံစဖူးအမြန်နှုန်းဖြင့် ထောက်လှမ်းနိုင်စွမ်းရှိသော ကိုမ်တမ်စိန် မိုက်ခရိုစကုပ်ကို တီထွင်နေသည်။",
-   "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-   "published": "2026-12-07T19:56:22Z"
-  },
-  {
-   "id": "a-b6e5ccdd648202",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-   "title_my": "ဟော်မုဇ်ရေလက်ကြားအနီး F-16 လေယာဉ်မှူးကို ကယ်ဆယ်ခဲ့သည့် အမေရိကန် ဒရုန်းရေယာဉ်ကို ဖမ်းမိခဲ့ကြောင်း အီရန်က ဆို",
-   "summary_my": "အီရန်သည် ကမ်းတင်ခံထားရသော အမေရိကန် Saronic Corsair ဒရုန်းရေယာဉ်၏ ဓာတ်ပုံများနှင့် ဗီဒီယိုများကို တင်ခဲ့သည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-   "published": "2026-12-07T19:02:43Z"
-  },
-  {
-   "id": "a-590c6f86615c51",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-   "title_my": "ဒရုန်းဖြင့် ပို့ဆောင်မှုစနစ် လူကြိုက်များလာသည်နှင့်အမျှ Wing နှင့် DoorDash တို့ လုပ်ငန်းတိုးချဲ့လာ",
-   "summary_my": "Alphabet ပိုင် Wing နှင့် DoorDash တို့သည် ၎င်းတို့၏ ဒရုန်းဖြင့် ပို့ဆောင်ရေးပူးပေါင်းဆောင်ရွက်မှုကို နောက်တစ်ကြိမ် ထပ်မံတိုးချဲ့နေပြီး ၂၀၂၇ ခုနှစ်တွင် အမေရိကန်ပြည်ထောင်စုရှိ အဓိကမြို့ပြဒေသ ၁၀ ခုမှ လူမှုအသိုက်အဝန်း ၅၀ တွင် စတင်ရန် အစီအစဉ်ရှိကြောင်း ကြေညာခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-   "published": "2026-12-07T18:39:09Z"
-  },
-  {
-   "id": "a-f3c40c48fa2d22",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-   "title_my": "ဘီဇော့စ်၏ Blue Origin သည် ဆီလီကွန်ဗယ်လီနှင့် ဝေါစထရိတို့ထံမှ ဒေါ်လာ ၁၀ ဘီလီယံ ရရှိခဲ့",
-   "summary_my": "ဤသည်မှာ Blue Origin အတွက် ပထမဆုံးသော ပြင်ပရန်ပုံငွေရှာဖွေမှုဖြစ်ပြီး ဦးဆောင် ရန်ပုံငွေထည့်ဝင်သူများဖြစ်သော ဂျက်ဖ်ဘီဇော့စ်နှင့် Coatue တို့အပြင် Nvidia၊ OpenAI နှင့် အဓိက ရင်းနှီးမြှုပ်နှံမှုဘဏ်များနှင့် ဗင်ချာကုမ္ပဏီများ ပါဝင်သည်။",
-   "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-   "published": "2026-12-07T18:37:57Z"
-  },
-  {
-   "id": "a-0ab8ce7682bac5",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-   "title_my": "Crusader Kings 3 ပရိသတ်များ သံသယဝင်လာပြီးနောက် AI ဖြင့် ကူညီရေးသားခဲ့ကြောင်း Paradox ဝန်ခံ",
-   "summary_my": "ဤဝန်ခံချက်သည် Steam ၏ AI ထုတ်ဖော်ကြေညာရေးစည်းမျဉ်းများသည် မည်မျှလောက်အထိ မလုံလောက်နိုင်ကြောင်းကို မီးမောင်းထိုးပြနေသည်။",
-   "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-   "published": "2026-12-07T17:52:54Z"
-  },
-  {
-   "id": "a-38a8b292d350cb",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "F1 in Abu Dhabi: Now no one has to drive these cars again",
-   "title_my": "အာဘူဒါဘီရှိ F1 - ယခုအခါ မည်သူမျှ ဤကားများကို ထပ်မံမောင်းနှင်ရန် မလိုတော့ပါ",
-   "summary_my": "၂၀၂၆ ရာသီသည် အားနည်းချက်ရှိသော နည်းပညာဆိုင်ရာ စည်းမျဉ်းများရှိသော်လည်း ကောင်းမွန်သော ပြိုင်ကားမောင်းနှင်မှုအချို့ကို ပေးစွမ်းနိုင်ခဲ့သည်။",
-   "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
-   "published": "2026-12-07T17:17:43Z"
-  },
-  {
-   "id": "a-670452329a75b4",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-   "title_my": "Bitcoin ဈေးနှုန်း အလွန်အမင်း ကျဆင်းသွားခြင်းက Trump Media ကို အကျပ်အတည်း ဖြစ်စေ",
-   "summary_my": "TMTG သည် ၎င်း၏ bitcoin လက်ကျန်များကို အာမခံအဖြစ် ထားရှိကာ Coinbase နှင့် Blockchain.com တို့ထံမှ ယခုနှစ်အစောပိုင်းတွင် အမေရိကန်ဒေါ်လာ သန်း ၄၅၀ ချေးယူခဲ့သည်။ ယခုအခါ bitcoin ဈေးနှုန်းမှာ မာဂျင်ကို ထပ်မံဖြည့်တင်းရန် သို့မဟုတ် အကြွေးဆပ်ရန် အဓိပ္ပာယ်သက်ရောက်သည့် margin call ကို ဖြစ်ပေါ်စေသည်အထိ ကျဆင်းသွားခဲ့ပြီဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-   "published": "2026-12-07T17:00:03Z"
-  },
-  {
-   "id": "a-bc43c86f307822",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Ars Live: How to make sure AI benefits society",
-   "title_my": "Ars Live: AI သည် လူ့အဖွဲ့အစည်းကို မည်သို့ အကျိုးပြုနိုင်မည်နည်း",
-   "summary_my": "AI Bill of Rights ကို ရေးဆွဲရာတွင် ကူညီပေးခဲ့သူ Alondra Nelson နှင့် ပြုလုပ်မည့် ဆွေးနွေးပွဲတွင် ပါဝင်င်ရောက်ကြပါ။",
-   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-   "published": "2026-12-07T16:00:39Z"
-  },
-  {
-   "id": "a-9399465d671d53",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-   "title_my": "Elon Musk ၏ Tesla နှင့် SpaceX တို့ ကုမ္ပဏီကြီး ပူးပေါင်းရန် ဆွေးနွေးမှုများကို ဖျက်သိမ်း",
-   "summary_my": "ကုမ္ပဏီနှစ်ခု ပူးပေါင်းခြင်းသည် သိုင်းသမိုင်းတစ်လျှောက် အကြီးမားဆုံး ပူးပေါင်းမှုတစ်ခု ဖြစ်လာနိုင်ခြေရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
-   "published": "2026-12-07T14:50:45Z"
-  },
-  {
-   "id": "a-cde9e69a55a866",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Otters returning to Welsh rivers after 50 years",
-   "title_my": "ဝေလနယ် မြစ်များအတွင်းသို့ နှစ် ၅၀ အကြာတွင် ဖျံများ ပြန်လည်ရောက်ရှိလာ",
-   "summary_my": "ဥပဒေအရ အကာအကွယ်ပေးထားမှုများ၊ ရေထုညစ်ညမ်းမှု လျော့နည်းလာခြင်းနှင့် ထိန်းသိမ်းရေးလုပ်ငန်းများ ကျယ်ပြန့်လာခြင်းတို့ကြောင့် ယခုကဲ့သို့ ပြန်လည်ဦးမော့လာခြင်းဖြစ်ကြောင်း ပတ်ဝန်းကျင်ထိန်းသိမ်းရေး အဖွဲ့အစည်းက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo",
-   "published": "2026-12-07T10:51:08Z"
-  },
-  {
-   "id": "a-42555c950c3771",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-   "title_my": "လုံခြုံရေး အန္တရာယ်များအတွက် အမေရိကန်အစိုးရက AI ကုမ္ပဏီများနှင့် ပိုမိုနီးကပ်စွာ ပူးပေါင်းလိုကြောင်း OpenAI အကြီးအကဲ ပြောကြား",
-   "summary_my": "ယခုကဲ့သို့ မှတ်ချက်ပေးမှုများသည် ၎င်းတို့၏ AI မော်ဒယ်များတွင် လုံခြုံရေးစနစ် အားနည်းချက်များကို တွေ့ရှိခဲ့ကြောင်း OpenAI နှင့် Anthropic တို့၏ ထုတ်ပြန်ချက်နောက်ပိုင်းတွင် ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
-   "published": "2026-12-07T10:47:52Z"
-  },
-  {
-   "id": "a-63b1537719c749",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "India wants to be a chip powerhouse. What's standing in its way?",
-   "title_my": "အိန္ဒိယသည် ချစ်ပ်ထုတ်လုပ်ရေးတွင် အင်အားကြီးနိုင်ငံ ဖြစ်လာရန် ရည်မှန်းထားသော်လည်း အတားအဆီးများ ရှိနေ",
-   "summary_my": "အစိုးရ၏ တွန်းအားပေးမှုများ ရှိသော်လည်း ထိုင်ဝမ် သို့မဟုတ် တောင်ကိုရီးယားတို့၏ နောက်မှ လိုက်မီရန် အချိန်ယူရဦးမည်ဖြစ်ကြောင်း ပညာရှင်များက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
-   "published": "2026-12-07T00:28:13Z"
   }
  ]
 }
