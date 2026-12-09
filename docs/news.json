@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T03:02:03Z",
+ "updated": "2026-12-09T03:34:00Z",
  "articles": [
+  {
+   "id": "a-2e23112d57702e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
+   "title_my": "AI သည် ငါတို့၏ ထိန်းချုပ်မှုအောက်မှ လွတ်ထွက်သွားနေပြီဖြစ်ကြောင်း ထိပ်တန်း Microsoft အရာရှိကြီး သတိပေး",
+   "summary_my": "Microsoft ၏ ဒုတိယအဆင့် အမြင့်ဆုံး အရာရှိက AI စည်းကမ်းထိန်းသိမ်းရေးအတွက် ပိုမိုရဲဝံ့သည့် ချဉ်းကပ်မှုနှင့် ပြည့်စုံသော ဖက်ဒറൽဥပဒေပြုမှု လိုအပ်ကြောင်း တောင်းဆိုလိုက်သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
+   "published": "2026-12-09T03:01:04Z",
+   "has_body": true
+  },
+  {
+   "id": "a-4b3d9303c844f4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "title_my": "ဟူသီတို့၏ ဒုံးကျည် ရီယာ့ဒ်မိုးမျှော်တိုက်ကို ထိမှန်သဖြင့် အနည်းဆုံး ၁၃ ဦး ဒဏ်ရာရရှိကြောင်း ဆော်ဒီအရာရှိများ ပြောကြား",
+   "summary_my": "ယီမင်နိုင်ငံရှိ အီရန်ကျောထောက်နောက်ခံပြု ဟူသီသူပုန်များသည် အင်္ဂါနေ့ညက တိုက်ခိုက်မှုမပြုလုပ်မီ Kingdom Tower ကို တိုက်ခိုက်ရန် ပြင်ဆင်နေကြောင်း သတိပေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+   "published": "2026-12-09T02:56:05Z",
+   "has_body": true
+  },
   {
    "id": "a-71c8ce99fc6bd5",
    "source": "BBC News",
@@ -1098,7 +1120,8 @@
    "title_my": "နာဆာ၏ ပါဆီဗီးယား ရိုဗာသည် ကျောက်တုံးများပြည့်နှက်နေသော 'အီဒူဘီ' ဒေသကို လေ့လာလျက်ရှိ",
    "summary_my": "နာဆာ၏ ပါဆီဗီးယား မာ့စ် ရိုဗာသည် \"အီဒူဘီ\" ဟု အမည်ပေးထားသော ကျောက်ဆောင်ထူထပ်သည့် ဒေသကို ရိုက်ကူးထားသည့် ပုံရိပ်များကို ပေးပို့ခဲ့သည်။",
    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-   "published": "2026-12-08T17:50:34Z"
+   "published": "2026-12-08T17:50:34Z",
+   "has_body": true
   },
   {
    "id": "a-f914bf3918cd1e",
@@ -1108,7 +1131,8 @@
    "title_my": "AI ဘေးကင်းရေးနှင့် ပတ်သက်၍ အချိန်ကုန်လွန်တော့မည်ဖြစ်ကြောင်း မိုက်ခရိုဆော့ဖ် သတိပေး",
    "summary_my": "ကမ္ဘာကြီးအနေဖြင့် \"အမှန်တကယ် ဆိုးရွားပြင်းထန်သည့် အရာတစ်ခု\" ဖြစ်လာသည်အထိ စောင့်မနေသင့်ကြောင်း မိုက်ခရိုဆော့ဖ် ဥက္ကဋ္ဌ ဘရက်ဒ် စမစ်က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
-   "published": "2026-12-08T17:47:05Z"
+   "published": "2026-12-08T17:47:05Z",
+   "has_body": true
   },
   {
    "id": "a-7d8a393b1d315d",
@@ -1118,7 +1142,8 @@
    "title_my": "ထုတ်လုပ်မှုဒီဇိုင်းနှစ်ခု၏ ဇာတ်ကြောင်းများ - ရာမာယဏ နှင့် ဝေလငါးသေဆုံးမှု",
    "summary_my": "ထုတ်လုပ်မှုဒီဇိုင်နာ ရမ်ဆေး အဲဗရီသည် ကမ္ဘာနှစ်ခုကို အသက်ဝင်လာစေရန် ဖန်တီးရာတွင် အလွန်ကွဲပြားခြားနားသော စိန်ခေါ်မှုများနှင့် ရင်ဆိုင်ခဲ့ရသည်။",
    "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
-   "published": "2026-12-08T17:42:47Z"
+   "published": "2026-12-08T17:42:47Z",
+   "has_body": true
   },
   {
    "id": "a-14abea20273227",
@@ -1128,7 +1153,8 @@
    "title_my": "သတိပေးချက် - ကျွန်ုပ်တို့၏ နှစ်ပတ်လည် ပရဟိတ ရန်ပုံငွေ အစီအစဉ်တွင် ပံ့ပိုးကူညီပြီး လက်ဆောင်ပစ္စည်းများ ရယူပါ",
    "summary_my": "ရက်ပိုင်းအတွင်း အမေရိကန်ဒေါ်လာ ၉,၀၀၀ နီးပါး ရရှိထားပြီးဖြစ်သော ပရဟိတရန်ပုံငွေ ရရှိရေးအတွက် ဝိုင်းဝန်းကူညီပေးကြပါ။",
    "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
-   "published": "2026-12-08T17:23:27Z"
+   "published": "2026-12-08T17:23:27Z",
+   "has_body": true
   },
   {
    "id": "a-a804024bf042b7",
@@ -1138,7 +1164,8 @@
    "title_my": "လူမှုကွန်ရက်ပိတ်ပင်မှုသည် ကလေးများအပေါ် အွန်လိုင်းအန္တရာယ်အတွက် 'အရေးပေါ်ဘရိတ်' ဖြစ်လာမည်ဟု အစိုးရပြော",
    "summary_my": "အသက် ၁၆ နှစ်အောက် ကလေးများအတွက် ကန့်သတ်ချက်များသည် မေလတွင် စတင်အធုံးတည်မည်ဖြစ်ပြီး Instagram၊ TikTok နှင့် YouTube အပါအဝင် လူကြိုက်များသော ပလက်ဖောင်းများစွာအပေါ် သက်ရောက်မှုရှိမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo",
-   "published": "2026-12-08T17:14:28Z"
+   "published": "2026-12-08T17:14:28Z",
+   "has_body": true
   },
   {
    "id": "a-0cd37ddf4d6b2c",
@@ -1148,7 +1175,8 @@
    "title_my": "မြစ်ရေမြှုပ်ထွက်သည့် ကြီးမားသောတိမ်တိုက်များသည် 'သဘာဝအလျောက် ဖြစ်ပေါ်ခဲ့ခြင်း' ဖြစ်သည်",
    "summary_my": "ယင်းသည် ရေလမ်းကြောင်း၏ တူညီသောအပိုင်းရှိ ရေမှော်ပင်များနှင့် ပတ်သက်၍ စိုးရိမ်မှုများ မြင့်တက်ခဲ့ပြီးနောက် ဖြစ်ပေါ်လာခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo",
-   "published": "2026-12-08T16:16:32Z"
+   "published": "2026-12-08T16:16:32Z",
+   "has_body": true
   },
   {
    "id": "a-07e72990801bf8",
@@ -1203,7 +1231,7 @@
    "summary_my": "အိုင်ယာလန်နှင့် Munster အသင်း၏ fly-half Jack Crowley က သူ၏ ပွဲပြန်ကစားမည့် အချိန်ဇယားအတိအကျ မရှိသေးကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq36grz0z189o",
    "published": "2026-12-08T10:37:54Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-781e78a3cc4338",
