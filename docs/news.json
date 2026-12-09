@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-08T23:36:22Z",
+ "updated": "2026-12-09T00:03:40Z",
  "articles": [
+  {
+   "id": "a-c7a7e5ea46b528",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "A resurgence for the soap that grows on trees",
+   "title_my": "သစ်ပင်ပေါ်တွင် ပေါက်ရောက်သော ဆပ်ပြာ၏ ပြန်လည် ထွန်းကားလာမှု",
+   "summary_my": "သန့်စင်ဆေးအဖြစ် ရာစုနှစ်ပေါင်းများစွာ အသုံးပြုခဲ့ပြီးနောက် နာမည်ထွက်စ ကုမ္ပဏီများသည် soapnuts များကို စီးပွားဖြစ် အတိုင်းအတာဖြင့် အသုံးပြုလိုနေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro",
+   "published": "2026-12-09T00:00:08Z",
+   "has_body": true
+  },
+  {
+   "id": "a-8f283be08d28c7",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "title_my": "Elon Musk ၏ Tesla နှင့် SpaceX တို့၏ ဧရာမ ပူးပေါင်းမှုသည် ဘယ်သောအခါမှ အောင်မြင်လာမည် မဟုတ်ပါ",
+   "summary_my": "အကြောင်းပြချက်များစွာက ဤပူးပေါင်းမှုကို ပျက်ပြားစေခဲ့သည်။ သို့ဖြစ်စေကာမူ ဤကုမ္ပဏီများသည် ပိုမိုနီးစပ်လာရန် ဆက်လက်လုပ်ဆောင်နေဦးမည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "published": "2026-12-08T23:54:44Z",
+   "has_body": true
+  },
+  {
+   "id": "a-59239dae5bf4ca",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "No protests, but no win - Man Utd continue with baby steps",
+   "title_my": "ဆန္ဒပြမှုများ မရှိသော်လည်း အနိုင်မရရှိ - Man Utd သည် သေးငယ်သော ခြေလှမ်းများဖြင့် ဆက်လက်သွားနေ",
+   "summary_my": "Man Utd ၏ ချန်ပီယံလိဂ်ပွဲစဉ်သည် ပြဿနာတစ်စုံတစ်ရာမရှိဘဲ ပြီးဆုံးသွားခဲ့သော်လည်း Old Trafford တွင် RB Leipzig ကို အနိုင်ယူရန် ပျက်ကွက်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo",
+   "published": "2026-12-08T23:51:39Z",
+   "has_body": true
+  },
+  {
+   "id": "a-2cb6ca43253a77",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What happens next as Senate votes not to block US-Saudi nuclear deal?",
+   "title_my": "အမေရိကန်-ဆော်ဒီ နူကလီးယား သဘောတူညီချက်ကို မပိတ်ပင်ရန် ဆီးနိတ်က မဲခွဲဆုံးဖြတ်ပြီးနောက် မည်သို့ဖြစ်လာမည်နည်း",
+   "summary_my": "အမေရိကန်-ဆော်ဒီ နူကလီးယား သဘောတူညီချက်နှင့် ပတ်သက်သည့် မေးခွန်းများမှာ အဖြေမရသေးဘဲ ရှိနေဆဲဖြစ်ကာ လက်နက်ပြန့်ပွားရေး စိုးရိမ်မှုများကို ဖြစ်ပေါ်စေသည်ဟု ကျွမ်းကျင်သူများက ဆိုသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
+   "published": "2026-12-08T23:49:34Z",
+   "has_body": true
+  },
+  {
+   "id": "a-29099bd2a9d770",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Burnham's Man City disclosures held up by fears of missing meetings",
+   "title_my": "Burnham ၏ Man City နှင့် ပတ်သက်သော ထုတ်ဖော်ပြောဆိုမှုများ အစည်းအဝေးများ လွတ်သွားမည်ကို စိုးရိမ်မှုကြောင့် ကြန့်ကြာနေ",
+   "summary_my": "ဝန်ကြီးချုပ်၏ အဆိုပါကလပ်အသင်းနှင့် ဆက်ဆံမှုအချို့ ကျန်ရှိနေသေးသည်ဟူသော စိုးရိမ်မှုများက ထုတ်ပြန်မှုကို နှောင့်နှေးစေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo",
+   "published": "2026-12-08T23:49:11Z"
+  },
+  {
+   "id": "a-945dede94a5e92",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Why two teens charged with murder in NY subway beating may face very different fates",
+   "title_my": "နယူးယောက် မြေအောက်ရထား ရိုက်နှက်မှုတွင် လူသတ်မှုဖြင့် စွဲချက်တင်ခံထားရသော ဆယ်ကျော်သက်နှစ်ဦး ကံကြမ္မာ အဘယ်ကြောင့် များစွာ ကွာခြားနိုင်သနည်း",
+   "summary_my": "బాధిသူ၏ လည်ပင်းကို နင်းခဲ့သည်ဟု စွပ်စွဲခံထားရသော ကောင်လေးသည် တွဲဖက်စွပ်စွဲခံရသူထက် အချိန်အများကြီးစော၍ လွတ်မြောက်လာနိုင်ချေရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo",
+   "published": "2026-12-08T23:30:37Z"
+  },
+  {
+   "id": "a-b9663a9ab3df5d",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+   "title_my": "ဆိုးရွားသော သန်ကောင်များ ပါဝင်နေသည့် ဝက်ဝံသား သုပ်ကို စားသုံးမိပြီးနောက် လူနာ ICU သို့ ရောက်ရှိ",
+   "summary_my": "ဝက်ဝံ၊ လူနှင့် သန်ကောင်များ ယှဉ်ပြိုင်မှုတွင် သန်ကောင်များက ပို၍ ဆိုးရွားသော အခြေအနေတွင် ရှိနေသည်။",
+   "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+   "published": "2026-12-08T23:27:28Z"
+  },
   {
    "id": "a-db76267bf55263",
    "source": "BBC News",
@@ -110,6 +184,16 @@
    "url": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo",
    "published": "2026-12-08T22:15:19Z",
    "has_body": true
+  },
+  {
+   "id": "a-3ff8ffa82ea019",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+   "title_my": "Trump ၏ Lincoln Memorial လမ်းလျှောက်နေရာ အဆိုပြုချက်သည် သမိုင်းဝင် DC အစီအစဉ်နှင့် မည်သို့ နှိုင်းယှဉ်နိုင်သနည်း",
+   "summary_my": "သမ္မတ Trump သည် ဝါရှင်တန်ဒီစီတွင် အဆိုပြုထားသည့် လမ်းလျှောက်နေရာနှင့် ပတ်သက်၍ AI ဖြင့် ဖန်တီးထားသော ပုံများစွာကို တင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po",
+   "published": "2026-12-08T22:09:55Z"
   },
   {
    "id": "a-4d1623d07404eb",
