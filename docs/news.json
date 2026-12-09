@@ -1,6 +1,127 @@
 {
- "updated": "2026-12-09T01:04:22Z",
+ "updated": "2026-12-09T01:33:38Z",
  "articles": [
+  {
+   "id": "a-e52107b51d3f3a",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Anthropic restricts new Claude AI models over hacking fears",
+   "title_my": "ဟက်ကာရန်ကြောက်ရွံ့မှုများကြောင့် Anthropic သည် Claude AI မော်ဒယ်အသစ်များကို ကန့်သတ်လိုက်",
+   "summary_my": "အင်္ဂါနေ့တွင် Microsoft ဥက္ကဋ္ဌ Brad Smith က ကမ္ဘာကြီးသည် အချိန်ဆွဲနေရဆဲဖြစ်ကြောင်း ပြောကြားခဲ့ပြီး AI ၏ အန္တရာယ်များကို ဖြေရှင်းရန် ကမ္ဘာလုံးဆိုင်ရာ အရေးယူဆောင်ရွက်မှုများ ပြုလုပ်ရန် တောင်းဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "published": "2026-12-09T01:28:15Z",
+   "has_body": true
+  },
+  {
+   "id": "a-23b923f543db70",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Syria lights night sky with joy two years after Assad overthrow",
+   "title_my": "ဆီးရီးယားသမ္မတ အာဆာဒ်ကို ဖြုတ်ချပြီး နှစ်နှစ်အကြာတွင် ဝမ်းမြောက်ဝမ်းသာဖြင့် ညကောင်းကင်ယံကို မီးရှူးမီးပန်းများဖြင့် ထွန်းလင်း",
+   "summary_my": "ဘာရှာ အယ်လ်-အာဆာဒ်ကို ဖြုတ်ချခဲ့သည့် နှစ်ပတ်လည်နေ့ကို အထိမ်းအမှတ်ပြုရန် လူထုသောင်းနှင့်ချီ၍ ဒါမတ်စကတ်မြို့တွင် စုဝေးခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
+   "published": "2026-12-09T01:27:39Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-479b6c01fcea12",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+   "title_my": "မူးယစ်ဆေးဝါးသယ်သည်ဟုစွပ်စွဲခံရသော ရေယာဉ်များအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများကို 'လူသတ်မှုကြီး' အဖြစ် လူ့အခွင့်အရေးအဖွဲ့များ ပြင်းထန်စွာ ရှုတ်ချ",
+   "summary_my": "လက်တင်အမေရိက ကမ်းရိုးတန်းအပြင်ဘက်တွင် အမေရိကန်၏ တိုက်ခိုက်မှုများကြောင့် သေဆုံးသူအရေအတွက် ၂၅၀ ကျော်လွန်လာခြင်းကြောင့် တာဝန်ခံမှုရှိစေရန် ထောက်ခံသူများက တောင်းဆိုခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
+   "published": "2026-12-09T01:23:42Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f93b678dbae6c3",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+   "title_my": "Temes မြစ်၏ ညစ်ညမ်းမှုသန့်စင်ရေးပြောဆိုချက်အပေါ် E.coli ပမာဏက သံသယဖြစ်ဖွယ်ဖြစ်စေ",
+   "summary_my": "Thames မြစ်တစ်လျှောက်တွင် ပြုလုပ်ခဲ့သော ရေညစ်ညမ်းမှုစစ်ဆေးချက်များအရ လွန်ခဲ့သောတစ်နှစ်အတွင်း E.coli ပမာဏ မြင့်တက်လာသည်ကို ပြသနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo",
+   "published": "2026-12-09T01:21:51Z",
+   "has_body": true
+  },
+  {
+   "id": "a-16175dff6dc43e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Councils say local government shake-up has cost millions and delayed decisions",
+   "title_my": "ဒေသန္တရအစိုးရ ပြန်လည်ဖွဲ့စည်းမှုကြောင့် ငွေကြေးသန်းပေါင်းများစွာ ကုန်ကျခဲ့ပြီး ဆုံးဖြတ်ချက်များ နှောင့်နှေးခဲ့ရကြောင်း ကောင်စီများ ပြောကြား",
+   "summary_my": "ခေတ္တရပ်ဆိုင်းထားသော အစီအစဉ်များအရ လက်ရှိခရိုင်နှင့် မြို့နယ်ကောင်စီစနစ်ကို ဒေသအများအပြားတွင် တစ်ပေါင်းတည်းအုပ်ချုပ်သော အာဏာပိုင်များဖြင့် အစားထိုးမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo",
+   "published": "2026-12-09T01:18:02Z",
+   "has_body": true
+  },
+  {
+   "id": "a-aeff8e1b76d6cd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+   "title_my": "ဆော်ဒီအာရေဗျက ဟူသီဒုံးကျည်များကို ကြားဖြတ်ဟန့်တားလိုက်စဉ် ရီယာ့ဒ်မြို့တွင် ပေါက်ကွဲမှုဖြစ်ပွား",
+   "summary_my": "ယီမင်နိုင်ငံမှ ပစ်ခတ်လိုက်သော ဟူသီဒုံးကျည် နှစ်စင်းကို ဆော်ဒီဦးဆောင်သော မဟာမိတ်အဖွဲ့က ကြားဖြတ်ဟန့်တားခဲ့ကြောင်း ပြောကြားခဲ့ပြီးနောက် ရီယာ့ဒ်မြို့ပေါ်တွင် မီးခိုးများ တက်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
+   "published": "2026-12-09T01:16:30Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-dbcebb7e6c1c3e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "More universities at risk of going bust, report says",
+   "title_my": "တက္ကသိုလ်များ ပိုမိုပြိုလဲနိုင်ချေရှိကြောင်း အစီရင်ခံစာက ဖော်ပြ",
+   "summary_my": "အမျိုးသားစာရင်းစစ်ရုံး၏ အဆိုအရ ကျောင်းသား ၄၄,၀၀၀ သည် တစ်နှစ်အတွင်း ပိတ်သိမ်းသွားနိုင်ချေရှိသော တက္ကသိုလ်များတွင် ရှိနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o",
+   "published": "2026-12-09T01:14:35Z",
+   "has_body": true
+  },
+  {
+   "id": "a-c7cfbfbeec4982",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "AI revision adverts aimed at students banned after making misleading claims",
+   "title_my": "παραπλಾನητικά တောင်းဆိုချက်များပြုလုပ်ခဲ့သော ကျောင်းသားများအတွက် AI ဖြင့် စာမေးပွဲပြင်ဆင်ရေး ကြော်ငြာများကို တားမြစ်လိုက်",
+   "summary_my": "παραπλಾನητικά ဖြစ်ကြောင်း တွေ့ရှိရသည့် AI စာမေးပွဲပြင်ဆင်ရေး ကိရိယာများကို မြှင့်တင်ပေးနေသော ဆိုရှယ်မီဒီယာပို့စ်များကို တားမြစ်လိုက်ပြီဖြစ်ကြောင်း စောင့်ကြည့်ရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c623j28p8zlko",
+   "published": "2026-12-09T01:11:36Z",
+   "has_body": true
+  },
+  {
+   "id": "a-3410e07f74615b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: 'BBC poll tax' and 'Dame Helen's pride'",
+   "title_my": "သတင်းစာများသုံးသပ်ချက်- 'BBC ခွန်စည်းကြပ်မှု' နှင့် 'ဒေးမ် ဟယ်လင်၏ ဂုဏ်ယူစရာ'",
+   "summary_my": "စာမျက်နှာအများစုတွင် BBC ရန်ပုံငွေထောက်ပံ့မှုအကြောင်း ဆွေးနွေးထားကြပြီး ဒေးမ် ဟယ်လင်မီရန် ဂုဏ်ပြုခံရသည့် ပုံများကိုလည်း ဖော်ပြထားကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck62p6g48ql1o",
+   "published": "2026-12-09T01:10:04Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-ed46febef25310",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Batman and Sin City comic book writer Frank Miller dies at 69",
+   "title_my": "Batman နှင့် Sin City ရုပ်ပြစာအုပ်ရေးသားသူ Frank Miller အသက် ၆၉ နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "Miller သည် Noir နှင့် မန်ဂါတို့ကို ရောစပ်ထားသည့် Sin City၊ 300 နှင့် Batman: The Dark Knight Returns တို့ဖြင့် လူသိများသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
+   "published": "2026-12-09T00:54:28Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e3b6b888bd20a7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Nigeria decentralises police in bid to counter armed violence",
+   "title_my": "လက်နက်ကိုင် အကြမ်းဖက်မှုများကို တုံ့ပြန်ရန် နာဂျီးရီးယားနိုင်ငံက ရဲတပ်ဖွဲ့ကို ဗဟိုချုပ်ကိုင်မှု လျှော့ချ",
+   "summary_my": "အဆိုပါ ပြုပြင်ပြောင်းလဲမှုသည် နိုင်ငံလုံးဆိုင်ရာ ရဲတပ်ဖွဲ့ စံနှုန်းများနှင့် လွတ်လပ်သော ပြည်နယ်ရဲတပ်ဖွဲ့ ဝန်ဆောင်မှု ကော်မရှင်များကို တည်ထောင်ပေးမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss",
+   "published": "2026-12-09T00:51:56Z",
+   "has_body": true
+  },
   {
    "id": "a-a4a65568f21761",
    "source": "BBC News",
@@ -32,6 +153,17 @@
    "summary_my": "အာရပ်စော်ဘွားများပြည်ထောင်စု (UAE) ၏ ရင်းနှီးမြှုပ်နှံမှုများနှင့် လုံခြုံရေး မိတ်ဖက်ပြုမှုများသည် မဟာမိတ်ဆက်ဆံရေးများကို ပြန်လည်ပုံဖော်နေပြီး နိုင်ငံတော် အချုပ်အခြာအာဏာနှင့် ပတ်သက်၍ မေးခွန်းထုတ်စရာများ ဖြစ်လာစေပါသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
    "published": "2026-12-09T00:02:21Z",
+   "has_body": true
+  },
+  {
+   "id": "a-c6e7e2a8bbe08c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+   "title_my": "သန်းပေါင်းများစွာသော လူများ £10 ခရစ္စမတ်ဆုကြေးငွေ ရရှိမည် - မည်သူတွေက ရရှိမည်နည်း၊ မည်သည့်အချိန်တွင် ရရှိမည်နည်း။",
+   "summary_my": "ခရစ္စမတ်မတိုင်မီ ကာလအတွင်း လူပေါင်း ၁၉ သန်းနီးပါးသည် အစိုးရထံမှ အခမဲ့ငွေကြေး အနည်းငယ်ကို လက်ခံရရှိမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo",
+   "published": "2026-12-09T00:00:11Z",
    "has_body": true
   },
   {
@@ -746,7 +878,8 @@
    "title_my": "ရုရှား အရေးယူပိတ်ဆို့မှုကို ချိုးဖောက်မှုကြောင့် ကျောင်းထရပ်စ်အဖွဲ့အား ပေါင် ၁၄၀,၀၀၀ ဒဏ်ရိုက်",
    "summary_my": "ခရိုဒွန်ရှိ Royal Russell School ကို စီမံခန့်ခွဲနေသည့် ထရပ်စ်အဖွဲ့သည် မရည်ရွယ်ဘဲ စည်းမျဉ်းများကို ချိုးဖောက်ခဲ့မိခြင်း ဖြစ်သည်ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmlydpzl2d5go",
-   "published": "2026-12-08T18:32:59Z"
+   "published": "2026-12-08T18:32:59Z",
+   "has_body": true
   },
   {
    "id": "a-4904b6c2b0b1d7",
@@ -756,7 +889,8 @@
    "title_my": "လူသားထုသည် AI ကို ထိန်းချုပ်ခွင့် လွတ်သွားပြီဖြစ်၍ အရေးယူဆောင်ရွက်ရမည့်အချိန် ရောက်ပြီဟု Microsoft ပြောကြား",
    "summary_my": "Microsoft ဥက္ကဋ္ဌ Brad Smith က ကျွန်ုပ်တို့ ဖန်တီးထားသည့် AI အပေါ် လူသားထုသည် စုပေါင်း၍ ထိန်းချုပ်ခွင့် လွတ်သွားခဲ့ပြီဟု ဝါရှင်တန်ဒီစီ၌ စုဝေးနေသူများကို သတိပေးခဲ့သည်။ လွှတ်တော်၏ အာဏာချိန်ခွင်လျှာ ပြောင်းလဲလာသည်နှင့်အမျှ တုံ့ပြန်မှုအနေဖြင့် လျင်မြန်သော ဥပဒေပြုရေး ဆောင်ရွက်ချက်များ ရှိသင့်သည်ဟု သူက ပြောကြားခဲ့သည်။",
    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-   "published": "2026-12-08T18:21:20Z"
+   "published": "2026-12-08T18:21:20Z",
+   "has_body": true
   },
   {
    "id": "a-b1a08922850e5d",
@@ -766,7 +900,8 @@
    "title_my": "ကလစ်ချ်ကိုက 'ခွန်အားကြီး' ဂျော့ရှူးဝါ အနိုင်ရမည်ဟု ခန့်မှန်း",
    "summary_my": "သောကြာနေ့ ကားဒစ်ဖ်တွင် ကျင်းပမည့် ၎င်းတို့နှစ်ဦး၏ အလွန်မျှော်လင့်ထားကြသော ထိုးသတ်ပွဲ၌ အန်သိုနီ ဂျော့ရှူးဝါက တိုင်ဆန် ဖျူရီကို အနိုင်ရရှိမည်ဟု ဗလာဒီမီယာ ကလစ်ချ်ကိုက ထောက်ခံပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no",
-   "published": "2026-12-08T18:20:50Z"
+   "published": "2026-12-08T18:20:50Z",
+   "has_body": true
   },
   {
    "id": "a-ae2278cc006994",
@@ -1185,8 +1320,7 @@
    "title_my": "ကယ်လီဖိုးနီးယား တောမီးရှို့သူကို ထောင်ဒဏ် ၃၄ နှစ်မှ တစ်သက်တစ်ကျွန်းအထိ ပြစ်ဒဏ်ချမှတ်",
    "summary_my": "တရားသူကြီးသည် ပြစ်မှုသုံးကြိမ်မြောက် ကျူးလွန်ပါက ပြင်းထန်စွာ အပြစ်ပေးသည့် ဥပဒေအရ ပြည်နယ်၏ တောမီးရှို့မှု ဖြစ်ရပ်တစ်ခုအတွက် အပြင်းထန်ဆုံး ပြစ်ဒဏ်များထဲမှ တစ်ခုကို ချမှတ်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
-   "published": "2026-12-08T06:38:08Z",
-   "has_body": true
+   "published": "2026-12-08T06:38:08Z"
   },
   {
    "id": "a-6f30154dd7804d",
