@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:02:02Z",
+ "updated": "2026-12-09T22:34:12Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,171 @@
    "body_skip": true
   },
   {
+   "id": "a-a0d5e8bba76752",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Former product chief at X launches trust infrastructure startup called Foil",
+   "title_my": "X ၏ ထုတ်ကုန် အကြီးအကဲဟောင်းက Foil ဟုခေါ်သော ယုံကြည်စိတ်ချရမှုဆိုင်ရာ အခြေခံအဆောက်အအုံ စတင်တည်ထောင်",
+   "summary_my": "ကိုယ်စားလှယ်များသည် ဒစ်ဂျစ်တယ်ဘဝ၏ အစိတ်အပိုင်းတစ်ခု ဖြစ်လာသည်နှင့်အမျှ ကုမ္ပဏီများအနေဖြင့် ကောင်းမွန်သော bot များနှင့် မကောင်းသော bot များကို ခွဲခြားသိမြင်နိုင်ရန် ကူညီပေးမည့် လုပ်ငန်းသစ်တစ်ခုက ကြိုးပမ်းနေသည်။",
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "published": "2026-12-09T22:26:39Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f0d7862a7ce285",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Porto score two late goals to stun Liverpool at Anfield",
+   "title_my": "အန်ဖီးလ်ကွင်းတွင် လီဗာပူးကို အံ့အားသင့်ဖွယ် အနိုင်ယူခဲ့သည့် ပေါ်တို",
+   "summary_my": "ချန်ပီယံလိဂ်တွင် လီဗာပူးကို အနိုင်ယူကာ အမှတ်အားလုံး ရရှိရန်အတွက် ပေါ်တိုက ပွဲပြီးခါနီးတွင် ဂိုးနှစ်ဂိုး သွင်းယူကာ အံ့မခန်း ပြန်လည်ခြေစွမ်းပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo",
+   "published": "2026-12-09T22:26:09Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-1b3db5faf720e5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "France deports pro-Palestine Swedish academic",
+   "title_my": "ပါလက်စတိုင်းလိုလားသည့် ဆွီဒင်ပညာရှင်ကို ပြင်သစ်နိုင်ငံက ပြည်နှင်ဒဏ်ပေး",
+   "summary_my": "ဆွီဒင်ပညာရှင်နှင့် ပါလက်စတိုင်းလိုလားသည့် တက်ကြွလှုပ်ရှားသူ Andreas Malm သည် ဆွေးနွေးပွဲတစ်ခု မပြုလုပ်မီ ပြင်သစ်နိုင်ငံမှ ပြည်နှင်ဒဏ်ခံခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss",
+   "published": "2026-12-09T22:24:55Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-07e45fb894e816",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Beier scores stoppage-time winner as Dortmund beat Inter",
+   "title_my": "အင်တာကို အနိုင်ရရှိသည့်ပွဲတွင် ဒေါ့မွန်အတွက် အနိုင်ဂိုး သွင်းယူပေးခဲ့သော ဘီယာ",
+   "summary_my": "ချန်ပီယံလိဂ်ပွဲစဉ်တွင် အင်တာမီလန်ကို 2-1 ဖြင့် အနိုင်ရရှိစေရန်အတွက် မက်ဆီမിലီယန် ဘီယာက ဒေါ့မွန်အသင်းအတွက် ပွဲချိန်နာကျင်အချိန်ပိုတွင် အနိုင်ဂိုး သွင်းယူပေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go",
+   "published": "2026-12-09T22:21:31Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-0a521836f987a2",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "title_my": "Sequoia, Index နှင့် a16z တို့၏ စစ်ဆေးမှုများအပြီးတွင် တန်ဖိုး USD 1.5 ဘီလီယံ ရှိလာသည့် AI ဆေးဝါးရှာဖွေရေးလုပ်ငန်း Valkai",
+   "summary_my": "အသက် 29 နှစ်အရွယ် Vignesh Rajendran ဦးဆောင်သည့် Valkai ကုမ္ပဏီသည် ဗုဒ္ဓဟူးနေ့တွင် Series B ရန်ပုံငွေ အဝိုင်းကို ကြေညာခဲ့ပြီး သက်တမ်း နှစ်နှစ်နီးပါးရှိပြီဖြစ်သော အဆိုပါကုမ္ပဏီ၏ တန်ဖိုးမှာ USD 1.5 ဘီလီယံ ရှိလာခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "published": "2026-12-09T22:19:32Z",
+   "has_body": true
+  },
+  {
+   "id": "a-488fb0f518fdf9",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Microsoft finally addresses years of complaints about Windows Search",
+   "title_my": "Windows Search နှင့်ပတ်သက်၍ နှစ်ပေါင်းများစွာ ကြုံတွေ့ခဲ့ရသော မကျေနပ်ချက်များကို မိုက်ခရိုဆော့ဖ်က ဖြေရှင်းပေး",
+   "summary_my": "Windows 11 ၏ တာ့စ်ဘား Search မှ WebView2 ရှဲလ်နှင့် ကြိုတင်ကြည့်ရှုသည့် ဖန်သားပြင်ကို ဖယ်ရှားလိုက်ပြီဖြစ်သည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+   "published": "2026-12-09T22:18:23Z",
+   "has_body": true
+  },
+  {
+   "id": "a-3bc8c376ad0a3b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
+   "title_my": "ကမ္ဘာ့စံချိန်တင် USD 7.2 သန်းဖြင့် အလည်းခံရသော မင်းသမီး ဒိုင်ယာနာ၏ 'revenge dress' ဝတ်စုံ",
+   "summary_my": "မင်းသမီး ဒိုင်ယာနာ၏ အနက်ရောင် ပိုးသား 'revenge dress' ဝတ်စုံကို ဝန်ဆောင်ခအပါအဝင် USD 7.2 သန်းဖြင့် လေလံတင် ရောင်းချခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
+   "published": "2026-12-09T22:18:06Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-7309edb83e0334",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+   "title_my": "ဂိုးခြောက်ဂိုးအထိ မြင်တွေ့ခဲ့ရသော ချန်ပီယံလိဂ်ပွဲစဉ်တွင် အာဆင်နယ်ကို အနိုင်ယူခဲ့သည့် ရီးရဲမက်ဒရစ်",
+   "summary_my": "အာဆင်နယ်အသင်း၏ နိုင်ပွဲပျောက်ဆုံးနေသည့် ရလဒ်မှာ ခြောက်ပွဲအထိ ဆက်လက်ရှိနေခဲ့ပြီး အီမရိတ်စ်ကွင်းတွင် ကျင်းပသည့် ချန်ပီယံလိဂ်ပွဲစဉ်၌ ရီးရဲမက်ဒရစ်က ပထမပိုင်းတွင်ပင် ဂိုးလေးဂိုး သွင်းယူကာ အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo",
+   "published": "2026-12-09T22:17:22Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-89a74a7a3cd662",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
+   "title_my": "အာဆင်နယ်ကို အနိုင်ယူပြီး ချန်ပီယံလိဂ်တွင် မက်ဆီ၏စံချိန်ကို ချိုးဖျက်လိုက်သည့် အမ်ဘတ်ပေး",
+   "summary_my": "ကိုင်လီယန် အမ်ဘတ်ပေး၏ ၂ ဂိုးသွင်းယူမှုကြောင့် ရီးရဲလ်မက်ဒရစ်အသင်းသည် အာဆင်နယ်ကို ၄-၂ ဂိုးဖြင့် အနိုင်ယူကာ ချန်ပီယံလိဂ် ၁၆ သင်းအဆင့်သို့ တက်ရောက်နိုင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
+   "published": "2026-12-09T22:10:15Z",
+   "has_body": true
+  },
+  {
+   "id": "a-4081372122fd97",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Haiti gang violence drives families from their homes in Carrefour",
+   "title_my": "ဟေတီနိုင်ငံ ကာရ်ဖာယာတွင် လူဆိုးဂိုဏ်းများ၏ အကြမ်းဖက်မှုကြောင့် မိသားစုများ အိုးအိမ်စွန့်ခွာထွက်ပြေးရ",
+   "summary_my": "ဂိုဏ်းတိုက်ခိုက်မှုများနှင့် လုံခြုံရေးတပ်ဖွဲ့များအကြား ဖြစ်ပွားသော တိုက်ပွဲများကြောင့် ဟေတီနိုင်ငံ၏ မြို့တော်အနီးရှိ ကာရ်ဖာယာမှ ဒေသခံများမှာ အိုးအိမ်စွန့်ခွာထွက်ပြေးခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
+   "published": "2026-12-09T22:10:12Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-acb16cb6d74035",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Hojlund and De Bruyne score as Napoli seal vital win against Brugge",
+   "title_my": "ဘရုဂေးကို အနိုင်ယူကာ အရေးပါသည့် အောင်ပွဲကို ဆွတ်ခူးနိုင်ခဲ့သည့်နာပိုလီ၊ ဟွိုက်လန်းနှင့် ဒီဘရိုင်းတို့ ဂိုးသွင်းယူ",
+   "summary_my": "ရာစမတ် ဟွိုက်လန်း၏ ပွဲချိန်အစောပိုင်းဂိုးနှင့် ကီဗင် ဒီဘရိုင်း၏ ပွဲချိန်နှောင်းပိုင်း ပင်နယ်တီဂိုးတို့ကြောင့် နာပိုလီအသင်းသည် ကလပ်ဘရုဂေးကို ၂-၁ ဂိုးဖြင့် အနိုင်ရရှိကာ ချန်ပီယံလိဂ် ရှုံးထွက်အဆင့်သို့ တက်ရောက်ရန် အခွင့်အလမ်းကို ပိုမိုကောင်းမွန်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cm1j67klpg04o",
+   "published": "2026-12-09T22:08:02Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-f4261e04a9e341",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Sainz stuns Liverpool as Porto earn late Champions League win on night for Jota",
+   "title_my": "ချန်ပီယံလိဂ်တွင် လီဗာပူးကို အနိုင်ယူခဲ့သည့် ပေါ်တိုအသင်း",
+   "summary_my": "လီဗာပူးအသင်းသည် ချန်ပီယံလိဂ်တွင် တိုက်ရိုက်ခြေစစ်ပွဲအောင်မြင်ခွင့် ဆုံးရှုံးစေမည့် ဆက်တိုက်ဆိုသလို ဒုတိယမြောက် ရှုံးပွဲနှင့် ရင်ဆိုင်ခဲ့ရသည်။ ပေါ်တိုအသင်းသည် အင်္ဂလန်မြေတွင် ပထမဆုံးအကြိမ်အဖြစ် အနိုင်ရရှိခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
+   "published": "2026-12-09T22:07:44Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-9ad2cf2168f3eb",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Mbappé at the double as Real Madrid outmuscle Arsenal in all-action clash",
+   "title_my": "အာဆင်နယ်ကို အနိုင်ယူခဲ့သည့်ပွဲတွင် နှစ်ဂိုးသွင်းယူပေးခဲ့သော အမ်ဘတ်ပေး",
+   "summary_my": "ယခုပွဲစဉ်သည် အာဆင်နယ်မန်နေဂျာ အာတီတာအတွက် သက်တမ်းတစ်လျှောက် ပထမဆုံးအကြိမ်အဖြစ် ၆ ပွဲဆက်တိုက် အနိုင်မရရှိခဲ့ခြင်း ဖြစ်သည်။ အသင်း၏ လက်ရှိခြေစွမ်းပိုင်းမှာ အားရစရာမရှိသေးကြောင်း တွေ့ရသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
+   "published": "2026-12-09T22:05:54Z",
+   "has_body": true
+  },
+  {
+   "id": "a-0cd3f130e4feae",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Five-star Slavia Prague shock Bayern Munich in eight-goal thriller",
+   "title_my": "ဘိုင်ယန်မြူးနစ်ကို ၅ ဂိုး ၃ ဂိုးဖြင့် အံ့အားသင့်ဖွယ် အနိုင်ယူခဲ့သည့် ဆလာဗီယာပရာ့ဂ်",
+   "summary_my": "ဆလာဗီယာပရာ့ဂ်အသင်းသည် အာလီယန်ဇာစတေဒီယမ်တွင် ဘိုင်ယန်မြူးနစ်ကို ၅ ဂိုး ၃ ဂိုးဖြင့် အနိုင်ယူကာ ၁၉ နှစ်ကြာစောင့်ဆိုင်းခဲ့ရသည့် ချန်ပီယံလိဂ်ပွဲစဉ်အနိုင်ကို ရယူနိုင်ခဲ့ပြီး လိဂ်အဆင့်မှ တက်လှမ်းရန် မျှော်လင့်ချက်ကို ဆက်လက်ထိန်းထားနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cw772meljzyno",
+   "published": "2026-12-09T22:05:16Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-97241363e44de5",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Bratislava remain only winless team after defeat to Shakhtar",
+   "title_my": "ရှက်တာဒိုးနက်ကို ရှုံးနိမ့်ခဲ့ပြီးနောက် အနိုင်မရသေးသည့် တစ်ခုတည်းသော အသင်းအဖြစ် ဆက်လက်ရပ်တည်နေသည့် ဗြာတစ်စလာဗာ",
+   "summary_my": "ရှက်တာဒိုးနက်အသင်းသည် အမှတ်ပေးဇယားအောက်ဆုံးမှ စလိုဗန်ဗြာတစ်စလာဗာကို ၃-၀ ဂိုးဖြင့် အနိုင်ယူကာ ချန်ပီယံလိဂ် ပလေးအော့ဖ်နေရာသို့ တက်လှမ်းနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cry861lxdd45o",
+   "published": "2026-12-09T22:03:55Z",
+   "body_skip": true
+  },
+  {
    "id": "a-4d84c35cc4ae21",
    "source": "The Verge",
    "category": "tech",
@@ -20,7 +185,8 @@
    "title_my": "Dune: Part Three သည် ရင်သပ်ရှုမောဖွယ်ကောင်းသော ပုံစံဖြင့် သုံးပိုင်းတွဲဇာတ်လမ်းကို အဆုံးသတ်လိုက်သည်",
    "summary_my": "Denis Villeneuve သည် ဖရန့်ဟာဘတ်၏ စိတ်ကူးယဉ်ကမ္ဘာကို ရုပ်ရှင်ပီပီသသနှင့် ဆွဲဆောင်မှုရှိရှိဖြင့် ယခင်ဇာတ်ကားများကဲ့သို့ပင် ဖန်တီးပြနိုင်ခဲ့သည်။",
    "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
-   "published": "2026-12-09T22:00:00Z"
+   "published": "2026-12-09T22:00:00Z",
+   "has_body": true
   },
   {
    "id": "a-38ad06f368a757",
@@ -30,7 +196,30 @@
    "title_my": "အာဆင်နယ်အသင်း အံ့သြသွားပြီဖြစ်ပြီး ရီးရဲလ်မက်ဒ్రిက မိနစ် 4 အတွင်း 2 ဂိုးသွင်းယူ",
    "summary_my": "ချန်ပီယံလိဂ်ပွဲစဉ်တွင် ရီးရဲလ်မက်ဒ్రిက အာဆင်နယ်ကို ရင်ဆိုင်ကစားရာတွင် ကီလီယန်အမ်ဘာပေးနှင့် ယန်ဒီယိုမန်ဒီတို့က ပွဲချိန်ပထမ 4 မိနစ်အတွင်းမှာပင် 2 ဂိုးသွင်းယူခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/cx4gnvn9ddzro",
-   "published": "2026-12-09T21:59:44Z"
+   "published": "2026-12-09T21:59:44Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-5d604a45c6eacf",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Barcelona strike late to beat Manchester City",
+   "title_my": "မန်ချက်စတာစီးတီးကို ပွဲချိန်နှောင်းပိုင်းတွင် အနိုင်ယူခဲ့သည့် ဘာစီလိုနာ",
+   "summary_my": "ဘာစီလိုနာအသင်းသည် ကမ့်ပ်နူးကွင်း၌ မန်ချက်စတာစီးတီးကို ၂-၁ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး ရာဖင်ဟာက ပွဲချိန်နှောင်းပိုင်းတွင် အနိုင်ဂိုးကို သွင်းယူပေးခဲ့ကာ ချန်ပီယံလိဂ် လိဂ်အဆင့် ၆ ပွဲတွင် ၅ ပွဲအထိ အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo",
+   "published": "2026-12-09T21:59:38Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-bc9c937cd85c5b",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Villa fall short of impressive win as PSG snatch late draw",
+   "title_my": "ပီအက်စ်ဂျီအသင်းက ပွဲပြီးခါနီးတွင် ချေပဂိုးသွင်းယူနိုင်ခဲ့သဖြင့် ဗီလာအသင်း အနိုင်ပွဲနှင့် လွဲချော်ခဲ့",
+   "summary_my": "ဗီလာပါ့က်ကွင်းတွင် ကစားခဲ့သည့် ချန်ပီယံလိဂ်လိဂ်အဆင့်ပွဲစဉ်၌ ပါရီစိန့်ဂျာမင်အသင်းက ပွဲပြီးခါနီး ၈၈ မိနစ်တွင် ချေပဂိုးသွင်းယူနိုင်ခဲ့သဖြင့် အက်စတွန်ဗီလာအသင်းသည် ၁ ဂိုးစီဖြင့် သရေကျကာ အနိုင်ပွဲနှင့် လွဲချော်ခဲ့ပြီး လိဂ်အဆင့် ရှုံးပွဲမရှိစံချိန်ကို ဆက်လက်ထိန်းသိမ်းနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cw8dvl5pjn92o",
+   "published": "2026-12-09T21:59:35Z",
+   "body_skip": true
   },
   {
    "id": "a-92b5534ef01ce3",
@@ -40,7 +229,8 @@
    "title_my": "နာဆာသည် လကမ္ဘာအခြေစိုက်စခန်း သယ်ယူပို့ဆောင်ရေး အင်ဂျင်နီယာပံ့ပိုးမှု စာချုပ်ကို ချီးမြှင့်",
    "summary_my": "နာဆာသည် ဖလော်ရီဒါရှိ ကနေဒီ အာကာသစခန်းရှိ လကမ္ဘာအခြေစိုက်စခန်း သယ်ယူပို့ဆောင်ရေးရုံးအတွက် အင်ဂျင်နီယာနှင့် မစ်ရှင်လုပ်ငန်းဆောင်တာများကို ပံ့ပိုးပေးရန် a.i. solutions ကုမ္ပဏီကို ရွေးချယ်ခဲ့သည်။",
    "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-   "published": "2026-12-09T21:58:09Z"
+   "published": "2026-12-09T21:58:09Z",
+   "has_body": true
   },
   {
    "id": "a-a35c6239759130",
@@ -50,7 +240,19 @@
    "title_my": "ဘီဘီစီ၏ ရန်ပုံငွေ အကျပ်အတည်း: ၎င်းလိုချင်သော သဘောတူညီချက်ကို ရယူနိုင်ဦးမည်လား",
    "summary_my": "ပြီးခဲ့သည့်တစ်ပတ်သည် ဘီဘီစီအတွက် တကယ့်ကို အရေးပါသော ခြိမ်းခြောက်မှုတစ်ခု ဖြစ်လာခဲ့ကြောင်း ကေတီ ရက်ဇယ်က ရေးသားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o",
-   "published": "2026-12-09T21:52:36Z"
+   "published": "2026-12-09T21:52:36Z",
+   "has_body": true
+  },
+  {
+   "id": "a-236ede26aa57a7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "France’s last two captive orcas are stuck at an abandoned marine park",
+   "title_my": "ပြင်သစ်နိုင်ငံ၏ နောက်ဆုံးကျန်ရှိသည့် ဖမ်းဆီးထိန်းသိမ်းခံထားရသော ორကာဝေလငါးနှစ်ကောင် စွန့်ပစ်ထားသည့် ရေနေသတ္တဝါဥယျာဉ်တွင် ပိတ်မိနေ",
+   "summary_my": "ပြင်သစ်နိုင်ငံ၏ နောက်ဆုံးကျန်ရှိသော ဖမ်းဆီးထိန်းသိမ်းခံထားရသည့် ဝေလငါးများဖြစ်သော ဝီကီနှင့် ကီဂျိုတို့သည် ရေကူးကန်များ ဟောင်းနွမ်းနေပြီဖြစ်သည့် စွန့်ပစ်ထားသော ရေနေသတ္တဝါဥယျာဉ်တစ်ခုတွင် ဆက်လက်ရှိနေကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/frances-last-two-captive-orcas-are-stuck-at-an-abandoned-marine-park?traffic_source=rss",
+   "published": "2026-12-09T21:51:24Z",
+   "body_skip": true
   },
   {
    "id": "a-f07f7bbefc876d",
@@ -60,7 +262,8 @@
    "title_my": "ဝက်သက်ရောဂါများ ဖြစ်ပွားနေချိန်တွင် ရင်သွေးငယ်များ ပိုမိုများပြားစွာ ဝက်သက်ကာကွယ်ဆေး ထပ်ဆောင်းထိုးသင့်သည်ဟု ကလေးအထူးကုဆရာဝန်များ ပြောကြား",
    "summary_my": "အချို့သော အခြေအနေများတွင် အသက် 6 လမှ 11 လကြားရှိ ရင်သွေးငယ်များအတွက် ပထမအကြိမ် ကာကွယ်ဆေးထိုးရန် အကြံပြုထားသည်။",
    "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
-   "published": "2026-12-09T21:49:28Z"
+   "published": "2026-12-09T21:49:28Z",
+   "has_body": true
   },
   {
    "id": "a-151246065bbc30",
@@ -70,7 +273,8 @@
    "title_my": "Nvidia သည် ၎င်း၏ ዋናအုပ်ချုပ်ရေးမှူး Jensen Huang ၏ လစာကို 1 ဒေါ်လာသို့ လျှော့ချလိုက်သည်",
    "summary_my": "ဗုဒ္ဓဟူးနေ့ ရုံပိတ်ချိန်နောက်ပိုင်း ထုတ်ပြန်ခဲ့သော 8-K ကြေညာချက်တွင် ကုမ္ပဏီက ၎င်း၏ ዋናအုပ်ချုပ်ရေးမှူး Jensen Huang ၏ လစာကို ဘဏ္ဍာနှစ်ကုန်အထိ 1 ဒေါ်လာသို့ လျှော့ချမည်ဖြစ်ကြောင်း ကြေညာခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-   "published": "2026-12-09T21:48:56Z"
+   "published": "2026-12-09T21:48:56Z",
+   "has_body": true
   },
   {
    "id": "a-d69fe83d1e8715",
@@ -80,7 +284,8 @@
    "title_my": "Ultrahuman နှင့် စမတ်လက်စွပ် ပြိုင်ဆိုင်မှုတွင် Oura သည် အမေရိကန် မူပိုင်ခွင့် အတားအဆီးနှင့် ရင်ဆိုင်နေရ",
    "summary_my": "အမေရိကန် မူပိုင်ခွင့်ရုံး၏ အခြေခံဆုံးဖြတ်ချက်တစ်ခုသည် Oura ကို ဆန့်ကျင်ဘက်ဖြစ်စေခဲ့သော်လည်း Ultrahuman ၏ Ring Air ကို အမေရိကန်သို့ တင်သွင်းမှု တားမြစ်ချက်ကို အလိုအလျောက် ပယ်ဖျက်သွားမည် မဟုတ်ပေ။",
    "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
-   "published": "2026-12-09T21:43:58Z"
+   "published": "2026-12-09T21:43:58Z",
+   "has_body": true
   },
   {
    "id": "a-7796faca1cad6e",
@@ -2874,188 +3079,6 @@
    "summary_my": "AI ဓာတ်ခွဲခန်းများ ရိုဘော့တစ်များကို ပိုမိုကောင်းမွန်စွာ ဒီဇိုင်းထုတ်နိုင်ရန် ကူညီပေးသည့် ဒေတာများကို ရောင်းချပေးနေသော Mecka သည် ရန်ပုံငွေရှာဖွေမှုများကို အရှိန်အဟုန်မြှင့်လုပ်ဆောင်နေသည်။",
    "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
    "published": "2026-12-08T22:54:27Z"
-  },
-  {
-   "id": "a-b34b62b69f3726",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
-   "title_my": "တရုတ်လူမျိုးတစ်ဦး အသတ်ခံရပြီးနောက် နယူးယောက်မြို့ မြေအောက်ရထားလိုင်းများတွင် အမျိုးသားအစောင့်တပ် ကင်းလှည့်မှုများ တိုးမြှင့်",
-   "summary_my": "Liang Jie Cai သတ်ဖြတ်ခံရမှုတွင် ဆယ်ကျော်သက်နှစ်ဦး လူသတ်မှုစွဲချက် ရင်ဆိုင်နေရပြီး သယ်ယူပို့ဆောင်ရေးစနစ်တစ်ခုလုံးတွင် အမျိုးသားအစောင့်တပ် ကင်းလှည့်မှုများ တိုးချဲ့လာသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
-   "published": "2026-12-08T22:38:48Z"
-  },
-  {
-   "id": "a-797e3e7eedfd89",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Skydance’s co-CEO thinks it could be as big as YouTube",
-   "title_my": "Skydance ၏ တွဲဖက်စီအီးအိုက ၎င်းတို့သည် YouTube လောက် ကြီးမားလာနိုင်သည်ဟု ယုံကြည်နေ",
-   "summary_my": "Skydance တွဲဖက်စီအီးအို Ynon Kreiz က မကြာသေးမီက ပေါင်းစည်းခဲ့သော ကုမ္ပဏီသည် YouTube ၏ ကြည့်ရှုသူအရေအတွက်နှင့် ရင်ဘောင်တန်းနိုင်မည်ဟု ယုံကြည်ကြောင်း ပြောကြားခဲ့သည်။ အင်္ဂါနေ့ကပြုလုပ်သော UBS Global Media and Communications Conference တွင် Kreiz က ၎င်းတို့အနေဖြင့် YouTube နှင့် ယှဉ်ပြိုင်နိုင်မည်ဟု ယုံကြည်ကြောင်း ပြောကြားခဲ့သည်ဟု The Hollywood Reporter က ဖော်ပြခဲ့သည်။",
-   "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
-   "published": "2026-12-08T22:37:20Z"
-  },
-  {
-   "id": "a-6de5660458fab5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
-   "title_my": "ပါလက်စတိုင်းလိုလားသော တက်ကြွလှုပ်ရှားသူတစ်ဦး အစ္စရေးကို လက်နက်တင်သွင်းသည့် စက်ရုံမှ မှန်များကို ရိုက်ခွဲ",
-   "summary_my": "People Against Genocide အဖွဲ့မှ တက်ကြွလှုပ်ရှားသူတစ်ဦးသည် ကြိုးတပ်ထားသော တူဖြင့် လန်ဒန်မြို့ရှိ စက်ရုံ၏ မှန်များကို ရိုက်ခွဲခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
-   "published": "2026-12-08T22:23:32Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-90c52665da1961",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
-   "title_my": "Nvidia ၏ AI ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ လွှဲပြောင်းပေးရန် လုပ်ဆောင်နေသည်ဟုစွပ်စွဲခံထားရသော စီအီးအိုမှာ မည်သူနည်း",
-   "summary_my": "တရားစွဲဆိုချက်တွင် Alice Huang ယခင်ကဦးဆောင်ခဲ့သော Megaspeed ကုမ္ပဏီသည် Nvidia နည်းပညာများကို တရုတ်နိုင်ငံသို့ လွှဲပြောင်းပေးရန် ကူညီခဲ့သည်ဟု စွပ်စွဲထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
-   "published": "2026-12-08T22:18:21Z"
-  },
-  {
-   "id": "a-716f1c14c203a2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Louise Minchin says she had toe amputations after Arctic challenge",
-   "title_my": "အာတိတ်စိန်ခေါ်မှုပြီးနောက် ခြေချောင်းများကို ဖြတ်တောက်ခဲ့ရကြောင်း Louise Minchin ပြောကြား",
-   "summary_my": "အဆိုပါ ရုပ်သံတင်ဆက်သူက ရေခဲကိုက်ခံရခြင်းကြောင့် ပြုလုပ်ခဲ့ရသော ခွဲစိတ်မှုကြောင့် ပုံမှန်လုပ်ငန်းဆောင်တာများကို ሳምንታትကြာအောင် မလုပ်ဆောင်နိုင်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo",
-   "published": "2026-12-08T22:15:19Z"
-  },
-  {
-   "id": "a-3ff8ffa82ea019",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-   "title_my": "Trump ၏ Lincoln Memorial လမ်းလျှောက်နေရာ အဆိုပြုချက်သည် သမိုင်းဝင် DC အစီအစဉ်နှင့် မည်သို့ နှိုင်းယှဉ်နိုင်သနည်း",
-   "summary_my": "သမ္မတ Trump သည် ဝါရှင်တန်ဒီစီတွင် အဆိုပြုထားသည့် လမ်းလျှောက်နေရာနှင့် ပတ်သက်၍ AI ဖြင့် ဖန်တီးထားသော ပုံများစွာကို တင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po",
-   "published": "2026-12-08T22:09:55Z"
-  },
-  {
-   "id": "a-4d1623d07404eb",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-   "title_my": "လမျက်နှာပြင်စခန်း အခြေချရာတည်ဆောက်ရန်နှင့် လွှတ်တင်ရန် NASA နှင့် အီတလီအာကာသအေဂျင်စီတို့ ပူးပေါင်း",
-   "summary_my": "ယခုနှစ်အစောပိုင်းတွင် လမျက်နှာပြင်စခန်းကို ကြေညာပြီးနောက် ပထမဆုံးအဓိကပူးပေါင်းဆောင်ရွက်မှုအဖြစ် NASA သည် အီတလီအာကာသအေဂျင်စီ (ASI) နှင့် လပေါ်တွင် လူနေထိုင်နိုင်သည့် မော်ဂျူးတစ်ခုကို ဒီဇိုင်းဆွဲရန်နှင့် တည်ဆောက်ရန် အင်္ဂါနေ့က သဘောတူစာချုပ်ချုပ်ဆိုခဲ့သည်။ NASA ၏ အုပ်ချုပ်ရေးမှူး Jared Isaacman နှင့် ASI ၏ အထူးကမက္ကထ်နှင့် သံအမတ် Mario Cospito တို့က အီတလီအာကာသနေ့တွင် အဆိုပါသဘောတူစာချုပ်ကို လက်မှတ်ရေးထိုးခဲ့သည်။",
-   "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-   "published": "2026-12-08T22:09:10Z"
-  },
-  {
-   "id": "a-370416f07cf0ca",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "December 2026 Satellite Puzzler",
-   "title_my": "၂၀၂၆ ခုနှစ် ဒီဇင်ဘာလ ဂြိုဟ်တုပဟေဠိ",
-   "summary_my": "သင်၏စိန်ခေါ်မှုမှာ ဤဂြိုဟ်တုဓာတ်ပုံ၏ တည်နေရာနှင့် မည်သည့်အတွက်ကြောင့် စိတ်ဝင်စားစရာကောင်းသည်ကို ကျွန်ုပ်တို့အား ပြောပြရန်ဖြစ်သည်။",
-   "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
-   "published": "2026-12-08T22:08:54Z"
-  },
-  {
-   "id": "a-e94cbfe6967488",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-   "title_my": "အင်တာနက်လုံခြုံရေးကို ဖောက်ထွင်းနိုင်သည့် ဆိုက်ဘာလုံခြုံရေးသုတေသနပြုလုပ်ခြင်းမှ Claude ကို Anthropic က ပိတ်ပင်",
-   "summary_my": "Anthropic သည် အင်တာနက်လုံခြုံရေး၏ ကျောရိုးဖြစ်သော ကုဒ်ဝှက်စနစ်ကို ချိုးဖောက်ရန်အတွက် နည်းလမ်းအသစ်များ သို့မဟုတ် ပိုမိုကောင်းမွန်သောနည်းလမ်းများကို တီထွင်ခြင်းမှ Claude ကို ယခုအခါတွင် တားဆီးတော့မည်ဖြစ်သည်။ ၎င်း၏ AI မော်ဂျူးများသည် ကုဒ်ဝှက်စနစ်တွင် အားနည်းချက်များကို ရှာဖွေတွေ့ရှိစေခဲ့သည့် မကြာသေးမီက တိုးတက်မှုများကို တုံ့ပြန်သည့်အနေဖြင့် ၎င်း၏အသုံးပြုမှုဆိုင်ရာ မူဝါဒကို အပ်ဒိတ်လုပ်နေကြောင်း Anthropic က ၎င်း၏ကြေညာချက်တွင် ဖော်ပြထားသည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-   "published": "2026-12-08T21:31:00Z"
-  },
-  {
-   "id": "a-ff0f9b108fe8c7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Beijing residents react to NYC subway killing of Chinese immigrant",
-   "title_my": "နယူးယောက်မြို့ မြေအောက်ရထားတွင် တရုတ်လူမျိုး ရွှေ့ပြောင်းနေထိုင်သူ သတ်ဖြတ်ခံရမှုအပေါ် ဘေဂျင်းမြို့ခံများ တုံ့ပြန်",
-   "summary_my": "တရုတ်လူမျိုး ရွှေ့ပြောင်းနေထိုင်သူတစ်ဦး အရိုက်ခံရပြီး သေဆုံးသွားခဲ့ရပြီးနောက် ဘေဂျင်းမြို့ခံများက အမေရိကန်ပြည်ထောင်စုရှိ ခွဲခြားဆက်ဆံမှုများနှင့် ပတ်သက်၍ စိုးရိမ်ကြောင်း ထုတ်ဖော်ပြောဆိုခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-   "published": "2026-12-08T21:27:41Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-e7d39140dfd90d",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Vevo is shutting down in 2027",
-   "title_my": "Vevo သည် ၂၀၂၇ ခုနှစ်တွင် ရပ်တန့်မည်",
-   "summary_my": "အနုပညာရှင်များ၏ တေးသီချင်းဗီဒီယိုများကို ၎င်းတို့၏ တရားဝင် YouTube ချန်နယ်များမှတစ်ဆင့် ဆက်လက်ကြည့်ရှုနိုင်မည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
-   "published": "2026-12-08T21:26:35Z"
-  },
-  {
-   "id": "a-0ddbb4ba87da37",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Apple’s robot HomeView may launch next year",
-   "title_my": "Apple ၏ HomeView ရိုဘော့ကို နောင်နှစ်တွင် စတင်ထုတ်လုပ်နိုင်",
-   "summary_my": "Apple သည် ယခုနှစ်အစောပိုင်းတွင် HomeView စမတ်ဒိတ်စပလေးကို ထုတ်လုပ်ခဲ့ပြီး ၂၀၂၇ ခုနှစ်တွင် ရိုဘော့ဗားရှင်းကို ထုတ်လုပ်ရန် စီစဉ်နေကြောင်း Bloomberg က ဖော်ပြခဲ့သည်။ ကောလာဟလထွက်နေသော ရိုဘော့ဗားရှင်းတွင် လက်ရှိရှိနှင့်ပြီးသား HomeView နှင့် ဒီဇိုင်းပိုင်းဆိုင်ရာ အစိတ်အပိုင်းများကို မျှဝေသုံးစွဲထားမည်ဖြစ်သော်လည်း လှုပ်ရှားနိုင်သော ရိုဘော့လက်တံနှင့် ချိတ်ဆက်ထားသည့် ၉ လက်မ ထောင့်မှန်စတုဂံပုံစံ စခရင်တစ်ခု ပါရှိမည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-   "published": "2026-12-08T21:25:51Z"
-  },
-  {
-   "id": "a-060f092dad1581",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Making sense of Silicon Valley’s fears of broken web encryption",
-   "title_my": "ဆီလီကွန်ဗေလီ၏ ဝဘ်စာမျက်နှာ ကုဒ်ဝှက်စနစ် ကျိုးပေါက်မည်ကို စိုးရိမ်နေမှုများကို သုံးသပ်ခြင်း",
-   "summary_my": "သတင်းအချက်အလက် ညံ့ဖျင်းမှုနှင့် လေဟာနယ်ဖြစ်နေမှုတို့ကြောင့် အွန်လိုင်းကုဒ်ဝှက်စနစ် ကျိုးပေါက်သွားပြီဆိုသည့် စိုးရိမ်ပူပန်မှုများ ပျံ့နှံ့သွားခဲ့သည်။ ခြိမ်းခြောက်မှုမှာ ပိုမိုရှုပ်ထွေးပြီး ဖြစ်လာရန် အချိန်အတိုင်းအတာတစ်ခုအထိ လိုအပ်ဦးမည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
-   "published": "2026-12-08T21:20:00Z"
-  },
-  {
-   "id": "a-7a6321cafe551f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
-   "title_my": "ဥရောပ၏ စွမ်းအင်အကျပ်အတည်းကြားတွင် ပြင်သစ်နိုင်ငံက နူကလီးယားစွမ်းအင်အပေါ် ဘီလီယံနှင့်ချီ၍ အဘယ်ကြောင့် ရင်းနှီးမြှုပ်နှံနေသနည်း",
-   "summary_my": "မက်ခရွန်သည် ပြင်သစ်နိုင်ငံ၏ ရုပ်ကြွင်းလောင်စာအပေါ် မှီခိုအားထားမှုကို လျှော့ချလိုသော်လည်း ပထမဆုံးသော ဓာတ်ပေါင်းဖိုအသစ် ရရှိရန် ဆယ်စုနှစ်တစ်ခုကျော် လိုအပ်ဦးမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
-   "published": "2026-12-08T21:09:23Z"
-  },
-  {
-   "id": "a-f5ae3a52a70b01",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "French government faces no-confidence vote over budget provision",
-   "title_my": "ပြင်သစ်အစိုးရသည် ဘတ်ဂျက်ပြဋ္ဌာန်းချက်ကြောင့် အစိုးရကိုယုံကြည်ကြောင်းမရှိကြောင်း အဆိုတင်သွင်းမှုကို ရင်ဆိုင်နေရ",
-   "summary_my": "ယခုလုပ်ရပ်သည် ဝန်ကြီးချုပ် Lecornu က နှစ်မကုန်မီ ဘတ်ဂျက်များကို အတင်းအကျပ် အတည်ပြုစေရန် မျှော်လင့်ထားသည့် လုပ်ဆောင်ချက်များထဲမှ ပထမဆုံးအကြိမ် ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
-   "published": "2026-12-08T21:03:36Z"
-  },
-  {
-   "id": "a-b3544c88f6f371",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Selects First Vendors for Space Weather Constellation",
-   "title_my": "အာကာသ ရာသီဥတုကွန်ရက်အတွက် ပထမဆုံး ရောင်းချသူများကို NASA ရွေးချယ်",
-   "summary_my": "NASA ၏ ပြင်ဆင်ထားသော Geospace Dynamics Constellation မစ်ရှင်နှင့် လက်တွဲဆောင်ရွက်မည့် ပထမဆုံး ရောင်းချသူများမှာ Rocket Lab နှင့် Impulse Space တို့ဖြစ်ကြောင်း အေဂျင်စီက အင်္ဂါနေ့တွင် ကြေညာခဲ့သည်။ Sword နှင့် Shield ဟုခေါ်သော အပြန်အလှန် ဖြည့်စွက်ပေးမည့် ပရောဂျက်နှစ်ခုသည် အလွန်နိမ့်သော ကမ္ဘာ့ပတ်လမ်းကြောင်းတွင် ဖြစ်ပေါ်လာသည့် အာကာသရာသီဥတု၏ တိုင်းတာမှုများကို ပြုလုပ်သွားမည်ဖြစ်သည်။",
-   "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-   "published": "2026-12-08T21:00:31Z"
-  },
-  {
-   "id": "a-c4947bb1eb0a25",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Tech Life",
-   "title_my": "နည်းပညာဘဝ",
-   "summary_my": "AI သည် ယူကရိန်းပြည်သူများအတွက် မရှိမဖြစ်လိုအပ်သော အစိုးရဝန်ဆောင်မှုများကို ပံ့ပိုးပေးရာတွင် အထောက်အကူဖြစ်စေသည်။",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz",
-   "published": "2026-12-08T21:00:00Z"
-  },
-  {
-   "id": "a-360ade214ae700",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Tech Life",
-   "title_my": "နည်းပညာဘဝ",
-   "summary_my": "AI သည် ယူကရိန်းပြည်သူများထံသို့ မရှိမဖြစ်လိုအပ်သော အစိုးရဝန်ဆောင်မှုများကို ပံ့ပိုးပေးရာတွင် အထောက်အကူဖြစ်စေသည်။",
-   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
-   "published": "2026-12-08T21:00:00Z"
   }
  ]
 }
