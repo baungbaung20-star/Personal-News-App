@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-09T10:34:19Z",
+ "updated": "2026-12-09T11:05:29Z",
  "articles": [
+  {
+   "id": "a-6c3a419faab720",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Number of journalists killed worldwide falls, but progress ‘deceptive’: RSF",
+   "title_my": "ကမ္ဘာတစ်ဝှမ်း သတ်ဖြတ်ခံရသည့် သတင်းထောက်အရေအတွက် ကျဆင်းသွားသော်လည်း တိုးတက်မှုမှာ 'လှည့်စားမှု' ဖြစ်ကြောင်း RSF ပြော",
+   "summary_my": "နယ်စည်းမခြားသတင်းထောက်များအဖွဲ့ (RSF) က လွန်ခဲ့သောနှစ်များအတွင်း ဂါဇာတွင် သတ်ဖြတ်ခံခဲ့ရသည့် သတင်းထောက်အရေအတွက်မှာ အလွန်ပင်များပြားနေဆဲဖြစ်ကြောင်း ထောက်ပြပြောဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
+   "published": "2026-12-09T10:49:38Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b18baa75667382",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+   "title_my": "အီရန်၏ ရေနံကုန်သွယ်မှုအပေါ် အမေရိကန်၏ ပိတ်ဆို့မှုအသစ်များ- ၎င်းတို့သည် အဘယ်နည်း၊ မည်သူတို့ကို ပစ်မှတ်ထားသနည်း။",
+   "summary_my": "ဝါရှင်တန်ဒီစီသည် ၎င်းတို့၏ ပိတ်ဆို့မှုကို ကျော်လွန်၍ အီရန်ရေနံများကို λαθρεμπόριο (မှောင်ခို) တင်ပို့ခဲ့သည်ဟု ဆိုသော သင်္ဘောကွန်ယက်တစ်ခုကို ဖော်ထုတ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+   "published": "2026-12-09T10:46:41Z",
+   "has_body": true
+  },
+  {
+   "id": "a-aaf35dac8665ac",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Dengue outbreak strains hospitals in Bangladesh amid unusual weather",
+   "title_my": "မမှန်မကန်ဖြစ်နေသော ရာသီဥတုအခြေအနေကြောင့် ဘင်္ဂလားဒေ့ရှ်တွင် သွေးလွန်တုပ်ကွေးဖြစ်ပွားမှုများပြားလာပြီး ဆေးရုံများတွင် လူနာများနှင့် ကျပ်တည်းနေ",
+   "summary_my": "ဘင်္ဂလားဒေ့ရှ်နိုင်ငံတွင် ယခုနှစ်အတွင်း သွေးလွန်တုပ်ကွေးရောဂါ ဖြစ်ပွားသူ ၂၀၀,၀၀၀ နီးပါးနှင့် သေဆုံးသူ कम्တွင် ၅၃၈ ဦး အထိ ရှိလာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-bangladesh-dengue-outbreak-hospitals-climate-weather?traffic_source=rss",
+   "published": "2026-12-09T10:38:43Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-f221462d880c35",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Raducanu set for Grand Slam return in Australia",
+   "title_my": "ရာဒူကာနူသည် ဩစတြေးလျတွင် ဂ੍ਰန်းစလင်းပြိုင်ပွဲသို့ ပြန်လည်ဝင်ရောက်ယှဉ်ပြိုင်မည်",
+   "summary_my": "ဗြိတိန်၏ အမှတ်ပေးဇယားထိပ်ဆုံးတွင် ရပ်တည်ဖူးသော Emma Raducanu ကို ဇန်နဝါရီလတွင် ကျင်းပမည့် Australian Open ပြိုင်ပွဲဝင်စာရင်းတွင် ထည့်သွင်းထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo",
+   "published": "2026-12-09T10:36:09Z",
+   "has_body": true
+  },
+  {
+   "id": "a-5ce362631e00a2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+   "title_my": "ဟူသီတို့၏ တိုက်ခိုက်မှုအပြီး ဆော်ဒီအာရေဗျနိုင်ငံရှိ Kingdom Tower တွင် ပျက်စီးဆုံးရှုံးမှုများရှိခဲ့",
+   "summary_my": "ရီယတ်မြို့၏ အထင်ကရ Kingdom Tower သည် ယမန်နေ့ညက ယီမင်နိုင်ငံမှ ဟူသီသူပုန်တို့၏ ဒုံးကျည်ဖြင့် တိုက်ခိုက်မှုကြောင့် ပျက်စီးသွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
+   "published": "2026-12-09T10:33:41Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-beec016b7179f8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cricket Australia will consider apologising for Sandpapergate punishments",
+   "title_my": "စန်းပတ်ဂိတ် ပြစ်ဒဏ်များနှင့်ပတ်သက်၍ တောင်းပန်ရန် Cricket Australia စဉ်းစားမည်",
+   "summary_my": "အဆိုပါ အရှုပ်တော်ပုံဖြစ်ပွားပြီးနောက်ပိုင်းတွင် Smith၊ Warner နှင့် Bancroft တို့သည် 'ကြီးမားသော တန်ဖိုးကို ပေးဆပ်ခဲ့ရသည်' ဟု Cricket Australia ၏ အကြီးအကဲက ဝန်ခံခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/cricket-australia-will-consider-apologising-for-sandpapergate-punishments?traffic_source=rss",
+   "published": "2026-12-09T10:31:46Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e272f4f4b35966",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Thousands protest AfD’s historic rise to power in German state",
+   "title_my": "ဂျာမန်ပြည်နယ်တစ်ခုတွင် AfD ပါတီ အာဏာရလာခြင်းကို လူထုထောင်ပေါင်းများစွာ ကန့်ကွက်ဆန္ဒပြ",
+   "summary_my": "ဂျာမနီနိုင်ငံတစ်ဝှမ်းတွင် လက်ယာစွန်း AfD ပါတီ ဆက်ဆွန်နီ-အန်ဟားလ်ပြည်နယ်တွင် အာဏာရလာခြင်းကို ကန့်ကွက်ရန် လူထုထောင်ပေါင်းများစွာ လမ်းမပေါ်ထွက် ဆန္ဒပြခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state?traffic_source=rss",
+   "published": "2026-12-09T10:26:34Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-01d210b3a1453e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+   "title_my": "မန်စီးတီးနှင့်ပွဲတွင် အာဆင်နယ်သွင်းယူခဲ့သော ချေပဂိုးမှာ VAR အမှားတစ်ခုဖြစ်ကြောင်း ပရီးမီးယားလိဂ်အဖွဲ့က ဆို",
+   "summary_my": "မန်ချက်စတီးလ်အသင်းနှင့် အိမ်ကွင်းတွင် ကစားစဉ် အာဆင်နယ်နောက်ကျမှ သွင်းယူခဲ့သော ချေပဂိုးသည် Gianluigi Donnarumma အပေါ် ဖาว (ကြမ်းတမ်းစွာကစားမှု) ကျူးလွန်ခဲ့ခြင်းကြောင့် ခွင့်မပြုသင့်ကြောင်း KMI Panel က ဆုံးဖြတ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o",
+   "published": "2026-12-09T10:22:54Z",
+   "has_body": true
+  },
   {
    "id": "a-8c1e18f79ebcc7",
    "source": "BBC News",
@@ -1241,8 +1329,7 @@
    "title_my": "ဘက်ထရီ၊ MagSafe နှင့် ရပ်ခံခုံတို့ပါရှိသည့် Mophie ၏ Juice Pack Extreme သည် အရာရာကို လုပ်ဆောင်ပေးနိုင်သော iPhone အိတ်ဖြစ်",
    "summary_my": "Mophie ၏ နာမည်ကြီး Juice Pack သည် ၂၀၂၄ ခုနှစ်တွင် ပြန်လည်ရောက်ရှိလာစဉ်က အပြောင်းအလဲ အနည်းငယ်သာ ရှိခဲ့ပြီး iPhone ၏ သုံးစွဲချိန်ကို တိုးမြှင့်ပေးသည့် ဘက်ထရီအဖုပါသော ရိုးရှင်းသည့် အနက်ရောင် ဘမ်ဘာတစ်ခုသာ ဖြစ်ခဲ့သည်။ ယခုအခါတွင် ၎င်းသည် တပ်ဆင်ပါရှိပြီးသား ရပ်ခံခုံ၊ ပိုမိုကောင်းမွန်သော ሌนစ်ကာကွယ်မှု၊ ပိုမိုကြီးမားသည့် ဘက်ထရီနှင့် သံလိုက်ကွင်းစသည့် အင်္ဂါရပ်အသစ်များပါရှိသည့် Juice Pack Extreme ဖြင့် နောက်တစ်ဆင့်သို့ တိုးတက်လာပြီဖြစ်သည်။",
    "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
-   "published": "2026-12-08T20:31:25Z",
-   "has_body": true
+   "published": "2026-12-08T20:31:25Z"
   },
   {
    "id": "a-5a9da4e50d429e",
@@ -1252,8 +1339,7 @@
    "title_my": "ပေါက်ကွဲစေတတ်သော ပစ္စည်းများအမှုနှင့်ပတ်သက်၍ လက်ဘနွန်တွင် တစ်နိုင်ငံလုံးအတိုင်းအတာဖြင့် သပိတ်မှောက်ရန် ဟစ်ဇ်ဘိုလာ တိုက်တွန်း",
    "summary_my": "တရားရုံး၏ ውצ္ဆေဒဆုံးဖြတ်ချက်အပေါ် 'နောက်ကြောင်းပြန်လှည့်စရာမရှိ' ကြောင်း သမ္မတ ဂျိုးဇက် အွန်က ပြောကြားခဲ့ပြီးနောက် အဆိုပါအဖွဲ့က ဗုဒ္ဓဟူးနေ့တွင် ဆန္ဒပြရန် တိုက်တွန်းခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
-   "published": "2026-12-08T20:29:18Z",
-   "has_body": true
+   "published": "2026-12-08T20:29:18Z"
   },
   {
    "id": "a-9f2dbdd353b29f",
@@ -1285,8 +1371,7 @@
    "title_my": "လေအားလျှပ်စစ် အတည်ပြုချက်များအပေါ် ပိတ်ပင်မှုကို အမေရိကန်အစိုးရ လျှော့ချ",
    "summary_my": "לט-သစ် အခြေခံအဆောက်အအုံဆိုင်ရာ ဥပဒေသည် အတည်ပြုချက်များကို တွန်းအားပေးနေဖွယ်ရှိသည်။",
    "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
-   "published": "2026-12-08T20:14:43Z",
-   "has_body": true
+   "published": "2026-12-08T20:14:43Z"
   },
   {
    "id": "a-cc13536b529a3f",
@@ -1296,8 +1381,7 @@
    "title_my": "စိတ်ဝင်စားစရာ အချက် - S&P 500 တွင် Enron နေရာကို Nvidia က အစားထိုးဝင်ရောက်",
    "summary_my": "Nvidia ၏ အရှုပ်တော်ပုံကို အတိတ်က Enron အရှုပ်တော်ပုံနှင့် နှိုင်းယှဉ်သူများအတွက် ကုမ္ပဏီနှစ်ခုကြား စိတ်ဝင်စားဖွယ် ဆက်စပ်မှုတစ်ခု ရှိနေသည်။",
    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-   "published": "2026-12-08T20:08:46Z",
-   "has_body": true
+   "published": "2026-12-08T20:08:46Z"
   },
   {
    "id": "a-ff7936bf4a5306",
@@ -1307,8 +1391,7 @@
    "title_my": "အိုအေစီသည် ဆီးနိတ်အမတ်နေရာအတွက် ပိုမိုလုံခြုံသော ရွေးချယ်မှုဖြင့် အိမ်ဖြူတော် ရည်မှန်းချက်များကို ဆိုင်းငံ့လိုက်သည်",
    "summary_my": "ဆီးနိတ်အတွက် လောင်းကြေးထပ်ခြင်းသည် လောင်းကစားတစ်ရပ်ဖြစ်သော်လည်း သူမ၏ နိုင်ငံရေးတွက်ချက်မှုများကို မြင်သာစေပါသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno",
-   "published": "2026-12-08T20:07:00Z",
-   "has_body": true
+   "published": "2026-12-08T20:07:00Z"
   },
   {
    "id": "a-ffe6e286438975",
@@ -1318,8 +1401,7 @@
    "title_my": "ယူတားပြည်နယ် လောင်းကစားဥပဒေများကို အထက်တန်းအစိုးရက ပိတ်ပင်၍မရကြောင်း Kalshi အမှုတွင် အမေရိကန်တရားသူကြီး အမိန့်ချ",
    "summary_my": "Kalshi နှင့် အမေရိကန်အစိုးရတို့၏ တရားစွဲဆိုမှုများရှိသော်လည်း ယူတားပြည်နယ်၏ လောင်းကစားပိတ်ပင်မှု ဆက်လက်တည်ရှိနေသည်။",
    "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
-   "published": "2026-12-08T20:04:38Z",
-   "has_body": true
+   "published": "2026-12-08T20:04:38Z"
   },
   {
    "id": "a-90d9e508f20f2c",
