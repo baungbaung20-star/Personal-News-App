@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-09T14:04:19Z",
+ "updated": "2026-12-09T15:02:11Z",
  "articles": [
+  {
+   "id": "a-345362b95bb625",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
+   "title_my": "Ferrari ၏ အမှုဆောင်အရာရှိချုပ်က Luce ဒီဇိုင်းအပေါ် ဝေဖန်မှုများထွက်ပေါ်ရခြင်းမှာ ဆေးရောင်ကြောင့်ဖြစ်သည်ဟု ဆို",
+   "summary_my": "Ferrari CEO Benedetto Vigna က Luce EV ၏ မိတ်ဆက်အရောင်များ၊ အထူးသဖြင့် ဖျော့တော့သော အပြာရောင်မှာ ယခုနှစ်အစောပိုင်းက ဝေဖန်မှုများခံရခြင်း၏ အကြောင်းရင်းဖြစ်သည်ဟု ပြောကြားခဲ့သည်။ ကျွန်ုပ်တို့ မှားယွင်းသွားခဲ့သည်ဟု Vigna က အီတလီသတင်းဌာန Il Sole 24 Ore သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue",
+   "published": "2026-12-09T15:00:52Z"
+  },
+  {
+   "id": "a-4614fe161f0a09",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "What we predict will happen in 2027",
+   "title_my": "၂၀၂၇ ခုနှစ်တွင် ဖြစ်လာမည်ဟု ကျွန်ုပ်တို့ ခန့်မှန်းထားသည်များ",
+   "summary_my": "၂၀၂၇ ခုနှစ်အတွက် နည်းပညာခေတ်ရေစီးကြောင်းဆိုင်ရာ အမြင်များကို သတင်းခန်းမှ တောင်းခံသည့် အချိန်သို့ ရောက်ရှိလာပြီဖြစ်သည်။ Apple က ၎င်း၏ ပထမဆုံး ခေါက်လို့ရသော ဖုန်းကို ထုတ်လုပ်ခြင်းမှသည် အိမ်သုံးစက်ရوبော့များ လူကြိုက်များလာခြင်းအထိ အနာဂတ်တွင် ဖြစ်လာမည့် အချို့အရာများကို ကျွန်ုပ်တို့ ကြိုတင်မြင်နိုင်ခဲ့သည်။",
+   "url": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast",
+   "published": "2026-12-09T15:00:00Z"
+  },
+  {
+   "id": "a-3eb73dabc0b611",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Soldier who made $400K betting on the Maduro raid is going on Trial.",
+   "title_my": "Maduro စစ်ဆင်ရေးတွင် လောင်းကစား၍ ဒေါ်လာ ၄၀၀,၀၀၀ အမြတ်ထုတ်ခဲ့သည့် စစ်သား တရားရုံးတင်မည်",
+   "summary_my": "Polymarket တွင် စစ်ရေးလှုပ်ရှားမှုများအပေါ် လောင်းကစားခြင်းဖြင့် အထူးတပ်ဖွဲ့ဝင် စစ်သားတစ်ဦးသည် အတွင်းသိသတင်းဖြင့် ရောင်းဝယ်ဖောက်ကားမှု ဥပဒေများကို ချိုးဖောက်ခဲ့ခြင်း ရှိမရှိကို ဂျူရီလူကြီးများက ဆုံးဖြတ်မည်ဖြစ်သည်။",
+   "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+   "published": "2026-12-09T14:58:49Z"
+  },
+  {
+   "id": "a-05125ffca7f30d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Mother of Henry Nowak's killer refused bail",
+   "title_my": "Henry Nowak ကို သတ်မှုကျူးလွန်သူ၏ မိခင်ကို အာမခံပေးရန် ငြင်းဆို",
+   "summary_my": "Kiran Kaur သည် ထောင်ဒဏ်မှ စောစီးစွာ လွတ်မြောက်လာပြီးနောက် လူဝင်မှုကြီးကြပ်ရေး အာဏာပိုင်များ၏ ထိန်းသိမ်းခြင်းကို ခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck7v299nvee0o",
+   "published": "2026-12-09T14:48:47Z"
+  },
+  {
+   "id": "a-54e33e98408117",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Filipina tennis star draws crowds on return home",
+   "title_my": "ဖိလစ်ပိုင် တင်းနစ်စတား ပြည်တော်ပြန်လာချိန်တွင် လူအုပ်ကြီး၏ အားပေးမှုကို ရရှိ",
+   "summary_my": "ကမ္ဘာ့အဆင့် ၁၅ တင်းနစ်ကစားသမား Alexandra Eala သည် ဖိလစ်ပိုင်နိုင်ငံသို့ ပြန်လည်ရောက်ရှိလာစဉ် တင်းနစ်သမိုင်းတွင် အကြီးဆုံး လူအုပ်ကြီး၏ အားပေးမှုကို ရရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/filipina-tennis-star-draws-crowds-on-return-home?traffic_source=rss",
+   "published": "2026-12-09T14:37:51Z"
+  },
+  {
+   "id": "a-05cea067717200",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Google is rolling out its Gemini AI agent for work",
+   "title_my": "Google သည် လုပ်ငန်းခွင်အတွက် ၎င်း၏ Gemini AI agent ကို စတင်မိတ်ဆက်နေပြီ",
+   "summary_my": "Google သည် Google Workspace ထုတ်ကုန်များနှင့် Slack ကဲ့သို့သော ချိတ်ဆက်ထားသော ဝန်ဆောင်မှုများအတွင်း လုပ်ငန်းတာဝန်များကို လုပ်ဆောင်နိုင်သည့် လုပ်ငန်းသုံး Gemini agent ကို ကမ္ဘာတစ်ဝန်း စတင်မိတ်ဆက်နေပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "published": "2026-12-09T14:30:00Z"
+  },
+  {
+   "id": "a-b3f11b2dc03060",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "title_my": "Google သည် လုပ်ငန်းခွင်တွင် ကူညီရန် Dots နှင့် Muse ကဲ့သို့သော ချစ်စရာကောင်းသည့် AI အရန်ကူညီသူ Gemini minis များကို စတင်မိတ်ဆက်",
+   "summary_my": "Google သည် ၎င်း၏ ချစ်စရာကောင်းသော AI အရန်ကူညီသူအသစ်များကို စတင်မိတ်ဆက်လိုက်ပြီဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "published": "2026-12-09T14:30:00Z"
+  },
+  {
+   "id": "a-95e520304e8013",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Minister rejects calls to ban new homes on flood-risk land",
+   "title_my": "ရေဘေးအန္တရာယ်ရှိသော မြေယာများပေါ်တွင် အိမ်သစ်ဆောက်လုပ်ခြင်းကို ပိတ်ပင်ရန် တောင်းဆိုချက်များကို ဝန်ကြီး ပယ်ချ",
+   "summary_my": "Emma Hardy က ရေဘေးမှ ကာကွယ်နိုင်သည့်နည်းလမ်းဖြင့် အိမ်များကို ပိုမိုဆောက်လုပ်ရန် ဖြစ်နိုင်သည်ဟု အခိုင်အမာ ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cj20q2y6qze5o",
+   "published": "2026-12-09T14:19:12Z"
+  },
   {
    "id": "a-6bcf2ae2b30782",
    "source": "The Verge",
@@ -1219,8 +1299,7 @@
    "title_my": "παραπλಾನητικά တောင်းဆိုချက်များပြုလုပ်ခဲ့သော ကျောင်းသားများအတွက် AI ဖြင့် စာမေးပွဲပြင်ဆင်ရေး ကြော်ငြာများကို တားမြစ်လိုက်",
    "summary_my": "παραπλಾನητικά ဖြစ်ကြောင်း တွေ့ရှိရသည့် AI စာမေးပွဲပြင်ဆင်ရေး ကိရိယာများကို မြှင့်တင်ပေးနေသော ဆိုရှယ်မီဒီယာပို့စ်များကို တားမြစ်လိုက်ပြီဖြစ်ကြောင်း စောင့်ကြည့်ရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c623j28p8zlko",
-   "published": "2026-12-09T01:11:36Z",
-   "has_body": true
+   "published": "2026-12-09T01:11:36Z"
   },
   {
    "id": "a-3410e07f74615b",
@@ -1241,8 +1320,7 @@
    "title_my": "Batman နှင့် Sin City ရုပ်ပြစာအုပ်ရေးသားသူ Frank Miller အသက် ၆၉ နှစ်တွင် ကွယ်လွန်",
    "summary_my": "Miller သည် Noir နှင့် မန်ဂါတို့ကို ရောစပ်ထားသည့် Sin City၊ 300 နှင့် Batman: The Dark Knight Returns တို့ဖြင့် လူသိများသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
-   "published": "2026-12-09T00:54:28Z",
-   "has_body": true
+   "published": "2026-12-09T00:54:28Z"
   },
   {
    "id": "a-e3b6b888bd20a7",
@@ -1252,8 +1330,7 @@
    "title_my": "လက်နက်ကိုင် အကြမ်းဖက်မှုများကို တုံ့ပြန်ရန် နာဂျီးရီးယားနိုင်ငံက ရဲတပ်ဖွဲ့ကို ဗဟိုချုပ်ကိုင်မှု လျှော့ချ",
    "summary_my": "အဆိုပါ ပြုပြင်ပြောင်းလဲမှုသည် နိုင်ငံလုံးဆိုင်ရာ ရဲတပ်ဖွဲ့ စံနှုန်းများနှင့် လွတ်လပ်သော ပြည်နယ်ရဲတပ်ဖွဲ့ ဝန်ဆောင်မှု ကော်မရှင်များကို တည်ထောင်ပေးမည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss",
-   "published": "2026-12-09T00:51:56Z",
-   "has_body": true
+   "published": "2026-12-09T00:51:56Z"
   },
   {
    "id": "a-a4a65568f21761",
@@ -1263,8 +1340,7 @@
    "title_my": "သံသယရှိဖွယ် ဆိုက်ဘာတိုက်ခိုက်မှုတစ်ခုကြောင့် သြစတြေးလျ လက်လီလုပ်ငန်းကြီးတွင် ဒုတိယမြောက်နေ့အဖြစ် ရှုပ်ထွေးမှုများနှင့် ရင်ဆိုင်နေရ",
    "summary_my": "ရက်ပိုင်းအနည်းငယ်ကလည်း ဝူးဝေါ့သ် (Woolworths) ၏ ဖောက်သည်အချက်အလက်များပါရှိသော အချက်အလက်ဘေ့စ် (database) ကို ဟက်ခ်လုပ်ခံခဲ့ရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
-   "published": "2026-12-09T00:33:11Z",
-   "has_body": true
+   "published": "2026-12-09T00:33:11Z"
   },
   {
    "id": "a-7d7d8e41ed2a87",
@@ -1274,8 +1350,7 @@
    "title_my": "Barca ကို ရှုံးနိမ့်ခြင်းက Man City အသင်း နောက်ကျကျန်ခဲ့ပုံကို ပြသနေပြီး ပို၍ပင် နောက်ကျကျန်သွားနိုင်သည်",
    "summary_my": "ချန်ပီယံလိဂ်တွင် Barcelona အသင်းကို ရှုံးနိမ့်ခဲ့ခြင်းက Manchester City အသင်းသည် ဥရောပ၏ ထိပ်တန်းအသင်းများနောက်တွင် မည်မျှရောက်နေသည်ကို မီးမောင်းထိုးပြနေပြီး ငွေကြေးဆိုင်ရာ စည်းကမ်းဖောက်ဖျက်မှု အယူခံဝင်ဆုံးဖြတ်ချက်အပေါ် မူတည်၍ ဤကွာဟချက် ပိုမိုကြီးမားလာနိုင်ပါသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo",
-   "published": "2026-12-09T00:07:34Z",
-   "has_body": true
+   "published": "2026-12-09T00:07:34Z"
   },
   {
    "id": "a-b70937ff5196fb",
@@ -1285,8 +1360,7 @@
    "title_my": "ဆိပ်ကမ်းများ၊ ရွှေနှင့် လျှပ်စစ်မီး - အာဖရိကတွင် UAE ၏ ကျယ်ပြန့်လာသည့် အခန်းကဏ္ဍ",
    "summary_my": "အာရပ်စော်ဘွားများပြည်ထောင်စု (UAE) ၏ ရင်းနှီးမြှုပ်နှံမှုများနှင့် လုံခြုံရေး မိတ်ဖက်ပြုမှုများသည် မဟာမိတ်ဆက်ဆံရေးများကို ပြန်လည်ပုံဖော်နေပြီး နိုင်ငံတော် အချုပ်အခြာအာဏာနှင့် ပတ်သက်၍ မေးခွန်းထုတ်စရာများ ဖြစ်လာစေပါသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
-   "published": "2026-12-09T00:02:21Z",
-   "has_body": true
+   "published": "2026-12-09T00:02:21Z"
   },
   {
    "id": "a-c6e7e2a8bbe08c",
@@ -1296,8 +1370,7 @@
    "title_my": "သန်းပေါင်းများစွာသော လူများ £10 ခရစ္စမတ်ဆုကြေးငွေ ရရှိမည် - မည်သူတွေက ရရှိမည်နည်း၊ မည်သည့်အချိန်တွင် ရရှိမည်နည်း။",
    "summary_my": "ခရစ္စမတ်မတိုင်မီ ကာလအတွင်း လူပေါင်း ၁၉ သန်းနီးပါးသည် အစိုးရထံမှ အခမဲ့ငွေကြေး အနည်းငယ်ကို လက်ခံရရှိမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo",
-   "published": "2026-12-09T00:00:11Z",
-   "has_body": true
+   "published": "2026-12-09T00:00:11Z"
   },
   {
    "id": "a-c7a7e5ea46b528",
@@ -3030,16 +3103,6 @@
    "summary_my": "အစိုးရ၏ တွန်းအားပေးမှုများ ရှိသော်လည်း ထိုင်ဝမ် သို့မဟုတ် တောင်ကိုရီးယားတို့၏ နောက်မှ လိုက်မီရန် အချိန်ယူရဦးမည်ဖြစ်ကြောင်း ပညာရှင်များက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
    "published": "2026-12-07T00:28:13Z"
-  },
-  {
-   "id": "a-60e8cb1e11f104",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Hits, misses and hidden gems - the games that made 2026",
-   "title_my": "အောင်မြင်မှုများ၊ အမှားအယွင်းများနှင့် ဝှက်ထားသော ရတနာများ - ၂၀၂၆ ခုနှစ်ကို ဖြစ်ပေါ်စေခဲ့သော ဂိမ်းများ",
-   "summary_my": "ဤသည်တို့မှာ ကျွန်ုပ်တို့၏ အာရုံစိုက်မှုကို ဖမ်းစားနိုင်ခဲ့သည့် ဂိမ်းများနှင့် ၎င်းတို့က ဗီဒီယိုဂိမ်းလုပ်ငန်းကြီးအကြောင်းကို မည်သို့ဖော်ပြနေသည်ကို သိရှိစေသည့် အရာများ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
-   "published": "2026-12-06T10:17:43Z"
   }
  ]
 }
