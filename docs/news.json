@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:22:54Z",
+ "updated": "2026-12-09T05:31:17Z",
  "articles": [
   {
    "id": "a-c7dc01ac33c54e",
@@ -684,6 +684,17 @@
    "has_body": true
   },
   {
+   "id": "a-360ade214ae700",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Tech Life",
+   "title_my": "နည်းပညာဘဝ",
+   "summary_my": "AI သည် ယူကရိန်းပြည်သူများထံသို့ မရှိမဖြစ်လိုအပ်သော အစိုးရဝန်ဆောင်မှုများကို ပံ့ပိုးပေးရာတွင် အထောက်အကူဖြစ်စေသည်။",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
+   "published": "2026-12-08T21:00:00Z",
+   "has_body": true
+  },
+  {
    "id": "a-c5c28b53722d41",
    "source": "BBC News",
    "category": "world",
@@ -1318,8 +1329,7 @@
    "title_my": "ဂျာမနီ အစွန်းရောက် လက်ယာယွန် AfD ပါတီသည် အရှေ့ပိုင်းပြည်နယ် လွှတ်တော်အမတ်များ၏ အဆုံးအဖြတ်ပေးမည့် မဲခွဲဆုံးဖြတ်မှုကြောင့် အာဏာနှင့် နီးစပ်လာ",
    "summary_my": "ဆာဆိုနီ-အန်ဟောလ်တွင် ၎င်းတို့၏ ပထမဆုံး ဒေသန္တရအစိုးရကို AfD က ဖွဲ့စည်းခြင်းမပြုနိုင်ရန် ပြိုင်ဘက်များက အပြင်းအထန် တားဆီးနေကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
-   "published": "2026-12-08T10:06:54Z",
-   "has_body": true
+   "published": "2026-12-08T10:06:54Z"
   },
   {
    "id": "a-60dc5b466439d2",
