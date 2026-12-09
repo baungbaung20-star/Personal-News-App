@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-09T06:01:59Z",
+ "updated": "2026-12-09T06:32:02Z",
  "articles": [
+  {
+   "id": "a-506430a8365918",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Can the Gulf achieve digital sovereignty without digital resilience?",
+   "title_my": "ပင်လယ်ကွေ့ဒေသသည် ဒစ်ဂျစ်တယ်ကြံ့ခိုင်ခံ့မှုမရှိဘဲ ဒစ်ဂျစ်တယ် အချုပ်အခြာအာဏာကို ရရှိနိုင်မည်လား။",
+   "summary_my": "လတ်တလော အနှောင့်အယှက်များသည် အခြေခံအဆောက်အအုံကို ထိန်းချုပ်ခြင်းကဲ့သို့ပင် ဒစ်ဂျစ်တယ်ဝန်ဆောင်မှုများ ဆက်လက်လည်ပတ်နေစေရန် မည်မျှအရေးကြီးကြောင်း ပြသနေသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/9/can-the-gulf-achieve-digital-sovereignty-without-digital-resilience?traffic_source=rss",
+   "published": "2026-12-09T06:16:22Z",
+   "has_body": true
+  },
+  {
+   "id": "a-5a8633625a3873",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Boxing clever with the chessboxers of London",
+   "title_my": "လန်ဒန်မြို့မှ စစ်တုရင်-လက်ဝှေ့သမားများနှင့်အတူ လိမ္မာပါးနပ်စွာ ယှဉ်ပြိုင်ခြင်း",
+   "summary_my": "စစ်တုရင်၏ ဉာဏ်ရည်စွမ်းအားနှင့် လက်ဝှေ့၏ ထိုးနှက်နိုင်စွမ်းတို့ကို ပေါင်းစပ်လိုက်သောအခါ မည်သို့ဖြစ်လာမည်နည်း။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/boxing-clever-with-the-chessboxers-of-london?traffic_source=rss",
+   "published": "2026-12-09T06:04:51Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-ad82b0754395ea",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Scotland's climate risk outpacing preparedness, advisors warn",
+   "title_my": "စကော့တလန်၏ ရာသီဥတုအန္တရာယ်သည် ကြိုတင်ပြင်ဆင်မှုထက် ကျော်လွန်မြန်ဆန်နေကြောင်း အကြံပေးများ သတိပေး",
+   "summary_my": "တိုးလာနေသော ခြိမ်းခြောက်မှုကို ရင်ဆိုင်ရန်အတွက် တိုးတက်မှုများရှိသော်လည်း လုံလောက်သော အမြန်နှုန်းဖြင့် မရှိသေးကြောင်း ရာသီဥတုပြောင်းလဲရေးကော်မတီက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o",
+   "published": "2026-12-09T06:04:41Z",
+   "has_body": true
+  },
+  {
+   "id": "a-7aa74d3c49894f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+   "title_my": "သူနာပြုများ၊ ကယ်ဆယ်ရေးသမားများနှင့် စာကြည့်တိုက်မှူး - ယူကရိန်းတွင် ရုရှား၏ တိုက်ခိုက်မှုကြောင့် သေဆုံးခဲ့ရသူ ဒါဇင်နှင့်ချီ၍ စုံစမ်းဖော်ထုတ်ခြင်း",
+   "summary_my": "Komyshuvakha မြို့တွင် လေကြောင်းတိုက်ခိုက်မှုများ ဖြစ်ပွားခဲ့ပြီး တစ်လအကြာတွင် BBC သည် သေဆုံးသူများ၏ သူငယ်ချင်းများနှင့် ဆွေမျိုးများကို ဆက်သွယ်မေးမြန်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
+   "published": "2026-12-09T05:54:58Z",
+   "has_body": true
+  },
   {
    "id": "a-cad42bf1f30a9d",
    "source": "BBC News",
@@ -1285,8 +1329,7 @@
    "title_my": "ဒရုန်းစက်ရုံ တိုးချဲ့မည့်အစီအစဉ်အပေါ် 'ပြင်းထန်သော စိုးရိမ်မှုများ' ရှိနေ",
    "summary_my": "Semley ဒေသခံအချို့က စစ်ဘက်သုံးဒရုန်းစက်ရုံ တိုးချဲ့မည့်အစီအစဉ်များကြောင့် ၎င်းတို့၏ လုံခြုံရေးအတွက် စိုးရိမ်နေကြသည်ဟု ဆိုသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo",
-   "published": "2026-12-08T11:07:32Z",
-   "has_body": true
+   "published": "2026-12-08T11:07:32Z"
   },
   {
    "id": "a-d225005933e13f",
@@ -1296,8 +1339,7 @@
    "title_my": "Inco AI သည် AI ကိုယ်စားလှယ်များကို အသုံးပြု၍ AI inference ကို အမြန်နှုန်းမြှင့်တင်လို",
    "summary_my": "ရန်ပုံငွေ ဒေါ်လာ ၄၅ သန်း ရရှိထားသည့် ခြောက်လသက်တမ်းရှိ Startup ကုမ္ပဏီ Inco သည် အခြား AI များကို ပိုမိုမြန်ဆန်စေရန် AI ကိုယ်စားလှယ်များကို အသုံးပြုသည်။",
    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-   "published": "2026-12-08T11:00:00Z",
-   "has_body": true
+   "published": "2026-12-08T11:00:00Z"
   },
   {
    "id": "a-b5e461a5cd847a",
@@ -1307,8 +1349,7 @@
    "title_my": "လစ်သီယမ်အိုင်းယွန်း ဘက်ထရီများကို ဖယ်ထုတ်ပါ။ အပူစွမ်းအင်သုံး ဘက်ထရီများ ခေတ်စားလာနေသည်။",
    "summary_my": "EarthEn ၏ အပူစွမ်းအင်သုံး ဘက်ထရီများသည် လစ်သီယမ်အိုင်းယွန်း ဘက်ထရီများနှင့် ယှဉ်ပြိုင်နိုင်သော ဈေးနှုန်းဖြင့် စက်မှုလုပ်ငန်းများနှင့် ဒေတာစင်တာများကို စွမ်းအင်ပေးနိုင်သည်ဟု ဆိုသည်။",
    "url": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/",
-   "published": "2026-12-08T11:00:00Z",
-   "has_body": true
+   "published": "2026-12-08T11:00:00Z"
   },
   {
    "id": "a-aec94118dea8ea",
@@ -1318,8 +1359,7 @@
    "title_my": "ရှက်တလန်တွင် မိန်းကလေးငယ်နှင့် အမျိုးသမီးတစ်ဦးတို့ကို မုဒိမ်းကျင့်ခဲ့သည့် ရဲအရာရှိကို ထောင်ဒဏ် ၉ နှစ် ချမှတ်",
    "summary_my": "ရှက်တလန်မှ ကာမေးကယ် ဂျွန် ဝီလျံဆန်သည် ၂၀၁၄ ခုနှစ်နှင့် ၂၀၂၂ ခုနှစ်အတွင်း အဆိုပါ ရာဇဝတ်မှုများကို ကျူးလွန်ခဲ့ကြောင်း ပြစ်မှုထင်ရှား တွေ့ရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo",
-   "published": "2026-12-08T10:41:02Z",
-   "has_body": true
+   "published": "2026-12-08T10:41:02Z"
   },
   {
    "id": "a-b849648a0837e1",
