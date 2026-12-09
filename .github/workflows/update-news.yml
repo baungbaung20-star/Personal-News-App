@@ -31,6 +31,7 @@ jobs:
         run: python backend/fetch_translate.py
 
       - name: Commit if changed
+        if: ${{ !cancelled() }}
         run: |
           git add -A docs
           if git diff --cached --quiet; then

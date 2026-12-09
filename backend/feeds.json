@@ -8,5 +8,10 @@
   {"id": "ars", "name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "category": "tech", "limit": 8},
   {"id": "verge", "name": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "category": "tech", "limit": 8},
   {"id": "techcrunch", "name": "TechCrunch", "url": "https://techcrunch.com/feed/", "category": "tech", "limit": 8},
-  {"id": "nasa", "name": "NASA", "url": "https://www.nasa.gov/news-release/feed/", "category": "science", "limit": 6}
+  {"id": "nasa", "name": "NASA", "url": "https://www.nasa.gov/news-release/feed/", "category": "science", "limit": 6},
+  {"id": "bbc-sport", "name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml", "category": "sport", "limit": 10},
+  {"id": "espn", "name": "ESPN", "url": "https://www.espn.com/espn/rss/news", "category": "sport", "limit": 8},
+  {"id": "guardian-sport", "name": "The Guardian", "url": "https://www.theguardian.com/sport/rss", "category": "sport", "limit": 6},
+  {"id": "bbc-biz", "name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "category": "business", "limit": 8},
+  {"id": "cnbc", "name": "CNBC", "url": "https://www.cnbc.com/id/10001147/device/rss/rss.html", "category": "business", "limit": 8}
 ]

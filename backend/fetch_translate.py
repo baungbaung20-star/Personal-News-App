@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RSS မှ သတင်းယူ → Gemini ဖြင့် မြန်မာလို ဘာသာပြန် → docs/news.json ထုတ်ပေးသည်။
+"""RSS မှ သတင်းယူ → Gemini ဖြင့် မြန်မာလို ဘာသာပြန် → docs/news.json ထုတ်ပေးသည် (ဈေးကွက်ဒေတာ docs/market.json ကိုလည်း backend/market.py မှ ပြင်သည်)။
 
 - Python standard library သာ သုံးသည် (pip install မလို)။
 - မဘာသာပြန်ရသေးသော သတင်းအသစ်များကိုသာ ဘာသာပြန်သည် (quota ချွေတာရန်)။
@@ -29,9 +29,13 @@ from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import market  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent
 FEEDS_FILE = ROOT / "feeds.json"
 OUT_FILE = ROOT.parent / "docs" / "news.json"
+MARKET_FILE = ROOT.parent / "docs" / "market.json"
 ARTICLES_DIR = ROOT.parent / "docs" / "articles"  # သတင်းတစ်ပုဒ်ကို ဖိုင်တစ်ခု (စာအပြည့်အစုံ)
 
 MAX_ARTICLES = 300  # news.json ထဲ ထားမည့် အများဆုံး အရေအတွက်
@@ -185,13 +189,51 @@ def parse_feed(raw, feed, now=None):
     return items
 
 
+
+# ------------------------------------------------------ မြန်မာစာ သန့်ရှင်းရေး
+
+ZAWGYI_RE = re.compile("[\u1060-\u1097]|(?:^|[^\u1000-\u1021\u103b-\u103e\u1039])\u1031")  # Zawgyi: ေ သည် ဗျည်းရှေ့တွင်ရှိ
+_ZERO_RE = re.compile("(?<=[\u1000-\u1021\u102b-\u103e])\u1040|\u1040(?=[\u1000-\u1021\u102b-\u103e])")
+_MARKS_RE = re.compile("[\u102b-\u102f\u1030\u1031\u103b-\u103e]{2,}")
+# Unicode အစဉ်: ျ ြ ွ ှ -> ေ -> ာ ါ -> ိ ီ -> ု ူ -> ံ (ကျန်သည်များ မထိ)
+_MARK_RANK = {
+    "\u103b": 1, "\u103c": 2, "\u103d": 3, "\u103e": 4,
+    "\u1031": 5, "\u102c": 6, "\u102b": 6,
+    "\u102d": 7, "\u102e": 7, "\u102f": 8, "\u1030": 8,
+}
+
+
+def _reorder(match):
+    run = match.group(0)
+    return "".join(sorted(run, key=_MARK_RANK.__getitem__))
+
+
+def is_zawgyi(text):
+    return bool(ZAWGYI_RE.search(text or ""))
+
+
+def normalize_my(text):
+    """AI ထုတ်သော မြန်မာစာမှ အဖြစ်များသော အမှားများကို ပြင်သည်။
+    - ၀ (ဂဏန်းသုည) ကို စာလုံးကြားတွင် ဝ (အက္ခရာ) သို့ပြောင်း
+    - mark အစဉ်မှား (ေ နှင့် ျ ြ ွ ှ, ု နှင့် ိ) ကို ပြင် (dotted-circle ပေါ်ခြင်း ကာကွယ်)
+    - မမြင်ရသော zero-width/BOM များ ဖယ်"""
+    text = (text or "").replace("\u200b", "").replace("\ufeff", "").replace("\u200c", "")
+    text = _ZERO_RE.sub("\u101d", text)
+    return _MARKS_RE.sub(_reorder, text).strip()
+
+
 # ----------------------------------------------------------------- translation
 
 PROMPT = (
     "You are a professional news translator. Translate each English news headline and "
     "summary below into natural Burmese (Myanmar language).\n"
     "Rules:\n"
-    "- Use standard Myanmar Unicode. NEVER use Zawgyi encoding.\n"
+    "- Use standard Myanmar Unicode. NEVER use Zawgyi encoding. Type diacritics in the correct "
+    "Unicode order so every syllable renders without dotted circles.\n"
+    "- Write ALL numbers (dates, scores, prices, percentages) with Western digits 0-9, never "
+    "Myanmar digits. Never use the Myanmar digit zero as the letter wa.\n"
+    "- Use plain, common Burmese vocabulary as in Burmese news media; avoid rare literary "
+    "or Pali words, and avoid inventing words.\n"
     "- Translate faithfully. Do not add facts, opinions or explanations.\n"
     "- Keep numbers accurate. Write names of people, organizations and places in a form "
     "Burmese readers recognize (transliterate when a common Burmese form exists, "
@@ -315,10 +357,15 @@ def make_gemini_translator(api_key, model):
         result = {}
         for row in json.loads(text):
             n = row.get("n")
-            title = (row.get("title_my") or "").strip()
-            summary = (row.get("summary_my") or "").strip()
-            # မြန်မာစာ မပါသော ရလဒ်ကို လက်မခံ (မှားဘာသာပြန်/ငြင်းဆိုမှု ကာကွယ်ရန်)
-            if isinstance(n, int) and 0 <= n < len(items) and MYANMAR_RE.search(title):
+            title = normalize_my(row.get("title_my"))
+            summary = normalize_my(row.get("summary_my"))
+            # မြန်မာစာ မပါ/Zawgyi ဖြစ်သော ရလဒ်ကို လက်မခံ (နောက် run တွင် ပြန်ကြိုးစား)
+            if (
+                isinstance(n, int)
+                and 0 <= n < len(items)
+                and MYANMAR_RE.search(title)
+                and not is_zawgyi(title + summary)
+            ):
                 result[n] = {"title_my": title, "summary_my": summary}
         return result
 
@@ -540,7 +587,12 @@ BODY_PROMPT = (
     "paragraphs of one English news article. Translate every paragraph into natural "
     "Burmese (Myanmar language).\n"
     "Rules:\n"
-    "- Use standard Myanmar Unicode. NEVER use Zawgyi encoding.\n"
+    "- Use standard Myanmar Unicode. NEVER use Zawgyi encoding. Type diacritics in the correct "
+    "Unicode order so every syllable renders without dotted circles.\n"
+    "- Write ALL numbers (dates, scores, prices, percentages) with Western digits 0-9, never "
+    "Myanmar digits. Never use the Myanmar digit zero as the letter wa.\n"
+    "- Use plain, common Burmese vocabulary as in Burmese news media; avoid rare literary "
+    "or Pali words, and avoid inventing words.\n"
     "- Translate faithfully. Do not add facts, opinions, or explanations. Do not summarize.\n"
     "- Keep numbers accurate. Write names of people, organizations and places in a form "
     "Burmese readers recognize (transliterate when a common Burmese form exists, otherwise "
@@ -570,7 +622,9 @@ def make_gemini_body_translator(api_key, model):
         }
         resp = chain.call(body, api_key)
         text = resp["candidates"][0]["content"]["parts"][0]["text"]
-        out = [s.strip() for s in json.loads(text) if isinstance(s, str) and s.strip()]
+        out = [normalize_my(s) for s in json.loads(text) if isinstance(s, str) and s.strip()]
+        if any(is_zawgyi(s) for s in out):
+            raise RuntimeError("Zawgyi ကုဒ်ပါနေသည်")
         burmese = sum(1 for s in out if MYANMAR_RE.search(s))
         if not out or burmese * 2 < len(out):
             raise RuntimeError("ဘာသာပြန်ရလဒ်တွင် မြန်မာစာ မလုံလောက်ပါ")
@@ -657,6 +711,29 @@ def build_bodies(
     return changed
 
 
+def update_market(path=MARKET_FILE, fetch=None, log=print):
+    """market.json ကို ပြင်သည်။ တန်ဖိုးမပြောင်းလျှင် ဖိုင်မရေး။ ပြောင်း=True။ ဘာသာပြန်နှင့် သီးခြား (မအောင်မြင်လည်း သတင်းကို မထိခိုက်)။"""
+    try:
+        old = None
+        if path.exists():
+            try:
+                old = json.loads(path.read_text(encoding="utf-8"))
+            except ValueError:
+                old = None
+        new = market.build_market(fetch or fetch_url, old, log=log)
+        if new is None:
+            log("[market] ဒေတာ တစ်ခုမှ မရ၊ ယခင်ဖိုင်ကို မထိပါ")
+            return False
+        if old and market.same_values(old, new):
+            return False
+        write_atomic(path, new)
+        log("[market] market.json ရေးပြီး")
+        return True
+    except Exception as err:  # ဈေးကွက်ပျက်လည်း သတင်းအပိုင်း မရပ်ရ
+        log(f"[market-error] {type(err).__name__}: {err}")
+        return False
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--check", action="store_true", help="feed တစ်ခုချင်း စစ်ရုံ")
@@ -685,6 +762,9 @@ def main(argv=None):
     if not api_key and not args.dry_run:
         print("GEMINI_API_KEY မရှိပါ။ GitHub Secrets ထဲ ထည့်ပါ။", file=sys.stderr)
         return 1
+
+    if not args.dry_run:
+        update_market()
 
     existing = load_existing(OUT_FILE)
     translate = make_gemini_translator(api_key, model) if api_key else None

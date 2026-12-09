@@ -267,6 +267,50 @@ def main():
     finally:
         ft.call_gemini = real_call
 
+    # ---------------------------------------------------- မြန်မာစာ သန့်ရှင်းရေး
+    check(ft.normalize_my("၀န်ကြီးချုပ်") == "ဝန်ကြီးချုပ်", "ဂဏန်းသုည ၀ -> ဝ (စာလုံးကြား)")
+    check(ft.normalize_my("၁၀၀ ကျပ်") == "၁၀၀ ကျပ်", "ဂဏန်းအတွင်း ၀ မထိ")
+    check(ft.normalize_my("ကေြးဇူး") == "ကြေးဇူး", "ေ/ြ အစဉ်မှား ပြင်")
+    check(ft.normalize_my("ကုိ") == "ကို", "ု/ိ အစဉ်မှား ပြင်")
+    check(ft.normalize_my("မြို့ပေါ် ကျော်ကြား") == "မြို့ပေါ် ကျော်ကြား", "မှန်ပြီးသားစာ မပြောင်း")
+    check(not ft.is_zawgyi("မေမေက ကျွန်တော်ကို ချစ်တယ်"), "Unicode ကို Zawgyi မထင်")
+    check(ft.is_zawgyi("ေကျာင်း") and ft.is_zawgyi("သတင်း ေ"), "Zawgyi ကို ဖမ်း")
+
+    # ---------------------------------------------------- ဈေးကွက်
+    import json as _json
+    import market as mk
+
+    def mfetch(url):
+        if "er-api" in url:
+            return _json.dumps({"rates": {"MMK": 2100.0, **{c: 1.0 for c, _, _ in mk.CURRENCIES}, "EUR": 0.5}}).encode()
+        sym = url.rsplit("/", 1)[-1]
+        if sym == "BTC":
+            raise OSError("down")
+        return _json.dumps({"price": 3100.0 if sym == "XAU" else 10.0}).encode()
+
+    m1 = mk.build_market(mfetch, None, log=lambda m: None)
+    gr = {g["id"]: g for g in m1["groups"]}
+    eur = [i for i in gr["fx"]["items"] if i["id"] == "EUR"][0]
+    check(abs(eur["value"] - 4200) < 1e-6 and eur["change_pct"] is None, "ငွေလဲနှုန်း MMK တွက် (၁ EUR = 4200)")
+    check([i["id"] for i in gr["gold"]["items"]][:2] == ["XAU", "XAU-G"], "ရွှေ တစ်ဂရမ် ထည့်")
+    check("crypto" not in gr, "crypto ပျက်၍ ယခင်မရှိလျှင် ကျော်")
+    # နေ့တူ: baseline မပြောင်း၊ change တွက်
+    def mfetch2(url):
+        if "er-api" in url:
+            return _json.dumps({"rates": {"MMK": 2100.0, **{c: 1.0 for c, _, _ in mk.CURRENCIES}, "EUR": 0.4}}).encode()
+        return mfetch(url)
+    m1["groups"][0]["items"][1]["prev"] = 4200.0  # baseline တူ ထားခြင်း
+    m2 = mk.build_market(mfetch2, m1, log=lambda m: None)
+    eur2 = [i for i in {g["id"]: g for g in m2["groups"]}["fx"]["items"] if i["id"] == "EUR"][0]
+    check(eur2["value"] == 5250 and eur2["change_pct"] == 25.0, "ပြောင်းလဲမှု % (5250 vs 4200 = +25%)")
+    # group တစ်ခုပျက်ပြီး ယခင်ရှိလျှင် stale ဖြင့်ထား
+    m1["groups"].append({"id": "crypto", "title": "x", "stale": False, "items": [{"id": "BTC", "value": 1.0}]})
+    m3 = mk.build_market(mfetch, m1, log=lambda m: None)
+    cr = {g["id"]: g for g in m3["groups"]}["crypto"]
+    check(cr["stale"] is True, "ပျက်သော အုပ်စုကို ယခင်တန်ဖိုးဖြင့် stale ထား")
+    check(mk.build_market(lambda u: (_ for _ in ()).throw(OSError("x")), None, log=lambda m: None) is None, "အားလုံးပျက်လျှင် None")
+    check(mk.same_values(m2, m2) and not mk.same_values(m1, m2), "တန်ဖိုးတူ/မတူ နှိုင်းယှဉ်")
+
     print("\nအားလုံး အောင်မြင်")
 
 
