@@ -711,36 +711,6 @@ def build_bodies(
     return changed
 
 
-def notify_new(topic, new_articles, post=None, log=print):
-    """ntfy.sh သို့ တွန်းအားပေးချက် (push) ပို့သည်။ ဖုန်းရှိ ntfy app က topic ကို subscribe လုပ်ထားလျှင် ပေါ်လာမည်။
-    ပို့မရလည်း သတင်းအပိုင်း မရပ်ပါ။"""
-    if not topic or not new_articles:
-        return False
-    top = [a["title_my"] for a in new_articles[:3]]
-    body = {
-        "topic": topic,
-        "title": f"သတင်းအသစ် {len(new_articles)} ပုဒ်",
-        "message": "\n".join("• " + t for t in top),
-        "tags": ["newspaper"],
-        "priority": 3,
-    }
-    try:
-        if post is None:
-            req = urllib.request.Request(
-                "https://ntfy.sh",
-                data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
-                headers={"Content-Type": "application/json; charset=utf-8"},
-            )
-            urllib.request.urlopen(req, timeout=20).read()
-        else:
-            post(body)
-        log(f"[notify] ntfy သို့ ပို့ပြီး ({len(new_articles)} ပုဒ်)")
-        return True
-    except Exception as err:
-        log(f"[notify-fail] {type(err).__name__}: {err}")
-        return False
-
-
 def update_market(path=MARKET_FILE, fetch=None, log=print):
     """market.json ကို ပြင်သည်။ တန်ဖိုးမပြောင်းလျှင် ဖိုင်မရေး။ ပြောင်း=True။ ဘာသာပြန်နှင့် သီးခြား (မအောင်မြင်လည်း သတင်းကို မထိခိုက်)။"""
     try:
@@ -797,7 +767,6 @@ def main(argv=None):
         update_market()
 
     existing = load_existing(OUT_FILE)
-    old_ids = {a["id"] for a in existing}
     translate = make_gemini_translator(api_key, model) if api_key else None
     articles, added, attempted = build(
         feeds,
@@ -838,8 +807,6 @@ def main(argv=None):
     else:
         updated = load_updated(OUT_FILE)  # စာအပြည့်ထည့်ရုံဆိုလျှင် "နောက်ဆုံးအပ်ဒိတ်" မပြောင်း
     write_atomic(OUT_FILE, {"updated": updated, "articles": articles})
-    if added > 0 and old_ids:  # ပထမဆုံး run (ဗလာမှစ) တွင် မပို့
-        notify_new(os.environ.get("NTFY_TOPIC", "").strip(), [a for a in articles if a["id"] not in old_ids])
     with_body = sum(1 for a in articles if a.get("has_body"))
     print(f"news.json ရေးပြီး: {len(articles)} articles ({added} new, {with_body} with full text)")
     return 0

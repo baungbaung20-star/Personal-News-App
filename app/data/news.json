@@ -1,0 +1,60 @@
+{
+  "mock": true,
+  "updated": "2026-12-07T06:30:00Z",
+  "articles": [
+    {
+      "id": "mock-001",
+      "source": "BBC News",
+      "title_en": "Global leaders meet for climate talks",
+      "title_my": "ကမ္ဘာ့ခေါင်းဆောင်များ ရာသီဥတုပြောင်းလဲမှု ဆွေးနွေးပွဲအတွက် စုဝေးကြ",
+      "summary_my": "ကမ္ဘာ့နိုင်ငံပေါင်းစုံမှ ခေါင်းဆောင်များသည် ဤအပတ်အတွင်း ကာဗွန်ထုတ်လွှတ်မှု လျှော့ချရေးနှင့် ငွေကြေးထောက်ပံ့မှု အစီအစဉ်များကို ဆွေးနွေးမည်ဟု သိရသည်။",
+      "url": "https://www.bbc.com/news",
+      "published": "2026-12-07T06:10:00Z"
+    },
+    {
+      "id": "mock-002",
+      "source": "VOA",
+      "title_en": "New AI model helps doctors read scans faster",
+      "title_my": "ဆရာဝန်များ ဓာတ်မှန်ဖတ်ရှုမှု ပိုမြန်စေမည့် AI စနစ်သစ်",
+      "summary_my": "သုတေသီများက ဆေးရုံများတွင် စမ်းသပ်အသုံးပြုနေသော AI စနစ်သည် ဓာတ်မှန်များကို ဆရာဝန်များ ပိုမိုလျင်မြန်စွာ ဆန်းစစ်နိုင်ရန် ကူညီပေးသည်ဟု ဆိုသည်။",
+      "url": "https://www.voanews.com",
+      "published": "2026-12-07T05:40:00Z"
+    },
+    {
+      "id": "mock-003",
+      "source": "Al Jazeera",
+      "title_en": "Oil prices edge higher on supply concerns",
+      "title_my": "ထောက်ပံ့မှု စိုးရိမ်မှုကြောင့် ရေနံစိမ်းဈေးနှုန်း အနည်းငယ် မြင့်တက်",
+      "summary_my": "ဈေးကွက်လေ့လာသူများ၏ အဆိုအရ ထောက်ပံ့မှု လျော့နည်းနိုင်သည်ဟူသော စိုးရိမ်မှုကြောင့် ရေနံစိမ်းဈေးနှုန်း ယနေ့ အနည်းငယ် တက်လာသည်။",
+      "url": "https://www.aljazeera.com",
+      "published": "2026-12-07T04:55:00Z"
+    },
+    {
+      "id": "mock-004",
+      "source": "BBC News",
+      "title_en": "Local team wins regional football final",
+      "title_my": "ဒေသခံအသင်း ဒေသအဆင့် ဘောလုံးဗိုလ်လုပွဲတွင် အနိုင်ရ",
+      "summary_my": "ပရိသတ်ထောင်ပေါင်းများစွာ ကြည့်ရှုခဲ့သော ဗိုလ်လုပွဲတွင် အသင်းက ထပ်ဆောင်းချိန်၌ ဂိုးသွင်းကာ ဖလားကို ရရှိခဲ့သည်။",
+      "url": "https://www.bbc.com/sport",
+      "published": "2026-12-06T21:20:00Z"
+    },
+    {
+      "id": "mock-005",
+      "source": "VOA",
+      "title_en": "Scientists spot unusual signal from distant star",
+      "title_my": "ဝေးလံသော ကြယ်တစ်ပွင့်မှ ထူးခြားသည့် အချက်ပြမှုကို သိပ္ပံပညာရှင်များ တွေ့ရှိ",
+      "summary_my": "နက္ခတ္တဗေဒပညာရှင်များက ထိုအချက်ပြမှုကို ဆက်လက်လေ့လာနေပြီး အကြောင်းရင်းကို အတည်မပြုနိုင်သေးဟု ပြောသည်။",
+      "url": "https://www.voanews.com/science-technology",
+      "published": "2026-12-06T14:05:00Z"
+    },
+    {
+      "id": "mock-006",
+      "source": "Al Jazeera",
+      "title_en": "Study links daily walking to better sleep",
+      "title_my": "နေ့စဉ်လမ်းလျှောက်ခြင်းက အိပ်စက်မှု ပိုကောင်းစေနိုင်ဟု လေ့လာမှုတစ်ခုက ဆို",
+      "summary_my": "လူငယ်နှင့် လူကြီးများ ပါဝင်သော လေ့လာမှုတစ်ခုအရ နေ့စဉ်လမ်းလျှောက်သူများသည် အိပ်ပျော်ရန် ပိုလွယ်ကူကြောင်း တွေ့ရှိရသည်။",
+      "url": "https://www.aljazeera.com/news",
+      "published": "2026-12-05T09:30:00Z"
+    }
+  ]
+}

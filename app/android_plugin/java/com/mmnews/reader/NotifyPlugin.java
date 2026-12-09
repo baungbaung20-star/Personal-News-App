@@ -1,0 +1,102 @@
+package com.mmnews.reader;
+
+import android.Manifest;
+import android.app.Activity;
+import android.app.NotificationManager;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.os.Build;
+
+import java.text.SimpleDateFormat;
+import java.util.Date;
+import java.util.Locale;
+
+import org.godotengine.godot.Godot;
+import org.godotengine.godot.plugin.GodotPlugin;
+import org.godotengine.godot.plugin.UsedByGodot;
+
+/**
+ * GDScript ကနေ ခေါ်တဲ့ တံခါး။
+ *   var p = Engine.get_singleton("MMNewsNotify")
+ *   p.setEnabled(true) / p.isEnabled() / p.canExactAlarm() / p.getStatus() / p.testNotify()
+ */
+public class NotifyPlugin extends GodotPlugin {
+	private static final int REQ_NOTIFY = 7002;
+
+	public NotifyPlugin(Godot godot) {
+		super(godot);
+	}
+
+	@Override
+	public String getPluginName() {
+		return "MMNewsNotify";
+	}
+
+	private void askPermission(Activity a) {
+		if (Build.VERSION.SDK_INT >= 33
+				&& a.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
+			a.requestPermissions(new String[] { Manifest.permission.POST_NOTIFICATIONS }, REQ_NOTIFY);
+		}
+	}
+
+	@UsedByGodot
+	public void setEnabled(boolean on) {
+		Activity a = getActivity();
+		if (a == null) {
+			return;
+		}
+		Scheduler.setEnabled(a, on);
+		if (on) {
+			askPermission(a);
+			Scheduler.scheduleNext(a);
+		} else {
+			Scheduler.cancel(a);
+		}
+	}
+
+	@UsedByGodot
+	public boolean isEnabled() {
+		Activity a = getActivity();
+		return a != null && Scheduler.isEnabled(a);
+	}
+
+	@UsedByGodot
+	public boolean canExactAlarm() {
+		Activity a = getActivity();
+		return a != null && Scheduler.canExact(a);
+	}
+
+	@UsedByGodot
+	public String getStatus() {
+		Activity a = getActivity();
+		if (a == null) {
+			return "no activity";
+		}
+		StringBuilder sb = new StringBuilder();
+		sb.append("Enabled: ").append(Scheduler.isEnabled(a) ? "yes" : "NO").append('\n');
+		boolean permOk = Build.VERSION.SDK_INT < 33
+				|| a.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED;
+		NotificationManager nm = (NotificationManager) a.getSystemService(Context.NOTIFICATION_SERVICE);
+		boolean shown = nm == null || nm.areNotificationsEnabled();
+		sb.append("Notification permission: ").append(permOk && shown ? "granted" : "DENIED").append('\n');
+		sb.append("Exact alarm: ").append(Scheduler.canExact(a) ? "yes" : "NO").append('\n');
+		sb.append("Check every ").append(Scheduler.INTERVAL_MINUTES).append(" min\n");
+		long next = Scheduler.prefs(a).getLong("next_ms", 0);
+		if (next > 0) {
+			sb.append("Next check: ").append(new SimpleDateFormat("MM-dd HH:mm:ss", Locale.US).format(new Date(next))).append('\n');
+		}
+		String log = Scheduler.getLog(a);
+		sb.append("\nLog (device time):\n").append(log.isEmpty() ? "(empty)" : log);
+		return sb.toString();
+	}
+
+	@UsedByGodot
+	public void testNotify() {
+		Activity a = getActivity();
+		if (a == null) {
+			return;
+		}
+		askPermission(a);
+		NewsReceiver.showRaw(a.getApplicationContext(), 999, "စမ်းသပ် notification", "• သတင်းအသစ်ဝင်လျှင် ဤကဲ့သို့ ပေါ်လာမည်");
+	}
+}
