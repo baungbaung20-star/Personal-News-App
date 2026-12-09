@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:04:02Z",
+ "updated": "2026-12-09T23:33:25Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,94 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-315e69c7213e45",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+   "title_my": "ဥရောပဘုရင် မ်ဘัปပေးနှင့် ဂန္ထဝင်နည်းပြ မော်ရင်ဟိုတို့၏ အောင်ပွဲခံမှု",
+   "summary_my": "ဒီရာသီ ချန်ပီယံလိဂ်ပြိုင်ပွဲတွင် Real Madrid အသင်းကို အဝေးကြီးခေါ်ဆောင်သွားနိုင်ကြောင်း တိုက်စစ်မှူး ကီလီယန် မ်ဘัปပေးနှင့် နည်းပြ ဇိုဆေး မော်ရင်ဟိုတို့က ပြသနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o",
+   "published": "2026-12-09T23:24:53Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ec8b3cc9d965d3",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "title_my": "အခြားသူများအပေါ် အကြမ်းဖက်ရန် အန္တရာယ်ရှိသည့် စကားပြောဆိုမှုများကို ထိန်းချုပ်ရန် ChatGPT တွင် အစီအမံအသစ်များ ပါရှိလာကြောင်း OpenAI ပြောကြား",
+   "summary_my": "OpenAI သည် အကြမ်းဖက်မှုနှင့် ပတ်သက်၍ စိုးရိမ်ဖွယ်ရာ ဆက်တိုက်ပြောဆိုမှုများရှိလာပါက သတိပေးချက်ထုတ်ပြန်ခြင်း၊ စကားပြောဆိုမှုကို ရပ်တန့်ခြင်းနှင့် အကောင့်သုံးစွဲခွင့်ကို ခေတ္တရပ်ဆိုင်းခြင်းတို့ ပြုလုပ်မည့် လုံခြုံရေးအစီအမံအသစ်များကို ထည့်သွင်းပေးလိုက်သည်။ ယင်းကဲ့သို့ ကာကွယ်မှုများ လုပ်ဆောင်ထားခြင်းကြောင့် ထိခိုက်နစ်နာစေနိုင်သည့် အန္တရာယ်ရှိကြောင်း ဖော်ပြသည့် မက်ဆေ့ချ်များ 43 ရာခိုင်နှုန်းအထိ လျော့ကျသွားခဲ့ကြောင်း ဆိုသည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "published": "2026-12-09T23:19:04Z",
+   "has_body": true
+  },
+  {
+   "id": "a-d81c5e001383bb",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "How 'ruthless' Real Madrid were able to beat Arsenal",
+   "title_my": "ရက်စက်တိကျသည့် Real Madrid အသင်း Arsenal ကို အနိုင်ယူနိုင်ခဲ့ပုံ",
+   "summary_my": "Arsenal အသင်းကို 4-2 ဂိုးဖြင့် အနိုင်ရခဲ့သည့်ပွဲတွင် Real Madrid အသင်း၏ အောင်ပွဲနှင့် ကီလီယန် မ်ဘัปပေး၏ အခန်းကဏ္ဍကို Match of the Day ချန်ပီယံလိဂ် လေ့လာသုံးသပ်သူများဖြစ်ကြသော နီဒမ် ഒနိုဟာ၊ စတီဖင် ဝါနော့နှင့် ရိုရီ စမစ်တို့က သုံးသပ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo",
+   "published": "2026-12-09T23:17:37Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-f6d818ac222dd4",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Champions League roundup: Dortmund come from goal down to beat Inter at the death",
+   "title_my": "ချန်ပီယံလိဂ် ပွဲစဉ်များ - အင်တာမီလန်ကို နောက်မှလိုက်၍ အနိုင်ယူခဲ့သည့် ဒေါ့မွန်",
+   "summary_my": "ဗုဒ္ဓဟူးနေ့က ယှဉ်ပြိုင်ကစားခဲ့သည့် ချန်ပီယံလိဂ်ပွဲစဉ်တွင် ဒေါ့မွန်အသင်းက အင်တာမီလန်အသင်းကို 2-1 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။ မက်ဆီမီလီယံ ဘီယာက ပွဲပြီးခါနီး နာကျင်အချိန်ပိုတွင် အနိုင်ဂိုးကို သွင်းယူပေးခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/09/champions-league-roundup-dortmund-come-from-goal-down-to-beat-inter-at-the-death",
+   "published": "2026-12-09T23:06:36Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e5e5cdaaafecfb",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Can £26,000 buy you a decent job in China? This family thought so",
+   "title_my": "ပေါင် 26000 ဖြင့် တရုတ်နိုင်ငံတွင် သင့်တင့်လျောက်ပတ်သော အလုပ်အကိုင်တစ်ခု ရနိုင်ပါသလား၊ ဤမိသားစုကတော့ ရနိုင်မည်ဟု ထင်မှတ်ခဲ့ကြသည်",
+   "summary_my": "တရုတ်ဘွဲ့ရများသည် အလုပ်အကိုင်ခန့်အပ်ရေး လိမ်လည်မှုများကြောင့် ငွေကြေးသန်းပေါင်းများစွာ ဆုံးရှုံးခဲ့ရကြောင်း BBC ၏ စုံစမ်းစစ်ဆေးချက်တွင် ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o",
+   "published": "2026-12-09T23:05:22Z",
+   "has_body": true
+  },
+  {
+   "id": "a-39e587dbcd5ce2",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+   "title_my": "နာနာ၏ Mars Odyssey အာကာသယာဉ်သည် ၂၅ နှစ်ကြာ လည်ပတ်ပြီးနောက် လောင်စာဆီကုန်ဆုံးသွားပြီ",
+   "summary_my": "စကားများစွာ ပြောရမည့် အချိန်ရှိသကဲ့သို့ အနားယူအိပ်စက်ရမည့် အချိန်လည်း ရှိပေသည်။",
+   "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+   "published": "2026-12-09T23:04:03Z",
+   "has_body": true
+  },
+  {
+   "id": "a-792cf4733938b9",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'You cannot handle the heat' - Hearn & White clash",
+   "title_my": "သင် အပူချိန်ကို မခံနိုင်ပါ - ဟิร์န်နှင့် ဝှိုက်တို့ အချင်းများ",
+   "summary_my": "တိုင်းဆုန် ဖျူရီနှင့် အန်ထိုနီ ဂျိုရှူတို့၏ ပွဲထိုးမည့်ရက်သတ္တပတ်အတွင်း အီဒီ ဟิร์န်နှင့် ဒါနာ ဝှိုက်တို့ ဗီဒီယိုမှတဆင့် မျက်နှာချင်းဆိုင် တွေ့ဆုံခဲ့ကြပြီး ၎င်းတို့၏ ကိုယ်ရေးကိုယ်တာ ရန်ငြိုးဖွဲ့မှုမှာ ပိုမိုပြင်းထန်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo",
+   "published": "2026-12-09T23:00:53Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-b78ce52acc7b15",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "One year on, has Australia’s social media ban for under-16s worked?",
+   "title_my": "တစ်နှစ်တာ ကာလအတွင်း အသက် ၁၆ နှစ်အောက် လူငယ်များအတွက် ဩစတြေးလျ၏ ဆိုရှယ်မီဒီယာ ပိတ်ပင်မှုသည် အလုပ်ဖြစ်ပါသလား",
+   "summary_my": "ကမ္ဘာပေါ်တွင် ပထမဆုံးအကြိမ် ဆိုရှယ်မီဒီယာ ပိတ်ပင်မှုအဖြစ် ကမ္ဘာ့နိုင်ငံများစွာက ဩစတြေးလျ၏ လုပ်ဆောင်ချက်ကို အတုယူ လိုက်နာလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
+   "published": "2026-12-09T22:59:20Z",
+   "has_body": true
   },
   {
    "id": "a-3e3d1c160e7f98",
@@ -32,7 +120,7 @@
    "summary_my": "သူသည် Dune: Part Three ဇာတ်ကား၏ ဗြိတိန်နိုင်ငံ ပရီးမီးယားပြသပွဲတွင် တွဲဖက်သရုပ်ဆောင်များဖြစ်သော Timothée Chalamet နှင့် Zendaya တို့နှင့်အတူ ပြောကြားခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo",
    "published": "2026-12-09T22:53:02Z",
-   "body_tries": 1
+   "body_tries": 2
   },
   {
    "id": "a-60bd85d53198fd",
@@ -219,7 +307,7 @@
    "summary_my": "လီဗာပူးအသင်းသည် ချန်ပီယံလိဂ်တွင် တိုက်ရိုက်ခြေစစ်ပွဲအောင်မြင်ခွင့် ဆုံးရှုံးစေမည့် ဆက်တိုက်ဆိုသလို ဒုတိယမြောက် ရှုံးပွဲနှင့် ရင်ဆိုင်ခဲ့ရသည်။ ပေါ်တိုအသင်းသည် အင်္ဂလန်မြေတွင် ပထမဆုံးအကြိမ်အဖြစ် အနိုင်ရရှိခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
    "published": "2026-12-09T22:07:44Z",
-   "body_tries": 2
+   "body_tries": 3
   },
   {
    "id": "a-9ad2cf2168f3eb",
@@ -493,7 +581,8 @@
    "title_my": "NBA ကြယ်ပွင့်ဟောင်း Malik Beasley အားကစားလောင်းကစားမှုတွင် အပြစ်ရှိကြောင်း ဝန်ခံ",
    "summary_my": "Beasley သည် လောင်းကစားသမားများ အနိုင်ရရှိစေရန်အတွက် လრთ်ထိုးငွေရယူကာ ပွဲစဉ်အချို့တွင် သူ၏ကစားပုံကို ပြောင်းလဲခဲ့သည်ဟု စွပ်စွဲခံထားရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr62p6v783nno",
-   "published": "2026-12-09T20:57:24Z"
+   "published": "2026-12-09T20:57:24Z",
+   "body_tries": 1
   },
   {
    "id": "a-c8daf44ca4b775",
@@ -514,7 +603,8 @@
    "title_my": "Peter McDougall: စကော့တလန်၏ ရဲတင်းကြမ်းတမ်းသော လူသားများအကြောင်း ရေးသားခဲ့သည့် ရုပ်ရှင်ဇာတ်ညွှန်းရေးဆရာ",
    "summary_my": "Greenock တွင် မွေးဖွားခဲ့သော အဆိုပါစာရေးဆရာသည် ၁၉၇၀ ပြည့်လွန်နှစ်များက BBC တွင် ထိမိသည့်ဇာတ်လမ်းတွဲများဖြင့် နာမည်ကျော်ကြားလာခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cvgm3qvgl8eo",
-   "published": "2026-12-09T20:51:51Z"
+   "published": "2026-12-09T20:51:51Z",
+   "has_body": true
   },
   {
    "id": "a-6e3051d6050f68",
@@ -524,7 +614,8 @@
    "title_my": "NASA က ရက်သတ္တပတ်နှင့် လပိုင်းများအတွက် ရာသီဥတု မော်ဒယ်များကို အဆင့်မြှင့်တင်",
    "summary_my": "NASA ၏ အသစ်အဆင့်မြှင့်တင်ထားသော မော်ဒယ်စနစ်သည် ဂြိုဟ်တု လေ့လာချက်များနှင့် ခေတ်မီလေထု-သမုဒ္ဒရာ မော်ဒယ်ကို အသုံးပြု၍ ရာသီဥတုဆိုင်ရာ ဗဟုသုတ అంతరကို ဖြည့်ဆည်းပေးရန် ကူညီပေးသည်။",
    "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-   "published": "2026-12-09T20:41:16Z"
+   "published": "2026-12-09T20:41:16Z",
+   "has_body": true
   },
   {
    "id": "a-392643fba33187",
@@ -1203,8 +1294,7 @@
    "title_my": "Microsoft ဆော့ဖ်ဝဲလ်ရှိ အားနည်းချက်ကြောင့် စနစ်များကို အမြန်ပြင်ဆင်ကြရန် စီးပွားရေးလုပ်ငန်းများကို သတိပေး",
    "summary_my": "အဆိုပါအားနည်းချက်ကြောင့် ဆိုးရွားသူများသည် ကွန်ပျူတာပေါ်တွင် ကုဒ်များကို အဝေးမှနေ၍ လုပ်ဆောင်နိုင်ခြေရှိကြောင်း NCSC က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
-   "published": "2026-12-09T17:24:48Z",
-   "has_body": true
+   "published": "2026-12-09T17:24:48Z"
   },
   {
    "id": "a-cb9ad12ae8a1c2",
@@ -1234,8 +1324,7 @@
    "title_my": "ရေကန်အတွင်း သေဆုံးနေတွေ့ရသည့် အသက် ၄ နှစ်အရွယ် ကလေးငယ်၏အမည်ကို ရဲတပ်ဖွဲ့က ထုတ်ဖော်",
    "summary_my": "ပေါ့ဆမှုဖြင့် ဖမ်းဆီးခံထားရသော အမျိုးသားတစ်ဦးနှင့် အမျိုးသမီးတစ်ဦးကို ရဲတပ်ဖွဲ့က ဆက်လက်ထိန်းသိမ်းထားမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cwzd92eprdr7o",
-   "published": "2026-12-09T17:18:30Z",
-   "has_body": true
+   "published": "2026-12-09T17:18:30Z"
   },
   {
    "id": "a-fca44c82ec8573",
@@ -1245,8 +1334,7 @@
    "title_my": "ရှုပ်ထွေးပွေလီလှသည့် Fury နှင့် AJ သတင်းစာရှင်းလင်းပွဲတွင် ဆယ်စုနှစ်ကြာ ရန်ငြိုးများ ပေါ်ထွက်လာ",
    "summary_my": "ဒင်္ဂါးပြားလှည့်ခြင်း၊ မိနစ် ၂၀ ကြာ အဆက်မပြတ် ငြင်းခုန်ခြင်းနှင့် ဆယ်စုနှစ်နှင့်ချီသည့် မကျေနပ်ချက်များ ထွက်ပေါ်လာကာ Tyson Fury နှင့် Anthony Joshua တို့၏ နောက်ဆုံးသတင်းစာရှင်းလင်းပွဲသည် ရှုပ်ထွေးမှုများဖြင့် ပြီးဆုံးသွားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o",
-   "published": "2026-12-09T17:18:01Z",
-   "has_body": true
+   "published": "2026-12-09T17:18:01Z"
   },
   {
    "id": "a-ba6669d757baff",
@@ -1256,8 +1344,7 @@
    "title_my": "Norwich အသင်းနည်းပြ Clement တွင် ကင်ဆာရောဂါဖြစ်ပွားနေကြောင်း စစ်ဆေးတွေ့ရှိ",
    "summary_my": "Norwich City အသင်း၏ მთავားနည်းပြ Philippe Clement တွင် ပန်ကရိယကင်ဆာရောဂါ ဖြစ်ပွားနေကြောင်း ကြေညာခဲ့ပြီး Championship ကလပ်အသင်းမှ ခွင့်ရှည်ယူမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo",
-   "published": "2026-12-09T17:14:35Z",
-   "has_body": true
+   "published": "2026-12-09T17:14:35Z"
   },
   {
    "id": "a-b03c18c432d5ac",
@@ -1889,6 +1976,16 @@
    "summary_my": "အက်စတွန်ဗီလာ ဂိုးသမားဟောင်း အက်မီ မာတီနက်ဇ်သည် ဘားမင်းဂမ်မြို့ကို လန်ဒန်မြို့နှင့် နှိုင်းယှဉ်ရင်း သင်္ချိုင်းတစ်ခုအဖြစ် တင်စားပြောဆိုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko",
    "published": "2026-12-09T13:17:52Z"
+  },
+  {
+   "id": "a-db76267bf55263",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+   "title_my": "သားဖြစ်သူများ သေဆုံးမှုအတွက် ChatGPT ကို အပြစ်တင်ကြပြီး ဆရာဝန်များက AI သတိပေးချက် ထုတ်ပြန်",
+   "summary_my": "ဆယ်ကျော်သက် လူငယ်နှစ်ဦး၏ မိသားစုဝင်များသည် AI ကို သူငယ်ချင်းတစ်ဦးကဲ့သို့ ဆက်ဆံပါက လူငယ်များ ရင်ဆိုင်ရနိုင်သည့် အန္တရာယ်များကို ပိုမိုသတိပြုမိလာစေလိုကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
+   "published": "2026-12-09T13:09:45Z"
   },
   {
    "id": "a-f2a5bc87dda64f",
@@ -2997,97 +3094,6 @@
    "summary_my": "အာရပ်စော်ဘွားများပြည်ထောင်စု (UAE) ၏ ရင်းနှီးမြှုပ်နှံမှုများနှင့် လုံခြုံရေး မိတ်ဖက်ပြုမှုများသည် မဟာမိတ်ဆက်ဆံရေးများကို ပြန်လည်ပုံဖော်နေပြီး နိုင်ငံတော် အချုပ်အခြာအာဏာနှင့် ပတ်သက်၍ မေးခွန်းထုတ်စရာများ ဖြစ်လာစေပါသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
    "published": "2026-12-09T00:02:21Z"
-  },
-  {
-   "id": "a-c6e7e2a8bbe08c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-   "title_my": "သန်းပေါင်းများစွာသော လူများ £10 ခရစ္စမတ်ဆုကြေးငွေ ရရှိမည် - မည်သူတွေက ရရှိမည်နည်း၊ မည်သည့်အချိန်တွင် ရရှိမည်နည်း။",
-   "summary_my": "ခရစ္စမတ်မတိုင်မီ ကာလအတွင်း လူပေါင်း ၁၉ သန်းနီးပါးသည် အစိုးရထံမှ အခမဲ့ငွေကြေး အနည်းငယ်ကို လက်ခံရရှိမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo",
-   "published": "2026-12-09T00:00:11Z"
-  },
-  {
-   "id": "a-c7a7e5ea46b528",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "A resurgence for the soap that grows on trees",
-   "title_my": "သစ်ပင်ပေါ်တွင် ပေါက်ရောက်သော ဆပ်ပြာ၏ ပြန်လည် ထွန်းကားလာမှု",
-   "summary_my": "သန့်စင်ဆေးအဖြစ် ရာစုနှစ်ပေါင်းများစွာ အသုံးပြုခဲ့ပြီးနောက် နာမည်ထွက်စ ကုမ္ပဏီများသည် soapnuts များကို စီးပွားဖြစ် အတိုင်းအတာဖြင့် အသုံးပြုလိုနေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro",
-   "published": "2026-12-09T00:00:08Z"
-  },
-  {
-   "id": "a-3c720250fce4ef",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း - အမေရိကန်က ပိတ်ဆို့မှုများ တင်းကျပ်၊ ဟူဒီဒုံးကျည် ရီယက်မြို့ရှိ တာဝါကျောင်းကို ထိမှန်",
-   "summary_my": "ဟူဒီတို့က ဆော်ဒီအာရပ်နိုင်ငံဆီသို့ ပဲ့ထိန်းဒုံးကျည်များနှင့် ခရုစ်ဒုံးကျည်များဖြင့် ပစ်ခတ်ခဲ့ပြီး ရီယက်မြို့ရှိ တာဝါကျောင်းတစ်ခုကို ထိမှန်ခဲ့ချိန်တွင် အမေရိကန်က အီရန်အပေါ် ပိတ်ဆို့မှုအသစ်များ ချမှတ်လိုက်သည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
-   "published": "2026-12-09T00:00:00Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-3ce71f3ec68442",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-   "title_my": "General Motors ၏ အנೆ်ထောက်အမှုဆောင်အရာရှိချုပ် Mary Barra က အနားယူရန် အစီအစဉ်မရှိသေးကြောင်း ပြောကြား",
-   "summary_my": "General Motors ၏ အမှုဆောင်အရာရှိချုပ်နှင့် ဥက္ကဋ္ဌ Mary Barra က အင်္ဂါနေ့တွင် ၎င်း၏ မော်တော်ကားကုမ္ပဏီမှ ချက်ချင်း အနားယူရန် အစီအစဉ်မရှိသေးကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-   "published": "2026-12-08T23:58:53Z"
-  },
-  {
-   "id": "a-7b21cd4b1456c0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany",
-   "title_my": "ဂျာမနီနိုင်ငံတွင် ချန်ပီယံလိဂ်ပွဲစဉ်အဖြစ် Slavia Prague က Bayern Munich ကို ၅-၃ ဂုဏ်ဖြင့် အံ့အားသင့်ဖွယ် အနိုင်ယူ",
-   "summary_my": "Slavia အသင်းသည် ဘာဘေးရီးယန်းကုမ္ပဏီကြီး၏ အိမ်ကွင်းတွင် ၂၀၁၃ ခုနှစ်နောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် လိဂ် သို့မဟုတ် အုပ်စုအဆင့် ရှုံးပွဲကို ကြုံတွေ့စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss",
-   "published": "2026-12-08T23:57:03Z"
-  },
-  {
-   "id": "a-8f283be08d28c7",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-   "title_my": "Elon Musk ၏ Tesla နှင့် SpaceX တို့၏ ဧရာမ ပူးပေါင်းမှုသည် ဘယ်သောအခါမှ အောင်မြင်လာမည် မဟုတ်ပါ",
-   "summary_my": "အကြောင်းပြချက်များစွာက ဤပူးပေါင်းမှုကို ပျက်ပြားစေခဲ့သည်။ သို့ဖြစ်စေကာမူ ဤကုမ္ပဏီများသည် ပိုမိုနီးစပ်လာရန် ဆက်လက်လုပ်ဆောင်နေဦးမည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-   "published": "2026-12-08T23:54:44Z"
-  },
-  {
-   "id": "a-59239dae5bf4ca",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "No protests, but no win - Man Utd continue with baby steps",
-   "title_my": "ဆန္ဒပြမှုများ မရှိသော်လည်း အနိုင်မရရှိ - Man Utd သည် သေးငယ်သော ခြေလှမ်းများဖြင့် ဆက်လက်သွားနေ",
-   "summary_my": "Man Utd ၏ ချန်ပီယံလိဂ်ပွဲစဉ်သည် ပြဿနာတစ်စုံတစ်ရာမရှိဘဲ ပြီးဆုံးသွားခဲ့သော်လည်း Old Trafford တွင် RB Leipzig ကို အနိုင်ယူရန် ပျက်ကွက်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo",
-   "published": "2026-12-08T23:51:39Z"
-  },
-  {
-   "id": "a-2cb6ca43253a77",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What happens next as Senate votes not to block US-Saudi nuclear deal?",
-   "title_my": "အမေရိကန်-ဆော်ဒီ နူကလီးယား သဘောတူညီချက်ကို မပိတ်ပင်ရန် ဆီးနိတ်က မဲခွဲဆုံးဖြတ်ပြီးနောက် မည်သို့ဖြစ်လာမည်နည်း",
-   "summary_my": "အမေရိကန်-ဆော်ဒီ နူကလီးယား သဘောတူညီချက်နှင့် ပတ်သက်သည့် မေးခွန်းများမှာ အဖြေမရသေးဘဲ ရှိနေဆဲဖြစ်ကာ လက်နက်ပြန့်ပွားရေး စိုးရိမ်မှုများကို ဖြစ်ပေါ်စေသည်ဟု ကျွမ်းကျင်သူများက ဆိုသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
-   "published": "2026-12-08T23:49:34Z"
-  },
-  {
-   "id": "a-29099bd2a9d770",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Burnham's Man City disclosures held up by fears of missing meetings",
-   "title_my": "Burnham ၏ Man City နှင့် ပတ်သက်သော ထုတ်ဖော်ပြောဆိုမှုများ အစည်းအဝေးများ လွတ်သွားမည်ကို စိုးရိမ်မှုကြောင့် ကြန့်ကြာနေ",
-   "summary_my": "ဝန်ကြီးချုပ်၏ အဆိုပါကလပ်အသင်းနှင့် ဆက်ဆံမှုအချို့ ကျန်ရှိနေသေးသည်ဟူသော စိုးရိမ်မှုများက ထုတ်ပြန်မှုကို နှောင့်နှေးစေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo",
-   "published": "2026-12-08T23:49:11Z"
   }
  ]
 }
