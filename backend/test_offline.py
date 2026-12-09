@@ -311,6 +311,14 @@ def main():
     check(mk.build_market(lambda u: (_ for _ in ()).throw(OSError("x")), None, log=lambda m: None) is None, "အားလုံးပျက်လျှင် None")
     check(mk.same_values(m2, m2) and not mk.same_values(m1, m2), "တန်ဖိုးတူ/မတူ နှိုင်းယှဉ်")
 
+    sent = []
+    arts = [{"id": "x", "title_my": "ခေါင်းစဉ်၁"}, {"id": "y", "title_my": "ခေါင်းစဉ်၂"}]
+    check(ft.notify_new("t", arts, post=sent.append, log=lambda m: None) and sent[0]["topic"] == "t" and "2" in sent[0]["title"], "notification ပို့")
+    check(not ft.notify_new("", arts, post=sent.append, log=lambda m: None), "topic မရှိလျှင် မပို့")
+    def bad(_):
+        raise OSError("x")
+    check(ft.notify_new("t", arts, post=bad, log=lambda m: None) is False, "ပို့မရလည်း မပျက်")
+
     print("\nအားလုံး အောင်မြင်")
 
 

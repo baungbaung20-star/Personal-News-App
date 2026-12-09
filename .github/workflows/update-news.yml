@@ -28,6 +28,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GEMINI_FALLBACK_MODELS: ${{ vars.GEMINI_FALLBACK_MODELS }}
+          NTFY_TOPIC: ${{ vars.NTFY_TOPIC || 'mmnews-6aaab624d6cb' }}
         run: python backend/fetch_translate.py
 
       - name: Commit if changed
