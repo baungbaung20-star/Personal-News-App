@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-09T20:05:02Z",
+ "updated": "2026-12-09T20:32:36Z",
  "articles": [
+  {
+   "id": "a-a37b336298a13c",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "SCOTUS adopts broad definition of \"consumer,\" making it easier to sue video firms",
+   "title_my": "တရားရုံးချုပ်က \"စားသုံးသူ\" အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို ကျယ်ကျယ်ပြန့်ပြန့် လက်ခံလိုက်သဖြင့် ဗီဒီယိုကုမ္ပဏီများကို တရားစွဲဆိုရန် ပိုမိုလွယ်ကူလာသည်",
+   "summary_my": "စားသုံးသူများသည် ဗီဒီယိုကို ဝယ်ယူခြင်းမရှိသည့်တိုင်အောင် ၁၉၈၈ ခုနှစ် ဗီဒီယို ကိုယ်ရေးကိုယ်တာဥပဒေ အကျုံးဝင်ကြောင်း တရားရုံးက ဆိုသည်။",
+   "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+   "published": "2026-12-09T20:25:04Z",
+   "has_body": true
+  },
+  {
+   "id": "a-8716d92078f749",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "You might be able to get an iPhone Duo for the holidays after all",
+   "title_my": "iPhone Duo ကို အားလပ်ရက်များတွင် အမှန်တကယ်ပင် ရရှိလာနိုင်ဖွယ်ရှိသည်",
+   "summary_my": "ပေါက်ကြားလာသော Apple ၏ အရောင်းသင်တန်း ဗီဒီယိုနှင့် သီးခြားစာရင်းစစ်ဆေးသူများ၏ အချက်အလက်များအရ ခေါက်လို့ရသော iPhone ကို ရှာဖွေရ ပိုမိုလွယ်ကူလာကြောင်း သိရသည်။",
+   "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+   "published": "2026-12-09T20:21:26Z",
+   "has_body": true
+  },
+  {
+   "id": "a-35de322c1006ce",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "AI’s Jevons paradox may be losing steam",
+   "title_my": "AI ၏ Jevons paradox သည် အရှိန်ကျလာနိုင်သည်",
+   "summary_my": "Citadel Securities နှင့် ကော်ပိုရိတ်စရိတ်စက ပလပ်ဖောင်း Ramp တို့၏ သုတေသနအသစ်အရ AI အခြေခံအဆောက်အအုံ အသုံးစရိတ်များကို အကြောင်းပြခဲ့သည့် AI ၏ Jevons paradox မှာ စတင် အားနည်းလာကြောင်း သိရသည်။",
+   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "published": "2026-12-09T20:04:30Z",
+   "has_body": true
+  },
+  {
+   "id": "a-dfa32f502039d4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US House passes stopgap funding bill as government shutdown looms",
+   "title_my": "အစိုးရ ရပ်ဆိုင်းတော့မည့် အချိန်တွင် အမေရိကန် အောက်လွှတ်တော်က ယာယီရန်ပုံငွေ ဘေလ်ကို အတည်ပြု",
+   "summary_my": "အီရန်စစ်ပွဲ ရန်ပုံငွေ ကန့်သတ်ချက်များ မပါဝင်သော ယခုအစီအမံသည် သောက်ကြာနေ့ နောက်ဆုံးရက် မတိုင်မီ ဆီးနိတ်လွှတ်တော်တွင် ဆက်လက်လုပ်ဆောင်နိုင်မည်လောဆိုသည်မှာ မသေချာသေးပေ။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+   "published": "2026-12-09T20:02:41Z"
+  },
   {
    "id": "a-888e87bc4a0a70",
    "source": "The Verge",
@@ -3008,46 +3051,6 @@
    "summary_my": "NASA ၏ IMAP မစ်ရှင်၏ ပထမခြောက်လမှ ရလဒ်များသည် ဟီလီယိုစဖီးယား ၏ ပုံသဏ္ဌာန်နှင့် ပတ်သက်သည့် တည်ဆောက်ပုံအသစ်များနှင့် အသေးစိတ်အချက်အလက်များကို ဖော်ပြပေးနေသည်။ ဟီလီယိုစဖီးယားဆိုသည်မှာ စက္ကဝါအတွင်း ပြည့်နှက်နေသော DNA ကို ပျက်စီးစေသည့် ဓာတ်ရောင်ခြည်များနှင့် အမှုန်များဘေးမှ ကျွန်ုပ်တို့၏ နေအဖွဲ့အစည်းကို ကာကွယ်ပေးသည့် နေမှ ဖန်တီးထားသော လေအိတ်ပုံစံ အမြှုပ်ကြီး ဖြစ်သည်။",
    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
    "published": "2026-12-08T18:00:51Z"
-  },
-  {
-   "id": "a-e76e2cccc9cdb5",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Canva’s new AI agent can design across its entire platform",
-   "title_my": "Canva ၏ AI အေးဂျင့်သစ်သည် ၎င်း၏ ပလက်ဖောင်းတစ်ခုလုံးတွင် ဒီဇိုင်းဆွဲပေးနိုင်",
-   "summary_my": "Canva သည် ပိုမိုကောင်းမွန်သော ဒီဇိုင်းများကို ပိုမိုထိရောက်စွာ ဖန်တီးနိုင်စေရန် ၎င်း၏ ဖော်မတ်များနှင့် ကိရိယာများကို ပိုမိုနက်ရှိုင်းစွာ နားလည်သည့် AI အေးဂျင့်သစ်တစ်ခုဖြင့် ၎င်း၏ ပလက်ဖောင်းကို အဆင့်မြှင့်တင်နေကြောင်း ပြောကြားခဲ့သည်။ Cora ဟုခေါ်သော အဆိုပါ AI အေးဂျင့်သည် ပရက်စင်းတေးရှင်းများ၊ ဒေတာစာရွက်များ၊ ဝဘ်ဆိုက်များ၊ ဆိုရှယ်မီဒီယာ ပို့စ်များ၊ ဗီဒီယိုများနှင့် အခြားအရာများကို ဖန်တီးရန် Canva ၏ ဖန်တီးမှုကိရိယာအစုံကို အသုံးပြုသည်။",
-   "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-   "published": "2026-12-08T18:00:00Z"
-  },
-  {
-   "id": "a-fe45116b5387f0",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-   "title_my": "ဝန်ထမ်းလျှော့ချမှုများနှင့် တိုးတက်မှု နှေးကွေးသွားပြီးနောက် Canva က AI အကူအညီပေးသူအသစ် Cora ကို စတင်လိုက်ပြီဖြစ်",
-   "summary_my": "Canva သည် တိုးတက်မှု နှေးကွေးသွားပြီးနောက် ၎င်း၏ Cora အကူအညီပေးသူဖြင့် သုံးစွဲသူ ပိုမိုဆွဲဆောင်နိုင်ရန် မျှော်လင့်နေသည်။",
-   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-   "published": "2026-12-08T18:00:00Z"
-  },
-  {
-   "id": "a-2856f9b624bb40",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-   "title_my": "AI ဒေတာစင်တာများက မော်တော်ယာဉ်ထုတ်လုပ်သူများ လိုအပ်သော ချစ်ပ်ပြားများကို ဝါးမြိုနေသဖြင့် ကားဈေးနှုန်းများ မြင့်တက်လာမည်",
-   "summary_my": "မမ်မိုရီချစ်ပ်ပြားရှားပါးမှုသည် မော်တော်ယာဉ်ထုတ်လုပ်သူများထံ ကျရောက်လာသဖြင့် ကားဝယ်ယူသူများ အခက်အခဲကြုံတွေ့ရန် ပြင်ဆင်နေကြရသည်။",
-   "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-   "published": "2026-12-08T17:53:05Z"
-  },
-  {
-   "id": "a-6da5f385dba837",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-   "title_my": "နာဆာ၏ ပါဆီဗီးယား ရိုဗာသည် ကျောက်တုံးများပြည့်နှက်နေသော 'အီဒူဘီ' ဒေသကို လေ့လာလျက်ရှိ",
-   "summary_my": "နာဆာ၏ ပါဆီဗီးယား မာ့စ် ရိုဗာသည် \"အီဒူဘီ\" ဟု အမည်ပေးထားသော ကျောက်ဆောင်ထူထပ်သည့် ဒေသကို ရိုက်ကူးထားသည့် ပုံရိပ်များကို ပေးပို့ခဲ့သည်။",
-   "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-   "published": "2026-12-08T17:50:34Z"
   }
  ]
 }
