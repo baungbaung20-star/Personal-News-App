@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T12:05:14Z",
+ "updated": "2026-12-09T12:33:50Z",
  "articles": [
+  {
+   "id": "a-2c24c2ce0337aa",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Spotify lays off 400 people as part of broad restructuring exercise",
+   "title_my": "ကျယ်ပြန့်သော လုပ်ငန်းဖွဲ့စည်းပုံ ပြန်လည်ပြင်ဆင်မှု၏ တစ်စိတ်တစ်ပိုင်းအနေဖြင့် Spotify သည် လူ ၄၀၀ ကို အလုပ်ထုတ်",
+   "summary_my": "Spotify သည် လာမည့်နှစ်တွင် ရာထူးနေရာ ၂၅၀ ကို သက်ရောက်မှုရှိလာနိုင်သည့် ဖွဲ့စည်းပုံဆိုင်ရာ အပြောင်းအလဲများကို အဆိုပြုနေသည်။",
+   "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+   "published": "2026-12-09T12:15:01Z",
+   "has_body": true
+  },
+  {
+   "id": "a-20141349f48183",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+   "title_my": "၂၀၂၆ ခုနှစ် Vinyl သီချင်းခွေများ၏ အခြေအနေ- မထင်မှတ်ဘဲ တည်တံ့နေဆဲဖြစ်သော ဂီတလုပ်ငန်းသုံး ပစ္စည်းတစ်ခု",
+   "summary_my": "ပျော်ရွှင်စရာတွင် ပါဝင်လိုပါက သင်ဘာတွေ လိုအပ်သနည်း။",
+   "url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+   "published": "2026-12-09T12:00:04Z",
+   "has_body": true
+  },
   {
    "id": "a-8040a17154acf2",
    "source": "TechCrunch",
@@ -9,6 +31,28 @@
    "title_my": "Reflection Robotics ၏ မော်ဒယ်သစ်သည် အီလက်ထရွန်နစ် ထုတ်လုပ်မှုကို တစ်ကြိမ်တည်းဖြင့် အပြီးသတ်နိုင်ရန် ရည်ရွယ်",
    "summary_my": "ရုပ်ပိုင်းဆိုင်ရာ AI အတွက် လူစိတ်ဝင်စားမှု မြင့်တက်နေသည့် ကာလဖြစ်သော်လည်း Reflection Robotics သည် ပိုမိုတိတ်ဆိတ်သော နည်းလမ်းကို ကျင့်သုံးခဲ့သည်။ အဆိုပါ အဖွဲ့သည် တိကျသော တာဝန်များကို လျင်မြန်စွာ လုပ်ဆောင်နိုင်ရန် သင်ကြားပေးနိုင်သည့် deep-learning မော်ဒယ်တစ်ခုကို လေ့ကျင့်ပေးရန် အစီအစဉ်ဖြင့် Cota Capital နှင့် Fusion Fund တို့ ပူးတွဲဦးဆောင်သော ဒေါ်လာ ၁၂ သန်းတန် ရန်ပုံငွေပွဲကို ဇူလိုင်လတွင် ရရှိခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "published": "2026-12-09T12:00:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-3aaf05e799fa59",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Oof, tech really got expensive this year",
+   "title_my": "အိုး၊ ယခုနှစ်တွင် နည်းပညာပစ္စည်းများသည် အမှန်တကယ် ဈေးကြီးလာသည်",
+   "summary_my": "၂၀၂၆ ခုနှစ် အစောပိုင်းတွင် Mac Mini သည် ရှာရခက်လောက်အောင် ဈေးနှုန်းချိုသာခဲ့သည်။ AI ဝါသနာရှင်များက OpenClaw စက်များကို စမ်းသပ်တပ်ဆင်ရန် ၎င်းတို့ကို အလုံးအရင်းဖြင့် ဝယ်ယူခဲ့ကြသည်။",
+   "url": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
+   "published": "2026-12-09T12:00:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6de4709edc950c",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "New York governor says she made ‘over 500’ reforms with the help of AI",
+   "title_my": "AI ၏ အကူအညီဖြင့် ပြုပြင်ပြောင်းလဲမှု '၅၀၀ ကျော်' ပြုလုပ်ခဲ့ကြောင်း နူးယော့ခ် ආණ්တ်လူကြီး ပြောကြား",
+   "summary_my": "နူးယော့ခ်ပြည်နယ် အာဏာပိုင်အဖွဲ့အစည်းများစွာတွင် စည်းမျဉ်းစည်းကမ်း ပြုပြင်ပြောင်းလဲမှုများနှင့် အပြောင်းအလဲ ရာပေါင်းများကို ဗုဒ္ဓဟူးနေ့က ကြေညာခဲ့သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
    "published": "2026-12-09T12:00:00Z",
    "has_body": true
   },
@@ -54,7 +98,7 @@
    "summary_my": "ရေခဲနှင့် ကျောက်ပြိုမှုကြောင့် ရေကြီးမှုများဖြစ်ပေါ်ကာ နီပေါကျေးရွာများ ပျက်စီးခဲ့ရသည်။ အယ်လ်ဂျာဇီးရားက ပြန်လည်ရုန်းကန်နေရသည့် အသိုက်အဝန်းတစ်ခုထံ သွားရောက်လေ့လာခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/9/nepal-rebuilding-after-disaster?traffic_source=rss",
    "published": "2026-12-09T11:36:42Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-7465da22485fc7",
@@ -64,7 +108,8 @@
    "title_my": "ဇာပိုရီးရှားနှင့် ဒိုးနက်စခ် ဒေသတစ်ခုလုံးကို ရုရှားက သိမ်းပိုက်မည်ဟု ပူတင်ပြော",
    "summary_my": "ရုရှားတပ်ဖွဲ့များသည် ဇာပိုရီးရှားမြို့အနီးသို့ ရောက်ရှိနေပြီး ဝင်ရောက်စီးနင်းရန် ပြင်ဆင်နေကြောင်း ထိပ်တန်းစစ်ဘက်ဆိုင်ရာ တပ်မှူးက ပူတင်အား ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
-   "published": "2026-12-09T11:33:10Z"
+   "published": "2026-12-09T11:33:10Z",
+   "body_tries": 1
   },
   {
    "id": "a-7e423f351a8077",
@@ -195,7 +240,8 @@
    "title_my": "ခရီးသွား ဆော့ဖ်ဝဲလ် ကုမ္ပဏီ Amadeus တွင် စနစ်ချို့ယွင်းမှု ဖြစ်ပွားပြီးနောက် ဂျပန်တစ်ဝှမ်း လေယာဉ်ခရီးစဉ်များ ဖျက်သိမ်းခဲ့ရ",
    "summary_my": "လေကြောင်းဝန်ဆောင်မှု ပေးသူနှင့် ဆက်စပ်နေသည့် စနစ်ချို့ယွင်းမှုကြောင့် ဂျပန်လေဆိပ်များရှိ ခရီးသွား ၁၄,၀၀၀ ခန့် ထိခိုက်နစ်နာခဲ့ရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
-   "published": "2026-12-09T10:23:58Z"
+   "published": "2026-12-09T10:23:58Z",
+   "has_body": true
   },
   {
    "id": "a-01d210b3a1453e",
@@ -1294,8 +1340,7 @@
    "title_my": "Vevo သည် ၂၀၂၇ ခုနှစ်တွင် ရပ်တန့်မည်",
    "summary_my": "အနုပညာရှင်များ၏ တေးသီချင်းဗီဒီယိုများကို ၎င်းတို့၏ တရားဝင် YouTube ချန်နယ်များမှတစ်ဆင့် ဆက်လက်ကြည့်ရှုနိုင်မည်ဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
-   "published": "2026-12-08T21:26:35Z",
-   "has_body": true
+   "published": "2026-12-08T21:26:35Z"
   },
   {
    "id": "a-0ddbb4ba87da37",
@@ -1305,8 +1350,7 @@
    "title_my": "Apple ၏ HomeView ရိုဘော့ကို နောင်နှစ်တွင် စတင်ထုတ်လုပ်နိုင်",
    "summary_my": "Apple သည် ယခုနှစ်အစောပိုင်းတွင် HomeView စမတ်ဒိတ်စပလေးကို ထုတ်လုပ်ခဲ့ပြီး ၂၀၂၇ ခုနှစ်တွင် ရိုဘော့ဗားရှင်းကို ထုတ်လုပ်ရန် စီစဉ်နေကြောင်း Bloomberg က ဖော်ပြခဲ့သည်။ ကောလာဟလထွက်နေသော ရိုဘော့ဗားရှင်းတွင် လက်ရှိရှိနှင့်ပြီးသား HomeView နှင့် ဒီဇိုင်းပိုင်းဆိုင်ရာ အစိတ်အပိုင်းများကို မျှဝေသုံးစွဲထားမည်ဖြစ်သော်လည်း လှုပ်ရှားနိုင်သော ရိုဘော့လက်တံနှင့် ချိတ်ဆက်ထားသည့် ၉ လက်မ ထောင့်မှန်စတုဂံပုံစံ စခရင်တစ်ခု ပါရှိမည်ဖြစ်သည်။",
    "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-   "published": "2026-12-08T21:25:51Z",
-   "has_body": true
+   "published": "2026-12-08T21:25:51Z"
   },
   {
    "id": "a-060f092dad1581",
@@ -1316,8 +1360,7 @@
    "title_my": "ဆီလီကွန်ဗေလီ၏ ဝဘ်စာမျက်နှာ ကုဒ်ဝှက်စနစ် ကျိုးပေါက်မည်ကို စိုးရိမ်နေမှုများကို သုံးသပ်ခြင်း",
    "summary_my": "သတင်းအချက်အလက် ညံ့ဖျင်းမှုနှင့် လေဟာနယ်ဖြစ်နေမှုတို့ကြောင့် အွန်လိုင်းကုဒ်ဝှက်စနစ် ကျိုးပေါက်သွားပြီဆိုသည့် စိုးရိမ်ပူပန်မှုများ ပျံ့နှံ့သွားခဲ့သည်။ ခြိမ်းခြောက်မှုမှာ ပိုမိုရှုပ်ထွေးပြီး ဖြစ်လာရန် အချိန်အတိုင်းအတာတစ်ခုအထိ လိုအပ်ဦးမည်ဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
-   "published": "2026-12-08T21:20:00Z",
-   "has_body": true
+   "published": "2026-12-08T21:20:00Z"
   },
   {
    "id": "a-7a6321cafe551f",
