@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:30:57Z",
+ "updated": "2026-12-09T21:33:57Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,17 @@
    "body_skip": true
   },
   {
+   "id": "a-7796faca1cad6e",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+   "title_my": "အမေရိကန်ပြည်ထောင်စုတွင် တရုတ်မော်တော်ယာဉ်များကို အနည်းဆုံး 2042 ခုနှစ်အထိ တားမြစ်မည့် ဥပဒေကြမ်းကို အိမ်ဖြူတော်က အတည်ပြု",
+   "summary_my": "အမျိုးသားလုံခြုံရေးအတွက်နှင့် အမေရိကန်ဈေးကွက်ကို တရုတ်၏ တရားမျှတမှုမရှိသော စီးပွားရေးလုပ်ရပ်များမှ ကာကွယ်ရန် ဤတားမြစ်ချက် လိုအပ်ကြောင်း ဥပဒေပြုအမတ်များနှင့် မော်တော်ယာဉ်ထုတ်လုပ်ရေး အကြီးအကဲများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+   "published": "2026-12-09T21:30:32Z",
+   "has_body": true
+  },
+  {
    "id": "a-26b38cf09821a6",
    "source": "The Guardian",
    "category": "sport",
@@ -20,7 +31,8 @@
    "title_my": "လီဗာပူးနှင့် ပေါ်တို - ချန်ပီယံလိဂ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
    "summary_my": "ဂရင်းနစ်စံတော်ချိန် ည 8 နာရီပွဲစတင်ချိန်မှစ၍ မိနစ်ပိုင်းအလိုက် သတင်းများကို တိုက်ရိုက်တင်ဆက်ပေးနေပါသည်။",
    "url": "https://www.theguardian.com/football/live/2026/dec/09/liverpool-v-porto-champions-league-live",
-   "published": "2026-12-09T21:25:58Z"
+   "published": "2026-12-09T21:25:58Z",
+   "body_tries": 1
   },
   {
    "id": "a-0e794b07d422ac",
@@ -30,7 +42,8 @@
    "title_my": "အာဆင်နယ်နှင့် ရီးရဲလ်မက်ဒริด - ချန်ပီယံလိဂ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
    "summary_my": "ဂရင်းနစ်စံတော်ချိန် ည 8 နာရီပွဲစတင်ချိန်မှစ၍ မိနစ်ပိုင်းအလိုက် တိုက်ရိုက်တင်ဆက်မှုများကို ကြည့်ရှုပါ။",
    "url": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
-   "published": "2026-12-09T21:25:47Z"
+   "published": "2026-12-09T21:25:47Z",
+   "body_tries": 1
   },
   {
    "id": "a-317c41325a6a8f",
@@ -40,7 +53,8 @@
    "title_my": "ရိုဘော့များကို အလုပ်လုပ်စေသည့် AI ကို လေ့လာရန် ရန်ပုံငွေ အမေရိကန်ဒေါ်လာ သန်း 30 ဖြင့် World Mechanics စတင်တည်ထောင်",
    "summary_my": "မွေးစား AI နည်းပညာက ရုပ်ဝတ္ထုလောကကို မည်သို့နားလည်သလဲဆိုသည်ကို လေ့လာရန် နူရယ်လ်ကွန်ရက်အတွင်းပိုင်းအထိ နက်နက်နဲနဲ လေ့လာသွားမည်ဖြစ်ကြောင်း ဓာတ်ခွဲခန်းသစ်က ဆိုသည်။",
    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
-   "published": "2026-12-09T21:17:22Z"
+   "published": "2026-12-09T21:17:22Z",
+   "has_body": true
   },
   {
    "id": "a-e5726087fcaabd",
@@ -50,7 +64,8 @@
    "title_my": "Nvidia ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ တရားမဝင်တင်ပို့ရာတွင် အဲလစ် ဟွမ် ပါဝင်ပတ်သက်သည်ဟု ယူဆရမှုများကို ဖော်ပြထားသည့် စာသားများ ထွက်ပေါ်လာ",
    "summary_my": "ယင်းသည် Nvidia ချစ်ပ် မှောင်ခိုကူးသူများကို အမေရိကန်က ပထမဆုံးအကြိမ် တရားစွဲဆိုမှု ဖြစ်သည်။",
    "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-   "published": "2026-12-09T21:15:28Z"
+   "published": "2026-12-09T21:15:28Z",
+   "has_body": true
   },
   {
    "id": "a-83677bd9f462f7",
@@ -60,7 +75,8 @@
    "title_my": "အမေရိကန် ဖက်ဒရယ်ကြိုးကိုင်ဘဏ်က အတိုးနှုန်းကို တိုးမြှင့်လိုက်ပြီး 2027 ခုနှစ်တွင်လည်း ထပ်မံတိုးမြှင့်ရန် ရှိသည်ဟု အရိပ်အမြွက်ပြ",
    "summary_my": "ထရမ့်က အတိုးနှုန်း မြင့်မားခြင်းသည် အလွန်တရာ မမျှတကြောင်းနှင့် အတိုးနှုန်း လျှော့ချခြင်းက အစိုးရ၏ ကြွေးမြီဆပ်ရန်အတွက် အထောက်အကူဖြစ်စေမည်ဟု ပြောကြားပြီးနောက် ယခုကဲ့သို့ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-   "published": "2026-12-09T21:02:37Z"
+   "published": "2026-12-09T21:02:37Z",
+   "has_body": true
   },
   {
    "id": "a-1d217e86e6cd44",
@@ -70,7 +86,8 @@
    "title_my": "ထရမ့်၏ ဆိုက်ဘာရေးရာ အကြံပေးအဖြစ် ရွေးချယ်ခံရသူသည် ဒေါ်လာ 7 ဘီလီယံတန်ဖိုးရှိ သဘောတူညီချက်ကို မကြေညာမီ Oracle ရှယ်ယာများကို ဝယ်ယူခဲ့",
    "summary_my": "အမေရိကန် သမ္မတ ထရမ့်၏ ဆိုက်ဘာညွှန်ကြားရေးမှူးအဖြစ် အဆိုပြုခံရသူ Kirsten Davies သည် ဒေါ်လာ 7 ဘီလီယံနီးပါးရှိ သဘောတူညီချက်ကို မကြေညာမီ လများစွာကတည်းက Oracle ရှယ်ယာများကို ဝယ်ယူခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
-   "published": "2026-12-09T21:00:51Z"
+   "published": "2026-12-09T21:00:51Z",
+   "body_skip": true
   },
   {
    "id": "a-dfabe622bb0ad8",
@@ -91,7 +108,18 @@
    "title_my": "ရှုအောက်ပြိုင်ပွဲတွင် ဝူကို အနိုင်ယူ၍ သမိုင်းသစ် ရေးထိုးလိုက်သည့် ဘိုင်",
    "summary_my": "ဘိုင်ယူလူးသည် ရှုအောက်ပြိုင်ပွဲတွင် ဝူယီဇီကို အနိုင်ယူကာ အဆင့်သတ်မှတ်ပွဲစဉ်တစ်ခု၌ ကမ္ဘာ့အဆင့်တစ် သို့မဟုတ် ကမ္ဘာ့ချန်ပီယံကို အနိုင်ယူနိုင်သည့် ပထမဆုံး အမျိုးသမီးကစားသမားအဖြစ် မှတ်တမ်းဝင်သွားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/snooker/articles/c6205259dgr3o",
-   "published": "2026-12-09T20:58:16Z"
+   "published": "2026-12-09T20:58:16Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b0db2649447f2e",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Former NBA star Malik Beasley pleads guilty in sports betting case",
+   "title_my": "NBA ကြယ်ပွင့်ဟောင်း Malik Beasley အားကစားလောင်းကစားမှုတွင် အပြစ်ရှိကြောင်း ဝန်ခံ",
+   "summary_my": "Beasley သည် လောင်းကစားသမားများ အနိုင်ရရှိစေရန်အတွက် လრთ်ထိုးငွေရယူကာ ပွဲစဉ်အချို့တွင် သူ၏ကစားပုံကို ပြောင်းလဲခဲ့သည်ဟု စွပ်စွဲခံထားရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr62p6v783nno",
+   "published": "2026-12-09T20:57:24Z"
   },
   {
    "id": "a-c8daf44ca4b775",
@@ -165,6 +193,26 @@
    "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
    "published": "2026-12-09T20:21:26Z",
    "has_body": true
+  },
+  {
+   "id": "a-2d260f209a634f",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+   "title_my": "ဖက်ဒရယ်ဟင်းသီးဟင်းရွက် တားမြစ်ချက်ကြောင့် THC အဖျော်ယမကာများ၊ ဘီယာချက်စက်ရုံများနှင့် တောင်သူများ အကျပ်အတည်းကြုံ",
+   "summary_my": "ဟင်းသီးဟင်းရွက်အခြေခံ THC ထုတ်ကုန်များအပေါ် ဖက်ဒရယ်ကန့်သတ်ချက်များ စတင်အသက်ဝင်ပါက လျင်မြန်စွာ ကြီးထွားလာခဲ့သော လုပ်ငန်းတစ်ခုအတွက် ကျယ်ပြန့်သော သက်ရောက်မှုများ ရှိလာနိုင်ပါသည်။",
+   "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+   "published": "2026-12-09T20:15:16Z"
+  },
+  {
+   "id": "a-504fa267649cae",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "‘A big sausage is what you are’: Fury v Joshua press conference descends into farce",
+   "title_my": "Fury နှင့် Joshua သတင်းစာရှင်းလင်းပွဲတွင် ဆဲဆိုရန်ပွဲများဖြစ်ပွား",
+   "summary_my": "စနေနေ့တွင် ထိုးသတ်မည့် ပွဲစဉ်မတိုင်မီ လက်ဝှေ့သမားများသည် အပြန်အလှန် စော်ကားပြောဆိုခဲ့ကြသည်။ ၎င်းတို့၏ စကားပြောဆိုမှုများသည် မိနစ် 20 ခန့်အထိ ရှည်လျားခဲ့ပြီး ရှုပ်ထွေးပွေလီခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/09/boxing-tyson-fury-anthony-joshua-press-conference-farce-big-sausage",
+   "published": "2026-12-09T20:15:07Z"
   },
   {
    "id": "a-35de322c1006ce",
@@ -264,6 +312,16 @@
    "has_body": true
   },
   {
+   "id": "a-99faa8a39be3bb",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+   "title_my": "Rivian သည် Claude AI ပေါင်းစပ်မှုအသစ်နှင့် Tesla ကဲ့သို့ မောင်းနှင်မှုနည်းပညာများကို ထုတ်ဖော်ပြသ",
+   "summary_my": "Autonomy & AI Day ပွဲတော်မတိုင်မီ EV ထုတ်လုပ်သူသည် 2028 ခုနှစ်တွင် Uber နှင့် ပူးပေါင်း၍ ပြေးဆွဲရန် မျှော်လင့်ထားသည့် ယာဉ်မောင်းမဲ့ လူငှားယာဉ် ဒီဇိုင်းကိုလည်း ပြသခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+   "published": "2026-12-09T19:38:02Z"
+  },
+  {
    "id": "a-cf8bbbd3b6d96e",
    "source": "Al Jazeera",
    "category": "world",
@@ -340,6 +398,16 @@
    "has_body": true
   },
   {
+   "id": "a-b62d51bc748bcc",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+   "title_my": "Trump က အတိုးနှုန်းလျှော့ချရန် တောင်းဆိုထားသော်လည်း အမေရိကန် ဗဟိုဘဏ်က အတိုးနှုန်းကို အဘယ်ကြောင့် တိုးမြှင့်ခဲ့သနည်း",
+   "summary_my": "သမ္မတ Trump သည် လက်ရှိအတိုးနှုန်းများသည် အလွန်မြင့်မားနေသည်ဟုဆိုကာ ကြီးမားသော လျှော့ချမှုတစ်ခုပြုလုပ်ရန် Fed ကို ယခုသسبوعအစောပိုင်းက ပြင်းထန်စွာ တောင်းဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o",
+   "published": "2026-12-09T19:12:42Z"
+  },
+  {
    "id": "a-c816306ff2276a",
    "source": "Ars Technica",
    "category": "tech",
@@ -393,6 +461,16 @@
    "has_body": true
   },
   {
+   "id": "a-6cc967b370d6be",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+   "title_my": "PepsiCo သည် အမေရိကန် ခေါင်းဆောင်ပိုင်းကို ပြင်ဆင်ဖွဲ့စည်းပြီး ထောက်ပံ့ရေးကွင်းဆက် ပြောင်းလဲမှုများကို ရပ်ဆိုင်း",
+   "summary_my": "PepsiCo သည် ၎င်း၏ အမေရိကန် ခေါင်းဆောင်မှုအဖွဲ့ကို ပြန်လည်ဖွဲ့စည်းနေပြီး အစားအစာနှင့် အချိုရည်ဌာနများ၏ မြောက်အမေရိက ထောက်ပံ့ရေးကွင်းဆက်များကို ပေါင်းစည်းရန် အစီအစဉ်များကို ပြန်လည်ရုပ်သိမ်းလိုက်သည်။",
+   "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+   "published": "2026-12-09T19:05:14Z"
+  },
+  {
    "id": "a-827b8056b75b19",
    "source": "TechCrunch",
    "category": "tech",
@@ -442,6 +520,16 @@
    "summary_my": "ဂါဇာကိစ္စ ကုလသမဂ္ဂ စုံစမ်းစစ်ဆေးရေးကို ဦးဆောင်ခဲ့သူ နာဗီ ပီလေးက လူမျိုးသုဉ်းသတ်ဖြတ်မှုအတွက် ‘အဆင့်မြင့် ကျူးလွန်သူများကို တရားဥပဒေရှေ့မှောက် ခေါ်ဆောင်လာမည်’ ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
    "published": "2026-12-09T18:34:55Z"
+  },
+  {
+   "id": "a-783b9ff220ecf7",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Pidcock supports cycling strike over continued safety issues after Tarling death",
+   "title_my": "Tarling သေဆုံးပြီးနောက် ဆက်လက်ဖြစ်ပွားနေသော လုံခြုံရေးပြဿနာများနှင့်ပတ်သက်၍ စက်ဘီးစီးသမားများ၏ ဆန္ဒပြမှုကို Pidcock ထောက်ခံ",
+   "summary_my": "ဗြိတိန် စက်ဘီးစီးသမား Fin Tarling သေဆုံးရသည့် လုံခြုံရေးပြဿနာများ ထပ်မံဖြစ်ပွားလာပါက ပရော်ဖက်ရှင်နယ် စက်ဘီးစီးသမားများ သပိတ်မှောက်ရန် Tom Pidcock က တောင်းဆိုလိုက်သည်။ ဤကိစ္စ၏ အရေးပါမှုကို လူတိုင်း နားလည်ရန် လိုအပ်ကြောင်း ၎င်းက ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/09/tom-pidcock-supports-cycling-strike-safety-issues-fin-tarling-death",
+   "published": "2026-12-09T18:34:36Z"
   },
   {
    "id": "a-6e9a5dd0cf3adc",
@@ -512,6 +600,16 @@
    "summary_my": "ဗုဒ္ဓဟူးနေ့က ထုတ်ပြန်ခဲ့သည့် အစီရင်ခံစာအသစ်အရ ၂၀၂၅ ဘဏ္ဍာနှစ်တွင် နာဆာ၏ လုပ်ဆောင်ချက်များသည် အမေရိကန်တစ်ဝန်း၌ စုစုပေါင်း စီးပွားရေး ထွက်ကုန် ဒေါ်လာ ၇၃.၇ ဘီလီယံကျော်ကို ဖန်တီးပေးခဲ့ပြီး ခန့်မှန်းခြေ အလုပ်အကိုင်ပေါင်း ၂၇၁,၃၁၅ ခုကို ထောက်ပံ့ပေးခဲ့သည်။",
    "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
    "published": "2026-12-09T18:14:54Z"
+  },
+  {
+   "id": "a-615340012a826c",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "England forced into rethink as South Africa Test warm-up plans go awry",
+   "title_my": "တောင်အာဖریقික టెస్ပွဲ ကြိုတင်ပြင်ဆင်မှုများ အဆင်မပြေဖြစ်သဖြင့် အင်္ဂလန်အသင်း ပြန်လည်စဉ်းစားရ",
+   "summary_my": "အင်္ဂလန်အသင်း၏ တောင်အာဖریقිකခရီးစဉ် ပထမနေ့သည် အစီအစဉ်အတိုင်း ဖြစ်မလာခဲ့ဘဲ ပြိုင်ဘက်အသင်းမှာလည်း အမြန်ဆုံး အထုတ်ခံခဲ့ရသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
+   "published": "2026-12-09T18:10:02Z"
   },
   {
    "id": "a-37b909eea33d8b",
@@ -634,6 +732,16 @@
    "published": "2026-12-09T17:45:48Z"
   },
   {
+   "id": "a-dcf80e547aa91e",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Norwich head coach Philippe Clement diagnosed with pancreatic cancer",
+   "title_my": "ਨੌਰဝစ် နည်းပြချုပ် ဖိလစ် ကလီးမန့်တွင် ပန်ကရိယကင်ဆာရောဂါ ရှိနေကြောင်း စစ်ဆေးတွေ့ရှိ",
+   "summary_my": "ဘယ်လ်ဂျီရန်လူမျိုး နည်းပြချုပ်မှာ ဆေးကုသမှုအတွက် ခွင့်ရှည်ယူရန်ရှိနေပြီး ရိုင် ဂယ်ရီက ပထမအသင်းကို ယာယီကိုင်တွယ်သွားမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
+   "published": "2026-12-09T17:42:46Z"
+  },
+  {
    "id": "a-5d58ae90a0a921",
    "source": "BBC News",
    "category": "world",
@@ -715,6 +823,16 @@
    "has_body": true
   },
   {
+   "id": "a-cb9ad12ae8a1c2",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+   "title_my": "Southwest Airlines က ဒန်ဗာမြို့တွင် အမေရိကန်ပြည်ထောင်စု၏ အကြီးဆုံးလေဆိပ်လောာင့်ကို တည်ဆောက်မည်",
+   "summary_my": "Southwest သည် ဒန်ဗာမြို့တွင် စတုရန်းပေ 70000 ရှိသည့် လေဆိပ်လောာင့်ကို တည်ဆောက်ရန် စီစဉ်နေပြီး ၎င်းသည် အမေရိကတိုက်တွင် အကြီးဆုံးဖြစ်လာမည်ဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
+   "published": "2026-12-09T17:22:45Z"
+  },
+  {
    "id": "a-91ee1c4f868244",
    "source": "Al Jazeera",
    "category": "world",
@@ -756,6 +874,26 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo",
    "published": "2026-12-09T17:14:35Z",
    "has_body": true
+  },
+  {
+   "id": "a-b03c18c432d5ac",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'Built for her' - Brighton showcase £85m women's stadium plans",
+   "title_my": "Brighton အသင်းက ပေါင် 85 သန်းတန်မည့် အမျိုးသမီးဘောလုံးကွင်း စီမံကိန်းကို ပြသ",
+   "summary_my": "Brighton အမျိုးသမီးအသင်းသည် 2030-31 ဘောလုံးရာသီတွင် ဖွင့်လှစ်ရန် προမန်းထားသည့် ၎င်းတို့၏ ကိုယ်ပိုင်ကွင်းသစ်အတွက် အပ်ဒိတ်လုပ်ထားသော စီမံကိန်းများကို ထုတ်ဖော်ပြသခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro",
+   "published": "2026-12-09T17:10:14Z"
+  },
+  {
+   "id": "a-de23bbb5e59e33",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "One in five women unpaid at recent international tournaments",
+   "title_my": "לטה နိုင်ငံတကာပြိုင်ပွဲများတွင် အမျိုးသမီး 5 ဦးလျှင် 1 ဦးမှာ လစာမရရှိခဲ့",
+   "summary_my": "ကမ္ဘာ့ဘောလုံးသမဂ္ဂ၏ အစီရင်ခံစာအရ လတ်တလော နိုင်ငံတကာပြိုင်ပွဲများတွင် ပါဝင်ခဲ့ကြသည့် အမျိုးသမီးကစားသမား 5 ဦးလျှင် 1 ဦးမှာ လစာကြေး တစ်စုံတစ်ရာ မရရှိခဲ့ဘဲ ထက်ဝက်ကျော်ခန့်သာ ဆေးစစ်မှုများ ခံယူခဲ့ရသည်ဟု သိရသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o",
+   "published": "2026-12-09T17:01:50Z"
   },
   {
    "id": "a-ad7824c4b950c8",
@@ -936,6 +1074,16 @@
    "summary_my": "၂၀၂၆ ခုနှစ်သည် Linux ဒက်စတော့၏ နှစ် မဟုတ်သေးသော်လည်း PC ဂိမ်းဆော့သူများ၏ မကျေနပ်မှုများ လျှံထွက်လာခဲ့သဖြင့် လူအများ အစားထိုးနည်းလမ်းများကို စဉ်းစားလာကြသည့် နှစ်တစ်နှစ် ဖြစ်ခဲ့သည်။ Microsoft သည် အဆိုပါ မကျေနပ်မှုများကို ယခုနှစ်စောစောပိုင်းတွင် Windows ကို ပြုပြင်ပေးမည်ဟု ကတိပြုကာ တုံ့ပြန်ခဲ့ပြီး OS ၏ အစိတ်အပိုင်းအမျိုးမျိုးကို ဖြည်းဖြည်းချင်း မြှင့်တင်ပေးလျက်ရှိသည်။",
    "url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
    "published": "2026-12-09T16:00:00Z"
+  },
+  {
+   "id": "a-8dae92accb6f58",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Third of adults struggle financially, survey says",
+   "title_my": "လူကြီးများ၏ သုံးပုံတစ်ပုံမှာ ငွေကြေးဆိုင်ရာ အခက်အခဲများနှင့် ရင်ဆိုင်နေရဟု စစ်တမ်းဆို",
+   "summary_my": "လူကြီးများ၏ 31% မှာ ငွေကြေးဆိုင်ရာ အခက်အခဲများကို ရင်ဆိုင်နေရကြောင်း စစ်တမ်းတစ်ခုက ဖော်ပြခဲ့ပြီး ယင်းမှာ 2025 ခုနှစ် (30%) နှင့် အလားသဏ္ဌာန် တူညီနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6x291k9198go",
+   "published": "2026-12-09T15:52:06Z"
   },
   {
    "id": "a-8692e23114014a",
@@ -1141,6 +1289,16 @@
    "published": "2026-12-09T14:30:00Z"
   },
   {
+   "id": "a-41e31e07a6b440",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+   "title_my": "CNBC က ဇန်နဝါရီ 11 ရက်တွင် ဒစ်ဂျစ်တယ် စာရင်းသွင်းမှုများနှင့် AI စွမ်းအင်သုံး ရင်းနှီးမြှုပ်နှံမှု ကိရိယာများကို စတင်မည်",
+   "summary_my": "CNBC ၏ ပြင်ဆင်မွမ်းမံထားသော ဝန်ဆောင်မှုများသည် အသုံးပြုသူများအား ရုပ်သံနှင့် ဒစ်ဂျစ်တယ် သတင်းအချက်အလက်များအပြင် ရှယ်ယာအကြံပြုချက်များနှင့် chatbot အပါအဝင် AI စွမ်းအင်သုံး ကိရိယာများကိုပါ ရရှိစေမည်ဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+   "published": "2026-12-09T14:24:02Z"
+  },
+  {
    "id": "a-95e520304e8013",
    "source": "BBC News",
    "category": "world",
@@ -1198,8 +1356,7 @@
    "title_my": "Rivian ၏ ပွိုင့်တူပွိုင့် လက်ထောက်မောင်းနှင်မှုစနစ်သစ်သည် ကျွန်ုပ်ကို အံ့သြစေခဲ့သည်",
    "summary_my": "လာမည့်နှစ်တွင် Rivian သည် ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရမောင်းနှင်မှုစနစ်ကို မြှင့်တင်ရန်အတွက် ပွိုင့်တူပွိုင့် လက်လွတ်မောင်းနှင်သည့် လုပ်ဆောင်ချက်ကို စတင်ိတ်ဆက်ရန် စီစဉ်ထားသည်။ ဤစနစ်သည် ဒေသန္တရလမ်းများနှင့် ရှုပ်ထွေးသော မြို့ပြပတ်ဝန်းကျင်များကို ကိုင်တွယ်ရန် ဒီဇိုင်းထုတ်ထားသည်။",
    "url": "https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive",
-   "published": "2026-12-09T14:00:00Z",
-   "has_body": true
+   "published": "2026-12-09T14:00:00Z"
   },
   {
    "id": "a-521e7f4109ac40",
@@ -1420,6 +1577,16 @@
    "summary_my": "ဂျိုကီရက်စ် ဘောလုံး လက်ထိခဲ့ပြီးနောက် ဒိုင်လူကြီးသည် ထင်ရှားသော အမှားတစ်ခု ပြုလုပ်ခဲ့ကြောင်း ပရီးမီးယားလိဂ် အဖွဲ့က ၅-၀ မဲဖြင့် ဆုံးဖြတ်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/9/man-city-were-denied-late-penalty-against-arsenal-premier-league-panel?traffic_source=rss",
    "published": "2026-12-09T12:56:02Z"
+  },
+  {
+   "id": "a-849bbd30bba85f",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Lululemon says it will exit footwear category, reports declining sales",
+   "title_my": "ဖိနပ်လုပ်ငန်းကဏ္ဍမှ ထွက်ခွာမည်ဖြစ်ပြီး ရောင်းအားကျဆင်းနေကြောင်း Lululemon ပြောကြား",
+   "summary_my": "Lululemon သည် ဖိနပ်လုပ်ငန်းကဏ္ဍမှ ထွက်ခွာမည်ဖြစ်ပြီး အဆိုပါ လုပ်ငန်းကဏ္ဍရှိ ဝန်ထမ်းများကို အလုပ်မှရပ်စဲသွားမည်ဖြစ်ကြောင်း အင်္ဂါနေ့က ကြေညာခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+   "published": "2026-12-09T12:51:21Z"
   },
   {
    "id": "a-84575b018dbd40",
@@ -2481,6 +2648,16 @@
    "body_skip": true
   },
   {
+   "id": "a-3ce71f3ec68442",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+   "title_my": "General Motors ၏ အנೆ်ထောက်အမှုဆောင်အရာရှိချုပ် Mary Barra က အနားယူရန် အစီအစဉ်မရှိသေးကြောင်း ပြောကြား",
+   "summary_my": "General Motors ၏ အမှုဆောင်အရာရှိချုပ်နှင့် ဥက္ကဋ္ဌ Mary Barra က အင်္ဂါနေ့တွင် ၎င်း၏ မော်တော်ကားကုမ္ပဏီမှ ချက်ချင်း အနားယူရန် အစီအစဉ်မရှိသေးကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+   "published": "2026-12-08T23:58:53Z"
+  },
+  {
    "id": "a-7b21cd4b1456c0",
    "source": "Al Jazeera",
    "category": "world",
@@ -2884,176 +3061,6 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
    "published": "2026-12-08T20:20:39Z",
    "body_skip": true
-  },
-  {
-   "id": "a-8d2ae22c554b19",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "US government loosens block on wind power approvals",
-   "title_my": "လေအားလျှပ်စစ် အတည်ပြုချက်များအပေါ် ပိတ်ပင်မှုကို အမေရိကန်အစိုးရ လျှော့ချ",
-   "summary_my": "לט-သစ် အခြေခံအဆောက်အအုံဆိုင်ရာ ဥပဒေသည် အတည်ပြုချက်များကို တွန်းအားပေးနေဖွယ်ရှိသည်။",
-   "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
-   "published": "2026-12-08T20:14:43Z"
-  },
-  {
-   "id": "a-cc13536b529a3f",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-   "title_my": "စိတ်ဝင်စားစရာ အချက် - S&P 500 တွင် Enron နေရာကို Nvidia က အစားထိုးဝင်ရောက်",
-   "summary_my": "Nvidia ၏ အရှုပ်တော်ပုံကို အတိတ်က Enron အရှုပ်တော်ပုံနှင့် နှိုင်းယှဉ်သူများအတွက် ကုမ္ပဏီနှစ်ခုကြား စိတ်ဝင်စားဖွယ် ဆက်စပ်မှုတစ်ခု ရှိနေသည်။",
-   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-   "published": "2026-12-08T20:08:46Z"
-  },
-  {
-   "id": "a-ff7936bf4a5306",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "AOC puts White House ambitions on hold with safer bet on Senate run",
-   "title_my": "အိုအေစီသည် ဆီးနိတ်အမတ်နေရာအတွက် ပိုမိုလုံခြုံသော ရွေးချယ်မှုဖြင့် အိမ်ဖြူတော် ရည်မှန်းချက်များကို ဆိုင်းငံ့လိုက်သည်",
-   "summary_my": "ဆီးနိတ်အတွက် လောင်းကြေးထပ်ခြင်းသည် လောင်းကစားတစ်ရပ်ဖြစ်သော်လည်း သူမ၏ နိုင်ငံရေးတွက်ချက်မှုများကို မြင်သာစေပါသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno",
-   "published": "2026-12-08T20:07:00Z"
-  },
-  {
-   "id": "a-ffe6e286438975",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
-   "title_my": "ယူတားပြည်နယ် လောင်းကစားဥပဒေများကို အထက်တန်းအစိုးရက ပိတ်ပင်၍မရကြောင်း Kalshi အမှုတွင် အမေရိကန်တရားသူကြီး အမိန့်ချ",
-   "summary_my": "Kalshi နှင့် အမေရိကန်အစိုးရတို့၏ တရားစွဲဆိုမှုများရှိသော်လည်း ယူတားပြည်နယ်၏ လောင်းကစားပိတ်ပင်မှု ဆက်လက်တည်ရှိနေသည်။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
-   "published": "2026-12-08T20:04:38Z"
-  },
-  {
-   "id": "a-90d9e508f20f2c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Woman dies after brick thrown at bus on Teesside",
-   "title_my": "Teesside တွင် ဘတ်စ်ကားပေါ်သို့ အုတ်ခဲပစ်ချခံရမှုကြောင့် အမျိုးသမီးတစ်ဦး သေဆုံး",
-   "summary_my": "စနေနေ့ညက ယာဉ်သွားစဉ် အသက် ၆၉ နှစ်အရွယ် အမျိုးသမီး ထגעမိခဲ့ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o",
-   "published": "2026-12-08T20:03:18Z"
-  },
-  {
-   "id": "a-6e5daaebf4abc5",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-   "title_my": "တက္ကဆပ်ဖောက်သည်များအတွက် ပို့ဆောင်ရေးရိုဘော့များကို Amazon ကုမ္ပဏီ ထပ်မံထုတ်သုံး",
-   "summary_my": "Amazon ၏ ပို့ဆောင်ရေးရိုဘော့အသစ်များသည် ရိုဘော့များနှင့် ဒရုန်းလုပ်ငန်းများဆီသို့ ပိုမိုကျယ်ပြန့်စွာ တိုးချဲ့လာခြင်း၏ တစ်စိတ်တစ်ပိုင်းဖြစ်သည်။",
-   "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-   "published": "2026-12-08T19:53:50Z"
-  },
-  {
-   "id": "a-ad48e32989a7c2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
-   "title_my": "ကျွန်မ အသက် ၁၄ နှစ်သာ ရှိသေးသည်။ ကျွန်မကို မုဒိမ်းကျင့်သည်ဟု စွပ်စွဲခံရသူက လိင်ဆက်ဆံရန် သဘောတူခဲ့ကြောင်း မည်သို့ အောင်မြင်စွာ ထုချေနိုင်ခဲ့သနည်း",
-   "summary_my": "အသက် ၃၀ ကျော်အရွယ် အမျိုးသားတစ်ဦးအား လိင်ပိုင်းဆိုင်ရာ လုပ်ဆောင်မှုများကို သဘောတူခဲ့သည်ဟု ထုချေခွင့်ပြုခဲ့ခြင်းကြောင့် ဥပဒေက သူမကို ကျရှုံးစေခဲ့သည်ဟု Sadie က ပြောကြားခဲ့သည်။ အစိုးရကလည်း ယခုအခါ ဥပဒေပြောင်းလဲတော့မည်ဟု ဆိုသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo",
-   "published": "2026-12-08T19:53:16Z"
-  },
-  {
-   "id": "a-e85902899c6c7d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
-   "title_my": "နယူးယောက်မြို့တော်ဝန် ဇိုဟရန် မမ်ဒါနီက အများပြည်သူဆိုင်ရာ အစီအစဉ်များကို ရန်ပုံငွေထောက်ပံ့ရန် ရဲတင်းသော အခွန်အစီအစဉ်ကို ထုတ်ဖော်ပြသ",
-   "summary_my": "နယူးယောက်မြို့တွင် ကလေးထိန်းသိမ်းရေးနှင့် ဘတ်စ်ကားများကို အခမဲ့ စီးနွှဲနိုင်ရန်အတွက် မမ်ဒါနီက သူဌေးကြီးများနှင့် စီးပွားရေးလုပ်ငန်းများအပေါ် အခွန်တိုးမြှင့်ကောက်ခံရန် အဆိုပြုထားသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
-   "published": "2026-12-08T19:51:10Z"
-  },
-  {
-   "id": "a-0bf069548f1565",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Edwardian building to be replaced by 'glass box'",
-   "title_my": "အက်ဒေါ့ဘန်ခေတ် အဆောက်အအုံကို 'ဖန်သေတ္တာ' ဖြင့် အစားထိုးမည်",
-   "summary_my": "ဖန်ချာ့ချ်လမ်း အမှတ် ၆၈ ကို ထိန်းသိမ်းရန် ကမ်ပိန်းကို သမိုင်းဝင်အမွေအနှစ်အဖွဲ့များက ထደခံပေးလျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6lywpvvde47o",
-   "published": "2026-12-08T19:47:35Z"
-  },
-  {
-   "id": "a-0c74f7b722d83b",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "title_my": "ကျယ်ကျယ်ပြန့်ပြန့် အသုံးပြုနေသည့် ကုဒ်ဝှက်စနစ်ပါ အားနည်းချက်များကို လေ့လာရှာဖွေရန် Claude ကို အသုံးပြုခြင်းအား Anthropic တားမြစ်",
-   "summary_my": "အသုံးများသော ကုဒ်ဝှက်စနစ် အယ်လဂိုရီသမ်များကို ဖောက်ထွင်းရန် နည်းလမ်းများကို Claude အသုံးပြုသူများ ရှာဖွေခြင်းမှ တားဆီးရန် ဒီဇိုင်းထုတ်ထားသော ကာကွယ်မှုများကို Anthropic က ထည့်သွင်းခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "published": "2026-12-08T19:45:07Z"
-  },
-  {
-   "id": "a-a128a6e40500ce",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Microsoft president says AI models converse using \"language\" humans don't understand",
-   "title_my": "AI မော်ဒယ်များသည် လူသားများ နားမလည်သော \"ဘာသာစကား\" ကို အသုံးပြု၍ အပြန်အလှန် ဆွေးနွေးနေကြသည်ဟု Microsoft ဥက္ကဋ္ဌ ပြောကြား",
-   "summary_my": "အလွန်အမင်း အန္တရာယ်ရှိသည်ဟု ယူဆရသော မော်ဒယ်များကို မထုတ်လုပ်မီ စမ်းသပ်ခြင်း သို့မဟုတ် ရပ်ဆိုင်းခြင်းတို့ကို အရာရှိက အကြံပြုထားသည်။",
-   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-   "published": "2026-12-08T19:44:47Z"
-  },
-  {
-   "id": "a-a2c35f269a2ed2",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-   "title_my": "Megaspeed သည် Nvidia ချစ်ပ်ပြားများကို တရားမဝင် မှောင်ခိုတင်သွင်းမှုနှင့် ပတ်သက်နေကြောင်း တရားရေးဌာန ပြောကြား",
-   "summary_my": "အမေရိကန် တရားရေးဌာန၏ အဆိုအရ တရုတ်နည်းပညာ အလုပ်အမှုဆောင်တစ်ဦးသည် Nvidia ၏ အစွမ်းထက် AI ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ လွှဲပြောင်းပေးရန် Megaspeed ကိုယ်စား လုပ်ဆောင်ခဲ့ကြောင်း သိရသည်။",
-   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-   "published": "2026-12-08T19:40:46Z"
-  },
-  {
-   "id": "a-7ee6f57bf2af14",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What are Trump’s third-country deportations, and are they legal?",
-   "title_my": "ထရမ့်၏ တတိယနိုင်ငံသို့ ပြည်နှင်ဒဏ်ပေးခြင်းဆိုသည်မှာ အဘယ်နည်း၊ ၎င်းတို့သည် တရားဝင်မှု ရှိပါသလား။",
-   "summary_my": "အစုလိုက်အပြုံလိုက် တရားစွဲဆိုမှုတစ်ခုတွင် တတိယနိုင်ငံသို့ ပြည်နှင်ဒဏ်ပေးသည့် လုပ်ငန်းစဉ်နှင့် ပတ်သက်၍ ဗုဒ္ဓဟူးနေ့တွင် တရားရုံးချုပ်က လျှောက်လဲချက်များကို ကြားနာမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
-   "published": "2026-12-08T19:39:18Z"
-  },
-  {
-   "id": "a-2de4218b3d77de",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Girl says Southport attack bravery medal is 'bittersweet'",
-   "title_my": "ဆောက်သ်ပို့ တိုက်ခိုက်မှုတွင် ရဲစွမ်းသတ္တိပြောင်မြောက်မှု ဆုတံဆိပ်ရရှိခြင်းမှာ 'ချိုမြိန်မှုနှင့် ခါးသီးမှု' တို့ ရောစပ်နေသည်ဟု မိန်းကလေးငယ်က ဆို",
-   "summary_my": "ဆောက်သ်ပို့ တိုက်ခိုက်မှုအတွင်း အခြားသူများကို ဘေးကင်းရာသို့ ကူညီရွှေ့ပြောင်းပေးခဲ့သော မိန်းကလေးငယ်က အသက်ရှင်လွတ်မြောက်လာသူအားလုံးသည် ဂုဏ်ပြုခံထိုက်သည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqrlgpxd1rw8o",
-   "published": "2026-12-08T19:27:00Z"
-  },
-  {
-   "id": "a-6f4cdc2f505382",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Vampire Survivors is joining Netflix’s TV games lineup",
-   "title_my": "Vampire Survivors သည် Netflix ၏ တီဗီဂိမ်းစာရင်းတွင် ပါဝင်လာ",
-   "summary_my": "ဖုန်းကို ထိန်းချုပ်ကိရိယာအဖြစ် အသုံးပြုကာ တီဗီတွင် ကစားနိုင်သည့် ဂိမ်းစာရင်းသို့ Vampire Survivors ကို Netflix က ထည့်သွင်းနေသည်။",
-   "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
-   "published": "2026-12-08T19:23:46Z"
-  },
-  {
-   "id": "a-6bc4b238dcdaa9",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-   "title_my": "သတင်းများကို အချိန်နှင့်တပြေးညီ ခိုးယူခြင်းမှ Grok ကို တားဆီးရန် New York Times က SpaceX ကို တရားစွဲဆို",
-   "summary_my": "NYT သည် ၎င်း၏ ဆောင်းပါးများကို လေ့ကျင့်သင်ကြားထားသော Grok မော်ဒယ်များအားလုံးကို ဖျက်ဆီးပစ်ရန် လိုလားနေသည်။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-   "published": "2026-12-08T19:22:29Z"
-  },
-  {
-   "id": "a-7dbd49c306c393",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Batman and Daredevil comic book author Frank Miller dies at 69",
-   "title_my": "Batman နှင့် Daredevil ရုပ်ပြစာအုပ် ရေးသားသူ ဖရန့် မီလာ အသက် ၆၉ နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "Sin City နှင့် 300 အပါအဝင် ကျော်ကြားသော ရုပ်ပြစာအုပ်များကြောင့် လူသိများသော မီလာသည် နှလုံးသွေးကြောဆိုင်ရာ ရောဂါဖြင့် ကွယ်လွန်သွားခဲ့ကြောင်း မိသားစုက ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
-   "published": "2026-12-08T19:15:56Z"
   }
  ]
 }
