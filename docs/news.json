@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-09T07:02:07Z",
+ "updated": "2026-12-09T08:02:39Z",
  "articles": [
+  {
+   "id": "a-ba752d28db3964",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
+   "title_my": "ဓာတ်ပုံများ - ဟစ်ဇ်ဘိုလာအဖွဲ့က တနိုင်ငံလုံး အလုပ်ပိတ်ရန် တိုက်တွန်းသဖြင့် ဘေရွတ်မြို့တွင် လမ်းများပိတ်ဆို့",
+   "summary_my": "တရားရေးဆိုင်ရာ စစ်ဆေးမှုများကို အဆိုပါအဖွဲ့က ကန့်ကွက်ဆန္ဒပြခြင်းကြောင့် ဘေရွတ်မြို့ရှိ လမ်းများ ပိတ်ဆို့ရပ်တန့်ကုန်ပြီး လက်ဘနွန်တွင် ပိုမိုကျယ်ပြန့်သော မငြိမ်မသက်မှုများ ဖြစ်လာမည်ကို စိုးရိမ်နေကြသည်။",
+   "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
+   "published": "2026-12-09T07:37:51Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6f96392c8220cd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Mamdani unveils plan to tax the super rich",
+   "title_my": "အလွန်ချမ်းသာသူများကို အခွန်ကောက်မည့် အစီအစဉ်ကို မမ်ဒါနီ ထုတ်ဖော်ပြသ",
+   "summary_my": "နူးယောက်မြို့တော်ဝန် ဇိုဟရန် မမ်ဒါနီသည် ချမ်းသာသူများကို အခွန်ကောက်ခံရန် မဲဆွယ်စည်းရုံးခဲ့ပြီး အင်္ဂါနေ့တွင် ယင်းကဲ့သို့ ကောက်ခံမည့် အစီအစဉ်ကို ထုတ်ဖော်ပြသခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
+   "published": "2026-12-09T07:36:09Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-e52a76a8f1c841",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+   "title_my": "ယင်း၏ ဘက်ဟိုးစက်များကို ရုရှားသို့ တင်ပို့ရောင်းချနေသည်ဟူသော စွပ်စွဲချက်များကြောင့် JCB အကြီးအကဲကို လွှတ်တော်အမတ်များရှေ့မှောက် ခေါ်ယူစစ်ဆေး",
+   "summary_my": "ကုမ္ပဏီက ရုရှား၏ ယူကရိန်းစစ်ပွဲကို ဆန့်ကျင်ကြောင်းနှင့် 'ဥပဒေ၏ စာသားနှင့် စွမ်းပကားအတိုင်း' လုပ်ဆောင်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+   "published": "2026-12-09T07:34:38Z",
+   "has_body": true
+  },
+  {
+   "id": "a-a5c48f946aa6aa",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Deaf Pakistani squash player aiming to be world number one",
+   "title_my": "ကမ္ဘာ့နံပါတ်တစ်ဖြစ်လာရန် ရည်မှန်းထားသော အထိုင်း ပါကစ္စတန် စကွက်ရှ် အားကစားသမား",
+   "summary_my": "မွေးရာပါ အကြားအာဏာနှင့် စကားပြောစွမ်းရည် လုံးဝမရှိသူ ဆာနာ ဘာဟာဒါသည် ကမ္ဘာ့အဆင့်သတ်မှတ်ချက် ၁၅၁ အထိ ရောက်ရှိခဲ့ဖူးသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/deaf-pakistani-squash-player-sana-bahadar-aiming-to-be-world-no-1?traffic_source=rss",
+   "published": "2026-12-09T07:30:38Z",
+   "has_body": true
+  },
+  {
+   "id": "a-11e8ac35c4cc99",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "More sprints and engine tweaks - what's new in F1 in 2027?",
+   "title_my": "စပရင့်ပြိုင်ပွဲ ပိုများလာပြီး အင်ဂျင်ပိုင်း ပြင်ဆင်မှုများပါဝင်လာမည့် ၂၀၂၇ ခုနှစ် F1 ၏ အသစ်အဆန်းများ",
+   "summary_my": "၂၀၂၆ ရာသီ ပြီးဆုံးသွားပြီဖြစ်ရာ ဘီဘီစီ စပို့စ်က လာမည့်နှစ် F1 တွင် စပရင့်ပြိုင်ပွဲ ပိုမိုပါဝင်လာခြင်းနှင့် ပေါ်တူဂီနှင့် အစ္စတန်ဘူလ်တို့ ပြန်လည်ပါဝင်လာခြင်းအပါအဝင် အဘယ်အရာများ မျှော်လင့်ရမည်ကို ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o",
+   "published": "2026-12-09T07:27:48Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ce4e372dc790a7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Eisenkot vows to establish October 7 inquiry commission",
+   "title_my": "အောက်တိုဘာ ၇ ရက် တိုက်ခိုက်မှု စုံစမ်းရေးကော်မရှင် ဖွဲ့စည်းမည်ဟု အိုင်เซန်ကော့ ကတိပြု",
+   "summary_my": "အစ္စရေးနိုင်ငံ၏ ဖြစ်တန်ချေရှိသော ဝန်ကြီးချုပ်သစ် ဂါဒီ အိုင်เซန်ကော့က အောက်တိုဘာ ၇ ရက် တိုက်ခိုက်မှုများနှင့်ပတ်သက်၍ လာမည့်အပတ်တွင် စုံစမ်းစစ်ဆေးရေးအဖွဲ့ ဖွဲ့စည်းမည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/eisenkot-vows-to-establish-october-7-inquiry-commission?traffic_source=rss",
+   "published": "2026-12-09T07:24:14Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-72d9253e654129",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Syrians mark second anniversary of revolution, but huge challenges remain",
+   "title_my": "ဆီးရီးယားတော်လှန်ရေး နှစ်နှစ်ပြည့်ကို ကျင်းပခဲ့ကြသော်လည်း ကြီးမားသော စိန်ခေါ်မှုများ ကျန်ရှိနေဆဲ",
+   "summary_my": "သမ္မတဟောင်း ဘာရှာ အယ်လ်-အာဆတ် ဆီးရီးယားနိုင်ငံမှ ထွက်ပြေးတိမ်းရှောင်သွားခဲ့သည်မှာ နှစ်နှစ်ပြည့်မြောက်ခြင်းကို လူထုက ကျင်းပခဲ့ကြသော်လည်း အဓိက အတားအဆီးများ ကျန်ရှိနေဆဲဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss",
+   "published": "2026-12-09T07:21:34Z",
+   "has_body": true
+  },
+  {
+   "id": "a-26a3a74ad90217",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah calls for nationwide strike as Lebanon protests escalate",
+   "title_my": "လက်ဘနွန်တွင် ဆန္ဒပြပွဲများ ပြင်းထန်လာသဖြင့် တနိုင်ငံလုံး အလုပ်ရပ်စဲရန် ဟစ်ဇ်ဘိုလာအဖွဲ့ တိုက်တွန်း",
+   "summary_my": "ဒီဇင်ဘာ ၉ ရက် ဂရင်းနစ်စံတော်ချိန် နံနက် ၇ နာရီမှစတင်၍ အထွေထွေလုပ်ငန်းရပ်ဆဲရန်နှင့် လူထုဆန္ဒပြပွဲများပြုလုပ်ရန် ဟစ်ဇ်ဘိုလာအဖွဲ့က တိုက်တွန်းနေသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-calls-for-nationwide-strike-as-lebanon-protests-escalate-3?traffic_source=rss",
+   "published": "2026-12-09T07:15:33Z",
+   "body_skip": true
+  },
   {
    "id": "a-70a6f0e14ea86d",
    "source": "Al Jazeera",
@@ -1241,8 +1329,7 @@
    "title_my": "Xbox က GTA VI ကို စက်ပစ္စည်း မလိုဘဲ Samsung စမတ်တီဗီများသို့ ယူဆောင်လာ",
    "summary_my": "Microsoft သည် Xbox Cloud Gaming တွင် Grand Theft Auto VI ကို သုံးစွဲနိုင်ခွင့်အား Samsung စမတ်တီဗီများသို့ ယနေ့ တိုးချဲ့ပေးနေသည်။ ယခုအခါ Samsung စမတ်တီဗီ သန်းပေါင်းများစွာသည် Xbox One သို့မဟုတ် Xbox Series S / X စက်ပစ္စည်း ပိုင်ဆိုင်ရန် မလိုဘဲ GTA VI ကို တိုက်ရိုက်ထုတ်လွှင့်ကစားနိုင်တော့မည်ဖြစ်သည်။",
    "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-   "published": "2026-12-08T18:14:38Z",
-   "has_body": true
+   "published": "2026-12-08T18:14:38Z"
   },
   {
    "id": "a-9e5253bccfa883",
@@ -1252,8 +1339,7 @@
    "title_my": "NASA ၏ Perseverance က ‘Singing Canyon’ ၏ အလွှာလိုက် တောင်စောင်းများကို ရိုက်ကူးပြသ",
    "summary_my": "NASA ၏ Perseverance အင်္ဂါဂြိုဟ်သွား ယာဉ်သည် “Singing Canyon” ဟု အမည်ပြောင်ပေးထားသည့် ဧရိယာ၏ အလွှာလိုက် တောင်စောင်းများဆီသို့ ဦးတည်ရိုက်ကူးထားသော ဤဓာတ်ပုံပေါင်းစပ်ကွက်ကို ရိုက်ကူးခဲ့သည်။ ပိုမိုမည်းမှောင်ပြီး လေလှိုင်းထနေသည့် အောက်ဘက်တောင်စောင်း၏ ဘယ်ဘက်အောက်ခြေတွင် Perseverance ၏ ကွေးညွှတ်နေသော ဘီးရာတစ်စုံကို မြင်တွေ့ရပြီး၊ ထိုအထက်တွင် ကျယ်ပြန့်မြင့်တက်နေသော တောင်ကုန်းစောင်းအတိုင်း အရောင်ဖျော့သော ကျောက်ဆောင်များနှင့် ကျောက်တုံးကြီးများ တည်ရှိနေသည်ကို တွေ့ရသည်။",
    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-   "published": "2026-12-08T18:04:11Z",
-   "has_body": true
+   "published": "2026-12-08T18:04:11Z"
   },
   {
    "id": "a-ccbd5e3cd6876c",
@@ -1263,8 +1349,7 @@
    "title_my": "သတင်းများကို အကြောင်းအရာအလိုက် စီစဉ်ပေးရန် AI အသုံးပြုထားသည့် သတင်းဖတ်အက်ပ်ကို Quiver စတင်မိတ်ဆက်",
    "summary_my": "Quiver ၏ အက်ပ်သစ်သည် သတင်းများ၊ ပေါ့ဒ်ကတ်စ်များ၊ ဗီဒီယိုများနှင့် ဆိုရှယ်မီဒီယာ ပို့စ်များကို တိုင်းမ်လိုင်းတစ်ခုတည်းအတွင်းသို့ ယူဆောင်ပေးထားပြီး အကြောင်းအရာအလိုက် စစ်ထုတ်ရာတွင် ကူညီပေးရန် စက်တွင်း AI ကို အသုံးပြုထားသည်။",
    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-   "published": "2026-12-08T18:04:02Z",
-   "has_body": true
+   "published": "2026-12-08T18:04:02Z"
   },
   {
    "id": "a-6df8c2adbdca2e",
@@ -1274,8 +1359,7 @@
    "title_my": "နေအဖွဲ့အစည်း၏ အစွန်အဖျားရှိ တည်ဆောက်ပုံအသစ်များကို NASA ၏ IMAP က ဖော်ထုတ်ပြသ",
    "summary_my": "NASA ၏ IMAP မစ်ရှင်၏ ပထမခြောက်လမှ ရလဒ်များသည် ဟီလီယိုစဖီးယား ၏ ပုံသဏ္ဌာန်နှင့် ပတ်သက်သည့် တည်ဆောက်ပုံအသစ်များနှင့် အသေးစိတ်အချက်အလက်များကို ဖော်ပြပေးနေသည်။ ဟီလီယိုစဖီးယားဆိုသည်မှာ စက္ကဝါအတွင်း ပြည့်နှက်နေသော DNA ကို ပျက်စီးစေသည့် ဓာတ်ရောင်ခြည်များနှင့် အမှုန်များဘေးမှ ကျွန်ုပ်တို့၏ နေအဖွဲ့အစည်းကို ကာကွယ်ပေးသည့် နေမှ ဖန်တီးထားသော လေအိတ်ပုံစံ အမြှုပ်ကြီး ဖြစ်သည်။",
    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-   "published": "2026-12-08T18:00:51Z",
-   "has_body": true
+   "published": "2026-12-08T18:00:51Z"
   },
   {
    "id": "a-e76e2cccc9cdb5",
@@ -1285,8 +1369,7 @@
    "title_my": "Canva ၏ AI အေးဂျင့်သစ်သည် ၎င်း၏ ပလက်ဖောင်းတစ်ခုလုံးတွင် ဒီဇိုင်းဆွဲပေးနိုင်",
    "summary_my": "Canva သည် ပိုမိုကောင်းမွန်သော ဒီဇိုင်းများကို ပိုမိုထိရောက်စွာ ဖန်တီးနိုင်စေရန် ၎င်း၏ ဖော်မတ်များနှင့် ကိရိယာများကို ပိုမိုနက်ရှိုင်းစွာ နားလည်သည့် AI အေးဂျင့်သစ်တစ်ခုဖြင့် ၎င်း၏ ပလက်ဖောင်းကို အဆင့်မြှင့်တင်နေကြောင်း ပြောကြားခဲ့သည်။ Cora ဟုခေါ်သော အဆိုပါ AI အေးဂျင့်သည် ပရက်စင်းတေးရှင်းများ၊ ဒေတာစာရွက်များ၊ ဝဘ်ဆိုက်များ၊ ဆိုရှယ်မီဒီယာ ပို့စ်များ၊ ဗီဒီယိုများနှင့် အခြားအရာများကို ဖန်တီးရန် Canva ၏ ဖန်တီးမှုကိရိယာအစုံကို အသုံးပြုသည်။",
    "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-   "published": "2026-12-08T18:00:00Z",
-   "has_body": true
+   "published": "2026-12-08T18:00:00Z"
   },
   {
    "id": "a-fe45116b5387f0",
@@ -1296,8 +1379,7 @@
    "title_my": "ဝန်ထမ်းလျှော့ချမှုများနှင့် တိုးတက်မှု နှေးကွေးသွားပြီးနောက် Canva က AI အကူအညီပေးသူအသစ် Cora ကို စတင်လိုက်ပြီဖြစ်",
    "summary_my": "Canva သည် တိုးတက်မှု နှေးကွေးသွားပြီးနောက် ၎င်း၏ Cora အကူအညီပေးသူဖြင့် သုံးစွဲသူ ပိုမိုဆွဲဆောင်နိုင်ရန် မျှော်လင့်နေသည်။",
    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-   "published": "2026-12-08T18:00:00Z",
-   "has_body": true
+   "published": "2026-12-08T18:00:00Z"
   },
   {
    "id": "a-2856f9b624bb40",
@@ -1307,8 +1389,7 @@
    "title_my": "AI ဒေတာစင်တာများက မော်တော်ယာဉ်ထုတ်လုပ်သူများ လိုအပ်သော ချစ်ပ်ပြားများကို ဝါးမြိုနေသဖြင့် ကားဈေးနှုန်းများ မြင့်တက်လာမည်",
    "summary_my": "မမ်မိုရီချစ်ပ်ပြားရှားပါးမှုသည် မော်တော်ယာဉ်ထုတ်လုပ်သူများထံ ကျရောက်လာသဖြင့် ကားဝယ်ယူသူများ အခက်အခဲကြုံတွေ့ရန် ပြင်ဆင်နေကြရသည်။",
    "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-   "published": "2026-12-08T17:53:05Z",
-   "has_body": true
+   "published": "2026-12-08T17:53:05Z"
   },
   {
    "id": "a-6da5f385dba837",
@@ -1318,8 +1399,7 @@
    "title_my": "နာဆာ၏ ပါဆီဗီးယား ရိုဗာသည် ကျောက်တုံးများပြည့်နှက်နေသော 'အီဒူဘီ' ဒေသကို လေ့လာလျက်ရှိ",
    "summary_my": "နာဆာ၏ ပါဆီဗီးယား မာ့စ် ရိုဗာသည် \"အီဒူဘီ\" ဟု အမည်ပေးထားသော ကျောက်ဆောင်ထူထပ်သည့် ဒေသကို ရိုက်ကူးထားသည့် ပုံရိပ်များကို ပေးပို့ခဲ့သည်။",
    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-   "published": "2026-12-08T17:50:34Z",
-   "has_body": true
+   "published": "2026-12-08T17:50:34Z"
   },
   {
    "id": "a-f914bf3918cd1e",
