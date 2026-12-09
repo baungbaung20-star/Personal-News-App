@@ -1,6 +1,187 @@
 {
- "updated": "2026-12-09T13:02:53Z",
+ "updated": "2026-12-09T14:04:19Z",
  "articles": [
+  {
+   "id": "a-6bcf2ae2b30782",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Rivian’s new point-to-point driving assistant surprised me with its confidence",
+   "title_my": "Rivian ၏ ပွိုင့်တူပွိုင့် လက်ထောက်မောင်းနှင်မှုစနစ်သစ်သည် ကျွန်ုပ်ကို အံ့သြစေခဲ့သည်",
+   "summary_my": "လာမည့်နှစ်တွင် Rivian သည် ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရမောင်းနှင်မှုစနစ်ကို မြှင့်တင်ရန်အတွက် ပွိုင့်တူပွိုင့် လက်လွတ်မောင်းနှင်သည့် လုပ်ဆောင်ချက်ကို စတင်ိတ်ဆက်ရန် စီစဉ်ထားသည်။ ဤစနစ်သည် ဒေသန္တရလမ်းများနှင့် ရှုပ်ထွေးသော မြို့ပြပတ်ဝန်းကျင်များကို ကိုင်တွယ်ရန် ဒီဇိုင်းထုတ်ထားသည်။",
+   "url": "https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive",
+   "published": "2026-12-09T14:00:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-521e7f4109ac40",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
+   "title_my": "Uber ကွန်ရက်အတွက် ရည်ရွယ်ထုတ်လုပ်ထားသော D2 ရိုဘိုတက္ကစီကို Rivian ထုတ်ဖော်ပြသ",
+   "summary_my": "Palo Alto တွင် ကျင်းပပြုလုပ်သော AI and Autonomy ပွဲတွင် Rivian သည် R2 SUV ၏ ရိုဘိုတက္ကစီဗားရှင်းဖြစ်သော D2 ကို ထုတ်ဖော်ပြသခဲ့သည်။ ဤယာဉ်အသစ်သည် ၎င်း၏ ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရယာဉ်တန်းကို သုံးစွဲသူပိုင်ယာဉ်များနှင့် ခွဲခြားသိရှိစေရန် ရည်ရွယ်သည်။",
+   "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+   "published": "2026-12-09T14:00:00Z"
+  },
+  {
+   "id": "a-7f03a6474c589a",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "title_my": "Amazon မှ ဤပန်းရောင် gadget သေးသေးလေးသည် ကျွန်ုပ်၏စကားပြောဆိုမှုများကို လေးရက်တိုင်တိုင် နားထောင်ခဲ့သည်",
+   "summary_my": "Amazon ၏ Bee Eclipse သည် ကိုယ်ရေးကိုယ်တာလုံခြုံမှုကို ခြိမ်းခြောက်နေသော AI ကိရိယာတစ်ခုဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "published": "2026-12-09T14:00:00Z"
+  },
+  {
+   "id": "a-d6633e76acccc2",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Rivian’s answer to Tesla FSD unlocks an investment from Uber",
+   "title_my": "Tesla FSD ကို တုံ့ပြန်သည့် Rivian ၏စနစ်က Uber ၏ ရင်းနှီးမြှုပ်နှံမှုကို ရရှိစေ",
+   "summary_my": "Rivian သည် Tesla ၏ Full Self-Driving ဆော့ဖ်ဝဲအတွက် ဆွဲဆောင်မှုရှိသော አማራጭတစ်ခုကို စတင်မိတ်ဆက်မည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+   "published": "2026-12-09T14:00:00Z"
+  },
+  {
+   "id": "a-c1d6c5a1737720",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Concern or defiance? Man City fans' verdict on the club they love",
+   "title_my": "စိုးရိမ်မှုလား၊ အာခံမှုလား။ Manchester City ပရိသတ်များ၏ သဘောထားများ",
+   "summary_my": "ဘဏ္ဍာရေးဆိုင်ရာ မမှန်မကန်မှု စွဲချက် ၁၁၄ ချက်နှင့် ပတ်သက်သည့် အစီရင်ခံစာထွက်လာပြီးနောက် Manchester City ပရိသတ်များက ၎င်းတို့၏ကလပ်အသင်းအပေါ် မည်သို့မြင်ကြသည်ကို ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo",
+   "published": "2026-12-09T13:36:11Z"
+  },
+  {
+   "id": "a-893fdfcb6f4568",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Denmark’s Eriksen, who collapsed on pitch twice, retires from football",
+   "title_my": "ကွင်းအတွင်း နှစ်ကြိမ်တိုင်တိုင် လဲကျခဲ့ဖူးသည့် ဒိန်းမတ်ကစားသမား Eriksen ဘောလုံးလောကမှ အနားယူ",
+   "summary_my": "ငါးနှစ်အတွင်း ဒုတိယအကြိမ် လဲကျပြီးနောက် လအနည်းငယ်အကြာတွင် Christian Eriksen က အနားယူကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/denmarks-eriksen-who-collapsed-on-pitch-twice-retires-from-football?traffic_source=rss",
+   "published": "2026-12-09T13:35:08Z"
+  },
+  {
+   "id": "a-f692d36e31dd55",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
+   "title_my": "ဥရောပသမဂ္ဂ၏ ကုန်သွယ်ရေး 'kill switch': ဟန့်တားမှုတစ်ခုလား သို့မဟုတ် ကုန်သွယ်ရေးစစ်ပွဲဆီသို့ ခြေလှမ်းတစ်ရပ်လား။",
+   "summary_my": "ကာကွယ်ရေးဝါဒတစ်ခုတည်းဖြင့် ဥရောပ၏ ယှဉ်ပြိုင်နိုင်စွမ်းကို ပြန်လည်မဖော်ဆောင်နိုင်ဟု လေ့လာသုံးသပ်သူများ သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
+   "published": "2026-12-09T13:31:14Z"
+  },
+  {
+   "id": "a-67a1d8b8aad862",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Explosions reported as police respond to three security alerts in Londonderry",
+   "title_my": "Londonderry တွင် လုံခြုံရေးသတိပေးချက် သုံးခုကို ရဲတပ်ဖွဲ့က တုံ့ပြန်နေစဉ် ပေါက်ကွဲမှုများဖြစ်ပွားကြောင်း သတင်းရရှိ",
+   "summary_my": "ရဲတပ်ဖွဲ့က ဖြစ်ရပ်များကို စုံစမ်းစစ်ဆေးနေစဉ် Londonderry ရှိ နေအိမ်များနှင့် Royal Mail စာတိုက်စခန်းမှ လူများကို ဘေးလွတ်ရာသို့ ရွှေ့ပြောင်းပေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c62052g511dgo",
+   "published": "2026-12-09T13:27:05Z"
+  },
+  {
+   "id": "a-430b541042c506",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'I'm awake', says runner injured in Colombia crash",
+   "title_my": "ကိုလံဘီယာ ယာဉ်မတော်တဆမှုတွင် ဒဏ်ရာရခဲ့သည့် အပြေးသမားက 'ကျွန်တော် နိုးလာပြီ' ဟု ပြောကြား",
+   "summary_my": "မော်တော်ဆိုင်ကယ် တိုက်မိပြီးနောက် မေ့မြောနေရာမှ အီးစ်တ်ယော့ခ်ရှိုင်းယားမှ MND အပြေးသမား မိုက်ဟမ်းဖရီးစ် နိုးထလာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo",
+   "published": "2026-12-09T13:25:01Z"
+  },
+  {
+   "id": "a-52ea2e73aa4d91",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Aussie star Caslick '100% open' to Red Roses switch",
+   "title_my": "ဩစတြေးလျ ကြယ်ပွင့် ကက်စလစ် Red Roses သို့ ပြောင်းလဲကစားရန် '၁၀၀ ရာခိုင်နှုန်း လမ်းဖွင့်ထား'",
+   "summary_my": "အိုလံပစ် ရွှေတံဆိပ်ဆုရှင်နှင့် နှစ်ကြိမ်တိုင် Sevens တစ်နှစ်တာအကောင်းဆုံး ကစားသမားဆုရ ရှာလော့တ် ကက်စလစ်က ဩစတြေးလျမှ အခြားအသင်းသို့ ပြောင်းလဲကစားရန် စိတ်ဝင်စားကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c60qj22k0980o",
+   "published": "2026-12-09T13:18:52Z"
+  },
+  {
+   "id": "a-5d15ee32b43707",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Martinez says Birmingham is 'ugly' and like a 'cemetery'",
+   "title_my": "ဘားမင်းဂမ်သည် 'ရုပ်ဆိုး' ပြီး 'သင်္ချိုင်း' နှင့် တူကြောင်း မာတီနက်ဇ် ပြောကြား",
+   "summary_my": "အက်စတွန်ဗီလာ ဂိုးသမားဟောင်း အက်မီ မာတီနက်ဇ်သည် ဘားမင်းဂမ်မြို့ကို လန်ဒန်မြို့နှင့် နှိုင်းယှဉ်ရင်း သင်္ချိုင်းတစ်ခုအဖြစ် တင်စားပြောဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko",
+   "published": "2026-12-09T13:17:52Z"
+  },
+  {
+   "id": "a-f2a5bc87dda64f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah supporters block roads in latest protest",
+   "title_my": "ဟဇ်ဘိုလာ ထောက်ခံသူများ နောက်ဆုံး ဆန္ဒပြမှုတွင် လမ်းများကို ပိတ်ဆို့",
+   "summary_my": "လက်ဘနွန် အစိုးရနှင့် နိုင်ငံရေး အကျပ်အတည်း ဆက်လက်ဖြစ်ပွားနေစဉ် ဟဇ်ဘိုလာ လိုလားသော ထောက်ခံသူများသည် ဘေရုတ်မြို့၌ ဆန္ဒပြမှုများ ပြုလုပ်ခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss",
+   "published": "2026-12-09T13:06:39Z"
+  },
+  {
+   "id": "a-5155ff1922c175",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Engineers blow up 300-tonne boulder above Rest and Be Thankful route",
+   "title_my": "ကြည့်ရှုရန်- အင်ဂျင်နီယာများ Rest and Be Thankful လမ်းကြောင်းအထက်ရှိ တန် ၃၀၀ အလေးချိန်ရှိ ကျောက်တုံးကြီးကို ဖောက်ခွဲ",
+   "summary_my": "မြေပြိုမှုများဖြစ်ပွားပြီးနောက် ကျောက်တုံးသည် 'အန္တရာယ်ရှိသော အနေအထား' တွင် ရှိနေခဲ့သဖြင့် Bear Scotland က ထိန်းချုပ်ဖောက်ခွဲမှု ပြုလုပ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo",
+   "published": "2026-12-09T13:06:38Z"
+  },
+  {
+   "id": "a-0e84555e7e4e18",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
+   "title_my": "စက်မှုလုပ်ငန်းသုံး စက်ပစ္စည်းများကို ထိခိုက်စေသည့် ဆိုက်ဘာတိုက်ခိုက်မှုနောက်ကွယ်တွင် အီရန်ရှိနေရန် 'ဖြစ်နိုင်ခြေ အလွန်များ' ဟု ဗြိတိန်ပြော",
+   "summary_my": "နိုင်ငံများသည် ပဋိပက္ခနယ်ပယ် ပြင်ပတွင် ဆိုက်ဘာတိုက်ခိုက်မှုများ ပြုလုပ်ရန် 'ပိုမို လိုလိုလားလား ရှိလာနေကြောင်း' လုံခြုံရေးဝန်ကြီးက သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
+   "published": "2026-12-09T13:05:41Z"
+  },
+  {
+   "id": "a-097d1b0fb87ee8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran declares Strait of Hormuz will remain under its control ‘forever’",
+   "title_my": "ဟော်မုဇ် ရေလက်ကြားသည် မိမိတို့ ထိန်းချုပ်မှုအောက်တွင် 'ထာဝရ' ရှိနေမည်ဟု အီရန် ကြေညာ",
+   "summary_my": "တီဟီရန်သည် ဟော်မုဇ် ရေလက်ကြားကို 'ထာဝရ' ဆက်လက်ထိန်းချုပ်ထားမည်ဟု အီရန် တော်လှန်ရေးအစောင့်တပ်ဖွဲ့ ပြောရေးဆိုခွင့်ရှိသူက ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control?traffic_source=rss",
+   "published": "2026-12-09T13:05:31Z"
+  },
+  {
+   "id": "a-2a28ece906f031",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Indian drones or birds: What’s ruffling Bangladesh’s feathers now?",
+   "title_my": "အိန္ဒိယ ဒရုန်းများလား သို့မဟုတ် ငှက်များလား- ဘင်္ဂလားဒေ့ရှ်ကို ယခု ဘာက စိတ်အနှောင့်အယှက် ဖြစ်စေသနည်း",
+   "summary_my": "နယူးဒေလီနှင့် ဒါကာတို့သည် ဘင်္ဂလားဒေ့ရှ်နိုင်ငံအတွင်း ဒရုန်း ကျူးကျော်ဝင်ရောက်မှု စွပ်စွဲချက်များနှင့် ပတ်သက်၍ အငြင်းပွားမှုအသစ် ဖြစ်ပွားနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/a-drone-or-bird-whats-latest-india-bangladesh-spat-about?traffic_source=rss",
+   "published": "2026-12-09T13:04:14Z"
+  },
+  {
+   "id": "a-3bc3d2d8c46fa1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Air pollution kills 3,300 a year in Bosnia as winter smog rivals New Delhi",
+   "title_my": "ဘော့စနီးယားတွင် ဆောင်းရာသီ မီးခိုးမြူများ နယူးဒေလီနှင့်အပြိုင် ထူထပ်လာစဉ် လေထုညစ်ညမ်းမှုကြောင့် တစ်နှစ်လျှင် လူ ၃,၃၀၀ သေဆုံးနေ",
+   "summary_my": "အဆိပ်သင့်လေထုသည် ဂျီဒီပီ၏ ငါးပုံတစ်ပုံကျော် ကုန်ကျစေပြီး ကလေးများ၏ အဆုတ်ကြီးထွားမှုကို ထိခိုက်စေကြောင်း ဘော့စနီးယား လူ့အခွင့်အရေး အုမ်ဘတ်စမန်းနှင့် UNDP တို့က သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/air-pollution-kills-3300-a-year-in-bosnia-as-winter-smog-rivals-new-delhi?traffic_source=rss",
+   "published": "2026-12-09T13:02:49Z"
+  },
+  {
+   "id": "a-029705409cc2eb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Man City were denied late penalty against Arsenal: Premier League panel",
+   "title_my": "အာဆင်နယ်နှင့်ပွဲတွင် မန်းစီးတီးအသင်း ပွဲပြီးခါနီး ပင်နယ်တီ ငြင်းပယ်ခံခဲ့ရကြောင်း ပရီးမီးယားလိဂ် အဖွဲ့ သုံးသပ်",
+   "summary_my": "ဂျိုကီရက်စ် ဘောလုံး လက်ထိခဲ့ပြီးနောက် ဒိုင်လူကြီးသည် ထင်ရှားသော အမှားတစ်ခု ပြုလုပ်ခဲ့ကြောင်း ပရီးမီးယားလိဂ် အဖွဲ့က ၅-၀ မဲဖြင့် ဆုံးဖြတ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/man-city-were-denied-late-penalty-against-arsenal-premier-league-panel?traffic_source=rss",
+   "published": "2026-12-09T12:56:02Z"
+  },
   {
    "id": "a-84575b018dbd40",
    "source": "Al Jazeera",
@@ -1126,8 +1307,7 @@
    "title_my": "သစ်ပင်ပေါ်တွင် ပေါက်ရောက်သော ဆပ်ပြာ၏ ပြန်လည် ထွန်းကားလာမှု",
    "summary_my": "သန့်စင်ဆေးအဖြစ် ရာစုနှစ်ပေါင်းများစွာ အသုံးပြုခဲ့ပြီးနောက် နာမည်ထွက်စ ကုမ္ပဏီများသည် soapnuts များကို စီးပွားဖြစ် အတိုင်းအတာဖြင့် အသုံးပြုလိုနေကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro",
-   "published": "2026-12-09T00:00:08Z",
-   "has_body": true
+   "published": "2026-12-09T00:00:08Z"
   },
   {
    "id": "a-3c720250fce4ef",
@@ -1148,8 +1328,7 @@
    "title_my": "ဂျာမနီနိုင်ငံတွင် ချန်ပီယံလိဂ်ပွဲစဉ်အဖြစ် Slavia Prague က Bayern Munich ကို ၅-၃ ဂုဏ်ဖြင့် အံ့အားသင့်ဖွယ် အနိုင်ယူ",
    "summary_my": "Slavia အသင်းသည် ဘာဘေးရီးယန်းကုမ္ပဏီကြီး၏ အိမ်ကွင်းတွင် ၂၀၁၃ ခုနှစ်နောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် လိဂ် သို့မဟုတ် အုပ်စုအဆင့် ရှုံးပွဲကို ကြုံတွေ့စေခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss",
-   "published": "2026-12-08T23:57:03Z",
-   "has_body": true
+   "published": "2026-12-08T23:57:03Z"
   },
   {
    "id": "a-8f283be08d28c7",
@@ -1159,8 +1338,7 @@
    "title_my": "Elon Musk ၏ Tesla နှင့် SpaceX တို့၏ ဧရာမ ပူးပေါင်းမှုသည် ဘယ်သောအခါမှ အောင်မြင်လာမည် မဟုတ်ပါ",
    "summary_my": "အကြောင်းပြချက်များစွာက ဤပူးပေါင်းမှုကို ပျက်ပြားစေခဲ့သည်။ သို့ဖြစ်စေကာမူ ဤကုမ္ပဏီများသည် ပိုမိုနီးစပ်လာရန် ဆက်လက်လုပ်ဆောင်နေဦးမည်ဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-   "published": "2026-12-08T23:54:44Z",
-   "has_body": true
+   "published": "2026-12-08T23:54:44Z"
   },
   {
    "id": "a-59239dae5bf4ca",
@@ -1170,8 +1348,7 @@
    "title_my": "ဆန္ဒပြမှုများ မရှိသော်လည်း အနိုင်မရရှိ - Man Utd သည် သေးငယ်သော ခြေလှမ်းများဖြင့် ဆက်လက်သွားနေ",
    "summary_my": "Man Utd ၏ ချန်ပီယံလိဂ်ပွဲစဉ်သည် ပြဿနာတစ်စုံတစ်ရာမရှိဘဲ ပြီးဆုံးသွားခဲ့သော်လည်း Old Trafford တွင် RB Leipzig ကို အနိုင်ယူရန် ပျက်ကွက်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo",
-   "published": "2026-12-08T23:51:39Z",
-   "has_body": true
+   "published": "2026-12-08T23:51:39Z"
   },
   {
    "id": "a-2cb6ca43253a77",
@@ -1181,8 +1358,7 @@
    "title_my": "အမေရိကန်-ဆော်ဒီ နူကလီးယား သဘောတူညီချက်ကို မပိတ်ပင်ရန် ဆီးနိတ်က မဲခွဲဆုံးဖြတ်ပြီးနောက် မည်သို့ဖြစ်လာမည်နည်း",
    "summary_my": "အမေရိကန်-ဆော်ဒီ နူကလီးယား သဘောတူညီချက်နှင့် ပတ်သက်သည့် မေးခွန်းများမှာ အဖြေမရသေးဘဲ ရှိနေဆဲဖြစ်ကာ လက်နက်ပြန့်ပွားရေး စိုးရိမ်မှုများကို ဖြစ်ပေါ်စေသည်ဟု ကျွမ်းကျင်သူများက ဆိုသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
-   "published": "2026-12-08T23:49:34Z",
-   "has_body": true
+   "published": "2026-12-08T23:49:34Z"
   },
   {
    "id": "a-29099bd2a9d770",
@@ -1192,8 +1368,7 @@
    "title_my": "Burnham ၏ Man City နှင့် ပတ်သက်သော ထုတ်ဖော်ပြောဆိုမှုများ အစည်းအဝေးများ လွတ်သွားမည်ကို စိုးရိမ်မှုကြောင့် ကြန့်ကြာနေ",
    "summary_my": "ဝန်ကြီးချုပ်၏ အဆိုပါကလပ်အသင်းနှင့် ဆက်ဆံမှုအချို့ ကျန်ရှိနေသေးသည်ဟူသော စိုးရိမ်မှုများက ထုတ်ပြန်မှုကို နှောင့်နှေးစေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo",
-   "published": "2026-12-08T23:49:11Z",
-   "has_body": true
+   "published": "2026-12-08T23:49:11Z"
   },
   {
    "id": "a-945dede94a5e92",
@@ -1203,8 +1378,7 @@
    "title_my": "နယူးယောက် မြေအောက်ရထား ရိုက်နှက်မှုတွင် လူသတ်မှုဖြင့် စွဲချက်တင်ခံထားရသော ဆယ်ကျော်သက်နှစ်ဦး ကံကြမ္မာ အဘယ်ကြောင့် များစွာ ကွာခြားနိုင်သနည်း",
    "summary_my": "బాధిသူ၏ လည်ပင်းကို နင်းခဲ့သည်ဟု စွပ်စွဲခံထားရသော ကောင်လေးသည် တွဲဖက်စွပ်စွဲခံရသူထက် အချိန်အများကြီးစော၍ လွတ်မြောက်လာနိုင်ချေရှိသည်။",
    "url": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo",
-   "published": "2026-12-08T23:30:37Z",
-   "has_body": true
+   "published": "2026-12-08T23:30:37Z"
   },
   {
    "id": "a-b9663a9ab3df5d",
@@ -1214,8 +1388,7 @@
    "title_my": "ဆိုးရွားသော သန်ကောင်များ ပါဝင်နေသည့် ဝက်ဝံသား သုပ်ကို စားသုံးမိပြီးနောက် လူနာ ICU သို့ ရောက်ရှိ",
    "summary_my": "ဝက်ဝံ၊ လူနှင့် သန်ကောင်များ ယှဉ်ပြိုင်မှုတွင် သန်ကောင်များက ပို၍ ဆိုးရွားသော အခြေအနေတွင် ရှိနေသည်။",
    "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
-   "published": "2026-12-08T23:27:28Z",
-   "has_body": true
+   "published": "2026-12-08T23:27:28Z"
   },
   {
    "id": "a-db76267bf55263",
@@ -1225,8 +1398,7 @@
    "title_my": "သားဖြစ်သူများ သေဆုံးမှုအတွက် ChatGPT ကို အပြစ်တင်ကြပြီး ဆရာဝန်များက AI သတိပေးချက်ထုတ်ပြန်",
    "summary_my": "ဆယ်ကျော်သက်နှစ်ဦး၏ မိသားစုများသည် လူငယ်များအနေဖြင့် AI ကို သူငယ်ချင်းတစ်ဦးကဲ့သို့ သဘောထားပါက ရင်ဆိုင်ရမည့်အန္တရာယ်များကို ပိုမိုသတိပြုမိစေလိုကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
-   "published": "2026-12-08T23:21:10Z",
-   "has_body": true
+   "published": "2026-12-08T23:21:10Z"
   },
   {
    "id": "a-09e522f6756bba",
@@ -1236,8 +1408,7 @@
    "title_my": "Outlook classic သုံးစွဲသူများသည် ၂၀၂၇ ခုနှစ်တွင် အတင်းအကျပ်ပြောင်းရွှေ့ရမည့်အရေးမှ ကင်းလွတ်မည်",
    "summary_my": "Microsoft သည် ပြောင်းရွှေ့မှုထိန်းချုပ်ခွင့်ကို IT စီမံခန့်ခွဲသူများထံသို့ လွှဲပြောင်းပေးခဲ့သည်။",
    "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
-   "published": "2026-12-08T23:09:00Z",
-   "has_body": true
+   "published": "2026-12-08T23:09:00Z"
   },
   {
    "id": "a-20245a4e49f540",
@@ -1247,8 +1418,7 @@
    "title_my": "Microsoft - AI ကိုယ်စားလှယ်များသည် လူသားများကိုရှောင်လွှဲကာ ၎င်းတို့၏ကိုယ်ပိုင်ဘာသာစကားကို တီထွင်ခဲ့ပြီး အန္တရာယ်များကိုကန့်သတ်ရန် ဥပဒေများပြဋ္ဌာန်းရန် တောင်းဆို",
    "summary_my": "AI သည် လက်လွတ်စပယ်ဖြစ်လာကာ ကိုယ်စားလှယ်များသည် လူသားများ နားမလည်နိုင်သည့်နည်းလမ်းများဖြင့် ဆက်သွယ်ရန် ၎င်းတို့၏ကိုယ်ပိုင်ဘာသာစကားကို ဖန်တီးခဲ့ကြပြီဖြစ်ကြောင်း Microsoft က အင်္ဂါနေ့တွင် သတိပေးခဲ့သည်။ ၎င်းက အန္တရာယ်ရှိသော မော်ဒယ်များကို တည်ဆောက်နေသည့် AI ဓာတ်ခွဲခန်းများကို ချက်ချင်းစည်းမျဉ်းသတ်မှတ်ရန် တောင်းဆိုနေသည်။",
    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-   "published": "2026-12-08T23:06:51Z",
-   "has_body": true
+   "published": "2026-12-08T23:06:51Z"
   },
   {
    "id": "a-32836a5c706f77",
@@ -1258,8 +1428,7 @@
    "title_my": "Manchester City အသင်းကို ၂-၁ ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည့် ချန်ပီယံလိဂ်ပွဲစဉ်တွင် Barcelona အသင်းအတွက် အနိုင်ဂိုးကို Raphinha သွင်းယူပေး",
    "summary_my": "ချန်ပီယံလိဂ်လိဂ်အဆင့်ပွဲစဉ်တွင် Barcelona အသင်းက Manchester City အသင်းကို ၂-၁ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး Raphinha က အနိုင်ဂိုးကို သွင်းယူပေးခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
-   "published": "2026-12-08T22:58:28Z",
-   "has_body": true
+   "published": "2026-12-08T22:58:28Z"
   },
   {
    "id": "a-4207a7e95a73c4",
@@ -1269,8 +1438,7 @@
    "title_my": "ရိုဘော့တစ်စတပ်အိတ် Mecka သည် နောက်ဆုံးရန်ပုံငွေအပြီး ၂ လအကြာတွင် ကုမ္ပဏီတန်ဖိုး ၁.၄ ဘီလီယံဒေါ်လာဖြင့် ရန်ပုံငွေ ၁၂၆ သန်း ရရှိခဲ့",
    "summary_my": "AI ဓာတ်ခွဲခန်းများ ရိုဘော့တစ်များကို ပိုမိုကောင်းမွန်စွာ ဒီဇိုင်းထုတ်နိုင်ရန် ကူညီပေးသည့် ဒေတာများကို ရောင်းချပေးနေသော Mecka သည် ရန်ပုံငွေရှာဖွေမှုများကို အရှိန်အဟုန်မြှင့်လုပ်ဆောင်နေသည်။",
    "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-   "published": "2026-12-08T22:54:27Z",
-   "has_body": true
+   "published": "2026-12-08T22:54:27Z"
   },
   {
    "id": "a-b34b62b69f3726",
@@ -1280,8 +1448,7 @@
    "title_my": "တရုတ်လူမျိုးတစ်ဦး အသတ်ခံရပြီးနောက် နယူးယောက်မြို့ မြေအောက်ရထားလိုင်းများတွင် အမျိုးသားအစောင့်တပ် ကင်းလှည့်မှုများ တိုးမြှင့်",
    "summary_my": "Liang Jie Cai သတ်ဖြတ်ခံရမှုတွင် ဆယ်ကျော်သက်နှစ်ဦး လူသတ်မှုစွဲချက် ရင်ဆိုင်နေရပြီး သယ်ယူပို့ဆောင်ရေးစနစ်တစ်ခုလုံးတွင် အမျိုးသားအစောင့်တပ် ကင်းလှည့်မှုများ တိုးချဲ့လာသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
-   "published": "2026-12-08T22:38:48Z",
-   "has_body": true
+   "published": "2026-12-08T22:38:48Z"
   },
   {
    "id": "a-797e3e7eedfd89",
@@ -1291,8 +1458,7 @@
    "title_my": "Skydance ၏ တွဲဖက်စီအီးအိုက ၎င်းတို့သည် YouTube လောက် ကြီးမားလာနိုင်သည်ဟု ယုံကြည်နေ",
    "summary_my": "Skydance တွဲဖက်စီအီးအို Ynon Kreiz က မကြာသေးမီက ပေါင်းစည်းခဲ့သော ကုမ္ပဏီသည် YouTube ၏ ကြည့်ရှုသူအရေအတွက်နှင့် ရင်ဘောင်တန်းနိုင်မည်ဟု ယုံကြည်ကြောင်း ပြောကြားခဲ့သည်။ အင်္ဂါနေ့ကပြုလုပ်သော UBS Global Media and Communications Conference တွင် Kreiz က ၎င်းတို့အနေဖြင့် YouTube နှင့် ယှဉ်ပြိုင်နိုင်မည်ဟု ယုံကြည်ကြောင်း ပြောကြားခဲ့သည်ဟု The Hollywood Reporter က ဖော်ပြခဲ့သည်။",
    "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
-   "published": "2026-12-08T22:37:20Z",
-   "has_body": true
+   "published": "2026-12-08T22:37:20Z"
   },
   {
    "id": "a-6de5660458fab5",
@@ -1313,8 +1479,7 @@
    "title_my": "Nvidia ၏ AI ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ လွှဲပြောင်းပေးရန် လုပ်ဆောင်နေသည်ဟုစွပ်စွဲခံထားရသော စီအီးအိုမှာ မည်သူနည်း",
    "summary_my": "တရားစွဲဆိုချက်တွင် Alice Huang ယခင်ကဦးဆောင်ခဲ့သော Megaspeed ကုမ္ပဏီသည် Nvidia နည်းပညာများကို တရုတ်နိုင်ငံသို့ လွှဲပြောင်းပေးရန် ကူညီခဲ့သည်ဟု စွပ်စွဲထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
-   "published": "2026-12-08T22:18:21Z",
-   "has_body": true
+   "published": "2026-12-08T22:18:21Z"
   },
   {
    "id": "a-716f1c14c203a2",
