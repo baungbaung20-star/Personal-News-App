@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-09T09:32:14Z",
+ "updated": "2026-12-09T10:07:29Z",
  "articles": [
+  {
+   "id": "a-cfcc89e9d030d4",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+   "title_my": "ဓာတ်အားပေးစက်ရုံ လမ်းကြောင်းပေါ်ရှိ အရေးပါသော အပူချိန်အဆင့်တစ်ခုကို ဖူးရှင်း စတာ့အပ် Realta ကျော်ဖြတ်နိုင်ခဲ့",
+   "summary_my": "ဖူးရှင်းစွမ်းအင်တွင် အပူချိန်သည် အရာအားလုံးဖြစ်ပြီး Realta Fusion သည် ပိုမိုမြင့်မားသော အပူချိန်များရရှိရန် ပိုမိုလွယ်ကူစေမည့် မှတ်တိုင်တစ်ခုကို မကြာသေးမီက စိုက်ထူနိုင်ခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+   "published": "2026-12-09T10:00:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f98c5c36c9a327",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
+   "title_my": "အိုက်ဆန်ကော့ အစိုးရအသစ်အပေါ် အစ္စရေး Knesset လွှတ်တော်က ယုံကြည်မှုမဲပေးပွဲ ကျင်းပမည်",
+   "summary_my": "ပါတီများအကြား ရက်ပေါင်းများစွာ တင်းမာသော ညှိနှိုင်းမှုများ ရှိနေစဉ် ကြာသပတေးနေ့ မဲပေးပွဲသည် အမတ်တစ်ဦးတည်း၏ မဲအပေါ်၌ပင် မူတည်သွားနိုင်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
+   "published": "2026-12-09T09:51:31Z",
+   "has_body": true
+  },
+  {
+   "id": "a-9edf8e80261e74",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+   "title_my": "Microsoft က သတိပေးနေသည့် AI 'ဘာသာစကား' ဖြစ်သော neuralese ဆိုသည်မှာ အဘယ်နည်း",
+   "summary_my": "သင်္ချာသဘောတရားဆန်ပြီး စက်များသာ နားလည်သည့် ထိုဘာသာစကားသည် လူသားတို့၏ နားလည်နိုင်စွမ်းထက် ကျော်လွန်နေသဖြင့် ကြီးကြပ်ကွပ်ကဲရန် အလွန်ခက်ခဲစေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
+   "published": "2026-12-09T09:33:43Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-172a79f22bcd58",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Manchester City financial rule breaches: The 10 most interesting findings",
+   "title_my": "မန်ချက်စတာစီးတီး၏ ဘဏ္ဍာရေး စည်းမျဉ်း ချိုးဖောက်မှုများ- စိတ်ဝင်စားစရာ အကောင်းဆုံး တွေ့ရှိချက် ၁၀ ခု",
+   "summary_my": "ပရီးမီးယားလိဂ်၏ ဘဏ္ဍာရေး စည်းမျဉ်း ချိုးဖောက်မှု စွပ်စွဲချက် ၁၁၅ ခုအနက် ၁ ခုမှအပ ကျန်စွပ်စွဲချက်များ အားလုံးတွင် မန်စီးတီး၌ ပြစ်မှုရှိကြောင်း တွေ့ရှိခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-city-financial-breaches-scandal-top-10-interesting-findings?traffic_source=rss",
+   "published": "2026-12-09T09:31:37Z",
+   "has_body": true
+  },
+  {
+   "id": "a-a9003e563d59b5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Novak Djokovic won’t break all-time tennis Grand Slam record: Rafael Nadal",
+   "title_my": "နိုဗက် ဂျိုကိုဗစ်သည် တစ်သက်တာ အကောင်းဆုံး တင်းနစ် ဂရင်းဆလင်း စံချိန်ကို ရယူနိုင်မည် မဟုတ်ဟု ရာဖေးလ် နာဒယ် ပြောကြား",
+   "summary_my": "'သူဟာ သူ့ခန္ဓာကိုယ်ကို အမြင့်မားဆုံးအဆင့်မှာ ထိန်းသိမ်းထားပေမဲ့ အခွင့်ထူးခံတစ်ယောက်တော့ ဖြစ်ခဲ့ပါတယ်' ဟု နာဒယ်က သူ၏ ကာလရှည် ပြိုင်ဘက်အကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/novak-djokovic-wont-break-all-time-tennis-grand-slam-record-rafael-nadal?traffic_source=rss",
+   "published": "2026-12-09T09:23:38Z",
+   "has_body": true
+  },
+  {
+   "id": "a-9648f3af9a7d80",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Lebanon in crisis: Do escalating protests mark a point of no return?",
+   "title_my": "အကျပ်အတည်းဖြစ်နေသော လေဘနွန်- အရှိန်မြင့်တက်လာသည့် ဆန္ဒပြမှုများသည် နောက်ကြောင်းပြန်လှည့်၍ မရတော့သည့် အခြေအနေကို ညွှန်းဆိုနေသလား",
+   "summary_my": "ဟစ်ဇဘိုလာအဖွဲ့သည် နိုင်ငံရေး ခေါင်းဆောင်မှုပိုင်းကို ဆန့်ကျင်သည့် အင်အားပြမှုအဖြစ် မြို့တော်ကို ပိတ်ဆို့လိုက်သည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss",
+   "published": "2026-12-09T09:23:10Z",
+   "has_body": true
+  },
   {
    "id": "a-b7e109f39b0ad1",
    "source": "Al Jazeera",
@@ -1263,8 +1329,7 @@
    "title_my": "နယူးယောက်မြို့တော်ဝန် ဇိုဟရန် မမ်ဒါနီက အများပြည်သူဆိုင်ရာ အစီအစဉ်များကို ရန်ပုံငွေထောက်ပံ့ရန် ရဲတင်းသော အခွန်အစီအစဉ်ကို ထုတ်ဖော်ပြသ",
    "summary_my": "နယူးယောက်မြို့တွင် ကလေးထိန်းသိမ်းရေးနှင့် ဘတ်စ်ကားများကို အခမဲ့ စီးနွှဲနိုင်ရန်အတွက် မမ်ဒါနီက သူဌေးကြီးများနှင့် စီးပွားရေးလုပ်ငန်းများအပေါ် အခွန်တိုးမြှင့်ကောက်ခံရန် အဆိုပြုထားသည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
-   "published": "2026-12-08T19:51:10Z",
-   "has_body": true
+   "published": "2026-12-08T19:51:10Z"
   },
   {
    "id": "a-0bf069548f1565",
@@ -1274,8 +1339,7 @@
    "title_my": "အက်ဒေါ့ဘန်ခေတ် အဆောက်အအုံကို 'ဖန်သေတ္တာ' ဖြင့် အစားထိုးမည်",
    "summary_my": "ဖန်ချာ့ချ်လမ်း အမှတ် ၆၈ ကို ထိန်းသိမ်းရန် ကမ်ပိန်းကို သမိုင်းဝင်အမွေအနှစ်အဖွဲ့များက ထደခံပေးလျက်ရှိသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6lywpvvde47o",
-   "published": "2026-12-08T19:47:35Z",
-   "has_body": true
+   "published": "2026-12-08T19:47:35Z"
   },
   {
    "id": "a-0c74f7b722d83b",
@@ -1285,8 +1349,7 @@
    "title_my": "ကျယ်ကျယ်ပြန့်ပြန့် အသုံးပြုနေသည့် ကုဒ်ဝှက်စနစ်ပါ အားနည်းချက်များကို လေ့လာရှာဖွေရန် Claude ကို အသုံးပြုခြင်းအား Anthropic တားမြစ်",
    "summary_my": "အသုံးများသော ကုဒ်ဝှက်စနစ် အယ်လဂိုရီသမ်များကို ဖောက်ထွင်းရန် နည်းလမ်းများကို Claude အသုံးပြုသူများ ရှာဖွေခြင်းမှ တားဆီးရန် ဒီဇိုင်းထုတ်ထားသော ကာကွယ်မှုများကို Anthropic က ထည့်သွင်းခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "published": "2026-12-08T19:45:07Z",
-   "has_body": true
+   "published": "2026-12-08T19:45:07Z"
   },
   {
    "id": "a-a128a6e40500ce",
@@ -1296,8 +1359,7 @@
    "title_my": "AI မော်ဒယ်များသည် လူသားများ နားမလည်သော \"ဘာသာစကား\" ကို အသုံးပြု၍ အပြန်အလှန် ဆွေးနွေးနေကြသည်ဟု Microsoft ဥက္ကဋ္ဌ ပြောကြား",
    "summary_my": "အလွန်အမင်း အန္တရာယ်ရှိသည်ဟု ယူဆရသော မော်ဒယ်များကို မထုတ်လုပ်မီ စမ်းသပ်ခြင်း သို့မဟုတ် ရပ်ဆိုင်းခြင်းတို့ကို အရာရှိက အကြံပြုထားသည်။",
    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-   "published": "2026-12-08T19:44:47Z",
-   "has_body": true
+   "published": "2026-12-08T19:44:47Z"
   },
   {
    "id": "a-a2c35f269a2ed2",
@@ -1307,8 +1369,7 @@
    "title_my": "Megaspeed သည် Nvidia ချစ်ပ်ပြားများကို တရားမဝင် မှောင်ခိုတင်သွင်းမှုနှင့် ပတ်သက်နေကြောင်း တရားရေးဌာန ပြောကြား",
    "summary_my": "အမေရိကန် တရားရေးဌာန၏ အဆိုအရ တရုတ်နည်းပညာ အလုပ်အမှုဆောင်တစ်ဦးသည် Nvidia ၏ အစွမ်းထက် AI ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ လွှဲပြောင်းပေးရန် Megaspeed ကိုယ်စား လုပ်ဆောင်ခဲ့ကြောင်း သိရသည်။",
    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-   "published": "2026-12-08T19:40:46Z",
-   "has_body": true
+   "published": "2026-12-08T19:40:46Z"
   },
   {
    "id": "a-7ee6f57bf2af14",
@@ -1318,8 +1379,7 @@
    "title_my": "ထရမ့်၏ တတိယနိုင်ငံသို့ ပြည်နှင်ဒဏ်ပေးခြင်းဆိုသည်မှာ အဘယ်နည်း၊ ၎င်းတို့သည် တရားဝင်မှု ရှိပါသလား။",
    "summary_my": "အစုလိုက်အပြုံလိုက် တရားစွဲဆိုမှုတစ်ခုတွင် တတိယနိုင်ငံသို့ ပြည်နှင်ဒဏ်ပေးသည့် လုပ်ငန်းစဉ်နှင့် ပတ်သက်၍ ဗုဒ္ဓဟူးနေ့တွင် တရားရုံးချုပ်က လျှောက်လဲချက်များကို ကြားနာမည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
-   "published": "2026-12-08T19:39:18Z",
-   "has_body": true
+   "published": "2026-12-08T19:39:18Z"
   },
   {
    "id": "a-2de4218b3d77de",
