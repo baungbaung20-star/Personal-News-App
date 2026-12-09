@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-09T05:31:17Z",
+ "updated": "2026-12-09T06:01:59Z",
  "articles": [
+  {
+   "id": "a-cad42bf1f30a9d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Iran declares public shutdown over flu outbreak and gas shortages",
+   "title_my": "တုပ်ကွေးရောဂါဖြစ်ပွားမှုနှင့် ဓာတ်ငွေ့ပြတ်လပ်မှုတို့ကြောင့် အီရန်နိုင်ငံက လူထုရုံးပိတ်ရက်အဖြစ် ကြေညာ",
+   "summary_my": "ယခုကဲ့သို့ ဗုဒ္ဓဟူးနေ့တွင် ပိတ်ရက်အဖြစ် ကြေညာခြင်းမှာ ၎င်းတို့၏ သဘာဝဓာတ်ငွေ့အဆောက်အအုံများအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများကြောင့် ပိုမိုဆိုးရွားလာမည်ဟု အီရန်ကဆိုသော ဆောင်းရာသီမတိုင်မီ ပေါ်ပေါက်လာခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+   "published": "2026-12-09T05:21:32Z",
+   "has_body": true
+  },
   {
    "id": "a-c7dc01ac33c54e",
    "source": "Al Jazeera",
@@ -11,6 +22,28 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss",
    "published": "2026-12-09T05:07:49Z",
    "body_skip": true
+  },
+  {
+   "id": "a-dec938f2e22df6",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+   "title_my": "APOD - ၂၀၂၆ ဒီဇင်ဘာ ၉ - ဂါယာ မူလဂြိုဟ်သစ်ပေါင်း ထောင်နှင့်ချီ၍ ရှာဖွေတွေ့ရှိ",
+   "summary_my": "APOD သိပ္ပံပညာသည် စကြဝဠာကြီးကို လေ့လာရှာဖွေနိုင်ရန်အတွက် နက္ခတ္တဗေဒပညာရှင်တစ်ဦး ရေးသားထားသော အကျဉ်းချုပ်ရှင်းလាချက်နှင့်အတူ ကျွန်ုပ်တို့၏ စကြဝဠာအကြောင်း ပုံရိပ်တစ်ခုကို နေ့စဉ်ဖော်ပြပေးနေပါသည်။",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+   "published": "2026-12-09T05:05:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-594b60ff63c22f",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Hunting for Hidden Fires in the Amazon",
+   "title_my": "အမေဇုန်မိုးသစ်တောအတွင်း မြုပ်ကွယ်နေသော မီးလောင်မှုများကို ရှာဖွေခြင်း",
+   "summary_my": "နာဆာမှ သိပ္ပံပညာရှင်များသည် ဂြိုဟ်တုအချက်အလက်များကို အသေးစိတ်စစ်ဆေးကာ ပိုမိုသေးငယ်ပြီး အပူချိန်နည်းကာ ရှာဖွေရန်ခက်ခဲသော မီးလောင်မှုများကို ရှာဖွေတွေ့ရှိခြင်းဖြင့် အဓိက မီးလောင်မှုစောင့်ကြည့်ရေးစနစ်များကို ဖြည့်ဆည်းပေးနေကြသည်။",
+   "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+   "published": "2026-12-09T05:01:00Z",
+   "has_body": true
   },
   {
    "id": "a-4e5330bcc3483c",
@@ -1296,8 +1329,7 @@
    "title_my": "'ငါ့ကိုယ်ငါ ပုပ်နေတဲ့အာလူးလို ခံစားရတယ်' - ဒဏ်ရာနှင့်ပတ်သက်ပြီး Crowley ပြောကြား",
    "summary_my": "အိုင်ယာလန်နှင့် Munster အသင်း၏ fly-half Jack Crowley က သူ၏ ပွဲပြန်ကစားမည့် အချိန်ဇယားအတိအကျ မရှိသေးကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq36grz0z189o",
-   "published": "2026-12-08T10:37:54Z",
-   "has_body": true
+   "published": "2026-12-08T10:37:54Z"
   },
   {
    "id": "a-781e78a3cc4338",
@@ -1318,8 +1350,7 @@
    "title_my": "အမေရိကန်အစိုးရ ရပ်ဆိုင်းသွားပါက ဥရောပမှ တပ်များကို ရုပ်သိမ်းရန်နှင့် ယူကရိန်းအကူအညီများကို ရပ်တန့်ရန် ပင်တဂွန် ပြင်ဆင်နေ",
    "summary_my": "ဒီဇင်ဘာ ၁၁ ရက် နောက်ဆုံးထား၍ ဘတ်ဂျက်သဘောတူညီချက်ရရှိရန် ဒီမိုကရက်နှင့် ရီပတ်ဘလစ်ကန်တို့အပေါ် ဖိအားပေးရန် ရည်ရွယ်ခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-   "published": "2026-12-08T10:21:37Z",
-   "has_body": true
+   "published": "2026-12-08T10:21:37Z"
   },
   {
    "id": "a-aebc36787344f8",
