@@ -1,6 +1,166 @@
 {
- "updated": "2026-12-09T15:33:40Z",
+ "updated": "2026-12-09T17:03:22Z",
  "articles": [
+  {
+   "id": "a-ad7824c4b950c8",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "title_my": "Fig ကို Amazon ထံ ရောင်းချခဲ့သည့် ပူးတွဲတည်ထောင်သူသည် စီးပွားရေးလုပ်ငန်းများထံ vibe coding ယူဆောင်လာရန် ဒေါ်လာ ၄၁ သန်း ရန်ပုံငွေရှာဖွေ",
+   "summary_my": "General Catalyst နှင့် a16z တို့၏ ပံ့ပိုးကူညီမှု ရရှိထားသည့် Hercules သည် စီးပွားရေးလုပ်ငန်းများအနေဖြင့် အဆင်သင့်သုံး ဆော့ဖ်ဝဲလ်များကို AI ဖြင့် ဖန်တီးထားသော စိတ်ကြိုက် အပလီကေးရှင်းများဖြင့် အစားထိုးနိုင်ရန် ကူညီပေးဖို့ ရည်ရွယ်ထားသည်။",
+   "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "published": "2026-12-09T17:00:00Z"
+  },
+  {
+   "id": "a-685cf097a87cd0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "National Insurance numbers stolen in Hargreaves Lansdown cyber attack",
+   "title_my": "Hargreaves Lansdown ဆိုက်ဘာတိုက်ခိုက်ခံရမှုတွင် အမျိုးသားအာမခံနံပါတ်များ ခိုးယူခံရ",
+   "summary_my": "ထိုဖြစ်စဉ်တွင် အမည်များနှင့် မွေးသက္ကရာဇ်များ အပါအဝင် အခြားကိုယ်ရေးအချက်အလက်များလည်း ပေါက်ကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
+   "published": "2026-12-09T16:59:42Z"
+  },
+  {
+   "id": "a-3466c9ada90013",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The 6G hype cycle has just begun",
+   "title_my": "6G စိတ်လှုပ်ရှားမှုလှိုင်း အစပြုလာပြီဖြစ်",
+   "summary_my": "ဖက်ဒရယ်ဆက်သွယ်ရေးကော်မရှင်နှင့် အဓိက မိုဘိုင်းဆက်သွယ်ရေးလုပ်ငန်းရှင်များအားလုံးသည် 6G ဟုခေါ်သော နောက်ထပ် ကြိုးမဲ့ဆက်သွယ်ရေး အဆင့်မြှင့်တင်မှုအတွက် ထောက်ခံအားပေးမှုများ စတင်စည်းရုံးနေပြီဖြစ်သည်။ ဗုဒ္ဓဟူးနေ့တွင် FCC ကော်မရှင်နာ Olivia Trusty က ကြိုးမဲ့ဆက်သွယ်ရေးလုပ်ငန်းရှင်များ၊ ဂြိုဟ်တုအော်ပရေတာများ၊ ချစ်ပ်ထုတ်လုပ်သူများ၊ တက္ကသိုလ်များနှင့် သုတေသီများကို 6G ဆိုင်ရာ အကြံပြုချက်များ မျှဝေရန် ဖိတ်ခေါ်သည့် \"6G Now Innovation Series\" သစ်ကို ကြေညာခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle",
+   "published": "2026-12-09T16:59:24Z"
+  },
+  {
+   "id": "a-774200f6cf46cc",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+   "title_my": "ချမ်းသာသော နိုင်ငံခြားသားများ အမေရိကန် ခရက်ဒစ်ကတ်များ သုံးစွဲနိုင်ရန် ကူညီပေးသည့် Karta က Series B ရန်ပုံငွေ ဒေါ်လာ သန်း ၅၀ ရရှိ",
+   "summary_my": "ယခု ရန်ပုံငွေရှာဖွေမှုကို Norwest က ဦးဆောင်ခဲ့ပြီး Galaxy Ventures၊ Illuminate၊ Canary၊ F-Prime နှင့် VanEck တို့လည်း ပါဝင်ခဲ့ကြသည်။",
+   "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+   "published": "2026-12-09T16:44:28Z"
+  },
+  {
+   "id": "a-c2f601a9ae57f8",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+   "title_my": "Sequoia ကျောထောက်နောက်ခံပြု Astrocade က AI ဖြင့် ဖန်တီးထားသော ဂိမ်းများ ဆွဲဆောင်နိုင်မည်ဟု ယုံကြည်ထားသော်လည်း Roblox နှင့် Google တို့က ပြိုင်ဘက်များ တည်ဆောက်နေ",
+   "summary_my": "ဖော်ပြချက် ရိုက်ထည့်ရုံဖြင့် မည်သူမဆို ဗီဒီယိုဂိမ်း ဖန်တီးနိုင်စေသည့် Sequoia အထောက်အပံ့ရ စတက်အပ် Astrocade က လစဉ်အသုံးပြုသူ ၁၅ သန်းအထိ ၃ ဆ တိုးတက်လာပြီး အခြား ဒေါ်လာ သန်း ၆၀ တိုးတက်ရှာဖွေခဲ့သည်ဟု ဆိုသော်လည်း Roblox နှင့် Google တို့က အလားတူ လုပ်ဆောင်လာချိန်တွင် မိနစ်ပိုင်းအတွင်း ဖန်တီးထားသည့် ဂိမ်းများက ဆက်လက်ဆွဲဆောင်ထားနိုင်ကြောင်း သက်သေပြရန် လိုအပ်နေသေးသည်။",
+   "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+   "published": "2026-12-09T16:33:45Z"
+  },
+  {
+   "id": "a-ae4e48a0694a71",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Lawmakers strip US-Israel integration section from Pentagon funding package",
+   "title_my": "ဥပဒေပြုအမတ်များက ပင်တာဂွန် ရန်ပုံငွေဆိုင်ရာ ဥပဒေမူကြမ်းမှ အမေရိကန်-အစ္စရေး ပူးပေါင်းဆောင်ရွက်ရေး အပိုင်းကို ပယ်ဖျက်",
+   "summary_my": "ဥပဒေမူကြမ်းသစ်တွင် အမေရိကန်နှင့် အစ္စရေး စစ်ဘက်ဆိုင်ရာ စက်မှုလုပ်ငန်းများ ပူးပေါင်းဆောင်ရွက်မှု အစီအစဉ်ကို ဖယ်ရှားလိုက်ခြင်းသည် ကြီးမားသော အောင်ပွဲတစ်ခုဖြစ်ကြောင်း ထောက်ခံအားပေးသူများက ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss",
+   "published": "2026-12-09T16:30:45Z"
+  },
+  {
+   "id": "a-8422e0c93fad91",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "title_my": "ဘီလျံနာ ရင်းနှီးမြှုပ်နှံသူ Chamath Palihapitiya က အာရီဇိုးနားသည် နောက်ထပ် AI ဒေတာစင်တာ အဓိကနေရာ ဖြစ်လာမည်ဟု အလောင်းအစားပြု",
+   "summary_my": "တစ်နိုင်ငံလုံးတွင် လျှပ်စစ်ဓာတ်အား လျှော့ချမှုနှင့် ဒေသခံများ၏ ကန့်ကွက်မှုများကြောင့် ဒေတာစင်တာ တည်ဆောက်ရေး ခြိမ်းခြောက်ခံနေရချိန်တွင် Chamath Palihapitiya နှင့် Anita Verma-Lallian တို့သည် အာရီဇိုးနားအား နောက်ထပ် AI အခြေခံအဆောက်အအုံ ဗဟိုချက်ဖြစ်လာစေရန် ဒေါ်လာ သန်းပေါင်းများစွာ ရင်းနှီးမြှုပ်နှံနေကြသည်။",
+   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "published": "2026-12-09T16:30:00Z"
+  },
+  {
+   "id": "a-30ef521b553449",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Councils warn adding BBC levy to council tax could see non-payment rise",
+   "title_my": "BBC အခွန်ကို ကောင်စီအခွန်တွင် ပေါင်းထည့်ပါက အခွန်မဆောင်သူ ပိုများလာနိုင်ကြောင်း မြို့နယ်ကောင်စီများ သတိပေး",
+   "summary_my": "လိုင်စင်ကြေး ပေးဆောင်မှုကို အစားထိုးရန်အတွက် အသုံးဆောင်မီတာခများ သို့မဟုတ် စထရီးမင်း ဝန်ဆောင်မှု ပေးဆောင်ခများတွင် အခကြေးငွေ ပေါင်းထည့်ရေးနှင့် ပတ်သက်၍ ဝန်ကြီးချုပ်အား မေးမြန်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo",
+   "published": "2026-12-09T16:21:59Z"
+  },
+  {
+   "id": "a-4e6e83ce76156b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Elephant grave offers rare glimpse into life of early humans",
+   "title_my": "ဆင်သင်္ချိုင်းတစ်ခုက ရှေးဦးလူသားများ၏ ဘဝကို ရှားရှားပါးပါး မြင်တွေ့ခွင့်ပေး",
+   "summary_my": "ဆင်ဘီလူးကြီးတစ်ကောင်၏ ရုပ်ကြွင်းများသည် အစောဆုံး ရှေးဦးလူသားအချို့၏ ဘဝများအကြောင်းကို ရှားရှားပါးပါး ကြည့်ရှုလေ့လာနိုင်စွမ်းကို ပေးစွမ်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo",
+   "published": "2026-12-09T16:15:16Z"
+  },
+  {
+   "id": "a-376c4176956fe6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Four arrested near RAF base face no further action",
+   "title_my": "RAF လေတပ်စခန်းအနီး ဖမ်းဆီးခံရသူ လေးဦးမှာ ဆက်လက် အရေးယူခံရမည် မဟုတ်",
+   "summary_my": "ထိုအမျိုးသားနှစ်ဦးကို ၂၀၂၃ အမျိုးသားလုံခြုံရေးအက်ဥပဒေအရ တရားစွဲဆိုထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6702vg5qp59o",
+   "published": "2026-12-09T16:13:43Z"
+  },
+  {
+   "id": "a-38356a676e97f4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Qatar sculpture sets Guinness World Record with 21,689 participants",
+   "title_my": "ပါဝင်သူ ၂၁,၆၈၉ ဦးဖြင့် ကာတာရုပ်တုက ဂင်းနစ်ကမ္ဘာ့စံချိန်တင်",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/qatar-sculpture-sets-guinness-world-record-with-21689-participants?traffic_source=rss",
+   "published": "2026-12-09T16:13:32Z"
+  },
+  {
+   "id": "a-8636d06ed1f389",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
+   "title_my": "'စကော့တလန် မက်ဆီ' ၎င်း၏အသင်းကို MLS ဖလားဗိုလ်လုပွဲသို့ ဦးဆောင်ရန် နီးစပ်နေ",
+   "summary_my": "Ryan Gauld သည် Vancouver Whitecaps အသင်းကို MLS Western Conference ဖိုင်နယ်သို့ ပို့ဆောင်ရန် ဂိုးဖန်တီးမှု သုံးကြိမ်နှင့် ဂိုးတစ်ဂိုး သွင်းယူခဲ့ရာ 'စကော့တလန် မက်ဆီ' သည် အဓိကဆုဖလား ရရှိရန် နီးစပ်နေပြီလား။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo",
+   "published": "2026-12-09T16:03:21Z"
+  },
+  {
+   "id": "a-cb7227ebb4b0b5",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Verge’s guide to the best gifts under $100",
+   "title_my": "ဒေါ်လာ ၁၀၀ အောက် အကောင်းဆုံးလက်ဆောင်များအတွက် The Verge ၏ လမ်းညွှန်",
+   "summary_my": "ယခု ကျွန်ုပ်တို့ ဖြတ်သန်းနေရသော ကုန်ဈေးနှုန်းကြီးမြင့်သည့် ခေတ်တွင်ပင် မည်သည့်နေရာတွင် ရှာရမည်ကို သိပါက ဒေါ်လာ ၁၀၀ ဖြင့် အများအပြား ဝယ်ယူနိုင်ပါသေးသည်။ အမှန်တော့ ယင်းသည် အသုံးဝင်ပြီး သေသပ်စွာ ပြုလုပ်ထားသော ပစ္စည်းတစ်ခု ရရှိရန် လုံလောက်ပြီး သင့်ကို နောင်တရစေခြင်း သို့မဟုတ် အကြွေးနွံနစ်စေခြင်းမျိုး မရှိစေပါ။",
+   "url": "https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026",
+   "published": "2026-12-09T16:00:34Z"
+  },
+  {
+   "id": "a-d760a935f76a81",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Microsoft is on a mission to improve PC gaming with Windows",
+   "title_my": "Microsoft သည် Windows ဖြင့် PC ဂိမ်းဆော့ခြင်းကို မြှင့်တင်ရန် လုပ်ဆောင်နေ",
+   "summary_my": "၂၀၂၆ ခုနှစ်သည် Linux ဒက်စတော့၏ နှစ် မဟုတ်သေးသော်လည်း PC ဂိမ်းဆော့သူများ၏ မကျေနပ်မှုများ လျှံထွက်လာခဲ့သဖြင့် လူအများ အစားထိုးနည်းလမ်းများကို စဉ်းစားလာကြသည့် နှစ်တစ်နှစ် ဖြစ်ခဲ့သည်။ Microsoft သည် အဆိုပါ မကျေနပ်မှုများကို ယခုနှစ်စောစောပိုင်းတွင် Windows ကို ပြုပြင်ပေးမည်ဟု ကတိပြုကာ တုံ့ပြန်ခဲ့ပြီး OS ၏ အစိတ်အပိုင်းအမျိုးမျိုးကို ဖြည်းဖြည်းချင်း မြှင့်တင်ပေးလျက်ရှိသည်။",
+   "url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
+   "published": "2026-12-09T16:00:00Z"
+  },
+  {
+   "id": "a-8692e23114014a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+   "title_my": "အရှေ့ပိုင်းပြည်နယ်တစ်ခုတွင် လက်ယာစွန်း AfD တာဝန်ယူလိုက်ချိန်တွင် ဂျာမနီ၏ Merz ပြင်းထန်စွာ ဝေဖန်ခံရ",
+   "summary_my": "Saxony-Anhalt ကို ထိန်းချုပ်ရန် AfD က မဲအနိုင်ရရှိခဲ့ပြီးနောက် အတိုက်အခံများက Merz ကို ခေါင်းဆောင်မှု ပျက်ကွက်ခဲ့သည်ဟု စွပ်စွဲခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo",
+   "published": "2026-12-09T15:45:58Z"
+  },
+  {
+   "id": "a-6d02cc073f42a0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Does the world still need OPEC?",
+   "title_my": "ကမ္ဘာကြီးအနေဖြင့် OPEC ကို လိုအပ်နေသေးသလား",
+   "summary_my": "OPEC Plus ဆယ်နှစ်ပြည့်ချိန်တွင် ဖြစ်ပေါ်လာနိုင်သည့် ရေနံပိုလျှံမှုနှင့် အမေရိကန်နှင့် တရုတ်တို့၏ လွှမ်းမိုးမှု တိုးတက်လာခြင်းတို့က ကမ္ဘာ့စွမ်းအင်ဈေးကွက်များကို ပုံစံသစ် ပြောင်းလဲစေနိုင်သည်။",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss",
+   "published": "2026-12-09T15:41:33Z"
+  },
   {
    "id": "a-d93de1f78eaf76",
    "source": "BBC News",
@@ -1109,8 +1269,7 @@
    "title_my": "အကျဉ်းကျနေသည့် ဘောလုံးသမားဟောင်း Robinho ထောင်မှ နေ့ချင်းပြန် လွတ်ရက်ရရှိ",
    "summary_my": "AC Milan, Real Madrid နှင့် Manchester City တိုက်စစ်မှူးဟောင်းသည် ၂၀၂၄ ခုနှစ်မှစ၍ ထောင်ဒဏ် ၉ နှစ် ကျခံနေရသူဖြစ်သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/9/ex-footballer-robinho-granted-day-release-from-prison-during-rape-sentence?traffic_source=rss",
-   "published": "2026-12-09T06:41:09Z",
-   "has_body": true
+   "published": "2026-12-09T06:41:09Z"
   },
   {
    "id": "a-e8e636beefd64e",
@@ -1120,8 +1279,7 @@
    "title_my": "သဲစက္ကူအရှုပ်တော်ပုံအပြီး ရေဒီယိုထုတ်လွှင့်ခွင့်အတွက် သူငယ်ချင်းများ အိမ်ငှားစပေါ်ငွေကို စွန့်စားခဲ့ပုံ",
    "summary_my": "သဲစက္ကူအရှုပ်တော်ပုံ ဖြစ်ပွားပြီးနောက် မည်သူမျှ မလိုချင်ကြတော့သည့် ခရစ်ကက်ပြိုင်ပွဲအတွက် ဩစတြေးလျသုံးဦးက အိမ်ဝယ်ရန် စပေါ်ငွေနှင့် အပူချိန်တက်နေသော မိုဘိုင်းလ်ဖုန်းကို အသုံးပြုကာ လောင်းကြေးထပ်ခဲ့ကြပုံဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo",
-   "published": "2026-12-09T06:34:19Z",
-   "has_body": true
+   "published": "2026-12-09T06:34:19Z"
   },
   {
    "id": "a-92ed2747c93831",
@@ -1142,8 +1300,7 @@
    "title_my": "ပင်လယ်ကွေ့ဒေသသည် ဒစ်ဂျစ်တယ်ကြံ့ခိုင်ခံ့မှုမရှိဘဲ ဒစ်ဂျစ်တယ် အချုပ်အခြာအာဏာကို ရရှိနိုင်မည်လား။",
    "summary_my": "လတ်တလော အနှောင့်အယှက်များသည် အခြေခံအဆောက်အအုံကို ထိန်းချုပ်ခြင်းကဲ့သို့ပင် ဒစ်ဂျစ်တယ်ဝန်ဆောင်မှုများ ဆက်လက်လည်ပတ်နေစေရန် မည်မျှအရေးကြီးကြောင်း ပြသနေသည်။",
    "url": "https://www.aljazeera.com/opinions/2026/12/9/can-the-gulf-achieve-digital-sovereignty-without-digital-resilience?traffic_source=rss",
-   "published": "2026-12-09T06:16:22Z",
-   "has_body": true
+   "published": "2026-12-09T06:16:22Z"
   },
   {
    "id": "a-5a8633625a3873",
@@ -1164,8 +1321,7 @@
    "title_my": "စကော့တလန်၏ ရာသီဥတုအန္တရာယ်သည် ကြိုတင်ပြင်ဆင်မှုထက် ကျော်လွန်မြန်ဆန်နေကြောင်း အကြံပေးများ သတိပေး",
    "summary_my": "တိုးလာနေသော ခြိမ်းခြောက်မှုကို ရင်ဆိုင်ရန်အတွက် တိုးတက်မှုများရှိသော်လည်း လုံလောက်သော အမြန်နှုန်းဖြင့် မရှိသေးကြောင်း ရာသီဥတုပြောင်းလဲရေးကော်မတီက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o",
-   "published": "2026-12-09T06:04:41Z",
-   "has_body": true
+   "published": "2026-12-09T06:04:41Z"
   },
   {
    "id": "a-7aa74d3c49894f",
@@ -1175,8 +1331,7 @@
    "title_my": "သူနာပြုများ၊ ကယ်ဆယ်ရေးသမားများနှင့် စာကြည့်တိုက်မှူး - ယူကရိန်းတွင် ရုရှား၏ တိုက်ခိုက်မှုကြောင့် သေဆုံးခဲ့ရသူ ဒါဇင်နှင့်ချီ၍ စုံစမ်းဖော်ထုတ်ခြင်း",
    "summary_my": "Komyshuvakha မြို့တွင် လေကြောင်းတိုက်ခိုက်မှုများ ဖြစ်ပွားခဲ့ပြီး တစ်လအကြာတွင် BBC သည် သေဆုံးသူများ၏ သူငယ်ချင်းများနှင့် ဆွေမျိုးများကို ဆက်သွယ်မေးမြန်းခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
-   "published": "2026-12-09T05:54:58Z",
-   "has_body": true
+   "published": "2026-12-09T05:54:58Z"
   },
   {
    "id": "a-cad42bf1f30a9d",
@@ -1186,8 +1341,7 @@
    "title_my": "တုပ်ကွေးရောဂါဖြစ်ပွားမှုနှင့် ဓာတ်ငွေ့ပြတ်လပ်မှုတို့ကြောင့် အီရန်နိုင်ငံက လူထုရုံးပိတ်ရက်အဖြစ် ကြေညာ",
    "summary_my": "ယခုကဲ့သို့ ဗုဒ္ဓဟူးနေ့တွင် ပိတ်ရက်အဖြစ် ကြေညာခြင်းမှာ ၎င်းတို့၏ သဘာဝဓာတ်ငွေ့အဆောက်အအုံများအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများကြောင့် ပိုမိုဆိုးရွားလာမည်ဟု အီရန်ကဆိုသော ဆောင်းရာသီမတိုင်မီ ပေါ်ပေါက်လာခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
-   "published": "2026-12-09T05:21:32Z",
-   "has_body": true
+   "published": "2026-12-09T05:21:32Z"
   },
   {
    "id": "a-c7dc01ac33c54e",
@@ -1208,8 +1362,7 @@
    "title_my": "APOD - ၂၀၂၆ ဒီဇင်ဘာ ၉ - ဂါယာ မူလဂြိုဟ်သစ်ပေါင်း ထောင်နှင့်ချီ၍ ရှာဖွေတွေ့ရှိ",
    "summary_my": "APOD သိပ္ပံပညာသည် စကြဝဠာကြီးကို လေ့လာရှာဖွေနိုင်ရန်အတွက် နက္ခတ္တဗေဒပညာရှင်တစ်ဦး ရေးသားထားသော အကျဉ်းချုပ်ရှင်းလាချက်နှင့်အတူ ကျွန်ုပ်တို့၏ စကြဝဠာအကြောင်း ပုံရိပ်တစ်ခုကို နေ့စဉ်ဖော်ပြပေးနေပါသည်။",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-   "published": "2026-12-09T05:05:00Z",
-   "has_body": true
+   "published": "2026-12-09T05:05:00Z"
   },
   {
    "id": "a-594b60ff63c22f",
@@ -1219,8 +1372,7 @@
    "title_my": "အမေဇုန်မိုးသစ်တောအတွင်း မြုပ်ကွယ်နေသော မီးလောင်မှုများကို ရှာဖွေခြင်း",
    "summary_my": "နာဆာမှ သိပ္ပံပညာရှင်များသည် ဂြိုဟ်တုအချက်အလက်များကို အသေးစိတ်စစ်ဆေးကာ ပိုမိုသေးငယ်ပြီး အပူချိန်နည်းကာ ရှာဖွေရန်ခက်ခဲသော မီးလောင်မှုများကို ရှာဖွေတွေ့ရှိခြင်းဖြင့် အဓိက မီးလောင်မှုစောင့်ကြည့်ရေးစနစ်များကို ဖြည့်ဆည်းပေးနေကြသည်။",
    "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-   "published": "2026-12-09T05:01:00Z",
-   "has_body": true
+   "published": "2026-12-09T05:01:00Z"
   },
   {
    "id": "a-4e5330bcc3483c",
@@ -1230,8 +1382,7 @@
    "title_my": "တရုတ်နှင့် ကုန်သွယ်ရေးစစ်ပွဲဖြစ်လာပါက အသုံးပြုရန် 'ရပ်တန့်ရေးခလုတ်' တစ်ရပ်ကို EU ထုတ်ဖော်မည်",
    "summary_my": "ဘရပ်ဆែលမြို့သည် တရုတ်နိုင်ငံအပေါ် မှီခိုအားထားမှုကို လျှော့ချရန်အတွက် ပိုမိုမြန်ဆန်သော တင်သွင်းမှုပိတ်ပင်ချက်များနှင့် ထောက်ပံ့ရေးကွင်းဆက် စည်းမျဉ်းများကို ပြင်ဆင်နေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
-   "published": "2026-12-09T04:45:03Z",
-   "has_body": true
+   "published": "2026-12-09T04:45:03Z"
   },
   {
    "id": "a-bfa24276458794",
@@ -1241,8 +1392,7 @@
    "title_my": "လူမှုစောင့်ရှောက်ရေးလုပ်ငန်းများနှင့် ပတ်သက်၍ ဘားနမ်က ပါတီစုံဆွေးနွေးပွဲများ ပြုလုပ်မည်",
    "summary_my": "အရွယ်ရောက်ပြီးသူများ စောင့်ရှောက်ရေးကဏ္ဍနှင့် ပတ်သက်သည့် အစိုးရ၏ လေ့လာသုံးသပ်ချက် ထွက်ပေါ်လာရန် ရှိနေချိန်တွင် ယခုကဲ့သို့ ပြုလုပ်ခြင်းဖြစ်သည်။ ပထမအဆင့်ကို လာမည့်သီတင်းပတ်တွင် မျှော်လင့်ထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo",
-   "published": "2026-12-09T04:38:34Z",
-   "has_body": true
+   "published": "2026-12-09T04:38:34Z"
   },
   {
    "id": "a-8a3a065efc8f53",
@@ -1252,8 +1402,7 @@
    "title_my": "အဓိကစီမံကိန်းများကို အမြန်လုပ်ဆောင်မည့် ဥပဒေကြမ်းကြောင့် ကားနားနိုင်ငံတွင် ဆန္ဒပြပွဲများ ဖြစ်ပွား",
    "summary_my": "အမေရိကန်၏ အကောက်ခွန်စည်းကြပ်မှုများကို ရင်ဆိုင်ရာတွင် ကနေဒါ၏ စီးပွားရေးအချုပ်အခြာအာဏာကို မြှင့်တင်ရန် ဤဥပဒေမှာ မရှိမဖြစ် လိုအပ်ကြောင်း ဝန်ကြီးချုပ် ကားနားက ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
-   "published": "2026-12-09T04:25:18Z",
-   "has_body": true
+   "published": "2026-12-09T04:25:18Z"
   },
   {
    "id": "a-70ceee07030895",
@@ -1263,8 +1412,7 @@
    "title_my": "အငြင်းပွားဖွယ်ရာ EV ကို အရောင်မှားယွင်းပြီး မိတ်ဆက်ခဲ့ကြောင်း ဖာရာရီအကြီးအကဲ ပြော",
    "summary_my": "လူစ် (Luce) မော်တော်ကားကို မေလတွင် လူထုသို့ ချပြခဲ့စဉ်က အဆိုပါဇိမ်ခံကားအမှတ်တံဆိပ်သည် ပရိသတ်များ၏ ပြင်းထန်သော ကန့်ကွက်မှုကို ရင်ဆိုင်ခဲ့ရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
-   "published": "2026-12-09T04:23:48Z",
-   "has_body": true
+   "published": "2026-12-09T04:23:48Z"
   },
   {
    "id": "a-2e23112d57702e",
@@ -1274,8 +1422,7 @@
    "title_my": "AI သည် ငါတို့၏ ထိန်းချုပ်မှုအောက်မှ လွတ်ထွက်သွားနေပြီဖြစ်ကြောင်း ထိပ်တန်း Microsoft အရာရှိကြီး သတိပေး",
    "summary_my": "Microsoft ၏ ဒုတိယအဆင့် အမြင့်ဆုံး အရာရှိက AI စည်းကမ်းထိန်းသိမ်းရေးအတွက် ပိုမိုရဲဝံ့သည့် ချဉ်းကပ်မှုနှင့် ပြည့်စုံသော ဖက်ဒറൽဥပဒေပြုမှု လိုအပ်ကြောင်း တောင်းဆိုလိုက်သည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
-   "published": "2026-12-09T03:01:04Z",
-   "has_body": true
+   "published": "2026-12-09T03:01:04Z"
   },
   {
    "id": "a-4b3d9303c844f4",
@@ -2933,166 +3080,6 @@
    "summary_my": "ကျွန်ုပ်တို့၏ ကျန်းမာရေးနှင့် ကြံ့ခိုင်ရေးကို ပိုမိုသတိပြုမိလာစေရန် အားလုံးတွင် အကူအညီလိုအပ်ချက် ရှိနေနိုင်ပါသည်။ အားလပ်ရက်များသည် ကိုယ်စိတ်ကျန်းမာရေးကို အာရုံစိုက်ရန် အကြောင်းရင်းများစွာကို ပေးစွမ်းပြီး ကောင်းမွန်သောလက်ဆောင်တစ်ခုသည် ဝါသနာအသစ်တစ်ခုကို စတင်ရန် သို့မဟုတ် ကျန်းမာရေးနှင့်ညီညွတ်သော အလေ့အထများကို အထောက်အကူပြုရန် အကောင်းဆုံးဖြစ်ပေသည်။",
    "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
    "published": "2026-12-07T22:04:32Z"
-  },
-  {
-   "id": "a-f90aa1033cfe82",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Nvidia investor sues board for damage caused by rehiring Huang",
-   "title_my": "Nvidia ရင်းနှီးမြှုပ်နှံသူက Huang ကို ပြန်လည်ခန့်အပ်ခြင်းကြောင့် ဖြစ်ပေါ်လာသည့် ထိခိုက်ပျက်စီးမှုများအတွက် ဒါရိုက်တာအဖွဲ့ကို တရားစွဲဆို",
-   "summary_my": "Alice Huang နှင့် ဆက်ဆံရေးကို ဖုံးကွယ်ထားခြင်းဖြင့် Huang သည် ၎င်း၏ တာဝန်ဝတ္တရားများကို ဖောက်ဖျက်ခဲ့ကြောင်းလည်း တရားစွဲဆိုချက်တွင် ဖော်ပြထားသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss",
-   "published": "2026-12-07T21:56:22Z"
-  },
-  {
-   "id": "a-c1eebd2ccb1c4c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
-   "title_my": "မက္ကဆီကိုတွင် ‘အာဏာရပါတီကို အသာစီးပေးသည့်’ ရွေးကောက်ပွဲစည်းမျဉ်းများကို ထောင်နှင့်ချီ၍ ဆန္ဒပြ",
-   "summary_my": "မက္ကဆီကိုစီးတီးနှင့် အခြားမြို့များတွင် ရွေးကောက်ပွဲစည်းမျဉ်းများကို တနိုင်ငံလုံးအတိုင်းအတာဖြင့် ဆန့်ကျင်ဆန္ဒပြရန် လူထောင်ပေါင်းများစွာ လမ်းမပေါ်ထွက်ခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
-   "published": "2026-12-07T21:54:10Z"
-  },
-  {
-   "id": "a-b8f4e731b21d46",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-   "title_my": "Allstate ၏ အမှုဆောင်အရာရှိချုပ်က ကျယ်ပြန့်သော နည်းပညာပြတ်တောက်မှုသည် 'လိုအပ်ပြီး' 'ရည်ရွယ်ချက်ရှိရှိ' ပြုလုပ်ခဲ့ခြင်းဖြစ်သည်ဟု ဆို",
-   "summary_my": "TechCrunch မှ ရရှိခဲ့သော အတွင်းရေးဗီဒီယိုတစ်ခုတွင် Allstate ၏ ခေါင်းဆောင်ပိုင်းက လုံခြုံရေးခြိမ်းခြောက်မှုများကို ဆွေးနွေးခဲ့ကြသော်လည်း ဆိုက်ဘာတိုက်ခိုက်ခံရကြောင်း အတည်ပြုရန်မူ မပြောခဲ့ပေ။",
-   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-   "published": "2026-12-07T21:52:18Z"
-  },
-  {
-   "id": "a-7a9d1b859a924e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Nasa publishes first images of the Universe from new space telescope",
-   "title_my": "နာဆာက အာကာသ టెလက်စကုပ်အသစ်မှ စကြာဝဠာ၏ ပထမဆုံးပုံများကို ထုတ်ပြန်",
-   "summary_my": "နာဆာ၏ အလွန်အစွမ်းထက်သော Nancy Grace Roman တေလက်စကုပ်မှ ရိုက်ကူးခဲ့သည့် ကျွန်ုပ်တို့၏ စကြာဝဠာဆိုင်ရာ ပထမဆုံးဓာတ်ပုံများကို ကြည့်ရှုပါ။",
-   "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
-   "published": "2026-12-07T21:42:06Z"
-  },
-  {
-   "id": "a-3328bd51c266f4",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "California orders wireless carriers to publish accurate signal strength maps",
-   "title_my": "ကယ်လီဖိုးနီးယားက ကြိုးမဲ့ဆက်သွယ်ရေးကုမ္ပဏီများကို တိကျသည့် အချက်ပြစွမ်းအား မြေပုံများ ထုတ်ပြန်ရန် အမိန့်ပေး",
-   "summary_my": "AT&T၊ Verizon နှင့် T-Mobile တို့သည် ၎င်းတို့၏ အတွင်းရေး ကွန်ရက်လွှမ်းခြုံမှု အချက်အလက်များကို လျှို့ဝှက်ထားလိုကြသည်။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
-   "published": "2026-12-07T21:41:12Z"
-  },
-  {
-   "id": "a-7f0a590f4bbd1e",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Verge’s favorite holiday gifts that cost $50 or less",
-   "title_my": "ဒေါ်လာ ၅၀ သို့မဟုတ် ထိုအောက်သာ ကျသင့်မည့် The Verge ၏ အကြိုက်ဆုံး အားလပ်ရက် လက်ဆောင်များ",
-   "summary_my": "စျေးဝယ်ရာသီတွင် သူငယ်ချင်း သို့မဟုတ် ချစ်ခင်ရသူတစ်ဦးအတွက် သုံးစွဲရန် ဒေါ်လာ ၅၀ ရှိသော်လည်း ဘာဝယ်ရမည်ကို မသေချာဖြစ်နေပါသလား။ ဤစျေးနှုန်းအပိုင်းအခြားသည် တတ်နိုင်သော ဆက်စပ်ပစ္စည်းများနှင့် တန်ဖိုးကြီးပစ္စည်းများကြားတွင် ရှိနေသဖြင့် ဝယ်ယူရန် ခက်ခဲနိုင်သော်လည်း ရွေးချယ်စရာကောင်းများစွာ ရှိနေပါသည်။",
-   "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
-   "published": "2026-12-07T21:27:55Z"
-  },
-  {
-   "id": "a-9b4ea3bd6d9095",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "title_my": "ဘေဂျင်း ထိန်းသိမ်းရေးအဖွဲ့များနှင့် Nvidia ၏ လျှို့ဝှက်သဘောတူညီချက်က တရုတ် AI ဓာတ်ခွဲခန်းများကို မှီုမီနိုင်စေရန် ကူညီပေးခဲ့",
-   "summary_my": "DeepSeek က ၂၀၂၄ ခုနှစ်တွင် နယ်နိမိတ်ကျော်လွန်သော LLM တစ်ခုကို လေ့ကျင့်သင်ကြားရန်အတွက် Nvidia နှင့် တရုတ်အစိုးရတို့ကြား လျှို့ဝှက်သဘောတူညီချက်ပါ နည်းပညာကို အသုံးပြုခဲ့သည်ဟု ဆိုသည်။",
-   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-   "published": "2026-12-07T21:23:35Z"
-  },
-  {
-   "id": "a-efcbbc1356676f",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Nvidia shares fall further as Huang's affair delays financial filing",
-   "title_my": "Huang ၏ ဖောက်ပြန်မှုကြောင့် ငွေကြေးဆိုင်ရာ အစီရင်ခံစာ တင်သွင်းမှု ကြန့်ကြာသွားပြီး Nvidia ရှယ်ယာများ ဆက်လက် ကျဆင်း",
-   "summary_my": "Huang ၏ ဖောက်ပြန်မှုနှင့်စပ်လျဉ်း၍ ငွေကြေးဆိုင်ရာ အစီရင်ခံတင်ပြမှုကို ထိန်းချုပ်ရာတွင် အတွင်းပိုင်း အားနည်းချက်များကို တွေ့ရှိခဲ့ကြောင်း Nvidia က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
-   "published": "2026-12-07T21:16:30Z"
-  },
-  {
-   "id": "a-49ba14f0649e16",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli cruise ship faces pro-Palestinian protests in Italy",
-   "title_my": "အစ္စရေး အပျော်စီးသင်္ဘော အီတလီနိုင်ငံတွင် ပါလက်စတိုင်းလိုလားသူများ၏ ဆန္ဒပြမှုများနှင့် ရင်ဆိုင်ရ",
-   "summary_my": "ခရီးသွား ၁,၅၀၀ ခန့် တင်ဆောင်လာသော အစ္စရေး အပျော်စီးသင်္ဘောတစ်စင်းသည် အီတလီနိုင်ငံ ကာတာနီယာမြို့တွင် ဆန့်ကျင်ဘက် ကြွေးကြော်သံများနှင့် ဆန္ဒပြမှုများနှင့် ကြုံတွေ့ခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
-   "published": "2026-12-07T21:14:02Z"
-  },
-  {
-   "id": "a-fb014e2ceff166",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-   "title_my": "လက်ဘနွန်တွင် ဆန္ဒပြမှုများ ဆက်လက်ဖြစ်ပွားနေပြီး ဟဇ်ဘိုလာကို ထောက်ခံသူများ လမ်းပိတ်ဆို့ကာ တာယာများ မီးရှို့",
-   "summary_my": "ဟဇ်ဘိုလာ၏ လွှမ်းမိုးမှုကို အဆုံးသတ်ရန် လက်ဘနွန်က ကြိုးပမ်းနေချိန်တွင် ဘေရွတ်မြို့၏ လမ်းမများပေါ်၌ နိုင်ငံရေးနှင့် တရားဥပဒေဆိုင်ရာ တိုက်ပွဲများ ဖြစ်ပွားနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
-   "published": "2026-12-07T21:11:38Z"
-  },
-  {
-   "id": "a-e21c327b9668ef",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
-   "title_my": "Fitbit Edge သည် ယခုအခါ သင်အိပ်ပျော်နေချိန်တွင် မျက်နှာပြင်ကို အလိုအလျောက် ပိတ်သွားမည်ဖြစ်သည်",
-   "summary_my": "Fitbit Edge သည် သင်အိပ်ပျော်နေကြောင်း သိရှိသောအခါ ခေါ်ဆိုမှုများ၊ အကြောင်းကြားချက်များနှင့် tilt-to-wake လုပ်ဆောင်ချက်တို့ကို အလိုအလျောက် ပိတ်ကာ မျက်နှာပြင်ကို ပိတ်သွားမည်ဖြစ်သည်။ \"Auto bedtime mode\" သည် Pixel Watch 3 တွင် စတင်ပေါ်ပေါက်ခဲ့ပြီး သီးသန့်အိပ်စက်ချိန်ဇယားဆွဲရန် သို့မဟုတ် ဆက်တင်များကို ချိန်ညှိရန်မလိုဘဲ အိပ်စက်နိုင်စေမည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
-   "published": "2026-12-07T21:06:34Z"
-  },
-  {
-   "id": "a-17124ffe56ba95",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UK police probe packages sent to barracks, Ireland links suspected",
-   "title_my": "ဗြိတိန်ရဲတပ်ဖွဲ့က စစ်တပ်စခန်းများသို့ ပို့ဆောင်ခဲ့သည့် ပါဆယ်ထုပ်များကို စုံစမ်းစစ်ဆေးနေပြီး အိုင်ယာလန်နှင့် ဆက်နွှယ်မှုရှိနိုင်သည်ဟု သံသယရှိ",
-   "summary_my": "ယခုတလော မြောက်အိုင်ယာလန်တွင် စာတိုက်မှတစ်ဆင့် ပို့ဆောင်ခဲ့သော ဖောက်ခွဲရေးပစ္စည်းများနှင့် ပုံစံတူ ပါဆယ်ထုပ်များဖြစ်သဖြင့် သူပုန်အဖွဲ့များ ပါဝင်ပတ်သက်နေသည်ဟူသော သံသယများ ထွက်ပေါ်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss",
-   "published": "2026-12-07T20:57:40Z"
-  },
-  {
-   "id": "a-478324e8edc493",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
-   "title_my": "ကျူးဘားနိုင်ငံတွင် စွန့်စားပျံသန်းပြီးနောက် ဖလอริดาတွင် လေယာဉ်ပျက်ကျခဲ့သော ကနေဒါလေယာဉ်မှူးကို ရှာဖွေလျက်ရှိ",
-   "summary_my": "ကနေဒါလေယာဉ်မှူးတစ်ဦးသည် ကျူးဘားနိုင်ငံပေါ်တွင် လက်ကမ်းစာစောင်များ ကြဲချခဲ့ပြီးနောက် အာဏာပိုင်များကို ရှောင်တိမ်းခဲ့ပြီး အမေရိကန်နိုင်ငံ ဖလอริดาပြည်နယ်တွင် ရက်ပိုင်းအတွင်း လေယာဉ်နှစ်ကြိမ် ပျက်ကျခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss",
-   "published": "2026-12-07T20:47:43Z"
-  },
-  {
-   "id": "a-db9b358c514495",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-   "title_my": "နာဆာက Nancy Grace Roman အာကာသ တယ်လီစကုပ်မှ ပထမဆုံး ပုံများကို ထုတ်ပြန်",
-   "summary_my": "နာဆာ၏ Nancy Grace Roman အာကာသ တယ်လီစကုပ်မှ အသစ်တွေ့ရှိရသည့် ရှုမြင်ချက်ခုနစ်ခုက စကြဝဠာကို မြင့်မားသော ရုပ်ထွက်ဖြင့် လျင်မြန်စွာ စူးစမ်းလေ့လာနိုင်စွမ်းကို ပြသနေပြီး ကျွန်ုပ်တို့၏ ဆိုလာစနစ်အပြင်ဘက်ရှိ ဂြိုလ်များကို တိုက်ရိုက်ပုံဖော်ရန် နောက်ဆုံးတွင် အသုံးပြုမည့် နည်းပညာအသစ်များကို သက်သေပြနေသည်။ ဤပထမဆုံး ပုံများကို တနင်္လာနေ့က ဆန်ဖရန်စက}}(\"San Francisco\") မြို့တွင် ကျင်းပပြုလုပ်သော American Geophysical Union နှစ်ပတ်လည် အစည်းအဝေးတွင် ထုတ်ဖော်ပြသခဲ့သည်။",
-   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-   "published": "2026-12-07T20:37:09Z"
-  },
-  {
-   "id": "a-d0da4563dcab70",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-   "title_my": "နာဆာ၏ Roman တယ်လီစကုပ် ရိုက်ကူးထားသော Orion နက်ဗျူလာ ပုံတွင် ကျယ်ပြန့်သော ကြယ်သစ်များ ဖွံ့ဖြိုးမှုကို ပြသနေ",
-   "summary_my": "Roman ၏ Orion ပုံကို လေ့လာခြင်းဖြင့် ယခင် တယ်လီစကုပ်များမှ အသေးစား မြင်ကွင်းများကို နက်ဗျူလာတစ်ခုလုံးသို့ ချဲ့ထွင်ကာ ကြယ်စက်ရုံ၏ အစွန်အဖျား ဂေဟစနစ်ကို ကြည်လင်ပြတ်သားသော အသေးစိတ်အချက်အလက်များဖြင့် မည်ကဲ့သို့ ဖော်ပြသည်ကို လေ့လာပါ။",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-   "published": "2026-12-07T20:36:30Z"
-  },
-  {
-   "id": "a-cfb36465f7e343",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-   "title_my": "နာဆာ၏ Roman တယ်လီစကုပ်က နဂါးငွေ့တန်း၏ အဓိကနေရာဖြစ်သော ဧရာမ မည်းမှောင်သောတွင်းနက်၏ တည်နေရာကို ဖော်ပြ",
-   "summary_my": "နာဆာ၏ Nancy Grace Roman အာကာသ တယ်လီစကုပ်မှ ရိုက်ကူးထားသော ပုံအသစ်တစ်ခုတွင် ကျွန်ုပ်တို့၏ ခရုပတ်ပုံစံ გယ်လက်ဆီကို ဘေးတိုက်မြင်တွေ့ရသည့် နဂါးငွေ့တန်း၏ အစိတ်အပိုင်းကြီးကို ပြသထားသည်။ တနင်္လာနေ့က ထုတ်ပြန်ခဲ့သော ဤဓာတ်ပုံပေါင်းစပ်မှုသည် ဂြိုလ်အမျိုးမျိုးကို ရှာဖွေရာတွင် Roman တယ်လီစကုပ်က နောင်တွင် ရိုက်ကူးမည့် နဂါးငွေ့တန်း ရုပ်ရှင်များအတွက် မှတ်တမ်းဓာတ်ပုံတစ်ပုံ ဖြစ်သည်။",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-   "published": "2026-12-07T20:36:13Z"
   }
  ]
 }
