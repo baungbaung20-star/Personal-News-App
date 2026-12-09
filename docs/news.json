@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-09T17:33:00Z",
+ "updated": "2026-12-09T18:02:02Z",
  "articles": [
+  {
+   "id": "a-922b907db07d41",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Verge’s guide to affordable holiday gifts under $25",
+   "title_my": "ဒေါ်လာ ၂၅ အောက် တန်ဖိုးသင့် ရုံးပိတ်ရက် လက်ဆောင်များအတွက် The Verge ၏ လမ်းညွှန်ချက်",
+   "summary_my": "ငွေကြေးကျပ်တည်းချိန်တွင် လက်ဆောင်ပေးရန် ခက်ခဲသော်လည်း ကန့်သတ်ချက်များက တီထွင်ဖန်တီးနိုင်စွမ်းကို ဖြစ်ပေါ်စေနိုင်သည်။ ဤစာရင်းအတွက် ကျွန်ုပ်တို့သည် ပျော်စရာကောင်းသော ဂက်ဂျက်များနှင့် လက်ဆောင်ပစ္စည်းများကို စုစည်းပေးထားပါသည်။",
+   "url": "https://www.theverge.com/gadgets/1023735/best-gifts-under-25-2026",
+   "published": "2026-12-09T18:00:00Z"
+  },
+  {
+   "id": "a-d887975e871120",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "I dread the word ‘optimize’",
+   "title_my": "ကျွန်ုပ်သည် 'optimize' (ပြင်ဆင်မွမ်းမံသည်) ဟူသော စကားလုံးကို ကြောက်ရွံ့သည်",
+   "summary_my": "ဤသည်မှာ သင့်ဘဝကို ပြောင်းလဲပေးမည်ဟု ကတိပြုထားသည့် နောက်ဆုံးပေါ် ကိရိယာအသစ်များကို ဆွေးနွေးတင်ပြပေးသော အပတ်စဉ် သတင်းလွှာတစ်ခုဖြစ်သည်။ ဤနေရာတွင် စာရင်းသွင်းနိုင်ပါသည်။",
+   "url": "https://www.theverge.com/column/1053000/optimizer-health-tech-optimazation",
+   "published": "2026-12-09T18:00:00Z"
+  },
+  {
+   "id": "a-9ea39ab10a155a",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+   "title_my": "ကိုဒက် (Kodak) သည် နှစ် ၅၀၀ သက်တမ်းရှိ အန်နာလော့ အရန်သိမ်းဆည်းမှုအဖြစ် မိုက်ခရိုဖလင် ထုတ်လုပ်မှုကို ပြန်လည်စတင်",
+   "summary_my": "မိုက်ခရိုဖလင်သည် ဆိုက်ဘာတိုက်ခိုက်မှုအန္တရာယ်နှင့် ဒေတာဆုံးရှုံးမှုတို့မှ ကာကွယ်ရန် အန်နာလော့ အရန်သိမ်းဆည်းမှုကို ပံ့ပိုးပေးသည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+   "published": "2026-12-09T17:57:19Z"
+  },
+  {
+   "id": "a-78515a54a9d5be",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "title_my": "ဂူเกิ့လ် (Google) က AI အေးဂျင့် 'minis' ကို စတင်မိတ်ဆက်လိုက်ချိန်တွင် မက်တာ (Meta) ၏ Muse ကို မက်ဆင်ဂျာ (Messenger) တွင် အသုံးပြုနိုင်ပြီ",
+   "summary_my": "မက်တာ၏ Muse ကို ယခုအခါ မက်ဆင်ဂျာ အပ်ပလီကေးရှင်းနှင့် Facebook ပေါ်ရှိ မက်ဆင်ဂျာတို့တွင် ရရှိနိုင်ပြီဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "published": "2026-12-09T17:50:19Z"
+  },
+  {
+   "id": "a-dff9a27074cf2a",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Xbox now lets you create custom Dynamic Backgrounds with a Windows app",
+   "title_my": "Xbox သည် Windows အပ်ပလီကေးရှင်းဖြင့် စိတ်ကြိုက် Dynamic Backgrounds များကို ဖန်တီးနိုင်ပြီ",
+   "summary_my": "မိုက်ခရိုဆော့ဖ် (Microsoft) သည် Windows အပ်ပလီကေးရှင်းအသစ်တစ်ခုမှတစ်ဆင့် Xbox ပိုင်ရှင်များအား Dynamic Backgrounds အင်္ဂါရပ်ကို အပြည့်အဝ စိတ်ကြိုက်ပြင်ဆင်ခွင့်ပြုနေပြီဖြစ်သည်။ Xbox Insiders များအနေဖြင့် Xbox Series S / X ကွန်ဆိုးလ်များတွင် အသုံးပြုနိုင်မည့် နောက်ခံပုံစံများကို ဒီဇိုင်းထုတ်ရန် Windows 11 PC တွင် အသုံးပြုနိုင်သည်။",
+   "url": "https://www.theverge.com/news/1053008/xbox-custom-dynamic-backgrounds-app-windows",
+   "published": "2026-12-09T17:48:20Z"
+  },
+  {
+   "id": "a-6567bd8cced096",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "title_my": "အမေရိကန်နိုင်ငံတွင် ChatGPT သည် အာပယ်လ် (Apple) ၏ အများဆုံးဒေါင်းလုဒ်လုပ်ထားသော အခမဲ့ iPhone အပ်ပလီကေးရှင်း ဖြစ်လာပြန်သည်",
+   "summary_my": "ChatGPT ၏နောက်တွင် Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail နှင့် CapCut တို့ ပါဝင်သည်။",
+   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "published": "2026-12-09T17:47:47Z"
+  },
+  {
+   "id": "a-5d58ae90a0a921",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Fury-Joshua news conference descends into chaos",
+   "title_my": "ဖျူရီနှင့် ဂျိုရှူယာတို့၏ သတင်းစာရှင်းလင်းပွဲ ရှုပ်ထွေးသွား",
+   "summary_my": "တိုင်ဆန် ဖျူရီနှင့် အန်ထိုနီ ဂျိုရှူယာတို့၏ နောက်ဆုံးသတင်းစာရှင်းလင်းပွဲသည် စနေနေ့တွင် ကာဒစ်ဖ်မြို့ရှိ လက်ဝှေ့စင်ပေါ်တွင် ယှဉ်ပြိုင်ရန် ပြင်ဆင်နေစဉ် မငြိမ်မသက်မှုများ ဖြစ်ပွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo",
+   "published": "2026-12-09T17:41:51Z"
+  },
+  {
+   "id": "a-91675547cbaf95",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+   "title_my": "ဆော်ဒီဦးဆောင်သော မဟာမိတ်အဖွဲ့နှင့် ယီမင်အစိုးရတို့ ရියාဒ်မြို့ တိုက်ခိုက်ခံရပြီးနောက် ဟူသီများကို ပြန်လည်တိုက်ခိုက်",
+   "summary_my": "ယီမင်အစိုးရတပ်ဖွဲ့များက ဟူသီများအပေါ် တိုက်ခိုက်မှုများကို အရှိန်မြှင့်တင်နေစဉ် ဆာနာ၊ တိုက်ဇ်နှင့် ဆာဒါမြို့များသို့ လေကြောင်းမှ တိုက်ခိုက်ခဲ့ကြောင်း သိရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+   "published": "2026-12-09T17:40:01Z"
+  },
   {
    "id": "a-b132dc02aa7219",
    "source": "BBC News",
@@ -1174,8 +1254,7 @@
    "title_my": "အုတ်ခဲဖြင့် ပစ်သတ်ခံရသော အမျိုးသမီး၏ အမှုတွင် လူသုံးဦးအား လူသတ်မှုဖြင့် တရားစွဲဆို",
    "summary_my": "ဘတ်စ်ကားပေါ်သို့ အုတ်ခဲဖြင့် ပစ်ပေါက်ခဲ့မှုကြောင့် အမျိုးသမီးတစ်ဦး သေဆုံးခဲ့ပြီးနောက် ဆယ်ကျော်သက်သုံးဦးကို လူသတ်မှုဖြင့် တရားစွဲဆိုထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo",
-   "published": "2026-12-09T08:27:20Z",
-   "has_body": true
+   "published": "2026-12-09T08:27:20Z"
   },
   {
    "id": "a-5ad7abeb7fd174",
@@ -1185,8 +1264,7 @@
    "title_my": "နေတန်ယာဟု၏ ဆိုးရွားသော အမွေအနှစ်သည် இஸ்ரேல்နိုင်ငံကို နောင်နှစ်ပေါင်းများစွာတိုင်အောင် ခြောက်လှန့်နေလိမ့်မည်",
    "summary_my": "अतिညာဏ်စွန်းရောက်များ ပေါ်ပေါက်လာခြင်းမှသည် ဂါဇာကမ်းမြောင်ဒေသအပေါ် ကျူးလွန်ခဲ့သော လူမျိုးတုံးသတ်ဖြတ်မှုအထိ နေတန်ယာဟုသည် အလွန်အမင်း ပြောင်းလဲသွားခဲ့သော နိုင်ငံတစ်နိုင်ငံကို ချန်ထားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/netanyahus-toxic-legacy-will-haunt-israel-for-years-to-come?traffic_source=rss",
-   "published": "2026-12-09T08:26:31Z",
-   "has_body": true
+   "published": "2026-12-09T08:26:31Z"
   },
   {
    "id": "a-6ca4b4d8ff2c5d",
@@ -1196,8 +1274,7 @@
    "title_my": "ဘယ်လင်ဂမ်သည် ဘောလုံးလောကထက် ကျော်လွန်၍ ကိုယ်ပိုင် Brand တစ်ခုကို မည်ကဲ့သို့ တည်ဆောက်နေသနည်း",
    "summary_my": "ဂျုដ် ဘယ်လင်ဂမ်သည် သူ၏ ဘောလုံးဂုဏ်သတင်းနှင့် ရနိုင်သလောက် အလားတူအရေးပါလာသည့် စီးပွားရေးဆိုင်ရာ အမှတ်တံဆိပ်တစ်ခုကို တည်ထောင်လျက်ရှိသည်။ သို့ဖြစ်ပါက သူ၏ Brand Bellingham သည် မည်မျှအထိ ကြီးမားလာနိုင်မည်နည်း။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o",
-   "published": "2026-12-09T08:26:17Z",
-   "has_body": true
+   "published": "2026-12-09T08:26:17Z"
   },
   {
    "id": "a-d692203d103baa",
@@ -1207,8 +1284,7 @@
    "title_my": "ဗြိတိန် နိုင်ငံခြားရေးရုံး ဝန်ထမ်းများအား သူလျှိုလုပ်သည်ဟု ယူဆရသူတစ်ဦး တရားစွဲဆိုခံရ",
    "summary_my": "သူသည် နိုင်ငံခြားရေး၊ ဓနသဟာယနှင့် ဖွံ့ဖြိုးတိုးတက်ရေး מုံး (FCDO) ဝန်ထမ်းများကို စောင့်ကြည့်ထောက်လှမ်းမှုများ ပြုလုပ်ခဲ့သည်ဟု စွပ်စွဲထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo",
-   "published": "2026-12-09T08:25:22Z",
-   "has_body": true
+   "published": "2026-12-09T08:25:22Z"
   },
   {
    "id": "a-5323fadd3aab88",
@@ -1218,8 +1294,7 @@
    "title_my": "ပရီးမီးယားလိဂ်အသင်းများ မည်မျှ ကောင်းမွန်စွာ ကစားနေကြသည်ကို xG က ကျွန်ုပ်တို့အား မည်သို့ဖော်ပြနေသနည်း",
    "summary_my": "မည်သည့်အသင်းများသည် အမှန်တကယ် ကောင်းမွန်စွာ ကစားနေကြပြီး မည်သည့်အသင်းများ တန်းဆင်းရမည့်အရေးနှင့် ရင်ဆိုင်နေရသနည်း။ BBC Sport သည် ၎င်းကိုသိရှိရန် ပရီးမီးယားလိဂ်ရှိ xG ကို လေ့လာသုံးသပ်ထားသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o",
-   "published": "2026-12-09T08:24:05Z",
-   "has_body": true
+   "published": "2026-12-09T08:24:05Z"
   },
   {
    "id": "a-248b8d48f33c93",
@@ -1229,8 +1304,7 @@
    "title_my": "ဂျိုရှူအာသည် ဖျူရီကို လေးစားသော်လည်း ဘယ်တော့မှ သူငယ်ချင်းဖြစ်လာမည် မဟုတ်ဟု ဟန်းက ဆို",
    "summary_my": "ပရိုမိုးရှင်းလုပ်ငန်းလုပ်ကိုင်သူ အက်ဒီဟန်းသည် BBC Sport ကော်လံတွင် အန်သိုနီဂျိုရှူအာ၏ စိတ်ပိုင်းဆိုင်ရာ လေ့ကျင့်ရေးစခန်း၊ Tyson Fury နှင့် အပြိုင်အဆိုင်ဖြစ်မှုနှင့် အနားယူမည့်အစီအစဉ်များကို ဆွေးနွေးထားသည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o",
-   "published": "2026-12-09T08:17:28Z",
-   "has_body": true
+   "published": "2026-12-09T08:17:28Z"
   },
   {
    "id": "a-99485b2510d970",
@@ -1251,8 +1325,7 @@
    "title_my": "AI ဖြင့် ဟက်ခ်လုပ်မှုများ တိုးလာနေစဉ် သြစတြေးလျ၏ ထိပ်တန်း ကုန်စုံဆိုင်ကြီး ဆိုက်ဘာတိုက်ခိုက်ခံရ",
    "summary_my": "ဟက်ကာင်ပြုလုပ်သူများက ဖောက်သည် ၁၄ သန်း၏ အချက်အလက်များပါရှိသော ဒေတာဘေ့စ်ကို ဖောက်ထွင်းဝင်ရောက်ခဲ့ပြီးနောက် Woolworths သည် အွန်လိုင်းစျေးဝယ်စနစ်ကို ပိတ်လိုက်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
-   "published": "2026-12-09T07:58:31Z",
-   "has_body": true
+   "published": "2026-12-09T07:58:31Z"
   },
   {
    "id": "a-f7d7b6a395e798",
@@ -2997,86 +3070,6 @@
    "summary_my": "စကော့တလန်လိဂ်ဖလား ဗိုလ်လုပွဲအကြို စမ်းသပ်ပွဲတွင် Rangers အသင်းက Hibernian အသင်းကို အနိုင်ရရှိခဲ့ပြီး Easter Road ရှိ အဓိက ဆုံးဖြတ်ချက်များအပေါ် လူတိုင်းက အာရုံစိုက်ခဲ့ကြသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno",
    "published": "2026-12-07T23:37:34Z"
-  },
-  {
-   "id": "a-d3ffce54da1b70",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
-   "title_my": "Huang ၏ ဖောက်ပြန်မှုအကြောင်းကို သိရှိရခြင်းမှာ 'ကောင်းမွန်သည့်ကိစ္စမဟုတ်' ဟု Nvidia ၏ ထိပ်တန်းရှေ့နေက ပြောကြား",
-   "summary_my": "Jensen Huang ၏ ဖောက်ပြန်မှုနှင့် ပတ်သက်၍ Nvidia ၏ ထိပ်တန်းရှေ့နေ Tim Teter သည် ပြီးခဲ့သည့်အပတ်က ကွန်ဂရက်လွှတ်တော်တွင် မေးမြန်းစစ်ဆေးခြင်း ခံခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
-   "published": "2026-12-07T23:31:46Z"
-  },
-  {
-   "id": "a-8927bb168b44bf",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
-   "title_my": "Avengers: Doomsday ဇာတ်ကားမှ သရုပ်ဆောင်များ UK ပရိသတ်ပွဲတွင် ဇာတ်လမ်းအပေါက်မဖောက်ဘဲ နေထိုင်",
-   "summary_my": "Florence Pugh၊ Robert Downey Jr နှင့် Pedro Pascal တို့သည် \"မည်းနားသော ကာပက်\" ပေါ်တွင် ပါဝင်ခဲ့ကြသည့် အခြားသောကြယ်ပွင့်များထဲတွင် ဇာတ်လမ်းနှင့်ပတ်သက်၍ တစ်ခွန်းမှ မဟဘဲ နေခဲ့ကြသည့် သရုပ်ဆောင်များ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqy4j193jz18o",
-   "published": "2026-12-07T23:30:17Z"
-  },
-  {
-   "id": "a-edb551cdb0a035",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "More than 100 states pledge to uphold rules of war at Jordan conference",
-   "title_my": "ဂျော်ဒန်နိုင်ငံတွင် ပြုလုပ်သည့်ညီလာခံ၌ နိုင်ငံပေါင်း ၁၀၀ ကျော် စစ်ပွဲဆိုင်ရာ စည်းမျဉ်းများကို လိုက်နာရန် ကတိပြု",
-   "summary_my": "စစ်ပွဲစည်းမျဉ်းများကို လိုက်နာရေး ကြေညာချက်ကို လက်မှတ်ရေးထိုးသည့် နိုင်ငံပေါင်း ၁၃၃ နိုင်ငံစာရင်းတွင် မြန်မာနိုင်ငံနှင့် အစ္စရေးနိုင်ငံတို့ မပါဝင်ပေ။",
-   "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
-   "published": "2026-12-07T23:28:56Z"
-  },
-  {
-   "id": "a-b9c85b8a188201",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Instinct and DoorDash team up for agent-led deliveries",
-   "title_my": "အေဂျင်စီမှ ဦးဆောင်သည့် ပို့ဆောင်မှုများအတွက် Instinct နှင့် DoorDash ပူးပေါင်း",
-   "summary_my": "AI က သင့်အတွက် ဘူရီတို (burrito) အစားအစာကို မှာယူပေးစေလိုပါသလား။ Instinct နှင့် DoorDash တို့အကြား အသစ်ပူးပေါင်းမှုသည် အစားအစာ ပို့ဆောင်ရေးတွင် အလိုအလျောက်စနစ်အသစ်ကို ပلبိုးလာနိုင်ချေရှိသည်။",
-   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-   "published": "2026-12-07T23:21:34Z"
-  },
-  {
-   "id": "a-db18deee500711",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "MPs back Burnham's EU reset bill as Brexit divisions return",
-   "title_my": "ဘရက်ဇစ် အငြင်းပွားမှုများ ပြန်လည်ပေါ်ပေါက်လာချိန်တွင် Burnham ၏ EU ပြန်လည်ဆက်ဆံရေး ဥပဒေကြမ်းကို MP များ ထောက်ခံ",
-   "summary_my": "ဝန်ကြီးချုပ်က ပြီးခဲ့သည့်လက ထፋ်ပြခဲ့သော သဘောတူညီချက်များကို အကောင်အထည်ဖော်မည့် ဥပဒေကြမ်းကို အမတ်များက အတည်ပြုပေးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo",
-   "published": "2026-12-07T23:15:11Z"
-  },
-  {
-   "id": "a-fe97bc12234f2c",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Roman Space Telescope First Images Revealed",
-   "title_my": "NASA ၏ Roman Space Telescope ၏ ပထမဆုံး ပုံရိပ်များကို ထုတ်ဖော်ပြသ",
-   "summary_my": "NASA ၏ အုပ်ချုပ်ရေးမှူး Jared Isaacman သည် ၂၀၂၆ ခုနှစ် ဒီဇင်ဘာ ၇ ရက်နေ့က American Geophysical Union (AGU) ပရိသတ်အား NASA ၏ Nancy Grace Roman Space Telescope မှ ပထမဆုံး ပုံရိပ်များထဲမှ တစ်ခုကို ပြသခဲ့သည်။ Carina Nebula ၏ ဘီလီယံနှင့်ချီသော ပิกเซลရှိသည့် ထိုပုံရိပ်က Roman အနေဖြင့် စကြဝဠာမြင်ကွင်းများကို အကြီးမားဆုံးနှင့် အသေးစိတ်ကျဆုံးပုံစံများဖြင့် မည်ကဲ့သို့ ဖမ်းယူနိုင်ကြောင်း ပြသနေသည်။",
-   "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-   "published": "2026-12-07T23:12:16Z"
-  },
-  {
-   "id": "a-9ed78abba355af",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "AI told the BBC how to build and detonate a bomb",
-   "title_my": "ပိုက်ဗုံးတစ်လုံးကို မည်သို့တည်ဆောက်ရမည်နှင့် ဖောက်ခွဲရမည်ကို AI က BBC သို့ ပြောပြ",
-   "summary_my": "AI ကိုအသုံးပြု၍ ပိုက်ဗုံးတစ်လုံးအား မည်သို့ပြုလုပ်ရမည်နှင့် ဖောက်ခွဲရမည်ဟူသော အဆင့်ဆင့်အသေးစိတ်အချက်အလက်များကို BBC ၏ စုံစမ်းစစ်ဆေးမှုတစ်ခုတွင် တွေ့ရှိခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo",
-   "published": "2026-12-07T23:02:57Z"
-  },
-  {
-   "id": "a-cff50148333d04",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-   "title_my": "ဒီမိုကရက်တစ်ပါတီနှင့် ဘတ်ဂျက်အငြင်းပွားမှုကြောင့် ယူကရိန်းအကူအညီနှင့် စစ်ဘက်ဆိုင်ရာ အပြောင်းအလဲများကို Trump ခြိမ်းခြောက်",
-   "summary_my": "လာမည့်ဘတ်ဂျက်ဆွေးနွေးပွဲများတွင် ဒီမိုကရက်တစ်ပါတီဝင်များက အီရန်စစ်ပွဲအတွက် ရန်ပုံငွေပံ့ပိုးမှုကို ဆိုင်းငံ့ထားရန် ကြိုးပွားမည်ဟု အရိပ်အမြွက်ပြသခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
-   "published": "2026-12-07T22:59:50Z"
   }
  ]
 }
