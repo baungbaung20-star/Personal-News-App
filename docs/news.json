@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-09T08:02:39Z",
+ "updated": "2026-12-09T08:32:02Z",
  "articles": [
+  {
+   "id": "a-f77962e8275ddf",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Three charged with murder of woman killed by brick",
+   "title_my": "အုတ်ခဲဖြင့် ပစ်သတ်ခံရသော အမျိုးသမီး၏ အမှုတွင် လူသုံးဦးအား လူသတ်မှုဖြင့် တရားစွဲဆို",
+   "summary_my": "ဘတ်စ်ကားပေါ်သို့ အုတ်ခဲဖြင့် ပစ်ပေါက်ခဲ့မှုကြောင့် အမျိုးသမီးတစ်ဦး သေဆုံးခဲ့ပြီးနောက် ဆယ်ကျော်သက်သုံးဦးကို လူသတ်မှုဖြင့် တရားစွဲဆိုထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo",
+   "published": "2026-12-09T08:27:20Z",
+   "has_body": true
+  },
+  {
+   "id": "a-d692203d103baa",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man charged with spying on UK Foreign Office staff",
+   "title_my": "ဗြိတိန် နိုင်ငံခြားရေးရုံး ဝန်ထမ်းများအား သူလျှိုလုပ်သည်ဟု ယူဆရသူတစ်ဦး တရားစွဲဆိုခံရ",
+   "summary_my": "သူသည် နိုင်ငံခြားရေး၊ ဓနသဟာယနှင့် ဖွံ့ဖြိုးတိုးတက်ရေး מုံး (FCDO) ဝန်ထမ်းများကို စောင့်ကြည့်ထောက်လှမ်းမှုများ ပြုလုပ်ခဲ့သည်ဟု စွပ်စွဲထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo",
+   "published": "2026-12-09T08:25:22Z",
+   "has_body": true
+  },
+  {
+   "id": "a-248b8d48f33c93",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Joshua respects Fury but they'll never be friends - Hearn",
+   "title_my": "ဂျိုရှူအာသည် ဖျူရီကို လေးစားသော်လည်း ဘယ်တော့မှ သူငယ်ချင်းဖြစ်လာမည် မဟုတ်ဟု ဟန်းက ဆို",
+   "summary_my": "ပရိုမိုးရှင်းလုပ်ငန်းလုပ်ကိုင်သူ အက်ဒီဟန်းသည် BBC Sport ကော်လံတွင် အန်သိုနီဂျိုရှူအာ၏ စိတ်ပိုင်းဆိုင်ရာ လေ့ကျင့်ရေးစခန်း၊ Tyson Fury နှင့် အပြိုင်အဆိုင်ဖြစ်မှုနှင့် အနားယူမည့်အစီအစဉ်များကို ဆွေးနွေးထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o",
+   "published": "2026-12-09T08:17:28Z",
+   "has_body": true
+  },
+  {
+   "id": "a-505fd00ef66088",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
+   "title_my": "AI ဖြင့် ဟက်ခ်လုပ်မှုများ တိုးလာနေစဉ် သြစတြေးလျ၏ ထိပ်တန်း ကုန်စုံဆိုင်ကြီး ဆိုက်ဘာတိုက်ခိုက်ခံရ",
+   "summary_my": "ဟက်ကာင်ပြုလုပ်သူများက ဖောက်သည် ၁၄ သန်း၏ အချက်အလက်များပါရှိသော ဒေတာဘေ့စ်ကို ဖောက်ထွင်းဝင်ရောက်ခဲ့ပြီးနောက် Woolworths သည် အွန်လိုင်းစျေးဝယ်စနစ်ကို ပိတ်လိုက်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
+   "published": "2026-12-09T07:58:31Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f7d7b6a395e798",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "North Korea fires possible ballistic missile into the sea",
+   "title_my": "မြောက်ကိုရီးယားက ပင်လယ်ပြင်အတွင်းသို့ ပဲ့ထိန်းဒုံးကျည်ဖြစ်နိုင်ချေရှိသော လက်နက်တစ်ခုကို ပစ်ခတ်",
+   "summary_my": "၎င်းသည် သတင်းအရေးပေါ် ဖော်ပြချက်တစ်ခု ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
+   "published": "2026-12-09T07:43:46Z",
+   "body_skip": true
+  },
   {
    "id": "a-ba752d28db3964",
    "source": "Al Jazeera",
@@ -1274,8 +1329,7 @@
    "title_my": "အိုင်ဆန်ကော့၏ 'ဘေးဒုက္ခအစိုးရ' ကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲကို ဦးဆောင်မည်ဟု နေတန်ယာဟူး ကတိပြု",
    "summary_my": "နေတန်ယာဟူးက အိုင်ဆန်ကော့၏ အစိုးရဖွဲ့စည်းမှုကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲကို ကနက်ဆက် လွှတ်တော်အပြင်ပန်းတွင် ပြုလုပ်ရန် ထောက်ခံသူများကို တိုက်တွန်းထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
-   "published": "2026-12-08T18:41:49Z",
-   "has_body": true
+   "published": "2026-12-08T18:41:49Z"
   },
   {
    "id": "a-a63c72199be577",
@@ -1285,8 +1339,7 @@
    "title_my": "ရုရှား အရေးယူပိတ်ဆို့မှုကို ချိုးဖောက်မှုကြောင့် ကျောင်းထရပ်စ်အဖွဲ့အား ပေါင် ၁၄၀,၀၀၀ ဒဏ်ရိုက်",
    "summary_my": "ခရိုဒွန်ရှိ Royal Russell School ကို စီမံခန့်ခွဲနေသည့် ထရပ်စ်အဖွဲ့သည် မရည်ရွယ်ဘဲ စည်းမျဉ်းများကို ချိုးဖောက်ခဲ့မိခြင်း ဖြစ်သည်ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmlydpzl2d5go",
-   "published": "2026-12-08T18:32:59Z",
-   "has_body": true
+   "published": "2026-12-08T18:32:59Z"
   },
   {
    "id": "a-4904b6c2b0b1d7",
@@ -1296,8 +1349,7 @@
    "title_my": "လူသားထုသည် AI ကို ထိန်းချုပ်ခွင့် လွတ်သွားပြီဖြစ်၍ အရေးယူဆောင်ရွက်ရမည့်အချိန် ရောက်ပြီဟု Microsoft ပြောကြား",
    "summary_my": "Microsoft ဥက္ကဋ္ဌ Brad Smith က ကျွန်ုပ်တို့ ဖန်တီးထားသည့် AI အပေါ် လူသားထုသည် စုပေါင်း၍ ထိန်းချုပ်ခွင့် လွတ်သွားခဲ့ပြီဟု ဝါရှင်တန်ဒီစီ၌ စုဝေးနေသူများကို သတိပေးခဲ့သည်။ လွှတ်တော်၏ အာဏာချိန်ခွင်လျှာ ပြောင်းလဲလာသည်နှင့်အမျှ တုံ့ပြန်မှုအနေဖြင့် လျင်မြန်သော ဥပဒေပြုရေး ဆောင်ရွက်ချက်များ ရှိသင့်သည်ဟု သူက ပြောကြားခဲ့သည်။",
    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-   "published": "2026-12-08T18:21:20Z",
-   "has_body": true
+   "published": "2026-12-08T18:21:20Z"
   },
   {
    "id": "a-b1a08922850e5d",
@@ -1307,8 +1359,7 @@
    "title_my": "ကလစ်ချ်ကိုက 'ခွန်အားကြီး' ဂျော့ရှူးဝါ အနိုင်ရမည်ဟု ခန့်မှန်း",
    "summary_my": "သောကြာနေ့ ကားဒစ်ဖ်တွင် ကျင်းပမည့် ၎င်းတို့နှစ်ဦး၏ အလွန်မျှော်လင့်ထားကြသော ထိုးသတ်ပွဲ၌ အန်သိုနီ ဂျော့ရှူးဝါက တိုင်ဆန် ဖျူရီကို အနိုင်ရရှိမည်ဟု ဗလာဒီမီယာ ကလစ်ချ်ကိုက ထောက်ခံပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no",
-   "published": "2026-12-08T18:20:50Z",
-   "has_body": true
+   "published": "2026-12-08T18:20:50Z"
   },
   {
    "id": "a-ae2278cc006994",
@@ -1318,8 +1369,7 @@
    "title_my": "ရေကန်အတွင်း ကလေးအလောင်းတွေ့ရှိပြီးနောက် ပေါ့ဆမှုဖြင့် ဖမ်းဆီးမှုများပြုလုပ်",
    "summary_my": "ဂေးဖို့ဒ်တွင် ကလေးတစ်ဦး၏ အလောင်းကို တွေ့ရှိခဲ့ပြီးနောက် ပေါ့ဆမှု သံသယဖြင့် အမျိုးသားတစ်ဦးနှင့် အမျိုးသမီးတစ်ဦးတို့ကို ဖမ်းဆီးလိုက်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c63eg247jdw7o",
-   "published": "2026-12-08T18:15:31Z",
-   "has_body": true
+   "published": "2026-12-08T18:15:31Z"
   },
   {
    "id": "a-cb2805b3c93e4c",
