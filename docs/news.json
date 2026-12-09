@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-09T00:35:22Z",
+ "updated": "2026-12-09T01:04:22Z",
  "articles": [
+  {
+   "id": "a-a4a65568f21761",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
+   "title_my": "သံသယရှိဖွယ် ဆိုက်ဘာတိုက်ခိုက်မှုတစ်ခုကြောင့် သြစတြေးလျ လက်လီလုပ်ငန်းကြီးတွင် ဒုတိယမြောက်နေ့အဖြစ် ရှုပ်ထွေးမှုများနှင့် ရင်ဆိုင်နေရ",
+   "summary_my": "ရက်ပိုင်းအနည်းငယ်ကလည်း ဝူးဝေါ့သ် (Woolworths) ၏ ဖောက်သည်အချက်အလက်များပါရှိသော အချက်အလက်ဘေ့စ် (database) ကို ဟက်ခ်လုပ်ခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
+   "published": "2026-12-09T00:33:11Z",
+   "has_body": true
+  },
   {
    "id": "a-7d7d8e41ed2a87",
    "source": "BBC News",
@@ -614,7 +625,8 @@
    "title_my": "ထရမ့်၏ တတိယနိုင်ငံသို့ ပြည်နှင်ဒဏ်ပေးခြင်းဆိုသည်မှာ အဘယ်နည်း၊ ၎င်းတို့သည် တရားဝင်မှု ရှိပါသလား။",
    "summary_my": "အစုလိုက်အပြုံလိုက် တရားစွဲဆိုမှုတစ်ခုတွင် တတိယနိုင်ငံသို့ ပြည်နှင်ဒဏ်ပေးသည့် လုပ်ငန်းစဉ်နှင့် ပတ်သက်၍ ဗုဒ္ဓဟူးနေ့တွင် တရားရုံးချုပ်က လျှောက်လဲချက်များကို ကြားနာမည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
-   "published": "2026-12-08T19:39:18Z"
+   "published": "2026-12-08T19:39:18Z",
+   "has_body": true
   },
   {
    "id": "a-2de4218b3d77de",
@@ -624,7 +636,8 @@
    "title_my": "ဆောက်သ်ပို့ တိုက်ခိုက်မှုတွင် ရဲစွမ်းသတ္တိပြောင်မြောက်မှု ဆုတံဆိပ်ရရှိခြင်းမှာ 'ချိုမြိန်မှုနှင့် ခါးသီးမှု' တို့ ရောစပ်နေသည်ဟု မိန်းကလေးငယ်က ဆို",
    "summary_my": "ဆောက်သ်ပို့ တိုက်ခိုက်မှုအတွင်း အခြားသူများကို ဘေးကင်းရာသို့ ကူညီရွှေ့ပြောင်းပေးခဲ့သော မိန်းကလေးငယ်က အသက်ရှင်လွတ်မြောက်လာသူအားလုံးသည် ဂုဏ်ပြုခံထိုက်သည်ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqrlgpxd1rw8o",
-   "published": "2026-12-08T19:27:00Z"
+   "published": "2026-12-08T19:27:00Z",
+   "has_body": true
   },
   {
    "id": "a-6f4cdc2f505382",
@@ -634,7 +647,8 @@
    "title_my": "Vampire Survivors သည် Netflix ၏ တီဗီဂိမ်းစာရင်းတွင် ပါဝင်လာ",
    "summary_my": "ဖုန်းကို ထိန်းချုပ်ကိရိယာအဖြစ် အသုံးပြုကာ တီဗီတွင် ကစားနိုင်သည့် ဂိမ်းစာရင်းသို့ Vampire Survivors ကို Netflix က ထည့်သွင်းနေသည်။",
    "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
-   "published": "2026-12-08T19:23:46Z"
+   "published": "2026-12-08T19:23:46Z",
+   "has_body": true
   },
   {
    "id": "a-6bc4b238dcdaa9",
@@ -644,7 +658,8 @@
    "title_my": "သတင်းများကို အချိန်နှင့်တပြေးညီ ခိုးယူခြင်းမှ Grok ကို တားဆီးရန် New York Times က SpaceX ကို တရားစွဲဆို",
    "summary_my": "NYT သည် ၎င်း၏ ဆောင်းပါးများကို လေ့ကျင့်သင်ကြားထားသော Grok မော်ဒယ်များအားလုံးကို ဖျက်ဆီးပစ်ရန် လိုလားနေသည်။",
    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-   "published": "2026-12-08T19:22:29Z"
+   "published": "2026-12-08T19:22:29Z",
+   "has_body": true
   },
   {
    "id": "a-7dbd49c306c393",
@@ -654,7 +669,8 @@
    "title_my": "Batman နှင့် Daredevil ရုပ်ပြစာအုပ် ရေးသားသူ ဖရန့် မီလာ အသက် ၆၉ နှစ်တွင် ကွယ်လွန်",
    "summary_my": "Sin City နှင့် 300 အပါအဝင် ကျော်ကြားသော ရုပ်ပြစာအုပ်များကြောင့် လူသိများသော မီလာသည် နှလုံးသွေးကြောဆိုင်ရာ ရောဂါဖြင့် ကွယ်လွန်သွားခဲ့ကြောင်း မိသားစုက ထုတ်ပြန်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
-   "published": "2026-12-08T19:15:56Z"
+   "published": "2026-12-08T19:15:56Z",
+   "has_body": true
   },
   {
    "id": "a-fceb2a6796322e",
@@ -664,7 +680,8 @@
    "title_my": "အာဆတ်မင်းဆက် ပြုတ်ကျခဲ့သည့် နှစ်နှစ်ပြည့် အထိမ်းအမှတ်ကို ဆီးရီးယားပြည်သူများ ဆင်နွှဲ",
    "summary_my": "နိုင်ငံတကာ၏ ရင်းနှီးမြှုပ်နှံမှု ကတိကဝတ်များ မပြည့်ဝသေးသည့်အတွက် ဆီးရီးယားပြည်သူများသည် ဆင်းရဲမွဲတေမှုနှင့် ရင်ဆိုင်နေရသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
-   "published": "2026-12-08T19:08:48Z"
+   "published": "2026-12-08T19:08:48Z",
+   "has_body": true
   },
   {
    "id": "a-ea09690b8ed6d5",
@@ -674,7 +691,8 @@
    "title_my": "နိုင်ငံခြား အန္တရာယ်ပြုသူများကို ရင်ဆိုင်ရန် AI ကုမ္ပဏီများနှင့် ပူးပေါင်းဆောင်ရွက်မည်ဟု အမေရိကန် ထောက်လှမ်းရေးအေဂျင်စီ ကတိပြု",
    "summary_my": "အမေရိကန် အမျိုးသားလုံခြုံရေးအေဂျင်စီသည် AI သင်္ကေတဝှက်နည်းပညာ သုတေသနအပေါ် ကန့်သတ်ချက်များ ပြုလုပ်ရန် ကြိုးပမ်းနေသည်ဆိုသည့် သတင်းများကို လျှော့ချပြောဆိုခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
-   "published": "2026-12-08T19:06:37Z"
+   "published": "2026-12-08T19:06:37Z",
+   "has_body": true
   },
   {
    "id": "a-2e63f81defa5a4",
@@ -684,7 +702,8 @@
    "title_my": "အာဆင်နယ် နှင့် ရီးယဲလ်မက်ဒရစ် - ချန်ပီယံလိဂ် အသင်းများ၊ ခန့်မှန်းချက်များ၊ ပွဲထွက်စာရင်းနှင့် တိုက်ရိုက်ထုတ်လွှင့်မှု",
    "summary_my": "စံချိန်တင် ၁၅ ကြိမ်မြောက် ချန်ပီယံ ရီးယဲလ်မက်ဒရစ်အသင်းသည် ဗုဒ္ဓဟူးနေ့ UCL ပွဲစဉ်တွင် ပရီးမီးယားလိဂ်အသင်း အာဆင်နယ်နှင့် ရင်ဆိုင်ရန် လန်ဒန်သို့ သွားရောက်မည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/8/arsenal-vs-real-madrid-champions-league-teams-predictions-lineups-tv?traffic_source=rss",
-   "published": "2026-12-08T19:03:05Z"
+   "published": "2026-12-08T19:03:05Z",
+   "has_body": true
   },
   {
    "id": "a-4b096162c5b8d5",
@@ -694,7 +713,8 @@
    "title_my": "Megaspeed နှင့် ဆက်နွှယ်နေသည့် အမှုဆောင်တစ်ဦးကို ဘီလီယံနှင့်ချီ တန်ကြေးရှိသော Nvidia ချစ်ပ်များကို တရုတ်သို့ လမ်းလွှဲပို့ဆောင်မှုဖြင့် တရားစွဲဆို",
    "summary_my": "Megaspeed သည် Nvidia နှင့် ပတ်သက်၍ ဖြစ်ပွားနေသော သတင်းဆိုး၏ ဗဟိုချက်တွင် ရှိနေသည့် စင်ကာပူ ကုမ္ပဏီတစ်ခုဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
-   "published": "2026-12-08T18:58:15Z"
+   "published": "2026-12-08T18:58:15Z",
+   "has_body": true
   },
   {
    "id": "a-21e46bc44c898a",
@@ -704,7 +724,8 @@
    "title_my": "ဒေတာစင်တာ ကုန်သွယ်ရေးအဖွဲ့တစ်ခုက ကုမ္ပဏီများအတွက် စံချိန်စံညွှန်းသစ်များ သတ်မှတ်",
    "summary_my": "Data Center Coalition သည် အဖွဲ့ဝင်များ လိုက်နာရမည့် စံချိန်စံညွှန်း ၆ ခုကို ထုတ်ပြန်ခဲ့ပြီး၊ ယင်းမှာ အမေရိကန်တစ်ဝှမ်းရှိ လူမှုအသိုင်းအဝိုင်းများတွင် ဒေတာစင်တာများကြောင့် ဖြစ်ပေါ်လာသော မကျေနပ်မှုများကို တုံ့ပြန်ရန် လုပ်ဆောင်သည့် အခြားခြေလှမ်းတစ်ခု ဖြစ်သည်။ အဆိုပါ မဟာမိတ်အဖွဲ့တွင် Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave နှင့် အခြားကုမ္ပဏီများ ပါဝင်သည်။",
    "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-   "published": "2026-12-08T18:46:52Z"
+   "published": "2026-12-08T18:46:52Z",
+   "has_body": true
   },
   {
    "id": "a-529b2b7f49826e",
@@ -714,7 +735,8 @@
    "title_my": "အိုင်ဆန်ကော့၏ 'ဘေးဒုက္ခအစိုးရ' ကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲကို ဦးဆောင်မည်ဟု နေတန်ယာဟူး ကတိပြု",
    "summary_my": "နေတန်ယာဟူးက အိုင်ဆန်ကော့၏ အစိုးရဖွဲ့စည်းမှုကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲကို ကနက်ဆက် လွှတ်တော်အပြင်ပန်းတွင် ပြုလုပ်ရန် ထောက်ခံသူများကို တိုက်တွန်းထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
-   "published": "2026-12-08T18:41:49Z"
+   "published": "2026-12-08T18:41:49Z",
+   "has_body": true
   },
   {
    "id": "a-a63c72199be577",
