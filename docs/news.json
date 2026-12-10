@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:03:38Z",
+ "updated": "2026-12-10T23:32:23Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,48 @@
    "body_skip": true
   },
   {
+   "id": "a-417594ff3c7d5b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images",
+   "title_my": "သောမတ်စ် မားကတ်စ်သည် ကလေးသူငယ် လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားလုပ်မှု ရုပ်ပုံများ လက်ဝယ်တွေ့ရှိမှုဖြင့် လော့စ်အန်ဂျလိစ်တွင် အပြစ်မရှိကြောင်း လျှောက်လဲ",
+   "summary_my": "ဆတ်ဆက်မြို့စားကတော် မေဂန်၏ ဖခင်ဖြစ်ပြီး အဆက်အသွယ်ပြတ်နေသော မားကတ်စ်ကို ကလေးသူငယ် လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားလုပ်မှု ပစ္စည်း ၂ ခု လက်ဝယ်တွေ့ရှိမှုဖြင့် ပြီးခဲ့သည့်လက ဖမ်းဆီးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6lymen0034zo",
+   "published": "2026-12-10T23:23:08Z",
+   "has_body": true
+  },
+  {
+   "id": "a-fc1a6c80bed02d",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "College football betting: Latest odds, one bet to make for every bowl game",
+   "title_my": "ကောလိပ်ဘောလုံး လောင်းကစား- နောက်ဆုံးထွက် အလေးပေးမှုများနှင့် ဘိုးလ်ပွဲတိုင်းအတွက် ပြုလုပ်ရမည့် လောင်းကြေးတစ်မျိုး",
+   "summary_my": "မာ့ခ် ဇီနိုသည် ဒီဇင်ဘာ ၁၅ ရက်မှ ဇန်နဝါရီ ၂ ရက်အထိ ကောလိပ်ဘောလုံး ဘိုးလ်ပွဲတိုင်းအတွက် လောင်းကြေးတစ်မျိုးစီကို တင်ပြထားသည်။",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make",
+   "published": "2026-12-10T23:14:42Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-b4dbdc48ba871b",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "It shouldn’t be this easy to launch an online smear campaign",
+   "title_my": "အွန်လိုင်းမှ အသရေဖျက် လှုပ်ရှားမှုကို စတင်ရန် ဤမျှလောက် လွယ်ကူမနေသင့်ပါ",
+   "summary_my": "X ပလက်ဖောင်းပေါ်ရှိ Bitcoiners နှင့် CloudFlare ကြားမှ ထူးဆန်းသော အငြင်းပွားမှုသည် လက်တွေ့ကမ္ဘာတွင် အကျိုးဆက်အချို့ ရှိခဲ့သည်။ ဤကဲ့သို့ စိုးရိမ်ပူပန်မှုမျိုးကို ဖန်တီးရန် ဤမျှလောက် မလွယ်ကူသင့်ပေ။",
+   "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+   "published": "2026-12-10T23:08:36Z"
+  },
+  {
+   "id": "a-4e0caba8db757d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
+   "title_my": "ဘရာဇီးနိုင်ငံ၏ တရုတ်နိုင်ငံရှိ ပန်ဒါနှောင်ကြိုးငွေချေးစာချုပ်များသည် US ဒေါ်လာကို ကျဆင်းစေနိုင်ပါသလား",
+   "summary_my": "ဘရာဇီးသည် ပန်ဒါနှောင်ကြိုးငွေချေးစာချုပ်များကို ထုတ်ဝေသည့် ပထမဆုံး ल्याတင်အမေရိကနိုင်ငံ ဖြစ်လာပြီး တရုတ်နိုင်ငံနှင့် စီးပွားရေး ပူးပေါင်းဆောင်ရွက်မှုကို မြှင့်တင်ပေးနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
+   "published": "2026-12-10T23:07:06Z"
+  },
+  {
    "id": "a-602f7a0beef38b",
    "source": "TechCrunch",
    "category": "tech",
@@ -22,6 +64,46 @@
    "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
    "published": "2026-12-10T22:56:36Z",
    "has_body": true
+  },
+  {
+   "id": "a-e6cf424d06c87e",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Transfer rumors, news: AC Milan looking at Leipzig's Raum to improve defense",
+   "title_my": "ကစားသမား အပြောင်းအရွှေ့ ကောလာဟလများနှင့် သတင်းများ- AC Milan သည် ခံစစ်ပိုင်း မြှင့်တင်ရန် Leipzig မှ Raum ကို စိတ်ဝင်စားနေ",
+   "summary_my": "AC Milan အသင်းသည် RB Leipzig နောက်ခံလူ David Raum ကို ခေါ်ယူရန် စဉ်းစားနေသည်ဟု သတင်းထွက်နေသည်။ Transfer Talk တွင် နောက်ဆုံးရသတင်းများ ရှိသည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50739315/transfer-rumors-news-arsenal-nusa-vinicius-jr-leipzig-madrid",
+   "published": "2026-12-10T22:55:25Z"
+  },
+  {
+   "id": "a-043307d1afca82",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Why James Wade is a good fit as the New York Liberty's next coach",
+   "title_my": "ဂျိမ်းစ် ဝိတ်ဒ်သည် New York Liberty အသင်း၏ နည်းပြသစ်အဖြစ် ဘာကြောင့် သင့်လျော်သလဲ",
+   "summary_my": "နူးယောက်မြို့ရှိ ဂျိမ်းစ် ဝိတ်ဒ်အပေါ် မျှော်လင့်ချက်တွေက ဘာတွေလဲ၊ Liberty ရဲ့ ခန့်အပ်မှုက Stephanie White ကို ဘယ်လို အနေအထားမှာ ထားခဲ့လဲ။",
+   "url": "https://www.espn.com/wnba/story/_/id/50745054/new-york-liberty-hire-james-wade-coach",
+   "published": "2026-12-10T22:44:05Z"
+  },
+  {
+   "id": "a-01db62d20e2eb2",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "What's next for Michigan, Wake Forest with Jake Dickert heading to Ann Arbor?",
+   "title_my": "ဂျိတ် ဒီကာ့တ် Ann Arbor သို့ သွားရောက်မည့်အပေါ် Michigan နှင့် Wake Forest တို့၏ နောက်ဆက်တွဲ",
+   "summary_my": "ဒီကာ့တ်သည် Demon Deacons အသင်းကို ACC ချန်ပီယံဆုနှင့် လာမည့် CFP တွင် နံပါတ် 4 နေရာသို့ ပို့ဆောင်ပေးခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50744531/jake-dickert-michigan-wake-forest-questions",
+   "published": "2026-12-10T22:42:45Z"
+  },
+  {
+   "id": "a-d6443c34e90c8a",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Grading Power 4 head coaching hires",
+   "title_my": "Power 4 အဓိကနည်းပြ ခန့်အပ်မှုများကို အဆင့်သတ်မှတ်ခြင်း",
+   "summary_my": "နည်းပြသစ်များ လိုအပ်နေသော အသင်းများသည် လှုပ်ရှားမှုများ လုပ်ဆောင်နေကြသည်။ ကျွန်ုပ်တို့သည် ရှေ့ဆက်ကြုံတွေ့ရမည့် စိန်ခေါ်မှုများကို လေ့လာနေပါသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50744968/grading-coaching-hires",
+   "published": "2026-12-10T22:42:45Z"
   },
   {
    "id": "a-ebe1fc65cf24a8",
@@ -1241,8 +1323,7 @@
    "title_my": "တရုတ်နှင့် ကုန်သွယ်ရေး ယာယီစစ်ရပ်စဲမှုကို အမေရိကန် သက်တမ်းတိုးမည်ဟု ထရမ့် ပြော",
    "summary_my": "အဓိက တရုတ်-အမေရိကန် ကုန်သွယ်ရေး သဘောတူညီချက်သည် ဇန်နဝါရီ 10 ရက်တွင် သက်တမ်းကုန်ဆုံးရန် သတ်မှတ်ထားခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
-   "published": "2026-12-10T16:39:21Z",
-   "has_body": true
+   "published": "2026-12-10T16:39:21Z"
   },
   {
    "id": "a-97f380472625ce",
@@ -1252,8 +1333,7 @@
    "title_my": "'တင်းနစ်အတွက် ဝမ်းနည်းစရာ နေ့တစ်နေ့' - အမျိုးသား ရေပူးတွဲပြိုင်ပွဲ လျှော့ချမှုအပေါ် ဗြိတိန်မှ ပါတင် ပြောကြား",
    "summary_my": "ဗြိတိန်နိုင်ငံ၏ ကမ္ဘာ့နံပါတ်တစ် ဟင်နရီ ပါတင်က အမျိုးသား တင်းနစ်ခရီးစဉ်၏ ပြောင်းလဲမှုများကြောင့် ရေပူးတွဲ ကစားသမားများသည် အလုပ်အကိုင် ဆုံးရှုံးရလိမ့်မည်ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo",
-   "published": "2026-12-10T16:39:13Z",
-   "has_body": true
+   "published": "2026-12-10T16:39:13Z"
   },
   {
    "id": "a-a2bfb68caebb4e",
@@ -1274,8 +1354,7 @@
    "title_my": "NASA ၏ အာကာသစခန်း သုတေသနက အနာဂတ် လနှင့် အင်္ဂါဂြိုဟ် အခြေခံအဆောက်အအုံကို တိုးတက်စေ",
    "summary_my": "လူသားများကို လနှင့် အင်္ဂါဂြိုဟ်သို့ စေလွှတ်ခြင်းသည် စိန်ခေါ်မှုတစ်ရပ်ဖြစ်ပြီး ထိုနေရာတွင် ရေရှည်နေထိုင်ရန် ကမ္ဘာနှင့်ဝေးကွာသော ပတ်ဝန်းကျင်၌ နေထိုင်စရာများ ဆောက်လုပ်ခြင်း၊ ပစ္စည်းများ ထုတ်လုပ်ခြင်းနှင့် စက်ပစ္စည်းများ ပြုပြင်ခြင်းဆိုင်ရာ နည်းလမ်းသစ်များ လိုအပ်ပါသည်။ နိုင်ငံတကာ အာကာသစခန်းသည် ကမ္ဘာ့ဆွဲအားနှင့် လေထုပြင်ပတွင် နည်းပညာများကို စမ်းသပ်ရန် ထူးခြားသော ပတ်ဝန်းကျင်တစ်ခုကို ပံ့ပိုးပေးပြီး အနာဂတ် အာကာသစူးစမ်းလေ့လာသူများအတွက် ကိရိယာများနှင့် စွမ်းဆောင်ရည်များကို တိုးတက်စေရန် ကူညီပေးလျက်ရှိသည်။",
    "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-   "published": "2026-12-10T16:30:00Z",
-   "has_body": true
+   "published": "2026-12-10T16:30:00Z"
   },
   {
    "id": "a-11ef9ef3c904c4",
@@ -3063,89 +3142,6 @@
    "summary_my": "သမားရိုးကျ အမေရိကန် မဟာမိတ်များသည် ဝါရှင်တန်အပေါ် မှီခိုအားထားမှုထက် ကျော်လွန်၍ အနာဂတ်ကို ပုံဖော်ရန် တဖြည်းဖြည်း ရှာဖွေလာကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
    "published": "2026-12-10T05:06:15Z"
-  },
-  {
-   "id": "a-3e6ada449d3ebc",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-   "title_my": "ဂယ်လက်တစ်စင်တာ Roman ဆီသို့",
-   "summary_my": "စကြာဝဠာကို ရှာဖွေပါ၊ ပရော်ဖက်ရှင်နယ် နက္ခတ္တဗေဒပညာရှင် ရေးသားထားသော ရှင်းလချက်နှင့်အတူ စွဲမက်ဖွယ်ကောင်းသော ရုပ်ပုံများကို နေ့စဉ်ပြသပေးနေသည်။",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-   "published": "2026-12-10T05:05:00Z"
-  },
-  {
-   "id": "a-233234b47eef20",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
-   "title_my": "အလီယက်ဗ်၏ အမေရိကန်ခရီးစဉ်နောက်ပိုင်း အီရန်နှင့် အဇာဘိုင်ဂျန် ဆက်ဆံရေး တင်းမာလာ",
-   "summary_my": "အမေရိကန်နှင့် အစ္စရေးတို့၏ အီရန်အပေါ် စစ်ပွဲကြောင့် ပိုမိုဆိုးရွားလာသည့် ရေရှည်တင်းမာမှုများကို ဤအငြင်းပွားမှုက பிரதிဟပ်နေကြောင်း လေ့လာသုံးသပ်သူများက ပြောသည်။",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
-   "published": "2026-12-10T05:03:17Z"
-  },
-  {
-   "id": "a-cdd52ea9b09a08",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "A Wet Turnaround for the Four Corners",
-   "title_my": "ဖိုးကိုနာ့စ်ဒေသအတွက် စိုစွတ်သော ရာသီဥတု ပြန်လည်ရောက်ရှိလာမှု",
-   "summary_my": "ဂြိုဟ်တုအခြေပြု မြေအောက်ရေမြေပုံများသည် အနောက်တောင်ပိုင်းဒေသအများစုတွင် ဆောင်းဦးရာသီ မိုးရေချိန်က မည်မျှမြန်ဆန်စွာ မိုးခေါင်ရေရှားမှုကို သက်သာစေခဲ့သည်ကို ပြသနေသည်။",
-   "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-   "published": "2026-12-10T05:01:00Z"
-  },
-  {
-   "id": "a-5eebf5c03d572a",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-   "title_my": "Baseus ၏ ဆိုလာစွမ်းအင်သုံး ဒက်ရှ်ကမ်သည် ရပ်ထားသောကားကို အတွင်းရော အပြင်ပါ နှစ်ပတ်တိုင်အောင် စောင့်ကြည့်ပေးမည်",
-   "summary_my": "ယခုအသစ်ကြေညာလိုက်သော Baseus Security V2 Pro Dash Cam 4K သည် အားပြန်သွင်းနိုင်သော ဘက်ထရီနှင့် ဆိုလာပြားတို့ကို အသုံးပြုထားပြီး ကားကို အချိန်ကြာမြင့်စွာ ရပ်ထားချိန်တွင်ပါ မှတ်တမ်းတင်ပေးနိုင်ပါသည်။",
-   "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
-   "published": "2026-12-10T05:00:00Z"
-  },
-  {
-   "id": "a-e38c853fb7af8f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: A close up look at the four Turner Prize contenders",
-   "title_my": "ကြည့်ရှုရန်- Turner ဆုအတွက် လျာထားခံရသူ လေးဦး၏ လက်ရာများကို အနီးကပ်ကြည့်ရှုခြင်း",
-   "summary_my": "BBC ၏ ယဉ်ကျေးမှုဆိုင်ရာ အယ်ဒီတာ Katie Razzall သည် Middlesbrough Institute of Modern Art တွင် ပြသထားသော အဆိုပါ အနەتအဖန် လက်ရာများကို သွားရောက်ကြည့်ရှုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c6dj177rn2y8o",
-   "published": "2026-12-10T04:55:22Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-ba604a30c7df80",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Ranking the 9 most disappointing CFB teams of the 2026 season: Who leads the list?",
-   "title_my": "၂၀၂၆ ရာသီ၏ စိတ်ပျက်စရာ အကောင်းဆုံး ကောလိပ်ဘောလုံးအသင်း ၉ သင်းကို အဆင့်သတ်မှတ်ခြင်း - စာရင်းကို မည်သူ ဦးဆောင်နေသနည်း။",
-   "summary_my": "ရာသီကြို AP စစ်တမ်းပါ ထိပ်တန်း ၁၁ သင်းအနက် ၆ သင်းမှာ မျှော်မှန်းထားသည်ထက် များစွာ လျော့နည်းခဲ့သည်။ အမှားက ဘယ်မှာလဲ၊ ရှေ့ဆက် ဘာဖြစ်မလဲ။",
-   "url": "https://www.espn.com/college-football/story/_/id/50677459/2026-college-football-top-disappointing-teams",
-   "published": "2026-12-10T04:49:04Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-e6494891a139c8",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Cordina - the hometown hero backed by Joshua",
-   "title_my": "Joshua ၏ ကျောထောက်နောက်ခံပြုမှုကို ရရှိထားသည့် ဇာတိမြေ သူရဲကောင်း Cordina",
-   "summary_my": "ကာဒิฟမြို့မှ တိုက်ခိုက်ရေးသမားနှင့် ကမ္ဘာ့ချန်ပီယံဟောင်းသည် AJ နှင့် Tyson Fury တို့၏ ပွဲကြိုကစားကွက်တွင် ပါဝင်ရန် Anthony Joshua ထံသို့ ဖုန်းခေါ်ဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/c84gn5xrpey6o",
-   "published": "2026-12-10T04:16:42Z"
-  },
-  {
-   "id": "a-38f841ed9f59b8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Colombia’s president says drone missed him but killed a woman",
-   "title_my": "သူ့ကို တိုက်ခိုက်ရန် လွှတ်တင်ခဲ့သော ဒရုန်းသည် လွဲချော်သွားခဲ့သဖြင့် အမျိုးသမီးတစ်ဦး သေဆုံးခဲ့ကြောင်း ကိုလံဘီယာသမ္မတ ပြောကြား",
-   "summary_my": "ကိုလံဘီယာသမ္မတ၏ ရဟတ်ယာဉ်ကို ပစ်မှတ်ထားသည့် အကြမ်းဖက်ဒရုန်းတိုက်ခိုက်မှု လွဲချော်ခဲ့သော်လည်း အမျိုးသမီးတစ်ဦး သေဆုံးခဲ့ကြောင်း သိရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-   "published": "2026-12-10T04:08:43Z",
-   "body_skip": true
   }
  ]
 }
