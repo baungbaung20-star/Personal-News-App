@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:31:45Z",
+ "updated": "2026-12-10T06:02:28Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,28 @@
    "body_skip": true
   },
   {
+   "id": "a-2a3ce1f5e0b0d3",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+   "title_my": "အစ္စရေးပါလီမန်သည် အိုက်ဇန်ကော့တ်အား ဝန်ကြီးချုပ်အဖြစ် နေတန်ယာဟုနေရာတွင် အစားထိုးမည့် အစိုးရသစ်ကို အတည်ပြုရန် မျှော်လင့်ရ",
+   "summary_my": "အစ္စရေး၏ သက်တမ်းအရှည်ကြာဆုံး ဝန်ကြီးချုပ်ကို ဖြုတ်ချရန်အတွက် ဂါဒီ အိုက်ဇန်ကော့တ်သည် ကြာသပတေးနေ့ ယုံကြည်မှုဆန္ဒခံယူပွဲတွင် ရိုးရှင်းသော အများစုဆန္ဒမဲသာ လိုအပ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
+   "published": "2026-12-10T05:49:20Z",
+   "has_body": true
+  },
+  {
+   "id": "a-dbaf363dc6f729",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Is Lebanon’s political system reaching breaking point?",
+   "title_my": "လက်ဘနွန်၏ နိုင်ငံရေးစနစ်သည် ပြိုကွဲမည့်အမှတ်သို့ ရောက်ရှိနေပြီလား။",
+   "summary_my": "ဟစ်ဇ်ဘိုလာ၏ လက်နက်များနှင့်ပတ်သက်သော ပဋိပက္ခသည် အကျပ်အတည်းများကို ဖြေရှင်းရန် ဆယ်စုနှစ်များစွာ ကျင့်သုံးခဲ့သော နည်းလမ်းကို စမ်းသပ်နေသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
+   "published": "2026-12-10T05:24:44Z",
+   "has_body": true
+  },
+  {
    "id": "a-0e8ada236dc13c",
    "source": "Al Jazeera",
    "category": "world",
@@ -21,6 +43,39 @@
    "summary_my": "သမားရိုးကျ အမေရိကန် မဟာမိတ်များသည် ဝါရှင်တန်အပေါ် မှီခိုအားထားမှုထက် ကျော်လွန်၍ အနာဂတ်ကို ပုံဖော်ရန် တဖြည်းဖြည်း ရှာဖွေလာကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
    "published": "2026-12-10T05:06:15Z",
+   "has_body": true
+  },
+  {
+   "id": "a-3e6ada449d3ebc",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+   "title_my": "ဂယ်လက်တစ်စင်တာ Roman ဆီသို့",
+   "summary_my": "စကြာဝဠာကို ရှာဖွေပါ၊ ပရော်ဖက်ရှင်နယ် နက္ခတ္တဗေဒပညာရှင် ရေးသားထားသော ရှင်းလချက်နှင့်အတူ စွဲမက်ဖွယ်ကောင်းသော ရုပ်ပုံများကို နေ့စဉ်ပြသပေးနေသည်။",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+   "published": "2026-12-10T05:05:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-233234b47eef20",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+   "title_my": "အလီယက်ဗ်၏ အမေရိကန်ခရီးစဉ်နောက်ပိုင်း အီရန်နှင့် အဇာဘိုင်ဂျန် ဆက်ဆံရေး တင်းမာလာ",
+   "summary_my": "အမေရိကန်နှင့် အစ္စရေးတို့၏ အီရန်အပေါ် စစ်ပွဲကြောင့် ပိုမိုဆိုးရွားလာသည့် ရေရှည်တင်းမာမှုများကို ဤအငြင်းပွားမှုက பிரதிဟပ်နေကြောင်း လေ့လာသုံးသပ်သူများက ပြောသည်။",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
+   "published": "2026-12-10T05:03:17Z",
+   "has_body": true
+  },
+  {
+   "id": "a-cdd52ea9b09a08",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "A Wet Turnaround for the Four Corners",
+   "title_my": "ဖိုးကိုနာ့စ်ဒေသအတွက် စိုစွတ်သော ရာသီဥတု ပြန်လည်ရောက်ရှိလာမှု",
+   "summary_my": "ဂြိုဟ်တုအခြေပြု မြေအောက်ရေမြေပုံများသည် အနောက်တောင်ပိုင်းဒေသအများစုတွင် ဆောင်းဦးရာသီ မိုးရေချိန်က မည်မျှမြန်ဆန်စွာ မိုးခေါင်ရေရှားမှုကို သက်သာစေခဲ့သည်ကို ပြသနေသည်။",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+   "published": "2026-12-10T05:01:00Z",
    "has_body": true
   },
   {
@@ -1274,8 +1329,7 @@
    "title_my": "Fury နှင့် Joshua သတင်းစာရှင်းလင်းပွဲတွင် ဆဲဆိုရန်ပွဲများဖြစ်ပွား",
    "summary_my": "စနေနေ့တွင် ထိုးသတ်မည့် ပွဲစဉ်မတိုင်မီ လက်ဝှေ့သမားများသည် အပြန်အလှန် စော်ကားပြောဆိုခဲ့ကြသည်။ ၎င်းတို့၏ စကားပြောဆိုမှုများသည် မိနစ် 20 ခန့်အထိ ရှည်လျားခဲ့ပြီး ရှုပ်ထွေးပွေလီခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/09/boxing-tyson-fury-anthony-joshua-press-conference-farce-big-sausage",
-   "published": "2026-12-09T20:15:07Z",
-   "has_body": true
+   "published": "2026-12-09T20:15:07Z"
   },
   {
    "id": "a-35de322c1006ce",
@@ -1285,8 +1339,7 @@
    "title_my": "AI ၏ Jevons paradox သည် အရှိန်ကျလာနိုင်သည်",
    "summary_my": "Citadel Securities နှင့် ကော်ပိုရိတ်စရိတ်စက ပလပ်ဖောင်း Ramp တို့၏ သုတေသနအသစ်အရ AI အခြေခံအဆောက်အအုံ အသုံးစရိတ်များကို အကြောင်းပြခဲ့သည့် AI ၏ Jevons paradox မှာ စတင် အားနည်းလာကြောင်း သိရသည်။",
    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-   "published": "2026-12-09T20:04:30Z",
-   "has_body": true
+   "published": "2026-12-09T20:04:30Z"
   },
   {
    "id": "a-dfa32f502039d4",
@@ -1296,8 +1349,7 @@
    "title_my": "အစိုးရ ရပ်ဆိုင်းတော့မည့် အချိန်တွင် အမေရိကန် အောက်လွှတ်တော်က ယာယီရန်ပုံငွေ ဘေလ်ကို အတည်ပြု",
    "summary_my": "အီရန်စစ်ပွဲ ရန်ပုံငွေ ကန့်သတ်ချက်များ မပါဝင်သော ယခုအစီအမံသည် သောက်ကြာနေ့ နောက်ဆုံးရက် မတိုင်မီ ဆီးနိတ်လွှတ်တော်တွင် ဆက်လက်လုပ်ဆောင်နိုင်မည်လောဆိုသည်မှာ မသေချာသေးပေ။",
    "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
-   "published": "2026-12-09T20:02:41Z",
-   "has_body": true
+   "published": "2026-12-09T20:02:41Z"
   },
   {
    "id": "a-888e87bc4a0a70",
@@ -1307,8 +1359,7 @@
    "title_my": "သင့်ရဲ့ အားလပ်ရက်လက်ဆောင်တွေကို အချိန်မီ ပို့ဆောင်နိုင်ဖို့အတွက် ပို့ဆောင်ရမည့် နောက်ဆုံးရက်သတ်မှတ်ချက်များ",
    "summary_my": "နှစ်စဉ်နှစ်တိုင်း လုပ်ငန်းခွင်၊ ကျောင်းနဲ့ အခြားသော လူနေမှုဘဝအလုပ်တွေများပြားတာကြောင့် အချိန်မီမပို့နိုင်ဘဲ စာတိုက်၊ FedEx ဒါမှမဟုတ် UPS ဆီကို အပြေးအလွှား သွားပို့ရတဲ့အဖြစ်မျိုးတွေ ကြုံဖူးကြမှာပါ။ သင့်ရဲ့ နောက်တစ်ဆင့်လုပ်ဆောင်မယ့် အစီအစဉ်အတွက် ကျွန်ုပ်တို့က ကူညီပေးချင်ပါတယ်။",
    "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
-   "published": "2026-12-09T20:00:00Z",
-   "has_body": true
+   "published": "2026-12-09T20:00:00Z"
   },
   {
    "id": "a-0f9ae8d75f5862",
@@ -1318,8 +1369,7 @@
    "title_my": "ဘေးဥပဒ်ဆိုးကျိုးဖြစ်စေခဲ့သော New Glenn ၏ ပျက်စီးမှုက Blue Origin ကုမ္ပဏီကို ပြောင်းလဲသွားစေပုံရသည်",
    "summary_my": "အမေရိကန် အာကာသလုပ်ငန်းကဏ္ဍမှ အိပ်ပျော်နေသော ဘီလူးကြီးမှာ နောက်ဆုံးတော့ နိုးထလာပြီလား။",
    "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-   "published": "2026-12-09T19:50:20Z",
-   "has_body": true
+   "published": "2026-12-09T19:50:20Z"
   },
   {
    "id": "a-6d6355fb378f47",
@@ -3078,56 +3128,6 @@
    "summary_my": "Cyber Risk Orders များအနေဖြင့် Anti-Social Behaviour Orders များကဲ့သို့ လုပ်ဆောင်နိုင်သော်လည်း အစိုးရအနေဖြင့် ၎င်းတို့၏ Cyber Action Plan ၏ တစ်စိတ်တစ်ပိုင်းအဖြစ် အသေးစိတ်အချက်အလက်များကို ပေးရန် ရှိသေးသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo",
    "published": "2026-12-09T08:31:36Z"
-  },
-  {
-   "id": "a-f77962e8275ddf",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Three charged with murder of woman killed by brick",
-   "title_my": "အုတ်ခဲဖြင့် ပစ်သတ်ခံရသော အမျိုးသမီး၏ အမှုတွင် လူသုံးဦးအား လူသတ်မှုဖြင့် တရားစွဲဆို",
-   "summary_my": "ဘတ်စ်ကားပေါ်သို့ အုတ်ခဲဖြင့် ပစ်ပေါက်ခဲ့မှုကြောင့် အမျိုးသမီးတစ်ဦး သေဆုံးခဲ့ပြီးနောက် ဆယ်ကျော်သက်သုံးဦးကို လူသတ်မှုဖြင့် တရားစွဲဆိုထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo",
-   "published": "2026-12-09T08:27:20Z"
-  },
-  {
-   "id": "a-5ad7abeb7fd174",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Netanyahu’s toxic legacy will haunt Israel for years to come",
-   "title_my": "နေတန်ယာဟု၏ ဆိုးရွားသော အမွေအနှစ်သည် இஸ்ரேல்နိုင်ငံကို နောင်နှစ်ပေါင်းများစွာတိုင်အောင် ခြောက်လှန့်နေလိမ့်မည်",
-   "summary_my": "अतिညာဏ်စွန်းရောက်များ ပေါ်ပေါက်လာခြင်းမှသည် ဂါဇာကမ်းမြောင်ဒေသအပေါ် ကျူးလွန်ခဲ့သော လူမျိုးတုံးသတ်ဖြတ်မှုအထိ နေတန်ယာဟုသည် အလွန်အမင်း ပြောင်းလဲသွားခဲ့သော နိုင်ငံတစ်နိုင်ငံကို ချန်ထားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/netanyahus-toxic-legacy-will-haunt-israel-for-years-to-come?traffic_source=rss",
-   "published": "2026-12-09T08:26:31Z"
-  },
-  {
-   "id": "a-6ca4b4d8ff2c5d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "How Bellingham is building a brand beyond the game",
-   "title_my": "ဘယ်လင်ဂမ်သည် ဘောလုံးလောကထက် ကျော်လွန်၍ ကိုယ်ပိုင် Brand တစ်ခုကို မည်ကဲ့သို့ တည်ဆောက်နေသနည်း",
-   "summary_my": "ဂျုដ် ဘယ်လင်ဂမ်သည် သူ၏ ဘောလုံးဂုဏ်သတင်းနှင့် ရနိုင်သလောက် အလားတူအရေးပါလာသည့် စီးပွားရေးဆိုင်ရာ အမှတ်တံဆိပ်တစ်ခုကို တည်ထောင်လျက်ရှိသည်။ သို့ဖြစ်ပါက သူ၏ Brand Bellingham သည် မည်မျှအထိ ကြီးမားလာနိုင်မည်နည်း။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o",
-   "published": "2026-12-09T08:26:17Z"
-  },
-  {
-   "id": "a-d692203d103baa",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man charged with spying on UK Foreign Office staff",
-   "title_my": "ဗြိတိန် နိုင်ငံခြားရေးရုံး ဝန်ထမ်းများအား သူလျှိုလုပ်သည်ဟု ယူဆရသူတစ်ဦး တရားစွဲဆိုခံရ",
-   "summary_my": "သူသည် နိုင်ငံခြားရေး၊ ဓနသဟာယနှင့် ဖွံ့ဖြိုးတိုးတက်ရေး מုံး (FCDO) ဝန်ထမ်းများကို စောင့်ကြည့်ထောက်လှမ်းမှုများ ပြုလုပ်ခဲ့သည်ဟု စွပ်စွဲထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo",
-   "published": "2026-12-09T08:25:22Z"
-  },
-  {
-   "id": "a-5323fadd3aab88",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "What xG tells us about how well Premier League teams are playing",
-   "title_my": "ပရီးမီးယားလိဂ်အသင်းများ မည်မျှ ကောင်းမွန်စွာ ကစားနေကြသည်ကို xG က ကျွန်ုပ်တို့အား မည်သို့ဖော်ပြနေသနည်း",
-   "summary_my": "မည်သည့်အသင်းများသည် အမှန်တကယ် ကောင်းမွန်စွာ ကစားနေကြပြီး မည်သည့်အသင်းများ တန်းဆင်းရမည့်အရေးနှင့် ရင်ဆိုင်နေရသနည်း။ BBC Sport သည် ၎င်းကိုသိရှိရန် ပရီးမီးယားလိဂ်ရှိ xG ကို လေ့လာသုံးသပ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o",
-   "published": "2026-12-09T08:24:05Z"
   }
  ]
 }
