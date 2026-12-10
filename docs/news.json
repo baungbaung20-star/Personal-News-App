@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:33:42Z",
+ "updated": "2026-12-10T13:03:01Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,77 @@
    "body_skip": true
   },
   {
+   "id": "a-202b24d2af6a8d",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+   "title_my": "ကမ္ဘာတစ်ဝန်းရှိ အစိုးရ လူဝင်မှုကြီးကြပ်ရေး စနစ်များမှ သန်းပေါင်းများစွာသော လူများ၏ နိုင်ငံကူးလက်မှတ်နှင့် ခရီးသွား အချက်အလက်များ ပေါက်ကြားခဲ့",
+   "summary_my": "ဆိုက်ဘာလုံခြုံရေး သုတေသီတစ်ဦးသည် နိုင်ငံအချို့၏ လူဝင်မှုကြီးကြပ်ရေး စနစ်များ အင်တာနက်ပေါ်တွင် ပွင့်ထွက်နေသည်ကို တွေ့ရှိခဲ့သည်။ ယခုအခါ ပြင်ဆင်ပြီးဖြစ်သည့် ထိုနည်းပညာချို့ယွင်းချက်များကြောင့် လူသန်းပေါင်းများစွာ၏ မှတ်တမ်းများ အွန်လိုင်းတွင် ပေါက်ကြားခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+   "published": "2026-12-10T13:00:08Z",
+   "has_body": true
+  },
+  {
+   "id": "a-29a981084ba67e",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "title_my": "Palantir ဝန်ထမ်းဟောင်းများ၏ ကုမ္ပဏီသည် AI ကုတ်ဒ်ရေးသားသည့် ကိရိယာများ လစ်ဟင်းနေသည့်နေရာကို အာရုံစိုက်ကာ ဒေါ်လာ 1.35 ဘီလီယံ တန်ဖိုးဖြတ်မှု ရရှိခဲ့",
+   "summary_my": "ရင်းနှီးမြှုပ်နှံသူများက စီးပွားရေးလုပ်ငန်းများအတွက် AI အခြေပြု ဆော့ဖ်ဝဲ ခေတ်မီဆန်းသစ်ရေးတွင် ပိုမိုရင်းနှီးမြှုပ်နှံလာကြသဖြင့် 6 လမပြည့်မီ အချိန်အတွင်း Conduct ၏ တန်ဖိုးသည် 4.5 ဆအထိ မြင့်တက်လာခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "published": "2026-12-10T13:00:00Z"
+  },
+  {
+   "id": "a-7857e2e4eae664",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Uber launches EV charging features to get more drivers to go electric",
+   "title_my": "ယာဉ်မောင်းများ လျှပ်စစ်ကား ပိုမိုပြောင်းလဲအသုံးပြုလာစေရန် Uber က EV အားသွင်းမှုဆိုင်ရာ လုပ်ဆောင်ချက်များ စတင်လိုက်",
+   "summary_my": "Charge with Uber လုပ်ဆောင်ချက်သည် ယာဉ်မောင်းများအား အသုံးပြုနိုင်သည့် အားသွင်းစက်များကို ရှာဖွေခြင်း၊ ဈေးနှုန်းယှဉ်ပြိုင်ခြင်း၊ အားသွင်းမှု စတင်ခြင်းနှင့် ငွေပေးချေခြင်းတို့ကို Uber Driver အက်ပ်တစ်ခုတည်းတွင်ပင် ဆောင်ရွက်နိုင်စေသည်။",
+   "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
+   "published": "2026-12-10T13:00:00Z"
+  },
+  {
+   "id": "a-fe35553cd0d666",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+   "title_my": "ဆိုက်ဘာတိုက်ခိုက်ခံရပြီးနောက် Hargreaves Lansdown သုံးစွဲသူများသည် စစ်ဆေးရေးဝန်ဆောင်မှုကို ဝင်ရောက်အသုံးပြုရန် အခက်အခဲဖြစ်ပေါ်နေ",
+   "summary_my": "ကုမ္ပဏီက ညွှန်းဆိုထားသည့် ခရက်ဒစ်နှင့် မည်သူမည်ဝါဖြစ်ကြောင်း စောင့်ကြည့်စစ်ဆေးရေး ဝန်ဆောင်မှုကို ဝင်ရောက်အသုံးပြုရန် အခက်အခဲဖြစ်နေကြောင်း သုံးစွဲသူများက BBC သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo",
+   "published": "2026-12-10T12:58:05Z"
+  },
+  {
+   "id": "a-9c63f0a2686ae5",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Royal Mail six-day delivery duty may need to change, regulator says",
+   "title_my": "Royal Mail ၏ တစ်ပတ်လျှင် 6 ရက် စာပို့ရမည့် တာဝန်ကို ပြောင်းလဲရန် လိုအပ်နိုင်ကြောင်း စည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့ ပြောကြား",
+   "summary_my": "Royal Mail သည် လက်ရှိတွင် ယင်း၏ အထွေထွေဝန်ဆောင်မှုတာဝန်အရ UK ရှိ လိပ်စာများသို့ တစ်ပတ်လျှင် 6 ရက် စာပို့ပေးရမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo",
+   "published": "2026-12-10T12:48:14Z"
+  },
+  {
+   "id": "a-5ecf194d09476a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "South Korea parliament votes to impeach Supreme Court chief justice",
+   "title_my": "တရားသူကြီးချုပ်အား စွပ်စွဲပြစ်တင်ရန် တောင်ကိုရီးယား လွှတ်တော် မဲခွဲဆုံးဖြတ်",
+   "summary_my": "စစ်အုပ်ချုပ်ရေး အမှုများနှင့် ပတ်သက်၍ တရားသူကြီးချုပ် Jo Hee-de အား စွပ်စွဲပြစ်တင်ခဲ့သဖြင့် လွှတ်တော်အတွင်း ရှုပ်ထွေးမှုများ ဖြစ်ပေါ်ခဲ့ပြီး ဒါသည် တောင်ကိုရီးယား သမိုင်းတွင် ပထမဆုံးအကြိမ် ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
+   "published": "2026-12-10T12:31:02Z"
+  },
+  {
+   "id": "a-a70544b7a6a34c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel live: Eisenkot faces Knesset vote to form new government",
+   "title_my": "အစ္စရေး တိုက်ရိုက်သတင်း - အစိုးရသစ်ဖွဲ့စည်းရန် Eisenkot က Knesset မဲခွဲမှုကို ရင်ဆိုင်ရမည်",
+   "summary_my": "စစ်ဗိုလ်ချုပ်ဟောင်း Gadi Eisenkot သည် ရွေးကောက်ပွဲအပြီး 6 ပတ်ကျော်အကြာတွင် အနည်းစုအစိုးရတစ်ရပ် ဖွဲ့စည်းရန် ထောက်ခံမဲ ရရှိရေး ကြိုးပမ်းနေသည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
+   "published": "2026-12-10T12:30:00Z"
+  },
+  {
    "id": "a-460766f49fa04d",
    "source": "BBC News",
    "category": "world",
@@ -24,6 +95,16 @@
    "has_body": true
   },
   {
+   "id": "a-1b4dadf0aa12ba",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why is the US Fed raising interest rates and will it curb inflation?",
+   "title_my": "အမေရိကန် ဗဟိုဘဏ်သည် အတိုးနှုန်းများကို အဘယ်ကြောင့် တိုးမြှင့်နေသနည်း၊ ယင်းက ကုန်ဈေးနှုန်းကြီးမြင့်မှုကို ထိန်းချုပ်နိုင်မည်လော",
+   "summary_my": "ယခုလုပ်ဆောင်ချက်သည် မြင့်တက်နေသော ကုန်ဈေးနှုန်းများကို ထိန်းချုပ်ရန် ကူညီပေးနိုင်သော်လည်း အလုပ်လက်မဲ့နှုန်း မြင့်မားလာမှုနှင့် လဲလှယ်ရဖွယ်ရှိကြောင်း လေ့လာဆန်းစစ်သူများက ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
+   "published": "2026-12-10T12:19:49Z"
+  },
+  {
    "id": "a-7a51350e40634b",
    "source": "BBC News",
    "category": "science",
@@ -33,6 +114,26 @@
    "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o",
    "published": "2026-12-10T12:09:06Z",
    "has_body": true
+  },
+  {
+   "id": "a-faaae2cc1c849f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Netanyahu out, Eisenkot in: What changes for Iran?",
+   "title_my": "နက်တန်ယာဟု ထွက်ခွာပြီး အိုင်ဆန်ကော့ ဝင်ရောက်လာခြင်း- အီရန်အတွက် ဘာတွေ ပြောင်းလဲသွားမလဲ",
+   "summary_my": "အစ္စရေး၏ စစ်မီးမွှေးမှု အတိုင်းအတာ ပြောင်းလဲသွားခြင်း ရှိမရှိ တဟီရန်က အနီးကပ် စောင့်ကြည့်သွားမည်ဖြစ်သော်လည်း မဟာဗျူဟာမြောက် ပြောင်းလဲမှုကိုတော့ မျှော်လင့်မည် မဟုတ်ပါ။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss",
+   "published": "2026-12-10T12:05:35Z"
+  },
+  {
+   "id": "a-96c7e111ed8337",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Eisenkot’s government takes its first swing at Netanyahu’s judicial legacy",
+   "title_my": "အိုင်ဆန်ကော့၏ အစိုးရသည် နက်တန်ယာဟု၏ တရားစီရင်ရေးဆိုင်ရာ အမွေအနှစ်ကို စတင် ရိုက်ခတ်လိုက်ပြီဖြစ်",
+   "summary_my": "ပါလက်စတိုင်းဆိုင်ရာ ဥပဒေများမှအပ နက်တန်ယာဟုခေတ် ဥပဒေအချို့ကို ပြန်လည်ရုပ်သိမ်းရန် ပါလီမန် (Knesset) သစ်အတွက် အတော်အတန် လွယ်ကူနိုင်ပါသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy?traffic_source=rss",
+   "published": "2026-12-10T12:02:41Z"
   },
   {
    "id": "a-179db69a05ad1f",
@@ -66,6 +167,16 @@
    "url": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
    "published": "2026-12-10T12:00:00Z",
    "has_body": true
+  },
+  {
+   "id": "a-0e9126f58ecd7f",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "‘I couldn’t even lift the kettle’: Zara Musker’s journey from injury to European champion",
+   "title_my": "‘ရေနွေးအိုးတောင် မမနိုင်ခဲ့ဘူး’- ဒဏ်ရာရရှိမှုမှသည် ဥရောပချန်ပီယံ ဖြစ်လာခဲ့သည့် ဇာရာ မတ်စကာ၏ ခရီးစဉ်",
+   "summary_my": "ဥရောပချန်ပီယံ ပြန်လည်ဖြစ်လာခြင်းက ဇာရာ မတ်စကာ၏ ဘဝတွင် အခက်ခဲဆုံး နှစ်များထဲမှ တစ်နှစ်ကို ခံစားခဲ့ရသော နာကျင်မှုနှင့် ထိုက်တန်စေခဲ့သည်။ အသက် 29 နှစ်အရွယ် အင်္ဂလန် နားမကြား အမျိုးသမီး ဖူဆယ်အသင်းခေါင်းဆောင်သည် ကျောရိုးဒဏ်ရာကြောင့် 18 လကြာ အနားယူခဲ့ရသော်လည်း သူမ၏ နိုင်ငံကို ဦးဆောင်ရန် ပြန်လည်ရောက်ရှိလာခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/10/zara-musker-womens-deaf-futsal-captain-european-champion-injury",
+   "published": "2026-12-10T11:50:26Z"
   },
   {
    "id": "a-75d4767a663b68",
@@ -1293,8 +1404,7 @@
    "title_my": "ပီရူးအပါအဝင် အန်ဒီယန်နိုင်ငံများတွင် ডেਂගୁ (Dengue) ရောဂါ ဖြစ်ပွားမှု ၄၀ ရာခိုင်နှုန်း တိုးလာ",
    "summary_my": "ဒေသတွင်းတွင် ডেਂගୁ ရောဂါဖြစ်ပွားမှု ကျဆင်းသွားသော်လည်း ပီရူးနှင့် အီကွေဒေါကဲ့သို့သော နိုင်ငံများတွင် မြင့်တက်လာကြောင်း Pan American ကျန်းမာရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
-   "published": "2026-12-10T01:15:44Z",
-   "has_body": true
+   "published": "2026-12-10T01:15:44Z"
   },
   {
    "id": "a-5420ab526b4b3c",
@@ -1315,8 +1425,7 @@
    "title_my": "ဗင်နီဇွဲလီးယားနိုင်ငံတွင် အမေရိကန်ကျောထောက်နောက်ခံပြုသော ပස්ကြိမ်မြောက် ဆွေးနွေးပွဲများ စတင်သော်လည်း ရွေးကောက်ပွဲကို မမြင်ရသေး",
    "summary_my": "အချို့သော အတိုက်အခံ ပုဂ္ဂိုလ်များ အဘယ်ကြောင့် ချန်လှပ်ခံခဲ့ရသည်ကို ဝေဖန်သူများက မေးခွန်းထုတ်နေကြပြီး ဆွေးနွေးပွဲများအပေါ် အမေရိကန်၏ သြဇာလွှမ်းမိုးမှုကိုလည်း မေးခွန်းထုတ်လျက်ရှိသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight?traffic_source=rss",
-   "published": "2026-12-10T01:01:13Z",
-   "has_body": true
+   "published": "2026-12-10T01:01:13Z"
   },
   {
    "id": "a-1c2e28a6a1fc1a",
@@ -3030,117 +3139,6 @@
    "summary_my": "၂၀၂၆ ခုနှစ်သည် Linux ဒက်စတော့၏ နှစ် မဟုတ်သေးသော်လည်း PC ဂိမ်းဆော့သူများ၏ မကျေနပ်မှုများ လျှံထွက်လာခဲ့သဖြင့် လူအများ အစားထိုးနည်းလမ်းများကို စဉ်းစားလာကြသည့် နှစ်တစ်နှစ် ဖြစ်ခဲ့သည်။ Microsoft သည် အဆိုပါ မကျေနပ်မှုများကို ယခုနှစ်စောစောပိုင်းတွင် Windows ကို ပြုပြင်ပေးမည်ဟု ကတိပြုကာ တုံ့ပြန်ခဲ့ပြီး OS ၏ အစိတ်အပိုင်းအမျိုးမျိုးကို ဖြည်းဖြည်းချင်း မြှင့်တင်ပေးလျက်ရှိသည်။",
    "url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
    "published": "2026-12-09T16:00:00Z"
-  },
-  {
-   "id": "a-8dae92accb6f58",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Third of adults struggle financially, survey says",
-   "title_my": "လူကြီးများ၏ သုံးပုံတစ်ပုံမှာ ငွေကြေးဆိုင်ရာ အခက်အခဲများနှင့် ရင်ဆိုင်နေရဟု စစ်တမ်းဆို",
-   "summary_my": "လူကြီးများ၏ 31% မှာ ငွေကြေးဆိုင်ရာ အခက်အခဲများကို ရင်ဆိုင်နေရကြောင်း စစ်တမ်းတစ်ခုက ဖော်ပြခဲ့ပြီး ယင်းမှာ 2025 ခုနှစ် (30%) နှင့် အလားသဏ္ဌာန် တူညီနေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6x291k9198go",
-   "published": "2026-12-09T15:52:06Z"
-  },
-  {
-   "id": "a-8692e23114014a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-   "title_my": "အရှေ့ပိုင်းပြည်နယ်တစ်ခုတွင် လက်ယာစွန်း AfD တာဝန်ယူလိုက်ချိန်တွင် ဂျာမနီ၏ Merz ပြင်းထန်စွာ ဝေဖန်ခံရ",
-   "summary_my": "Saxony-Anhalt ကို ထိန်းချုပ်ရန် AfD က မဲအနိုင်ရရှိခဲ့ပြီးနောက် အတိုက်အခံများက Merz ကို ခေါင်းဆောင်မှု ပျက်ကွက်ခဲ့သည်ဟု စွပ်စွဲခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo",
-   "published": "2026-12-09T15:45:58Z"
-  },
-  {
-   "id": "a-6d02cc073f42a0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Does the world still need OPEC?",
-   "title_my": "ကမ္ဘာကြီးအနေဖြင့် OPEC ကို လိုအပ်နေသေးသလား",
-   "summary_my": "OPEC Plus ဆယ်နှစ်ပြည့်ချိန်တွင် ဖြစ်ပေါ်လာနိုင်သည့် ရေနံပိုလျှံမှုနှင့် အမေရိကန်နှင့် တရုတ်တို့၏ လွှမ်းမိုးမှု တိုးတက်လာခြင်းတို့က ကမ္ဘာ့စွမ်းအင်ဈေးကွက်များကို ပုံစံသစ် ပြောင်းလဲစေနိုင်သည်။",
-   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss",
-   "published": "2026-12-09T15:41:33Z"
-  },
-  {
-   "id": "a-3a82ddd708cec9",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
-   "title_my": "နာဆာ၏ EXCITE ပူဖောင်းမစ်ရှင် အန္တာတိကသို့ ပျံသန်းရန် အဆင်သင့်ဖြစ်နေပြီ",
-   "summary_my": "နာဆာ၏ EXCITE သိပ္ပံနည်းကျ ပူဖောင်းမစ်ရှင်သည် အန္တာတိကမှ ရက်ပေါင်းများစွာ ပျံသန်းရန်အတွက် ပြင်ဆင်မှုများကို ပြီးစီးခဲ့ပြီဖြစ်သည်။",
-   "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
-   "published": "2026-12-09T15:37:07Z"
-  },
-  {
-   "id": "a-34161a5ced7e06",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Sweden voted left. So why does the far right still hold the keys?",
-   "title_my": "ဆွီဒင်သည် ဘယ်ဘက်ကို မဲပေးခဲ့သည်။ သို့သော် အစွန်းရောက်လက်ယာဝါဒီများက အဘယ်ကြောင့် သော့ချက်ကို ဆုပ်ကိုင်ထားဆဲဖြစ်သနည်း။",
-   "summary_my": "ဆွီဒင်မှသည် စပိန်နှင့် ဂျာမနီအထိ၊ ပင်မရေစီးကြောင်းပါတီများသည် အာဏာရရန်အတွက် အစွန်းရောက်လက်ယာဝါဒီများဘက်သို့ လှည့်လာကြသည်ဟု လေ့လာသုံးသပ်သူများက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/9/sweden-voted-left-so-why-does-the-far-right-still-hold-the-keys?traffic_source=rss",
-   "published": "2026-12-09T15:30:53Z"
-  },
-  {
-   "id": "a-95fe2667f9b3ee",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Denmark’s Christian Eriksen retires from professional football at 34",
-   "title_my": "ဒိန်းမတ်ကစားသမား ခရစ်ရှန် အီရီဆင် အသက် ၃၄ နှစ်တွင် ပရော်ဖက်ရှင်နယ်ဘောလုံးလောကမှ အနားယူ",
-   "summary_my": "ဒိန်းမတ်ကွင်းလယ်လူ ခရစ်ရှန် အီရီဆင်သည် ပရော်ဖက်ရှင်နယ်ဘောလုံးလောကမှ အနားယူမည်ဖြစ်ကြောင်း ကြေညာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss",
-   "published": "2026-12-09T15:27:16Z"
-  },
-  {
-   "id": "a-d93de1f78eaf76",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Andrew Tate charged with sexual offences against teenager",
-   "title_my": "အင်ဒရူး တိတ် အပေါ် ဆယ်ကျော်သက်တစ်ဦးအပေါ် လိင်ပိုင်းဆိုင်ရာ ပြစ်မှုကျူးလွန်မှုဖြင့် စွဲချက်တင်",
-   "summary_my": "အင်ဒရူး တိတ် သည် ၂၀၁၂ ခုနှစ်က အသက် ၁၅ နှစ်အရွယ် မိန်းကလေးငယ်တစ်ဦးနှင့် လိင်ပိုင်းဆိုင်ရာ လုပ်ရပ်များ ပြုလုပ်ခဲ့မှုဖြင့် ပြစ်မှုလေးခုဖြင့် စွဲချက်တင်ခံထားရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo",
-   "published": "2026-12-09T15:26:57Z"
-  },
-  {
-   "id": "a-dce2acad49b244",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-   "title_my": "AI agents များအတွက် ဖုန်းနံပါတ်များ ပေးဆောင်ရန် AgentPhone က ရန်ပုံငွေ အမေရိကန်ဒေါ်လာ ၄.၅ သန်း ရရှိ",
-   "summary_my": "YC ၏ ထောက်ပံ့မှုရထားသော အဆိုပါ စတင်တည်ထောင်ခစဲုကုမ္ပဏီသည် AI agents များအား ၎င်းတို့၏ကိုယ်ပိုင်ဖုန်းနံပါတ်များ ရယူကာ မက်ဆေ့ချ်ပို့သည့် ပလပ်ဖောင်းအမျိုးမျိုးမှတစ်ဆင့် ဆက်သွယ်နိုင်စေသည်။",
-   "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-   "published": "2026-12-09T15:25:26Z"
-  },
-  {
-   "id": "a-a8d5ae766890bc",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Activist disrupts defence contractors forum over ‘US war machine’",
-   "title_my": "‘အမေရိကန် စစ်လက်နက်စက်ရုံ’ ကိစ္စကြောင့် ကာကွယ်ရေး ကန်ထရိုက်တာများ ဖိုရမ်ကို တက်ကြွလှုပ်ရှားသူ တစ်ဦး နှောင့်ယှက်",
-   "summary_my": "စစ်ပွဲဆန့်ကျင်ရေး အဖွဲ့အစည်းတစ်ခုဖြစ်သော CODEPINK မှ ဆန္ဒပြသူတစ်ဦးသည် အမေရိကန် အရာရှိများနှင့် လက်နက်လုပ်ငန်း ကျွမ်းကျင်သူများပါဝင်သော ဆွေးနွေးပွဲအဖွဲ့ကို မေးခွန်းထုတ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/activist-disrupts-defence-contractors-forum-over-us-war?traffic_source=rss",
-   "published": "2026-12-09T15:22:45Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-51998ce4b227c6",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Chiding EPA, scientists say it’s clear climate change impacts health",
-   "title_my": "EPA ကို သတိပေးလျက် ရာသီဥတုပြောင်းလဲမှုသည် ကျန်းမာရေးကို ထိခိုက်စေကြောင်း သိပ္ပံပညာရှင်များ ပြောကြား",
-   "summary_my": "ဓာတ်ငွေ့ထုတ်လွှတ်မှုများသည် \"လူသားတို့၏ကျန်းမာရေးအတွက် ငြင်းမရနိုင်သော အန္တရာယ်\" တစ်ခုဖြစ်ကြောင်း သုံးသပ်ချက်တွင် ဖော်ပြထားသည်။",
-   "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
-   "published": "2026-12-09T15:13:00Z"
-  },
-  {
-   "id": "a-91de4ef7cdd87f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Dani Alves’s rape conviction reversal confirmed by Spanish Supreme Court",
-   "title_my": "ဒန်နီ အယ်ဗက်စ်၏ အဓမ္မပြုကျင့်မှု အပြစ်ပေးခံရခြင်းကို ပြန်လည်ပြင်ဆင်မှုကို စပိန်တရားရုံးချုပ်က အတည်ပြု",
-   "summary_my": "ဘရာဇီးဘောလုံးသမားအား \"ပြစ်မှုထင်ရှားစီရင်ရန် လုံလောက်သော အထောက်အထား\" ရှိသည်ဟူသော အကြောင်းပြချက်ဖြင့် စပိန်နိုင်ငံ၏ အမြင့်ဆုံးတရားရုံးက ယခင်ဆုံးဖြတ်ချက်ကို ပြောင်းလဲခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
-   "published": "2026-12-09T15:08:01Z"
   }
  ]
 }
