@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:01:39Z",
+ "updated": "2026-12-10T05:31:45Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,17 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-0e8ada236dc13c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+   "title_my": "Trump ၏ အခွန်စည်းကြပ်မှု నీడအောက်တွင် မိုဒီသည် အဓိက ကုန်သွယ်ရေး သဘောတူညီချက်များအတွက် ဥရောပနှင့် ကနေဒါသို့ သွားရောက်မည်",
+   "summary_my": "သမားရိုးကျ အမေရိကန် မဟာမိတ်များသည် ဝါရှင်တန်အပေါ် မှီခိုအားထားမှုထက် ကျော်လွန်၍ အနာဂတ်ကို ပုံဖော်ရန် တဖြည်းဖြည်း ရှာဖွေလာကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
+   "published": "2026-12-10T05:06:15Z",
+   "has_body": true
   },
   {
    "id": "a-5eebf5c03d572a",
@@ -32,6 +43,17 @@
    "summary_my": "BBC ၏ ယဉ်ကျေးမှုဆိုင်ရာ အယ်ဒီတာ Katie Razzall သည် Middlesbrough Institute of Modern Art တွင် ပြသထားသော အဆိုပါ အနەتအဖန် လက်ရာများကို သွားရောက်ကြည့်ရှုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/c6dj177rn2y8o",
    "published": "2026-12-10T04:55:22Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-ba604a30c7df80",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Ranking the 9 most disappointing CFB teams of the 2026 season: Who leads the list?",
+   "title_my": "၂၀၂၆ ရာသီ၏ စိတ်ပျက်စရာ အကောင်းဆုံး ကောလိပ်ဘောလုံးအသင်း ၉ သင်းကို အဆင့်သတ်မှတ်ခြင်း - စာရင်းကို မည်သူ ဦးဆောင်နေသနည်း။",
+   "summary_my": "ရာသီကြို AP စစ်တမ်းပါ ထိပ်တန်း ၁၁ သင်းအနက် ၆ သင်းမှာ မျှော်မှန်းထားသည်ထက် များစွာ လျော့နည်းခဲ့သည်။ အမှားက ဘယ်မှာလဲ၊ ရှေ့ဆက် ဘာဖြစ်မလဲ။",
+   "url": "https://www.espn.com/college-football/story/_/id/50677459/2026-college-football-top-disappointing-teams",
+   "published": "2026-12-10T04:49:04Z",
    "body_skip": true
   },
   {
@@ -77,6 +99,28 @@
    "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
    "published": "2026-12-10T03:42:56Z",
    "has_body": true
+  },
+  {
+   "id": "a-f49cd0e6f7922d",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Hidalgo, Notre Dame take down UConn to remain undefeated",
+   "title_my": "ရှုံးပွဲမရှိ ဆက်လက်ရပ်တည်နိုင်ရန် UConn ကို အနိုင်ယူခဲ့သည့် ဟီဒယ်လ်โก နှင့် Notre Dame အသင်း",
+   "summary_my": "ဗုဒ္ဓဟူးနေ့ ညပိုင်းက ကျင်းပခဲ့သော ပွဲစဉ်တွင် အဆင့် ၉ ရှိ Notre Dame က အဆင့် ၆ ရှိ UConn အပေါ် ပြန်လည်အနိုင်ယူရာ၌ ဟန္နာ ဟီဒယ်လ်โก ၏ အဆုံးအဖြတ် ပစ်သွင်းမှုက အဓိကကျခဲ့သည်။",
+   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50737431/hannah-hidalgo-seals-notre-dame-win-uconn",
+   "published": "2026-12-10T03:08:09Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-b91be67facacbd",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Ex-NBA player Beasley pleads guilty to altering play to help gamblers",
+   "title_my": "လောင်းကစားသမားများကို ကူညီရန် ပွဲကို ပြုပြင်ပြောင်းလဲခဲ့ကြောင်း ဝန်ခံခဲ့သည့် NBA ကစားသမားဟောင်း ဘီးဇ്‍လီ",
+   "summary_my": "NBA ကစားသမားဟောင်း မာလစ် ဘီးဇ്‍လီသည် လောင်းကစားအစီအစဉ်၏ တစ်စိတ်တစ်ပိုင်းအဖြစ် သူ၏ စွမ်းဆောင်ရည်ကို ကြိုးကိုင်ခဲ့ကြောင်း ဝန်ခံခဲ့ပြီး ဝါယာကြိုးဖြင့် လိမ်လည်မှုပြုလုပ်ရန် ကြံစည်မှုဖြင့် ပြစ်ဒဏ်ကို ဝန်ခံခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers",
+   "published": "2026-12-10T03:08:09Z",
+   "body_skip": true
   },
   {
    "id": "a-5af99cb0fe1d7c",
@@ -1168,6 +1212,17 @@
    "has_body": true
   },
   {
+   "id": "a-e52a76a8f1c841",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "UK government drops JCB from event after claims it sold diggers to Russia",
+   "title_my": "ရုရှားသို့ ဘက်ဟိုးကားများ ရောင်းချခဲ့သည်ဟူသော စွပ်စွဲချက်များကြောင့် JCB ကို ပွဲမှ ဖယ်ထုတ်လိုက်သည့် ဗြိတိသု󠁿်အစိုးရ",
+   "summary_my": "ရုရှား၏ ယူကရိန်းစစ်ပွဲကို ဆန့်ကျင်ကြောင်းနှင့် ဥပဒေ၏ စာသားအတိုင်း၊ စိတ်ဓာတ်အတိုင်း လုပ်ဆောင်ခဲ့ကြောင်း အဆိုပါ ကုမ္ပဏီက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+   "published": "2026-12-09T20:30:14Z",
+   "has_body": true
+  },
+  {
    "id": "a-b8d97a97ed48ea",
    "source": "The Verge",
    "category": "tech",
@@ -1274,8 +1329,7 @@
    "title_my": "အိန္ဒိယနိုင်ငံ တောင်ပိုင်းတွင် Nipah ဗိုင်းရပ်စ် ကူးစက်ပျံ့နှံ့မှုကြောင့် လူငါးဦး သေဆုံး",
    "summary_my": "စုဝေးပွဲတစ်ခုတွင် ကူးစက်ခံထားရသော အရက်ကို သောက်သုံးမိခြင်းကြောင့် ယခုကဲ့သို့ ကူးစက်ပျံ့နှံ့မှု ဖြစ်ပွားခဲ့ခြင်းဖြစ်နိုင်ကြောင်း အာဏာပိုင်များက ယူဆကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
-   "published": "2026-12-09T19:48:54Z",
-   "has_body": true
+   "published": "2026-12-09T19:48:54Z"
   },
   {
    "id": "a-2ddb9ed1a0f0f2",
@@ -1285,8 +1339,7 @@
    "title_my": "YouTube တွင် ယခုအခါ လူတစ်ဦးနှင့်တစ်ဦး မတူညီသော သက်ဆိုင်ရာပုံငယ်များကို ပြသနေပြီဖြစ်သည်",
    "summary_my": "ယခု စတင်မိတ်ဆက်နေသည့် ပြောင်းလဲနေသော သက်ဆိုင်ရာပုံငယ်များ (Dynamic Thumbnails) စနစ်ကြောင့် သင်မြင်ရသည့် YouTube ပုံငယ်သည် အခြားသူ မြင်ရသည်နှင့် ကွာခြားသွားနိုင်ပါသည်။ ဖန်တီးရှင်များသည် ဗီဒီယိုတစ်ခုအတွက် ပုံငယ်သုံးခုအထိ တင်နိုင်ပြီး YouTube CEO Neal Mohan ၏ အဆိုအရ YouTube က ပရိသတ်အမျိုးအစားအလိုက် အသင့်တော်ဆုံးဗားရှင်းကို ပြသပေးမည်ဖြစ်ပါသည်။",
    "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
-   "published": "2026-12-09T19:47:51Z",
-   "has_body": true
+   "published": "2026-12-09T19:47:51Z"
   },
   {
    "id": "a-6a96c7cbb24874",
@@ -1296,8 +1349,7 @@
    "title_my": "Artemis III ၏ Short Stack လောင်စာဖြည့်တင်းမှု စမ်းသပ်ချက်အတွက် မီဒီယာများကို NASA က ဖိတ်ကြား",
    "summary_my": "ဖလော်ရီဒါပြည်နယ်ရှိ NASA ၏ Kennedy အာကာသစခန်းတွင် ပြုလုပ်မည့် Artemis III short stack လောင်စာဖြည့်တင်းမှု စမ်းသပ်ချက်နှင့် ပတ်သက်သည့် လုပ်ဆောင်ချက်များအတွက် မီဒီယာများကို သတင်းယူခွင့်ပြုထားသည်။ ဤသည်မှာ ဧပြီလတွင် ပြုလုပ်ခဲ့သော အောင်မြင်သည့် Artemis II မစ်ရှင်ပြီးနောက် ယခုနှစ်အတွင်း လေယာဉ်ပစ်လွှတ်ရေးစင်မြောင်သို့ NASA က ပို့ဆောင်မည့် ဒုတိယမြောက် SLS (Space Launch System) ဒုံးပျံဖြစ်သည်။",
    "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-   "published": "2026-12-09T19:47:42Z",
-   "has_body": true
+   "published": "2026-12-09T19:47:42Z"
   },
   {
    "id": "a-472a7ef3b21445",
@@ -1307,8 +1359,7 @@
    "title_my": "NASA ၏ Chandra က စံချိန်တင် မည်းမှောင်သောတွင်းစုံတွဲကို အတည်ပြု",
    "summary_my": "ဗုဒ္ဓဟူးနေ့တွင် ထုတ်ဝေခဲ့သော သုတေသနအသစ်အရ နက္ခတ္ตဗေဒပညာရှင်များသည် NASA ၏ Chandra X-ray ရာသီဥတုစောင့်ကြည့်စက်ကို အသုံးပြု၍ စကြဝဠာအစောပိုင်းကာလအတွင်း အနီးကပ်ဆုံး လှည့်ပတ်နေသည့် ဧရာမမည်းမှောင်သောတွင်းစုံတွဲအတွက် တိုက်ရိုက်အထောက်အထားများကို ရှာဖွေတွေ့ရှိခဲ့သည်။ အဆိုပါ စကြဝဠာဧရာမများမှာ အလွန်အမင်း ကွာဟချက် အလင်းနှစ် ၅၇၀ သာ ကွာဝေးပုံရပြီး ၎င်းသည် အကွာအဝေးတစ်ခုတည်းတွင် အတည်ပြုထားသော မည်းမှောင်သောတွင်းစုံတွဲများအနက် အသေးငယ်ဆုံး ကွာဟချက်ဖြစ်သည်။",
    "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-   "published": "2026-12-09T19:46:11Z",
-   "has_body": true
+   "published": "2026-12-09T19:46:11Z"
   },
   {
    "id": "a-c61286beeae759",
@@ -1318,8 +1369,7 @@
    "title_my": "‘ကျွန်ုပ်တို့ရဲ့ ဦးတည်ချက်ကို မပျောက်ဆုံးစေခဲ့ပါဘူး’ - ပထမအကြိမ် Intifada ကို ပြန်ပြောင်းပြောပြသူ ဖልစ္စတိုင်းအမျိုးသမီး",
    "summary_my": "Manal al-Tamimi သည် ပထမအကြိမ် Intifada တွင် သူမပါဝင်ခဲ့သည့် အခန်းကဏ္ဍနှင့် ယနေ့ခေတ် ဖልစ္စတိုင်းတို့၏ ခုခံတွန်းလှန်မှုအပေါ် ယင်း၏ ရေရှည်သက်ရောက်မှုများကို ပြန်လည်သုံးသပ်ဖော်ပြထားသည်။",
    "url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
-   "published": "2026-12-09T19:40:20Z",
-   "has_body": true
+   "published": "2026-12-09T19:40:20Z"
   },
   {
    "id": "a-99faa8a39be3bb",
@@ -3078,58 +3128,6 @@
    "summary_my": "မည်သည့်အသင်းများသည် အမှန်တကယ် ကောင်းမွန်စွာ ကစားနေကြပြီး မည်သည့်အသင်းများ တန်းဆင်းရမည့်အရေးနှင့် ရင်ဆိုင်နေရသနည်း။ BBC Sport သည် ၎င်းကိုသိရှိရန် ပရီးမီးယားလိဂ်ရှိ xG ကို လေ့လာသုံးသပ်ထားသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o",
    "published": "2026-12-09T08:24:05Z"
-  },
-  {
-   "id": "a-248b8d48f33c93",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Joshua respects Fury but they'll never be friends - Hearn",
-   "title_my": "ဂျိုရှူအာသည် ဖျူရီကို လေးစားသော်လည်း ဘယ်တော့မှ သူငယ်ချင်းဖြစ်လာမည် မဟုတ်ဟု ဟန်းက ဆို",
-   "summary_my": "ပရိုမိုးရှင်းလုပ်ငန်းလုပ်ကိုင်သူ အက်ဒီဟန်းသည် BBC Sport ကော်လံတွင် အန်သိုနီဂျိုရှူအာ၏ စိတ်ပိုင်းဆိုင်ရာ လေ့ကျင့်ရေးစခန်း၊ Tyson Fury နှင့် အပြိုင်အဆိုင်ဖြစ်မှုနှင့် အနားယူမည့်အစီအစဉ်များကို ဆွေးနွေးထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o",
-   "published": "2026-12-09T08:17:28Z"
-  },
-  {
-   "id": "a-99485b2510d970",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
-   "title_my": "ဗြိတိသုလယ်ပါလက်စတိုင်း ရုပ်ရှင်ဒါရိုက်တာသည် အကောင်းဆုံးဗြိတိသုတိုတောင်းသောရုပ်ရှင်ဆုကို ဂါဇာသို့ ပူဇော်ကပ်လှူ",
-   "summary_my": "ဗြိတိသုလယ်ပါလက်စတိုင်း ရုပ်ရှင်ဒါရိုက်တာ Said Zagha သည် BIFA တွင် Coyotes ရုပ်ရှင်အတွက် အကောင်းဆုံးဗြိတိသုတိုတောင်းသောရုပ်ရှင်ဆုကို ဂါဇာသို့ ပူဇော်အပ်နှံခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
-   "published": "2026-12-09T08:09:37Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-505fd00ef66088",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
-   "title_my": "AI ဖြင့် ဟက်ခ်လုပ်မှုများ တိုးလာနေစဉ် သြစတြေးလျ၏ ထိပ်တန်း ကုန်စုံဆိုင်ကြီး ဆိုက်ဘာတိုက်ခိုက်ခံရ",
-   "summary_my": "ဟက်ကာင်ပြုလုပ်သူများက ဖောက်သည် ၁၄ သန်း၏ အချက်အလက်များပါရှိသော ဒေတာဘေ့စ်ကို ဖောက်ထွင်းဝင်ရောက်ခဲ့ပြီးနောက် Woolworths သည် အွန်လိုင်းစျေးဝယ်စနစ်ကို ပိတ်လိုက်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
-   "published": "2026-12-09T07:58:31Z"
-  },
-  {
-   "id": "a-f7d7b6a395e798",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "North Korea fires possible ballistic missile into the sea",
-   "title_my": "မြောက်ကိုရီးယားက ပင်လယ်ပြင်အတွင်းသို့ ပဲ့ထိန်းဒုံးကျည်ဖြစ်နိုင်ချေရှိသော လက်နက်တစ်ခုကို ပစ်ခတ်",
-   "summary_my": "၎င်းသည် သတင်းအရေးပေါ် ဖော်ပြချက်တစ်ခု ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
-   "published": "2026-12-09T07:43:46Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-ba752d28db3964",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
-   "title_my": "ဓာတ်ပုံများ - ဟစ်ဇ်ဘိုလာအဖွဲ့က တနိုင်ငံလုံး အလုပ်ပိတ်ရန် တိုက်တွန်းသဖြင့် ဘေရွတ်မြို့တွင် လမ်းများပိတ်ဆို့",
-   "summary_my": "တရားရေးဆိုင်ရာ စစ်ဆေးမှုများကို အဆိုပါအဖွဲ့က ကန့်ကွက်ဆန္ဒပြခြင်းကြောင့် ဘေရွတ်မြို့ရှိ လမ်းများ ပိတ်ဆို့ရပ်တန့်ကုန်ပြီး လက်ဘနွန်တွင် ပိုမိုကျယ်ပြန့်သော မငြိမ်မသက်မှုများ ဖြစ်လာမည်ကို စိုးရိမ်နေကြသည်။",
-   "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
-   "published": "2026-12-09T07:37:51Z"
   }
  ]
 }
