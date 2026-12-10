@@ -7,6 +7,7 @@ const CategoryBar := preload("res://scripts/category_bar.gd")
 const ListView := preload("res://scripts/list_view.gd")
 const MarketView := preload("res://scripts/market_view.gd")
 const Pager := preload("res://scripts/pager.gd")
+const Logo := preload("res://scripts/logo.gd")
 
 ## စာမျက်နှာတစ်ခုတွင် ပြမည့် သတင်းအရေအတွက်
 const PAGE_SIZE := 10
@@ -38,10 +39,9 @@ func _ready() -> void:
 	titles.add_theme_constant_override("separation", 0)
 	titles.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	header.add_child(titles)
-	var title := Label.new()
-	title.text = "ကမ္ဘာ့သတင်းများ"
-	title.theme_type_variation = &"HeaderLabel"
-	titles.add_child(title)
+	var logo := Logo.new()
+	logo.pixel = 8.0
+	titles.add_child(logo)
 	var subtitle := Label.new()
 	subtitle.text = "(AI ဘာသာပြန်)"
 	subtitle.theme_type_variation = &"MutedLabel"
