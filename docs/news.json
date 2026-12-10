@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:31:55Z",
+ "updated": "2026-12-10T04:01:46Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,17 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-071874e3630a6e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+   "title_my": "ဆော်ဒီအာရေဗျနှင့် ဟူသီတို့ တိုက်ခိုက်မှုများ ပြင်းထန်လာစဉ် ဆာနာမြို့တွင် လေကြောင်းတိုက်ခိုက်မှုများ ပိုမိုများပြားလာ",
+   "summary_my": "၂၄ နာရီအတွင်း ဆာနာမြို့ရှိ ဟူသီလက်နက်ကိုင်များကို လေကြောင်းတိုက်ခိုက်မှု ၁၃၃ ကြိမ် ပြုလုပ်ခဲ့ကြောင်း အစိုးရတပ်ဖွဲ့များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
+   "published": "2026-12-10T03:42:56Z",
+   "has_body": true
   },
   {
    "id": "a-5af99cb0fe1d7c",
@@ -1318,8 +1329,7 @@
    "title_my": "ထရမ့်၏ ထောက်ပံ့မှုကို မေးခွန်းထုတ်ခြင်းကြောင့် ဇယ်လန်းစကီးကို ကျေးဇူးကန်းသူဟု ရူဘီယို ခေါ်ဆို",
    "summary_my": "အင်တာဗျူးတစ်ခုတွင် ဇယ်လန်းစကီးက ထရမ့်အစိုးရအဖွဲ့သည် ယူကရိန်းအနေဖြင့် ရုရှားနှင့်စစ်ပွဲတွင် အနိုင်ရသည်ကို လိုလားခြင်းမရှိကြောင်း စွပ်စွဲပြောဆိုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
-   "published": "2026-12-09T19:25:51Z",
-   "has_body": true
+   "published": "2026-12-09T19:25:51Z"
   },
   {
    "id": "a-5d93c3fbfd5ac9",
@@ -3121,16 +3131,6 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/eisenkot-vows-to-establish-october-7-inquiry-commission?traffic_source=rss",
    "published": "2026-12-09T07:24:14Z",
    "body_skip": true
-  },
-  {
-   "id": "a-72d9253e654129",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Syrians mark second anniversary of revolution, but huge challenges remain",
-   "title_my": "ဆီးရီးယားတော်လှန်ရေး နှစ်နှစ်ပြည့်ကို ကျင်းပခဲ့ကြသော်လည်း ကြီးမားသော စိန်ခေါ်မှုများ ကျန်ရှိနေဆဲ",
-   "summary_my": "သမ္မတဟောင်း ဘာရှာ အယ်လ်-အာဆတ် ဆီးရီးယားနိုင်ငံမှ ထွက်ပြေးတိမ်းရှောင်သွားခဲ့သည်မှာ နှစ်နှစ်ပြည့်မြောက်ခြင်းကို လူထုက ကျင်းပခဲ့ကြသော်လည်း အဓိက အတားအဆီးများ ကျန်ရှိနေဆဲဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss",
-   "published": "2026-12-09T07:21:34Z"
   }
  ]
 }
