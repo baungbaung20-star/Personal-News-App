@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:04:35Z",
+ "updated": "2026-12-10T19:33:23Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,61 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-d02666a7309a68",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Google’s new Gemini transcription models are built right into the app",
+   "title_my": "Google ၏ Gemini စာသားကူးပြောင်းမှု မော်ဒယ်အသစ်များကို app ထဲတွင် တိုက်ရိုက်ထည့်သွင်းပေးထား",
+   "summary_my": "Google သည် အသံကို စာသားကူးပြောင်းရန်အတွက် AI မော်ဒယ်အသစ် ၂ ခုကို စတင်မိတ်ဆက်လိုက်ပြီး ၎င်းတို့ကို Gemini app အတွင်းတွင် အသုံးပြုနိုင်မည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။ ဤမော်ဒယ်များသည် ပိုမိုတိကျမှုရှိပြီး သုံးစွဲသူများအနေဖြင့် စိတ်ကြိုက်ဝေါဟာရ ၁၀၀၀ အထိ ထည့်သွင်းအသုံးပြုနိုင်သည်ဟု ဆိုသည်။",
+   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "published": "2026-12-10T19:29:32Z",
+   "has_body": true
+  },
+  {
+   "id": "a-0ef5fff9c44ea7",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Allstate’s website is down again, while agents complain of continued outages",
+   "title_my": "Allstate ၏ ဝဘ်ဆိုက် ထပ်မံပြတ်တောက်နေပြီး ကိုယ်စားလှယ်များကလည်း ဆက်လက်ဖြစ်ပွားနေသော ချို့ယွင်းချက်များကို ညည်းညูနေကြ",
+   "summary_my": "Allstate ဝဘ်ဆိုက်မှာ ထပ်မံပျက်ကျသွားသဖြင့် နည်းပညာပိုင်းဆိုင်ရာ ချို့ယွင်းမှုမှာ ဆက်လက်ဖြစ်ပေါ်နေသည်။ ၎င်းတို့၏ အတွင်းပိုင်း ဆော့ဖ်ဝဲလ်များလည်း ထိခိုက်မှုရှိနေဆဲဖြစ်ကြောင်း ကိုယ်စားလှယ်များက ပြောသည်။",
+   "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+   "published": "2026-12-10T19:18:10Z",
+   "has_body": true
+  },
+  {
+   "id": "a-bb37e3fc4c043c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How an expired surveillance law became a defining fight in US Congress",
+   "title_my": "သက်တမ်းကုန်ဆုံးသွားသော စောင့်ကြည့်ထောက်လှမ်းရေး ဥပဒေသစ်တစ်ရပ်သည် အမေရိကန် ကွန်ဂရက်လွှတ်တော်၏ အဓိက တိုက်ပွဲတစ်ခု ဖြစ်လာပုံ",
+   "summary_my": "ဥပဒေပြုအမတ်များက ပြုပြင်ပြောင်းလဲမှုများပြုလုပ်ရန် တွန်းအားပေးနေချိန်တွင် အမေရိကန် သူလျှိုခေါင်းဆောင် Jay Clayton က ကွန်ဂရက်လွှတ်တော်အနေဖြင့် Section 702 ကို နှစ်မကုန်မီ သက်တမ်းတိုးပေးရန် တိုက်တွန်းနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/how-an-expired-surveillance-law-became-a-defining-fight-in-us-congress?traffic_source=rss",
+   "published": "2026-12-10T19:13:06Z",
+   "has_body": true
+  },
+  {
+   "id": "a-037ff40afe419f",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+   "title_my": "လောင်းကစားပိတ်ပင်မှုသည် ပထမပြင်ဆင်ချက် လွတ်လပ်စွာပြောဆိုခွင့်ကို ချိုးဖောက်သည်ဟုဆိုကာ Polymarket က Utah ပြည်နယ်ကို တရားစွဲဆို",
+   "summary_my": "Utah ပြည်နယ်တွင် ရောင်းဝယ်ဖောက်ကားမှုများကို ရပ်တန့်ခိုင်းခဲ့ရပြီးနောက် Polymarket က စကားပြောခွင့် ချိုးဖောက်ခံရသည်ဟုဆိုကာ တရားစွဲဆိုခဲ့သည်။",
+   "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+   "published": "2026-12-10T19:06:48Z",
+   "has_body": true
+  },
+  {
+   "id": "a-47df4b71ee9ab9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What’s the impact of renewed violence in Somalia?",
+   "title_my": "ဆိုမာเลียနိုင်ငံတွင် အကြမ်းဖက်မှုများ ပြန်လည်ဖြစ်ပွားလာခြင်း၏ သက်ရောက်မှုမှာ အဘယ်နည်း",
+   "summary_my": "တိုက်ပွဲများသည် နေရပ်စွန့်ခွာရသူများ အများအပြားထွက်ပြေးခိုလှုံရာ Baidoa မြို့တစ်ဝိုက်တွင် အဓိက ဖြစ်ပွားနေသည်။",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
+   "published": "2026-12-10T19:03:48Z",
+   "body_tries": 1
   },
   {
    "id": "a-c92b4cde8e5fdf",
@@ -33,6 +88,16 @@
    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
    "published": "2026-12-10T18:49:39Z",
    "has_body": true
+  },
+  {
+   "id": "a-60c33146560de0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
+   "title_my": "အင်ဒိုနီးရှားနိုင်ငံတွင် პာပัว လူမျိုးရာပေါင်းများစွာ ဆန္ဒပြကြပြီး လွတ်လပ်ရေးဆန္ဒခံယူပွဲ ပြုလုပ်ပေးရန် တောင်းဆို",
+   "summary_my": "တင်းမာမှုများ မြင့်တက်လာနေချိန်တွင် ကျောင်းသားများနှင့် တက်ကြွလှုပ်ရှားသူများက ပာပัว၏ အနာဂတ်ကို ဆုံးဖြတ်ရန် ဆန္ဒခံယူပွဲအသစ် ကျင်းပပေးရန် တောင်းဆိုခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum?traffic_source=rss",
+   "published": "2026-12-10T18:48:30Z"
   },
   {
    "id": "a-8ac9d576109b2e",
@@ -1190,8 +1255,7 @@
    "title_my": "ကမ္ဘာတစ်ဝန်းရှိ အစိုးရ လူဝင်မှုကြီးကြပ်ရေး စနစ်များမှ သန်းပေါင်းများစွာသော လူများ၏ နိုင်ငံကူးလက်မှတ်နှင့် ခရီးသွား အချက်အလက်များ ပေါက်ကြားခဲ့",
    "summary_my": "ဆိုက်ဘာလုံခြုံရေး သုတေသီတစ်ဦးသည် နိုင်ငံအချို့၏ လူဝင်မှုကြီးကြပ်ရေး စနစ်များ အင်တာနက်ပေါ်တွင် ပွင့်ထွက်နေသည်ကို တွေ့ရှိခဲ့သည်။ ယခုအခါ ပြင်ဆင်ပြီးဖြစ်သည့် ထိုနည်းပညာချို့ယွင်းချက်များကြောင့် လူသန်းပေါင်းများစွာ၏ မှတ်တမ်းများ အွန်လိုင်းတွင် ပေါက်ကြားခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-   "published": "2026-12-10T13:00:08Z",
-   "has_body": true
+   "published": "2026-12-10T13:00:08Z"
   },
   {
    "id": "a-29a981084ba67e",
@@ -3005,71 +3069,6 @@
    "summary_my": "ကိုင်လီယန် အမ်ဘတ်ပေး၏ ၂ ဂိုးသွင်းယူမှုကြောင့် ရီးရဲလ်မက်ဒရစ်အသင်းသည် အာဆင်နယ်ကို ၄-၂ ဂိုးဖြင့် အနိုင်ယူကာ ချန်ပီယံလိဂ် ၁၆ သင်းအဆင့်သို့ တက်ရောက်နိုင်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
    "published": "2026-12-09T22:10:15Z"
-  },
-  {
-   "id": "a-4081372122fd97",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Haiti gang violence drives families from their homes in Carrefour",
-   "title_my": "ဟေတီနိုင်ငံ ကာရ်ဖာယာတွင် လူဆိုးဂိုဏ်းများ၏ အကြမ်းဖက်မှုကြောင့် မိသားစုများ အိုးအိမ်စွန့်ခွာထွက်ပြေးရ",
-   "summary_my": "ဂိုဏ်းတိုက်ခိုက်မှုများနှင့် လုံခြုံရေးတပ်ဖွဲ့များအကြား ဖြစ်ပွားသော တိုက်ပွဲများကြောင့် ဟေတီနိုင်ငံ၏ မြို့တော်အနီးရှိ ကာရ်ဖာယာမှ ဒေသခံများမှာ အိုးအိမ်စွန့်ခွာထွက်ပြေးခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
-   "published": "2026-12-09T22:10:12Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-acb16cb6d74035",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Hojlund and De Bruyne score as Napoli seal vital win against Brugge",
-   "title_my": "ဘရုဂေးကို အနိုင်ယူကာ အရေးပါသည့် အောင်ပွဲကို ဆွတ်ခူးနိုင်ခဲ့သည့်နာပိုလီ၊ ဟွိုက်လန်းနှင့် ဒီဘရိုင်းတို့ ဂိုးသွင်းယူ",
-   "summary_my": "ရာစမတ် ဟွိုက်လန်း၏ ပွဲချိန်အစောပိုင်းဂိုးနှင့် ကီဗင် ဒီဘရိုင်း၏ ပွဲချိန်နှောင်းပိုင်း ပင်နယ်တီဂိုးတို့ကြောင့် နာပိုလီအသင်းသည် ကလပ်ဘရုဂေးကို ၂-၁ ဂိုးဖြင့် အနိုင်ရရှိကာ ချန်ပီယံလိဂ် ရှုံးထွက်အဆင့်သို့ တက်ရောက်ရန် အခွင့်အလမ်းကို ပိုမိုကောင်းမွန်စေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cm1j67klpg04o",
-   "published": "2026-12-09T22:08:02Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-f4261e04a9e341",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Sainz stuns Liverpool as Porto earn late Champions League win on night for Jota",
-   "title_my": "ချန်ပီယံလိဂ်တွင် လီဗာပူးကို အနိုင်ယူခဲ့သည့် ပေါ်တိုအသင်း",
-   "summary_my": "လီဗာပူးအသင်းသည် ချန်ပီယံလိဂ်တွင် တိုက်ရိုက်ခြေစစ်ပွဲအောင်မြင်ခွင့် ဆုံးရှုံးစေမည့် ဆက်တိုက်ဆိုသလို ဒုတိယမြောက် ရှုံးပွဲနှင့် ရင်ဆိုင်ခဲ့ရသည်။ ပေါ်တိုအသင်းသည် အင်္ဂလန်မြေတွင် ပထမဆုံးအကြိမ်အဖြစ် အနိုင်ရရှိခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
-   "published": "2026-12-09T22:07:44Z",
-   "body_tries": 3
-  },
-  {
-   "id": "a-9ad2cf2168f3eb",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Mbappé at the double as Real Madrid outmuscle Arsenal in all-action clash",
-   "title_my": "အာဆင်နယ်ကို အနိုင်ယူခဲ့သည့်ပွဲတွင် နှစ်ဂိုးသွင်းယူပေးခဲ့သော အမ်ဘတ်ပေး",
-   "summary_my": "ယခုပွဲစဉ်သည် အာဆင်နယ်မန်နေဂျာ အာတီတာအတွက် သက်တမ်းတစ်လျှောက် ပထမဆုံးအကြိမ်အဖြစ် ၆ ပွဲဆက်တိုက် အနိုင်မရရှိခဲ့ခြင်း ဖြစ်သည်။ အသင်း၏ လက်ရှိခြေစွမ်းပိုင်းမှာ အားရစရာမရှိသေးကြောင်း တွေ့ရသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
-   "published": "2026-12-09T22:05:54Z"
-  },
-  {
-   "id": "a-0cd3f130e4feae",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Five-star Slavia Prague shock Bayern Munich in eight-goal thriller",
-   "title_my": "ဘိုင်ယန်မြူးနစ်ကို ၅ ဂိုး ၃ ဂိုးဖြင့် အံ့အားသင့်ဖွယ် အနိုင်ယူခဲ့သည့် ဆလာဗီယာပရာ့ဂ်",
-   "summary_my": "ဆလာဗီယာပရာ့ဂ်အသင်းသည် အာလီယန်ဇာစတေဒီယမ်တွင် ဘိုင်ယန်မြူးနစ်ကို ၅ ဂိုး ၃ ဂိုးဖြင့် အနိုင်ယူကာ ၁၉ နှစ်ကြာစောင့်ဆိုင်းခဲ့ရသည့် ချန်ပီယံလိဂ်ပွဲစဉ်အနိုင်ကို ရယူနိုင်ခဲ့ပြီး လိဂ်အဆင့်မှ တက်လှမ်းရန် မျှော်လင့်ချက်ကို ဆက်လက်ထိန်းထားနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cw772meljzyno",
-   "published": "2026-12-09T22:05:16Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-97241363e44de5",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Bratislava remain only winless team after defeat to Shakhtar",
-   "title_my": "ရှက်တာဒိုးနက်ကို ရှုံးနိမ့်ခဲ့ပြီးနောက် အနိုင်မရသေးသည့် တစ်ခုတည်းသော အသင်းအဖြစ် ဆက်လက်ရပ်တည်နေသည့် ဗြာတစ်စလာဗာ",
-   "summary_my": "ရှက်တာဒိုးနက်အသင်းသည် အမှတ်ပေးဇယားအောက်ဆုံးမှ စလိုဗန်ဗြာတစ်စလာဗာကို ၃-၀ ဂိုးဖြင့် အနိုင်ယူကာ ချန်ပီယံလိဂ် ပလေးအော့ဖ်နေရာသို့ တက်လှမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cry861lxdd45o",
-   "published": "2026-12-09T22:03:55Z",
-   "body_skip": true
   }
  ]
 }
