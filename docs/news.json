@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:02:50Z",
+ "updated": "2026-12-10T11:33:32Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,61 @@
    "body_skip": true
   },
   {
+   "id": "a-c25262a68e857b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+   "title_my": "စင်ကာပူ ချန်ဂီလေဆိပ် ဟက်ခံရမှုကြောင့် ခရီးသည် ၁.၇ သန်း၏ အချက်အလက်များ ခိုးယူခံရ",
+   "summary_my": "လေဆိပ်က ခရီးသည်များအနေဖြင့် လိမ်လည်သည့် ဖုန်းခေါ်ဆိုမှုများနှင့် အီးမေးလ်များကို သတိထားကြရန် သတိပေးနေပြီဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
+   "published": "2026-12-10T11:25:53Z",
+   "has_body": true
+  },
+  {
+   "id": "a-4d330190ab5d96",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Eritrean nationals blocked from visiting UK",
+   "title_my": "အီရီထရီးယားနိုင်ငံသားများကို ဗြိတိန်သို့ လာရောက်လည်ပတ်ခွင့် ပိတ်ပင်",
+   "summary_my": "ရာဇဝတ်သားများနှင့် ခိုလှုံခွင့်တောင်းခံမှု ပယ်ချခံရသူများကို ပြန်လည်လက်ခံရန် အီရီထရီးယားအစိုးရက ငြင်းဆိုခြင်းကြောင့် ဗြိတိန်က နိုင်ငံတစ်နိုင်ငံလုံးအပေါ် ဗီဇာပိတ်ပင်မှုကို ပထမဆုံးအကြိမ်အဖြစ် အသုံးပြုခြင်း ဖြစ်သည်ဟု ပြည်ထဲရေးဌာနက ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o",
+   "published": "2026-12-10T11:23:56Z",
+   "has_body": true
+  },
+  {
+   "id": "a-8d2c23f893159b",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "2027 already predicted to be world's hottest on record, Met Office warns",
+   "title_my": "၂၀၂၇ ခုနှစ်သည် ကမ္ဘာ့အပူချိန် အမြင့်ဆုံးစံချိန်တင်မည့်နှစ် ဖြစ်လာမည်ဟု မိုးလေဝသဌာန သတိပေး",
+   "summary_my": "လူသားတို့ကြောင့်ဖြစ်လာသော ရာသီဥတုပြောင်းလဲမှုအပေါ် အယ်လ်နီညို ဖြစ်စဉ် ထပ်ဆင့်ဖြစ်ပွားမှုကြောင့် ကမ္ဘာ့အပူချိန်ကို အသစ်စက်စက် အဆင့်များသို့ မြင့်တက်စေလိမ့်မည်ဟု ခန့်မှန်းထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no",
+   "published": "2026-12-10T11:22:42Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-1207f47d66188e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Auschwitz survivor Ginette Kolinka dies aged 101",
+   "title_my": "အော့ရှ์ဗစ် နာဇီဖမ်းဆီးခံစခန်းမှ အသက်ရှင်လွတ်မြောက်လာသူ ဂျီနက် ကိုလင်ကာ အသက် ၁၀၁ နှစ်အရွယ်တွင် ကွယ်လွန်",
+   "summary_my": "သူမ၏ ဘဝနှောင်းပိုင်းကို လူမျိုးတုံးသတ်ဖြတ်မှုအကြောင်း လူငယ်မျိုးဆက်သစ်များ သိရှိစေရန် ပညာပေးခြင်းဖြင့် ကုန်ဆုံးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o",
+   "published": "2026-12-10T11:11:34Z",
+   "has_body": true
+  },
+  {
+   "id": "a-546ed214026494",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Emery signs new Villa deal until 2031",
+   "title_my": "အမ်မရီသည် ဗီလာအသင်းနှင့် ၂၀၃၁ ခုနှစ်အထိ စာချုပ်သစ်ချုပ်ဆို",
+   "summary_my": "အက်စတွန်ဗီလာ အသင်းနည်းပြ အူနိုင်း အမ်မရီသည် ၂၀၃၁ ခုနှစ်အထိ သက်တမ်းရှိမည့် စာချုပ်သစ်ကို ချုပ်ဆိုလိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko",
+   "published": "2026-12-10T11:03:43Z",
+   "body_tries": 1
+  },
+  {
    "id": "a-538f670555b2cc",
    "source": "Al Jazeera",
    "category": "world",
@@ -22,6 +77,27 @@
    "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
    "published": "2026-12-10T10:56:29Z",
    "body_skip": true
+  },
+  {
+   "id": "a-8e255186c7c088",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+   "title_my": "'ဘဝအစစ်မှ ထရူမန် ရှိုး' ဇာတ်ကားကဲ့သို့ ကြုံခဲ့ရသူက ရုပ်မြင်သံကြားမှ လှည့်စားမှုကြောင့် စိတ်ဆိုးကာ အရှက်ကွဲခဲ့ရဟုဆို",
+   "summary_my": "ဒိန်းမတ်လူမျိုး ဟာသပညာရှင် ရာစမတ် ဝေါလ်ဘရစ်ခ်ျ သည် မှတ်တမ်းရုပ်ရှင်တစ်ခု၏ အဓိကဇာတ်ကောင်ဖြစ်သည်ဟု ပြောဆိုခံခဲ့ရသော်လည်း ၎င်းမှာ ကြီးမားသည့် နောက်ပြောင်မှုတစ်ခုသာ ဖြစ်နေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o",
+   "published": "2026-12-10T10:55:51Z",
+   "has_body": true
+  },
+  {
+   "id": "a-8e6b438ead2d4a",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "The infantilising of women’s football fanbases is damaging the game’s growth | Suzanne Wrack",
+   "title_my": "အမျိုးသမီးဘောလုံးပရိသတ်များကို ကလေးတစ်ယောက်လို သဘောထားဆက်ဆံမှုက အားကစားကို ထိခိုက်စေသည် | ဆူဇူဇ့် ရပ်ခ်",
+   "summary_my": "WSF Football ၏ အမှုဆောင်ချုပ် ဒူဆက် ပါဝင်သည့် ဗိုင်းရယ်ဖြစ်နေသော ဗီဒီယိုဖိုင်က သုတေသနဟု ကိုးကားထားသည်များကို သံသယရှိကြသည့် ပရိသတ်များ၏ စိတ်ပျက်မှုကို ပေါ်ထွက်လာစေခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/10/the-infantilising-of-womens-football-fanbases-is-damaging-the-growth-of-game",
+   "published": "2026-12-10T10:55:09Z"
   },
   {
    "id": "a-79aacb0729d54b",
@@ -1241,8 +1317,7 @@
    "title_my": "အရက်သောက်သူ လျော့နည်းလာခြင်းနှင့် ကုန်သွယ်ရေးစစ်ပွဲများ - ကယ်လီဖိုးနီးယား ဝိုင်စက်မှုလုပ်ငန်း ရင်ဆိုင်နေရသော အခက်အခဲများ",
    "summary_my": "ပြည်နယ်၏ ဝိုင်ရောင်းအား ကျဆင်းနေသော်လည်း တက်ကြွသည့် အသေးစားထုတ်လုပ်သူများမှာ ဆက်လက် ကြီးထွားနေဆဲဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno",
-   "published": "2026-12-10T00:00:10Z",
-   "has_body": true
+   "published": "2026-12-10T00:00:10Z"
   },
   {
    "id": "a-ec47763fd5fe12",
@@ -1263,8 +1338,7 @@
    "title_my": "ဟီးလ်ကို ၂၀၂٦ ရာသီကုန်အထိ NFL က ဆိုင်းငံ့လိုက်",
    "summary_my": "လွတ်လပ်သော ကစားသမား တိုင်ရီခ် ဟီးလ်ကို လိဂ်ရဲ့ ကိုယ်ကျင့်တရားဆိုင်ရာ မူဝါဒကို ဖောက်ဖျက်မှုကြောင့် ပလေးအော့ဖ်ပွဲစဉ်တွေအပါအဝင် ၂၀٢٦ ရာသီကုန်အထိ NFL က ဆိုင်းငံ့လိုက်ပါတယ်။",
    "url": "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o",
-   "published": "2026-12-09T23:57:31Z",
-   "has_body": true
+   "published": "2026-12-09T23:57:31Z"
   },
   {
    "id": "a-a65049fa218bf8",
@@ -1274,8 +1348,7 @@
    "title_my": "ကနေဒါ ဝန်ကြီးချုပ် မာ့ခ် ကာနေးက တော့တိုးရဲမြို့မှာ ပြုလုပ်မယ့် မိုဒီရဲ့ လူထုစုဝေးပွဲကို တက်ရောက်မည်မဟုတ်",
    "summary_my": "မိုဒီရဲ့ ခရီးစဉ်ဟာ ကနေဒါနိုင်ငံရှိ ဆစ်ခ်အသိုက်အဝန်းက ကန့်ကွက်နေချိန်မှာပဲ ကုန်သွယ်ရေးသဘောတူညီချက်အသစ်မတိုင်မီ နှစ်နိုင်ငံဆက်ဆံရေး ပြေလည်လာမှုကို ပြသနေပါတယ်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto?traffic_source=rss",
-   "published": "2026-12-09T23:55:30Z",
-   "has_body": true
+   "published": "2026-12-09T23:55:30Z"
   },
   {
    "id": "a-ec320df1934ab2",
@@ -1285,8 +1358,7 @@
    "title_my": "ရီးရဲလ်မက်ဒရစ်ကို ဂိုးပြတ်ရှုံးနိမ့်ရခြင်းမှာ အာဆင်နယ်တို့ရဲ့ အမှားတွေလည်း ပါဝင်တယ်လို့ Mikel Arteta ပြော",
    "summary_my": "ဂျိုဆေး မော်ရင်ဟိုရဲ့ အသင်းက ပထမပိုင်းမှာတင် ၄ ဂိုးသွင်းယူခဲ့ပြီး ရီးရဲလ်မက်ဒရစ်က အာဆင်နယ်ကို အနိုင်ယူခဲ့ချိန်မှာ ကိုယ့်အမှားနဲ့ကိုယ် ပြန်ကျော့ကွင်းမိခဲ့တာဖြစ်တယ်လို့ မီကယ် အာတီတာက ပြောပါတယ်။ ချန်ပီယံလိဂ်သမိုင်းမှာ ပထမဆုံးအကြိမ်အဖြစ် ပွဲစပြီး ၄ မိနစ်အတွင်း အိမ်ကွင်းမှာ ၂ ဂိုးပေးလိုက်ရတဲ့အသင်းအဖြစ် အာဆင်နယ်တို့ အံ့အားသင့်ခဲ့ရပါတယ်။",
    "url": "https://www.theguardian.com/football/2026/dec/09/mikel-arteta-says-arsenal-mistakes-helped-heavy-real-madrid-defeat",
-   "published": "2026-12-09T23:52:03Z",
-   "has_body": true
+   "published": "2026-12-09T23:52:03Z"
   },
   {
    "id": "a-938fa730a2ae91",
@@ -1307,8 +1379,7 @@
    "title_my": "ချန်ပီယံရှစ် သုံးသပ်ချက် - ဒါဘီ အနိုင်ရ၊ ဆောက်သမ်တန် သရေကျ",
    "summary_my": "ဒါဘီအသင်းက ဘရစ္စတိုလ်စီးတီးကို 3-0 ဖြင့် အနိုင်ရခဲ့ပြီး ဆောက်သမ်တန်နှင့် ဘန်လေတို့ 1-1 ဖြင့် သရေကျခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/09/championship-roundup-derby-bristol-city-southampton-burnley",
-   "published": "2026-12-09T23:32:07Z",
-   "has_body": true
+   "published": "2026-12-09T23:32:07Z"
   },
   {
    "id": "a-97f380472625ce",
@@ -3060,76 +3131,6 @@
    "summary_my": "Emma Hardy က ရေဘေးမှ ကာကွယ်နိုင်သည့်နည်းလမ်းဖြင့် အိမ်များကို ပိုမိုဆောက်လုပ်ရန် ဖြစ်နိုင်သည်ဟု အခိုင်အမာ ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cj20q2y6qze5o",
    "published": "2026-12-09T14:19:12Z"
-  },
-  {
-   "id": "a-db1d009f4a6f3c",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Vevo is shutting down",
-   "title_my": "Vevo ရပ်ဆိုင်းတော့မည်",
-   "summary_my": "YouTube တွင် ကျော်ကြားခဲ့သော ဂီတဗီဒီယိုဖြန့်ချိရေးပလက်ဖောင်း Vevo သည် ၁၇ နှစ်အကြာတွင် လုပ်ငန်းများရပ်ဆိုင်းတော့မည်ဖြစ်ကြောင်း Billboard က ဖော်ပြခဲ့သည်။ ၎င်းတို့၏ ရောင်းချမှုနှင့် ဗီဒီယိုလုပ်ငန်းများကို ၂၀၂၇ ခုနှစ် မတ်လ ၃၀ ရက်နေ့တွင် အဆုံးသတ်မည်ဖြစ်သော်လည်း ဗီဒီယိုများကို YouTube တွင် ဆက်လက်ထားရှိမည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027",
-   "published": "2026-12-09T14:15:53Z"
-  },
-  {
-   "id": "a-1eae198bb87cc9",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Please keep the secrets of Avengers: Doomsday', directors tell fans",
-   "title_my": "'Avengers: Doomsday ၏ လျှို့ဝှက်ချက်များကို ထိန်းသိမ်းပေးကြပါရန်' ဒါရိုက်တာများက ပရိသတ်များကို မေတ္တာရပ်ခံ",
-   "summary_my": "Marvel Cinematic Universe ၏ နောက်ဆုံးထွက်ရုပ်ရှင်နှင့်ပတ်သက်၍ လျှို့ဝှက်ချက်များကို မပေါက်ကြားစေရန် Russo ညီအစ်ကိုများက ပရိသတ်များကို တောင်းဆိုထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3x291kjrwqpo",
-   "published": "2026-12-09T14:13:06Z"
-  },
-  {
-   "id": "a-1e08f3260d2dc1",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Spotify added a new catalog of unlimited audiobooks",
-   "title_my": "Spotify တွင် အကန့်အသတ်မရှိ နားဆင်နိုင်သည့် အသံစာအုပ်အသစ်များကို ထည့်သွင်းပေးလိုက်ပြီ",
-   "summary_my": "USA Today ၏ ဖော်ပြချက်အရ လစဉ် နားဆင်ချိန် တိုးမြှင့်ရန် Audiobooks Plus ကို ငွေပေးသွင်းထားသည့် Spotify အသုံးပြုသူများသည် ခေါင်းစဉ်ပေါင်း ၁၀,၀၀၀ ကျော်ပါဝင်သည့် Unlimited Listening Catalog ကို လစဉ်ခွဲတမ်းထဲတွင် မပါဝင်ဘဲ အသုံးပြုနိုင်ပြီဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers",
-   "published": "2026-12-09T14:09:16Z"
-  },
-  {
-   "id": "a-4d9cc511036b3d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-   "title_my": "အစွန်းရောက် ဂျူးဘာသာဝင်ပါတီနှင့် သဘောတူညီချက်ရရှိပြီးနောက် အစ္စရေးမှ Eisenkot က မဲခွဲဆုံးဖြတ်မှုအတွက် ညွန့်ပေါင်းအဖွဲ့ကို ချဲ့ထွင်",
-   "summary_my": "အတိုက်အခံခေါင်းဆောင်သည် ဝန်ကြီးချုပ် Benjamin Netanyahu နေရာတွင် အစားထိုးရန် ကြာသပတေးနေ့တွင် ပြုလုပ်ရန် စီစဉ်ထားသော ယုံကြည်မှုမဲခွဲဆုံးဖြတ်မှုတွင် ရိုးရိုးအများစုဆန္ဒမဲ လိုအပ်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
-   "published": "2026-12-09T14:04:52Z"
-  },
-  {
-   "id": "a-6bcf2ae2b30782",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Rivian’s new point-to-point driving assistant surprised me with its confidence",
-   "title_my": "Rivian ၏ ပွိုင့်တူပွိုင့် လက်ထောက်မောင်းနှင်မှုစနစ်သစ်သည် ကျွန်ုပ်ကို အံ့သြစေခဲ့သည်",
-   "summary_my": "လာမည့်နှစ်တွင် Rivian သည် ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရမောင်းနှင်မှုစနစ်ကို မြှင့်တင်ရန်အတွက် ပွိုင့်တူပွိုင့် လက်လွတ်မောင်းနှင်သည့် လုပ်ဆောင်ချက်ကို စတင်ိတ်ဆက်ရန် စီစဉ်ထားသည်။ ဤစနစ်သည် ဒေသန္တရလမ်းများနှင့် ရှုပ်ထွေးသော မြို့ပြပတ်ဝန်းကျင်များကို ကိုင်တွယ်ရန် ဒီဇိုင်းထုတ်ထားသည်။",
-   "url": "https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive",
-   "published": "2026-12-09T14:00:00Z"
-  },
-  {
-   "id": "a-521e7f4109ac40",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
-   "title_my": "Uber ကွန်ရက်အတွက် ရည်ရွယ်ထုတ်လုပ်ထားသော D2 ရိုဘိုတက္ကစီကို Rivian ထုတ်ဖော်ပြသ",
-   "summary_my": "Palo Alto တွင် ကျင်းပပြုလုပ်သော AI and Autonomy ပွဲတွင် Rivian သည် R2 SUV ၏ ရိုဘိုတက္ကစီဗားရှင်းဖြစ်သော D2 ကို ထုတ်ဖော်ပြသခဲ့သည်။ ဤယာဉ်အသစ်သည် ၎င်း၏ ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရယာဉ်တန်းကို သုံးစွဲသူပိုင်ယာဉ်များနှင့် ခွဲခြားသိရှိစေရန် ရည်ရွယ်သည်။",
-   "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
-   "published": "2026-12-09T14:00:00Z"
-  },
-  {
-   "id": "a-7f03a6474c589a",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-   "title_my": "Amazon မှ ဤပန်းရောင် gadget သေးသေးလေးသည် ကျွန်ုပ်၏စကားပြောဆိုမှုများကို လေးရက်တိုင်တိုင် နားထောင်ခဲ့သည်",
-   "summary_my": "Amazon ၏ Bee Eclipse သည် ကိုယ်ရေးကိုယ်တာလုံခြုံမှုကို ခြိမ်းခြောက်နေသော AI ကိရိယာတစ်ခုဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-   "published": "2026-12-09T14:00:00Z"
   }
  ]
 }
