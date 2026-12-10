@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:32:20Z",
+ "updated": "2026-12-10T15:02:47Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,76 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-9cd7e84cbfd231",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Verge’s 2026 holiday gift guide for travelers",
+   "title_my": "ခရီးသွားများအတွက် The Verge ၏ 2026 အားလပ်ရက် လက်ဆောင်လမ်းညွှန်",
+   "summary_my": "လူတိုင်း၏ ဘဝတွင် ခရီးသွားရသည်ကို ဝါသနာပါသော မိတ်ဆွေတစ်ဦးစီ ရှိကြပါသည်။ ၎င်းတို့သည် 14 နာရီကြာ ရထားစီးရသည်ကို အိမ်တွင် အေးဆေးနားနေရသည်ထက် ပိုမိုနှစ်သက်ပြီး သွားလေရာနေရာတိုင်း၌ မိတ်ဆွေဖွဲ့နိုင်ကြသူများ ဖြစ်ကြသည်။",
+   "url": "https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026",
+   "published": "2026-12-10T15:00:00Z"
+  },
+  {
+   "id": "a-b763b0131bdcf2",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+   "title_my": "Stellantis ၏ Maserati အရှုံးကျွတ်ရေး စီမံကိန်းတွင် တရုတ် ပူးပေါင်းဆောင်ရွက်မှုများ၊ ထုတ်ကုန်သစ်များနှင့် ဒူဘိုင်းရှိ ကျွန်းတစ်ကျွန်း ပါဝင်",
+   "summary_my": "Maserati သည် 2028 ခုနှစ်အတွက် Levante SUV အသစ်တစ်စီးနှင့် 2030 ခုနှစ်အတွက် Quattroporte ပုံစံ ခရော့စ်အိုဗာ ကားတစ်စီး ထုတ်လုပ်ရန် စီစဉ်နေပါသည်။",
+   "url": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
+   "published": "2026-12-10T14:59:50Z"
+  },
+  {
+   "id": "a-e988c2266d7e0b",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "title_my": "Nvidia ၏ အသုံးစရိတ် ချွေတာမှုများကြောင့် Anthropic အတွက် ဆောက်လုပ်နေသည့် Nscale ၏ ဒေတာစင်တာ ဆိုင်းငံ့လိုက်ရ",
+   "summary_my": "Nvidia ၏ အသုံးစရိတ် ချွေတာသည့် ကာလသည် Nscale ကုမ္ပဏီကို ရိုက်ခတ်မှု ရှိနေပုံရပြီး Anthropic အတွက် တည်ဆောက်နေသော ဒေတာစင်တာ ဆောက်လုပ်ရေးကို ဆိုင်းငံ့ထားကြောင်း Nscale က ပြောကြားခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "published": "2026-12-10T14:58:02Z"
+  },
+  {
+   "id": "a-8d8f2e7a212e9a",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Gatwick Airport announces £7bn investment",
+   "title_my": "Gatwick လေဆိပ်က ပေါင် 7 ဘီလီယံ ရင်းနှီးမြှုပ်နှံမည်ဟု ကြေညာ",
+   "summary_my": "ယခု ရင်းနှီးမြှုပ်နှံမှုသည် Gatwick လေဆိပ် သမိုင်းတွင် အကြီးမားဆုံး ဖြစ်ကြောင်း လေဆိပ်၏ အလုပ်အမှုဆောင်အရာရှိချုပ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o",
+   "published": "2026-12-10T14:54:14Z"
+  },
+  {
+   "id": "a-0a813b6a388932",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "You can now ask Gemini for Home to remember things you might forget",
+   "title_my": "မေ့သွားနိုင်သည့် အကြောင်းအရာများကို မှတ်သားထားပေးရန် Gemini for Home ကို ယခု ခိုင်းစေနိုင်ပြီ",
+   "summary_my": "Google Home နှင့် Gemini for Home တို့အတွက် အပတ်စဉ်နှစ်ပတ်တစ်ကြိမ် အပ်ဒိတ်ကို မနေ့က ကြေညာခဲ့သည်။ Google သည် Gemini for Home ကို ယခုလနှောင်းပိုင်းတွင် ဘရာဇီး၊ အိန္ဒိယနှင့် တောင်ကိုရီးယား အပါအဝင် အခြားနိုင်ငံများသို့ တိုးချဲ့ပေးသွားမည်ဖြစ်ပြီး အမေရိကန်ရှိ Google Home Premium စာရင်းသွင်းသူများသည် ကိုယ်ရေးကိုယ်တာ အချက်အလက်များကို မှတ်ထားပေးရန် Gemini ကို ခိုင်းစေနိုင်ပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info",
+   "published": "2026-12-10T14:33:51Z"
+  },
+  {
+   "id": "a-86c2ccc5dc3f2e",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Why Gen Z is choosing screen-free gifts this holiday season",
+   "title_my": "ယခု အားလပ်ရက် ရာသီတွင် Gen Z တို့သည် စခရင်မပါသော လက်ဆောင်များကို အဘယ်ကြောင့် ရွေးချယ်နေကြသနည်း",
+   "summary_my": "PwC ၏ အားလပ်ရက် လေ့လာဆန်းစစ်ချက် စာတမ်းအရ Gen Z စားသုံးသူ 80% နီးပါးသည် လွမ်းမောဖွယ်ရာ စခရင်မပါသော လက်ဆောင်များကို ပိုမိုစိတ်ဝင်စားကြသည်ဟု ဆိုသည်။",
+   "url": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+   "published": "2026-12-10T14:31:54Z"
+  },
+  {
+   "id": "a-e25205c6197fe8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+   "title_my": "ချန်ပီယံလိဂ် သုံးသပ်ချက် - Mbappé ၏ အစွမ်း၊ တူရကီ၏ ပြဇာတ်ဆန်မှုနှင့် Bayern ၏ အဆိုးရွားဆုံး ရလဒ်",
+   "summary_my": "လူအင်အား လျော့နည်းနေသည့် Barcelona အသင်းအတွက် Manchester City နှင့် ပွဲတွင် Raphinha က အဓိက အပြောင်းအလဲ ဖြစ်ခဲ့ပြီး Porto အသင်းသည် Anfield ၌ အနိုင်ရရှိကာ 57 နှစ်ကြာ စောင့်ဆိုင်းခဲ့ရမှုကို အဆုံးသတ်ခဲ့သည်။ ပရီးမီးယားလိဂ် အသင်းများအတွက် အနိုင်ပွဲ မရှိဘဲ 3 ပွဲစလုံး ရှုံးနိမ့်ခဲ့သည့် သီတင်းပတ် ဖြစ်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
+   "published": "2026-12-10T14:30:29Z"
   },
   {
    "id": "a-b965c0962d54ad",
@@ -46,6 +116,16 @@
    "body_skip": true
   },
   {
+   "id": "a-fb27e2b3ebd9ae",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why has Egypt raised petrol prices by 10 percent again?",
+   "title_my": "အီဂျစ်နိုင်ငံသည် ဓာတ်ဆီစျေးနှုန်းများကို 10 ရာခိုင်နှုန်း အဘယ်ကြောင့် ထပ်မံတိုးမြှင့်ခဲ့သနည်း",
+   "summary_my": "ဓာတ်ငွေ့ထုတ်လုပ်မှု ကျဆင်းနေပြီး တင်သွင်းမှု ကုန်ကျစရိတ်များ မြင့်တက်နေသောကြောင့် အီဂျစ်နိုင်ငံသည် အကျပ်အတည်း နှစ်ထပ်ကွမ်းနှင့် ရင်ဆိုင်နေရကြောင်း လေ့လာသူများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/why-has-egypt-raised-petrol-prices-by-10-percent-again?traffic_source=rss",
+   "published": "2026-12-10T14:22:42Z"
+  },
+  {
    "id": "a-d1e3e7d7a61edd",
    "source": "ESPN",
    "category": "sport",
@@ -79,6 +159,16 @@
    "body_skip": true
   },
   {
+   "id": "a-627bd31187f516",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Burnham says BBC funding leaks were unfortunate but could help shape plans",
+   "title_my": "BBC ရန်ပုံငွေဆိုင်ရာ သတင်းပေါက်ကြားမှုများသည် မတော်တဆဖြစ်ခဲ့သော်လည်း အစီအစဉ်များကို ပုံဖော်ရာတွင် ကူညီပေးနိုင်ကြောင်း Burnham က ပြောကြား",
+   "summary_my": "အစိုးရသည် ရှေ့သီတင်းပတ်တွင် BBC ၏ အနာဂတ် ရန်ပုံငွေထောက်ပံ့ရေးဆိုင်ရာ အဖြူရောင်စာတမ်းကို ထုတ်ပြန်ရန် စီစဉ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckqx51e1prvgo",
+   "published": "2026-12-10T14:19:10Z"
+  },
+  {
    "id": "a-000e29952beffa",
    "source": "ESPN",
    "category": "sport",
@@ -100,6 +190,26 @@
    "published": "2026-12-10T14:17:21Z"
   },
   {
+   "id": "a-ed3fc63a050e5e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Putin refuses to give timeline for ending Ukraine war",
+   "title_my": "ယူကရိန်စစ်ပွဲ အဆုံးသတ်ရန် အချိန်ဇယားပေးရန် ပူတင် ငြင်းဆန်",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss",
+   "published": "2026-12-10T14:15:32Z"
+  },
+  {
+   "id": "a-71553d1b12fdd1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Germany’s far-right AfD now has a state government: What’s next?",
+   "title_my": "ဂျာမနီ၏ လက်ယာစွန်း AfD သည် ယခုအခါ ပြည်နယ်အစိုးရတစ်ရပ် ရရှိသွားပြီဖြစ်ရာ နောက်ထပ် ဘာဆက်ဖြစ်မည်နည်း",
+   "summary_my": "ဂျာမနီတွင် လက်ယာစွန်းဝါဒ မြင့်တက်လာမှုကို တွန်းအားပေးသည့် အချက်များအဖြစ် မကျေနပ်မှုနှင့် ဆင်းရဲနွမ်းပါးမှုတို့ကို ကျွမ်းကျင်သူများက ထောက်ပြကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
+   "published": "2026-12-10T14:12:10Z"
+  },
+  {
    "id": "a-331c23b502cb5a",
    "source": "BBC Sport",
    "category": "sport",
@@ -110,6 +220,16 @@
    "published": "2026-12-10T14:09:46Z"
   },
   {
+   "id": "a-70bed1d58d779a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What is the ‘Netflix tax’ row brewing in the UK over BBC funding?",
+   "title_my": "BBC ရန်ပုံငွေနှင့် ပတ်သက်၍ ယူကေတွင် ဖြစ်ပေါ်နေသည့် ‘Netflix အခွန်’ အငြင်းပွားမှုဆိုသည်မှာ အဘယ်နည်း",
+   "summary_my": "ရုပ်သံထုတ်လွှင့်သူ၏ ငွေကြေးလိုအပ်ချက်ကို ဖြေရှင်းရန် အစိုးရက အစီအစဉ်များ ရေးဆွဲနေချိန်တွင် BBC သည် ရန်ပုံငွေ အကျပ်အတည်းနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/what-is-the-netflix-tax-row-brewing-in-the-uk-over-bbc-funding?traffic_source=rss",
+   "published": "2026-12-10T14:09:42Z"
+  },
+  {
    "id": "a-8f724fc1ea64b5",
    "source": "BBC Sport",
    "category": "sport",
@@ -118,6 +238,26 @@
    "summary_my": "မြောက်အိုင်ယာလန် ကွင်းလယ်လူ Ethan Galbraith က အသက်ငယ်စဉ် Manchester United သို့ ရောက်ရှိလာပြီးနောက် မျှော်လင့်ချက်များ၏ ဖိအားကြောင့် အမှန်တကယ် ရုန်းကန်ခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo",
    "published": "2026-12-10T14:08:50Z"
+  },
+  {
+   "id": "a-e5c043b58c8e1b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Lebanon protests live: Hezbollah supporters take to the streets of Beirut",
+   "title_my": "လေဘနွန် ဆန္ဒပြပွဲ တိုက်ရိုက်သတင်း- ဟဇ်ဘိုလာ ထောက်ခံသူများ ဘေရုတ်မြို့ လမ်းမများပေါ်သို့ ထွက်ခွာလာကြ",
+   "summary_my": "ဟဇ်ဘိုလာ ထောက်ခံသူများသည် အစိုးရကို တိုက်ခိုက်သည့် 'ရှင်သန်ရပ်တည်ရေး' တိုက်ပွဲဟု ၎င်းတို့ ကင်းပွန်းတပ်ကာ မြို့တော်၏ လမ်းမများပေါ်သို့ ထွက်ခွာလာခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss",
+   "published": "2026-12-10T14:04:49Z"
+  },
+  {
+   "id": "a-f17b04e71eb8a6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "UK life expectancy at highest-ever level but north-south divide widens",
+   "title_my": "ယူကေ၏ မျှော်မှန်းသက်တမ်းသည် အမြင့်ဆုံးအဆင့်သို့ ရောက်ရှိလာသော်လည်း မြောက်ပိုင်းနှင့် တောင်ပိုင်း ကွာဟချက် ကျယ်ပြန့်လာ",
+   "summary_my": "အချက်အလက်သစ်များအရ ဂလက်စဂိုနှင့် ဘလက်ပူးတို့တွင် မွေးဖွားသူများ သက်တမ်းပိုတိုနိုင်သော်လည်း ယူကေအမျိုးသမီးများသည် ပျမ်းမျှအားဖြင့် အသက် 83 နှစ်နှင့် အမျိုးသားများသည် အသက် 79 နှစ်အထိ နေထိုင်ရမည်ဟု ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo",
+   "published": "2026-12-10T14:04:30Z"
   },
   {
    "id": "a-205eda0fa0f3a0",
@@ -150,6 +290,16 @@
    "published": "2026-12-10T14:00:00Z"
   },
   {
+   "id": "a-e4796724ad9ccd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Crocodiles used to ‘disappear’ victims recovered in Ecuador",
+   "title_my": "သားကောင်များကို ‘ဖျောက်ဖျက်’ ရာတွင် အသုံးပြုခဲ့သည့် မိကျောင်းများကို အီကွေဒေါတွင် ပြန်လည်သိမ်းဆည်းရမိ",
+   "summary_my": "အီကွေဒေါရဲတပ်ဖွဲ့သည် မီလာဂရိုရှိ Las Aguilas ဒုစရိုက်ဂိုဏ်းနှင့် ဆက်နွှယ်နေသည့် အိမ်တစ်အိမ်မှ မိကျောင်း 10 ကောင်ခန့်ကို ပြန်လည်သိမ်းဆည်းရမိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/crocodiles-used-to-disappear-victims-recovered-in-ecuador?traffic_source=rss",
+   "published": "2026-12-10T13:59:58Z"
+  },
+  {
    "id": "a-3f0ba5551c52b2",
    "source": "The Guardian",
    "category": "sport",
@@ -178,6 +328,16 @@
    "summary_my": "Xiaomi 18 ဖလက်ရှစ်ဖုန်းကို တရုတ်နိုင်ငံတွင် နောက်ကျပြီးမှ မိတ်ဆက်ခဲ့ကာ 18 Pro၊ 18 Pro Max နှင့် 18 Fold တို့နှင့် ပူးပေါင်းလိုက်ပြီဖြစ်ပြီး Pro မော်ဒယ်များထက် ရွေးချယ်ချင်စရာကောင်းသည့် ဖုန်းအဖြစ် တွေ့ရသည်။ အဘယ်ကြောင့်ဆိုသော် ၎င်းတွင် အကောင်းလွန်သည့် အနောက်ကင်မရာများ အပါအဝင် တူညီသော အသေးစိတ်အချက်အလက် အများအပြား ပါဝင်သော်လည်း မလိုအပ်သော ပိုလျှံစရိတ်များကို လျှော့ချထားသောကြောင့် ဖြစ်သည်။",
    "url": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price",
    "published": "2026-12-10T13:48:46Z"
+  },
+  {
+   "id": "a-1c4e0a19d8a9f1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press",
+   "title_my": "'၎င်းတို့၏ DNA ကို မည်သို့ အသုံးချရမည်ကို ကျွန်ုပ်တို့ သိခဲ့သည်' - မော်ရင်ညိုသည် အာဆင်နယ်၏ ဖိအားပေးကစားဟန်ကို မည်သို့ ဖြိုခွဲခဲ့သနည်း",
+   "summary_my": "နည်းဗျူဟာများ- ရီးရဲလ်မက်ဒရစ်သည် ချန်ပီယံလိဂ်တွင် အာဆင်နယ်ကို မည်သို့ အနိုင်ရခဲ့သနည်း။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o",
+   "published": "2026-12-10T13:47:11Z"
   },
   {
    "id": "a-fb84a389ea1c18",
@@ -1123,8 +1283,7 @@
    "title_my": "ဘင်္ဂလားဒေ့ရှ်နိုင်ငံ၏ BNP ပါတီသည် ကိုယ့်ဘက်က အားနည်းချက်ဖြင့် ဟောင်းနွမ်းနေသော အစိုးရဟောင်းကို တိုက်ထုတ်နေ",
    "summary_my": "မဲဆန္ဒရှင်များ အတည်ပြုထားသော ပြုပြင်ပြောင်းလဲမှုများကို ဆန့်ကျင်ခြင်းဖြင့် BNP သည် ဇူလိုင်လ တော်လှန်ရေး၏ အကျိုးအမြတ်များကို ထိခိုက်စေနေသည်။",
    "url": "https://www.aljazeera.com/opinions/2026/12/10/bangladeshs-bnp-is-fighting-the-old-regime-with-a-self-inflicted-handicap?traffic_source=rss",
-   "published": "2026-12-10T06:28:00Z",
-   "has_body": true
+   "published": "2026-12-10T06:28:00Z"
   },
   {
    "id": "a-c396e3bd813d2a",
@@ -1134,8 +1293,7 @@
    "title_my": "Anthony Joshua နှင့် ရင်ဆိုင်တွေ့ဆုံချိန်တွင် Tyson Fury အကြွေစေ့ပစ်၍ အနိုင်ရရှိ",
    "summary_my": "စနေနေ့ ဂရင်းနစ်စံတော်ချိန် 01:00 နာရီတွင် ကာဒิဖ်မြို့ရှိ Principality స్టేዲယမ်၌ Joshua က ဦးစွာထွက်လာမည်ဖြစ်ပြီး 'Gypsy King' ဟုခေါ်သည့် Fury ကို စောင့်ဆိုင်းမည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss",
-   "published": "2026-12-10T06:20:05Z",
-   "has_body": true
+   "published": "2026-12-10T06:20:05Z"
   },
   {
    "id": "a-ea429a193e693f",
@@ -1156,8 +1314,7 @@
    "title_my": "လန်ဒန်တွင် ပါကစ္စတန်ရဲတပ်ဖွဲ့က သူ့ဖုန်းကို သိမ်းဆည်းခဲ့ကြောင်း Rizwan ပြောကြား",
    "summary_my": "သြဂုတ်လအတွင်း အင်္ဂလန်အသင်းနှင့်ကစားခဲ့သည့် Lord's Test ပွဲစဉ်အပြီး လန်ဒန်ဟိုတယ်တစ်ခုတွင် ပါကစ္စတန် ရဲအရာရှိကြီးတစ်ဦးက မိမိ၏ဖုန်းကို ဆန္ဒမပါဘဲ သိမ်းယူသွားခဲ့ကြောင်း ပါကစ္စတန် ခရစ်ကက်ကစားသမား Muhammad Rizwan က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o",
-   "published": "2026-12-10T06:14:18Z",
-   "has_body": true
+   "published": "2026-12-10T06:14:18Z"
   },
   {
    "id": "a-787f544ca9ba9b",
@@ -1167,8 +1324,7 @@
    "title_my": "'ငါ ရေနစ်တော့မယ်လို့ ထင်ခဲ့တာ': ဒိန်ခဲစွန့်ပစ်ပစ္စည်းကန်ထဲ ကျရောက်ခဲ့ရသည့် စက်ရုံအလုပ်သမား၏ ကြုံတွေ့ရမှုဆိုး",
    "summary_my": "Ian McLatchie သည် စကော့တလန်နိုင်ငံရှိ နို့ထွက်ပစ္စည်းစက်ရုံတစ်ခုတွင် ရင်ဘတ်အထိ စွန့်ပစ်ပစ္စည်းများအတွင်း မိနစ် ၃၀ ခန့် နစ်မြုပ်နေခဲ့ရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm20qkgk41k3o",
-   "published": "2026-12-10T06:13:37Z",
-   "has_body": true
+   "published": "2026-12-10T06:13:37Z"
   },
   {
    "id": "a-2e1567b35e5956",
@@ -1178,8 +1334,7 @@
    "title_my": "'Littler လိုမျိုး ဖြစ်ချင်တာ မဟုတ်ဘူး' - မြားပစ်အားကစား၏ ဆယ်ကျော်သက် ကြယ်ပွင့်သစ်နှင့် ဆုံတွေ့ခြင်း",
    "summary_my": "ဆယ်ကျော်သက်ကြယ်ပွင့် Archie Self သည် ကမ္ဘာ့မြားပစ်ချန်ပီယံရှစ်ပွဲဦးထွက်အတွက် ပြင်ဆင်နေပြီး Luke Littler နှင့် နှိုင်းယှဉ်ခံနေရသော်လည်း သူ့ကိုယ်ပိုင်လမ်းကြောင်းကို ဖောက်ထွင်ရန် ဆုံးဖြတ်ထားသည်။",
    "url": "https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o",
-   "published": "2026-12-10T06:10:49Z",
-   "has_body": true
+   "published": "2026-12-10T06:10:49Z"
   },
   {
    "id": "a-8e328afc20f6a0",
@@ -1189,8 +1344,7 @@
    "title_my": "သူ့၏ ရဟတ်ယာဉ်သည် သေစေနိုင်သော ဒရုန်းဖြင့် တိုက်ခိုက်ခြင်း ခံခဲ့ရကြောင်း ကိုလံဘီယာ သမ္မတ ပြောကြား",
    "summary_my": "သမ္မတ Abelardo de la Espriella က \"အကြမ်းဖက်တိုက်ခိုက်မှု\" ဟု ခေါ်ဆိုခဲ့သည့် ဖြစ်ရပ်တွင် ဒရုန်းတစ်စင်း အိမ်တစ်လုံးပေါ်သို့ ပျက်ကျခဲ့ရာ အမျိုးသမီးတစ်ဦး သေဆုံးခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
-   "published": "2026-12-10T06:07:39Z",
-   "has_body": true
+   "published": "2026-12-10T06:07:39Z"
   },
   {
    "id": "a-4c86e06bbc03d3",
@@ -1233,8 +1387,7 @@
    "title_my": "အစ္စရေးပါလီမန်သည် အိုက်ဇန်ကော့တ်အား ဝန်ကြီးချုပ်အဖြစ် နေတန်ယာဟုနေရာတွင် အစားထိုးမည့် အစိုးရသစ်ကို အတည်ပြုရန် မျှော်လင့်ရ",
    "summary_my": "အစ္စရေး၏ သက်တမ်းအရှည်ကြာဆုံး ဝန်ကြီးချုပ်ကို ဖြုတ်ချရန်အတွက် ဂါဒီ အိုက်ဇန်ကော့တ်သည် ကြာသပတေးနေ့ ယုံကြည်မှုဆန္ဒခံယူပွဲတွင် ရိုးရှင်းသော အများစုဆန္ဒမဲသာ လိုအပ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
-   "published": "2026-12-10T05:49:20Z",
-   "has_body": true
+   "published": "2026-12-10T05:49:20Z"
   },
   {
    "id": "a-9d7cdf9517b2f9",
@@ -1288,8 +1441,7 @@
    "title_my": "လက်ဘနွန်၏ နိုင်ငံရေးစနစ်သည် ပြိုကွဲမည့်အမှတ်သို့ ရောက်ရှိနေပြီလား။",
    "summary_my": "ဟစ်ဇ်ဘိုလာ၏ လက်နက်များနှင့်ပတ်သက်သော ပဋိပက္ခသည် အကျပ်အတည်းများကို ဖြေရှင်းရန် ဆယ်စုနှစ်များစွာ ကျင့်သုံးခဲ့သော နည်းလမ်းကို စမ်းသပ်နေသည်။",
    "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
-   "published": "2026-12-10T05:24:44Z",
-   "has_body": true
+   "published": "2026-12-10T05:24:44Z"
   },
   {
    "id": "a-0e8ada236dc13c",
@@ -2968,166 +3120,6 @@
    "summary_my": "သမ္မတ ပက်ဒရို အာလီယာနာက နိုင်ငံ၏ မြို့တော်နှင့် ပတ်ဝန်းကျင်ဒေသများတွင် ရက် ၃၀ ကြာ အရေးပေါ်အခြေအနေ ကြေညာခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
    "published": "2026-12-09T17:57:24Z"
-  },
-  {
-   "id": "a-9ea39ab10a155a",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-   "title_my": "ကိုဒက် (Kodak) သည် နှစ် ၅၀၀ သက်တမ်းရှိ အန်နာလော့ အရန်သိမ်းဆည်းမှုအဖြစ် မိုက်ခရိုဖလင် ထုတ်လုပ်မှုကို ပြန်လည်စတင်",
-   "summary_my": "မိုက်ခရိုဖလင်သည် ဆိုက်ဘာတိုက်ခိုက်မှုအန္တရာယ်နှင့် ဒေတာဆုံးရှုံးမှုတို့မှ ကာကွယ်ရန် အန်နာလော့ အရန်သိမ်းဆည်းမှုကို ပံ့ပိုးပေးသည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-   "published": "2026-12-09T17:57:19Z"
-  },
-  {
-   "id": "a-78515a54a9d5be",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-   "title_my": "ဂူเกิ့လ် (Google) က AI အေးဂျင့် 'minis' ကို စတင်မိတ်ဆက်လိုက်ချိန်တွင် မက်တာ (Meta) ၏ Muse ကို မက်ဆင်ဂျာ (Messenger) တွင် အသုံးပြုနိုင်ပြီ",
-   "summary_my": "မက်တာ၏ Muse ကို ယခုအခါ မက်ဆင်ဂျာ အပ်ပလီကေးရှင်းနှင့် Facebook ပေါ်ရှိ မက်ဆင်ဂျာတို့တွင် ရရှိနိုင်ပြီဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "published": "2026-12-09T17:50:19Z"
-  },
-  {
-   "id": "a-dff9a27074cf2a",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Xbox now lets you create custom Dynamic Backgrounds with a Windows app",
-   "title_my": "Xbox သည် Windows အပ်ပလီကေးရှင်းဖြင့် စိတ်ကြိုက် Dynamic Backgrounds များကို ဖန်တီးနိုင်ပြီ",
-   "summary_my": "မိုက်ခရိုဆော့ဖ် (Microsoft) သည် Windows အပ်ပလီကေးရှင်းအသစ်တစ်ခုမှတစ်ဆင့် Xbox ပိုင်ရှင်များအား Dynamic Backgrounds အင်္ဂါရပ်ကို အပြည့်အဝ စိတ်ကြိုက်ပြင်ဆင်ခွင့်ပြုနေပြီဖြစ်သည်။ Xbox Insiders များအနေဖြင့် Xbox Series S / X ကွန်ဆိုးလ်များတွင် အသုံးပြုနိုင်မည့် နောက်ခံပုံစံများကို ဒီဇိုင်းထုတ်ရန် Windows 11 PC တွင် အသုံးပြုနိုင်သည်။",
-   "url": "https://www.theverge.com/news/1053008/xbox-custom-dynamic-backgrounds-app-windows",
-   "published": "2026-12-09T17:48:20Z"
-  },
-  {
-   "id": "a-6567bd8cced096",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-   "title_my": "အမေရိကန်နိုင်ငံတွင် ChatGPT သည် အာပယ်လ် (Apple) ၏ အများဆုံးဒေါင်းလုဒ်လုပ်ထားသော အခမဲ့ iPhone အပ်ပလီကေးရှင်း ဖြစ်လာပြန်သည်",
-   "summary_my": "ChatGPT ၏နောက်တွင် Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail နှင့် CapCut တို့ ပါဝင်သည်။",
-   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-   "published": "2026-12-09T17:47:47Z"
-  },
-  {
-   "id": "a-5767620dd8616e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: What's behind the public shutdown in Iran?",
-   "title_my": "ကြည့်ရှုရန် - အီရန်နိုင်ငံတွင်း အများပြည်သူဆိုင်ရာ လုပ်ငန်းရပ်ဆိုင်းမှု၏ နောက်ကွယ်တွင် အဘယ်အရာရှိသနည်း",
-   "summary_my": "အီရန်နိုင်ငံတစ်ဝန်းရှိ လူသန်းပေါင်းများစွာသည် အမေရိကန်၊ အစ္စရေးတို့နှင့် စစ်ဖြစ်ပွားမှုနှင့် တုပ်ကွေးရောဂါ ပျံ့နှံ့မှုတို့ကြောင့် ပိုမိုဆိုးရွားလာသည့် လောင်စာဆီ ရှားပါးမှုကြောင့် အကြောင်းအမျိုးမျိုးကြောင့် လုပ်ငန်းရပ်ဆိုင်းမှုများကို လိုက်နာနေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/ckr5gp07r2r8o",
-   "published": "2026-12-09T17:46:13Z"
-  },
-  {
-   "id": "a-1c64fd7c57edf8",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-   "title_my": "Nvidia ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ လမ်းကြောင်းလွှဲပြောင်းသည်ဟု စွပ်စွဲခံထားရသူနှင့် ဆက်စပ်မှုရှိကြောင်းကို Megaspeed ငြင်းဆို",
-   "summary_my": "ကုမ္ပဏီ၏ ကိုယ်စားလှယ်အဖြစ် ဆောင်ရွက်သည်ဟုဆိုသော လူတစ်ဦးသည် ကုမ္ပဏီ၏ 'မည်သည့်အခါမျှ ခွင့်ပြုချက်မရရှိခဲ့ပါ' ဟု Megaspeed ၏ အကြီးအကဲက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o",
-   "published": "2026-12-09T17:45:48Z"
-  },
-  {
-   "id": "a-dcf80e547aa91e",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Norwich head coach Philippe Clement diagnosed with pancreatic cancer",
-   "title_my": "ਨੌਰဝစ် နည်းပြချုပ် ဖိလစ် ကလီးမန့်တွင် ပန်ကရိယကင်ဆာရောဂါ ရှိနေကြောင်း စစ်ဆေးတွေ့ရှိ",
-   "summary_my": "ဘယ်လ်ဂျီရန်လူမျိုး နည်းပြချုပ်မှာ ဆေးကုသမှုအတွက် ခွင့်ရှည်ယူရန်ရှိနေပြီး ရိုင် ဂယ်ရီက ပထမအသင်းကို ယာယီကိုင်တွယ်သွားမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/09/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
-   "published": "2026-12-09T17:42:46Z"
-  },
-  {
-   "id": "a-5d58ae90a0a921",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Fury-Joshua news conference descends into chaos",
-   "title_my": "ဖျူရီနှင့် ဂျိုရှူယာတို့၏ သတင်းစာရှင်းလင်းပွဲ ရှုပ်ထွေးသွား",
-   "summary_my": "တိုင်ဆန် ဖျူရီနှင့် အန်ထိုနီ ဂျိုရှူယာတို့၏ နောက်ဆုံးသတင်းစာရှင်းလင်းပွဲသည် စနေနေ့တွင် ကာဒစ်ဖ်မြို့ရှိ လက်ဝှေ့စင်ပေါ်တွင် ယှဉ်ပြိုင်ရန် ပြင်ဆင်နေစဉ် မငြိမ်မသက်မှုများ ဖြစ်ပွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo",
-   "published": "2026-12-09T17:41:51Z"
-  },
-  {
-   "id": "a-91675547cbaf95",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
-   "title_my": "ဆော်ဒီဦးဆောင်သော မဟာမိတ်အဖွဲ့နှင့် ယီမင်အစိုးရတို့ ရියාဒ်မြို့ တိုက်ခိုက်ခံရပြီးနောက် ဟူသီများကို ပြန်လည်တိုက်ခိုက်",
-   "summary_my": "ယီမင်အစိုးရတပ်ဖွဲ့များက ဟူသီများအပေါ် တိုက်ခိုက်မှုများကို အရှိန်မြှင့်တင်နေစဉ် ဆာနာ၊ တိုက်ဇ်နှင့် ဆာဒါမြို့များသို့ လေကြောင်းမှ တိုက်ခိုက်ခဲ့ကြောင်း သိရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
-   "published": "2026-12-09T17:40:01Z"
-  },
-  {
-   "id": "a-233b6ec02d40b5",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-   "title_my": "နာဆာ၏ ယူရိုပါ ကလစ်ပါ အာကာသယာဉ်သည် ဂျူပီတာ၏ ရေခဲလွှမ်းသောဂြိုဟ်တုသို့ ခရီးဆက်နေစဉ် ကမ္ဘာမြေပုံများကို ရိုက်ကူးခဲ့",
-   "summary_my": "နာဆာ၏ ယူရိုပါ ကလစ်ပါသည် ဂျူပီတာ စနစ်ဆီသို့သွားရာလမ်းတွင် အရှိန်မြှင့်ရန်အတွက် ကျွန်ုပ်တို့၏ မိခင်ကမ္ဘာဂြိုဟ်၏ ဆွဲငར་အားကို အသုံးချကာ ဒီဇင်ဘာ ၃ ရက်နေ့က ကမ္ဘာမြေကို ပျံသန်းဖြတ်သန်းစဉ် ကမ္ဘာမြေပုံများကို ရိုက်ကူးခဲ့သည်။ အာကာသယာဉ်သည် ၂၀၃၀ ပြည့်နှစ် ဧပြီလတွင် ဧရာမဂြိုဟ်ပတ်လမ်းကြောင်းသို့ ဝင်ရောက်ပြီးနောက် ဂျူပီတာ၏ ယူရိုပါဂြိုဟ်တုကို အကြိမ်များစွာ ပျံသန်းသွားလာမည်ဖြစ်သည်။",
-   "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-   "published": "2026-12-09T17:33:54Z"
-  },
-  {
-   "id": "a-521a2769466ccb",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-   "title_my": "နာဆာ၏ ယူရိုပါ ကလစ်ပါကို ပါလိုမာ ရصدတာရုံ ဟေး တယ်လီစကုပ်ဖြင့် တွေ့ရှိခဲ့",
-   "summary_my": "နာဆာ၏ ယူရိုပါ ကလစ်ပါသည် ၂၀၂၆ ခုနှစ် ဒီဇင်ဘာ ၃ ရက် ကမ္ဘာမြေကို ပျံသန်းဖြတ်သန်းပြီးနောက် တွေ့ရှိခဲ့ခြင်းဖြစ်ပြီး၊ အဆိုပါ အာကာသယာဉ်သည် ဂျူပီတာစနစ်ဆီသို့သွားရာလမ်းတွင် ၎င်း၏ လမ်းကြောင်းကို ပြောင်းလဲရန်နှင့် အရှိန်မြှင့်ရန်အတွက် ကျွန်ုပ်တို့၏ မိခင်ကမ္ဘာဂြိုဟ်၏ ဆွဲငင်အားကို အသုံးပြုခဲ့သည်။ ဤအာကာသယာဉ် စောင့်ကြည့်လေ့လာမှု အစီအစဉ်ကို ဆွဲငင်အား အကူအညီရယူပြီးနောက် နာရီ ၃၀ ခန့်အကြာတွင် Wafer-Scale ကင်မရာဖြင့် ရိုက်ကူးခဲ့သည်။",
-   "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-   "published": "2026-12-09T17:30:08Z"
-  },
-  {
-   "id": "a-2c61191ffc6448",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Europa Clipper Captures Crescent Earth",
-   "title_my": "နာဆာ၏ ယူရိုပါ ကလစ်ပါသည် လခြမ်းပုံစံ ကမ္ဘာမြေကို ရိုက်ကူးခဲ့",
-   "summary_my": "နာဆာ၏ ယူရိုပါ ကလစ်ပါသည် ၂၀၂၆ ခုနှစ် ဒီဇင်ဘာ ၃ ရက်နေ့က ကျွန်ုပ်တို့၏ မိခင်ကမ္ဘာဂြိုဟ်ကို ပျံသန်းဖြတ်သန်းစဉ် ကြယ်ခြေရာခံကိရိယာဟုလည်းခေါ်သော ၎င်း၏ ကြယ်ရည်ညွှန်းယူနစ်နှစ်ခုအနက် တစ်ခုကို အသုံးပြု၍ လခြမ်းပုံစံ ကမ္ဘာမြေ၏ ပုံကို ရိုက်ကူးခဲ့သည်။ အာကာသယာဉ်သည် ဂျူပီတာစနစ်ဆီသို့သွားရာလမ်းတွင် လမ်းကြောင်းပြောင်းလဲရန်နှင့် အရှိန်မြှင့်ရန် ကမ္ဘာမြေ၏ ဆွဲငင်အားကို အသုံးပြုခဲ့သည်။",
-   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
-   "published": "2026-12-09T17:29:13Z"
-  },
-  {
-   "id": "a-dbf2df17d6b648",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Child among three killed in Israeli attacks on Gaza",
-   "title_my": "ဂါဇာတွင် အစ္စရေး၏ တိုက်ခိုက်မှုများကြောင့် ကလေးငယ် အပါအဝင် သုံးဦး သေဆုံး",
-   "summary_my": "မိုးရေနစ်မြုပ်ခြင်း သို့မဟုတ် ပျက်စီးခြင်းခံရသည့် ရွှေ့ပြောင်းဒုက္ခသည်စခန်း တဲပေါင်း ၁၂၀,၀၀၀ ကျော်ရှိသဖြင့် ဒုက္ခသည်စခန်းအားလုံး ဘေးအန္တရာယ်ကျရောက်ရာ နေရာများဖြစ်ကြောင်း ဒေသန္တရ အာဏာပိုင်များက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
-   "published": "2026-12-09T17:28:18Z"
-  },
-  {
-   "id": "a-fbd96c7f810bf7",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
-   "title_my": "NASA ၏ Europa Clipper သည် ပျံသန်းမှုအတွင်း ကမ္ဘာမြေကို အနီအောက်ရောင်ခြည်ဖြင့် ရိုက်ကူးခဲ့",
-   "summary_my": "ယူပီတာဂြိုဟ်စနစ်သို့ သွားရာလမ်းတွင် အာကာသယာဉ်က ကမ္ဘာ့မြေဆွဲငါးအားကို အသုံးပြု၍ လမ်းကြောင်းပြောင်းလဲကာ အရှိန်မြှင့်တင်ခဲ့ချိန်၌ NASA ၏ Europa Clipper က E-THEMIS ကိရိယာကို အသုံးပြု၍ ဤကမ္ဘာမြေပုံကို ရိုက်ကူးခဲ့ခြင်း ဖြစ်သည်။ ဤဓာတ်ပုံကို E-THEMIS ဖြင့် မှတ်တမ်းတင်ထားသော တစ်ခုချင်းစီပါဝင်သည့် ဖရိမ်ဒါဇင်ပေါင်းများစွာဖြင့် စုစည်းထားခြင်း ဖြစ်သည်။",
-   "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
-   "published": "2026-12-09T17:28:00Z"
-  },
-  {
-   "id": "a-b132dc02aa7219",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Businesses told to patch systems over vulnerability in Microsoft software",
-   "title_my": "Microsoft ဆော့ဖ်ဝဲလ်ရှိ အားနည်းချက်ကြောင့် စနစ်များကို အမြန်ပြင်ဆင်ကြရန် စီးပွားရေးလုပ်ငန်းများကို သတိပေး",
-   "summary_my": "အဆိုပါအားနည်းချက်ကြောင့် ဆိုးရွားသူများသည် ကွန်ပျူတာပေါ်တွင် ကုဒ်များကို အဝေးမှနေ၍ လုပ်ဆောင်နိုင်ခြေရှိကြောင်း NCSC က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
-   "published": "2026-12-09T17:24:48Z"
-  },
-  {
-   "id": "a-cb9ad12ae8a1c2",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-   "title_my": "Southwest Airlines က ဒန်ဗာမြို့တွင် အမေရိကန်ပြည်ထောင်စု၏ အကြီးဆုံးလေဆိပ်လောာင့်ကို တည်ဆောက်မည်",
-   "summary_my": "Southwest သည် ဒန်ဗာမြို့တွင် စတုရန်းပေ 70000 ရှိသည့် လေဆိပ်လောာင့်ကို တည်ဆောက်ရန် စီစဉ်နေပြီး ၎င်းသည် အမေရိကတိုက်တွင် အကြီးဆုံးဖြစ်လာမည်ဖြစ်သည်။",
-   "url": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
-   "published": "2026-12-09T17:22:45Z"
   }
  ]
 }
