@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:02:23Z",
+ "updated": "2026-12-10T02:31:20Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,17 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-768dcb2db1be8c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+   "title_my": "အမေရိကန် နိုင်ငံခြားရေးဝန်ကြီး Rubio က ဆူဒานတွင် ရက် ၉၀ ချက်ချင်း အပစ်အခတ်ရပ်စဲရန် တောင်းဆို",
+   "summary_my": "အဆိုပါ ဆုံးဖြတ်ချက်သည် ဖျက်ဆီးခံနေရသော ပဋိပက္ခကို အဆုံးသတ်ရန် ရည်ရွယ်သည့် Quad နိုင်ငံများအုပ်စုမှ UAE နှုတ်ထွက်သွားပြီးနောက်ပိုင်းတွင် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+   "published": "2026-12-10T02:00:56Z",
+   "has_body": true
   },
   {
    "id": "a-df4c6874f53625",
@@ -1318,8 +1329,7 @@
    "title_my": "ဥရောပနိုင်ငံများ၏ ခွေးမျိုးစိတ်များကို အလယ်ခေတ်အထိခြေရာခံနိုင်",
    "summary_my": "မကြာသေးမီအချိန်အထိ ဥရောပခွေးများသည် မျိုးရိုးဗီဇအရ வெண்கလခေတ် (Bronze Age) ဘိုးဘေးများနှင့် အလွန်ဆင်တူခဲ့ကြသည်။",
    "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-   "published": "2026-12-09T19:11:57Z",
-   "has_body": true
+   "published": "2026-12-09T19:11:57Z"
   },
   {
    "id": "a-3890e33a6f1375",
@@ -3121,16 +3131,6 @@
    "summary_my": "ဒီမိုကเรစီပါတီက တရားရုံးချုပ် တရားသူကြီးချုပ် Jo Hee-de ကို ဖွဲ့စည်းပုံအခြေခံဥပဒေ ချိုးဖောက်မှုများဖြင့် စွပ်စွဲထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss",
    "published": "2026-12-09T06:46:52Z"
-  },
-  {
-   "id": "a-96cadd81577b04",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Ex-footballer Robinho granted day release from prison during rape sentence",
-   "title_my": "အကျဉ်းကျနေသည့် ဘောလုံးသမားဟောင်း Robinho ထောင်မှ နေ့ချင်းပြန် လွတ်ရက်ရရှိ",
-   "summary_my": "AC Milan, Real Madrid နှင့် Manchester City တိုက်စစ်မှူးဟောင်းသည် ၂၀၂၄ ခုနှစ်မှစ၍ ထောင်ဒဏ် ၉ နှစ် ကျခံနေရသူဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/ex-footballer-robinho-granted-day-release-from-prison-during-rape-sentence?traffic_source=rss",
-   "published": "2026-12-09T06:41:09Z"
   }
  ]
 }
