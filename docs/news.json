@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:32:47Z",
+ "updated": "2026-12-10T10:04:09Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,60 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-eacb6c61f7b227",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "People with MND can still contribute - Slater's 'life-changing' role",
+   "title_my": "MND ရောဂါခံစားနေရသူများသည်လည်း ပါဝင်လှုပ်ရှားနိုင်ဆဲဖြစ်ကြောင်း Slater က ပြောကြား",
+   "summary_my": "MND ရောဂါကြောင့် ရပ်ဘီကစားသမားဘဝမှ အနားယူခဲ့ရသော Ed Slater က Worcester Warriors အသင်း၏ ခွဲခြမ်းစိတ်ဖြာသူအဖြစ် သူ၏တာဝန်သစ်သည် ဘဝကို ပြောင်းလဲစေသည်ဟု ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqrkgp0jzvvxo",
+   "published": "2026-12-10T09:58:05Z",
+   "has_body": true
+  },
+  {
+   "id": "a-2536a515ddceb3",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Elephants join search for Indian tiger on the run for six days",
+   "title_my": "ခြောက်ရက်တိုင် လွတ်မြောက်နေသည့် အိန္ဒိယကျားကို ရှာဖွေရာတွင် ဆင်များပါ ပူးပေါင်းပါဝင်လာ",
+   "summary_my": "အိန္ဒိယနိုင်ငံတောင်ပိုင်းတွင် ကျားကိုရှာဖွေရန် တာဝန်ရှိသူများ၊ הקွန်မန်ဒိုများနှင့် တောရိုင်းတိရစ္ဆာန်ခြေရာခံများ ရာနှင့်ချီ၍ ပါဝင်ရှာဖွေနေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo",
+   "published": "2026-12-10T09:53:36Z",
+   "has_body": true
+  },
+  {
+   "id": "a-0b6565fb06034e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Fury v Joshua - heavyweight title fight predictions",
+   "title_my": "Fury နှင့် Joshua တို့၏ ဟဲဗီးဝိတ် တိုက်ပွဲ ခန့်မှန်းချက်များ",
+   "summary_my": "Tyson Fury နှင့် Anthony Joshua တို့ နှစ်ရှည်လများ မျှော်လင့်စောင့်စားခဲ့ရသည့် ဟဲဗီးဝိတ်ချန်ပီယံပွဲစဉ်တွင် မည်သူက အနိုင်ရမည်ကို လက်ဝှေ့စတားများနှင့် ကျွမ်းကျင်သူများက ခန့်မှန်းနေကြသည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o",
+   "published": "2026-12-10T09:46:51Z",
+   "has_body": true
+  },
+  {
+   "id": "a-9a9603e59152aa",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
+   "title_my": "Eisenkot ၏ ယုံကြည်မှုမဲခွဲဆုံးဖြတ်မှုအကြို Knesset တွင် မည်သူ့အနေအထားက မည်သို့ရှိနေသနည်း",
+   "summary_my": "Eisenkot ၏ လက်ယာ၊ အလယ်အလတ်နှင့် လက်ဝဲပါတီများပါဝင်သည့် မဟာမိတ်အဖွဲ့သည် နေတန်ယာဟု၏ ရာထူးသက်တမ်းကို အဆုံးသတ်ရန် ရည်ရွယ်ထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss",
+   "published": "2026-12-10T09:40:43Z",
+   "has_body": true
+  },
+  {
+   "id": "a-bb45aab649f6f5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Global temperatures exceed 2 degrees for first time on record",
+   "title_my": "ကမ္ဘာ့အပူချိန်သည် စံချိန်တင်အနေဖြင့် ပထမဆုံးအကြိမ် ၂ ဒီဂရီထက် ကျော်လွန်",
+   "summary_my": "စံချိန်တင် အပူချိန်အမြင့်ဆုံး နိုဝင်ဘာလပြီးနောက် ရာသီဥတု မည်သို့ဦးတည်နေသည်ကို ဤအချက်က ပြသနေသည့် ကြိုတင်နိမိတ်ဖြစ်ကြောင်း ကျွမ်းကျင်သူများက သတိပေးသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss",
+   "published": "2026-12-10T09:25:15Z"
   },
   {
    "id": "a-52e0f5fbb38481",
@@ -1306,8 +1360,7 @@
    "title_my": "Sequoia, Index နှင့် a16z တို့၏ စစ်ဆေးမှုများအပြီးတွင် တန်ဖိုး USD 1.5 ဘီလီယံ ရှိလာသည့် AI ဆေးဝါးရှာဖွေရေးလုပ်ငန်း Valkai",
    "summary_my": "အသက် 29 နှစ်အရွယ် Vignesh Rajendran ဦးဆောင်သည့် Valkai ကုမ္ပဏီသည် ဗုဒ္ဓဟူးနေ့တွင် Series B ရန်ပုံငွေ အဝိုင်းကို ကြေညာခဲ့ပြီး သက်တမ်း နှစ်နှစ်နီးပါးရှိပြီဖြစ်သော အဆိုပါကုမ္ပဏီ၏ တန်ဖိုးမှာ USD 1.5 ဘီလီယံ ရှိလာခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-   "published": "2026-12-09T22:19:32Z",
-   "has_body": true
+   "published": "2026-12-09T22:19:32Z"
   },
   {
    "id": "a-488fb0f518fdf9",
@@ -1317,8 +1370,7 @@
    "title_my": "Windows Search နှင့်ပတ်သက်၍ နှစ်ပေါင်းများစွာ ကြုံတွေ့ခဲ့ရသော မကျေနပ်ချက်များကို မိုက်ခရိုဆော့ဖ်က ဖြေရှင်းပေး",
    "summary_my": "Windows 11 ၏ တာ့စ်ဘား Search မှ WebView2 ရှဲလ်နှင့် ကြိုတင်ကြည့်ရှုသည့် ဖန်သားပြင်ကို ဖယ်ရှားလိုက်ပြီဖြစ်သည်။",
    "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
-   "published": "2026-12-09T22:18:23Z",
-   "has_body": true
+   "published": "2026-12-09T22:18:23Z"
   },
   {
    "id": "a-3bc8c376ad0a3b",
@@ -3084,56 +3136,6 @@
    "summary_my": "တီဟီရန်သည် ဟော်မုဇ် ရေလက်ကြားကို 'ထာဝရ' ဆက်လက်ထိန်းချုပ်ထားမည်ဟု အီရန် တော်လှန်ရေးအစောင့်တပ်ဖွဲ့ ပြောရေးဆိုခွင့်ရှိသူက ပြောကြားသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control?traffic_source=rss",
    "published": "2026-12-09T13:05:31Z"
-  },
-  {
-   "id": "a-2a28ece906f031",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Indian drones or birds: What’s ruffling Bangladesh’s feathers now?",
-   "title_my": "အိန္ဒိယ ဒရုန်းများလား သို့မဟုတ် ငှက်များလား- ဘင်္ဂလားဒေ့ရှ်ကို ယခု ဘာက စိတ်အနှောင့်အယှက် ဖြစ်စေသနည်း",
-   "summary_my": "နယူးဒေလီနှင့် ဒါကာတို့သည် ဘင်္ဂလားဒေ့ရှ်နိုင်ငံအတွင်း ဒရုန်း ကျူးကျော်ဝင်ရောက်မှု စွပ်စွဲချက်များနှင့် ပတ်သက်၍ အငြင်းပွားမှုအသစ် ဖြစ်ပွားနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/a-drone-or-bird-whats-latest-india-bangladesh-spat-about?traffic_source=rss",
-   "published": "2026-12-09T13:04:14Z"
-  },
-  {
-   "id": "a-3bc3d2d8c46fa1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Air pollution kills 3,300 a year in Bosnia as winter smog rivals New Delhi",
-   "title_my": "ဘော့စနီးယားတွင် ဆောင်းရာသီ မီးခိုးမြူများ နယူးဒေလီနှင့်အပြိုင် ထူထပ်လာစဉ် လေထုညစ်ညမ်းမှုကြောင့် တစ်နှစ်လျှင် လူ ၃,၃၀၀ သေဆုံးနေ",
-   "summary_my": "အဆိပ်သင့်လေထုသည် ဂျီဒီပီ၏ ငါးပုံတစ်ပုံကျော် ကုန်ကျစေပြီး ကလေးများ၏ အဆုတ်ကြီးထွားမှုကို ထိခိုက်စေကြောင်း ဘော့စနီးယား လူ့အခွင့်အရေး အုမ်ဘတ်စမန်းနှင့် UNDP တို့က သတိပေးထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/air-pollution-kills-3300-a-year-in-bosnia-as-winter-smog-rivals-new-delhi?traffic_source=rss",
-   "published": "2026-12-09T13:02:49Z"
-  },
-  {
-   "id": "a-029705409cc2eb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Man City were denied late penalty against Arsenal: Premier League panel",
-   "title_my": "အာဆင်နယ်နှင့်ပွဲတွင် မန်းစီးတီးအသင်း ပွဲပြီးခါနီး ပင်နယ်တီ ငြင်းပယ်ခံခဲ့ရကြောင်း ပရီးမီးယားလိဂ် အဖွဲ့ သုံးသပ်",
-   "summary_my": "ဂျိုကီရက်စ် ဘောလုံး လက်ထိခဲ့ပြီးနောက် ဒိုင်လူကြီးသည် ထင်ရှားသော အမှားတစ်ခု ပြုလုပ်ခဲ့ကြောင်း ပရီးမီးယားလိဂ် အဖွဲ့က ၅-၀ မဲဖြင့် ဆုံးဖြတ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/man-city-were-denied-late-penalty-against-arsenal-premier-league-panel?traffic_source=rss",
-   "published": "2026-12-09T12:56:02Z"
-  },
-  {
-   "id": "a-849bbd30bba85f",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Lululemon says it will exit footwear category, reports declining sales",
-   "title_my": "ဖိနပ်လုပ်ငန်းကဏ္ဍမှ ထွက်ခွာမည်ဖြစ်ပြီး ရောင်းအားကျဆင်းနေကြောင်း Lululemon ပြောကြား",
-   "summary_my": "Lululemon သည် ဖိနပ်လုပ်ငန်းကဏ္ဍမှ ထွက်ခွာမည်ဖြစ်ပြီး အဆိုပါ လုပ်ငန်းကဏ္ဍရှိ ဝန်ထမ်းများကို အလုပ်မှရပ်စဲသွားမည်ဖြစ်ကြောင်း အင်္ဂါနေ့က ကြေညာခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-   "published": "2026-12-09T12:51:21Z"
-  },
-  {
-   "id": "a-84575b018dbd40",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah and Amal divided on antigovernment protests, but alliance remains",
-   "title_my": "ဟစ်ဇ်ဘိုလာနှင့် အာမားလ်တို့ အစိုးရဆန့်ကျင်ရေး ဆန္ဒပြပွဲများအပေါ် သဘောထားကွဲလွဲသော်လည်း မဟာမိတ်အဖြစ် ဆက်လက်တည်ရှိ",
-   "summary_my": "အာမားလ်အဖွဲ့၏ ခေါင်းဆောင် နာဘီး ဘာရီသည် လေဘနွန်အစိုးရနှင့် ဟစ်ဇ်ဘိုလာ မဟာမိတ်အဖွဲ့ကြားတွင် နှစ်ဖက်စလုံး၌ ခြေတစ်ဖက်စီ ရပ်တည်နေသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/9/hezbollah-and-amal-divided-on-anti-government-protests-but-alliance-remains?traffic_source=rss",
-   "published": "2026-12-09T12:43:49Z"
   }
  ]
 }
