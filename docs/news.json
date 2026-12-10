@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:05:04Z",
+ "updated": "2026-12-10T21:34:01Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,94 @@
    "body_skip": true
   },
   {
+   "id": "a-2428f0133924e1",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "title_my": "ချစ်ပ်မှောင်ခိုကူးမှုကို တိုက်ဖျက်ရန် AI ကလောက်စနစ်များ၏ ပိုင်ဆိုင်မှုကို Nvidia က ဆက်လက်ထိန်းသိမ်းမည်ဟု ဂျန်ဆင်ဟွမ် ပြော",
+   "summary_my": "ချစ်ပ်မှောင်ခိုကူးမှုနှင့် ပတ်သက်၍ စိုးရိမ်မှုများကို တုံ့ပြန်ရန် ကုမ္ပဏီအနေဖြင့် လိုက်နာမှုမူဝါဒအသစ်ကို ကျင့်သုံးသွားမည်ဖြစ်ကြောင်း Nvidia ၏ အမှုဆောင်ချုပ် ဂျန်ဆင်ဟွမ်က ပြောကြားခဲ့သည်။ အမေရိကန်အောက်လွှတ်တော် ထောက်လှမ်းရေးကော်မတီ၏ တံခါးပိတ်ကြားနာပွဲအတွက် ပြင်ဆင်ထားသည့် မှတ်ချက်များတွင် Nvidia သည် ဒေသတွင်း ကလောက်လုပ်ငန်းများသို့ ပံ့ပိုးပေးသည့် ကွန်ပျူတာစနစ်များကို ပိုင်ဆိုင်မှုဆက်လက်ထိန်းသိမ်းထားမည်ဖြစ်ကြောင်း ဖော်ပြထားသည်။",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "published": "2026-12-10T21:28:16Z",
+   "has_body": true
+  },
+  {
+   "id": "a-7c0c07d53168f8",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "title_my": "Nvidia ချစ်ပ်များ တရားမဝင်လမ်းကြောင်းလွှဲမှုကို ရပ်တန့်ရန် ဂျန်ဆင်ဟွမ်၏ အစီအစဉ်",
+   "summary_my": "Nvidia ၏ အမှုဆောင်ချုပ်သည် ဤလအတွင်း ကွန်ဂရက်လွှတ်တော်တွင် တတိယအကြိမ်မြောက် သက်သေထွက်ဆိုခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "published": "2026-12-10T21:20:03Z",
+   "has_body": true
+  },
+  {
+   "id": "a-8163b3f1051922",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Google engineer resigns over ‘reckless pace of AI development’",
+   "title_my": "AI ဖွံ့ဖြိုးတိုးတက်မှု၏ တာဝန်မဲ့သောနှုန်းထားကို ကန့်ကွက်ကာ Google အင်ဂျင်နီယာ ရာထူးမှနုတ်ထွက်",
+   "summary_my": "Google တွင် 14 နှစ်ကြာ လုပ်ကိုင်ခဲ့ပြီးနောက် အင်ဂျင်နီယာ Jeff Klinger သည် AI လက်နက်များ တည်ဆောက်ခြင်းမပြုတော့သည့် ၎င်း၏ရပ်တည်ချက်ကို ဖောက်ဖျက်မှုနှင့် \"AI ဖွံ့ဖြိုးတိုးတက်မှု၏ တာဝန်မဲ့သောနှုန်းထား\" တို့ကို ကန့်ကွက်သည့်အနေဖြင့် ရာထူးမှ လူသိရှင်ကြား နုတ်ထွက်ခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "published": "2026-12-10T21:14:59Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e43ba28f5d887b",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+   "title_my": "နောက်ဆုံးငွေကြေးရန်ပုံငွေရှာဖွေပြီး 8 လအကြာတွင် AI ဖင်တက်ခ်ကုမ္ပဏီ Rogo ၏ တန်ဖိုး USD 3.75 ဘီလီယံသို့ ရောက်ရှိ",
+   "summary_my": "ရင်းနှီးမြှုပ်နှံမှုဘဏ်များနှင့် အခြားငွေကြေးစီမံခန့်ခွဲသူများအတွက် AI ဖြင့်လုပ်ဆောင်သော ငွေကြေးဆိုင်ရာခွဲခြမ်းစိတ်ဖြာမှုကိရိယာများကို ပံ့ပိုးပေးနေသည့် Rogo သည် Bessemer Venture Partners နှင့် General Catalyst တို့ ပူးတွဲဦးဆောင်၍ USD 400 သန်းတန်ဖိုးရှိ Series E ရန်ပုံငွေကို USD 3.75 ဘီလီယံ တန်ဖိုးဖြတ်မှုဖြင့် ရရှိထားသည်။",
+   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+   "published": "2026-12-10T21:09:57Z",
+   "has_body": true
+  },
+  {
+   "id": "a-862afd1dbf8274",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+   "title_my": "FBI ၏ အချက်အလက်ပေါက်ကြားမှုကြောင့် လူပေါင်း 100,000 ၏ ကိုယ်ရေးကိုယ်တာအချက်အလက်များ ပေါက်ကြားခဲ့ကြောင်း လွှတ်တော်အမတ် ပြော",
+   "summary_my": "အမတ် Jamie Raskin က ယခုနှစ်အတွင်း FBI တွင် ဖြစ်ပွားခဲ့သော ဒုတိယအကြိမ်မြောက် အချက်အလက်ပေါက်ကြားမှုကို ဖုံးကွယ်ရန် FBI ဒါရိုက်တာက ကြိုးပမ်းခဲ့သည်ဟု စွပ်စွဲခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+   "published": "2026-12-10T21:09:39Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e009c9f56e8d37",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+   "title_my": "အစ္စရေးနိုင်ငံ၏ ဝန်ကြီးချုပ်အသစ်ဖြစ်လာရန် Gadi Eisenkot မဲခွဲဆုံးဖြတ်မှုတွင် အနိုင်ရ",
+   "summary_my": "အတိုက်အခံခေါင်းဆောင်နှင့် စစ်ဘက်ဆိုင်ရာ အကြီးအကဲဟောင်း Gadi Eisenkot သည် အစ္စရေးနိုင်ငံ၏ ဝန်ကြီးချုပ်အသစ် ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+   "published": "2026-12-10T21:08:34Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-2422d9f1aba975",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+   "title_my": "ဒိုင်ယာနာမင်းသမီး၏ USD 5.8 သန်းတန်ဖိုးရှိ 'revenge dress' ဝတ်စုံကို ဝယ်ယူသူအား ထုတ်ဖော်ပြသ",
+   "summary_my": "ဝယ်ယူသူသည် လာမည့်နွေရာသီတွင် ပါရီမြို့၌ ပြုလုပ်မည့် အထူးပြပွဲတစ်ခု၏ အစိတ်အပိုင်းအဖြစ် 1994 ခုနှစ်က ဒိုင်ယာနာမင်းသမီး ဝတ်ဆင်ခဲ့သည့် နာမည်ကျော်ဝတ်စုံကို ပြသရန် စီစဉ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
+   "published": "2026-12-10T21:05:53Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-bd9b3d478c77e3",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+   "title_my": "အရေးပါသော Windows လုံခြုံရေးအားနည်းချက်ကို ဟကာင်သမားများ အစုလိုက်အပြုံလိုက် အသုံးချနေ",
+   "summary_my": "NemesIIS တိုက်ခိုက်မှုများကြောင့် အဖွဲ့အစည်းပေါင်း ထောင်နှင့်ချီပြီး ထိခိုက်ခံစားခဲ့ရပြီးဖြစ်သည်။ အများစုမှာ ၎င်းတို့ ထိခိုက်ခံရသည်ကိုပင် မသိရှိကြပေ။",
+   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "published": "2026-12-10T21:02:53Z",
+   "has_body": true
+  },
+  {
    "id": "a-062f3bcb853454",
    "source": "CNBC",
    "category": "business",
@@ -21,6 +109,17 @@
    "summary_my": "မစ်ရှီဂန်ပြည်နယ်သည် မော်တော်ကားမြို့တော်ဖြစ်သော်လည်း တရုတ်နိုင်ငံနှင့် တောင်ပိုင်းပြည်နယ်များ၏ ပြိုင်ဆိုင်မှု မြင့်တက်လာမှုကို ရင်ဆိုင်ရန် ပိုမိုမြန်ဆန်စွာ လုပ်ဆောင်ရန် လိုအပ်ကြောင်း အစီရင်ခံစာသစ်တစ်ခုတွင် ဖော်ပြထားသည်။",
    "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
    "published": "2026-12-10T21:00:01Z",
+   "has_body": true
+  },
+  {
+   "id": "a-845ef86cc9add4",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "BBC Inside Science",
+   "title_my": "ဘီဘီစီ အင်ဆိုက်ဒ် ဆိုင်းဇင့်",
+   "summary_my": "ဆန်ဖရန်စစ္စကိုမြို့တွင် ကျင်းပသည့် 2026 ခုနှစ် အမေရိကန် ဂျီယိုဖิဇစ်ကယ် ယူနီယံ အစည်းအဝေးမှ နောက်ဆုံးရ သတင်းများ။",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
+   "published": "2026-12-10T21:00:00Z",
    "has_body": true
   },
   {
@@ -44,6 +143,17 @@
    "url": "https://www.theguardian.com/sport/2026/dec/10/players-reject-mlbs-proposal-to-shorten-season-to-154-games-in-first-meeting-since-lockout",
    "published": "2026-12-10T20:46:01Z",
    "has_body": true
+  },
+  {
+   "id": "a-b37546627547c1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sindarov beats Gukesh to become world chess champion",
+   "title_my": "ဂူကက်ရှ်ကို အနိုင်ယူပြီး ကမ္ဘာ့စစ်တုရင် ချန်ပီယံ ဖြစ်လာသည့် ရှင်ဒါရော့ဗ်",
+   "summary_my": "ဥဇဘက်ကစ္စတန် ဂရင်းမားစတာ ဂျာဗိုခៀር ရှင်ဒါရော့ဗ်သည် အိန္ဒိယနိုင်ငံမှ ဂူကက်ရှ် ဒိုမာရာဂျူကို အနိုင်ယူ၍ ကမ္ဘာ့စစ်တုရင် ချန်ပီယံ ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+   "published": "2026-12-10T20:42:20Z",
+   "body_skip": true
   },
   {
    "id": "a-6ed573c85ce69f",
@@ -549,7 +659,7 @@
    "summary_my": "မိခင်များအတွက် ကျေးဇူးဆပ်ရန် အကောင်းဆုံးအချိန်ဖြစ်သော်လည်း မည်သည့်လက်ဆောင်ပေးရမည်ကို စဉ်းစားရန် ခက်ခဲနိုင်ပါသည်။ ကျွန်ုပ်တို့၏ လမ်းညွှန်ချက်က သင့်အား ရွေးချယ်မှုများပြုလုပ်ရန် ကူညီပေးပါလိမ့်မည်။",
    "url": "https://www.theverge.com/1052884/best-gifts-for-mom-2026",
    "published": "2026-12-10T18:00:00Z",
-   "body_tries": 2
+   "body_tries": 3
   },
   {
    "id": "a-dc210b68b61489",
@@ -691,7 +801,8 @@
    "title_my": "ဘီဘီစီ အင်ဆိုက် ဆိုင်းယင့်စ်",
    "summary_my": "ဆန်ဖရန်စစ္စကိုမြို့တွင် ကျင်းပသည့် ၂၀၂၆ ခုနှစ် အမေရိကန်ភူဖီဇီကယ်အသင်း၏ အစည်းအဝေးမှ နောက်ဆုံးရ သတင်းများ။",
    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
-   "published": "2026-12-10T17:00:00Z"
+   "published": "2026-12-10T17:00:00Z",
+   "has_body": true
   },
   {
    "id": "a-5080a1af85f115",
@@ -701,7 +812,8 @@
    "title_my": "ဝေးလ်တောင်ပံကစားသမား Adams အနေဖြင့် Six Nations ပြိုင်ပွဲအတွက် ကြံ့ခိုင်မှုပြည့်မီရန် အချိန်လုနေရ",
    "summary_my": "Josh Adams သည် ဒေါက်ဖိနပ်ကြော ဒဏ်ရာရရှိခဲ့ပြီးနောက် ဇန်နဝါရီလအထိ Cardiff အသင်းအတွက် ကစားနိုင်မည်မဟုတ်ဘဲ Six Nations ပြိုင်ပွဲအတွက် ကြံ့ခိုင်မှုပြည့်မီရန် အချိန်လုနေရသည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3rrg8zj209po",
-   "published": "2026-12-10T16:57:38Z"
+   "published": "2026-12-10T16:57:38Z",
+   "body_tries": 1
   },
   {
    "id": "a-d3b33d02af41ba",
@@ -711,7 +823,8 @@
    "title_my": "အစ္စရေးအစိုးရ မဲခွဲဆုံးဖြတ်မှု မပြုလုပ်မီ Eisenkot သည် 'အလွန်ကောင်းမွန်လိမ့်မည်' ဟု Trump ပြောကြား",
    "summary_my": "Netanyahu ၏ သက်တမ်းကို အဆုံးသတ်စေနိုင်သည့် Eisenkot မဟာမိတ်အဖွဲ့အပေါ် အမတ်လွှတ်တော် (Knesset) က အယုံအကြည်ရှိကြောင်း မဲခွဲဆုံးဖြတ်ရန် ပြင်ဆင်နေချိန်တွင် ထိုထုတ်ပြန်ချက် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
-   "published": "2026-12-10T16:52:20Z"
+   "published": "2026-12-10T16:52:20Z",
+   "has_body": true
   },
   {
    "id": "a-b11419773321a9",
@@ -721,7 +834,8 @@
    "title_my": "ဟိုတယ်အနီး ပစ်ခတ်မှုဖြစ်ပွားပြီးနောက် အင်္ဂလန်အသင်း သတိထားရန် အကြောင်းကြားခံရ၊ Emilio Gay ဒဏ်ရာစိုးရိမ်မှုနှင့် ရင်ဆိုင်ရ",
    "summary_my": "ကြာသပတေးနေ့ နံနက်စောစောပိုင်းက ဒဗန်မြို့ဆုတောင်းဒေသ Umhlanga ရှိ ရတနာဆိုင်တစ်ဆိုင် ဓားပြတိုက်ခံရပြီးနောက် ဟိုတယ်နှင့် မီတာ 350 အကွာတွင် ဖြစ်ပွားခဲ့သည့် ပစ်ခတ်မှုကြောင့် အင်္ဂလန်အသင်းကို သတိထားရန် သတိပေးထားသည်။ ထိုဖြစ်စဉ်တွင် ရဲအရာရှိ 2 ဦး ဒဏ်ရာရရှိခဲ့ပြီး 1 ဦးမှာ အရေးပေါ်ခွဲစိတ်ကုသမှုခံယူခဲ့ရကာ စိုးရိမ်ရသည့် အခြေအနေတွင် ရှိနေသည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/10/england-told-to-stay-alert-after-shootout-near-hotel-as-emilio-gay-suffers-injury-scare",
-   "published": "2026-12-10T16:50:21Z"
+   "published": "2026-12-10T16:50:21Z",
+   "body_tries": 1
   },
   {
    "id": "a-dd84cf5cd61e87",
@@ -782,6 +896,16 @@
    "summary_my": "အဓိက တရုတ်-အမေရိကန် ကုန်သွယ်ရေး သဘောတူညီချက်သည် ဇန်နဝါရီ 10 ရက်တွင် သက်တမ်းကုန်ဆုံးရန် သတ်မှတ်ထားခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
    "published": "2026-12-10T16:39:21Z"
+  },
+  {
+   "id": "a-97f380472625ce",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'Sad day for tennis' - GB's Patten on men's doubles cuts",
+   "title_my": "'တင်းနစ်အတွက် ဝမ်းနည်းစရာ နေ့တစ်နေ့' - အမျိုးသား ရေပူးတွဲပြိုင်ပွဲ လျှော့ချမှုအပေါ် ဗြိတိန်မှ ပါတင် ပြောကြား",
+   "summary_my": "ဗြိတိန်နိုင်ငံ၏ ကမ္ဘာ့နံပါတ်တစ် ဟင်နရီ ပါတင်က အမျိုးသား တင်းနစ်ခရီးစဉ်၏ ပြောင်းလဲမှုများကြောင့် ရေပူးတွဲ ကစားသမားများသည် အလုပ်အကိုင် ဆုံးရှုံးရလိမ့်မည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo",
+   "published": "2026-12-10T16:39:13Z"
   },
   {
    "id": "a-a2bfb68caebb4e",
@@ -2997,117 +3121,6 @@
    "summary_my": "လူသားတို့ကြောင့်ဖြစ်လာသည့် ရာသီဥတုပြောင်းလဲမှုအပေါ် El Nino ၏ ပူနွေးလာစေသည့် သက်ရောက်မှုများ ထပ်ဆင့်ရောက်ရှိလာခြင်းကြောင့် 2027 ခုနှစ်တွင် ကမ္ဘာ့အပူချိန်များ စံချိန်တင်မြင့်တက်လာမည်ဟု ခန့်မှန်းထားသည်။",
    "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo",
    "published": "2026-12-10T00:31:09Z"
-  },
-  {
-   "id": "a-c71ca525d60830",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Militarised and fractured: 20 years of Mexico's drug war",
-   "title_my": "စစ်ရေးပြဆန်ဆန်နှင့် အပိုင်းပိုင်းကွဲထွက်နေမှု - မက္ကဆီကိုနိုင်ငံ၏ မူးယစ်စစ်ပွဲ နှစ် 20",
-   "summary_my": "Michoacán ပူးတွဲစစ်ဆင်ရေးသည် မက္ကဆီကို၏ အကြမ်းဖက်ရာဇဝတ်ဂိုဏ်းများကို နှိမ်နင်းရန် ရည်ရွယ်ခဲ့သော်လည်း နှစ် 20 ကြာပြီးနောက်တွင်လည်း လူသတ်မှုများ ဆက်လက် ဖြစ်ပွားနေဆဲ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo",
-   "published": "2026-12-10T00:27:48Z"
-  },
-  {
-   "id": "a-d0372dca2bfd3e",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Why this super El Niño is raising new questions about our changing climate",
-   "title_my": "ဒီစူပါ အယ်လ်နီညို က ရာသီဥတုပြောင်းလဲမှုအပေါ် ဘာကြောင့် မေးခွန်းထုတ်စရာတွေ ဖန်တီးနေတာလဲ",
-   "summary_my": "လူသားတွေကြောင့် ဖြစ်လာတဲ့ ရာသီဥတုပြောင်းလဲမှုက အယ်လ်နီညိုကို ပိုမိုအားကောင်းလာစေပါသလား။",
-   "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
-   "published": "2026-12-10T00:27:23Z"
-  },
-  {
-   "id": "a-dfb26dcb1a356a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "What can Germany's far-right AfD do with its new power in the east?",
-   "title_my": "ဂျာမနီနိုင်ငံ၏ အစွန်းရောက် လက်ယာပါတီ AfD သည် အရှေ့ပိုင်းဒေသသစ်များတွင် ၎င်းတို့၏ အာဏာအသစ်ဖြင့် ဘာလုပ်နိုင်မည်နည်း",
-   "summary_my": "AfD ပါတီသည် အသေးစိတ် ကြေညာစာတမ်းအပြင် အစိုးရအတွက် ရက် 100 လှုပ်ရှားမှုအစီအစဉ်ကိုပါ ချပြထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do",
-   "published": "2026-12-10T00:26:50Z"
-  },
-  {
-   "id": "a-1fefeecf0c104d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Arsenal equal unwanted 63-year record as winless run goes on",
-   "title_my": "ပွဲဆက်မနိုင်ဖြစ်နေချိန်မှာ အာဆင်နယ်အသင်းက မလိုလားအပ်တဲ့ နှစ် ၆၀ ကျော် စံချိန်ကို ထပ်တူပြုမိ",
-   "summary_my": "အာဆင်နယ်အသင်းဟာ နှစ်ပေါင်း ၆၃ နှစ်အတွင်း ပထမဆုံးအကြိမ်အဖြစ် အိမ်ကွင်းမှာ ပထမပိုင်း၌ ဂိုး ၄ ဂိုး ပေးလိုက်ရပြီး ပြိုင်ပွဲစုံ ၆ ပွဲဆက်တိုက် အနိုင်မရတော့ပါဘူး။ ဒါကြောင့် ဘာတွေမှားယွင်းနေပါသလဲ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o",
-   "published": "2026-12-10T00:19:27Z"
-  },
-  {
-   "id": "a-fa11b6d0690566",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "How Liverpool's comeback kings were dethroned",
-   "title_my": "လီဗာပူးလ်အသင်းရဲ့ ခြေစွမ်းပြန်တက်လာမှု ဘယ်လိုဆုံးရှုံးခဲ့ရလဲ",
-   "summary_my": "လီဗာပူးလ်အသင်းဟာ ဥရောပမှာ အခြေအနေပြန်ဆယ်နိုင်တဲ့ ဘုရင်တွေအဖြစ် နာမည်ကြီးခဲ့ပေမဲ့ လက်ရှိမှာတော့ ၅ ပတ်အတွင်း ချန်ပီယံလိဂ်ပွဲစဉ် ၂ ခုမှာ အရေးနိမ့်ခဲ့ရပါတယ်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o",
-   "published": "2026-12-10T00:18:14Z"
-  },
-  {
-   "id": "a-a1b7513a0df935",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Who are the foreign military contractors operating in eastern DRC?",
-   "title_my": "ဒီမိုကရက်တစ် ကွန်ဂိုသမ္မတနိုင်ငံ (DRC) အရှေ့ပိုင်းမှာ လှုပ်ရှားနေတဲ့ နိုင်ငံခြားစစ်ဘက်ဆိုင်ရာ ကန်ထရိုက်တာတွေက ဘယ်သူတွေလဲ",
-   "summary_my": "ကွန်ဂိုစစ်တပ်နဲ့အတူ စစ်ရေးဆိုင်ရာ လုပ်ငန်းတွေမှာ နိုင်ငံခြားကန်ထရိုက်တာတွေ ပါဝင်နေတာကို ကုလသမဂ္ဂ ကျွမ်းကျင်သူတွေက မှတ်တမ်းတင်ထားပါတယ်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
-   "published": "2026-12-10T00:06:18Z"
-  },
-  {
-   "id": "a-a7ab9defdc0fe5",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
-   "title_my": "အာတီတာအတွက် စစ်မှန်သောခေါင်းကိုက်စရာမှာ ခံစစ်ထက် တိုက်စစ်ပိုင်းဖြစ်ပြီး အကိုက်အခဲပျောက်ဆေး လိုအပ်နေသည်",
-   "summary_my": "အာဆင်နယ်အသင်း၏ ခံစစ်ပိုင်း တည်ငြိမ်မှု ရုတ်တရက် ပျောက်ကွယ်သွားခြင်းနှင့် အနိုင်ပွဲမရရှိသည့် ၆ ပွဲဆက်တိုက် အကြောင်းကို ဆွေးနွေးကြလိမ့်မည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham",
-   "published": "2026-12-10T00:03:38Z"
-  },
-  {
-   "id": "a-7846b23e5bcc84",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "More teetotallers, more trade wars - the woes facing California's wine industry",
-   "title_my": "အရက်သောက်သူ လျော့နည်းလာခြင်းနှင့် ကုန်သွယ်ရေးစစ်ပွဲများ - ကယ်လီဖိုးနီးယား ဝိုင်စက်မှုလုပ်ငန်း ရင်ဆိုင်နေရသော အခက်အခဲများ",
-   "summary_my": "ပြည်နယ်၏ ဝိုင်ရောင်းအား ကျဆင်းနေသော်လည်း တက်ကြွသည့် အသေးစားထုတ်လုပ်သူများမှာ ဆက်လက် ကြီးထွားနေဆဲဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno",
-   "published": "2026-12-10T00:00:10Z"
-  },
-  {
-   "id": "a-ec47763fd5fe12",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran war live: Rubio says economic pressure against Iran will continue",
-   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း - အီရန်အပေါ် စီးပွားရေးအရ ဖိအားပေးမှုတွေ ဆက်ရှိနေမယ်လို့ Rubio ပြော",
-   "summary_my": "အီရန်အပေါ် စီးပွားရေးအရ ဖိအားပေးမှုတွေကို နီးစပ်တဲ့အနာဂတ်ကာလအထိ ဆက်လက်လုပ်ဆောင်သွားမယ်လို့ အမေရိကန် နိုင်ငံခြားရေးဝန်ကြီးက ပြောပါတယ်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
-   "published": "2026-12-10T00:00:00Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-5d0d9cd6bf04ce",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Hill suspended by NFL for rest of 2026 season",
-   "title_my": "ဟီးလ်ကို ၂၀၂٦ ရာသီကုန်အထိ NFL က ဆိုင်းငံ့လိုက်",
-   "summary_my": "လွတ်လပ်သော ကစားသမား တိုင်ရီခ် ဟီးလ်ကို လိဂ်ရဲ့ ကိုယ်ကျင့်တရားဆိုင်ရာ မူဝါဒကို ဖောက်ဖျက်မှုကြောင့် ပလေးအော့ဖ်ပွဲစဉ်တွေအပါအဝင် ၂၀٢٦ ရာသီကုန်အထိ NFL က ဆိုင်းငံ့လိုက်ပါတယ်။",
-   "url": "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o",
-   "published": "2026-12-09T23:57:31Z"
-  },
-  {
-   "id": "a-a65049fa218bf8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Canada PM Mark Carney to skip Modi rally in Toronto",
-   "title_my": "ကနေဒါ ဝန်ကြီးချုပ် မာ့ခ် ကာနေးက တော့တိုးရဲမြို့မှာ ပြုလုပ်မယ့် မိုဒီရဲ့ လူထုစုဝေးပွဲကို တက်ရောက်မည်မဟုတ်",
-   "summary_my": "မိုဒီရဲ့ ခရီးစဉ်ဟာ ကနေဒါနိုင်ငံရှိ ဆစ်ခ်အသိုက်အဝန်းက ကန့်ကွက်နေချိန်မှာပဲ ကုန်သွယ်ရေးသဘောတူညီချက်အသစ်မတိုင်မီ နှစ်နိုင်ငံဆက်ဆံရေး ပြေလည်လာမှုကို ပြသနေပါတယ်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto?traffic_source=rss",
-   "published": "2026-12-09T23:55:30Z"
   }
  ]
 }
