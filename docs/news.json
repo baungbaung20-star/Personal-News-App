@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:02:47Z",
+ "updated": "2026-12-10T15:32:48Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,70 @@
    "body_skip": true
   },
   {
+   "id": "a-5da66daf32989b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Baylor QB Lagway to again enter transfer portal after coaching change",
+   "title_my": "နည်းပြအပြောင်းအလဲနောက်ပိုင်း Baylor QB Lagway သည် အသင်းပြောင်းရွှေ့ရန် ထပ်မံကြေညာ",
+   "summary_my": "ပွဲထုတ်မည့်နည်းပြသစ်များနှင့် ဆွေးနွေးပြီးနောက် အသင်းပြောင်းရွှေ့ရန် စီစဉ်ထားပြီး Texas Bowl ပွဲစဉ်တွင် ပါဝင်ကစားမည်မဟုတ်ကြောင်း Baylor QB DJ Lagway က ESPN သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50742166/baylor-dj-lagway-enter-transfer-portal-miss-bowl-game",
+   "published": "2026-12-10T15:22:21Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-eec261b51e80c6",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Mixon, signed to Seahawks' practice squad, wants to 'put the league on notice'",
+   "title_my": "Seahawks အသင်း၏ လေ့ကျင့်ရေးအသင်းသို့ ရောက်ရှိလာသော Mixon က လိဂ်တွင် ခြေစွမ်းပြရန် ရည်ရွယ်ထား",
+   "summary_my": "ခြေထ伤ဒဏ်ရာကြောင့် ၂ နှစ်နီးပါး ကစားခွင့်မရခဲ့ခြင်းသည် မိမိဘဝတွင် ကြုံတွေ့ခဲ့ရသမျှ အခက်ခဲဆုံးဖြစ်ကြောင်း ဗეტရန်နောက်ခံလူ Joe Mixon က ബുಧဟူးနေ့တွင် ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50737985/rb-joe-mixon-signed-seahawks-practice-squad-wants-put-league-notice",
+   "published": "2026-12-10T15:22:21Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-d73057bb39fb4f",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "No. 11 Kentucky downs No. 5 Louisville late, moves to 11-0 with rivalry win",
+   "title_my": "အမှတ် ၁၁ Kentucky အသင်းက အမှတ် ၅ Louisville အသင်းကို အနိုင်ယူကာ ၁၁ ပွဲဆက် အနိုင်ရရှိ",
+   "summary_my": "बुಧဟူးနေ့ညက ကစားခဲ့သည့်ပွဲစဉ်တွင် Diana Collins ၏ ပွဲပြီးခါနီး ၄ စက္ကန့်အလိုသွင်းယူခဲ့သော ဂိုးကြောင့် Kentucky အသင်းက 66-65 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50738486/kentucky-downs-louisville-moves-11-0",
+   "published": "2026-12-10T15:22:21Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-631b2c99e87605",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "title_my": "Sunflower ၏ AI အီးမေးလ်အက်ပ်သည် အဝင်စာပုံးများကို စိတ်အေးချမ်းသာစွာ အသုံးပြုနိုင်ရန် ဖန်တီးထား",
+   "summary_my": "ရန်ပုံငွေ 4.2 သန်း ရရှိထားသည့် Sunflower သည် AI ကို အသုံးပြု၍ အဝင်စာပုံးများကို စိတ်ကြိုက်ပြင်ဆင်ပေးကာ အီးမေးလ်များကို ကိုယ်ပိုင်ဟန်ဖြင့် ပြန်ကြားနိုင်ရန် ကူညီပေးသည်။",
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "published": "2026-12-10T15:20:13Z",
+   "has_body": true
+  },
+  {
+   "id": "a-a6b851db5bbbb9",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+   "title_my": "အမေရိကန်တွင် ရှားပါးမြေရှားသတ္တုများ လိုအပ်နေပြီး ဤစတပ်အပ်ကုမ္ပဏီတွင် သန့်ရှင်းသောနည်းလမ်း ရှိနေ",
+   "summary_my": "သုံးစွဲသူများ၏ ပစ္စည်းများနှင့် လက်နက်များတွင် အသုံးပြုသည့် သံလိုက်များအတွက် ရှားပါးသတ္တုများကို အီးစွန့်ပစ္စည်းများမှ ထုတ်ယူသည့် လုပ်ငန်းစဉ်ကို တိုးချဲ့ဆောင်ရွက်ရန် အသင့်ဖြစ်နေပြီဟု Alta က ဆိုသည်။",
+   "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+   "published": "2026-12-10T15:15:14Z"
+  },
+  {
+   "id": "a-976381e329d2bd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "EU delays budget talks to January as Spain unable to negotiate",
+   "title_my": "စပိန်နိုင်ငံအနေဖြင့် ဆွေးနွေးညှိနှိုင်းနိုင်ခြင်းမရှိသဖြင့် ဥရောပသမဂ္ဂ (EU) က ဘတ်ဂျက်ဆွေးနွေးမှုကို ဇန်နဝါရီလသို့ ရွှေ့ဆိုင်း",
+   "summary_my": "ဒီဇင်ဘာ ၁၇ ရက်မှ ၁၈ ရက်အထိ ပြုလုပ်ရန် စီစဉ်ထားသည့် ထိပ်သီးအစည်းအဝေးတွင် EU ၏ ရေရှည်ဘတ်ဂျက်နှင့် ၂၀၂၇ အူကရိန်း ရန်ပုံငွေဆိုင်ရာ ဆွေးနွေးမှုများကို ပြုလုပ်ရန် မျှော်လင့်ထားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
+   "published": "2026-12-10T15:00:26Z"
+  },
+  {
    "id": "a-9cd7e84cbfd231",
    "source": "The Verge",
    "category": "tech",
@@ -20,6 +84,26 @@
    "title_my": "ခရီးသွားများအတွက် The Verge ၏ 2026 အားလပ်ရက် လက်ဆောင်လမ်းညွှန်",
    "summary_my": "လူတိုင်း၏ ဘဝတွင် ခရီးသွားရသည်ကို ဝါသနာပါသော မိတ်ဆွေတစ်ဦးစီ ရှိကြပါသည်။ ၎င်းတို့သည် 14 နာရီကြာ ရထားစီးရသည်ကို အိမ်တွင် အေးဆေးနားနေရသည်ထက် ပိုမိုနှစ်သက်ပြီး သွားလေရာနေရာတိုင်း၌ မိတ်ဆွေဖွဲ့နိုင်ကြသူများ ဖြစ်ကြသည်။",
    "url": "https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026",
+   "published": "2026-12-10T15:00:00Z"
+  },
+  {
+   "id": "a-dd260b05cd9a10",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
+   "title_my": "ဒေဝါလီခံလုနီးပါးဖြစ်နေသော ဒုံးပျံကုမ္ပဏီကို Eric Schmidt ဝယ်ယူခဲ့ပြီး ယခုအခါ အမှာစာ တန်ဖိုး ၇ ဘီလီယံ ရှိလာ",
+   "summary_my": "ဂြိုဟ်တုနှင့် အာကာသစီးပွားရေးလုပ်ငန်းများကို ဖော်ဆောင်ရာတွင် လွှတ်တင်နိုင်မှုစွမ်းရည်သည် အကြီးမားဆုံး အဟန့်အတားဖြစ်နေဆဲ ဖြစ်သည်။",
+   "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+   "published": "2026-12-10T15:00:00Z"
+  },
+  {
+   "id": "a-f85277cb2d3299",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Meet the man who designed Anthropic’s wild corporate structure",
+   "title_my": "Anthropic ၏ ထူးခြားသော ကော်ပိုရိတ်ဖွဲ့စည်းပုံကို ရေးဆွဲခဲ့သူနှင့် တွေ့ဆုံခြင်း",
+   "summary_my": "ဘုတ်အဖွဲ့ဝင်အများစုကို ခန့်အပ်ဖြုတ်ချနိုင်သည့် Long-Term Benefit Trust (LTBT) ပါဝင်သော Anthropic ၏ ထူးခြားသည့် ကော်ပိုရိတ်ဖွဲ့စည်းပုံကို ရေးဆွဲကူညီပေးခဲ့သည့် ဟားဗတ်ဥပဒေပါမောက္ခ Noah Feldman နှင့် ယနေ့ တွေ့ဆုံဆွေးနွေးထားပါသည်။",
+   "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
    "published": "2026-12-10T15:00:00Z"
   },
   {
@@ -51,6 +135,36 @@
    "summary_my": "ယခု ရင်းနှီးမြှုပ်နှံမှုသည် Gatwick လေဆိပ် သမိုင်းတွင် အကြီးမားဆုံး ဖြစ်ကြောင်း လေဆိပ်၏ အလုပ်အမှုဆောင်အရာရှိချုပ်က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o",
    "published": "2026-12-10T14:54:14Z"
+  },
+  {
+   "id": "a-6ff137745f6b65",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Ben Ainslie puts Ratcliffe row behind him to skipper GB 2027 America’s Cup tilt",
+   "title_my": "ဘင်အင်စလေသည် ဗြိတိန်၏ ၂၀၂၇ အမေရိကန်ဖလား ရွက်လွှင့်ပြိုင်ပွဲအတွက် ရက်ကလစ်နှင့် အငြင်းပွားမှုကို ကျော်ဖြတ်ကာ ဦးဆောင်မည်",
+   "summary_my": "အိုလံပစ်ချန်ဟောင်းသည် ဒိုင်လန်ဖလက်ချာနှင့် ပြန်လည်ပူးပေါင်းခဲ့ပြီး တရားရေးဆိုင်ရာ အငြင်းပွားမှုများကို နောက်သို့ချန်ထားကာ လာမည့်နှစ်တွင် ဗြိတိန်အတွက် အမေရိကန်ဖလားကို နောက်ဆုံးအကြိမ်အဖြစ် ဆွတ်ခူးရန် ပြန်လည်ပါဝင်မည်ဖြစ်ကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/10/ben-ainslie-back-in-the-boat-one-last-time-to-skipper-gb-2027-americas-cup-tilt",
+   "published": "2026-12-10T14:52:09Z"
+  },
+  {
+   "id": "a-976eb0248cd7a0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Swedish academic deported by France, rejected by the UK: ‘It’s ridiculous’",
+   "title_my": "ဆွီဒင်ပညာရှင်တစ်ဦး ပြင်သစ်မှ နှင်ထုတ်ခံရပြီး ဗြိတိန်ကလည်း လက်မခံကြောင်း ပြောကြား",
+   "summary_my": "ပါလက်စတိုင်းကို ထောက်ခံသူ ანဒရီးယပ်စ်မားလ်က ပြင်သစ်၏လုပ်ရပ်သည် ပညာရေးလွတ်လပ်ခွင့်ကို ချိုးဖောက်ခြင်းဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/swedish-academic-deported-by-france-rejected-by-the-uk-its-ridiculous?traffic_source=rss",
+   "published": "2026-12-10T14:46:46Z"
+  },
+  {
+   "id": "a-6ec42781c35d51",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+   "title_my": "နာဆာ၏ HiCAM စီမံကိန်းက လေယာဉ်ထုတ်လုပ်ရေး နည်းပညာများကို တိုးတက်စေ",
+   "summary_my": "၂၀၂၈ နှင့် ၂၀၂၉ ခုနှစ်များတွင် ပြုလုပ်ရန် စီစဉ်ထားသော အကြီးစားအတောင်ပံနှင့် ကိုယ်ထلاပြသမှုများအတွက် ဒီဇိုင်းများကို သဘောတူညီမှုရရှိခဲ့ခြင်းဖြင့် လေယာဉ်ထုတ်လုပ်မှု အရှိန်မြှင့်တင်ရေးတွင် နာဆာ၏ HiCAM စီမံကိန်းသည် အဓိက မှတ်တိုင်တစ်ခုသို့ ရောက်ရှိခဲ့သည်။",
+   "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+   "published": "2026-12-10T14:40:16Z"
   },
   {
    "id": "a-0a813b6a388932",
@@ -418,6 +532,26 @@
    "summary_my": "မျိုးဆက်တစ်ခု၏ အတော်ဆုံး Flat မြင်းနည်းပြများထဲမှ တစ်ဦးဖြစ်သူ Luca Cumani သည် အသက် 77 နှစ်တွင် ကွယ်လွန်သွားခဲ့ပြီ ဖြစ်သည်။ ဗြိတိန်တွင် အနိုင်ရသူ 2000 ကျော် မွေးထုတ်ပေးခဲ့သူ ၎င်း၏ ထူးခြားသော ဘဝခရီးလမ်းကို မိသားစုက ထုတ်ပြန်ချက်တစ်ခုတွင် ဂုဏ်ပြုပြောကြားခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/10/luca-cumani-legendary-horse-racing-trainer-dies-aged-77",
    "published": "2026-12-10T13:03:15Z"
+  },
+  {
+   "id": "a-adc041c22fbc29",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ainslie to helm final GB America's Cup challenge",
+   "title_my": "ဗြိတိန်၏ နောက်ဆုံးအကြိမ် အမေရိကန်ဖလား စိန်ခေါ်မှုကို အင်စလေ ဦးဆောင်မည်",
+   "summary_my": "ဆာဘင်အင်စလေသည် ၂၀2၇ ခုနှစ်တွင် ဗြိတိန်နိုင်ငံအတွက် ပထမဆုံးအကြိမ်အဖြစ် အမေရိကန်ဖလားကို ဆွတ်ခူးရန် နောက်ဆုံးအကြိမ် ကြိုးပမ်းမည်ဖြစ်ပြီး သူ၏ GB1 အသင်းလှေကို တွဲဖက်ဦးဆောင်မည်ဖြစ်ကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/sailing/articles/cqglr3xp4r5ko",
+   "published": "2026-12-10T13:00:43Z"
+  },
+  {
+   "id": "a-5256b98ec76384",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
+   "title_my": "မန်ယူအသင်းသည် ကစားသမားအပြောင်းအရွှေ့ကာလ မပိတ်မီ ဝီလ်ကော့စ်၏နေရာတွင် အစားထိုးခန့်အပ်ရန် မသေချာသေး",
+   "summary_my": "ဖေဖော်ဝါရီ ၁ ရက်နေ့ အပြောင်းအရွှေ့ကာလ ပိတ်သိမ်းပြီးမှသာ ဘောလုံးဒါရိုက်တာ ဂျေဆန်ဝီလ်ကော့စ်၏ နေရာအတွက် လူသစ်ခန့်အပ်ရန် မန်ချက်စတာယူနိုက်တက်အသင်းက မျှော်လင့်ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo",
+   "published": "2026-12-10T13:00:11Z"
   },
   {
    "id": "a-202b24d2af6a8d",
@@ -1152,8 +1286,7 @@
    "title_my": "အပတ်စဉ် အားကစား ဉာဏ်စမ်း - FA Cup ပြိုင်ပွဲတွင် ကျန်ရှိနေသည့် အနိမ့်ဆုံးအဆင့်ရှိ အသင်းက ဘယ်အသင်းလဲ",
    "summary_my": "လွန်ခဲ့သည့် 7 ရက်အတွင်း အားကစားလောကတွင် ဖြစ်ပျက်ခဲ့သည်များကို သင် မည်မျှအထိ အာရုံစိုက်ခဲ့သလဲ။",
    "url": "https://www.bbc.co.uk/sport/articles/cmrrgp1ne5reo",
-   "published": "2026-12-10T07:50:08Z",
-   "has_body": true
+   "published": "2026-12-10T07:50:08Z"
   },
   {
    "id": "a-360e6d56238522",
@@ -1174,8 +1307,7 @@
    "title_my": "တေလာအား တစ်သက်တာ ဂုဏ်ထူးဆောင်ဆုဖြင့် ချီးမြှင့်မည်",
    "summary_my": "ဂုဏ်သတင်းကျော်ကြားသော လက်ဝှေ့သမားဟောင်း Katie Taylor အား BBC Sports Personality of the Year 2026 တွင် တစ်သက်တာ ဂုဏ်ထူးဆောင်ဆုဖြင့် ချီးမြှင့်မည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o",
-   "published": "2026-12-10T07:30:49Z",
-   "has_body": true
+   "published": "2026-12-10T07:30:49Z"
   },
   {
    "id": "a-d69ecc99c3a99e",
@@ -1185,8 +1317,7 @@
    "title_my": "နိုက်ဂျီးရီးယား ကျောင်းစီးနင်းတိုက်ခိုက်မှုတွင် သေနတ်သမားများက ဆရာမတစ်ဦးကို သတ်ဖြတ်ပြီး ကျောင်းသား ၂၅ ဦးကို ပြန်ပေးဆွဲ",
    "summary_my": "ယခုနောက်ဆုံးဖြစ်ပွားသည့် ပြန်ပေးဆွဲမှုသည် လက်နက်ကိုင်အုပ်စုများက ကျောင်းများကို ပစ်မှတ်ထားတိုက်ခိုက်နေသည့် နိုက်ဂျီးရီးယားနိုင်ငံတွင် ကျောင်းသားများ၏ လုံခြုံရေးအတွက် စိုးရိမ်ပူပန်မှုများကို ပိုမိုမြင့်တက်စေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
-   "published": "2026-12-10T07:27:46Z",
-   "has_body": true
+   "published": "2026-12-10T07:27:46Z"
   },
   {
    "id": "a-271bb38becad38",
@@ -1196,8 +1327,7 @@
    "title_my": "ဂါဇာရှိ အိုးအိမ်စွန့်ခွာသူများကို မုန်တိုင်းတိုက်ခတ်သဖြင့် သေဆုံးသူ ပိုမိုများပြားလာ",
    "summary_my": "အဆိုပါ ဒေသကို တိုက်ခတ်ခဲ့သည့် လေပြင်းနှင့် မိုးရွာသွန်းမှုများကြောင့် အနည်းဆုံး လူ 15 ဦး သေဆုံးခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
-   "published": "2026-12-10T07:25:54Z",
-   "has_body": true
+   "published": "2026-12-10T07:25:54Z"
   },
   {
    "id": "a-e2aa82b74fa32f",
@@ -1218,8 +1348,7 @@
    "title_my": "ဗာစတက်ပန်၏ ချန်ပီယံဆုလား၊ အန်တိုနယ်လီ၏ ကြီးမြတ်မှုကို ပြသခြင်းလား၊ ၂၀၂၆ ခုနှစ်က ၂၀၂၇ ခုနှစ်အကြောင်း ကျွန်ုပ်တို့အား ဘာတွေပြောပြနေသလဲ",
    "summary_my": "၂၀၂၆ ခုနှစ် ရာသီအဆုံးသတ်ပုံမှ ၂၀၂၇ ခုနှစ်အတွက် ကျွန်ုပ်တို့ ဘာတွေသင်ယူနိုင်မည်နည်း။ F1 သတင်းထောက် Andrew Benson က အသေးစိတ် ဆွေးနွေးသုံးသပ်ထားသည်။",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o",
-   "published": "2026-12-10T06:56:12Z",
-   "has_body": true
+   "published": "2026-12-10T06:56:12Z"
   },
   {
    "id": "a-18640bb696db94",
@@ -1229,8 +1358,7 @@
    "title_my": "အစ္စရေးတို့၏ အနောက်ဘက်ကမ်းဒေသ သိမ်းပိုက်ထားရာ နေအိမ်များအတွင်း ဝင်ရောက်စီးနင်းမှုများက လူသေဆုံးစေသည့်အခါ",
    "summary_my": "အစ္စရေးတို့၏ နေအိမ်များအတွင်း ဝင်ရောက်စီးနင်းမှုများကြောင့် ဦးနှောက်သွေးယိုစီးခြင်းနှင့် အခြားသော ကျန်းမာရေးအခြေအနေများကြောင့် သေဆုံးမှုများ ဆက်တိုက်ဖြစ်ပွားလျက်ရှိသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
-   "published": "2026-12-10T06:52:41Z",
-   "has_body": true
+   "published": "2026-12-10T06:52:41Z"
   },
   {
    "id": "a-eef09d30297779",
@@ -1251,8 +1379,7 @@
    "title_my": "‘ဘဝတွေက ငရဲလိုပါပဲ’: ဂါဇာက ကလေးငယ်များ အရွယ်မတိုင်ခင် လူကြီးဖြစ်လာကြရ",
    "summary_my": "ဂါဇာရှိ ကလေးငယ်များသည် ဆုံးရှုံးမှု၊ အိုးအိမ်စွန့်ခွာရမှုနှင့် စိတ်ဒဏ်ရာများကြားတွင် လူကြီးများ၏ တာဝန်များကို ထမ်းဆောင်နေကြရသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
-   "published": "2026-12-10T06:39:53Z",
-   "has_body": true
+   "published": "2026-12-10T06:39:53Z"
   },
   {
    "id": "a-6157e08e2c43a8",
@@ -1262,8 +1389,7 @@
    "title_my": "ငါဟာ ဘယ်သူလဲ? နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
    "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser တို့တွင် သင်၏ အားကစားဗဟုသုတကို စမ်းသပ်ပါ။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po",
-   "published": "2026-12-10T06:37:53Z",
-   "has_body": true
+   "published": "2026-12-10T06:37:53Z"
   },
   {
    "id": "a-39c6336e4aa40d",
@@ -2851,6 +2977,16 @@
    "published": "2026-12-09T19:21:53Z"
   },
   {
+   "id": "a-685cf097a87cd0",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+   "title_my": "ဟარგရီးဗ်စ် လန်းစဒေါင် ဆိုက်ဘာတိုက်ခိုက်မှုတွင် အမျိုးသားအာမခံနံပါတ်များနှင့် အကောင့်အချက်အလက်များ ခိုးယူခံရ",
+   "summary_my": "အမည်များနှင့် မွေးသက္ကရာဇ်များ အပါအဝင် အခြားသော ကိုယ်ရေးကိုယ်တာ အချက်အလက်များလည်း ထိခိုက်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
+   "published": "2026-12-09T19:19:54Z"
+  },
+  {
    "id": "a-b62d51bc748bcc",
    "source": "BBC Business",
    "category": "business",
@@ -2922,6 +3058,16 @@
    "published": "2026-12-09T19:05:14Z"
   },
   {
+   "id": "a-b132dc02aa7219",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Businesses told to patch systems over vulnerability in Microsoft software",
+   "title_my": "မိုက်ခရိုဆော့ဖ်ဆော့ဖ်ဝဲလ် အားနည်းချက်ကြောင့် စနစ်များကို အမြန်ပြင်ဆင်ရန် စီးပွားရေးလုပ်ငန်းများကို သတိပေး",
+   "summary_my": "အဆိုပါ အားနည်းချက်ကြောင့် ဆိုးသွမ်းသူများသည် ကွန်ပျူတာပေါ်တွင် ကုဒ်များကို အဝေးမှ လုပ်ဆောင်နိုင်ခြေရှိသည်ဟု NCSC က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
+   "published": "2026-12-09T19:05:08Z"
+  },
+  {
    "id": "a-827b8056b75b19",
    "source": "TechCrunch",
    "category": "tech",
@@ -2970,156 +3116,6 @@
    "summary_my": "ဂါဇာကိစ္စ ကုလသမဂ္ဂ စုံစမ်းစစ်ဆေးရေးကို ဦးဆောင်ခဲ့သူ နာဗီ ပီလေးက လူမျိုးသုဉ်းသတ်ဖြတ်မှုအတွက် ‘အဆင့်မြင့် ကျူးလွန်သူများကို တရားဥပဒေရှေ့မှောက် ခေါ်ဆောင်လာမည်’ ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
    "published": "2026-12-09T18:34:55Z"
-  },
-  {
-   "id": "a-783b9ff220ecf7",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Pidcock supports cycling strike over continued safety issues after Tarling death",
-   "title_my": "Tarling သေဆုံးပြီးနောက် ဆက်လက်ဖြစ်ပွားနေသော လုံခြုံရေးပြဿနာများနှင့်ပတ်သက်၍ စက်ဘီးစီးသမားများ၏ ဆန္ဒပြမှုကို Pidcock ထောက်ခံ",
-   "summary_my": "ဗြိတိန် စက်ဘီးစီးသမား Fin Tarling သေဆုံးရသည့် လုံခြုံရေးပြဿနာများ ထပ်မံဖြစ်ပွားလာပါက ပရော်ဖက်ရှင်နယ် စက်ဘီးစီးသမားများ သပိတ်မှောက်ရန် Tom Pidcock က တောင်းဆိုလိုက်သည်။ ဤကိစ္စ၏ အရေးပါမှုကို လူတိုင်း နားလည်ရန် လိုအပ်ကြောင်း ၎င်းက ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/09/tom-pidcock-supports-cycling-strike-safety-issues-fin-tarling-death",
-   "published": "2026-12-09T18:34:36Z"
-  },
-  {
-   "id": "a-6e9a5dd0cf3adc",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Sentimental Alex Eala draws huge crowd in Philippines tennis homecoming",
-   "title_my": "ဖိလစ်ပိုင်နိုင်ငံသို့ တင်းနစ်အားကစားသမားဘဝဖြင့် ပြန်လည်ရောက်ရှိလာသော အလက်ဇ် အီလာကို ပရိသတ်အများအပြား စိတ်လှုပ်ရှားစွာ ကြိုဆို",
-   "summary_my": "ကမ္ဘာ့အဆင့် ၁၅ ရှိ အလက်ဇ် အီလာသည် ၎င်း၏ မွေးရပ်မြေတွင် ကျင်းပသည့် ပြပွဲတင်းနစ်ပွဲအတွက် ပရိသတ် ၃၁,၀၀၀ ကို ဆွဲဆောင်နိုင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss",
-   "published": "2026-12-09T18:32:24Z"
-  },
-  {
-   "id": "a-82601bf9e3cef3",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
-   "title_my": "SteelSeries ၏ ပေါ့ပါးသော ဂိမ်းဝတ် နားကြပ်ကို ပထမဆုံးအကြိမ်အနေဖြင့် ဒေါ်လာ ၇၀ အောက်ဖြင့် ရောင်းချနေ",
-   "summary_my": "အလေးချိန်လေးသော ဂိမ်းနားကြပ်များကြောင့် လည်ပင်းနာကျင်မှုဖြစ်နေပါက SteelSeries Arctis Nova 3 Wireless နားကြပ်ကို Best Buy တွင် ဒီဇင်ဘာ ၁၀ ရက် မနက် ၁ နာရီအထိ ဒေါ်လာ ၆၉.၉၉ ဖြင့် ဝယ်ယူနိုင်ပါသည်။ ၎င်းသည် ဈေးနှုန်းသင့်လျော်ပြီး သက်တောင့်သက်သာရှိကာ PC နှင့် Nintendo Switch တို့နှင့် တွဲဖက်အသုံးပြုနိုင်သော ကြိုးမဲ့နားကြပ်တစ်မျိုး ဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
-   "published": "2026-12-09T18:31:46Z"
-  },
-  {
-   "id": "a-f7dad23ebb3da7",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-   "title_my": "မက်သယူး ပရင့်စ်၏ လုံခြုံရေးဆိုင်ရာ သတိပေးချက်ကြောင့် X တွင် crypto နှင့် Cloudflare အကြား အငြင်းပွားမှု ဖြစ်ပွား",
-   "summary_my": "Cloudflare ၏ CEO မက်သယူး ပရင့်စ်သည် Bitcoin ၏ လုံခြုံရေး အားနည်းချက်များကို သွယ်ဝိုက်၍ ပြောဆိုခဲ့ပြီးနောက် X ပေါ်တွင် crypto အသိုင်းအဝိုင်းနှင့် အငြင်းပွားမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။ ပရင့်စ်သည် X အသုံးပြုသူ ဆာမီ ဖီရာဟီ၏ ပို့စ်ကို ကိုးကားကာ မှတ်ချက်ပေးခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-   "published": "2026-12-09T18:20:18Z"
-  },
-  {
-   "id": "a-5bdf80a1651513",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Kodak brings back microfilm as a backup against digital data loss",
-   "title_my": "ឌីဂျီတယ် ဒေတာဆုံးရှုံးမှုများကို ကာကွယ်ရန်အတွက် Kodak က မိုက်ခရိုဖလင်ကို ပြန်လည် ထုတ်လုပ်",
-   "summary_my": "နည်းပညာပိုင်းဆိုင်ရာ ချို့ယွင်းမှုများ၊ ဆိုက်ဘာတိုက်ခိုက်မှုများနှင့် ကုဒ်ဝှက်စနစ် လုံခြုံရေးဆိုင်ရာ စိုးရိမ်မှုများ မြင့်တက်လာချိန်တွင် အစိုးရဌာနများ၊ တက္ကသိုလ်များနှင့် စာကြည့်တိုက်များအတွက် ဒေတာများကို ပုံစံတူ (analog) ဖြင့် မိတ္တူကူး သိမ်းဆည်းရန် မိုက်ခရိုဖလင် ထုတ်ကုန်များကို ပြန်လည် ထုတ်လုပ်မည်ဖြစ်ကြောင်း Kodak က ကြေညာခဲ့သည်။",
-   "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
-   "published": "2026-12-09T18:19:40Z"
-  },
-  {
-   "id": "a-c5ef60f7881368",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Polymarket says gambling on anything is a First Amendment right",
-   "title_my": "မည်သည့်အရာကိုမဆို လောင်းကစားခြင်းသည် ပထမဆုံး ပြင်ဆင်ချက် အခြေခံဥပဒေအရ အခွင့်အရေးတစ်ရပ်ဖြစ်ဟု Polymarket ဆို",
-   "summary_my": "ခန့်မှန်းချက်စျေးကွက်များကို ပိတ်ပင်ရန် ကြိုးပမ်းနေသည့် ယူတားပြည်နယ်ကို လွတ်လပ်စွာ ထုတ်ဖော်ပြောဆိုခွင့် အခွင့်အရေး ချိုးဖောက်သည်ဟုဆိုကာ Polymarket က တရားစွဲဆိုထားသည်။ အင်္ဂါနေ့က တင်သွင်းခဲ့သော တရားစွဲဆိုမှုတွင် Polymarket က ၎င်းတို့သည် ထုတ်ဝေသူတစ်ဦးဖြစ်ပြီး ၎င်းတို့ဖန်တီးသည့် စကားရပ်များနှင့် ကုန်သွယ်မှုများသည် ပထမဆုံး ပြင်ဆင်ချက် အခြေခံဥပဒေဖြင့် အကာအကွယ်ပေးထားကြောင်း ဖော်ပြထားသည်။",
-   "url": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
-   "published": "2026-12-09T18:17:38Z"
-  },
-  {
-   "id": "a-7fe7b21405f4bd",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
-   "title_my": "Rivian သည် ၎င်း၏ လျှပ်စစ်ကားများတွင် Claude၊ OpenAI Voice နှင့် အချိန်ကိုက် Starbucks မှာယူမှုများကို ထည့်သွင်းမည်",
-   "summary_my": "မော်တော်ကားထုတ်လုပ်သူများသည် ယာဉ်များတွင် AI အင်္ဂါရပ်များကို အပြေးအလွှား ထည့်သွင်းနေကြစဉ် Rivian သည် လုပ်ငန်းနယ်ပယ်မှ နာမည်ကြီး ကုမ္ပဏီများဖြစ်သော OpenAI နှင့် Anthropic တို့နှင့် ပူးပေါင်းဆောင်ရွက်လျက်ရှိသည်။ ကုမ္ပဏီသည် AI ဓာတ်ခွဲခန်းနှစ်ခုစလုံး၏ မော်ဒယ်များကို ၎င်း၏ Rivian Intelligence ဆော့ဖ်ဝဲ ပလပ်ဖောင်းတွင် ပေါင်းစပ်ထည့်သွင်းနေကြောင်း ယနေ့ ကြေညာခဲ့သည်။",
-   "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
-   "published": "2026-12-09T18:15:00Z"
-  },
-  {
-   "id": "a-27ea6dd945b7e9",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-   "title_my": "နာဆာ၏ မစ်ရှင်များသည် အလုပ်အကိုင်များနှင့် နည်းပညာသစ်များဖြင့် အမေရိကန် စီးပွားရေးကို အကျိုးဖြစ်ထွန်းစေ",
-   "summary_my": "ဗုဒ္ဓဟူးနေ့က ထုတ်ပြန်ခဲ့သည့် အစီရင်ခံစာအသစ်အရ ၂၀၂၅ ဘဏ္ဍာနှစ်တွင် နာဆာ၏ လုပ်ဆောင်ချက်များသည် အမေရိကန်တစ်ဝန်း၌ စုစုပေါင်း စီးပွားရေး ထွက်ကုန် ဒေါ်လာ ၇၃.၇ ဘီလီယံကျော်ကို ဖန်တီးပေးခဲ့ပြီး ခန့်မှန်းခြေ အလုပ်အကိုင်ပေါင်း ၂၇၁,၃၁၅ ခုကို ထောက်ပံ့ပေးခဲ့သည်။",
-   "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
-   "published": "2026-12-09T18:14:54Z"
-  },
-  {
-   "id": "a-615340012a826c",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "England forced into rethink as South Africa Test warm-up plans go awry",
-   "title_my": "တောင်အာဖریقික టెస్ပွဲ ကြိုတင်ပြင်ဆင်မှုများ အဆင်မပြေဖြစ်သဖြင့် အင်္ဂလန်အသင်း ပြန်လည်စဉ်းစားရ",
-   "summary_my": "အင်္ဂလန်အသင်း၏ တောင်အာဖریقිකခရီးစဉ် ပထမနေ့သည် အစီအစဉ်အတိုင်း ဖြစ်မလာခဲ့ဘဲ ပြိုင်ဘက်အသင်းမှာလည်း အမြန်ဆုံး အထုတ်ခံခဲ့ရသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/09/england-south-africa-test-series-warmup-gus-atkinson-jofra-archer-cricket",
-   "published": "2026-12-09T18:10:02Z"
-  },
-  {
-   "id": "a-37b909eea33d8b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Diana's 'revenge dress' sells for $5.8m at New York auction",
-   "title_my": "ဒိုင်ယာနာ၏ 'လက်စားချေဝတ်စုံ' နူးယောက်လေလံပွဲတွင် ဒေါ်လာ ၅.၈ သန်းဖြင့် ရောင်းချရ",
-   "summary_my": "မင်းသမီးဟောင်းသည် ထိုလက်မဲ့ ညနေခင်းဝတ်စုံကို အိမ်ထောင်ရေး ဖောက်ပြန်မှုအား ထိုစဉ်က မင်းသား ချားလ်စ်က လူသိရှင်ကြား ဝန်ခံခဲ့ပြီးနောက် နာရီပိုင်းအကြာ ညစာစားပွဲတစ်ခုတွင် ဝတ်ဆင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o",
-   "published": "2026-12-09T18:09:28Z"
-  },
-  {
-   "id": "a-45fc5604fbae35",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab",
-   "title_my": "ဟီဂျပ်ဖယ်ရှားထားသည့် အတုအယောင်ပုံများ (deepfakes) ကြောင့် မွတ်စလင် တက်ကြွလှုပ်ရှားသူ Elon Musk ၏ xAI ကို တရားစွဲ",
-   "summary_my": "Grok က သူမ၏ ဟီဂျပ်မပါသော အတုအယောင်ပုံများကို ဖန်တီးခဲ့ပြီးနောက် တက်ကြွလှုပ်ရှားသူ Amani Al-Khatahtbeh သည် Elon Musk ၏ xAI နှင့် X Corp တို့ကို တရားစွဲဆိုထားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/muslim-activist-sues-elon-musks-xai-over-deepfakes-removing-hijab?traffic_source=rss",
-   "published": "2026-12-09T18:02:35Z"
-  },
-  {
-   "id": "a-922b907db07d41",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Verge’s guide to affordable holiday gifts under $25",
-   "title_my": "ဒေါ်လာ ၂၅ အောက် တန်ဖိုးသင့် ရုံးပိတ်ရက် လက်ဆောင်များအတွက် The Verge ၏ လမ်းညွှန်ချက်",
-   "summary_my": "ငွေကြေးကျပ်တည်းချိန်တွင် လက်ဆောင်ပေးရန် ခက်ခဲသော်လည်း ကန့်သတ်ချက်များက တီထွင်ဖန်တီးနိုင်စွမ်းကို ဖြစ်ပေါ်စေနိုင်သည်။ ဤစာရင်းအတွက် ကျွန်ုပ်တို့သည် ပျော်စရာကောင်းသော ဂက်ဂျက်များနှင့် လက်ဆောင်ပစ္စည်းများကို စုစည်းပေးထားပါသည်။",
-   "url": "https://www.theverge.com/gadgets/1023735/best-gifts-under-25-2026",
-   "published": "2026-12-09T18:00:00Z"
-  },
-  {
-   "id": "a-d887975e871120",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "I dread the word ‘optimize’",
-   "title_my": "ကျွန်ုပ်သည် 'optimize' (ပြင်ဆင်မွမ်းမံသည်) ဟူသော စကားလုံးကို ကြောက်ရွံ့သည်",
-   "summary_my": "ဤသည်မှာ သင့်ဘဝကို ပြောင်းလဲပေးမည်ဟု ကတိပြုထားသည့် နောက်ဆုံးပေါ် ကိရိယာအသစ်များကို ဆွေးနွေးတင်ပြပေးသော အပတ်စဉ် သတင်းလွှာတစ်ခုဖြစ်သည်။ ဤနေရာတွင် စာရင်းသွင်းနိုင်ပါသည်။",
-   "url": "https://www.theverge.com/column/1053000/optimizer-health-tech-optimazation",
-   "published": "2026-12-09T18:00:00Z"
-  },
-  {
-   "id": "a-de4f55672f8eb6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Manosphere influencer Andrew Tate faces four new sex-offence charges",
-   "title_my": "မန်းစဖီးယား ဩဇာလွှမ်းမိုးသူ အန်ဒရူးတိတ်သည် လိင်ပိုင်းဆိုင်ရာ ပြစ်မှုစွဲချက် အသစ်လေးခုနှင့် ရင်ဆိုင်နေရ",
-   "summary_my": "အန်ဒရူးတိတ်နှင့် ၎င်း၏ညီဖြစ်သူ ထရစ်စတန်တို့သည် အမေရိကန်တွင် ဖမ်းဆီးခံထားရပြီး မဒိန်းမှုအပါအဝင် စွဲချက်များကို ရင်ဆိုင်ရန် ဗြိတိန်သို့ လွှဲပြောင်းပေးရန် တောင်းဆိုမှုကို တိုက်ပွဲဝင်နေကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges?traffic_source=rss",
-   "published": "2026-12-09T17:57:44Z"
-  },
-  {
-   "id": "a-a0ebfb8a8888b2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
-   "title_my": "ပယ်ရာဂွေးတွင် မိုးကြိုးမုန်တိုင်းကြောင့် လူ ၁၁ ဦး သေဆုံးပြီး ၈၀၀,၀၀၀ ကျော် သောက်သုံးရေ ပြတ်တောက်",
-   "summary_my": "သမ္မတ ပက်ဒရို အာလီယာနာက နိုင်ငံ၏ မြို့တော်နှင့် ပတ်ဝန်းကျင်ဒေသများတွင် ရက် ၃၀ ကြာ အရေးပေါ်အခြေအနေ ကြေညာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
-   "published": "2026-12-09T17:57:24Z"
   }
  ]
 }
