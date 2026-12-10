@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:03:32Z",
+ "updated": "2026-12-10T17:04:20Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,167 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-932b02e6978397",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "FCC Chair Brendan Carr indicates more China tech bans are coming",
+   "title_my": "တရုတ်နည်းပညာ ပိတ်ပင်မှုများ ထပ်မံလာဦးမည်ဟု FCC ဥက္ကဋ္ဌ Brendan Carr အရိပ်အမြွက်ပြောကြား",
+   "summary_my": "ဖက်ဒရယ်ဆက်သွယ်ရေးကော်မရှင် (FCC) ဥက္ကဋ္ဌ Brendan Carr သည် တရုတ်နှင့် အခြားနိုင်ငံများမှ နည်းပညာထုတ်ကုန်များ တင်သွင်းမှုကို ရှေ့နှစ်များအထိ ထပ်မံပိတ်ပင်ရန် စီစဉ်နေကြောင်း Reuters က သတင်းဖော်ပြခဲ့သည်။ ဗုဒ္ဓဟူးနေ့က ပြုလုပ်သည့် American Enterprise Institute ပွဲတစ်ခုတွင် Carr က Covered List စာရင်းတွင် ထပ်မံထည့်သွင်းမှုများ ရှိလာမည်ဟု ယုံကြည်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
+   "published": "2026-12-10T17:01:08Z",
+   "has_body": true
+  },
+  {
+   "id": "a-d0eafb02853635",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+   "title_my": "YouTube ကြော်ငြာများမှ တိုက်ရိုက်ဝယ်ယူနိုင်ရန် Google က ၎င်း၏ စျေးဝယ်စနစ်ကို အဆင့်မြှင့်တင်",
+   "summary_my": "အမေရိကန်ရှိ အသုံးပြုသူများသည် အဆင့်အနည်းငယ်မျှဖြင့် YouTube မိုဘိုင်းနှင့် TV တို့မှ တိုက်ရိုက်ငွေချေဝယ်ယူနိုင်တော့မည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+   "published": "2026-12-10T17:00:00Z"
+  },
+  {
+   "id": "a-5080a1af85f115",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Wales wing Adams in Six Nations fitness race",
+   "title_my": "ဝေးလ်တောင်ပံကစားသမား Adams အနေဖြင့် Six Nations ပြိုင်ပွဲအတွက် ကြံ့ခိုင်မှုပြည့်မီရန် အချိန်လုနေရ",
+   "summary_my": "Josh Adams သည် ဒေါက်ဖိနပ်ကြော ဒဏ်ရာရရှိခဲ့ပြီးနောက် ဇန်နဝါရီလအထိ Cardiff အသင်းအတွက် ကစားနိုင်မည်မဟုတ်ဘဲ Six Nations ပြိုင်ပွဲအတွက် ကြံ့ခိုင်မှုပြည့်မီရန် အချိန်လုနေရသည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3rrg8zj209po",
+   "published": "2026-12-10T16:57:38Z"
+  },
+  {
+   "id": "a-d3b33d02af41ba",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
+   "title_my": "အစ္စရေးအစိုးရ မဲခွဲဆုံးဖြတ်မှု မပြုလုပ်မီ Eisenkot သည် 'အလွန်ကောင်းမွန်လိမ့်မည်' ဟု Trump ပြောကြား",
+   "summary_my": "Netanyahu ၏ သက်တမ်းကို အဆုံးသတ်စေနိုင်သည့် Eisenkot မဟာမိတ်အဖွဲ့အပေါ် အမတ်လွှတ်တော် (Knesset) က အယုံအကြည်ရှိကြောင်း မဲခွဲဆုံးဖြတ်ရန် ပြင်ဆင်နေချိန်တွင် ထိုထုတ်ပြန်ချက် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
+   "published": "2026-12-10T16:52:20Z"
+  },
+  {
+   "id": "a-b11419773321a9",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "England told to stay alert after shootout near hotel as Emilio Gay suffers injury scare",
+   "title_my": "ဟိုတယ်အနီး ပစ်ခတ်မှုဖြစ်ပွားပြီးနောက် အင်္ဂလန်အသင်း သတိထားရန် အကြောင်းကြားခံရ၊ Emilio Gay ဒဏ်ရာစိုးရိမ်မှုနှင့် ရင်ဆိုင်ရ",
+   "summary_my": "ကြာသပတေးနေ့ နံနက်စောစောပိုင်းက ဒဗန်မြို့ဆုတောင်းဒေသ Umhlanga ရှိ ရတနာဆိုင်တစ်ဆိုင် ဓားပြတိုက်ခံရပြီးနောက် ဟိုတယ်နှင့် မီတာ 350 အကွာတွင် ဖြစ်ပွားခဲ့သည့် ပစ်ခတ်မှုကြောင့် အင်္ဂလန်အသင်းကို သတိထားရန် သတိပေးထားသည်။ ထိုဖြစ်စဉ်တွင် ရဲအရာရှိ 2 ဦး ဒဏ်ရာရရှိခဲ့ပြီး 1 ဦးမှာ အရေးပေါ်ခွဲစိတ်ကုသမှုခံယူခဲ့ရကာ စိုးရိမ်ရသည့် အခြေအနေတွင် ရှိနေသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/10/england-told-to-stay-alert-after-shootout-near-hotel-as-emilio-gay-suffers-injury-scare",
+   "published": "2026-12-10T16:50:21Z"
+  },
+  {
+   "id": "a-dd84cf5cd61e87",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
+   "title_my": "Apple ၏ စနစ်သစ်အောက်တွင် အရစ်ကျငွေ အချိန်မီမချေပါက iPhone အက်ပ်များကို ပိတ်ထားမည်",
+   "summary_my": "Apple ၏ \"Managed Financing\" အစီအစဉ်မှ ဝယ်ယူထားသော iPhone များကို အချိန်မီ ငွေမချေပါက အက်ပ်များကို ပိတ်ထားသည့် Restricted Mode သို့ ပြောင်းလဲသွားနိုင်ကြောင်း ကုမ္ပဏီဝဘ်ဆိုက်ရှိ ကူညီပံ့ပိုးမှု စာရွက်စာတမ်းအရ သိရသည်။ Restricted Mode ပွင့်နေပါက Phone၊ Messages၊ Settings၊ Clock၊ Passwords နှင့် Wallet အပါအဝင် အရေးကြီးအက်ပ်အချို့ကို သုံးနိုင်သေးသော်လည်း အခြားအက်ပ်များကို သုံးနိုင်မည်မဟုတ်ပေ။",
+   "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
+   "published": "2026-12-10T16:50:15Z"
+  },
+  {
+   "id": "a-bba12e2f83e6ab",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Luigi Mangione must face state murder trial, New York court rules",
+   "title_my": "Luigi Mangione အနေဖြင့် ပြည်နယ်လူသတ်မှုတရားရင်ဆိုင်ရမည်ဟု နယူးယောက်တရားရုံး ဆုံးဖြတ်",
+   "summary_my": "Mangione သည် ကျန်းမာရေးအာမခံ အမှုဆောင်အရာရှိချုပ်ကို သတ်ဖြတ်ခဲ့ကြောင်း ဖက်ဒရယ်တရားရုံးတွင် ဝန်ခံခဲ့သော်လည်း ၎င်း၏ရှေ့နေများက ထိုလူသတ်မှုအတွက် ဒုတိယအကြိမ် တရားရင်ဆိုင်ရန် မလိုဟု လျှောက်လဲခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o",
+   "published": "2026-12-10T16:40:10Z"
+  },
+  {
+   "id": "a-b8e631073d925b",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Instinct brings its AI agent to Google Messages with RCS support",
+   "title_my": "Instinct က RCS ထောက်ပံ့မှုနှင့်အတူ ၎င်း၏ AI အေးဂျင့်ကို Google Messages သို့ ယူဆောင်လာ",
+   "summary_my": "အဆိုပါ AI အကူအညီပေးရေးစနစ်သည် Google နှင့် ပူးပေါင်းဆောင်ရွက်မှုမှတစ်ဆင့် မည်သည့်အက်ပ်မျှ ထပ်မံဒေါင်းလုဒ်လုပ်ရန် မလိုဘဲ RCS ဖြင့် အသုံးပြုသူများ မေးမြန်းဆက်သွယ်နိုင်ရန် ချဲ့ထွင်နေသည်။",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "published": "2026-12-10T16:39:55Z"
+  },
+  {
+   "id": "a-d9c32c21055ed8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump says US will extend trade truce with China",
+   "title_my": "တရုတ်နှင့် ကုန်သွယ်ရေး ယာယီစစ်ရပ်စဲမှုကို အမေရိကန် သက်တမ်းတိုးမည်ဟု ထရမ့် ပြော",
+   "summary_my": "အဓိက တရုတ်-အမေရိကန် ကုန်သွယ်ရေး သဘောတူညီချက်သည် ဇန်နဝါရီ 10 ရက်တွင် သက်တမ်းကုန်ဆုံးရန် သတ်မှတ်ထားခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
+   "published": "2026-12-10T16:39:21Z"
+  },
+  {
+   "id": "a-a2bfb68caebb4e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran closes some schools to save energy as Rubio defends US pressure",
+   "title_my": "Rubio က အမေရိကန်၏ ဖိအားပေးမှုကို ကာကွယ်ပြောဆိုချိန်တွင် အီရန်က စွမ်းအင်ချွေတာရန် ကျောင်းအချို့ ပိတ်ထား",
+   "summary_my": "စွမ်းအင်လိုအပ်ချက်များကြောင့် ပြည်နယ် အနည်းဆုံး 5 ခုတွင် ကျောင်းများနှင့် တက္ကသိုလ်များ ပိတ်ထားရသဖြင့် တဟီရန်သည် အခက်တွေ့နေကြောင်း အမေရိကန်က ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
+   "published": "2026-12-10T16:34:04Z"
+  },
+  {
+   "id": "a-6009f4d4aef6f9",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+   "title_my": "NASA ၏ အာကာသစခန်း သုတေသနက အနာဂတ် လနှင့် အင်္ဂါဂြိုဟ် အခြေခံအဆောက်အအုံကို တိုးတက်စေ",
+   "summary_my": "လူသားများကို လနှင့် အင်္ဂါဂြိုဟ်သို့ စေလွှတ်ခြင်းသည် စိန်ခေါ်မှုတစ်ရပ်ဖြစ်ပြီး ထိုနေရာတွင် ရေရှည်နေထိုင်ရန် ကမ္ဘာနှင့်ဝေးကွာသော ပတ်ဝန်းကျင်၌ နေထိုင်စရာများ ဆောက်လုပ်ခြင်း၊ ပစ္စည်းများ ထုတ်လုပ်ခြင်းနှင့် စက်ပစ္စည်းများ ပြုပြင်ခြင်းဆိုင်ရာ နည်းလမ်းသစ်များ လိုအပ်ပါသည်။ နိုင်ငံတကာ အာကာသစခန်းသည် ကမ္ဘာ့ဆွဲအားနှင့် လေထုပြင်ပတွင် နည်းပညာများကို စမ်းသပ်ရန် ထူးခြားသော ပတ်ဝန်းကျင်တစ်ခုကို ပံ့ပိုးပေးပြီး အနာဂတ် အာကာသစူးစမ်းလေ့လာသူများအတွက် ကိရိယာများနှင့် စွမ်းဆောင်ရည်များကို တိုးတက်စေရန် ကူညီပေးလျက်ရှိသည်။",
+   "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+   "published": "2026-12-10T16:30:00Z"
+  },
+  {
+   "id": "a-11ef9ef3c904c4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Sherrock had £36 in 'normal' account and £501,000 in another",
+   "title_my": "Sherrock သည် ၎င်း၏ \"ပုံမှန်\" အကောင့်တွင် £36 နှင့် အခြားအကောင့်တစ်ခုတွင် £501,000 ရှိခဲ့",
+   "summary_my": "Fallon Sherrock သည် Luke Littler ကို တစ်ပွဲတည်း စိန်ခေါ်ပွဲတွင် အနိုင်ရပြီးနောက် ၎င်း၏ \"ပုံမှန်အကောင့်\" ၌ £36 နှင့် အခြားအကောင့်တစ်ခု၌ £501,000 ရှိခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo",
+   "published": "2026-12-10T16:28:06Z"
+  },
+  {
+   "id": "a-ac3da747257852",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Navi Pillay receives 2026 Nobel Peace Prize for human rights work",
+   "title_my": "လူ့အခွင့်အရေး ဆောင်ရွက်ချက်များအတွက် Navi Pillay က 2026 နိုဘယ်ငြိမ်းချမ်းရေးဆု ရရှိ",
+   "summary_my": "ကုလသမဂ္ဂ လူ့အခွင့်အရေး အကြီးအကဲဟောင်းနှင့် နိုင်ငံတကာ ရာဇဝတ်တရားရုံး တရားသူကြီးဟောင်း Navi Pillay သည် 2026 နိုဘယ်ငြိမ်းချမ်းရေးဆုကို ရရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss",
+   "published": "2026-12-10T16:24:19Z"
+  },
+  {
+   "id": "a-6e153b260133e0",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "The 2027 Rivian R2 more than lives up to the hype",
+   "title_my": "2027 Rivian R2 သည် မျှော်လင့်ထားသည်ထက်ပင် ပိုမိုကောင်းမွန်",
+   "summary_my": "ဤ လျှပ်စစ် အရွယ်လတ် SUV သည် ထိပ်တန်း အဆင့်သို့ တိုက်ရိုက် ရောက်ရှိသွားခဲ့သည်။",
+   "url": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+   "published": "2026-12-10T16:19:39Z"
+  },
+  {
+   "id": "a-18a567b61c8252",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Ex-All Black Ioane investigated over street fight video",
+   "title_my": "လမ်းမပေါ် ရန်ပွဲ ဗီဒီယိုကြောင့် All Black ကစားသမားဟောင်း Ioane စုံစမ်းစစ်ဆေးခံရ",
+   "summary_my": "ဩဆာကာမြို့တွင် ဖြစ်ပွားခဲ့သော လမ်းမပေါ် ရန်ပွဲတစ်ခု၌ ပါဝင်ပတ်သက်နေသည်ဟု ယူဆရသည့် ဗီဒီယို ထွက်ပေါ်လာပြီးနောက် နယူးဇီလန် လက်ရွေးစင်ကစားသမားဟောင်း Akira Ioane ကို ၎င်း၏ ဂျပန်ကလပ်က စုံစမ်းစစ်ဆေးလျက်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm20vy1en5jwo",
+   "published": "2026-12-10T16:19:03Z"
+  },
+  {
+   "id": "a-59e56bfade1efb",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Replica Spacesuit at Embassy of Italy",
+   "title_my": "အီတလီသံရုံးတွင် ပြသထားသည့် အာကာသဝတ်စုံ ပုံတူ",
+   "summary_my": "2026 ခုနှစ် ဒီဇင်ဘာ 8 ရက် အင်္ဂါနေ့က ဝါရှင်တန်ရှိ အီတလီသံရုံး၌ ကျင်းပသော အီတလီ အာကာသနေ့တွင် အာကာသဝတ်စုံ ပုံတူတစ်ခုကို တွေ့ရသည်။ အဆိုပါအခမ်းအနားတွင် NASA အုပ်ချုပ်ရေးမှူး Jared Isaacman နှင့် အီတလီ အာကာသအေဂျင်စီ၏ သံအမတ်ကြီးနှင့် အထူးကော်မရှင်နာ Mario Cospito တို့သည် Multi-Purpose Habitation မော်ဂျူးအတွက် သဘောတူညီချက် ရေးထိုးခဲ့ကြသည်။",
+   "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+   "published": "2026-12-10T16:12:40Z"
   },
   {
    "id": "a-0270d1ca430304",
@@ -1084,8 +1245,7 @@
    "title_my": "ဒါဘီကို ရှုံးနိမ့်ပြီးနောက် ဘရစ္စတိုးစီးတီးက စကူးဘာလာကို ရာထူးမှ ထုတ်ပယ်",
    "summary_my": "ဘရစ္စတိုးစီးတီးအသင်းသည် 12 ပွဲတွင် 1 ပွဲသာ အနိုင်ရရှိခဲ့ပြီးနောက် နည်းပြ မိုက်ကယ် စကူးဘာလာကို ရာထူးမှ ထုတ်ပယ်လိုက်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o",
-   "published": "2026-12-10T10:35:53Z",
-   "has_body": true
+   "published": "2026-12-10T10:35:53Z"
   },
   {
    "id": "a-e08c459dff8655",
@@ -1095,8 +1255,7 @@
    "title_my": "Nvidia က Jensen Huang ၏ လစာကို $1 ထိ လျှော့ချခဲ့",
    "summary_my": "ဆစ်ပ်ထုတ်လုပ်သည့် ကုမ္ပဏီ၏ CEO သည် 2028 ခုနှစ်အထိ အပိုဆုကြေးများနှင့် စတော့ရှယ်ယာအသစ်များကို စွန့်လွှတ်မည်ဖြစ်ပြီး Nvidia က အခြားအလုပ်အမှုဆောင်များကိုမူ ဆုကြေးများ ပေးအပ်မည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss",
-   "published": "2026-12-10T10:35:26Z",
-   "has_body": true
+   "published": "2026-12-10T10:35:26Z"
   },
   {
    "id": "a-f2e5ef77e112c8",
@@ -1106,8 +1265,7 @@
    "title_my": "ဥရောပတစ်ခွင် စစ်ရေးလှုပ်ရှားမှုများ လျှင်မြန်စေရန် EU နိုင်ငံများ သဘောတူညီမှုရရှိ",
    "summary_my": "ဥရောပတိုက်ကြီးအပေါ် ရုရှား၏ ခြိမ်းခြောက်မှုများနှင့် ပတ်သက်၍ စိုးရိမ်ပူပန်မှုများ မြင့်တက်နေချိန်တွင် စစ်ရေးအရ တုံ့ပြန်မှုများကို လျှင်မြန်စေရန် ယခုကဲ့သို့ လုပ်ဆောင်ခဲ့ခြင်းဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss",
-   "published": "2026-12-10T10:33:35Z",
-   "has_body": true
+   "published": "2026-12-10T10:33:35Z"
   },
   {
    "id": "a-2a6fcea50fc076",
@@ -1117,8 +1275,7 @@
    "title_my": "အူနိုင်း အီးမရီ က 2031 ခုနှစ်အထိ စာချုပ်သစ်ချုပ်ဆိုပြီး အက်စတွန်ဗီလာအတွက် တိုးတက်မှုကြီး ရရှိစေခဲ့",
    "summary_my": "အူနိုင်း အီးမရီ သည် 2031 ခုနှစ်အထိ စာချုပ်သစ် လက်မှတ်ရေးထိုးခြင်းဖြင့် အက်စတွန်ဗီလာအသင်းကို အားတက်စရာ ဖြစ်စေခဲ့သည်။ ဗီလာအသင်းသည် အခြားကလပ်များ၏ စိတ်ဝင်စားမှုအပြီးတွင် စာချုပ်သစ်ချုပ်ဆိုရန် ဆောင်ရွက်ခဲ့ခြင်းဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
-   "published": "2026-12-10T10:32:00Z",
-   "has_body": true
+   "published": "2026-12-10T10:32:00Z"
   },
   {
    "id": "a-f8ada67dc466ed",
@@ -1128,8 +1285,7 @@
    "title_my": "နယူးဇီလန် အခြေခိုင်မလာမီ ကာမင်းစ်အတွက် လှောင်ပြောင်သံများ ပရိသတ်အားပေးသံအဖြစ် ပြောင်းလဲသွား",
    "summary_my": "နယူးဇီလန်နှင့်ပွဲတွင် အော်စတြေးလျ အသင်းခေါင်းဆောင် ပက် ကာမင်းစ် အပေါ် လှောင်ပြောင်သံများမှာ အားပေးသံအဖြစ် ပြောင်းလဲသွားခဲ့ပြီးနောက် လှည့်ပတ်ဝှေ့ယမ်းသူ ကိုရီ ရော့ချီစီယိုလီ က အရေးပါသည့် အလှည့်အပြောင်း ပြုလုပ်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro",
-   "published": "2026-12-10T10:30:37Z",
-   "has_body": true
+   "published": "2026-12-10T10:30:37Z"
   },
   {
    "id": "a-59fe5ae55c8d92",
@@ -1139,8 +1295,7 @@
    "title_my": "မြေအောက်ရထား တိုက်ခိုက်မှု တုံ့ပြန်မှုအတွက် Mamdani တောင်းပန်ခဲ့ကြောင်း အသိုင်းအဝိုင်း ခေါင်းဆောင်များ ပြောကြား",
    "summary_my": "နယူးယော့ခ် မြို့တော်ဝန်သည် တရုတ်စားဖိုမှူး သေဆုံးသည်အထိ ရိုက်နှက်ခံရမှုအပေါ် တုံ့ပြန်မှု နှောင့်နှေးခဲ့ကြောင်း ၎င်းနှင့် တွေ့ဆုံခဲ့သူများ၏ အဆိုအရ သိရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
-   "published": "2026-12-10T10:27:49Z",
-   "has_body": true
+   "published": "2026-12-10T10:27:49Z"
   },
   {
    "id": "a-243d2f8a696248",
@@ -1150,8 +1305,7 @@
    "title_my": "Tyson Fury နှင့် Anthony Joshua တို့၏ ပွဲစဉ် - အရေးပါပုံနှင့် ကြည့်ရှုနိုင်မည့်လမ်းကြောင်းများ",
    "summary_my": "ဗြိတိန်၏ ထိပ်သီးလက်ဝှေ့သမားနှစ်ဦး ပထမဆုံးအကြိမ်အဖြစ် ရင်ဆိုင်ထိုးသတ်မည်ဖြစ်သော်လည်း ယခုအချိန်အထိ အဘယ်ကြောင့် ကြန့်ကြာနေခဲ့ရသည်ကို ဖော်ပြထားသည်။ နှစ်ပေါင်းများစွာ စိန်ခေါ်မှုများရှိခဲ့သော်လည်း အမျိုးမျိုးသော အကြောင်းရင်းများကြောင့် လက်ဝှေ့စိန်ခေါ်ပွဲမှာ ယခုမှသာ ဖြစ်မြောက်လာခြင်း ဖြစ်သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/10/tyson-fury-anthony-joshua-explainer-boxing-how-to-watch-start-time",
-   "published": "2026-12-10T10:19:57Z",
-   "has_body": true
+   "published": "2026-12-10T10:19:57Z"
   },
   {
    "id": "a-a52ecaf40affeb",
@@ -1161,8 +1315,7 @@
    "title_my": "အီကွေဒေါ မူးယစ်ဂိုဏ်းက လူသေအလောင်းများကို မိကျောင်းစာကျွေးခဲ့ကြောင်း အာဏာပိုင်များပြော",
    "summary_my": "လူသတ်မှုနှုန်း မြင့်တက်လာခြင်းကြောင့် အီကွေဒေါအစိုးရသည် ရာဇဝတ်ဂိုဏ်းများကို წინაလှန်သည့် လုံခြုံရေးလုပ်ငန်းစဉ်များကို စတင်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o",
-   "published": "2026-12-10T10:18:59Z",
-   "has_body": true
+   "published": "2026-12-10T10:18:59Z"
   },
   {
    "id": "a-a522e33cfe48b6",
@@ -1172,8 +1325,7 @@
    "title_my": "Bangor အသင်းနည်းပြရာထੂမှ Feeney နုတ်ထွက်",
    "summary_my": "Bangor အသင်းကို ခြောက်နှစ်ကြာ ကိုင်တွယ်ခဲ့ပြီးနောက် နည်းပြ Lee Feeney သည် ရာထူးမှ နုတ်ထွက်သွားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/articles/ck5y1l82w85po",
-   "published": "2026-12-10T10:18:02Z",
-   "has_body": true
+   "published": "2026-12-10T10:18:02Z"
   },
   {
    "id": "a-810c42795ef1c0",
@@ -1216,8 +1368,7 @@
    "title_my": "NHS က ခက်ခဲမည့် ဆောင်းရာသီအတွက် သတိပေးလိုက်ပြီး ဆေးရုံတက်ရသည့် တုပ်ကွေးလူနာဦးရေ စံချိန်တင် မြင့်တက်",
    "summary_my": "အင်္ဂလန်နိုင်ငံရှိ ဆေးရုံများတွင် တုပ်ကွေးရောဂါဖြင့် ဆေးရုံတက်ရောက်နေရသူဦးရေမှာ 5,793 ဦးအထိ ရှိလာခဲ့ပြီး 2021 ခုနှစ်နောက်ပိုင်း စံချိန်တင် အမြင့်ဆုံးအခြေအနေသို့ ရောက်ရှိလာခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o",
-   "published": "2026-12-10T10:02:08Z",
-   "has_body": true
+   "published": "2026-12-10T10:02:08Z"
   },
   {
    "id": "a-ec0e726b249eca",
@@ -1227,8 +1378,7 @@
    "title_my": "Surrey အသင်း၏ အဓိကနည်းပြဖြစ်လာရန် Kent အသင်းမှ Hollioake ထွက်ခွာ",
    "summary_my": "Kent အသင်းကို တန်းတက်နိုင်ရန် ဦးဆောင်ပေးခဲ့ပြီး လအနည်းငယ်အကြာတွင် အသင်းခေါင်းဆောင်ဟောင်း Adam Hollioake ကို Surrey အသင်းက အဓိကနည်းပြအသစ်အဖြစ် ခန့်အပ်လိုက်သည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cm8x0g5r2zzvo",
-   "published": "2026-12-10T10:01:00Z",
-   "has_body": true
+   "published": "2026-12-10T10:01:00Z"
   },
   {
    "id": "a-571ec6a5e44bee",
@@ -1238,8 +1388,7 @@
    "title_my": "Trevor Lawrence: ကတိပေးခံရသော မင်းသားငယ်မှ အသင့်အတင့်တော်သော ကစားသမားတစ်ဦး ဖြစ်လာခြင်း",
    "summary_my": "Jacksonville Jaguars အသင်း၏ ကွာတာဘက် Trevor Lawrence သည် ဆယ်စုနှစ်များစွာအတွင်း မျှော်လင့်ချက်အတိုင်းမက အကြီးအကျယ် ကြော်ငြာခံခဲ့ရသော ကောလိပ်ကြယ်ပွင့်တစ်ဦး ဖြစ်ခဲ့သည်။ သို့သော် သူ၏ အမှန်တကယ် ထူးချွန်ပြောင်မြောက်မှုများကို ပရိသတ်များ စောင့်ဆိုင်းနေရဆဲ ဖြစ်သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/10/trevor-lawrence-jacksonville-jaguars-quarterback-nfl",
-   "published": "2026-12-10T10:00:24Z",
-   "has_body": true
+   "published": "2026-12-10T10:00:24Z"
   },
   {
    "id": "a-3b2134b8c51cbf",
@@ -1249,8 +1398,7 @@
    "title_my": "GeForce RTX GPU များအားလုံးတွင် ကြန့်ကြာမှုကို လျှော့ချရန် Nvidia က Reflex 2 ကို နောက်ဆုံးတွင် ထုတ်လုပ်လိုက်ပြီ",
    "summary_my": "Nvidia သည် ပထမဆုံး စတင်ကြေညာခဲ့ပြီး 2 နှစ်နီးပါးအကြာတွင် ၎င်း၏ ကြန့်ကြာမှု လျှော့ချရေး နည်းပညာသစ် Reflex 2 ကို နောက်ဆုံး၌ ထုတ်လုပ်လိုက်ပြီ ဖြစ်သည်။ မူလ Reflex နည်းပညာကို ဂိမ်းပေါင်း 200 ကျော်က ထောက်ပံ့ပေးထားသော်လည်း Reflex 2 ကိုမူ ယနေ့တွင် The Finals ဂိမ်း၌သာ စတင်မိတ်ဆက်ထားသည်။",
    "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-   "published": "2026-12-10T10:00:00Z",
-   "has_body": true
+   "published": "2026-12-10T10:00:00Z"
   },
   {
    "id": "a-d0b1486ef0b9f7",
@@ -2940,167 +3088,6 @@
    "summary_my": "စားသုံးသူများသည် ဗီဒီယိုကို ဝယ်ယူခြင်းမရှိသည့်တိုင်အောင် ၁၉၈၈ ခုနှစ် ဗီဒီယို ကိုယ်ရေးကိုယ်တာဥပဒေ အကျုံးဝင်ကြောင်း တရားရုံးက ဆိုသည်။",
    "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
    "published": "2026-12-09T20:25:04Z"
-  },
-  {
-   "id": "a-8716d92078f749",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "You might be able to get an iPhone Duo for the holidays after all",
-   "title_my": "iPhone Duo ကို အားလပ်ရက်များတွင် အမှန်တကယ်ပင် ရရှိလာနိုင်ဖွယ်ရှိသည်",
-   "summary_my": "ပေါက်ကြားလာသော Apple ၏ အရောင်းသင်တန်း ဗီဒီယိုနှင့် သီးခြားစာရင်းစစ်ဆေးသူများ၏ အချက်အလက်များအရ ခေါက်လို့ရသော iPhone ကို ရှာဖွေရ ပိုမိုလွယ်ကူလာကြောင်း သိရသည်။",
-   "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
-   "published": "2026-12-09T20:21:26Z"
-  },
-  {
-   "id": "a-2d260f209a634f",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-   "title_my": "ဖက်ဒရယ်ဟင်းသီးဟင်းရွက် တားမြစ်ချက်ကြောင့် THC အဖျော်ယမကာများ၊ ဘီယာချက်စက်ရုံများနှင့် တောင်သူများ အကျပ်အတည်းကြုံ",
-   "summary_my": "ဟင်းသီးဟင်းရွက်အခြေခံ THC ထုတ်ကုန်များအပေါ် ဖက်ဒရယ်ကန့်သတ်ချက်များ စတင်အသက်ဝင်ပါက လျင်မြန်စွာ ကြီးထွားလာခဲ့သော လုပ်ငန်းတစ်ခုအတွက် ကျယ်ပြန့်သော သက်ရောက်မှုများ ရှိလာနိုင်ပါသည်။",
-   "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-   "published": "2026-12-09T20:15:16Z"
-  },
-  {
-   "id": "a-504fa267649cae",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘A big sausage is what you are’: Fury v Joshua press conference descends into farce",
-   "title_my": "Fury နှင့် Joshua သတင်းစာရှင်းလင်းပွဲတွင် ဆဲဆိုရန်ပွဲများဖြစ်ပွား",
-   "summary_my": "စနေနေ့တွင် ထိုးသတ်မည့် ပွဲစဉ်မတိုင်မီ လက်ဝှေ့သမားများသည် အပြန်အလှန် စော်ကားပြောဆိုခဲ့ကြသည်။ ၎င်းတို့၏ စကားပြောဆိုမှုများသည် မိနစ် 20 ခန့်အထိ ရှည်လျားခဲ့ပြီး ရှုပ်ထွေးပွေလီခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/09/boxing-tyson-fury-anthony-joshua-press-conference-farce-big-sausage",
-   "published": "2026-12-09T20:15:07Z"
-  },
-  {
-   "id": "a-35de322c1006ce",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "AI’s Jevons paradox may be losing steam",
-   "title_my": "AI ၏ Jevons paradox သည် အရှိန်ကျလာနိုင်သည်",
-   "summary_my": "Citadel Securities နှင့် ကော်ပိုရိတ်စရိတ်စက ပလပ်ဖောင်း Ramp တို့၏ သုတေသနအသစ်အရ AI အခြေခံအဆောက်အအုံ အသုံးစရိတ်များကို အကြောင်းပြခဲ့သည့် AI ၏ Jevons paradox မှာ စတင် အားနည်းလာကြောင်း သိရသည်။",
-   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-   "published": "2026-12-09T20:04:30Z"
-  },
-  {
-   "id": "a-dfa32f502039d4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US House passes stopgap funding bill as government shutdown looms",
-   "title_my": "အစိုးရ ရပ်ဆိုင်းတော့မည့် အချိန်တွင် အမေရိကန် အောက်လွှတ်တော်က ယာယီရန်ပုံငွေ ဘေလ်ကို အတည်ပြု",
-   "summary_my": "အီရန်စစ်ပွဲ ရန်ပုံငွေ ကန့်သတ်ချက်များ မပါဝင်သော ယခုအစီအမံသည် သောက်ကြာနေ့ နောက်ဆုံးရက် မတိုင်မီ ဆီးနိတ်လွှတ်တော်တွင် ဆက်လက်လုပ်ဆောင်နိုင်မည်လောဆိုသည်မှာ မသေချာသေးပေ။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
-   "published": "2026-12-09T20:02:41Z"
-  },
-  {
-   "id": "a-888e87bc4a0a70",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Here are the shipping deadlines to send your holiday gifts on time",
-   "title_my": "သင့်ရဲ့ အားလပ်ရက်လက်ဆောင်တွေကို အချိန်မီ ပို့ဆောင်နိုင်ဖို့အတွက် ပို့ဆောင်ရမည့် နောက်ဆုံးရက်သတ်မှတ်ချက်များ",
-   "summary_my": "နှစ်စဉ်နှစ်တိုင်း လုပ်ငန်းခွင်၊ ကျောင်းနဲ့ အခြားသော လူနေမှုဘဝအလုပ်တွေများပြားတာကြောင့် အချိန်မီမပို့နိုင်ဘဲ စာတိုက်၊ FedEx ဒါမှမဟုတ် UPS ဆီကို အပြေးအလွှား သွားပို့ရတဲ့အဖြစ်မျိုးတွေ ကြုံဖူးကြမှာပါ။ သင့်ရဲ့ နောက်တစ်ဆင့်လုပ်ဆောင်မယ့် အစီအစဉ်အတွက် ကျွန်ုပ်တို့က ကူညီပေးချင်ပါတယ်။",
-   "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
-   "published": "2026-12-09T20:00:00Z"
-  },
-  {
-   "id": "a-0f9ae8d75f5862",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
-   "title_my": "ဘေးဥပဒ်ဆိုးကျိုးဖြစ်စေခဲ့သော New Glenn ၏ ပျက်စီးမှုက Blue Origin ကုမ္ပဏီကို ပြောင်းလဲသွားစေပုံရသည်",
-   "summary_my": "အမေရိကန် အာကာသလုပ်ငန်းကဏ္ဍမှ အိပ်ပျော်နေသော ဘီလူးကြီးမှာ နောက်ဆုံးတော့ နိုးထလာပြီလား။",
-   "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
-   "published": "2026-12-09T19:50:20Z"
-  },
-  {
-   "id": "a-6d6355fb378f47",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Nipah virus outbreak kills five people in southern India",
-   "title_my": "အိန္ဒိယနိုင်ငံ တောင်ပိုင်းတွင် Nipah ဗိုင်းရပ်စ် ကူးစက်ပျံ့နှံ့မှုကြောင့် လူငါးဦး သေဆုံး",
-   "summary_my": "စုဝေးပွဲတစ်ခုတွင် ကူးစက်ခံထားရသော အရက်ကို သောက်သုံးမိခြင်းကြောင့် ယခုကဲ့သို့ ကူးစက်ပျံ့နှံ့မှု ဖြစ်ပွားခဲ့ခြင်းဖြစ်နိုင်ကြောင်း အာဏာပိုင်များက ယူဆကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
-   "published": "2026-12-09T19:48:54Z"
-  },
-  {
-   "id": "a-2ddb9ed1a0f0f2",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "YouTube now shows different thumbnails to different people",
-   "title_my": "YouTube တွင် ယခုအခါ လူတစ်ဦးနှင့်တစ်ဦး မတူညီသော သက်ဆိုင်ရာပုံငယ်များကို ပြသနေပြီဖြစ်သည်",
-   "summary_my": "ယခု စတင်မိတ်ဆက်နေသည့် ပြောင်းလဲနေသော သက်ဆိုင်ရာပုံငယ်များ (Dynamic Thumbnails) စနစ်ကြောင့် သင်မြင်ရသည့် YouTube ပုံငယ်သည် အခြားသူ မြင်ရသည်နှင့် ကွာခြားသွားနိုင်ပါသည်။ ဖန်တီးရှင်များသည် ဗီဒီယိုတစ်ခုအတွက် ပုံငယ်သုံးခုအထိ တင်နိုင်ပြီး YouTube CEO Neal Mohan ၏ အဆိုအရ YouTube က ပရိသတ်အမျိုးအစားအလိုက် အသင့်တော်ဆုံးဗားရှင်းကို ပြသပေးမည်ဖြစ်ပါသည်။",
-   "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
-   "published": "2026-12-09T19:47:51Z"
-  },
-  {
-   "id": "a-6a96c7cbb24874",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-   "title_my": "Artemis III ၏ Short Stack လောင်စာဖြည့်တင်းမှု စမ်းသပ်ချက်အတွက် မီဒီယာများကို NASA က ဖိတ်ကြား",
-   "summary_my": "ဖလော်ရီဒါပြည်နယ်ရှိ NASA ၏ Kennedy အာကာသစခန်းတွင် ပြုလုပ်မည့် Artemis III short stack လောင်စာဖြည့်တင်းမှု စမ်းသပ်ချက်နှင့် ပတ်သက်သည့် လုပ်ဆောင်ချက်များအတွက် မီဒီယာများကို သတင်းယူခွင့်ပြုထားသည်။ ဤသည်မှာ ဧပြီလတွင် ပြုလုပ်ခဲ့သော အောင်မြင်သည့် Artemis II မစ်ရှင်ပြီးနောက် ယခုနှစ်အတွင်း လေယာဉ်ပစ်လွှတ်ရေးစင်မြောင်သို့ NASA က ပို့ဆောင်မည့် ဒုတိယမြောက် SLS (Space Launch System) ဒုံးပျံဖြစ်သည်။",
-   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-   "published": "2026-12-09T19:47:42Z"
-  },
-  {
-   "id": "a-472a7ef3b21445",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-   "title_my": "NASA ၏ Chandra က စံချိန်တင် မည်းမှောင်သောတွင်းစုံတွဲကို အတည်ပြု",
-   "summary_my": "ဗုဒ္ဓဟူးနေ့တွင် ထုတ်ဝေခဲ့သော သုတေသနအသစ်အရ နက္ခတ္ตဗေဒပညာရှင်များသည် NASA ၏ Chandra X-ray ရာသီဥတုစောင့်ကြည့်စက်ကို အသုံးပြု၍ စကြဝဠာအစောပိုင်းကာလအတွင်း အနီးကပ်ဆုံး လှည့်ပတ်နေသည့် ဧရာမမည်းမှောင်သောတွင်းစုံတွဲအတွက် တိုက်ရိုက်အထောက်အထားများကို ရှာဖွေတွေ့ရှိခဲ့သည်။ အဆိုပါ စကြဝဠာဧရာမများမှာ အလွန်အမင်း ကွာဟချက် အလင်းနှစ် ၅၇၀ သာ ကွာဝေးပုံရပြီး ၎င်းသည် အကွာအဝေးတစ်ခုတည်းတွင် အတည်ပြုထားသော မည်းမှောင်သောတွင်းစုံတွဲများအနက် အသေးငယ်ဆုံး ကွာဟချက်ဖြစ်သည်။",
-   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-   "published": "2026-12-09T19:46:11Z"
-  },
-  {
-   "id": "a-c61286beeae759",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
-   "title_my": "‘ကျွန်ုပ်တို့ရဲ့ ဦးတည်ချက်ကို မပျောက်ဆုံးစေခဲ့ပါဘူး’ - ပထမအကြိမ် Intifada ကို ပြန်ပြောင်းပြောပြသူ ဖልစ္စတိုင်းအမျိုးသမီး",
-   "summary_my": "Manal al-Tamimi သည် ပထမအကြိမ် Intifada တွင် သူမပါဝင်ခဲ့သည့် အခန်းကဏ္ဍနှင့် ယနေ့ခေတ် ဖልစ္စတိုင်းတို့၏ ခုခံတွန်းလှန်မှုအပေါ် ယင်း၏ ရေရှည်သက်ရောက်မှုများကို ပြန်လည်သုံးသပ်ဖော်ပြထားသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
-   "published": "2026-12-09T19:40:20Z"
-  },
-  {
-   "id": "a-99faa8a39be3bb",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-   "title_my": "Rivian သည် Claude AI ပေါင်းစပ်မှုအသစ်နှင့် Tesla ကဲ့သို့ မောင်းနှင်မှုနည်းပညာများကို ထုတ်ဖော်ပြသ",
-   "summary_my": "Autonomy & AI Day ပွဲတော်မတိုင်မီ EV ထုတ်လုပ်သူသည် 2028 ခုနှစ်တွင် Uber နှင့် ပူးပေါင်း၍ ပြေးဆွဲရန် မျှော်လင့်ထားသည့် ယာဉ်မောင်းမဲ့ လူငှားယာဉ် ဒီဇိုင်းကိုလည်း ပြသခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-   "published": "2026-12-09T19:38:02Z"
-  },
-  {
-   "id": "a-cf8bbbd3b6d96e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
-   "title_my": "Trump ၏ မှတ်ချက်များအပြီးတွင် အမေရိကန်အပေါ် ‘ကျေးဇူးတင်ကြောင်း’ ပြသရန် Zelenskyy အား Rubio တိုက်တွန်း",
-   "summary_my": "အမေရိကန် နိုင်ငံခြားရေးဝန်ကြီး Marco Rubio က ယူကရိန်းသမ္မတ Zelenskyy ၏ Trump အပေါ် ဝေဖန်မှုကို 'ကျေးဇူးကန်းခြင်း' ဟု ခေါ်ဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
-   "published": "2026-12-09T19:33:19Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-dbf496854ff157",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
-   "title_my": "Anker ၏ 140W အားသွင်းကိရိယာသည် ပစ္စည်းလေးခုကို တစ်ပြိုင်နက် အားသွင်းနိုင်ပြီး ဈေးနှုန်းမှာ ဒေါ်လာ ၆၀ သို့ ကျဆင်းသွားသည်",
-   "summary_my": "အကယ်၍ သင်သည် အားလပ်ရက်ခရီးထွက်မည်ဖြစ်ပြီး ပစ္စည်းပေါ့ပါးစွာ သယ်သွားလိုပါက Anker ၏ 140W port လေးခုပါ အားသွင်းကိရိယာက အားသွင်းခေါင်းအမျိုးမျိုးကို သယ်သွားရခြင်းမှ ကာကွယ်ပေးပါလိမ့်မည်။ ယခုလက်ရှိတွင် Amazon နှင့် Anker တို့တွင် အရောင်နှစ်မျိုးအနက်မှ တစ်မျိုးကို ကုဒ် (WS24GCIUE2) ဖြင့် ဒေါ်လာ ၅၉.၉၉ ဖြင့် (ဒေါ်လာ ၃၀ လျှော့ဈေးဖြင့်) ဝယ်ယူနိုင်ပါသည်။",
-   "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
-   "published": "2026-12-09T19:30:00Z"
-  },
-  {
-   "id": "a-cd9f11a686bdc6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
-   "title_my": "အစ္စရေးသည် စမော့ထရစ်၏ အနောက်ဘက်ကမ်း စီမံခန့်ခွဲရေး အာဏာများကို ရုပ်သိမ်းနိုင်ဖွယ်ရှိပြီး နောက်ဆက်တွဲအခြေအနေများ မည်သို့ရှိမည်နည်း။",
-   "summary_my": "စမော့ထရစ်၏ 'အခြေချနေထိုင်ရေး အုပ်ချုပ်မှုအဖွဲ့' ဖျက်သိမ်းခံရပါက သိမ်းပိုက်ထားသော အနောက်ဘက်ကမ်း၏ အာဏာသည် ကာကွယ်ရေးဝန်ကြီးဌာနထံသို့ ရောက်ရှိသွားမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
-   "published": "2026-12-09T19:28:05Z"
   }
  ]
 }
