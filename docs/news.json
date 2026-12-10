@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:03:59Z",
+ "updated": "2026-12-10T00:33:33Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,50 @@
    "body_skip": true
   },
   {
+   "id": "a-d0372dca2bfd3e",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Why this super El Niño is raising new questions about our changing climate",
+   "title_my": "ဒီစူပါ အယ်လ်နီညို က ရာသီဥတုပြောင်းလဲမှုအပေါ် ဘာကြောင့် မေးခွန်းထုတ်စရာတွေ ဖန်တီးနေတာလဲ",
+   "summary_my": "လူသားတွေကြောင့် ဖြစ်လာတဲ့ ရာသီဥတုပြောင်းလဲမှုက အယ်လ်နီညိုကို ပိုမိုအားကောင်းလာစေပါသလား။",
+   "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
+   "published": "2026-12-10T00:27:23Z",
+   "has_body": true
+  },
+  {
+   "id": "a-1fefeecf0c104d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Arsenal equal unwanted 63-year record as winless run goes on",
+   "title_my": "ပွဲဆက်မနိုင်ဖြစ်နေချိန်မှာ အာဆင်နယ်အသင်းက မလိုလားအပ်တဲ့ နှစ် ၆၀ ကျော် စံချိန်ကို ထပ်တူပြုမိ",
+   "summary_my": "အာဆင်နယ်အသင်းဟာ နှစ်ပေါင်း ၆၃ နှစ်အတွင်း ပထမဆုံးအကြိမ်အဖြစ် အိမ်ကွင်းမှာ ပထမပိုင်း၌ ဂိုး ၄ ဂိုး ပေးလိုက်ရပြီး ပြိုင်ပွဲစုံ ၆ ပွဲဆက်တိုက် အနိုင်မရတော့ပါဘူး။ ဒါကြောင့် ဘာတွေမှားယွင်းနေပါသလဲ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o",
+   "published": "2026-12-10T00:19:27Z",
+   "has_body": true
+  },
+  {
+   "id": "a-fa11b6d0690566",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "How Liverpool's comeback kings were dethroned",
+   "title_my": "လီဗာပူးလ်အသင်းရဲ့ ခြေစွမ်းပြန်တက်လာမှု ဘယ်လိုဆုံးရှုံးခဲ့ရလဲ",
+   "summary_my": "လီဗာပူးလ်အသင်းဟာ ဥရောပမှာ အခြေအနေပြန်ဆယ်နိုင်တဲ့ ဘုရင်တွေအဖြစ် နာမည်ကြီးခဲ့ပေမဲ့ လက်ရှိမှာတော့ ၅ ပတ်အတွင်း ချန်ပီယံလိဂ်ပွဲစဉ် ၂ ခုမှာ အရေးနိမ့်ခဲ့ရပါတယ်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o",
+   "published": "2026-12-10T00:18:14Z",
+   "has_body": true
+  },
+  {
+   "id": "a-a1b7513a0df935",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Who are the foreign military contractors operating in eastern DRC?",
+   "title_my": "ဒီမိုကရက်တစ် ကွန်ဂိုသမ္မတနိုင်ငံ (DRC) အရှေ့ပိုင်းမှာ လှုပ်ရှားနေတဲ့ နိုင်ငံခြားစစ်ဘက်ဆိုင်ရာ ကန်ထရိုက်တာတွေက ဘယ်သူတွေလဲ",
+   "summary_my": "ကွန်ဂိုစစ်တပ်နဲ့အတူ စစ်ရေးဆိုင်ရာ လုပ်ငန်းတွေမှာ နိုင်ငံခြားကန်ထရိုက်တာတွေ ပါဝင်နေတာကို ကုလသမဂ္ဂ ကျွမ်းကျင်သူတွေက မှတ်တမ်းတင်ထားပါတယ်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
+   "published": "2026-12-10T00:06:18Z",
+   "has_body": true
+  },
+  {
    "id": "a-7846b23e5bcc84",
    "source": "BBC Business",
    "category": "business",
@@ -21,6 +65,50 @@
    "summary_my": "ပြည်နယ်၏ ဝိုင်ရောင်းအား ကျဆင်းနေသော်လည်း တက်ကြွသည့် အသေးစားထုတ်လုပ်သူများမှာ ဆက်လက် ကြီးထွားနေဆဲဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno",
    "published": "2026-12-10T00:00:10Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ec47763fd5fe12",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: Rubio says economic pressure against Iran will continue",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း - အီရန်အပေါ် စီးပွားရေးအရ ဖိအားပေးမှုတွေ ဆက်ရှိနေမယ်လို့ Rubio ပြော",
+   "summary_my": "အီရန်အပေါ် စီးပွားရေးအရ ဖိအားပေးမှုတွေကို နီးစပ်တဲ့အနာဂတ်ကာလအထိ ဆက်လက်လုပ်ဆောင်သွားမယ်လို့ အမေရိကန် နိုင်ငံခြားရေးဝန်ကြီးက ပြောပါတယ်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+   "published": "2026-12-10T00:00:00Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-5d0d9cd6bf04ce",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Hill suspended by NFL for rest of 2026 season",
+   "title_my": "ဟီးလ်ကို ၂၀၂٦ ရာသီကုန်အထိ NFL က ဆိုင်းငံ့လိုက်",
+   "summary_my": "လွတ်လပ်သော ကစားသမား တိုင်ရီခ် ဟီးလ်ကို လိဂ်ရဲ့ ကိုယ်ကျင့်တရားဆိုင်ရာ မူဝါဒကို ဖောက်ဖျက်မှုကြောင့် ပလေးအော့ဖ်ပွဲစဉ်တွေအပါအဝင် ၂၀٢٦ ရာသီကုန်အထိ NFL က ဆိုင်းငံ့လိုက်ပါတယ်။",
+   "url": "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o",
+   "published": "2026-12-09T23:57:31Z",
+   "has_body": true
+  },
+  {
+   "id": "a-a65049fa218bf8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Canada PM Mark Carney to skip Modi rally in Toronto",
+   "title_my": "ကနေဒါ ဝန်ကြီးချုပ် မာ့ခ် ကာနေးက တော့တိုးရဲမြို့မှာ ပြုလုပ်မယ့် မိုဒီရဲ့ လူထုစုဝေးပွဲကို တက်ရောက်မည်မဟုတ်",
+   "summary_my": "မိုဒီရဲ့ ခရီးစဉ်ဟာ ကနေဒါနိုင်ငံရှိ ဆစ်ခ်အသိုက်အဝန်းက ကန့်ကွက်နေချိန်မှာပဲ ကုန်သွယ်ရေးသဘောတူညီချက်အသစ်မတိုင်မီ နှစ်နိုင်ငံဆက်ဆံရေး ပြေလည်လာမှုကို ပြသနေပါတယ်။",
+   "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto?traffic_source=rss",
+   "published": "2026-12-09T23:55:30Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ec320df1934ab2",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Mikel Arteta says Arsenal mistakes helped heavy Real Madrid defeat",
+   "title_my": "ရီးရဲလ်မက်ဒရစ်ကို ဂိုးပြတ်ရှုံးနိမ့်ရခြင်းမှာ အာဆင်နယ်တို့ရဲ့ အမှားတွေလည်း ပါဝင်တယ်လို့ Mikel Arteta ပြော",
+   "summary_my": "ဂျိုဆေး မော်ရင်ဟိုရဲ့ အသင်းက ပထမပိုင်းမှာတင် ၄ ဂိုးသွင်းယူခဲ့ပြီး ရီးရဲလ်မက်ဒရစ်က အာဆင်နယ်ကို အနိုင်ယူခဲ့ချိန်မှာ ကိုယ့်အမှားနဲ့ကိုယ် ပြန်ကျော့ကွင်းမိခဲ့တာဖြစ်တယ်လို့ မီကယ် အာတီတာက ပြောပါတယ်။ ချန်ပီယံလိဂ်သမိုင်းမှာ ပထမဆုံးအကြိမ်အဖြစ် ပွဲစပြီး ၄ မိနစ်အတွင်း အိမ်ကွင်းမှာ ၂ ဂိုးပေးလိုက်ရတဲ့အသင်းအဖြစ် အာဆင်နယ်တို့ အံ့အားသင့်ခဲ့ရပါတယ်။",
+   "url": "https://www.theguardian.com/football/2026/dec/09/mikel-arteta-says-arsenal-mistakes-helped-heavy-real-madrid-defeat",
+   "published": "2026-12-09T23:52:03Z",
    "has_body": true
   },
   {
@@ -153,7 +241,7 @@
    "summary_my": "တိုင်းဆုန် ဖျူရီနှင့် အန်ထိုနီ ဂျိုရှူတို့၏ ပွဲထိုးမည့်ရက်သတ္တပတ်အတွင်း အီဒီ ဟิร์န်နှင့် ဒါနာ ဝှိုက်တို့ ဗီဒီယိုမှတဆင့် မျက်နှာချင်းဆိုင် တွေ့ဆုံခဲ့ကြပြီး ၎င်းတို့၏ ကိုယ်ရေးကိုယ်တာ ရန်ငြိုးဖွဲ့မှုမှာ ပိုမိုပြင်းထန်လာခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo",
    "published": "2026-12-09T23:00:53Z",
-   "body_tries": 2
+   "body_tries": 3
   },
   {
    "id": "a-b78ce52acc7b15",
@@ -747,7 +835,7 @@
    "summary_my": "ဟင်းသီးဟင်းရွက်အခြေခံ THC ထုတ်ကုန်များအပေါ် ဖက်ဒရယ်ကန့်သတ်ချက်များ စတင်အသက်ဝင်ပါက လျင်မြန်စွာ ကြီးထွားလာခဲ့သော လုပ်ငန်းတစ်ခုအတွက် ကျယ်ပြန့်သော သက်ရောက်မှုများ ရှိလာနိုင်ပါသည်။",
    "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
    "published": "2026-12-09T20:15:16Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-504fa267649cae",
@@ -757,7 +845,8 @@
    "title_my": "Fury နှင့် Joshua သတင်းစာရှင်းလင်းပွဲတွင် ဆဲဆိုရန်ပွဲများဖြစ်ပွား",
    "summary_my": "စနေနေ့တွင် ထိုးသတ်မည့် ပွဲစဉ်မတိုင်မီ လက်ဝှေ့သမားများသည် အပြန်အလှန် စော်ကားပြောဆိုခဲ့ကြသည်။ ၎င်းတို့၏ စကားပြောဆိုမှုများသည် မိနစ် 20 ခန့်အထိ ရှည်လျားခဲ့ပြီး ရှုပ်ထွေးပွေလီခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/09/boxing-tyson-fury-anthony-joshua-press-conference-farce-big-sausage",
-   "published": "2026-12-09T20:15:07Z"
+   "published": "2026-12-09T20:15:07Z",
+   "has_body": true
   },
   {
    "id": "a-35de322c1006ce",
@@ -778,7 +867,8 @@
    "title_my": "အစိုးရ ရပ်ဆိုင်းတော့မည့် အချိန်တွင် အမေရိကန် အောက်လွှတ်တော်က ယာယီရန်ပုံငွေ ဘေလ်ကို အတည်ပြု",
    "summary_my": "အီရန်စစ်ပွဲ ရန်ပုံငွေ ကန့်သတ်ချက်များ မပါဝင်သော ယခုအစီအမံသည် သောက်ကြာနေ့ နောက်ဆုံးရက် မတိုင်မီ ဆီးနိတ်လွှတ်တော်တွင် ဆက်လက်လုပ်ဆောင်နိုင်မည်လောဆိုသည်မှာ မသေချာသေးပေ။",
    "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
-   "published": "2026-12-09T20:02:41Z"
+   "published": "2026-12-09T20:02:41Z",
+   "has_body": true
   },
   {
    "id": "a-888e87bc4a0a70",
@@ -843,7 +933,8 @@
    "title_my": "NASA ၏ Chandra က စံချိန်တင် မည်းမှောင်သောတွင်းစုံတွဲကို အတည်ပြု",
    "summary_my": "ဗုဒ္ဓဟူးနေ့တွင် ထုတ်ဝေခဲ့သော သုတေသနအသစ်အရ နက္ခတ္ตဗေဒပညာရှင်များသည် NASA ၏ Chandra X-ray ရာသီဥတုစောင့်ကြည့်စက်ကို အသုံးပြု၍ စကြဝဠာအစောပိုင်းကာလအတွင်း အနီးကပ်ဆုံး လှည့်ပတ်နေသည့် ဧရာမမည်းမှောင်သောတွင်းစုံတွဲအတွက် တိုက်ရိုက်အထောက်အထားများကို ရှာဖွေတွေ့ရှိခဲ့သည်။ အဆိုပါ စကြဝဠာဧရာမများမှာ အလွန်အမင်း ကွာဟချက် အလင်းနှစ် ၅၇၀ သာ ကွာဝေးပုံရပြီး ၎င်းသည် အကွာအဝေးတစ်ခုတည်းတွင် အတည်ပြုထားသော မည်းမှောင်သောတွင်းစုံတွဲများအနက် အသေးငယ်ဆုံး ကွာဟချက်ဖြစ်သည်။",
    "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-   "published": "2026-12-09T19:46:11Z"
+   "published": "2026-12-09T19:46:11Z",
+   "has_body": true
   },
   {
    "id": "a-c61286beeae759",
@@ -3021,88 +3112,6 @@
    "summary_my": "အိုးလ်ထရပ်ဖို့ဒ်ကွင်းတွင် ယှဉ်ပြိုင်ကစားသည့် UEFA ချန်ပီယံလိဂ် လีกအဆင့်ပွဲစဉ်၌ မန်ချက်စတာ ယူနိုက်တက်နှင့် RB လက်ပ်ဇิกအသင်းတို့ ၁-၁ ဂိုးဖြင့် သရေကျခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss",
    "published": "2026-12-09T01:35:44Z"
-  },
-  {
-   "id": "a-e52107b51d3f3a",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Anthropic restricts new Claude AI models over hacking fears",
-   "title_my": "ဟက်ကာရန်ကြောက်ရွံ့မှုများကြောင့် Anthropic သည် Claude AI မော်ဒယ်အသစ်များကို ကန့်သတ်လိုက်",
-   "summary_my": "အင်္ဂါနေ့တွင် Microsoft ဥက္ကဋ္ဌ Brad Smith က ကမ္ဘာကြီးသည် အချိန်ဆွဲနေရဆဲဖြစ်ကြောင်း ပြောကြားခဲ့ပြီး AI ၏ အန္တရာယ်များကို ဖြေရှင်းရန် ကမ္ဘာလုံးဆိုင်ရာ အရေးယူဆောင်ရွက်မှုများ ပြုလုပ်ရန် တောင်းဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
-   "published": "2026-12-09T01:28:15Z"
-  },
-  {
-   "id": "a-23b923f543db70",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Syria lights night sky with joy two years after Assad overthrow",
-   "title_my": "ဆီးရီးယားသမ္မတ အာဆာဒ်ကို ဖြုတ်ချပြီး နှစ်နှစ်အကြာတွင် ဝမ်းမြောက်ဝမ်းသာဖြင့် ညကောင်းကင်ယံကို မီးရှူးမီးပန်းများဖြင့် ထွန်းလင်း",
-   "summary_my": "ဘာရှာ အယ်လ်-အာဆာဒ်ကို ဖြုတ်ချခဲ့သည့် နှစ်ပတ်လည်နေ့ကို အထိမ်းအမှတ်ပြုရန် လူထုသောင်းနှင့်ချီ၍ ဒါမတ်စကတ်မြို့တွင် စုဝေးခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
-   "published": "2026-12-09T01:27:39Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-479b6c01fcea12",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
-   "title_my": "မူးယစ်ဆေးဝါးသယ်သည်ဟုစွပ်စွဲခံရသော ရေယာဉ်များအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများကို 'လူသတ်မှုကြီး' အဖြစ် လူ့အခွင့်အရေးအဖွဲ့များ ပြင်းထန်စွာ ရှုတ်ချ",
-   "summary_my": "လက်တင်အမေရိက ကမ်းရိုးတန်းအပြင်ဘက်တွင် အမေရိကန်၏ တိုက်ခိုက်မှုများကြောင့် သေဆုံးသူအရေအတွက် ၂၅၀ ကျော်လွန်လာခြင်းကြောင့် တာဝန်ခံမှုရှိစေရန် ထောက်ခံသူများက တောင်းဆိုခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
-   "published": "2026-12-09T01:23:42Z"
-  },
-  {
-   "id": "a-f93b678dbae6c3",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-   "title_my": "Temes မြစ်၏ ညစ်ညမ်းမှုသန့်စင်ရေးပြောဆိုချက်အပေါ် E.coli ပမာဏက သံသယဖြစ်ဖွယ်ဖြစ်စေ",
-   "summary_my": "Thames မြစ်တစ်လျှောက်တွင် ပြုလုပ်ခဲ့သော ရေညစ်ညမ်းမှုစစ်ဆေးချက်များအရ လွန်ခဲ့သောတစ်နှစ်အတွင်း E.coli ပမာဏ မြင့်တက်လာသည်ကို ပြသနေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo",
-   "published": "2026-12-09T01:21:51Z"
-  },
-  {
-   "id": "a-16175dff6dc43e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Councils say local government shake-up has cost millions and delayed decisions",
-   "title_my": "ဒေသန္တရအစိုးရ ပြန်လည်ဖွဲ့စည်းမှုကြောင့် ငွေကြေးသန်းပေါင်းများစွာ ကုန်ကျခဲ့ပြီး ဆုံးဖြတ်ချက်များ နှောင့်နှေးခဲ့ရကြောင်း ကောင်စီများ ပြောကြား",
-   "summary_my": "ခေတ္တရပ်ဆိုင်းထားသော အစီအစဉ်များအရ လက်ရှိခရိုင်နှင့် မြို့နယ်ကောင်စီစနစ်ကို ဒေသအများအပြားတွင် တစ်ပေါင်းတည်းအုပ်ချုပ်သော အာဏာပိုင်များဖြင့် အစားထိုးမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo",
-   "published": "2026-12-09T01:18:02Z"
-  },
-  {
-   "id": "a-aeff8e1b76d6cd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
-   "title_my": "ဆော်ဒီအာရေဗျက ဟူသီဒုံးကျည်များကို ကြားဖြတ်ဟန့်တားလိုက်စဉ် ရီယာ့ဒ်မြို့တွင် ပေါက်ကွဲမှုဖြစ်ပွား",
-   "summary_my": "ယီမင်နိုင်ငံမှ ပစ်ခတ်လိုက်သော ဟူသီဒုံးကျည် နှစ်စင်းကို ဆော်ဒီဦးဆောင်သော မဟာမိတ်အဖွဲ့က ကြားဖြတ်ဟန့်တားခဲ့ကြောင်း ပြောကြားခဲ့ပြီးနောက် ရီယာ့ဒ်မြို့ပေါ်တွင် မီးခိုးများ တက်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
-   "published": "2026-12-09T01:16:30Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-dbcebb7e6c1c3e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "More universities at risk of going bust, report says",
-   "title_my": "တက္ကသိုလ်များ ပိုမိုပြိုလဲနိုင်ချေရှိကြောင်း အစီရင်ခံစာက ဖော်ပြ",
-   "summary_my": "အမျိုးသားစာရင်းစစ်ရုံး၏ အဆိုအရ ကျောင်းသား ၄၄,၀၀၀ သည် တစ်နှစ်အတွင်း ပိတ်သိမ်းသွားနိုင်ချေရှိသော တက္ကသိုလ်များတွင် ရှိနေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o",
-   "published": "2026-12-09T01:14:35Z"
-  },
-  {
-   "id": "a-c7cfbfbeec4982",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "AI revision adverts aimed at students banned after making misleading claims",
-   "title_my": "παραπλಾನητικά တောင်းဆိုချက်များပြုလုပ်ခဲ့သော ကျောင်းသားများအတွက် AI ဖြင့် စာမေးပွဲပြင်ဆင်ရေး ကြော်ငြာများကို တားမြစ်လိုက်",
-   "summary_my": "παραπλಾನητικά ဖြစ်ကြောင်း တွေ့ရှိရသည့် AI စာမေးပွဲပြင်ဆင်ရေး ကိရိယာများကို မြှင့်တင်ပေးနေသော ဆိုရှယ်မီဒီယာပို့စ်များကို တားမြစ်လိုက်ပြီဖြစ်ကြောင်း စောင့်ကြည့်ရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c623j28p8zlko",
-   "published": "2026-12-09T01:11:36Z"
   }
  ]
 }
