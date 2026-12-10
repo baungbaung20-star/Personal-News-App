@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:31:20Z",
+ "updated": "2026-12-10T03:02:08Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,39 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-5af99cb0fe1d7c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iraq bans Grand Theft Auto VI",
+   "title_my": "အီရတ်နိုင်ငံတွင် Grand Theft Auto VI ဂိမ်းကို ပိတ်ပင်",
+   "summary_my": "နိုင်ငံ၏ မီဒီယာထိန်းသိမ်းရေးအဖွဲ့က လူ့အဖွဲ့အစည်းနှင့် ကလေးငယ်များကို အန္တရာယ်ရှိသော အကြောင်းအရာများမှ ကာကွယ်ရမည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
+   "published": "2026-12-10T02:36:28Z",
+   "has_body": true
+  },
+  {
+   "id": "a-7943b0135dbd6c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+   "title_my": "Nvidia က CEO Jensen Huang ၏ လစာကို 1 ဒေါ်လာသို့ လျှော့ချလိုက်ပြီး အရေးပါသော ဒဏ်ငွေအန္တရာယ်ရှိကြောင်း သတိပေး",
+   "summary_my": "အတွင်းပိုင်း ထိန်းချုပ်မှု အားနည်းချက်များကြောင့် သတ်မှတ်ရက် ကျော်လွန်သွားပြီးနောက် ချစ်ပ်ထုတ်လုပ်ရေး ကုမ္ပဏီကြီးက သုံးလပတ် ဘဏ္ဍာရေး ရလဒ်များကို ထုတ်ပြန်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
+   "published": "2026-12-10T02:21:22Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-3f33f1f1a598aa",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ukraine, US and Europe weigh peace talks with Russia",
+   "title_my": "ယူကရိန်း၊ အမေရိကန်နှင့် ဥရောပတို့ ရုရှားနှင့် ငြိမ်းချမ်းရေး ဆွေးနွေးပွဲများ ပြုလုပ်ရန် စဉ်းစားနေ",
+   "summary_my": "ရုရှား-ယူကရိန်း စစ်ပွဲကို အဆုံးသတ်ရန် ကြိုးပမ်းမှုများသည် သိသာထင်ရှားသော စိန်ခေါ်မှုများနှင့် ရင်ဆိုင်နေရဆဲဖြစ်ကြောင်း အမေရိကန် အထူးကိုယ်စားလှယ် Jared Kushner က သတိပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+   "published": "2026-12-10T02:05:53Z",
+   "body_tries": 1
   },
   {
    "id": "a-768dcb2db1be8c",
@@ -1296,8 +1329,7 @@
    "title_my": "Backblaze ဖောက်သည်တစ်ဦးက အသုံးပြုသူ၏ဖိုင်အမည်များကို LinkedIn သို့ ပို့ပေးသော ခြေရာခံပစ်ဇယ်ကို တွေ့ရှိခဲ့",
    "summary_my": "Backblaze သည် ၂၀၂၁ ခုနှစ်တွင် ဝဘ်ဆိုက်စာမျက်နှာအချို့၌ Facebook ပစ်ဇယ်ကို မတော်တဆ ထည့်သွင်းခဲ့သည်။",
    "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-   "published": "2026-12-09T19:24:38Z",
-   "has_body": true
+   "published": "2026-12-09T19:24:38Z"
   },
   {
    "id": "a-027b602ddb72b4",
@@ -1307,8 +1339,7 @@
    "title_my": "ဘွန်း (Bond) ဇာတ်ရုပ်နှင့် ပတ်သက်၍ Robert Pattinson က 'ကျွန်တော်က Batman ကို ရိုက်ကူးနေရလို့ ဒါကို အမှန်တကယ်လို့ မခံစားရသေးပါဘူး' ဟု ဆို",
    "summary_my": "Batman မှသည် Bond သို့ ကူးပြောင်းရခြင်းမှာ \"ကျွန်တော့်စိတ်ကူးယဉ်ဆန်မှုကို ကျော်လွန်နေပါသည်\" ဟု ယင်းသရုပ်ဆောင်က BBC သို့ ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/c98r78z3dx3po",
-   "published": "2026-12-09T19:21:53Z",
-   "has_body": true
+   "published": "2026-12-09T19:21:53Z"
   },
   {
    "id": "a-b62d51bc748bcc",
@@ -3100,37 +3131,6 @@
    "summary_my": "သမ္မတဟောင်း ဘာရှာ အယ်လ်-အာဆတ် ဆီးရီးယားနိုင်ငံမှ ထွက်ပြေးတိမ်းရှောင်သွားခဲ့သည်မှာ နှစ်နှစ်ပြည့်မြောက်ခြင်းကို လူထုက ကျင်းပခဲ့ကြသော်လည်း အဓိက အတားအဆီးများ ကျန်ရှိနေဆဲဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss",
    "published": "2026-12-09T07:21:34Z"
-  },
-  {
-   "id": "a-26a3a74ad90217",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah calls for nationwide strike as Lebanon protests escalate",
-   "title_my": "လက်ဘနွန်တွင် ဆန္ဒပြပွဲများ ပြင်းထန်လာသဖြင့် တနိုင်ငံလုံး အလုပ်ရပ်စဲရန် ဟစ်ဇ်ဘိုလာအဖွဲ့ တိုက်တွန်း",
-   "summary_my": "ဒီဇင်ဘာ ၉ ရက် ဂရင်းနစ်စံတော်ချိန် နံနက် ၇ နာရီမှစတင်၍ အထွေထွေလုပ်ငန်းရပ်ဆဲရန်နှင့် လူထုဆန္ဒပြပွဲများပြုလုပ်ရန် ဟစ်ဇ်ဘိုလာအဖွဲ့က တိုက်တွန်းနေသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-calls-for-nationwide-strike-as-lebanon-protests-escalate-3?traffic_source=rss",
-   "published": "2026-12-09T07:15:33Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-70a6f0e14ea86d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Spanish commentator apologises after racist remarks allegation about Gukesh",
-   "title_my": "Gukesh အပေါ် လူမျိုးရေးခွဲခြားသည့် မှတ်ချက်ပေးခဲ့ခြင်းအတွက် စပိန်နိုင်ငံရေးသုံးသပ်သူ တောင်းပန်",
-   "summary_my": "Chess.com ၏ စပိန်နိုင်ငံရေးသုံးသပ်သူသည် အိန္ဒိယလေသံကို လှောင်ပြောင်ပုံစံဖြင့် အသုံးပြုခဲ့ပြီးနောက် လူမျိုးရေးခွဲခြားမှုဖြင့် စွပ်စွဲခံခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/chesscom-spanish-commentator-racist-remark-gukesh-dommaraju-india-world-championship?traffic_source=rss",
-   "published": "2026-12-09T06:49:20Z"
-  },
-  {
-   "id": "a-fbbc329f961407",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "South Korea’s governing party files motion to impeach chief justice",
-   "title_my": "တောင်ကိုရီးယား အာဏာရပါတီက တရားသူကြီးချုပ်ကို စွပ်စွဲပြစ်တင်ရန် အဆိုတင်သွင်း",
-   "summary_my": "ဒီမိုကเรစီပါတီက တရားရုံးချုပ် တရားသူကြီးချုပ် Jo Hee-de ကို ဖွဲ့စည်းပုံအခြေခံဥပဒေ ချိုးဖောက်မှုများဖြင့် စွပ်စွဲထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss",
-   "published": "2026-12-09T06:46:52Z"
   }
  ]
 }
