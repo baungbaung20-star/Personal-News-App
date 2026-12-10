@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:31:43Z",
+ "updated": "2026-12-10T05:01:39Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -10,6 +10,28 @@
    "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-5eebf5c03d572a",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+   "title_my": "Baseus ၏ ဆိုလာစွမ်းအင်သုံး ဒက်ရှ်ကမ်သည် ရပ်ထားသောကားကို အတွင်းရော အပြင်ပါ နှစ်ပတ်တိုင်အောင် စောင့်ကြည့်ပေးမည်",
+   "summary_my": "ယခုအသစ်ကြေညာလိုက်သော Baseus Security V2 Pro Dash Cam 4K သည် အားပြန်သွင်းနိုင်သော ဘက်ထရီနှင့် ဆိုလာပြားတို့ကို အသုံးပြုထားပြီး ကားကို အချိန်ကြာမြင့်စွာ ရပ်ထားချိန်တွင်ပါ မှတ်တမ်းတင်ပေးနိုင်ပါသည်။",
+   "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+   "published": "2026-12-10T05:00:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e38c853fb7af8f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: A close up look at the four Turner Prize contenders",
+   "title_my": "ကြည့်ရှုရန်- Turner ဆုအတွက် လျာထားခံရသူ လေးဦး၏ လက်ရာများကို အနီးကပ်ကြည့်ရှုခြင်း",
+   "summary_my": "BBC ၏ ယဉ်ကျေးမှုဆိုင်ရာ အယ်ဒီတာ Katie Razzall သည် Middlesbrough Institute of Modern Art တွင် ပြသထားသော အဆိုပါ အနەتအဖန် လက်ရာများကို သွားရောက်ကြည့်ရှုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c6dj177rn2y8o",
+   "published": "2026-12-10T04:55:22Z",
    "body_skip": true
   },
   {
@@ -1307,8 +1329,7 @@
    "title_my": "Rivian သည် Claude AI ပေါင်းစပ်မှုအသစ်နှင့် Tesla ကဲ့သို့ မောင်းနှင်မှုနည်းပညာများကို ထုတ်ဖော်ပြသ",
    "summary_my": "Autonomy & AI Day ပွဲတော်မတိုင်မီ EV ထုတ်လုပ်သူသည် 2028 ခုနှစ်တွင် Uber နှင့် ပူးပေါင်း၍ ပြေးဆွဲရန် မျှော်လင့်ထားသည့် ယာဉ်မောင်းမဲ့ လူငှားယာဉ် ဒီဇိုင်းကိုလည်း ပြသခဲ့သည်။",
    "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-   "published": "2026-12-09T19:38:02Z",
-   "has_body": true
+   "published": "2026-12-09T19:38:02Z"
   },
   {
    "id": "a-cf8bbbd3b6d96e",
@@ -3109,27 +3130,6 @@
    "summary_my": "တရားရေးဆိုင်ရာ စစ်ဆေးမှုများကို အဆိုပါအဖွဲ့က ကန့်ကွက်ဆန္ဒပြခြင်းကြောင့် ဘေရွတ်မြို့ရှိ လမ်းများ ပိတ်ဆို့ရပ်တန့်ကုန်ပြီး လက်ဘနွန်တွင် ပိုမိုကျယ်ပြန့်သော မငြိမ်မသက်မှုများ ဖြစ်လာမည်ကို စိုးရိမ်နေကြသည်။",
    "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
    "published": "2026-12-09T07:37:51Z"
-  },
-  {
-   "id": "a-6f96392c8220cd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Mamdani unveils plan to tax the super rich",
-   "title_my": "အလွန်ချမ်းသာသူများကို အခွန်ကောက်မည့် အစီအစဉ်ကို မမ်ဒါနီ ထုတ်ဖော်ပြသ",
-   "summary_my": "နူးယောက်မြို့တော်ဝန် ဇိုဟရန် မမ်ဒါနီသည် ချမ်းသာသူများကို အခွန်ကောက်ခံရန် မဲဆွယ်စည်းရုံးခဲ့ပြီး အင်္ဂါနေ့တွင် ယင်းကဲ့သို့ ကောက်ခံမည့် အစီအစဉ်ကို ထုတ်ဖော်ပြသခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
-   "published": "2026-12-09T07:36:09Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-e52a76a8f1c841",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "JCB boss called before MPs over claims its diggers are being sold to Russia",
-   "title_my": "ယင်း၏ ဘက်ဟိုးစက်များကို ရုရှားသို့ တင်ပို့ရောင်းချနေသည်ဟူသော စွပ်စွဲချက်များကြောင့် JCB အကြီးအကဲကို လွှတ်တော်အမတ်များရှေ့မှောက် ခေါ်ယူစစ်ဆေး",
-   "summary_my": "ကုမ္ပဏီက ရုရှား၏ ယူကရိန်းစစ်ပွဲကို ဆန့်ကျင်ကြောင်းနှင့် 'ဥပဒေ၏ စာသားနှင့် စွမ်းပကားအတိုင်း' လုပ်ဆောင်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
-   "published": "2026-12-09T07:34:38Z"
   }
  ]
 }
