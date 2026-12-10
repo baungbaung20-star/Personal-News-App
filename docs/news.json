@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:33:32Z",
+ "updated": "2026-12-10T12:04:28Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,61 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-0854a167fee321",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "How do you capture a data center?",
+   "title_my": "ဒေတာစင်တာတစ်ခုကို ဘယ်လိုပုံဖမ်းမလဲ",
+   "summary_my": "လွန်ခဲ့သောနှစ်အနည်းငယ်က ဓာတ်ပုံဆရာ Stephen Voss သည် ဗာဂျီးနီးယားပြည်နယ် Loudoun ကောင်တီရှိ ကြီးမားသော မီးခိုးရောင်ဒေတာစင်တာပုံးများကို ရိုက်ကူးခဲ့သည်။ ၎င်းတို့၏ ရုပ်ပုံများသည် ထူးဆန်းပြီး လှပကာ ထင်ရှားနေခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
+   "published": "2026-12-10T12:00:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-75d4767a663b68",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
+   "title_my": "ကလင်နင်ဂတ်ဒ်တွင် အဆင့်မြှင့်တင်ထားသော စစ်ရေးပစ္စည်းများကို ရုရှားဖြန့်ကြက်မည်ဟု ပူတင်ပြော",
+   "summary_my": "ယူကရိန်းစစ်ပွဲ အဆုံးသတ်မည့်အချိန်ဇယားကို ရုရှားသမ္မတက ထုတ်မပြောသော်လည်း ရုရှားအနေဖြင့် လုံခြုံရေးအာမခံချက်များကို လက်မှတ်ထိုးရန် အဆင်သင့်ဖြစ်နေပြီဟု ဆိုသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
+   "published": "2026-12-10T11:49:09Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-7ed07827557ca6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gadi Eisenkot’s incoming Israeli cabinet: Who might be in it?",
+   "title_my": "ဂါဒီ အီเซန်ကော့၏ အစ္စရေးဝန်ကြီးအဖွဲ့သစ်တွင် မည်သူများပါဝင်လာနိုင်သနည်း",
+   "summary_my": "ဂါဒီ အီเซန်ကော့၏ ဖြစ်လာနိုင်ဖွယ်ရှိသော အစ္စရေးဝန်ကြီးအဖွဲ့အတွင်းမှ ပြိုင်ဘက်မျိုးချစ်များ၊ ပြန်လည်ရောက်ရှိလာမည့် ဟာရီဒီဝန်ကြီးများနှင့် အငြင်းပွားဖွယ်ရာ ရွေးချယ်မှုများကို လေ့လာကြည့်ပါ။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss",
+   "published": "2026-12-10T11:48:51Z",
+   "has_body": true
+  },
+  {
+   "id": "a-cc7211df3a44ac",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Just a brilliant broadcaster living in the moment' - Robertson by his successor",
+   "title_my": "အချိန်နှင့်တစ်ပြေးညီ လုပ်ဆောင်နိုင်သည့် ထူးချွန်သော ရုပ်သံထုတ်လွှင့်သူတစ်ဦး - ရောဘတ်ဆန်၏ ဆက်ခံသူ ပြောကြား",
+   "summary_my": "ဘီဘီစီ၏ ရပ်ဘီယူနီယံသတင်းထောက်ဟောင်း အယန် ရောဘတ်ဆန်သည် အခြေအနေနှင့်ကိုက်ညီသော စကားလုံးများကို အလိုအလျောက်ရွေးချယ်နိုင်စွမ်းရှိပြီး မိုက်ခရိုဖုန်းရှေ့မှ ကင်းဝေးချိန်တွင်လည်း လုပ်ဖော်ကိုင်ဖက်များအပေါ် ရက်ရောတတ်သူဖြစ်ကြောင်း သူ၏ဆက်ခံသူ ခရစ်ဂျုံးစ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o",
+   "published": "2026-12-10T11:43:26Z",
+   "has_body": true
+  },
+  {
+   "id": "a-be43771c2db75b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "ChatGPT spots man is having stroke in chat about tech support",
+   "title_my": "နည်းပညာအကူအညီအကြောင်း ဆွေးနွေးစဉ် လူတစ်ဦး လေဖြတ်နေသည်ကို ChatGPT က ရိပ်မိ",
+   "summary_my": "ChatGPT သည် သူ၏စာတိုများအတွင်း စကားလုံးများ ရှုပ်ထွေးနေသည်ကို သတိပြုမိခဲ့ပြီး ဆေးကုသမှုခံယူရန် တိုက်တွန်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
+   "published": "2026-12-10T11:32:50Z",
+   "has_body": true
   },
   {
    "id": "a-c25262a68e857b",
@@ -43,7 +98,29 @@
    "summary_my": "လူသားတို့ကြောင့်ဖြစ်လာသော ရာသီဥတုပြောင်းလဲမှုအပေါ် အယ်လ်နီညို ဖြစ်စဉ် ထပ်ဆင့်ဖြစ်ပွားမှုကြောင့် ကမ္ဘာ့အပူချိန်ကို အသစ်စက်စက် အဆင့်များသို့ မြင့်တက်စေလိမ့်မည်ဟု ခန့်မှန်းထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no",
    "published": "2026-12-10T11:22:42Z",
-   "body_tries": 1
+   "has_body": true
+  },
+  {
+   "id": "a-b2c55cfae3bf20",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+   "title_my": "FBI ညွှန်ကြားရေးမှူး ကက်ရှ် ပါတဲလ် ရုရှားသို့ ကြိုတင်အသိပေးခြင်းမရှိဘဲ သွားရောက်ခဲ့ကြောင်း အမေရိကန် အတည်ပြု",
+   "summary_my": "မော်စကိုမြို့တွင် အမေရိကန်လေယာဉ်တစ်စင်းကို တွေ့ရှိရပြီးနောက် ကောလာဟလများ ထွက်ပေါ်လာပြီးနောက် ရှေ့နေချုပ် Todd Blanche က ယခုခရီးစဉ်ကို အတည်ပြုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
+   "published": "2026-12-10T11:20:41Z",
+   "has_body": true
+  },
+  {
+   "id": "a-951062907f01ca",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US confirms FBI’s Patel made unannounced trip to Russia",
+   "title_my": "FBI ၏ ပါတဲလ် ရုရှားသို့ ကြိုတင်အသိပေးခြင်းမရှိဘဲ သွားရောက်ခဲ့ကြောင်း အမေရိကန် အတည်ပြု",
+   "summary_my": "၂၀၁٣ ခုနှစ်နောက်ပိုင်း FBI ညွှန်ကြားရေးမှူးတစ်ဦး၏ ရုရှားနိုင်ငံသို့ ပထမဆုံးအကြိမ် သွားရောက်သည့် ခရီးစဉ်အတွင်း ကွတ်ရှ် ပါတဲလ်သည် FSB အကြီးအကဲနှင့် တွေ့ဆုံခဲ့သည်ဟု သတင်းထွက်ပေါ်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
+   "published": "2026-12-10T11:15:49Z",
+   "has_body": true
   },
   {
    "id": "a-1207f47d66188e",
@@ -65,7 +142,7 @@
    "summary_my": "အက်စတွန်ဗီလာ အသင်းနည်းပြ အူနိုင်း အမ်မရီသည် ၂၀၃၁ ခုနှစ်အထိ သက်တမ်းရှိမည့် စာချုပ်သစ်ကို ချုပ်ဆိုလိုက်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko",
    "published": "2026-12-10T11:03:43Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-538f670555b2cc",
@@ -97,7 +174,8 @@
    "title_my": "အမျိုးသမီးဘောလုံးပရိသတ်များကို ကလေးတစ်ယောက်လို သဘောထားဆက်ဆံမှုက အားကစားကို ထိခိုက်စေသည် | ဆူဇူဇ့် ရပ်ခ်",
    "summary_my": "WSF Football ၏ အမှုဆောင်ချုပ် ဒူဆက် ပါဝင်သည့် ဗိုင်းရယ်ဖြစ်နေသော ဗီဒီယိုဖိုင်က သုတေသနဟု ကိုးကားထားသည်များကို သံသယရှိကြသည့် ပရိသတ်များ၏ စိတ်ပျက်မှုကို ပေါ်ထွက်လာစေခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/10/the-infantilising-of-womens-football-fanbases-is-damaging-the-growth-of-game",
-   "published": "2026-12-10T10:55:09Z"
+   "published": "2026-12-10T10:55:09Z",
+   "has_body": true
   },
   {
    "id": "a-79aacb0729d54b",
@@ -118,7 +196,8 @@
    "title_my": "ဒါဘီကို ရှုံးနိမ့်ပြီးနောက် ဘရစ္စတိုးစီးတီးက စကူးဘာလာကို ရာထူးမှ ထုတ်ပယ်",
    "summary_my": "ဘရစ္စတိုးစီးတီးအသင်းသည် 12 ပွဲတွင် 1 ပွဲသာ အနိုင်ရရှိခဲ့ပြီးနောက် နည်းပြ မိုက်ကယ် စကူးဘာလာကို ရာထူးမှ ထုတ်ပယ်လိုက်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o",
-   "published": "2026-12-10T10:35:53Z"
+   "published": "2026-12-10T10:35:53Z",
+   "has_body": true
   },
   {
    "id": "a-e08c459dff8655",
@@ -128,7 +207,8 @@
    "title_my": "Nvidia က Jensen Huang ၏ လစာကို $1 ထိ လျှော့ချခဲ့",
    "summary_my": "ဆစ်ပ်ထုတ်လုပ်သည့် ကုမ္ပဏီ၏ CEO သည် 2028 ခုနှစ်အထိ အပိုဆုကြေးများနှင့် စတော့ရှယ်ယာအသစ်များကို စွန့်လွှတ်မည်ဖြစ်ပြီး Nvidia က အခြားအလုပ်အမှုဆောင်များကိုမူ ဆုကြေးများ ပေးအပ်မည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss",
-   "published": "2026-12-10T10:35:26Z"
+   "published": "2026-12-10T10:35:26Z",
+   "has_body": true
   },
   {
    "id": "a-f2e5ef77e112c8",
@@ -1240,8 +1320,7 @@
    "title_my": "စစ်ရေးပြဆန်ဆန်နှင့် အပိုင်းပိုင်းကွဲထွက်နေမှု - မက္ကဆီကိုနိုင်ငံ၏ မူးယစ်စစ်ပွဲ နှစ် 20",
    "summary_my": "Michoacán ပူးတွဲစစ်ဆင်ရေးသည် မက္ကဆီကို၏ အကြမ်းဖက်ရာဇဝတ်ဂိုဏ်းများကို နှိမ်နင်းရန် ရည်ရွယ်ခဲ့သော်လည်း နှစ် 20 ကြာပြီးနောက်တွင်လည်း လူသတ်မှုများ ဆက်လက် ဖြစ်ပွားနေဆဲ ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo",
-   "published": "2026-12-10T00:27:48Z",
-   "has_body": true
+   "published": "2026-12-10T00:27:48Z"
   },
   {
    "id": "a-d0372dca2bfd3e",
@@ -1251,8 +1330,7 @@
    "title_my": "ဒီစူပါ အယ်လ်နီညို က ရာသီဥတုပြောင်းလဲမှုအပေါ် ဘာကြောင့် မေးခွန်းထုတ်စရာတွေ ဖန်တီးနေတာလဲ",
    "summary_my": "လူသားတွေကြောင့် ဖြစ်လာတဲ့ ရာသီဥတုပြောင်းလဲမှုက အယ်လ်နီညိုကို ပိုမိုအားကောင်းလာစေပါသလား။",
    "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
-   "published": "2026-12-10T00:27:23Z",
-   "has_body": true
+   "published": "2026-12-10T00:27:23Z"
   },
   {
    "id": "a-dfb26dcb1a356a",
@@ -1262,8 +1340,7 @@
    "title_my": "ဂျာမနီနိုင်ငံ၏ အစွန်းရောက် လက်ယာပါတီ AfD သည် အရှေ့ပိုင်းဒေသသစ်များတွင် ၎င်းတို့၏ အာဏာအသစ်ဖြင့် ဘာလုပ်နိုင်မည်နည်း",
    "summary_my": "AfD ပါတီသည် အသေးစိတ် ကြေညာစာတမ်းအပြင် အစိုးရအတွက် ရက် 100 လှုပ်ရှားမှုအစီအစဉ်ကိုပါ ချပြထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do",
-   "published": "2026-12-10T00:26:50Z",
-   "has_body": true
+   "published": "2026-12-10T00:26:50Z"
   },
   {
    "id": "a-1fefeecf0c104d",
@@ -1273,8 +1350,7 @@
    "title_my": "ပွဲဆက်မနိုင်ဖြစ်နေချိန်မှာ အာဆင်နယ်အသင်းက မလိုလားအပ်တဲ့ နှစ် ၆၀ ကျော် စံချိန်ကို ထပ်တူပြုမိ",
    "summary_my": "အာဆင်နယ်အသင်းဟာ နှစ်ပေါင်း ၆၃ နှစ်အတွင်း ပထမဆုံးအကြိမ်အဖြစ် အိမ်ကွင်းမှာ ပထမပိုင်း၌ ဂိုး ၄ ဂိုး ပေးလိုက်ရပြီး ပြိုင်ပွဲစုံ ၆ ပွဲဆက်တိုက် အနိုင်မရတော့ပါဘူး။ ဒါကြောင့် ဘာတွေမှားယွင်းနေပါသလဲ။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o",
-   "published": "2026-12-10T00:19:27Z",
-   "has_body": true
+   "published": "2026-12-10T00:19:27Z"
   },
   {
    "id": "a-fa11b6d0690566",
@@ -1284,8 +1360,7 @@
    "title_my": "လီဗာပူးလ်အသင်းရဲ့ ခြေစွမ်းပြန်တက်လာမှု ဘယ်လိုဆုံးရှုံးခဲ့ရလဲ",
    "summary_my": "လီဗာပူးလ်အသင်းဟာ ဥရောပမှာ အခြေအနေပြန်ဆယ်နိုင်တဲ့ ဘုရင်တွေအဖြစ် နာမည်ကြီးခဲ့ပေမဲ့ လက်ရှိမှာတော့ ၅ ပတ်အတွင်း ချန်ပီယံလိဂ်ပွဲစဉ် ၂ ခုမှာ အရေးနိမ့်ခဲ့ရပါတယ်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o",
-   "published": "2026-12-10T00:18:14Z",
-   "has_body": true
+   "published": "2026-12-10T00:18:14Z"
   },
   {
    "id": "a-a1b7513a0df935",
@@ -1295,8 +1370,7 @@
    "title_my": "ဒီမိုကရက်တစ် ကွန်ဂိုသမ္မတနိုင်ငံ (DRC) အရှေ့ပိုင်းမှာ လှုပ်ရှားနေတဲ့ နိုင်ငံခြားစစ်ဘက်ဆိုင်ရာ ကန်ထရိုက်တာတွေက ဘယ်သူတွေလဲ",
    "summary_my": "ကွန်ဂိုစစ်တပ်နဲ့အတူ စစ်ရေးဆိုင်ရာ လုပ်ငန်းတွေမှာ နိုင်ငံခြားကန်ထရိုက်တာတွေ ပါဝင်နေတာကို ကုလသမဂ္ဂ ကျွမ်းကျင်သူတွေက မှတ်တမ်းတင်ထားပါတယ်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
-   "published": "2026-12-10T00:06:18Z",
-   "has_body": true
+   "published": "2026-12-10T00:06:18Z"
   },
   {
    "id": "a-a7ab9defdc0fe5",
@@ -1306,8 +1380,7 @@
    "title_my": "အာတီတာအတွက် စစ်မှန်သောခေါင်းကိုက်စရာမှာ ခံစစ်ထက် တိုက်စစ်ပိုင်းဖြစ်ပြီး အကိုက်အခဲပျောက်ဆေး လိုအပ်နေသည်",
    "summary_my": "အာဆင်နယ်အသင်း၏ ခံစစ်ပိုင်း တည်ငြိမ်မှု ရုတ်တရက် ပျောက်ကွယ်သွားခြင်းနှင့် အနိုင်ပွဲမရရှိသည့် ၆ ပွဲဆက်တိုက် အကြောင်းကို ဆွေးနွေးကြလိမ့်မည်။",
    "url": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham",
-   "published": "2026-12-10T00:03:38Z",
-   "has_body": true
+   "published": "2026-12-10T00:03:38Z"
   },
   {
    "id": "a-7846b23e5bcc84",
@@ -3061,76 +3134,6 @@
    "summary_my": "Polymarket တွင် စစ်ရေးလှုပ်ရှားမှုများအပေါ် လောင်းကစားခြင်းဖြင့် အထူးတပ်ဖွဲ့ဝင် စစ်သားတစ်ဦးသည် အတွင်းသိသတင်းဖြင့် ရောင်းဝယ်ဖောက်ကားမှု ဥပဒေများကို ချိုးဖောက်ခဲ့ခြင်း ရှိမရှိကို ဂျူရီလူကြီးများက ဆုံးဖြတ်မည်ဖြစ်သည်။",
    "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
    "published": "2026-12-09T14:58:49Z"
-  },
-  {
-   "id": "a-a9b21c0eb0637e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Megaspeed denies ties to Chinese businessman accused in Nvidia scandal",
-   "title_my": "Nvidia အရှုပ်တော်ပုံတွင် စွပ်စွဲခံထားရသော တရုတ်လုပ်ငန်းရှင်နှင့် ဆက်နွှယ်မှုရှိသည်ဆိုခြင်းကို Megaspeed ငြင်းဆို",
-   "summary_my": "စင်ကာပူအခြေစိုက် Megaspeed သည် ရှောက် (Shao) နှင့် ၎င်း၏ လုပ်ငန်းဆောင်ရွက်မှုများကို ချိတ်ဆက်ထားသည်ဟူသော စွပ်စွဲချက်များကို ငြင်းဆိုထားပြီး ၎င်းအပေါ် တရားဥပဒေအရ အရေးယူပိုင်ခွင့်ကို ဆက်လက်ထိန်းသိမ်းထားသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
-   "published": "2026-12-09T14:54:41Z"
-  },
-  {
-   "id": "a-05125ffca7f30d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Mother of Henry Nowak's killer refused bail",
-   "title_my": "Henry Nowak ကို သတ်မှုကျူးလွန်သူ၏ မိခင်ကို အာမခံပေးရန် ငြင်းဆို",
-   "summary_my": "Kiran Kaur သည် ထောင်ဒဏ်မှ စောစီးစွာ လွတ်မြောက်လာပြီးနောက် လူဝင်မှုကြီးကြပ်ရေး အာဏာပိုင်များ၏ ထိန်းသိမ်းခြင်းကို ခံခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck7v299nvee0o",
-   "published": "2026-12-09T14:48:47Z"
-  },
-  {
-   "id": "a-54e33e98408117",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Filipina tennis star draws crowds on return home",
-   "title_my": "ဖိလစ်ပိုင် တင်းနစ်စတား ပြည်တော်ပြန်လာချိန်တွင် လူအုပ်ကြီး၏ အားပေးမှုကို ရရှိ",
-   "summary_my": "ကမ္ဘာ့အဆင့် ၁၅ တင်းနစ်ကစားသမား Alexandra Eala သည် ဖိလစ်ပိုင်နိုင်ငံသို့ ပြန်လည်ရောက်ရှိလာစဉ် တင်းနစ်သမိုင်းတွင် အကြီးဆုံး လူအုပ်ကြီး၏ အားပေးမှုကို ရရှိခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/filipina-tennis-star-draws-crowds-on-return-home?traffic_source=rss",
-   "published": "2026-12-09T14:37:51Z"
-  },
-  {
-   "id": "a-05cea067717200",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Google is rolling out its Gemini AI agent for work",
-   "title_my": "Google သည် လုပ်ငန်းခွင်အတွက် ၎င်း၏ Gemini AI agent ကို စတင်မိတ်ဆက်နေပြီ",
-   "summary_my": "Google သည် Google Workspace ထုတ်ကုန်များနှင့် Slack ကဲ့သို့သော ချိတ်ဆက်ထားသော ဝန်ဆောင်မှုများအတွင်း လုပ်ငန်းတာဝန်များကို လုပ်ဆောင်နိုင်သည့် လုပ်ငန်းသုံး Gemini agent ကို ကမ္ဘာတစ်ဝန်း စတင်မိတ်ဆက်နေပြီဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-   "published": "2026-12-09T14:30:00Z"
-  },
-  {
-   "id": "a-b3f11b2dc03060",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "title_my": "Google သည် လုပ်ငန်းခွင်တွင် ကူညီရန် Dots နှင့် Muse ကဲ့သို့သော ချစ်စရာကောင်းသည့် AI အရန်ကူညီသူ Gemini minis များကို စတင်မိတ်ဆက်",
-   "summary_my": "Google သည် ၎င်း၏ ချစ်စရာကောင်းသော AI အရန်ကူညီသူအသစ်များကို စတင်မိတ်ဆက်လိုက်ပြီဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "published": "2026-12-09T14:30:00Z"
-  },
-  {
-   "id": "a-41e31e07a6b440",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-   "title_my": "CNBC က ဇန်နဝါရီ 11 ရက်တွင် ဒစ်ဂျစ်တယ် စာရင်းသွင်းမှုများနှင့် AI စွမ်းအင်သုံး ရင်းနှီးမြှုပ်နှံမှု ကိရိယာများကို စတင်မည်",
-   "summary_my": "CNBC ၏ ပြင်ဆင်မွမ်းမံထားသော ဝန်ဆောင်မှုများသည် အသုံးပြုသူများအား ရုပ်သံနှင့် ဒစ်ဂျစ်တယ် သတင်းအချက်အလက်များအပြင် ရှယ်ယာအကြံပြုချက်များနှင့် chatbot အပါအဝင် AI စွမ်းအင်သုံး ကိရိယာများကိုပါ ရရှိစေမည်ဖြစ်သည်။",
-   "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-   "published": "2026-12-09T14:24:02Z"
-  },
-  {
-   "id": "a-95e520304e8013",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Minister rejects calls to ban new homes on flood-risk land",
-   "title_my": "ရေဘေးအန္တရာယ်ရှိသော မြေယာများပေါ်တွင် အိမ်သစ်ဆောက်လုပ်ခြင်းကို ပိတ်ပင်ရန် တောင်းဆိုချက်များကို ဝန်ကြီး ပယ်ချ",
-   "summary_my": "Emma Hardy က ရေဘေးမှ ကာကွယ်နိုင်သည့်နည်းလမ်းဖြင့် အိမ်များကို ပိုမိုဆောက်လုပ်ရန် ဖြစ်နိုင်သည်ဟု အခိုင်အမာ ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cj20q2y6qze5o",
-   "published": "2026-12-09T14:19:12Z"
   }
  ]
 }
