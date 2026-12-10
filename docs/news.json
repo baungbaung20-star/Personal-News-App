@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:02:39Z",
+ "updated": "2026-12-10T09:32:47Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,28 @@
    "body_skip": true
   },
   {
+   "id": "a-52e0f5fbb38481",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "North Korea spends second day launching ballistic missiles",
+   "title_my": "မြောက်ကိုရီးယားနိုင်ငံ ဒုံးကျည်များ ဆက်တိုက်စမ်းသပ်ပစ်ခတ်",
+   "summary_my": "ဂျပန်ပင်လယ်ဘက်သို့ ဒုံးကျည်များပစ်ခတ်ကာ ပြုံယမ်းအစိုးရသည် လက်နက်စမ်းသပ်မှုကို ဒုတိယမြောက်နေ့အဖြစ် ဆက်လက်လုပ်ဆောင်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
+   "published": "2026-12-10T09:20:20Z",
+   "has_body": true
+  },
+  {
+   "id": "a-7e053350179eea",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Stars congratulate Katie Taylor on Lifetime Achievement Award",
+   "title_my": "ကေတီတေလာ တစ်သက်တာဆုရရှိခြင်းအတွက် နာမည်ကျော်များ ဂုဏ်ပြုစကားဆို",
+   "summary_my": "ဘော့ဆီယာ့ဒ် စပေါ်ဆင်နယ်တီအော့ဖ်ယား ဆုပေးပွဲတွင် ကေတီတေလာ တစ်သက်တာဆု ချီးမြှင့်ခံရမည့်အတွက် Westlife၊ ဂျိုအန်မက်နယ်လီနှင့် ရိုဘီကိန်း အစရှိသော နာမည်ကျော်များက ဂုဏ်ပြုခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/videos/cmkg50ng9rwyo",
+   "published": "2026-12-10T08:58:32Z",
+   "has_body": true
+  },
+  {
    "id": "a-a72564c534155e",
    "source": "Al Jazeera",
    "category": "world",
@@ -21,7 +43,7 @@
    "summary_my": "ကစားသမားများသည် FIFA World Cup တွင် တူညီသောဆုကြေးငွေနှင့် ဒေသတွင်းပြိုင်ပွဲများတွင် ပိုမိုများပြားသော ငွေကြေးလျော်ကြေးများကို တောင်းဆိုနေကြသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
    "published": "2026-12-10T08:22:24Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-a01c3d3b245da7",
@@ -253,6 +275,16 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po",
    "published": "2026-12-10T06:37:53Z",
    "has_body": true
+  },
+  {
+   "id": "a-39c6336e4aa40d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Bowel mesh scandal patients in chronic pain still waiting for treatment",
+   "title_my": "ခွဲစိတ်ကုသမှုဆိုင်ရာ ထိခိုက်ခံစားရသူများ ကုသမှုရရှိရန် ဆက်လက်စောင့်ဆိုင်းနေ",
+   "summary_my": "တိုနီဒီဇုန်၏ ခွဲစိတ်ကုသမှုကြောင့် ထိခိုက်ခံစားခဲ့ရသော အမျိုးသမီးများသည် ကုသမှုနှင့် တရားမျှတမှုကို ဆက်လက်စောင့်ဆိုင်းနေဆဲဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw24e9v691vyo",
+   "published": "2026-12-10T06:30:12Z"
   },
   {
    "id": "a-d1d1f532c09580",
@@ -1318,8 +1350,7 @@
    "title_my": "အာဆင်နယ်ကို အနိုင်ယူပြီး ချန်ပီယံလိဂ်တွင် မက်ဆီ၏စံချိန်ကို ချိုးဖျက်လိုက်သည့် အမ်ဘတ်ပေး",
    "summary_my": "ကိုင်လီယန် အမ်ဘတ်ပေး၏ ၂ ဂိုးသွင်းယူမှုကြောင့် ရီးရဲလ်မက်ဒရစ်အသင်းသည် အာဆင်နယ်ကို ၄-၂ ဂိုးဖြင့် အနိုင်ယူကာ ချန်ပီယံလိဂ် ၁၆ သင်းအဆင့်သို့ တက်ရောက်နိုင်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
-   "published": "2026-12-09T22:10:15Z",
-   "has_body": true
+   "published": "2026-12-09T22:10:15Z"
   },
   {
    "id": "a-4081372122fd97",
@@ -3103,36 +3134,6 @@
    "summary_my": "အာမားလ်အဖွဲ့၏ ခေါင်းဆောင် နာဘီး ဘာရီသည် လေဘနွန်အစိုးရနှင့် ဟစ်ဇ်ဘိုလာ မဟာမိတ်အဖွဲ့ကြားတွင် နှစ်ဖက်စလုံး၌ ခြေတစ်ဖက်စီ ရပ်တည်နေသည်။",
    "url": "https://www.aljazeera.com/features/2026/12/9/hezbollah-and-amal-divided-on-anti-government-protests-but-alliance-remains?traffic_source=rss",
    "published": "2026-12-09T12:43:49Z"
-  },
-  {
-   "id": "a-771a1c4bed5152",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Footballer Christian Eriksen retires five years after on-field cardiac arrest",
-   "title_my": "ဘောလုံးသမား ခရစ်စတီယန် အဲရစ်ဆင် ကွင်းအတွင်း နှလုံးရပ်တန့်မှုဖြစ်ပွားခဲ့ပြီး ငါးနှစ်အကြာတွင် အနားယူ",
-   "summary_my": "တော့တင်ဟမ်၊ ဘရန့်ဖို့ဒ်နှင့် မန်ချက်စတာ ယူနိုက်တက် ကွင်းလယ်လူဟောင်း ခရစ်စတီယန် အဲရစ်ဆင်သည် အသက် ၃၄ နှစ်တွင် ကြေးစားဘောလုံးသမားဘဝမှ အနားယူခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o",
-   "published": "2026-12-09T12:31:18Z"
-  },
-  {
-   "id": "a-403c65e76556c3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
-   "title_my": "ဟစ်ဇ်ဘိုလာနှင့် လေဘနွန်နိုင်ငံတော်- ၂၀၀၈ ခုနှစ်နောက်ပိုင်း အဓိက ပဋိပက္ခဖြစ်စဉ်များ",
-   "summary_my": "လေဘနွန်တစ်ဝန်း လက်ရှိ ဖြစ်ပွားနေသော ဆန္ဒပြပွဲများဆီသို့ ဦးတည်စေခဲ့သည့် အဖြစ်အပျက်များ၏ အချိန်မှတ်တမ်း ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
-   "published": "2026-12-09T12:29:22Z"
-  },
-  {
-   "id": "a-b2cc28578b75d9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cummins booed as Australia score 294-6 in first Test against New Zealand",
-   "title_my": "နယူးဇီလန်နှင့် ပထမအကြိမ် တက်စ်ပွဲစဉ်တွင် ဩစတြေးလျက ၂၉၄-၆ ဖြင့် ရမှတ်ရရှိချိန်၌ ကာမင်းစ် လှောင်ပြောင်ခံရ",
-   "summary_my": "ပါးသ်မြို့၌ ပြုလုပ်သော နယူးဇီလန်နှင့် ပထမအကြိမ် တက်စ်ပွဲစဉ်တွင် ဂျက် ကလေးတန်က မရှုံးနိမ့်ဘဲ ရာပြည့်မှတ် ရယူနိုင်ခဲ့ချိန်၌ ပတ်တ် ကာမင်းစ်မှာ လှောင်ပြောင်ခံခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/cummins-booed-as-australia-score-294-6-in-first-test-against-new-zealand?traffic_source=rss",
-   "published": "2026-12-09T12:26:21Z"
   }
  ]
 }
