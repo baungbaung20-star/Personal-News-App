@@ -45,7 +45,12 @@ public class NotifyPlugin extends GodotPlugin {
 		if (a == null) {
 			return;
 		}
+		boolean was = Scheduler.isEnabled(a);
 		Scheduler.setEnabled(a, on);
+		if (on && !was) {
+			// ပိတ်ထားစဉ်ဝင်ခဲ့သော သတင်းများကို တစ်ပြိုင်နက် မပြစေရန် နောက်စစ်ချိန်တွင် baseline ပြန်မှတ်
+			Scheduler.prefs(a).edit().putBoolean(NewsReceiver.KEY_REBASELINE, true).apply();
+		}
 		if (on) {
 			askPermission(a);
 			Scheduler.scheduleNext(a);

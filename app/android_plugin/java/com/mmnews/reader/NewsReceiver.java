@@ -31,6 +31,7 @@ public class NewsReceiver extends BroadcastReceiver {
 	static final String NEWS_URL = "https://baungbaung20-star.github.io/Personal-News-App/news.json";
 	static final String CHANNEL_ID = "news";
 	private static final String KEY_SEEN = "seen_ids";
+	static final String KEY_REBASELINE = "rebaseline";
 	private static final int MAX_SEEN = 500;
 
 	@Override
@@ -71,7 +72,8 @@ public class NewsReceiver extends BroadcastReceiver {
 				seen.add(s);
 			}
 		}
-		boolean first = saved == null;
+		// ပထမဆုံးအကြိမ် (သို့) ပိတ်ထားပြီး ပြန်ဖွင့်ထားခြင်း: ရှိပြီးသား သတင်းများကို "မြင်ပြီး" သတ်မှတ်ပြီး မပြ
+		boolean first = saved == null || p.getBoolean(KEY_REBASELINE, false);
 
 		List<String> fresh = new ArrayList<>();
 		StringBuilder all = new StringBuilder();
@@ -93,7 +95,7 @@ public class NewsReceiver extends BroadcastReceiver {
 				fresh.add(a.optString("title_my", "").trim());
 			}
 		}
-		p.edit().putString(KEY_SEEN, all.toString()).apply();
+		p.edit().putString(KEY_SEEN, all.toString()).putBoolean(KEY_REBASELINE, false).apply();
 
 		if (first) {
 			Scheduler.log(app, "baseline " + kept + " articles");
