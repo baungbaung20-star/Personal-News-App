@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:34:37Z",
+ "updated": "2026-12-10T21:05:04Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,61 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-062f3bcb853454",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Michigan auto industry under pressure from China, Southern states",
+   "title_my": "မစ်ရှီဂန်ပြည်နယ်၏ မော်တော်ယာဉ်လုပ်ငန်းသည် တရုတ်နှင့် တောင်ပိုင်းပြည်နယ်များ၏ ဖိအားပေးမှုကို ရင်ဆိုင်နေရ",
+   "summary_my": "မစ်ရှီဂန်ပြည်နယ်သည် မော်တော်ကားမြို့တော်ဖြစ်သော်လည်း တရုတ်နိုင်ငံနှင့် တောင်ပိုင်းပြည်နယ်များ၏ ပြိုင်ဆိုင်မှု မြင့်တက်လာမှုကို ရင်ဆိုင်ရန် ပိုမိုမြန်ဆန်စွာ လုပ်ဆောင်ရန် လိုအပ်ကြောင်း အစီရင်ခံစာသစ်တစ်ခုတွင် ဖော်ပြထားသည်။",
+   "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+   "published": "2026-12-10T21:00:01Z",
+   "has_body": true
+  },
+  {
+   "id": "a-442027ce3515fb",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+   "title_my": "စကိုင်းဒန့်စ်က ဂျိမ်းစ်ကင်မရွန်၏ Lightstorm နှင့် သီးသန့်ပူးပေါင်းဆောင်ရွက်မှု သဘောတူညီချက်ရရှိ",
+   "summary_my": "ယင်းသဘောတူညီချက်အရ ကင်မရွန်သည် ရုပ်ရှင်နှင့် ရုပ်မြင်သံကြားဇာတ်လမ်းများကို ရေးသားထုတ်လုပ်မည်ဖြစ်ပြီး စကိုင်းဒန့်စ်က ကြီးမားသည့် ပြဇာတ်ရုံတင်ဇာတ်ကားကြီး ၂ ကားဟု ခေါ်ဆိုခဲ့သည်များကို ဒါရိုက်တာအဖြစ် ရိုက်ကူးမည်ဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+   "published": "2026-12-10T20:48:22Z",
+   "has_body": true
+  },
+  {
+   "id": "a-091034c5bfa9d1",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Players reject MLB’s proposal to shorten season to 154 games in first meeting since lockout",
+   "title_my": "လော့ခ်အောက် ရပ်စဲပြီးနောက် ပထမဆုံးအကြိမ်တွေ့ဆုံမှုတွင် ရာသီပွဲစဉ်များကို ၁၅၄ ပွဲအထိ လျှော့ချရန် MLB ၏ အဆိုပြုချက်ကို ကစားသမားများ ပယ်ချ",
+   "summary_my": "လစာ ကန့်သတ်ချက်ကို ကစားသမားများ လက်ခံရန်အပေါ် မူတည်နေပြီး နှစ်ဖက်စလုံး ဒီဇင်ဘာ ၁၇ ရက်တွင် ထပ်မံတွေ့ဆုံမည်ဖြစ်သည်။ ပိုင်ရှင်များက လုပ်ငန်းရပ်ဆဲခဲ့ပြီးနောက် ပထမဆုံးအကြိမ် ညှိနှိုင်းဆွေးနွေးမှုတွင် ပုံမှန်ရာသီပွဲစဉ် ၁၆၂ ပွဲမှ ၁၅၄ ပွဲအထိ လျှော့ချရန် Major League Baseball ၏ အဆိုပြုချက်ကို ကစားသမားများက ပယ်ချခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/10/players-reject-mlbs-proposal-to-shorten-season-to-154-games-in-first-meeting-since-lockout",
+   "published": "2026-12-10T20:46:01Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6ed573c85ce69f",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "title_my": "မှောင်ခိုတင်သွင်းမှု စိုးရိမ်မှုများကြောင့် Nvidia ၏ ချစ်ပ်အရောင်းပုံစံကို ပြန်လည်ပြင်ဆင်မည်ဟု ဟွမ် ပြောကြား",
+   "summary_my": "ကုမ္ပဏီ၏ AI ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ မှောင်ခိုတင်သွင်းခဲ့ကြောင်း ဝန်ခံခဲ့ပြီး ရက်ပိုင်းအကြာတွင် ဟွမ်က အမေရိကန်ဥပဒေပြုအမတ်များထံ ယခုကဲ့သို့ ပြောကြားခဲ့ခြင်းဖြစ်ပြီး နိုင်ငံတော်လုံခြုံရေးဆိုင်ရာ စိုးရိမ်မှုများကို မြင့်တက်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+   "published": "2026-12-10T20:34:54Z",
+   "has_body": true
+  },
+  {
+   "id": "a-16576b2773649e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Gadi Eisenkot is Israel's new PM – how could it change Israel?",
+   "title_my": "ဂါဒီအီเซန်ကော့သည် အစ္စရေးနိုင်ငံ၏ ဝန်ကြီးချုပ်သစ်ဖြစ်လာ - ၎င်းက အစ္စရေးကို မည်သို့ပြောင်းလဲနိုင်မည်နည်း",
+   "summary_my": "အစ္စရေးစစ်တပ်၏ ყოფილიဦးစီးချုပ်သည် ބင်ဂျမင်နေတန်ယာဟုကို အာဏာမှ ဖယ်ရှားရန်အတွက် အစ္စရေးသမိုင်းတွင် အစုံလင်ဆုံး မဟာမိတ်အဖွဲ့ကို ဦးဆောင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po",
+   "published": "2026-12-10T20:27:58Z",
+   "has_body": true
   },
   {
    "id": "a-2b1b1ebb03ad54",
@@ -90,6 +145,28 @@
    "body_skip": true
   },
   {
+   "id": "a-89dc90bb31791a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+   "title_my": "အစ္စရေး၏ ဝန်ကြီးချုပ်သစ် ဂါဒီအီเซန်ကော့ ဆိုသည်မှာ မည်သူနည်း",
+   "summary_my": "IDF ၏ ყოფილიဦးစီးချုပ် ဂါဒီအီเซန်ကော့သည် အစ္စရေး၏ ဝန်ကြီးချုပ်သစ် ဖြစ်လာသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+   "published": "2026-12-10T20:22:42Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-489ae4dec81295",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+   "title_my": "ဂါဒီအီเซန်ကော့သည် နေတန်ယာဟု၏နေရာတွင် အစားထိုးဝင်ရောက်ကာ အစ္စရေး၏ ဝန်ကြီးချုပ်သစ် ဖြစ်လာ",
+   "summary_my": "ကနက်ဆက်လွှတ်တော်တွင် မဲပေးခဲ့ကြသော လွှတ်တော်အမတ် ၅၈ ဦးက အီเซန်ကော့ကို ယုံကြည်မှုမဲပေး ထောက်ခံခဲ့ကြပြီး အမတ် ၅၀ က ကန့်ကွက်မဲပေးခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+   "published": "2026-12-10T20:21:38Z",
+   "has_body": true
+  },
+  {
    "id": "a-91597b56ca7c5c",
    "source": "The Guardian",
    "category": "sport",
@@ -99,6 +176,50 @@
    "url": "https://www.theguardian.com/football/2026/dec/10/europa-league-roundup-celtic-omonia-jagiellonia-crystal-palace-bournemouth-viktoria-brighton-monaco",
    "published": "2026-12-10T20:13:58Z",
    "has_body": true
+  },
+  {
+   "id": "a-45547830d93a5e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Women in Yemen face growing hardship as war rages on",
+   "title_my": "ယီမင်နိုင်ငံတွင် စစ်ပွဲများ ပြင်းထန်လာသည်နှင့်အမျှ အမျိုးသမီးများသည် အခက်အခဲများနှင့် ရင်ဆိုင်နေရ",
+   "summary_my": "တိုက်ပွဲများ ပြင်းထန်လာသည်နှင့်အမျှ ယီမင်နိုင်ငံအတွင်းရှိ လူသန်းပေါင်းများစွာသည် လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အကျပ်အတည်းကို ရင်ဆိုင်နေကြရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+   "published": "2026-12-10T20:12:28Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-2256c04ea8ca1b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Palestinian teenager buried after Israel returns body held for a year",
+   "title_my": "အစ္စရေးက တစ်နှစ်ကျော်ကြာ ထိန်းသိမ်းထားသည့် ပါလက်စတိုင်း ဆယ်ကျော်သက်၏ အလောင်းကို ပြန်လည်သင်္ဂြိုဟ်",
+   "summary_my": "အစ္စရေးက တစ်နှစ်ကျော်ကြာ ထိန်းသိမ်းထားခဲ့ပြီးနောက် အသက် ၁၅ နှစ်အရွယ် ဗီလာ ဆာဗားနဲ၏ ရုပ်အလောင်းကို မိသားစုထံ ပြန်လည်ပေးအပ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-palestinian-teenager-body-returned-israel-west-bank?traffic_source=rss",
+   "published": "2026-12-10T20:09:00Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-54005de8a1cc27",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UK considers extending BBC licence fee to streaming-only viewers",
+   "title_my": "ဘီဘီစီ လိုင်စင်ကြေးကို စ്ടရီးမင်းစ် သက်သက်ကြည့်ရှုသူများထံပါ တိုးချဲ့ကောက်ခံရန် ဗြိတိန် စဉ်းစားနေ",
+   "summary_my": "စထရီးမင်းဆာဗစ်များကိုသာ အသုံးပြုသည့် အိမ်ထောင်စုများအထိ ဘီဘီစီလိုင်စင်ကြေး တိုးချဲ့ကောက်ခံရန် အဆိုပြုချက်က ပြည်သူများ၏ ပြင်းထန်သော ကန့်ကွက်မှုကို ဖြစ်ပေါ်စေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-considers-extending-bbc-licence-fee-to-streaming-only-viewers?traffic_source=rss",
+   "published": "2026-12-10T20:07:42Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-96a77f61151418",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: What Russians wanted to know from Putin at his press conference",
+   "title_my": "ကြည့်ရှုရန်- ပူတင်၏ သတင်းစာရှင်းလင်းပွဲတွင် ရုရှားနိုင်ငံသားများ သိရှိလိုသည်များ",
+   "summary_my": "ရုရှားသမ္မတသည် နှစ်စဉ်ပြုလုပ်နေကျ ရုပ်မြင်သံကြား သတင်းစာရှင်းလင်းပွဲတွင် ပြည်သူများ၏ မေးခွန်းများကို ဖြေကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cm174yprwr4eo",
+   "published": "2026-12-10T20:06:57Z",
+   "body_skip": true
   },
   {
    "id": "a-2532b008f6f7ed",
@@ -208,7 +329,7 @@
    "summary_my": "မူပိုင်ခွင့်ဥပဒေများ အားနည်းသွားမည်ကို အနုပညာရှင်များက စိုးရိမ်နေကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
    "published": "2026-12-10T19:28:58Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-f6f8460d081781",
@@ -428,7 +549,7 @@
    "summary_my": "မိခင်များအတွက် ကျေးဇူးဆပ်ရန် အကောင်းဆုံးအချိန်ဖြစ်သော်လည်း မည်သည့်လက်ဆောင်ပေးရမည်ကို စဉ်းစားရန် ခက်ခဲနိုင်ပါသည်။ ကျွန်ုပ်တို့၏ လမ်းညွှန်ချက်က သင့်အား ရွေးချယ်မှုများပြုလုပ်ရန် ကူညီပေးပါလိမ့်မည်။",
    "url": "https://www.theverge.com/1052884/best-gifts-for-mom-2026",
    "published": "2026-12-10T18:00:00Z",
-   "body_tries": 1
+   "body_tries": 2
   },
   {
    "id": "a-dc210b68b61489",
@@ -461,7 +582,7 @@
    "summary_my": "BBC Sport ၏ ဘောလုံးကျွမ်းကျင်သူ Chris Sutton သည် ဤ வாரကုန် ပရီးမီးယားလိဂ် ပွဲစဉ်များအတွက် The Twang တေးဂီတအဖွဲ့မှ Phil Etheridge၊ BBC စာဖတ်သူများနှင့် AI တို့နှင့်အတူ ခန့်မှန်းချက်များကို ပြုလုပ်ထားသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo",
    "published": "2026-12-10T17:35:20Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-d42bd93a5a2a19",
@@ -504,7 +625,8 @@
    "title_my": "နေတန်ယာဟုကို ရထိုက်မှ ဖယ်ရှားရန် ယုံကြည်မှုဆန္ဒခံယူပွဲ မတိုင်မီ အိုင်ဆန်ကော့ ကနက်ဆက်တွင် မိန့်ခွန်းပြောကြား",
    "summary_my": "အတိုက်အခံခေါင်းဆောင်နှင့် စစ်ဘက်ဆိုင်ရာ အကြီးအကဲဟောင်း Gadi Eisenkot သည် ယုံကြည်မှုဆန္ဒခံယူပွဲ မတိုင်မီ இஸ்ரேလ်နိုင်ငံ၏ ကနက်ဆက် လွှတ်တော်တွင် မိန့်ခွန်းပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
-   "published": "2026-12-10T17:09:07Z"
+   "published": "2026-12-10T17:09:07Z",
+   "body_skip": true
   },
   {
    "id": "a-313dd0d7b5e1fd",
@@ -514,7 +636,8 @@
    "title_my": "AfD ပါတီခေါင်းဆောင်သည် ပြည်နယ်ဝန်ကြီးချုပ်များနှင့် ဆွေးနွေးပွဲတွင် ပထမဆုံးအကြိမ် ပါဝင်လာ",
    "summary_my": "ဂျာမန်ဝန်ကြီးချုပ် Friedrich Merz သည် ακροδεξιά AfD ပါတီမှ Ulrich Siegmund အပါအဝင် ပြည်နယ်ဝန်ကြီးချုပ်များကို ကြိုဆိုခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/afd-leader-joins-talks-with-state-premiers-for-first-time?traffic_source=rss",
-   "published": "2026-12-10T17:08:57Z"
+   "published": "2026-12-10T17:08:57Z",
+   "body_skip": true
   },
   {
    "id": "a-2007b82501656c",
@@ -524,7 +647,8 @@
    "title_my": "Aston Martin အသင်း၏ အဓိကမန်နေဂျာအဖြစ် Wheatley တာဝန်ယူမည်",
    "summary_my": "Aston Martin သည် ၎င်းတို့၏ Formula 1 လုပ်ငန်းများကို ဦးဆောင်ရန် Audi အသင်း၏ မန်နေဂျာဟောင်း Jonathan Wheatley ကို ခန့်အပ်လိုက်သည်။",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko",
-   "published": "2026-12-10T17:02:49Z"
+   "published": "2026-12-10T17:02:49Z",
+   "has_body": true
   },
   {
    "id": "a-932b02e6978397",
@@ -545,7 +669,8 @@
    "title_my": "YouTube ကြော်ငြာများမှ တိုက်ရိုက်ဝယ်ယူနိုင်ရန် Google က ၎င်း၏ စျေးဝယ်စနစ်ကို အဆင့်မြှင့်တင်",
    "summary_my": "အမေရိကန်ရှိ အသုံးပြုသူများသည် အဆင့်အနည်းငယ်မျှဖြင့် YouTube မိုဘိုင်းနှင့် TV တို့မှ တိုက်ရိုက်ငွေချေဝယ်ယူနိုင်တော့မည်ဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-   "published": "2026-12-10T17:00:00Z"
+   "published": "2026-12-10T17:00:00Z",
+   "has_body": true
   },
   {
    "id": "a-24872ed5c634d8",
@@ -555,7 +680,8 @@
    "title_my": "ဘီဘီစီ၏ သိပ္ပံကမ္ဘာ အစီအစဉ်",
    "summary_my": "ဆန်ဖရန်စစ္စကိုမြို့တွင် ကျင်းပသည့် 2026 ခုနှစ် American Geophysical Union အစည်းအဝေးမှ နောက်ဆုံးရသတင်းများ။",
    "url": "https://www.bbc.co.uk/sounds/play/w3ct978q",
-   "published": "2026-12-10T17:00:00Z"
+   "published": "2026-12-10T17:00:00Z",
+   "body_skip": true
   },
   {
    "id": "a-d5b92102d01d5f",
@@ -1902,6 +2028,16 @@
    "body_skip": true
   },
   {
+   "id": "a-3e3d1c160e7f98",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "title_my": "တရုတ်သူလျှိုသတင်း ဖြစ်ပွားပြီးနောက် Jensen Huang ၏ လစာကို ၁ ဒေါ်လာအထိ Nvidia ဖြတ်တောက်ကာ ဒဏ်ငွေပေးဆောင်ရနိုင်ကြောင်း သတိပေး",
+   "summary_my": "Huang ၏ လုပ်ရပ်ကြောင့် Nvidia ၏ လုပ်ငန်းဆောင်ရွက်မှုများနှင့် ပတ်သက်၍ စုံစမ်းစစ်ဆေးမှု အများအပြား ဖြစ်ပေါ်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+   "published": "2026-12-10T10:10:25Z"
+  },
+  {
    "id": "a-9e825923c9dad3",
    "source": "Al Jazeera",
    "category": "world",
@@ -2972,128 +3108,6 @@
    "summary_my": "မိုဒီရဲ့ ခရီးစဉ်ဟာ ကနေဒါနိုင်ငံရှိ ဆစ်ခ်အသိုက်အဝန်းက ကန့်ကွက်နေချိန်မှာပဲ ကုန်သွယ်ရေးသဘောတူညီချက်အသစ်မတိုင်မီ နှစ်နိုင်ငံဆက်ဆံရေး ပြေလည်လာမှုကို ပြသနေပါတယ်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto?traffic_source=rss",
    "published": "2026-12-09T23:55:30Z"
-  },
-  {
-   "id": "a-ec320df1934ab2",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Mikel Arteta says Arsenal mistakes helped heavy Real Madrid defeat",
-   "title_my": "ရီးရဲလ်မက်ဒရစ်ကို ဂိုးပြတ်ရှုံးနိမ့်ရခြင်းမှာ အာဆင်နယ်တို့ရဲ့ အမှားတွေလည်း ပါဝင်တယ်လို့ Mikel Arteta ပြော",
-   "summary_my": "ဂျိုဆေး မော်ရင်ဟိုရဲ့ အသင်းက ပထမပိုင်းမှာတင် ၄ ဂိုးသွင်းယူခဲ့ပြီး ရီးရဲလ်မက်ဒရစ်က အာဆင်နယ်ကို အနိုင်ယူခဲ့ချိန်မှာ ကိုယ့်အမှားနဲ့ကိုယ် ပြန်ကျော့ကွင်းမိခဲ့တာဖြစ်တယ်လို့ မီကယ် အာတီတာက ပြောပါတယ်။ ချန်ပီယံလိဂ်သမိုင်းမှာ ပထမဆုံးအကြိမ်အဖြစ် ပွဲစပြီး ၄ မိနစ်အတွင်း အိမ်ကွင်းမှာ ၂ ဂိုးပေးလိုက်ရတဲ့အသင်းအဖြစ် အာဆင်နယ်တို့ အံ့အားသင့်ခဲ့ရပါတယ်။",
-   "url": "https://www.theguardian.com/football/2026/dec/09/mikel-arteta-says-arsenal-mistakes-helped-heavy-real-madrid-defeat",
-   "published": "2026-12-09T23:52:03Z"
-  },
-  {
-   "id": "a-938fa730a2ae91",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "What went wrong for Liverpool late on against Porto?",
-   "title_my": "ပွာတိုအသင်းနှင့်ပွဲအပြီး ပွဲချိန်နှောင်းပိုင်းတွင် လီဗာပူးလ် အဘယ်ကြောင့် အမှားအယွင်း ရှိခဲ့သနည်း။",
-   "summary_my": "ချန်ပီယံလိဂ် သုံးသပ်သူ Stephen Warnock, Nedum Onuoha နှင့် Rory Smith တို့က ပွာတိုကို အိမ်ကွင်းတွင် နောက်ကျဂိုး ၂ ဂိုး ပေးလိုက်ရပြီး ရှုံးနိမ့်ခဲ့သည့် လီဗာပူးလ်၏ အမှားများကို သုံးသပ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/videos/cwz0k20kkmzzo",
-   "published": "2026-12-09T23:42:00Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-acfe672f7aa7dd",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Championship roundup: Derby breeze past Bristol City, Southampton held",
-   "title_my": "ချန်ပီယံရှစ် သုံးသပ်ချက် - ဒါဘီ အနိုင်ရ၊ ဆောက်သမ်တန် သရေကျ",
-   "summary_my": "ဒါဘီအသင်းက ဘရစ္စတိုလ်စီးတီးကို 3-0 ဖြင့် အနိုင်ရခဲ့ပြီး ဆောက်သမ်တန်နှင့် ဘန်လေတို့ 1-1 ဖြင့် သရေကျခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/09/championship-roundup-derby-bristol-city-southampton-burnley",
-   "published": "2026-12-09T23:32:07Z"
-  },
-  {
-   "id": "a-97f380472625ce",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "ATP Tour to reduce doubles prize money from 2028",
-   "title_my": "ATP တာဝါသည် 2028 ခုနှစ်မှစ၍ ဒူးဘယ်လ်ဆုကြေးငွေများကို လျှော့ချမည်",
-   "summary_my": "ATP က ဒူးဘယ်လ်တင်းနစ်သမားများအတွက် ဆုကြေးငွေဝေစုကို 2028 ခုနှစ်မှစတင်ကာ 20% မှ 15% သို့ လျှော့ချမည်ဟု ကြေညာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo",
-   "published": "2026-12-09T23:30:45Z"
-  },
-  {
-   "id": "a-65fd1d8969bdf5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Porto rally to stun Liverpool in 2-1 Champions League comeback win",
-   "title_my": "လီဗာပူးလ်ကို 2-1 ဖြင့် အနိုင်ယူကာ ချန်ပီယံလိဂ်တွင် အံ့အားသင့်ဖွယ် ပြန်လည်အနိုင်ရရှိခဲ့သည့် ပွာတို",
-   "summary_my": "ဖလိုရီယန် ဝပ်ဇ်က လီဗာပူးလ်အတွက် အဖွင့်ဂိုး သွင်းယူပေးခဲ့ပြီးနောက် ပွာတိုမှ ပီပီနှင့် ဘော်ဂျာ ဆိန်းတို့က အန်ဖီးလ်ကွင်း၌ ချန်ပီယံလိဂ်ပွဲကို လှည့်ဖျားနိုင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/porto-rally-to-stun-liverpool-in-2-1-champions-league-comeback-win?traffic_source=rss",
-   "published": "2026-12-09T23:29:19Z"
-  },
-  {
-   "id": "a-315e69c7213e45",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
-   "title_my": "ဥရောပဘုရင် မ်ဘัปပေးနှင့် ဂန္ထဝင်နည်းပြ မော်ရင်ဟိုတို့၏ အောင်ပွဲခံမှု",
-   "summary_my": "ဒီရာသီ ချန်ပီယံလိဂ်ပြိုင်ပွဲတွင် Real Madrid အသင်းကို အဝေးကြီးခေါ်ဆောင်သွားနိုင်ကြောင်း တိုက်စစ်မှူး ကီလီယန် မ်ဘัปပေးနှင့် နည်းပြ ဇိုဆေး မော်ရင်ဟိုတို့က ပြသနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o",
-   "published": "2026-12-09T23:24:53Z"
-  },
-  {
-   "id": "a-7796faca1cad6e",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-   "title_my": "အမေရိကန်ပြည်ထောင်စုအတွင်း တရုတ်မော်တော်ယာဉ်များကို အနည်းဆုံး 2042 ခုနှစ်အထိ ပိတ်ပင်မည့် ဥပဒေကြမ်းကို လွှတ်တော် အတည်ပြု",
-   "summary_my": "အမျိုးသားလုံခြုံရေးအတွက်နှင့် အမေရိကန်ဈေးကွက်ကို တရုတ်၏ တရားမဝင် စီးပွားရေးလုပ်ငန်းများမှ ကာကွယ်ရန် ဤပိတ်ပင်မှု လိုအပ်ကြောင်း ဥပဒေပြုအမတ်များနှင့် မော်တော်ကားလုပ်ငန်း အကြီးအကဲများက ပြောကြားခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-   "published": "2026-12-09T23:24:09Z"
-  },
-  {
-   "id": "a-ec8b3cc9d965d3",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-   "title_my": "အခြားသူများအပေါ် အကြမ်းဖက်ရန် အန္တရာယ်ရှိသည့် စကားပြောဆိုမှုများကို ထိန်းချုပ်ရန် ChatGPT တွင် အစီအမံအသစ်များ ပါရှိလာကြောင်း OpenAI ပြောကြား",
-   "summary_my": "OpenAI သည် အကြမ်းဖက်မှုနှင့် ပတ်သက်၍ စိုးရိမ်ဖွယ်ရာ ဆက်တိုက်ပြောဆိုမှုများရှိလာပါက သတိပေးချက်ထုတ်ပြန်ခြင်း၊ စကားပြောဆိုမှုကို ရပ်တန့်ခြင်းနှင့် အကောင့်သုံးစွဲခွင့်ကို ခေတ္တရပ်ဆိုင်းခြင်းတို့ ပြုလုပ်မည့် လုံခြုံရေးအစီအမံအသစ်များကို ထည့်သွင်းပေးလိုက်သည်။ ယင်းကဲ့သို့ ကာကွယ်မှုများ လုပ်ဆောင်ထားခြင်းကြောင့် ထိခိုက်နစ်နာစေနိုင်သည့် အန္တရာယ်ရှိကြောင်း ဖော်ပြသည့် မက်ဆေ့ချ်များ 43 ရာခိုင်နှုန်းအထိ လျော့ကျသွားခဲ့ကြောင်း ဆိုသည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-   "published": "2026-12-09T23:19:04Z"
-  },
-  {
-   "id": "a-d81c5e001383bb",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "How 'ruthless' Real Madrid were able to beat Arsenal",
-   "title_my": "ရက်စက်တိကျသည့် Real Madrid အသင်း Arsenal ကို အနိုင်ယူနိုင်ခဲ့ပုံ",
-   "summary_my": "Arsenal အသင်းကို 4-2 ဂိုးဖြင့် အနိုင်ရခဲ့သည့်ပွဲတွင် Real Madrid အသင်း၏ အောင်ပွဲနှင့် ကီလီယန် မ်ဘัปပေး၏ အခန်းကဏ္ဍကို Match of the Day ချန်ပီယံလိဂ် လေ့လာသုံးသပ်သူများဖြစ်ကြသော နီဒမ် ഒနိုဟာ၊ စတီဖင် ဝါနော့နှင့် ရိုရီ စမစ်တို့က သုံးသပ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo",
-   "published": "2026-12-09T23:17:37Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-1deff04533ae5c",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-   "title_my": "နာဆာ၏ သိပ္ပံနည်းကျလှုပ်ရှားမှု အစီအစဉ်သည် မူကြိုအရွယ်မှစ၍ လူငယ်သိပ္ပံပညာရှင်များကို ပံ့ပိုးပေးနေ",
-   "summary_my": "2012 ခုနှစ်တွင် အာလတ်စကာ တောအုပ်ငယ်လေးနားတွင် ကြီးပြင်းလာခဲ့သည့် မူကြိုကျောင်းသူ Teslin Brannan သည် ပိုင်ယ်ဒရိုက်ဗ် ဆလော့၏ ရေအရည်အသွေး လေ့လာရေးတွင် ပါဝင်ခဲ့သည်။",
-   "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-   "published": "2026-12-09T23:16:19Z"
-  },
-  {
-   "id": "a-f6d818ac222dd4",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Champions League roundup: Dortmund come from goal down to beat Inter at the death",
-   "title_my": "ချန်ပီယံလိဂ် ပွဲစဉ်များ - အင်တာမီလန်ကို နောက်မှလိုက်၍ အနိုင်ယူခဲ့သည့် ဒေါ့မွန်",
-   "summary_my": "ဗုဒ္ဓဟူးနေ့က ယှဉ်ပြိုင်ကစားခဲ့သည့် ချန်ပီယံလိဂ်ပွဲစဉ်တွင် ဒေါ့မွန်အသင်းက အင်တာမီလန်အသင်းကို 2-1 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။ မက်ဆီမီလီယံ ဘီယာက ပွဲပြီးခါနီး နာကျင်အချိန်ပိုတွင် အနိုင်ဂိုးကို သွင်းယူပေးခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/09/champions-league-roundup-dortmund-come-from-goal-down-to-beat-inter-at-the-death",
-   "published": "2026-12-09T23:06:36Z"
-  },
-  {
-   "id": "a-e5e5cdaaafecfb",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Can £26,000 buy you a decent job in China? This family thought so",
-   "title_my": "ပေါင် 26000 ဖြင့် တရုတ်နိုင်ငံတွင် သင့်တင့်လျောက်ပတ်သော အလုပ်အကိုင်တစ်ခု ရနိုင်ပါသလား၊ ဤမိသားစုကတော့ ရနိုင်မည်ဟု ထင်မှတ်ခဲ့ကြသည်",
-   "summary_my": "တရုတ်ဘွဲ့ရများသည် အလုပ်အကိုင်ခန့်အပ်ရေး လိမ်လည်မှုများကြောင့် ငွေကြေးသန်းပေါင်းများစွာ ဆုံးရှုံးခဲ့ရကြောင်း BBC ၏ စုံစမ်းစစ်ဆေးချက်တွင် ဖော်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o",
-   "published": "2026-12-09T23:05:22Z"
   }
  ]
 }
