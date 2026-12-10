@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:02:28Z",
+ "updated": "2026-12-10T06:32:09Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -10,6 +10,61 @@
    "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-c396e3bd813d2a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Tyson Fury wins coin toss during face-off with Anthony Joshua",
+   "title_my": "Anthony Joshua နှင့် ရင်ဆိုင်တွေ့ဆုံချိန်တွင် Tyson Fury အကြွေစေ့ပစ်၍ အနိုင်ရရှိ",
+   "summary_my": "စနေနေ့ ဂရင်းနစ်စံတော်ချိန် 01:00 နာရီတွင် ကာဒิဖ်မြို့ရှိ Principality స్టేዲယမ်၌ Joshua က ဦးစွာထွက်လာမည်ဖြစ်ပြီး 'Gypsy King' ဟုခေါ်သည့် Fury ကို စောင့်ဆိုင်းမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss",
+   "published": "2026-12-10T06:20:05Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ea429a193e693f",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Can you trim your Christmas food bill?",
+   "title_my": "ခရစ္စမတ်အစားအစာစရိတ်ကို လျှော့ချနိုင်ပါသလား",
+   "summary_my": "နေထိုင်မှုစရိတ်များ မြင့်တက်လာခြင်းကြောင့် မိသားစုဘတ်ဂျက်အပေါ် ဖိအားဖြစ်စေကာ မိသားစုများသည် ငွေအမြောက်အမြားမသုံးစွဲဘဲ ခရစ္စမတ်ကို ပျော်ရွှင်စွာဖြတ်သန်းရန် နည်းလမ်းများကို ရှာဖွေနေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro",
+   "published": "2026-12-10T06:19:52Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-85c8b260da433d",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Rizwan claims Pakistan police seized his phone in London",
+   "title_my": "လန်ဒန်တွင် ပါကစ္စတန်ရဲတပ်ဖွဲ့က သူ့ဖုန်းကို သိမ်းဆည်းခဲ့ကြောင်း Rizwan ပြောကြား",
+   "summary_my": "သြဂုတ်လအတွင်း အင်္ဂလန်အသင်းနှင့်ကစားခဲ့သည့် Lord's Test ပွဲစဉ်အပြီး လန်ဒန်ဟိုတယ်တစ်ခုတွင် ပါကစ္စတန် ရဲအရာရှိကြီးတစ်ဦးက မိမိ၏ဖုန်းကို ဆန္ဒမပါဘဲ သိမ်းယူသွားခဲ့ကြောင်း ပါကစ္စတန် ခရစ်ကက်ကစားသမား Muhammad Rizwan က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o",
+   "published": "2026-12-10T06:14:18Z",
+   "has_body": true
+  },
+  {
+   "id": "a-2e1567b35e5956",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'I don't want to be like Littler' - meet darts' latest teenage prodigy",
+   "title_my": "'Littler လိုမျိုး ဖြစ်ချင်တာ မဟုတ်ဘူး' - မြားပစ်အားကစား၏ ဆယ်ကျော်သက် ကြယ်ပွင့်သစ်နှင့် ဆုံတွေ့ခြင်း",
+   "summary_my": "ဆယ်ကျော်သက်ကြယ်ပွင့် Archie Self သည် ကမ္ဘာ့မြားပစ်ချန်ပီယံရှစ်ပွဲဦးထွက်အတွက် ပြင်ဆင်နေပြီး Luke Littler နှင့် နှိုင်းယှဉ်ခံနေရသော်လည်း သူ့ကိုယ်ပိုင်လမ်းကြောင်းကို ဖောက်ထွင်ရန် ဆုံးဖြတ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o",
+   "published": "2026-12-10T06:10:49Z",
+   "has_body": true
+  },
+  {
+   "id": "a-4c86e06bbc03d3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli who lost parents on October 7 holds government accountable",
+   "title_my": "အောက်တိုဘာ 7 ရက်နေ့တွင် မိဘများကို ဆုံးရှုံးခဲ့ရသည့် အစ္စရေးလူမျိုးက အစိုးရကို တာဝန်ခံခိုင်း",
+   "summary_my": "အောက်တိုဘာ 7 ရက် တိုက်ခိုက်မှုများကို စုံစမ်းစစ်ဆေးရန် Gadi Eisenkot ၏ ကတိကဝတ်သည် బాధిတမိသားစုများအတွက် သက်သာရာရစေမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
+   "published": "2026-12-10T05:57:38Z",
    "body_skip": true
   },
   {
@@ -1274,8 +1329,7 @@
    "title_my": "ရုရှားသို့ ဘက်ဟိုးကားများ ရောင်းချခဲ့သည်ဟူသော စွပ်စွဲချက်များကြောင့် JCB ကို ပွဲမှ ဖယ်ထုတ်လိုက်သည့် ဗြိတိသု󠁿်အစိုးရ",
    "summary_my": "ရုရှား၏ ယူကရိန်းစစ်ပွဲကို ဆန့်ကျင်ကြောင်းနှင့် ဥပဒေ၏ စာသားအတိုင်း၊ စိတ်ဓာတ်အတိုင်း လုပ်ဆောင်ခဲ့ကြောင်း အဆိုပါ ကုမ္ပဏီက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
-   "published": "2026-12-09T20:30:14Z",
-   "has_body": true
+   "published": "2026-12-09T20:30:14Z"
   },
   {
    "id": "a-b8d97a97ed48ea",
@@ -1285,8 +1339,7 @@
    "title_my": "ဖခင်များအတွက် The Verge ၏ ၂၀၂૬ လက်ဆောင်လမ်းညွှန်",
    "summary_my": "ဖခင်ဖြစ်သူအား ပုံမှန်ဆင်မြန်းသည့် တိုင်ကီ၊ အရက်ထည့်သည့်ဘူး သို့မဟုတ် မုတ်ဆိတ်ရိတ်ပစ္စည်းများ ရိုးရိုးရှင်းရှင်း လက်ဆောင်ပေးနိုင်သည့် ခေတ်ကုန်သွားပြီဖြစ်သည်။ ဖခင်များအတွက် အထူးခြားဆုံးနှင့် မှတ်မိလောက်စရာ လက်ဆောင်တစ်ခုကို ရှာဖွေနိုင်ရန် ကျွန်ုပ်တို့က လမ်းညွှန်ပေးသွားမည်ဖြစ်သည်။",
    "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
-   "published": "2026-12-09T20:30:00Z",
-   "has_body": true
+   "published": "2026-12-09T20:30:00Z"
   },
   {
    "id": "a-a37b336298a13c",
@@ -1296,8 +1349,7 @@
    "title_my": "တရားရုံးချုပ်က \"စားသုံးသူ\" အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို ကျယ်ကျယ်ပြန့်ပြန့် လက်ခံလိုက်သဖြင့် ဗီဒီယိုကုမ္ပဏီများကို တရားစွဲဆိုရန် ပိုမိုလွယ်ကူလာသည်",
    "summary_my": "စားသုံးသူများသည် ဗီဒီယိုကို ဝယ်ယူခြင်းမရှိသည့်တိုင်အောင် ၁၉၈၈ ခုနှစ် ဗီဒီယို ကိုယ်ရေးကိုယ်တာဥပဒေ အကျုံးဝင်ကြောင်း တရားရုံးက ဆိုသည်။",
    "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
-   "published": "2026-12-09T20:25:04Z",
-   "has_body": true
+   "published": "2026-12-09T20:25:04Z"
   },
   {
    "id": "a-8716d92078f749",
@@ -1307,8 +1359,7 @@
    "title_my": "iPhone Duo ကို အားလပ်ရက်များတွင် အမှန်တကယ်ပင် ရရှိလာနိုင်ဖွယ်ရှိသည်",
    "summary_my": "ပေါက်ကြားလာသော Apple ၏ အရောင်းသင်တန်း ဗီဒီယိုနှင့် သီးခြားစာရင်းစစ်ဆေးသူများ၏ အချက်အလက်များအရ ခေါက်လို့ရသော iPhone ကို ရှာဖွေရ ပိုမိုလွယ်ကူလာကြောင်း သိရသည်။",
    "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
-   "published": "2026-12-09T20:21:26Z",
-   "has_body": true
+   "published": "2026-12-09T20:21:26Z"
   },
   {
    "id": "a-2d260f209a634f",
@@ -1318,8 +1369,7 @@
    "title_my": "ဖက်ဒရယ်ဟင်းသီးဟင်းရွက် တားမြစ်ချက်ကြောင့် THC အဖျော်ယမကာများ၊ ဘီယာချက်စက်ရုံများနှင့် တောင်သူများ အကျပ်အတည်းကြုံ",
    "summary_my": "ဟင်းသီးဟင်းရွက်အခြေခံ THC ထုတ်ကုန်များအပေါ် ဖက်ဒရယ်ကန့်သတ်ချက်များ စတင်အသက်ဝင်ပါက လျင်မြန်စွာ ကြီးထွားလာခဲ့သော လုပ်ငန်းတစ်ခုအတွက် ကျယ်ပြန့်သော သက်ရောက်မှုများ ရှိလာနိုင်ပါသည်။",
    "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-   "published": "2026-12-09T20:15:16Z",
-   "has_body": true
+   "published": "2026-12-09T20:15:16Z"
   },
   {
    "id": "a-504fa267649cae",
@@ -3078,56 +3128,6 @@
    "summary_my": "ဟစ်ဇဘိုလာအဖွဲ့သည် နိုင်ငံရေး ခေါင်းဆောင်မှုပိုင်းကို ဆန့်ကျင်သည့် အင်အားပြမှုအဖြစ် မြို့တော်ကို ပိတ်ဆို့လိုက်သည်။",
    "url": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss",
    "published": "2026-12-09T09:23:10Z"
-  },
-  {
-   "id": "a-b7e109f39b0ad1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
-   "title_my": "အမေရိကန် စစ်ပွဲကာလအတွင်း အီရန်နိုင်ငံခြားရေးဝန်ကြီး အာရာချီ အီရတ်သို့ သွားရောက် - အဘယ်ကြောင့် အရေးပါသနည်း",
-   "summary_my": "ဘაღဒတ်မြို့သို့ ရောက်ရှိနေသော အာရာချီသည် နယ်စပ်ကုန်သွယ်ရေးနှင့် လက်နက်ကိုင်အုပ်စုများနှင့် ပတ်သက်၍ အီရတ်အပေါ် အမေရိကန်၏ ဖိအားပေးမှုကို တွန်းလှန်ရန် ကြိုးပမ်းနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
-   "published": "2026-12-09T09:15:54Z"
-  },
-  {
-   "id": "a-eaaaf5936a65fb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
-   "title_my": "အချုပ်အာဏာ ပြန်လည်ရရှိရန် အီရတ်၏ ကြိုးပမ်းမှုသည် တူရကီနှင့် အီရန်တို့ကို ကွဲပြားစေ",
-   "summary_my": "အန်ကာရာက ပိုမိုအားကောင်းလာသော ဘაღဒတ်တွင် အခွင့်အလမ်းများကို မြင်တွေ့နေရပြီး တီဟီရန်ကမူ ዋရှင်တန်ထံတွင် သြဇာအာဏာ ဆုံးရှုံးရမည်ကို စိုးရိမ်နေသည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss",
-   "published": "2026-12-09T09:06:06Z"
-  },
-  {
-   "id": "a-a536c7410d3801",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Spotify is cutting 5 percent of its global workforce",
-   "title_my": "Spotify သည် ၎င်း၏ ကမ္ဘာတစ်ဝှမ်း ဝန်ထမ်း ၅ ရာခိုင်နှုန်းကို လျှော့ချမည်",
-   "summary_my": "Spotify သည် ၎င်း၏ ကမ္ဘာတစ်ဝှမ်း ဝန်ထမ်းဦးရေ၏ ၅ ရာခိုင်နှုန်းခန့်ရှိသော ဝန်ထမ်း ၄၀၀ ခန့်ကို အလုပ်မှထုတ်ပယ်မည်ဖြစ်ကြောင်း ကြေညာခဲ့သည်။",
-   "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
-   "published": "2026-12-09T09:03:19Z"
-  },
-  {
-   "id": "a-e963458094c1cd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "India quarantines over 400 people after Nipah outbreak deaths",
-   "title_my": "နီပါဗိုင်းရပ်စ် ဖြစ်ပွားမှုကြောင့် သေဆုံးသူများရှိလာပြီးနောက် အိန္ဒိယနိုင်ငံတွင် လူ ၄၀၀ ကျော်ကို Quarantine လုပ်ထား",
-   "summary_my": "ဗိုင်းရပ်စ်ကူးစက်ခံရပြီး လူလေးဦး သေဆုံးသွားခဲ့ပြီးနောက် တောင်ပိုင်းအိန္ဒိယနိုင်ငံရှိ ကျန်းမာရေးအရာရှိများသည် စစ်ဆေးမှုများနှင့် သန့်ရှင်းရေးလုပ်ငန်းများကို တိုးမြှင့်လုပ်ဆောင်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss",
-   "published": "2026-12-09T08:35:14Z"
-  },
-  {
-   "id": "a-2a16595182f0e1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Hacking suspects face online curbs in UK cyber crime action plan",
-   "title_my": "ယူကေ ဆိုက်ဘာရာဇဝတ်မှု တိုက်ဖျက်ရေးအစီအစဉ်အရ ဟက်ကာသံသယရှိသူများသည် အွန်လိုင်းကန့်သတ်ချက်များ နှင့် ရင်ဆိုင်ရမည်",
-   "summary_my": "Cyber Risk Orders များအနေဖြင့် Anti-Social Behaviour Orders များကဲ့သို့ လုပ်ဆောင်နိုင်သော်လည်း အစိုးရအနေဖြင့် ၎င်းတို့၏ Cyber Action Plan ၏ တစ်စိတ်တစ်ပိုင်းအဖြစ် အသေးစိတ်အချက်အလက်များကို ပေးရန် ရှိသေးသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo",
-   "published": "2026-12-09T08:31:36Z"
   }
  ]
 }
