@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:33:25Z",
+ "updated": "2026-12-10T00:03:59Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,61 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-7846b23e5bcc84",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "More teetotallers, more trade wars - the woes facing California's wine industry",
+   "title_my": "အရက်သောက်သူ လျော့နည်းလာခြင်းနှင့် ကုန်သွယ်ရေးစစ်ပွဲများ - ကယ်လီဖိုးနီးယား ဝိုင်စက်မှုလုပ်ငန်း ရင်ဆိုင်နေရသော အခက်အခဲများ",
+   "summary_my": "ပြည်နယ်၏ ဝိုင်ရောင်းအား ကျဆင်းနေသော်လည်း တက်ကြွသည့် အသေးစားထုတ်လုပ်သူများမှာ ဆက်လက် ကြီးထွားနေဆဲဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno",
+   "published": "2026-12-10T00:00:10Z",
+   "has_body": true
+  },
+  {
+   "id": "a-938fa730a2ae91",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "What went wrong for Liverpool late on against Porto?",
+   "title_my": "ပွာတိုအသင်းနှင့်ပွဲအပြီး ပွဲချိန်နှောင်းပိုင်းတွင် လီဗာပူးလ် အဘယ်ကြောင့် အမှားအယွင်း ရှိခဲ့သနည်း။",
+   "summary_my": "ချန်ပီယံလိဂ် သုံးသပ်သူ Stephen Warnock, Nedum Onuoha နှင့် Rory Smith တို့က ပွာတိုကို အိမ်ကွင်းတွင် နောက်ကျဂိုး ၂ ဂိုး ပေးလိုက်ရပြီး ရှုံးနိမ့်ခဲ့သည့် လီဗာပူးလ်၏ အမှားများကို သုံးသပ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/videos/cwz0k20kkmzzo",
+   "published": "2026-12-09T23:42:00Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-acfe672f7aa7dd",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Championship roundup: Derby breeze past Bristol City, Southampton held",
+   "title_my": "ချန်ပီယံရှစ် သုံးသပ်ချက် - ဒါဘီ အနိုင်ရ၊ ဆောက်သမ်တန် သရေကျ",
+   "summary_my": "ဒါဘီအသင်းက ဘရစ္စတိုလ်စီးတီးကို 3-0 ဖြင့် အနိုင်ရခဲ့ပြီး ဆောက်သမ်တန်နှင့် ဘန်လေတို့ 1-1 ဖြင့် သရေကျခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/09/championship-roundup-derby-bristol-city-southampton-burnley",
+   "published": "2026-12-09T23:32:07Z",
+   "has_body": true
+  },
+  {
+   "id": "a-97f380472625ce",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "ATP Tour to reduce doubles prize money from 2028",
+   "title_my": "ATP တာဝါသည် 2028 ခုနှစ်မှစ၍ ဒူးဘယ်လ်ဆုကြေးငွေများကို လျှော့ချမည်",
+   "summary_my": "ATP က ဒူးဘယ်လ်တင်းနစ်သမားများအတွက် ဆုကြေးငွေဝေစုကို 2028 ခုနှစ်မှစတင်ကာ 20% မှ 15% သို့ လျှော့ချမည်ဟု ကြေညာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo",
+   "published": "2026-12-09T23:30:45Z",
+   "has_body": true
+  },
+  {
+   "id": "a-65fd1d8969bdf5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Porto rally to stun Liverpool in 2-1 Champions League comeback win",
+   "title_my": "လီဗာပူးလ်ကို 2-1 ဖြင့် အနိုင်ယူကာ ချန်ပီယံလိဂ်တွင် အံ့အားသင့်ဖွယ် ပြန်လည်အနိုင်ရရှိခဲ့သည့် ပွာတို",
+   "summary_my": "ဖလိုရီယန် ဝပ်ဇ်က လီဗာပူးလ်အတွက် အဖွင့်ဂိုး သွင်းယူပေးခဲ့ပြီးနောက် ပွာတိုမှ ပီပီနှင့် ဘော်ဂျာ ဆိန်းတို့က အန်ဖီးလ်ကွင်း၌ ချန်ပီယံလိဂ်ပွဲကို လှည့်ဖျားနိုင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/porto-rally-to-stun-liverpool-in-2-1-champions-league-comeback-win?traffic_source=rss",
+   "published": "2026-12-09T23:29:19Z",
+   "has_body": true
   },
   {
    "id": "a-315e69c7213e45",
@@ -44,6 +99,17 @@
    "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo",
    "published": "2026-12-09T23:17:37Z",
    "body_skip": true
+  },
+  {
+   "id": "a-1deff04533ae5c",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+   "title_my": "နာဆာ၏ သိပ္ပံနည်းကျလှုပ်ရှားမှု အစီအစဉ်သည် မူကြိုအရွယ်မှစ၍ လူငယ်သိပ္ပံပညာရှင်များကို ပံ့ပိုးပေးနေ",
+   "summary_my": "2012 ခုနှစ်တွင် အာလတ်စကာ တောအုပ်ငယ်လေးနားတွင် ကြီးပြင်းလာခဲ့သည့် မူကြိုကျောင်းသူ Teslin Brannan သည် ပိုင်ယ်ဒရိုက်ဗ် ဆလော့၏ ရေအရည်အသွေး လေ့လာရေးတွင် ပါဝင်ခဲ့သည်။",
+   "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+   "published": "2026-12-09T23:16:19Z",
+   "has_body": true
   },
   {
    "id": "a-f6d818ac222dd4",
@@ -87,7 +153,7 @@
    "summary_my": "တိုင်းဆုန် ဖျူရီနှင့် အန်ထိုနီ ဂျိုရှူတို့၏ ပွဲထိုးမည့်ရက်သတ္တပတ်အတွင်း အီဒီ ဟิร์န်နှင့် ဒါနာ ဝှိုက်တို့ ဗီဒီယိုမှတဆင့် မျက်နှာချင်းဆိုင် တွေ့ဆုံခဲ့ကြပြီး ၎င်းတို့၏ ကိုယ်ရေးကိုယ်တာ ရန်ငြိုးဖွဲ့မှုမှာ ပိုမိုပြင်းထန်လာခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo",
    "published": "2026-12-09T23:00:53Z",
-   "body_tries": 1
+   "body_tries": 2
   },
   {
    "id": "a-b78ce52acc7b15",
@@ -120,7 +186,7 @@
    "summary_my": "သူသည် Dune: Part Three ဇာတ်ကား၏ ဗြိတိန်နိုင်ငံ ပရီးမီးယားပြသပွဲတွင် တွဲဖက်သရုပ်ဆောင်များဖြစ်သော Timothée Chalamet နှင့် Zendaya တို့နှင့်အတူ ပြောကြားခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo",
    "published": "2026-12-09T22:53:02Z",
-   "body_tries": 2
+   "body_tries": 3
   },
   {
    "id": "a-60bd85d53198fd",
@@ -582,7 +648,7 @@
    "summary_my": "Beasley သည် လောင်းကစားသမားများ အနိုင်ရရှိစေရန်အတွက် လრთ်ထိုးငွေရယူကာ ပွဲစဉ်အချို့တွင် သူ၏ကစားပုံကို ပြောင်းလဲခဲ့သည်ဟု စွပ်စွဲခံထားရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr62p6v783nno",
    "published": "2026-12-09T20:57:24Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-c8daf44ca4b775",
@@ -625,7 +691,8 @@
    "title_my": "အမေရိကန်စစ်သားတစ်ဦး၏ Maduro နှင့်ပတ်သက်သော လောင်းကစားမှုဆိုင်ရာ တရားစွဲဆိုခံရမှုက ခန့်မှန်းဈေးကွက်များအတွက် ဘာကိုဆိုလိုသနည်း။",
    "summary_my": "အမေရိကန်စစ်သားတစ်ဦးသည် Polymarket မှတစ်ဆင့် Maduro ဖမ်းဆီးခံရမှုအတွက် အမေရိကန်ဒေါ်လာ ၄၀၀,၀၀၀ ကျော်ကို အတွင်းသိသတင်းသုံးစားခွင့်ဖြင့် တရားမဝင် ရယူခဲ့သည်ဆိုသော စွဲချက်များနှင့် ရင်ဆိုင်နေရသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
-   "published": "2026-12-09T20:37:18Z"
+   "published": "2026-12-09T20:37:18Z",
+   "has_body": true
   },
   {
    "id": "a-44aed5a88bdf91",
@@ -635,7 +702,8 @@
    "title_my": "Google သည် ၂၀၂၈ ခုနှစ်တွင် MIT ၌ ကျွမ်တမ်ကွန်ပျူတာကို စတင်လည်ပတ်မည်",
    "summary_my": "Google သည် MIT အတွက် အဆိုပါကွန်ပျူတာကို တည်ဆောက်ရန်နှင့် လည်ပတ်ပေးရန်အတွက် လျှို့ဝှက်ထားသော ငွေကြေးပမာဏကို ရရှိနေသည်။",
    "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-   "published": "2026-12-09T20:36:12Z"
+   "published": "2026-12-09T20:36:12Z",
+   "has_body": true
   },
   {
    "id": "a-b8d97a97ed48ea",
@@ -645,7 +713,8 @@
    "title_my": "ဖခင်များအတွက် The Verge ၏ ၂၀၂૬ လက်ဆောင်လမ်းညွှန်",
    "summary_my": "ဖခင်ဖြစ်သူအား ပုံမှန်ဆင်မြန်းသည့် တိုင်ကီ၊ အရက်ထည့်သည့်ဘူး သို့မဟုတ် မုတ်ဆိတ်ရိတ်ပစ္စည်းများ ရိုးရိုးရှင်းရှင်း လက်ဆောင်ပေးနိုင်သည့် ခေတ်ကုန်သွားပြီဖြစ်သည်။ ဖခင်များအတွက် အထူးခြားဆုံးနှင့် မှတ်မိလောက်စရာ လက်ဆောင်တစ်ခုကို ရှာဖွေနိုင်ရန် ကျွန်ုပ်တို့က လမ်းညွှန်ပေးသွားမည်ဖြစ်သည်။",
    "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
-   "published": "2026-12-09T20:30:00Z"
+   "published": "2026-12-09T20:30:00Z",
+   "has_body": true
   },
   {
    "id": "a-a37b336298a13c",
@@ -677,7 +746,8 @@
    "title_my": "ဖက်ဒရယ်ဟင်းသီးဟင်းရွက် တားမြစ်ချက်ကြောင့် THC အဖျော်ယမကာများ၊ ဘီယာချက်စက်ရုံများနှင့် တောင်သူများ အကျပ်အတည်းကြုံ",
    "summary_my": "ဟင်းသီးဟင်းရွက်အခြေခံ THC ထုတ်ကုန်များအပေါ် ဖက်ဒရယ်ကန့်သတ်ချက်များ စတင်အသက်ဝင်ပါက လျင်မြန်စွာ ကြီးထွားလာခဲ့သော လုပ်ငန်းတစ်ခုအတွက် ကျယ်ပြန့်သော သက်ရောက်မှုများ ရှိလာနိုင်ပါသည်။",
    "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-   "published": "2026-12-09T20:15:16Z"
+   "published": "2026-12-09T20:15:16Z",
+   "body_tries": 1
   },
   {
    "id": "a-504fa267649cae",
@@ -3033,67 +3103,6 @@
    "summary_my": "παραπλಾನητικά ဖြစ်ကြောင်း တွေ့ရှိရသည့် AI စာမေးပွဲပြင်ဆင်ရေး ကိရိယာများကို မြှင့်တင်ပေးနေသော ဆိုရှယ်မီဒီယာပို့စ်များကို တားမြစ်လိုက်ပြီဖြစ်ကြောင်း စောင့်ကြည့်ရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c623j28p8zlko",
    "published": "2026-12-09T01:11:36Z"
-  },
-  {
-   "id": "a-3410e07f74615b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The Papers: 'BBC poll tax' and 'Dame Helen's pride'",
-   "title_my": "သတင်းစာများသုံးသပ်ချက်- 'BBC ခွန်စည်းကြပ်မှု' နှင့် 'ဒေးမ် ဟယ်လင်၏ ဂုဏ်ယူစရာ'",
-   "summary_my": "စာမျက်နှာအများစုတွင် BBC ရန်ပုံငွေထောက်ပံ့မှုအကြောင်း ဆွေးနွေးထားကြပြီး ဒေးမ် ဟယ်လင်မီရန် ဂုဏ်ပြုခံရသည့် ပုံများကိုလည်း ဖော်ပြထားကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck62p6g48ql1o",
-   "published": "2026-12-09T01:10:04Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-ed46febef25310",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Batman and Sin City comic book writer Frank Miller dies at 69",
-   "title_my": "Batman နှင့် Sin City ရုပ်ပြစာအုပ်ရေးသားသူ Frank Miller အသက် ၆၉ နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "Miller သည် Noir နှင့် မန်ဂါတို့ကို ရောစပ်ထားသည့် Sin City၊ 300 နှင့် Batman: The Dark Knight Returns တို့ဖြင့် လူသိများသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
-   "published": "2026-12-09T00:54:28Z"
-  },
-  {
-   "id": "a-e3b6b888bd20a7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Nigeria decentralises police in bid to counter armed violence",
-   "title_my": "လက်နက်ကိုင် အကြမ်းဖက်မှုများကို တုံ့ပြန်ရန် နာဂျီးရီးယားနိုင်ငံက ရဲတပ်ဖွဲ့ကို ဗဟိုချုပ်ကိုင်မှု လျှော့ချ",
-   "summary_my": "အဆိုပါ ပြုပြင်ပြောင်းလဲမှုသည် နိုင်ငံလုံးဆိုင်ရာ ရဲတပ်ဖွဲ့ စံနှုန်းများနှင့် လွတ်လပ်သော ပြည်နယ်ရဲတပ်ဖွဲ့ ဝန်ဆောင်မှု ကော်မရှင်များကို တည်ထောင်ပေးမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss",
-   "published": "2026-12-09T00:51:56Z"
-  },
-  {
-   "id": "a-a4a65568f21761",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
-   "title_my": "သံသယရှိဖွယ် ဆိုက်ဘာတိုက်ခိုက်မှုတစ်ခုကြောင့် သြစတြေးလျ လက်လီလုပ်ငန်းကြီးတွင် ဒုတိယမြောက်နေ့အဖြစ် ရှုပ်ထွေးမှုများနှင့် ရင်ဆိုင်နေရ",
-   "summary_my": "ရက်ပိုင်းအနည်းငယ်ကလည်း ဝူးဝေါ့သ် (Woolworths) ၏ ဖောက်သည်အချက်အလက်များပါရှိသော အချက်အလက်ဘေ့စ် (database) ကို ဟက်ခ်လုပ်ခံခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
-   "published": "2026-12-09T00:33:11Z"
-  },
-  {
-   "id": "a-7d7d8e41ed2a87",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
-   "title_my": "Barca ကို ရှုံးနိမ့်ခြင်းက Man City အသင်း နောက်ကျကျန်ခဲ့ပုံကို ပြသနေပြီး ပို၍ပင် နောက်ကျကျန်သွားနိုင်သည်",
-   "summary_my": "ချန်ပီယံလိဂ်တွင် Barcelona အသင်းကို ရှုံးနိမ့်ခဲ့ခြင်းက Manchester City အသင်းသည် ဥရောပ၏ ထိပ်တန်းအသင်းများနောက်တွင် မည်မျှရောက်နေသည်ကို မီးမောင်းထိုးပြနေပြီး ငွေကြေးဆိုင်ရာ စည်းကမ်းဖောက်ဖျက်မှု အယူခံဝင်ဆုံးဖြတ်ချက်အပေါ် မူတည်၍ ဤကွာဟချက် ပိုမိုကြီးမားလာနိုင်ပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo",
-   "published": "2026-12-09T00:07:34Z"
-  },
-  {
-   "id": "a-b70937ff5196fb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
-   "title_my": "ဆိပ်ကမ်းများ၊ ရွှေနှင့် လျှပ်စစ်မီး - အာဖရိကတွင် UAE ၏ ကျယ်ပြန့်လာသည့် အခန်းကဏ္ဍ",
-   "summary_my": "အာရပ်စော်ဘွားများပြည်ထောင်စု (UAE) ၏ ရင်းနှီးမြှုပ်နှံမှုများနှင့် လုံခြုံရေး မိတ်ဖက်ပြုမှုများသည် မဟာမိတ်ဆက်ဆံရေးများကို ပြန်လည်ပုံဖော်နေပြီး နိုင်ငံတော် အချုပ်အခြာအာဏာနှင့် ပတ်သက်၍ မေးခွန်းထုတ်စရာများ ဖြစ်လာစေပါသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
-   "published": "2026-12-09T00:02:21Z"
   }
  ]
 }
