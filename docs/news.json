@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:04:20Z",
+ "updated": "2026-12-10T17:33:15Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,66 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-d42bd93a5a2a19",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
+   "title_my": "Sony ၏ XM4C နားကြပ်များသည် Black Friday ကာလထက် ယခုအခါ ပိုမိုဈေးသက်သာနေသည်",
+   "summary_my": "Black Friday ကတည်းက Sony နားကြပ်အထူးအစီအစဉ်များကို လွတ်သွားခဲ့ပါက ယခုအခါ အခွင့်အရေးရှိနေပါပြီ။ Prime အဖွဲ့ဝင်များအတွက် WH-1000XM4C နားကြပ်များကို Amazon တွင် ဒေါ်လာ 168 ဖြင့် သက်သာသောဈေးနှုန်းဖြင့် ဝယ်ယူနိုင်ပြီဖြစ်ပါသည်။",
+   "url": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
+   "published": "2026-12-10T17:30:00Z"
+  },
+  {
+   "id": "a-b2be9dc685c4c4",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "title_my": "Gemini Notebook ၏ အဆင့်မြှင့်တင်မှုက မှားယွင်းဖြေဆိုမှုများကို 93 ရာခိုင်နှုန်းအထိ လျှော့ချပေးမည်ဟု ကတိပြု",
+   "summary_my": "Google ၏ မော်ဒယ်အဆင့်မြှင့်တင်မှုက Gemini Notebook တွင် ပိုမိုမြန်ဆန်ပြီး ပိုမိုကောင်းမွန်သော အဖြေများကို ပေးစွမ်းမည်ဟု ဆိုထားသည်။",
+   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+   "published": "2026-12-10T17:25:57Z"
+  },
+  {
+   "id": "a-057c2f8d390e96",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Pereira expects heavyweight title shot if he beats Pavlovich",
+   "title_my": "Pavlovich ကို အနိုင်ယူနိုင်ပါက ဟဲဗီးဝိတ် တံခွန်စိုးပွဲ ထိုးသတ်ခွင့်ရရန် Pereira မျှော်လင့်နေ",
+   "summary_my": "စနေနေ့ညက UFC 335 တွင် Sergei Pavlovich ကို အနိုင်ယူနိုင်ပါက ဟဲဗီးဝိတ် တံခွန်စိုးပွဲ ထိုးသတ်ခွင့်ကို သေချာပေါက် ရရှိစေမည့် အစီအစဉ်ရှိကြောင်း Alex Pereira က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c920xyzkmpzeo",
+   "published": "2026-12-10T17:11:04Z"
+  },
+  {
+   "id": "a-63f13379efde85",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+   "title_my": "နေတန်ယာဟုကို ရထိုက်မှ ဖယ်ရှားရန် ယုံကြည်မှုဆန္ဒခံယူပွဲ မတိုင်မီ အိုင်ဆန်ကော့ ကနက်ဆက်တွင် မိန့်ခွန်းပြောကြား",
+   "summary_my": "အတိုက်အခံခေါင်းဆောင်နှင့် စစ်ဘက်ဆိုင်ရာ အကြီးအကဲဟောင်း Gadi Eisenkot သည် ယုံကြည်မှုဆန္ဒခံယူပွဲ မတိုင်မီ இஸ்ரேလ်နိုင်ငံ၏ ကနက်ဆက် လွှတ်တော်တွင် မိန့်ခွန်းပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
+   "published": "2026-12-10T17:09:07Z"
+  },
+  {
+   "id": "a-313dd0d7b5e1fd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "AfD leader joins talks with state premiers for first time",
+   "title_my": "AfD ပါတီခေါင်းဆောင်သည် ပြည်နယ်ဝန်ကြီးချုပ်များနှင့် ဆွေးနွေးပွဲတွင် ပထမဆုံးအကြိမ် ပါဝင်လာ",
+   "summary_my": "ဂျာမန်ဝန်ကြီးချုပ် Friedrich Merz သည် ακροδεξιά AfD ပါတီမှ Ulrich Siegmund အပါအဝင် ပြည်နယ်ဝန်ကြီးချုပ်များကို ကြိုဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/afd-leader-joins-talks-with-state-premiers-for-first-time?traffic_source=rss",
+   "published": "2026-12-10T17:08:57Z"
+  },
+  {
+   "id": "a-2007b82501656c",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Wheatley to become Aston Martin team principal",
+   "title_my": "Aston Martin အသင်း၏ အဓိကမန်နေဂျာအဖြစ် Wheatley တာဝန်ယူမည်",
+   "summary_my": "Aston Martin သည် ၎င်းတို့၏ Formula 1 လုပ်ငန်းများကို ဦးဆောင်ရန် Audi အသင်း၏ မန်နေဂျာဟောင်း Jonathan Wheatley ကို ခန့်အပ်လိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko",
+   "published": "2026-12-10T17:02:49Z"
   },
   {
    "id": "a-932b02e6978397",
@@ -31,6 +91,16 @@
    "title_my": "YouTube ကြော်ငြာများမှ တိုက်ရိုက်ဝယ်ယူနိုင်ရန် Google က ၎င်း၏ စျေးဝယ်စနစ်ကို အဆင့်မြှင့်တင်",
    "summary_my": "အမေရိကန်ရှိ အသုံးပြုသူများသည် အဆင့်အနည်းငယ်မျှဖြင့် YouTube မိုဘိုင်းနှင့် TV တို့မှ တိုက်ရိုက်ငွေချေဝယ်ယူနိုင်တော့မည်ဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+   "published": "2026-12-10T17:00:00Z"
+  },
+  {
+   "id": "a-24872ed5c634d8",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "BBC Inside Science",
+   "title_my": "ဘီဘီစီ၏ သိပ္ပံကမ္ဘာ အစီအစဉ်",
+   "summary_my": "ဆန်ဖရန်စစ္စကိုမြို့တွင် ကျင်းပသည့် 2026 ခုနှစ် American Geophysical Union အစည်းအဝေးမှ နောက်ဆုံးရသတင်းများ။",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct978q",
    "published": "2026-12-10T17:00:00Z"
   },
   {
@@ -72,6 +142,16 @@
    "summary_my": "Apple ၏ \"Managed Financing\" အစီအစဉ်မှ ဝယ်ယူထားသော iPhone များကို အချိန်မီ ငွေမချေပါက အက်ပ်များကို ပိတ်ထားသည့် Restricted Mode သို့ ပြောင်းလဲသွားနိုင်ကြောင်း ကုမ္ပဏီဝဘ်ဆိုက်ရှိ ကူညီပံ့ပိုးမှု စာရွက်စာတမ်းအရ သိရသည်။ Restricted Mode ပွင့်နေပါက Phone၊ Messages၊ Settings၊ Clock၊ Passwords နှင့် Wallet အပါအဝင် အရေးကြီးအက်ပ်အချို့ကို သုံးနိုင်သေးသော်လည်း အခြားအက်ပ်များကို သုံးနိုင်မည်မဟုတ်ပေ။",
    "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
    "published": "2026-12-10T16:50:15Z"
+  },
+  {
+   "id": "a-e1c0e8aef067a8",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Moments from a broadcasting careeer spanning decades",
+   "title_my": "ကြည့်ရှုရန် - ဆယ်စုနှစ်များစွာ ကြာမြင့်ခဲ့သော ရုပ်သံထုတ်လွှင့်မှု သက်တမ်းတစ်လျှောက် မှတ်တိုင်များ",
+   "summary_my": "ဗြိတိန်နိုင်ငံ၏ နာမည်ကြီး မနက်ပိုင်းနှင့် နေ့ဘက် ရုပ်သံ တင်ဆက်သူတစ်ဦးဖြစ်သည့် Eamonn Holmes သည် အသက် 67 နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့ပြီဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cmr4g7eq1qzdo",
+   "published": "2026-12-10T16:41:45Z"
   },
   {
    "id": "a-bba12e2f83e6ab",
@@ -1157,8 +1237,7 @@
    "title_my": "FBI ညွှန်ကြားရေးမှူး ကက်ရှ် ပါတဲလ် ရုရှားသို့ ကြိုတင်အသိပေးခြင်းမရှိဘဲ သွားရောက်ခဲ့ကြောင်း အမေရိကန် အတည်ပြု",
    "summary_my": "မော်စကိုမြို့တွင် အမေရိကန်လေယာဉ်တစ်စင်းကို တွေ့ရှိရပြီးနောက် ကောလာဟလများ ထွက်ပေါ်လာပြီးနောက် ရှေ့နေချုပ် Todd Blanche က ယခုခရီးစဉ်ကို အတည်ပြုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
-   "published": "2026-12-10T11:20:41Z",
-   "has_body": true
+   "published": "2026-12-10T11:20:41Z"
   },
   {
    "id": "a-951062907f01ca",
@@ -1168,8 +1247,7 @@
    "title_my": "FBI ၏ ပါတဲလ် ရုရှားသို့ ကြိုတင်အသိပေးခြင်းမရှိဘဲ သွားရောက်ခဲ့ကြောင်း အမေရိကန် အတည်ပြု",
    "summary_my": "၂၀၁٣ ခုနှစ်နောက်ပိုင်း FBI ညွှန်ကြားရေးမှူးတစ်ဦး၏ ရုရှားနိုင်ငံသို့ ပထမဆုံးအကြိမ် သွားရောက်သည့် ခရီးစဉ်အတွင်း ကွတ်ရှ် ပါတဲလ်သည် FSB အကြီးအကဲနှင့် တွေ့ဆုံခဲ့သည်ဟု သတင်းထွက်ပေါ်နေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
-   "published": "2026-12-10T11:15:49Z",
-   "has_body": true
+   "published": "2026-12-10T11:15:49Z"
   },
   {
    "id": "a-1207f47d66188e",
@@ -1179,8 +1257,7 @@
    "title_my": "အော့ရှ์ဗစ် နာဇီဖမ်းဆီးခံစခန်းမှ အသက်ရှင်လွတ်မြောက်လာသူ ဂျီနက် ကိုလင်ကာ အသက် ၁၀၁ နှစ်အရွယ်တွင် ကွယ်လွန်",
    "summary_my": "သူမ၏ ဘဝနှောင်းပိုင်းကို လူမျိုးတုံးသတ်ဖြတ်မှုအကြောင်း လူငယ်မျိုးဆက်သစ်များ သိရှိစေရန် ပညာပေးခြင်းဖြင့် ကုန်ဆုံးခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o",
-   "published": "2026-12-10T11:11:34Z",
-   "has_body": true
+   "published": "2026-12-10T11:11:34Z"
   },
   {
    "id": "a-546ed214026494",
@@ -1190,8 +1267,7 @@
    "title_my": "အမ်မရီသည် ဗီလာအသင်းနှင့် ၂၀၃၁ ခုနှစ်အထိ စာချုပ်သစ်ချုပ်ဆို",
    "summary_my": "အက်စတွန်ဗီလာ အသင်းနည်းပြ အူနိုင်း အမ်မရီသည် ၂၀၃၁ ခုနှစ်အထိ သက်တမ်းရှိမည့် စာချုပ်သစ်ကို ချုပ်ဆိုလိုက်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko",
-   "published": "2026-12-10T11:03:43Z",
-   "has_body": true
+   "published": "2026-12-10T11:03:43Z"
   },
   {
    "id": "a-538f670555b2cc",
@@ -1212,8 +1288,7 @@
    "title_my": "'ဘဝအစစ်မှ ထရူမန် ရှိုး' ဇာတ်ကားကဲ့သို့ ကြုံခဲ့ရသူက ရုပ်မြင်သံကြားမှ လှည့်စားမှုကြောင့် စိတ်ဆိုးကာ အရှက်ကွဲခဲ့ရဟုဆို",
    "summary_my": "ဒိန်းမတ်လူမျိုး ဟာသပညာရှင် ရာစမတ် ဝေါလ်ဘရစ်ခ်ျ သည် မှတ်တမ်းရုပ်ရှင်တစ်ခု၏ အဓိကဇာတ်ကောင်ဖြစ်သည်ဟု ပြောဆိုခံခဲ့ရသော်လည်း ၎င်းမှာ ကြီးမားသည့် နောက်ပြောင်မှုတစ်ခုသာ ဖြစ်နေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o",
-   "published": "2026-12-10T10:55:51Z",
-   "has_body": true
+   "published": "2026-12-10T10:55:51Z"
   },
   {
    "id": "a-8e6b438ead2d4a",
@@ -1223,8 +1298,7 @@
    "title_my": "အမျိုးသမီးဘောလုံးပရိသတ်များကို ကလေးတစ်ယောက်လို သဘောထားဆက်ဆံမှုက အားကစားကို ထိခိုက်စေသည် | ဆူဇူဇ့် ရပ်ခ်",
    "summary_my": "WSF Football ၏ အမှုဆောင်ချုပ် ဒူဆက် ပါဝင်သည့် ဗိုင်းရယ်ဖြစ်နေသော ဗီဒီယိုဖိုင်က သုတေသနဟု ကိုးကားထားသည်များကို သံသယရှိကြသည့် ပရိသတ်များ၏ စိတ်ပျက်မှုကို ပေါ်ထွက်လာစေခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/10/the-infantilising-of-womens-football-fanbases-is-damaging-the-growth-of-game",
-   "published": "2026-12-10T10:55:09Z",
-   "has_body": true
+   "published": "2026-12-10T10:55:09Z"
   },
   {
    "id": "a-79aacb0729d54b",
@@ -1234,8 +1308,7 @@
    "title_my": "တရားမဝင် အမှိုက်စွန့်ပစ်သည့်နေရာများကို ရှင်းလင်းရန် ကောင်စီများကို အခွန်ပြန်လျှော့ပေးမည်",
    "summary_my": "မြေပိုင်ရှင်များနှင့် တောင်သူလယ်သမားများက အမှိုက်ဆိုင်ရာ ရာဇဝတ်မှု၏ အခြားနစ်နာသူများကို အခွန်ပြန်လျှော့ပေးရန် ပျက်ကွက်မှုအတွက် အစိုးရကို ဝေဖန်ခဲ့ကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo",
-   "published": "2026-12-10T10:50:24Z",
-   "has_body": true
+   "published": "2026-12-10T10:50:24Z"
   },
   {
    "id": "a-469c01415f0b75",
@@ -3008,86 +3081,6 @@
    "summary_my": "Beasley သည် လောင်းကစားသမားများ အနိုင်ရရှိစေရန်အတွက် လრთ်ထိုးငွေရယူကာ ပွဲစဉ်အချို့တွင် သူ၏ကစားပုံကို ပြောင်းလဲခဲ့သည်ဟု စွပ်စွဲခံထားရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr62p6v783nno",
    "published": "2026-12-09T20:57:24Z"
-  },
-  {
-   "id": "a-c8daf44ca4b775",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "title_my": "အထက်လွှတ်တော်အမတ် Hawley သည် ရီပப்လිකန်တစ်ဦး၏ ပထမဆုံးအကြိမ်အဖြစ် ဒေတာစင်တာ ဆောက်လုပ်မှုရပ်ဆိုင်းရေး ဥပဒေကြမ်းကို တင်သွင်း",
-   "summary_my": "ကြားဖြတ်ရွေးကောက်ပွဲများတွင် ဒေတာစင်တာများသည် မဲဆန္ဒရှင်များကြား မည်မျှလူကြိုက်မရှိကြောင်း ပြသခဲ့ပြီးနောက် ရီပப்လිකန်ဥပဒေပြုအမတ်များသည် မဲဆန္ဒရှင်များ၏ ဖိအားကို ပိုမိုရင်ဆိုင်ရဖွယ်ရှိသည်။",
-   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-   "published": "2026-12-09T20:53:13Z"
-  },
-  {
-   "id": "a-23e4b2a37d905c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Peter McDougall: The screenwriter who chronicled Scotland's hard men",
-   "title_my": "Peter McDougall: စကော့တလန်၏ ရဲတင်းကြမ်းတမ်းသော လူသားများအကြောင်း ရေးသားခဲ့သည့် ရုပ်ရှင်ဇာတ်ညွှန်းရေးဆရာ",
-   "summary_my": "Greenock တွင် မွေးဖွားခဲ့သော အဆိုပါစာရေးဆရာသည် ၁၉၇၀ ပြည့်လွန်နှစ်များက BBC တွင် ထိမိသည့်ဇာတ်လမ်းတွဲများဖြင့် နာမည်ကျော်ကြားလာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cvgm3qvgl8eo",
-   "published": "2026-12-09T20:51:51Z"
-  },
-  {
-   "id": "a-6e3051d6050f68",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-   "title_my": "NASA က ရက်သတ္တပတ်နှင့် လပိုင်းများအတွက် ရာသီဥတု မော်ဒယ်များကို အဆင့်မြှင့်တင်",
-   "summary_my": "NASA ၏ အသစ်အဆင့်မြှင့်တင်ထားသော မော်ဒယ်စနစ်သည် ဂြိုဟ်တု လေ့လာချက်များနှင့် ခေတ်မီလေထု-သမုဒ္ဒရာ မော်ဒယ်ကို အသုံးပြု၍ ရာသီဥတုဆိုင်ရာ ဗဟုသုတ అంతరကို ဖြည့်ဆည်းပေးရန် ကူညီပေးသည်။",
-   "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-   "published": "2026-12-09T20:41:16Z"
-  },
-  {
-   "id": "a-392643fba33187",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What a US soldier’s Maduro betting trial could mean for prediction markets",
-   "title_my": "အမေရိကန်စစ်သားတစ်ဦး၏ Maduro နှင့်ပတ်သက်သော လောင်းကစားမှုဆိုင်ရာ တရားစွဲဆိုခံရမှုက ခန့်မှန်းဈေးကွက်များအတွက် ဘာကိုဆိုလိုသနည်း။",
-   "summary_my": "အမေရိကန်စစ်သားတစ်ဦးသည် Polymarket မှတစ်ဆင့် Maduro ဖမ်းဆီးခံရမှုအတွက် အမေရိကန်ဒေါ်လာ ၄၀၀,၀၀၀ ကျော်ကို အတွင်းသိသတင်းသုံးစားခွင့်ဖြင့် တရားမဝင် ရယူခဲ့သည်ဆိုသော စွဲချက်များနှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/what-a-us-soldiers-maduro-betting-trial-could-mean-for-prediction-markets?traffic_source=rss",
-   "published": "2026-12-09T20:37:18Z"
-  },
-  {
-   "id": "a-44aed5a88bdf91",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Google will spin up quantum computer at MIT in 2028",
-   "title_my": "Google သည် ၂၀၂၈ ခုနှစ်တွင် MIT ၌ ကျွမ်တမ်ကွန်ပျူတာကို စတင်လည်ပတ်မည်",
-   "summary_my": "Google သည် MIT အတွက် အဆိုပါကွန်ပျူတာကို တည်ဆောက်ရန်နှင့် လည်ပတ်ပေးရန်အတွက် လျှို့ဝှက်ထားသော ငွေကြေးပမာဏကို ရရှိနေသည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-   "published": "2026-12-09T20:36:12Z"
-  },
-  {
-   "id": "a-e52a76a8f1c841",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "UK government drops JCB from event after claims it sold diggers to Russia",
-   "title_my": "ရုရှားသို့ ဘက်ဟိုးကားများ ရောင်းချခဲ့သည်ဟူသော စွပ်စွဲချက်များကြောင့် JCB ကို ပွဲမှ ဖယ်ထုတ်လိုက်သည့် ဗြိတိသု󠁿်အစိုးရ",
-   "summary_my": "ရုရှား၏ ယူကရိန်းစစ်ပွဲကို ဆန့်ကျင်ကြောင်းနှင့် ဥပဒေ၏ စာသားအတိုင်း၊ စိတ်ဓာတ်အတိုင်း လုပ်ဆောင်ခဲ့ကြောင်း အဆိုပါ ကုမ္ပဏီက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
-   "published": "2026-12-09T20:30:14Z"
-  },
-  {
-   "id": "a-b8d97a97ed48ea",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Verge’s 2026 gift guide for dads",
-   "title_my": "ဖခင်များအတွက် The Verge ၏ ၂၀၂૬ လက်ဆောင်လမ်းညွှန်",
-   "summary_my": "ဖခင်ဖြစ်သူအား ပုံမှန်ဆင်မြန်းသည့် တိုင်ကီ၊ အရက်ထည့်သည့်ဘူး သို့မဟုတ် မုတ်ဆိတ်ရိတ်ပစ္စည်းများ ရိုးရိုးရှင်းရှင်း လက်ဆောင်ပေးနိုင်သည့် ခေတ်ကုန်သွားပြီဖြစ်သည်။ ဖခင်များအတွက် အထူးခြားဆုံးနှင့် မှတ်မိလောက်စရာ လက်ဆောင်တစ်ခုကို ရှာဖွေနိုင်ရန် ကျွန်ုပ်တို့က လမ်းညွှန်ပေးသွားမည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
-   "published": "2026-12-09T20:30:00Z"
-  },
-  {
-   "id": "a-a37b336298a13c",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "SCOTUS adopts broad definition of \"consumer,\" making it easier to sue video firms",
-   "title_my": "တရားရုံးချုပ်က \"စားသုံးသူ\" အဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို ကျယ်ကျယ်ပြန့်ပြန့် လက်ခံလိုက်သဖြင့် ဗီဒီယိုကုမ္ပဏီများကို တရားစွဲဆိုရန် ပိုမိုလွယ်ကူလာသည်",
-   "summary_my": "စားသုံးသူများသည် ဗီဒီယိုကို ဝယ်ယူခြင်းမရှိသည့်တိုင်အောင် ၁၉၈၈ ခုနှစ် ဗီဒီယို ကိုယ်ရေးကိုယ်တာဥပဒေ အကျုံးဝင်ကြောင်း တရားရုံးက ဆိုသည်။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
-   "published": "2026-12-09T20:25:04Z"
   }
  ]
 }
