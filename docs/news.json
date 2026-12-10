@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:03:14Z",
+ "updated": "2026-12-10T08:33:47Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -10,6 +10,105 @@
    "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-85d2304eb2e963",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+   "title_my": "အသက် ၁၆ နှစ်အောက် ဆိုရှယ်မီဒီယာပိတ်ပင်မှုနှင့်ပတ်သက်ပြီး နည်းပညာကုမ္ပဏီများနှင့် ရင်ဆိုင်ရန် Ofcom ဆုတ်ခွာမည်မဟုတ်",
+   "summary_my": "ယင်းစည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့သည် အသက် ၁၆ နှစ်အောက် ကလေးငယ်များ အဆိုပါဆိုက်များသို့ မေ ၂၆ ရက်မှစတင်ဝင်ရောက်ခြင်း မရှိစေရန်အတွက် မူကြမ်းလမ်းညွှန်ချက်များကို ရေးဆွဲလျက်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo",
+   "published": "2026-12-10T08:18:07Z",
+   "has_body": true
+  },
+  {
+   "id": "a-7db389c3fbd32a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Former BBC rugby union correspondent Robertson dies",
+   "title_my": "ဘီဘီစီ၏ ရပ်ဘီယူနီယံသတင်းထောက်ဟောင်း Robertson ကွယ်လွန်",
+   "summary_my": "ဘီဘီစီစပို့စ်အတွက် ရပ်ဘီယူနီယံ၏ အကြီးမားဆုံးပွဲစဉ်များကို မိုက်ခရိုဖုန်းရှေ့မှနေ၍ နှစ် ၄၀ ကျော် တင်ဆက်ခဲ့သူ Ian Robertson ကွယ်လွန်သွားပြီဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko",
+   "published": "2026-12-10T08:15:27Z",
+   "has_body": true
+  },
+  {
+   "id": "a-fde4f56782534f",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Dunloy 'fully believe' as they plan All-Ireland upset",
+   "title_my": "အိုင်ယာလန်ချန်ပီယံဆုအတွက် ရည်မှန်းထားရာတွင် Dunloy အသင်းက အပြည့်အဝယုံကြည်နေ",
+   "summary_my": "တိုက်စစ်ကစားသမား Caoimhe Conlon က တနင်္ဂနွေနေ့တွင် Croke Park ၌ Sarsfields အသင်းနှင့် ရင်ဆိုင်ရမည့်ပွဲတွင် Dunloy အသင်းအနေဖြင့် ပထမဆုံး All-Ireland Camogie ချန်ပီယံဆုကို ဆွတ်ခူးနိုင်မည်ဟု အပြည့်အဝယုံကြည်ထားကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/articles/ckx2818q5zqlo",
+   "published": "2026-12-10T08:13:02Z",
+   "has_body": true
+  },
+  {
+   "id": "a-90edf2a2ee458f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
+   "title_my": "ဘဏ်အင်္ဂလန်သည် ဗင်နီဇွဲလား၏ ရွှေဒေါ်လာ ၄ ဘီလီယံကို အဘယ်ကြောင့် ပြန်မပေးသနည်း",
+   "summary_my": "တရားဥပဒေဆိုင်ရာ အငြင်းပွားမှုသည် ဗင်နီဇွဲလားနိုင်ငံတော်ကို ကိုယ်စားပြုရန် မည်သူ့တွင် တရားဝင်အာဏာရှိသနည်းဆိုသည့်အပေါ်တွင် မူတည်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
+   "published": "2026-12-10T08:05:01Z",
+   "has_body": true
+  },
+  {
+   "id": "a-52ea71a7087ad3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Eisenkot’s minority government set for confidence vote",
+   "title_my": "အိုက်ဆန်ကော့၏ လူနည်းစုအစိုးရ ယုံကြည်မှုမဲခွဲဆုံးဖြတ်ရန် စီစဉ်နေ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
+   "published": "2026-12-10T08:04:55Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-1656705b04f785",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Fifa peace prize will not be awarded this year with future uncertain after Trump backlash",
+   "title_my": "ဒေါ်နယ်ထမ့်ကို ဝေဖန်မှုများဖြစ်ပေါ်ပြီးနောက် ဖီဖာငြိမ်းချမ်းရေးဆုကို ယခုနှစ်တွင် ချီးမြှင့်မည်မဟုတ်ဘဲ အနာဂတ်မှာလည်း မသေချာဖြစ်နေ",
+   "summary_my": "ယခုနှစ်အတွက် ဖီဖာငြိမ်းချမ်းရေးဆုကို ချီးမြှင့်မည်မဟုတ်ဘဲ ဂျာနီအန်ဖန်တီနို၏ အငြင်းပွားဖွယ်ဆုနှင့်ပတ်သက်ပြီး ရေရှည်အနာဂတ် ဆုံးဖြတ်ချက်ကို ၂၀၂၇ ခုနှစ်အထိ ရွှေ့ဆိုင်းထားသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/10/fifa-peace-prize-will-not-be-awarded-this-year-with-future-uncertain-after-trump-backlash",
+   "published": "2026-12-10T08:00:23Z",
+   "has_body": true
+  },
+  {
+   "id": "a-8e4deae1cce8e2",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+   "title_my": "“ကျွန်တော် ကြိုးစားမှုကို ဘယ်တော့မှ ရပ်မှာ မဟုတ်ပါဘူး” - အင်္ဂလန်၊ ဟယ်ရီကိန်းနှင့် မန်နေဂျာတစ်ဦးအဖြစ် အနာဂတ်အကြောင်း ပြောပြသည့် အဲရစ်ဒိုင်ယာ",
+   "summary_my": "စပါးအသင်းမှ ထွက်ခွာသွားပြီးနောက် အင်္ဂလန်တွင် ကစားခဲ့ရသည့် တစ်ခုတည်းသောအချိန်ကို အဲရစ်ဒိုင်ယာက ချစ်စနိုးဖြင့် ပြန်ပြောင်းပြောပြခဲ့သည်။ ဘိုင်ယန်မြူးနစ်အသင်းတွင် ကစားနေသည့် ၎င်းသည် အာဆင်နယ်နှင့်ပွဲတွင် အနိုင်ရခဲ့မှုကို အမှတ်ရနေဆဲဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
+   "published": "2026-12-10T08:00:23Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f0b9ca91811df0",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Mackems in Milan: Sunderland’s European adventure puts old taunts to bed",
+   "title_my": "မီလန်ရောက် ဆန်းဒါးလန်းပရိသတ်များ - ဥရောပခရီးစဉ်ကြောင့် ဟောင်းနွမ်းနေသော စနောက်မှုများ ရပ်တန့်သွား",
+   "summary_my": "ဒါဘီပွဲစဉ်အနိုင်ရရှိမှုကြောင့် အားတက်နေကြသော ဆန်းဒါးလန်းပရိသတ်များစွာသည် အီတလီသို့ ရောက်ရှိနေကြပြီး ၎င်းတို့၏အသင်းကို စောင့်ဆိုင်းလျက်ရှိသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/10/mackems-milan-sunderland-europa-league-taunts",
+   "published": "2026-12-10T08:00:23Z",
+   "has_body": true
+  },
+  {
+   "id": "a-665bf3563aecbc",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "The 100 best female footballers in the world 2026 – Nos 100-11",
+   "title_my": "ကမ္ဘာ့အကောင်းဆုံး အမျိုးသမီးဘောလုံးသမား ၁၀၀ (၂၀၂၆) - အဆင့် ၁၀၀ မှ ၁၁",
+   "summary_my": "ကျွန်ုပ်တို့၏ အဆင့် ၄၀ မှ ၁၁ စာရင်းကို ထုတ်ဖော်ပြသရာတွင် Lauren Hemp၊ Barbra Banda နှင့် Trinity Rodman တို့ ပါဝင်လာခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
+   "published": "2026-12-10T07:54:56Z",
    "body_skip": true
   },
   {
@@ -453,6 +552,17 @@
    "body_skip": true
   },
   {
+   "id": "a-31b8d1212630eb",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+   "title_my": "ဩစတြေးလျ၏ ဆိုရှယ်မီဒီယာ ပိတ်ပင်မှုမတိုင်မီကထက် Instagram နှင့် TikTok ကို အသုံးပြုသည့် ကလေးငယ် ပိုမိုများပြားလာကြောင်း စစ်တမ်းဖော်ပြ",
+   "summary_my": "ပိတ်ပင်မှု အာဏာမသက်ရောက်မီကထက် ပလက်ဖောင်း ၁၀ ခုအနက် ၈ ခုကို ကလေးငယ်များ ပိုမိုအသုံးပြုနေကြကြောင်း တင်ပြလာကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
+   "published": "2026-12-10T03:04:24Z",
+   "has_body": true
+  },
+  {
    "id": "a-5af99cb0fe1d7c",
    "source": "Al Jazeera",
    "category": "world",
@@ -803,6 +913,17 @@
    "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
    "published": "2026-12-10T00:06:18Z",
    "has_body": true
+  },
+  {
+   "id": "a-a7ab9defdc0fe5",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
+   "title_my": "အာတီတာအတွက် စစ်မှန်သောခေါင်းကိုက်စရာမှာ ခံစစ်ထက် တိုက်စစ်ပိုင်းဖြစ်ပြီး အကိုက်အခဲပျောက်ဆေး လိုအပ်နေသည်",
+   "summary_my": "အာဆင်နယ်အသင်း၏ ခံစစ်ပိုင်း တည်ငြိမ်မှု ရုတ်တရက် ပျောက်ကွယ်သွားခြင်းနှင့် အနိုင်ပွဲမရရှိသည့် ၆ ပွဲဆက်တိုက် အကြောင်းကို ဆွေးနွေးကြလိမ့်မည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham",
+   "published": "2026-12-10T00:03:38Z",
+   "body_tries": 1
   },
   {
    "id": "a-7846b23e5bcc84",
@@ -1219,8 +1340,7 @@
    "title_my": "အာဆင်နယ်ကို အနိုင်ယူခဲ့သည့်ပွဲတွင် နှစ်ဂိုးသွင်းယူပေးခဲ့သော အမ်ဘတ်ပေး",
    "summary_my": "ယခုပွဲစဉ်သည် အာဆင်နယ်မန်နေဂျာ အာတီတာအတွက် သက်တမ်းတစ်လျှောက် ပထမဆုံးအကြိမ်အဖြစ် ၆ ပွဲဆက်တိုက် အနိုင်မရရှိခဲ့ခြင်း ဖြစ်သည်။ အသင်း၏ လက်ရှိခြေစွမ်းပိုင်းမှာ အားရစရာမရှိသေးကြောင်း တွေ့ရသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/09/arsenal-real-madrid-champions-league-match-report",
-   "published": "2026-12-09T22:05:54Z",
-   "has_body": true
+   "published": "2026-12-09T22:05:54Z"
   },
   {
    "id": "a-0cd3f130e4feae",
@@ -1252,8 +1372,7 @@
    "title_my": "Dune: Part Three သည် ရင်သပ်ရှုမောဖွယ်ကောင်းသော ပုံစံဖြင့် သုံးပိုင်းတွဲဇာတ်လမ်းကို အဆုံးသတ်လိုက်သည်",
    "summary_my": "Denis Villeneuve သည် ဖရန့်ဟာဘတ်၏ စိတ်ကူးယဉ်ကမ္ဘာကို ရုပ်ရှင်ပီပီသသနှင့် ဆွဲဆောင်မှုရှိရှိဖြင့် ယခင်ဇာတ်ကားများကဲ့သို့ပင် ဖန်တီးပြနိုင်ခဲ့သည်။",
    "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
-   "published": "2026-12-09T22:00:00Z",
-   "has_body": true
+   "published": "2026-12-09T22:00:00Z"
   },
   {
    "id": "a-38ad06f368a757",
@@ -1296,8 +1415,7 @@
    "title_my": "နာဆာသည် လကမ္ဘာအခြေစိုက်စခန်း သယ်ယူပို့ဆောင်ရေး အင်ဂျင်နီယာပံ့ပိုးမှု စာချုပ်ကို ချီးမြှင့်",
    "summary_my": "နာဆာသည် ဖလော်ရီဒါရှိ ကနေဒီ အာကာသစခန်းရှိ လကမ္ဘာအခြေစိုက်စခန်း သယ်ယူပို့ဆောင်ရေးရုံးအတွက် အင်ဂျင်နီယာနှင့် မစ်ရှင်လုပ်ငန်းဆောင်တာများကို ပံ့ပိုးပေးရန် a.i. solutions ကုမ္ပဏီကို ရွေးချယ်ခဲ့သည်။",
    "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-   "published": "2026-12-09T21:58:09Z",
-   "has_body": true
+   "published": "2026-12-09T21:58:09Z"
   },
   {
    "id": "a-a35c6239759130",
@@ -1307,8 +1425,7 @@
    "title_my": "ဘီဘီစီ၏ ရန်ပုံငွေ အကျပ်အတည်း: ၎င်းလိုချင်သော သဘောတူညီချက်ကို ရယူနိုင်ဦးမည်လား",
    "summary_my": "ပြီးခဲ့သည့်တစ်ပတ်သည် ဘီဘီစီအတွက် တကယ့်ကို အရေးပါသော ခြိမ်းခြောက်မှုတစ်ခု ဖြစ်လာခဲ့ကြောင်း ကေတီ ရက်ဇယ်က ရေးသားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o",
-   "published": "2026-12-09T21:52:36Z",
-   "has_body": true
+   "published": "2026-12-09T21:52:36Z"
   },
   {
    "id": "a-236ede26aa57a7",
@@ -3014,118 +3131,6 @@
    "summary_my": "Spotify သည် လာမည့်နှစ်တွင် ရာထူးနေရာ ၂၅၀ ကို သက်ရောက်မှုရှိလာနိုင်သည့် ဖွဲ့စည်းပုံဆိုင်ရာ အပြောင်းအလဲများကို အဆိုပြုနေသည်။",
    "url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
    "published": "2026-12-09T12:15:01Z"
-  },
-  {
-   "id": "a-20141349f48183",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Vinyl in 2026: The state of an unlikely music-industry survivor",
-   "title_my": "၂၀၂၆ ခုနှစ် Vinyl သီချင်းခွေများ၏ အခြေအနေ- မထင်မှတ်ဘဲ တည်တံ့နေဆဲဖြစ်သော ဂီတလုပ်ငန်းသုံး ပစ္စည်းတစ်ခု",
-   "summary_my": "ပျော်ရွှင်စရာတွင် ပါဝင်လိုပါက သင်ဘာတွေ လိုအပ်သနည်း။",
-   "url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
-   "published": "2026-12-09T12:00:04Z"
-  },
-  {
-   "id": "a-8040a17154acf2",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-   "title_my": "Reflection Robotics ၏ မော်ဒယ်သစ်သည် အီလက်ထရွန်နစ် ထုတ်လုပ်မှုကို တစ်ကြိမ်တည်းဖြင့် အပြီးသတ်နိုင်ရန် ရည်ရွယ်",
-   "summary_my": "ရုပ်ပိုင်းဆိုင်ရာ AI အတွက် လူစိတ်ဝင်စားမှု မြင့်တက်နေသည့် ကာလဖြစ်သော်လည်း Reflection Robotics သည် ပိုမိုတိတ်ဆိတ်သော နည်းလမ်းကို ကျင့်သုံးခဲ့သည်။ အဆိုပါ အဖွဲ့သည် တိကျသော တာဝန်များကို လျင်မြန်စွာ လုပ်ဆောင်နိုင်ရန် သင်ကြားပေးနိုင်သည့် deep-learning မော်ဒယ်တစ်ခုကို လေ့ကျင့်ပေးရန် အစီအစဉ်ဖြင့် Cota Capital နှင့် Fusion Fund တို့ ပူးတွဲဦးဆောင်သော ဒေါ်လာ ၁၂ သန်းတန် ရန်ပုံငွေပွဲကို ဇူလိုင်လတွင် ရရှိခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-   "published": "2026-12-09T12:00:00Z"
-  },
-  {
-   "id": "a-3aaf05e799fa59",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Oof, tech really got expensive this year",
-   "title_my": "အိုး၊ ယခုနှစ်တွင် နည်းပညာပစ္စည်းများသည် အမှန်တကယ် ဈေးကြီးလာသည်",
-   "summary_my": "၂၀၂၆ ခုနှစ် အစောပိုင်းတွင် Mac Mini သည် ရှာရခက်လောက်အောင် ဈေးနှုန်းချိုသာခဲ့သည်။ AI ဝါသနာရှင်များက OpenClaw စက်များကို စမ်းသပ်တပ်ဆင်ရန် ၎င်းတို့ကို အလုံးအရင်းဖြင့် ဝယ်ယူခဲ့ကြသည်။",
-   "url": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
-   "published": "2026-12-09T12:00:00Z"
-  },
-  {
-   "id": "a-6de4709edc950c",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "New York governor says she made ‘over 500’ reforms with the help of AI",
-   "title_my": "AI ၏ အကူအညီဖြင့် ပြုပြင်ပြောင်းလဲမှု '၅၀၀ ကျော်' ပြုလုပ်ခဲ့ကြောင်း နူးယော့ခ် ආණ්တ်လူကြီး ပြောကြား",
-   "summary_my": "နူးယော့ခ်ပြည်နယ် အာဏာပိုင်အဖွဲ့အစည်းများစွာတွင် စည်းမျဉ်းစည်းကမ်း ပြုပြင်ပြောင်းလဲမှုများနှင့် အပြောင်းအလဲ ရာပေါင်းများကို ဗုဒ္ဓဟူးနေ့က ကြေညာခဲ့သည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-   "published": "2026-12-09T12:00:00Z"
-  },
-  {
-   "id": "a-b8bbbb53c3fa9b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Two charged after girl, 11, dies crossing Channel",
-   "title_my": "၁၁ နှစ်အရွယ် မိန်းကလေးငယ် အင်္ဂလိပ် ရေလက်ကြား ဖြတ်ကူးစဉ် သေဆုံးခဲ့ပြီးနောက် လူနှစ်ဦးအား စွဲချက်တင်",
-   "summary_my": "ထိုအမျိုးသားများသည် ဗုဒ္ဓဟူးနေ့တွင် Margate Magistrates' တရားရုံးသို့ လာရောက် ရင်ဆိုင်ကြရမည်ဟု မျှော်လင့်ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o",
-   "published": "2026-12-09T11:51:08Z"
-  },
-  {
-   "id": "a-a9263d5b63b451",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
-   "title_my": "အစ္စရေး၏ ကနက်ဆက် လွှတ်တော်က နက်တန်ယာဟု၏ တရားစီရင်ရေး ပြုပြင်ပြောင်းလဲမှုများကို ပယ်ဖျက်",
-   "summary_my": "ဒါက ရုတ်တရက် ထွက်ပေါ်လာသော သတင်းဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss",
-   "published": "2026-12-09T11:49:56Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-623637353011e8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Beirut roads reopen after ninth and largest day of Hezbollah protests",
-   "title_my": "ဟဇ်ဘိုလာ ဆန္ဒပြမှု ကိုးရက်မြောက်နှင့် အကြီးမားဆုံးနေ့ အပြီးတွင် ဘေရုတ် လမ်းများ ပြန်ဖွင့်",
-   "summary_my": "ဗုဒ္ဓဟူးနေ့သည် ပြီးခဲ့သည့်သီတင်းပတ်က ဟဇ်ဘိုလာ ထောက်ခံသူများ ဆန္ဒပြပွဲများ စတင်ခဲ့ပြီးနောက် အကြီးမားဆုံး လှုပ်ရှားမှုနေ့ ဖြစ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss",
-   "published": "2026-12-09T11:41:07Z"
-  },
-  {
-   "id": "a-343f9e5965da36",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Nepal: Rebuilding After Disaster",
-   "title_my": "နီပေါ - သဘာဝဘေးအန္တရာယ်အပြီး ပြန်လည်ထူထောင်ရေး",
-   "summary_my": "ရေခဲနှင့် ကျောက်ပြိုမှုကြောင့် ရေကြီးမှုများဖြစ်ပေါ်ကာ နီပေါကျေးရွာများ ပျက်စီးခဲ့ရသည်။ အယ်လ်ဂျာဇီးရားက ပြန်လည်ရုန်းကန်နေရသည့် အသိုက်အဝန်းတစ်ခုထံ သွားရောက်လေ့လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/9/nepal-rebuilding-after-disaster?traffic_source=rss",
-   "published": "2026-12-09T11:36:42Z"
-  },
-  {
-   "id": "a-7465da22485fc7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Putin says Russia will take all of Zaporizhia, Donetsk regions",
-   "title_my": "ဇာပိုရီးရှားနှင့် ဒိုးနက်စခ် ဒေသတစ်ခုလုံးကို ရုရှားက သိမ်းပိုက်မည်ဟု ပူတင်ပြော",
-   "summary_my": "ရုရှားတပ်ဖွဲ့များသည် ဇာပိုရီးရှားမြို့အနီးသို့ ရောက်ရှိနေပြီး ဝင်ရောက်စီးနင်းရန် ပြင်ဆင်နေကြောင်း ထိပ်တန်းစစ်ဘက်ဆိုင်ရာ တပ်မှူးက ပူတင်အား ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
-   "published": "2026-12-09T11:33:10Z",
-   "body_tries": 1
-  },
-  {
-   "id": "a-7e423f351a8077",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Tiny footprints lead to new nests of the elusive dormouse",
-   "title_my": "ရှားပါးသော dormouse ကြွက်ငယ်များ၏ ကျင်ရာအသစ်များကို ဖော်ထုတ်နိုင်ခဲ့သည့် သေးငယ်သော ခြေရာများ",
-   "summary_my": "စေတနာ့ဝန်ထမ်း ၃၀ ကျော်သည် Gower Peninsula တွင် ထိုအမွှေးပွသတ္တဝါ၏ လက္ခဏာများကို ရှာဖွေရန် ခြောက်လကြာ အချိန်ယူခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o",
-   "published": "2026-12-09T11:25:28Z"
-  },
-  {
-   "id": "a-b66b781a1bdcd4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
-   "title_my": "နယ်စပ်ဒေသများ၊ ရေနံနှင့် ကာ့ဒ်အုပ်စုများအကြောင်း ဆွေးနွေးရန် အီရန်နိုင်ငံခြားရေးဝန်ကြီး အာရာချီ အီရတ်သို့ သွားရောက်မည်",
-   "summary_my": "အီရတ်နိုင်ငံခြားရေးဝန်ကြီးသည် အီရတ်နှင့် ကာ့ဒ်အရာရှိများနှင့် ဆွေးနွေးမှုများပြုလုပ်ရန် ဘယ်ဂျက်နှင့် အာဘီးလ်မြို့များသို့ သွားရောက်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
-   "published": "2026-12-09T11:23:48Z"
   }
  ]
 }
