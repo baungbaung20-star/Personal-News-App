@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:03:01Z",
+ "updated": "2026-12-10T14:02:31Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,86 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-85003d960b9143",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "I wore Google’s trendy new AI glasses for a week",
+   "title_my": "Google ၏ ခေတ်မီ AI မျက်မှန်အသစ်ကို ကျွန်ုပ် 1 ပတ်ကြာ တပ်ဆင်ခဲ့သည်",
+   "summary_my": "ယခုသီတင်းပတ်အစောပိုင်းက ကျွန်ုပ်သည် New York ပြည်သူ့စာကြည့်တိုက်အပြင်ဘက်တွင် ရပ်ရင်း Gemini နှင့် စကားပြောရန် တက္ကစီအသံများကြားမှ အသံကျယ်ကျယ်ပြောခဲ့ရသည်။ ကျွန်ုပ်၏ခေါင်းပေါ်ရှိ Android XR မျက်မှန်မှတစ်ဆင့် နားထောင်နေသည့် AI အကူစနစ်သည် သရေစာများရရှိနိုင်ပြီး ဓာတ်ပုံရိုက်လျှင် ကြည့်ကောင်းမည့် အနီးအနားရှိ ကော်ဖီဆိုင်အချို့ကို အကြံပြုပေးခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+   "published": "2026-12-10T14:00:00Z"
+  },
+  {
+   "id": "a-ec01f25724df95",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+   "title_my": "Tesla Supercharging ဝန်ထမ်းဟောင်းများက EV များ၊ robotaxi များနှင့် AI ဒေတာစင်တာများသို့ လျှပ်စစ်ဓာတ်အားပေးရန် အမေရိကန်ဒေါ်လာ 20 သန်း ရန်ပုံငွေရှာဖွေ",
+   "summary_my": "လန်ဒန်အခြေစိုက် စတင်တည်ထောင်စ ကုမ္ပဏီ Hubber သည် ဓာတ်အား 600 ကီလိုဝပ်အထိ ပေးစွမ်းနိုင်သော အလွန်လျင်မြန်သည့် အားသွင်းရုံများ ပါဝင်သည့် PowerHubs ဟုခေါ်သော အဖွဲ့ဝင်များသီးသန့် စခန်းများကို တည်ဆောက်လျက်ရှိသည်။",
+   "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+   "published": "2026-12-10T14:00:00Z"
+  },
+  {
+   "id": "a-3f0ba5551c52b2",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "World Chess Championship 2026 Game 13: Gukesh Dommaraju v Javokhir Sindarov – live updates",
+   "title_my": "2026 ကမ္ဘာ့စတုရင်္ကပြိုင်ပွဲ ပွဲစဉ် 13- Gukesh Dommaraju နှင့် Javokhir Sindarov – တိုက်ရိုက်သတင်းလွှာများ",
+   "summary_my": "Sindarov သည် ပွဲစဉ် 13 တွင် သရေကျရုံဖြင့် ကမ္ဘာ့ချန်ပီယံဆုကို ဆွတ်ခူးနိုင်မည်ဖြစ်သည်။ ဂျနီဗာတွင် Gukesh နှင့် Sindarov တို့ ပြီးခဲ့သည့်သောကြာနေ့က ပွဲစဉ် 9 ကို ယှဉ်ပြိုင်နေစဉ်အတွင်း အမေရိကန် စည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့များက Fide ဥက္ကဋ္ဌ Timur Turlov နှင့် ၎င်း၏ ကုမ္ပဏီ Freedom Holding တို့အား စက်မှုလက်မှုဆိုင်ရာ မသမာမှုစွပ်စွဲချက်ဖြင့် တရားစွဲဆိုခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/10/chess-world-championship-gukesh-sindarov-game-13-updates",
+   "published": "2026-12-10T13:50:00Z"
+  },
+  {
+   "id": "a-4c87d886823702",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "US inflation steady at 3.7% - here's what is happening with prices",
+   "title_my": "အမေရိကန် ငွေကြေးဖောင်းပွမှု 3.7% တွင် တည်ငြိမ်နေ - ကုန်စျေးနှုန်းများ မည်သို့ဖြစ်ပျက်နေသနည်း",
+   "summary_my": "ဓာတ်ဆီစျေးနှုန်းများ ကျဆင်းသွားခြင်းကြောင့် နိုဝင်ဘာလတွင် အမေရိကန်၏ ငွေကြေးဖောင်းပွမှု အနည်းငယ် လော့ကျသွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
+   "published": "2026-12-10T13:49:52Z"
+  },
+  {
+   "id": "a-bf392a5018d993",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Xiaomi 18 boasts the best of the 18 Pro’s camera",
+   "title_my": "Xiaomi 18 တွင် 18 Pro ၏ အကောင်းဆုံး ကင်မရာစနစ် ပါဝင်လာ",
+   "summary_my": "Xiaomi 18 ဖလက်ရှစ်ဖုန်းကို တရုတ်နိုင်ငံတွင် နောက်ကျပြီးမှ မိတ်ဆက်ခဲ့ကာ 18 Pro၊ 18 Pro Max နှင့် 18 Fold တို့နှင့် ပူးပေါင်းလိုက်ပြီဖြစ်ပြီး Pro မော်ဒယ်များထက် ရွေးချယ်ချင်စရာကောင်းသည့် ဖုန်းအဖြစ် တွေ့ရသည်။ အဘယ်ကြောင့်ဆိုသော် ၎င်းတွင် အကောင်းလွန်သည့် အနောက်ကင်မရာများ အပါအဝင် တူညီသော အသေးစိတ်အချက်အလက် အများအပြား ပါဝင်သော်လည်း မလိုအပ်သော ပိုလျှံစရိတ်များကို လျှော့ချထားသောကြောင့် ဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price",
+   "published": "2026-12-10T13:48:46Z"
+  },
+  {
+   "id": "a-3bdf2860aa386e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "England told to stay vigilant after armed robbery near hotel",
+   "title_my": "ဟိုတယ်အနီး လက်နက်ကိုင်လုယက်မှုဖြစ်ပွားပြီးနောက် အင်္ဂလန်အသင်း သတိပြုနေထိုင်ရန် တိုက်တွန်းခံရ",
+   "summary_my": "အသင်းတည်းခိုရာ ဟိုတယ်အနီးတွင် လက်နက်ကိုင်လုယက်မှု ဖြစ်ပွားခဲ့ပြီးနောက် တောင်အာဖရိက ခရီးစဉ်အတွင်း သတိဖြင့် နေထိုင်ကြရန် အင်္ဂလန် ကစားသမားများကို သတိပေးထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo",
+   "published": "2026-12-10T13:44:16Z"
+  },
+  {
+   "id": "a-92e28b98bcac88",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Rwanda’s Foreign Minister: from global sports to migrant return hubs",
+   "title_my": "ရဝမ်ဒါ နိုင်ငံခြားရေးဝန်ကြီး- ကမ္ဘာ့အားကစားမှ ရွှေ့ပြောင်းနေထိုင်သူများ ပြန်လည်လက်ခံရေး စခန်းများအထိ",
+   "summary_my": "ရဝမ်ဒါ နိုင်ငံခြားရေးဝန်ကြီး Olivier Nduhungirehe သည် Al Jazeera နှင့် တွေ့ဆုံမေးမြန်းမှု ပြုလုပ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/on-the-record/2026/12/10/rwandas-foreign-minister-from-global-sports-to-migrant-return-hubs?traffic_source=rss",
+   "published": "2026-12-10T13:34:53Z"
+  },
+  {
+   "id": "a-9e95a83d1abbcf",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "At least four killed in building collapses after rain in Gaza",
+   "title_my": "ဂါဇာတွင် မိုးရွာသွန်းပြီးနောက် အဆောက်အအုံများ ပြိုကျမှုကြောင့် အနည်းဆုံး လူ 4 ဦး သေဆုံး",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/at-least-four-killed-in-building-collapses-after-rain-in-gaza?traffic_source=rss",
+   "published": "2026-12-10T13:17:00Z"
   },
   {
    "id": "a-202b24d2af6a8d",
@@ -1228,8 +1308,7 @@
    "title_my": "ယူကရိန်း၊ အမေရိကန်နှင့် ဥရောပတို့ ရုရှားနှင့် ငြိမ်းချမ်းရေး ဆွေးနွေးပွဲများ ပြုလုပ်ရန် စဉ်းစားနေ",
    "summary_my": "ရုရှား-ယူကရိန်း စစ်ပွဲကို အဆုံးသတ်ရန် ကြိုးပမ်းမှုများသည် သိသာထင်ရှားသော စိန်ခေါ်မှုများနှင့် ရင်ဆိုင်နေရဆဲဖြစ်ကြောင်း အမေရိကန် အထူးကိုယ်စားလှယ် Jared Kushner က သတိပေးခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-   "published": "2026-12-10T02:05:53Z",
-   "has_body": true
+   "published": "2026-12-10T02:05:53Z"
   },
   {
    "id": "a-768dcb2db1be8c",
@@ -1239,8 +1318,7 @@
    "title_my": "အမေရိကန် နိုင်ငံခြားရေးဝန်ကြီး Rubio က ဆူဒานတွင် ရက် ၉၀ ချက်ချင်း အပစ်အခတ်ရပ်စဲရန် တောင်းဆို",
    "summary_my": "အဆိုပါ ဆုံးဖြတ်ချက်သည် ဖျက်ဆီးခံနေရသော ပဋိပက္ခကို အဆုံးသတ်ရန် ရည်ရွယ်သည့် Quad နိုင်ငံများအုပ်စုမှ UAE နှုတ်ထွက်သွားပြီးနောက်ပိုင်းတွင် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
-   "published": "2026-12-10T02:00:56Z",
-   "has_body": true
+   "published": "2026-12-10T02:00:56Z"
   },
   {
    "id": "a-df4c6874f53625",
@@ -1250,8 +1328,7 @@
    "title_my": "AI ဝတ်ဆင်နိုင်သော ပစ္စည်းများစျေးကွက်တွင် ယှဉ်ပြိုင်သူအဖြစ်သာ ရပ်တည်ရန် စီစဉ်ထားကြောင်း Carl Pei ပြောကြား",
    "summary_my": "Nothing ကုမ္ပဏီသည် ၎င်း၏လုပ်ငန်းစဉ်များတွင် AI ကို အပြည့်အဝအသုံးမပြုသေးကြောင်းနှင့် ပိုမိုမြန်ဆန်စွာ တိုးတက်စေလိုကြောင်း Pei က ပြောကြားခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-   "published": "2026-12-10T02:00:00Z",
-   "has_body": true
+   "published": "2026-12-10T02:00:00Z"
   },
   {
    "id": "a-6adfe9f84492b5",
@@ -1261,8 +1338,7 @@
    "title_my": "ယခုနှစ် ခရစ္စမတ်ကတ်တွင် ကုဒ်ဖျက်ဆီးသည့် စိန်ခေါ်မှုကို GCHQ ထုတ်ဖော်ပြသ",
    "summary_my": "ထောက်လှမ်းရေးအေဂျင်စီက ထုတ်ပြန်ခဲ့သော နာမည်ကြီး ပဟေဠိများစာရင်းတွင် ရောထွေးနေသော ခရစ္စမတ်သီချင်းစာသားများ ပါဝင်နေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c5m2lppz194no",
-   "published": "2026-12-10T01:33:05Z",
-   "has_body": true
+   "published": "2026-12-10T01:33:05Z"
   },
   {
    "id": "a-3726555bcac476",
@@ -1272,8 +1348,7 @@
    "title_my": "အွန်လိုင်းမှ ဝယ်ယူခဲ့သော ဖောင်ဒေးရှင်းကြောင့် အသားအရေ ပူစပ်လာပြီးနောက် အတုအပများကို စစ်ဆေးသည့် လှုပ်ရှားမှုကို စတင်ခဲ့",
    "summary_my": "Giorgia Aloi ၏ မိခင်သည် အတုအပ ဖောင်ဒေးရှင်းကြောင့် အသားအရေ ထိခိုက်မှု ဖြစ်ပွားခဲ့ပုံကို ပြောပြထားပြီး ပညာရှင်များကလည်း အတုအပများကို ခွဲခြားသိရှိနိုင်မည့် နည်းလမ်းများကို မျှဝေထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo",
-   "published": "2026-12-10T01:28:27Z",
-   "has_body": true
+   "published": "2026-12-10T01:28:27Z"
   },
   {
    "id": "a-0aa6fb3494aecc",
@@ -1283,8 +1358,7 @@
    "title_my": "ဆယ်ကျော်သက်များ ကိုယ်အလေးချိန်မောင်းတင်ခြင်း (Weightlifting) သည် လုံခြုံစိတ်ချရပါသလား။ အထောက်အထားများက ဘာဆိုသနည်း",
    "summary_my": "အားကစားရုံများက အသက် 16 နှစ်အောက်များကို ကန့်သတ်ချက်များ ထားရှိရသည့် အကြောင်းရင်းများနှင့် ယင်းစည်းမျဉ်းများ သင့်လျော်မှု ရှိမရှိတို့ကို လေ့လာကြည့်ရှုထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo",
-   "published": "2026-12-10T01:27:35Z",
-   "has_body": true
+   "published": "2026-12-10T01:27:35Z"
   },
   {
    "id": "a-28a0e712579dbb",
@@ -1305,8 +1379,7 @@
    "title_my": "ဩစတြေးလျနှင့် နယူးဇီလန် - ပထမအကြိမ် အမျိုးသား တက်စ်ခရစ်ကက်ပွဲစဉ် ဒုတိယနေ့ တိုက်ရိုက်ထုတ်လွှင့်မှု",
    "summary_my": "Optus സ്റ്റേඩിയမ် တွင် ကျင်းပနေသည့် ပွဲစဉ်မှ နောက်ဆုံးရ သတင်းများကို တင်ဆက်ပေးနေပါသည်။",
    "url": "https://www.theguardian.com/sport/live/2026/dec/10/australia-v-new-zealand-first-test-day-two-cricket-optus-stadium-perth-live-updates",
-   "published": "2026-12-10T01:20:25Z",
-   "has_body": true
+   "published": "2026-12-10T01:20:25Z"
   },
   {
    "id": "a-14afe4fe7c2bf8",
@@ -3059,86 +3132,6 @@
    "summary_my": "ဥပဒေမူကြမ်းသစ်တွင် အမေရိကန်နှင့် အစ္စရေး စစ်ဘက်ဆိုင်ရာ စက်မှုလုပ်ငန်းများ ပူးပေါင်းဆောင်ရွက်မှု အစီအစဉ်ကို ဖယ်ရှားလိုက်ခြင်းသည် ကြီးမားသော အောင်ပွဲတစ်ခုဖြစ်ကြောင်း ထောက်ခံအားပေးသူများက ပြောကြားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss",
    "published": "2026-12-09T16:30:45Z"
-  },
-  {
-   "id": "a-8422e0c93fad91",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-   "title_my": "ဘီလျံနာ ရင်းနှီးမြှုပ်နှံသူ Chamath Palihapitiya က အာရီဇိုးနားသည် နောက်ထပ် AI ဒေတာစင်တာ အဓိကနေရာ ဖြစ်လာမည်ဟု အလောင်းအစားပြု",
-   "summary_my": "တစ်နိုင်ငံလုံးတွင် လျှပ်စစ်ဓာတ်အား လျှော့ချမှုနှင့် ဒေသခံများ၏ ကန့်ကွက်မှုများကြောင့် ဒေတာစင်တာ တည်ဆောက်ရေး ခြိမ်းခြောက်ခံနေရချိန်တွင် Chamath Palihapitiya နှင့် Anita Verma-Lallian တို့သည် အာရီဇိုးနားအား နောက်ထပ် AI အခြေခံအဆောက်အအုံ ဗဟိုချက်ဖြစ်လာစေရန် ဒေါ်လာ သန်းပေါင်းများစွာ ရင်းနှီးမြှုပ်နှံနေကြသည်။",
-   "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-   "published": "2026-12-09T16:30:00Z"
-  },
-  {
-   "id": "a-30ef521b553449",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Councils warn adding BBC levy to council tax could see non-payment rise",
-   "title_my": "BBC အခွန်ကို ကောင်စီအခွန်တွင် ပေါင်းထည့်ပါက အခွန်မဆောင်သူ ပိုများလာနိုင်ကြောင်း မြို့နယ်ကောင်စီများ သတိပေး",
-   "summary_my": "လိုင်စင်ကြေး ပေးဆောင်မှုကို အစားထိုးရန်အတွက် အသုံးဆောင်မီတာခများ သို့မဟုတ် စထရီးမင်း ဝန်ဆောင်မှု ပေးဆောင်ခများတွင် အခကြေးငွေ ပေါင်းထည့်ရေးနှင့် ပတ်သက်၍ ဝန်ကြီးချုပ်အား မေးမြန်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo",
-   "published": "2026-12-09T16:21:59Z"
-  },
-  {
-   "id": "a-4e6e83ce76156b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Elephant grave offers rare glimpse into life of early humans",
-   "title_my": "ဆင်သင်္ချိုင်းတစ်ခုက ရှေးဦးလူသားများ၏ ဘဝကို ရှားရှားပါးပါး မြင်တွေ့ခွင့်ပေး",
-   "summary_my": "ဆင်ဘီလူးကြီးတစ်ကောင်၏ ရုပ်ကြွင်းများသည် အစောဆုံး ရှေးဦးလူသားအချို့၏ ဘဝများအကြောင်းကို ရှားရှားပါးပါး ကြည့်ရှုလေ့လာနိုင်စွမ်းကို ပေးစွမ်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo",
-   "published": "2026-12-09T16:15:16Z"
-  },
-  {
-   "id": "a-376c4176956fe6",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Four arrested near RAF base face no further action",
-   "title_my": "RAF လေတပ်စခန်းအနီး ဖမ်းဆီးခံရသူ လေးဦးမှာ ဆက်လက် အရေးယူခံရမည် မဟုတ်",
-   "summary_my": "ထိုအမျိုးသားနှစ်ဦးကို ၂၀၂၃ အမျိုးသားလုံခြုံရေးအက်ဥပဒေအရ တရားစွဲဆိုထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6702vg5qp59o",
-   "published": "2026-12-09T16:13:43Z"
-  },
-  {
-   "id": "a-38356a676e97f4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Qatar sculpture sets Guinness World Record with 21,689 participants",
-   "title_my": "ပါဝင်သူ ၂၁,၆၈၉ ဦးဖြင့် ကာတာရုပ်တုက ဂင်းနစ်ကမ္ဘာ့စံချိန်တင်",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/qatar-sculpture-sets-guinness-world-record-with-21689-participants?traffic_source=rss",
-   "published": "2026-12-09T16:13:32Z"
-  },
-  {
-   "id": "a-8636d06ed1f389",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
-   "title_my": "'စကော့တလန် မက်ဆီ' ၎င်း၏အသင်းကို MLS ဖလားဗိုလ်လုပွဲသို့ ဦးဆောင်ရန် နီးစပ်နေ",
-   "summary_my": "Ryan Gauld သည် Vancouver Whitecaps အသင်းကို MLS Western Conference ဖိုင်နယ်သို့ ပို့ဆောင်ရန် ဂိုးဖန်တီးမှု သုံးကြိမ်နှင့် ဂိုးတစ်ဂိုး သွင်းယူခဲ့ရာ 'စကော့တလန် မက်ဆီ' သည် အဓိကဆုဖလား ရရှိရန် နီးစပ်နေပြီလား။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo",
-   "published": "2026-12-09T16:03:21Z"
-  },
-  {
-   "id": "a-cb7227ebb4b0b5",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Verge’s guide to the best gifts under $100",
-   "title_my": "ဒေါ်လာ ၁၀၀ အောက် အကောင်းဆုံးလက်ဆောင်များအတွက် The Verge ၏ လမ်းညွှန်",
-   "summary_my": "ယခု ကျွန်ုပ်တို့ ဖြတ်သန်းနေရသော ကုန်ဈေးနှုန်းကြီးမြင့်သည့် ခေတ်တွင်ပင် မည်သည့်နေရာတွင် ရှာရမည်ကို သိပါက ဒေါ်လာ ၁၀၀ ဖြင့် အများအပြား ဝယ်ယူနိုင်ပါသေးသည်။ အမှန်တော့ ယင်းသည် အသုံးဝင်ပြီး သေသပ်စွာ ပြုလုပ်ထားသော ပစ္စည်းတစ်ခု ရရှိရန် လုံလောက်ပြီး သင့်ကို နောင်တရစေခြင်း သို့မဟုတ် အကြွေးနွံနစ်စေခြင်းမျိုး မရှိစေပါ။",
-   "url": "https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026",
-   "published": "2026-12-09T16:00:34Z"
-  },
-  {
-   "id": "a-d760a935f76a81",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Microsoft is on a mission to improve PC gaming with Windows",
-   "title_my": "Microsoft သည် Windows ဖြင့် PC ဂိမ်းဆော့ခြင်းကို မြှင့်တင်ရန် လုပ်ဆောင်နေ",
-   "summary_my": "၂၀၂၆ ခုနှစ်သည် Linux ဒက်စတော့၏ နှစ် မဟုတ်သေးသော်လည်း PC ဂိမ်းဆော့သူများ၏ မကျေနပ်မှုများ လျှံထွက်လာခဲ့သဖြင့် လူအများ အစားထိုးနည်းလမ်းများကို စဉ်းစားလာကြသည့် နှစ်တစ်နှစ် ဖြစ်ခဲ့သည်။ Microsoft သည် အဆိုပါ မကျေနပ်မှုများကို ယခုနှစ်စောစောပိုင်းတွင် Windows ကို ပြုပြင်ပေးမည်ဟု ကတိပြုကာ တုံ့ပြန်ခဲ့ပြီး OS ၏ အစိတ်အပိုင်းအမျိုးမျိုးကို ဖြည်းဖြည်းချင်း မြှင့်တင်ပေးလျက်ရှိသည်။",
-   "url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
-   "published": "2026-12-09T16:00:00Z"
   }
  ]
 }
