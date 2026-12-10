@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:01:46Z",
+ "updated": "2026-12-10T04:31:43Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,39 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-e6494891a139c8",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Cordina - the hometown hero backed by Joshua",
+   "title_my": "Joshua ၏ ကျောထောက်နောက်ခံပြုမှုကို ရရှိထားသည့် ဇာတိမြေ သူရဲကောင်း Cordina",
+   "summary_my": "ကာဒิฟမြို့မှ တိုက်ခိုက်ရေးသမားနှင့် ကမ္ဘာ့ချန်ပီယံဟောင်းသည် AJ နှင့် Tyson Fury တို့၏ ပွဲကြိုကစားကွက်တွင် ပါဝင်ရန် Anthony Joshua ထံသို့ ဖုန်းခေါ်ဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/c84gn5xrpey6o",
+   "published": "2026-12-10T04:16:42Z",
+   "has_body": true
+  },
+  {
+   "id": "a-38f841ed9f59b8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Colombia’s president says drone missed him but killed a woman",
+   "title_my": "သူ့ကို တိုက်ခိုက်ရန် လွှတ်တင်ခဲ့သော ဒရုန်းသည် လွဲချော်သွားခဲ့သဖြင့် အမျိုးသမီးတစ်ဦး သေဆုံးခဲ့ကြောင်း ကိုလံဘီယာသမ္မတ ပြောကြား",
+   "summary_my": "ကိုလံဘီယာသမ္မတ၏ ရဟတ်ယာဉ်ကို ပစ်မှတ်ထားသည့် အကြမ်းဖက်ဒရုန်းတိုက်ခိုက်မှု လွဲချော်ခဲ့သော်လည်း အမျိုးသမီးတစ်ဦး သေဆုံးခဲ့ကြောင်း သိရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+   "published": "2026-12-10T04:08:43Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-0cb0c72125d967",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+   "title_my": "ဒီမိုကရက်တစ် ကွန်ဂိုသမ္မတနိုင်ငံ (DR Congo) တွင် အီဘိုလာ ရောဂါဖြစ်ပွားမှုကို ထိန်းချုပ်ရန် ခြောက်လကြာ အပစ်အခတ်ရပ်စဲရန် WHO တိုက်တွန်း",
+   "summary_my": "DR Congo အရှေ့ပိုင်းမှ အကြမ်းဖက်မှုများသည် နိုင်ငံ၏ အသေအပျောက်အများဆုံး အီဘိုလာရောဂါ ဖြစ်ပွားမှုကို ထိန်းချုပ်ရန် ကြိုးပမ်းမှုများအပေါ် သက်ရောက်မှု ရှိနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
+   "published": "2026-12-10T04:07:08Z",
+   "has_body": true
   },
   {
    "id": "a-071874e3630a6e",
@@ -1296,8 +1329,7 @@
    "title_my": "Anker ၏ 140W အားသွင်းကိရိယာသည် ပစ္စည်းလေးခုကို တစ်ပြိုင်နက် အားသွင်းနိုင်ပြီး ဈေးနှုန်းမှာ ဒေါ်လာ ၆၀ သို့ ကျဆင်းသွားသည်",
    "summary_my": "အကယ်၍ သင်သည် အားလပ်ရက်ခရီးထွက်မည်ဖြစ်ပြီး ပစ္စည်းပေါ့ပါးစွာ သယ်သွားလိုပါက Anker ၏ 140W port လေးခုပါ အားသွင်းကိရိယာက အားသွင်းခေါင်းအမျိုးမျိုးကို သယ်သွားရခြင်းမှ ကာကွယ်ပေးပါလိမ့်မည်။ ယခုလက်ရှိတွင် Amazon နှင့် Anker တို့တွင် အရောင်နှစ်မျိုးအနက်မှ တစ်မျိုးကို ကုဒ် (WS24GCIUE2) ဖြင့် ဒေါ်လာ ၅၉.၉၉ ဖြင့် (ဒေါ်လာ ၃၀ လျှော့ဈေးဖြင့်) ဝယ်ယူနိုင်ပါသည်။",
    "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
-   "published": "2026-12-09T19:30:00Z",
-   "has_body": true
+   "published": "2026-12-09T19:30:00Z"
   },
   {
    "id": "a-cd9f11a686bdc6",
@@ -1307,8 +1339,7 @@
    "title_my": "အစ္စရေးသည် စမော့ထရစ်၏ အနောက်ဘက်ကမ်း စီမံခန့်ခွဲရေး အာဏာများကို ရုပ်သိမ်းနိုင်ဖွယ်ရှိပြီး နောက်ဆက်တွဲအခြေအနေများ မည်သို့ရှိမည်နည်း။",
    "summary_my": "စမော့ထရစ်၏ 'အခြေချနေထိုင်ရေး အုပ်ချုပ်မှုအဖွဲ့' ဖျက်သိမ်းခံရပါက သိမ်းပိုက်ထားသော အနောက်ဘက်ကမ်း၏ အာဏာသည် ကာကွယ်ရေးဝန်ကြီးဌာနထံသို့ ရောက်ရှိသွားမည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
-   "published": "2026-12-09T19:28:05Z",
-   "has_body": true
+   "published": "2026-12-09T19:28:05Z"
   },
   {
    "id": "a-fdfd4874720e8e",
@@ -1318,8 +1349,7 @@
    "title_my": "တက္ကဆက် အေအမ်ယူနီဗာစီတီသည် NASA Johnson အနီးတွင် အာကာသသိပ္ပံဌာနကို ဖွင့်လှစ်",
    "summary_my": "ဟူစတန်မြို့တွင် အာကာသစူးစမ်းလေ့လာရေး၏ အနာဂတ်ကို ဖော်ဆောင်လျက်ရှိသည်။ တက္ကဆက် အေအမ်ယူနီဗာစီတီ အာကာသသိပ္ပံဌာနကို နိုဝင်ဘာလ ၂၀ ရက်နေ့က NASA ၏ ဂျွန်ဆင်အာကာသစခန်းအနီး Exploration Park တွင် ဖွင့်လှစ်ခဲ့ပြီး လူသားတို့အာကာသယာဉ်ဖြင့် ပျံသန်းရေးကို မြှင့်တင်ရန် ပညာရှင်များ၊ အစိုးရနှင့် စက်မှုလုပ်ငန်း မိတ်ဖက်များကို စုစည်းပေးထားသည်။",
    "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
-   "published": "2026-12-09T19:26:45Z",
-   "has_body": true
+   "published": "2026-12-09T19:26:45Z"
   },
   {
    "id": "a-b1424b8659a632",
@@ -3100,37 +3130,6 @@
    "summary_my": "ကုမ္ပဏီက ရုရှား၏ ယူကရိန်းစစ်ပွဲကို ဆန့်ကျင်ကြောင်းနှင့် 'ဥပဒေ၏ စာသားနှင့် စွမ်းပကားအတိုင်း' လုပ်ဆောင်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
    "published": "2026-12-09T07:34:38Z"
-  },
-  {
-   "id": "a-a5c48f946aa6aa",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Deaf Pakistani squash player aiming to be world number one",
-   "title_my": "ကမ္ဘာ့နံပါတ်တစ်ဖြစ်လာရန် ရည်မှန်းထားသော အထိုင်း ပါကစ္စတန် စကွက်ရှ် အားကစားသမား",
-   "summary_my": "မွေးရာပါ အကြားအာဏာနှင့် စကားပြောစွမ်းရည် လုံးဝမရှိသူ ဆာနာ ဘာဟာဒါသည် ကမ္ဘာ့အဆင့်သတ်မှတ်ချက် ၁၅၁ အထိ ရောက်ရှိခဲ့ဖူးသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/deaf-pakistani-squash-player-sana-bahadar-aiming-to-be-world-no-1?traffic_source=rss",
-   "published": "2026-12-09T07:30:38Z"
-  },
-  {
-   "id": "a-11e8ac35c4cc99",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "More sprints and engine tweaks - what's new in F1 in 2027?",
-   "title_my": "စပရင့်ပြိုင်ပွဲ ပိုများလာပြီး အင်ဂျင်ပိုင်း ပြင်ဆင်မှုများပါဝင်လာမည့် ၂၀၂၇ ခုနှစ် F1 ၏ အသစ်အဆန်းများ",
-   "summary_my": "၂၀၂၆ ရာသီ ပြီးဆုံးသွားပြီဖြစ်ရာ ဘီဘီစီ စပို့စ်က လာမည့်နှစ် F1 တွင် စပရင့်ပြိုင်ပွဲ ပိုမိုပါဝင်လာခြင်းနှင့် ပေါ်တူဂီနှင့် အစ္စတန်ဘူလ်တို့ ပြန်လည်ပါဝင်လာခြင်းအပါအဝင် အဘယ်အရာများ မျှော်လင့်ရမည်ကို ဖော်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o",
-   "published": "2026-12-09T07:27:48Z"
-  },
-  {
-   "id": "a-ce4e372dc790a7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Eisenkot vows to establish October 7 inquiry commission",
-   "title_my": "အောက်တိုဘာ ၇ ရက် တိုက်ခိုက်မှု စုံစမ်းရေးကော်မရှင် ဖွဲ့စည်းမည်ဟု အိုင်เซန်ကော့ ကတိပြု",
-   "summary_my": "အစ္စရေးနိုင်ငံ၏ ဖြစ်တန်ချေရှိသော ဝန်ကြီးချုပ်သစ် ဂါဒီ အိုင်เซန်ကော့က အောက်တိုဘာ ၇ ရက် တိုက်ခိုက်မှုများနှင့်ပတ်သက်၍ လာမည့်အပတ်တွင် စုံစမ်းစစ်ဆေးရေးအဖွဲ့ ဖွဲ့စည်းမည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/eisenkot-vows-to-establish-october-7-inquiry-commission?traffic_source=rss",
-   "published": "2026-12-09T07:24:14Z",
-   "body_skip": true
   }
  ]
 }
