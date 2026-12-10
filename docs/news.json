@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:31:42Z",
+ "updated": "2026-12-10T19:04:35Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,50 @@
    "body_skip": true
   },
   {
+   "id": "a-c92b4cde8e5fdf",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Fired-up Fury refuses to shake Joshua's hand at weigh-in",
+   "title_my": "အလေးချိန်ချိန်ရာတွင် ဒေါသထွက်နေသော ဖျူရီက ဂျိုရှူယာ၏ လက်ကို ဆွဲရန် ငြင်းဆန်",
+   "summary_my": "အမိုက်စား ဟဲဗီးဝိတ် တိုက်ပွဲအတွက် ဗြိတိန်နိုင်ငံသားချင်း အလေးချိန်ချိန်ရာတွင် Tyson Fury က Anthony Joshua ထက် 17lb ပိုလေးနေပြီး ယုတ်မာသော စကားလုံးများသုံးကာ လက်ဆွဲနှုတ်ဆက်ရန် ငြင်းဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo",
+   "published": "2026-12-10T19:00:21Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b4e87c7f7e28ae",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Gemini in Chrome can now automatically apply saved AI skills",
+   "title_my": "Chrome ရှိ Gemini သည် ယခုအခါ သိမ်းဆည်းထားသော AI ကျွမ်းကျင်မှုများကို အလိုအလျောက် အသုံးပြုနိုင်ပြီ",
+   "summary_my": "Chrome တွင် ကျွမ်းကျင်မှုများကို အလိုအလျောက် အသုံးပြုခိုင်းခြင်း၊ ကျွမ်းကျင်မှုတစ်ခု ဖန်တီးရန် Gemini နှင့် စကားပြောဆိုခြင်းနှင့် သင့်ညွှန်ကြားချက်များနှင့်အတူ ကိုးကားချက်ဖိုင်များကို ထည့်သွင်းခြင်းတို့ ပြုလုပ်နိုင်ပြီဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "published": "2026-12-10T18:49:39Z",
+   "has_body": true
+  },
+  {
+   "id": "a-8ac9d576109b2e",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Milan v Sunderland, Bournemouth v Viktoria Plzen, and more: Europa League – live",
+   "title_my": "မီလန် နှင့် ဆန်းဒါးလန်း၊ ဘોર્នမောက် နှင့် ဗစ်တိုးရီးယား ပလ်ဇန် နှင့် အခြားပွဲများ - ယူရိုပါလိဂ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "ဂရင်းနစ်စံတော်ချိန် ည 8 နာရီ စတင်မည့် ယူရိုပါလိဂ် ပွဲစဉ်အသစ်များကို တိုက်ရိုက် တင်ဆက်ပေးနေပါသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live",
+   "published": "2026-12-10T18:46:24Z",
+   "has_body": true
+  },
+  {
+   "id": "a-8090c48bb5c819",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+   "title_my": "Knight of the Seven Kingdoms S2 တီဇာတွင် Dunk နှင့် Egg တို့ ပြန်လည်ရောက်ရှိလာပြီး ပျင်းရိနေကြသည်",
+   "summary_my": "Egg က စစ်ဆင်ရေးတစ်ခု သွားကြရအောင်၊ ရဲတိုက်ကို πολιορκία လုပ်ကြမယ်၊ သူပုန်သခင်ကို နှိမ်နင်းကြမယ် ဟု ဆိုသည်။",
+   "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+   "published": "2026-12-10T18:41:42Z",
+   "has_body": true
+  },
+  {
    "id": "a-fd4e8a1a23b90e",
    "source": "Al Jazeera",
    "category": "world",
@@ -20,7 +64,8 @@
    "title_my": "ဒေသတွင်း မုန်တိုင်းထန်နေသော်လည်း ပင်လယ်ကွေ့ စီးပွားရေးလုပ်ငန်းများ ပုံမှန်အတိုင်း လည်ပတ်မည်ဟု အရိပ်အယောင်ပြ",
    "summary_my": "အမေရိကန်-အစ္စราเอล-အီရန် စစ်ပွဲနှင့် ဒေသတွင်း တင်းမာမှုများ ကြားတွင် GCC နိုင်ငံများသည် နောက်ဆုတ်သွားခြင်း မရှိဘဲ 2027 ဘတ်ဂျက်များတွင် ပြန်လည်ညှိနှိုင်းနေကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
-   "published": "2026-12-10T18:26:24Z"
+   "published": "2026-12-10T18:26:24Z",
+   "has_body": true
   },
   {
    "id": "a-7286ae51ab580c",
@@ -30,7 +75,8 @@
    "title_my": "ကွာဟချက်ကို ဖြည့်ဆည်းပေးနေသည် - ကနေဒါနိုင်ငံမှ ကာနေးက နိုင်ငံခြား သူလျှိုလုပ်ငန်းကို စတင်မည်",
    "summary_my": "နိုင်ငံခြားရေးရာ သံတမန်ရေးနှင့် ကုန်သွယ်ရေးဆိုင်ရာ ထောက်လှမ်းရေး အချက်အလက်များ တိုးချဲ့ခြင်းက ကနေဒါ၏ ကိုယ်ပိုင်ကံကြမ္မာကို ဆုံးဖြတ်ရန် ကူညီပေးမည်ဟု ဝန်ကြီးချုပ်က ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss",
-   "published": "2026-12-10T18:20:23Z"
+   "published": "2026-12-10T18:20:23Z",
+   "has_body": true
   },
   {
    "id": "a-f15815e2fed846",
@@ -40,7 +86,8 @@
    "title_my": "ကုလသမဂ္ဂတွင် ခေါင်းဆောင်မရှိဘဲ ဖြစ်သွားပါက မည်သို့ဖြစ်လာမည်နည်း",
    "summary_my": "အတွင်းရေးမှူးချုပ်သစ် ရွေးချယ်ရေးဆိုင်ရာ သဘောတူညီမှုမရရှိခြင်းက ခေါင်းဆောင်မှု ကွက်လပ်ကို နိုင်ငံရေးအရ အသာစီးရယူသည့် အရင်းအမြစ်တစ်ခု ဖြစ်လာစေရန် အန္တရာယ်ရှိနေသည်။",
    "url": "https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader?traffic_source=rss",
-   "published": "2026-12-10T18:15:28Z"
+   "published": "2026-12-10T18:15:28Z",
+   "has_body": true
   },
   {
    "id": "a-e848d49191a437",
@@ -1214,8 +1261,7 @@
    "title_my": "ယူကရိန်းအရှေ့ပိုင်းကို သိမ်းပိုက်နိုင်ရေးမှာ တိုက်ပွဲများ နှေးကွေးနေသော်လည်း မလွဲမသွေ ဖြစ်လာမည်ဟု ပူတင် ပြောကြား",
    "summary_my": "နှစ်စဉ်ပြုလုပ်နေကျ တယ်လီဖုန်းမှတဆင့် မေးမြန်းသည့် အစီအစဉ်တွင် ရုရှားခေါင်းဆောင်က အောင်ပွဲမရမချင်း စစ်ပွဲကို ဆက်လက်ဆင်နွှဲမည်ဟု ကတိပြုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
-   "published": "2026-12-10T12:25:53Z",
-   "has_body": true
+   "published": "2026-12-10T12:25:53Z"
   },
   {
    "id": "a-1b4dadf0aa12ba",
@@ -2693,6 +2739,16 @@
    "published": "2026-12-09T23:24:53Z"
   },
   {
+   "id": "a-7796faca1cad6e",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+   "title_my": "အမေရိကန်ပြည်ထောင်စုအတွင်း တရုတ်မော်တော်ယာဉ်များကို အနည်းဆုံး 2042 ခုနှစ်အထိ ပိတ်ပင်မည့် ဥပဒေကြမ်းကို လွှတ်တော် အတည်ပြု",
+   "summary_my": "အမျိုးသားလုံခြုံရေးအတွက်နှင့် အမေရိကန်ဈေးကွက်ကို တရုတ်၏ တရားမဝင် စီးပွားရေးလုပ်ငန်းများမှ ကာကွယ်ရန် ဤပိတ်ပင်မှု လိုအပ်ကြောင်း ဥပဒေပြုအမတ်များနှင့် မော်တော်ကားလုပ်ငန်း အကြီးအကဲများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+   "published": "2026-12-09T23:24:09Z"
+  },
+  {
    "id": "a-ec8b3cc9d965d3",
    "source": "The Verge",
    "category": "tech",
@@ -3014,59 +3070,6 @@
    "url": "https://www.bbc.co.uk/sport/football/videos/cry861lxdd45o",
    "published": "2026-12-09T22:03:55Z",
    "body_skip": true
-  },
-  {
-   "id": "a-4d84c35cc4ae21",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Dune: Part Three ends the trilogy in breathtaking form",
-   "title_my": "Dune: Part Three သည် ရင်သပ်ရှုမောဖွယ်ကောင်းသော ပုံစံဖြင့် သုံးပိုင်းတွဲဇာတ်လမ်းကို အဆုံးသတ်လိုက်သည်",
-   "summary_my": "Denis Villeneuve သည် ဖရန့်ဟာဘတ်၏ စိတ်ကူးယဉ်ကမ္ဘာကို ရုပ်ရှင်ပီပီသသနှင့် ဆွဲဆောင်မှုရှိရှိဖြင့် ယခင်ဇာတ်ကားများကဲ့သို့ပင် ဖန်တီးပြနိုင်ခဲ့သည်။",
-   "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
-   "published": "2026-12-09T22:00:00Z"
-  },
-  {
-   "id": "a-38ad06f368a757",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'Arsenal absolutely stunned!' Real Madrid score twice inside four minutes",
-   "title_my": "အာဆင်နယ်အသင်း အံ့သြသွားပြီဖြစ်ပြီး ရီးရဲလ်မက်ဒ్రిက မိနစ် 4 အတွင်း 2 ဂိုးသွင်းယူ",
-   "summary_my": "ချန်ပီယံလိဂ်ပွဲစဉ်တွင် ရီးရဲလ်မက်ဒ్రిက အာဆင်နယ်ကို ရင်ဆိုင်ကစားရာတွင် ကီလီယန်အမ်ဘာပေးနှင့် ယန်ဒီယိုမန်ဒီတို့က ပွဲချိန်ပထမ 4 မိနစ်အတွင်းမှာပင် 2 ဂိုးသွင်းယူခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cx4gnvn9ddzro",
-   "published": "2026-12-09T21:59:44Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-5d604a45c6eacf",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Barcelona strike late to beat Manchester City",
-   "title_my": "မန်ချက်စတာစီးတီးကို ပွဲချိန်နှောင်းပိုင်းတွင် အနိုင်ယူခဲ့သည့် ဘာစီလိုနာ",
-   "summary_my": "ဘာစီလိုနာအသင်းသည် ကမ့်ပ်နူးကွင်း၌ မန်ချက်စတာစီးတီးကို ၂-၁ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး ရာဖင်ဟာက ပွဲချိန်နှောင်းပိုင်းတွင် အနိုင်ဂိုးကို သွင်းယူပေးခဲ့ကာ ချန်ပီယံလိဂ် လိဂ်အဆင့် ၆ ပွဲတွင် ၅ ပွဲအထိ အနိုင်ရရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo",
-   "published": "2026-12-09T21:59:38Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-bc9c937cd85c5b",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Villa fall short of impressive win as PSG snatch late draw",
-   "title_my": "ပီအက်စ်ဂျီအသင်းက ပွဲပြီးခါနီးတွင် ချေပဂိုးသွင်းယူနိုင်ခဲ့သဖြင့် ဗီလာအသင်း အနိုင်ပွဲနှင့် လွဲချော်ခဲ့",
-   "summary_my": "ဗီလာပါ့က်ကွင်းတွင် ကစားခဲ့သည့် ချန်ပီယံလိဂ်လိဂ်အဆင့်ပွဲစဉ်၌ ပါရီစိန့်ဂျာမင်အသင်းက ပွဲပြီးခါနီး ၈၈ မိနစ်တွင် ချေပဂိုးသွင်းယူနိုင်ခဲ့သဖြင့် အက်စတွန်ဗီလာအသင်းသည် ၁ ဂိုးစီဖြင့် သရေကျကာ အနိုင်ပွဲနှင့် လွဲချော်ခဲ့ပြီး လိဂ်အဆင့် ရှုံးပွဲမရှိစံချိန်ကို ဆက်လက်ထိန်းသိမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cw8dvl5pjn92o",
-   "published": "2026-12-09T21:59:35Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-92b5534ef01ce3",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Awards Moon Base Transportation Engineering Support Contract",
-   "title_my": "နာဆာသည် လကမ္ဘာအခြေစိုက်စခန်း သယ်ယူပို့ဆောင်ရေး အင်ဂျင်နီယာပံ့ပိုးမှု စာချုပ်ကို ချီးမြှင့်",
-   "summary_my": "နာဆာသည် ဖလော်ရီဒါရှိ ကနေဒီ အာကာသစခန်းရှိ လကမ္ဘာအခြေစိုက်စခန်း သယ်ယူပို့ဆောင်ရေးရုံးအတွက် အင်ဂျင်နီယာနှင့် မစ်ရှင်လုပ်ငန်းဆောင်တာများကို ပံ့ပိုးပေးရန် a.i. solutions ကုမ္ပဏီကို ရွေးချယ်ခဲ့သည်။",
-   "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-   "published": "2026-12-09T21:58:09Z"
   }
  ]
 }
