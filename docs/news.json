@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:33:46Z",
+ "updated": "2026-12-10T23:03:38Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,50 @@
    "body_skip": true
   },
   {
+   "id": "a-602f7a0beef38b",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+   "title_my": "StrictlyVC သည် Googleplex သəသို့ သွားမည်: ဖေဖော်ဝါရီ 4 ရက်နေ့တွင် Astro Teller နှင့် Gideon Yu တို့နှင့် ပူးပေါင်းပါ",
+   "summary_my": "ဖေဖော်ဝါရီ 4 ရက်နေ့တွင် Googleplex ၌ Astro Teller နှင့် Gideon Yu တို့ပါဝင်သော ကျွန်ုပ်တို့၏ StrictlyVC ပွဲစဉ်များ ပြန်လည်ရောက်ရှိလာမည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+   "published": "2026-12-10T22:56:36Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ebe1fc65cf24a8",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+   "title_my": "NIH ညွှန်ကြားရေးမှူးက \"Havana syndrome\" သုတေသနသည် လှည့်စားမှုနှင့် ကျင့်ဝတ်နှင့်မညီမှုတို့ ရှိခဲ့ကြောင်း ပြောကြား",
+   "summary_my": "Jay Bhattacharya က NIH အပြင်ဘက်တွင် အခြားသော စုံစမ်းစစ်ဆေးမှုတစ်ခုကို ထပ်မံပြုလုပ်မည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+   "published": "2026-12-10T22:31:22Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6d08839ce810d8",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Khelif considered quitting boxing after Olympic gender row",
+   "title_my": "အိုလံပစ် ကျား/မ အငြင်းပွားမှုအပြီးတွင် လက်ဝှေ့ကစားခြင်းကို စွန့်လွှတ်ရန် စဉ်းစားခဲ့ကြောင်း Khelif ပြော",
+   "summary_my": "အယ်လ်ဂျီးရီးယားနိုင်ငံမှ Imane Khelif သည် 2024 ပဲရစ်အိုလံပစ်တွင် ကျား/မ အငြင်းပွားမှု၌ ပါဝင်ပတ်သက်ခဲ့ရပြီးနောက် လက်ဝှေ့ထိုးခြင်းကို စွန့်လွှတ်ရန် စဉ်းစားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o",
+   "published": "2026-12-10T22:30:49Z",
+   "has_body": true
+  },
+  {
+   "id": "a-cd9e107707e193",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ex-UFC fighters charged with match-fixing",
+   "title_my": "UFC တိုက်ခိုက်ရေးသမားဟောင်းများ ပွဲစားစားမှုဖြင့် တရားစွဲဆိုခံရ",
+   "summary_my": "UFC တိုက်ခိုက်ရေးသမားနှင့် နည်းပြဟောင်း James Krause အပြင် ကစားသမားများဖြစ်ကြသော Darrick Minner နှင့် Jeff Molina တို့သည် အမေရိကန်ဖက်ဒရယ်တရားရုံးတွင် ပွဲစားစားမှုများဖြင့် တရားစွဲဆိုခံနေရသည်။",
+   "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o",
+   "published": "2026-12-10T22:28:56Z",
+   "has_body": true
+  },
+  {
    "id": "a-73114f4e0776e0",
    "source": "TechCrunch",
    "category": "tech",
@@ -21,6 +65,17 @@
    "summary_my": "Runlayer ၏ အဆိုအရ ၎င်းသည် တစ်ပတ်အတွင်း ပြီးမြောက်ခဲ့သော ကြိုတင်ရန်ပုံငွေရှာဖွေမှု တစ်ခုဖြစ်သည်။ ၎င်းသည် တစ်နှစ်အတွင်း အဆိုပါစတတ်အပ်၏ တတိယမြောက် ရန်ပုံငွေရှာဖွေမှုဖြစ်ပြီး စုစုပေါင်း ရန်ပုံငွေ 132 သန်း ရရှိခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
    "published": "2026-12-10T22:26:15Z",
+   "body_tries": 2
+  },
+  {
+   "id": "a-3e62eaa7f92aaf",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Chelsea in race for Nusa - Friday's gossip",
+   "title_my": "Nusa အတွက် ပြိုင်ဆိုင်မှုတွင် ပါဝင်နေသည့် ချယ်လ်ဆီး - သောကြာနေ့ သတင်းများ",
+   "summary_my": "ချယ်လ်ဆီးအသင်းသည် Antonio Nusa ကို စိတ်ဝင်စားနေသော်လည်း RB Leipzig က တောင်ပံကစားသမားကို ရောင်းချရန် မည်သည့်အစီအစဉ်မှ မရှိပေ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo",
+   "published": "2026-12-10T22:25:55Z",
    "body_tries": 1
   },
   {
@@ -68,6 +123,17 @@
    "body_skip": true
   },
   {
+   "id": "a-c40b55c9ce4cfd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why is the UK blocking visitor visas for Eritreans?",
+   "title_my": "ဗြိတိန်သည် အီရီထရီးယားနိုင်ငံသားများအတွက် လည်ပတ်ရေးဗီဇာများကို အဘယ်ကြောင့် ပိတ်ပင်နေသနည်း",
+   "summary_my": "ဗြိတိန်အစိုးရ၏ လူဝင်မှုကြီးကြပ်ရေးနှင့် ပတ်သက်သည့် အနောက်ဆုံး တင်းကျပ်မှုများ ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
+   "published": "2026-12-10T22:19:37Z",
+   "has_body": true
+  },
+  {
    "id": "a-37dba811d2ac72",
    "source": "The Guardian",
    "category": "sport",
@@ -98,6 +164,17 @@
    "summary_my": "Pillay သည် အော်စလိုမြို့တွင် ကျင်းပသည့် ငြိမ်းချမ်းရေး နိုဘែលဆု ပေးအပ်ပွဲ အခမ်းအနား၌ အမေရိကန်နှင့် အစ္စရေးတို့၏ ဝေဖန်မှုကို ခံခဲ့ရသော ကုလသမဂ္ဂ၏ လူမျိုးတုံးသတ်ဖြတ်မှုဆိုင်ရာ အစီရင်ခံစာကို ချီးကျူးပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
    "published": "2026-12-10T22:04:32Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e3e3166ee73645",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Odyssey 4K Blu-ray is supposed to look that way",
+   "title_my": "The Odyssey 4K Blu-ray သည် ထိုကဲ့သို့ ပုံစံရှိရန် ရည်ရွယ်ထားခြင်း ဖြစ်သည်",
+   "summary_my": "Christopher Nolan သည် သူ၏ ရုပ်ရှင်ဒစ်ခ်ထုတ်ဝေမှုများအတွက် ပြုလုပ်သော ရွေးချယ်မှုများနှင့် ပတ်သက်၍ ဝေဖန်မှုများနှင့် မစိမ်းပေ။",
+   "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+   "published": "2026-12-10T22:01:48Z",
    "has_body": true
   },
   {
@@ -230,7 +307,7 @@
    "summary_my": "လေးနာရီကြာ ပြုလုပ်ခဲ့သော အစီအစဥ်တွင် ရိုးရာဓလေ့အရ ခြိမ်းခြိမ်းခြောက်ခြောက် ပြောဆိုမှု အနည်းငယ်ပါဝင်ခဲ့ပြီး ယူကရိန်း ငြိမ်းချမ်းရေး ဆွေးနွေးပွဲများနှင့် ပတ်သက်၍မူ အနည်းငယ်သာ ပါဝင်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo",
    "published": "2026-12-10T21:37:53Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-b0e6414e5c053a",
@@ -550,6 +627,17 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
    "published": "2026-12-10T20:12:28Z",
    "body_skip": true
+  },
+  {
+   "id": "a-6adfe9f84492b5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "See if you can solve the GCHQ Christmas card challenge",
+   "title_my": "GCHQ ခရစ္စမတ်ကတ် စိန်ခေါ်မှုကို သင် ဖြေရှင်းနိုင်မလား ကြည့်ပါ",
+   "summary_my": "ထောက်လှမ်းရေးအေဂျင်စီမှ ထုတ်ပြန်သော နာမည်ကြီး ပဟေဠိများစာရင်းတွင် ရောနှောနေသော ခရစ္စမတ်သီချင်းစာသားများ ပါဝင်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5m2lppz194no",
+   "published": "2026-12-10T20:12:24Z",
+   "has_body": true
   },
   {
    "id": "a-2256c04ea8ca1b",
@@ -1175,7 +1263,8 @@
    "title_my": "Rubio က အမေရိကန်၏ ဖိအားပေးမှုကို ကာကွယ်ပြောဆိုချိန်တွင် အီရန်က စွမ်းအင်ချွေတာရန် ကျောင်းအချို့ ပိတ်ထား",
    "summary_my": "စွမ်းအင်လိုအပ်ချက်များကြောင့် ပြည်နယ် အနည်းဆုံး 5 ခုတွင် ကျောင်းများနှင့် တက္ကသိုလ်များ ပိတ်ထားရသဖြင့် တဟီရန်သည် အခက်တွေ့နေကြောင်း အမေရိကန်က ပြောကြားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
-   "published": "2026-12-10T16:34:04Z"
+   "published": "2026-12-10T16:34:04Z",
+   "body_tries": 1
   },
   {
    "id": "a-6009f4d4aef6f9",
@@ -1185,7 +1274,8 @@
    "title_my": "NASA ၏ အာကာသစခန်း သုတေသနက အနာဂတ် လနှင့် အင်္ဂါဂြိုဟ် အခြေခံအဆောက်အအုံကို တိုးတက်စေ",
    "summary_my": "လူသားများကို လနှင့် အင်္ဂါဂြိုဟ်သို့ စေလွှတ်ခြင်းသည် စိန်ခေါ်မှုတစ်ရပ်ဖြစ်ပြီး ထိုနေရာတွင် ရေရှည်နေထိုင်ရန် ကမ္ဘာနှင့်ဝေးကွာသော ပတ်ဝန်းကျင်၌ နေထိုင်စရာများ ဆောက်လုပ်ခြင်း၊ ပစ္စည်းများ ထုတ်လုပ်ခြင်းနှင့် စက်ပစ္စည်းများ ပြုပြင်ခြင်းဆိုင်ရာ နည်းလမ်းသစ်များ လိုအပ်ပါသည်။ နိုင်ငံတကာ အာကာသစခန်းသည် ကမ္ဘာ့ဆွဲအားနှင့် လေထုပြင်ပတွင် နည်းပညာများကို စမ်းသပ်ရန် ထူးခြားသော ပတ်ဝန်းကျင်တစ်ခုကို ပံ့ပိုးပေးပြီး အနာဂတ် အာကာသစူးစမ်းလေ့လာသူများအတွက် ကိရိယာများနှင့် စွမ်းဆောင်ရည်များကို တိုးတက်စေရန် ကူညီပေးလျက်ရှိသည်။",
    "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-   "published": "2026-12-10T16:30:00Z"
+   "published": "2026-12-10T16:30:00Z",
+   "has_body": true
   },
   {
    "id": "a-11ef9ef3c904c4",
@@ -1245,8 +1335,7 @@
    "title_my": "YouTube သည် စာအုပ်များနှင့်ပတ်သက်သော အချက်အလက်အသစ်များကို စတင်မိတ်ဆက်",
    "summary_my": "YouTube သည် စာအုပ်ဆိုင်ရာ ဗီဒီယိုများနှင့် အသံထွက်စာအုပ်များကို အထူးပြုစုပေးမည့် နေရာအသစ်တစ်ခုကို စတင်ဖန်တီးနေပြီဖြစ်သည်။ ၎င်းတွင် စာအုပ်အမျိုးအစားခွဲခြားခြင်း၊ ဖတ်ရှုခြင်းနှင့် သုံးသပ်ချက် ဗီဒီယိုများကို ပိုမိုလွယ်ကူစွာ ရှာဖွေနိုင်မည်ဖြစ်သည်။",
    "url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
-   "published": "2026-12-10T16:00:00Z",
-   "has_body": true
+   "published": "2026-12-10T16:00:00Z"
   },
   {
    "id": "a-3d09159ac1c059",
@@ -3057,88 +3146,6 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
    "published": "2026-12-10T04:08:43Z",
    "body_skip": true
-  },
-  {
-   "id": "a-0cb0c72125d967",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
-   "title_my": "ဒီမိုကရက်တစ် ကွန်ဂိုသမ္မတနိုင်ငံ (DR Congo) တွင် အီဘိုလာ ရောဂါဖြစ်ပွားမှုကို ထိန်းချုပ်ရန် ခြောက်လကြာ အပစ်အခတ်ရပ်စဲရန် WHO တိုက်တွန်း",
-   "summary_my": "DR Congo အရှေ့ပိုင်းမှ အကြမ်းဖက်မှုများသည် နိုင်ငံ၏ အသေအပျောက်အများဆုံး အီဘိုလာရောဂါ ဖြစ်ပွားမှုကို ထိန်းချုပ်ရန် ကြိုးပမ်းမှုများအပေါ် သက်ရောက်မှု ရှိနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
-   "published": "2026-12-10T04:07:08Z"
-  },
-  {
-   "id": "a-071874e3630a6e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-   "title_my": "ဆော်ဒီအာရေဗျနှင့် ဟူသီတို့ တိုက်ခိုက်မှုများ ပြင်းထန်လာစဉ် ဆာနာမြို့တွင် လေကြောင်းတိုက်ခိုက်မှုများ ပိုမိုများပြားလာ",
-   "summary_my": "၂၄ နာရီအတွင်း ဆာနာမြို့ရှိ ဟူသီလက်နက်ကိုင်များကို လေကြောင်းတိုက်ခိုက်မှု ၁၃၃ ကြိမ် ပြုလုပ်ခဲ့ကြောင်း အစိုးရတပ်ဖွဲ့များက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
-   "published": "2026-12-10T03:42:56Z"
-  },
-  {
-   "id": "a-f49cd0e6f7922d",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Hidalgo, Notre Dame take down UConn to remain undefeated",
-   "title_my": "ရှုံးပွဲမရှိ ဆက်လက်ရပ်တည်နိုင်ရန် UConn ကို အနိုင်ယူခဲ့သည့် ဟီဒယ်လ်โก နှင့် Notre Dame အသင်း",
-   "summary_my": "ဗုဒ္ဓဟူးနေ့ ညပိုင်းက ကျင်းပခဲ့သော ပွဲစဉ်တွင် အဆင့် ၉ ရှိ Notre Dame က အဆင့် ၆ ရှိ UConn အပေါ် ပြန်လည်အနိုင်ယူရာ၌ ဟန္နာ ဟီဒယ်လ်โก ၏ အဆုံးအဖြတ် ပစ်သွင်းမှုက အဓိကကျခဲ့သည်။",
-   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50737431/hannah-hidalgo-seals-notre-dame-win-uconn",
-   "published": "2026-12-10T03:08:09Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-b91be67facacbd",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Ex-NBA player Beasley pleads guilty to altering play to help gamblers",
-   "title_my": "လောင်းကစားသမားများကို ကူညီရန် ပွဲကို ပြုပြင်ပြောင်းလဲခဲ့ကြောင်း ဝန်ခံခဲ့သည့် NBA ကစားသမားဟောင်း ဘီးဇ്‍လီ",
-   "summary_my": "NBA ကစားသမားဟောင်း မာလစ် ဘီးဇ്‍လီသည် လောင်းကစားအစီအစဉ်၏ တစ်စိတ်တစ်ပိုင်းအဖြစ် သူ၏ စွမ်းဆောင်ရည်ကို ကြိုးကိုင်ခဲ့ကြောင်း ဝန်ခံခဲ့ပြီး ဝါယာကြိုးဖြင့် လိမ်လည်မှုပြုလုပ်ရန် ကြံစည်မှုဖြင့် ပြစ်ဒဏ်ကို ဝန်ခံခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers",
-   "published": "2026-12-10T03:08:09Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-31b8d1212630eb",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-   "title_my": "ဩစတြေးလျ၏ ဆိုရှယ်မီဒီယာ ပိတ်ပင်မှုမတိုင်မီကထက် Instagram နှင့် TikTok ကို အသုံးပြုသည့် ကလေးငယ် ပိုမိုများပြားလာကြောင်း စစ်တမ်းဖော်ပြ",
-   "summary_my": "ပိတ်ပင်မှု အာဏာမသက်ရောက်မီကထက် ပလက်ဖောင်း ၁၀ ခုအနက် ၈ ခုကို ကလေးငယ်များ ပိုမိုအသုံးပြုနေကြကြောင်း တင်ပြလာကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
-   "published": "2026-12-10T03:04:24Z"
-  },
-  {
-   "id": "a-5af99cb0fe1d7c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iraq bans Grand Theft Auto VI",
-   "title_my": "အီရတ်နိုင်ငံတွင် Grand Theft Auto VI ဂိမ်းကို ပိတ်ပင်",
-   "summary_my": "နိုင်ငံ၏ မီဒီယာထိန်းသိမ်းရေးအဖွဲ့က လူ့အဖွဲ့အစည်းနှင့် ကလေးငယ်များကို အန္တရာယ်ရှိသော အကြောင်းအရာများမှ ကာကွယ်ရမည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
-   "published": "2026-12-10T02:36:28Z"
-  },
-  {
-   "id": "a-7943b0135dbd6c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
-   "title_my": "Nvidia က CEO Jensen Huang ၏ လစာကို 1 ဒေါ်လာသို့ လျှော့ချလိုက်ပြီး အရေးပါသော ဒဏ်ငွေအန္တရာယ်ရှိကြောင်း သတိပေး",
-   "summary_my": "အတွင်းပိုင်း ထိန်းချုပ်မှု အားနည်းချက်များကြောင့် သတ်မှတ်ရက် ကျော်လွန်သွားပြီးနောက် ချစ်ပ်ထုတ်လုပ်ရေး ကုမ္ပဏီကြီးက သုံးလပတ် ဘဏ္ဍာရေး ရလဒ်များကို ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
-   "published": "2026-12-10T02:21:22Z"
-  },
-  {
-   "id": "a-3f33f1f1a598aa",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Ukraine, US and Europe weigh peace talks with Russia",
-   "title_my": "ယူကရိန်း၊ အမေရိကန်နှင့် ဥရောပတို့ ရုရှားနှင့် ငြိမ်းချမ်းရေး ဆွေးနွေးပွဲများ ပြုလုပ်ရန် စဉ်းစားနေ",
-   "summary_my": "ရုရှား-ယူကရိန်း စစ်ပွဲကို အဆုံးသတ်ရန် ကြိုးပမ်းမှုများသည် သိသာထင်ရှားသော စိန်ခေါ်မှုများနှင့် ရင်ဆိုင်နေရဆဲဖြစ်ကြောင်း အမေရိကန် အထူးကိုယ်စားလှယ် Jared Kushner က သတိပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-   "published": "2026-12-10T02:05:53Z"
   }
  ]
 }
