@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:34:51Z",
+ "updated": "2026-12-10T11:02:50Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,88 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-538f670555b2cc",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah calls for day of protest against the government in Lebanon",
+   "title_my": "ဟစ်ဇ်ဘိုလာအဖွဲ့က လေဘာနွန်အစိုးရကို ဆန္ဒပြပွဲပြုလုပ်ရန် တောင်းဆို",
+   "summary_my": "ဒါက နောက်ဆုံးရ သတင်းတစ်ပုဒ် ဖြစ်ပါတယ်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
+   "published": "2026-12-10T10:56:29Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-79aacb0729d54b",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Tax rebates to help councils clear up illegal waste sites",
+   "title_my": "တရားမဝင် အမှိုက်စွန့်ပစ်သည့်နေရာများကို ရှင်းလင်းရန် ကောင်စီများကို အခွန်ပြန်လျှော့ပေးမည်",
+   "summary_my": "မြေပိုင်ရှင်များနှင့် တောင်သူလယ်သမားများက အမှိုက်ဆိုင်ရာ ရာဇဝတ်မှု၏ အခြားနစ်နာသူများကို အခွန်ပြန်လျှော့ပေးရန် ပျက်ကွက်မှုအတွက် အစိုးရကို ဝေဖန်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo",
+   "published": "2026-12-10T10:50:24Z",
+   "has_body": true
+  },
+  {
+   "id": "a-469c01415f0b75",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Bristol City sack Skubala after Derby defeat",
+   "title_my": "ဒါဘီကို ရှုံးနိမ့်ပြီးနောက် ဘရစ္စတိုးစီးတီးက စကူးဘာလာကို ရာထူးမှ ထုတ်ပယ်",
+   "summary_my": "ဘရစ္စတိုးစီးတီးအသင်းသည် 12 ပွဲတွင် 1 ပွဲသာ အနိုင်ရရှိခဲ့ပြီးနောက် နည်းပြ မိုက်ကယ် စကူးဘာလာကို ရာထူးမှ ထုတ်ပယ်လိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o",
+   "published": "2026-12-10T10:35:53Z"
+  },
+  {
+   "id": "a-e08c459dff8655",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
+   "title_my": "Nvidia က Jensen Huang ၏ လစာကို $1 ထိ လျှော့ချခဲ့",
+   "summary_my": "ဆစ်ပ်ထုတ်လုပ်သည့် ကုမ္ပဏီ၏ CEO သည် 2028 ခုနှစ်အထိ အပိုဆုကြေးများနှင့် စတော့ရှယ်ယာအသစ်များကို စွန့်လွှတ်မည်ဖြစ်ပြီး Nvidia က အခြားအလုပ်အမှုဆောင်များကိုမူ ဆုကြေးများ ပေးအပ်မည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss",
+   "published": "2026-12-10T10:35:26Z"
+  },
+  {
+   "id": "a-f2e5ef77e112c8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "EU states agree deal to fast-track military movement across Europe",
+   "title_my": "ဥရောပတစ်ခွင် စစ်ရေးလှုပ်ရှားမှုများ လျှင်မြန်စေရန် EU နိုင်ငံများ သဘောတူညီမှုရရှိ",
+   "summary_my": "ဥရောပတိုက်ကြီးအပေါ် ရုရှား၏ ခြိမ်းခြောက်မှုများနှင့် ပတ်သက်၍ စိုးရိမ်ပူပန်မှုများ မြင့်တက်နေချိန်တွင် စစ်ရေးအရ တုံ့ပြန်မှုများကို လျှင်မြန်စေရန် ယခုကဲ့သို့ လုပ်ဆောင်ခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss",
+   "published": "2026-12-10T10:33:35Z"
+  },
+  {
+   "id": "a-2a6fcea50fc076",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Unai Emery hands Aston Villa major boost by signing new contract to 2031",
+   "title_my": "အူနိုင်း အီးမရီ က 2031 ခုနှစ်အထိ စာချုပ်သစ်ချုပ်ဆိုပြီး အက်စတွန်ဗီလာအတွက် တိုးတက်မှုကြီး ရရှိစေခဲ့",
+   "summary_my": "အူနိုင်း အီးမရီ သည် 2031 ခုနှစ်အထိ စာချုပ်သစ် လက်မှတ်ရေးထိုးခြင်းဖြင့် အက်စတွန်ဗီလာအသင်းကို အားတက်စရာ ဖြစ်စေခဲ့သည်။ ဗီလာအသင်းသည် အခြားကလပ်များ၏ စိတ်ဝင်စားမှုအပြီးတွင် စာချုပ်သစ်ချုပ်ဆိုရန် ဆောင်ရွက်ခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
+   "published": "2026-12-10T10:32:00Z"
+  },
+  {
+   "id": "a-f8ada67dc466ed",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Boos turn to cheers for Cummins before NZ dig in",
+   "title_my": "နယူးဇီလန် အခြေခိုင်မလာမီ ကာမင်းစ်အတွက် လှောင်ပြောင်သံများ ပရိသတ်အားပေးသံအဖြစ် ပြောင်းလဲသွား",
+   "summary_my": "နယူးဇီလန်နှင့်ပွဲတွင် အော်စတြေးလျ အသင်းခေါင်းဆောင် ပက် ကာမင်းစ် အပေါ် လှောင်ပြောင်သံများမှာ အားပေးသံအဖြစ် ပြောင်းလဲသွားခဲ့ပြီးနောက် လှည့်ပတ်ဝှေ့ယမ်းသူ ကိုရီ ရော့ချီစီယိုလီ က အရေးပါသည့် အလှည့်အပြောင်း ပြုလုပ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro",
+   "published": "2026-12-10T10:30:37Z"
+  },
+  {
+   "id": "a-59fe5ae55c8d92",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Mamdani apologised for response to subway attack, community leaders say",
+   "title_my": "မြေအောက်ရထား တိုက်ခိုက်မှု တုံ့ပြန်မှုအတွက် Mamdani တောင်းပန်ခဲ့ကြောင်း အသိုင်းအဝိုင်း ခေါင်းဆောင်များ ပြောကြား",
+   "summary_my": "နယူးယော့ခ် မြို့တော်ဝန်သည် တရုတ်စားဖိုမှူး သေဆုံးသည်အထိ ရိုက်နှက်ခံရမှုအပေါ် တုံ့ပြန်မှု နှောင့်နှေးခဲ့ကြောင်း ၎င်းနှင့် တွေ့ဆုံခဲ့သူများ၏ အဆိုအရ သိရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
+   "published": "2026-12-10T10:27:49Z"
   },
   {
    "id": "a-243d2f8a696248",
@@ -1236,8 +1318,7 @@
    "title_my": "ATP တာဝါသည် 2028 ခုနှစ်မှစ၍ ဒူးဘယ်လ်ဆုကြေးငွေများကို လျှော့ချမည်",
    "summary_my": "ATP က ဒူးဘယ်လ်တင်းနစ်သမားများအတွက် ဆုကြေးငွေဝေစုကို 2028 ခုနှစ်မှစတင်ကာ 20% မှ 15% သို့ လျှော့ချမည်ဟု ကြေညာခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo",
-   "published": "2026-12-09T23:30:45Z",
-   "has_body": true
+   "published": "2026-12-09T23:30:45Z"
   },
   {
    "id": "a-65fd1d8969bdf5",
@@ -1247,8 +1328,7 @@
    "title_my": "လီဗာပူးလ်ကို 2-1 ဖြင့် အနိုင်ယူကာ ချန်ပီယံလိဂ်တွင် အံ့အားသင့်ဖွယ် ပြန်လည်အနိုင်ရရှိခဲ့သည့် ပွာတို",
    "summary_my": "ဖလိုရီယန် ဝပ်ဇ်က လီဗာပူးလ်အတွက် အဖွင့်ဂိုး သွင်းယူပေးခဲ့ပြီးနောက် ပွာတိုမှ ပီပီနှင့် ဘော်ဂျာ ဆိန်းတို့က အန်ဖီးလ်ကွင်း၌ ချန်ပီယံလိဂ်ပွဲကို လှည့်ဖျားနိုင်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/9/porto-rally-to-stun-liverpool-in-2-1-champions-league-comeback-win?traffic_source=rss",
-   "published": "2026-12-09T23:29:19Z",
-   "has_body": true
+   "published": "2026-12-09T23:29:19Z"
   },
   {
    "id": "a-315e69c7213e45",
@@ -1258,8 +1338,7 @@
    "title_my": "ဥရောပဘုရင် မ်ဘัปပေးနှင့် ဂန္ထဝင်နည်းပြ မော်ရင်ဟိုတို့၏ အောင်ပွဲခံမှု",
    "summary_my": "ဒီရာသီ ချန်ပီယံလိဂ်ပြိုင်ပွဲတွင် Real Madrid အသင်းကို အဝေးကြီးခေါ်ဆောင်သွားနိုင်ကြောင်း တိုက်စစ်မှူး ကီလီယန် မ်ဘัปပေးနှင့် နည်းပြ ဇိုဆေး မော်ရင်ဟိုတို့က ပြသနိုင်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o",
-   "published": "2026-12-09T23:24:53Z",
-   "has_body": true
+   "published": "2026-12-09T23:24:53Z"
   },
   {
    "id": "a-ec8b3cc9d965d3",
@@ -1269,8 +1348,7 @@
    "title_my": "အခြားသူများအပေါ် အကြမ်းဖက်ရန် အန္တရာယ်ရှိသည့် စကားပြောဆိုမှုများကို ထိန်းချုပ်ရန် ChatGPT တွင် အစီအမံအသစ်များ ပါရှိလာကြောင်း OpenAI ပြောကြား",
    "summary_my": "OpenAI သည် အကြမ်းဖက်မှုနှင့် ပတ်သက်၍ စိုးရိမ်ဖွယ်ရာ ဆက်တိုက်ပြောဆိုမှုများရှိလာပါက သတိပေးချက်ထုတ်ပြန်ခြင်း၊ စကားပြောဆိုမှုကို ရပ်တန့်ခြင်းနှင့် အကောင့်သုံးစွဲခွင့်ကို ခေတ္တရပ်ဆိုင်းခြင်းတို့ ပြုလုပ်မည့် လုံခြုံရေးအစီအမံအသစ်များကို ထည့်သွင်းပေးလိုက်သည်။ ယင်းကဲ့သို့ ကာကွယ်မှုများ လုပ်ဆောင်ထားခြင်းကြောင့် ထိခိုက်နစ်နာစေနိုင်သည့် အန္တရာယ်ရှိကြောင်း ဖော်ပြသည့် မက်ဆေ့ချ်များ 43 ရာခိုင်နှုန်းအထိ လျော့ကျသွားခဲ့ကြောင်း ဆိုသည်။",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-   "published": "2026-12-09T23:19:04Z",
-   "has_body": true
+   "published": "2026-12-09T23:19:04Z"
   },
   {
    "id": "a-d81c5e001383bb",
@@ -1291,8 +1369,7 @@
    "title_my": "နာဆာ၏ သိပ္ပံနည်းကျလှုပ်ရှားမှု အစီအစဉ်သည် မူကြိုအရွယ်မှစ၍ လူငယ်သိပ္ပံပညာရှင်များကို ပံ့ပိုးပေးနေ",
    "summary_my": "2012 ခုနှစ်တွင် အာလတ်စကာ တောအုပ်ငယ်လေးနားတွင် ကြီးပြင်းလာခဲ့သည့် မူကြိုကျောင်းသူ Teslin Brannan သည် ပိုင်ယ်ဒရိုက်ဗ် ဆလော့၏ ရေအရည်အသွေး လေ့လာရေးတွင် ပါဝင်ခဲ့သည်။",
    "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-   "published": "2026-12-09T23:16:19Z",
-   "has_body": true
+   "published": "2026-12-09T23:16:19Z"
   },
   {
    "id": "a-f6d818ac222dd4",
@@ -1302,8 +1379,7 @@
    "title_my": "ချန်ပီယံလိဂ် ပွဲစဉ်များ - အင်တာမီလန်ကို နောက်မှလိုက်၍ အနိုင်ယူခဲ့သည့် ဒေါ့မွန်",
    "summary_my": "ဗုဒ္ဓဟူးနေ့က ယှဉ်ပြိုင်ကစားခဲ့သည့် ချန်ပီယံလိဂ်ပွဲစဉ်တွင် ဒေါ့မွန်အသင်းက အင်တာမီလန်အသင်းကို 2-1 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။ မက်ဆီမီလီယံ ဘီယာက ပွဲပြီးခါနီး နာကျင်အချိန်ပိုတွင် အနိုင်ဂိုးကို သွင်းယူပေးခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/09/champions-league-roundup-dortmund-come-from-goal-down-to-beat-inter-at-the-death",
-   "published": "2026-12-09T23:06:36Z",
-   "has_body": true
+   "published": "2026-12-09T23:06:36Z"
   },
   {
    "id": "a-e5e5cdaaafecfb",
@@ -1313,8 +1389,7 @@
    "title_my": "ပေါင် 26000 ဖြင့် တရုတ်နိုင်ငံတွင် သင့်တင့်လျောက်ပတ်သော အလုပ်အကိုင်တစ်ခု ရနိုင်ပါသလား၊ ဤမိသားစုကတော့ ရနိုင်မည်ဟု ထင်မှတ်ခဲ့ကြသည်",
    "summary_my": "တရုတ်ဘွဲ့ရများသည် အလုပ်အကိုင်ခန့်အပ်ရေး လိမ်လည်မှုများကြောင့် ငွေကြေးသန်းပေါင်းများစွာ ဆုံးရှုံးခဲ့ရကြောင်း BBC ၏ စုံစမ်းစစ်ဆေးချက်တွင် ဖော်ပြထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o",
-   "published": "2026-12-09T23:05:22Z",
-   "has_body": true
+   "published": "2026-12-09T23:05:22Z"
   },
   {
    "id": "a-39e587dbcd5ce2",
@@ -3055,86 +3130,6 @@
    "summary_my": "Amazon ၏ Bee Eclipse သည် ကိုယ်ရေးကိုယ်တာလုံခြုံမှုကို ခြိမ်းခြောက်နေသော AI ကိရိယာတစ်ခုဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
    "published": "2026-12-09T14:00:00Z"
-  },
-  {
-   "id": "a-d6633e76acccc2",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Rivian’s answer to Tesla FSD unlocks an investment from Uber",
-   "title_my": "Tesla FSD ကို တုံ့ပြန်သည့် Rivian ၏စနစ်က Uber ၏ ရင်းနှီးမြှုပ်နှံမှုကို ရရှိစေ",
-   "summary_my": "Rivian သည် Tesla ၏ Full Self-Driving ဆော့ဖ်ဝဲအတွက် ဆွဲဆောင်မှုရှိသော አማራጭတစ်ခုကို စတင်မိတ်ဆက်မည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
-   "published": "2026-12-09T14:00:00Z"
-  },
-  {
-   "id": "a-f3fb17a67fd105",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Great, now OLED owners have to worry about edge rot, too",
-   "title_my": "ကောင်းလိုက်တာ၊ အခုဆိုရင် OLED ပိုင်ရှင်တွေအနေနဲ့ အစွန်းပိုင်းပျက်စီးမှုကိုလည်း စိုးရိမ်ရတော့မယ်",
-   "summary_my": "အကောင်းဆုံး ရုပ်ထွက်အရည်အသွေးကို ရရှိလိုသူများအတွက် OLED TV များကို ကျွမ်းကျင်သူများက ကြာရှည်စွာ အကြံပြုခဲ့ကြသည်။ သို့သော် ၎င်းတို့သည် ဖန်သားပြင်ပေါ်ရှိ ရုပ်ပုံသေများ ကပ်ငြိနေတတ်သည့် ပြဿနာကိုလည်း ခံနိုင်ရည်အား နည်းပါးသည်။",
-   "url": "https://www.theverge.com/tech/1052468/oled-edge-rot-rtings-longevity-test",
-   "published": "2026-12-09T14:00:00Z"
-  },
-  {
-   "id": "a-fc919dff8b7af5",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Thousands of families to receive £10 a week in Welsh government trial",
-   "title_my": "ဝေလအစိုးရ၏ စမ်းသပ်မှုအဖြစ် မိသားစုပေါင်း ထောင်နှင့်ချီ၍ တစ်ပတ်လျှင် ပေါင် ၁၀ ရရှိမည်",
-   "summary_my": "ဝေလအစိုးရသည် အသက်ခြောက်နှစ်အောက် ကလေး ၁၅,၀၀၀ ၏ မိဘများကို အဆိုပါငွေ ပံ့ပိုးပေးလိုသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6n90pp09jx0o",
-   "published": "2026-12-09T13:53:07Z"
-  },
-  {
-   "id": "a-a9eea9ce882578",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Tyson Fury vs Anthony Joshua – Start time, prize money, predictions",
-   "title_my": "Tyson Fury နှင့် Anthony Joshua တို့၏ ပွဲ - စတင်မည့်အချိန်၊ ဆုကြေးငွေနှင့် ခန့်မှန်းချက်များ",
-   "summary_my": "ဝေလနိုင်ငံ၊ Cardiff မြို့တွင် ကျင်းပမည့် ကမ္ဘာ့ချန်ပီယံဟောင်းများဖြစ်ကြသော Fury နှင့် Joshuaတို့၏ အလေးစားရဆုံး လက်ဝှေ့ပွဲစဉ်အကြောင်း သိသင့်သည်များ ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/tyson-fury-anthony-joshua-fight-start-time-predictions-netflix-boxing?traffic_source=rss",
-   "published": "2026-12-09T13:51:48Z"
-  },
-  {
-   "id": "a-44cd991b1e03d9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel’s Knesset repeals Netanyahu-backed law on judicial appointments",
-   "title_my": "အစ္စရေးလွှတ်တော်က Netanyahu ကိုယ်တိုင် ကျောထောက်နောက်ခံပေးထားသည့် တရားသူကြီးခန့်အပ်မှုဆိုင်ရာ ဥပဒေကို ဖျက်သိမ်း",
-   "summary_my": "အစ္စရေးလွှတ်တော်သည် ဝန်ကြီးချုပ် Benjamin Netanyahu မိတ်ဆက်ခဲ့သော အဓိက အစီအမံတစ်ရပ်ကို ပြန်လည်ရုပ်သိမ်းသည့် ဥပဒေကြမ်းကို အတည်ပြုလိုက်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss",
-   "published": "2026-12-09T13:51:15Z"
-  },
-  {
-   "id": "a-eb9f3f97fd41ab",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Defending the Amazon: Indigenous guardians fighting for world’s ‘lungs’",
-   "title_my": "အမေဇုံကို ကာကွယ်ခြင်း - ကမ္ဘာ့အဆုတ်အတွက် တိုက်ပွဲဝင်နေကြသည့် တိုင်းရင်းသားစောင့်ရှောက်သူများ",
-   "summary_my": "အိုလင်ပီယို ဂူဝါဂျာရာသည် ဘရာဇီးနိုင်ငံရှိ အမေဇုံဒေသတွင် တရားမဝင် သစ်ခုတ်သမားများကို တိုင်းရင်းသား တိုက်ခိုက်ရေးသမားများ ဦးဆောင်၍ ခုခံနေသည်။ အယ်လ်ဂျာဇီးယားက ၎င်းတို့၏ လှုပ်ရှားမှုကို လိုက်လံ မှတ်တမ်းတင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/9/defending-the-amazon-indigenous-guardians-fighting-for-worlds-lungs?traffic_source=rss",
-   "published": "2026-12-09T13:40:11Z"
-  },
-  {
-   "id": "a-c1d6c5a1737720",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Concern or defiance? Man City fans' verdict on the club they love",
-   "title_my": "စိုးရိမ်မှုလား၊ အာခံမှုလား။ Manchester City ပရိသတ်များ၏ သဘောထားများ",
-   "summary_my": "ဘဏ္ဍာရေးဆိုင်ရာ မမှန်မကန်မှု စွဲချက် ၁၁၄ ချက်နှင့် ပတ်သက်သည့် အစီရင်ခံစာထွက်လာပြီးနောက် Manchester City ပရိသတ်များက ၎င်းတို့၏ကလပ်အသင်းအပေါ် မည်သို့မြင်ကြသည်ကို ဖော်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo",
-   "published": "2026-12-09T13:36:11Z"
-  },
-  {
-   "id": "a-893fdfcb6f4568",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Denmark’s Eriksen, who collapsed on pitch twice, retires from football",
-   "title_my": "ကွင်းအတွင်း နှစ်ကြိမ်တိုင်တိုင် လဲကျခဲ့ဖူးသည့် ဒိန်းမတ်ကစားသမား Eriksen ဘောလုံးလောကမှ အနားယူ",
-   "summary_my": "ငါးနှစ်အတွင်း ဒုတိယအကြိမ် လဲကျပြီးနောက် လအနည်းငယ်အကြာတွင် Christian Eriksen က အနားယူကြောင်း ကြေညာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/denmarks-eriksen-who-collapsed-on-pitch-twice-retires-from-football?traffic_source=rss",
-   "published": "2026-12-09T13:35:08Z"
   }
  ]
 }
