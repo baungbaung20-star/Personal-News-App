@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:33:23Z",
+ "updated": "2026-12-10T20:05:39Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,61 @@
    "body_skip": true
   },
   {
+   "id": "a-fde97acae37607",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The FCC has failed to whack DJI’s latest mole",
+   "title_my": "FCC သည် DJI ၏ နောက်ဆုံးပေါ်ထုတ်ကုန်ကို တားဆီးရန် ပျက်ကွက်ခဲ့",
+   "summary_my": "ဒီနွေရာသီတွင် DJI ကင်မရာများကို အသွင်ပြောင်းလဲထားသော Xtra ကုမ္ပဏီသည် အမေရိကန်အစိုးရ၏ အရေးယူမှုကို ခံရတော့မည့်ပုံ ပေါ်ခဲ့သည်။ FCC ၏ စုံစမ်းစစ်ဆေးမှုကြောင့် ၎င်းတို့၏ မွမ်းမံထားသော DJI Pocket 4P ကြိုတင်မှာယူမှုများကို ရုပ်သိမ်းခဲ့ရသည်။",
+   "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+   "published": "2026-12-10T20:00:01Z",
+   "has_body": true
+  },
+  {
+   "id": "a-7260eb4ac2a47b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+   "title_my": "M62 လမ်းကြောင်းအကြောင်း စပ်ဆိုထားသည့် ကဗျာရွတ်ဆိုဖျော်ဖြေမှုသည် Turner ဆုကို ရရှိသည့် ပထမဆုံး လက်ရာဖြစ်လာ",
+   "summary_my": "Simeon Barclay ၏ The Ruin လက်ရာသည် သူ၏ဇာတိမြို့ဖြစ်သော Huddersfield မှ ညဘက် ကားမောင်းထွက်ခြင်းအပေါ် အခြေခံထားသည့် တစ်နာရီကြာ ကဗျာလက်ရာတစ်ခု ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo",
+   "published": "2026-12-10T19:57:46Z",
+   "has_body": true
+  },
+  {
+   "id": "a-1ccf856f574586",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Construction jobs shielded as visa rules tightened further",
+   "title_my": "ဗီဇာစည်းမျဉ်းများ တင်းကျပ်လာသော်လည်း ဆောက်လုပ်ရေးအလုပ်အကိုင်များကို ကင်းလွတ်ခွင့်ပေးထား",
+   "summary_my": "အလုပ်အကိုင် 32 မျိုးတွင် အလုပ်သမားခေါ်ယူရန် ပိုမိုခက်ခဲလာမည်ဖြစ်သော်လည်း ဆောက်လုပ်ရေးနှင့် သက်ဆိုင်သည့် အလုပ်အကိုင်များကိုမူ အဓိကပြောင်းလဲမှုများမှ ကင်းလွတ်ခွင့်ပေးထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o",
+   "published": "2026-12-10T19:49:11Z",
+   "has_body": true
+  },
+  {
+   "id": "a-63219bbe2f8f9b",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+   "title_my": "Amazon သည် 2027 ခုနှစ်တွင် မိုဘိုင်း AI ပစ္စည်းများကို ဖြန့်ချိမည်",
+   "summary_my": "Panos Panay က စမတ်မျက်မှန်များနှင့် ပုံစံအမျိုးမျိုးပါရှိသော ပစ္စည်းများကို အရိပ်အမြွက် ပြောကြားခဲ့သည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+   "published": "2026-12-10T19:48:22Z",
+   "has_body": true
+  },
+  {
+   "id": "a-491f1c6732e120",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Residents of Saddam Hussein’s birthplace return home after long Iraq exile",
+   "title_my": "ဆדဒမ်ဟူစိန်၏ ဇာတိမြို့မှ ဒေသခံများ ရှည်လျားသော ဒုက္ခသည်ဘဝမှ အိမ်ပြန်ရောက်လာကြ",
+   "summary_my": "အစိုးရက နိုင်ငံအတွင်း ပြည်တွင်းရွှေ့ပြောင်းဒုက္ခသည် ပြဿနာကို လာမည့်နှစ်တွင် ဖြေရှင်းပေးမည်ဟု ကတိပြုထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile?traffic_source=rss",
+   "published": "2026-12-10T19:42:15Z",
+   "has_body": true
+  },
+  {
    "id": "a-d02666a7309a68",
    "source": "The Verge",
    "category": "tech",
@@ -21,6 +76,17 @@
    "summary_my": "Google သည် အသံကို စာသားကူးပြောင်းရန်အတွက် AI မော်ဒယ်အသစ် ၂ ခုကို စတင်မိတ်ဆက်လိုက်ပြီး ၎င်းတို့ကို Gemini app အတွင်းတွင် အသုံးပြုနိုင်မည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။ ဤမော်ဒယ်များသည် ပိုမိုတိကျမှုရှိပြီး သုံးစွဲသူများအနေဖြင့် စိတ်ကြိုက်ဝေါဟာရ ၁၀၀၀ အထိ ထည့်သွင်းအသုံးပြုနိုင်သည်ဟု ဆိုသည်။",
    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
    "published": "2026-12-10T19:29:32Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f6f8460d081781",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+   "title_my": "ရုရှားနိုင်ငံ Taganrog မြို့သို့ ယူကရိန်း၏ တိုက်ခိုက်မှုကြောင့် လူ 14 ဦး သေဆုံးကြောင်း အာဏာပိုင်များ ပြောကြား",
+   "summary_my": "ဗုဒ္ဓဟူးနေ့က ပြုလုပ်ခဲ့သော အဆိုပါ တိုက်ခိုက်မှုအပြီးတွင် လူ 9 ဦး ပျောက်ဆုံးနေဆဲဖြစ်ကြောင်း ဒေသန္တရ အာဏာပိုင်များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
+   "published": "2026-12-10T19:23:11Z",
    "has_body": true
   },
   {
@@ -65,7 +131,7 @@
    "summary_my": "တိုက်ပွဲများသည် နေရပ်စွန့်ခွာရသူများ အများအပြားထွက်ပြေးခိုလှုံရာ Baidoa မြို့တစ်ဝိုက်တွင် အဓိက ဖြစ်ပွားနေသည်။",
    "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
    "published": "2026-12-10T19:03:48Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-c92b4cde8e5fdf",
@@ -76,6 +142,17 @@
    "summary_my": "အမိုက်စား ဟဲဗီးဝိတ် တိုက်ပွဲအတွက် ဗြိတိန်နိုင်ငံသားချင်း အလေးချိန်ချိန်ရာတွင် Tyson Fury က Anthony Joshua ထက် 17lb ပိုလေးနေပြီး ယုတ်မာသော စကားလုံးများသုံးကာ လက်ဆွဲနှုတ်ဆက်ရန် ငြင်းဆိုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo",
    "published": "2026-12-10T19:00:21Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6db30ea1784f82",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "President Trump is now an FBI Special Agent - but what does that mean?",
+   "title_my": "သမ္မတ Trump သည် ယခုအခါ FBI အထူးကိုယ်စားလှယ် ဖြစ်လာခဲ့ပြီ - သို့သော် ၎င်း၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း",
+   "summary_my": "အမေရိကန် သမ္မတ၏ တံဆိပ်အသစ်သည် တကယ့်တജ အမှန်တကယ်ဖြစ်နိုင်သော်လည်း အာဏာပိုင်ခွင့်များမှာမူ ပါဝင်ခြင်းမရှိကြောင်း BBC မှ Bernd Debusmann က ရှင်းပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo",
+   "published": "2026-12-10T18:59:39Z",
    "has_body": true
   },
   {
@@ -97,7 +174,8 @@
    "title_my": "အင်ဒိုနီးရှားနိုင်ငံတွင် პာပัว လူမျိုးရာပေါင်းများစွာ ဆန္ဒပြကြပြီး လွတ်လပ်ရေးဆန္ဒခံယူပွဲ ပြုလုပ်ပေးရန် တောင်းဆို",
    "summary_my": "တင်းမာမှုများ မြင့်တက်လာနေချိန်တွင် ကျောင်းသားများနှင့် တက်ကြွလှုပ်ရှားသူများက ပာပัว၏ အနာဂတ်ကို ဆုံးဖြတ်ရန် ဆန္ဒခံယူပွဲအသစ် ကျင်းပပေးရန် တောင်းဆိုခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum?traffic_source=rss",
-   "published": "2026-12-10T18:48:30Z"
+   "published": "2026-12-10T18:48:30Z",
+   "has_body": true
   },
   {
    "id": "a-8ac9d576109b2e",
@@ -162,7 +240,8 @@
    "title_my": "တရုတ်လူမျိုး ရွှေ့ပြောင်းနေထိုင်သူ အသတ်ခံရပြီးနောက် အမေရိကန်သမ္မတ ထရမ့်က ရာဇဝတ်မှုဆိုင်ရာ အမိန့်သစ်များ လက်မှတ်ရေးထိုး",
    "summary_my": "အမေရိကန် သမ္မတ၏ သင်္ကေตဆန်သော အမိန့်ကြေညာစာတွင် အကြမ်းဖက်မှု ကျူးလွန်မှုများကို ကိုင်တွယ်ဖြေရှင်းရန် ရည်ရွယ်သည့် အစီအမံများစွာ ပါဝင်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant?traffic_source=rss",
-   "published": "2026-12-10T18:11:34Z"
+   "published": "2026-12-10T18:11:34Z",
+   "has_body": true
   },
   {
    "id": "a-855c1299d5b248",
@@ -172,7 +251,8 @@
    "title_my": "မတော်တဆမှုကြောင့် သေဆုံးသွားသော သူငယ်ချင်းများ၏ အမှတ်တရကို ဆက်လက်ထိန်းသိမ်းရန် ဂျိုရှူးက ဖျူရီနှင့် ရင်ဆိုင်ထိုးသတ်မည်",
    "summary_my": "ယာဉ်တိုက်မှု ဖြစ်ပွားပြီး တစ်နှစ်မပြည့်မီမှာပင် Tyson Fury နှင့် ထိုးသတ်ရခြင်းသည် မိမိအတွက် ကြီးမားသော အောင်မြင်မှုတစ်ခု ဖြစ်ကြောင်း Anthony Joshua က ပြောကြားခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/10/joshua-fights-fury-to-keep-memory-of-late-friends-alive-after-traumatic-crash",
-   "published": "2026-12-10T18:11:08Z"
+   "published": "2026-12-10T18:11:08Z",
+   "has_body": true
   },
   {
    "id": "a-848f95dae50d8a",
@@ -182,7 +262,8 @@
    "title_my": "NWSL အသင်းသစ် Atlanta City က ပထမဆုံးနည်းပြချုပ်အဖြစ် Bev Yanez ကို ခန့်အပ်မည်",
    "summary_my": "Bev Yanez သည် Atlanta City သტორიတွင် ပထမဆုံး နည်းပြချုပ် ဖြစ်လာမည်ဖြစ်ပြီး အသင်းသည် 2028 ခုနှစ်တွင် NWSL သို့ ဝင်ရောက်ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/10/atlanta-city-nwsl-bev-yanez-head-coach",
-   "published": "2026-12-10T18:01:08Z"
+   "published": "2026-12-10T18:01:08Z",
+   "has_body": true
   },
   {
    "id": "a-4a42a39a8e1dd1",
@@ -2995,80 +3076,6 @@
    "url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo",
    "published": "2026-12-09T22:26:09Z",
    "body_skip": true
-  },
-  {
-   "id": "a-1b3db5faf720e5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "France deports pro-Palestine Swedish academic",
-   "title_my": "ပါလက်စတိုင်းလိုလားသည့် ဆွီဒင်ပညာရှင်ကို ပြင်သစ်နိုင်ငံက ပြည်နှင်ဒဏ်ပေး",
-   "summary_my": "ဆွီဒင်ပညာရှင်နှင့် ပါလက်စတိုင်းလိုလားသည့် တက်ကြွလှုပ်ရှားသူ Andreas Malm သည် ဆွေးနွေးပွဲတစ်ခု မပြုလုပ်မီ ပြင်သစ်နိုင်ငံမှ ပြည်နှင်ဒဏ်ခံခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss",
-   "published": "2026-12-09T22:24:55Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-07e45fb894e816",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Beier scores stoppage-time winner as Dortmund beat Inter",
-   "title_my": "အင်တာကို အနိုင်ရရှိသည့်ပွဲတွင် ဒေါ့မွန်အတွက် အနိုင်ဂိုး သွင်းယူပေးခဲ့သော ဘီယာ",
-   "summary_my": "ချန်ပီယံလိဂ်ပွဲစဉ်တွင် အင်တာမီလန်ကို 2-1 ဖြင့် အနိုင်ရရှိစေရန်အတွက် မက်ဆီမിലီယန် ဘီယာက ဒေါ့မွန်အသင်းအတွက် ပွဲချိန်နာကျင်အချိန်ပိုတွင် အနိုင်ဂိုး သွင်းယူပေးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go",
-   "published": "2026-12-09T22:21:31Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-0a521836f987a2",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "title_my": "Sequoia, Index နှင့် a16z တို့၏ စစ်ဆေးမှုများအပြီးတွင် တန်ဖိုး USD 1.5 ဘီလီယံ ရှိလာသည့် AI ဆေးဝါးရှာဖွေရေးလုပ်ငန်း Valkai",
-   "summary_my": "အသက် 29 နှစ်အရွယ် Vignesh Rajendran ဦးဆောင်သည့် Valkai ကုမ္ပဏီသည် ဗုဒ္ဓဟူးနေ့တွင် Series B ရန်ပုံငွေ အဝိုင်းကို ကြေညာခဲ့ပြီး သက်တမ်း နှစ်နှစ်နီးပါးရှိပြီဖြစ်သော အဆိုပါကုမ္ပဏီ၏ တန်ဖိုးမှာ USD 1.5 ဘီလီယံ ရှိလာခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-   "published": "2026-12-09T22:19:32Z"
-  },
-  {
-   "id": "a-488fb0f518fdf9",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Microsoft finally addresses years of complaints about Windows Search",
-   "title_my": "Windows Search နှင့်ပတ်သက်၍ နှစ်ပေါင်းများစွာ ကြုံတွေ့ခဲ့ရသော မကျေနပ်ချက်များကို မိုက်ခရိုဆော့ဖ်က ဖြေရှင်းပေး",
-   "summary_my": "Windows 11 ၏ တာ့စ်ဘား Search မှ WebView2 ရှဲလ်နှင့် ကြိုတင်ကြည့်ရှုသည့် ဖန်သားပြင်ကို ဖယ်ရှားလိုက်ပြီဖြစ်သည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
-   "published": "2026-12-09T22:18:23Z"
-  },
-  {
-   "id": "a-3bc8c376ad0a3b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
-   "title_my": "ကမ္ဘာ့စံချိန်တင် USD 7.2 သန်းဖြင့် အလည်းခံရသော မင်းသမီး ဒိုင်ယာနာ၏ 'revenge dress' ဝတ်စုံ",
-   "summary_my": "မင်းသမီး ဒိုင်ယာနာ၏ အနက်ရောင် ပိုးသား 'revenge dress' ဝတ်စုံကို ဝန်ဆောင်ခအပါအဝင် USD 7.2 သန်းဖြင့် လေလံတင် ရောင်းချခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
-   "published": "2026-12-09T22:18:06Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-7309edb83e0334",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Real Madrid beat Arsenal in six-goal Champions League thriller",
-   "title_my": "ဂိုးခြောက်ဂိုးအထိ မြင်တွေ့ခဲ့ရသော ချန်ပီယံလိဂ်ပွဲစဉ်တွင် အာဆင်နယ်ကို အနိုင်ယူခဲ့သည့် ရီးရဲမက်ဒရစ်",
-   "summary_my": "အာဆင်နယ်အသင်း၏ နိုင်ပွဲပျောက်ဆုံးနေသည့် ရလဒ်မှာ ခြောက်ပွဲအထိ ဆက်လက်ရှိနေခဲ့ပြီး အီမရိတ်စ်ကွင်းတွင် ကျင်းပသည့် ချန်ပီယံလိဂ်ပွဲစဉ်၌ ရီးရဲမက်ဒရစ်က ပထမပိုင်းတွင်ပင် ဂိုးလေးဂိုး သွင်းယူကာ အနိုင်ရရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo",
-   "published": "2026-12-09T22:17:22Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-89a74a7a3cd662",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
-   "title_my": "အာဆင်နယ်ကို အနိုင်ယူပြီး ချန်ပီယံလိဂ်တွင် မက်ဆီ၏စံချိန်ကို ချိုးဖျက်လိုက်သည့် အမ်ဘတ်ပေး",
-   "summary_my": "ကိုင်လီယန် အမ်ဘတ်ပေး၏ ၂ ဂိုးသွင်းယူမှုကြောင့် ရီးရဲလ်မက်ဒရစ်အသင်းသည် အာဆင်နယ်ကို ၄-၂ ဂိုးဖြင့် အနိုင်ယူကာ ချန်ပီယံလိဂ် ၁၆ သင်းအဆင့်သို့ တက်ရောက်နိုင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
-   "published": "2026-12-09T22:10:15Z"
   }
  ]
 }
