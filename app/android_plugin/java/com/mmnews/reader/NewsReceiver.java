@@ -134,7 +134,9 @@ public class NewsReceiver extends BroadcastReceiver {
 		for (int i = 0; i < Math.min(3, titles.size()); i++) {
 			big.append(i > 0 ? "\n" : "").append("• ").append(titles.get(i));
 		}
-		showRaw(ctx, 2000, "သတင်းအသစ် " + titles.size() + " ပုဒ်", big.toString());
+		// id မတူအောင် (အချိန်စက္ကန့်အခြေပြု) ပေးထားသဖြင့် အရင် notification ကို အစားမထိုး၊ menu မှာ စုပုံကျန်နေမည်
+		int uniqueId = 2000 + (int) ((System.currentTimeMillis() / 1000L) % 1_000_000L);
+		showRaw(ctx, uniqueId, "သတင်းအသစ် " + titles.size() + " ပုဒ်", big.toString());
 	}
 
 	/** Notification တစ်ခု ပြတယ် (စမ်းသပ်တာနဲ့ သတင်းအသစ်ပြတာ နှစ်ခုလုံး သုံး) */
