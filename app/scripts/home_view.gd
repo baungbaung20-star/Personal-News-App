@@ -43,7 +43,7 @@ func _ready() -> void:
 	logo.pixel = 8.0
 	titles.add_child(logo)
 	var subtitle := Label.new()
-	subtitle.text = "(AI ဘာသာပြန်)"
+	subtitle.text = "AI ဘာသာပြန်သတင်း"
 	subtitle.theme_type_variation = &"MutedLabel"
 	titles.add_child(subtitle)
 	var bell := Button.new()

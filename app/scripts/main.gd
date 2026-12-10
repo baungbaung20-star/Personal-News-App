@@ -11,6 +11,7 @@ const NotifyDialog := preload("res://scripts/notify_dialog.gd")
 var _client := NewsClient.new()
 var _home: VBoxContainer = HomeView.new()
 var _detail: VBoxContainer = DetailView.new()
+var _dialog: Control
 
 
 func _ready() -> void:
@@ -58,12 +59,10 @@ func _refresh() -> void:
 
 
 func _open_notify_dialog() -> void:
-	var dialog := NotifyDialog.new()
-	dialog.theme = theme
-	dialog.close_requested.connect(dialog.queue_free)
-	dialog.confirmed.connect(dialog.queue_free)
-	add_child(dialog)
-	dialog.popup_centered()
+	if is_instance_valid(_dialog):
+		return
+	_dialog = NotifyDialog.new()
+	add_child(_dialog)
 
 
 func _show_detail(article: Dictionary) -> void:
@@ -79,7 +78,9 @@ func _show_home() -> void:
 
 ## Android ၏ Back ခလုတ် / ကွန်ပျူတာ၏ Esc: အသေးစိတ် -> ပင်မ -> "အားလုံး" -> ထွက်
 func _go_back() -> void:
-	if _detail.visible:
+	if is_instance_valid(_dialog):
+		_dialog.close()
+	elif _detail.visible:
 		_show_home()
 	elif not _home.handle_back():
 		get_tree().quit()

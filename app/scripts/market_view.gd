@@ -27,6 +27,15 @@ func show_message(text: String) -> void:
 	_box.add_child(_text(text, &"MutedLabel"))
 
 
+## Panel/Separator များသည် မူလအတိုင်း အဖြစ်အပျက်ကို ကိုင်ထားသဖြင့် ဆွဲ scroll မရခြင်းကို ကာကွယ်ရန်
+## ဘောင်ထဲက Control အားလုံးကို PASS လုပ်ပေးသည် (Label များ IGNORE အတိုင်းထား)။
+func _let_scroll_through(node: Node) -> void:
+	for child in node.get_children():
+		if child is Control and (child as Control).mouse_filter == Control.MOUSE_FILTER_STOP:
+			(child as Control).mouse_filter = Control.MOUSE_FILTER_PASS
+		_let_scroll_through(child)
+
+
 func show_market(data: Dictionary) -> void:
 	_clear()
 	for group: Dictionary in data.get("groups", []):
@@ -37,6 +46,7 @@ func show_market(data: Dictionary) -> void:
 		panel.theme_type_variation = &"NoteBox"
 		panel.add_child(_text(note, &"MutedLabel"))
 		_box.add_child(panel)
+	_let_scroll_through(_box)
 
 
 func _clear() -> void:
