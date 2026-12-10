@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:33:15Z",
+ "updated": "2026-12-10T18:02:32Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,56 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-897edcb402e0b2",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Verge’s 2026 holiday gift guide for moms",
+   "title_my": "မိခင်များအတွက် The Verge ၏ 2026 ရုံးပိတ်ရက် လက်ဆောင်လမ်းညွှန်",
+   "summary_my": "မိခင်များအတွက် ကျေးဇူးဆပ်ရန် အကောင်းဆုံးအချိန်ဖြစ်သော်လည်း မည်သည့်လက်ဆောင်ပေးရမည်ကို စဉ်းစားရန် ခက်ခဲနိုင်ပါသည်။ ကျွန်ုပ်တို့၏ လမ်းညွှန်ချက်က သင့်အား ရွေးချယ်မှုများပြုလုပ်ရန် ကူညီပေးပါလိမ့်မည်။",
+   "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
+   "published": "2026-12-10T18:00:00Z"
+  },
+  {
+   "id": "a-533ccb9f72e54b",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Verge’s 2026 holiday gift guide for moms",
+   "title_my": "မိခင်များအတွက် The Verge ၏ 2026 ရုံးပိတ်ရက် လက်ဆောင်လမ်းညွှန်",
+   "summary_my": "မိခင်များအတွက် ကျေးဇူးဆပ်ရန် အကောင်းဆုံးအချိန်ဖြစ်သော်လည်း မည်သည့်လက်ဆောင်ပေးရမည်ကို စဉ်းစားရန် ခက်ခဲနိုင်ပါသည်။ ကျွန်ုပ်တို့၏ လမ်းညွှန်ချက်က သင့်အား ရွေးချယ်မှုများပြုလုပ်ရန် ကူညီပေးပါလိမ့်မည်။",
+   "url": "https://www.theverge.com/1052884/best-gifts-for-mom-2026",
+   "published": "2026-12-10T18:00:00Z"
+  },
+  {
+   "id": "a-dc210b68b61489",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
+   "title_my": "Microsoft ၏ 25 နှစ်မြောက် Xbox Series X ကို ဖိတ်ကြားချက်ဖြင့် ပြန်လည်ဝယ်ယူနိုင်ပြီ",
+   "summary_my": "Microsoft သည် Xbox ၏ 25 နှစ်ပြည့် အထိမ်းအမှတ်အဖြစ် အထူးထုတ်လုပ်ထားသော ပစ္စည်းများကို မိတ်ဆက်ခဲ့သည်။ အကန့်အသတ်ဖြင့်သာ ထုတ်လုပ်ထားသည့် ဤကွန်ဆိုးလ်ကို Amazon နှင့် Best Buy တို့တွင် ထပ်မံဝယ်ယူနိုင်ပါပြီ။",
+   "url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
+   "published": "2026-12-10T17:55:08Z"
+  },
+  {
+   "id": "a-59b6da04689875",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Cryptography for normies",
+   "title_my": "သာမန်လူများအတွက် ကုဒ်ဝှက်စနစ်",
+   "summary_my": "AI ကုမ္ပဏီများသည် အင်တာနက်ကို ကာကွယ်ပေးသည့် ကုဒ်ဝှက်စနစ်တွင် အားနည်းချက်များကို ရှာဖွေတွေ့ရှိခဲ့ကြောင်း ဖက်ဒရယ်အစိုးရက ပြောကြားခဲ့သည်။ သတင်းအချက်အလက်အမျိုးမျိုးကြောင့် AI ကြောင့် လုံခြုံရေးထိခိုက်မည်ကို စိုးရိမ်မှုများ မြင့်တက်လာနေသည်။",
+   "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+   "published": "2026-12-10T17:37:01Z"
+  },
+  {
+   "id": "a-4a1f68ec0f5ca6",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Sutton's predictions v The Twang frontman Phil Etheridge",
+   "title_my": "Sutton ၏ ပရီးမီးယားလိဂ် ခန့်မှန်းချက်များနှင့် The Twang အဆိုတော် Phil Etheridge",
+   "summary_my": "BBC Sport ၏ ဘောလုံးကျွမ်းကျင်သူ Chris Sutton သည် ဤ வாரကုန် ပရီးမီးယားလိဂ် ပွဲစဉ်များအတွက် The Twang တေးဂီတအဖွဲ့မှ Phil Etheridge၊ BBC စာဖတ်သူများနှင့် AI တို့နှင့်အတူ ခန့်မှန်းချက်များကို ပြုလုပ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo",
+   "published": "2026-12-10T17:35:20Z"
   },
   {
    "id": "a-d42bd93a5a2a19",
@@ -142,6 +192,16 @@
    "summary_my": "Apple ၏ \"Managed Financing\" အစီအစဉ်မှ ဝယ်ယူထားသော iPhone များကို အချိန်မီ ငွေမချေပါက အက်ပ်များကို ပိတ်ထားသည့် Restricted Mode သို့ ပြောင်းလဲသွားနိုင်ကြောင်း ကုမ္ပဏီဝဘ်ဆိုက်ရှိ ကူညီပံ့ပိုးမှု စာရွက်စာတမ်းအရ သိရသည်။ Restricted Mode ပွင့်နေပါက Phone၊ Messages၊ Settings၊ Clock၊ Passwords နှင့် Wallet အပါအဝင် အရေးကြီးအက်ပ်အချို့ကို သုံးနိုင်သေးသော်လည်း အခြားအက်ပ်များကို သုံးနိုင်မည်မဟုတ်ပေ။",
    "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
    "published": "2026-12-10T16:50:15Z"
+  },
+  {
+   "id": "a-07ae956dcfe3e5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "How much crime is there on the New York City subway?",
+   "title_my": "နယူးယောက်မြို့ မြေအောက်ရထားလိုင်းများတွင် ရာဇဝတ်မှု မည်မျှရှိသနည်း",
+   "summary_my": "မြေအောက်ရထားဘူတာရုံတစ်ခုတွင် တိုက်ခိုက်ခံရပြီး သေဆုံးသွားခဲ့ရသည့် Liang Jie Cai ၏ အဖြစ်အပျက်ကြောင့် မြို့၏ သယ်ယူပို့ဆောင်ရေးစနစ်အတွင်း ရာဇဝတ်မှုများကို ပိုမိုအာရုံစိုက်လာကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o",
+   "published": "2026-12-10T16:46:44Z"
   },
   {
    "id": "a-e1c0e8aef067a8",
@@ -295,6 +355,26 @@
    "published": "2026-12-10T15:58:54Z"
   },
   {
+   "id": "a-7a8c371007ef57",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Mourinho returns to haunt Arsenal as unlikely renaissance reaches new peak",
+   "title_my": "အာဆင်နယ်ကို ဒုက္ခပေးရန် ပြန်လာခဲ့သည့် Mourinho ၏ အံ့မခန်း အောင်ပွဲ",
+   "summary_my": "José Mourinho သည် အရေးပါသော ဘောလုံးပွဲကြီးများဆီသို့ အောင်မြင်စွာ ပြန်လည်ရောက်ရှိလာခဲ့ပြီဖြစ်သည်။ သူ၏ နည်းပြဘဝ အလှည့်အပြောင်းသစ်သည် ပရိသတ်များကို အံ့အားသင့်စေခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/10/jose-mourinho-returns-haunt-arsenal",
+   "published": "2026-12-10T15:56:05Z"
+  },
+  {
+   "id": "a-36a472d538aefe",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees",
+   "title_my": "ပြည်နှင်ဒဏ်ခံရသူများကို ပြန်လည်လက်ခံရန် ငြင်းဆိုမှုကြောင့် ဗြိတိန်သည် အီရစ်ထรียားနိုင်ငံသားများအတွက် ဧည့်သည်ဗီဇာများကို ပိတ်ပင်",
+   "summary_my": "ဤပိတ်ပင်မှုသည် အခြားနိုင်ငံများအတွက် သတိပေးချက်တစ်ခု ဖြစ်စေလိုကြောင်း ဗြိတိန်ပြည်ထဲရေးဝန်ကြီး Shabana Mahmood က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss",
+   "published": "2026-12-10T15:55:26Z"
+  },
+  {
    "id": "a-298d3b14817e10",
    "source": "BBC News",
    "category": "world",
@@ -403,6 +483,16 @@
    "summary_my": "အာဆတ် ပြုတ်ကျပြီးနောက် နှစ်နှစ်အကြာတွင် အာဏာသက်တမ်း ရာစုနှစ်ဝက်ကျော်အတွင်း အစိုးရအဖွဲ့က အားကစားကို မည်သို့ လက်နက်သဖွယ် အသုံးချခဲ့သည်ကို ဖော်ပြထားသည်။",
    "url": "https://www.aljazeera.com/video/game-theory/2026/12/10/how-assad-weaponised-sport?traffic_source=rss",
    "published": "2026-12-10T15:28:27Z"
+  },
+  {
+   "id": "a-0c137c54768d47",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Football Daily | Real Madrid ruthlessly ‘exploit Arsenal’s DNA’ after self-sabotage",
+   "title_my": "ဘောလုံးနေ့စဉ် | ရီးရဲလ်မက်ဒริด အသင်းသည် အာဆင်နယ်အသင်း၏ ကိုယ်ပိုင်အမှားများကို ရက်စက်စွာ အသုံးချခဲ့",
+   "summary_my": "အာဆင်နယ်အသင်းသည် ရီးရဲလ်မက်ဒริดအသင်းကို အိမ်ကွင်းတွင် အရှက်တကွဲ အကျိုးနည်း ရှုံးနိမ့်ခဲ့ပြီးနောက် ပရိသတ်အချို့က ဒိုင်လူကြီးများနှင့် မီဒီယာများကို အပြစ်တင်ရန် ကြိုးစားနေကြသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/10/football-daily-email-real-madrid-arsenal",
+   "published": "2026-12-10T15:27:07Z"
   },
   {
    "id": "a-5da66daf32989b",
@@ -1149,8 +1239,7 @@
    "title_my": "ကလင်နင်ဂတ်ဒ်တွင် အဆင့်မြှင့်တင်ထားသော စစ်ရေးပစ္စည်းများကို ရုရှားဖြန့်ကြက်မည်ဟု ပူတင်ပြော",
    "summary_my": "ယူကရိန်းစစ်ပွဲ အဆုံးသတ်မည့်အချိန်ဇယားကို ရုရှားသမ္မတက ထုတ်မပြောသော်လည်း ရုရှားအနေဖြင့် လုံခြုံရေးအာမခံချက်များကို လက်မှတ်ထိုးရန် အဆင်သင့်ဖြစ်နေပြီဟု ဆိုသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
-   "published": "2026-12-10T11:49:09Z",
-   "has_body": true
+   "published": "2026-12-10T11:49:09Z"
   },
   {
    "id": "a-7ed07827557ca6",
@@ -1160,8 +1249,7 @@
    "title_my": "ဂါဒီ အီเซန်ကော့၏ အစ္စရေးဝန်ကြီးအဖွဲ့သစ်တွင် မည်သူများပါဝင်လာနိုင်သနည်း",
    "summary_my": "ဂါဒီ အီเซန်ကော့၏ ဖြစ်လာနိုင်ဖွယ်ရှိသော အစ္စရေးဝန်ကြီးအဖွဲ့အတွင်းမှ ပြိုင်ဘက်မျိုးချစ်များ၊ ပြန်လည်ရောက်ရှိလာမည့် ဟာရီဒီဝန်ကြီးများနှင့် အငြင်းပွားဖွယ်ရာ ရွေးချယ်မှုများကို လေ့လာကြည့်ပါ။",
    "url": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss",
-   "published": "2026-12-10T11:48:51Z",
-   "has_body": true
+   "published": "2026-12-10T11:48:51Z"
   },
   {
    "id": "a-cc7211df3a44ac",
@@ -1171,8 +1259,7 @@
    "title_my": "အချိန်နှင့်တစ်ပြေးညီ လုပ်ဆောင်နိုင်သည့် ထူးချွန်သော ရုပ်သံထုတ်လွှင့်သူတစ်ဦး - ရောဘတ်ဆန်၏ ဆက်ခံသူ ပြောကြား",
    "summary_my": "ဘီဘီစီ၏ ရပ်ဘီယူနီယံသတင်းထောက်ဟောင်း အယန် ရောဘတ်ဆန်သည် အခြေအနေနှင့်ကိုက်ညီသော စကားလုံးများကို အလိုအလျောက်ရွေးချယ်နိုင်စွမ်းရှိပြီး မိုက်ခရိုဖုန်းရှေ့မှ ကင်းဝေးချိန်တွင်လည်း လုပ်ဖော်ကိုင်ဖက်များအပေါ် ရက်ရောတတ်သူဖြစ်ကြောင်း သူ၏ဆက်ခံသူ ခရစ်ဂျုံးစ်က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o",
-   "published": "2026-12-10T11:43:26Z",
-   "has_body": true
+   "published": "2026-12-10T11:43:26Z"
   },
   {
    "id": "a-18d20ac4d7ab9f",
@@ -1182,8 +1269,7 @@
    "title_my": "Strictly Come Dancing အစီအစဉ်မှ ရာသီ ၁၁ ခုအပြီးတွင် ထွက်ခွာမည့် နီးလ် ဂျုံးစ်",
    "summary_my": "သူသည် ယင်းအစီအစဉ်တွင် သက်တမ်းအရှည်ကြာဆုံး ပရော်ဖက်ရှင်နယ် အကသမားတစ်ဦးဖြစ်ပြီး ယခုနှစ် ခရစ္စမတ်အထူးအစီအစဉ်တွင် နောက်ဆုံးအဖြစ် ပါဝင်သွားမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c69vw2ek217do",
-   "published": "2026-12-10T11:35:03Z",
-   "has_body": true
+   "published": "2026-12-10T11:35:03Z"
   },
   {
    "id": "a-be43771c2db75b",
@@ -1193,8 +1279,7 @@
    "title_my": "နည်းပညာအကူအညီအကြောင်း ဆွေးနွေးစဉ် လူတစ်ဦး လေဖြတ်နေသည်ကို ChatGPT က ရိပ်မိ",
    "summary_my": "ChatGPT သည် သူ၏စာတိုများအတွင်း စကားလုံးများ ရှုပ်ထွေးနေသည်ကို သတိပြုမိခဲ့ပြီး ဆေးကုသမှုခံယူရန် တိုက်တွန်းခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
-   "published": "2026-12-10T11:32:50Z",
-   "has_body": true
+   "published": "2026-12-10T11:32:50Z"
   },
   {
    "id": "a-c25262a68e857b",
@@ -1204,8 +1289,7 @@
    "title_my": "စင်ကာပူ ချန်ဂီလေဆိပ် ဟက်ခံရမှုကြောင့် ခရီးသည် ၁.၇ သန်း၏ အချက်အလက်များ ခိုးယူခံရ",
    "summary_my": "လေဆိပ်က ခရီးသည်များအနေဖြင့် လိမ်လည်သည့် ဖုန်းခေါ်ဆိုမှုများနှင့် အီးမေးလ်များကို သတိထားကြရန် သတိပေးနေပြီဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
-   "published": "2026-12-10T11:25:53Z",
-   "has_body": true
+   "published": "2026-12-10T11:25:53Z"
   },
   {
    "id": "a-4d330190ab5d96",
@@ -1215,8 +1299,7 @@
    "title_my": "အီရီထရီးယားနိုင်ငံသားများကို ဗြိတိန်သို့ လာရောက်လည်ပတ်ခွင့် ပိတ်ပင်",
    "summary_my": "ရာဇဝတ်သားများနှင့် ခိုလှုံခွင့်တောင်းခံမှု ပယ်ချခံရသူများကို ပြန်လည်လက်ခံရန် အီရီထရီးယားအစိုးရက ငြင်းဆိုခြင်းကြောင့် ဗြိတိန်က နိုင်ငံတစ်နိုင်ငံလုံးအပေါ် ဗီဇာပိတ်ပင်မှုကို ပထမဆုံးအကြိမ်အဖြစ် အသုံးပြုခြင်း ဖြစ်သည်ဟု ပြည်ထဲရေးဌာနက ဆိုသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o",
-   "published": "2026-12-10T11:23:56Z",
-   "has_body": true
+   "published": "2026-12-10T11:23:56Z"
   },
   {
    "id": "a-8d2c23f893159b",
@@ -1226,8 +1309,7 @@
    "title_my": "၂၀၂၇ ခုနှစ်သည် ကမ္ဘာ့အပူချိန် အမြင့်ဆုံးစံချိန်တင်မည့်နှစ် ဖြစ်လာမည်ဟု မိုးလေဝသဌာန သတိပေး",
    "summary_my": "လူသားတို့ကြောင့်ဖြစ်လာသော ရာသီဥတုပြောင်းလဲမှုအပေါ် အယ်လ်နီညို ဖြစ်စဉ် ထပ်ဆင့်ဖြစ်ပွားမှုကြောင့် ကမ္ဘာ့အပူချိန်ကို အသစ်စက်စက် အဆင့်များသို့ မြင့်တက်စေလိမ့်မည်ဟု ခန့်မှန်းထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no",
-   "published": "2026-12-10T11:22:42Z",
-   "has_body": true
+   "published": "2026-12-10T11:22:42Z"
   },
   {
    "id": "a-b2c55cfae3bf20",
@@ -2658,6 +2740,16 @@
    "published": "2026-12-09T22:40:46Z"
   },
   {
+   "id": "a-99faa8a39be3bb",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+   "title_my": "Anthropic Claude AI ပေါင်းစပ်မှုအသစ်နှင့် Tesla ကဲ့သို့ မောင်းနှင်မှုနည်းပညာများကို Rivian ထုတ်ဖော်ပြသ",
+   "summary_my": "Autonomy & AI Day ပွဲမတိုင်မီ လျှပ်စစ်ကားထုတ်လုပ်သူ Rivian သည် Uber နှင့်အတူ ၂၀၂၈ ခုနှစ်တွင် စတင်အသုံးပြုရန် မျှော်လင့်ထားသည့် ယာဉ်မောင်းမဲ့ ရိုက်ရှဲယားယာဉ်၏ ဒီဇိုင်းကိုပါ ပြသခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+   "published": "2026-12-09T22:35:23Z"
+  },
+  {
    "id": "a-6e4a1304e7ba05",
    "source": "The Guardian",
    "category": "sport",
@@ -2980,107 +3072,6 @@
    "summary_my": "ဝီလျံဂစ်ဘ်ဆင်၏ နာမည်ကျော် ဝတ္ထုကို အခြေခံထားသည့် Apple TV ၏ Neuromancer ရုပ်ရှင်အသစ်အတွက် ကြော်ငြာကိုလည်း ပြသခဲ့သည်။",
    "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
    "published": "2026-12-09T21:29:30Z"
-  },
-  {
-   "id": "a-26b38cf09821a6",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Liverpool v Porto: Champions League – live",
-   "title_my": "လီဗာပူးနှင့် ပေါ်တို - ချန်ပီယံလိဂ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "ဂရင်းနစ်စံတော်ချိန် ည 8 နာရီပွဲစတင်ချိန်မှစ၍ မိနစ်ပိုင်းအလိုက် သတင်းများကို တိုက်ရိုက်တင်ဆက်ပေးနေပါသည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/09/liverpool-v-porto-champions-league-live",
-   "published": "2026-12-09T21:25:58Z"
-  },
-  {
-   "id": "a-0e794b07d422ac",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Arsenal v Real Madrid: Champions League – live",
-   "title_my": "အာဆင်နယ်နှင့် ရီးရဲလ်မက်ဒริด - ချန်ပီယံလိဂ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "ဂရင်းနစ်စံတော်ချိန် ည 8 နာရီပွဲစတင်ချိန်မှစ၍ မိနစ်ပိုင်းအလိုက် တိုက်ရိုက်တင်ဆက်မှုများကို ကြည့်ရှုပါ။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live",
-   "published": "2026-12-09T21:25:47Z"
-  },
-  {
-   "id": "a-317c41325a6a8f",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "title_my": "ရိုဘော့များကို အလုပ်လုပ်စေသည့် AI ကို လေ့လာရန် ရန်ပုံငွေ အမေရိကန်ဒေါ်လာ သန်း 30 ဖြင့် World Mechanics စတင်တည်ထောင်",
-   "summary_my": "မွေးစား AI နည်းပညာက ရုပ်ဝတ္ထုလောကကို မည်သို့နားလည်သလဲဆိုသည်ကို လေ့လာရန် နူရယ်လ်ကွန်ရက်အတွင်းပိုင်းအထိ နက်နက်နဲနဲ လေ့လာသွားမည်ဖြစ်ကြောင်း ဓာတ်ခွဲခန်းသစ်က ဆိုသည်။",
-   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
-   "published": "2026-12-09T21:17:22Z"
-  },
-  {
-   "id": "a-950960376221d2",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "title_my": "World Mechanics က ရոโบติกကို အားဖြည့်ပေးမည့် AI ကို စူးစမ်းရန် ရန်ပုံငွေ အမေရိကန်ဒေါ်လာ သန်း ၃၀ ဖြင့် စတင်",
-   "summary_my": "ဂျင်နရေทีฟ AI သည် ရုပ်ဝတ္ထုကမ္ဘာကို မည်သို့နားလည်ကြောင်း သိရှိနိုင်ရန် အာရုံကြောကွန်ရက်များကို အနီးကပ် လေ့လာသွားမည်ဟု နီယိုလက်ပ်က ပြောကြားခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "published": "2026-12-09T21:17:22Z"
-  },
-  {
-   "id": "a-e5726087fcaabd",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-   "title_my": "Nvidia ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ တရားမဝင်တင်ပို့ရာတွင် အဲလစ် ဟွမ် ပါဝင်ပတ်သက်သည်ဟု ယူဆရမှုများကို ဖော်ပြထားသည့် စာသားများ ထွက်ပေါ်လာ",
-   "summary_my": "ယင်းသည် Nvidia ချစ်ပ် မှောင်ခိုကူးသူများကို အမေရိကန်က ပထမဆုံးအကြိမ် တရားစွဲဆိုမှု ဖြစ်သည်။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-   "published": "2026-12-09T21:15:28Z"
-  },
-  {
-   "id": "a-83677bd9f462f7",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-   "title_my": "အမေရိကန် ဖက်ဒရယ်ကြိုးကိုင်ဘဏ်က အတိုးနှုန်းကို တိုးမြှင့်လိုက်ပြီး 2027 ခုနှစ်တွင်လည်း ထပ်မံတိုးမြှင့်ရန် ရှိသည်ဟု အရိပ်အမြွက်ပြ",
-   "summary_my": "ထရမ့်က အတိုးနှုန်း မြင့်မားခြင်းသည် အလွန်တရာ မမျှတကြောင်းနှင့် အတိုးနှုန်း လျှော့ချခြင်းက အစိုးရ၏ ကြွေးမြီဆပ်ရန်အတွက် အထောက်အကူဖြစ်စေမည်ဟု ပြောကြားပြီးနောက် ယခုကဲ့သို့ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-   "published": "2026-12-09T21:02:37Z"
-  },
-  {
-   "id": "a-1d217e86e6cd44",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
-   "title_my": "ထရမ့်၏ ဆိုက်ဘာရေးရာ အကြံပေးအဖြစ် ရွေးချယ်ခံရသူသည် ဒေါ်လာ 7 ဘီလီယံတန်ဖိုးရှိ သဘောတူညီချက်ကို မကြေညာမီ Oracle ရှယ်ယာများကို ဝယ်ယူခဲ့",
-   "summary_my": "အမေရိကန် သမ္မတ ထရမ့်၏ ဆိုက်ဘာညွှန်ကြားရေးမှူးအဖြစ် အဆိုပြုခံရသူ Kirsten Davies သည် ဒေါ်လာ 7 ဘီလီယံနီးပါးရှိ သဘောတူညီချက်ကို မကြေညာမီ လများစွာကတည်းက Oracle ရှယ်ယာများကို ဝယ်ယူခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
-   "published": "2026-12-09T21:00:51Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-dfabe622bb0ad8",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Just how shady is Trump’s Nvidia stock?",
-   "title_my": "Trump ၏ Nvidia ရှယ်ယာများက မည်မျှအထိ သံသယဖြစ်ဖွယ် ကောင်းနေသနည်း။",
-   "summary_my": "နိုဝင်ဘာလနှောင်းပိုင်းတွင် Jensen Huang သည် Nvidia ၏ စီအီးအိုအဖြစ် ပြန်လည်ခန့်အပ်ခံရပြီးနောက် စတော့ဈေးကွက် ချက်ချင်းမြင့်တက်လာခဲ့ပြီး သမ္မတ Donald Trump ၏ ရင်းနှီးမြှုပ်နှံမှုအစုစုလည်း ဖြစ်နိုင်ချေရှိသည်။ Trump သည် Huang ထွက်ခွာသွားပြီးနောက် ဖြစ်ပေါ်လာသော ဈေးကွက်မတည်ငြိမ်မှုများကြောင့် အမေရိကန်ဒေါ်လာ ၁၀၄ သန်းအထိ ဆုံးရှုံးမှုများနှင့် ရင်ဆိုင်ခဲ့ရသည်ဟု သတင်းထွက်ပေါ်ခဲ့သည်။",
-   "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
-   "published": "2026-12-09T21:00:00Z"
-  },
-  {
-   "id": "a-4274739b91b925",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Bai makes history with victory over Wu at Shoot Out",
-   "title_my": "ရှုအောက်ပြိုင်ပွဲတွင် ဝူကို အနိုင်ယူ၍ သမိုင်းသစ် ရေးထိုးလိုက်သည့် ဘိုင်",
-   "summary_my": "ဘိုင်ယူလူးသည် ရှုအောက်ပြိုင်ပွဲတွင် ဝူယီဇီကို အနိုင်ယူကာ အဆင့်သတ်မှတ်ပွဲစဉ်တစ်ခု၌ ကမ္ဘာ့အဆင့်တစ် သို့မဟုတ် ကမ္ဘာ့ချန်ပီယံကို အနိုင်ယူနိုင်သည့် ပထမဆုံး အမျိုးသမီးကစားသမားအဖြစ် မှတ်တမ်းဝင်သွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/snooker/articles/c6205259dgr3o",
-   "published": "2026-12-09T20:58:16Z"
-  },
-  {
-   "id": "a-b0db2649447f2e",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Former NBA star Malik Beasley pleads guilty in sports betting case",
-   "title_my": "NBA ကြယ်ပွင့်ဟောင်း Malik Beasley အားကစားလောင်းကစားမှုတွင် အပြစ်ရှိကြောင်း ဝန်ခံ",
-   "summary_my": "Beasley သည် လောင်းကစားသမားများ အနိုင်ရရှိစေရန်အတွက် လრთ်ထိုးငွေရယူကာ ပွဲစဉ်အချို့တွင် သူ၏ကစားပုံကို ပြောင်းလဲခဲ့သည်ဟု စွပ်စွဲခံထားရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr62p6v783nno",
-   "published": "2026-12-09T20:57:24Z"
   }
  ]
 }
