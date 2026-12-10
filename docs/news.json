@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:04:28Z",
+ "updated": "2026-12-10T12:33:42Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,50 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-460766f49fa04d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
+   "title_my": "ယူကရိန်းအရှေ့ပိုင်းကို သိမ်းပိုက်နိုင်ရေးမှာ တိုက်ပွဲများ နှေးကွေးနေသော်လည်း မလွဲမသွေ ဖြစ်လာမည်ဟု ပူတင် ပြောကြား",
+   "summary_my": "နှစ်စဉ်ပြုလုပ်နေကျ တယ်လီဖုန်းမှတဆင့် မေးမြန်းသည့် အစီအစဉ်တွင် ရုရှားခေါင်းဆောင်က အောင်ပွဲမရမချင်း စစ်ပွဲကို ဆက်လက်ဆင်နွှဲမည်ဟု ကတိပြုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
+   "published": "2026-12-10T12:25:53Z",
+   "has_body": true
+  },
+  {
+   "id": "a-7a51350e40634b",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Second terminal to reopen at Holyhead Port in the new year",
+   "title_my": "နှစ်သစ်တွင် Holyhead ဆိပ်ကမ်း၌ ဒုတိယမြောက်ဆိပ်ခံတံတားကို ပြန်လည်ဖွင့်လှစ်မည်",
+   "summary_my": "ဗြိတိန်၏ ဒုတိယအကြီးဆုံးဆိပ်ကမ်းသည် ရာသီဥတုဒဏ်ကြောင့် ထိခိုက်ပျက်စီးမှုများ အပါအဝင် အကြောင်းရင်းများကြောင့် လွန်ခဲ့သည့် ၂ နှစ်ကျော်ကတည်းက အနှောင့်အယှက်များနှင့် ရင်ဆိုင်ခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o",
+   "published": "2026-12-10T12:09:06Z",
+   "has_body": true
+  },
+  {
+   "id": "a-179db69a05ad1f",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Leah Williamson relishing England’s World Cup 2027 trip and backroom boost",
+   "title_my": "အင်္ဂလန်အသင်း၏ ၂၀၂၇ ကမ္ဘာ့ဖလား ခရီးစဉ်နှင့် နည်းပြအဖွဲ့၏ အားဖြည့်မှုကို ရင်ခုန်စွာ စောင့်မျှော်နေသည့် လီယာ ဝီလျံဆင်",
+   "summary_my": "ဘရာဇီးနိုင်ငံ ရီယိုမြို့တွင် သောကြာနေ့၌ ကျင်းပမည့် ကမ္ဘာ့ဖလားပြိုင်ပွဲ မဲခွဲပွဲတွင် အင်္ဂလန်အသင်းသည် ၎င်းတို့၏ အုပ်စုပြိုင်ဘက်များကို သိရှိရမည်ဖြစ်သည်။ အသင်းခေါင်းဆောင် လီယာ ဝီလျံဆင်ကလည်း ကမ္ဘာ့အဆင့်မီ ပြိုင်ပွဲကြီးတစ်ခုကို ထပ်မံကြုံတွေ့ရမည့် အခွင့်အရေးအတွက် ရင်ခုန်လျက်ရှိသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/10/leah-williamson-world-cup-2027-draw-ionesses-brazil",
+   "published": "2026-12-10T12:00:28Z",
+   "has_body": true
+  },
+  {
+   "id": "a-2d6d22773fbd12",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Five forgotten Premier League players who should make a move in January",
+   "title_my": "ဇန်နဝါရီလတွင် အသင်းပြောင်းသင့်သည့် ပရီးမီးယားလိဂ်မှ မေ့ပျောက်ခံ ကစားသမား ၅ ဦး",
+   "summary_my": "ရီቻာလီဆန်၊ အေမေးလ် စမစ် ရိုး၊ ရာယန် အေနူရီ၊ ဖက်ဒရီကို ချီเอဇာနှင့် အာလက်ဇန္ဒြို ဂါနာချို တို့အနေဖြင့် နယ်မြေသစ်များကို ရှာဖွေတွေ့ရှိရန် လိုအပ်နေသည်။",
+   "url": "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window",
+   "published": "2026-12-10T12:00:27Z",
+   "has_body": true
   },
   {
    "id": "a-0854a167fee321",
@@ -32,7 +76,7 @@
    "summary_my": "ယူကရိန်းစစ်ပွဲ အဆုံးသတ်မည့်အချိန်ဇယားကို ရုရှားသမ္မတက ထုတ်မပြောသော်လည်း ရုရှားအနေဖြင့် လုံခြုံရေးအာမခံချက်များကို လက်မှတ်ထိုးရန် အဆင်သင့်ဖြစ်နေပြီဟု ဆိုသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
    "published": "2026-12-10T11:49:09Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-7ed07827557ca6",
@@ -54,6 +98,17 @@
    "summary_my": "ဘီဘီစီ၏ ရပ်ဘီယူနီယံသတင်းထောက်ဟောင်း အယန် ရောဘတ်ဆန်သည် အခြေအနေနှင့်ကိုက်ညီသော စကားလုံးများကို အလိုအလျောက်ရွေးချယ်နိုင်စွမ်းရှိပြီး မိုက်ခရိုဖုန်းရှေ့မှ ကင်းဝေးချိန်တွင်လည်း လုပ်ဖော်ကိုင်ဖက်များအပေါ် ရက်ရောတတ်သူဖြစ်ကြောင်း သူ၏ဆက်ခံသူ ခရစ်ဂျုံးစ်က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o",
    "published": "2026-12-10T11:43:26Z",
+   "has_body": true
+  },
+  {
+   "id": "a-18d20ac4d7ab9f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Strictly Come Dancing's Neil Jones to leave show after 11 series",
+   "title_my": "Strictly Come Dancing အစီအစဉ်မှ ရာသီ ၁၁ ခုအပြီးတွင် ထွက်ခွာမည့် နီးလ် ဂျုံးစ်",
+   "summary_my": "သူသည် ယင်းအစီအစဉ်တွင် သက်တမ်းအရှည်ကြာဆုံး ပရော်ဖက်ရှင်နယ် အကသမားတစ်ဦးဖြစ်ပြီး ယခုနှစ် ခရစ္စမတ်အထူးအစီအစဉ်တွင် နောက်ဆုံးအဖြစ် ပါဝင်သွားမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c69vw2ek217do",
+   "published": "2026-12-10T11:35:03Z",
    "has_body": true
   },
   {
@@ -218,7 +273,8 @@
    "title_my": "ဥရောပတစ်ခွင် စစ်ရေးလှုပ်ရှားမှုများ လျှင်မြန်စေရန် EU နိုင်ငံများ သဘောတူညီမှုရရှိ",
    "summary_my": "ဥရောပတိုက်ကြီးအပေါ် ရုရှား၏ ခြိမ်းခြောက်မှုများနှင့် ပတ်သက်၍ စိုးရိမ်ပူပန်မှုများ မြင့်တက်နေချိန်တွင် စစ်ရေးအရ တုံ့ပြန်မှုများကို လျှင်မြန်စေရန် ယခုကဲ့သို့ လုပ်ဆောင်ခဲ့ခြင်းဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss",
-   "published": "2026-12-10T10:33:35Z"
+   "published": "2026-12-10T10:33:35Z",
+   "has_body": true
   },
   {
    "id": "a-2a6fcea50fc076",
@@ -228,7 +284,8 @@
    "title_my": "အူနိုင်း အီးမရီ က 2031 ခုနှစ်အထိ စာချုပ်သစ်ချုပ်ဆိုပြီး အက်စတွန်ဗီလာအတွက် တိုးတက်မှုကြီး ရရှိစေခဲ့",
    "summary_my": "အူနိုင်း အီးမရီ သည် 2031 ခုနှစ်အထိ စာချုပ်သစ် လက်မှတ်ရေးထိုးခြင်းဖြင့် အက်စတွန်ဗီလာအသင်းကို အားတက်စရာ ဖြစ်စေခဲ့သည်။ ဗီလာအသင်းသည် အခြားကလပ်များ၏ စိတ်ဝင်စားမှုအပြီးတွင် စာချုပ်သစ်ချုပ်ဆိုရန် ဆောင်ရွက်ခဲ့ခြင်းဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/10/unai-emery-hands-aston-villa-major-boost-by-signing-new-contract-to-2031",
-   "published": "2026-12-10T10:32:00Z"
+   "published": "2026-12-10T10:32:00Z",
+   "has_body": true
   },
   {
    "id": "a-f8ada67dc466ed",
@@ -238,7 +295,8 @@
    "title_my": "နယူးဇီလန် အခြေခိုင်မလာမီ ကာမင်းစ်အတွက် လှောင်ပြောင်သံများ ပရိသတ်အားပေးသံအဖြစ် ပြောင်းလဲသွား",
    "summary_my": "နယူးဇီလန်နှင့်ပွဲတွင် အော်စတြေးလျ အသင်းခေါင်းဆောင် ပက် ကာမင်းစ် အပေါ် လှောင်ပြောင်သံများမှာ အားပေးသံအဖြစ် ပြောင်းလဲသွားခဲ့ပြီးနောက် လှည့်ပတ်ဝှေ့ယမ်းသူ ကိုရီ ရော့ချီစီယိုလီ က အရေးပါသည့် အလှည့်အပြောင်း ပြုလုပ်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro",
-   "published": "2026-12-10T10:30:37Z"
+   "published": "2026-12-10T10:30:37Z",
+   "has_body": true
   },
   {
    "id": "a-59fe5ae55c8d92",
@@ -248,7 +306,8 @@
    "title_my": "မြေအောက်ရထား တိုက်ခိုက်မှု တုံ့ပြန်မှုအတွက် Mamdani တောင်းပန်ခဲ့ကြောင်း အသိုင်းအဝိုင်း ခေါင်းဆောင်များ ပြောကြား",
    "summary_my": "နယူးယော့ခ် မြို့တော်ဝန်သည် တရုတ်စားဖိုမှူး သေဆုံးသည်အထိ ရိုက်နှက်ခံရမှုအပေါ် တုံ့ပြန်မှု နှောင့်နှေးခဲ့ကြောင်း ၎င်းနှင့် တွေ့ဆုံခဲ့သူများ၏ အဆိုအရ သိရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
-   "published": "2026-12-10T10:27:49Z"
+   "published": "2026-12-10T10:27:49Z",
+   "has_body": true
   },
   {
    "id": "a-243d2f8a696248",
@@ -346,7 +405,8 @@
    "title_my": "Trevor Lawrence: ကတိပေးခံရသော မင်းသားငယ်မှ အသင့်အတင့်တော်သော ကစားသမားတစ်ဦး ဖြစ်လာခြင်း",
    "summary_my": "Jacksonville Jaguars အသင်း၏ ကွာတာဘက် Trevor Lawrence သည် ဆယ်စုနှစ်များစွာအတွင်း မျှော်လင့်ချက်အတိုင်းမက အကြီးအကျယ် ကြော်ငြာခံခဲ့ရသော ကောလိပ်ကြယ်ပွင့်တစ်ဦး ဖြစ်ခဲ့သည်။ သို့သော် သူ၏ အမှန်တကယ် ထူးချွန်ပြောင်မြောက်မှုများကို ပရိသတ်များ စောင့်ဆိုင်းနေရဆဲ ဖြစ်သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/10/trevor-lawrence-jacksonville-jaguars-quarterback-nfl",
-   "published": "2026-12-10T10:00:24Z"
+   "published": "2026-12-10T10:00:24Z",
+   "has_body": true
   },
   {
    "id": "a-3b2134b8c51cbf",
@@ -356,7 +416,8 @@
    "title_my": "GeForce RTX GPU များအားလုံးတွင် ကြန့်ကြာမှုကို လျှော့ချရန် Nvidia က Reflex 2 ကို နောက်ဆုံးတွင် ထုတ်လုပ်လိုက်ပြီ",
    "summary_my": "Nvidia သည် ပထမဆုံး စတင်ကြေညာခဲ့ပြီး 2 နှစ်နီးပါးအကြာတွင် ၎င်း၏ ကြန့်ကြာမှု လျှော့ချရေး နည်းပညာသစ် Reflex 2 ကို နောက်ဆုံး၌ ထုတ်လုပ်လိုက်ပြီ ဖြစ်သည်။ မူလ Reflex နည်းပညာကို ဂိမ်းပေါင်း 200 ကျော်က ထောက်ပံ့ပေးထားသော်လည်း Reflex 2 ကိုမူ ယနေ့တွင် The Finals ဂိမ်း၌သာ စတင်မိတ်ဆက်ထားသည်။",
    "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-   "published": "2026-12-10T10:00:00Z"
+   "published": "2026-12-10T10:00:00Z",
+   "has_body": true
   },
   {
    "id": "a-d0b1486ef0b9f7",
@@ -1265,8 +1326,7 @@
    "title_my": "Apprentice အစီအစဉ်မှ ကြယ်ပွင့်သည် ရောဂါဝေဒနာများအတွက် သက်သေမပြနိုင်သော ကုသနည်းကို ရောင်းချ၍ 'သန်းပေါင်းများစွာ' ရရှိခဲ့",
    "summary_my": "Belief Coding သည် \"သိပ္ပံနည်းကျ အထောက်အထားရှိသည်\" ဟူသော Jessica Cunningham ၏ ပြောဆိုချက်ကို ပညာရှင်များက ပယ်ချလိုက်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo",
-   "published": "2026-12-10T00:54:07Z",
-   "has_body": true
+   "published": "2026-12-10T00:54:07Z"
   },
   {
    "id": "a-200589bae3fe18",
@@ -1276,8 +1336,7 @@
    "title_my": "Untitled Goose Game ကို Xbox မှ ဖယ်ရှားခဲ့ကြောင်း House House အတည်ပြု",
    "summary_my": "ပါလက်စတိုင်းဦးဆောင်သည့် BDS လှုပ်ရှားမှုနှင့်အညီ Untitled Goose Game ကို Xbox Store မှ ဖယ်ရှားခဲ့ကြောင်း Developer House House က The Verge သို့ အတည်ပြုပြောကြားသည်။",
    "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
-   "published": "2026-12-10T00:45:02Z",
-   "has_body": true
+   "published": "2026-12-10T00:45:02Z"
   },
   {
    "id": "a-8dd5b671887c92",
@@ -1298,8 +1357,7 @@
    "title_my": "Nvidia သည် ၎င်း၏ စီးပွားရေးလုပ်ငန်းဆိုင်ရာ ပြဿနာများနှင့်ပတ်သက်၍ သတိပေးချက်အသစ်များကို ထုတ်ပြန်",
    "summary_my": "Nvidia ၏ တရားဝင် 10-Q အစီရင်ခံစာတွင် တင်ပို့မှုစည်းမျဉ်းလိုက်နာရေးမှသည် တရုတ်နိုင်ငံတွင်း အရောင်းအဝယ်များနှင့် Neocloud အခက်အခဲများအထိ စီးပွားရေးပြဿနာများနှင့်ပတ်သက်သော သတိပေးချက်များ ပြည့်နှက်နေသည်။",
    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "published": "2026-12-10T00:38:14Z",
-   "has_body": true
+   "published": "2026-12-10T00:38:14Z"
   },
   {
    "id": "a-737ef66f8b6d3e",
@@ -1309,8 +1367,7 @@
    "title_my": "လာမည့်နှစ်သည် ကမ္ဘာပေါ်တွင် အပူချိန်အမြင့်ဆုံးနှစ် ဖြစ်လာရန် \"သေချာသလောက်ရှိသည်\" ဟု မိုးလေဝသဌာန ပြော",
    "summary_my": "လူသားတို့ကြောင့်ဖြစ်လာသည့် ရာသီဥတုပြောင်းလဲမှုအပေါ် El Nino ၏ ပူနွေးလာစေသည့် သက်ရောက်မှုများ ထပ်ဆင့်ရောက်ရှိလာခြင်းကြောင့် 2027 ခုနှစ်တွင် ကမ္ဘာ့အပူချိန်များ စံချိန်တင်မြင့်တက်လာမည်ဟု ခန့်မှန်းထားသည်။",
    "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo",
-   "published": "2026-12-10T00:31:09Z",
-   "has_body": true
+   "published": "2026-12-10T00:31:09Z"
   },
   {
    "id": "a-c71ca525d60830",
@@ -3084,56 +3141,6 @@
    "summary_my": "ဘရာဇီးဘောလုံးသမားအား \"ပြစ်မှုထင်ရှားစီရင်ရန် လုံလောက်သော အထောက်အထား\" ရှိသည်ဟူသော အကြောင်းပြချက်ဖြင့် စပိန်နိုင်ငံ၏ အမြင့်ဆုံးတရားရုံးက ယခင်ဆုံးဖြတ်ချက်ကို ပြောင်းလဲခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/9/dani-alvess-rape-conviction-reversal-confirmed-by-spanish-supreme-court?traffic_source=rss",
    "published": "2026-12-09T15:08:01Z"
-  },
-  {
-   "id": "a-1d90d352dc5951",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Massive fire torches 21 warehouses in Indonesia",
-   "title_my": "အင်ဒိုနီးရှားတွင် အကြီးစား မီးလောင်မှုကြောင့် ဂိုဒေါင် ၂၁ လုံး မီးလောင်ပြာကျ",
-   "summary_my": "ဂိုဒေါင်နံရံများ ပြိုကျလာနိုင်သည့် အခြေအနေများကြောင့် အင်ဒိုနီးရှား မီးသတ်သမားများသည် ကြီးမားသော မီးလောင်မှုကို ရင်ဆိုင်ရန် စက်ရုပ်တစ်ရုပ်ကို အသုံးပြုခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/massive-fire-torches-21-warehouses-in-indonesia?traffic_source=rss",
-   "published": "2026-12-09T15:05:15Z"
-  },
-  {
-   "id": "a-3a1a5401338e95",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "US Federal Reserve expected to raise rates as Trump demands a cut - here's what it means",
-   "title_my": "ထရမ့်က အတိုးနှုန်း လျှော့ချရန် တောင်းဆိုနေချိန်တွင် အမေရိကန် ဖက်ဒရယ် ရာဇဝတ်ဘဏ်က အတိုးနှုန်း မြှင့်တင်ရန် မျှော်လင့်ရ - ဤအရာက ဘာကိုဆိုလိုသနည်း",
-   "summary_my": "ဖက်ဒရယ် ရာဇဝတ်ဘဏ်၏ အတိုးနှုန်း ဆုံးဖြတ်ချက်များသည် အိမ်ချေးငွေမှသည် ကားချေးငွေအထိ အရာအားလုံးအပေါ် သက်ရောက်မှုရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
-   "published": "2026-12-09T15:05:02Z"
-  },
-  {
-   "id": "a-345362b95bb625",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
-   "title_my": "Ferrari ၏ အမှုဆောင်အရာရှိချုပ်က Luce ဒီဇိုင်းအပေါ် ဝေဖန်မှုများထွက်ပေါ်ရခြင်းမှာ ဆေးရောင်ကြောင့်ဖြစ်သည်ဟု ဆို",
-   "summary_my": "Ferrari CEO Benedetto Vigna က Luce EV ၏ မိတ်ဆက်အရောင်များ၊ အထူးသဖြင့် ဖျော့တော့သော အပြာရောင်မှာ ယခုနှစ်အစောပိုင်းက ဝေဖန်မှုများခံရခြင်း၏ အကြောင်းရင်းဖြစ်သည်ဟု ပြောကြားခဲ့သည်။ ကျွန်ုပ်တို့ မှားယွင်းသွားခဲ့သည်ဟု Vigna က အီတလီသတင်းဌာန Il Sole 24 Ore သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue",
-   "published": "2026-12-09T15:00:52Z"
-  },
-  {
-   "id": "a-4614fe161f0a09",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "What we predict will happen in 2027",
-   "title_my": "၂၀၂၇ ခုနှစ်တွင် ဖြစ်လာမည်ဟု ကျွန်ုပ်တို့ ခန့်မှန်းထားသည်များ",
-   "summary_my": "၂၀၂၇ ခုနှစ်အတွက် နည်းပညာခေတ်ရေစီးကြောင်းဆိုင်ရာ အမြင်များကို သတင်းခန်းမှ တောင်းခံသည့် အချိန်သို့ ရောက်ရှိလာပြီဖြစ်သည်။ Apple က ၎င်း၏ ပထမဆုံး ခေါက်လို့ရသော ဖုန်းကို ထုတ်လုပ်ခြင်းမှသည် အိမ်သုံးစက်ရوبော့များ လူကြိုက်များလာခြင်းအထိ အနာဂတ်တွင် ဖြစ်လာမည့် အချို့အရာများကို ကျွန်ုပ်တို့ ကြိုတင်မြင်နိုင်ခဲ့သည်။",
-   "url": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast",
-   "published": "2026-12-09T15:00:00Z"
-  },
-  {
-   "id": "a-3eb73dabc0b611",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Soldier who made $400K betting on the Maduro raid is going on Trial.",
-   "title_my": "Maduro စစ်ဆင်ရေးတွင် လောင်းကစား၍ ဒေါ်လာ ၄၀၀,၀၀၀ အမြတ်ထုတ်ခဲ့သည့် စစ်သား တရားရုံးတင်မည်",
-   "summary_my": "Polymarket တွင် စစ်ရေးလှုပ်ရှားမှုများအပေါ် လောင်းကစားခြင်းဖြင့် အထူးတပ်ဖွဲ့ဝင် စစ်သားတစ်ဦးသည် အတွင်းသိသတင်းဖြင့် ရောင်းဝယ်ဖောက်ကားမှု ဥပဒေများကို ချိုးဖောက်ခဲ့ခြင်း ရှိမရှိကို ဂျူရီလူကြီးများက ဆုံးဖြတ်မည်ဖြစ်သည်။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
-   "published": "2026-12-09T14:58:49Z"
   }
  ]
 }
