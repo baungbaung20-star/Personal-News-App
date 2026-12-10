@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:03:48Z",
+ "updated": "2026-12-10T01:33:54Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,61 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-3726555bcac476",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "I started a campaign to spot fake make-up after foundation bought online felt like burning",
+   "title_my": "အွန်လိုင်းမှ ဝယ်ယူခဲ့သော ဖောင်ဒေးရှင်းကြောင့် အသားအရေ ပူစပ်လာပြီးနောက် အတုအပများကို စစ်ဆေးသည့် လှုပ်ရှားမှုကို စတင်ခဲ့",
+   "summary_my": "Giorgia Aloi ၏ မိခင်သည် အတုအပ ဖောင်ဒေးရှင်းကြောင့် အသားအရေ ထိခိုက်မှု ဖြစ်ပွားခဲ့ပုံကို ပြောပြထားပြီး ပညာရှင်များကလည်း အတုအပများကို ခွဲခြားသိရှိနိုင်မည့် နည်းလမ်းများကို မျှဝေထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo",
+   "published": "2026-12-10T01:28:27Z",
+   "has_body": true
+  },
+  {
+   "id": "a-0aa6fb3494aecc",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Is it safe for teens to lift weights? What the evidence says",
+   "title_my": "ဆယ်ကျော်သက်များ ကိုယ်အလေးချိန်မောင်းတင်ခြင်း (Weightlifting) သည် လုံခြုံစိတ်ချရပါသလား။ အထောက်အထားများက ဘာဆိုသနည်း",
+   "summary_my": "အားကစားရုံများက အသက် 16 နှစ်အောက်များကို ကန့်သတ်ချက်များ ထားရှိရသည့် အကြောင်းရင်းများနှင့် ယင်းစည်းမျဉ်းများ သင့်လျော်မှု ရှိမရှိတို့ကို လေ့လာကြည့်ရှုထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo",
+   "published": "2026-12-10T01:27:35Z",
+   "has_body": true
+  },
+  {
+   "id": "a-1c7176afd8f1d9",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Australia v New Zealand: first men’s Test, day two – live",
+   "title_my": "ဩစတြေးလျနှင့် နယူးဇီလန် - ပထမအကြိမ် အမျိုးသား တက်စ်ခရစ်ကက်ပွဲစဉ် ဒုတိယနေ့ တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "Optus സ്റ്റേඩിയမ် တွင် ကျင်းပနေသည့် ပွဲစဉ်မှ နောက်ဆုံးရ သတင်းများကို တင်ဆက်ပေးနေပါသည်။",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/10/australia-v-new-zealand-first-test-day-two-cricket-optus-stadium-perth-live-updates",
+   "published": "2026-12-10T01:20:25Z",
+   "has_body": true
+  },
+  {
+   "id": "a-5420ab526b4b3c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'",
+   "title_my": "သတင်းစာများတွင် 'ခရစ္စမတ်ကာလတွင် အိမ်ခြေရာမဲ့ 4 သိန်း ရှိလာနိုင်' နှင့် 'နန်ဒီက အယ်လ်ဂျင် စကျင်ကျောက်ရုပ်များ ပြန်လည်ပေးအပ်မည့် အချက်ပြမှုကို ပြုလုပ်' ဟု ဖော်ပြ",
+   "summary_my": "လာမည့် ခရစ္စမတ်ကာလတွင် အိမ်ခြေရာမဲ့ဖြစ်မှုပြဿနာနှင့် ရင်ဆိုင်နေရသူများ၏ စာရင်းအသစ်အချက်အလက်များကို ကြာသပတေးနေ့ သတင်းစာများတွင် ဦးစားပေး ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm75295er2d1o",
+   "published": "2026-12-10T01:15:42Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-1c2e28a6a1fc1a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Apprentice star made 'millions' selling unproven treatment for illness and disease",
+   "title_my": "Apprentice အစီအစဉ်မှ ကြယ်ပွင့်သည် ရောဂါဝေဒနာများအတွက် သက်သေမပြနိုင်သော ကုသနည်းကို ရောင်းချ၍ 'သန်းပေါင်းများစွာ' ရရှိခဲ့",
+   "summary_my": "Belief Coding သည် \"သိပ္ပံနည်းကျ အထောက်အထားရှိသည်\" ဟူသော Jessica Cunningham ၏ ပြောဆိုချက်ကို ပညာရှင်များက ပယ်ချလိုက်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo",
+   "published": "2026-12-10T00:54:07Z",
+   "has_body": true
   },
   {
    "id": "a-200589bae3fe18",
@@ -54,7 +109,18 @@
    "summary_my": "လူသားတို့ကြောင့်ဖြစ်လာသည့် ရာသီဥတုပြောင်းလဲမှုအပေါ် El Nino ၏ ပူနွေးလာစေသည့် သက်ရောက်မှုများ ထပ်ဆင့်ရောက်ရှိလာခြင်းကြောင့် 2027 ခုနှစ်တွင် ကမ္ဘာ့အပူချိန်များ စံချိန်တင်မြင့်တက်လာမည်ဟု ခန့်မှန်းထားသည်။",
    "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo",
    "published": "2026-12-10T00:31:09Z",
-   "body_tries": 1
+   "has_body": true
+  },
+  {
+   "id": "a-c71ca525d60830",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Militarised and fractured: 20 years of Mexico's drug war",
+   "title_my": "စစ်ရေးပြဆန်ဆန်နှင့် အပိုင်းပိုင်းကွဲထွက်နေမှု - မက္ကဆီကိုနိုင်ငံ၏ မူးယစ်စစ်ပွဲ နှစ် 20",
+   "summary_my": "Michoacán ပူးတွဲစစ်ဆင်ရေးသည် မက္ကဆီကို၏ အကြမ်းဖက်ရာဇဝတ်ဂိုဏ်းများကို နှိမ်နင်းရန် ရည်ရွယ်ခဲ့သော်လည်း နှစ် 20 ကြာပြီးနောက်တွင်လည်း လူသတ်မှုများ ဆက်လက် ဖြစ်ပွားနေဆဲ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo",
+   "published": "2026-12-10T00:27:48Z",
+   "has_body": true
   },
   {
    "id": "a-d0372dca2bfd3e",
@@ -65,6 +131,17 @@
    "summary_my": "လူသားတွေကြောင့် ဖြစ်လာတဲ့ ရာသီဥတုပြောင်းလဲမှုက အယ်လ်နီညိုကို ပိုမိုအားကောင်းလာစေပါသလား။",
    "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
    "published": "2026-12-10T00:27:23Z",
+   "has_body": true
+  },
+  {
+   "id": "a-dfb26dcb1a356a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "What can Germany's far-right AfD do with its new power in the east?",
+   "title_my": "ဂျာမနီနိုင်ငံ၏ အစွန်းရောက် လက်ယာပါတီ AfD သည် အရှေ့ပိုင်းဒေသသစ်များတွင် ၎င်းတို့၏ အာဏာအသစ်ဖြင့် ဘာလုပ်နိုင်မည်နည်း",
+   "summary_my": "AfD ပါတီသည် အသေးစိတ် ကြေညာစာတမ်းအပြင် အစိုးရအတွက် ရက် 100 လှုပ်ရှားမှုအစီအစဉ်ကိုပါ ချပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do",
+   "published": "2026-12-10T00:26:50Z",
    "has_body": true
   },
   {
@@ -1208,7 +1285,8 @@
    "title_my": "ဂါဇာကိစ္စနှင့်ပတ်သက်၍ இஸ்ራኤልခေါင်းဆောင်များ တရားရင်ဆိုင်ရမည်မှာ ‘သေချာသလောက်ရှိသည်’ ဟု နိုဘယ်ဆုရှင် ပြောကြား",
    "summary_my": "ဂါဇာကိစ္စ ကုလသမဂ္ဂ စုံစမ်းစစ်ဆေးရေးကို ဦးဆောင်ခဲ့သူ နာဗီ ပီလေးက လူမျိုးသုဉ်းသတ်ဖြတ်မှုအတွက် ‘အဆင့်မြင့် ကျူးလွန်သူများကို တရားဥပဒေရှေ့မှောက် ခေါ်ဆောင်လာမည်’ ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
-   "published": "2026-12-09T18:34:55Z"
+   "published": "2026-12-09T18:34:55Z",
+   "has_body": true
   },
   {
    "id": "a-783b9ff220ecf7",
@@ -1218,7 +1296,8 @@
    "title_my": "Tarling သေဆုံးပြီးနောက် ဆက်လက်ဖြစ်ပွားနေသော လုံခြုံရေးပြဿနာများနှင့်ပတ်သက်၍ စက်ဘီးစီးသမားများ၏ ဆန္ဒပြမှုကို Pidcock ထောက်ခံ",
    "summary_my": "ဗြိတိန် စက်ဘီးစီးသမား Fin Tarling သေဆုံးရသည့် လုံခြုံရေးပြဿနာများ ထပ်မံဖြစ်ပွားလာပါက ပရော်ဖက်ရှင်နယ် စက်ဘီးစီးသမားများ သပိတ်မှောက်ရန် Tom Pidcock က တောင်းဆိုလိုက်သည်။ ဤကိစ္စ၏ အရေးပါမှုကို လူတိုင်း နားလည်ရန် လိုအပ်ကြောင်း ၎င်းက ပြောကြားခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/09/tom-pidcock-supports-cycling-strike-safety-issues-fin-tarling-death",
-   "published": "2026-12-09T18:34:36Z"
+   "published": "2026-12-09T18:34:36Z",
+   "has_body": true
   },
   {
    "id": "a-6e9a5dd0cf3adc",
@@ -1228,7 +1307,8 @@
    "title_my": "ဖိလစ်ပိုင်နိုင်ငံသို့ တင်းနစ်အားကစားသမားဘဝဖြင့် ပြန်လည်ရောက်ရှိလာသော အလက်ဇ် အီလာကို ပရိသတ်အများအပြား စိတ်လှုပ်ရှားစွာ ကြိုဆို",
    "summary_my": "ကမ္ဘာ့အဆင့် ၁၅ ရှိ အလက်ဇ် အီလာသည် ၎င်း၏ မွေးရပ်မြေတွင် ကျင်းပသည့် ပြပွဲတင်းနစ်ပွဲအတွက် ပရိသတ် ၃၁,၀၀၀ ကို ဆွဲဆောင်နိုင်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss",
-   "published": "2026-12-09T18:32:24Z"
+   "published": "2026-12-09T18:32:24Z",
+   "has_body": true
   },
   {
    "id": "a-82601bf9e3cef3",
@@ -1238,7 +1318,8 @@
    "title_my": "SteelSeries ၏ ပေါ့ပါးသော ဂိမ်းဝတ် နားကြပ်ကို ပထမဆုံးအကြိမ်အနေဖြင့် ဒေါ်လာ ၇၀ အောက်ဖြင့် ရောင်းချနေ",
    "summary_my": "အလေးချိန်လေးသော ဂိမ်းနားကြပ်များကြောင့် လည်ပင်းနာကျင်မှုဖြစ်နေပါက SteelSeries Arctis Nova 3 Wireless နားကြပ်ကို Best Buy တွင် ဒီဇင်ဘာ ၁၀ ရက် မနက် ၁ နာရီအထိ ဒေါ်လာ ၆၉.၉၉ ဖြင့် ဝယ်ယူနိုင်ပါသည်။ ၎င်းသည် ဈေးနှုန်းသင့်လျော်ပြီး သက်တောင့်သက်သာရှိကာ PC နှင့် Nintendo Switch တို့နှင့် တွဲဖက်အသုံးပြုနိုင်သော ကြိုးမဲ့နားကြပ်တစ်မျိုး ဖြစ်သည်။",
    "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
-   "published": "2026-12-09T18:31:46Z"
+   "published": "2026-12-09T18:31:46Z",
+   "has_body": true
   },
   {
    "id": "a-f7dad23ebb3da7",
@@ -3053,76 +3134,6 @@
    "summary_my": "အမေရိကန်၏ အကောက်ခွန်စည်းကြပ်မှုများကို ရင်ဆိုင်ရာတွင် ကနေဒါ၏ စီးပွားရေးအချုပ်အခြာအာဏာကို မြှင့်တင်ရန် ဤဥပဒေမှာ မရှိမဖြစ် လိုအပ်ကြောင်း ဝန်ကြီးချုပ် ကားနားက ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
    "published": "2026-12-09T04:25:18Z"
-  },
-  {
-   "id": "a-70ceee07030895",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ferrari boss says controversial EV was launched in wrong colour",
-   "title_my": "အငြင်းပွားဖွယ်ရာ EV ကို အရောင်မှားယွင်းပြီး မိတ်ဆက်ခဲ့ကြောင်း ဖာရာရီအကြီးအကဲ ပြော",
-   "summary_my": "လူစ် (Luce) မော်တော်ကားကို မေလတွင် လူထုသို့ ချပြခဲ့စဉ်က အဆိုပါဇိမ်ခံကားအမှတ်တံဆိပ်သည် ပရိသတ်များ၏ ပြင်းထန်သော ကန့်ကွက်မှုကို ရင်ဆိုင်ခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
-   "published": "2026-12-09T04:23:48Z"
-  },
-  {
-   "id": "a-2e23112d57702e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
-   "title_my": "AI သည် ငါတို့၏ ထိန်းချုပ်မှုအောက်မှ လွတ်ထွက်သွားနေပြီဖြစ်ကြောင်း ထိပ်တန်း Microsoft အရာရှိကြီး သတိပေး",
-   "summary_my": "Microsoft ၏ ဒုတိယအဆင့် အမြင့်ဆုံး အရာရှိက AI စည်းကမ်းထိန်းသိမ်းရေးအတွက် ပိုမိုရဲဝံ့သည့် ချဉ်းကပ်မှုနှင့် ပြည့်စုံသော ဖက်ဒറൽဥပဒေပြုမှု လိုအပ်ကြောင်း တောင်းဆိုလိုက်သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
-   "published": "2026-12-09T03:01:04Z"
-  },
-  {
-   "id": "a-4b3d9303c844f4",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-   "title_my": "ဟူသီတို့၏ ဒုံးကျည် ရီယာ့ဒ်မိုးမျှော်တိုက်ကို ထိမှန်သဖြင့် အနည်းဆုံး ၁၃ ဦး ဒဏ်ရာရရှိကြောင်း ဆော်ဒီအရာရှိများ ပြောကြား",
-   "summary_my": "ယီမင်နိုင်ငံရှိ အီရန်ကျောထောက်နောက်ခံပြု ဟူသီသူပုန်များသည် အင်္ဂါနေ့ညက တိုက်ခိုက်မှုမပြုလုပ်မီ Kingdom Tower ကို တိုက်ခိုက်ရန် ပြင်ဆင်နေကြောင်း သတိပေးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-   "published": "2026-12-09T02:56:05Z"
-  },
-  {
-   "id": "a-71c8ce99fc6bd5",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'It took over my brain': The hidden impact of neighbour noise",
-   "title_my": "‘ကျွန်ုပ်၏ ဦးနှောက်ကို လွှမ်းမိုးသွားသည်’ - အိမ်နီးနားချင်း ဆူညံသံများ၏ ဖုံးကွယ်ထားသော သက်ရောက်မှု",
-   "summary_my": "လွန်ခဲ့သော ငါးနှစ်အတွင်း ဆူညံသံဆိုင်ရာ ပြစ်မှုများဖြင့် လူ ၃၄၀ ကျော် တရားစွဲဆိုခံခဲ့ရကြောင်း စုံစမ်းစစ်ဆေးမှုတစ်ခုက ဖော်ပြခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y5y1y70wko",
-   "published": "2026-12-09T02:08:18Z"
-  },
-  {
-   "id": "a-9abd3a4aef3d13",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
-   "title_my": "အမေရိကန် တရားရုံးချုပ်က အရီဇိုးနားပြည်နယ်၏ နိုင်ငံသားဖြစ်မှု သက်သေပြရန် မဲဆန္ဒရှင် တောင်းဆိုချက်များကို စဉ်းစားသုံးသပ်နေ",
-   "summary_my": "ဒီမိုကရက်တစ်နှင့် ရီပப்ลิကန်များအကြား အဆိုပါ တောင်းဆိုချက်များနှင့် ပတ်သက်၍ အငြင်းပွားလျက်ရှိပြီး အချို့အဖွဲ့အسازများက အရည်အချင်းပြည့်မီသော မဲဆန္ဒရှင်များ မဲပေးပိုင်ခွင့် ဆုံးရှုံးနိုင်ချေရှိသည်ဟု သတိပေးထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
-   "published": "2026-12-09T02:08:01Z"
-  },
-  {
-   "id": "a-809c20e3f6eade",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-   "title_my": "Perseverance အပ်ဒိတ်: ခွာသံကြားသည့်အခါ မြင်းကျားများကို တွေးပါ",
-   "summary_my": "ယခုနှစ် မတ်လတွင် Perseverance ရိုဗာသည် \"Arathusa\" ကျောက် outcrops ပေါ်ရှိ သေးငယ်သော အမှုန်များတွင် အစင်းကြောင်းများကို တွေ့ရှိခဲ့သည်။ ၎င်းသည် \"Lac de Charmes\" ဒေသကို လေ့လာ exploration လုပ်နေစဉ်အတွင်း Remote Micro-Imager ကို အသုံးပြု၍ Arathusa ကို စူးစမ်းလေ့လာနေခြင်း ဖြစ်သည်။",
-   "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-   "published": "2026-12-09T02:03:37Z"
-  },
-  {
-   "id": "a-3f923aced736d2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
-   "title_my": "စီးပွားရေးဆိုင်ရာ ‘စစ်ဆေးတွက်ချက်မှု’ တစ်ခုလော။ အမေရိကန် ဘဏ္ဍာရေးဌာနမှ Bessent က အီရန်အပေါ် ပိတ်ဆို့မှုအသစ်များ ကြေညာ",
-   "summary_my": "ဘဏ္ဍာရေးဝန်ကြီးဌာနသည် Economic Outcast စစ်ဆင်ရေး၏ တစ်စိတ်တစ်ပိုင်းအနေဖြင့် သင်္ဘောကုမ္ပဏီများ၊ လူပုဂ္ဂိုလ်များနှင့် ရေနံတင်သင်္ဘောနှစ်စင်းတို့ကို ပစ်မှတ်ထားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
-   "published": "2026-12-09T02:02:52Z"
   }
  ]
 }
