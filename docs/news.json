@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:32:21Z",
+ "updated": "2026-12-11T06:02:01Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -21,7 +21,7 @@
    "summary_my": "ဝန်ကြီးချုပ် ကာနေးက နယူးဒေလီ၏ နိုင်ငံဖြတ်ကျော် ရာဇဝတ်မှုစွပ်စွဲချက်များထက် ကုန်သွယ်မှုကို ဦးစားပေးလုပ်ဆောင်နေသဖြင့် အိန္ဒိယ-ကနေဒါ ဆက်ဆံရေးများ လျင်မြန်စွာ ပြန်လည်ကောင်းမွန်လာနေသည်။",
    "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
    "published": "2026-12-11T05:20:11Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-fc7f1d59e15dd8",
@@ -33,6 +33,17 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
    "published": "2026-12-11T05:11:05Z",
    "body_skip": true
+  },
+  {
+   "id": "a-d234cc7ceea557",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "APOD: 2026 December 11 – Galaxies in the Furnace",
+   "title_my": "APOD: ဒီဇင်ဘာ ၁၁၊ ၂၀၂၆ – The Furnace ထဲရှိ ဂလက်ဆီများ",
+   "summary_my": "နက္ခတ္တဗေဒ ပညာရှင်တစ်ဦး ရေးသားထားသော အတိုချုပ် ရှင်းလင်းချက်နှင့်အတူ စကြဝဠာ၏ ရုပ်ပုံများကို နေ့စဥ် တင်ဆက်ပေးနေပါသည်။",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+   "published": "2026-12-11T05:05:00Z",
+   "has_body": true
   },
   {
    "id": "a-4b9c2913f3ad18",
@@ -66,6 +77,17 @@
    "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
    "published": "2026-12-11T05:02:53Z",
    "has_body": true
+  },
+  {
+   "id": "a-6448501698f9a0",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Twin Cyclones, Opposite Spin",
+   "title_my": "ဆန့်ကျင်ဘက် လည်ပတ်နေသော အမွှာဆိုင်ကလုန်း မုန်တိုင်းများ",
+   "summary_my": "အ იქကွေတာဖြင့် ကားားခြားထားသော Kaani နှင့် Bertrand အပူပိုင်း မုန်တိုင်းများသည် အိန္ဒိယသမုဒ္ဒရာပေါ်တွင် မှန်ပြောင်းပြန်ပုံစံဖြင့် လည်ပတ်နေကြသည်။",
+   "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+   "published": "2026-12-11T05:00:00Z",
+   "body_tries": 1
   },
   {
    "id": "a-2303c3086d6900",
@@ -1318,8 +1340,7 @@
    "title_my": "GCHQ ခရစ္စမတ်ကတ် စိန်ခေါ်မှုကို သင် ဖြေရှင်းနိုင်မလား ကြည့်ပါ",
    "summary_my": "ထောက်လှမ်းရေးအေဂျင်စီမှ ထုတ်ပြန်သော နာမည်ကြီး ပဟေဠိများစာရင်းတွင် ရောနှောနေသော ခရစ္စမတ်သီချင်းစာသားများ ပါဝင်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c5m2lppz194no",
-   "published": "2026-12-10T20:12:24Z",
-   "has_body": true
+   "published": "2026-12-10T20:12:24Z"
   },
   {
    "id": "a-2256c04ea8ca1b",
@@ -3122,27 +3143,6 @@
    "summary_my": "Bangor အသင်းကို ခြောက်နှစ်ကြာ ကိုင်တွယ်ခဲ့ပြီးနောက် နည်းပြ Lee Feeney သည် ရာထူးမှ နုတ်ထွက်သွားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/articles/ck5y1l82w85po",
    "published": "2026-12-10T10:18:02Z"
-  },
-  {
-   "id": "a-810c42795ef1c0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UK social media ban: child protection or surveillance?",
-   "title_my": "ယူကေ၏ ဆိုရှယ်မီဒီယာသုံးစွဲခွင့် ပိတ်ပင်မှု - ကလေးသူငယ် ကာကွယ်ရေးလား သို့မဟုတ် စောင့်ကြည့်စုံစမ်းရေးလား",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-social-media-ban-child-protection-or-surveillance?traffic_source=rss",
-   "published": "2026-12-10T10:12:26Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-3e3d1c160e7f98",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "title_my": "တရုတ်သူလျှိုသတင်း ဖြစ်ပွားပြီးနောက် Jensen Huang ၏ လစာကို ၁ ဒေါ်လာအထိ Nvidia ဖြတ်တောက်ကာ ဒဏ်ငွေပေးဆောင်ရနိုင်ကြောင်း သတိပေး",
-   "summary_my": "Huang ၏ လုပ်ရပ်ကြောင့် Nvidia ၏ လုပ်ငန်းဆောင်ရွက်မှုများနှင့် ပတ်သက်၍ စုံစမ်းစစ်ဆေးမှု အများအပြား ဖြစ်ပေါ်စေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-   "published": "2026-12-10T10:10:25Z"
   }
  ]
 }
