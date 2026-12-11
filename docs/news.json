@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:01:51Z",
+ "updated": "2026-12-11T04:31:45Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,17 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-75739ec72b1651",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Fury v Joshua - Cardiff's big fight-night history",
+   "title_my": "Fury နှင့် Joshua - Cardiff မြို့၏ သိုင်းယှဉ်ပြိုင်မှု သမိုင်းကြောင်း",
+   "summary_my": "Tyson Fury နှင့် Anthony Joshua တို့၏ ပွဲသည် Cardiff မြို့၌ ပထမဆုံးအကြိမ် ကျင်းပသည့် လက်ဝှေ့ပွဲမဟုတ်ဘဲ ဝေလနိုင်ငံ၏ မြို့တော်တွင် ရာစုနှစ်တစ်ခုကျော် သိုင်းယှဉ်ပြိုင်မှုများ ရှိခဲ့ဖူးသည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cmqx5180qpjno",
+   "published": "2026-12-11T04:10:44Z",
+   "has_body": true
   },
   {
    "id": "a-3111193503aa60",
@@ -1318,8 +1329,7 @@
    "title_my": "သြစတြေးလျ၏ မူပိုင်ခွင့်ဥပဒေများကို ပြောင်းလဲပေးရန် AI ကုမ္ပဏီများ တောင်းဆိုနေပြီး အနုပညာရှင်များ ကန့်ကွက်",
    "summary_my": "မူပိုင်ခွင့်ဥပဒေများ အားနည်းသွားမည်ကို အနုပညာရှင်များက စိုးရိမ်နေကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
-   "published": "2026-12-10T19:28:58Z",
-   "has_body": true
+   "published": "2026-12-10T19:28:58Z"
   },
   {
    "id": "a-f6f8460d081781",
@@ -3131,16 +3141,6 @@
    "summary_my": "စံချိန်တင် အပူချိန်အမြင့်ဆုံး နိုဝင်ဘာလပြီးနောက် ရာသီဥတု မည်သို့ဦးတည်နေသည်ကို ဤအချက်က ပြသနေသည့် ကြိုတင်နိမိတ်ဖြစ်ကြောင်း ကျွမ်းကျင်သူများက သတိပေးသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss",
    "published": "2026-12-10T09:25:15Z"
-  },
-  {
-   "id": "a-52e0f5fbb38481",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "North Korea spends second day launching ballistic missiles",
-   "title_my": "မြောက်ကိုရီးယားနိုင်ငံ ဒုံးကျည်များ ဆက်တိုက်စမ်းသပ်ပစ်ခတ်",
-   "summary_my": "ဂျပန်ပင်လယ်ဘက်သို့ ဒုံးကျည်များပစ်ခတ်ကာ ပြုံယမ်းအစိုးရသည် လက်နက်စမ်းသပ်မှုကို ဒုတိယမြောက်နေ့အဖြစ် ဆက်လက်လုပ်ဆောင်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
-   "published": "2026-12-10T09:20:20Z"
   }
  ]
 }
