@@ -44,7 +44,11 @@ func _ready() -> void:
 	_home.market_requested.connect(_client.fetch_market)
 	_detail.back_pressed.connect(_show_home)
 	_detail.body_requested.connect(_client.fetch_body)
-	_client.loaded.connect(_home.set_articles)
+	_client.loaded.connect(
+		func(articles: Array, updated: String, origin: String) -> void:
+			_home.set_error_note(_client.last_error if origin != "remote" else "")
+			_home.set_articles(articles, updated, origin)
+	)
 	_client.failed.connect(_home.show_error)
 	_client.market_loaded.connect(_home.set_market)
 	_client.market_failed.connect(_home.set_market_failed)

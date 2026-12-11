@@ -13,12 +13,16 @@ signal market_failed
 ## GitHub Pages ၏ လိပ်စာ ("/" ဖြင့် အဆုံးသတ်)။ ဗလာထားလျှင် res://data/news.json (mock data) ကို သုံးမည်။
 const BASE_URL := "https://baungbaung20-star.github.io/Personal-News-App/"
 
+const Notifier := preload("res://scripts/notifier.gd")
+
 const NEWS_CACHE := "user://news_cache.json"
 const MARKET_CACHE := "user://market_cache.json"
 const BUNDLED_NEWS := "res://data/news.json"
 const BODY_CACHE_DIR := "user://bodies/"
-const TIMEOUT_SECONDS := 15.0
+const TIMEOUT_SECONDS := 30.0
 
+## နောက်ဆုံး ဒေါင်းလုဒ် မအောင်မြင်ရသော အကြောင်းရင်း (ပြဿနာရှာရန်)
+var last_error := ""
 var _safe_id := RegEx.create_from_string("^[A-Za-z0-9_-]+$")
 
 
@@ -51,7 +55,32 @@ func fetch_body(article_id: String) -> void:
 
 ## HTTP GET တစ်ခု ပို့သည်။ ပြီးလျှင် handler(text: String) ကို ခေါ်သည် (မအောင်မြင်လျှင် text = "")။
 ## ပို့မရလျှင် false ပြန်သည် (handler မခေါ်)။
+## Android တွင် plugin ၏ ကိုယ်ပိုင် network ဖြင့် အရင်ကြိုးစားပြီး (မြန်မာ ISP များတွင် ပိုခံသည်)၊ မရလျှင် Godot HTTPRequest သို့ ပြောင်းသည်။
 func _http_get(url: String, handler: Callable) -> bool:
+	var plugin := Notifier.get_plugin()
+	if plugin != null:
+		var thread := Thread.new()
+		thread.start(func() -> void:
+			var body := str(plugin.httpGet(url))
+			var err := str(plugin.getLastHttpError()) if body.is_empty() else ""
+			_native_done.call_deferred(thread, url, handler, body, err)
+		)
+		return true
+	return _godot_get(url, handler)
+
+
+func _native_done(thread: Thread, url: String, handler: Callable, body: String, err: String) -> void:
+	thread.wait_to_finish()
+	if body.is_empty():
+		last_error = "native: " + err
+		if _godot_get(url, handler):
+			return
+	else:
+		last_error = ""
+	handler.call(body)
+
+
+func _godot_get(url: String, handler: Callable) -> bool:
 	var req := HTTPRequest.new()
 	req.timeout = TIMEOUT_SECONDS
 	add_child(req)
@@ -59,6 +88,8 @@ func _http_get(url: String, handler: Callable) -> bool:
 		func(result: int, code: int, _h: PackedStringArray, body: PackedByteArray) -> void:
 			req.queue_free()
 			var ok := result == HTTPRequest.RESULT_SUCCESS and code == 200
+			if not ok:
+				last_error += " | godot: result=%d http=%d" % [result, code]
 			handler.call(body.get_string_from_utf8() if ok else "")
 	)
 	if req.request(url) != OK:

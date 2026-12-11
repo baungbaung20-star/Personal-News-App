@@ -7,6 +7,10 @@ import android.content.Context;
 import android.content.pm.PackageManager;
 import android.os.Build;
 
+import java.io.ByteArrayOutputStream;
+import java.io.InputStream;
+import java.net.HttpURLConnection;
+import java.net.URL;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Locale;
@@ -102,6 +106,56 @@ public class NotifyPlugin extends GodotPlugin {
 		String log = Scheduler.getLog(a);
 		sb.append("\nLog (device time):\n").append(log.isEmpty() ? "(empty)" : log);
 		return sb.toString();
+	}
+
+	private volatile String lastHttpError = "";
+
+	/**
+	 * Godot ၏ HTTPRequest သည် မြန်မာ ISP အချို့တွင် (VPN မပါဘဲ) မရသော်လည်း Android ၏ ကိုယ်ပိုင် network
+	 * (HttpURLConnection) ဖြင့် ရသဖြင့် ဒေါင်းလုဒ်ကို ဒီနေရာကနေ လုပ်သည်။ ပျက်လျှင် "" ပြန်ပြီး getLastHttpError() တွင် အကြောင်းရင်း။
+	 * UI thread ကို မပိတ်စေရန် GDScript ၏ Thread မှ ခေါ်ရမည်။
+	 */
+	@UsedByGodot
+	public String httpGet(String url) {
+		if (url == null || !url.startsWith("https://")) {
+			lastHttpError = "bad url";
+			return "";
+		}
+		for (int attempt = 1; attempt <= 2; attempt++) {
+			HttpURLConnection conn = null;
+			try {
+				conn = (HttpURLConnection) new URL(url).openConnection();
+				conn.setConnectTimeout(15000);
+				conn.setReadTimeout(30000);
+				conn.setRequestProperty("Accept", "application/json");
+				int code = conn.getResponseCode();
+				if (code != 200) {
+					lastHttpError = "http " + code;
+					continue;
+				}
+				InputStream in = conn.getInputStream();
+				ByteArrayOutputStream out = new ByteArrayOutputStream();
+				byte[] buf = new byte[16384];
+				int n;
+				while ((n = in.read(buf)) > 0) {
+					out.write(buf, 0, n);
+				}
+				lastHttpError = "";
+				return out.toString("UTF-8");
+			} catch (Exception e) {
+				lastHttpError = e.getClass().getSimpleName() + ": " + e.getMessage();
+			} finally {
+				if (conn != null) {
+					conn.disconnect();
+				}
+			}
+		}
+		return "";
+	}
+
+	@UsedByGodot
+	public String getLastHttpError() {
+		return lastHttpError;
 	}
 
 	@UsedByGodot

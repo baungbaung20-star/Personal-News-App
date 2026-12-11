@@ -30,6 +30,7 @@ var _page := 0
 var _articles: Array = []
 var _updated := ""
 var _origin := ""
+var _error_note := ""
 var _market_loaded_once := false
 
 
@@ -85,6 +86,11 @@ func set_loading() -> void:
 func show_error(message: String) -> void:
 	_status.text = message
 	_refresh_button.disabled = false
+
+
+## ဒေါင်းလုဒ် မအောင်မြင်ပါက အကြောင်းရင်း အတိုချုပ်ကို status တွင် ပြရန်
+func set_error_note(note: String) -> void:
+	_error_note = note
 
 
 func set_articles(articles: Array, updated: String, origin: String) -> void:
@@ -215,4 +221,5 @@ func _status_text(mode: String, count: int) -> String:
 		"":
 			return "ရယူနေသည်…"
 		_:
-			return "စမ်းသပ်ဒေတာ (mock) ကို ပြနေသည်"
+			var s := "အင်တာနက်မှ မရပါ၊ စမ်းသပ်ဒေတာကို ပြနေသည် — 'ပြန်ယူ' ကိုနှိပ်ကြည့်ပါ"
+			return s + ("\n" + _error_note if not _error_note.is_empty() else "")
