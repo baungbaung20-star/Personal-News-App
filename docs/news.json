@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:31:54Z",
+ "updated": "2026-12-11T07:03:58Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,61 @@
    "body_skip": true
   },
   {
+   "id": "a-53093b36ae6c70",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "GTA 6 sweeps 2027 Game Awards... and Lady Gaga makes a surprise appearance",
+   "title_my": "GTA 6 သည် 2027 Game Awards တွင် ဆုများစွာ ဆွတ်ခူးခဲ့ပြီး Lady Gaga က အံ့အားသင့်ဖွယ် ပါဝင်ပြသခဲ့",
+   "summary_my": "LA မြို့တွင် ကျင်းပသည့် အခမ်းအနား၌ Rockstar Games ၏ လက်ရာမြောက်ဂိမ်းက ဆုများစွာ ရရှိခဲ့ပြီး အဓိကျသည့် ထုတ်ဖော်ပြသမှုများလည်း ရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o",
+   "published": "2026-12-11T06:49:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-735eba66d64d53",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "What time are the ringwalks? All you need to know about Fury v Joshua",
+   "title_my": "ပွဲစတင်မည့် အချိန်က ဘယ်အချိန်လဲ။ Fury နှင့် Joshua ပွဲစဉ်အကြောင်း သိသင့်သမျှ",
+   "summary_my": "কার্ডিෆ်မြို့တွင် ကျင်းပမည့် Tyson Fury နှင့် Anthony Joshuaတို့၏ WBA စူပါဟဲဗီးဝိတ် ကမ္ဘာ့ချန်ပီယံရှော့ပွဲစဉ်အကြောင်း သိသင့်သမျှကို ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo",
+   "published": "2026-12-11T06:42:27Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ef902c441ad1ca",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Why this year's World Darts Championship could be wide open",
+   "title_my": "ယခုနှစ် ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှော့ပွဲစဉ်သည် အဘယ်ကြောင့် အကြိတ်အနယ် ရှိလာနိုင်သနည်း",
+   "summary_my": "Luke Littler နှင့် Luke Humphries တို့သည် မကြာသေးမီနှစ်များအတွင်း စိုးမိုးထားနိုင်ခဲ့သော်လည်း လပိုင်းအတွင်း ပုံစံကောင်းများ ကျဆင်းသွားခဲ့ရာ ၎င်းက ကမ္ဘာ့ချန်ပီယံရှော့ပွဲကို အကြိတ်အနယ် ဖြစ်စေမလား။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o",
+   "published": "2026-12-11T06:34:19Z",
+   "has_body": true
+  },
+  {
+   "id": "a-7827e9159ec34e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Thousands of migrant children were detained in Europe, some alone",
+   "title_my": "ဥရောပတွင် ရွှေ့ပြောင်းအခြေချ ကလေးငယ် ထောင်ပေါင်းများစွာ ဖမ်းဆီးခံခဲ့ရပြီး အချို့မှာ တစ်ဦးတည်း ဖြစ်နေ",
+   "summary_my": "၅ နှစ်တာ ကာလအတွင်း ကလေးငယ် ၂၃၀၀၀ ကျော် ဖမ်းဆီးခံခဲ့ရကြောင်း အစီရင်ခံစာက ဖော်ပြခဲ့ပြီး လူ့အခွင့်အရေး အဖွဲ့များအကြား စိုးရိမ်မှုများ မြင့်တက်စေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss",
+   "published": "2026-12-11T06:33:16Z",
+   "has_body": true
+  },
+  {
+   "id": "a-426ee388b72682",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "All you need to know about World Darts Championship",
+   "title_my": "ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှော့အကြောင်း သိသင့်သမျှ",
+   "summary_my": "လန်ဒန်မြို့ Alexandra Palace တွင် ကျင်းပမည့် 2027 ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှော့၏ ပြိုင်ပွဲအသေးစိတ် အချက်အလက်များ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o",
+   "published": "2026-12-11T06:31:56Z",
+   "has_body": true
+  },
+  {
    "id": "a-4a40b7158d0f58",
    "source": "BBC Business",
    "category": "business",
@@ -20,7 +75,8 @@
    "title_my": "GWR ကို နိုင်ငံပိုင်အဖြစ် ပြန်လည်ပြောင်းလဲလိုက်ခြင်းက ခရီးသည်များအတွက် ဘာကို ဆိုလိုသနည်း",
    "summary_my": "GWR ကို နိုင်ငံပိုင်အဖြစ် ပြန်လည်လွှဲပြောင်းယူနေပြီဖြစ်သော်လည်း ယာဉ်စီးခများ၊ ကြန့်ကြာမှုများနှင့် လူကျပ်တည်းမှုများ တိုးတက်ကောင်းမွန်လာမည်လား။",
    "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o",
-   "published": "2026-12-11T06:20:05Z"
+   "published": "2026-12-11T06:20:05Z",
+   "has_body": true
   },
   {
    "id": "a-d03ab7e7c7147c",
@@ -30,7 +86,8 @@
    "title_my": "ခရစ္စမတ်မတိုင်မီ ကြွက်များက လှူဒါန်းထားသည့် ပေါင် 10k ဖိုးရှိ အရုပ်များကို ဖျက်ဆီးခဲ့",
    "summary_my": "The Toy Project သည် မလိုချင်တော့သည့် အရုပ်များကို ဆိုင်များမှတစ်ဆင့် ရောင်းချခြင်း သို့မဟုတ် လှူဒါန်းခြင်းဖြင့် နေရာသစ်ရှာဖွေပေးလျက်ရှိသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cvkg50y01w5ko",
-   "published": "2026-12-11T06:19:42Z"
+   "published": "2026-12-11T06:19:42Z",
+   "has_body": true
   },
   {
    "id": "a-1bd78aea3daadc",
@@ -40,7 +97,8 @@
    "title_my": "Fury နှင့် Joshua တို့၏ ပွဲကြီးပွဲကောင်းအတွက် မြို့တော်ပြင်ဆင်နေချိန် တစ်ညလုံး ရထားပြေးဆွဲခြင်းနှင့် ရဲတပ်ဖွဲ့အင်အား တိုးမြှင့်ခြင်းများ ပြုလုပ်",
    "summary_my": "ဗြိတိန်လက်ဝှေ့သမားနှစ်ဦး၏ ဟဲဗီးဝိတ်ထိုးသတ်ပွဲအတွက် ပရိသတ် 70,000 ကျော် လာရောက်မည်ဟု မျှော်လင့်ရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o",
-   "published": "2026-12-11T06:15:38Z"
+   "published": "2026-12-11T06:15:38Z",
+   "has_body": true
   },
   {
    "id": "a-1568d72445e050",
@@ -50,7 +108,8 @@
    "title_my": "ကလေးငယ် 1,400 အတွက် ခရစ္စမတ်လက်ဆောင်များ လှူဒါန်း",
    "summary_my": "Bristol မှ ကလေးငယ်များအတွက် ခရစ္စမတ်လက်ဆောင်များ ပေးအပ်သည့် ပရဟိတအဖွဲ့ထံသို့ ညွှန်းပို့မှု 800 ကျော် ရရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo",
-   "published": "2026-12-11T06:15:25Z"
+   "published": "2026-12-11T06:15:25Z",
+   "has_body": true
   },
   {
    "id": "a-6390af363fea35",
@@ -60,7 +119,8 @@
    "title_my": "Fury နှင့် Joshua တို့၏ ထိုးသတ်ပွဲသည် သူတို့၏ သက်တမ်းတစ်ခုလုံးအတွက် အဓိပ္ပာယ်အဖော်ဆောင်နိုင်ဆုံး ပွဲဖြစ်လာမည်လား",
    "summary_my": "Anthony Joshua နှင့် Tyson Fury တို့ နောက်ဆုံးတွင် ရင်ဆိုင်ထိုးသတ်ရန် ပြင်ဆင်နေချိန်၌ ယခုရလဒ်က အနာဂတ်အမွေအနှစ်ကို မည်သို့ပုံဖော်နိုင်သည်ကို ကျွမ်းကျင်သူများက လေ့လာသုံးသပ်နေကြသည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/videos/c3wyv7e84489o",
-   "published": "2026-12-11T06:13:04Z"
+   "published": "2026-12-11T06:13:04Z",
+   "has_body": true
   },
   {
    "id": "a-5da8ade56e6b45",
@@ -70,7 +130,8 @@
    "title_my": "စစ်တပ်ဗျူဟာများကို သဘာဝဘေးအန္တရာယ်များတွင် အသုံးပြုရန် အထူးတပ်ဖွဲ့ဝင်ဟောင်း တည်ထောင်သူများ ကန်ဒေါ်လာ 24.5M ရန်ပုံငွေရှာဖွေ",
    "summary_my": "စစ်မှုထမ်းဟောင်းများ ပူးတွဲလုပ်ကိုင်နေသည့် Prime Minute စတားအပ်သည် အမြင့်မှ ရေ သို့မဟုတ် အမြှုပ်ဘူးများကို အလိုအလျောက် ထိန်းကျောင်းချပေးခြင်းဖြင့် တောမီးများကို သေးငယ်နေစဉ်အတွင်း ငြှိမ်းသတ်ရန် ရည်ရွယ်ထားသည်။",
    "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-   "published": "2026-12-11T06:13:00Z"
+   "published": "2026-12-11T06:13:00Z",
+   "has_body": true
   },
   {
    "id": "a-2c30ea7107b8be",
@@ -80,7 +141,8 @@
    "title_my": "Tower of London တွင် တူးဖော်တွေ့ရှိခဲ့သည့် အရိုးခေါင်းများ၏ လျှို့ဝှက်ချက်ကို သိပ္ပံပညာရှင်များ အဖြေရှာရန် ကြိုးပမ်း",
    "summary_my": "ယင်းရုပ်ကြွင်းများသည် 11 ရာစုတွင် ရဲတိုက်ကို စတင်တည်ဆောက်ခဲ့ချိန်မှ 17 ရာစုအထိ နှစ်ပေါင်း 600 ကာလအတွင်းမှ ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o",
-   "published": "2026-12-11T06:02:24Z"
+   "published": "2026-12-11T06:02:24Z",
+   "has_body": true
   },
   {
    "id": "a-13e7fc814f53e6",
@@ -1277,8 +1339,7 @@
    "title_my": "မှောင်ခိုတင်သွင်းမှု စိုးရိမ်မှုများကြောင့် Nvidia ၏ ချစ်ပ်အရောင်းပုံစံကို ပြန်လည်ပြင်ဆင်မည်ဟု ဟွမ် ပြောကြား",
    "summary_my": "ကုမ္ပဏီ၏ AI ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ မှောင်ခိုတင်သွင်းခဲ့ကြောင်း ဝန်ခံခဲ့ပြီး ရက်ပိုင်းအကြာတွင် ဟွမ်က အမေရိကန်ဥပဒေပြုအမတ်များထံ ယခုကဲ့သို့ ပြောကြားခဲ့ခြင်းဖြစ်ပြီး နိုင်ငံတော်လုံခြုံရေးဆိုင်ရာ စိုးရိမ်မှုများကို မြင့်တက်စေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-   "published": "2026-12-10T20:34:54Z",
-   "has_body": true
+   "published": "2026-12-10T20:34:54Z"
   },
   {
    "id": "a-16576b2773649e",
@@ -1288,8 +1349,7 @@
    "title_my": "ဂါဒီအီเซန်ကော့သည် အစ္စရေးနိုင်ငံ၏ ဝန်ကြီးချုပ်သစ်ဖြစ်လာ - ၎င်းက အစ္စရေးကို မည်သို့ပြောင်းလဲနိုင်မည်နည်း",
    "summary_my": "အစ္စရေးစစ်တပ်၏ ყოფილიဦးစီးချုပ်သည် ބင်ဂျမင်နေတန်ယာဟုကို အာဏာမှ ဖယ်ရှားရန်အတွက် အစ္စရေးသမိုင်းတွင် အစုံလင်ဆုံး မဟာမိတ်အဖွဲ့ကို ဦးဆောင်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po",
-   "published": "2026-12-10T20:27:58Z",
-   "has_body": true
+   "published": "2026-12-10T20:27:58Z"
   },
   {
    "id": "a-2b1b1ebb03ad54",
@@ -3090,57 +3150,6 @@
    "summary_my": "အက်စတွန်ဗီလာ အသင်းနည်းပြ အူနိုင်း အမ်မရီသည် ၂၀၃၁ ခုနှစ်အထိ သက်တမ်းရှိမည့် စာချုပ်သစ်ကို ချုပ်ဆိုလိုက်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko",
    "published": "2026-12-10T11:03:43Z"
-  },
-  {
-   "id": "a-538f670555b2cc",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah calls for day of protest against the government in Lebanon",
-   "title_my": "ဟစ်ဇ်ဘိုလာအဖွဲ့က လေဘာနွန်အစိုးရကို ဆန္ဒပြပွဲပြုလုပ်ရန် တောင်းဆို",
-   "summary_my": "ဒါက နောက်ဆုံးရ သတင်းတစ်ပုဒ် ဖြစ်ပါတယ်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
-   "published": "2026-12-10T10:56:29Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-8e255186c7c088",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-   "title_my": "'ဘဝအစစ်မှ ထရူမန် ရှိုး' ဇာတ်ကားကဲ့သို့ ကြုံခဲ့ရသူက ရုပ်မြင်သံကြားမှ လှည့်စားမှုကြောင့် စိတ်ဆိုးကာ အရှက်ကွဲခဲ့ရဟုဆို",
-   "summary_my": "ဒိန်းမတ်လူမျိုး ဟာသပညာရှင် ရာစမတ် ဝေါလ်ဘရစ်ခ်ျ သည် မှတ်တမ်းရုပ်ရှင်တစ်ခု၏ အဓိကဇာတ်ကောင်ဖြစ်သည်ဟု ပြောဆိုခံခဲ့ရသော်လည်း ၎င်းမှာ ကြီးမားသည့် နောက်ပြောင်မှုတစ်ခုသာ ဖြစ်နေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o",
-   "published": "2026-12-10T10:55:51Z"
-  },
-  {
-   "id": "a-8e6b438ead2d4a",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "The infantilising of women’s football fanbases is damaging the game’s growth | Suzanne Wrack",
-   "title_my": "အမျိုးသမီးဘောလုံးပရိသတ်များကို ကလေးတစ်ယောက်လို သဘောထားဆက်ဆံမှုက အားကစားကို ထိခိုက်စေသည် | ဆူဇူဇ့် ရပ်ခ်",
-   "summary_my": "WSF Football ၏ အမှုဆောင်ချုပ် ဒူဆက် ပါဝင်သည့် ဗိုင်းရယ်ဖြစ်နေသော ဗီဒီယိုဖိုင်က သုတေသနဟု ကိုးကားထားသည်များကို သံသယရှိကြသည့် ပရိသတ်များ၏ စိတ်ပျက်မှုကို ပေါ်ထွက်လာစေခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/10/the-infantilising-of-womens-football-fanbases-is-damaging-the-growth-of-game",
-   "published": "2026-12-10T10:55:09Z"
-  },
-  {
-   "id": "a-79aacb0729d54b",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Tax rebates to help councils clear up illegal waste sites",
-   "title_my": "တရားမဝင် အမှိုက်စွန့်ပစ်သည့်နေရာများကို ရှင်းလင်းရန် ကောင်စီများကို အခွန်ပြန်လျှော့ပေးမည်",
-   "summary_my": "မြေပိုင်ရှင်များနှင့် တောင်သူလယ်သမားများက အမှိုက်ဆိုင်ရာ ရာဇဝတ်မှု၏ အခြားနစ်နာသူများကို အခွန်ပြန်လျှော့ပေးရန် ပျက်ကွက်မှုအတွက် အစိုးရကို ဝေဖန်ခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo",
-   "published": "2026-12-10T10:50:24Z"
-  },
-  {
-   "id": "a-469c01415f0b75",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Bristol City sack Skubala after Derby defeat",
-   "title_my": "ဒါဘီကို ရှုံးနိမ့်ပြီးနောက် ဘရစ္စတိုးစီးတီးက စကူးဘာလာကို ရာထူးမှ ထုတ်ပယ်",
-   "summary_my": "ဘရစ္စတိုးစီးတီးအသင်းသည် 12 ပွဲတွင် 1 ပွဲသာ အနိုင်ရရှိခဲ့ပြီးနောက် နည်းပြ မိုက်ကယ် စကူးဘာလာကို ရာထူးမှ ထုတ်ပယ်လိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o",
-   "published": "2026-12-10T10:35:53Z"
   }
  ]
 }
