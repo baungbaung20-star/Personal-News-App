@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-11T01:34:51Z",
+ "updated": "2026-12-11T02:02:37Z",
  "articles": [
+  {
+   "id": "a-b9fffff4d04954",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Chris Mason: Five big moments for PM before Christmas break",
+   "title_my": "ခရစ်မေဆန်- ခရစ္စမတ်အားလပ်ရက်မတိုင်မီ ဝန်ကြီးချုပ်အတွက် အဓိကအချက် ၅ ချက်",
+   "summary_my": "ဘီဘီစီ အငြင်းပွားမှု၊ မန်ချက်စတာစီးတီး အစည်းအဝေးများနှင့် လူမှုဖူလုံရေးတို့သည် Andy Burnham လာမည့်အပတ်တွင် ရင်ဆိုင်ရမည့် မဖြေရှင်းရသေးသော ပြဿနာများထဲတွင် ပါဝင်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo",
+   "published": "2026-12-11T01:53:50Z",
+   "has_body": true
+  },
+  {
+   "id": "a-1241d8d16ef677",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US lawmakers blast Nvidia CEO after classified hearing",
+   "title_my": "အမေရိကန် ဥပဒေပြုအမတ်များက အတိတ်ပိတ်ကြားနာပွဲအပြီး Nvidia စီအီးအိုကို ပြင်းပြင်းထန်ထန် ဝေဖန်",
+   "summary_my": "Nvidia စီအီးအို Jensen Huang ကို သုံးနာရီနီးပါး အတိတ်ပိတ်စစ်ဆေးခဲ့ပြီးနောက် အမေရိကန် ဥပဒေပြုအမတ်များ တုံ့ပြန်ခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
+   "published": "2026-12-11T01:50:51Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-709d35ce06cdee",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Australia v New Zealand: first men’s Test, day three – live",
+   "title_my": "သိုသရလေးနှင့် နယူးဇီလန်- အမျိုးသား ပထမဆုံး တက်စ်ပွဲစဉ်၊ တတိယနေ့ - တိုက်ရိုက်",
+   "summary_my": "သိုသရလေးနိုင်ငံနှင့် နယူးဇီလန်တို့၏ ပထမဆုံး တက်စ်ပွဲစဉ် တတိယနေ့ တိုက်ရိုက်ထုတ်လွှင့်မှုမှ ကြိုဆိုပါတယ်။ ကွင်းအတွင်း ဝီကက်များ ရယူရန် ခက်ခဲနေချိန်တွင် Black Caps အသင်းက သိုသရလေး၏ ပထမအင်းပွဲ အမှတ် ၃၇၉ ကို ချဉ်းကပ်လျက်ရှိသည်။",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/11/australia-v-new-zealand-first-test-day-three-cricket-optus-stadium-perth-live-updates",
+   "published": "2026-12-11T01:45:46Z",
+   "has_body": true
+  },
+  {
+   "id": "a-aa1ac3f6154c79",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
+   "title_my": "ဥဇဘက်ကစ္စတန်နိုင်ငံသား Javokhir Sindarov သည် အသက် ၂၁ နှစ်အရွယ်တွင် ကမ္ဘာ့စစ်တုရင်ချန်ပီယံဆုကို ဆွတ်ခူးရရှိ",
+   "summary_my": "အိန္ဒိယနိုင်ငံမှ Gukesh Dommaraju နှင့် ယှဉ်ပြိုင်ကစားခဲ့သော ပွဲစဉ် ၁၄ ပွဲအနက် Sindarov သည် တစ်ပွဲအလိုတွင် ချန်ပီယံဆုကို ရယူနိုင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
+   "published": "2026-12-11T01:42:30Z",
+   "has_body": true
+  },
+  {
+   "id": "a-a31d1ae29dda7f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+   "title_my": "တရုတ်နိုင်ငံသို့ ချစ်ပ်ပြားများ တင်ပို့မှုကို တားဆီးရန် Nvidia ၏ Huang က လုံခြုံရေးအစီအမံအသစ်များကို ကြေညာ",
+   "summary_my": "အမေရိကန် ကွန်ဂရက်ရှေ့သို့ Jensen Huang တတိယအကြိမ်မြောက် လာရောက်ခဲ့ခြင်းအပေါ် ဥပဒေပြုအမတ်များက အေးစက်စွာ တုံ့ပြန်ခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+   "published": "2026-12-11T01:34:40Z"
+  },
   {
    "id": "a-c7911a7a983e36",
    "source": "BBC Sport",
@@ -11,6 +65,16 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-11T01:34:33Z",
    "body_skip": true
+  },
+  {
+   "id": "a-d04214f03dd774",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+   "title_my": "ကိုဗစ် လိမ်လည်မှုကြောင့် ဆုံးရှုံးခဲ့ရသည့် ပေါင် ၉ ဘီလီယံကျော်ကို ပြန်လည်မရရှိသေးကြောင်း အမတ်များ သတိပေး",
+   "summary_my": "ဝယ်ယူရေးစာချုပ်များတွင် အဂတိလိုက်စားမှုနှင့် ဘက်လိုက်မှု စွပ်စွဲချက်များကို အမတ်များက အပြည့်အဝ စုံစမ်းစစ်ဆေးလိုကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o",
+   "published": "2026-12-11T01:34:21Z"
   },
   {
    "id": "a-4a66eccb9c4801",
@@ -1263,8 +1327,7 @@
    "title_my": "မီလန် နှင့် ဆန်းဒါးလန်း၊ ဘોર્នမောက် နှင့် ဗစ်တိုးရီးယား ပလ်ဇန် နှင့် အခြားပွဲများ - ယူရိုပါလိဂ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
    "summary_my": "ဂရင်းနစ်စံတော်ချိန် ည 8 နာရီ စတင်မည့် ယူရိုပါလိဂ် ပွဲစဉ်အသစ်များကို တိုက်ရိုက် တင်ဆက်ပေးနေပါသည်။",
    "url": "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live",
-   "published": "2026-12-10T18:46:24Z",
-   "has_body": true
+   "published": "2026-12-10T18:46:24Z"
   },
   {
    "id": "a-8090c48bb5c819",
@@ -1274,8 +1337,7 @@
    "title_my": "Knight of the Seven Kingdoms S2 တီဇာတွင် Dunk နှင့် Egg တို့ ပြန်လည်ရောက်ရှိလာပြီး ပျင်းရိနေကြသည်",
    "summary_my": "Egg က စစ်ဆင်ရေးတစ်ခု သွားကြရအောင်၊ ရဲတိုက်ကို πολιορκία လုပ်ကြမယ်၊ သူပုန်သခင်ကို နှိမ်နင်းကြမယ် ဟု ဆိုသည်။",
    "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
-   "published": "2026-12-10T18:41:42Z",
-   "has_body": true
+   "published": "2026-12-10T18:41:42Z"
   },
   {
    "id": "a-fd4e8a1a23b90e",
@@ -1285,8 +1347,7 @@
    "title_my": "ဒေသတွင်း မုန်တိုင်းထန်နေသော်လည်း ပင်လယ်ကွေ့ စီးပွားရေးလုပ်ငန်းများ ပုံမှန်အတိုင်း လည်ပတ်မည်ဟု အရိပ်အယောင်ပြ",
    "summary_my": "အမေရိကန်-အစ္စราเอล-အီရန် စစ်ပွဲနှင့် ဒေသတွင်း တင်းမာမှုများ ကြားတွင် GCC နိုင်ငံများသည် နောက်ဆုတ်သွားခြင်း မရှိဘဲ 2027 ဘတ်ဂျက်များတွင် ပြန်လည်ညှိနှိုင်းနေကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
-   "published": "2026-12-10T18:26:24Z",
-   "has_body": true
+   "published": "2026-12-10T18:26:24Z"
   },
   {
    "id": "a-7286ae51ab580c",
@@ -1296,8 +1357,7 @@
    "title_my": "ကွာဟချက်ကို ဖြည့်ဆည်းပေးနေသည် - ကနေဒါနိုင်ငံမှ ကာနေးက နိုင်ငံခြား သူလျှိုလုပ်ငန်းကို စတင်မည်",
    "summary_my": "နိုင်ငံခြားရေးရာ သံတမန်ရေးနှင့် ကုန်သွယ်ရေးဆိုင်ရာ ထောက်လှမ်းရေး အချက်အလက်များ တိုးချဲ့ခြင်းက ကနေဒါ၏ ကိုယ်ပိုင်ကံကြမ္မာကို ဆုံးဖြတ်ရန် ကူညီပေးမည်ဟု ဝန်ကြီးချုပ်က ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss",
-   "published": "2026-12-10T18:20:23Z",
-   "has_body": true
+   "published": "2026-12-10T18:20:23Z"
   },
   {
    "id": "a-f15815e2fed846",
@@ -1307,8 +1367,7 @@
    "title_my": "ကုလသမဂ္ဂတွင် ခေါင်းဆောင်မရှိဘဲ ဖြစ်သွားပါက မည်သို့ဖြစ်လာမည်နည်း",
    "summary_my": "အတွင်းရေးမှူးချုပ်သစ် ရွေးချယ်ရေးဆိုင်ရာ သဘောတူညီမှုမရရှိခြင်းက ခေါင်းဆောင်မှု ကွက်လပ်ကို နိုင်ငံရေးအရ အသာစီးရယူသည့် အရင်းအမြစ်တစ်ခု ဖြစ်လာစေရန် အန္တရာယ်ရှိနေသည်။",
    "url": "https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader?traffic_source=rss",
-   "published": "2026-12-10T18:15:28Z",
-   "has_body": true
+   "published": "2026-12-10T18:15:28Z"
   },
   {
    "id": "a-e848d49191a437",
@@ -1318,8 +1377,7 @@
    "title_my": "တရုတ်လူမျိုး ရွှေ့ပြောင်းနေထိုင်သူ အသတ်ခံရပြီးနောက် အမေရိကန်သမ္မတ ထရမ့်က ရာဇဝတ်မှုဆိုင်ရာ အမိန့်သစ်များ လက်မှတ်ရေးထိုး",
    "summary_my": "အမေရိကန် သမ္မတ၏ သင်္ကေตဆန်သော အမိန့်ကြေညာစာတွင် အကြမ်းဖက်မှု ကျူးလွန်မှုများကို ကိုင်တွယ်ဖြေရှင်းရန် ရည်ရွယ်သည့် အစီအမံများစွာ ပါဝင်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant?traffic_source=rss",
-   "published": "2026-12-10T18:11:34Z",
-   "has_body": true
+   "published": "2026-12-10T18:11:34Z"
   },
   {
    "id": "a-855c1299d5b248",
@@ -3082,68 +3140,6 @@
    "summary_my": "ယခုနှစ်အတွက် ဖီဖာငြိမ်းချမ်းရေးဆုကို ချီးမြှင့်မည်မဟုတ်ဘဲ ဂျာနီအန်ဖန်တီနို၏ အငြင်းပွားဖွယ်ဆုနှင့်ပတ်သက်ပြီး ရေရှည်အနာဂတ် ဆုံးဖြတ်ချက်ကို ၂၀၂၇ ခုနှစ်အထိ ရွှေ့ဆိုင်းထားသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/10/fifa-peace-prize-will-not-be-awarded-this-year-with-future-uncertain-after-trump-backlash",
    "published": "2026-12-10T08:00:23Z"
-  },
-  {
-   "id": "a-8e4deae1cce8e2",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
-   "title_my": "“ကျွန်တော် ကြိုးစားမှုကို ဘယ်တော့မှ ရပ်မှာ မဟုတ်ပါဘူး” - အင်္ဂလန်၊ ဟယ်ရီကိန်းနှင့် မန်နေဂျာတစ်ဦးအဖြစ် အနာဂတ်အကြောင်း ပြောပြသည့် အဲရစ်ဒိုင်ယာ",
-   "summary_my": "စပါးအသင်းမှ ထွက်ခွာသွားပြီးနောက် အင်္ဂလန်တွင် ကစားခဲ့ရသည့် တစ်ခုတည်းသောအချိန်ကို အဲရစ်ဒိုင်ယာက ချစ်စနိုးဖြင့် ပြန်ပြောင်းပြောပြခဲ့သည်။ ဘိုင်ယန်မြူးနစ်အသင်းတွင် ကစားနေသည့် ၎င်းသည် အာဆင်နယ်နှင့်ပွဲတွင် အနိုင်ရခဲ့မှုကို အမှတ်ရနေဆဲဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/10/eric-dier-england-management-harry-kane-france-bayern-munich-coaching-monaco",
-   "published": "2026-12-10T08:00:23Z"
-  },
-  {
-   "id": "a-f0b9ca91811df0",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Mackems in Milan: Sunderland’s European adventure puts old taunts to bed",
-   "title_my": "မီလန်ရောက် ဆန်းဒါးလန်းပရိသတ်များ - ဥရောပခရီးစဉ်ကြောင့် ဟောင်းနွမ်းနေသော စနောက်မှုများ ရပ်တန့်သွား",
-   "summary_my": "ဒါဘီပွဲစဉ်အနိုင်ရရှိမှုကြောင့် အားတက်နေကြသော ဆန်းဒါးလန်းပရိသတ်များစွာသည် အီတလီသို့ ရောက်ရှိနေကြပြီး ၎င်းတို့၏အသင်းကို စောင့်ဆိုင်းလျက်ရှိသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/10/mackems-milan-sunderland-europa-league-taunts",
-   "published": "2026-12-10T08:00:23Z"
-  },
-  {
-   "id": "a-665bf3563aecbc",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "The 100 best female footballers in the world 2026 – Nos 100-11",
-   "title_my": "ကမ္ဘာ့အကောင်းဆုံး အမျိုးသမီးဘောလုံးသမား ၁၀၀ (၂၀၂၆) - အဆင့် ၁၀၀ မှ ၁၁",
-   "summary_my": "ကျွန်ုပ်တို့၏ အဆင့် ၄၀ မှ ၁၁ စာရင်းကို ထုတ်ဖော်ပြသရာတွင် Lauren Hemp၊ Barbra Banda နှင့် Trinity Rodman တို့ ပါဝင်လာခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
-   "published": "2026-12-10T07:54:56Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-c50e28dca4c042",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Weekly sports quiz: Who are the lowest-ranked team left in the FA Cup?",
-   "title_my": "အပတ်စဉ် အားကစား ဉာဏ်စမ်း - FA Cup ပြိုင်ပွဲတွင် ကျန်ရှိနေသည့် အနိမ့်ဆုံးအဆင့်ရှိ အသင်းက ဘယ်အသင်းလဲ",
-   "summary_my": "လွန်ခဲ့သည့် 7 ရက်အတွင်း အားကစားလောကတွင် ဖြစ်ပျက်ခဲ့သည်များကို သင် မည်မျှအထိ အာရုံစိုက်ခဲ့သလဲ။",
-   "url": "https://www.bbc.co.uk/sport/articles/cmrrgp1ne5reo",
-   "published": "2026-12-10T07:50:08Z"
-  },
-  {
-   "id": "a-360e6d56238522",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "What Jensen Huang's $1 Nvidia salary actually means",
-   "title_my": "Jensen Huang ၏ Nvidia လစာ $1 က အမှန်တကယ် မည်သည့်အဓိပ္ပာယ်ဆောင်သလဲ",
-   "summary_my": "Nvidia က အမေရိကန် စက္ကူရီတီနှင့် လဲလှယ်ရေး ကော်မရှင်ထံ တင်ပြချက်တွင် Jensen Huang သည် ၎င်း၏ နှစ်စဉ် အခြေခံလစာကို $1 အထိ လျှော့ချရန် သဘောတူခဲ့သည်ဟု ပြောကြားခဲ့သည်။ ၎င်း ပူးတွဲတည်ထောင်ခဲ့သော ကုမ္ပဏီကို ပြန်လည်ဦးဆောင်ပြီးနောက် Huang သည် ယခင်လစာ $1.5m မှ အခြေခံလစာကို လျှော့ယူရန်နှင့် 2028 အထိ ဘောနပ်စ်များ မယူရန် သဘောတူခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo",
-   "published": "2026-12-10T07:44:17Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-3f020251054f72",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Taylor honoured with Lifetime Achievement award",
-   "title_my": "တေလာအား တစ်သက်တာ ဂုဏ်ထူးဆောင်ဆုဖြင့် ချီးမြှင့်မည်",
-   "summary_my": "ဂုဏ်သတင်းကျော်ကြားသော လက်ဝှေ့သမားဟောင်း Katie Taylor အား BBC Sports Personality of the Year 2026 တွင် တစ်သက်တာ ဂုဏ်ထူးဆောင်ဆုဖြင့် ချီးမြှင့်မည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o",
-   "published": "2026-12-10T07:30:49Z"
   }
  ]
 }
