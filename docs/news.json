@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:35:50Z",
+ "updated": "2026-12-11T17:05:30Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,127 @@
    "body_skip": true
   },
   {
+   "id": "a-7a440001b977a5",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "What is Weight?",
+   "title_my": "အလေးချိန်ဆိုတာ ဘာလဲ။",
+   "summary_my": "အလေးချိန်ဆိုသည်မှာ လေယာဉ်ပေါ်သို့ ကမ္ဘာမြေ၏ ဆွဲအားကြောင့် ဖြစ်ပေါ်လာသည့် အားတစ်ခုဖြစ်သည်။ ကျွန်ုပ်တို့သည် နံနက်တိုင်း အလေးချိန်ချိန်စက်ဖြင့် ချိန်တွယ်နိုင်သည့် မိမိတို့၏ အလေးချိန်ရှိကြသဖြင့် လေယာဉ်ပေါ်တွင် သက်ရောက်နေသော အခြားအားများထက် အလေးချိန်အကြောင်းကို ပိုမိုရင်းနှီးကြသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-weight/",
+   "published": "2026-12-11T16:59:22Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f6ae0c65258a9b",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "What is Lift?",
+   "title_my": "မတင်အား (Lift) ဆိုတာ ဘာလဲ။",
+   "summary_my": "မတင်အား (Lift) ဆိုသည်မှာ လေယာဉ်၏ အလေးချိန်ကို တိုက်ရိုက်ဆန့်ကျင်ပြီး လေယာဉ်ကို လေထဲတွင် ထိန်းထားပေးသည့် အားဖြစ်သည်။ ၎င်းသည် လေထုထဲတွင် လေယာဉ်၏ ရွေ့လျားမှုကြောင့် ဖြစ်ပေါ်လာသော စက်မှုဆိုင်ရာ လေကြောင်းဒိုင်းနမစ်အား တစ်ခုဖြစ်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-lift/",
+   "published": "2026-12-11T16:59:08Z",
+   "has_body": true
+  },
+  {
+   "id": "a-9c8076d5d33b7f",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "What is Drag?",
+   "title_my": "ခုခံအား (Drag) ဆိုတာ ဘာလဲ။",
+   "summary_my": "ခုခံအား (Drag) ဆိုသည်မှာ လေထုထဲတွင် လေယာဉ်၏ ရွေ့လျားမှုကို ဆန့်ကျင်သည့် လေကြောင်းဒိုင်းနမစ်အား ဖြစ်သည်။ ၎င်းသည် အစောပိုင်း အရာဝတ္ထုတစ်ခုနှင့် အရည် သို့မဟုတ် ဓာတ်ငွေ့တို့ ထိတွေ့ဓာတ်ပြုမှုကြောင့် ဖြစ်ပေါ်လာသည့် စက်မှုဆိုင်ရာ အားတစ်ခုဖြစ်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-drag/",
+   "published": "2026-12-11T16:58:52Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f6d16334fa7316",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "What is Thrust",
+   "title_my": "တွန်းအား (Thrust) ဆိုတာ ဘာလဲ။",
+   "summary_my": "တွန်းအား (Thrust) ဆိုသည်မှာ လေယာဉ်ကို လေထုအတွင်း ရွေ့လျားစေသည့် အားဖြစ်သည်။ ၎င်းအား လေယာဉ်၏ ခုခံအားနှင့် ဒုံးပျံ၏ အလေးချိန်ကို ကျော်လွှားရန် အသုံးပြုပြီး လေယာဉ်၏ အင်ဂျင်များမှ ထုတ်လုပ်ပေးခြင်းဖြစ်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-thrust/",
+   "published": "2026-12-11T16:58:36Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ac599eecad67ce",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Lift to Drag Ratio",
+   "title_my": "မတင်အားနှင့် ခုခံအား အချိုး",
+   "summary_my": "ပျံသန်းနေသော လေယာဉ်တစ်စင်းပေါ်တွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် ခုခံအားဟူ၍ အား 4 မျိုး သက်ရောက်လျက်ရှိသည်။ လေထုအတွင်း လေယာဉ်၏ ရွေ့လျားမှုသည် အဆိုပါ အားအမျိုးမျိုး၏ ပမာဏနှင့် ဦးတည်ရာတို့အပေါ် မူတည်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-to-drag-ratio/",
+   "published": "2026-12-11T16:58:19Z",
+   "has_body": true
+  },
+  {
+   "id": "a-59cd946429f679",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Rosenior, a Paris derby and the Ligue 1 title race",
+   "title_my": "Rosenior ၊ ပါရီဒါဘီနှင့် Ligue 1 ချန်ပီယံဆု စိန်ခေါ်ပွဲ",
+   "summary_my": "Liam Rosenior သည် စနေနေ့တွင် ၎င်း၏ Paris FC အသင်းကို ဦးဆောင်၍ ပြိုင်ဘက် PSG အသင်းနှင့် ရင်ဆိုင်ရမည်ဖြစ်ပြီး နှစ်သင်းစလုံးမှာ Ligue 1 ချန်ပီယံဆုကို မျှော်မှန်းထားကြသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko",
+   "published": "2026-12-11T16:57:15Z",
+   "has_body": true
+  },
+  {
+   "id": "a-a1fb5b4f5ded96",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Trimmed Aircraft",
+   "title_my": "ဟန်ချက်ညီအောင် ညှိထားသော လေယာဉ် (Trimmed Aircraft)",
+   "summary_my": "လေယာဉ်၏ စုစုပေါင်း မတင်အားသည် လေယာဉ်အစိတ်အပိုင်း အားလုံး၏ မတင်အား စုစုပေါင်းဖြစ်ပြီး ဖိအားဗဟိုချက်မှတစ်ဆင့် သက်ရောက်သည်။ လေယာဉ်၏ အစိတ်အပိုင်းတစ်ခုစီတွင် ကိုယ်ပိုင်မတင်အားနှင့် ဖိအားဗဟိုချက်တို့ အသီးသီး ရှိကြသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/trimmed-aircraft/",
+   "published": "2026-12-11T16:57:12Z",
+   "has_body": true
+  },
+  {
+   "id": "a-21962a316f3c85",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
+   "title_my": "နယ်စပ်ထိန်းချုပ်ရေးစနစ် အားနည်းချက်များကို ဖော်ထုတ်ပြီးနောက် သုတေသီတစ်ဦးမှ Sam Altman ၊ Bill Gates နှင့် ကမ္ဘာ့ခေါင်းဆောင်များ၏ နိုင်ငံကူးလက်မှတ်များကို ဝင်ရောက်ကြည့်ရှုခဲ့",
+   "summary_my": "ဆိုင်ဘာလုံခြုံရေး သုတေသီတစ်ဦးသည် နိုင်ငံတကာ နယ်စပ်ထိန်းချုပ်ရေး စနစ်များ၏ အားနည်းချက်များကို တွေ့ရှိခဲ့ပြီးနောက် OpenAI အမှုဆောင်အရာရှိချုပ် Sam Altman ၊ Bill Gates ၊ မင်းသား ဟယ်ရီနှင့် ဇနီး Meghan Markle တို့အပါအဝင် ထင်ရှားကျော်ကြားသူများ၏ နိုင်ငံကူးလက်မှတ် အချက်အလက်များကို ဝင်ရောက်ကြည့်ရှုခဲ့သည်။ အဆိုပါ သုတေသီ Eaton Zveare က ၎င်း၏ ဘလော့ဂ်ပို့စ်တစ်ခုတွင် ထိုအကြောင်းကို ရေးသားထားသည်။",
+   "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+   "published": "2026-12-11T16:40:45Z",
+   "has_body": true
+  },
+  {
+   "id": "a-eb5d4200412257",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Fifa abandons plans to introduce Folarin Balogun amendment on red cards",
+   "title_my": "အနီကတ်ပြစ်ဒဏ်ဆိုင်ရာ Folarin Balogun ပြင်ဆင်ချက်ကို Fifa ပယ်ဖျက်",
+   "summary_my": "ဥပဒေရေးရာကော်မတီက စည်းမျဉ်းအသစ်ကို သဘောတူညီမှုမရရှိခဲ့သဖြင့် Fifa သည် အဆိုပါပြင်ဆင်ချက်ကို ပယ်ဖျက်လိုက်သည်။ အဆိုပါပြင်ဆင်ချက်သည် တိုက်ရိုက်အနီကတ်ပြခံရသည့် ကစားသမားများအတွက် အလိုအလျောက် ပွဲပယ်ပြစ်ဒဏ်ကို ဖျက်သိမ်းပေးသည့် Fifa ၏ အခွင့်အရေးကို ပိတ်ပင်ရန် ရည်ရွယ်ထားခြင်းဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/fifa-abandons-plans-to-introduce-folarin-balogun-amendment-on-red-cards",
+   "published": "2026-12-11T16:39:52Z",
+   "has_body": true
+  },
+  {
+   "id": "a-3b47e811467b76",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Taylor-Brown sixth in Qatar as she misses out on T100 title",
+   "title_my": "ကာတာတွင် အဆင့် ၆ နေရာသာရရှိခဲ့ပြီး T100 ချန်ပီယံဆုနှင့် လွဲချော်ခဲ့သည့် Taylor-Brown",
+   "summary_my": "ဗြိတိန်အားကစားမယ် Georgia Taylor-Brown သည် ကာတာတွင်ကျင်းပသည့် ရာသီကုန်ပြိုင်ပွဲ၌ အဆင့် ၆ နေရာတွင်သာ ရပ်တည်နိုင်ခဲ့ပြီးနောက် အမျိုးသမီး T100 အဆင့်သတ်မှတ်ချက်တွင် ပထမနေရာမှ ဒုတိယနေရာသို့ ကျဆင်းသွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/triathlon/articles/cv2d9ydr6y8jo",
+   "published": "2026-12-11T16:30:21Z",
+   "has_body": true
+  },
+  {
+   "id": "a-159246084786ea",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Duckett admits England needed to ‘move on’ and ‘evolve’ from McCullum era",
+   "title_my": "McCullum ခေတ်နောက်ပိုင်း အသင်းကို ပြောင်းလဲရန် လိုအပ်နေကြောင်း Duckett ဝန်ခံ",
+   "summary_my": "နည်းပြသစ် Stephen Fleming ရောက်ရှိလာခြင်းက စိတ်ဓာတ်သစ်များ ပေးစွမ်းနိုင်မည်ဟု Duckett က မျှော်လင့်နေသည်။ အင်္ဂလန်အသင်းသည် စမ်းသပ်ပွဲစဉ်များတွင် စိတ်ပျက်စရာရလဒ်များ ထွက်ပေါ်ခဲ့ပြီးနောက် အပြောင်းအလဲများ ပြုလုပ်ရန် လိုအပ်နေကြောင်း ၎င်းက ဝန်ခံပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/11/cricket-duckett-admits-england-needed-to-move-on-and-evolve-from-mccullum-era",
+   "published": "2026-12-11T16:25:55Z",
+   "has_body": true
+  },
+  {
    "id": "a-022f6b0c68f611",
    "source": "Ars Technica",
    "category": "tech",
@@ -22,6 +143,17 @@
    "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
    "published": "2026-12-11T16:25:10Z",
    "has_body": true
+  },
+  {
+   "id": "a-e47b15441a6790",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jerusalem Daily: Eisenkot Takes Power in Israel",
+   "title_my": "ဂျေရုဆလင်နေ့စဉ်သတင်း - အစ္စရေးတွင် Eisenkot အာဏာရရှိ",
+   "summary_my": "Gadi Eisenkot သည် အစ္စရေး၏ ဝန်ကြီးချုပ်သစ်ဖြစ်လာပြီး Benjamin Netanyahu ၏ ကြာရှည်စွာ အာဏာချုပ်ကိုင်ထားမှုကို အဆုံးသတ်လိုက်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
+   "published": "2026-12-11T16:22:34Z",
+   "body_skip": true
   },
   {
    "id": "a-7f00cb24c582a1",
@@ -76,7 +208,7 @@
    "summary_my": "ထိုကန့်သတ်ချက်များသည် လွန်ခဲ့သောနှစ်များအတွင်း လျှင်မြန်စွာ ကြီးထွားလာခဲ့သည့် ဆေးခြောက်ပင်အခြေခံ THC ထုတ်ကုန်လုပ်ငန်းကို ခြိမ်းခြောက်လျက်ရှိသည်။",
    "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
    "published": "2026-12-11T16:07:17Z",
-   "body_tries": 2
+   "has_body": true
   },
   {
    "id": "a-250b7635a6c5d1",
@@ -165,6 +297,16 @@
    "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
    "published": "2026-12-11T16:02:35Z",
    "has_body": true
+  },
+  {
+   "id": "a-c5528578343e89",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Hibs & Rangers investigated over pyro incidents",
+   "title_my": "မီးရှူးမီးပန်းများ အသုံးပြုမှုကြောင့် Hibs နှင့် Rangers အသင်းတို့ စစ်ဆေးခံနေရ",
+   "summary_my": "Premier Sports Cup ဗိုလ်လုပွဲတက်ရောက်ထားသည့် Hibernian နှင့် Rangers အသင်းတို့သည် ပရိသတ်များက မီးရှူးမီးပန်းများ အသုံးပြုခဲ့မှုကြောင့် စကော့တလန်ပရော်ဖက်ရှင်နယ်ဘောလုံးလိဂ်၏ စည်းကမ်းထိန်းသိမ်းရေးဆိုင်ရာ စစ်ဆေးမှုများနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o",
+   "published": "2026-12-11T16:02:01Z"
   },
   {
    "id": "a-22fa08ff759e75",
@@ -1123,8 +1265,7 @@
    "title_my": "ထင်ရှားသော ရပ်ဘီအမှုတွင် ဦးခေါင်းဒဏ်ရာ လျော်ကြေးတောင်းဆိုမှု ရာနှင့်ချီ ပယ်ချခံရ",
    "summary_my": "ရပ်ဘီအာဏာပိုင်များကို ဦးခေါင်းဒဏ်ရာ လျော်ကြေးတောင်းဆိုခဲ့သော အမှု ၅၀၀ ကျော် ပယ်ချခံခဲ့ရသည်။",
    "url": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo",
-   "published": "2026-12-11T12:22:11Z",
-   "has_body": true
+   "published": "2026-12-11T12:22:11Z"
   },
   {
    "id": "a-66744aed3d5f75",
@@ -1134,8 +1275,7 @@
    "title_my": "ကိယက်ဗ်မြို့ ကားဗုံးပေါက်ကွဲမှုနေရာတွင် - 'အချက်ပေးသံလည်းမရှိ၊ သတိပေးချက်လည်းမရှိ'",
    "summary_my": "ယူကရိန်း အာဏာပိုင်များက လူတိုင်းကို ခိုလှုံရန် အမိန့်ပေးချိန်တွင် BBC သတင်းထောက် Dan Johnson သည် ကိယက်ဗ်မြို့ရှိ ကားပေါက်ကွဲမှုအကြောင်း သတင်းပေးပို့နေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
-   "published": "2026-12-11T12:20:40Z",
-   "has_body": true
+   "published": "2026-12-11T12:20:40Z"
   },
   {
    "id": "a-a52ac117aa0cb4",
@@ -1145,8 +1285,7 @@
    "title_my": "Palantir နှင့် ချုပ်ဆိုထားသော NHS စာချုပ်၏ ကုန်ကျစရိတ်မှာ မူလခန့်မှန်းခြေထက် သုံးဆပိုမိုများပြားလာ",
    "summary_my": "၂၀၂၉ ခုနှစ်အထိ ၅ နှစ်တာကာလအတွက် မူလခန့်မှန်းခြေမှာ ပေါင် ၁၆၃ သန်းဖြစ်သော်လည်း NHS သည် ယခုအခါ ပေါင် ၅၇၀ သန်းအထိ သုံးစွဲရန် မျှော်လင့်နေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o",
-   "published": "2026-12-11T12:14:37Z",
-   "has_body": true
+   "published": "2026-12-11T12:14:37Z"
   },
   {
    "id": "a-dbb87f58fb6326",
@@ -1156,8 +1295,7 @@
    "title_my": "အစ္စရေး၏ ပထမဆုံး မီဇရာဟီ ဝန်ကြီးချုပ် အိုက်ဇန်ကော့ ထွက်ပေါ်လာမှုသည် 'အိုဘားမား အခိုက်အတန့်' မဟုတ်ပါ",
    "summary_my": "မော်ရိုကိုဂျူးလူမျိုး ရွှေ့ပြောင်းနေထိုင်သူများမှ မွေးဖွားလာသူ အိုက်ဇန်ကော့သည် မြောက်အာဖရိက ဆင်းသက်ရာမှ ပထမဆုံး ဝန်ကြီးချုပ် ဖြစ်လာသူ ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/rise-of-eisenkot-israels-first-mizrahi-premier-not-an-obama-moment?traffic_source=rss",
-   "published": "2026-12-11T12:07:58Z",
-   "has_body": true
+   "published": "2026-12-11T12:07:58Z"
   },
   {
    "id": "a-f445374b6375c9",
@@ -1197,8 +1335,7 @@
    "title_my": "လက်လီရောင်းချသူများ ကုန်စည်ပို့ဆောင်ရေးလုပ်ငန်းများကို ကွဲပြားစွာအသုံးပြုလာကြသဖြင့် နောက်ဆုံးအဆင့် ပို့ဆောင်ရေးကုမ္ပဏီများ နေရာရလာ",
    "summary_my": "ပစ္စည်းများကို အမြန်ဆုံး အိမ်တိုင်ရာရောက် ပို့ဆောင်ရန် ယှဉ်ပြိုင်မှုများအတွင်း ဈေးကွက်ထဲသို့ ကုမ္ပဏီအသစ်များ ပိုမိုဝင်ရောက်လာကြသဖြင့် နောက်ဆုံးအဆင့် ပို့ဆောင်ရေးကုမ္ပဏီများ တိုးပွားလာခဲ့သည်။",
    "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
-   "published": "2026-12-11T12:00:01Z",
-   "has_body": true
+   "published": "2026-12-11T12:00:01Z"
   },
   {
    "id": "a-d596ce3491b8dd",
@@ -1218,8 +1355,7 @@
    "title_my": "တရားရုံးက တိုင်ကြားချက် 530 ခုစလုံးကို ပယ်ချလိုက်သဖြင့် ရက်ဘီ ဦးနှောက်ထိခိုက်မှုဆိုင်ရာ အမှု ပျက်ပြားသွား",
    "summary_my": "ဆေးဘက်ဆိုင်ရာ မှတ်တမ်းများကို ထုတ်ဖော်ပြသရန် ပျက်ကွက်ခဲ့မှုကြောင့် အမှုများကို ပယ်ချခဲ့သည်။ ကစားသမားဟောင်းများအနေဖြင့် အယူခံဝင်ရန်သာ လမ်းစရှိတော့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/11/rugby-union-league-concussion-case-collapses-court-throws-out-all-claims",
-   "published": "2026-12-11T11:38:12Z",
-   "has_body": true
+   "published": "2026-12-11T11:38:12Z"
   },
   {
    "id": "a-b7cdad1dca5b9d",
@@ -1229,8 +1365,7 @@
    "title_my": "ချန်ပီယံရှစ် ချန်ပီယံပြိုင်ပွဲ အလွန်ပြင်းထန်နေပြီး မည်သည့်အသင်း ပရီးမီးယားလိဂ်သို့ တက်လှမ်းမည်နည်း",
    "summary_my": "ဇယားထိပ်ဆုံးမှ ထိပ်သီးလေးသင်းဖြစ်သော Wolves၊ Middlesbrough၊ West Brom နှင့် Stoke တို့သည် ရမှတ် 3 မှတ်သာ ကွာခြားနေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/championship-title-race-premier-league-wolves-middlesbrough-west-brom-stoke-promoted",
-   "published": "2026-12-11T11:34:03Z",
-   "has_body": true
+   "published": "2026-12-11T11:34:03Z"
   },
   {
    "id": "a-384ec852deaed5",
@@ -1240,8 +1375,7 @@
    "title_my": "ကိယက်ဗ်မြို့လယ်တွင် ကားဗုံးပေါက်ကွဲမှုကြောင့် လူလေးဦးသေဆုံးပြီး ပစ်မှတ်ထားတိုက်ခိုက်ခံရခြင်းဖြစ်နိုင်",
    "summary_my": "ကိယက်ဗ်မြို့လယ်ရှိ ပေါက်ကွဲမှုကို အကြမ်းဖက်လုပ်ရပ်အဖြစ် သတ်မှတ်ထားပြီး အခြေအနေများကို စုံစမ်းစစ်ဆေးနေကြောင်း တာဝန်ရှိသူများက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-   "published": "2026-12-11T11:32:36Z",
-   "has_body": true
+   "published": "2026-12-11T11:32:36Z"
   },
   {
    "id": "a-b103665dece1db",
@@ -2949,141 +3083,6 @@
    "summary_my": "ဝယ်ယူသူသည် လာမည့်နွေရာသီတွင် ပါရီမြို့၌ ပြုလုပ်မည့် အထူးပြပွဲတစ်ခု၏ အစိတ်အပိုင်းအဖြစ် 1994 ခုနှစ်က ဒိုင်ယာနာမင်းသမီး ဝတ်ဆင်ခဲ့သည့် နာမည်ကျော်ဝတ်စုံကို ပြသရန် စီစဉ်ထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
    "published": "2026-12-10T21:05:53Z"
-  },
-  {
-   "id": "a-bd9b3d478c77e3",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-   "title_my": "အရေးပါသော Windows လုံခြုံရေးအားနည်းချက်ကို ဟကာင်သမားများ အစုလိုက်အပြုံလိုက် အသုံးချနေ",
-   "summary_my": "NemesIIS တိုက်ခိုက်မှုများကြောင့် အဖွဲ့အစည်းပေါင်း ထောင်နှင့်ချီပြီး ထိခိုက်ခံစားခဲ့ရပြီးဖြစ်သည်။ အများစုမှာ ၎င်းတို့ ထိခိုက်ခံရသည်ကိုပင် မသိရှိကြပေ။",
-   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-   "published": "2026-12-10T21:02:53Z"
-  },
-  {
-   "id": "a-062f3bcb853454",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Michigan auto industry under pressure from China, Southern states",
-   "title_my": "မစ်ရှီဂန်ပြည်နယ်၏ မော်တော်ယာဉ်လုပ်ငန်းသည် တရုတ်နှင့် တောင်ပိုင်းပြည်နယ်များ၏ ဖိအားပေးမှုကို ရင်ဆိုင်နေရ",
-   "summary_my": "မစ်ရှီဂန်ပြည်နယ်သည် မော်တော်ကားမြို့တော်ဖြစ်သော်လည်း တရုတ်နိုင်ငံနှင့် တောင်ပိုင်းပြည်နယ်များ၏ ပြိုင်ဆိုင်မှု မြင့်တက်လာမှုကို ရင်ဆိုင်ရန် ပိုမိုမြန်ဆန်စွာ လုပ်ဆောင်ရန် လိုအပ်ကြောင်း အစီရင်ခံစာသစ်တစ်ခုတွင် ဖော်ပြထားသည်။",
-   "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-   "published": "2026-12-10T21:00:01Z"
-  },
-  {
-   "id": "a-845ef86cc9add4",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "BBC Inside Science",
-   "title_my": "ဘီဘီစီ အင်ဆိုက်ဒ် ဆိုင်းဇင့်",
-   "summary_my": "ဆန်ဖရန်စစ္စကိုမြို့တွင် ကျင်းပသည့် 2026 ခုနှစ် အမေရိကန် ဂျီယိုဖิဇစ်ကယ် ယူနီယံ အစည်းအဝေးမှ နောက်ဆုံးရ သတင်းများ။",
-   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
-   "published": "2026-12-10T21:00:00Z"
-  },
-  {
-   "id": "a-360ade214ae700",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "BBC Inside Science",
-   "title_my": "ဘီဘီစီ အင်ဆိုက် ሳይန့်",
-   "summary_my": "ဆန်ဖရန်စ的ကစ္စကိုမြို့တွင် ကျင်းပသည့် ၂၀၂၆ ခုနှစ် အမေရိကန် ဘူမိရူပဗေဒ အစည်းအဝေးမှ နောက်ဆုံးရသတင်းများ။",
-   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
-   "published": "2026-12-10T21:00:00Z"
-  },
-  {
-   "id": "a-442027ce3515fb",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
-   "title_my": "စကိုင်းဒန့်စ်က ဂျိမ်းစ်ကင်မရွန်၏ Lightstorm နှင့် သီးသန့်ပူးပေါင်းဆောင်ရွက်မှု သဘောတူညီချက်ရရှိ",
-   "summary_my": "ယင်းသဘောတူညီချက်အရ ကင်မရွန်သည် ရုပ်ရှင်နှင့် ရုပ်မြင်သံကြားဇာတ်လမ်းများကို ရေးသားထုတ်လုပ်မည်ဖြစ်ပြီး စကိုင်းဒန့်စ်က ကြီးမားသည့် ပြဇာတ်ရုံတင်ဇာတ်ကားကြီး ၂ ကားဟု ခေါ်ဆိုခဲ့သည်များကို ဒါရိုက်တာအဖြစ် ရိုက်ကူးမည်ဖြစ်သည်။",
-   "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
-   "published": "2026-12-10T20:48:22Z"
-  },
-  {
-   "id": "a-091034c5bfa9d1",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Players reject MLB’s proposal to shorten season to 154 games in first meeting since lockout",
-   "title_my": "လော့ခ်အောက် ရပ်စဲပြီးနောက် ပထမဆုံးအကြိမ်တွေ့ဆုံမှုတွင် ရာသီပွဲစဉ်များကို ၁၅၄ ပွဲအထိ လျှော့ချရန် MLB ၏ အဆိုပြုချက်ကို ကစားသမားများ ပယ်ချ",
-   "summary_my": "လစာ ကန့်သတ်ချက်ကို ကစားသမားများ လက်ခံရန်အပေါ် မူတည်နေပြီး နှစ်ဖက်စလုံး ဒီဇင်ဘာ ၁၇ ရက်တွင် ထပ်မံတွေ့ဆုံမည်ဖြစ်သည်။ ပိုင်ရှင်များက လုပ်ငန်းရပ်ဆဲခဲ့ပြီးနောက် ပထမဆုံးအကြိမ် ညှိနှိုင်းဆွေးနွေးမှုတွင် ပုံမှန်ရာသီပွဲစဉ် ၁၆၂ ပွဲမှ ၁၅၄ ပွဲအထိ လျှော့ချရန် Major League Baseball ၏ အဆိုပြုချက်ကို ကစားသမားများက ပယ်ချခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/10/players-reject-mlbs-proposal-to-shorten-season-to-154-games-in-first-meeting-since-lockout",
-   "published": "2026-12-10T20:46:01Z"
-  },
-  {
-   "id": "a-b37546627547c1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Sindarov beats Gukesh to become world chess champion",
-   "title_my": "ဂူကက်ရှ်ကို အနိုင်ယူပြီး ကမ္ဘာ့စစ်တုရင် ချန်ပီယံ ဖြစ်လာသည့် ရှင်ဒါရော့ဗ်",
-   "summary_my": "ဥဇဘက်ကစ္စတန် ဂရင်းမားစတာ ဂျာဗိုခៀር ရှင်ဒါရော့ဗ်သည် အိန္ဒိယနိုင်ငံမှ ဂူကက်ရှ် ဒိုမာရာဂျူကို အနိုင်ယူ၍ ကမ္ဘာ့စစ်တုရင် ချန်ပီယံ ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
-   "published": "2026-12-10T20:42:20Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-6ed573c85ce69f",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "title_my": "မှောင်ခိုတင်သွင်းမှု စိုးရိမ်မှုများကြောင့် Nvidia ၏ ချစ်ပ်အရောင်းပုံစံကို ပြန်လည်ပြင်ဆင်မည်ဟု ဟွမ် ပြောကြား",
-   "summary_my": "ကုမ္ပဏီ၏ AI ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ မှောင်ခိုတင်သွင်းခဲ့ကြောင်း ဝန်ခံခဲ့ပြီး ရက်ပိုင်းအကြာတွင် ဟွမ်က အမေရိကန်ဥပဒေပြုအမတ်များထံ ယခုကဲ့သို့ ပြောကြားခဲ့ခြင်းဖြစ်ပြီး နိုင်ငံတော်လုံခြုံရေးဆိုင်ရာ စိုးရိမ်မှုများကို မြင့်တက်စေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-   "published": "2026-12-10T20:34:54Z"
-  },
-  {
-   "id": "a-16576b2773649e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Gadi Eisenkot is Israel's new PM – how could it change Israel?",
-   "title_my": "ဂါဒီအီเซန်ကော့သည် အစ္စရေးနိုင်ငံ၏ ဝန်ကြီးချုပ်သစ်ဖြစ်လာ - ၎င်းက အစ္စရေးကို မည်သို့ပြောင်းလဲနိုင်မည်နည်း",
-   "summary_my": "အစ္စရေးစစ်တပ်၏ ყოფილიဦးစီးချုပ်သည် ބင်ဂျမင်နေတန်ယာဟုကို အာဏာမှ ဖယ်ရှားရန်အတွက် အစ္စရေးသမိုင်းတွင် အစုံလင်ဆုံး မဟာမိတ်အဖွဲ့ကို ဦးဆောင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po",
-   "published": "2026-12-10T20:27:58Z"
-  },
-  {
-   "id": "a-2b1b1ebb03ad54",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Packers' 1923 throwbacks, 49ers' 'Rivalries' look headline NFL Week 14 uniforms",
-   "title_my": "NFL Week 14 တွင် Green Bay Packers ၏ 1923 ရှေးဟောင်းပုံစံနှင့် 49ers ၏ Rivalries ဒီဇိုင်းများ ထင်ရှားနေ",
-   "summary_my": "Week 14 ပွဲစဉ်များတွင် NFL အသင်းတစ်ခုစီ ဝတ်ဆင်မည့် ဝတ်စုံများကို ဖော်ပြထားပြီး Green Bay Packers ၏ ရှေးဟောင်းဒီဇိုင်းက ဦးဆောင်နေသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
-   "published": "2026-12-10T20:24:35Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-a3c99ba49567c9",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Russell Wilson, Ciara give tour of their 18,000-square-foot home on 19 acres",
-   "title_my": "Russell Wilson နှင့် Ciara တို့က ဧက 19 ကျယ်ဝန်းသည့် 18,000 စတုရန်းပေရှိ ၎င်းတို့၏အိမ်ကို လှည့်လည်ပြသ",
-   "summary_my": "Wilson နှင့် Ciara တို့သည် အဆိုတော် Kelly Rowland ၏ မိတ်ဆွေမှတစ်ဆင့် သိကျွမ်းခဲ့သော ဒီဇိုင်နာ Ryan Saghian နှင့် လက်တွဲလုပ်ကိုင်ခဲ့ကြသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50743564/russell-wilson-ciara-house-tour",
-   "published": "2026-12-10T20:24:35Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-9cb4307eda8a3f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Ex-UFC fighters, trainer indicted; allegedly rigged bouts, tried to bribe judges",
-   "title_my": "UFC တိုက်ခိုက်ရေးသမားဟောင်းများနှင့် နည်းပြတစ်ဦး တရားစွဲဆိုခံရ၊ ပွဲလိမ်လုပ်ခြင်းနှင့် ဒိုင်များကို လრთထိုးရန်ကြိုးပမ်းမှုဖြင့် စွပ်စွဲခံရ",
-   "summary_my": "ကြာသပတေးနေ့က ထုတ်ပြန်ခဲ့သော တရားစွဲဆိုချက်အရ UFC တိုက်ခိုက်ရေးသမားဟောင်းများ၊ နည်းပြတစ်ဦး၊ စာအုပ်ကိုင်သူနှင့် ပရော်ဖက်ရှင်နယ် လောင်းကစားသမားတစ်ဦးတို့သည် ပွဲလိမ်လုပ်ခြင်းနှင့် UFC ဒိုင်များကို လრთထိုးရန် ကြိုးပမ်းမှုတို့ပါဝင်သည့် လောင်းကစားကွန်ရက်တွင် ပူးပေါင်းကြံစည်ခဲ့ကြသည်ဟု စွပ်စွဲခံထားရသည်။",
-   "url": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling",
-   "published": "2026-12-10T20:23:30Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-2be0654fb0d0cc",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Liberty hiring ex-Sky coach Wade as new head coach",
-   "title_my": "Liberty အသင်းသည် Sky အသင်း၏ နည်းပြဟောင်း Wade ကို მთავបနည်းပြအသစ်အဖြစ် ခန့်အပ်မည်ဟု သတင်းရင်းမြစ်များဆို",
-   "summary_my": "New York Liberty အသင်းသည် Chicago Sky အသင်း၏ နည်းပြဟောင်း James Wade ကို ၎င်းတို့၏ နည်းပြချုပ်အသစ်အဖြစ် ခန့်အပ်တော့မည်ဟု သတင်းရင်းမြစ်များက ESPN သို့ ကြာသပတေးနေ့တွင် ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach",
-   "published": "2026-12-10T20:23:30Z",
-   "body_skip": true
   }
  ]
 }
