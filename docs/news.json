@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:03:16Z",
+ "updated": "2026-12-11T01:32:30Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,50 @@
    "body_skip": true
   },
   {
+   "id": "a-4a66eccb9c4801",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The next BioShock is a new shooter called Memento Mori",
+   "title_my": "လာမည့် BioShock ဂိမ်းအသစ်ကို Memento Mori ဟု အမည်ပေးထားပြီး ပစ်ခတ်ရေးဂိမ်းအသစ် ဖြစ်လာမည်",
+   "summary_my": "BioShock သည် ကြီးမားသော ပုံစံဖြင့် ပြန်လည်ရောက်ရှိလာပြီ ဖြစ်သည်။ The Game Awards တွင် 2K က BioShock ခေါင်းစဉ် ၂ ခုအကြောင်း အသေးစိတ်ကို ကြေညာခဲ့သည်။",
+   "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+   "published": "2026-12-11T01:29:29Z",
+   "has_body": true
+  },
+  {
+   "id": "a-22592ef54f7e2d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "I was in excruciating pain for years but doctors asked if it was all in my head",
+   "title_my": "ကျွန်မ နာကျင်ကိုက်ခဲမှုဒဏ်ကို နှစ်ပေါင်းများစွာ ခံစားခဲ့ရသော်လည်း ဆရာဝန်များက စိတ်ကူးယဉ်နေသည်ဟုသာ မေးမြန်းခဲ့ကြသည်",
+   "summary_my": "ဘက်သ် စမစ်သည် နာကျင်ခြင်း၊ အလွန်အမင်း မောပန်းနွမ်းနယ်ခြင်းနှင့် မျက်နှာနီရဲခြင်း လက္ခဏာများအတွက် ရောဂါရှာဖွေကုသမှုခံယူရန် ရုန်းကန်ခဲ့ရသည့် သူမ၏အကြောင်းကို မျှဝေထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo",
+   "published": "2026-12-11T01:21:52Z",
+   "has_body": true
+  },
+  {
+   "id": "a-1f3379ab95165a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Is a white Christmas forecast for the UK this year?",
+   "title_my": "ယခုနှစ် ဗြိတိန်တွင် ခရစ္စမတ်နေ့၌ နှင်းကျမည်ဟု ခန့်မှန်းထားပါသလား",
+   "summary_my": "ခရစ္စမတ်နေ့သို့ ၂ ပတ်အလိုတွင် ဆိုင်မွန် ကင်းက ယခုနှစ်တွင် ခရစ္စမတ်နေ့၌ နှင်းကျရန် မည်မျှအထိ အခွင့်အလမ်းရှိသည်ကို ရှင်းပြထားသည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o",
+   "published": "2026-12-11T01:06:13Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-949dbb925a8c0b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+   "title_my": "စင်္ကြံလမ်းများတွင် ကုသမှုပေးနေရသည့် အဆိုးဆုံး အရေးပေါ်ဌာနများကို ဖော်ထုတ်လိုက်ပြီ - သင်၏ ဒေသန္တရဆေးရုံလည်း ပါဝင်ပါသလား",
+   "summary_my": "ပြီးခဲ့သည့်လက စင်္ကြံလမ်းများတွင် ကုသပေးခဲ့ရသည့် လူနာများ၏ ထက်ဝက်ကျော်ကို အင်္ဂလန်နိုင်ငံရှိ ဆေးရုံအုပ်စု ၁၂၀ အနက် ၂၆ ခုတွင်သာ တွေ့ရှိခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo",
+   "published": "2026-12-11T01:04:29Z",
+   "has_body": true
+  },
+  {
    "id": "a-ac1377fe37566b",
    "source": "BBC News",
    "category": "world",
@@ -22,6 +66,17 @@
    "url": "https://www.bbc.co.uk/news/articles/cv98x29wnxnjo",
    "published": "2026-12-11T00:57:41Z",
    "body_skip": true
+  },
+  {
+   "id": "a-754eb99937fca3",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Inside court as Thomas Markle pleads not guilty",
+   "title_my": "ကြည့်ရှုရန် - သောမတ်စ် မာ့ခ်ကယ် အပြစ်မရှိကြောင်း ငြင်းဆိုခဲ့သည့် တရားရုံးအတွင်းပိုင်း အခြေအနေ",
+   "summary_my": "ဆတ်ဆက်မြို့စားကတော် මේဂန်၏ ဖခင်ဖြစ်သူ တရားရုံးတွင် တရားသူကြီးရှေ့မှောက်သို့ ရောက်ရှိလာစဉ် ဘီဘီစီမှ ရှိုင်မာ ခါလီလ်လည်း ရှိနေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo",
+   "published": "2026-12-11T00:57:03Z",
+   "has_body": true
   },
   {
    "id": "a-55e4423f901062",
@@ -1274,8 +1329,7 @@
    "title_my": "NWSL အသင်းသစ် Atlanta City က ပထမဆုံးနည်းပြချုပ်အဖြစ် Bev Yanez ကို ခန့်အပ်မည်",
    "summary_my": "Bev Yanez သည် Atlanta City သტორიတွင် ပထမဆုံး နည်းပြချုပ် ဖြစ်လာမည်ဖြစ်ပြီး အသင်းသည် 2028 ခုနှစ်တွင် NWSL သို့ ဝင်ရောက်ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/10/atlanta-city-nwsl-bev-yanez-head-coach",
-   "published": "2026-12-10T18:01:08Z",
-   "has_body": true
+   "published": "2026-12-10T18:01:08Z"
   },
   {
    "id": "a-4a42a39a8e1dd1",
@@ -1285,8 +1339,7 @@
    "title_my": "ကနေဒါနိုင်ငံသည် ၎င်း၏ကိုယ်ပိုင် နိုင်ငံခြား သူလျှိုလုပ်ငန်းကို တိတ်တဆိတ် တည်ဆောက်နေသည်ဟု Mark Carney က ပြော",
    "summary_my": "ကနေဒါသည် သီးသန့် နိုင်ငံခြား သူလျှိုအဖွဲ့အစည်းမရှိသော တစ်ခုတည်းသော G7 နိုင်ငံဖြစ်ပြီး UK နှင့် US ကဲ့သို့သော မဟာမိတ်များထံမှ ထောက်လှမ်းရေး အချက်အလက်များကို မှီခိုနေရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o",
-   "published": "2026-12-10T18:01:01Z",
-   "has_body": true
+   "published": "2026-12-10T18:01:01Z"
   },
   {
    "id": "a-897edcb402e0b2",
@@ -1296,8 +1349,7 @@
    "title_my": "မိခင်များအတွက် The Verge ၏ 2026 ရုံးပိတ်ရက် လက်ဆောင်လမ်းညွှန်",
    "summary_my": "မိခင်များအတွက် ကျေးဇူးဆပ်ရန် အကောင်းဆုံးအချိန်ဖြစ်သော်လည်း မည်သည့်လက်ဆောင်ပေးရမည်ကို စဉ်းစားရန် ခက်ခဲနိုင်ပါသည်။ ကျွန်ုပ်တို့၏ လမ်းညွှန်ချက်က သင့်အား ရွေးချယ်မှုများပြုလုပ်ရန် ကူညီပေးပါလိမ့်မည်။",
    "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
-   "published": "2026-12-10T18:00:00Z",
-   "has_body": true
+   "published": "2026-12-10T18:00:00Z"
   },
   {
    "id": "a-533ccb9f72e54b",
@@ -1318,8 +1370,7 @@
    "title_my": "Microsoft ၏ 25 နှစ်မြောက် Xbox Series X ကို ဖိတ်ကြားချက်ဖြင့် ပြန်လည်ဝယ်ယူနိုင်ပြီ",
    "summary_my": "Microsoft သည် Xbox ၏ 25 နှစ်ပြည့် အထိမ်းအမှတ်အဖြစ် အထူးထုတ်လုပ်ထားသော ပစ္စည်းများကို မိတ်ဆက်ခဲ့သည်။ အကန့်အသတ်ဖြင့်သာ ထုတ်လုပ်ထားသည့် ဤကွန်ဆိုးလ်ကို Amazon နှင့် Best Buy တို့တွင် ထပ်မံဝယ်ယူနိုင်ပါပြီ။",
    "url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
-   "published": "2026-12-10T17:55:08Z",
-   "has_body": true
+   "published": "2026-12-10T17:55:08Z"
   },
   {
    "id": "a-59b6da04689875",
@@ -3093,58 +3144,6 @@
    "summary_my": "ယခုနောက်ဆုံးဖြစ်ပွားသည့် ပြန်ပေးဆွဲမှုသည် လက်နက်ကိုင်အုပ်စုများက ကျောင်းများကို ပစ်မှတ်ထားတိုက်ခိုက်နေသည့် နိုက်ဂျီးရီးယားနိုင်ငံတွင် ကျောင်းသားများ၏ လုံခြုံရေးအတွက် စိုးရိမ်ပူပန်မှုများကို ပိုမိုမြင့်တက်စေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
    "published": "2026-12-10T07:27:46Z"
-  },
-  {
-   "id": "a-271bb38becad38",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Storms claim more victims as they batter Gaza’s displaced population",
-   "title_my": "ဂါဇာရှိ အိုးအိမ်စွန့်ခွာသူများကို မုန်တိုင်းတိုက်ခတ်သဖြင့် သေဆုံးသူ ပိုမိုများပြားလာ",
-   "summary_my": "အဆိုပါ ဒေသကို တိုက်ခတ်ခဲ့သည့် လေပြင်းနှင့် မိုးရွာသွန်းမှုများကြောင့် အနည်းဆုံး လူ 15 ဦး သေဆုံးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
-   "published": "2026-12-10T07:25:54Z"
-  },
-  {
-   "id": "a-e2aa82b74fa32f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "At least 12 dead as powerful storm hits Paraguay’s capital",
-   "title_my": "ပါရာဂွေးနိုင်ငံ၏ မြို့တော်ကို ပြင်းထန်သော မုန်တိုင်းတိုက်ခတ်မှုကြောင့် အနည်းဆုံး ၁၂ ဦး သေဆုံး",
-   "summary_my": "ပါရာဂွေးနိုင်ငံ၊ Asuncion မြို့ကို အပြင်းအထန် တိုက်ခတ်သွားသော မုန်တိုင်းကြောင့် လူ အနည်းဆုံး ၁၂ ဦး သေဆုံးခဲ့ပြီး မြို့၏အများစုမှာ လျှပ်စစ်မီး ပြတ်တောက်သွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
-   "published": "2026-12-10T07:06:52Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-c85db0ba49dbea",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
-   "title_my": "ဗာစတက်ပန်၏ ချန်ပီယံဆုလား၊ အန်တိုနယ်လီ၏ ကြီးမြတ်မှုကို ပြသခြင်းလား၊ ၂၀၂၆ ခုနှစ်က ၂၀၂၇ ခုနှစ်အကြောင်း ကျွန်ုပ်တို့အား ဘာတွေပြောပြနေသလဲ",
-   "summary_my": "၂၀၂၆ ခုနှစ် ရာသီအဆုံးသတ်ပုံမှ ၂၀၂၇ ခုနှစ်အတွက် ကျွန်ုပ်တို့ ဘာတွေသင်ယူနိုင်မည်နည်း။ F1 သတင်းထောက် Andrew Benson က အသေးစိတ် ဆွေးနွေးသုံးသပ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o",
-   "published": "2026-12-10T06:56:12Z"
-  },
-  {
-   "id": "a-18640bb696db94",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "When Israeli raids in occupied West Bank homes kill",
-   "title_my": "အစ္စရေးတို့၏ အနောက်ဘက်ကမ်းဒေသ သိမ်းပိုက်ထားရာ နေအိမ်များအတွင်း ဝင်ရောက်စီးနင်းမှုများက လူသေဆုံးစေသည့်အခါ",
-   "summary_my": "အစ္စရေးတို့၏ နေအိမ်များအတွင်း ဝင်ရောက်စီးနင်းမှုများကြောင့် ဦးနှောက်သွေးယိုစီးခြင်းနှင့် အခြားသော ကျန်းမာရေးအခြေအနေများကြောင့် သေဆုံးမှုများ ဆက်တိုက်ဖြစ်ပွားလျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
-   "published": "2026-12-10T06:52:41Z"
-  },
-  {
-   "id": "a-eef09d30297779",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cyberattacks against Australia’s retailers expand",
-   "title_my": "ဩစတြੇလျလက်လီအရောင်းဆိုင်များအပေါ် ဆိုက်ဘာတိုက်ခိုက်မှုများ တိုးလာ",
-   "summary_my": "Woolworths နှင့် Australia Post အပါအဝင် အနည်းဆုံး ဩစတြەလျကုမ္ပဏီ ၁၄ ခုက ဆိုက်ဘာတိုက်ခိုက်ခံရကြောင်း သတင်းပို့ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
-   "published": "2026-12-10T06:50:32Z",
-   "body_skip": true
   }
  ]
 }
