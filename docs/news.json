@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:06:08Z",
+ "updated": "2026-12-11T11:33:40Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,61 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-0c17fb9dc5d255",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Doubters drive Wright as he seeks third world title",
+   "title_my": "တတိယမြောက် ကမ္ဘာ့ချန်ပီယံဆုကို လိုလားနေသည့် Wright အပေါ် သံသယရှိသူများ ဖိအားပေးနေ",
+   "summary_my": "Peter Wright သည် ခက်ခဲပင်ပန်းသည့် တစ်နှစ်တာကို ဖြတ်သန်းခဲ့ရသော်လည်း PDC ကမ္ဘာ့ဒတ်စ်ချန်ပီယံဆုကို တတိယအကြိမ် ရယူနိုင်စွမ်းရှိကြောင်း သံသယဝင်နေသူများကို သက်သေပြလိုနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko",
+   "published": "2026-12-11T11:10:31Z",
+   "has_body": true
+  },
+  {
+   "id": "a-c108feb52a70f7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
+   "title_my": "အစ္စရေးဆိပ်ကမ်းများသို့ သွားရောက်သည့် သင်္ဘောများကို ဟော်မုဇ်ရေလက်ကြားတွင် ၂၄ လကြာ ပိတ်ပင်မည့် အီရန်၏ ဆုံးဖြတ်ချက်",
+   "summary_my": "အီရန်သည် အစ္စရေးနှင့် သက်ဆိုင်သော သင်္ဘောများကို ဟော်မုဇ်ရေလက်ကြားတွင် ပိတ်ပင်ထားပြီးဖြစ်ရာ ဤပိတ်ပင်မှုအသစ်က အခြေအနေကို မည်သို့ပြောင်းလဲစေမည်နည်း။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+   "published": "2026-12-11T11:05:38Z",
+   "has_body": true
+  },
+  {
+   "id": "a-a4134213e68584",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "The passport data of world leaders was exposed by flaws in border systems",
+   "title_my": "နယ်စပ်စနစ်များ၏ အားနည်းချက်များကြောင့် ကမ္ဘာ့ခေါင်းဆောင်များ၏ राहးဝှက်လက်မှတ် အချက်အလက်များ ပေါက်ကြား",
+   "summary_my": "အစိုးရအရာရှိများ၊ ထိပ်တန်းအလုပ်အမှုဆောင်များနှင့် နာမည်ကျော်များအပါအဝင် သန်းနှင့်ချီသော ခရီးသွားများ၏ အရေးကြီးအချက်အလက်များ ပေါက်ကြားခဲ့သည်။",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+   "published": "2026-12-11T11:00:59Z",
+   "has_body": true
+  },
+  {
+   "id": "a-8f35e9aba62454",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Vikings' defence stifles Patriots to secure 10-9 win",
+   "title_my": "Patriots အသင်းကို 10-9 ဖြင့် အနိုင်ယူကာ Vikings အသင်း၏ ခံစစ်က အသာစီးရယူ",
+   "summary_my": "NFL ပြိုင်ပွဲတွင် Minnesota Vikings အသင်း၏ ခံစစ်စွမ်းဆောင်ရည်ကြောင့် New England Patriots အသင်းကို 10-9 ဖြင့် အနိုင်ရရှိခဲ့သည့် အဓိကအခိုက်အတန့်များကို ကြည့်ရှုပါ။",
+   "url": "https://www.bbc.co.uk/sport/videos/c3n0lv7d4l98o",
+   "published": "2026-12-11T11:00:14Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-c6ae3c974107b2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Internet-famous monkey Punch dies aged one",
+   "title_my": "အင်တာနက်တွင် ကျော်ကြားသော Punch အမည်ရှိ မျောက်ငယ် အသက်တစ်နှစ်အရွယ်တွင် သေဆုံး",
+   "summary_my": "မိခင်အစားထိုးပေးထားသည့် အရုပ်ကို ဖက်တွယ်ထားပုံကြောင့် အဆိုပါမျောက်ငယ်သည် အွန်လိုင်းတွင် နာမည်ကြီးလာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
+   "published": "2026-12-11T10:55:51Z",
+   "has_body": true
   },
   {
    "id": "a-5b7213443e727a",
@@ -108,7 +163,8 @@
    "title_my": "ဘောလုံးလောက၏ နည်းပညာပညာရှင်များအပေါ် ဒေါသထွက်မှုများက တကယ့်ဖျက်သိမ်းရေးသမားများကို လွတ်မြောက်သွားစေသည်",
    "summary_my": "ပရိသတ်များသည် တာဝန်ရှိသူများနှင့် မန်နေဂျာများကို ဦးတည်နေသည့် ဒေါသများကို အမှန်တကယ်တာဝန်ရှိသော သူဌေးကြီးများဆီသို့ လှည့်သင့်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/growing-rage-with-soccers-technocrats-allows-the-real-disruptors-off-the-hook",
-   "published": "2026-12-11T10:00:02Z"
+   "published": "2026-12-11T10:00:02Z",
+   "has_body": true
   },
   {
    "id": "a-09ad83bcf10ba7",
@@ -129,7 +185,8 @@
    "title_my": "ကျောင်းက အပရန့်တစ် (The Apprentice) ကြယ်ပွင့်၏ အတည်မပြုရသေးသော နည်းပညာဖြင့် လေ့ကျင့်ပေးထားသည့် မန်တာများအတွက် ပေါင် ၁၀,၀၀၀ သုံးစွဲခဲ့",
    "summary_my": "ပရက်စတွန်မြို့ရှိ လောင်ဂရစ် အထက်တန်းကျောင်းသည် Belief Coding ကျန်းမာရေးအမှတ်တံဆိပ်နှင့် ဆက်စပ်နေသော ကျွမ်းကျင်သူများကို ငွေကြေးပေးချေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o",
-   "published": "2026-12-11T09:55:10Z"
+   "published": "2026-12-11T09:55:10Z",
+   "has_body": true
   },
   {
    "id": "a-06821550478cce",
@@ -150,7 +207,19 @@
    "title_my": "ကြည့်ရှုရန်: လူဝင်မှုကြီးကြပ်ရေးစနစ်များ၏ လုံခြုံရေး အားနည်းချက်များကို ဖော်ထုတ်လိုရသည့် အကြောင်းရင်းကို သုတေသီက BBC သို့ ရှင်းပြ",
    "summary_my": "ဆိုက်ဘာလုံခြုံရေး လေ့လာသုံးသပ်သူ ဧတန် ဇာဗီယာက သူတွေ့ရှိခဲ့သည်များကို BBC ၏ Today အစီအစဉ်တွင် ရှင်းပြခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o",
-   "published": "2026-12-11T09:45:23Z"
+   "published": "2026-12-11T09:45:23Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e3a77d64d9ff26",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Transfer rumors, news: Could Man United stop Rüdiger returning to Chelsea?",
+   "title_my": "ကစားသမား အပြောင်းအရွှေ့ သတင်းများ - ရူဒီဂါ ချယ်ဆီးသို့ ပြန်လာခြင်းကို မန်ယူနိုက်တက် တားဆီးနိုင်မည်လား",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက်နှင့် ချယ်ဆီးအသင်းတို့သည် ရီးရဲလ်မက်ဒရစ် ခံစစ်မှူး Antonio Rüdiger ကို ခေါ်ယူရန် ယှဉ်ပြိုင်ရဖွယ်ရှိသည်။ အပြောင်းအရွှေ့သတင်းများကို တင်ပြထားပါသည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger",
+   "published": "2026-12-11T09:31:59Z",
+   "body_skip": true
   },
   {
    "id": "a-35d7873674cf7a",
@@ -215,7 +284,8 @@
    "title_my": "ကန့်ကွက်မှုများ ထွက်ပေါ်လာပြီးနောက် Chamberlain က သုံးစွဲသူများ၏ ဒေတာများကို ပိုင်ဆိုင်မည်မဟုတ်ကြောင်း ဆုံးဖြတ်ခဲ့",
    "summary_my": "ဂိုဒေါင်တံခါးဖွင့်စက် ထုတ်လုပ်သည့် အဓိကကုမ္ပဏီ Chamberlain သည် ဇန်နဝါရီ 6 ရက်တွင် စတင်မည့် MyQ ဝန်ဆောင်မှု စည်းမျဉ်းသစ်များအရ AI လေ့ကျင့်ပေးခြင်းအပါအဝင် သုံးစွဲသူဒေတာများကို စိတ်ကြိုက်အသုံးပြုရန် အခွင့်အာဏာ ရယူခဲ့ကြောင်း သောကြာနေ့က ဖော်ပြခဲ့သည်။ သို့သော် ယခုအခါ အဆိုပါ ကုမ္ပဏီသည် ထိုဆုံးဖြတ်ချက်ကို ပြန်လည်ပြင်ဆင်လိုက်ပုံရသည်။",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-   "published": "2026-12-11T09:07:13Z"
+   "published": "2026-12-11T09:07:13Z",
+   "has_body": true
   },
   {
    "id": "a-367e883417605b",
@@ -225,7 +295,8 @@
    "title_my": "Fury နှင့် Joshua- ကြော်ငြာအားနည်းပြီး နှစ်ပေါင်းများစွာ ကြာမြင့်ခဲ့သော်လည်း 'ကြီးကျယ်သော' ထိုးသတ်ပွဲ ရောက်ရှိလာပြီဖြစ်",
    "summary_my": "Tyson Fury နှင့် Anthony Joshua တို့သည် သူတို့၏ အကောင်းဆုံးအချိန်များ ကျော်လွန်သွားခဲ့ပြီ ဖြစ်သော်လည်း ဗြိတိန် ဟဲဗီးဝိတ် ထိုးသတ်သူ နှစ်ဦး၏ ပြိုင်ဆိုင်မှုသည် စိတ်ဝင်စားဖွယ် ကောင်းနေဆဲ ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/11/tyson-fury-vs-anthony-joshua-preview-british-boxing-heavyweight-bout?traffic_source=rss",
-   "published": "2026-12-11T09:04:11Z"
+   "published": "2026-12-11T09:04:11Z",
+   "has_body": true
   },
   {
    "id": "a-db8dcf5d767864",
@@ -246,7 +317,8 @@
    "title_my": "ကြည့်ရှုရန်- ခန္ဓာကိုယ်မှ တက်တူး 250 ခုကို ဖျက်ပစ်နေသည့် အမျိုးသမီး",
    "summary_my": "Joke သည် မတရားဖိအားပေးခံရမှုကြောင့် ထိုးခဲ့ရသည်ဆိုသော တက်တူး 250 ခန့်ကို ပြန်လည်ဖျက်ပစ်နေသည်။",
    "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo",
-   "published": "2026-12-11T08:58:59Z"
+   "published": "2026-12-11T08:58:59Z",
+   "has_body": true
   },
   {
    "id": "a-9b70e6ddbebfb4",
@@ -257,7 +329,7 @@
    "summary_my": "တိုင်ဆန် ဖျူရီနှင့် ඇන්තနီ ဂျိုရှူအာတို့ မတိုင်မီက ကာ့ဒิဖ်မြို့သည် ၁၉၉၃ ခုနှစ် ဖရန့် ဘရူနိုနှင့် လီနော့ဇ် လူးဝစ်တို့၏ ကမ္ဘာ့ချန်ပီယံ လက်ဝှေ့ပွဲ၏ ထူးခြားသော သိုင်းကွက်တစ်ခု ဖြစ်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo",
    "published": "2026-12-11T08:47:39Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-b686276e0a4f9d",
@@ -344,7 +416,8 @@
    "title_my": "လူးဝစ် ဟမ်တန်၏ အီလွန် မတ်စ်နှင့် တိုက်ဆိုင်မှုက ကျွန်ုပ်တို့အတွက် လိုအပ်သော စံနမူနာကောင်းတစ်ခု ဖြစ်လာစေသည်",
    "summary_my": "မော်တော်ကားပြိုင်ပွဲသည် အမြဲတမ်း ငွေကုန်ကြေးကျများပြီး လူတိုင်း လက်လှမ်းမီနိုင်ခဲသည့် အားကစားတစ်မျိုး ဖြစ်ခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/11/lewis-hamilton-collision-course-elon-musk",
-   "published": "2026-12-11T08:00:09Z"
+   "published": "2026-12-11T08:00:09Z",
+   "has_body": true
   },
   {
    "id": "a-0316f304a7bf75",
@@ -1267,8 +1340,7 @@
    "title_my": "အွန်လိုင်းမှ အသရေဖျက် လှုပ်ရှားမှုကို စတင်ရန် ဤမျှလောက် လွယ်ကူမနေသင့်ပါ",
    "summary_my": "X ပလက်ဖောင်းပေါ်ရှိ Bitcoiners နှင့် CloudFlare ကြားမှ ထူးဆန်းသော အငြင်းပွားမှုသည် လက်တွေ့ကမ္ဘာတွင် အကျိုးဆက်အချို့ ရှိခဲ့သည်။ ဤကဲ့သို့ စိုးရိမ်ပူပန်မှုမျိုးကို ဖန်တီးရန် ဤမျှလောက် မလွယ်ကူသင့်ပေ။",
    "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-   "published": "2026-12-10T23:08:36Z",
-   "has_body": true
+   "published": "2026-12-10T23:08:36Z"
   },
   {
    "id": "a-4e0caba8db757d",
@@ -1278,8 +1350,7 @@
    "title_my": "ဘရာဇီးနိုင်ငံ၏ တရုတ်နိုင်ငံရှိ ပန်ဒါနှောင်ကြိုးငွေချေးစာချုပ်များသည် US ဒေါ်လာကို ကျဆင်းစေနိုင်ပါသလား",
    "summary_my": "ဘရာဇီးသည် ပန်ဒါနှောင်ကြိုးငွေချေးစာချုပ်များကို ထုတ်ဝေသည့် ပထမဆုံး ल्याတင်အမေရိကနိုင်ငံ ဖြစ်လာပြီး တရုတ်နိုင်ငံနှင့် စီးပွားရေး ပူးပေါင်းဆောင်ရွက်မှုကို မြှင့်တင်ပေးနေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
-   "published": "2026-12-10T23:07:06Z",
-   "has_body": true
+   "published": "2026-12-10T23:07:06Z"
   },
   {
    "id": "a-602f7a0beef38b",
@@ -1289,8 +1360,7 @@
    "title_my": "StrictlyVC သည် Googleplex သəသို့ သွားမည်: ဖေဖော်ဝါရီ 4 ရက်နေ့တွင် Astro Teller နှင့် Gideon Yu တို့နှင့် ပူးပေါင်းပါ",
    "summary_my": "ဖေဖော်ဝါရီ 4 ရက်နေ့တွင် Googleplex ၌ Astro Teller နှင့် Gideon Yu တို့ပါဝင်သော ကျွန်ုပ်တို့၏ StrictlyVC ပွဲစဉ်များ ပြန်လည်ရောက်ရှိလာမည်ဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
-   "published": "2026-12-10T22:56:36Z",
-   "has_body": true
+   "published": "2026-12-10T22:56:36Z"
   },
   {
    "id": "a-e6cf424d06c87e",
@@ -1311,8 +1381,7 @@
    "title_my": "NASA စေတနာ့ဝန်ထမ်း ၁၀၀၀ ကျော် သိပ္ပံနည်းကျ စာတမ်းများတွင် ပူးတွဲရေးသားသူများ ဖြစ်လာ",
    "summary_my": "လေ့လာဆန်းစစ်မှုအပြီးတွင် NASA ၏ သိပ္ပံပရောဂျက်များ၌ ကူညီပေးခဲ့ကြသော စေတနာ့ဝန်ထမ်း ၁၀၀၀ ကျော်သည် သိပ္ပံပညာရှင်များနှင့်အတူ သုံးသပ်အတည်ပြုထားသော သုတေသနစာတမ်းများကို ပူးတွဲရေးသားခဲ့ကြကြောင်း ဂုဏ်ယူဝမ်းမြောက်စွာ ထုတ်ပြန်ခဲ့သည်။ ဤစာတမ်းများထဲမှ ၃၀ တွင် စေတနာ့ဝန်ထမ်းများက ပထမဆုံးရေးသားသူများအဖြစ် ပါဝင်ခဲ့ကြသည်။",
    "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-   "published": "2026-12-10T22:55:00Z",
-   "has_body": true
+   "published": "2026-12-10T22:55:00Z"
   },
   {
    "id": "a-043307d1afca82",
@@ -3098,66 +3167,6 @@
    "summary_my": "",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss",
    "published": "2026-12-10T14:15:32Z"
-  },
-  {
-   "id": "a-71553d1b12fdd1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Germany’s far-right AfD now has a state government: What’s next?",
-   "title_my": "ဂျာမနီ၏ လက်ယာစွန်း AfD သည် ယခုအခါ ပြည်နယ်အစိုးရတစ်ရပ် ရရှိသွားပြီဖြစ်ရာ နောက်ထပ် ဘာဆက်ဖြစ်မည်နည်း",
-   "summary_my": "ဂျာမနီတွင် လက်ယာစွန်းဝါဒ မြင့်တက်လာမှုကို တွန်းအားပေးသည့် အချက်များအဖြစ် မကျေနပ်မှုနှင့် ဆင်းရဲနွမ်းပါးမှုတို့ကို ကျွမ်းကျင်သူများက ထောက်ပြကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
-   "published": "2026-12-10T14:12:10Z"
-  },
-  {
-   "id": "a-331c23b502cb5a",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Are West Ham's top-two hopes over before Christmas?",
-   "title_my": "ခရစ္စမတ်မတိုင်မီ West Ham ၏ ထိပ်ဆုံး 2 နေရာ မျှော်လင့်ချက် ပြီးဆုံးသွားပြီလား",
-   "summary_my": "Middlesbrough ကို ရှုံးနိမ့်ပြီးနောက် Scott Parker ၏ ပြောကြားချက်များကြောင့် West Ham ၏ ထိပ်ဆုံး 2 နေရာ မျှော်လင့်ချက်များ စောစီးစွာ ပြီးဆုံးသွားပြီလားဆိုသည့် မေးခွန်း ထွက်ပေါ်လာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o",
-   "published": "2026-12-10T14:09:46Z"
-  },
-  {
-   "id": "a-70bed1d58d779a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What is the ‘Netflix tax’ row brewing in the UK over BBC funding?",
-   "title_my": "BBC ရန်ပုံငွေနှင့် ပတ်သက်၍ ယူကေတွင် ဖြစ်ပေါ်နေသည့် ‘Netflix အခွန်’ အငြင်းပွားမှုဆိုသည်မှာ အဘယ်နည်း",
-   "summary_my": "ရုပ်သံထုတ်လွှင့်သူ၏ ငွေကြေးလိုအပ်ချက်ကို ဖြေရှင်းရန် အစိုးရက အစီအစဉ်များ ရေးဆွဲနေချိန်တွင် BBC သည် ရန်ပုံငွေ အကျပ်အတည်းနှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/what-is-the-netflix-tax-row-brewing-in-the-uk-over-bbc-funding?traffic_source=rss",
-   "published": "2026-12-10T14:09:42Z"
-  },
-  {
-   "id": "a-8f724fc1ea64b5",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Galbraith 'wasn't ready' for Man United pressure",
-   "title_my": "Galbraith သည် Man United ၏ ဖိအားကို ရင်ဆိုင်ရန် 'အဆင်သင့် မဖြစ်ခဲ့ပါ'",
-   "summary_my": "မြောက်အိုင်ယာလန် ကွင်းလယ်လူ Ethan Galbraith က အသက်ငယ်စဉ် Manchester United သို့ ရောက်ရှိလာပြီးနောက် မျှော်လင့်ချက်များ၏ ဖိအားကြောင့် အမှန်တကယ် ရုန်းကန်ခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo",
-   "published": "2026-12-10T14:08:50Z"
-  },
-  {
-   "id": "a-e5c043b58c8e1b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lebanon protests live: Hezbollah supporters take to the streets of Beirut",
-   "title_my": "လေဘနွန် ဆန္ဒပြပွဲ တိုက်ရိုက်သတင်း- ဟဇ်ဘိုလာ ထောက်ခံသူများ ဘေရုတ်မြို့ လမ်းမများပေါ်သို့ ထွက်ခွာလာကြ",
-   "summary_my": "ဟဇ်ဘိုလာ ထောက်ခံသူများသည် အစိုးရကို တိုက်ခိုက်သည့် 'ရှင်သန်ရပ်တည်ရေး' တိုက်ပွဲဟု ၎င်းတို့ ကင်းပွန်းတပ်ကာ မြို့တော်၏ လမ်းမများပေါ်သို့ ထွက်ခွာလာခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss",
-   "published": "2026-12-10T14:04:49Z"
-  },
-  {
-   "id": "a-f17b04e71eb8a6",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "UK life expectancy at highest-ever level but north-south divide widens",
-   "title_my": "ယူကေ၏ မျှော်မှန်းသက်တမ်းသည် အမြင့်ဆုံးအဆင့်သို့ ရောက်ရှိလာသော်လည်း မြောက်ပိုင်းနှင့် တောင်ပိုင်း ကွာဟချက် ကျယ်ပြန့်လာ",
-   "summary_my": "အချက်အလက်သစ်များအရ ဂလက်စဂိုနှင့် ဘလက်ပူးတို့တွင် မွေးဖွားသူများ သက်တမ်းပိုတိုနိုင်သော်လည်း ယူကေအမျိုးသမီးများသည် ပျမ်းမျှအားဖြင့် အသက် 83 နှစ်နှင့် အမျိုးသားများသည် အသက် 79 နှစ်အထိ နေထိုင်ရမည်ဟု ဆိုသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo",
-   "published": "2026-12-10T14:04:30Z"
   }
  ]
 }
