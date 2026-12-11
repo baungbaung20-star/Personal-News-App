@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:36:54Z",
+ "updated": "2026-12-11T10:05:23Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,39 @@
    "body_skip": true
   },
   {
+   "id": "a-09ad83bcf10ba7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+   "title_my": "ကိုလံဘီယာသမ္မတ၏ တိုက်ခိုက်မှုကြောင့် သူပုန်စခန်းရှိ FARC သူပုန် ၂၀ သေဆုံးကြောင်း ကြေညာ",
+   "summary_my": "သမ္မต Abelardo De La Espriella သည် အာဏာရလာပြီးနောက် သူပုန်အုပ်စုများနှင့် မူးယစ်ဂိုဏ်းများကို ဖိနှိပ်ချေမှုန်းမှုများကို ဦးဆောင်လုပ်ဆောင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
+   "published": "2026-12-11T09:57:12Z",
+   "has_body": true
+  },
+  {
+   "id": "a-06821550478cce",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "207, 77 or 42? Calculating how many points Man City could be deducted",
+   "title_my": "၂၀၇၊ ၇၇ သို့မဟုတ် ၄၂ လား။ Man City အသင်း နုတ်ပယ်ခံရနိုင်သည့် ရမှတ်များကို တွက်ချက်ခြင်း",
+   "summary_my": "အမြတ်အစွန်းနှင့် ရေရှည်တည်တံ့မှုဆိုင်ရာ စည်းမျဉ်းများကို ဖောက်ဖျက်မှုအပေါ် အယူခံဝင်မှု ရှုံးနိမ့်ပါက Man City အသင်းသည် မည်ကဲ့သို့သော အပြစ်ဒဏ်နှင့် ရင်ဆိုင်ရမည်နည်း။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo",
+   "published": "2026-12-11T09:48:36Z",
+   "has_body": true
+  },
+  {
+   "id": "a-35d7873674cf7a",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+   "title_my": "အင်္ဂလန်၊ စပိန်နှင့် Kaka - အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲမှ မျှော်လင့်ရသည့်အရာများ",
+   "summary_my": "ဘရာဇီးနိုင်ငံ ရီယိုဒီဂျင်နေးရီးယားမြို့တွင် သောကြာနေ့၌ ကျင်းပမည့် ၂၀၂၇ ခုနှစ် အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲသည် Fifa ၏ ခမ်းနားထည်ဝါမှုများနှင့် ပြည့်နှက်နေမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo",
+   "published": "2026-12-11T09:31:57Z",
+   "has_body": true
+  },
+  {
    "id": "a-c9b90ec25ea82d",
    "source": "BBC News",
    "category": "science",
@@ -21,7 +54,18 @@
    "summary_my": "Peebles မှ Nick Cheales သည် Tweed မြစ်တစ်လျှောက်ရှိ Himalayan balsam အပင်အမြောက်အမြားကို ရှင်းလင်းဖယ်ရှားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno",
    "published": "2026-12-11T09:28:48Z",
-   "body_tries": 1
+   "has_body": true
+  },
+  {
+   "id": "a-4308240d4ad726",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
+   "title_my": "Infantino ၏ သမ္မတရာထူးပြိုင်ဘက် Tashima က FIFA သည် နောက်ဆုံးလမ်းဆုံလမ်းခွသို့ ရောက်ရှိနေပြီဟု ဆို",
+   "summary_my": "မတ်လတွင် ပြုလုပ်မည့် ရွေးကောက်ပွဲတွင် သမ္မတ Gianni Infantino သသာ ပြန်လည်ရွေးချယ်ခံရပါက FIFA ၏ အနာဂတ်အတွက် စိုးရိမ်ကြောင်း Kozo Tashima က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/11/infantinos-presidency-rival-tashima-says-fifa-facing-final-crossroads?traffic_source=rss",
+   "published": "2026-12-11T09:21:52Z",
+   "has_body": true
   },
   {
    "id": "a-a8032d7602d5d5",
@@ -42,7 +86,8 @@
    "title_my": "အစ္စရေး ဝန်ကြီးချုပ် Gadi Eisenkot ၏ အစိုးရအဖွဲ့သစ်တွင် မည်သူမည်ဝါ ပါဝင်သနည်း။",
    "summary_my": "ယခု အစိုးရအဖွဲ့တွင် Shin Bet အကြီးအကဲဟောင်းနှင့် အငြိမ်းစား ဗိုလ်ချုပ်ကြီးတစ်ဦး ပါဝင်သောကြောင့် လုံခြုံရေးဆိုင်ရာ အတွေ့အကြုံ ရင့်ကျက်သူများ ပါဝင်လျက်ရှိသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
-   "published": "2026-12-11T09:13:11Z"
+   "published": "2026-12-11T09:13:11Z",
+   "has_body": true
   },
   {
    "id": "a-c5732a93a8de8d",
@@ -1281,8 +1326,7 @@
    "title_my": "ဗြိတိန်သည် အီရီထရီးယားနိုင်ငံသားများအတွက် လည်ပတ်ရေးဗီဇာများကို အဘယ်ကြောင့် ပိတ်ပင်နေသနည်း",
    "summary_my": "ဗြိတိန်အစိုးရ၏ လူဝင်မှုကြီးကြပ်ရေးနှင့် ပတ်သက်သည့် အနောက်ဆုံး တင်းကျပ်မှုများ ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
-   "published": "2026-12-10T22:19:37Z",
-   "has_body": true
+   "published": "2026-12-10T22:19:37Z"
   },
   {
    "id": "a-37dba811d2ac72",
@@ -1292,8 +1336,7 @@
    "title_my": "Brighton ၏ အဆင့် ရှစ်နေရာ ရရှိရေး မျှော်လင့်ချက်ကို ထိခိုက်စေမည့် သွင်းဂိုးများ Monaco ၏ Diop သွင်းယူ",
    "summary_my": "ဤအဆင့်မြင့်ပွဲစဉ်အတွက် ရောက်ရှိလာကြသော Brighton ပရိသတ်များကို ကြိုဆိုသည့်အနေဖြင့် \"ကျွန်ုပ်တို့၏အချိန်ရောက်ပြီ\" ဟူသော စာသားကို ကြီးမားသော မျက်နှာပြင်များတွင် ပြသခဲ့သည်။ ပွဲမစမီ ဗီဒီယိုဖိုင်တွင် နာမည်ကြီး အနုပညာရှင် Norman Cook ၏ \"ကျွန်ုပ်တို့ စောင့်ဆိုင်းခဲ့ရတာ လုံလောက်ပါပြီ\" ဟူသော စကားသံများ ပါဝင်သော စိတ်လှုပ်ရှားဖွယ် မွန်တာ့ခ်တစ်ခုကို ပြသခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/10/brighton-monaco-conference-league-match-report",
-   "published": "2026-12-10T22:13:24Z",
-   "has_body": true
+   "published": "2026-12-10T22:13:24Z"
   },
   {
    "id": "a-cd08b973be011e",
@@ -1303,8 +1346,7 @@
    "title_my": "နောက်ကျအနိုင်ဂိုး နောက်တစ်ကြိမ် ထပ်ရပြီးနောက် Celtic အသင်း Europa League အခွင့်အရေးကို ဆုပ်ကိုင်နိုင်မည်လ่ะ",
    "summary_my": "နောက်တစ်ကြိမ် စိတ်လှုပ်ရှားဖွယ်ကောင်းသော Europa League အဝေးကွင်း အနိုင်ရရှိပြီးနောက် Celtic အသင်းသည် ရှေ့ဆက်တက်လှမ်းရန် အခွင့်အရေး ရရှိလာခဲ့ပြီဖြစ်သော်လည်း ၎င်းတို့ အသုံးချနိုင်မည်လ่ะ။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo",
-   "published": "2026-12-10T22:11:50Z",
-   "has_body": true
+   "published": "2026-12-10T22:11:50Z"
   },
   {
    "id": "a-2b52e2243ef0af",
@@ -1314,8 +1356,7 @@
    "title_my": "ငြိမ်းချမ်းရေး နိုဘែលဆု လက်ခံရယူစဉ် Gaza လူမျိုးတုံးသတ်ဖြတ်မှု အစီရင်ခံစာကို Navi Pillay က ကာကွယ်ပြောဆို",
    "summary_my": "Pillay သည် အော်စလိုမြို့တွင် ကျင်းပသည့် ငြိမ်းချမ်းရေး နိုဘែលဆု ပေးအပ်ပွဲ အခမ်းအနား၌ အမေရိကန်နှင့် အစ္စရေးတို့၏ ဝေဖန်မှုကို ခံခဲ့ရသော ကုလသမဂ္ဂ၏ လူမျိုးတုံးသတ်ဖြတ်မှုဆိုင်ရာ အစီရင်ခံစာကို ချီးကျူးပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
-   "published": "2026-12-10T22:04:32Z",
-   "has_body": true
+   "published": "2026-12-10T22:04:32Z"
   },
   {
    "id": "a-e3e3166ee73645",
@@ -3114,46 +3155,6 @@
    "summary_my": "လက်ရှိ V6 တာဘို ဟိုက်ဘရစ်များထက် ပိုမိုကျယ်လောင်ပြီး ရိုးရှင်းသော အဆိုပါ အင်ဂျင်များတွင် ဟိုက်ဘရစ် နည်းပညာ ဆက်လက်ပါဝင်မည် ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/10/fia-confirms-formula-one-return-of-v8-engines-for-2030?traffic_source=rss",
    "published": "2026-12-10T13:41:51Z"
-  },
-  {
-   "id": "a-92e28b98bcac88",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Rwanda’s Foreign Minister: from global sports to migrant return hubs",
-   "title_my": "ရဝမ်ဒါ နိုင်ငံခြားရေးဝန်ကြီး- ကမ္ဘာ့အားကစားမှ ရွှေ့ပြောင်းနေထိုင်သူများ ပြန်လည်လက်ခံရေး စခန်းများအထိ",
-   "summary_my": "ရဝမ်ဒါ နိုင်ငံခြားရေးဝန်ကြီး Olivier Nduhungirehe သည် Al Jazeera နှင့် တွေ့ဆုံမေးမြန်းမှု ပြုလုပ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/on-the-record/2026/12/10/rwandas-foreign-minister-from-global-sports-to-migrant-return-hubs?traffic_source=rss",
-   "published": "2026-12-10T13:34:53Z"
-  },
-  {
-   "id": "a-9e95a83d1abbcf",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "At least four killed in building collapses after rain in Gaza",
-   "title_my": "ဂါဇာတွင် မိုးရွာသွန်းပြီးနောက် အဆောက်အအုံများ ပြိုကျမှုကြောင့် အနည်းဆုံး လူ 4 ဦး သေဆုံး",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/at-least-four-killed-in-building-collapses-after-rain-in-gaza?traffic_source=rss",
-   "published": "2026-12-10T13:17:00Z"
-  },
-  {
-   "id": "a-8c01cdd8af4f95",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Politicians approve budget 'to steady ship'",
-   "title_my": "နိုင်ငံရေးသမားများက ဘတ်ဂျက်ကို 'အခြေအနေ ထိန်းသိမ်းရန်' အတည်ပြုပေး",
-   "summary_my": "States Assembly က ဘတ်ဂျက်ကို မဲပေးအတည်ပြုခဲ့သော်လည်း နိုင်ငံရေးသမား အချို့က အဆိုပါ ဘတ်ဂျက်သည် လုံလောက်မှု မရှိသေးကြောင်း ပြောကြားခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crx271lppyeqo",
-   "published": "2026-12-10T13:11:28Z"
-  },
-  {
-   "id": "a-5c20b60ce52aad",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Luca Cumani, legendary horse racing trainer, dies aged 77",
-   "title_my": "ဝါရင့် မြင်းပြိုင်ပွဲ နည်းပြကြီး Luca Cumani အသက် 77 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "မျိုးဆက်တစ်ခု၏ အတော်ဆုံး Flat မြင်းနည်းပြများထဲမှ တစ်ဦးဖြစ်သူ Luca Cumani သည် အသက် 77 နှစ်တွင် ကွယ်လွန်သွားခဲ့ပြီ ဖြစ်သည်။ ဗြိတိန်တွင် အနိုင်ရသူ 2000 ကျော် မွေးထုတ်ပေးခဲ့သူ ၎င်း၏ ထူးခြားသော ဘဝခရီးလမ်းကို မိသားစုက ထုတ်ပြန်ချက်တစ်ခုတွင် ဂုဏ်ပြုပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/10/luca-cumani-legendary-horse-racing-trainer-dies-aged-77",
-   "published": "2026-12-10T13:03:15Z"
   }
  ]
 }
