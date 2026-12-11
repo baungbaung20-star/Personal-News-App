@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:03:32Z",
+ "updated": "2026-12-11T16:27:10Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,91 @@
    "body_skip": true
   },
   {
+   "id": "a-e3cb019e5342a5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Catherine to host annual royal carol service at Westminster Abbey",
+   "title_my": "ကက်သရင်းက ဝက်စ်မင်စတာအက်ဘေးတွင် နှစ်စဉ်ပြုလုပ်မြဲ တော်ဝင်ခရစ်စမတ်သီချင်းဆိုပွဲကို အိမ်ရှင်အဖြစ် ကျင်းပမည်",
+   "summary_my": "ဝေလမင်းသမီးနှင့်အတူ အဆင့်မြင့်တော်ဝင်မိသားစုဝင်များ၊ ကြယ်ပွင့်များနှင့် ပရဟိတဝန်ထမ်းများ တက်ရောက်ကြမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg279qjj4eo",
+   "published": "2026-12-11T16:14:52Z",
+   "has_body": true
+  },
+  {
+   "id": "a-cae27a30d7f707",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "title_my": "ဒေတာစင်တာများ အအေးပေးရန် SpaceX မှ စိတ်ကူးဉာဏ်ရယူထားသည့် အပူပေးပန့် စတက်အပ်က ဒေါ်လာ 320 သန်း ရရှိ",
+   "summary_my": "အပူပေးပန့် စတက်အပ် Karman Industries သည် ဒေတာစင်တာ အအေးပေးရေးဘက်သို့ ကူးပြောင်းပြီးနောက် ဒေါ်လာ 320 သန်းတန် Series B ရန်ပုံငွေ အမြောက်အမြား ရရှိခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "published": "2026-12-11T16:10:27Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-f8e4264d65521e",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "We may have spotted the first exomoons",
+   "title_my": "ပထမဆုံး နေအဖွဲ့အစည်းပြင်ပ လများကို လေ့လာတွေ့ရှိထားဖွယ်ရှိ",
+   "summary_my": "၎င်းတို့ လှည့်ပတ်နေသော ဂြိုဟ်သည် ကြယ်တစ်စင်းကို လှည့်ပတ်နေခြင်း ရှိမရှိ ဆိုသည်ကို ကျွန်ုပ်တို့ သေချာမသိရသေးပါ။",
+   "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+   "published": "2026-12-11T16:08:58Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f5619e3a51c7c8",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+   "title_my": "ဝယ်ယူသူများ အလုအယှက် ဝယ်ယူစုဆောင်းခဲ့ကြပြီးနောက် အမေရိကန်တွင် ဆေးခြောက်ပင်ထွက် THC ကန့်သတ်ချက်များ စတင်သက်ရောက်",
+   "summary_my": "ထိုကန့်သတ်ချက်များသည် လွန်ခဲ့သောနှစ်များအတွင်း လျှင်မြန်စွာ ကြီးထွားလာခဲ့သည့် ဆေးခြောက်ပင်အခြေခံ THC ထုတ်ကုန်လုပ်ငန်းကို ခြိမ်းခြောက်လျက်ရှိသည်။",
+   "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+   "published": "2026-12-11T16:07:17Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-2d350c2846b78b",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "title_my": "လိင်မှုရေးရာ၊ မူးယစ်ဆေးနှင့် လုံခြုံရေးခွင့်ပြုချက်များ - AI ကို ပြည်သူပိုင်ပြုလုပ်ရာတွင် ကြုံတွေ့ရသည့် အခက်အခဲ",
+   "summary_my": "အမေရိကန်အရာရှိများသည် AI ကို အကန့်အသတ်ဖြင့် ပြည်သူပိုင်ပြုလုပ်ခြင်းကို လေ့လာဆန်းစစ်နေကြသော်လည်း နိုင်ငံခြားသား နိုင်ငံသားဖြစ်မှု၊ မူးယစ်ဆေးသုံးစွဲမှုနှင့် ပုံမှန်မဟုတ်သော လူနေမှုဘဝပုံစံများသည် Silicon Valley ၏ လိုလားအပ်ဆုံး ရှေ့တန်း AI သုတေသီအချို့အတွက် လုံခြုံရေးခွင့်ပြုချက် ရရှိရေးကို ရှုပ်ထွေးစေနိုင်သည်။",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "published": "2026-12-11T16:05:06Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-ffcfcddb129731",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Acorn Computers co-founder Chris Curry dies aged 80",
+   "title_my": "Acorn Computers ပူးတွဲတည်ထောင်သူ Chris Curry အသက် 80 အရွယ်တွင် ကွယ်လွန်",
+   "summary_my": "Curry သည် ဗြိတိသျှ ကျောင်းသူကျောင်းသား မျိုးဆက်တစ်ခုကို IT နှင့် မိတ်ဆက်ပေးခဲ့သည့် BBC Micro ကွန်ပျူတာများကို တီထွင်ခဲ့သူဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+   "published": "2026-12-11T16:02:35Z"
+  },
+  {
+   "id": "a-ef93fd92cc57f2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Coventry to file report over Man Utd delay",
+   "title_my": "Man Utd နှင့် ပွဲစဉ် ကြန့်ကြာမှုအတွက် Coventry က အစီရင်ခံစာ တင်သွင်းမည်",
+   "summary_my": "Coventry သည် ပြီးခဲ့သည့် စနေနေ့က Manchester United နှင့် ကစားခဲ့သည့် ပွဲစဉ်တွင် ပွဲစတင်ချိန် နောက်ကျခဲ့မှုနှင့် ပတ်သက်၍ Premier League ထံ အစီရင်ခံစာ တင်သွင်းရန် ရည်ရွယ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo",
+   "published": "2026-12-11T15:59:58Z"
+  },
+  {
+   "id": "a-bc13ae44a84c87",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Propeller Analysis",
+   "title_my": "ဒလက် ဆန်းစစ်လေ့လာခြင်း",
+   "summary_my": "လေကြောင်းအတတ်ပညာ မိတ်ဆက်လမ်းညွှန် - ဒလက် ဆန်းစစ်လေ့လာခြင်း။ အထွေထွေလေကြောင်း သို့မဟုတ် ကိုယ်ပိုင်လေယာဉ် အများစုကို ဒလက်များကို လည်ပတ်စေပြီး တွန်းအားထုတ်ပေးသည့် အတွင်းမီးလောင်အင်ဂျင်များဖြင့် မောင်းနှင်ထားသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-analysis/",
+   "published": "2026-12-11T15:59:35Z"
+  },
+  {
    "id": "a-4733519b2d2525",
    "source": "TechCrunch",
    "category": "tech",
@@ -23,6 +108,16 @@
    "published": "2026-12-11T15:59:27Z"
   },
   {
+   "id": "a-5c24042d28f661",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Power Turbine Thermodynamics",
+   "title_my": "ပါဝါတာဘိုင် သာမိုဒိုင်းနမစ်",
+   "summary_my": "ခေတ်သစ်ခရီးသည်တင်နှင့် စစ်ဘက်ဆိုင်ရာလေယာဉ်အများစုကို ဂျက်အင်ဂျင်ဟုခေါ်သော ဂက်စ်တာဘိုင်အင်ဂျင်များဖြင့် မောင်းနှင်သည်။ ဂျက်အင်ဂျင်အမျိုးအစားများစွာရှိသော်လည်း အားလုံးတွင် ကွန်ပရက်ဆာကို မောင်းနှင်ရန်အတွက် တာဘိုင်ပါဝင်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/power-turbine-thermo/",
+   "published": "2026-12-11T15:58:39Z"
+  },
+  {
    "id": "a-a419cb733a1f36",
    "source": "The Guardian",
    "category": "sport",
@@ -31,6 +126,46 @@
    "summary_my": "ဘရာဇီး ၂၀၂၇ မဲခွဲပွဲကို တိုက်ရိုက်စောင့်ကြည့်နိုင်ပြီး အခမ်းအနားကို GMT 4:30pm တွင် စတင်မည်ဖြစ်သည်။ အမေရိကန်အသင်းသည် ၂၀၂၆ ခုနှစ်တွင် ရောထွေးနေသော ရလဒ်များကို ရရှိခဲ့ပြီး ဖီဖာ အဆင့်သတ်မှတ်ချက်တွင် စတုတ္ထနေရာသို့ ကျဆင်းသွားခဲ့သည်။",
    "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
    "published": "2026-12-11T15:58:22Z"
+  },
+  {
+   "id": "a-cbf9d72f5f4058",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Interactive Nozzle",
+   "title_my": "အပြန်အလှန်တုံ့ပြန်နိုင်သော နော်ဇယ်",
+   "summary_my": "ဤဆော့ဖ်ဝဲလ်ဖြင့် တာဘိုဂျက် သို့မဟုတ် ဒုံးပျံနော်ဇယ်တစ်ခုသည် တွန်းကန်အားကို မည်သို့ထုတ်လုပ်သည်ကို စမ်းသပ်လေ့လာနိုင်သည်။ နော်ဇယ်၏ပုံစံနှင့် လေစီးဆင်းမှုအခြေအနေများကို ပြောင်းလဲခြင်းဖြင့် ဖြတ်သန်းသွားသော ဂက်စ်ပမာဏကို ထိန်းချုပ်နိုင်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/interactive-nozzle/",
+   "published": "2026-12-11T15:58:02Z"
+  },
+  {
+   "id": "a-28eebfca6baa10",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Let’s Be Specific!",
+   "title_my": "တိကျစွာ သတ်မှတ်ခြင်း",
+   "summary_my": "တွန်းကန်အားစနစ်များတွင် အသုံးပြုသည့် Specific ဆိုသည့်စကားလုံးသည် အလေးချိန် သို့မဟုတ် ဒြပ်ထုဖြင့် စားခြင်းဟု အဓိပ္ပာယ်ရသည့် သိပ္ပံဆိုင်ရာဝေါဟာရဖြစ်သည်။ ၎င်းကို ရူပဗေဒနှင့် ဓာတုဗေဒဘာသာရပ်များတွင်လည်း တွေ့ရှိနိုင်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lets-be-specific/",
+   "published": "2026-12-11T15:57:10Z"
+  },
+  {
+   "id": "a-12b29bd682650e",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Functions",
+   "title_my": "ဖန်ရှင်များ",
+   "summary_my": "ဖန်ရှင်ဆိုသည်မှာ ပြဿနာတစ်ခုအတွင်းရှိ ကိန်းရှင်တစ်ခု၏တန်ဖိုးကို အခြားကိန်းရှင်တစ်ခု၏တန်ဖိုးနှင့် ဆက်စပ်ပေးသည့် သင်္ချာဆိုင်ရာအရာဝတ္ထုတစ်ခုဖြစ်သည်။ ၎င်းကို ထည့်သွင်းလိုက်သည့်တန်ဖိုးများကို လက်ခံပြီး အဖြေထုတ်ပေးသည့် စက်တစ်ခုအဖြစ် သဘောထားနိုင်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/functions/",
+   "published": "2026-12-11T15:56:50Z"
+  },
+  {
+   "id": "a-bff5069b17d5de",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Area",
+   "title_my": "ဧရိယာ",
+   "summary_my": "ပုံ ၁ တွင် လေယာဉ်တောင်ပံများနှင့် ဒုံးပျံတောင်ပံများ၏ ပုံစံအမျိုးမျိုးကို ပြသထားသည်။ လေယာဉ်တောင်ပံများသည် စတုဂံ၊ တြိဂံ၊ ထရပီဇွိုက် သို့မဟုတ် ဘဲဥပုံစသည့် ပုံစံအမျိုးမျိုးရှိနိုင်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/area/",
+   "published": "2026-12-11T15:56:34Z"
   },
   {
    "id": "a-c56581dafff38f",
@@ -553,6 +688,16 @@
    "summary_my": "အမေရိကန်နှင့် အစ္စရေးတို့တွင် ဖြစ်ပွားခဲ့သော အဖြစ်အပျက်များကြောင့် အ மத்தியအရှေ့ပိုင်း ပဋိပက္ခများ လျော့ပါးသွားမည်ဟူသော မျှော်လင့်ချက်များ ပေါ်ပေါက်လာပြီးနောက် စံချိန်တင် ရေနံဈေးနှုန်းများ ကျဆင်းသွားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
    "published": "2026-12-11T13:53:36Z"
+  },
+  {
+   "id": "a-53a8a2d430acc9",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Middlesbrough's Lankshear set to miss festive period",
+   "title_my": "Middlesbrough အသင်း၏ Lankshear အားလပ်ရက်ကာလအတွင်း ပွဲစဉ်များ လွဲချော်မည်",
+   "summary_my": "Championship ပြိုင်ပွဲ၏ ဂိုးသွင်းအများဆုံးကစားသမား Will Lankshear သည် ပေါင်ကြွက်သားဒဏ်ရာကြောင့် Middlesbrough အသင်း၏ လာမည့်ပွဲစဉ်အချို့ကို လွဲချော်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2728zz8lo",
+   "published": "2026-12-11T13:53:22Z"
   },
   {
    "id": "a-ee1bcd0a3899dd",
@@ -1116,8 +1261,7 @@
    "title_my": "ဂါဇာတွင် ခရမ်းချဉ်သီးနှင့် ကလေးအဝတ်အစားများကို ကျွန်မ အိမ်မက်မက်နေရ",
    "summary_my": "ပထမဆုံး ကလေးငယ်ကို မျှော်လင့်နေသည့် အမျိုးသမီးငယ်တစ်ဦးအတွက် အရိုးရှင်းဆုံး အစားအစာများပင်လျှင် အိမ်မက်တစ်ခု ဖြစ်လာခဲ့သည်။",
    "url": "https://www.aljazeera.com/features/longform/2026/12/11/in-gaza-i-dream-of-tomatoes-and-baby-clothes?traffic_source=rss",
-   "published": "2026-12-11T10:27:09Z",
-   "has_body": true
+   "published": "2026-12-11T10:27:09Z"
   },
   {
    "id": "a-79a4d8a2003cdd",
@@ -1127,8 +1271,7 @@
    "title_my": "ရုရှား၏ တိုက်ခိုက်မှုများကြောင့် 6 ဦး သေဆုံး၊ ယူကရိန်းတစ်ဝန်းရှိ အဓိက အခြေခံအဆောက်အအုံများကို ပစ်မှတ်ထား",
    "summary_my": "ရုရှားသည် နိုင်ငံကို ပိုင်းခြားထားသည့် အဓိက တံတားများကို တိုက်ခိုက်ခြင်းဖြင့် ယူကရိန်းကို နှစ်ပိုင်း ခွဲခြားရန် ကြိုးပမ်းနေကြောင်း သမ္မတ Zelenskyy က ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
-   "published": "2026-12-11T10:26:24Z",
-   "has_body": true
+   "published": "2026-12-11T10:26:24Z"
   },
   {
    "id": "a-e3fa07a1816ada",
@@ -1138,8 +1281,7 @@
    "title_my": "မော်ရိုကိုကို အမြင်သစ်ဖြင့် ရှုမြင်ခြင်း- Fatna ၏ ဇာတ်လမ်း",
    "summary_my": "လူ့အခွင့်အရေး လှုပ်ရှားသူတစ်ဦးသည် 1970 ပြည့်လွန်နှစ်များက မော်ရိုကိုတွင် မိမိကိုယ်တိုင် ထောင်ဒဏ်ကျခံခဲ့ရမှုကို ရင်ဆိုင်ရင်း အကျဉ်းသားလူငယ်များထံ ရုပ်ရှင်အတတ်ပညာကို ယူဆောင်ပေးခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/witness/2026/12/11/reframing-morocco-fatnas-story?traffic_source=rss",
-   "published": "2026-12-11T10:19:00Z",
-   "has_body": true
+   "published": "2026-12-11T10:19:00Z"
   },
   {
    "id": "a-8aa1e39c87dd18",
@@ -1149,8 +1291,7 @@
    "title_my": "ဂျက်ဇ်အသင်း၏ ကီးယွန်တီ ဂျော့ချ်က နောက်ဆုံးစက္ကန့်တွင် လޭကာ့စ်ကို အနိုင်ယူ - NBA သုံးသပ်ချက်",
    "summary_my": "ယူတာဂျက်ဇ်အသင်းသည် ၁၂၀-၁၁၉ ဂိုးဖြင့် လော့စ်အိန်ဂျလိစ် လޭကာ့စ်အသင်းကို အနိုင်ယူခဲ့ပြီး ရော့ကက်စ်၊ ဝါริယာ့စ်နှင့် မာဗရစ်ခ်စ်အသင်းတို့လည်း အနိုင်ရရှိခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/11/jazzs-keyonte-george-sinks-lakers-in-final-second-of-nba-thriller?traffic_source=rss",
-   "published": "2026-12-11T10:13:45Z",
-   "has_body": true
+   "published": "2026-12-11T10:13:45Z"
   },
   {
    "id": "a-d3a3bf16ba7fc1",
@@ -1160,8 +1301,7 @@
    "title_my": "အီမွန် ဟုန်း သေဆုံးရခြင်းသည် မိသားစုဝင်တစ်ဦး ဆုံးရှုံးရသကဲ့သို့ပင်ဖြစ်သည်ဟု ဟန်နီဖို့ဒ် ပြော",
    "summary_my": "ကြာသပတေးနေ့တွင် ကွယ်လွန်သွားခဲ့သည့် အသက် ၆၇ နှစ်အရွယ်ရှိ သူသည် ၂၀၂၆ ခုနှစ် ဧပြီလက ရရှိခဲ့သော လေဖြတ်ရောဂါမှ ပြန်လည်သက်သာလာခဲ့သူဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro",
-   "published": "2026-12-11T10:07:10Z",
-   "has_body": true
+   "published": "2026-12-11T10:07:10Z"
   },
   {
    "id": "a-ddc2f2220834cb",
@@ -1171,8 +1311,7 @@
    "title_my": "NFL ပလေးအော့ဖ်ပြိုင်ပွဲ: ပက်ကာ့စ်၊ ဆီးဟော့ခ်နှင့် ရမ်စ်အသင်းတို့ NFC ဝိုင်ဖဲလ်ကတ်နေရာအတွက် ယှဉ်ပြိုင်နေ",
    "summary_my": "NFC အသင်းသုံးသပ်ချက်တွင် ပက်ကာ့စ်၊ ဆီးဟော့ခ်နှင့် ရမ်စ်အသင်းတို့သည် ရမှတ်တူညီနေကြပြီး နောက်ဆုံးဝိုင်ဖဲလ်ကတ်နေရာအတွက် အပြိုင်အဆိုင် ကြိုးပမ်းနေကြသည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers",
-   "published": "2026-12-11T10:00:02Z",
-   "has_body": true
+   "published": "2026-12-11T10:00:02Z"
   },
   {
    "id": "a-b42b5e0d0f25b6",
@@ -1182,8 +1321,7 @@
    "title_my": "ဘောလုံးလောက၏ နည်းပညာပညာရှင်များအပေါ် ဒေါသထွက်မှုများက တကယ့်ဖျက်သိမ်းရေးသမားများကို လွတ်မြောက်သွားစေသည်",
    "summary_my": "ပရိသတ်များသည် တာဝန်ရှိသူများနှင့် မန်နေဂျာများကို ဦးတည်နေသည့် ဒေါသများကို အမှန်တကယ်တာဝန်ရှိသော သူဌေးကြီးများဆီသို့ လှည့်သင့်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/growing-rage-with-soccers-technocrats-allows-the-real-disruptors-off-the-hook",
-   "published": "2026-12-11T10:00:02Z",
-   "has_body": true
+   "published": "2026-12-11T10:00:02Z"
   },
   {
    "id": "a-09ad83bcf10ba7",
@@ -1193,8 +1331,7 @@
    "title_my": "ကိုလံဘီယာသမ္မတ၏ တိုက်ခိုက်မှုကြောင့် သူပုန်စခန်းရှိ FARC သူပုန် ၂၀ သေဆုံးကြောင်း ကြေညာ",
    "summary_my": "သမ္မต Abelardo De La Espriella သည် အာဏာရလာပြီးနောက် သူပုန်အုပ်စုများနှင့် မူးယစ်ဂိုဏ်းများကို ဖိနှိပ်ချေမှုန်းမှုများကို ဦးဆောင်လုပ်ဆောင်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
-   "published": "2026-12-11T09:57:12Z",
-   "has_body": true
+   "published": "2026-12-11T09:57:12Z"
   },
   {
    "id": "a-da6c1b7fc1b3b0",
@@ -1204,8 +1341,7 @@
    "title_my": "ကျောင်းက အပရန့်တစ် (The Apprentice) ကြယ်ပွင့်၏ အတည်မပြုရသေးသော နည်းပညာဖြင့် လေ့ကျင့်ပေးထားသည့် မန်တာများအတွက် ပေါင် ၁၀,၀၀၀ သုံးစွဲခဲ့",
    "summary_my": "ပရက်စတွန်မြို့ရှိ လောင်ဂရစ် အထက်တန်းကျောင်းသည် Belief Coding ကျန်းမာရေးအမှတ်တံဆိပ်နှင့် ဆက်စပ်နေသော ကျွမ်းကျင်သူများကို ငွေကြေးပေးချေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o",
-   "published": "2026-12-11T09:55:10Z",
-   "has_body": true
+   "published": "2026-12-11T09:55:10Z"
   },
   {
    "id": "a-06821550478cce",
@@ -1215,8 +1351,7 @@
    "title_my": "၂၀၇၊ ၇၇ သို့မဟုတ် ၄၂ လား။ Man City အသင်း နုတ်ပယ်ခံရနိုင်သည့် ရမှတ်များကို တွက်ချက်ခြင်း",
    "summary_my": "အမြတ်အစွန်းနှင့် ရေရှည်တည်တံ့မှုဆိုင်ရာ စည်းမျဉ်းများကို ဖောက်ဖျက်မှုအပေါ် အယူခံဝင်မှု ရှုံးနိမ့်ပါက Man City အသင်းသည် မည်ကဲ့သို့သော အပြစ်ဒဏ်နှင့် ရင်ဆိုင်ရမည်နည်း။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo",
-   "published": "2026-12-11T09:48:36Z",
-   "has_body": true
+   "published": "2026-12-11T09:48:36Z"
   },
   {
    "id": "a-4a208cf83792b6",
@@ -1226,8 +1361,7 @@
    "title_my": "ကြည့်ရှုရန်: လူဝင်မှုကြီးကြပ်ရေးစနစ်များ၏ လုံခြုံရေး အားနည်းချက်များကို ဖော်ထုတ်လိုရသည့် အကြောင်းရင်းကို သုတေသီက BBC သို့ ရှင်းပြ",
    "summary_my": "ဆိုက်ဘာလုံခြုံရေး လေ့လာသုံးသပ်သူ ဧတန် ဇာဗီယာက သူတွေ့ရှိခဲ့သည်များကို BBC ၏ Today အစီအစဉ်တွင် ရှင်းပြခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o",
-   "published": "2026-12-11T09:45:23Z",
-   "has_body": true
+   "published": "2026-12-11T09:45:23Z"
   },
   {
    "id": "a-e3a77d64d9ff26",
@@ -1248,8 +1382,7 @@
    "title_my": "အင်္ဂလန်၊ စပိန်နှင့် Kaka - အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲမှ မျှော်လင့်ရသည့်အရာများ",
    "summary_my": "ဘရာဇီးနိုင်ငံ ရီယိုဒီဂျင်နေးရီးယားမြို့တွင် သောကြာနေ့၌ ကျင်းပမည့် ၂၀၂၇ ခုနှစ် အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲသည် Fifa ၏ ခမ်းနားထည်ဝါမှုများနှင့် ပြည့်နှက်နေမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo",
-   "published": "2026-12-11T09:31:57Z",
-   "has_body": true
+   "published": "2026-12-11T09:31:57Z"
   },
   {
    "id": "a-c9b90ec25ea82d",
@@ -2953,150 +3086,6 @@
    "summary_my": "ထောက်လှမ်းရေးအေဂျင်စီမှ ထုတ်ပြန်သော နာမည်ကြီး ပဟေဠိများစာရင်းတွင် ရောနှောနေသော ခရစ္စမတ်သီချင်းစာသားများ ပါဝင်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c5m2lppz194no",
    "published": "2026-12-10T20:12:24Z"
-  },
-  {
-   "id": "a-2256c04ea8ca1b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Palestinian teenager buried after Israel returns body held for a year",
-   "title_my": "အစ္စရေးက တစ်နှစ်ကျော်ကြာ ထိန်းသိမ်းထားသည့် ပါလက်စတိုင်း ဆယ်ကျော်သက်၏ အလောင်းကို ပြန်လည်သင်္ဂြိုဟ်",
-   "summary_my": "အစ္စရေးက တစ်နှစ်ကျော်ကြာ ထိန်းသိမ်းထားခဲ့ပြီးနောက် အသက် ၁၅ နှစ်အရွယ် ဗီလာ ဆာဗားနဲ၏ ရုပ်အလောင်းကို မိသားစုထံ ပြန်လည်ပေးအပ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-palestinian-teenager-body-returned-israel-west-bank?traffic_source=rss",
-   "published": "2026-12-10T20:09:00Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-54005de8a1cc27",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UK considers extending BBC licence fee to streaming-only viewers",
-   "title_my": "ဘီဘီစီ လိုင်စင်ကြေးကို စ്ടရီးမင်းစ် သက်သက်ကြည့်ရှုသူများထံပါ တိုးချဲ့ကောက်ခံရန် ဗြိတိန် စဉ်းစားနေ",
-   "summary_my": "စထရီးမင်းဆာဗစ်များကိုသာ အသုံးပြုသည့် အိမ်ထောင်စုများအထိ ဘီဘီစီလိုင်စင်ကြေး တိုးချဲ့ကောက်ခံရန် အဆိုပြုချက်က ပြည်သူများ၏ ပြင်းထန်သော ကန့်ကွက်မှုကို ဖြစ်ပေါ်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/uk-considers-extending-bbc-licence-fee-to-streaming-only-viewers?traffic_source=rss",
-   "published": "2026-12-10T20:07:42Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-96a77f61151418",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: What Russians wanted to know from Putin at his press conference",
-   "title_my": "ကြည့်ရှုရန်- ပူတင်၏ သတင်းစာရှင်းလင်းပွဲတွင် ရုရှားနိုင်ငံသားများ သိရှိလိုသည်များ",
-   "summary_my": "ရုရှားသမ္မတသည် နှစ်စဉ်ပြုလုပ်နေကျ ရုပ်မြင်သံကြား သတင်းစာရှင်းလင်းပွဲတွင် ပြည်သူများ၏ မေးခွန်းများကို ဖြေကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cm174yprwr4eo",
-   "published": "2026-12-10T20:06:57Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-2532b008f6f7ed",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump speaks to Xi about murder of Chinese immigrant on NYC subway",
-   "title_my": "နယူးယောက်မြို့ မြေအောက်ရထားတွင် တရုတ်နိုင်ငံသား အသတ်ခံရမှုနှင့်ပတ်သက်ပြီး ထရမ့်နှင့် ရှီကျင့်ဖုန် ဆွေးနွေး",
-   "summary_my": "နယူးယောက်မြို့၌ တရုတ်နိုင်ငံသားတစ်ဦး အသတ်ခံရမှုနှင့်ပတ်သက်၍ တရုတ်သမ္မတ ရှီကျင့်ဖုန်နှင့် ဆွေးနွေးခဲ့ကြောင်း အမေရိကန်သမ္မတ ဒေါ်နယ်ထရမ့်က ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway?traffic_source=rss",
-   "published": "2026-12-10T20:01:57Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-447be14fe9b1bb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Putin’s year-end news conference: What are the key takeaways?",
-   "title_my": "ပူတင်၏ နှစ်ကုန်သတင်းစာရှင်းလင်းပွဲ - အဓိက အချက်များမှာ အဘယ်နည်း",
-   "summary_my": "ယူကရိ pertenc ဒိုနက်စ်ဒေသတွင် မော်စကိုတပ်ဖွဲ့များ ရှေ့သို့တိုးလာနေပြီး နွေရာသီတွင် အလုံးစုံထိန်းချုပ်ရန် ရည်မှန်းထားကြောင်း ပူတင်က ဆိုသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss",
-   "published": "2026-12-10T20:00:35Z"
-  },
-  {
-   "id": "a-fde97acae37607",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The FCC has failed to whack DJI’s latest mole",
-   "title_my": "FCC သည် DJI ၏ နောက်ဆုံးပေါ်ထုတ်ကုန်ကို တားဆီးရန် ပျက်ကွက်ခဲ့",
-   "summary_my": "ဒီနွေရာသီတွင် DJI ကင်မရာများကို အသွင်ပြောင်းလဲထားသော Xtra ကုမ္ပဏီသည် အမေရိကန်အစိုးရ၏ အရေးယူမှုကို ခံရတော့မည့်ပုံ ပေါ်ခဲ့သည်။ FCC ၏ စုံစမ်းစစ်ဆေးမှုကြောင့် ၎င်းတို့၏ မွမ်းမံထားသော DJI Pocket 4P ကြိုတင်မှာယူမှုများကို ရုပ်သိမ်းခဲ့ရသည်။",
-   "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-   "published": "2026-12-10T20:00:01Z"
-  },
-  {
-   "id": "a-7260eb4ac2a47b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
-   "title_my": "M62 လမ်းကြောင်းအကြောင်း စပ်ဆိုထားသည့် ကဗျာရွတ်ဆိုဖျော်ဖြေမှုသည် Turner ဆုကို ရရှိသည့် ပထမဆုံး လက်ရာဖြစ်လာ",
-   "summary_my": "Simeon Barclay ၏ The Ruin လက်ရာသည် သူ၏ဇာတိမြို့ဖြစ်သော Huddersfield မှ ညဘက် ကားမောင်းထွက်ခြင်းအပေါ် အခြေခံထားသည့် တစ်နာရီကြာ ကဗျာလက်ရာတစ်ခု ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo",
-   "published": "2026-12-10T19:57:46Z"
-  },
-  {
-   "id": "a-1ccf856f574586",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Construction jobs shielded as visa rules tightened further",
-   "title_my": "ဗီဇာစည်းမျဉ်းများ တင်းကျပ်လာသော်လည်း ဆောက်လုပ်ရေးအလုပ်အကိုင်များကို ကင်းလွတ်ခွင့်ပေးထား",
-   "summary_my": "အလုပ်အကိုင် 32 မျိုးတွင် အလုပ်သမားခေါ်ယူရန် ပိုမိုခက်ခဲလာမည်ဖြစ်သော်လည်း ဆောက်လုပ်ရေးနှင့် သက်ဆိုင်သည့် အလုပ်အကိုင်များကိုမူ အဓိကပြောင်းလဲမှုများမှ ကင်းလွတ်ခွင့်ပေးထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o",
-   "published": "2026-12-10T19:49:11Z"
-  },
-  {
-   "id": "a-63219bbe2f8f9b",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-   "title_my": "Amazon သည် 2027 ခုနှစ်တွင် မိုဘိုင်း AI ပစ္စည်းများကို ဖြန့်ချိမည်",
-   "summary_my": "Panos Panay က စမတ်မျက်မှန်များနှင့် ပုံစံအမျိုးမျိုးပါရှိသော ပစ္စည်းများကို အရိပ်အမြွက် ပြောကြားခဲ့သည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-   "published": "2026-12-10T19:48:22Z"
-  },
-  {
-   "id": "a-491f1c6732e120",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Residents of Saddam Hussein’s birthplace return home after long Iraq exile",
-   "title_my": "ဆדဒမ်ဟူစိန်၏ ဇာတိမြို့မှ ဒေသခံများ ရှည်လျားသော ဒုက္ခသည်ဘဝမှ အိမ်ပြန်ရောက်လာကြ",
-   "summary_my": "အစိုးရက နိုင်ငံအတွင်း ပြည်တွင်းရွှေ့ပြောင်းဒုက္ခသည် ပြဿနာကို လာမည့်နှစ်တွင် ဖြေရှင်းပေးမည်ဟု ကတိပြုထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile?traffic_source=rss",
-   "published": "2026-12-10T19:42:15Z"
-  },
-  {
-   "id": "a-57177a8ebdb393",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Javokhir Sindarov dethrones Gukesh Dommaraju to win world chess championship",
-   "title_my": "ဂူကေ့ရှ် ဒိုမာရာဂျူကို အနိုင်ယူကာ ကမ္ဘာ့စစ်တုရင်ချန်ပီယံဖြစ်လာသည့် ဂျာဗိုခီယာ ဆင်ဒါရော့ဗ်",
-   "summary_my": "ဂျီနီဗာဆင်ခြေဖုံးတွင် ကျင်းပသည့် ကမ္ဘာ့စစ်တုရင်ပြိုင်ပွဲ၌ အသက် ၂၁ နှစ်အရွယ် ယူဇเบကစတန်နိုင်ငံသား ဆင်ဒါရော့ဗ်က အိန္ဒိယနိုင်ငံမှ ဂူကေ့ရှ် ဒိုမာရာဂျူကို အနိုင်ယူကာ သမိုင်းဝင် ချန်ပီယံဆုကို ဆွတ်ခူးခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw",
-   "published": "2026-12-10T19:32:35Z"
-  },
-  {
-   "id": "a-d02666a7309a68",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Google’s new Gemini transcription models are built right into the app",
-   "title_my": "Google ၏ Gemini စာသားကူးပြောင်းမှု မော်ဒယ်အသစ်များကို app ထဲတွင် တိုက်ရိုက်ထည့်သွင်းပေးထား",
-   "summary_my": "Google သည် အသံကို စာသားကူးပြောင်းရန်အတွက် AI မော်ဒယ်အသစ် ၂ ခုကို စတင်မိတ်ဆက်လိုက်ပြီး ၎င်းတို့ကို Gemini app အတွင်းတွင် အသုံးပြုနိုင်မည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။ ဤမော်ဒယ်များသည် ပိုမိုတိကျမှုရှိပြီး သုံးစွဲသူများအနေဖြင့် စိတ်ကြိုက်ဝေါဟာရ ၁၀၀၀ အထိ ထည့်သွင်းအသုံးပြုနိုင်သည်ဟု ဆိုသည်။",
-   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "published": "2026-12-10T19:29:32Z"
-  },
-  {
-   "id": "a-e8428e3cc48031",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "AI firms want Australia to change copyright laws - artists are crying foul",
-   "title_my": "သြစတြေးလျ၏ မူပိုင်ခွင့်ဥပဒေများကို ပြောင်းလဲပေးရန် AI ကုမ္ပဏီများ တောင်းဆိုနေပြီး အနုပညာရှင်များ ကန့်ကွက်",
-   "summary_my": "မူပိုင်ခွင့်ဥပဒေများ အားနည်းသွားမည်ကို အနုပညာရှင်များက စိုးရိမ်နေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
-   "published": "2026-12-10T19:28:58Z"
-  },
-  {
-   "id": "a-f6f8460d081781",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-   "title_my": "ရုရှားနိုင်ငံ Taganrog မြို့သို့ ယူကရိန်း၏ တိုက်ခိုက်မှုကြောင့် လူ 14 ဦး သေဆုံးကြောင်း အာဏာပိုင်များ ပြောကြား",
-   "summary_my": "ဗုဒ္ဓဟူးနေ့က ပြုလုပ်ခဲ့သော အဆိုပါ တိုက်ခိုက်မှုအပြီးတွင် လူ 9 ဦး ပျောက်ဆုံးနေဆဲဖြစ်ကြောင်း ဒေသန္တရ အာဏာပိုင်များက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
-   "published": "2026-12-10T19:23:11Z"
   }
  ]
 }
