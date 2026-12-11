@@ -6,7 +6,8 @@ const NewsClient := preload("res://scripts/news_client.gd")
 const HomeView := preload("res://scripts/home_view.gd")
 const DetailView := preload("res://scripts/detail_view.gd")
 const Notifier := preload("res://scripts/notifier.gd")
-const NotifyDialog := preload("res://scripts/notify_dialog.gd")
+const SettingsDialog := preload("res://scripts/settings_dialog.gd")
+const Settings := preload("res://scripts/settings.gd")
 
 var _client := NewsClient.new()
 var _home: VBoxContainer = HomeView.new()
@@ -16,6 +17,7 @@ var _dialog: Control
 
 func _ready() -> void:
 	theme = AppTheme.build()
+	get_window().content_scale_factor = Settings.SCALES[Settings.get_scale_index()]
 
 	var bg := ColorRect.new()
 	bg.color = AppTheme.BG
@@ -38,7 +40,7 @@ func _ready() -> void:
 
 	_home.article_selected.connect(_show_detail)
 	_home.refresh_requested.connect(_refresh)
-	_home.notify_requested.connect(_open_notify_dialog)
+	_home.settings_requested.connect(_open_settings)
 	_home.market_requested.connect(_client.fetch_market)
 	_detail.back_pressed.connect(_show_home)
 	_detail.body_requested.connect(_client.fetch_body)
@@ -58,10 +60,10 @@ func _refresh() -> void:
 	_client.refresh()
 
 
-func _open_notify_dialog() -> void:
+func _open_settings() -> void:
 	if is_instance_valid(_dialog):
 		return
-	_dialog = NotifyDialog.new()
+	_dialog = SettingsDialog.new()
 	add_child(_dialog)
 
 

@@ -59,6 +59,15 @@ public class NotifyPlugin extends GodotPlugin {
 		}
 	}
 
+	/** csv: "world,sport" ... ဗလာ = အားလုံး */
+	@UsedByGodot
+	public void setCategories(String csv) {
+		Activity a = getActivity();
+		if (a != null) {
+			Scheduler.prefs(a).edit().putString(Scheduler.KEY_CATEGORIES, csv == null ? "" : csv).apply();
+		}
+	}
+
 	@UsedByGodot
 	public boolean isEnabled() {
 		Activity a = getActivity();

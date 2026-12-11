@@ -17,7 +17,11 @@ import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
 import java.net.HttpURLConnection;
 import java.net.URL;
+import java.text.SimpleDateFormat;
 import java.util.ArrayList;
+import java.util.Date;
+import java.util.Locale;
+import java.util.TimeZone;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
@@ -75,6 +79,18 @@ public class NewsReceiver extends BroadcastReceiver {
 		// ပထမဆုံးအကြိမ် (သို့) ပိတ်ထားပြီး ပြန်ဖွင့်ထားခြင်း: ရှိပြီးသား သတင်းများကို "မြင်ပြီး" သတ်မှတ်ပြီး မပြ
 		boolean first = saved == null || p.getBoolean(KEY_REBASELINE, false);
 
+		// အသိပေးမည့် category စာရင်း (ဗလာ = အားလုံး)
+		String catCsv = p.getString(Scheduler.KEY_CATEGORIES, "");
+		Set<String> wanted = new HashSet<>();
+		for (String c : catCsv.split(",")) {
+			if (!c.trim().isEmpty()) {
+				wanted.add(c.trim());
+			}
+		}
+		SimpleDateFormat iso = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", Locale.US);
+		iso.setTimeZone(TimeZone.getTimeZone("UTC"));
+		String nowIso = iso.format(new Date());
+
 		List<String> fresh = new ArrayList<>();
 		StringBuilder all = new StringBuilder();
 		int kept = 0;
@@ -91,7 +107,10 @@ public class NewsReceiver extends BroadcastReceiver {
 				all.append(kept > 0 ? "," : "").append(id);
 				kept++;
 			}
-			if (!seen.contains(id)) {
+			// မမြင်ဖူးသေး + ရက်စွဲအနာဂတ်မဟုတ် (Upcoming မဟုတ်) + ရွေးထားသော category ဖြစ်မှ အသိပေး
+			boolean upcoming = a.optString("published", "").compareTo(nowIso) > 0;
+			boolean catOk = wanted.isEmpty() || wanted.contains(a.optString("category", ""));
+			if (!seen.contains(id) && !upcoming && catOk) {
 				fresh.add(a.optString("title_my", "").trim());
 			}
 		}

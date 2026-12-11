@@ -4,6 +4,7 @@ extends VBoxContainer
 
 const Fmt := preload("res://scripts/fmt.gd")
 const AppTheme := preload("res://scripts/app_theme.gd")
+const Favorites := preload("res://scripts/favorites.gd")
 
 signal back_pressed
 signal body_requested(article_id: String)
@@ -18,16 +19,24 @@ var _body_box: VBoxContainer
 var _open_button: Button
 var _url := ""
 var _article_id := ""
+var _article: Dictionary = {}
+var _fav_button := Button.new()
 
 
 func _ready() -> void:
 	add_theme_constant_override("separation", 16)
 
+	var top := HBoxContainer.new()
+	add_child(top)
 	var back := Button.new()
 	back.text = "‹ နောက်သို့"
-	back.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
 	back.pressed.connect(func() -> void: back_pressed.emit())
-	add_child(back)
+	top.add_child(back)
+	var spacer := Control.new()
+	spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	top.add_child(spacer)
+	_fav_button.pressed.connect(_on_fav_pressed)
+	top.add_child(_fav_button)
 
 	_scroll = ScrollContainer.new()
 	_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -89,8 +98,10 @@ func _ready() -> void:
 
 
 func show_article(article: Dictionary) -> void:
+	_article = article
 	_url = str(article.get("url", ""))
 	_article_id = str(article.get("id", ""))
+	_update_fav_button()
 
 	for child in _chip_row.get_children():
 		child.queue_free()
@@ -99,7 +110,7 @@ func show_article(article: Dictionary) -> void:
 	meta.theme_type_variation = &"MutedLabel"
 	meta.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	meta.text = "%s · %s" % [
-		str(article.get("source", "")), Fmt.relative_time(str(article.get("published", "")))
+		str(article.get("source", "")), Fmt.meta_time(str(article.get("published", "")))
 	]
 	_chip_row.add_child(meta)
 
@@ -139,6 +150,15 @@ func show_body_failed(article_id: String) -> void:
 		return
 	_body_status.text = "စာအပြည့်အစုံ မရယူနိုင်ပါ၊ အကျဉ်းချုပ်ကိုသာ ပြထားသည်။"
 	_body_status.visible = true
+
+
+func _on_fav_pressed() -> void:
+	Favorites.toggle(_article)
+	_update_fav_button()
+
+
+func _update_fav_button() -> void:
+	_fav_button.text = "★ သိမ်းထားသည်" if Favorites.is_fav(_article_id) else "☆ သိမ်းမည်"
 
 
 func _clear_body() -> void:

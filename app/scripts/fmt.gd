@@ -11,6 +11,22 @@ static func digits(n: int) -> String:
 	return out
 
 
+static func to_unix(iso: String) -> float:
+	return Time.get_unix_time_from_datetime_string(iso.trim_suffix("Z")) if not iso.is_empty() else 0.0
+
+
+## ရက်စွဲက အနာဂတ် (Upcoming) ဖြစ်သလား။ ၁ မိနစ်အထိ နာရီကွာဟမှု ခွင့်ပြု။
+static func is_future(iso: String) -> bool:
+	return to_unix(iso) > Time.get_unix_time_from_system() + 60.0
+
+
+## သတင်းကတ်ပေါ်က အချိန်စာ: အနာဂတ်ဆိုလျှင် ရက်စွဲ (လ-ရက်)၊ မဟုတ်လျှင် "၅ မိနစ်က"
+static func meta_time(iso: String) -> String:
+	if is_future(iso):
+		return "%s/%s" % [digits(int(iso.substr(5, 2))), digits(int(iso.substr(8, 2)))]
+	return relative_time(iso)
+
+
 ## ISO 8601 (UTC) အချိန်ကို "၅ မိနစ်က" ကဲ့သို့ မြန်မာလို ပြောင်းပေးသည်။
 static func relative_time(iso: String) -> String:
 	if iso.is_empty():

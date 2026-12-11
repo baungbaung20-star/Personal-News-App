@@ -182,7 +182,7 @@ def parse_feed(raw, feed, now=None):
                 "title_en": title,
                 "summary_en": summary,
                 "url": url,
-                "published": min(parse_date(date_text) or now, now),  # အနာဂတ်ရက်စွဲ (အစီအစဉ်ကြိုတင်ကြော်ငြာ) ကို ယခုအချိန်သို့ ချုပ်
+                "published": parse_date(date_text) or now,  # အနာဂတ်ရက်စွဲလည်း ထိန်းထားသည် (app ၏ Upcoming တွင် ပြ)
             }
         )
     items.sort(key=lambda i: i["published"], reverse=True)
@@ -449,11 +449,6 @@ def build(feeds, existing, fetch, translate, now=None, log=print, translate_enab
                 )
             log(f"translated batch {start // BATCH_SIZE + 1}: total added {len(added)}")
 
-    # အရင် run များတွင် အနာဂတ်ရက်စွဲဖြင့် သိမ်းထားမိသည်များကို ယခုအချိန်သို့ ချုပ်ပေးသည် (စာရင်းထိပ်တွင် ကပ်မနေစေရန်)
-    now_text = now.strftime("%Y-%m-%dT%H:%M:%SZ")
-    for a in existing:
-        if str(a.get("published", "")) > now_text:
-            a["published"] = now_text
     merged = existing + added
     merged.sort(key=lambda a: str(a.get("published", "")), reverse=True)
     return merged[:MAX_ARTICLES], len(added), len(queue)

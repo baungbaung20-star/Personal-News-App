@@ -15,6 +15,7 @@ import java.util.Locale;
 final class Scheduler {
 	static final String PREFS = "mmnews_notify";
 	static final String KEY_ENABLED = "enabled";
+	static final String KEY_CATEGORIES = "categories";
 	static final String ACTION_TICK = "com.mmnews.reader.TICK";
 
 	/** သတင်းအသစ် စစ်မည့် ကြားကာလ (မိနစ်) */
