@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:31:19Z",
+ "updated": "2026-12-11T23:01:37Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,36 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-6e3b58846b810c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Littler sweeps past Kist to start Worlds title defence",
+   "title_my": "ကမ္ဘာ့ချန်ပီယံဆု ကာကွယ်ရေးပွဲတွင် လစ်တလာက ခစ်စ်ကို အနိုင်ယူ",
+   "summary_my": "လူ့လစ်တလာသည် ခရစ်စတီယန် ခစ်စ်ကို ၃-၀ ဂိုးဖြင့် အနိုင်ယူကာ PDC ကမ္ဘာ့ဒတ်စ်ချန်ပီယံဆု ကာကွယ်ရေးပွဲကို အဆင်ပြေပြေ စတင်လိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o",
+   "published": "2026-12-11T22:52:14Z"
+  },
+  {
+   "id": "a-eaec5629e3fc1b",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+   "title_my": "အမေရိကန်များ ဆေးကုသစရိတ်ကြောင့် ဒုက္ခရောက်နေချိန်တွင် ကျန်းမာရေးစီအီးအိုများက ဒေါ်လာ ၄.၃ ဘီလီယံ ရယူသွားကြောင်း အစီရင်ခံစာဖော်ပြ",
+   "summary_my": "စာရင်းအင်းသတင်းထောက်များသည် CEO ၃၅၀ ကျော်၏ လက်တွေ့ရရှိခဲ့သော အမြတ်အစွန်းများကို လေ့လာဆန်းစစ်ခဲ့သည်။",
+   "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+   "published": "2026-12-11T22:44:19Z"
+  },
+  {
+   "id": "a-426ee388b72682",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "All you need to know about World Darts Championship",
+   "title_my": "ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှုပွဲအကြောင်း သိသင့်သမျှ",
+   "summary_my": "လန်ဒန်မြို့ရှိ Alexandra Palace တွင် ကျင်းပမည့် ၂၀၂၇ ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှုပွဲအတွက် ပြိုင်ပွဲဆိုင်ရာ အသေးစိတ်အချက်အလက်များ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o",
+   "published": "2026-12-11T22:42:07Z"
   },
   {
    "id": "a-148d18e70ad419",
@@ -81,6 +111,16 @@
    "summary_my": "အိန္ဒိယခေါင်းဆောင်၏ ထောက်ခံသူများက ဆက်ဆံရေးအသစ်များကို ကြိုဆိုနေကြစဉ် ဆစ်ခ်တက်ကြွလှုပ်ရှားသူများက ကနေဒါသည် လုံခြုံရေးထက် ကုန်သွယ်ရေးကို ဦးစားပေးနေသည်ဟု စွပ်စွဲခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
    "published": "2026-12-11T21:57:05Z"
+  },
+  {
+   "id": "a-5f06c702cf66d0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "MP Sultana quits Your Party she founded with Corbyn",
+   "title_my": "ပါလီမန်အမတ် ဆူလ်တားနားသည် ကိုဘင်နှင့်အတူ တည်ထောင်ခဲ့သော Your Party မှ နှုတ်ထွက်",
+   "summary_my": "ကိုဗန်ထရီတောင်ပိုင်း လွှတ်တော်ကိုယ်စားလှယ် ဇာရာ ဆူလ်တားနားက သူသည် အသရေဖျက်မှုများနှင့် စွပ်စွဲတိုက်ခိုက်မှုများနှင့် ရင်ဆိုင်ခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo",
+   "published": "2026-12-11T21:53:55Z"
   },
   {
    "id": "a-12dc3acea084f6",
@@ -453,6 +493,16 @@
    "url": "https://www.aljazeera.com/sports/2026/12/11/qatar-coach-lopetegui-falls-ahead-of-asian-cup-with-martinez-lined-up?traffic_source=rss",
    "published": "2026-12-11T20:06:26Z",
    "has_body": true
+  },
+  {
+   "id": "a-1bd78aea3daadc",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
+   "title_my": "ဖျူရီနှင့် ဂျိုရှူဝါတို့၏ လက်ဝှေ့ပွဲကြီးအတွက် ကာဒิฟဖ်မြို့တွင် ပရိသတ်များ ရောက်ရှိလာကာ အခြေအနေများ စည်ကားနေ",
+   "summary_my": "ယင်းပွဲကို ဘယ်နေရာတွင် ကြည့်ရှုနိုင်မည်နည်း၊ ဘာများ ဖွင့်မည်နည်းနှင့် ရထားများ ရှိမည်လော။",
+   "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o",
+   "published": "2026-12-11T20:05:04Z"
   },
   {
    "id": "a-7a9c6a93b1a295",
@@ -1265,8 +1315,7 @@
    "title_my": "ဟန်ချက်ညီအောင် ညှိထားသော လေယာဉ် (Trimmed Aircraft)",
    "summary_my": "လေယာဉ်၏ စုစုပေါင်း မတင်အားသည် လေယာဉ်အစိတ်အပိုင်း အားလုံး၏ မတင်အား စုစုပေါင်းဖြစ်ပြီး ဖိအားဗဟိုချက်မှတစ်ဆင့် သက်ရောက်သည်။ လေယာဉ်၏ အစိတ်အပိုင်းတစ်ခုစီတွင် ကိုယ်ပိုင်မတင်အားနှင့် ဖိအားဗဟိုချက်တို့ အသီးသီး ရှိကြသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/trimmed-aircraft/",
-   "published": "2026-12-11T16:57:12Z",
-   "has_body": true
+   "published": "2026-12-11T16:57:12Z"
   },
   {
    "id": "a-a692e197e7a52a",
@@ -1287,8 +1336,7 @@
    "title_my": "နယ်စပ်ထိန်းချုပ်ရေးစနစ် အားနည်းချက်များကို ဖော်ထုတ်ပြီးနောက် သုတေသီတစ်ဦးမှ Sam Altman ၊ Bill Gates နှင့် ကမ္ဘာ့ခေါင်းဆောင်များ၏ နိုင်ငံကူးလက်မှတ်များကို ဝင်ရောက်ကြည့်ရှုခဲ့",
    "summary_my": "ဆိုင်ဘာလုံခြုံရေး သုတေသီတစ်ဦးသည် နိုင်ငံတကာ နယ်စပ်ထိန်းချုပ်ရေး စနစ်များ၏ အားနည်းချက်များကို တွေ့ရှိခဲ့ပြီးနောက် OpenAI အမှုဆောင်အရာရှိချုပ် Sam Altman ၊ Bill Gates ၊ မင်းသား ဟယ်ရီနှင့် ဇနီး Meghan Markle တို့အပါအဝင် ထင်ရှားကျော်ကြားသူများ၏ နိုင်ငံကူးလက်မှတ် အချက်အလက်များကို ဝင်ရောက်ကြည့်ရှုခဲ့သည်။ အဆိုပါ သုတေသီ Eaton Zveare က ၎င်း၏ ဘလော့ဂ်ပို့စ်တစ်ခုတွင် ထိုအကြောင်းကို ရေးသားထားသည်။",
    "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
-   "published": "2026-12-11T16:40:45Z",
-   "has_body": true
+   "published": "2026-12-11T16:40:45Z"
   },
   {
    "id": "a-eb5d4200412257",
@@ -1298,8 +1346,7 @@
    "title_my": "အနီကတ်ပြစ်ဒဏ်ဆိုင်ရာ Folarin Balogun ပြင်ဆင်ချက်ကို Fifa ပယ်ဖျက်",
    "summary_my": "ဥပဒေရေးရာကော်မတီက စည်းမျဉ်းအသစ်ကို သဘောတူညီမှုမရရှိခဲ့သဖြင့် Fifa သည် အဆိုပါပြင်ဆင်ချက်ကို ပယ်ဖျက်လိုက်သည်။ အဆိုပါပြင်ဆင်ချက်သည် တိုက်ရိုက်အနီကတ်ပြခံရသည့် ကစားသမားများအတွက် အလိုအလျောက် ပွဲပယ်ပြစ်ဒဏ်ကို ဖျက်သိမ်းပေးသည့် Fifa ၏ အခွင့်အရေးကို ပိတ်ပင်ရန် ရည်ရွယ်ထားခြင်းဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/fifa-abandons-plans-to-introduce-folarin-balogun-amendment-on-red-cards",
-   "published": "2026-12-11T16:39:52Z",
-   "has_body": true
+   "published": "2026-12-11T16:39:52Z"
   },
   {
    "id": "a-3b47e811467b76",
@@ -1309,8 +1356,7 @@
    "title_my": "ကာတာတွင် အဆင့် ၆ နေရာသာရရှိခဲ့ပြီး T100 ချန်ပီယံဆုနှင့် လွဲချော်ခဲ့သည့် Taylor-Brown",
    "summary_my": "ဗြိတိန်အားကစားမယ် Georgia Taylor-Brown သည် ကာတာတွင်ကျင်းပသည့် ရာသီကုန်ပြိုင်ပွဲ၌ အဆင့် ၆ နေရာတွင်သာ ရပ်တည်နိုင်ခဲ့ပြီးနောက် အမျိုးသမီး T100 အဆင့်သတ်မှတ်ချက်တွင် ပထမနေရာမှ ဒုတိယနေရာသို့ ကျဆင်းသွားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/triathlon/articles/cv2d9ydr6y8jo",
-   "published": "2026-12-11T16:30:21Z",
-   "has_body": true
+   "published": "2026-12-11T16:30:21Z"
   },
   {
    "id": "a-159246084786ea",
@@ -3080,58 +3126,6 @@
    "url": "https://www.espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots",
    "published": "2026-12-11T06:53:01Z",
    "body_skip": true
-  },
-  {
-   "id": "a-7590b447c94086",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Cavs' 50-point loss sparks team meeting; Harden calls for less talk, more action",
-   "title_my": "Cavs အသင်း ရမှတ် ၅၀ ဖြင့် ရှုံးနိမ့်ခဲ့မှုကြောင့် အသင်းအစည်းအဝေးပြုလုပ်ခဲ့ပြီး Harden က စကားနည်းရန်နှင့် လက်တွေ့လုပ်ဆောင်ရန် တိုက်တွန်း",
-   "summary_my": "ရုန်းကန်နေရသော Cavaliers အသင်းသည် Heat အသင်းကို ၁၃၉ မှတ် ၈၉ မှတ်ဖြင့် ရှုံးနိမ့်ကာ အသင်းသမိုင်းတစ်လျှောက် တတိယမြောက် အဆိုးရွားဆုံး ရှုံးနိမ့်မှုနှင့် ရင်ဆိုင်ခဲ့ရပြီးနောက် ပွဲပြီးချင်း ရှည်လျားသောအစည်းအဝေးကို ပြုလုပ်ခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50748890/james-harden-calls-action-cavs-50-point-loss-heat",
-   "published": "2026-12-11T06:53:01Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-d749376ff9b20b",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sixers booed at home in 'poorest performance of the season'",
-   "title_my": "Sixers အသင်းသည် 'ယခုရာသီ၏ အဆိုးရွားဆုံး စွမ်းဆောင်ရည်' ကြောင့် အိမ်ကွင်းတွင် ပရိသတ်များ၏ ကဲ့ရဲ့ရှုတ်ချမှုကို ခံခဲ့ရ",
-   "summary_my": "Sixers အသင်းသည် လူစာရင်းမစုံလင်သော Pistons အသင်းကို ၁၁၀ မှတ် ၉၃ မှတ်ဖြင့် ရှုံးနိမ့်ပွဲတွင် ၎င်းတို့၏ ယခုရာသီအနိမ့်ဆုံးရမှတ်နှင့် ထပ်တူကျခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50749194/sixers-match-season-low-loss-short-handed-pistons",
-   "published": "2026-12-11T06:53:01Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-53093b36ae6c70",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "GTA 6 sweeps 2027 Game Awards... and Lady Gaga makes a surprise appearance",
-   "title_my": "GTA 6 သည် 2027 Game Awards တွင် ဆုများစွာ ဆွတ်ခူးခဲ့ပြီး Lady Gaga က အံ့အားသင့်ဖွယ် ပါဝင်ပြသခဲ့",
-   "summary_my": "LA မြို့တွင် ကျင်းပသည့် အခမ်းအနား၌ Rockstar Games ၏ လက်ရာမြောက်ဂိမ်းက ဆုများစွာ ရရှိခဲ့ပြီး အဓိကျသည့် ထုတ်ဖော်ပြသမှုများလည်း ရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o",
-   "published": "2026-12-11T06:49:00Z"
-  },
-  {
-   "id": "a-c2ab510e089532",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Who am I? Plus today's other quizzes",
-   "title_my": "ငါ ဘယ်သူလဲ။ နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
-   "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser တို့ဖြင့် သင်၏ ဘောလုံးအသိပညာကို စမ်းသပ်ပါ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmlye7dex5n9o",
-   "published": "2026-12-11T06:48:14Z"
-  },
-  {
-   "id": "a-735eba66d64d53",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "What time are the ringwalks? All you need to know about Fury v Joshua",
-   "title_my": "ပွဲစတင်မည့် အချိန်က ဘယ်အချိန်လဲ။ Fury နှင့် Joshua ပွဲစဉ်အကြောင်း သိသင့်သမျှ",
-   "summary_my": "কার্ডিෆ်မြို့တွင် ကျင်းပမည့် Tyson Fury နှင့် Anthony Joshuaတို့၏ WBA စူပါဟဲဗီးဝိတ် ကမ္ဘာ့ချန်ပီယံရှော့ပွဲစဉ်အကြောင်း သိသင့်သမျှကို ဖော်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo",
-   "published": "2026-12-11T06:42:27Z"
   }
  ]
 }
