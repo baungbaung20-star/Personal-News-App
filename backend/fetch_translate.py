@@ -55,7 +55,10 @@ BODY_SLEEP_SECONDS = 4  # Gemini request များကြား နားခ�
 MAX_BODY_SECONDS = 420  # စာအပြည့်အစုံ အပိုင်းကို ဒီစက္ကန့်ထက် မကြာစေရန် (workflow timeout မတိုင်ခင်)
 MAX_BODY_TRIES = 3  # ယာယီအမှား (network, Gemini ရလဒ်ညံ့) အတွက် ကြိုးစားခွင့် အကြိမ်ရေ
 GEMINI_ATTEMPTS = 2  # model တစ်ခုချင်းကို ကြိုးစားမည့် အကြိမ်ရေ (ပြီးလျှင် နောက် model သို့ပြောင်း)
-DEFAULT_FALLBACK_MODELS = "gemini-3.5-flash"
+DEFAULT_FALLBACK_MODELS = (
+    "gemini-3.5-flash,gemini-3.1-flash-lite,gemini-3-flash-preview,"
+    "gemini-2.5-flash-lite,gemini-2.5-flash,gemini-3.6-flash,gemini-3.7-flash"
+)  # model တစ်ခုချင်းစီ၏ free quota သီးခြားဖြစ်သဖြင့် များများထားလျှင် တစ်နေ့စာ ပိုရ
 BROWSER_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -307,15 +310,22 @@ class ModelChain:
 
     def call(self, body, api_key, log=print):
         last = None
-        while self.index < len(self.models):
-            model = self.models[self.index]
+        i = self.index
+        while i < len(self.models):
+            model = self.models[i]
             try:
                 return call_gemini(body, api_key, model)
             except (QuotaError, ModelNotFoundError) as err:
                 last = err
                 log(f"[model] {model} မသုံးနိုင် ({type(err).__name__})၊ နောက် model သို့ ပြောင်းသည်")
-                self.index += 1
+                if i == self.index:
+                    self.index += 1  # quota ပြည့်/မရှိ -> ဒီ run တစ်ခုလုံး ကျော်
+                i += 1
                 self._log_available(api_key, log)
+            except OverloadError as err:
+                last = err
+                log(f"[model] {model} အလုပ်များနေ (503)၊ ယာယီ နောက် model ကို စမ်းသည်")
+                i += 1  # ယာယီသာ၊ model ကို မဖယ်
         # model အားလုံး မသုံးနိုင်တော့ -> QuotaError ဖြင့် ရပ် (ကြိုးစားခွင့်မလျှော့၊ နောက် run တွင် ပြန်ကြိုးစား)
         raise QuotaError(f"model အားလုံး မသုံးနိုင်ပါ: {str(last)[:200]}")
 
