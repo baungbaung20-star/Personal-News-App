@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:17:46Z",
+ "updated": "2026-12-11T18:33:48Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,116 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-d047ee47ef10d7",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Matildas draw world champions Spain and Argentina in World Cup group",
+   "title_my": "မာတီဒါအသင်းသည် ကမ္ဘာ့ချန်ပီယံ စပိန်နှင့် အာဂျင်တီးနားတို့နှင့် ကမ္ဘာ့ဖလားအုပ်စုတူ ကျရောက်",
+   "summary_my": "မာလဝီအသင်းသည် C အုပ်စု၏ စတုတ္ထမြောက်အသင်း ဖြစ်လာပြီး ဇွန်လ ၂၆ ရက်နေ့တွင် စပိန်အသင်းနှင့် စတင်ယှဉ်ပြိုင်ရမည်ဖြစ်သည်။ ဘရာဇီးနိုင်ငံ၌ ကျင်းပမည့် ၂၀၂၇ အမျိုးသမီး ကမ္ဘာ့ဖလားပြိုင်ပွဲတွင် ဩစတြေးလျအသင်းသည် ချန်ပီယံစပိန်အသင်းနှင့် အုပ်စုတူ ကျရောက်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/matildas-draw-world-champions-spain-and-argentina-in-world-cup-group",
+   "published": "2026-12-11T18:24:08Z",
+   "has_body": true
+  },
+  {
+   "id": "a-85742db592f3ea",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel’s ambassador to the US to resign amid change of gov’t: Reports",
+   "title_my": "အစ္စရေးဝန်ကြီးချုပ်သစ် လက်ထက်တွင် အမေရိကန်ဆိုင်ရာ အစ္စရေးသံအမတ် ရာထူးမှနုတ်ထွက်မည်ဟု သတင်းထွက်ပေါ်",
+   "summary_my": "နေတန်ယာဟုကို အခိုင်အမာထောက်ခံသူ ယီချီရယ်လိုက်တာသည် ဝန်ကြီးချုပ်သစ် အီเซင်ကော့ထံသို့ နုတ်ထွက်စာ တင်သွင်းခဲ့သည်ဟု သတင်းများက ဆိုသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss",
+   "published": "2026-12-11T18:23:22Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-c85bb0728e40bb",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Who is 'ethical hacker' behind apparent passport details leak?",
+   "title_my": "နိုင်ငံကူးလက်မှတ် အချက်အလက်များ ပေါက်ကြားမှုနောက်ကွယ်တွင် ရှိနေသည့် 'ကျင့်ဝတ်သိက္ခာရှိသော ဟက်ကာ' မှာ မည်သူနည်း",
+   "summary_my": "ဆဆက်စ် မြို့စားနှင့် မြို့စားကတော်၊ ပြင်သစ်သမ္မတ Emmanuel Macron နှင့် ဗြိတိန်ဝန်ကြီးချုပ်ဟောင်း Boris Johnson တို့၏ ပုံစံရှိသော နိုင်ငံကူးလက်မှတ် အချက်အလက်များ ပေါက်ကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cr15eyep7l25o",
+   "published": "2026-12-11T18:21:46Z",
+   "has_body": true
+  },
+  {
+   "id": "a-18e85602e5e6ff",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Labour Party systems offline over weekend after data hack",
+   "title_my": "အချက်အလက် ဟက်ခ်ခံရပြီးနောက် Labour ပါတီ၏ စနစ်များ သီတင်းပတ်ကုန်တွင် အလုပ်မလုပ်တော့",
+   "summary_my": "သတင်းအချက်အလက် ကော်မရှင်နာရုံး (ICO) က Labour ပါတီသည် အချက်အလက် ပေါက်ကြားမှုနှင့်ပတ်သက်၍ တရားဝင်အစီရင်ခံစာ တင်သွင်းခဲ့ကြောင်း အတည်ပြုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o",
+   "published": "2026-12-11T18:21:16Z",
+   "has_body": true
+  },
+  {
+   "id": "a-77247b0cf1c278",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Why I didn’t miss CarPlay while driving the Rivian R2",
+   "title_my": "Rivian R2 ကို မောင်းနှင်စဉ် CarPlay ကို အဘယ်ကြောင့် လက်မလွတ်ခဲ့ရသနည်း",
+   "summary_my": "Rivian ၏ UI/UX သည် ကျွန်ုပ်ကို အထင်ကြီးစေသော်လည်း CarPlay မပါဘဲ နေထိုင်ရခြင်းသည် ကုန်ကျစရိတ် ရှိနိုင်ပါသည်။",
+   "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+   "published": "2026-12-11T18:13:47Z",
+   "has_body": true
+  },
+  {
+   "id": "a-cb2696ac5fa082",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "This is Microsoft’s new Windows 11 wallpaper",
+   "title_my": "ဤသည်မှာ Microsoft ၏ Windows 11 နောက်ခံပုံအသစ် ဖြစ်သည်",
+   "summary_my": "လအစောပိုင်းက Windows 11 ၏ မူလနောက်ခံပုံကို ပြောင်းလဲရန် စီစဉ်နေကြောင်း ကျွန်ုပ်ဖော်ပြခဲ့သည်။ ယနေ့တွင် Microsoft သည် Bloom နောက်ခံပုံနေရာတွင် အစားထိုးမည့် ဒီဇိုင်းအသစ်များကို ပြသနေပြီ ဖြစ်သည်။",
+   "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+   "published": "2026-12-11T18:10:38Z",
+   "has_body": true
+  },
+  {
+   "id": "a-dadb383070afd7",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+   "title_my": "ဆာဗာပြဿနာကြောင့် Logitech ၏ Harmony ရီမုတ်များသည် တုံ့ပြန်မှုမရှိတော့ခြင်း သို့မဟုတ် နှေးကွေးနေခြင်း",
+   "summary_my": "လွန်ခဲ့သည့် နှစ်ရက်အတွင်း Logitech Harmony Reddit တွင် အသုံးပြုသူများက ၎င်းတို့၏ ရီမုတ်များ နှေးကွေးသွားကြောင်း သတင်းပို့ခဲ့ကြသည်။",
+   "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+   "published": "2026-12-11T18:09:24Z",
+   "has_body": true
+  },
+  {
+   "id": "a-9be0391b1c9f10",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "England drawn with Denmark in Women’s World Cup group stage while Ireland face USA challenge",
+   "title_my": "အမျိုးသမီး ကမ္ဘာ့ဖလားအုပ်စုအဆင့်တွင် အင်္ဂလန်သည် ဒိန်းမတ်နှင့် တစ်အုပ်စုတည်းကျပြီး အိုင်ယာလန်သည် USA နှင့် ရင်ဆိုင်ရမည်",
+   "summary_my": "အင်္ဂလန်အသင်းသည် B အုပ်စုတွင် ဒိန်းမတ်၊ ኮလံဘီယာ၊ မော်ရိုကိုတို့နှင့် တစ်အုပ်စုတည်း ကျရောက်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-england-denmark-ireland-usa-spain",
+   "published": "2026-12-11T18:07:53Z",
+   "has_body": true
+  },
+  {
+   "id": "a-1500c7a788662a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "No decision has been made on BBC funding yet, says Burnham",
+   "title_my": "BBC ရန်ပုံငွေနှင့် ပတ်သက်၍ မည်သည့် ဆုံးဖြတ်ချက်မှ မချရသေးဟု Burnham ပြော",
+   "summary_my": "ကော်ပိုရေးရှင်းအတွက် ပြည်သူ့ထောက်ခံမှု အများဆုံးရရှိမည့် ဖြေရှင်းနည်းလမ်းကို ရှာဖွေလိုကြောင်း ဝန်ကြီးချုပ်က BBC ကို ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo",
+   "published": "2026-12-11T18:06:30Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b0df6e261d400e",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
+   "title_my": "Snap ၏ Specs AR မျက်မှန်များကို ပြင်ဆင်ရန် မလွယ်ကူကြောင်း iFixit ၏ စစ်ဆေးတွေ့ရှိချက်များက ဖော်ပြ",
+   "summary_my": "Snap ၏ Specs AR စမတ်မျက်မှန်များအတွက် ကြိုတင်မှာယူမှုများကို ယခုလအစောပိုင်းက စတင်ခဲ့ပြီး အဆိုပါ ဝတ်ဆင်နိုင်သော ပစ္စည်းအတွက် ဒေါ်လာ 2,195 သုံးစွဲမည်ဆိုပါက ပျက်စီးမှုမရှိအောင် အစွမ်းကုန် ကြိုးပမ်းသင့်သည်။",
+   "url": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
+   "published": "2026-12-11T18:02:18Z",
+   "has_body": true
   },
   {
    "id": "a-b86f2bbe5e75db",
@@ -31,6 +141,17 @@
    "title_my": "Netflix သည် ၂၀၃၀ နှင့် ၂၀၃၄ ကမ္ဘာ့ဖလားများအတွက် အမေရိကန်ပြည်ထောင်စု၏ သီးသန့်ထုတ်လွှင့်ခွင့်ကို ရရှိ",
    "summary_my": "စထရိမ်းမင်းပလပ်ဖောင်း Netflix သည် အမေရိကန်နိုင်ငံအတွင်း နောက်ထပ်အမျိုးသားကမ္ဘာ့ဖလားနှစ်ခုကို သီးသန့်ထုတ်လွှင့်ခွင့် ရရှိခဲ့သည်။ ဤသည်မှာ ဖီဖာ၏ ရေရှည်အမေရိကန် မိတ်ဖက်ဖြစ်သော Fox Sports အတွက် ကြီးမားသော ထိုးနှက်ချက်တစ်ခု ဖြစ်လာသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups",
+   "published": "2026-12-11T17:49:08Z",
+   "has_body": true
+  },
+  {
+   "id": "a-1a92ad393680df",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
+   "title_my": "လာမည့် ကမ္ဘာ့ဖလားပွဲစဉ်နှစ်ခုကို ထုတ်လွှင့်ရန် Netflix သည် ဒေါ်လာ ၄ ဘီလီယံအထိ ပေးချေနေရသည်ဟု သတင်းထွက်ပေါ်",
+   "summary_my": "Bloomberg ၏ ဖော်ပြချက်အရ Netflix သည် 2030 နှင့် 2034 FIFA အမျိုးသား ကမ္ဘာ့ဖလားပွဲစဉ်များကို Fox နှင့် Amazon ကဲ့သို့သော ပြိုင်ဘက်များကို ကျော်လွန်၍ ထုတ်လွှင့်ခွင့် ရရှိမည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
    "published": "2026-12-11T17:49:08Z",
    "has_body": true
   },
@@ -637,7 +758,7 @@
    "summary_my": "လေကြောင်းအတတ်ပညာ မိတ်ဆက်လမ်းညွှန် - ဒလက် ဆန်းစစ်လေ့လာခြင်း။ အထွေထွေလေကြောင်း သို့မဟုတ် ကိုယ်ပိုင်လေယာဉ် အများစုကို ဒလက်များကို လည်ပတ်စေပြီး တွန်းအားထုတ်ပေးသည့် အတွင်းမီးလောင်အင်ဂျင်များဖြင့် မောင်းနှင်ထားသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-analysis/",
    "published": "2026-12-11T15:59:35Z",
-   "body_tries": 1
+   "body_tries": 2
   },
   {
    "id": "a-4733519b2d2525",
@@ -2992,122 +3113,6 @@
    "summary_my": "လေ့လာဆန်းစစ်မှုအပြီးတွင် NASA ၏ သိပ္ပံပရောဂျက်များ၌ ကူညီပေးခဲ့ကြသော စေတနာ့ဝန်ထမ်း ၁၀၀၀ ကျော်သည် သိပ္ပံပညာရှင်များနှင့်အတူ သုံးသပ်အတည်ပြုထားသော သုတေသနစာတမ်းများကို ပူးတွဲရေးသားခဲ့ကြကြောင်း ဂုဏ်ယူဝမ်းမြောက်စွာ ထုတ်ပြန်ခဲ့သည်။ ဤစာတမ်းများထဲမှ ၃၀ တွင် စေတနာ့ဝန်ထမ်းများက ပထမဆုံးရေးသားသူများအဖြစ် ပါဝင်ခဲ့ကြသည်။",
    "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
    "published": "2026-12-10T22:55:00Z"
-  },
-  {
-   "id": "a-043307d1afca82",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Why James Wade is a good fit as the New York Liberty's next coach",
-   "title_my": "ဂျိမ်းစ် ဝိတ်ဒ်သည် New York Liberty အသင်း၏ နည်းပြသစ်အဖြစ် ဘာကြောင့် သင့်လျော်သလဲ",
-   "summary_my": "နူးယောက်မြို့ရှိ ဂျိမ်းစ် ဝိတ်ဒ်အပေါ် မျှော်လင့်ချက်တွေက ဘာတွေလဲ၊ Liberty ရဲ့ ခန့်အပ်မှုက Stephanie White ကို ဘယ်လို အနေအထားမှာ ထားခဲ့လဲ။",
-   "url": "https://www.espn.com/wnba/story/_/id/50745054/new-york-liberty-hire-james-wade-coach",
-   "published": "2026-12-10T22:44:05Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-01db62d20e2eb2",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "What's next for Michigan, Wake Forest with Jake Dickert heading to Ann Arbor?",
-   "title_my": "ဂျိတ် ဒီကာ့တ် Ann Arbor သို့ သွားရောက်မည့်အပေါ် Michigan နှင့် Wake Forest တို့၏ နောက်ဆက်တွဲ",
-   "summary_my": "ဒီကာ့တ်သည် Demon Deacons အသင်းကို ACC ချန်ပီယံဆုနှင့် လာမည့် CFP တွင် နံပါတ် 4 နေရာသို့ ပို့ဆောင်ပေးခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50744531/jake-dickert-michigan-wake-forest-questions",
-   "published": "2026-12-10T22:42:45Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-d6443c34e90c8a",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Grading Power 4 head coaching hires",
-   "title_my": "Power 4 အဓိကနည်းပြ ခန့်အပ်မှုများကို အဆင့်သတ်မှတ်ခြင်း",
-   "summary_my": "နည်းပြသစ်များ လိုအပ်နေသော အသင်းများသည် လှုပ်ရှားမှုများ လုပ်ဆောင်နေကြသည်။ ကျွန်ုပ်တို့သည် ရှေ့ဆက်ကြုံတွေ့ရမည့် စိန်ခေါ်မှုများကို လေ့လာနေပါသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50744968/grading-coaching-hires",
-   "published": "2026-12-10T22:42:45Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-ebe1fc65cf24a8",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-   "title_my": "NIH ညွှန်ကြားရေးမှူးက \"Havana syndrome\" သုတေသနသည် လှည့်စားမှုနှင့် ကျင့်ဝတ်နှင့်မညီမှုတို့ ရှိခဲ့ကြောင်း ပြောကြား",
-   "summary_my": "Jay Bhattacharya က NIH အပြင်ဘက်တွင် အခြားသော စုံစမ်းစစ်ဆေးမှုတစ်ခုကို ထပ်မံပြုလုပ်မည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-   "published": "2026-12-10T22:31:22Z"
-  },
-  {
-   "id": "a-6d08839ce810d8",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Khelif considered quitting boxing after Olympic gender row",
-   "title_my": "အိုလံပစ် ကျား/မ အငြင်းပွားမှုအပြီးတွင် လက်ဝှေ့ကစားခြင်းကို စွန့်လွှတ်ရန် စဉ်းစားခဲ့ကြောင်း Khelif ပြော",
-   "summary_my": "အယ်လ်ဂျီးရီးယားနိုင်ငံမှ Imane Khelif သည် 2024 ပဲရစ်အိုလံပစ်တွင် ကျား/မ အငြင်းပွားမှု၌ ပါဝင်ပတ်သက်ခဲ့ရပြီးနောက် လက်ဝှေ့ထိုးခြင်းကို စွန့်လွှတ်ရန် စဉ်းစားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o",
-   "published": "2026-12-10T22:30:49Z"
-  },
-  {
-   "id": "a-cd9e107707e193",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ex-UFC fighters charged with match-fixing",
-   "title_my": "UFC တိုက်ခိုက်ရေးသမားဟောင်းများ ပွဲစားစားမှုဖြင့် တရားစွဲဆိုခံရ",
-   "summary_my": "UFC တိုက်ခိုက်ရေးသမားနှင့် နည်းပြဟောင်း James Krause အပြင် ကစားသမားများဖြစ်ကြသော Darrick Minner နှင့် Jeff Molina တို့သည် အမေရိကန်ဖက်ဒရယ်တရားရုံးတွင် ပွဲစားစားမှုများဖြင့် တရားစွဲဆိုခံနေရသည်။",
-   "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o",
-   "published": "2026-12-10T22:28:56Z"
-  },
-  {
-   "id": "a-73114f4e0776e0",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-   "title_my": "Iconiq, Satya Nadella နှင့် Mustafa Suleyman တို့ထံမှ Runlayer ရန်ပုံငွေ ယူရို 90 သန်း ရရှိ",
-   "summary_my": "Runlayer ၏ အဆိုအရ ၎င်းသည် တစ်ပတ်အတွင်း ပြီးမြောက်ခဲ့သော ကြိုတင်ရန်ပုံငွေရှာဖွေမှု တစ်ခုဖြစ်သည်။ ၎င်းသည် တစ်နှစ်အတွင်း အဆိုပါစတတ်အပ်၏ တတိယမြောက် ရန်ပုံငွေရှာဖွေမှုဖြစ်ပြီး စုစုပေါင်း ရန်ပုံငွေ 132 သန်း ရရှိခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-   "published": "2026-12-10T22:26:15Z"
-  },
-  {
-   "id": "a-3e62eaa7f92aaf",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Chelsea in race for Nusa - Friday's gossip",
-   "title_my": "Nusa အတွက် ပြိုင်ဆိုင်မှုတွင် ပါဝင်နေသည့် ချယ်လ်ဆီး - သောကြာနေ့ သတင်းများ",
-   "summary_my": "ချယ်လ်ဆီးအသင်းသည် Antonio Nusa ကို စိတ်ဝင်စားနေသော်လည်း RB Leipzig က တောင်ပံကစားသမားကို ရောင်းချရန် မည်သည့်အစီအစဉ်မှ မရှိပေ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo",
-   "published": "2026-12-10T22:25:55Z"
-  },
-  {
-   "id": "a-6eee4640e6c731",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Alabama AD: 'Highly convinced' DeBoer wouldn't leave for Michigan job",
-   "title_my": "DeBoer အနေဖြင့် Michigan ရာထူးအတွက် ထွက်သွားမည်မဟုတ်ဟု အလာဘားမား အားကစားဒါရိုက်တာ (AD) က အခိုင်အမာဆို",
-   "summary_my": "အလာဘားမား အားကစားဒါရိုက်တာ Greg Byrne က ESPN သို့ ပြောကြားရာတွင် ဘောလုံးနည်းပြ Kalen DeBoer သည် Michigan တွင် တူညီသောရာထူးအတွက် လျှောက်ထားရန်ရှိသော်လည်း ဆက်လက်နေထိုင်မည်ဟု \"အခိုင်အမာယုံကြည်ကြောင်း\" ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50745367/alabama-ad-highly-convinced-kalen-deboer-leave",
-   "published": "2026-12-10T22:21:42Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-04532cb50d47d3",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Frozen tundra: BYU's Sitake downplays field conditions for first-round CFP game",
-   "title_my": "အေးခဲနေသော ကွင်းပြင် - BYU ၏ Sitake က ပထမအဆင့် CFP ပွဲစဉ်အတွက် ကွင်းအခြေအနေကို ပေါ့ပေါ့ပါးပါး ပြောဆို",
-   "summary_my": "BYU နည်းပြ Kalani Sitake က Cougars အသင်း၏ သဘာဝမြက်ခင်းပြင်ကွင်းသည် Indiana အသင်းနှင့် ကစားမည့် College Football Playoff ပထမအဆင့် ပွဲစဉ်တွင် အဓိကအချက် တစ်ခုဖြစ်လာမည်မဟုတ်ကြောင်း လျှော့ပေါ့ပြောဆိုခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50743726/byu-sitake-downplays-field-conditions-cfp-game-vs-indiana",
-   "published": "2026-12-10T22:21:41Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-ee68f7ad4f508d",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Nabers denies mocking McCarthy, says cameras creating untrue narrative",
-   "title_my": "McCarthy ကို လှောင်ပြောင်ခြင်းမရှိကြောင်းနှင့် ကင်မရာများက မမှန်မကန် လုပ်ကြံဖန်တီးနေခြင်းဖြစ်ကြောင်း Nabers ငြင်းဆို",
-   "summary_my": "Giants အသင်း၏ ကြယ်ပွင့် Wide Receiver Malik Nabers က တနင်္ဂနွေနေ့က 49ers အသင်းကို ရှုံးနိမ့်ခဲ့သည့်ပွဲစဉ်အတွင်း ဘေးစည်းတွင် ကွာတားဘတ် J.J. McCarthy ကို လှောင်ပြောင်ခြင်း သို့မဟုတ် အော်ဟစ်ခြင်း မရှိခဲ့ကြောင်း ဗုဒ္ဓဟူးနေ့တွင် ငြင်းဆိုခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
-   "published": "2026-12-10T22:21:41Z",
-   "body_skip": true
   }
  ]
 }
