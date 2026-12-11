@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:02:03Z",
+ "updated": "2026-12-11T03:31:59Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,17 @@
    "body_skip": true
   },
   {
+   "id": "a-8e5982917112e1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+   "title_my": "တော်ဝင်မိသားစုနှင့် ဝန်ကြီးချုပ်ဟောင်းများ၏ राह်စပို့စ်များ ပေါက်ကြားမှုအား အစိုးရ စုံစမ်းစစ်ဆေးနေ",
+   "summary_my": "ပေါက်ကြားမှု၏ ဗဟိုချက်တွင်ရှိသော လုံခြုံရေးသုတေသီက ဒုတိယဘုရင်ခံနှင့် ဇနီးတို့ပိုင်ဆိုင်သည်ဟု ဆိုထားသော စာရွက်စာတမ်းများကို မျှဝေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+   "published": "2026-12-11T03:02:59Z",
+   "has_body": true
+  },
+  {
    "id": "a-821bb1c0fb36f4",
    "source": "The Verge",
    "category": "tech",
@@ -20,7 +31,19 @@
    "title_my": "The Game Awards ပွဲတွင် Big Walk ဂိမ်းဖန်တီးသူက 'Free Palestine' ဟု ပြောကြားခဲ့ပြီး Xbox ကို သပိတ်မှောက်ရန် တောင်းဆို",
    "summary_my": "Big Walk ဂိမ်းစတူဒီယို House House သည် The Game Awards ပွဲတွင် Games for Impact ဆုကို ရရှိခဲ့ပြီး ဖန်တီးသူ Jake Strasser က ပရိသတ်ထံမှ 25 စက္ကန့်ကြာ လက်ခုပ်သံများ ရရှိခဲ့သည့် \"Free Palestine\" ဟူသော သတင်းစကားကို ပြောကြားခဲ့သည်။ ပရိသတ်အား လက်ခုပ်တီး အော်ဟစ်ရန် စက္ကန့် 30 နီးပါး အချိန်ပေးပြီးနောက် ၎င်းက ဆက်လက်လှုံ့ဆော်မှုပြုလုပ်ခဲ့သည်။",
    "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-   "published": "2026-12-11T02:57:18Z"
+   "published": "2026-12-11T02:57:18Z",
+   "has_body": true
+  },
+  {
+   "id": "a-be9a1084fc8f21",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Netanyahu is out. So what’s next for Palestinians?",
+   "title_my": "နေတန်ယာဟု ရာထူးမှ ထွက်သွားပြီဖြစ်ရာ ပါလက်စတိုင်းများအတွက် ရှေ့ဆက်ဘာဖြစ်လာမလဲ",
+   "summary_my": "ဂါဒီ အိုက်ဆန်ကော့သည် အစ္စရေးဝန်ကြီးချုပ်အဖြစ် ဗန်ဂျမင် နေတန်ယာဟု၏နေရာကို ဆက်ခံခဲ့သည်။ ပါလက်စတိုင်းများအတွက် အပြောင်းအလဲများ ရှိလာနိုင်ပါသလား။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
+   "published": "2026-12-11T02:45:56Z",
+   "body_skip": true
   },
   {
    "id": "a-a31357fa7e29a7",
@@ -119,7 +142,7 @@
    "summary_my": "အမေရိကန်ကွန်ဂရက်ရှေ့မှောက်သို့ ဂျင်ဆန်ဟွမ် တတိယအကြိမ် ရောက်ရှိလာမှုသည် ဥပဒေပြုအမတ်များထံမှ အေးစက်စက် တုံ့ပြန်မှုကိုသာ ရရှိခဲ့သည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
    "published": "2026-12-11T01:34:40Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-d04214f03dd774",
@@ -1306,8 +1329,7 @@
    "title_my": "သက်တမ်းကုန်ဆုံးသွားသော စောင့်ကြည့်ထောက်လှမ်းရေး ဥပဒေသစ်တစ်ရပ်သည် အမေရိကန် ကွန်ဂရက်လွှတ်တော်၏ အဓိက တိုက်ပွဲတစ်ခု ဖြစ်လာပုံ",
    "summary_my": "ဥပဒေပြုအမတ်များက ပြုပြင်ပြောင်းလဲမှုများပြုလုပ်ရန် တွန်းအားပေးနေချိန်တွင် အမေရိကန် သူလျှိုခေါင်းဆောင် Jay Clayton က ကွန်ဂရက်လွှတ်တော်အနေဖြင့် Section 702 ကို နှစ်မကုန်မီ သက်တမ်းတိုးပေးရန် တိုက်တွန်းနေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/how-an-expired-surveillance-law-became-a-defining-fight-in-us-congress?traffic_source=rss",
-   "published": "2026-12-10T19:13:06Z",
-   "has_body": true
+   "published": "2026-12-10T19:13:06Z"
   },
   {
    "id": "a-037ff40afe419f",
@@ -1317,8 +1339,7 @@
    "title_my": "လောင်းကစားပိတ်ပင်မှုသည် ပထမပြင်ဆင်ချက် လွတ်လပ်စွာပြောဆိုခွင့်ကို ချိုးဖောက်သည်ဟုဆိုကာ Polymarket က Utah ပြည်နယ်ကို တရားစွဲဆို",
    "summary_my": "Utah ပြည်နယ်တွင် ရောင်းဝယ်ဖောက်ကားမှုများကို ရပ်တန့်ခိုင်းခဲ့ရပြီးနောက် Polymarket က စကားပြောခွင့် ချိုးဖောက်ခံရသည်ဟုဆိုကာ တရားစွဲဆိုခဲ့သည်။",
    "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
-   "published": "2026-12-10T19:06:48Z",
-   "has_body": true
+   "published": "2026-12-10T19:06:48Z"
   },
   {
    "id": "a-47df4b71ee9ab9",
@@ -3120,26 +3141,6 @@
    "summary_my": "ကစားသမားများသည် FIFA World Cup တွင် တူညီသောဆုကြေးငွေနှင့် ဒေသတွင်းပြိုင်ပွဲများတွင် ပိုမိုများပြားသော ငွေကြေးလျော်ကြေးများကို တောင်းဆိုနေကြသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
    "published": "2026-12-10T08:22:24Z"
-  },
-  {
-   "id": "a-a01c3d3b245da7",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'I wanted to be perfect... sport's not like that'",
-   "title_my": "ကျွန်ုပ်သည် ပြီးပြည့်စုံရန် ဆန္ဒရှိသော်လည်း အားကစားသည် ထိုကဲ့သို့ မဟုတ်ပါ",
-   "summary_my": "Archie McParland သည် ပြင်းထန်သောဒဏ်ရာကို မည်သို့ကျော်ဖြတ်ခဲ့ပြီး Northampton Saints နှင့် England အသင်းတို့အတွက် အောင်မြင်သောနှစ်တစ်နှစ်ကို ရရှိခဲ့ပုံ။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crvg2003v63yo",
-   "published": "2026-12-10T08:20:16Z"
-  },
-  {
-   "id": "a-85d2304eb2e963",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-   "title_my": "အသက် ၁၆ နှစ်အောက် ဆိုရှယ်မီဒီယာပိတ်ပင်မှုနှင့်ပတ်သက်ပြီး နည်းပညာကုမ္ပဏီများနှင့် ရင်ဆိုင်ရန် Ofcom ဆုတ်ခွာမည်မဟုတ်",
-   "summary_my": "ယင်းစည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့သည် အသက် ၁၆ နှစ်အောက် ကလေးငယ်များ အဆိုပါဆိုက်များသို့ မေ ၂၆ ရက်မှစတင်ဝင်ရောက်ခြင်း မရှိစေရန်အတွက် မူကြမ်းလမ်းညွှန်ချက်များကို ရေးဆွဲလျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo",
-   "published": "2026-12-10T08:18:07Z"
   }
  ]
 }
