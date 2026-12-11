@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:02:12Z",
+ "updated": "2026-12-11T08:33:01Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,83 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-8bf94f7f85e522",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Devenny targeting big 2027 for club and country",
+   "title_my": "ဒီဗင်နီသည် ကလပ်နှင့် နိုင်ငံအတွက် ၂၀၂၇ ခုနှစ်တွင် ကြီးမားသော ပစ်မှတ်ထားနေ",
+   "summary_my": "မြောက်အိုင်ယာလန်မှ ဂျပ်စတင် ဒီဗင်နီက ချန်ပီယံရှစ်သို့ ဆင်းရခြင်းမှာ အစပိုင်းတွင် အနည်းငယ် စိုးရိမ်စရာကောင်းသော်လည်း စတော့စီးတီး ကလပ်အသစ်နှင့်အတူ ပရီးမီးယားလိဂ်သို့ အမြန်ဆုံး ပြန်လည်တက်လှမ်းရန် ရည်မှန်းထားကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjdx1p5zpyv0o",
+   "published": "2026-12-11T08:23:27Z",
+   "has_body": true
+  },
+  {
+   "id": "a-7b39e2ebd69b65",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Ryan Gauld: ‘It would be terrible to imagine Vancouver without an MLS team’",
+   "title_my": "ရိုင်ယန် ဂေါလ်ဒ် - ဗန်ကူးဗားတွင် MLS အသင်းမပါဘဲ စဉ်းစားကြည့်ပါက အလွန်ဆိုးရွားလိမ့်မည်",
+   "summary_my": "စကော့တလန် မက်ဆီဟု တင်စားခံရသူက ဝှိုက်ကက်ပ်စ် အသင်းကို ချန်ပီယံဆုသို့ ဦးဆောင်သွားရန်နှင့် သူချစ်မြတ်နိုးလာသည့် ကလပ်နှင့် မြို့တော်၏ အနာဂတ်ကို လုံခြုံစေရန် ကူညီပေးလိုသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/ryan-gauld-it-would-be-terrible-to-imagine-vancouver-without-an-mls-team",
+   "published": "2026-12-11T08:00:10Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b67e667e1d3d38",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Chess: Javokhir Sindarov victorious in Geneva while Magnus Carlsen shines in London",
+   "title_my": "စစ်တုရင် - ဂျီနီဗာတွင် ဂျာဗိုခီယာ ସင်ဒါရော့ဗ် အနိုင်ရရှိပြီး လန်ဒန်တွင် မက်ဂနပ်စ် ကားလ်ဆင် တောက်ပနေ",
+   "summary_my": "ဥဇဘက်ကစ္စတန် လူငယ် ကစားသမားက အိန္ဒိယနိုင်ငံမှ ဂူကက်ရှ် ဒိုမာရာဂျူကို အနိုင်ယူကာ ကမ္ဘာ့ချန်ပီယံဘွဲ့ကို ဆွတ်ခူးခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/11/chess-javokhir-sindarov-victorious-in-geneva-while-magnus-carlsen-shines-in-london",
+   "published": "2026-12-11T08:00:09Z",
+   "has_body": true
+  },
+  {
+   "id": "a-0316f304a7bf75",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+   "title_my": "AI နှင့် အတိုးနှုန်း စိုးရိမ်မှုများကြောင့် အာရှစတော့ရှယ်ယာဈေးကွက်များ ထိုးကျ",
+   "summary_my": "တိုင်ဝမ်နှင့် တောင်ကိုရီးယားတို့က ရှယ်ယာရောင်းချမှုများကို ဦးဆောင်နေပြီး ၎င်းတို့၏ စံညွှန်းအညွှန်းကိန်းများ 5.3 ရာခိုင်နှုန်းအထိ ကျဆင်းသွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
+   "published": "2026-12-11T07:59:56Z",
+   "has_body": true
+  },
+  {
+   "id": "a-838261a153141a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
+   "title_my": "နိုင်ငံရပ်ခြားသို့ တိမ်းရှောင်နေရသော ခွဲထွက်ရေးခေါင်းဆောင် ကာလက်စ် ပွတ်ဂ်ဒီမွန် ပြန်လာမည့်အရေး စပိန်နိုင်ငံ ကြိုတင်ပြင်ဆင်နေ",
+   "summary_my": "ပွတ်ဂ်ဒီမွန်အား သူရဲကောင်းတစ်ဦးကဲ့သို့ ကြိုဆိုမည့် ကាតာလိုးနီးယားတွင် မျှော်လင့်ချက်များ မြင့်တက်လာသော်လည်း လူတိုင်းက သူပြန်လာခြင်းကို ကြိုဆိုနေကြခြင်းတော့ မဟုတ်ပေ။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss",
+   "published": "2026-12-11T07:56:26Z",
+   "has_body": true
+  },
+  {
+   "id": "a-3891466e9b6a95",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Have Newcastle made a mistake letting Woltemade go?",
+   "title_my": "နယူးကာဆယ်က ဗိုလ်တမ်မိတ်ကို လက်လွှတ်လိုက်မိခြင်းသည် မှားယွင်းသွားခဲ့သလော",
+   "summary_my": "နယူးကာဆယ်အသင်းအနေဖြင့် ဂိုးသွင်းခွင့်များကို အနိုင်အဖြစ်သို့ ပြောင်းလဲရန် ရုန်းကန်နေရချိန်တွင် နစ်ခ် ဗိုလ်တမ်မိတ်သည် မက်ဂပိုင်းစ်မှ အငှားဖြင့် သွားရောက်ကစားနေသော ဂျူဗนတပ်စ်အသင်းတွင် ခြေစွမ်းပြနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o",
+   "published": "2026-12-11T07:45:43Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e9eeef08f1d8a0",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Too late to sign Fernandes? FPL gameweek 15 dilemmas",
+   "title_my": "ဖာနန်ဒက်စ်ကို ခေါ်ယူရန် နောက်ကျသွားပြီလား FPL ဂိမ်းအပတ်စဉ် ၁၅ ရဲ့ အကျပ်အတည်းများ",
+   "summary_my": "ဘရူနို ဖာနန်ဒက်စ်ကို ခေါ်ယူမည်လော သို့မဟုတ် အာဆင်နယ် ခံစစ်ကို ဆက်လက်ထားရှိမည်လော။ ဖန်တီးမှုပရီးမီးယားလိဂ် မန်နေဂျာများ ရင်ဆိုင်နေရသော အကျပ်အတည်းများဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo",
+   "published": "2026-12-11T07:44:16Z",
+   "has_body": true
   },
   {
    "id": "a-63f70c8cec8df9",
@@ -55,6 +132,61 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o",
    "published": "2026-12-11T06:57:16Z",
    "has_body": true
+  },
+  {
+   "id": "a-b53cb7c1a609f6",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sources: Nets acquiring Murphy, Poole from Pelicans for Porter, two 1st-round picks",
+   "title_my": "သတင်းရင်းမြစ်များအရ နက်စ်အသင်းသည် ပယ်လီကန်စ်ထံမှ ပေါ်တာနှင့် ပထမအဆင့် ရွေးချယ်မှုနှစ်ခုအတွက် မာဖီနှင့် ပူးလ်တို့ကို ခေါ်ယူနေ",
+   "summary_my": "နက်စ်အသင်းသည် မိုက်ကယ် ပေါ်တာ ဂျူနီယာ၊ တရန့် မန်း၊ ပထမအဆင့် ရွေးချယ်မှုနှစ်ခုနှင့် ဒုတိယအဆင့် ရွေးချယ်မှုနှစ်ခုတို့ကို ပယ်လီကန်စ်အသင်းသို့ ပေးအပ်ကာ တွေ မာဖီ တတိယနှင့် ဂျော်ဒန် ပူးလ်တို့အတွက် လဲလှယ်နေကြောင်း သတင်းရင်းမြစ်များက ဆိုသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
+   "published": "2026-12-11T06:53:01Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-64229f409e240a",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Dwyane Wade's son Zaire charged with attempted murder after June arrest",
+   "title_my": "Dwyane Wade ၏ သား Zaire သည် ဇွန်လက ဖမ်းဆီးခံရပြီးနောက် လူသတ်ရန် အားထုတ်မှုဖြင့် စွဲချက်တင်ခံရ",
+   "summary_my": "Los Angeles မြို့တွင် ယခုသسبوعက ထုတ်ပြန်ခဲ့သော တရားစွဲဆိုချက်များအရ Zaire Wade သည် လူသတ်ရန် အားထုတ်မှုနှင့် တိရစ္ဆာန်ညှဉ်းပန်းနှိပ်စက်မှု အပါအဝင် စွဲချက်လေးခုအတွက် အပြစ်မရှိကြောင်း ထွက်ဆိုခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50747556/dwyane-wade-son-zaire-charged-attempted-murder",
+   "published": "2026-12-11T06:53:01Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-7f5017ea03a2d4",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Vikes nab first Thursday road win since '78 despite Cousins' 3 turnovers",
+   "title_my": "Cousins ၏ ဘောလုံးပေးပို့မှုအမှား သုံးကြိမ်ရှိခဲ့သော်လည်း Vikings အသင်းသည် ၁၉၇၈ ခုနှစ်နောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် ကြာသပတေးနေ့ အဝေးကွင်းပွဲစဉ်တွင် အနိုင်ရရှိ",
+   "summary_my": "Vikings အသင်းသည် ကြာသပတေးနေ့ညက အဝေးကွင်းပွဲစဉ်များတွင် ဆက်တိုက်ရှုံးနိမ့်ခဲ့သည့် ကိုးပွဲဆက်စံချိန်ကို ရပ်တန့်နိုင်ခဲ့ပြီး နောက်ထပ်ရှုံးပွဲတစ်ခုနှင့် ရင်ဆိုင်ရမည့်အန္တရာယ်နှင့် ရင်ဆိုင်နေရပုံပေါ်ခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots",
+   "published": "2026-12-11T06:53:01Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-7590b447c94086",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Cavs' 50-point loss sparks team meeting; Harden calls for less talk, more action",
+   "title_my": "Cavs အသင်း ရမှတ် ၅၀ ဖြင့် ရှုံးနိမ့်ခဲ့မှုကြောင့် အသင်းအစည်းအဝေးပြုလုပ်ခဲ့ပြီး Harden က စကားနည်းရန်နှင့် လက်တွေ့လုပ်ဆောင်ရန် တိုက်တွန်း",
+   "summary_my": "ရုန်းကန်နေရသော Cavaliers အသင်းသည် Heat အသင်းကို ၁၃၉ မှတ် ၈၉ မှတ်ဖြင့် ရှုံးနိမ့်ကာ အသင်းသမိုင်းတစ်လျှောက် တတိယမြောက် အဆိုးရွားဆုံး ရှုံးနိမ့်မှုနှင့် ရင်ဆိုင်ခဲ့ရပြီးနောက် ပွဲပြီးချင်း ရှည်လျားသောအစည်းအဝေးကို ပြုလုပ်ခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50748890/james-harden-calls-action-cavs-50-point-loss-heat",
+   "published": "2026-12-11T06:53:01Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-d749376ff9b20b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sixers booed at home in 'poorest performance of the season'",
+   "title_my": "Sixers အသင်းသည် 'ယခုရာသီ၏ အဆိုးရွားဆုံး စွမ်းဆောင်ရည်' ကြောင့် အိမ်ကွင်းတွင် ပရိသတ်များ၏ ကဲ့ရဲ့ရှုတ်ချမှုကို ခံခဲ့ရ",
+   "summary_my": "Sixers အသင်းသည် လူစာရင်းမစုံလင်သော Pistons အသင်းကို ၁၁၀ မှတ် ၉၃ မှတ်ဖြင့် ရှုံးနိမ့်ပွဲတွင် ၎င်းတို့၏ ယခုရာသီအနိမ့်ဆုံးရမှတ်နှင့် ထပ်တူကျခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50749194/sixers-match-season-low-loss-short-handed-pistons",
+   "published": "2026-12-11T06:53:01Z",
+   "body_skip": true
   },
   {
    "id": "a-53093b36ae6c70",
@@ -1197,8 +1329,7 @@
    "title_my": "စတိဗ် ရိုဇင်ဘတ် - ယူကရိန်းဘက်က ဆုံးရှုံးမှုများ ရှိနေသော်လည်း နှစ်ပတ်လည် ဖုန်းဆက်မေးမြန်းခန်းတွင် ပူတင်က ပေါ့ပေါ့ပါးပါး ပုံစံပြသ",
    "summary_my": "လေးနာရီကြာ ပြုလုပ်ခဲ့သော အစီအစဥ်တွင် ရိုးရာဓလေ့အရ ခြိမ်းခြိမ်းခြောက်ခြောက် ပြောဆိုမှု အနည်းငယ်ပါဝင်ခဲ့ပြီး ယူကရိန်း ငြိမ်းချမ်းရေး ဆွေးနွေးပွဲများနှင့် ပတ်သက်၍မူ အနည်းငယ်သာ ပါဝင်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo",
-   "published": "2026-12-10T21:37:53Z",
-   "has_body": true
+   "published": "2026-12-10T21:37:53Z"
   },
   {
    "id": "a-b0e6414e5c053a",
@@ -1219,8 +1350,7 @@
    "title_my": "ဗလီများထံ အီးမေးလ်ဖြင့် ခြိမ်းခြိမ်းမှုများ ပေးပို့ခံရပြီးနောက် ဖက်ဒရယ်အစိုးရ၏ စုံစမ်းစစ်ဆေးမှုကို အမေရိကန် မွတ်စလင်အဖွဲ့ တောင်းဆို",
    "summary_my": "ပြည်နယ်ပေါင်းစုံတွင် တပြိုင်နက်တည်း ပြုလုပ်ခဲ့သော ခြိမ်းခြောက်မှုများ မှတ်တမ်းတင်ခံရပြီးနောက် အစ္စလာမ်ဘာသာရေး စင်တာ တစ်ဒါဇင်ကျော်မှာ အထူးသတိအနေအထားတွင် ရှိနေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss",
-   "published": "2026-12-10T21:36:58Z",
-   "has_body": true
+   "published": "2026-12-10T21:36:58Z"
   },
   {
    "id": "a-2428f0133924e1",
@@ -1230,8 +1360,7 @@
    "title_my": "ချစ်ပ်မှောင်ခိုကူးမှုကို တိုက်ဖျက်ရန် AI ကလောက်စနစ်များ၏ ပိုင်ဆိုင်မှုကို Nvidia က ဆက်လက်ထိန်းသိမ်းမည်ဟု ဂျန်ဆင်ဟွမ် ပြော",
    "summary_my": "ချစ်ပ်မှောင်ခိုကူးမှုနှင့် ပတ်သက်၍ စိုးရိမ်မှုများကို တုံ့ပြန်ရန် ကုမ္ပဏီအနေဖြင့် လိုက်နာမှုမူဝါဒအသစ်ကို ကျင့်သုံးသွားမည်ဖြစ်ကြောင်း Nvidia ၏ အမှုဆောင်ချုပ် ဂျန်ဆင်ဟွမ်က ပြောကြားခဲ့သည်။ အမေရိကန်အောက်လွှတ်တော် ထောက်လှမ်းရေးကော်မတီ၏ တံခါးပိတ်ကြားနာပွဲအတွက် ပြင်ဆင်ထားသည့် မှတ်ချက်များတွင် Nvidia သည် ဒေသတွင်း ကလောက်လုပ်ငန်းများသို့ ပံ့ပိုးပေးသည့် ကွန်ပျူတာစနစ်များကို ပိုင်ဆိုင်မှုဆက်လက်ထိန်းသိမ်းထားမည်ဖြစ်ကြောင်း ဖော်ပြထားသည်။",
    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "published": "2026-12-10T21:28:16Z",
-   "has_body": true
+   "published": "2026-12-10T21:28:16Z"
   },
   {
    "id": "a-1ca49d9a9b24a1",
@@ -1241,8 +1370,7 @@
    "title_my": "ဆက်လက်ဖြစ်ပွားနေသော အစ္စရေး၏ ကျူးကျော်စစ်ကြားတွင် အမေရိကန်သည် လက်ဘနွန်နိုင်ငံသားများအတွက် ယာယီဥပဒေရေးရာ အခြေအနေကို ရပ်စဲလိုက်သည်",
    "summary_my": "ထရမ့်အစိုးရအဖွဲ့သည် စစ်ပွဲအတွင်း လက်ဘနွန်နိုင်ငံသားများ အမေရိကန်တွင် ဆက်လက်နေထိုင်ခွင့်ပြုထားသည့် ယာယီအကာအကွယ်ပေးထားသည့်အခြေအနေ (TPS) ကို အဆုံးသတ်လိုက်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
-   "published": "2026-12-10T21:23:28Z",
-   "has_body": true
+   "published": "2026-12-10T21:23:28Z"
   },
   {
    "id": "a-7c0c07d53168f8",
@@ -1252,8 +1380,7 @@
    "title_my": "Nvidia ချစ်ပ်များ တရားမဝင်လမ်းကြောင်းလွှဲမှုကို ရပ်တန့်ရန် ဂျန်ဆင်ဟွမ်၏ အစီအစဉ်",
    "summary_my": "Nvidia ၏ အမှုဆောင်ချုပ်သည် ဤလအတွင်း ကွန်ဂရက်လွှတ်တော်တွင် တတိယအကြိမ်မြောက် သက်သေထွက်ဆိုခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-   "published": "2026-12-10T21:20:03Z",
-   "has_body": true
+   "published": "2026-12-10T21:20:03Z"
   },
   {
    "id": "a-8163b3f1051922",
@@ -1263,8 +1390,7 @@
    "title_my": "AI ဖွံ့ဖြိုးတိုးတက်မှု၏ တာဝန်မဲ့သောနှုန်းထားကို ကန့်ကွက်ကာ Google အင်ဂျင်နီယာ ရာထူးမှနုတ်ထွက်",
    "summary_my": "Google တွင် 14 နှစ်ကြာ လုပ်ကိုင်ခဲ့ပြီးနောက် အင်ဂျင်နီယာ Jeff Klinger သည် AI လက်နက်များ တည်ဆောက်ခြင်းမပြုတော့သည့် ၎င်း၏ရပ်တည်ချက်ကို ဖောက်ဖျက်မှုနှင့် \"AI ဖွံ့ဖြိုးတိုးတက်မှု၏ တာဝန်မဲ့သောနှုန်းထား\" တို့ကို ကန့်ကွက်သည့်အနေဖြင့် ရာထူးမှ လူသိရှင်ကြား နုတ်ထွက်ခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-   "published": "2026-12-10T21:14:59Z",
-   "has_body": true
+   "published": "2026-12-10T21:14:59Z"
   },
   {
    "id": "a-e43ba28f5d887b",
@@ -1274,8 +1400,7 @@
    "title_my": "နောက်ဆုံးငွေကြေးရန်ပုံငွေရှာဖွေပြီး 8 လအကြာတွင် AI ဖင်တက်ခ်ကုမ္ပဏီ Rogo ၏ တန်ဖိုး USD 3.75 ဘီလီယံသို့ ရောက်ရှိ",
    "summary_my": "ရင်းနှီးမြှုပ်နှံမှုဘဏ်များနှင့် အခြားငွေကြေးစီမံခန့်ခွဲသူများအတွက် AI ဖြင့်လုပ်ဆောင်သော ငွေကြေးဆိုင်ရာခွဲခြမ်းစိတ်ဖြာမှုကိရိယာများကို ပံ့ပိုးပေးနေသည့် Rogo သည် Bessemer Venture Partners နှင့် General Catalyst တို့ ပူးတွဲဦးဆောင်၍ USD 400 သန်းတန်ဖိုးရှိ Series E ရန်ပုံငွေကို USD 3.75 ဘီလီယံ တန်ဖိုးဖြတ်မှုဖြင့် ရရှိထားသည်။",
    "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-   "published": "2026-12-10T21:09:57Z",
-   "has_body": true
+   "published": "2026-12-10T21:09:57Z"
   },
   {
    "id": "a-862afd1dbf8274",
@@ -1285,8 +1410,7 @@
    "title_my": "FBI ၏ အချက်အလက်ပေါက်ကြားမှုကြောင့် လူပေါင်း 100,000 ၏ ကိုယ်ရေးကိုယ်တာအချက်အလက်များ ပေါက်ကြားခဲ့ကြောင်း လွှတ်တော်အမတ် ပြော",
    "summary_my": "အမတ် Jamie Raskin က ယခုနှစ်အတွင်း FBI တွင် ဖြစ်ပွားခဲ့သော ဒုတိယအကြိမ်မြောက် အချက်အလက်ပေါက်ကြားမှုကို ဖုံးကွယ်ရန် FBI ဒါရိုက်တာက ကြိုးပမ်းခဲ့သည်ဟု စွပ်စွဲခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-   "published": "2026-12-10T21:09:39Z",
-   "has_body": true
+   "published": "2026-12-10T21:09:39Z"
   },
   {
    "id": "a-e009c9f56e8d37",
@@ -1307,8 +1431,7 @@
    "title_my": "ဒိုင်ယာနာမင်းသမီး၏ USD 5.8 သန်းတန်ဖိုးရှိ 'revenge dress' ဝတ်စုံကို ဝယ်ယူသူအား ထုတ်ဖော်ပြသ",
    "summary_my": "ဝယ်ယူသူသည် လာမည့်နွေရာသီတွင် ပါရီမြို့၌ ပြုလုပ်မည့် အထူးပြပွဲတစ်ခု၏ အစိတ်အပိုင်းအဖြစ် 1994 ခုနှစ်က ဒိုင်ယာနာမင်းသမီး ဝတ်ဆင်ခဲ့သည့် နာမည်ကျော်ဝတ်စုံကို ပြသရန် စီစဉ်ထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
-   "published": "2026-12-10T21:05:53Z",
-   "has_body": true
+   "published": "2026-12-10T21:05:53Z"
   },
   {
    "id": "a-bd9b3d478c77e3",
@@ -1318,8 +1441,7 @@
    "title_my": "အရေးပါသော Windows လုံခြုံရေးအားနည်းချက်ကို ဟကာင်သမားများ အစုလိုက်အပြုံလိုက် အသုံးချနေ",
    "summary_my": "NemesIIS တိုက်ခိုက်မှုများကြောင့် အဖွဲ့အစည်းပေါင်း ထောင်နှင့်ချီပြီး ထိခိုက်ခံစားခဲ့ရပြီးဖြစ်သည်။ အများစုမှာ ၎င်းတို့ ထိခိုက်ခံရသည်ကိုပင် မသိရှိကြပေ။",
    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-   "published": "2026-12-10T21:02:53Z",
-   "has_body": true
+   "published": "2026-12-10T21:02:53Z"
   },
   {
    "id": "a-062f3bcb853454",
@@ -3031,126 +3153,6 @@
    "summary_my": "အစ္စရေး၏ စစ်မီးမွှေးမှု အတိုင်းအတာ ပြောင်းလဲသွားခြင်း ရှိမရှိ တဟီရန်က အနီးကပ် စောင့်ကြည့်သွားမည်ဖြစ်သော်လည်း မဟာဗျူဟာမြောက် ပြောင်းလဲမှုကိုတော့ မျှော်လင့်မည် မဟုတ်ပါ။",
    "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss",
    "published": "2026-12-10T12:05:35Z"
-  },
-  {
-   "id": "a-96c7e111ed8337",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Eisenkot’s government takes its first swing at Netanyahu’s judicial legacy",
-   "title_my": "အိုင်ဆန်ကော့၏ အစိုးရသည် နက်တန်ယာဟု၏ တရားစီရင်ရေးဆိုင်ရာ အမွေအနှစ်ကို စတင် ရိုက်ခတ်လိုက်ပြီဖြစ်",
-   "summary_my": "ပါလက်စတိုင်းဆိုင်ရာ ဥပဒေများမှအပ နက်တန်ယာဟုခေတ် ဥပဒေအချို့ကို ပြန်လည်ရုပ်သိမ်းရန် ပါလီမန် (Knesset) သစ်အတွက် အတော်အတန် လွယ်ကူနိုင်ပါသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy?traffic_source=rss",
-   "published": "2026-12-10T12:02:41Z"
-  },
-  {
-   "id": "a-179db69a05ad1f",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Leah Williamson relishing England’s World Cup 2027 trip and backroom boost",
-   "title_my": "အင်္ဂလန်အသင်း၏ ၂၀၂၇ ကမ္ဘာ့ဖလား ခရီးစဉ်နှင့် နည်းပြအဖွဲ့၏ အားဖြည့်မှုကို ရင်ခုန်စွာ စောင့်မျှော်နေသည့် လီယာ ဝီလျံဆင်",
-   "summary_my": "ဘရာဇီးနိုင်ငံ ရီယိုမြို့တွင် သောကြာနေ့၌ ကျင်းပမည့် ကမ္ဘာ့ဖလားပြိုင်ပွဲ မဲခွဲပွဲတွင် အင်္ဂလန်အသင်းသည် ၎င်းတို့၏ အုပ်စုပြိုင်ဘက်များကို သိရှိရမည်ဖြစ်သည်။ အသင်းခေါင်းဆောင် လီယာ ဝီလျံဆင်ကလည်း ကမ္ဘာ့အဆင့်မီ ပြိုင်ပွဲကြီးတစ်ခုကို ထပ်မံကြုံတွေ့ရမည့် အခွင့်အရေးအတွက် ရင်ခုန်လျက်ရှိသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/10/leah-williamson-world-cup-2027-draw-ionesses-brazil",
-   "published": "2026-12-10T12:00:28Z"
-  },
-  {
-   "id": "a-2d6d22773fbd12",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Five forgotten Premier League players who should make a move in January",
-   "title_my": "ဇန်နဝါရီလတွင် အသင်းပြောင်းသင့်သည့် ပရီးမီးယားလိဂ်မှ မေ့ပျောက်ခံ ကစားသမား ၅ ဦး",
-   "summary_my": "ရီቻာလီဆန်၊ အေမေးလ် စမစ် ရိုး၊ ရာယန် အေနူရီ၊ ဖက်ဒရီကို ချီเอဇာနှင့် အာလက်ဇန္ဒြို ဂါနာချို တို့အနေဖြင့် နယ်မြေသစ်များကို ရှာဖွေတွေ့ရှိရန် လိုအပ်နေသည်။",
-   "url": "https://www.theguardian.com/football/who-scored-blog/2026/dec/10/forgotten-premier-league-players-move-january-transfer-window",
-   "published": "2026-12-10T12:00:27Z"
-  },
-  {
-   "id": "a-0854a167fee321",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "How do you capture a data center?",
-   "title_my": "ဒေတာစင်တာတစ်ခုကို ဘယ်လိုပုံဖမ်းမလဲ",
-   "summary_my": "လွန်ခဲ့သောနှစ်အနည်းငယ်က ဓာတ်ပုံဆရာ Stephen Voss သည် ဗာဂျီးနီးယားပြည်နယ် Loudoun ကောင်တီရှိ ကြီးမားသော မီးခိုးရောင်ဒေတာစင်တာပုံးများကို ရိုက်ကူးခဲ့သည်။ ၎င်းတို့၏ ရုပ်ပုံများသည် ထူးဆန်းပြီး လှပကာ ထင်ရှားနေခဲ့သည်။",
-   "url": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
-   "published": "2026-12-10T12:00:00Z"
-  },
-  {
-   "id": "a-0e9126f58ecd7f",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘I couldn’t even lift the kettle’: Zara Musker’s journey from injury to European champion",
-   "title_my": "‘ရေနွေးအိုးတောင် မမနိုင်ခဲ့ဘူး’- ဒဏ်ရာရရှိမှုမှသည် ဥရောပချန်ပီယံ ဖြစ်လာခဲ့သည့် ဇာရာ မတ်စကာ၏ ခရီးစဉ်",
-   "summary_my": "ဥရောပချန်ပီယံ ပြန်လည်ဖြစ်လာခြင်းက ဇာရာ မတ်စကာ၏ ဘဝတွင် အခက်ခဲဆုံး နှစ်များထဲမှ တစ်နှစ်ကို ခံစားခဲ့ရသော နာကျင်မှုနှင့် ထိုက်တန်စေခဲ့သည်။ အသက် 29 နှစ်အရွယ် အင်္ဂလန် နားမကြား အမျိုးသမီး ဖူဆယ်အသင်းခေါင်းဆောင်သည် ကျောရိုးဒဏ်ရာကြောင့် 18 လကြာ အနားယူခဲ့ရသော်လည်း သူမ၏ နိုင်ငံကို ဦးဆောင်ရန် ပြန်လည်ရောက်ရှိလာခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/10/zara-musker-womens-deaf-futsal-captain-european-champion-injury",
-   "published": "2026-12-10T11:50:26Z"
-  },
-  {
-   "id": "a-75d4767a663b68",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
-   "title_my": "ကလင်နင်ဂတ်ဒ်တွင် အဆင့်မြှင့်တင်ထားသော စစ်ရေးပစ္စည်းများကို ရုရှားဖြန့်ကြက်မည်ဟု ပူတင်ပြော",
-   "summary_my": "ယူကရိန်းစစ်ပွဲ အဆုံးသတ်မည့်အချိန်ဇယားကို ရုရှားသမ္မတက ထုတ်မပြောသော်လည်း ရုရှားအနေဖြင့် လုံခြုံရေးအာမခံချက်များကို လက်မှတ်ထိုးရန် အဆင်သင့်ဖြစ်နေပြီဟု ဆိုသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
-   "published": "2026-12-10T11:49:09Z"
-  },
-  {
-   "id": "a-7ed07827557ca6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Gadi Eisenkot’s incoming Israeli cabinet: Who might be in it?",
-   "title_my": "ဂါဒီ အီเซန်ကော့၏ အစ္စရေးဝန်ကြီးအဖွဲ့သစ်တွင် မည်သူများပါဝင်လာနိုင်သနည်း",
-   "summary_my": "ဂါဒီ အီเซန်ကော့၏ ဖြစ်လာနိုင်ဖွယ်ရှိသော အစ္စရေးဝန်ကြီးအဖွဲ့အတွင်းမှ ပြိုင်ဘက်မျိုးချစ်များ၊ ပြန်လည်ရောက်ရှိလာမည့် ဟာရီဒီဝန်ကြီးများနှင့် အငြင်းပွားဖွယ်ရာ ရွေးချယ်မှုများကို လေ့လာကြည့်ပါ။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/gadi-eisenkots-incoming-israeli-cabinet-who-might-be-in-it?traffic_source=rss",
-   "published": "2026-12-10T11:48:51Z"
-  },
-  {
-   "id": "a-cc7211df3a44ac",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Just a brilliant broadcaster living in the moment' - Robertson by his successor",
-   "title_my": "အချိန်နှင့်တစ်ပြေးညီ လုပ်ဆောင်နိုင်သည့် ထူးချွန်သော ရုပ်သံထုတ်လွှင့်သူတစ်ဦး - ရောဘတ်ဆန်၏ ဆက်ခံသူ ပြောကြား",
-   "summary_my": "ဘီဘီစီ၏ ရပ်ဘီယူနီယံသတင်းထောက်ဟောင်း အယန် ရောဘတ်ဆန်သည် အခြေအနေနှင့်ကိုက်ညီသော စကားလုံးများကို အလိုအလျောက်ရွေးချယ်နိုင်စွမ်းရှိပြီး မိုက်ခရိုဖုန်းရှေ့မှ ကင်းဝေးချိန်တွင်လည်း လုပ်ဖော်ကိုင်ဖက်များအပေါ် ရက်ရောတတ်သူဖြစ်ကြောင်း သူ၏ဆက်ခံသူ ခရစ်ဂျုံးစ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o",
-   "published": "2026-12-10T11:43:26Z"
-  },
-  {
-   "id": "a-18d20ac4d7ab9f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Strictly Come Dancing's Neil Jones to leave show after 11 series",
-   "title_my": "Strictly Come Dancing အစီအစဉ်မှ ရာသီ ၁၁ ခုအပြီးတွင် ထွက်ခွာမည့် နီးလ် ဂျုံးစ်",
-   "summary_my": "သူသည် ယင်းအစီအစဉ်တွင် သက်တမ်းအရှည်ကြာဆုံး ပရော်ဖက်ရှင်နယ် အကသမားတစ်ဦးဖြစ်ပြီး ယခုနှစ် ခရစ္စမတ်အထူးအစီအစဉ်တွင် နောက်ဆုံးအဖြစ် ပါဝင်သွားမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c69vw2ek217do",
-   "published": "2026-12-10T11:35:03Z"
-  },
-  {
-   "id": "a-be43771c2db75b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "ChatGPT spots man is having stroke in chat about tech support",
-   "title_my": "နည်းပညာအကူအညီအကြောင်း ဆွေးနွေးစဉ် လူတစ်ဦး လေဖြတ်နေသည်ကို ChatGPT က ရိပ်မိ",
-   "summary_my": "ChatGPT သည် သူ၏စာတိုများအတွင်း စကားလုံးများ ရှုပ်ထွေးနေသည်ကို သတိပြုမိခဲ့ပြီး ဆေးကုသမှုခံယူရန် တိုက်တွန်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
-   "published": "2026-12-10T11:32:50Z"
-  },
-  {
-   "id": "a-c25262a68e857b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-   "title_my": "စင်ကာပူ ချန်ဂီလေဆိပ် ဟက်ခံရမှုကြောင့် ခရီးသည် ၁.၇ သန်း၏ အချက်အလက်များ ခိုးယူခံရ",
-   "summary_my": "လေဆိပ်က ခရီးသည်များအနေဖြင့် လိမ်လည်သည့် ဖုန်းခေါ်ဆိုမှုများနှင့် အီးမေးလ်များကို သတိထားကြရန် သတိပေးနေပြီဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
-   "published": "2026-12-10T11:25:53Z"
-  },
-  {
-   "id": "a-4d330190ab5d96",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Eritrean nationals blocked from visiting UK",
-   "title_my": "အီရီထရီးယားနိုင်ငံသားများကို ဗြိတိန်သို့ လာရောက်လည်ပတ်ခွင့် ပိတ်ပင်",
-   "summary_my": "ရာဇဝတ်သားများနှင့် ခိုလှုံခွင့်တောင်းခံမှု ပယ်ချခံရသူများကို ပြန်လည်လက်ခံရန် အီရီထရီးယားအစိုးရက ငြင်းဆိုခြင်းကြောင့် ဗြိတိန်က နိုင်ငံတစ်နိုင်ငံလုံးအပေါ် ဗီဇာပိတ်ပင်မှုကို ပထမဆုံးအကြိမ်အဖြစ် အသုံးပြုခြင်း ဖြစ်သည်ဟု ပြည်ထဲရေးဌာနက ဆိုသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o",
-   "published": "2026-12-10T11:23:56Z"
   }
  ]
 }
