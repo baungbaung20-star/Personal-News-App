@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:02:51Z",
+ "updated": "2026-12-11T05:32:21Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -10,6 +10,72 @@
    "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-24148ee09a995c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
+   "title_my": "မိုဒီ၏ ကနေဒ dailySales ခရီးစဉ်သည် ထሩဒူလက်ထက် တင်းမာမှုများမှ သိသိသာသာ ကွဲထွက်သွားကြောင်း ပြသနေသည်",
+   "summary_my": "ဝန်ကြီးချုပ် ကာနေးက နယူးဒေလီ၏ နိုင်ငံဖြတ်ကျော် ရာဇဝတ်မှုစွပ်စွဲချက်များထက် ကုန်သွယ်မှုကို ဦးစားပေးလုပ်ဆောင်နေသဖြင့် အိန္ဒိယ-ကနေဒါ ဆက်ဆံရေးများ လျင်မြန်စွာ ပြန်လည်ကောင်းမွန်လာနေသည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
+   "published": "2026-12-11T05:20:11Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-fc7f1d59e15dd8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
+   "title_my": "ဟစ်ဇ်ဘိုလာကို ထောက်ခံသူများ၏ ဆန္ဒပြပွဲ ၁၀ ရက်မြောက်နေ့သို့ ရောက်ရှိလာချိန်တွင် လေဘန်နန်စစ်တပ်က အလင်းပြမီးကျည်များ ပစ်လွှတ်",
+   "summary_my": "ဘေရွတ်မြို့တွင် ဟစ်ဇ်ဘိုလာကို ထောက်ခံသည့် ဆန္ဒပြပွဲများသည် ၁၀ ရက်မြောက်နေ့သို့ ရောက်ရှိလာခဲ့ပြီး လမ်းပိတ်ဆို့မှုများကြောင့် အစိုးရအဖွဲ့ အစည်းအဝေးကို ရွှေ့ဆိုင်းခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
+   "published": "2026-12-11T05:11:05Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-4b9c2913f3ad18",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+   "title_my": "အစိုးရ ကျောထောက်နောက်ခံပြုထားသော ကြေးနန်းဆက်သွယ်ရေး ကုမ္ပဏီတစ်ခုက ယီမင်နိုင်ငံ၏ ဟူသီများကို အားနည်းသွားစေနိုင်ပါသလား",
+   "summary_my": "ယီမင်အစိုးရသည် ဆော်ဒီ၏ ကျောထောက်နောက်ခံပြုမှုဖြင့် အမေရိကန်ဒေါ်လာ သန်း ၈၁၀ ကုန်ကျမည့် ကုမ္ပဏီသစ်တစ်ရပ်ဖြင့် ဟူသီတို့၏ ဆက်သွယ်ရေးကွန်ရက် ထိန်းချုပ်မှုကို စိန်ခေါ်ရန် ရည်မှန်းထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
+   "published": "2026-12-11T05:04:56Z",
+   "has_body": true
+  },
+  {
+   "id": "a-657eabe90c9ecd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jerusalem bakers struggle to keep traditional bread heritage alive",
+   "title_my": "ဂျေရုဆလမ်မှ မုန့်ဖုတ်ဆရာများသည် ရိုးရာပေါင်မုန့် အမွေအနှစ်ကို ဆက်လက်ရှင်သန်စေရန် ရုန်းကန်နေရ",
+   "summary_my": "ရိုးရာ तिल (နှမ်း) ပေါင်မုန့်အတွက် ယူနက်စကို၏ အဆင့်အတန်းသစ် ရရှိခဲ့သော်လည်း ka'ak al-Quds မုန့်ဖုတ်ဆရာများအတွက် စိန်ခေါ်မှုများစွာ ရှိနေဆဲဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss",
+   "published": "2026-12-11T05:04:08Z",
+   "has_body": true
+  },
+  {
+   "id": "a-286c845e15c12c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sudanese find refuge in Chad again as war upturns West Darfur",
+   "title_my": "အနောက် ဒါဖူးတွင် စစ်ပွဲများ ပြန်လည်ဖြစ်ပွားလာသဖြင့် ဆူဒန်နိုင်ငံသားများ ချဒ်နိုင်ငံတွင် နောက်တစ်ကြိမ် ခိုလှုံရာရှာတွေ့",
+   "summary_my": "ချဒ်နိုင်ငံသည် စစ်ပွဲကြောင့် အနောက် ဒါဖူးမှ ထွက်ပြေးလာကြသည့် ဆူဒန်နိုင်ငံသားများအတွက် ထပ်မံခိုလှုံရာနေရာတစ်ခု ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
+   "published": "2026-12-11T05:02:53Z",
+   "has_body": true
+  },
+  {
+   "id": "a-2303c3086d6900",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Can Eisenkot match Netanyahu’s closeness to Trump?",
+   "title_my": "အီเซင်ကော့သည် နေတန်ယာဟု၏ ထရမ့်နှင့် ရင်းနှီးမှုကို လိုက်မီနိုင်မည်လော",
+   "summary_my": "ဂါဒီ အီเซင်ကော့၏ ခေါင်းဆောင်မှုသည် အမေရိကန်-အစ္စရေး ဆက်ဆံရေးအတွက် ဘာကိုဆိုလိုသလဲဆိုသည်ကို အယ်လ်ဂျာဇီးယားမှ အလန် ဖစ်ရှာက ရှင်းပြထားသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss",
+   "published": "2026-12-11T04:59:58Z",
    "body_skip": true
   },
   {
@@ -1058,6 +1124,17 @@
    "has_body": true
   },
   {
+   "id": "a-360ade214ae700",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "BBC Inside Science",
+   "title_my": "ဘီဘီစီ အင်ဆိုက် ሳይန့်",
+   "summary_my": "ဆန်ဖရန်စ的ကစ္စကိုမြို့တွင် ကျင်းပသည့် ၂၀၂၆ ခုနှစ် အမေရိကန် ဘူမိရူပဗေဒ အစည်းအဝေးမှ နောက်ဆုံးရသတင်းများ။",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
+   "published": "2026-12-10T21:00:00Z",
+   "has_body": true
+  },
+  {
    "id": "a-442027ce3515fb",
    "source": "CNBC",
    "category": "business",
@@ -1296,8 +1373,7 @@
    "title_my": "ပူတင်၏ နှစ်ကုန်သတင်းစာရှင်းလင်းပွဲ - အဓိက အချက်များမှာ အဘယ်နည်း",
    "summary_my": "ယူကရိ pertenc ဒိုနက်စ်ဒေသတွင် မော်စကိုတပ်ဖွဲ့များ ရှေ့သို့တိုးလာနေပြီး နွေရာသီတွင် အလုံးစုံထိန်းချုပ်ရန် ရည်မှန်းထားကြောင်း ပူတင်က ဆိုသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss",
-   "published": "2026-12-10T20:00:35Z",
-   "has_body": true
+   "published": "2026-12-10T20:00:35Z"
   },
   {
    "id": "a-fde97acae37607",
@@ -1307,8 +1383,7 @@
    "title_my": "FCC သည် DJI ၏ နောက်ဆုံးပေါ်ထုတ်ကုန်ကို တားဆီးရန် ပျက်ကွက်ခဲ့",
    "summary_my": "ဒီနွေရာသီတွင် DJI ကင်မရာများကို အသွင်ပြောင်းလဲထားသော Xtra ကုမ္ပဏီသည် အမေရိကန်အစိုးရ၏ အရေးယူမှုကို ခံရတော့မည့်ပုံ ပေါ်ခဲ့သည်။ FCC ၏ စုံစမ်းစစ်ဆေးမှုကြောင့် ၎င်းတို့၏ မွမ်းမံထားသော DJI Pocket 4P ကြိုတင်မှာယူမှုများကို ရုပ်သိမ်းခဲ့ရသည်။",
    "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-   "published": "2026-12-10T20:00:01Z",
-   "has_body": true
+   "published": "2026-12-10T20:00:01Z"
   },
   {
    "id": "a-7260eb4ac2a47b",
@@ -1318,8 +1393,7 @@
    "title_my": "M62 လမ်းကြောင်းအကြောင်း စပ်ဆိုထားသည့် ကဗျာရွတ်ဆိုဖျော်ဖြေမှုသည် Turner ဆုကို ရရှိသည့် ပထမဆုံး လက်ရာဖြစ်လာ",
    "summary_my": "Simeon Barclay ၏ The Ruin လက်ရာသည် သူ၏ဇာတိမြို့ဖြစ်သော Huddersfield မှ ညဘက် ကားမောင်းထွက်ခြင်းအပေါ် အခြေခံထားသည့် တစ်နာရီကြာ ကဗျာလက်ရာတစ်ခု ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo",
-   "published": "2026-12-10T19:57:46Z",
-   "has_body": true
+   "published": "2026-12-10T19:57:46Z"
   },
   {
    "id": "a-1ccf856f574586",
@@ -3069,78 +3143,6 @@
    "summary_my": "Huang ၏ လုပ်ရပ်ကြောင့် Nvidia ၏ လုပ်ငန်းဆောင်ရွက်မှုများနှင့် ပတ်သက်၍ စုံစမ်းစစ်ဆေးမှု အများအပြား ဖြစ်ပေါ်စေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
    "published": "2026-12-10T10:10:25Z"
-  },
-  {
-   "id": "a-9e825923c9dad3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Pakistani singers behind hit ‘Alfaaz’ speak to Al Jazeera",
-   "title_my": "နာမည်ကြီး 'Alfaaz' သီချင်းကို ဖန်တီးခဲ့သည့် ပါကစ္စတန်အဆိုတော်များနှင့် Al Jazeera ၏ တွေ့ဆုံမေးမြန်းခန်း",
-   "summary_my": "လူမှုကွန်ရက်တွင် ရေပန်းစားနေသည့် 'Alfaaz' သီချင်းကို သီဆိုခဲ့ကြသည့် အဆိုတော်များသည် အိန္ဒိယနှင့် ပါကစ္စတန်တို့တွင် အဆိုပါသီချင်း ရေပန်းစားလာရခြင်းအကြောင်းကို Al Jazeera သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/pakistani-singers-behind-hit-alfaaz-speak-to-al-jazeera?traffic_source=rss",
-   "published": "2026-12-10T10:07:26Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-25f8d2b58466c2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russia strikes another mall in Ukraine",
-   "title_my": "ယူကရိန်းနိုင်ငံရှိ စျေးဝယ်စင်တာတစ်ခုကို ရုရှား ထပ်မံတိုက်ခိုက်",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/russia-strikes-another-mall-in-ukraine?traffic_source=rss",
-   "published": "2026-12-10T10:03:45Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-2882ea47614554",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Flu cases in hospital hit record high as NHS warns of tough winter",
-   "title_my": "NHS က ခက်ခဲမည့် ဆောင်းရာသီအတွက် သတိပေးလိုက်ပြီး ဆေးရုံတက်ရသည့် တုပ်ကွေးလူနာဦးရေ စံချိန်တင် မြင့်တက်",
-   "summary_my": "အင်္ဂလန်နိုင်ငံရှိ ဆေးရုံများတွင် တုပ်ကွေးရောဂါဖြင့် ဆေးရုံတက်ရောက်နေရသူဦးရေမှာ 5,793 ဦးအထိ ရှိလာခဲ့ပြီး 2021 ခုနှစ်နောက်ပိုင်း စံချိန်တင် အမြင့်ဆုံးအခြေအနေသို့ ရောက်ရှိလာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o",
-   "published": "2026-12-10T10:02:08Z"
-  },
-  {
-   "id": "a-ec0e726b249eca",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Hollioake leaves Kent to become Surrey head coach",
-   "title_my": "Surrey အသင်း၏ အဓိကနည်းပြဖြစ်လာရန် Kent အသင်းမှ Hollioake ထွက်ခွာ",
-   "summary_my": "Kent အသင်းကို တန်းတက်နိုင်ရန် ဦးဆောင်ပေးခဲ့ပြီး လအနည်းငယ်အကြာတွင် အသင်းခေါင်းဆောင်ဟောင်း Adam Hollioake ကို Surrey အသင်းက အဓိကနည်းပြအသစ်အဖြစ် ခန့်အပ်လိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cm8x0g5r2zzvo",
-   "published": "2026-12-10T10:01:00Z"
-  },
-  {
-   "id": "a-571ec6a5e44bee",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Trevor Lawrence: from The Prince Who Was Promised to The Guy Who Is Pretty Good",
-   "title_my": "Trevor Lawrence: ကတိပေးခံရသော မင်းသားငယ်မှ အသင့်အတင့်တော်သော ကစားသမားတစ်ဦး ဖြစ်လာခြင်း",
-   "summary_my": "Jacksonville Jaguars အသင်း၏ ကွာတာဘက် Trevor Lawrence သည် ဆယ်စုနှစ်များစွာအတွင်း မျှော်လင့်ချက်အတိုင်းမက အကြီးအကျယ် ကြော်ငြာခံခဲ့ရသော ကောလိပ်ကြယ်ပွင့်တစ်ဦး ဖြစ်ခဲ့သည်။ သို့သော် သူ၏ အမှန်တကယ် ထူးချွန်ပြောင်မြောက်မှုများကို ပရိသတ်များ စောင့်ဆိုင်းနေရဆဲ ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/10/trevor-lawrence-jacksonville-jaguars-quarterback-nfl",
-   "published": "2026-12-10T10:00:24Z"
-  },
-  {
-   "id": "a-3b2134b8c51cbf",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-   "title_my": "GeForce RTX GPU များအားလုံးတွင် ကြန့်ကြာမှုကို လျှော့ချရန် Nvidia က Reflex 2 ကို နောက်ဆုံးတွင် ထုတ်လုပ်လိုက်ပြီ",
-   "summary_my": "Nvidia သည် ပထမဆုံး စတင်ကြေညာခဲ့ပြီး 2 နှစ်နီးပါးအကြာတွင် ၎င်း၏ ကြန့်ကြာမှု လျှော့ချရေး နည်းပညာသစ် Reflex 2 ကို နောက်ဆုံး၌ ထုတ်လုပ်လိုက်ပြီ ဖြစ်သည်။ မူလ Reflex နည်းပညာကို ဂိမ်းပေါင်း 200 ကျော်က ထောက်ပံ့ပေးထားသော်လည်း Reflex 2 ကိုမူ ယနေ့တွင် The Finals ဂိမ်း၌သာ စတင်မိတ်ဆက်ထားသည်။",
-   "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-   "published": "2026-12-10T10:00:00Z"
-  },
-  {
-   "id": "a-d0b1486ef0b9f7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What you need to know about the Women’s World Cup draw in Brazil",
-   "title_my": "ဘရာဇီးတွင် ကျင်းပမည့် အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲအကြောင်း သိကောင်းစရာများ",
-   "summary_my": "မည်သည့်အသင်းများ ဆုံတွေ့နိုင်သနည်း၊ မဲခွဲပွဲကို မည်သည့်အချိန်တွင် ကျင်းပမည်နည်းနှင့် ကမ္ဘာ့ဖလားရရှိရန် ရေပန်းအစားဆုံးအသင်းများမှာ မည်သူတို့နည်း ဆိုသည်ကို Al Jazeera က ရှင်းပြထားသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/10/fifa-womens-world-cup-brazil-2027-draw-pots-teams-format-livestreaming?traffic_source=rss",
-   "published": "2026-12-10T09:58:38Z"
   }
  ]
 }
