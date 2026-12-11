@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:05:23Z",
+ "updated": "2026-12-11T10:32:11Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,46 @@
    "body_skip": true
   },
   {
+   "id": "a-8aa1e39c87dd18",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jazz’s Keyonte George sinks Lakers in final second thriller – NBA roundup",
+   "title_my": "ဂျက်ဇ်အသင်း၏ ကီးယွန်တီ ဂျော့ချ်က နောက်ဆုံးစက္ကန့်တွင် လޭကာ့စ်ကို အနိုင်ယူ - NBA သုံးသပ်ချက်",
+   "summary_my": "ယူတာဂျက်ဇ်အသင်းသည် ၁၂၀-၁၁၉ ဂိုးဖြင့် လော့စ်အိန်ဂျလိစ် လޭကာ့စ်အသင်းကို အနိုင်ယူခဲ့ပြီး ရော့ကက်စ်၊ ဝါริယာ့စ်နှင့် မာဗရစ်ခ်စ်အသင်းတို့လည်း အနိုင်ရရှိခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/11/jazzs-keyonte-george-sinks-lakers-in-final-second-of-nba-thriller?traffic_source=rss",
+   "published": "2026-12-11T10:13:45Z"
+  },
+  {
+   "id": "a-d3a3bf16ba7fc1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Eamonn Holmes death like losing a member of my family, says Hunniford",
+   "title_my": "အီမွန် ဟုန်း သေဆုံးရခြင်းသည် မိသားစုဝင်တစ်ဦး ဆုံးရှုံးရသကဲ့သို့ပင်ဖြစ်သည်ဟု ဟန်နီဖို့ဒ် ပြော",
+   "summary_my": "ကြာသပတေးနေ့တွင် ကွယ်လွန်သွားခဲ့သည့် အသက် ၆၇ နှစ်အရွယ်ရှိ သူသည် ၂၀၂၆ ခုနှစ် ဧပြီလက ရရှိခဲ့သော လေဖြတ်ရောဂါမှ ပြန်လည်သက်သာလာခဲ့သူဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro",
+   "published": "2026-12-11T10:07:10Z"
+  },
+  {
+   "id": "a-ddc2f2220834cb",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "NFL playoff race: Packers, Seahawks and Rams battle for NFC wildcard spot",
+   "title_my": "NFL ပလေးအော့ဖ်ပြိုင်ပွဲ: ပက်ကာ့စ်၊ ဆီးဟော့ခ်နှင့် ရမ်စ်အသင်းတို့ NFC ဝိုင်ဖဲလ်ကတ်နေရာအတွက် ယှဉ်ပြိုင်နေ",
+   "summary_my": "NFC အသင်းသုံးသပ်ချက်တွင် ပက်ကာ့စ်၊ ဆီးဟော့ခ်နှင့် ရမ်စ်အသင်းတို့သည် ရမှတ်တူညီနေကြပြီး နောက်ဆုံးဝိုင်ဖဲလ်ကတ်နေရာအတွက် အပြိုင်အဆိုင် ကြိုးပမ်းနေကြသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers",
+   "published": "2026-12-11T10:00:02Z"
+  },
+  {
+   "id": "a-b42b5e0d0f25b6",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Growing rage with soccer’s technocrats allows the real disruptors off the hook | Aaron Timms",
+   "title_my": "ဘောလုံးလောက၏ နည်းပညာပညာရှင်များအပေါ် ဒေါသထွက်မှုများက တကယ့်ဖျက်သိမ်းရေးသမားများကို လွတ်မြောက်သွားစေသည်",
+   "summary_my": "ပရိသတ်များသည် တာဝန်ရှိသူများနှင့် မန်နေဂျာများကို ဦးတည်နေသည့် ဒေါသများကို အမှန်တကယ်တာဝန်ရှိသော သူဌေးကြီးများဆီသို့ လှည့်သင့်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/growing-rage-with-soccers-technocrats-allows-the-real-disruptors-off-the-hook",
+   "published": "2026-12-11T10:00:02Z"
+  },
+  {
    "id": "a-09ad83bcf10ba7",
    "source": "Al Jazeera",
    "category": "world",
@@ -24,6 +64,16 @@
    "has_body": true
   },
   {
+   "id": "a-da6c1b7fc1b3b0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "School spent £10k on mentors trained in Apprentice star's unproven technique",
+   "title_my": "ကျောင်းက အပရန့်တစ် (The Apprentice) ကြယ်ပွင့်၏ အတည်မပြုရသေးသော နည်းပညာဖြင့် လေ့ကျင့်ပေးထားသည့် မန်တာများအတွက် ပေါင် ၁၀,၀၀၀ သုံးစွဲခဲ့",
+   "summary_my": "ပရက်စတွန်မြို့ရှိ လောင်ဂရစ် အထက်တန်းကျောင်းသည် Belief Coding ကျန်းမာရေးအမှတ်တံဆိပ်နှင့် ဆက်စပ်နေသော ကျွမ်းကျင်သူများကို ငွေကြေးပေးချေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o",
+   "published": "2026-12-11T09:55:10Z"
+  },
+  {
    "id": "a-06821550478cce",
    "source": "BBC News",
    "category": "world",
@@ -33,6 +83,16 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo",
    "published": "2026-12-11T09:48:36Z",
    "has_body": true
+  },
+  {
+   "id": "a-4a208cf83792b6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+   "title_my": "ကြည့်ရှုရန်: လူဝင်မှုကြီးကြပ်ရေးစနစ်များ၏ လုံခြုံရေး အားနည်းချက်များကို ဖော်ထုတ်လိုရသည့် အကြောင်းရင်းကို သုတေသီက BBC သို့ ရှင်းပြ",
+   "summary_my": "ဆိုက်ဘာလုံခြုံရေး လေ့လာသုံးသပ်သူ ဧတန် ဇာဗီယာက သူတွေ့ရှိခဲ့သည်များကို BBC ၏ Today အစီအစဉ်တွင် ရှင်းပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o",
+   "published": "2026-12-11T09:45:23Z"
   },
   {
    "id": "a-35d7873674cf7a",
@@ -217,6 +277,16 @@
    "url": "https://www.theguardian.com/sport/2026/dec/11/chess-javokhir-sindarov-victorious-in-geneva-while-magnus-carlsen-shines-in-london",
    "published": "2026-12-11T08:00:09Z",
    "has_body": true
+  },
+  {
+   "id": "a-e2cff4ce0e1a6a",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Lewis Hamilton’s collision course with Elon Musk sets a much-needed example for us | Emma John",
+   "title_my": "လူးဝစ် ဟမ်တန်၏ အီလွန် မတ်စ်နှင့် တိုက်ဆိုင်မှုက ကျွန်ုပ်တို့အတွက် လိုအပ်သော စံနမူနာကောင်းတစ်ခု ဖြစ်လာစေသည်",
+   "summary_my": "မော်တော်ကားပြိုင်ပွဲသည် အမြဲတမ်း ငွေကုန်ကြေးကျများပြီး လူတိုင်း လက်လှမ်းမီနိုင်ခဲသည့် အားကစားတစ်မျိုး ဖြစ်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/11/lewis-hamilton-collision-course-elon-musk",
+   "published": "2026-12-11T08:00:09Z"
   },
   {
    "id": "a-0316f304a7bf75",
@@ -1249,8 +1319,7 @@
    "title_my": "UFC တိုက်ခိုက်ရေးသမားဟောင်းများ ပွဲစားစားမှုဖြင့် တရားစွဲဆိုခံရ",
    "summary_my": "UFC တိုက်ခိုက်ရေးသမားနှင့် နည်းပြဟောင်း James Krause အပြင် ကစားသမားများဖြစ်ကြသော Darrick Minner နှင့် Jeff Molina တို့သည် အမေရိကန်ဖက်ဒရယ်တရားရုံးတွင် ပွဲစားစားမှုများဖြင့် တရားစွဲဆိုခံနေရသည်။",
    "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o",
-   "published": "2026-12-10T22:28:56Z",
-   "has_body": true
+   "published": "2026-12-10T22:28:56Z"
   },
   {
    "id": "a-73114f4e0776e0",
@@ -1260,8 +1329,7 @@
    "title_my": "Iconiq, Satya Nadella နှင့် Mustafa Suleyman တို့ထံမှ Runlayer ရန်ပုံငွေ ယူရို 90 သန်း ရရှိ",
    "summary_my": "Runlayer ၏ အဆိုအရ ၎င်းသည် တစ်ပတ်အတွင်း ပြီးမြောက်ခဲ့သော ကြိုတင်ရန်ပုံငွေရှာဖွေမှု တစ်ခုဖြစ်သည်။ ၎င်းသည် တစ်နှစ်အတွင်း အဆိုပါစတတ်အပ်၏ တတိယမြောက် ရန်ပုံငွေရှာဖွေမှုဖြစ်ပြီး စုစုပေါင်း ရန်ပုံငွေ 132 သန်း ရရှိခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-   "published": "2026-12-10T22:26:15Z",
-   "has_body": true
+   "published": "2026-12-10T22:26:15Z"
   },
   {
    "id": "a-3e62eaa7f92aaf",
@@ -1271,8 +1339,7 @@
    "title_my": "Nusa အတွက် ပြိုင်ဆိုင်မှုတွင် ပါဝင်နေသည့် ချယ်လ်ဆီး - သောကြာနေ့ သတင်းများ",
    "summary_my": "ချယ်လ်ဆီးအသင်းသည် Antonio Nusa ကို စိတ်ဝင်စားနေသော်လည်း RB Leipzig က တောင်ပံကစားသမားကို ရောင်းချရန် မည်သည့်အစီအစဉ်မှ မရှိပေ။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo",
-   "published": "2026-12-10T22:25:55Z",
-   "has_body": true
+   "published": "2026-12-10T22:25:55Z"
   },
   {
    "id": "a-6eee4640e6c731",
@@ -3085,76 +3152,6 @@
    "summary_my": "Sindarov သည် ပွဲစဉ် 13 တွင် သရေကျရုံဖြင့် ကမ္ဘာ့ချန်ပီယံဆုကို ဆွတ်ခူးနိုင်မည်ဖြစ်သည်။ ဂျနီဗာတွင် Gukesh နှင့် Sindarov တို့ ပြီးခဲ့သည့်သောကြာနေ့က ပွဲစဉ် 9 ကို ယှဉ်ပြိုင်နေစဉ်အတွင်း အမေရိကန် စည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့များက Fide ဥက္ကဋ္ဌ Timur Turlov နှင့် ၎င်း၏ ကုမ္ပဏီ Freedom Holding တို့အား စက်မှုလက်မှုဆိုင်ရာ မသမာမှုစွပ်စွဲချက်ဖြင့် တရားစွဲဆိုခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/live/2026/dec/10/chess-world-championship-gukesh-sindarov-game-13-updates",
    "published": "2026-12-10T13:50:00Z"
-  },
-  {
-   "id": "a-4c87d886823702",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "US inflation steady at 3.7% - here's what is happening with prices",
-   "title_my": "အမေရိကန် ငွေကြေးဖောင်းပွမှု 3.7% တွင် တည်ငြိမ်နေ - ကုန်စျေးနှုန်းများ မည်သို့ဖြစ်ပျက်နေသနည်း",
-   "summary_my": "ဓာတ်ဆီစျေးနှုန်းများ ကျဆင်းသွားခြင်းကြောင့် နိုဝင်ဘာလတွင် အမေရိကန်၏ ငွေကြေးဖောင်းပွမှု အနည်းငယ် လော့ကျသွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
-   "published": "2026-12-10T13:49:52Z"
-  },
-  {
-   "id": "a-bf392a5018d993",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Xiaomi 18 boasts the best of the 18 Pro’s camera",
-   "title_my": "Xiaomi 18 တွင် 18 Pro ၏ အကောင်းဆုံး ကင်မရာစနစ် ပါဝင်လာ",
-   "summary_my": "Xiaomi 18 ဖလက်ရှစ်ဖုန်းကို တရုတ်နိုင်ငံတွင် နောက်ကျပြီးမှ မိတ်ဆက်ခဲ့ကာ 18 Pro၊ 18 Pro Max နှင့် 18 Fold တို့နှင့် ပူးပေါင်းလိုက်ပြီဖြစ်ပြီး Pro မော်ဒယ်များထက် ရွေးချယ်ချင်စရာကောင်းသည့် ဖုန်းအဖြစ် တွေ့ရသည်။ အဘယ်ကြောင့်ဆိုသော် ၎င်းတွင် အကောင်းလွန်သည့် အနောက်ကင်မရာများ အပါအဝင် တူညီသော အသေးစိတ်အချက်အလက် အများအပြား ပါဝင်သော်လည်း မလိုအပ်သော ပိုလျှံစရိတ်များကို လျှော့ချထားသောကြောင့် ဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price",
-   "published": "2026-12-10T13:48:46Z"
-  },
-  {
-   "id": "a-1c4e0a19d8a9f1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press",
-   "title_my": "'၎င်းတို့၏ DNA ကို မည်သို့ အသုံးချရမည်ကို ကျွန်ုပ်တို့ သိခဲ့သည်' - မော်ရင်ညိုသည် အာဆင်နယ်၏ ဖိအားပေးကစားဟန်ကို မည်သို့ ဖြိုခွဲခဲ့သနည်း",
-   "summary_my": "နည်းဗျူဟာများ- ရီးရဲလ်မက်ဒရစ်သည် ချန်ပီယံလိဂ်တွင် အာဆင်နယ်ကို မည်သို့ အနိုင်ရခဲ့သနည်း။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o",
-   "published": "2026-12-10T13:47:11Z"
-  },
-  {
-   "id": "a-fb84a389ea1c18",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What’s behind growing US-Ukraine tensions?",
-   "title_my": "အမေရိကန်နှင့် ယူကရိန်းအကြား မြင့်တက်လာသော တင်းမာမှုများ၏ နောက်ကွယ်တွင် ဘာရှိသနည်း",
-   "summary_my": "အမေရိကန် ခေါင်းဆောင်က ရုရှားနှင့် နီးကပ်စွာ ဆက်ဆံနေချိန်တွင် သမ္မတ Zelenskyy က Trump ၌ စစ်ပွဲကို အဆုံးသတ်ရန် 'ဆန္ဒ' မရှိဟု ယူဆထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/whats-behind-growing-us-ukraine-tensions?traffic_source=rss",
-   "published": "2026-12-10T13:47:01Z"
-  },
-  {
-   "id": "a-3bdf2860aa386e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "England told to stay vigilant after armed robbery near hotel",
-   "title_my": "ဟိုတယ်အနီး လက်နက်ကိုင်လုယက်မှုဖြစ်ပွားပြီးနောက် အင်္ဂလန်အသင်း သတိပြုနေထိုင်ရန် တိုက်တွန်းခံရ",
-   "summary_my": "အသင်းတည်းခိုရာ ဟိုတယ်အနီးတွင် လက်နက်ကိုင်လုယက်မှု ဖြစ်ပွားခဲ့ပြီးနောက် တောင်အာဖရိက ခရီးစဉ်အတွင်း သတိဖြင့် နေထိုင်ကြရန် အင်္ဂလန် ကစားသမားများကို သတိပေးထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo",
-   "published": "2026-12-10T13:44:16Z"
-  },
-  {
-   "id": "a-83fcad35c3e7df",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Qatar targets expanded budget deficit in 2027 as Iran war hits revenue",
-   "title_my": "အီရန်စစ်ပွဲကြောင့် ဝင်ငွေ ထိခိုက်သဖြင့် ကာတာက ဧရာမ ဘတ်ဂျက်လိုငွေပြမှုကို 2027 တွင် ပစ်မှတ်ထား",
-   "summary_my": "ပြီးခဲ့သည့်နှစ်သည် ဆယ်စုနှစ်များစွာအတွင်း ပြည်သူ့ဘဏ္ဍာရေးအတွက် အခက်ခဲဆုံး ကာလဖြစ်ခဲ့ကြောင်း ကာတာ ဘဏ္ဍာရေးဝန်ကြီးက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss",
-   "published": "2026-12-10T13:43:41Z"
-  },
-  {
-   "id": "a-7d89b05d7fac99",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "FIA confirms Formula One return of V8 engines for 2030",
-   "title_my": "2030 တွင် Formula One ၌ V8 အင်ဂျင်များ ပြန်လည်အသုံးပြုမည်ဟု FIA အတည်ပြု",
-   "summary_my": "လက်ရှိ V6 တာဘို ဟိုက်ဘရစ်များထက် ပိုမိုကျယ်လောင်ပြီး ရိုးရှင်းသော အဆိုပါ အင်ဂျင်များတွင် ဟိုက်ဘရစ် နည်းပညာ ဆက်လက်ပါဝင်မည် ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/10/fia-confirms-formula-one-return-of-v8-engines-for-2030?traffic_source=rss",
-   "published": "2026-12-10T13:41:51Z"
   }
  ]
 }
