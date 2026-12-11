@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:32:30Z",
+ "updated": "2026-12-11T01:34:51Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -9,7 +9,7 @@
    "title_my": "ပထမဆုံးအကြိမ် အပိုင်းကို ကြည့်ရှုခြင်း - ထွက်ပေါ်လာသည့် နဂါး၊ သရဲနှင့် စုန်းမတို့အကြောင်း ရယ်စရာဟာသဇာတ်လမ်း",
    "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
-   "published": "2026-12-25T15:36:25Z",
+   "published": "2026-12-11T01:34:33Z",
    "body_skip": true
   },
   {
@@ -35,6 +35,17 @@
    "has_body": true
   },
   {
+   "id": "a-de9d957634b7c2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel’s new PM Eisenkot holds first cabinet meeting",
+   "title_my": "အစ္စရေးဝန်ကြီးချုပ်သစ် အိုက်ဆန်ကော့ ပထမဆုံးအကြိမ် ဝန်ကြီးအဖွဲ့ အစည်းအဝေး ကျင်းပ",
+   "summary_my": "ဝန်ကြီးချုပ် ဂါဒီ အိုက်ဆန်ကော့သည် အစ္စရေး၏ ၃၈ ကြိမ်မြောက် အစိုးရ၏ ပထမဆုံး ဝန်ကြီးအဖွဲ့ အစည်းအဝေးကို ဖွင့်လှစ်ခဲ့ပြီး အစ္စရေးနိုင်ငံသားအားလုံးအတွက် တာဝန်ထမ်းဆောင်မည်ဟု ကတိပြုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+   "published": "2026-12-11T01:19:48Z",
+   "body_skip": true
+  },
+  {
    "id": "a-1f3379ab95165a",
    "source": "BBC News",
    "category": "world",
@@ -43,7 +54,7 @@
    "summary_my": "ခရစ္စမတ်နေ့သို့ ၂ ပတ်အလိုတွင် ဆိုင်မွန် ကင်းက ယခုနှစ်တွင် ခရစ္စမတ်နေ့၌ နှင်းကျရန် မည်မျှအထိ အခွင့်အလမ်းရှိသည်ကို ရှင်းပြထားသည်။",
    "url": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o",
    "published": "2026-12-11T01:06:13Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-949dbb925a8c0b",
@@ -1318,8 +1329,7 @@
    "title_my": "မတော်တဆမှုကြောင့် သေဆုံးသွားသော သူငယ်ချင်းများ၏ အမှတ်တရကို ဆက်လက်ထိန်းသိမ်းရန် ဂျိုရှူးက ဖျူရီနှင့် ရင်ဆိုင်ထိုးသတ်မည်",
    "summary_my": "ယာဉ်တိုက်မှု ဖြစ်ပွားပြီး တစ်နှစ်မပြည့်မီမှာပင် Tyson Fury နှင့် ထိုးသတ်ရခြင်းသည် မိမိအတွက် ကြီးမားသော အောင်မြင်မှုတစ်ခု ဖြစ်ကြောင်း Anthony Joshua က ပြောကြားခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/10/joshua-fights-fury-to-keep-memory-of-late-friends-alive-after-traumatic-crash",
-   "published": "2026-12-10T18:11:08Z",
-   "has_body": true
+   "published": "2026-12-10T18:11:08Z"
   },
   {
    "id": "a-848f95dae50d8a",
@@ -3134,16 +3144,6 @@
    "summary_my": "ဂုဏ်သတင်းကျော်ကြားသော လက်ဝှေ့သမားဟောင်း Katie Taylor အား BBC Sports Personality of the Year 2026 တွင် တစ်သက်တာ ဂုဏ်ထူးဆောင်ဆုဖြင့် ချီးမြှင့်မည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o",
    "published": "2026-12-10T07:30:49Z"
-  },
-  {
-   "id": "a-d69ecc99c3a99e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-   "title_my": "နိုက်ဂျီးရီးယား ကျောင်းစီးနင်းတိုက်ခိုက်မှုတွင် သေနတ်သမားများက ဆရာမတစ်ဦးကို သတ်ဖြတ်ပြီး ကျောင်းသား ၂၅ ဦးကို ပြန်ပေးဆွဲ",
-   "summary_my": "ယခုနောက်ဆုံးဖြစ်ပွားသည့် ပြန်ပေးဆွဲမှုသည် လက်နက်ကိုင်အုပ်စုများက ကျောင်းများကို ပစ်မှတ်ထားတိုက်ခိုက်နေသည့် နိုက်ဂျီးရီးယားနိုင်ငံတွင် ကျောင်းသားများ၏ လုံခြုံရေးအတွက် စိုးရိမ်ပူပန်မှုများကို ပိုမိုမြင့်တက်စေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
-   "published": "2026-12-10T07:27:46Z"
   }
  ]
 }
