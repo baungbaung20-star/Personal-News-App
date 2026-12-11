@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:05:44Z",
+ "updated": "2026-12-11T14:36:38Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,208 @@
    "body_skip": true
   },
   {
+   "id": "a-4dc3e09a2ebff5",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "External Force Balance",
+   "title_my": "ပြင်ပမှ သက်ရောက်သည့် အချင်းချင်း ထိန်းညှိအား",
+   "summary_my": "လေကြောင်းပညာ လမ်းညွှန်ချက်အရ လေလှိုင်းစမ်းသပ်ခန်းတွင် လေယာဉ်ပုံစံငယ်များနှင့် စက်ပစ္စည်း အစိတ်အပိုင်းများကို စမ်းသပ်ကြသည်။ စမ်းသပ်မှု အမျိုးအစား အမျိုးမျိုးကို ပြုလုပ်နိုင်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/external-force-balan/",
+   "published": "2026-12-11T14:06:37Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-086a5091724f7b",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Internal Force Balance",
+   "title_my": "အတွင်းပိုင်းမှ သက်ရောက်သည့် အချင်းချင်း ထိန်းညှိအား",
+   "summary_my": "လေလှိုင်းစမ်းသပ်ခန်းအချို့တွင် တိုင်းတာသည့်ကိရိယာများကို ပုံစံငယ်၏ အပြင်ဘက်တွင် ထားရှိပြီး အချို့တွင် အတွင်းဘက်၌ ထားရှိသည်။ ကိရိယာ တည်နေရာသည် ပုံစံငယ် တပ်ဆင်သည့်စနစ် ရွေးချယ်မှုအပေါ် သက်ရောက်မှုရှိသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/internal-force-balan/",
+   "published": "2026-12-11T14:06:21Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6ced5b6a06e9e4",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Spring Gage",
+   "title_my": "စပริงဖြင့် တိုင်းတာသည့်ကိရိယာ",
+   "summary_my": "အာရုံခံအားကို တိုင်းတာရန်အတွက် စက်မှု သို့မဟုတ် လျှပ်စစ်စနစ်များကို အသုံးပြုသည်။ ကျောင်းသားများ တည်ဆောက်ထားသော ရိုးရှင်းသည့် လေလှိုင်းစမ်းသပ်ခန်းများအတွက် စပริงတိုင်းတာကိရိယာသည် လုံလောက်နိုင်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/spring-gage/",
+   "published": "2026-12-11T14:06:04Z"
+  },
+  {
+   "id": "a-4f016b2699616d",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Strain Gage",
+   "title_my": "ဗို့အား သို့မဟုတ် အလေးချိန်ဖြင့် တိုင်းတာသည့်ကိရိယာ",
+   "summary_my": "ခေတ်မီလေလှိုင်းစမ်းသပ်ခန်းများသည် ပုံစံငယ်ပေါ်ရှိ အားများကို တိုင်းတာရန်အတွက် လျှပ်စစ်တိုင်းတာကိရိယာများကို အဓိက အသုံးပြုကြသည်။ အား ၃ မျိုးနှင့် လှည့်အား ၃ မျိုးတို့ကို တိုင်းတာရန် ကိရိယာအများအပြားကို အသုံးပြုနိုင်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/strain-gage/",
+   "published": "2026-12-11T14:05:46Z"
+  },
+  {
+   "id": "a-b52c00092e4ffb",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Hot-Wire Velocity Probe",
+   "title_my": "ပူပြင်းသောဝါယာကြိုး အမြန်နှုန်း တိုင်းကိရိယာ",
+   "summary_my": "လေလှိုင်းစမ်းသပ်မှုအချို့တွင် ပုံစံငယ်ပတ်လည်ရှိ လေစီးဆင်းမှုအကြောင်း အချက်အလက်များ သိရှိရန် တိုင်းတာရေး ကိရိယာများကို တပ်ဆင်ထားသည်။ ဤစမ်းသပ်မှုသည် လေယာဉ်၏ စုစုပေါင်း စွမ်းဆောင်ရည်ကို မပြသဘဲ အခြားအချက်အလက်များကို အထောက်အကူပြုသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity/",
+   "published": "2026-12-11T14:05:32Z"
+  },
+  {
+   "id": "a-3ba844a86d3e77",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Smoke Flow and Tufts",
+   "title_my": "မီးခိုးစီးဆင်းမှုနှင့် ချည်မျှင်များ",
+   "summary_my": "လေလှိုင်းစမ်းသပ်မှုအချို့တွင် ပုံစံငယ်ပတ်လည်ရှိ လေစီးဆင်းမှုကို လေ့လာရန်အတွက် လေစီးဆင်းမှု မြင်သာစေသည့် နည်းပညာများကို အသုံးပြုသည်။ ၎င်းသည် လေစီးဆင်းမှု အခြေအနေများကို သိရှိစေရန် ကူညီပေးသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/smoke-flow-and-tufts/",
+   "published": "2026-12-11T14:05:13Z"
+  },
+  {
+   "id": "a-d328064150dbb1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Man City boss Maresca ‘cannot speak’ about Chelsea exit ahead of reunion",
+   "title_my": "ချယ်ဆီးအသင်းမှ ထွက်ခွာခြင်းနှင့် ပတ်သက်၍ ဘာမှမပြောနိုင်ဟု မာရက်စကာ ပြောကြား",
+   "summary_my": "မန်ချက်စတာစီးတီးအသင်းသည် ပရီးမီးယားလိဂ်တွင် ချယ်ဆီးအသင်းနှင့် ရင်ဆိုင်ရမည်ဖြစ်သော်လည်း အင်ဇို မာရက်စကာက သူ၏ အခက်ခဲဆုံးအချိန်များနှင့် ပတ်သက်ပြီး ထပ်မံပြောဆိုခြင်း မပြုနိုင်ပေ။",
+   "url": "https://www.aljazeera.com/sports/2026/12/11/man-city-boss-maresca-cannot-speak-about-chelsea-exit-ahead-of-reunion?traffic_source=rss",
+   "published": "2026-12-11T14:03:39Z"
+  },
+  {
+   "id": "a-cfe794aab97199",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why is Canada launching its first foreign spy agency?",
+   "title_my": "ကနေဒါနိုင်ငံက ၎င်း၏ ပထမဆုံး ပြည်ပသူလျှိုအေဂျင်စီကို အဘယ်ကြောင့် စတင်ဖွဲ့စည်းသနည်း",
+   "summary_my": "ထရပ်၏ အမေရိကန်အစိုးရနှင့် တင်းမာနေသော ဆက်ဆံရေးများကြောင့် အိုတားဝါးအစိုးရသည် အမေရိကန်၏ ထောက်လှမ်းရေးအပေါ် မှီခိုအားထားမှုကို လျှော့ချလာကြသည်ဟု လေ့လာသူများက ပြောသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
+   "published": "2026-12-11T14:02:06Z"
+  },
+  {
+   "id": "a-96671689cfbe8c",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Everything looks like GTA VI now",
+   "title_my": "အရာရာတိုင်းသည် ယခုအခါ GTA VI ကဲ့သို့ ထင်မှတ်စရာ ဖြစ်လာသည်",
+   "summary_my": "Grand Theft Auto VI ဂိမ်းကို အလွန်အကျွံ ကစားမိပါက ထူးဆန်းသော လက္ခဏာအချို့ကို ခံစားရနိုင်ပါသည်။ ဂိမ်းထဲကကဲ့သို့ လွတ်လွတ်လပ်လပ် မောင်းနှင်မရသဖြင့် လက်တွေ့လမ်းမပေါ်တွင် စိတ်တိုလာခြင်းမျိုး ဖြစ်နိုင်ပါသည်။",
+   "url": "https://www.theverge.com/entertainment/1054067/gta-6-real-world",
+   "published": "2026-12-11T14:00:00Z"
+  },
+  {
+   "id": "a-4ca47aef36ebb4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "LIVE: FIFA Women’s World Cup 2027 draw",
+   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှု - ၂၀၂၇ ဖီဖာ အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲ",
+   "summary_my": "ဘရာဇီးနိုင်ငံတွင် ကျင်းပမည့် ၂၀၂၇ ဖီဖာ အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲအတွက် နောက်ဆုံးရ သတင်းများနှင့် ပြင်ဆင်မှုများကို ဆက်လက်ဖတ်ရှုပါ။",
+   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/11/live-fifa-womens-world-up-2027-draw?traffic_source=rss",
+   "published": "2026-12-11T13:57:45Z"
+  },
+  {
+   "id": "a-054d4a07761201",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Four killed in suspected car bombing in central Kyiv",
+   "title_my": "ကိယက်ဖ်မြို့လယ်တွင် ကားဗုံးခွဲသည်ဟု ယူဆရသည့် တိုက်ခိုက်မှုကြောင့် လူလေးဦး သေဆုံး",
+   "summary_my": "ကိယက်ဖ်မြို့လယ်ရှိ ကားပေါက်ကွဲမှုတစ်ခုကြောင့် လူလေးဦး သေဆုံးပြီး တစ်ဦး ဒဏ်ရာရရှိခဲ့ကာ ရဲတပ်ဖွဲ့က အဓိက စုံစမ်းစစ်ဆေးမှုများ စတင်နေပြီ ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
+   "published": "2026-12-11T13:55:20Z"
+  },
+  {
+   "id": "a-6029f52a2320f1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Oil price falls to lowest since August on US-Iran war peace hopes",
+   "title_my": "အမေရိကန်-အီရန် စစ်ပွဲ ငြိမ်းချမ်းရေး မျှော်လင့်ချက်များကြောင့် ရေနံဈေးနှုန်း သြဂုတ်လနောက်ပိုင်း အနိမ့်ဆုံးသို့ ကျဆင်း",
+   "summary_my": "အမေရိကန်နှင့် အစ္စရေးတို့တွင် ဖြစ်ပွားခဲ့သော အဖြစ်အပျက်များကြောင့် အ மத்தியအရှေ့ပိုင်း ပဋိပက္ခများ လျော့ပါးသွားမည်ဟူသော မျှော်လင့်ချက်များ ပေါ်ပေါက်လာပြီးနောက် စံချိန်တင် ရေနံဈေးနှုန်းများ ကျဆင်းသွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+   "published": "2026-12-11T13:53:36Z"
+  },
+  {
+   "id": "a-ee1bcd0a3899dd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Drones and elephants join India’s chaotic hunt for escaped wild tiger",
+   "title_my": "လွတ်မြောက်သွားသော ကျားရိုင်းကို ရှာဖွေရာတွင် အိန္ဒိယနိုင်ငံက ဒရုန်းများနှင့် ဆင်များကိုပါ အသုံးပြု",
+   "summary_my": "T37 ဟု လူသိများသော အသက် ၁၂ နှစ်အရွယ် အထီးကျားသည် တောင်ပိုင်းအိန္ဒိယရှိ Arignar Anna တိရစ္ဆာန်ဥယျာဉ်ရှိ ၎င်း၏လှောင်အိမ်မှ လွတ်မြောက်သွားခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/drones-and-elephants-join-indias-chaotic-hunt-for-escaped-wild-tiger?traffic_source=rss",
+   "published": "2026-12-11T13:52:16Z"
+  },
+  {
+   "id": "a-90cc7ef8c59856",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+   "title_my": "ဒုံးပျံသတင်းများ - Starlink သည် Falcon 9 ကို အားမကိုတော့ဘဲ၊ Super Heavy သည် KSC သို့ ဦးတည်နေ",
+   "summary_my": "လာမည့်နှစ် ပြင်သစ်သမ္မတရွေးကောက်ပွဲတွင် ဝင်ရောက်ယှဉ်ပြိုင်မည့် ပါတီတစ်ခုက ArianeGroup ကို နိုင်ငံပိုင်အဖြစ် သိမ်းပိုက်လိုနေသည်။",
+   "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+   "published": "2026-12-11T13:34:23Z"
+  },
+  {
+   "id": "a-42f81f969b7814",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
+   "title_my": "အစ္စရေးက ဂါဇာနှင့် Արևմտյան όχθη တွင် အသေအပျောက်များသည့် တိုက်ခိုက်မှုများ ပြုလုပ်ပြီး Eisenkot အာဏာရလာ",
+   "summary_my": "ဆက်လက်ဖြစ်ပွားနေသော အကြမ်းဖက်မှုများက အစ္စရေးခေါင်းဆောင်မှု အပြောင်းအလဲသည် မြေပြင်အခြေအနေကို တိုးတက်ကောင်းမွန်လာစေရန် မဖြစ်နိုင်ချေဟူသော စိုးရိမ်ပူပန်မှုများကို ပိုမိုမြင့်တက်စေပါသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
+   "published": "2026-12-11T13:24:53Z"
+  },
+  {
+   "id": "a-88633f017c6cc5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+   "title_my": "လစ်ဆီ ឌူဆက် - ရာထူးမှ ဖယ်ရှားခံရပြီး အတိုက်အခံဘက် ရောက်ရှိနေသည့် နေတန်ယာဟုက ပြန်လာရန် စီစဉ်နေဆဲဖြစ်",
+   "summary_my": "ဆယ်စုနှစ်များစွာ နိုင်ငံရေးလုပ်လာပြီးနောက် \"ငါတို့ လက်မလျှော့ဘူး၊ တိုက်ထုတ်တယ်\" ဟူသော မူဝါဒက သူ၏ အတွေးအခေါ်ကို ဆက်လက် လွှမ်းမိုးဆဲဖြစ်ကြောင်း BBC ၏ အဓိက နိုင်ငံတကာ သတင်းထောက်က ရေးသားထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo",
+   "published": "2026-12-11T13:18:53Z"
+  },
+  {
+   "id": "a-0a8d2b512ac55d",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "All you need to know about Sports Personality of the Year 2026",
+   "title_my": "2026 Sports Personality of the Year ဆုအကြောင်း သင်သိလိုသမျှ",
+   "summary_my": "ကျွန်ုပ်တို့၏ Ask Me Anything အဖွဲ့က ယခုနှစ် Sports Personality of the Year ဆုနှင့်ပတ်သက်၍ သင်သိလိုသမျှကို ပြောပြပေးထားပါသည်။",
+   "url": "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo",
+   "published": "2026-12-11T13:14:42Z"
+  },
+  {
+   "id": "a-ef12f3c384858c",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "McCloskey one of nine Ulster changes for Bayonne game",
+   "title_my": "Bayonne အသင်းနှင့်ပွဲအတွက် လူစာရင်း ၉ ဦးပြောင်းလဲရာတွင် McCloskey ပါဝင်",
+   "summary_my": "အိုင်ယာလန်စင်တာကစားသမား Stuart McCloskey သည် စနေနေ့တွင် Bayonne အသင်းနှင့် ယှဉ်ပြိုင်မည့် Challenge Cup ပွဲအတွက် Ulster အသင်း၏ လူစာရင်း ၉ ဦးပြောင်းလဲမှုတွင် ပြန်လည်ပါလာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwj3kg45z0v7o",
+   "published": "2026-12-11T13:04:06Z"
+  },
+  {
+   "id": "a-324bfdd005882e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "China shows armed humanoid robots: Are these the soldiers of tomorrow?",
+   "title_my": "တရုတ်နိုင်ငံက လက်နက်ကိုင် လူပုံစံ ရိုဘော့များကို ပြသ: ၎င်းတို့သည် နက်ဖြန်ခါ၏ စစ်သားများ ဖြစ်လာမည်လား",
+   "summary_my": "တရုတ်နိုင်ငံသည် ယခုအပတ် လေကြောင်းပြပွဲတွင် အဆင့်မြှင့်တင်ထားသော ရေငုပ်သင်္ဘောဖျက် လေယာဉ်များ၊ ဒရုန်းလက်နက်အသစ်များနှင့် စွမ်းရည်များကိုပါ ပြသခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
+   "published": "2026-12-11T13:00:14Z"
+  },
+  {
+   "id": "a-4a3c1f68560fd3",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Two young US runners’ shock deaths were blamed on ‘rhabdo’ – some physicians say ‘it’s very unlikely’",
+   "title_my": "အမေရိကန် လူငယ်ပြေးသမား ၂ ဦး ရုတ်တရက် သေဆုံးရခြင်းမှာ rhabdo ကြောင့်ဟု ဆိုသော်လည်း ဆရာဝန်အချို့က ဖြစ်နိုင်ခြေ အလွန်နည်းဟုဆို",
+   "summary_my": "rhabdo ကြောင့် သေဆုံးသည်ဟု မှားယွင်းယူဆခြင်းက နှလုံးနှင့်ဆိုင်သော ဖြစ်ရပ်များကဲ့သို့ ပိုမိုအန္တရာယ်ရှိသည့် အခြားပြဿနာများအပေါ် အာရုံစိုက်မှုကို လျော့နည်းစေနိုင်ကြောင်း ကျွမ်းကျင်သူများက ပြောသည်။ အမေရိကန်နိုင်ငံတွင် မာရသွန်ပြေးသမား လူငယ်နှစ်ဦး ရုတ်တရက်သေဆုံးခဲ့မှုကြောင့် ဆေးဘက်ဆိုင်ရာဝန်ထမ်းများက ရှားပါးသည့် ကြွက်သားဒဏ်ရာကြောင့် ဖြစ်သည်ဟု မိသားစုဝင်များကို ပြောကြားခဲ့ရာတွင် ကျွမ်းကျင်သူအချို့က ယင်းကောက်ချက်ကို သံသယဝင်လျက်ရှိသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/11/us-runners-deaths-rhabdo-cardiac",
+   "published": "2026-12-11T13:00:06Z"
+  },
+  {
    "id": "a-2e75e39e5d59c7",
    "source": "The Verge",
    "category": "tech",
@@ -22,6 +224,36 @@
    "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
    "published": "2026-12-11T13:00:00Z",
    "has_body": true
+  },
+  {
+   "id": "a-54204154201bc8",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Elizabeth Warren is sharpening her knives for the AI industry",
+   "title_my": "Elizabeth Warren သည် AI လုပ်ငန်းများကို တိုက်ခိုက်ရန် ပြင်ဆင်နေ",
+   "summary_my": "အထက်လွှတ်တော်အမတ် Elizabeth Warren သည် အထက်လွှတ်တော် ဘဏ်လုပ်ငန်းကော်မတီ၏ ဥက္ကဋ္ဌအသစ်အနေဖြင့် AI ကို ထိန်းချုပ်ရန် သူမ၏အာဏာကို အသုံးပြုရန် အဆင်သင့်ဖြစ်နေပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+   "published": "2026-12-11T13:00:00Z"
+  },
+  {
+   "id": "a-58dbfe4159c675",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
+   "title_my": "ရီယားမားမြို့ကို ဟူသီတို့ တင်းကျပ်ထားမှုနှင့်အတူ ယီမင်နိုင်ငံတွင် တိုက်ပွဲများ အရှိန်မြင့်လာ",
+   "summary_my": "သူပုန်အုပ်စုက ဝိုင်းရံထားသော မြို့တွင်းသို့ ကားလမ်းများကို ပိတ်ဆို့ထားပြီး တယ်လီဖုန်းနှင့် အင်တာနက်ဝန်ဆောင်မှုများကိုပါ ဖြတ်တောက်ထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
+   "published": "2026-12-11T12:58:21Z"
+  },
+  {
+   "id": "a-569ac00a458b59",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel did not commit genocide alone: Complicity demands consequences",
+   "title_my": "အစ္စရေးသည် လူမျိုးတုံးသတ်ဖြတ်မှုကို တစ်ဦးတည်း ကျူးလွန်ခဲ့ခြင်း မဟုတ်ပါ - ပူးပေါင်းပါဝင်မှုအတွက် တာဝန်ခံရမည်",
+   "summary_my": "ပြည်သူများဦးဆောင်သော ခုံရုံးများသည် ဂါဇာကိစ္စတွင် ပူးပေါင်းပါဝင်ပတ်သက်နေသည့် ကမ္ဘာတစ်ဝန်းရှိ အစိုးရများကို တာဝန်ခံစေရန် ကူညီပေးနိုင်ပါသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/11/israel-did-not-commit-genocide-alone-complicity-demands-consequences?traffic_source=rss",
+   "published": "2026-12-11T12:53:23Z"
   },
   {
    "id": "a-665de87af7dc42",
@@ -55,6 +287,16 @@
    "url": "https://www.espn.com/wwe/story/_/id/50746922/wwe-wrestlepalooza-2026-lapsed-fan-guide",
    "published": "2026-12-11T12:49:39Z",
    "body_skip": true
+  },
+  {
+   "id": "a-4de0c0a32a0512",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘Free Palestine’: Gaming award winner calls for Xbox boycott",
+   "title_my": "ဂိမ်းဆုရှင်က ‘Free Palestine’ ဟုဆိုကာ Xbox ကို သပိတ်မှောက်ရန် တိုက်တွန်း",
+   "summary_my": "Jake Strasser သည် Microsoft နှင့် အစ္စရေးစစ်တပ်တို့အကြား ဆက်နွှယ်မှုများကို အကြောင်းပြု၍ Xbox ကို သပိတ်မှောက်ရန် တိုက်တွန်းခဲ့ရာ The Game Awards တွင် အားပေးလက်ခုပ်သံများ ထွက်ပေါ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss",
+   "published": "2026-12-11T12:49:26Z"
   },
   {
    "id": "a-6446a40bb72e61",
@@ -1060,8 +1302,7 @@
    "title_my": "'ငါတို့ အလွဲသုံးစားလုပ်ခံလိုက်ရပြီ' - Tommy Robinson ၏ ပွဲတွင် သင်းအုပ်ဆရာ၏ မိန့်ခွန်းကြောင့် ဝတ်ပြုသူများ ဒေါသထွက်",
    "summary_my": "ကျောင်းထိုင်ဘုန်းတော်ကြီး Luke Dobson သည် 'ခရစ်ယာန် အမျိုးသားရေးဝါဒ' ပွဲများတွင် ပါဝင်ပတ်သက်မှုကြောင့် ဝတ်ပြုဆုတောင်းသူများနှင့် သဘောထားကွဲလွဲလျက်ရှိသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o",
-   "published": "2026-12-11T06:00:48Z",
-   "has_body": true
+   "published": "2026-12-11T06:00:48Z"
   },
   {
    "id": "a-24148ee09a995c",
@@ -1071,8 +1312,7 @@
    "title_my": "မိုဒီ၏ ကနေဒ dailySales ခရီးစဉ်သည် ထሩဒူလက်ထက် တင်းမာမှုများမှ သိသိသာသာ ကွဲထွက်သွားကြောင်း ပြသနေသည်",
    "summary_my": "ဝန်ကြီးချုပ် ကာနေးက နယူးဒေလီ၏ နိုင်ငံဖြတ်ကျော် ရာဇဝတ်မှုစွပ်စွဲချက်များထက် ကုန်သွယ်မှုကို ဦးစားပေးလုပ်ဆောင်နေသဖြင့် အိန္ဒိယ-ကနေဒါ ဆက်ဆံရေးများ လျင်မြန်စွာ ပြန်လည်ကောင်းမွန်လာနေသည်။",
    "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
-   "published": "2026-12-11T05:20:11Z",
-   "has_body": true
+   "published": "2026-12-11T05:20:11Z"
   },
   {
    "id": "a-fc7f1d59e15dd8",
@@ -1093,8 +1333,7 @@
    "title_my": "APOD: ဒီဇင်ဘာ ၁၁၊ ၂၀၂၆ – The Furnace ထဲရှိ ဂလက်ဆီများ",
    "summary_my": "နက္ခတ္တဗေဒ ပညာရှင်တစ်ဦး ရေးသားထားသော အတိုချုပ် ရှင်းလင်းချက်နှင့်အတူ စကြဝဠာ၏ ရုပ်ပုံများကို နေ့စဥ် တင်ဆက်ပေးနေပါသည်။",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
-   "published": "2026-12-11T05:05:00Z",
-   "has_body": true
+   "published": "2026-12-11T05:05:00Z"
   },
   {
    "id": "a-4b9c2913f3ad18",
@@ -1104,8 +1343,7 @@
    "title_my": "အစိုးရ ကျောထောက်နောက်ခံပြုထားသော ကြေးနန်းဆက်သွယ်ရေး ကုမ္ပဏီတစ်ခုက ယီမင်နိုင်ငံ၏ ဟူသီများကို အားနည်းသွားစေနိုင်ပါသလား",
    "summary_my": "ယီမင်အစိုးရသည် ဆော်ဒီ၏ ကျောထောက်နောက်ခံပြုမှုဖြင့် အမေရိကန်ဒေါ်လာ သန်း ၈၁၀ ကုန်ကျမည့် ကုမ္ပဏီသစ်တစ်ရပ်ဖြင့် ဟူသီတို့၏ ဆက်သွယ်ရေးကွန်ရက် ထိန်းချုပ်မှုကို စိန်ခေါ်ရန် ရည်မှန်းထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
-   "published": "2026-12-11T05:04:56Z",
-   "has_body": true
+   "published": "2026-12-11T05:04:56Z"
   },
   {
    "id": "a-657eabe90c9ecd",
@@ -1115,8 +1353,7 @@
    "title_my": "ဂျေရုဆလမ်မှ မုန့်ဖုတ်ဆရာများသည် ရိုးရာပေါင်မုန့် အမွေအနှစ်ကို ဆက်လက်ရှင်သန်စေရန် ရုန်းကန်နေရ",
    "summary_my": "ရိုးရာ तिल (နှမ်း) ပေါင်မုန့်အတွက် ယူနက်စကို၏ အဆင့်အတန်းသစ် ရရှိခဲ့သော်လည်း ka'ak al-Quds မုန့်ဖုတ်ဆရာများအတွက် စိန်ခေါ်မှုများစွာ ရှိနေဆဲဖြစ်သည်။",
    "url": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss",
-   "published": "2026-12-11T05:04:08Z",
-   "has_body": true
+   "published": "2026-12-11T05:04:08Z"
   },
   {
    "id": "a-286c845e15c12c",
@@ -1126,8 +1363,7 @@
    "title_my": "အနောက် ဒါဖူးတွင် စစ်ပွဲများ ပြန်လည်ဖြစ်ပွားလာသဖြင့် ဆူဒန်နိုင်ငံသားများ ချဒ်နိုင်ငံတွင် နောက်တစ်ကြိမ် ခိုလှုံရာရှာတွေ့",
    "summary_my": "ချဒ်နိုင်ငံသည် စစ်ပွဲကြောင့် အနောက် ဒါဖူးမှ ထွက်ပြေးလာကြသည့် ဆူဒန်နိုင်ငံသားများအတွက် ထပ်မံခိုလှုံရာနေရာတစ်ခု ဖြစ်လာခဲ့သည်။",
    "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
-   "published": "2026-12-11T05:02:53Z",
-   "has_body": true
+   "published": "2026-12-11T05:02:53Z"
   },
   {
    "id": "a-6448501698f9a0",
@@ -1137,8 +1373,7 @@
    "title_my": "ဆန့်ကျင်ဘက် လည်ပတ်နေသော အမွှာဆိုင်ကလုန်း မုန်တိုင်းများ",
    "summary_my": "အ იქကွေတာဖြင့် ကားားခြားထားသော Kaani နှင့် Bertrand အပူပိုင်း မုန်တိုင်းများသည် အိန္ဒိယသမုဒ္ဒရာပေါ်တွင် မှန်ပြောင်းပြန်ပုံစံဖြင့် လည်ပတ်နေကြသည်။",
    "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-   "published": "2026-12-11T05:00:00Z",
-   "has_body": true
+   "published": "2026-12-11T05:00:00Z"
   },
   {
    "id": "a-2303c3086d6900",
@@ -1159,8 +1394,7 @@
    "title_my": "Time မဂ္ဂဇင်း၏ တစ်နှစ်တာအကောင်းဆုံးပုဂ္ဂိုလ်ဆုရှင် Dario Amodei ဆိုတာ ဘယ်သူလဲ။",
    "summary_my": "AI နည်းပညာ တိုးတက်လာမှုများနှင့်အတူ အဆိုပါနည်းပညာအပေါ် စိုးရိမ်ပူပန်မှုများ မြင့်တက်လာချိန်တွင် ယခုကဲ့သို့ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
-   "published": "2026-12-11T04:44:15Z",
-   "has_body": true
+   "published": "2026-12-11T04:44:15Z"
   },
   {
    "id": "a-86b2b392e69c0c",
@@ -1170,8 +1404,7 @@
    "title_my": "New England Patriots အသင်းကို အနိုင်ယူရာတွင် Minnesota Vikings အသင်း၏ ခံစစ်ပိုင်း ထပ်မံထრ็က်ပေါ်လာ",
    "summary_my": "Minnesota Vikings အသင်းက New England Patriots အသင်းကို 10-9 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/10/minnesota-vikings-defense-shines-again-in-grinding-win-over-new-england-patriots",
-   "published": "2026-12-11T04:36:15Z",
-   "has_body": true
+   "published": "2026-12-11T04:36:15Z"
   },
   {
    "id": "a-ea50d78735fc92",
@@ -1181,8 +1414,7 @@
    "title_my": "အမေရိကန် အစိုးရ ရပ်ဆိုင်းသွားမည်လား။ သိထားသင့်သည်များ",
    "summary_my": "သောကြာနေ့ မကုန်မီ အစိုးရ ရပ်ဆိုင်းမည့်အရေးကို ရှောင်ရှားရန် လွှတ်တော်ခေါင်းဆောင်များ အပြင်းအထန် ကြိုးပမ်းနေကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss",
-   "published": "2026-12-11T04:26:04Z",
-   "has_body": true
+   "published": "2026-12-11T04:26:04Z"
   },
   {
    "id": "a-fbe823bf2787e5",
@@ -1192,8 +1424,7 @@
    "title_my": "အရင်ကထက် 'ဘေးဥပဒ်ဆိုးကျိုးပေးနိုင်သည့်' AI ၏ အန္တရာယ်များ ပိုမိုကြီးထွားလာကြောင်း Anthropic ကုမ္ပဏီပြောကြား",
    "summary_my": "Claude ကို ဖန်တီးသူများက ဩဂုတ်လနောက်ပိုင်း မှားယွင်းစွာ ညှိနှိုင်းမှုများနှင့် AI ကို အလိုအလျောက် ဖွံ့ဖြိုးတိုးတက်စေခြင်းတို့ကြောင့် ကြီးမားသည့် အန္တရာယ်များ တိုးလာခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
-   "published": "2026-12-11T04:18:58Z",
-   "has_body": true
+   "published": "2026-12-11T04:18:58Z"
   },
   {
    "id": "a-7e8d1acfb0ff14",
@@ -1203,8 +1434,7 @@
    "title_my": "ရီပတ်ဗလစ်ကန် ၄ ဦး၏ ထောက်ခံမှုဖြင့် အီရန်နိုင်ငံနှင့် စစ်ပွဲကို အဆုံးသတ်ရန် အမေရိကန်အောက်လွှတ်တော်က ထပ်မံမဲခွဲဆုံးဖြတ်",
    "summary_my": "ဥပဒေပြုအမတ်များက စစ်ပွဲအတွက် ရန်ပုံငွေဖြတ်တောက်ရန် တွန်းအားပေးနေချိန်တွင် ရီပတ်ဗလစ်ကန် ၄ ဦးက ဒီမိုကရက်တစ်ပါတီနှင့်အတူ ယခုအစီအစဉ်ကို ထောက်ခံခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
-   "published": "2026-12-11T04:16:11Z",
-   "has_body": true
+   "published": "2026-12-11T04:16:11Z"
   },
   {
    "id": "a-75739ec72b1651",
@@ -1214,8 +1444,7 @@
    "title_my": "Fury နှင့် Joshua - Cardiff မြို့၏ သိုင်းယှဉ်ပြိုင်မှု သမိုင်းကြောင်း",
    "summary_my": "Tyson Fury နှင့် Anthony Joshua တို့၏ ပွဲသည် Cardiff မြို့၌ ပထမဆုံးအကြိမ် ကျင်းပသည့် လက်ဝှေ့ပွဲမဟုတ်ဘဲ ဝေလနိုင်ငံ၏ မြို့တော်တွင် ရာစုနှစ်တစ်ခုကျော် သိုင်းယှဉ်ပြိုင်မှုများ ရှိခဲ့ဖူးသည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cmqx5180qpjno",
-   "published": "2026-12-11T04:10:44Z",
-   "has_body": true
+   "published": "2026-12-11T04:10:44Z"
   },
   {
    "id": "a-3111193503aa60",
@@ -1225,8 +1454,7 @@
    "title_my": "ထိုင်းဝန်ကြီးချုပ် ယုံကြည်မှုမရှိကြောင်း အဆိုတင်သွင်းမှုကို အနိုင်ရရှိ",
    "summary_my": "အနုထင် ချန်ဗီရာကူလ်သည် လွှတ်တော်ကိုယ်စားလှယ် 346 ဦး၏ ထောက်ခံမှုဖြင့် ယုံကြည်မှုမရှိကြောင်း အဆိုတင်သွင်းမှုကို အနိုင်ရရှိခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
-   "published": "2026-12-11T03:25:55Z",
-   "has_body": true
+   "published": "2026-12-11T03:25:55Z"
   },
   {
    "id": "a-8e5982917112e1",
@@ -1236,8 +1464,7 @@
    "title_my": "တော်ဝင်မိသားစုနှင့် ဝန်ကြီးချုပ်ဟောင်းများ၏ राह်စပို့စ်များ ပေါက်ကြားမှုအား အစိုးရ စုံစမ်းစစ်ဆေးနေ",
    "summary_my": "ပေါက်ကြားမှု၏ ဗဟိုချက်တွင်ရှိသော လုံခြုံရေးသုတေသီက ဒုတိယဘုရင်ခံနှင့် ဇနီးတို့ပိုင်ဆိုင်သည်ဟု ဆိုထားသော စာရွက်စာတမ်းများကို မျှဝေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-   "published": "2026-12-11T03:02:59Z",
-   "has_body": true
+   "published": "2026-12-11T03:02:59Z"
   },
   {
    "id": "a-821bb1c0fb36f4",
@@ -1247,8 +1474,7 @@
    "title_my": "The Game Awards ပွဲတွင် Big Walk ဂိမ်းဖန်တီးသူက 'Free Palestine' ဟု ပြောကြားခဲ့ပြီး Xbox ကို သပိတ်မှောက်ရန် တောင်းဆို",
    "summary_my": "Big Walk ဂိမ်းစတူဒီယို House House သည် The Game Awards ပွဲတွင် Games for Impact ဆုကို ရရှိခဲ့ပြီး ဖန်တီးသူ Jake Strasser က ပရိသတ်ထံမှ 25 စက္ကန့်ကြာ လက်ခုပ်သံများ ရရှိခဲ့သည့် \"Free Palestine\" ဟူသော သတင်းစကားကို ပြောကြားခဲ့သည်။ ပရိသတ်အား လက်ခုပ်တီး အော်ဟစ်ရန် စက္ကန့် 30 နီးပါး အချိန်ပေးပြီးနောက် ၎င်းက ဆက်လက်လှုံ့ဆော်မှုပြုလုပ်ခဲ့သည်။",
    "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-   "published": "2026-12-11T02:57:18Z",
-   "has_body": true
+   "published": "2026-12-11T02:57:18Z"
   },
   {
    "id": "a-be9a1084fc8f21",
@@ -1269,8 +1495,7 @@
    "title_my": "ဆယ်လ်မန် ရူရှဒီကို တိုက်ခိုက်သူအား ဟစ်ဇ်ဘိုလာကို ကူညီမှုဖြင့် ထောင်ဒဏ် ၁၀ နှစ် ထပ်တိုးချမှတ်",
    "summary_my": "ဟာဒီ မာတာသည် အမေရိကန်က အကြမ်းဖက်အဖွဲ့အဖြစ် သတ်မှတ်ထားသော ဟစ်ဇ်ဘိုလာအတွက် လုပ်ဆောင်ပေးခဲ့မှုကြောင့် အပြစ်ရှိကြောင်း တွေ့ရှိခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
-   "published": "2026-12-11T02:23:25Z",
-   "has_body": true
+   "published": "2026-12-11T02:23:25Z"
   },
   {
    "id": "a-f5b520ca466bdb",
@@ -1280,8 +1505,7 @@
    "title_my": "အမေရိကန်နှင့် တောင်ကိုရီးယားတို့ နျူကလီးယားရေငုပ်သင်္ဘောနှင့် လောင်စာဆီဆိုင်ရာ ဆွေးနွေးပွဲများ ပြန်လည်စတင်ရန် သဘောတူ",
    "summary_my": "ဆိုးလ်မြို့တွင် ပထမအကြိမ် ဆွေးနွေးပွဲများပြုလုပ်ပြီးနောက် ခြောက်လအကြာတွင် အမေရိကန်နှင့် တောင်ကိုရီးယားတို့သည် ရပ်တန့်နေသော နျူကလီးယားဆွေးနွေးပွဲများကို ပြန်လည်စတင်ရန် သဘောတူညီခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
-   "published": "2026-12-11T02:04:58Z",
-   "has_body": true
+   "published": "2026-12-11T02:04:58Z"
   },
   {
    "id": "a-fb544e177b85f2",
@@ -1291,8 +1515,7 @@
    "title_my": "Fallout ရာသီ 3 ကို နွေရာသီတွင် ထုတ်လွှင့်မည်",
    "summary_my": "2027 ခုနှစ် နွေရာသီတွင် Fallout စီးရီး၏ တတိယရာသီ စတင်ပြသမည်ဖြစ်ကြောင်း Amazon က ထုတ်ဖော်ပြောကြားခဲ့ပြီး နောင်လာမည့်အခြေအနေများကို အရိပ်အမြွက်ပြသည့် တိုတောင်းသော နမူနာဗီဒီယိုကိုလည်း ထုတ်လွှင့်ခဲ့သည်။",
    "url": "https://www.theverge.com/entertainment/1054431/fallouts-season-3-trailer-amazon-prime-video",
-   "published": "2026-12-11T01:59:20Z",
-   "has_body": true
+   "published": "2026-12-11T01:59:20Z"
   },
   {
    "id": "a-b75a2fafe4a41d",
@@ -1302,8 +1525,7 @@
    "title_my": "Fallout ရာသီ 3 ကို နွေရာသီတွင် ထုတ်လွှင့်မည်",
    "summary_my": "2027 ခုနှစ် နွေရာသီတွင် လူသားတို့၏ ကပ်ဘေးဆိုက်ပြီးနောက်ပိုင်း အခြေအနေများကို မြင်တွေ့ရမည်ဖြစ်သည်။ Amazon က ၎င်း၏ Fallout ဇာတ်လမ်းတွဲ တတိယရာသီကို နွေရာသီတွင် စတင်ပြသမည်ဖြစ်ကြောင်း ထصحဖော်ပြခဲ့သည်။",
    "url": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
-   "published": "2026-12-11T01:59:20Z",
-   "has_body": true
+   "published": "2026-12-11T01:59:20Z"
   },
   {
    "id": "a-b9fffff4d04954",
@@ -1313,8 +1535,7 @@
    "title_my": "ခရစ္စမတ်အားလပ်ရက်မတိုင်မီ ဝန်ကြီးချုပ်အတွက် အရေးကြီးသည့် အချက် ၅ ချက် - ခရစ် မေဆန်",
    "summary_my": "ဘီဘီစီ အငြင်းပွားမှု၊ မန်ချက်စတာစီးတီး အစည်းအဝေးများနှင့် လူမှုဖူလုံရေးတို့မှာ အန်ဒီဘิร์ဟမ် လာမည့်တစ်ပတ်တွင် ရင်ဆိုင်ရမည့် ဖြေရှင်းရန်ကျန်ရှိနေသော ပြဿနာများထဲတွင် ပါဝင်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo",
-   "published": "2026-12-11T01:53:50Z",
-   "has_body": true
+   "published": "2026-12-11T01:53:50Z"
   },
   {
    "id": "a-1241d8d16ef677",
@@ -2300,6 +2521,16 @@
    "published": "2026-12-10T20:21:38Z"
   },
   {
+   "id": "a-b763b0131bdcf2",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+   "title_my": "Stellantis ကုမ္ပဏီ၏ Maserati အမှတ်တံဆိပ် ပြန်လည်ဦးမော့လာစေရေး အစီအစဉ်တွင် တရုတ်နိုင်ငံနှင့် ပူးပေါင်းမှုများ၊ ထုတ်ကုန်အသစ်များနှင့် ဒူဘိုင်းရှိ ကျွန်းတစ်ကျွန်း ပါဝင်",
+   "summary_my": "Maserati သည် ၂၀၂၈ ခုနှစ်အတွက် Levante SUV အသစ်နှင့် ၂၀၃၀ ခုနှစ်အတွက် Quattroporte ပုံစံတူ ကော့စ်အိုဗာ မော်တော်ယာဉ်တို့ကို စီစဉ်လျက်ရှိသည်။",
+   "url": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
+   "published": "2026-12-10T20:17:50Z"
+  },
+  {
    "id": "a-91597b56ca7c5c",
    "source": "The Guardian",
    "category": "sport",
@@ -2909,257 +3140,6 @@
    "summary_my": "ဗြိတိန်နိုင်ငံ၏ ကမ္ဘာ့နံပါတ်တစ် ဟင်နရီ ပါတင်က အမျိုးသား တင်းနစ်ခရီးစဉ်၏ ပြောင်းလဲမှုများကြောင့် ရေပူးတွဲ ကစားသမားများသည် အလုပ်အကိုင် ဆုံးရှုံးရလိမ့်မည်ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo",
    "published": "2026-12-10T16:39:13Z"
-  },
-  {
-   "id": "a-a2bfb68caebb4e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran closes some schools to save energy as Rubio defends US pressure",
-   "title_my": "Rubio က အမေရိကန်၏ ဖိအားပေးမှုကို ကာကွယ်ပြောဆိုချိန်တွင် အီရန်က စွမ်းအင်ချွေတာရန် ကျောင်းအချို့ ပိတ်ထား",
-   "summary_my": "စွမ်းအင်လိုအပ်ချက်များကြောင့် ပြည်နယ် အနည်းဆုံး 5 ခုတွင် ကျောင်းများနှင့် တက္ကသိုလ်များ ပိတ်ထားရသဖြင့် တဟီရန်သည် အခက်တွေ့နေကြောင်း အမေရိကန်က ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
-   "published": "2026-12-10T16:34:04Z",
-   "body_tries": 1
-  },
-  {
-   "id": "a-6009f4d4aef6f9",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-   "title_my": "NASA ၏ အာကာသစခန်း သုတေသနက အနာဂတ် လနှင့် အင်္ဂါဂြိုဟ် အခြေခံအဆောက်အအုံကို တိုးတက်စေ",
-   "summary_my": "လူသားများကို လနှင့် အင်္ဂါဂြိုဟ်သို့ စေလွှတ်ခြင်းသည် စိန်ခေါ်မှုတစ်ရပ်ဖြစ်ပြီး ထိုနေရာတွင် ရေရှည်နေထိုင်ရန် ကမ္ဘာနှင့်ဝေးကွာသော ပတ်ဝန်းကျင်၌ နေထိုင်စရာများ ဆောက်လုပ်ခြင်း၊ ပစ္စည်းများ ထုတ်လုပ်ခြင်းနှင့် စက်ပစ္စည်းများ ပြုပြင်ခြင်းဆိုင်ရာ နည်းလမ်းသစ်များ လိုအပ်ပါသည်။ နိုင်ငံတကာ အာကာသစခန်းသည် ကမ္ဘာ့ဆွဲအားနှင့် လေထုပြင်ပတွင် နည်းပညာများကို စမ်းသပ်ရန် ထူးခြားသော ပတ်ဝန်းကျင်တစ်ခုကို ပံ့ပိုးပေးပြီး အနာဂတ် အာကာသစူးစမ်းလေ့လာသူများအတွက် ကိရိယာများနှင့် စွမ်းဆောင်ရည်များကို တိုးတက်စေရန် ကူညီပေးလျက်ရှိသည်။",
-   "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-   "published": "2026-12-10T16:30:00Z"
-  },
-  {
-   "id": "a-11ef9ef3c904c4",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Sherrock had £36 in 'normal' account and £501,000 in another",
-   "title_my": "Sherrock သည် ၎င်း၏ \"ပုံမှန်\" အကောင့်တွင် £36 နှင့် အခြားအကောင့်တစ်ခုတွင် £501,000 ရှိခဲ့",
-   "summary_my": "Fallon Sherrock သည် Luke Littler ကို တစ်ပွဲတည်း စိန်ခေါ်ပွဲတွင် အနိုင်ရပြီးနောက် ၎င်း၏ \"ပုံမှန်အကောင့်\" ၌ £36 နှင့် အခြားအကောင့်တစ်ခု၌ £501,000 ရှိခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo",
-   "published": "2026-12-10T16:28:06Z"
-  },
-  {
-   "id": "a-ac3da747257852",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Navi Pillay receives 2026 Nobel Peace Prize for human rights work",
-   "title_my": "လူ့အခွင့်အရေး ဆောင်ရွက်ချက်များအတွက် Navi Pillay က 2026 နိုဘယ်ငြိမ်းချမ်းရေးဆု ရရှိ",
-   "summary_my": "ကုလသမဂ္ဂ လူ့အခွင့်အရေး အကြီးအကဲဟောင်းနှင့် နိုင်ငံတကာ ရာဇဝတ်တရားရုံး တရားသူကြီးဟောင်း Navi Pillay သည် 2026 နိုဘယ်ငြိမ်းချမ်းရေးဆုကို ရရှိခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize?traffic_source=rss",
-   "published": "2026-12-10T16:24:19Z"
-  },
-  {
-   "id": "a-6e153b260133e0",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "The 2027 Rivian R2 more than lives up to the hype",
-   "title_my": "2027 Rivian R2 သည် မျှော်လင့်ထားသည်ထက်ပင် ပိုမိုကောင်းမွန်",
-   "summary_my": "ဤ လျှပ်စစ် အရွယ်လတ် SUV သည် ထိပ်တန်း အဆင့်သို့ တိုက်ရိုက် ရောက်ရှိသွားခဲ့သည်။",
-   "url": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
-   "published": "2026-12-10T16:19:39Z"
-  },
-  {
-   "id": "a-18a567b61c8252",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Ex-All Black Ioane investigated over street fight video",
-   "title_my": "လမ်းမပေါ် ရန်ပွဲ ဗီဒီယိုကြောင့် All Black ကစားသမားဟောင်း Ioane စုံစမ်းစစ်ဆေးခံရ",
-   "summary_my": "ဩဆာကာမြို့တွင် ဖြစ်ပွားခဲ့သော လမ်းမပေါ် ရန်ပွဲတစ်ခု၌ ပါဝင်ပတ်သက်နေသည်ဟု ယူဆရသည့် ဗီဒီယို ထွက်ပေါ်လာပြီးနောက် နယူးဇီလန် လက်ရွေးစင်ကစားသမားဟောင်း Akira Ioane ကို ၎င်း၏ ဂျပန်ကလပ်က စုံစမ်းစစ်ဆေးလျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm20vy1en5jwo",
-   "published": "2026-12-10T16:19:03Z"
-  },
-  {
-   "id": "a-59e56bfade1efb",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Replica Spacesuit at Embassy of Italy",
-   "title_my": "အီတလီသံရုံးတွင် ပြသထားသည့် အာကာသဝတ်စုံ ပုံတူ",
-   "summary_my": "2026 ခုနှစ် ဒီဇင်ဘာ 8 ရက် အင်္ဂါနေ့က ဝါရှင်တန်ရှိ အီတလီသံရုံး၌ ကျင်းပသော အီတလီ အာကာသနေ့တွင် အာကာသဝတ်စုံ ပုံတူတစ်ခုကို တွေ့ရသည်။ အဆိုပါအခမ်းအနားတွင် NASA အုပ်ချုပ်ရေးမှူး Jared Isaacman နှင့် အီတလီ အာကာသအေဂျင်စီ၏ သံအမတ်ကြီးနှင့် အထူးကော်မရှင်နာ Mario Cospito တို့သည် Multi-Purpose Habitation မော်ဂျူးအတွက် သဘောတူညီချက် ရေးထိုးခဲ့ကြသည်။",
-   "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-   "published": "2026-12-10T16:12:40Z"
-  },
-  {
-   "id": "a-be43771c2db75b",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "ChatGPT spots man is having stroke in chat about tech support",
-   "title_my": "နည်းပညာ အကူအညီတောင်းခံသည့် စကားဝိုင်းအတွင်း အမျိုးသားတစ်ဦး လေဖြတ်နေသည်ကို စစ်ဆေးတွေ့ရှိခဲ့သော ChatGPT",
-   "summary_my": "ChatGPT သည် သူ၏ မက်ဆေ့ဂျ်များတွင် စကားလုံးများ ရှုပ်ထွေးနေသည်ကို သတိပြုမိပြီး ဆေးကုသမှုခံယူရန် တိုက်တွန်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
-   "published": "2026-12-10T16:09:02Z"
-  },
-  {
-   "id": "a-0270d1ca430304",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "YouTube is launching a new hub that’s all about books",
-   "title_my": "YouTube သည် စာအုပ်များနှင့်ပတ်သက်သော အချက်အလက်အသစ်များကို စတင်မိတ်ဆက်",
-   "summary_my": "YouTube သည် စာအုပ်ဆိုင်ရာ ဗီဒီယိုများနှင့် အသံထွက်စာအုပ်များကို အထူးပြုစုပေးမည့် နေရာအသစ်တစ်ခုကို စတင်ဖန်တီးနေပြီဖြစ်သည်။ ၎င်းတွင် စာအုပ်အမျိုးအစားခွဲခြားခြင်း၊ ဖတ်ရှုခြင်းနှင့် သုံးသပ်ချက် ဗီဒီယိုများကို ပိုမိုလွယ်ကူစွာ ရှာဖွေနိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/streaming/1053585/youtube-books-section-launch",
-   "published": "2026-12-10T16:00:00Z"
-  },
-  {
-   "id": "a-3d09159ac1c059",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Meta adds paid plan to Edits with more storage and higher AI limits",
-   "title_my": "Meta သည် Edits အတွက် သိုလှောင်မှုနှင့် AI ကန့်သတ်ချက်များပါဝင်သော ငွေပေးချေရသည့် အစီအစဉ်ကို ထည့်သွင်း",
-   "summary_my": "Meta ၏ ဗီဒီယိုတည်းဖြတ်ရေး အက်ပ်တွင် 10GB သိုလှောင်မှုပါဝင်သည့် Edits Cloud ဟုခေါ်သော အခမဲ့အသုံးပြုခွင့် အဆင့်ကိုလည်း ပံ့ပိုးပေးမည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-   "published": "2026-12-10T16:00:00Z"
-  },
-  {
-   "id": "a-d484fb054af4e4",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-   "title_my": "Muse သည် Adobe၊ HubSpot နှင့် အခြားသော လုပ်ငန်းသုံး ပလပ်ဖောင်းများနှင့် ပေါင်းစပ်အသုံးပြုနိုင်ပြီ",
-   "summary_my": "Muse သည် Shopify နှင့် Slack ကဲ့သို့သော နာမည်ကြီး လုပ်ငန်းသုံး အက်ပ်များစွာနှင့် လုပ်ဆောင်ပြီးဖြစ်ကာ ယခုအခါ Adobe၊ Airtable၊ Gusto၊ Hootsuite၊ HubSpot၊ Xero နှင့် Zendesk တို့နှင့်လည်း ချိတ်ဆက်နိုင်ပြီဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-   "published": "2026-12-10T16:00:00Z"
-  },
-  {
-   "id": "a-251c7cd5fcf945",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Logitech’s Pro X2 Superstrike is a great PC gaming gift that’s $50 off",
-   "title_my": "Logitech ၏ Pro X2 Superstrike သည် ဒေါ်လာ 50 လျှော့ဈေးဖြင့် ရရှိနိုင်သည့် ကွန်ပျူတာဂိမ်းလက်ဆောင်ကောင်းတစ်ခု ဖြစ်",
-   "summary_my": "Logitech မှ G Pro X2 Superstrike သည် စျေးကွက်ရှိ အမိုက်စား ဂိမ်းသုံးကြွက်သားများထဲမှ တစ်ခုဖြစ်ပြီး ထူးခြားသော ခလုတ်နှိပ်ခံစားချက်များကို ပေးစွမ်းနိုင်ပါသည်။",
-   "url": "https://www.theverge.com/gadgets/1053642/logitech-superstrike-mouse-pebblebee-hoto-deal-sale",
-   "published": "2026-12-10T15:58:54Z"
-  },
-  {
-   "id": "a-7a8c371007ef57",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Mourinho returns to haunt Arsenal as unlikely renaissance reaches new peak",
-   "title_my": "အာဆင်နယ်ကို ဒုက္ခပေးရန် ပြန်လာခဲ့သည့် Mourinho ၏ အံ့မခန်း အောင်ပွဲ",
-   "summary_my": "José Mourinho သည် အရေးပါသော ဘောလုံးပွဲကြီးများဆီသို့ အောင်မြင်စွာ ပြန်လည်ရောက်ရှိလာခဲ့ပြီဖြစ်သည်။ သူ၏ နည်းပြဘဝ အလှည့်အပြောင်းသစ်သည် ပရိသတ်များကို အံ့အားသင့်စေခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/10/jose-mourinho-returns-haunt-arsenal",
-   "published": "2026-12-10T15:56:05Z"
-  },
-  {
-   "id": "a-36a472d538aefe",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees",
-   "title_my": "ပြည်နှင်ဒဏ်ခံရသူများကို ပြန်လည်လက်ခံရန် ငြင်းဆိုမှုကြောင့် ဗြိတိန်သည် အီရစ်ထรียားနိုင်ငံသားများအတွက် ဧည့်သည်ဗီဇာများကို ပိတ်ပင်",
-   "summary_my": "ဤပိတ်ပင်မှုသည် အခြားနိုင်ငံများအတွက် သတိပေးချက်တစ်ခု ဖြစ်စေလိုကြောင်း ဗြိတိန်ပြည်ထဲရေးဝန်ကြီး Shabana Mahmood က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss",
-   "published": "2026-12-10T15:55:26Z"
-  },
-  {
-   "id": "a-298d3b14817e10",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "TV presenter Eamonn Holmes dies aged 67",
-   "title_my": "ရုပ်သံတင်ဆက်သူ Eamonn Holmes သည် အသက် 67 နှစ်အရွယ်တွင် ကွယ်လွန်",
-   "summary_my": "Holmes သည် This Morning နှင့် GMTV ကဲ့သို့သော အစီအစဉ်များကြောင့် ယူကေနိုင်ငံတွင် နာမည်အကြီးဆုံး နေ့ဘက်ပိုင်း ရုပ်သံတင်ဆက်သူများထဲမှ တစ်ဦးဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o",
-   "published": "2026-12-10T15:50:29Z"
-  },
-  {
-   "id": "a-589a743a0a7d8b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "McLaren to use new footage in £7.7m appeal",
-   "title_my": "McLaren သည် ပေါင် 7.7 သန်း တန်ဖိုးရှိ အယူခံဝင်မှုတွင် ဗီဒီယိုအသစ်များကို အသုံးပြုမည်",
-   "summary_my": "BBC Sport က Lando Norris ၏ ငါးစက္ကန့် အဖြတ်ခံရမှုအပေါ် McLaren ၏ အယူခံဝင်မှုတွင် အသုံးပြုမည့် အထောက်အထားများကို အတွင်းကျကျ တင်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo",
-   "published": "2026-12-10T15:45:56Z"
-  },
-  {
-   "id": "a-5c8cf42133dc86",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
-   "title_my": "CENTCOM အကြီးအကဲ၏ လျှို့ဝှက်မှတ်စုက အမေရိကန်တို့၏ အီရန်စစ်ရေး စီမံချက်မည်မျှ မှားယွင်းခဲ့ကြောင်း ပြသနေ",
-   "summary_my": "စစ်ရေးအသာစီးရရုံဖြင့် အမြဲတမ်း အနိုင်ရရှိမည်မဟုတ်ကြောင်းနှင့် နိုင်ငံရေးအရ ရလဒ်များကို ကြိုတင်ခန့်မှန်းနိုင်မည်မဟုတ်ကြောင်း မှတ်စုတိုက ဖော်ပြနေသည်။",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss",
-   "published": "2026-12-10T15:43:29Z"
-  },
-  {
-   "id": "a-ef8cfa17a82138",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Deadly Russian air strike hits northern Ukraine shopping centre",
-   "title_my": "ယူကရိန်းမြောက်ပိုင်းရှိ စျေးဝယ်စင်တာကို ရုရှား၏ သေစေနိုင်သော လေကြောင်းတိုက်ခိုက်မှု ပြုလုပ်",
-   "summary_my": "ယူကရိန်းမြောက်ပိုင်း Chernihiv မြို့ရှိ စျေးဝယ်စင်တာတစ်ခုကို ရုရှား၏ လေကြောင်းမှ တိုက်ခိုက်မှုကြောင့် အနည်းဆုံး လူတစ်ဦး သေဆုံးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre?traffic_source=rss",
-   "published": "2026-12-10T15:41:14Z"
-  },
-  {
-   "id": "a-13a46d42d45a21",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Burnham insists Man City records will show he acted 'in the right way'",
-   "title_my": "မန်စီးတီးနှင့်ပတ်သက်၍ မှန်ကန်သောနည်းလမ်းအတိုင်း လုပ်ဆောင်ခဲ့ကြောင်း ဘားနမ် အခိုင်အမာဆို",
-   "summary_my": "ဝန်ကြီးချုပ်က ဂရိတ်ထာ့မန်ချက်စတာ မြို့တော်ဝန်အဖြစ် တာဝန်ထမ်းဆောင်စဉ်က အဆိုပါကလပ်အသင်းနှင့် တွေ့ဆုံမှုစာရင်းအပြည့်အစုံကို ထုတ်ပြန်မည်ဟု ကတိပြုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmx28v3er9x2o",
-   "published": "2026-12-10T15:40:20Z"
-  },
-  {
-   "id": "a-2881615b015bab",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue",
-   "title_my": "အီရန်စစ်ပွဲကြောင့် ဝင်ငွေကျဆင်းသဖြင့် ကာတာနိုင်ငံက ဘတ်ဂျက်လိုငွေ ဒေါ်လာ ၅.၄ ဘီလီယံ ရှိမည်ဟု ခန့်မှန်း",
-   "summary_my": "အရှေ့အလယ်ပိုင်း ပဋိပက္ခများနှင့် ဟော်မုဇ်ရေလက်ကြား ပိတ်ဆို့ခံရမှုတို့ကြောင့် ကာတာနိုင်ငံသည် ၂၀၂၇ ခုနှစ်တွင် ဘတ်ဂျက်လိုငွေ ဒေါ်လာ ၅.၄ ဘီလီယံ ရှိလာမည်ဟု မျှော်မှန်းထားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/qatar-forecasts-5-4bn-budget-deficit-as-iran-war-hits-revenue?traffic_source=rss",
-   "published": "2026-12-10T15:36:52Z"
-  },
-  {
-   "id": "a-788316b6e1e3b4",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Eamonn Holmes: The Belfast charmer who made broadcasting look effortless",
-   "title_my": "အီးမွန် ဟုန်းစ် - ရုပ်သံထုတ်လွှင့်မှုကို ရိုးရှင်းလွယ်ကူသယောင် ဖြစ်စေခဲ့သည့် ဘဲလ်ဖတ်မြို့သား",
-   "summary_my": "ဝါရင့်ရုပ်သံတင်ဆက်သူမှာ နံနက်ခင်းရှိုးပွဲများနှင့် ITV ၏ This Morning အစီအစဉ်များတွင် ပါဝင်တင်ဆက်မှုကြောင့် လူသိများသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cly5l45z54go",
-   "published": "2026-12-10T15:35:47Z"
-  },
-  {
-   "id": "a-cac4db601302e0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Boy fell to death in \"tragic accident\" after dad's window mistake, coroner rules",
-   "title_my": "ဖခင်၏ ပြတင်းပေါက်မှားယွင်းမှုကြောင့် လူသေဆုံးရသည့် ဖြစ်ရပ်ဆိုးဖြင့် ကောင်လေးတစ်ဦး ပြုတ်ကျသေဆုံးခဲ့ကြောင်း တရားဝင် ဆုံးဖြတ်",
-   "summary_my": "ဆိုင်ပရပ်စ်နိုင်ငံသို့ အလည်အပတ်ရောက်ရှိစဉ် အသက် ၂ နှစ်အရွယ် ဂျက်ဆန် ဖော်စတာသည် ဖြစ်ရပ်ဆိုးတစ်ခုကြောင့် သေဆုံးခဲ့ကြောင်း ရဲအရာရှိက ဆုံးဖြတ်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cx0532dyp4mno",
-   "published": "2026-12-10T15:33:49Z"
-  },
-  {
-   "id": "a-c964f2cfe192f3",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Woman claims £12m lottery prize after ticket thrown in bin",
-   "title_my": "လက်မှတ် အမှိုက်ပုံးထဲ ပစ်ထည့်ခံရပြီးနောက် အမျိုးသမီးတစ်ဦး ပေါင် ၁၂ သန်း ထီဆုကြေး တောင်းခံ",
-   "summary_my": "ကတ် မိန်၏ ပေါက်မဲလက်မှတ်သည် မတော်တဆ အမှိုက်ပုံးထဲသို့ ပါသွားခဲ့ပြီး ခြောက်လကြာ စုံစမ်းစစ်ဆေးပြီးနောက် သူမ၏ တောင်းဆိုမှုကို အတည်ပြုနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cwlymezxx041o",
-   "published": "2026-12-10T15:32:07Z"
-  },
-  {
-   "id": "a-689624a5559a33",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Rees-Zammit faces Bristol absence but should be fit for Six Nations",
-   "title_my": "ရီးစ်-ဇမ်မစ် ဘယ်စတိုလ်အသင်းနှင့် လွဲချော်မည်ဖြစ်သော်လည်း ဆিক্সနေရှင် ပွဲစဉ်အတွက် ကြံ့ခိုင်မှုရှိလာမည်",
-   "summary_my": "ဝေလလူငယ် တောင်ပံကစားသမား လူးဝစ် ရီးစ်-ဇမ်မစ်သည် ဆিক্সနေရှင်အတွက် ကြံ့ခိုင်မှုရှိလာမည်ဖြစ်သော်လည်း ဒူးဒဏ်ရာကြောင့် ယင်းမတိုင်မီ ဘယ်စတိုလ်အသင်းအတွက် ပါဝင်ကစားရန် မသေချာပေ။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqe87kz0xdego",
-   "published": "2026-12-10T15:31:44Z"
-  },
-  {
-   "id": "a-148a81569cac90",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "How Assad weaponised sport",
-   "title_my": "အာဆတ် အားကစားကို လက်နက်သဖွယ် မည်သို့ အသုံးချခဲ့သနည်း",
-   "summary_my": "အာဆတ် ပြုတ်ကျပြီးနောက် နှစ်နှစ်အကြာတွင် အာဏာသက်တမ်း ရာစုနှစ်ဝက်ကျော်အတွင်း အစိုးရအဖွဲ့က အားကစားကို မည်သို့ လက်နက်သဖွယ် အသုံးချခဲ့သည်ကို ဖော်ပြထားသည်။",
-   "url": "https://www.aljazeera.com/video/game-theory/2026/12/10/how-assad-weaponised-sport?traffic_source=rss",
-   "published": "2026-12-10T15:28:27Z"
   }
  ]
 }
