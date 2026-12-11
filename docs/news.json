@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-11T02:03:34Z",
+ "updated": "2026-12-11T02:33:05Z",
  "articles": [
+  {
+   "id": "a-a31357fa7e29a7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+   "title_my": "ဆယ်လ်မန် ရူရှဒီကို တိုက်ခိုက်သူအား ဟစ်ဇ်ဘိုလာကို ကူညီမှုဖြင့် ထောင်ဒဏ် ၁၀ နှစ် ထပ်တိုးချမှတ်",
+   "summary_my": "ဟာဒီ မာတာသည် အမေရိကန်က အကြမ်းဖက်အဖွဲ့အဖြစ် သတ်မှတ်ထားသော ဟစ်ဇ်ဘိုလာအတွက် လုပ်ဆောင်ပေးခဲ့မှုကြောင့် အပြစ်ရှိကြောင်း တွေ့ရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
+   "published": "2026-12-11T02:23:25Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f5b520ca466bdb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US, South Korea agree to resume nuclear submarine and fuel talks",
+   "title_my": "အမေရိကန်နှင့် တောင်ကိုရီးယားတို့ နျူကလီးယားရေငုပ်သင်္ဘောနှင့် လောင်စာဆီဆိုင်ရာ ဆွေးနွေးပွဲများ ပြန်လည်စတင်ရန် သဘောတူ",
+   "summary_my": "ဆိုးလ်မြို့တွင် ပထမအကြိမ် ဆွေးနွေးပွဲများပြုလုပ်ပြီးနောက် ခြောက်လအကြာတွင် အမေရိကန်နှင့် တောင်ကိုရီးယားတို့သည် ရပ်တန့်နေသော နျူကလီးယားဆွေးနွေးပွဲများကို ပြန်လည်စတင်ရန် သဘောတူညီခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+   "published": "2026-12-11T02:04:58Z",
+   "has_body": true
+  },
   {
    "id": "a-fb544e177b85f2",
    "source": "The Verge",
@@ -10,7 +32,18 @@
    "summary_my": "2027 ခုနှစ် နွေရာသီတွင် Fallout စီးရီး၏ တတိယရာသီ စတင်ပြသမည်ဖြစ်ကြောင်း Amazon က ထုတ်ဖော်ပြောကြားခဲ့ပြီး နောင်လာမည့်အခြေအနေများကို အရိပ်အမြွက်ပြသည့် တိုတောင်းသော နမူနာဗီဒီယိုကိုလည်း ထုတ်လွှင့်ခဲ့သည်။",
    "url": "https://www.theverge.com/entertainment/1054431/fallouts-season-3-trailer-amazon-prime-video",
    "published": "2026-12-11T01:59:20Z",
-   "body_tries": 1
+   "has_body": true
+  },
+  {
+   "id": "a-b75a2fafe4a41d",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Fallout season 3 streams in the summer",
+   "title_my": "Fallout ရာသီ 3 ကို နွေရာသီတွင် ထုတ်လွှင့်မည်",
+   "summary_my": "2027 ခုနှစ် နွေရာသီတွင် လူသားတို့၏ ကပ်ဘေးဆိုက်ပြီးနောက်ပိုင်း အခြေအနေများကို မြင်တွေ့ရမည်ဖြစ်သည်။ Amazon က ၎င်း၏ Fallout ဇာတ်လမ်းတွဲ တတိယရာသီကို နွေရာသီတွင် စတင်ပြသမည်ဖြစ်ကြောင်း ထصحဖော်ပြခဲ့သည်။",
+   "url": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
+   "published": "2026-12-11T01:59:20Z",
+   "has_body": true
   },
   {
    "id": "a-b9fffff4d04954",
@@ -42,7 +75,8 @@
    "title_my": "သြစတြေးလျနှင့် နယူးဇီလန် - ပထမအကြိမ် အမျိုးသား နေ့ချင်း ၁ စမ်းသပ်ပွဲ၊ တတိယနေ့ - တိုက်ရိုက်ထုတ်လွှင့်မှု",
    "summary_my": "ပါ့သ်မြို့ရှိ Optus స్టేਡੀယမ်တွင် ကျင်းပသည့် အဖွင့်ပွဲစဉ်မှ အချက်အလက်များကို တင်ဆက်ပေးနေပါသည်။",
    "url": "https://www.theguardian.com/sport/live/2026/dec/11/australia-v-new-zealand-first-test-day-three-cricket-optus-stadium-perth-live-updates",
-   "published": "2026-12-11T01:45:46Z"
+   "published": "2026-12-11T01:45:46Z",
+   "has_body": true
   },
   {
    "id": "a-aa1ac3f6154c79",
@@ -52,7 +86,8 @@
    "title_my": "ဥဇဘက်ကစ္စတန်နိုင်ငံမှ ဂျာဗိုခီယာ სින්ဒါရော့ဗ်သည် အသက် 21 နှစ်အရွယ်တွင် ကမ္ဘာ့စစ်တုရင်ချန်ပီယံဆုကို ဆွတ်ခူးရရှိ",
    "summary_my": "အိန္ဒိယနိုင်ငံမှ ဂူကက်ရှ် ဒိုမာရာဂျူနှင့် ယှဉ်ပြိုင်ကစားသည့် ပွဲစဉ် ၁၄ ပွဲအနက် ပွဲတစ်ပွဲ အလိုတွင်ပင် စင်ဒါရော့ဗ်က ချန်ပီယံဆုကို ရယူနိုင်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
-   "published": "2026-12-11T01:42:30Z"
+   "published": "2026-12-11T01:42:30Z",
+   "has_body": true
   },
   {
    "id": "a-a31d1ae29dda7f",
@@ -62,7 +97,8 @@
    "title_my": "တရုတ်နိုင်ငံသို့ ချစ်ပ်ပြားများ တင်ပို့မှု တားဆီးရန်အတွက် အသစ်အဆန်း ကာကွယ်ရေးအစီအမံများကို ကြေညာခဲ့သည့် Nvidia ၏ ဟွမ်",
    "summary_my": "အမေရိကန်ကွန်ဂရက်ရှေ့မှောက်သို့ ဂျင်ဆန်ဟွမ် တတိယအကြိမ် ရောက်ရှိလာမှုသည် ဥပဒေပြုအမတ်များထံမှ အေးစက်စက် တုံ့ပြန်မှုကိုသာ ရရှိခဲ့သည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
-   "published": "2026-12-11T01:34:40Z"
+   "published": "2026-12-11T01:34:40Z",
+   "body_tries": 1
   },
   {
    "id": "a-c7911a7a983e36",
@@ -83,7 +119,8 @@
    "title_my": "ကိုဗစ်ငွေကြေးလိမ်လည်မှုကြောင့် ပေါင် ၉ ဘီလီယံကျော် ဆုံးရှုံးခဲ့ရပြီး ပြန်လည်မရရှိသေးကြောင်း အမတ်များ သတိပေး",
    "summary_my": "ပါလီမန်အမတ်များက ဝယ်ယူရေးစာချုပ်များတွင် အကျင့်ပျ Admittedly လာဘ်စားမှုနှင့် ဘက်လိုက်မှု စွပ်စွဲချက်များကို အပြည့်အဝ စုံစမ်းစစ်ဆေးရန် တောင်းဆိုနေကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o",
-   "published": "2026-12-11T01:34:21Z"
+   "published": "2026-12-11T01:34:21Z",
+   "has_body": true
   },
   {
    "id": "a-4a66eccb9c4801",
@@ -1292,8 +1329,7 @@
    "title_my": "အလေးချိန်ချိန်ရာတွင် ဒေါသထွက်နေသော ဖျူရီက ဂျိုရှူယာ၏ လက်ကို ဆွဲရန် ငြင်းဆန်",
    "summary_my": "အမိုက်စား ဟဲဗီးဝိတ် တိုက်ပွဲအတွက် ဗြိတိန်နိုင်ငံသားချင်း အလေးချိန်ချိန်ရာတွင် Tyson Fury က Anthony Joshua ထက် 17lb ပိုလေးနေပြီး ယုတ်မာသော စကားလုံးများသုံးကာ လက်ဆွဲနှုတ်ဆက်ရန် ငြင်းဆိုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo",
-   "published": "2026-12-10T19:00:21Z",
-   "has_body": true
+   "published": "2026-12-10T19:00:21Z"
   },
   {
    "id": "a-6db30ea1784f82",
@@ -1303,8 +1339,7 @@
    "title_my": "သမ္မတ Trump သည် ယခုအခါ FBI အထူးကိုယ်စားလှယ် ဖြစ်လာခဲ့ပြီ - သို့သော် ၎င်း၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း",
    "summary_my": "အမေရိကန် သမ္မတ၏ တံဆိပ်အသစ်သည် တကယ့်တജ အမှန်တကယ်ဖြစ်နိုင်သော်လည်း အာဏာပိုင်ခွင့်များမှာမူ ပါဝင်ခြင်းမရှိကြောင်း BBC မှ Bernd Debusmann က ရှင်းပြခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo",
-   "published": "2026-12-10T18:59:39Z",
-   "has_body": true
+   "published": "2026-12-10T18:59:39Z"
   },
   {
    "id": "a-b4e87c7f7e28ae",
@@ -1314,8 +1349,7 @@
    "title_my": "Chrome ရှိ Gemini သည် ယခုအခါ သိမ်းဆည်းထားသော AI ကျွမ်းကျင်မှုများကို အလိုအလျောက် အသုံးပြုနိုင်ပြီ",
    "summary_my": "Chrome တွင် ကျွမ်းကျင်မှုများကို အလိုအလျောက် အသုံးပြုခိုင်းခြင်း၊ ကျွမ်းကျင်မှုတစ်ခု ဖန်တီးရန် Gemini နှင့် စကားပြောဆိုခြင်းနှင့် သင့်ညွှန်ကြားချက်များနှင့်အတူ ကိုးကားချက်ဖိုင်များကို ထည့်သွင်းခြင်းတို့ ပြုလုပ်နိုင်ပြီဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-   "published": "2026-12-10T18:49:39Z",
-   "has_body": true
+   "published": "2026-12-10T18:49:39Z"
   },
   {
    "id": "a-60c33146560de0",
@@ -3107,37 +3141,6 @@
    "summary_my": "ဘီဘီစီစပို့စ်အတွက် ရပ်ဘီယူနီယံ၏ အကြီးမားဆုံးပွဲစဉ်များကို မိုက်ခရိုဖုန်းရှေ့မှနေ၍ နှစ် ၄၀ ကျော် တင်ဆက်ခဲ့သူ Ian Robertson ကွယ်လွန်သွားပြီဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko",
    "published": "2026-12-10T08:15:27Z"
-  },
-  {
-   "id": "a-fde4f56782534f",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Dunloy 'fully believe' as they plan All-Ireland upset",
-   "title_my": "အိုင်ယာလန်ချန်ပီယံဆုအတွက် ရည်မှန်းထားရာတွင် Dunloy အသင်းက အပြည့်အဝယုံကြည်နေ",
-   "summary_my": "တိုက်စစ်ကစားသမား Caoimhe Conlon က တနင်္ဂနွေနေ့တွင် Croke Park ၌ Sarsfields အသင်းနှင့် ရင်ဆိုင်ရမည့်ပွဲတွင် Dunloy အသင်းအနေဖြင့် ပထမဆုံး All-Ireland Camogie ချန်ပီယံဆုကို ဆွတ်ခူးနိုင်မည်ဟု အပြည့်အဝယုံကြည်ထားကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/ckx2818q5zqlo",
-   "published": "2026-12-10T08:13:02Z"
-  },
-  {
-   "id": "a-90edf2a2ee458f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
-   "title_my": "ဘဏ်အင်္ဂလန်သည် ဗင်နီဇွဲလား၏ ရွှေဒေါ်လာ ၄ ဘီလီယံကို အဘယ်ကြောင့် ပြန်မပေးသနည်း",
-   "summary_my": "တရားဥပဒေဆိုင်ရာ အငြင်းပွားမှုသည် ဗင်နီဇွဲလားနိုင်ငံတော်ကို ကိုယ်စားပြုရန် မည်သူ့တွင် တရားဝင်အာဏာရှိသနည်းဆိုသည့်အပေါ်တွင် မူတည်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
-   "published": "2026-12-10T08:05:01Z"
-  },
-  {
-   "id": "a-52ea71a7087ad3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Eisenkot’s minority government set for confidence vote",
-   "title_my": "အိုက်ဆန်ကော့၏ လူနည်းစုအစိုးရ ယုံကြည်မှုမဲခွဲဆုံးဖြတ်ရန် စီစဉ်နေ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
-   "published": "2026-12-10T08:04:55Z",
-   "body_skip": true
   }
  ]
 }
