@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:03:54Z",
+ "updated": "2026-12-11T15:31:39Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,76 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-f98a9cf47fa159",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Inlets",
+   "title_my": "လေဝင်ပေါက်များ",
+   "summary_my": "လေကြောင်းပညာအစပြုသူများအတွက် လမ်းညွှန်ချက်ဖြစ်ပြီး ခေတ်မီလေယာဉ်အများစုတွင် ဂျက်အင်ဂျင်ဟုလည်းခေါ်သော ဓာတ်ငွေ့တာไบน์အင်ဂျင်များကို အသုံးပြုကြသည်။ ၎င်းတို့အားလုံးတွင် လေကိုအင်ဂျင်တွင်းသို့ သွင်းယူရန် လေဝင်ပေါက်များ ပါရှိသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/inlets/",
+   "published": "2026-12-11T15:29:38Z"
+  },
+  {
+   "id": "a-efb33d76779fa8",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Supersonic Nozzle",
+   "title_my": "လေထန်နှုန်းထက်မြန်သော နော့ဇယ်",
+   "summary_my": "လေကြောင်းပညာအစပြုသူများအတွက် လမ်းညွှန်ချက်ဖြစ်ပြီး ခေတ်မီလေယာဉ်များတွင် တွန်းကန်အားထုတ်လုပ်ရန် နော့ဇယ်များ ပါရှိသည်။ ဓာတ်ငွေ့တာไบน์အင်ဂျင်အမျိုးမျိုးရှိသော်လည်း အားလုံးတွင် ဘုံပါဝင်သည့် အစိတ်အပိုင်းများ ရှိကြသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-nozzle/",
+   "published": "2026-12-11T15:29:22Z"
+  },
+  {
+   "id": "a-05871a27277597",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Aircraft Nozzle Interactive",
+   "title_my": "လေယာဉ်နော့ဇယ် အပြန်အလှန်တုံ့ပြန်မှုဆိုင်ရာ စမ်းသပ်ချက်",
+   "summary_my": "ဤဆော့ဖ်ဝဲ სიმူလေးရှင်းဖြင့် လေယာဉ်နော့ဇယ်က တွန်းကန်အားကို မည်သို့ထုတ်လုပ်သည်ကို စမ်းသပ်လေ့လာနိုင်ပါသည်။ ပြဿနာ၊ ခွဲခြမ်းစိတ်ဖြာမှုနှင့် ရလဒ်ပြသမှုတို့နှင့် ပတ်သက်၍ အမျိုးမျိုးသော ရွေးချယ်မှုများကို ပြုလုပ်နိုင်ပါသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-nozzle-interactive/",
+   "published": "2026-12-11T15:28:57Z"
+  },
+  {
+   "id": "a-9ef6336207e3e1",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Sound Waves Interactive",
+   "title_my": "ध्वनिလှိုင်းများ အပြန်အလှန်တုံ့ပြန်မှုဆိုင်ရာ စမ်းသပ်ချက်",
+   "summary_my": "ဤဆော့ဖ်ဝဲ სიმူလေးရှင်းဖြင့် ध्वनिလှိုင်းများ လေထုထဲတွင် မည်သို့သွားလာသည်ကို လေ့လာနိုင်ပါသည်။ ပရိုแกรมနှင့် ရူပဗေဒသဘောတရားများကို ကျွမ်းကျင်လာသောအခါ အွန်လိုင်းတွင် ပိုမိုမြန်ဆန်စွာ အလုပ်လုပ်သော ဗားရှင်းကို အသုံးပြုနိုင်ပါသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/sound-waves/",
+   "published": "2026-12-11T15:28:40Z"
+  },
+  {
+   "id": "a-776adb863b88bf",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Low Subsonic",
+   "title_my": "အသံထက်နှေးသော အမြန်နှုန်း",
+   "summary_my": "လေယာဉ်တစ်စင်း လေထုထဲဖြတ်သန်းသွားသည့်အခါ အနီးရှိလေမော်ကျူးများ ရွေ့လျားမှုကို ထိခိုက်စေသည်။ လေယာဉ်၏အမြန်နှုန်းနှင့် အသံအမြန်နှုန်းတို့၏ အချိုးပေါ်မူတည်၍ လေထု၏တုံ့ပြန်မှု ကွာခြားသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-subsonic/",
+   "published": "2026-12-11T15:22:22Z"
+  },
+  {
+   "id": "a-a1a9269f995963",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Transonic",
+   "title_my": "အသံမြန်နှုန်းအနီး",
+   "summary_my": "လေယာဉ်တစ်စင်း လေထုထဲဖြတ်သန်းသွားသည့်အခါ အနီးရှိလေမော်ကျူးများ ရွေ့လျားမှုကို ထိခိုက်စေသည်။ ဤဖြစ်စဉ်သည် လေယာဉ်အမြန်နှုန်းနှင့် အသံအမြန်နှုန်းတို့၏ အချိုးအပေါ်တွင် တိုက်ရိုက်မူတည်နေသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/transonic/",
+   "published": "2026-12-11T15:22:06Z"
+  },
+  {
+   "id": "a-c22192a0625eb7",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Marvel’s Wolverine for PS5 is half off for the next several hours",
+   "title_my": "PS5 အတွက် Marvel’s Wolverine ဂိမ်းကို လာမည့်နာရီအနည်းငယ်အတွင်း တစ်ဝက်ဈေးဖြင့် ဝယ်ယူနိုင်",
+   "summary_my": "Amazon သည် Prime အဖွဲ့ဝင်များအတွက် Marvel’s Wolverine ဂိမ်းကို အထူးဈေးနှုန်းဖြင့် ကန့်သတ်ကာလအဖြစ် ရောင်းချပေးနေသည်။ မူလဈေးနှုန်းမှာ 69.99 ဒေါ်လာဖြစ်ပြီး ယခုအခါ ရုံးပိတ်ရက်အထူးအစီအစဉ်အဖြစ် ထပ်မံလျှော့ချပေးထားသည်။",
+   "url": "https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale",
+   "published": "2026-12-11T15:03:52Z"
   },
   {
    "id": "a-b73a859f7e5a08",
@@ -71,6 +141,16 @@
    "summary_my": "လေကြောင်းပညာ အခြေခံလမ်းညွှန်အရ လေခွင်းအားများသည် ဒုံးပျံလေထဲတွင် ပျံသန်းစဉ် ဖြစ်ပေါ်လာပြီး သက်ရောက်သည်။ အားများသည် ပမာဏနှင့် လမ်းကြောင်းနှစ်ခုစလုံးပါရှိသော ဗက်တာပမာဏများ ဖြစ်ကြသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-aerodynamics/",
    "published": "2026-12-11T14:57:05Z"
+  },
+  {
+   "id": "a-aa6c019c15748b",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+   "title_my": "ပင်မဝန်ဆောင်မှုပြတ်တောက်မှု - 401(k) ဝန်ဆောင်မှုပေးသူ၏ ချို့ယွင်းချက်ကြောင့် အခက်အခဲကြုံနေရကြောင်း American Express နှင့် McCormick သတိပေး",
+   "summary_my": "401(k) အငြိမ်းစားရန်ပုံငွေ ဝန်ဆောင်မှုပေးသည့် Principal Financial Group ၏ စနစ်ချို့ယွင်းမှုကြောင့် ကုမ္ပဏီများစွာက ၎င်းတို့၏ ဝန်ထမ်းများထံ သတိပေးချက်များ ထုတ်ပြန်ခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+   "published": "2026-12-11T14:56:54Z"
   },
   {
    "id": "a-23282c47901bd6",
@@ -1198,8 +1278,7 @@
    "title_my": "နယူးကာဆယ်က ဗိုလ်တမ်မိတ်ကို လက်လွှတ်လိုက်မိခြင်းသည် မှားယွင်းသွားခဲ့သလော",
    "summary_my": "နယူးကာဆယ်အသင်းအနေဖြင့် ဂိုးသွင်းခွင့်များကို အနိုင်အဖြစ်သို့ ပြောင်းလဲရန် ရုန်းကန်နေရချိန်တွင် နစ်ခ် ဗိုလ်တမ်မိတ်သည် မက်ဂပိုင်းစ်မှ အငှားဖြင့် သွားရောက်ကစားနေသော ဂျူဗนတပ်စ်အသင်းတွင် ခြေစွမ်းပြနေသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o",
-   "published": "2026-12-11T07:45:43Z",
-   "has_body": true
+   "published": "2026-12-11T07:45:43Z"
   },
   {
    "id": "a-e9eeef08f1d8a0",
@@ -1209,8 +1288,7 @@
    "title_my": "ဖာနန်ဒက်စ်ကို ခေါ်ယူရန် နောက်ကျသွားပြီလား FPL ဂိမ်းအပတ်စဉ် ၁၅ ရဲ့ အကျပ်အတည်းများ",
    "summary_my": "ဘရူနို ဖာနန်ဒက်စ်ကို ခေါ်ယူမည်လော သို့မဟုတ် အာဆင်နယ် ခံစစ်ကို ဆက်လက်ထားရှိမည်လော။ ဖန်တီးမှုပရီးမီးယားလိဂ် မန်နေဂျာများ ရင်ဆိုင်နေရသော အကျပ်အတည်းများဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo",
-   "published": "2026-12-11T07:44:16Z",
-   "has_body": true
+   "published": "2026-12-11T07:44:16Z"
   },
   {
    "id": "a-63f70c8cec8df9",
@@ -1220,8 +1298,7 @@
    "title_my": "WhatsApp မှ မထုတ်ပယ်မီ AI agent Instinct သည် ၎င်း၏ကိုယ်ပိုင် app ကို စတင်ထုတ်လုပ်",
    "summary_my": "Instinct သည် WhatsApp မှ ဖယ်ရှားခံရသည့် တစ်ခုတည်းသော AI agent မဟုတ်ဘဲ Twin ကဲ့သို့သော startup များလည်း ပါဝင်သည်။",
    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "published": "2026-12-11T07:41:20Z",
-   "has_body": true
+   "published": "2026-12-11T07:41:20Z"
   },
   {
    "id": "a-665bf3563aecbc",
@@ -1242,8 +1319,7 @@
    "title_my": "ဗြိတိန်စီးပွားရေး အောက်တိုဘာလတွင် တိုးတက်မှု မရှိ",
    "summary_my": "ထုတ်လုပ်ရေးနှင့် ဆောက်လုပ်ရေးကဏ္ဍတို့မှ တိုးတက်မှုများကို ဝန်ဆောင်မှုကဏ္ဍ ကျဆင်းမှုက ပြန်လည် ஈက်ဖယ်သွားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
-   "published": "2026-12-11T07:25:08Z",
-   "has_body": true
+   "published": "2026-12-11T07:25:08Z"
   },
   {
    "id": "a-e43c50909bb5e1",
@@ -1253,8 +1329,7 @@
    "title_my": "ယနေ့သည် နောက်ဆုံးနေ့ ဖြစ်နိုင်သည် - Bronze နှင့် Putellas တို့၏ ခိုင်မာသော သံယောဇဉ်",
    "summary_my": "Lucy Bronze နှင့် Alexia Putellas တို့သည် ဤမျိုးဆက်၏ အကောင်းဆုံး ကစားသမားနှစ်ဦးဖြစ်ပြီး နှစ်ပေါင်းများစွာ ခိုင်မာသော သူငယ်ချင်းများ ဖြစ်ခဲ့ကြသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o",
-   "published": "2026-12-11T06:57:16Z",
-   "has_body": true
+   "published": "2026-12-11T06:57:16Z"
   },
   {
    "id": "a-b53cb7c1a609f6",
@@ -3041,88 +3116,6 @@
    "summary_my": "မိခင်များအတွက် ကျေးဇူးဆပ်ရန် အကောင်းဆုံးအချိန်ဖြစ်သော်လည်း မည်သည့်လက်ဆောင်ပေးရမည်ကို စဉ်းစားရန် ခက်ခဲနိုင်ပါသည်။ ကျွန်ုပ်တို့၏ လမ်းညွှန်ချက်က သင့်အား ရွေးချယ်မှုများပြုလုပ်ရန် ကူညီပေးပါလိမ့်မည်။",
    "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
    "published": "2026-12-10T18:00:00Z"
-  },
-  {
-   "id": "a-533ccb9f72e54b",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Verge’s 2026 holiday gift guide for moms",
-   "title_my": "မိခင်များအတွက် The Verge ၏ 2026 ရုံးပိတ်ရက် လက်ဆောင်လမ်းညွှန်",
-   "summary_my": "မိခင်များအတွက် ကျေးဇူးဆပ်ရန် အကောင်းဆုံးအချိန်ဖြစ်သော်လည်း မည်သည့်လက်ဆောင်ပေးရမည်ကို စဉ်းစားရန် ခက်ခဲနိုင်ပါသည်။ ကျွန်ုပ်တို့၏ လမ်းညွှန်ချက်က သင့်အား ရွေးချယ်မှုများပြုလုပ်ရန် ကူညီပေးပါလိမ့်မည်။",
-   "url": "https://www.theverge.com/1052884/best-gifts-for-mom-2026",
-   "published": "2026-12-10T18:00:00Z",
-   "body_tries": 3
-  },
-  {
-   "id": "a-dc210b68b61489",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
-   "title_my": "Microsoft ၏ 25 နှစ်မြောက် Xbox Series X ကို ဖိတ်ကြားချက်ဖြင့် ပြန်လည်ဝယ်ယူနိုင်ပြီ",
-   "summary_my": "Microsoft သည် Xbox ၏ 25 နှစ်ပြည့် အထိမ်းအမှတ်အဖြစ် အထူးထုတ်လုပ်ထားသော ပစ္စည်းများကို မိတ်ဆက်ခဲ့သည်။ အကန့်အသတ်ဖြင့်သာ ထုတ်လုပ်ထားသည့် ဤကွန်ဆိုးလ်ကို Amazon နှင့် Best Buy တို့တွင် ထပ်မံဝယ်ယူနိုင်ပါပြီ။",
-   "url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
-   "published": "2026-12-10T17:55:08Z"
-  },
-  {
-   "id": "a-59b6da04689875",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Cryptography for normies",
-   "title_my": "သာမန်လူများအတွက် ကုဒ်ဝှက်စနစ်",
-   "summary_my": "AI ကုမ္ပဏီများသည် အင်တာနက်ကို ကာကွယ်ပေးသည့် ကုဒ်ဝှက်စနစ်တွင် အားနည်းချက်များကို ရှာဖွေတွေ့ရှိခဲ့ကြောင်း ဖက်ဒရယ်အစိုးရက ပြောကြားခဲ့သည်။ သတင်းအချက်အလက်အမျိုးမျိုးကြောင့် AI ကြောင့် လုံခြုံရေးထိခိုက်မည်ကို စိုးရိမ်မှုများ မြင့်တက်လာနေသည်။",
-   "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-   "published": "2026-12-10T17:37:01Z"
-  },
-  {
-   "id": "a-4a1f68ec0f5ca6",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Sutton's predictions v The Twang frontman Phil Etheridge",
-   "title_my": "Sutton ၏ ပရီးမီးယားလိဂ် ခန့်မှန်းချက်များနှင့် The Twang အဆိုတော် Phil Etheridge",
-   "summary_my": "BBC Sport ၏ ဘောလုံးကျွမ်းကျင်သူ Chris Sutton သည် ဤ வாரကုန် ပရီးမီးယားလိဂ် ပွဲစဉ်များအတွက် The Twang တေးဂီတအဖွဲ့မှ Phil Etheridge၊ BBC စာဖတ်သူများနှင့် AI တို့နှင့်အတူ ခန့်မှန်းချက်များကို ပြုလုပ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo",
-   "published": "2026-12-10T17:35:20Z"
-  },
-  {
-   "id": "a-d42bd93a5a2a19",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
-   "title_my": "Sony ၏ XM4C နားကြပ်များသည် Black Friday ကာလထက် ယခုအခါ ပိုမိုဈေးသက်သာနေသည်",
-   "summary_my": "Black Friday ကတည်းက Sony နားကြပ်အထူးအစီအစဉ်များကို လွတ်သွားခဲ့ပါက ယခုအခါ အခွင့်အရေးရှိနေပါပြီ။ Prime အဖွဲ့ဝင်များအတွက် WH-1000XM4C နားကြပ်များကို Amazon တွင် ဒေါ်လာ 168 ဖြင့် သက်သာသောဈေးနှုန်းဖြင့် ဝယ်ယူနိုင်ပြီဖြစ်ပါသည်။",
-   "url": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
-   "published": "2026-12-10T17:30:00Z"
-  },
-  {
-   "id": "a-b2be9dc685c4c4",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-   "title_my": "Gemini Notebook ၏ အဆင့်မြှင့်တင်မှုက မှားယွင်းဖြေဆိုမှုများကို 93 ရာခိုင်နှုန်းအထိ လျှော့ချပေးမည်ဟု ကတိပြု",
-   "summary_my": "Google ၏ မော်ဒယ်အဆင့်မြှင့်တင်မှုက Gemini Notebook တွင် ပိုမိုမြန်ဆန်ပြီး ပိုမိုကောင်းမွန်သော အဖြေများကို ပေးစွမ်းမည်ဟု ဆိုထားသည်။",
-   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-   "published": "2026-12-10T17:25:57Z"
-  },
-  {
-   "id": "a-057c2f8d390e96",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Pereira expects heavyweight title shot if he beats Pavlovich",
-   "title_my": "Pavlovich ကို အနိုင်ယူနိုင်ပါက ဟဲဗီးဝိတ် တံခွန်စိုးပွဲ ထိုးသတ်ခွင့်ရရန် Pereira မျှော်လင့်နေ",
-   "summary_my": "စနေနေ့ညက UFC 335 တွင် Sergei Pavlovich ကို အနိုင်ယူနိုင်ပါက ဟဲဗီးဝိတ် တံခွန်စိုးပွဲ ထိုးသတ်ခွင့်ကို သေချာပေါက် ရရှိစေမည့် အစီအစဉ်ရှိကြောင်း Alex Pereira က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c920xyzkmpzeo",
-   "published": "2026-12-10T17:11:04Z"
-  },
-  {
-   "id": "a-63f13379efde85",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
-   "title_my": "နေတန်ယာဟုကို ရထိုက်မှ ဖယ်ရှားရန် ယုံကြည်မှုဆန္ဒခံယူပွဲ မတိုင်မီ အိုင်ဆန်ကော့ ကနက်ဆက်တွင် မိန့်ခွန်းပြောကြား",
-   "summary_my": "အတိုက်အခံခေါင်းဆောင်နှင့် စစ်ဘက်ဆိုင်ရာ အကြီးအကဲဟောင်း Gadi Eisenkot သည် ယုံကြည်မှုဆန္ဒခံယူပွဲ မတိုင်မီ இஸ்ரேလ်နိုင်ငံ၏ ကနက်ဆက် လွှတ်တော်တွင် မိန့်ခွန်းပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
-   "published": "2026-12-10T17:09:07Z",
-   "body_skip": true
   }
  ]
 }
