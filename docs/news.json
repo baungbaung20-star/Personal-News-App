@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:32:13Z",
+ "updated": "2026-12-11T08:02:12Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -10,6 +10,28 @@
    "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-63f70c8cec8df9",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "title_my": "WhatsApp မှ မထုတ်ပယ်မီ AI agent Instinct သည် ၎င်း၏ကိုယ်ပိုင် app ကို စတင်ထုတ်လုပ်",
+   "summary_my": "Instinct သည် WhatsApp မှ ဖယ်ရှားခံရသည့် တစ်ခုတည်းသော AI agent မဟုတ်ဘဲ Twin ကဲ့သို့သော startup များလည်း ပါဝင်သည်။",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "published": "2026-12-11T07:41:20Z",
+   "has_body": true
+  },
+  {
+   "id": "a-665bf3563aecbc",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "The 100 best female footballers in the world 2026",
+   "title_my": "၂၀၂၆ ခုနှစ်အတွက် ကမ္ဘာ့အကောင်းဆုံး အမျိုးသမီးဘောလုံးသမား ၁၀၀",
+   "summary_my": "Alexia Putellas သည် The Guardian ၏ တစ်နှစ်တာအကောင်းဆုံး အမျိုးသမီးဘောလုံးသမားအဖြစ် မဲပေးရွေးချယ်ခံခဲ့ရပြီး Khadija Shaw နှင့် Ewa Pajorတို့က အနီးကပ် ရပ်တည်နေသည်။",
+   "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
+   "published": "2026-12-11T07:30:24Z",
    "body_skip": true
   },
   {
@@ -1307,8 +1329,7 @@
    "title_my": "မစ်ရှီဂန်ပြည်နယ်၏ မော်တော်ယာဉ်လုပ်ငန်းသည် တရုတ်နှင့် တောင်ပိုင်းပြည်နယ်များ၏ ဖိအားပေးမှုကို ရင်ဆိုင်နေရ",
    "summary_my": "မစ်ရှီဂန်ပြည်နယ်သည် မော်တော်ကားမြို့တော်ဖြစ်သော်လည်း တရုတ်နိုင်ငံနှင့် တောင်ပိုင်းပြည်နယ်များ၏ ပြိုင်ဆိုင်မှု မြင့်တက်လာမှုကို ရင်ဆိုင်ရန် ပိုမိုမြန်ဆန်စွာ လုပ်ဆောင်ရန် လိုအပ်ကြောင်း အစီရင်ခံစာသစ်တစ်ခုတွင် ဖော်ပြထားသည်။",
    "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-   "published": "2026-12-10T21:00:01Z",
-   "has_body": true
+   "published": "2026-12-10T21:00:01Z"
   },
   {
    "id": "a-845ef86cc9add4",
@@ -1318,8 +1339,7 @@
    "title_my": "ဘီဘီစီ အင်ဆိုက်ဒ် ဆိုင်းဇင့်",
    "summary_my": "ဆန်ဖရန်စစ္စကိုမြို့တွင် ကျင်းပသည့် 2026 ခုနှစ် အမေရိကန် ဂျီယိုဖิဇစ်ကယ် ယူနီယံ အစည်းအဝေးမှ နောက်ဆုံးရ သတင်းများ။",
    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
-   "published": "2026-12-10T21:00:00Z",
-   "has_body": true
+   "published": "2026-12-10T21:00:00Z"
   },
   {
    "id": "a-360ade214ae700",
@@ -3131,26 +3151,6 @@
    "summary_my": "ရာဇဝတ်သားများနှင့် ခိုလှုံခွင့်တောင်းခံမှု ပယ်ချခံရသူများကို ပြန်လည်လက်ခံရန် အီရီထရီးယားအစိုးရက ငြင်းဆိုခြင်းကြောင့် ဗြိတိန်က နိုင်ငံတစ်နိုင်ငံလုံးအပေါ် ဗီဇာပိတ်ပင်မှုကို ပထမဆုံးအကြိမ်အဖြစ် အသုံးပြုခြင်း ဖြစ်သည်ဟု ပြည်ထဲရေးဌာနက ဆိုသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o",
    "published": "2026-12-10T11:23:56Z"
-  },
-  {
-   "id": "a-8d2c23f893159b",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "2027 already predicted to be world's hottest on record, Met Office warns",
-   "title_my": "၂၀၂၇ ခုနှစ်သည် ကမ္ဘာ့အပူချိန် အမြင့်ဆုံးစံချိန်တင်မည့်နှစ် ဖြစ်လာမည်ဟု မိုးလေဝသဌာန သတိပေး",
-   "summary_my": "လူသားတို့ကြောင့်ဖြစ်လာသော ရာသီဥတုပြောင်းလဲမှုအပေါ် အယ်လ်နီညို ဖြစ်စဉ် ထပ်ဆင့်ဖြစ်ပွားမှုကြောင့် ကမ္ဘာ့အပူချိန်ကို အသစ်စက်စက် အဆင့်များသို့ မြင့်တက်စေလိမ့်မည်ဟု ခန့်မှန်းထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no",
-   "published": "2026-12-10T11:22:42Z"
-  },
-  {
-   "id": "a-b2c55cfae3bf20",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-   "title_my": "FBI ညွှန်ကြားရေးမှူး ကက်ရှ် ပါတဲလ် ရုရှားသို့ ကြိုတင်အသိပေးခြင်းမရှိဘဲ သွားရောက်ခဲ့ကြောင်း အမေရိကန် အတည်ပြု",
-   "summary_my": "မော်စကိုမြို့တွင် အမေရိကန်လေယာဉ်တစ်စင်းကို တွေ့ရှိရပြီးနောက် ကောလာဟလများ ထွက်ပေါ်လာပြီးနောက် ရှေ့နေချုပ် Todd Blanche က ယခုခရီးစဉ်ကို အတည်ပြုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
-   "published": "2026-12-10T11:20:41Z"
   }
  ]
 }
