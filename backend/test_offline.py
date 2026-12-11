@@ -311,6 +311,11 @@ def main():
     check(mk.build_market(lambda u: (_ for _ in ()).throw(OSError("x")), None, log=lambda m: None) is None, "အားလုံးပျက်လျှင် None")
     check(mk.same_values(m2, m2) and not mk.same_values(m1, m2), "တန်ဖိုးတူ/မတူ နှိုင်းယှဉ်")
 
+    # အနာဂတ်ရက်စွဲ ချုပ်
+    fut = [{"id": "f", "title_my": "x", "published": "2099-01-01T00:00:00Z", "url": "u"}]
+    out, _, _ = ft.build([], fut, lambda u: b"", None, translate_enabled=False, log=lambda m: None)
+    check(out[0]["published"] < "2099", "အနာဂတ်ရက်စွဲ ချုပ်")
+
     print("\nအားလုံး အောင်မြင်")
 
 
