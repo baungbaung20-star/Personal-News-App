@@ -7,7 +7,7 @@ const AppTheme := preload("res://scripts/app_theme.gd")
 const Favorites := preload("res://scripts/favorites.gd")
 
 signal back_pressed
-signal body_requested(article_id: String)
+signal body_requested(article: Dictionary)
 
 var _scroll: ScrollContainer
 var _chip_row: HBoxContainer
@@ -17,6 +17,7 @@ var _summary: Label
 var _body_status: Label
 var _body_box: VBoxContainer
 var _open_button: Button
+var _retry_button: Button
 var _url := ""
 var _article_id := ""
 var _article: Dictionary = {}
@@ -74,6 +75,15 @@ func _ready() -> void:
 	_body_status.visible = false
 	body.add_child(_body_status)
 
+	_retry_button = Button.new()
+	_retry_button.text = "ထပ်ကြိုးစားမည်"
+	_retry_button.visible = false
+	_retry_button.pressed.connect(func() -> void:
+		_retry_button.visible = false
+		_request_body()
+	)
+	body.add_child(_retry_button)
+
 	# စာအပြည့်အစုံ၏ စာပိုဒ်များ ဒီထဲ ရောက်လာမည်။
 	_body_box = VBoxContainer.new()
 	_body_box.add_theme_constant_override("separation", 18)
@@ -124,10 +134,19 @@ func show_article(article: Dictionary) -> void:
 
 	_clear_body()
 	_body_status.visible = false
-	if article.get("has_body", false) == true and not _article_id.is_empty():
-		_body_status.text = "စာအပြည့်အစုံ ရယူနေသည်…"
-		_body_status.visible = true
-		body_requested.emit(_article_id)
+	_retry_button.visible = false
+	if not _article_id.is_empty():
+		_request_body()
+
+
+func current_article() -> Dictionary:
+	return _article
+
+
+func _request_body() -> void:
+	_body_status.text = "စာအပြည့်အစုံ ရယူနေသည်… (မရှိသေးလျှင် ဘာသာပြန်ရသဖြင့် စက္ကန့် ၂၀ ခန့် ကြာနိုင်သည်)"
+	_body_status.visible = true
+	body_requested.emit(_article)
 
 
 ## စာအပြည့်အစုံ ရောက်လာလျှင် အကျဉ်းချုပ်အစား စာပိုဒ်များကို ပြသည်။
@@ -145,11 +164,23 @@ func show_body(article_id: String, paragraphs: Array) -> void:
 	_body_status.visible = false
 
 
-func show_body_failed(article_id: String) -> void:
+## reason: nokey | badkey | region | net | quota | page | paywall | badresult | other
+func show_body_failed(article_id: String, reason: String = "other") -> void:
 	if article_id != _article_id:
 		return
-	_body_status.text = "စာအပြည့်အစုံ မရယူနိုင်ပါ၊ အကျဉ်းချုပ်ကိုသာ ပြထားသည်။"
+	var msgs := {
+		"nokey": "စာအပြည့်အစုံ ဘာသာပြန်ရန် ဆက်တင်တွင် Gemini key ထည့်ပါ။ (အကျဉ်းချုပ်ကိုသာ ပြထားသည်)",
+		"badkey": "Gemini key မမှန်ပါ။ ဆက်တင်တွင် ပြန်ထည့်ပါ။",
+		"region": "Gemini ကို ဤနေရာမှ တိုက်ရိုက် မသုံးနိုင်ပါ။ VPN ဖွင့်ပြီး ထပ်ကြိုးစားပါ။",
+		"net": "Gemini သို့ ချိတ်ဆက်မရပါ။ မြန်မာမှ တိုက်ရိုက်မရလျှင် VPN ဖွင့်ပြီး ထပ်ကြိုးစားပါ။",
+		"quota": "Gemini အသုံးပြုခွင့် (quota) ပြည့်နေသည်။ ခဏနောက်မှ ထပ်ကြိုးစားပါ။",
+		"page": "သတင်းဌာန၏ စာမျက်နှာကို မရယူနိုင်ပါ။ အင်တာနက်စစ်ပြီး ထပ်ကြိုးစားပါ။",
+		"paywall": "ဤသတင်း၏ စာကို ထုတ်မရပါ (paywall သို့ ဗီဒီယိုသတင်း ဖြစ်နိုင်)။ မူရင်းသတင်းတွင် ဖတ်ပါ။",
+		"badresult": "ဘာသာပြန်ရလဒ် မကောင်းပါ။ ထပ်ကြိုးစားပါ။",
+	}
+	_body_status.text = msgs.get(reason, "စာအပြည့်အစုံ မရယူနိုင်ပါ၊ အကျဉ်းချုပ်ကိုသာ ပြထားသည်။")
 	_body_status.visible = true
+	_retry_button.visible = reason in ["region", "net", "quota", "page", "badresult", "other"]
 
 
 func _on_fav_pressed() -> void:

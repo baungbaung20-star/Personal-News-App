@@ -53,6 +53,7 @@ MAX_BODY_CHARS = 4000  # ဘာသာမပြန်ခင် မူရင်း
 MIN_BODY_CHARS = 400  # ဒီထက်တိုလျှင် "ဆွဲမရ" ဟု သတ်မှတ် (paywall, bot ပိတ်ထား စသည်)
 BODY_SLEEP_SECONDS = 4  # Gemini request များကြား နားချိန် (rate limit ကာကွယ်ရန်)
 MAX_BODY_SECONDS = 420  # စာအပြည့်အစုံ အပိုင်းကို ဒီစက္ကန့်ထက် မကြာစေရန် (workflow timeout မတိုင်ခင်)
+FULL_TEXT_IN_BACKEND = False  # False: စာအပြည့်အစုံကို app က ဖွင့်ကြည့်သည့်အခါ ဖုန်းကနေ ဘာသာပြန် (Gemini quota ချွေတာ)
 MAX_BODY_TRIES = 3  # ယာယီအမှား (network, Gemini ရလဒ်ညံ့) အတွက် ကြိုးစားခွင့် အကြိမ်ရေ
 GEMINI_ATTEMPTS = 2  # model တစ်ခုချင်းကို ကြိုးစားမည့် အကြိမ်ရေ (ပြီးလျှင် နောက် model သို့ပြောင်း)
 DEFAULT_FALLBACK_MODELS = (
@@ -658,7 +659,7 @@ def build_bodies(
     fetched = 0
     started = time.monotonic()
 
-    for art in keep:
+    for art in (keep if FULL_TEXT_IN_BACKEND else []):
         if translated_count >= MAX_FULL_PER_RUN or fetched >= MAX_PAGE_FETCH_PER_RUN:
             break
         if time.monotonic() - started > max_seconds:

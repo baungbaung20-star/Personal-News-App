@@ -7,6 +7,7 @@ const Favorites := preload("res://scripts/favorites.gd")
 const Notifier := preload("res://scripts/notifier.gd")
 const Settings := preload("res://scripts/settings.gd")
 const Tap := preload("res://scripts/tap.gd")
+const BodyTranslator := preload("res://scripts/body_translator.gd")
 
 signal closed
 
@@ -14,6 +15,8 @@ var _plugin: Object = Notifier.get_plugin()
 var _switch := CheckButton.new()
 var _status := Label.new()
 var _cleanup_note := Label.new()
+var _key_edit := LineEdit.new()
+var _key_status := Label.new()
 var _scale_buttons: Array[Button] = []
 var _cat_panels := {}  # id -> [PanelContainer, Label]
 
@@ -58,6 +61,7 @@ func _ready() -> void:
 	scroll.add_child(box)
 
 	box.add_child(_section("သတင်းအသစ် အသိပေးချက်", _notify_section()))
+	box.add_child(_section("စာအပြည့်အစုံ ဘာသာပြန်ခြင်း (Gemini)", _key_section()))
 	box.add_child(_section("စာလုံးအရွယ်အစား", _scale_section()))
 	box.add_child(_section("သိမ်းဆည်းမှု", _storage_section()))
 	_let_scroll_through(box)
@@ -148,6 +152,83 @@ func _notify_section() -> Control:
 	col.add_child(panel)
 	_refresh()
 	return col
+
+
+func _key_section() -> Control:
+	var col := VBoxContainer.new()
+	col.add_theme_constant_override("separation", 12)
+	if _plugin == null:
+		col.add_child(_wrapped("ဤ build တွင် မရနိုင်ပါ။ APK တွင်သာ အလုပ်လုပ်ပါသည်။", &"MutedLabel"))
+		return col
+	col.add_child(_wrapped("သတင်းကို ဖွင့်ကြည့်သည့်အခါ စာအပြည့်အစုံကို ဖုန်းကနေ တိုက်ရိုက် ဘာသာပြန်ရန် Google AI Studio မှ Gemini API key ထည့်ပါ။ Key ကို ဖုန်း၏ Android Keystore (AES-256 encrypt) ဖြင့်သာ သိမ်းပြီး ဖုန်းပြင်ပသို့ မထွက်ပါ။", &"MutedLabel"))
+	_key_status.theme_type_variation = &"MutedLabel"
+	_key_status.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	col.add_child(_key_status)
+	_key_edit.secret = true
+	_key_edit.placeholder_text = "Gemini API key ကို ဒီမှာ paste လုပ်ပါ"
+	_key_edit.custom_minimum_size.y = 64
+	col.add_child(_key_edit)
+	var row := HBoxContainer.new()
+	row.add_theme_constant_override("separation", 10)
+	var save := Button.new()
+	save.text = "သိမ်းမည်"
+	save.theme_type_variation = &"PrimaryButton"
+	save.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	save.pressed.connect(_save_key)
+	row.add_child(save)
+	var test := Button.new()
+	test.text = "စမ်းသပ်မည်"
+	test.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	test.pressed.connect(_test_key)
+	row.add_child(test)
+	var del := Button.new()
+	del.text = "ဖျက်မည်"
+	del.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	del.pressed.connect(func() -> void:
+		_plugin.clearApiKey()
+		_key_edit.text = ""
+		_update_key_status("Key ကို ဖျက်ပြီးပါပြီ။")
+	)
+	row.add_child(del)
+	col.add_child(row)
+	_update_key_status("")
+	return col
+
+
+func _update_key_status(extra: String) -> void:
+	var s := "Key: သိမ်းထားသည် ✓" if _plugin.hasApiKey() else "Key: မရှိသေးပါ"
+	_key_status.text = s if extra.is_empty() else s + "\n" + extra
+
+
+func _save_key() -> void:
+	var k := _key_edit.text.strip_edges()
+	if k.is_empty():
+		_update_key_status("Key ကို အရင်ရိုက်ထည့်ပါ။")
+		return
+	if _plugin.saveApiKey(k):
+		_key_edit.text = ""
+		_update_key_status("Encrypt လုပ်ပြီး သိမ်းပြီးပါပြီ။ \"စမ်းသပ်မည်\" ဖြင့် စစ်ကြည့်ပါ။")
+	else:
+		_update_key_status("သိမ်း၍မရပါ။")
+
+
+func _test_key() -> void:
+	_update_key_status("Gemini သို့ ချိတ်ဆက်စမ်းနေသည်…")
+	var t := BodyTranslator.new()
+	add_child(t)
+	t.ping(func(res: Dictionary) -> void:
+		t.queue_free()
+		if res["ok"]:
+			_update_key_status("အောင်မြင်သည် ✓ (model: %s)" % str(res.get("model", "")))
+			return
+		var msgs := {
+			"nokey": "Key မရှိသေးပါ။",
+			"badkey": "Key မမှန်ပါ။ ပြန်ထည့်ပါ။",
+			"region": "ဤနေရာမှ Gemini ကို တိုက်ရိုက် မသုံးနိုင်ပါ။ VPN ဖွင့်ပြီး ထပ်စမ်းပါ။",
+			"net": "ချိတ်ဆက်မရပါ။ မြန်မာမှ တိုက်ရိုက်မရလျှင် VPN ဖွင့်ပြီး ထပ်စမ်းပါ။",
+			"quota": "Key မှန်သော်လည်း quota ပြည့်နေ / server အလုပ်များနေသည်။ ခဏနောက်မှ ထပ်စမ်းပါ။",
+		}
+		_update_key_status(str(msgs.get(res["reason"], "မအောင်မြင်ပါ: " + str(res.get("detail", ""))))))
 
 
 func _scale_section() -> Control:

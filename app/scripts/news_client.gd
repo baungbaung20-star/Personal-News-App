@@ -36,6 +36,10 @@ func fetch_market() -> void:
 		_market_from_cache()
 
 
+func has_cached_body(article_id: String) -> bool:
+	return _safe_id.search(article_id) != null and FileAccess.file_exists(BODY_CACHE_DIR + article_id + ".json")
+
+
 ## သတင်းတစ်ပုဒ်၏ စာအပြည့်အစုံကို ယူသည်။ ဖုန်းထဲ cache ရှိလျှင် အဲဒီကယူ၊ မရှိလျှင် ဒေါင်းပြီး သိမ်းသည်။
 func fetch_body(article_id: String) -> void:
 	# ဖိုင်လမ်းကြောင်း ဆန့်ကျင်ဘက် တိုက်ခိုက်မှု မဖြစ်စေရန် id ကို စစ်သည်။

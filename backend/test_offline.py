@@ -12,6 +12,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_translate as ft  # noqa: E402
 
+ft.FULL_TEXT_IN_BACKEND = True  # backend စာအပြည့် logic ကို စမ်းရန်
+
 NOW = datetime(2026, 12, 8, 6, 0, tzinfo=timezone.utc)
 
 

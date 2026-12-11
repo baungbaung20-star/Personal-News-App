@@ -9,6 +9,8 @@ import android.os.Build;
 
 import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
+import java.io.OutputStream;
+import java.nio.charset.StandardCharsets;
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.text.SimpleDateFormat;
@@ -151,6 +153,129 @@ public class NotifyPlugin extends GodotPlugin {
 			}
 		}
 		return "";
+	}
+
+	// ------------------------------------------------------------------ စာမျက်နှာ / Gemini
+
+	private static final String BROWSER_UA = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36";
+
+	private static String readAll(InputStream in, int max) throws Exception {
+		ByteArrayOutputStream out = new ByteArrayOutputStream();
+		byte[] buf = new byte[16384];
+		int n;
+		while ((n = in.read(buf)) > 0 && out.size() < max) {
+			out.write(buf, 0, n);
+		}
+		return out.toString("UTF-8");
+	}
+
+	/** သတင်းဌာန၏ HTML စာမျက်နှာကို ဆွဲသည် (စာအပြည့်အစုံ ထုတ်ရန်)။ ပျက်လျှင် "" + getLastHttpError()။ GDScript Thread မှ ခေါ်ရမည်။ */
+	@UsedByGodot
+	public String httpGetPage(String url) {
+		if (url == null || !url.startsWith("https://")) {
+			lastHttpError = "bad url";
+			return "";
+		}
+		HttpURLConnection conn = null;
+		try {
+			conn = (HttpURLConnection) new URL(url).openConnection();
+			conn.setConnectTimeout(15000);
+			conn.setReadTimeout(30000);
+			conn.setRequestProperty("User-Agent", BROWSER_UA);
+			conn.setRequestProperty("Accept", "text/html,application/xhtml+xml");
+			conn.setRequestProperty("Accept-Language", "en");
+			int code = conn.getResponseCode();
+			if (code != 200) {
+				lastHttpError = "page http " + code;
+				return "";
+			}
+			String html = readAll(conn.getInputStream(), 3_000_000);
+			lastHttpError = "";
+			return html;
+		} catch (Exception e) {
+			lastHttpError = "page " + e.getClass().getSimpleName() + ": " + e.getMessage();
+			return "";
+		} finally {
+			if (conn != null) {
+				conn.disconnect();
+			}
+		}
+	}
+
+	/** Gemini API key ကို Keystore-encrypt လုပ်ပြီး သိမ်းသည်။ */
+	@UsedByGodot
+	public boolean saveApiKey(String key) {
+		Activity a = getActivity();
+		String k = key == null ? "" : key.trim();
+		return a != null && !k.isEmpty() && SecureStore.save(a, k);
+	}
+
+	@UsedByGodot
+	public boolean hasApiKey() {
+		Activity a = getActivity();
+		return a != null && SecureStore.has(a);
+	}
+
+	@UsedByGodot
+	public void clearApiKey() {
+		Activity a = getActivity();
+		if (a != null) {
+			SecureStore.clear(a);
+		}
+	}
+
+	/**
+	 * Gemini generateContent ကို ခေါ်သည် (key ကို GDScript ထံ မပေး၊ ဒီထဲမှာပဲ decrypt လုပ်သုံးသည်)။
+	 * ပျက်လျှင် "" ပြန်ပြီး getLastHttpError() = "http 429: ..." သို့မဟုတ် "net ...: ..."။
+	 */
+	@UsedByGodot
+	public String geminiGenerate(String model, String bodyJson) {
+		Activity a = getActivity();
+		if (a == null || model == null || !model.matches("[A-Za-z0-9._-]+")) {
+			lastHttpError = "bad request";
+			return "";
+		}
+		String key = SecureStore.load(a);
+		if (key.isEmpty()) {
+			lastHttpError = "nokey";
+			return "";
+		}
+		HttpURLConnection conn = null;
+		try {
+			conn = (HttpURLConnection) new URL("https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent").openConnection();
+			conn.setConnectTimeout(15000);
+			conn.setReadTimeout(100000);
+			conn.setRequestMethod("POST");
+			conn.setDoOutput(true);
+			conn.setRequestProperty("Content-Type", "application/json");
+			conn.setRequestProperty("x-goog-api-key", key);
+			OutputStream os = conn.getOutputStream();
+			os.write(bodyJson.getBytes(StandardCharsets.UTF_8));
+			os.close();
+			int code = conn.getResponseCode();
+			if (code != 200) {
+				String detail = "";
+				try {
+					InputStream es = conn.getErrorStream();
+					if (es != null) {
+						detail = readAll(es, 4000);
+					}
+				} catch (Exception ignored) {
+				}
+				lastHttpError = "http " + code + ": " + detail.replace(key, "***");
+				return "";
+			}
+			String out = readAll(conn.getInputStream(), 1_000_000);
+			lastHttpError = "";
+			return out;
+		} catch (Exception e) {
+			lastHttpError = "net " + e.getClass().getSimpleName() + ": " + String.valueOf(e.getMessage()).replace(key, "***");
+			return "";
+		} finally {
+			if (conn != null) {
+				conn.disconnect();
+			}
+		}
 	}
 
 	@UsedByGodot

@@ -5,6 +5,7 @@ const AppTheme := preload("res://scripts/app_theme.gd")
 const NewsClient := preload("res://scripts/news_client.gd")
 const HomeView := preload("res://scripts/home_view.gd")
 const DetailView := preload("res://scripts/detail_view.gd")
+const BodyTranslator := preload("res://scripts/body_translator.gd")
 const Notifier := preload("res://scripts/notifier.gd")
 const SettingsDialog := preload("res://scripts/settings_dialog.gd")
 const Settings := preload("res://scripts/settings.gd")
@@ -12,6 +13,7 @@ const Settings := preload("res://scripts/settings.gd")
 var _client := NewsClient.new()
 var _home: VBoxContainer = HomeView.new()
 var _detail: VBoxContainer = DetailView.new()
+var _translator: Node = BodyTranslator.new()
 var _dialog: Control
 
 
@@ -37,13 +39,14 @@ func _ready() -> void:
 	margin.add_child(_home)
 	margin.add_child(_detail)
 	add_child(_client)
+	add_child(_translator)
 
 	_home.article_selected.connect(_show_detail)
 	_home.refresh_requested.connect(_refresh)
 	_home.settings_requested.connect(_open_settings)
 	_home.market_requested.connect(_client.fetch_market)
 	_detail.back_pressed.connect(_show_home)
-	_detail.body_requested.connect(_client.fetch_body)
+	_detail.body_requested.connect(_on_body_requested)
 	_client.loaded.connect(
 		func(articles: Array, updated: String, origin: String) -> void:
 			_home.set_error_note(_client.last_error if origin != "remote" else "")
@@ -53,10 +56,29 @@ func _ready() -> void:
 	_client.market_loaded.connect(_home.set_market)
 	_client.market_failed.connect(_home.set_market_failed)
 	_client.body_loaded.connect(_detail.show_body)
-	_client.body_failed.connect(_detail.show_body_failed)
+	_client.body_failed.connect(_on_remote_body_failed)
+	_translator.done.connect(_detail.show_body)
+	_translator.failed.connect(_detail.show_body_failed)
 
 	Notifier.start()
 	_refresh()
+
+
+## စာအပြည့်အစုံ: ဖုန်းထဲ cache -> GitHub ရှိပြီးသား -> မရှိလျှင် ဖုန်းကနေ တိုက်ရိုက် ဘာသာပြန်
+func _on_body_requested(article: Dictionary) -> void:
+	var id := str(article.get("id", ""))
+	if _client.has_cached_body(id) or article.get("has_body", false) == true:
+		_client.fetch_body(id)
+	else:
+		_translator.translate(id, str(article.get("url", "")))
+
+
+func _on_remote_body_failed(article_id: String) -> void:
+	var article: Dictionary = _detail.current_article()
+	if str(article.get("id", "")) == article_id and BodyTranslator.has_key():
+		_translator.translate(article_id, str(article.get("url", "")))
+	else:
+		_detail.show_body_failed(article_id, "other")
 
 
 func _refresh() -> void:
