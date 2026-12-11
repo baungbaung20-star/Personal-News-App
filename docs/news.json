@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:04:06Z",
+ "updated": "2026-12-11T20:33:54Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,72 @@
    "body_skip": true
   },
   {
+   "id": "a-6833baa7bedad7",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Man City auditor investigated by finance regulator",
+   "title_my": "Manchester City အသင်း၏ စာရင်းစစ်ကို ဘဏ္ဍာရေးထိန်းသိမ်းရေးအဖွဲ့ စစ်ဆေးနေ",
+   "summary_my": "ပရီးမီးယားလိဂ် ဘဏ္ဍာရေးစည်းကမ်းများကို ဖောက်ဖျက်ကျူးလွန်ကြောင်း တွေ့ရှိခဲ့သည့် ကာလအတွင်း Manchester City ၏ စာရင်းများကို စစ်ဆေးခဲ့သော စာရင်းစစ်များကို ဘဏ္ဍာရေးထိန်းသိမ်းရေးအဖွဲ့က စစ်ဆေးနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o",
+   "published": "2026-12-11T20:17:01Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e7ea7d95dd5e8f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Firefighters battle truck blaze amid high winds in Arkansas",
+   "title_my": "Arkansas ပြည်နယ်တွင် ပြင်းထန်သောလေတိုက်ခတ်မှုကြား မီးသတ်သမားများ ကုန်တင်ကားမီးလောင်မှုကို ငြှိမ်းသတ်",
+   "summary_my": "Arkansas ပြည်နယ် Little Rock မြို့တွင် မီးသတ်သမားများသည် မီးလောင်နေသော ကုန်တင်ကားကြီးတစ်စီးကို ငြှိမ်းသတ်ရန် ကြိုးပမ်းနေသည့် ရုပ်သံမှတ်တမ်းများ ထွက်ပေါ်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/firefighters-battle-truck-blaze-amid-high-winds-in-arkansas?traffic_source=rss",
+   "published": "2026-12-11T20:10:15Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-ca0ca932a416d7",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+   "title_my": "Voyager 1 အဆက်အသွယ်ပြတ်တောက်သွားသဖြင့် NASA က ပါဝါပိတ်ပြီး ပြန်ဖွင့်ခဲ့",
+   "summary_my": "Voyager 1 သည် ယခုအခါ ကမ္ဘာမြေမှ အလင်းတစ်ရက်ခရီးထက် ပိုမိုဝေးကွာသောနေရာတွင် ရှိနေပြီဖြစ်သည်။",
+   "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+   "published": "2026-12-11T20:07:30Z",
+   "has_body": true
+  },
+  {
+   "id": "a-1403d91cacece0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Qatar coach Lopetegui falls before Asian Cup with Martinez lined up",
+   "title_my": "အာရှဖလားပြိုင်ပွဲမတိုင်မီ Qatar နည်းပြ Lopetegui ရထိုက်မှထွက်ခွာပြီး Martinez ကို အစားထိုးခန့်အပ်ရန် စီစဉ်နေ",
+   "summary_my": "ရွှေ့ဆိုင်းထားသော အာရှဖလားပြိုင်ပွဲမတိုင်မီ Qatar အသင်းနည်းပြ Julen Lopetegui ရာထူးမှ ထွက်ခွာခဲ့ပြီး Roberto Martinez ကို ဆက်လက်ခန့်အပ်ရန် စီစဉ်ထားသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/11/qatar-coach-lopetegui-falls-ahead-of-asian-cup-with-martinez-lined-up?traffic_source=rss",
+   "published": "2026-12-11T20:06:26Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-7a9c6a93b1a295",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Tyson Fury vs Anthony Joshua LIVE: Heavyweight boxing bout",
+   "title_my": "Tyson Fury နှင့် Anthony Joshua တို့၏ တိုက်ရိုက်ပွဲစဉ် - အလေးစားသီး လက်ဝှေ့ပွဲ",
+   "summary_my": "ဗြိတိန်လက်ဝှေ့သမားနှစ်ဦး၏ ပွဲစဉ်အတွက် တိုက်ရိုက်သတင်းများနှင့် သုံးသပ်ချက်များကို ဆက်လက်ဖတ်ရှုပါ။",
+   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
+   "published": "2026-12-11T20:01:36Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-f933ce1e131f42",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Enzo Maresca relishing Chelsea reunion after ‘divorce’ and happy despite City strife",
+   "title_my": "Enzo Maresca သည် Chelsea နှင့် လမ်းခွဲခဲ့ရမှုအပြီး ပြန်လည်ရင်ဆိုင်ရမည့်အပေါ် စိတ်လှုပ်ရှားနေပြီး City တွင် ပျော်ရွှင်နေ",
+   "summary_my": "သူ့ကို စတင်ခန့်အပ်ခဲ့သည့် ကလပ်အသင်းနှင့် ပြန်လည်ရင်ဆိုင်ရန် ပြင်ဆင်နေချိန်တွင် မန်နေဂျာသည် Manchester City ရှိ ဘဝကို ကျေနပ်အားရလျက်ရှိသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/enzo-maresca-chelsea-reunion-manchester-city-no-regrets",
+   "published": "2026-12-11T20:00:14Z",
+   "has_body": true
+  },
+  {
    "id": "a-e764a43777dfde",
    "source": "The Verge",
    "category": "tech",
@@ -20,6 +86,17 @@
    "title_my": "Resident Evil Requiem ဂိမ်းသည် ပထမဆုံးအကြိမ်အဖြစ် နာရီပိုင်းအတွင်း ထက်ဝက်ဈေးလျော့ချရောင်းချနေ",
    "summary_my": "Capcom ၏ Resident Evil Requiem ဂိမ်းကို Amazon တွင် အရှေ့ပိုင်းစံတော်ချိန် ည 8:00 နာရီအထိ ဈေးနှုန်းထက်ဝက်ဖြင့် ဝယ်ယူနိုင်ပြီဖြစ်သည်။ မူလဈေးနှုန်း 69.99 ဒေါ်လာမှ PlayStation 5၊ Xbox Series X နှင့် Nintendo Switch 2 တို့တွင် 34.99 ဒေါ်လာသို့ လျော့ကျသွားခဲ့သည်။",
    "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+   "published": "2026-12-11T20:00:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-89d2a35976f430",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Verge’s 2026 holiday gift guide",
+   "title_my": "The Verge ၏ 2026 ရုံးပိတ်ရက် လက်ဆောင်လမ်းညွှန်",
+   "summary_my": "လက်ဆောင်ပေးခြင်းဆိုသည်မှာ သတ်မှတ်ထားသော ဘတ်ဂျက်အတွင်းမှ တစ်ခုခုကို ဝယ်ယူပေးခြင်းသက်သက် မဟုတ်ပါ။ ၎င်းသည် ချစ်ခင်မြတ်နိုးမှုကို ဖော်ပြခြင်းနှင့် တစ်ဖက်သားကို မည်မျှကောင်းစွာ သိရှိကြောင်း ပြသသည့်နည်းလမ်းတစ်ခု ဖြစ်သည်။",
+   "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
    "published": "2026-12-11T20:00:00Z",
    "has_body": true
   },
@@ -43,7 +120,7 @@
    "summary_my": "ပြည်နယ်ကူးစက်ရောဂါဗေဒပညာရှင်များသည် ယခုသัป္ပាហ်တွင် ဝက်သက်ရောဂါကြောင့် သေဆုံးမှုအတွက် တူညီသောသတ်မှတ်ချက်တစ်ခုကို ကြေညာခဲ့သည်။",
    "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
    "published": "2026-12-11T19:49:32Z",
-   "body_tries": 1
+   "body_tries": 2
   },
   {
    "id": "a-167856fceba6c5",
@@ -1252,8 +1329,7 @@
    "title_my": "လေထန်နှုန်းထက်မြန်သော နော့ဇယ်",
    "summary_my": "လေကြောင်းပညာအစပြုသူများအတွက် လမ်းညွှန်ချက်ဖြစ်ပြီး ခေတ်မီလေယာဉ်များတွင် တွန်းကန်အားထုတ်လုပ်ရန် နော့ဇယ်များ ပါရှိသည်။ ဓာတ်ငွေ့တာไบน์အင်ဂျင်အမျိုးမျိုးရှိသော်လည်း အားလုံးတွင် ဘုံပါဝင်သည့် အစိတ်အပိုင်းများ ရှိကြသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-nozzle/",
-   "published": "2026-12-11T15:29:22Z",
-   "has_body": true
+   "published": "2026-12-11T15:29:22Z"
   },
   {
    "id": "a-8389ac2cce3abe",
@@ -1685,6 +1761,16 @@
    "summary_my": "T37 ဟု လူသိများသော အသက် ၁၂ နှစ်အရွယ် အထီးကျားသည် တောင်ပိုင်းအိန္ဒိယရှိ Arignar Anna တိရစ္ဆာန်ဥယျာဉ်ရှိ ၎င်း၏လှောင်အိမ်မှ လွတ်မြောက်သွားခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/drones-and-elephants-join-indias-chaotic-hunt-for-escaped-wild-tiger?traffic_source=rss",
    "published": "2026-12-11T13:52:16Z"
+  },
+  {
+   "id": "a-f4b3587871c74f",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+   "title_my": "ဓာတ်ဆီဆိုင်ရှားပါးသည့်နေရာများတွင် ယာဉ်မောင်းများအား ဓာတ်ဆီတစ်လီတာလျှင် 12p အထိ ပိုမိုကောက်ခံနေ",
+   "summary_my": "ပြိုင်ဆိုင်မှုမရှိသော နယ်မြေများရှိ ဓာတ်ဆီဆိုင်များသည် ဈေးနှုန်းပိုမိုကောက်ခံနေကြောင်း ပြိုင်ဆိုင်မှုထိန်းသိမ်းရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
+   "published": "2026-12-11T13:47:05Z"
   },
   {
    "id": "a-90cc7ef8c59856",
@@ -3058,88 +3144,6 @@
    "summary_my": "အိန္ဒိယနိုင်ငံမှ ဂူကက်ရှ် ဒိုမာရာဂျူနှင့် ယှဉ်ပြိုင်ကစားသည့် ပွဲစဉ် ၁၄ ပွဲအနက် ပွဲတစ်ပွဲ အလိုတွင်ပင် စင်ဒါရော့ဗ်က ချန်ပီယံဆုကို ရယူနိုင်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
    "published": "2026-12-11T01:42:30Z"
-  },
-  {
-   "id": "a-a31d1ae29dda7f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
-   "title_my": "တရုတ်နိုင်ငံသို့ ချစ်ပ်ပြားများ တင်ပို့မှု တားဆီးရန်အတွက် အသစ်အဆန်း ကာကွယ်ရေးအစီအမံများကို ကြေညာခဲ့သည့် Nvidia ၏ ဟွမ်",
-   "summary_my": "အမေရိကန်ကွန်ဂရက်ရှေ့မှောက်သို့ ဂျင်ဆန်ဟွမ် တတိယအကြိမ် ရောက်ရှိလာမှုသည် ဥပဒေပြုအမတ်များထံမှ အေးစက်စက် တုံ့ပြန်မှုကိုသာ ရရှိခဲ့သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
-   "published": "2026-12-11T01:34:40Z"
-  },
-  {
-   "id": "a-d04214f03dd774",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-   "title_my": "ကိုဗစ်ငွေကြေးလိမ်လည်မှုကြောင့် ပေါင် ၉ ဘီလီယံကျော် ဆုံးရှုံးခဲ့ရပြီး ပြန်လည်မရရှိသေးကြောင်း အမတ်များ သတိပေး",
-   "summary_my": "ပါလီမန်အမတ်များက ဝယ်ယူရေးစာချုပ်များတွင် အကျင့်ပျ Admittedly လာဘ်စားမှုနှင့် ဘက်လိုက်မှု စွပ်စွဲချက်များကို အပြည့်အဝ စုံစမ်းစစ်ဆေးရန် တောင်းဆိုနေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o",
-   "published": "2026-12-11T01:34:21Z"
-  },
-  {
-   "id": "a-4a66eccb9c4801",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The next BioShock is a new shooter called Memento Mori",
-   "title_my": "လာမည့် BioShock ဂိမ်းအသစ်ကို Memento Mori ဟု အမည်ပေးထားပြီး ပစ်ခတ်ရေးဂိမ်းအသစ် ဖြစ်လာမည်",
-   "summary_my": "BioShock သည် ကြီးမားသော ပုံစံဖြင့် ပြန်လည်ရောက်ရှိလာပြီ ဖြစ်သည်။ The Game Awards တွင် 2K က BioShock ခေါင်းစဉ် ၂ ခုအကြောင်း အသေးစိတ်ကို ကြေညာခဲ့သည်။",
-   "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
-   "published": "2026-12-11T01:29:29Z"
-  },
-  {
-   "id": "a-22592ef54f7e2d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "I was in excruciating pain for years but doctors asked if it was all in my head",
-   "title_my": "ကျွန်မ နာကျင်ကိုက်ခဲမှုဒဏ်ကို နှစ်ပေါင်းများစွာ ခံစားခဲ့ရသော်လည်း ဆရာဝန်များက စိတ်ကူးယဉ်နေသည်ဟုသာ မေးမြန်းခဲ့ကြသည်",
-   "summary_my": "ဘက်သ် စမစ်သည် နာကျင်ခြင်း၊ အလွန်အမင်း မောပန်းနွမ်းနယ်ခြင်းနှင့် မျက်နှာနီရဲခြင်း လက္ခဏာများအတွက် ရောဂါရှာဖွေကုသမှုခံယူရန် ရုန်းကန်ခဲ့ရသည့် သူမ၏အကြောင်းကို မျှဝေထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo",
-   "published": "2026-12-11T01:21:52Z"
-  },
-  {
-   "id": "a-de9d957634b7c2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel’s new PM Eisenkot holds first cabinet meeting",
-   "title_my": "အစ္စရေးဝန်ကြီးချုပ်သစ် အိုက်ဆန်ကော့ ပထမဆုံးအကြိမ် ဝန်ကြီးအဖွဲ့ အစည်းအဝေး ကျင်းပ",
-   "summary_my": "ဝန်ကြီးချုပ် ဂါဒီ အိုက်ဆန်ကော့သည် အစ္စရေး၏ ၃၈ ကြိမ်မြောက် အစိုးရ၏ ပထမဆုံး ဝန်ကြီးအဖွဲ့ အစည်းအဝေးကို ဖွင့်လှစ်ခဲ့ပြီး အစ္စရေးနိုင်ငံသားအားလုံးအတွက် တာဝန်ထမ်းဆောင်မည်ဟု ကတိပြုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
-   "published": "2026-12-11T01:19:48Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-1f3379ab95165a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Is a white Christmas forecast for the UK this year?",
-   "title_my": "ယခုနှစ် ဗြိတိန်တွင် ခရစ္စမတ်နေ့၌ နှင်းကျမည်ဟု ခန့်မှန်းထားပါသလား",
-   "summary_my": "ခရစ္စမတ်နေ့သို့ ၂ ပတ်အလိုတွင် ဆိုင်မွန် ကင်းက ယခုနှစ်တွင် ခရစ္စမတ်နေ့၌ နှင်းကျရန် မည်မျှအထိ အခွင့်အလမ်းရှိသည်ကို ရှင်းပြထားသည်။",
-   "url": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o",
-   "published": "2026-12-11T01:06:13Z"
-  },
-  {
-   "id": "a-949dbb925a8c0b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
-   "title_my": "စင်္ကြံလမ်းများတွင် ကုသမှုပေးနေရသည့် အဆိုးဆုံး အရေးပေါ်ဌာနများကို ဖော်ထုတ်လိုက်ပြီ - သင်၏ ဒေသန္တရဆေးရုံလည်း ပါဝင်ပါသလား",
-   "summary_my": "ပြီးခဲ့သည့်လက စင်္ကြံလမ်းများတွင် ကုသပေးခဲ့ရသည့် လူနာများ၏ ထက်ဝက်ကျော်ကို အင်္ဂလန်နိုင်ငံရှိ ဆေးရုံအုပ်စု ၁၂၀ အနက် ၂၆ ခုတွင်သာ တွေ့ရှိခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo",
-   "published": "2026-12-11T01:04:29Z"
-  },
-  {
-   "id": "a-ac1377fe37566b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'",
-   "title_my": "သတင်းစာများ - တီဗီဧရာမနှင့် ဘုရင်မျိုးဆက်များနှင့် ဝန်ကြီးချုပ်ဟောင်းများ၏ ပတ်စ်ပို့များ ဟက်ခံရ",
-   "summary_my": "သတင်းစာအများစုသည် ဗြိတိန်၏ အသိအမှတ်ပြုခံရဆုံး နေ့ခင်းဘက် တီဗီတင်ဆက်သူတစ်ဦးဖြစ်သည့် Eamonn Holmes ၏ ကွယ်လွန်မှုအပေါ် အဓိကထား ဖော်ပြကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cv98x29wnxnjo",
-   "published": "2026-12-11T00:57:41Z",
-   "body_skip": true
   }
  ]
 }
