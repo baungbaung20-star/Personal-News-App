@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:36:25Z",
+ "updated": "2026-12-11T18:04:36Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,127 @@
    "body_skip": true
   },
   {
+   "id": "a-b86f2bbe5e75db",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Putin appears to forget Russian national anthem on live television",
+   "title_my": "ပူတင်သည် တိုက်ရိုက်ထုတ်လွှင့်သည့် ရုပ်မြင်သံကြားတွင် ရုရှားနိုင်ငံတော်သီချင်းကို မေ့သွားပုံပေါ်",
+   "summary_my": "ရုရှားသမ္မတ ပူတင်သည် ရုရှားနိုင်ငံတော်သီချင်း၏ စာသားများကို မေ့သွားပုံပေါ်ကာ တိုက်ရိုက်ထုတ်လွှင့်နေစဉ် အတွင်း ငေးကြောင်သွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/putin-appears-to-forget-russian-national-anthem-on-live-television?traffic_source=rss",
+   "published": "2026-12-11T17:51:00Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-f50c5d8368665b",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Netflix wins exclusive US broadcast rights for 2030 and 2034 World Cups",
+   "title_my": "Netflix သည် ၂၀၃၀ နှင့် ၂၀၃၄ ကမ္ဘာ့ဖလားများအတွက် အမေရိကန်ပြည်ထောင်စု၏ သီးသန့်ထုတ်လွှင့်ခွင့်ကို ရရှိ",
+   "summary_my": "စထရိမ်းမင်းပလပ်ဖောင်း Netflix သည် အမေရိကန်နိုင်ငံအတွင်း နောက်ထပ်အမျိုးသားကမ္ဘာ့ဖလားနှစ်ခုကို သီးသန့်ထုတ်လွှင့်ခွင့် ရရှိခဲ့သည်။ ဤသည်မှာ ဖီဖာ၏ ရေရှည်အမေရိကန် မိတ်ဖက်ဖြစ်သော Fox Sports အတွက် ကြီးမားသော ထိုးနှက်ချက်တစ်ခု ဖြစ်လာသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups",
+   "published": "2026-12-11T17:49:08Z",
+   "has_body": true
+  },
+  {
+   "id": "a-85aa82cb7515a0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Napoleon sword sells for €3.16m but must remain permanently in France",
+   "title_my": "နပိုလီယံ၏ ဓားကို ယူရို ၃.၁၆ သန်းဖြင့် ရောင်းချခဲ့ရပြီး ပြင်သစ်နိုင်ငံတွင်သာ အမြဲတမ်းထားရှိရမည်",
+   "summary_my": "အဆိုပါဓားသည် ဧကရာဇ်ဖြစ်လာစေရန် အဓိကကျခဲ့သော Marengo စစ်ပွဲတွင် နပိုလီယံဘိုနာပတ် ကိုင်ဆောင်ခဲ့သည်ဟု ဆိုကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o",
+   "published": "2026-12-11T17:48:41Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e128ffcb54b43f",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Republic of Ireland to face USA in World Cup group",
+   "title_my": "အိုင်ယာလန်သမ္မတနိုင်ငံသည် ကမ္ဘာ့ဖလားအုပ်စုတွင် အမေရိကန်နှင့် ရင်ဆိုင်ရမည်",
+   "summary_my": "အိုင်ယာလန်သမ္မတနိုင်ငံသည် ဘရာဇီးနိုင်ငံ၌ ကျင်းပမည့် ၂၀၂၇ အမျိုးသမီးကမ္ဘာ့ဖလားတွင် အမေရိကန်၊ ဆွီဒင်၊ ဖိလစ်ပိုင်တို့နှင့်အတူ ခက်ခဲသော အုပ်စုအတွင်းသို့ ကျရောက်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqpv93eg7y0vo",
+   "published": "2026-12-11T17:47:22Z",
+   "has_body": true
+  },
+  {
+   "id": "a-bf68667a2b9132",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pope Leo meets stars ahead of Vatican Christmas concert",
+   "title_my": "ဗာတီကန် ခရစ္စမတ်ဖျော်ဖြေပွဲမတိုင်မီ ပုပ်ရဟန်းမင်းကြီး လီယိုသည် စတားများနှင့် တွေ့ဆုံ",
+   "summary_my": "ပုပ်ရဟန်းမင်းကြီး လီယို ၁၄ သည် ဗာတီကန်ဖျော်ဖြေပွဲမတိုင်မီ ဂျော့ချ် ကလူနီ၊ အာမဲလ် ကလူနီ၊ ဆူဇန် ဆာရန်ដွန်၊ ဟာဘီ ဟန်းကော့နှင့် အခြားသော နာမည်ကျော်များကို တွေ့ဆုံခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/pope-leo-meets-stars-ahead-of-vatican-christmas-concert?traffic_source=rss",
+   "published": "2026-12-11T17:45:29Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-cc1837aef6e058",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Threads gets its own version of Instagram’s ‘Close Friends’",
+   "title_my": "Threads တွင် Instagram ၏ Close Friends နှင့် ဆင်တူသည့် အင်္ဂါရပ် ပါရှိလာ",
+   "summary_my": "Threads ၏ အင်္ဂါရပ်အသစ်က အသုံးပြုသူများအား လူ ၅၀ အထိပါဝင်သော ရွေးချယ်ထားသည့် အုပ်စုငယ်တစ်ခုနှင့် ပိုမိုကိုယ်ရေးကိုယ်တာ သို့မဟုတ် ပုံမှန်အတိုင်းတင်သည့် ပို့စ်များကို မျှဝေခွင့်ပြုသည်။",
+   "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+   "published": "2026-12-11T17:45:13Z",
+   "has_body": true
+  },
+  {
+   "id": "a-9997c80c45e855",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "England drawn with Colombia for 2027 Women's World Cup",
+   "title_my": "အင်္ဂလန်သည် ၂၀၂၇ အမျိုးသမီးကမ္ဘာ့ဖလားအတွက် ကိုလံဘီယာနှင့် အုပ်စုတူကျ",
+   "summary_my": "အင်္ဂလန်သည် ၂၀၂၇ အမျိုးသမီးကမ္ဘာ့ဖလားအတွက် ဒိန်းမတ်၊ ကိုလံဘီယာ၊ မော်ရိုကိုတို့နှင့် အုပ်စုတူ ကျရောက်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo",
+   "published": "2026-12-11T17:44:45Z",
+   "has_body": true
+  },
+  {
+   "id": "a-5403b88f86de3c",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Women’s World Cup 2027 draw: USWNT to face Sweden, Republic of Ireland, and Philippines in group stage",
+   "title_my": "၂၀၂၇ အမျိုးသမီးကမ္ဘာ့ဖလား မဲခွဲပွဲ - အမေရိကန်အမျိုးသမီးအသင်းသည် အုပ်စုအဆင့်တွင် ဆွီဒင်၊ အိုင်ယာလန်၊ ဖိလစ်ပိုင်တို့နှင့် ရင်ဆိုင်ရမည်",
+   "summary_my": "အမေရိကန်အမျိုးသမီးအသင်းသည် လာမည့်နွေရာသီ ဘရာဇီးနိုင်ငံတွင် ကျင်းပမည့် ကမ္ဘာ့ဖလားအုပ်စုအဆင့်တွင် ရန်သူဟောင်း ဆွီဒင်၊ အိုင်ယာလန်သမ္မတနိုင်ငံ၊ ဖိလစ်ပိုင်တို့နှင့် ရင်ဆိုင်ရမည်ဖြစ်သည်။ ဒုတိယအုပ်စုအဆင့်ပွဲစဉ်သည် ၂၀၂၇ ခုနှစ် ဇူလိုင် ၄ ရက် လွတ်လပ်ရေးနေ့တွင် ကျရောက်နေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-uswnt",
+   "published": "2026-12-11T17:42:24Z",
+   "has_body": true
+  },
+  {
+   "id": "a-c084b094a7ffef",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Clubs reminded kicking spare balls will be punished",
+   "title_my": "ပိုလျှံနေသောဘောလုံးများကို ကန်ထုတ်ပါက အရေးယူမည်ဖြစ်ကြောင်း ကလပ်အသင်းများကို သတိပေး",
+   "summary_my": "ကွန်တိန်နာများပေါ်မှ ဘောလုံးများကို ကန်ထုတ်သည့် ကစားသမားများကို အဝါကတ်ပြသမှု ဆက်လက်လုပ်ဆောင်သွားမည်ဖြစ်ကြောင်း ပရီးမီးယားလိဂ်က သတိပေးထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o",
+   "published": "2026-12-11T17:42:04Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b33165c691cfa0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Duckett relishing 'fresh start' post Bazball",
+   "title_my": "Bazball ခေတ်နောက်ပိုင်း အစသစ်တစ်ခုအတွက် ရင်ခုန်နေသည့် ဒက်ကတ်",
+   "summary_my": "တက်စ်အသင်းအနေဖြင့် Bazball ခေတ်မှ ပြောင်းလဲတိုးတက်ရန် လိုအပ်သည်ဟု လက်ခံပြီးနောက် အင်္ဂလန်အဖွင့်ဘက်ဆမ်းကစားသမား ဘန်ဒက်ကတ်သည် နည်းပြသစ် စတီဖင်ဖလန်းမင်း လက်ထက်တွင် အစသစ်တစ်ခုအတွက် ရင်ခုန်လျက်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no",
+   "published": "2026-12-11T17:38:04Z",
+   "has_body": true
+  },
+  {
+   "id": "a-2e8203642270a3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly",
+   "title_my": "အထက်လွှတ်တော်အမတ် မတ်ခ်ကယ်လီကို အရေးယူရန် ပင်တဂွန်၏ ကြိုးပမ်းမှုကို အမေရိကန် အယူခံတရားရုံး ပယ်ချ",
+   "summary_my": "ဤဆုံးဖြတ်ချက်သည် အစိုးရ၏ မူဝါဒများကို ဝေဖန်သော အငြိမ်းစား အမေရိကန် စစ်မှုထမ်းဟောင်းများအတွက် လွတ်လပ်စွာ ထုတ်ဖော်ပြောဆိုခွင့် အကာအကွယ်များကို ပိုမိုခိုင်မာစေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
+   "published": "2026-12-11T17:28:49Z",
+   "has_body": true
+  },
+  {
    "id": "a-9a4611e1942d2d",
    "source": "The Verge",
    "category": "tech",
@@ -22,6 +143,59 @@
    "url": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
    "published": "2026-12-11T17:23:51Z",
    "has_body": true
+  },
+  {
+   "id": "a-3f3ae69c66a0ba",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UK watchdog opens probe into BDO audits of Manchester City",
+   "title_my": "မန်စီးတီးအသင်း၏ BDO စာရင်းစစ်ဆေးမှုများကို ယူကေစောင့်ကြည့်ရေးအဖွဲ့ စုံစမ်းစစ်ဆေး",
+   "summary_my": "ယူကေဘဏ္ဍာရေးအစီရင်ခံစာကောင်စီက မန်စီးတီးနှင့် တစ်ဦးချင်းစာရင်းကိုင် 4 ဦး၏ BDO LLP စာရင်းစစ်ဆေးမှုများကို စုံစမ်းစစ်ဆေးနေသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/11/uk-watchdog-opens-probe-into-bdo-audits-of-manchester-city?traffic_source=rss",
+   "published": "2026-12-11T17:22:09Z",
+   "has_body": true
+  },
+  {
+   "id": "a-43b970d993f7ba",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Chelsea’s Alonso speaks to Palmer, Rogers over reported hotel incident",
+   "title_my": "ဟိုတယ်တွင် ဖြစ်ပွားခဲ့သည်ဆိုသော ဖြစ်ရပ်နှင့်ပတ်သက်၍ ပါမာနှင့် ရော်ဂျာတို့နှင့် ဆွေးနွေးခဲ့သည့် ချယ်လ်ဆီးမှ အလွန်ဆို",
+   "summary_my": "ကိုလ်ပါမာနှင့် မော်ဂန်ရော်ဂျာတို့ ရှိနေခဲ့သည့် လန်ဒန်ရှိ ဟိုတယ်သို့ ရဲတပ်ဖွဲ့ဝင်များ ရောက်ရှိလာခဲ့သည်ဟု ဗြိတိန်မီဒီယာများက ဖော်ပြခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/11/chelseas-alonso-speaks-to-palmer-rogers-over-reported-hotel-incident?traffic_source=rss",
+   "published": "2026-12-11T17:21:30Z",
+   "has_body": true
+  },
+  {
+   "id": "a-8d20747ed8e669",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
+   "title_my": "အီသီယိုးပီးယားနိုင်ငံ တီဂရေးဒေသတွင်း စစ်ရာဇဝတ်မှု စွပ်စွဲချက်များကို စုံစမ်းစစ်ဆေးရန် Human Rights Watch တိုက်တွန်း",
+   "summary_my": "အီသီယိုးပီးယားစစ်တပ်၏ အလမာတာနှင့် မိုင်ချူးမြို့များကို လက်နက်ကြီးဖြင့် ပစ်ခတ်မှုကြောင့် အရပ်သား कम् कम 62 ဦး သေဆုံး ဒဏ်ရာရရှိခဲ့ကြောင်း လူ့အခွင့်အရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss",
+   "published": "2026-12-11T17:20:13Z",
+   "has_body": true
+  },
+  {
+   "id": "a-18ca3fc77453d2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "After Ocasio-Cortez passes on White House, what do US progressives do now?",
+   "title_my": "အိုကာစီယို-ကော်တက်ဇ် သမ္မတလောင်းအဖြစ်မှ နုတ်ထွက်ပြီးနောက် အမေရိကန် முற்பိုးသမားများ ဘာဆက်လုပ်ကြမည်နည်း",
+   "summary_my": "2028 သမ္မတရွေးကောက်ပွဲ စတင်တော့မည်ဖြစ်ရာ အဆိုပါလှုပ်ရှားမှုအတွက် ခေါင်းဆောင်သစ်အသစ်ကို ရှာဖွေလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/after-ocasio-cortez-passes-on-white-house-what-do-us-progressives-do-now?traffic_source=rss",
+   "published": "2026-12-11T17:15:39Z"
+  },
+  {
+   "id": "a-8bf526e12018c2",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Premier League news: standards are ‘monster we created’, says Arteta; Alonso’s talks with Palmer and Rogers",
+   "title_my": "ပရီးမီးယားလိဂ်သတင်းများ - စံနှုန်းများသည် ကျွန်ုပ်တို့ဖန်တီးထားသော ဘီလူးတစ်ကောင်ဖြစ်သည်ဟု အာတီတာပြောကြား",
+   "summary_my": "အာဆင်နယ်နည်းပြက ၎င်း၏ အားနည်းနေသော အသင်းထံမှ ပိုမိုကောင်းမွန်မှုကို တောင်းဆိုခဲ့ပြီး ချယ်လ်ဆီးကြယ်ပွင့်များသည် ညဘက်အပြင်ထွက်ခဲ့ပြီးနောက် ၎င်းတို့နှင့် ဆွေးနွေးမှုများ ပြုလုပ်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
+   "published": "2026-12-11T17:13:38Z"
   },
   {
    "id": "a-6bde7fd7817bd9",
@@ -1152,8 +1326,7 @@
    "title_my": "Meta ၏ Muse Charm က အလွန်အမင်း ချစ်စရာကောင်းနေသည်",
    "summary_my": "Muse Charm သည် ၎င်း၏အမည်နှင့်အညီ အလွန်နှစ်လိုဖွယ်ကောင်းသည်။ သို့သော် တစ်ပတ်မျှ အသုံးပြုပြီးနောက် ဤပစ္စည်းသည် မည်သူ့အတွက်ည်ဆိုသည်ကို ကျွန်ုပ် အသေအချာ မပြောနိုင်တော့ပါ။",
    "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-   "published": "2026-12-11T13:00:00Z",
-   "has_body": true
+   "published": "2026-12-11T13:00:00Z"
   },
   {
    "id": "a-54204154201bc8",
@@ -1204,8 +1377,7 @@
    "title_my": "ထိုင်းနိုင်ငံတွင် 'ဖုန်းအလွဲယူမိမှု' ဖြင့် အပြစ်ပေးခံရသော စကော့လူမျိုးမှာ ခရစ္စမတ်ပွဲတော်အတွက် အိမ်ပြန်နိုင်ရန် မျှော်လင့်နေ",
    "summary_my": "ဂျာမန်ခရီးသွားတစ်ဦး၏ဖုန်းကို မှားယွင်းယူမိခဲ့သည်ဟု ဆိုပြီးနောက် ရိုရီ မက်ကောကို ထောင်ဒဏ်ဆိုင်းငံ့ ပြစ်ဒဏ်ချမှတ်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cx30gy550r0eo",
-   "published": "2026-12-11T12:51:53Z",
-   "has_body": true
+   "published": "2026-12-11T12:51:53Z"
   },
   {
    "id": "a-3128a8eee17d3f",
@@ -1236,8 +1408,7 @@
    "title_my": "စွန်များ၏ လေခွင်းအားပညာ",
    "summary_my": "လေခွင်းအားပညာအတွက် စတင်လေ့လာသူများလမ်းညွှန်အရ ကျောင်းသားများသည် လေခွင်းအားများကို ခံစားသိရှိရန် စွန်လွှင့်ခြင်းသည် အကောင်းဆုံးနည်းလမ်းတစ်ခုဖြစ်သည်။ စွန်များသည် ၎င်း၏အစိတ်အပိုင်းများအပေါ် သက်ရောက်နေသော အားများကြောင့် ပျံသန်းနိုင်ကြသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aerodynamics-kites/",
-   "published": "2026-12-11T12:47:38Z",
-   "has_body": true
+   "published": "2026-12-11T12:47:38Z"
   },
   {
    "id": "a-9a1b5abfe28b0f",
@@ -2923,171 +3094,6 @@
    "summary_my": "Giants အသင်း၏ ကြယ်ပွင့် Wide Receiver Malik Nabers က တနင်္ဂနွေနေ့က 49ers အသင်းကို ရှုံးနိမ့်ခဲ့သည့်ပွဲစဉ်အတွင်း ဘေးစည်းတွင် ကွာတားဘတ် J.J. McCarthy ကို လှောင်ပြောင်ခြင်း သို့မဟုတ် အော်ဟစ်ခြင်း မရှိခဲ့ကြောင်း ဗုဒ္ဓဟူးနေ့တွင် ငြင်းဆိုခဲ့သည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
    "published": "2026-12-10T22:21:41Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-485472af1f5f82",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Fury refuses to shake hands with Joshua after weighing in heavier",
-   "title_my": "ကိုယ်အလေးချိန် ပိုများလာပြီးနောက် Joshua နှင့် လက်ဆွဲနှုတ်ဆက်ရန် Fury ငြင်းဆို",
-   "summary_my": "Tyson Fury သည် ကြာသပတေးနေ့က Anthony Joshua ထက် ကိုယ်အလေးချိန် ပိုများလာပြီးနောက် လက်ဆွဲနှုတ်ဆက်ရန် ငြင်းဆိုခဲ့သည်။",
-   "url": "https://www.espn.com/boxing/story/_/id/50742747/tyson-fury-anthony-joshua-weigh-in",
-   "published": "2026-12-10T22:21:41Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-c40b55c9ce4cfd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why is the UK blocking visitor visas for Eritreans?",
-   "title_my": "ဗြိတိန်သည် အီရီထရီးယားနိုင်ငံသားများအတွက် လည်ပတ်ရေးဗီဇာများကို အဘယ်ကြောင့် ပိတ်ပင်နေသနည်း",
-   "summary_my": "ဗြိတိန်အစိုးရ၏ လူဝင်မှုကြီးကြပ်ရေးနှင့် ပတ်သက်သည့် အနောက်ဆုံး တင်းကျပ်မှုများ ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
-   "published": "2026-12-10T22:19:37Z"
-  },
-  {
-   "id": "a-37dba811d2ac72",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Monaco’s Diop hits double to hurt Brighton’s chances of top-eight place",
-   "title_my": "Brighton ၏ အဆင့် ရှစ်နေရာ ရရှိရေး မျှော်လင့်ချက်ကို ထိခိုက်စေမည့် သွင်းဂိုးများ Monaco ၏ Diop သွင်းယူ",
-   "summary_my": "ဤအဆင့်မြင့်ပွဲစဉ်အတွက် ရောက်ရှိလာကြသော Brighton ပရိသတ်များကို ကြိုဆိုသည့်အနေဖြင့် \"ကျွန်ုပ်တို့၏အချိန်ရောက်ပြီ\" ဟူသော စာသားကို ကြီးမားသော မျက်နှာပြင်များတွင် ပြသခဲ့သည်။ ပွဲမစမီ ဗီဒီယိုဖိုင်တွင် နာမည်ကြီး အနုပညာရှင် Norman Cook ၏ \"ကျွန်ုပ်တို့ စောင့်ဆိုင်းခဲ့ရတာ လုံလောက်ပါပြီ\" ဟူသော စကားသံများ ပါဝင်သော စိတ်လှုပ်ရှားဖွယ် မွန်တာ့ခ်တစ်ခုကို ပြသခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/10/brighton-monaco-conference-league-match-report",
-   "published": "2026-12-10T22:13:24Z"
-  },
-  {
-   "id": "a-cd08b973be011e",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Will Celtic take Europa League chance after another late winner?",
-   "title_my": "နောက်ကျအနိုင်ဂိုး နောက်တစ်ကြိမ် ထပ်ရပြီးနောက် Celtic အသင်း Europa League အခွင့်အရေးကို ဆုပ်ကိုင်နိုင်မည်လ่ะ",
-   "summary_my": "နောက်တစ်ကြိမ် စိတ်လှုပ်ရှားဖွယ်ကောင်းသော Europa League အဝေးကွင်း အနိုင်ရရှိပြီးနောက် Celtic အသင်းသည် ရှေ့ဆက်တက်လှမ်းရန် အခွင့်အရေး ရရှိလာခဲ့ပြီဖြစ်သော်လည်း ၎င်းတို့ အသုံးချနိုင်မည်လ่ะ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo",
-   "published": "2026-12-10T22:11:50Z"
-  },
-  {
-   "id": "a-2b52e2243ef0af",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
-   "title_my": "ငြိမ်းချမ်းရေး နိုဘែលဆု လက်ခံရယူစဉ် Gaza လူမျိုးတုံးသတ်ဖြတ်မှု အစီရင်ခံစာကို Navi Pillay က ကာကွယ်ပြောဆို",
-   "summary_my": "Pillay သည် အော်စလိုမြို့တွင် ကျင်းပသည့် ငြိမ်းချမ်းရေး နိုဘែលဆု ပေးအပ်ပွဲ အခမ်းအနား၌ အမေရိကန်နှင့် အစ္စရေးတို့၏ ဝေဖန်မှုကို ခံခဲ့ရသော ကုလသမဂ္ဂ၏ လူမျိုးတုံးသတ်ဖြတ်မှုဆိုင်ရာ အစီရင်ခံစာကို ချီးကျူးပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
-   "published": "2026-12-10T22:04:32Z"
-  },
-  {
-   "id": "a-e3e3166ee73645",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Odyssey 4K Blu-ray is supposed to look that way",
-   "title_my": "The Odyssey 4K Blu-ray သည် ထိုကဲ့သို့ ပုံစံရှိရန် ရည်ရွယ်ထားခြင်း ဖြစ်သည်",
-   "summary_my": "Christopher Nolan သည် သူ၏ ရုပ်ရှင်ဒစ်ခ်ထုတ်ဝေမှုများအတွက် ပြုလုပ်သော ရွေးချယ်မှုများနှင့် ပတ်သက်၍ ဝေဖန်မှုများနှင့် မစိမ်းပေ။",
-   "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-   "published": "2026-12-10T22:01:48Z"
-  },
-  {
-   "id": "a-fdcb2aed703afd",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-   "title_my": "HomeView ၏ ပထမဆုံး အဓိက အပ်ဒိတ်တွင် ChatGPT နှင့် Claude ကဲ့သို့သော AI လက်ထောက်များနှင့် စကားပြောဆိုနိုင်ပြီ",
-   "summary_my": "HomeView Software Version 27.3 အပ်ဒိတ်အသစ်ကြောင့် အသုံးပြုသူများသည် ChatGPT, Gemini နှင့် Claude စသည့် AI ချတ်ဘော့များနှင့် စကားပြောဆိုနိုင်ပြီဖြစ်သည်။ 9to5Mac ၏ ဖော်ပြချက်အရ အဆိုပါ အပ်ဒိတ်ကို ယနေ့တွင် စတင်ဖြန့်ချိခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-   "published": "2026-12-10T21:59:56Z"
-  },
-  {
-   "id": "a-bc94eb783eab02",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Sunderland’s special San Siro night turns sour in first half against Milan",
-   "title_my": "စန်းဆီရိုတွင် မီလန်အသင်းနှင့် ပထမပိုင်းပွဲစဥ်၌ ဆန်းဒါးလန်းအသင်း၏ အထူးညချမ်းသည် ခါးသီးသွားခဲ့",
-   "summary_my": "မီလန်မြို့ကို ဖုံးလွှမ်းနေသော ညဉ့်ဦးပိုင်း မြူခိုးများသည် အလွန်ပါးလွှာသော်လည်း ဆန်းဒါးလန်းအသင်းကမူ ထိုးဖောက်မရနိုင်သော ရေခဲမြူထူကြီးထဲတွင် ပိတ်မိနေသည်ဟု ထင်မှတ်စရာ ရှိနေခဲ့သည်။ ရဲဂစ်လေဘရစ်၏ ကစားသမားများသည် သြဂုတ်လနှောင်းပိုင်းက မဲခွဲဆုံးဖြတ်ခဲ့စဥ်ကတည်းက ဤပွဲစဥ်ကို မျှော်လင့်စောင့်စားခဲ့ကြသော်လည်း ဆန်းဆီရိုကွင်းမှ ထွက်ခွာလာချိန်တွင် မိမိတို့လိုချင်သည်များကို သတိထားဆင်ခြင်ရန် လိုအပ်ကြောင်း ပြန်လည်စဥ်းစားစရာ အကြောင်းရင်းများ ဖြစ်ပေါ်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/10/milan-sunderland-europa-league-match-report",
-   "published": "2026-12-10T21:59:34Z"
-  },
-  {
-   "id": "a-e7debb1af93b21",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
-   "title_my": "Rocket Money က စာရင်းသွင်းမှု ငွေကြေး သက်သာစေရန် ကတိပေးခဲ့သော်လည်း ယခုအခါ FTC ၏ တိုင်ကြားချက်များကို ဖြေရှင်းရန်အတွက် ဒေါ်လာ ၂၇.၅ သန်း ပေးဆောင်ရတော့မည်",
-   "summary_my": "အသုံးမပြုတော့သော စာရင်းသွင်းမှုများကို ဖျက်သိမ်းရန် ကူညီပေးသည့် အဆိုပါ အက်ပ်သည် ၎င်း၏ ကိုယ်ပိုင် စာရင်းသွင်းမှုကို ဖျက်သိမ်းရန်အတွက် အသုံးပြုသူများကို စာမျက်နှာ ၁၅ ခုအထိ ဖြတ်သန်းလုပ်ဆောင်ခိုင်းခဲ့သည်ဟု ဆိုသည်။",
-   "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-   "published": "2026-12-10T21:58:08Z"
-  },
-  {
-   "id": "a-205dce08a4ed2c",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The PlayStation 5 is back in stock, likely for a very limited time",
-   "title_my": "PlayStation 5 ပစ္စည်း ပြန်လည် ရရှိလာပြီဖြစ်သော်လည်း အချိန်အကန့်အသတ်ဖြင့်သာ ဖြစ်နိုင်ချေရှိ",
-   "summary_my": "ဒီရာသီတွင် Sony ၏ PlayStation 5 ကို ဝယ်ယူရန် အလွန်ခက်ခဲခဲ့သည်။ မတ်လက ဈေးနှုန်း မြင့်တက်လာရခြင်း၏ အကြောင်းရင်း တစ်ခုဖြစ်သည့် RAM ပြဿနာများ သို့မဟုတ် Grand Theft Auto VI ဂိမ်းအပေါ် လူကြိုက်များမှု မြင့်မားနေခြင်းတို့ကြောင့် ယခုကဲ့သို့ အခြေအနေ ဖြစ်ပေါ်ခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-   "published": "2026-12-10T21:57:50Z"
-  },
-  {
-   "id": "a-1cef4d712047e8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-   "title_my": "ဂါဒီ အီဇင်ကော့ ယုံကြည်မှုမဲ အနိုင်ရရှိပြီးနောက် အစ္စရေးဝန်ကြီးချုပ် နက်တန်ယာဟု ရာထူးမှ ထွက်ခွာရ",
-   "summary_my": "အစ္စရေး၏ သက်တမ်းအရှည်ကြာဆုံး ဝန်ကြီးချုပ်နေရာကို ဆက်ခံပြီးနောက် နိုင်ငံ၏လမ်းကြောင်းကို \"ပြောင်းလဲမည်\" ဟု တပ်မတော်ဦးစီးချုပ်ဟောင်းက ကတိပြုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-   "published": "2026-12-10T21:51:00Z"
-  },
-  {
-   "id": "a-baba8fd9d69dd5",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "The history of Heisman hype, from billboards and bandages to popcorn and pancakes",
-   "title_my": "ဘေလ်ဘုတ်များနှင့် ပတ်တီးများမှသည် ပေါ့ပ်ကော်နှင့် ပန်ကိတ်များအထိ Heisman ဂုဏ်ပြုမှု ရူးသွပ်ခြင်း၏ သမိုင်းကြောင်း",
-   "summary_my": "လွန်ခဲ့သော ၂၅ နှစ်က နယူးယောက်မြို့တွင် Joey Harrington ၏ ဘေလ်ဘုတ် တစ်ခု ရှိခဲ့ဖူးသည်။ သို့သော်လည်း မဲဆွယ်စည်းရုံးမှု ပုံစံများသည် နှစ်တွေကြာလာသည်နှင့်အမျှ ပုံစံအမျိုးမျိုး ရှိလာခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50736107/heisman-trophy-hype-campaigns",
-   "published": "2026-12-10T21:46:31Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-ea04a564033a2d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Gadi Eisenkot sworn in as Israel’s next prime minister",
-   "title_my": "အစ္စရေးနိုင်ငံ၏ နောက်ထပ်ဝန်ကြီးချုပ်အဖြစ် ဂါဒီ အီဇင်ကော့ ကျမ်းသစ္စာကျိန်ဆို",
-   "summary_my": "အသက် ၆၆ နှစ်ရှိ യാရှာပါတီခေါင်းဆောင် ဂါဒီ အီဇင်ကော့သည် ကြာသပတေးနေ့က အစ္စရေးနိုင်ငံ၏ ၁၅ ဦးမြောက် ဝန်ကြီးချုပ်အဖြစ် တရားဝင် ကျမ်းသစ္စာကျိန်ဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
-   "published": "2026-12-10T21:44:43Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-0cbc908d5b2b97",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Don McLean, singer of American Pie, dies at 81",
-   "title_my": "American Pie သီချင်းဖြင့် ကျော်ကြားသော အဆိုတော် ဒွန် မက်ကလိန်း အသက် ၈၁ နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "၁၉၇၁ ခုနှစ်က ထွက်ရှိခဲ့သော American Pie ဟစ်သီချင်း အပါအဝင် သီချင်းများစွာကို သီဆိုခဲ့သည့် အမေရိကန် লোক တေးသံရှင် ဒွန် မက်ကလိန်းသည် အသက် ၈၁ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo",
-   "published": "2026-12-10T21:43:47Z"
-  },
-  {
-   "id": "a-6db9c61980e37b",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Is the NFL done chasing Tyreek Hill?",
-   "title_my": "NFL သည် Tyreek Hill ကို နောက်ထပ် လိုက်လံ ခေါ်ယူတော့မည် မဟုတ်တော့ဘူးလား",
-   "summary_my": "ဆယ်စုနှစ် တစ်ခုအတွင်း Hill ၏ စွမ်းဆောင်ရည်သည် ပြဿနာ မဖြစ်အောင် နေထိုင်နိုင်စွမ်း မရှိခြင်းထက် NFL အသင်းများအတွက် ပိုအရေးပါခဲ့သည်။ သို့သော် ယခုအခါ ထိုအခြေအနေ ပြောင်းလဲသွားနိုင်ချေ ရှိသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50743161/tyreek-hill-chiefs-dolphins-nfl-suspension",
-   "published": "2026-12-10T21:42:09Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-4a2d4de025b6b0",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Rotation help? More offense? Biggest contender holes coming out of MLB's free agent frenzy",
-   "title_my": "လူစာရင်း အကူအညီ လိုအပ်နေသလား၊ တိုက်စစ်ပိုင်း ပိုလိုသည်လား၊ MLB ၏ ကစားသမား အလွတ်ခေါ်ယူမှု ကာလအပြီး ထိပ်တန်း အသင်းများ၏ အားနည်းချက်များ",
-   "summary_my": "ကစားသမား အလွတ်ခေါ်ယူမှုနှင့် ကစားသမားလဲလှယ်သည့် ဈေးကွက်တွင် ဆက်လက် လုပ်ဆောင်စရာများ ကျန်ရှိနေသေးချိန်၌ MLB ၏ လုပ်ငန်းရပ်စဲမှု ဖြစ်ပွားခဲ့သူများကို ဖော်ပြထားသည်။",
-   "url": "https://www.espn.com/mlb/story/_/id/50732182/contender-holes-free-agency-lockout",
-   "published": "2026-12-10T21:39:29Z",
    "body_skip": true
   }
  ]
