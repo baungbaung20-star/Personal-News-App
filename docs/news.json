@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:31:59Z",
+ "updated": "2026-12-11T04:01:51Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,17 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-3111193503aa60",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Thai prime minister survives no-confidence vote",
+   "title_my": "ထိုင်းဝန်ကြီးချုပ် ယုံကြည်မှုမရှိကြောင်း အဆိုတင်သွင်းမှုကို အနိုင်ရရှိ",
+   "summary_my": "အနုထင် ချန်ဗီရာကူလ်သည် လွှတ်တော်ကိုယ်စားလှယ် 346 ဦး၏ ထောက်ခံမှုဖြင့် ယုံကြည်မှုမရှိကြောင်း အဆိုတင်သွင်းမှုကို အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
+   "published": "2026-12-11T03:25:55Z",
+   "has_body": true
   },
   {
    "id": "a-8e5982917112e1",
@@ -318,6 +329,17 @@
    "summary_my": "ပုံမှန်မဟုတ်သော အရက်သောက်ခြင်း၊ အစားအစာစားခြင်း သို့မဟုတ် စီစဉ်ထားသော လုပ်ငန်းခွင်ပါတီပွဲများတွင် လုပ်ဖော်ကိုင်ဖက်များနှင့် အချိန်ဖြုန်းခြင်းသည် အမြင်အမျိုးမျိုး ရှိတတ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo",
    "published": "2026-12-11T00:01:36Z",
+   "has_body": true
+  },
+  {
+   "id": "a-8e4c7df324387a",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Fury and Joshua carry scars, grief and faded glory into their moment of truth",
+   "title_my": "ဖျူရီနှင့် ဂျိုရှာူတို့၏ အဆုံးအဖြတ်ပေးမည့်အချိန်",
+   "summary_my": "တိုက်ခိုက်ရေးသမား နှစ်ဦးစလုံးသည် အားနည်းချက်များ ရှိနေပြီး ခက်ခဲသောအချိန်များကို ဖြတ်သန်းခဲ့ကြရသည်။ သို့သော် ၎င်းတို့၏ ပြိုင်ဆိုင်မှုက စိတ်လှုပ်ရှားဖွယ်ဖြစ်စေပြီး ဖျူရီက အသာစီးရသွားနိုင်ချေရှိသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/11/tyson-fury-anthony-joshua-scars-grief-faded-glory-boxing",
+   "published": "2026-12-11T00:00:42Z",
    "has_body": true
   },
   {
@@ -1307,8 +1329,7 @@
    "title_my": "ရုရှားနိုင်ငံ Taganrog မြို့သို့ ယူကရိန်း၏ တိုက်ခိုက်မှုကြောင့် လူ 14 ဦး သေဆုံးကြောင်း အာဏာပိုင်များ ပြောကြား",
    "summary_my": "ဗုဒ္ဓဟူးနေ့က ပြုလုပ်ခဲ့သော အဆိုပါ တိုက်ခိုက်မှုအပြီးတွင် လူ 9 ဦး ပျောက်ဆုံးနေဆဲဖြစ်ကြောင်း ဒေသန္တရ အာဏာပိုင်များက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
-   "published": "2026-12-10T19:23:11Z",
-   "has_body": true
+   "published": "2026-12-10T19:23:11Z"
   },
   {
    "id": "a-0ef5fff9c44ea7",
@@ -1318,8 +1339,7 @@
    "title_my": "Allstate ၏ ဝဘ်ဆိုက် ထပ်မံပြတ်တောက်နေပြီး ကိုယ်စားလှယ်များကလည်း ဆက်လက်ဖြစ်ပွားနေသော ချို့ယွင်းချက်များကို ညည်းညูနေကြ",
    "summary_my": "Allstate ဝဘ်ဆိုက်မှာ ထပ်မံပျက်ကျသွားသဖြင့် နည်းပညာပိုင်းဆိုင်ရာ ချို့ယွင်းမှုမှာ ဆက်လက်ဖြစ်ပေါ်နေသည်။ ၎င်းတို့၏ အတွင်းပိုင်း ဆော့ဖ်ဝဲလ်များလည်း ထိခိုက်မှုရှိနေဆဲဖြစ်ကြောင်း ကိုယ်စားလှယ်များက ပြောသည်။",
    "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
-   "published": "2026-12-10T19:18:10Z",
-   "has_body": true
+   "published": "2026-12-10T19:18:10Z"
   },
   {
    "id": "a-bb37e3fc4c043c",
@@ -3121,26 +3141,6 @@
    "summary_my": "ဂျပန်ပင်လယ်ဘက်သို့ ဒုံးကျည်များပစ်ခတ်ကာ ပြုံယမ်းအစိုးရသည် လက်နက်စမ်းသပ်မှုကို ဒုတိယမြောက်နေ့အဖြစ် ဆက်လက်လုပ်ဆောင်နေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
    "published": "2026-12-10T09:20:20Z"
-  },
-  {
-   "id": "a-7e053350179eea",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Stars congratulate Katie Taylor on Lifetime Achievement Award",
-   "title_my": "ကေတီတေလာ တစ်သက်တာဆုရရှိခြင်းအတွက် နာမည်ကျော်များ ဂုဏ်ပြုစကားဆို",
-   "summary_my": "ဘော့ဆီယာ့ဒ် စပေါ်ဆင်နယ်တီအော့ဖ်ယား ဆုပေးပွဲတွင် ကေတီတေလာ တစ်သက်တာဆု ချီးမြှင့်ခံရမည့်အတွက် Westlife၊ ဂျိုအန်မက်နယ်လီနှင့် ရိုဘီကိန်း အစရှိသော နာမည်ကျော်များက ဂုဏ်ပြုခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/videos/cmkg50ng9rwyo",
-   "published": "2026-12-10T08:58:32Z"
-  },
-  {
-   "id": "a-a72564c534155e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Women footballers want better tournament pay, conditions: FIFPRO",
-   "title_my": "အမျိုးသမီးဘောလုံးသမားများသည် ပွဲစဉ်ကြေးနှင့် အခြေအနေကောင်းများ ရရှိရန် FIFPRO တောင်းဆို",
-   "summary_my": "ကစားသမားများသည် FIFA World Cup တွင် တူညီသောဆုကြေးငွေနှင့် ဒေသတွင်းပြိုင်ပွဲများတွင် ပိုမိုများပြားသော ငွေကြေးလျော်ကြေးများကို တောင်းဆိုနေကြသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
-   "published": "2026-12-10T08:22:24Z"
   }
  ]
 }
