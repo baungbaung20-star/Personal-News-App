@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:31:45Z",
+ "updated": "2026-12-11T05:02:51Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,61 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-03b953407e2984",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Who is Time Person of The Year Dario Amodei?",
+   "title_my": "Time မဂ္ဂဇင်း၏ တစ်နှစ်တာအကောင်းဆုံးပုဂ္ဂိုလ်ဆုရှင် Dario Amodei ဆိုတာ ဘယ်သူလဲ။",
+   "summary_my": "AI နည်းပညာ တိုးတက်လာမှုများနှင့်အတူ အဆိုပါနည်းပညာအပေါ် စိုးရိမ်ပူပန်မှုများ မြင့်တက်လာချိန်တွင် ယခုကဲ့သို့ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
+   "published": "2026-12-11T04:44:15Z",
+   "has_body": true
+  },
+  {
+   "id": "a-86b2b392e69c0c",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Minnesota Vikings’ defense shines again in grinding win over New England Patriots",
+   "title_my": "New England Patriots အသင်းကို အနိုင်ယူရာတွင် Minnesota Vikings အသင်း၏ ခံစစ်ပိုင်း ထပ်မံထრ็က်ပေါ်လာ",
+   "summary_my": "Minnesota Vikings အသင်းက New England Patriots အသင်းကို 10-9 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/10/minnesota-vikings-defense-shines-again-in-grinding-win-over-new-england-patriots",
+   "published": "2026-12-11T04:36:15Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ea50d78735fc92",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Will the US government shut down? Here’s what to know",
+   "title_my": "အမေရိကန် အစိုးရ ရပ်ဆိုင်းသွားမည်လား။ သိထားသင့်သည်များ",
+   "summary_my": "သောကြာနေ့ မကုန်မီ အစိုးရ ရပ်ဆိုင်းမည့်အရေးကို ရှောင်ရှားရန် လွှတ်တော်ခေါင်းဆောင်များ အပြင်းအထန် ကြိုးပမ်းနေကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss",
+   "published": "2026-12-11T04:26:04Z",
+   "has_body": true
+  },
+  {
+   "id": "a-fbe823bf2787e5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+   "title_my": "အရင်ကထက် 'ဘေးဥပဒ်ဆိုးကျိုးပေးနိုင်သည့်' AI ၏ အန္တရာယ်များ ပိုမိုကြီးထွားလာကြောင်း Anthropic ကုမ္ပဏီပြောကြား",
+   "summary_my": "Claude ကို ဖန်တီးသူများက ဩဂုတ်လနောက်ပိုင်း မှားယွင်းစွာ ညှိနှိုင်းမှုများနှင့် AI ကို အလိုအလျောက် ဖွံ့ဖြိုးတိုးတက်စေခြင်းတို့ကြောင့် ကြီးမားသည့် အန္တရာယ်များ တိုးလာခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
+   "published": "2026-12-11T04:18:58Z",
+   "has_body": true
+  },
+  {
+   "id": "a-7e8d1acfb0ff14",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US House votes again to end war on Iran, with support of four Republicans",
+   "title_my": "ရီပတ်ဗလစ်ကန် ၄ ဦး၏ ထောက်ခံမှုဖြင့် အီရန်နိုင်ငံနှင့် စစ်ပွဲကို အဆုံးသတ်ရန် အမေရိကန်အောက်လွှတ်တော်က ထပ်မံမဲခွဲဆုံးဖြတ်",
+   "summary_my": "ဥပဒေပြုအမတ်များက စစ်ပွဲအတွက် ရန်ပုံငွေဖြတ်တောက်ရန် တွန်းအားပေးနေချိန်တွင် ရီပတ်ဗလစ်ကန် ၄ ဦးက ဒီမိုကရက်တစ်ပါတီနှင့်အတူ ယခုအစီအစဉ်ကို ထောက်ခံခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+   "published": "2026-12-11T04:16:11Z",
+   "has_body": true
   },
   {
    "id": "a-75739ec72b1651",
@@ -1274,8 +1329,7 @@
    "title_my": "ဗီဇာစည်းမျဉ်းများ တင်းကျပ်လာသော်လည်း ဆောက်လုပ်ရေးအလုပ်အကိုင်များကို ကင်းလွတ်ခွင့်ပေးထား",
    "summary_my": "အလုပ်အကိုင် 32 မျိုးတွင် အလုပ်သမားခေါ်ယူရန် ပိုမိုခက်ခဲလာမည်ဖြစ်သော်လည်း ဆောက်လုပ်ရေးနှင့် သက်ဆိုင်သည့် အလုပ်အကိုင်များကိုမူ အဓိကပြောင်းလဲမှုများမှ ကင်းလွတ်ခွင့်ပေးထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o",
-   "published": "2026-12-10T19:49:11Z",
-   "has_body": true
+   "published": "2026-12-10T19:49:11Z"
   },
   {
    "id": "a-63219bbe2f8f9b",
@@ -1285,8 +1339,7 @@
    "title_my": "Amazon သည် 2027 ခုနှစ်တွင် မိုဘိုင်း AI ပစ္စည်းများကို ဖြန့်ချိမည်",
    "summary_my": "Panos Panay က စမတ်မျက်မှန်များနှင့် ပုံစံအမျိုးမျိုးပါရှိသော ပစ္စည်းများကို အရိပ်အမြွက် ပြောကြားခဲ့သည်။",
    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-   "published": "2026-12-10T19:48:22Z",
-   "has_body": true
+   "published": "2026-12-10T19:48:22Z"
   },
   {
    "id": "a-491f1c6732e120",
@@ -1296,8 +1349,7 @@
    "title_my": "ဆדဒမ်ဟူစိန်၏ ဇာတိမြို့မှ ဒေသခံများ ရှည်လျားသော ဒုက္ခသည်ဘဝမှ အိမ်ပြန်ရောက်လာကြ",
    "summary_my": "အစိုးရက နိုင်ငံအတွင်း ပြည်တွင်းရွှေ့ပြောင်းဒုက္ခသည် ပြဿနာကို လာမည့်နှစ်တွင် ဖြေရှင်းပေးမည်ဟု ကတိပြုထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile?traffic_source=rss",
-   "published": "2026-12-10T19:42:15Z",
-   "has_body": true
+   "published": "2026-12-10T19:42:15Z"
   },
   {
    "id": "a-57177a8ebdb393",
@@ -1307,8 +1359,7 @@
    "title_my": "ဂူကေ့ရှ် ဒိုမာရာဂျူကို အနိုင်ယူကာ ကမ္ဘာ့စစ်တုရင်ချန်ပီယံဖြစ်လာသည့် ဂျာဗိုခီယာ ဆင်ဒါရော့ဗ်",
    "summary_my": "ဂျီနီဗာဆင်ခြေဖုံးတွင် ကျင်းပသည့် ကမ္ဘာ့စစ်တုရင်ပြိုင်ပွဲ၌ အသက် ၂၁ နှစ်အရွယ် ယူဇเบကစတန်နိုင်ငံသား ဆင်ဒါရော့ဗ်က အိန္ဒိယနိုင်ငံမှ ဂူကေ့ရှ် ဒိုမာရာဂျူကို အနိုင်ယူကာ သမိုင်းဝင် ချန်ပီယံဆုကို ဆွတ်ခူးခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw",
-   "published": "2026-12-10T19:32:35Z",
-   "has_body": true
+   "published": "2026-12-10T19:32:35Z"
   },
   {
    "id": "a-d02666a7309a68",
@@ -1318,8 +1369,7 @@
    "title_my": "Google ၏ Gemini စာသားကူးပြောင်းမှု မော်ဒယ်အသစ်များကို app ထဲတွင် တိုက်ရိုက်ထည့်သွင်းပေးထား",
    "summary_my": "Google သည် အသံကို စာသားကူးပြောင်းရန်အတွက် AI မော်ဒယ်အသစ် ၂ ခုကို စတင်မိတ်ဆက်လိုက်ပြီး ၎င်းတို့ကို Gemini app အတွင်းတွင် အသုံးပြုနိုင်မည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။ ဤမော်ဒယ်များသည် ပိုမိုတိကျမှုရှိပြီး သုံးစွဲသူများအနေဖြင့် စိတ်ကြိုက်ဝေါဟာရ ၁၀၀၀ အထိ ထည့်သွင်းအသုံးပြုနိုင်သည်ဟု ဆိုသည်။",
    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "published": "2026-12-10T19:29:32Z",
-   "has_body": true
+   "published": "2026-12-10T19:29:32Z"
   },
   {
    "id": "a-e8428e3cc48031",
@@ -3091,56 +3141,6 @@
    "summary_my": "မည်သည့်အသင်းများ ဆုံတွေ့နိုင်သနည်း၊ မဲခွဲပွဲကို မည်သည့်အချိန်တွင် ကျင်းပမည်နည်းနှင့် ကမ္ဘာ့ဖလားရရှိရန် ရေပန်းအစားဆုံးအသင်းများမှာ မည်သူတို့နည်း ဆိုသည်ကို Al Jazeera က ရှင်းပြထားသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/10/fifa-womens-world-cup-brazil-2027-draw-pots-teams-format-livestreaming?traffic_source=rss",
    "published": "2026-12-10T09:58:38Z"
-  },
-  {
-   "id": "a-eacb6c61f7b227",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "People with MND can still contribute - Slater's 'life-changing' role",
-   "title_my": "MND ရောဂါခံစားနေရသူများသည်လည်း ပါဝင်လှုပ်ရှားနိုင်ဆဲဖြစ်ကြောင်း Slater က ပြောကြား",
-   "summary_my": "MND ရောဂါကြောင့် ရပ်ဘီကစားသမားဘဝမှ အနားယူခဲ့ရသော Ed Slater က Worcester Warriors အသင်း၏ ခွဲခြမ်းစိတ်ဖြာသူအဖြစ် သူ၏တာဝန်သစ်သည် ဘဝကို ပြောင်းလဲစေသည်ဟု ဆိုသည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqrkgp0jzvvxo",
-   "published": "2026-12-10T09:58:05Z"
-  },
-  {
-   "id": "a-2536a515ddceb3",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Elephants join search for Indian tiger on the run for six days",
-   "title_my": "ခြောက်ရက်တိုင် လွတ်မြောက်နေသည့် အိန္ဒိယကျားကို ရှာဖွေရာတွင် ဆင်များပါ ပူးပေါင်းပါဝင်လာ",
-   "summary_my": "အိန္ဒိယနိုင်ငံတောင်ပိုင်းတွင် ကျားကိုရှာဖွေရန် တာဝန်ရှိသူများ၊ הקွန်မန်ဒိုများနှင့် တောရိုင်းတိရစ္ဆာန်ခြေရာခံများ ရာနှင့်ချီ၍ ပါဝင်ရှာဖွေနေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo",
-   "published": "2026-12-10T09:53:36Z"
-  },
-  {
-   "id": "a-0b6565fb06034e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Fury v Joshua - heavyweight title fight predictions",
-   "title_my": "Fury နှင့် Joshua တို့၏ ဟဲဗီးဝိတ် တိုက်ပွဲ ခန့်မှန်းချက်များ",
-   "summary_my": "Tyson Fury နှင့် Anthony Joshua တို့ နှစ်ရှည်လများ မျှော်လင့်စောင့်စားခဲ့ရသည့် ဟဲဗီးဝိတ်ချန်ပီယံပွဲစဉ်တွင် မည်သူက အနိုင်ရမည်ကို လက်ဝှေ့စတားများနှင့် ကျွမ်းကျင်သူများက ခန့်မှန်းနေကြသည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o",
-   "published": "2026-12-10T09:46:51Z"
-  },
-  {
-   "id": "a-9a9603e59152aa",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
-   "title_my": "Eisenkot ၏ ယုံကြည်မှုမဲခွဲဆုံးဖြတ်မှုအကြို Knesset တွင် မည်သူ့အနေအထားက မည်သို့ရှိနေသနည်း",
-   "summary_my": "Eisenkot ၏ လက်ယာ၊ အလယ်အလတ်နှင့် လက်ဝဲပါတီများပါဝင်သည့် မဟာမိတ်အဖွဲ့သည် နေတန်ယာဟု၏ ရာထူးသက်တမ်းကို အဆုံးသတ်ရန် ရည်ရွယ်ထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss",
-   "published": "2026-12-10T09:40:43Z"
-  },
-  {
-   "id": "a-bb45aab649f6f5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Global temperatures exceed 2 degrees for first time on record",
-   "title_my": "ကမ္ဘာ့အပူချိန်သည် စံချိန်တင်အနေဖြင့် ပထမဆုံးအကြိမ် ၂ ဒီဂရီထက် ကျော်လွန်",
-   "summary_my": "စံချိန်တင် အပူချိန်အမြင့်ဆုံး နိုဝင်ဘာလပြီးနောက် ရာသီဥတု မည်သို့ဦးတည်နေသည်ကို ဤအချက်က ပြသနေသည့် ကြိုတင်နိမိတ်ဖြစ်ကြောင်း ကျွမ်းကျင်သူများက သတိပေးသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss",
-   "published": "2026-12-10T09:25:15Z"
   }
  ]
 }
