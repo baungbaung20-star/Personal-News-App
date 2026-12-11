@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:03:58Z",
+ "updated": "2026-12-11T07:32:13Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,28 @@
    "body_skip": true
   },
   {
+   "id": "a-296edf304e1b59",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "UK economy sees no growth in October",
+   "title_my": "ဗြိတိန်စီးပွားရေး အောက်တိုဘာလတွင် တိုးတက်မှု မရှိ",
+   "summary_my": "ထုတ်လုပ်ရေးနှင့် ဆောက်လုပ်ရေးကဏ္ဍတို့မှ တိုးတက်မှုများကို ဝန်ဆောင်မှုကဏ္ဍ ကျဆင်းမှုက ပြန်လည် ஈက်ဖယ်သွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
+   "published": "2026-12-11T07:25:08Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e43c50909bb5e1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Today might be the last day' - the bond between Bronze & Putellas",
+   "title_my": "ယနေ့သည် နောက်ဆုံးနေ့ ဖြစ်နိုင်သည် - Bronze နှင့် Putellas တို့၏ ခိုင်မာသော သံယောဇဉ်",
+   "summary_my": "Lucy Bronze နှင့် Alexia Putellas တို့သည် ဤမျိုးဆက်၏ အကောင်းဆုံး ကစားသမားနှစ်ဦးဖြစ်ပြီး နှစ်ပေါင်းများစွာ ခိုင်မာသော သူငယ်ချင်းများ ဖြစ်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o",
+   "published": "2026-12-11T06:57:16Z",
+   "has_body": true
+  },
+  {
    "id": "a-53093b36ae6c70",
    "source": "BBC News",
    "category": "world",
@@ -21,6 +43,17 @@
    "summary_my": "LA မြို့တွင် ကျင်းပသည့် အခမ်းအနား၌ Rockstar Games ၏ လက်ရာမြောက်ဂိမ်းက ဆုများစွာ ရရှိခဲ့ပြီး အဓိကျသည့် ထုတ်ဖော်ပြသမှုများလည်း ရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o",
    "published": "2026-12-11T06:49:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-c2ab510e089532",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "title_my": "ငါ ဘယ်သူလဲ။ နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
+   "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser တို့ဖြင့် သင်၏ ဘောလုံးအသိပညာကို စမ်းသပ်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmlye7dex5n9o",
+   "published": "2026-12-11T06:48:14Z",
    "has_body": true
   },
   {
@@ -152,7 +185,8 @@
    "title_my": "'ငါတို့ အလွဲသုံးစားလုပ်ခံလိုက်ရပြီ' - Tommy Robinson ၏ ပွဲတွင် သင်းအုပ်ဆရာ၏ မိန့်ခွန်းကြောင့် ဝတ်ပြုသူများ ဒေါသထွက်",
    "summary_my": "ကျောင်းထိုင်ဘုန်းတော်ကြီး Luke Dobson သည် 'ခရစ်ယာန် အမျိုးသားရေးဝါဒ' ပွဲများတွင် ပါဝင်ပတ်သက်မှုကြောင့် ဝတ်ပြုဆုတောင်းသူများနှင့် သဘောထားကွဲလွဲလျက်ရှိသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o",
-   "published": "2026-12-11T06:00:48Z"
+   "published": "2026-12-11T06:00:48Z",
+   "has_body": true
   },
   {
    "id": "a-24148ee09a995c",
@@ -229,7 +263,7 @@
    "summary_my": "အ იქကွေတာဖြင့် ကားားခြားထားသော Kaani နှင့် Bertrand အပူပိုင်း မုန်တိုင်းများသည် အိန္ဒိယသမုဒ္ဒရာပေါ်တွင် မှန်ပြောင်းပြန်ပုံစံဖြင့် လည်ပတ်နေကြသည်။",
    "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
    "published": "2026-12-11T05:00:00Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-2303c3086d6900",
@@ -1295,8 +1329,7 @@
    "title_my": "ဘီဘီစီ အင်ဆိုက် ሳይန့်",
    "summary_my": "ဆန်ဖရန်စ的ကစ္စကိုမြို့တွင် ကျင်းပသည့် ၂၀၂၆ ခုနှစ် အမေရိကန် ဘူမိရူပဗေဒ အစည်းအဝေးမှ နောက်ဆုံးရသတင်းများ။",
    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
-   "published": "2026-12-10T21:00:00Z",
-   "has_body": true
+   "published": "2026-12-10T21:00:00Z"
   },
   {
    "id": "a-442027ce3515fb",
@@ -1306,8 +1339,7 @@
    "title_my": "စကိုင်းဒန့်စ်က ဂျိမ်းစ်ကင်မရွန်၏ Lightstorm နှင့် သီးသန့်ပူးပေါင်းဆောင်ရွက်မှု သဘောတူညီချက်ရရှိ",
    "summary_my": "ယင်းသဘောတူညီချက်အရ ကင်မရွန်သည် ရုပ်ရှင်နှင့် ရုပ်မြင်သံကြားဇာတ်လမ်းများကို ရေးသားထုတ်လုပ်မည်ဖြစ်ပြီး စကိုင်းဒန့်စ်က ကြီးမားသည့် ပြဇာတ်ရုံတင်ဇာတ်ကားကြီး ၂ ကားဟု ခေါ်ဆိုခဲ့သည်များကို ဒါရိုက်တာအဖြစ် ရိုက်ကူးမည်ဖြစ်သည်။",
    "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
-   "published": "2026-12-10T20:48:22Z",
-   "has_body": true
+   "published": "2026-12-10T20:48:22Z"
   },
   {
    "id": "a-091034c5bfa9d1",
@@ -1317,8 +1349,7 @@
    "title_my": "လော့ခ်အောက် ရပ်စဲပြီးနောက် ပထမဆုံးအကြိမ်တွေ့ဆုံမှုတွင် ရာသီပွဲစဉ်များကို ၁၅၄ ပွဲအထိ လျှော့ချရန် MLB ၏ အဆိုပြုချက်ကို ကစားသမားများ ပယ်ချ",
    "summary_my": "လစာ ကန့်သတ်ချက်ကို ကစားသမားများ လက်ခံရန်အပေါ် မူတည်နေပြီး နှစ်ဖက်စလုံး ဒီဇင်ဘာ ၁၇ ရက်တွင် ထပ်မံတွေ့ဆုံမည်ဖြစ်သည်။ ပိုင်ရှင်များက လုပ်ငန်းရပ်ဆဲခဲ့ပြီးနောက် ပထမဆုံးအကြိမ် ညှိနှိုင်းဆွေးနွေးမှုတွင် ပုံမှန်ရာသီပွဲစဉ် ၁၆၂ ပွဲမှ ၁၅၄ ပွဲအထိ လျှော့ချရန် Major League Baseball ၏ အဆိုပြုချက်ကို ကစားသမားများက ပယ်ချခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/10/players-reject-mlbs-proposal-to-shorten-season-to-154-games-in-first-meeting-since-lockout",
-   "published": "2026-12-10T20:46:01Z",
-   "has_body": true
+   "published": "2026-12-10T20:46:01Z"
   },
   {
    "id": "a-b37546627547c1",
@@ -3120,36 +3151,6 @@
    "summary_my": "မော်စကိုမြို့တွင် အမေရိကန်လေယာဉ်တစ်စင်းကို တွေ့ရှိရပြီးနောက် ကောလာဟလများ ထွက်ပေါ်လာပြီးနောက် ရှေ့နေချုပ် Todd Blanche က ယခုခရီးစဉ်ကို အတည်ပြုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
    "published": "2026-12-10T11:20:41Z"
-  },
-  {
-   "id": "a-951062907f01ca",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US confirms FBI’s Patel made unannounced trip to Russia",
-   "title_my": "FBI ၏ ပါတဲလ် ရုရှားသို့ ကြိုတင်အသိပေးခြင်းမရှိဘဲ သွားရောက်ခဲ့ကြောင်း အမေရိကန် အတည်ပြု",
-   "summary_my": "၂၀၁٣ ခုနှစ်နောက်ပိုင်း FBI ညွှန်ကြားရေးမှူးတစ်ဦး၏ ရုရှားနိုင်ငံသို့ ပထမဆုံးအကြိမ် သွားရောက်သည့် ခရီးစဉ်အတွင်း ကွတ်ရှ် ပါတဲလ်သည် FSB အကြီးအကဲနှင့် တွေ့ဆုံခဲ့သည်ဟု သတင်းထွက်ပေါ်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
-   "published": "2026-12-10T11:15:49Z"
-  },
-  {
-   "id": "a-1207f47d66188e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Auschwitz survivor Ginette Kolinka dies aged 101",
-   "title_my": "အော့ရှ์ဗစ် နာဇီဖမ်းဆီးခံစခန်းမှ အသက်ရှင်လွတ်မြောက်လာသူ ဂျီနက် ကိုလင်ကာ အသက် ၁၀၁ နှစ်အရွယ်တွင် ကွယ်လွန်",
-   "summary_my": "သူမ၏ ဘဝနှောင်းပိုင်းကို လူမျိုးတုံးသတ်ဖြတ်မှုအကြောင်း လူငယ်မျိုးဆက်သစ်များ သိရှိစေရန် ပညာပေးခြင်းဖြင့် ကုန်ဆုံးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o",
-   "published": "2026-12-10T11:11:34Z"
-  },
-  {
-   "id": "a-546ed214026494",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Emery signs new Villa deal until 2031",
-   "title_my": "အမ်မရီသည် ဗီလာအသင်းနှင့် ၂၀၃၁ ခုနှစ်အထိ စာချုပ်သစ်ချုပ်ဆို",
-   "summary_my": "အက်စတွန်ဗီလာ အသင်းနည်းပြ အူနိုင်း အမ်မရီသည် ၂၀၃၁ ခုနှစ်အထိ သက်တမ်းရှိမည့် စာချုပ်သစ်ကို ချုပ်ဆိုလိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko",
-   "published": "2026-12-10T11:03:43Z"
   }
  ]
 }
