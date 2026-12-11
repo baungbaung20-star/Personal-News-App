@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:01:37Z",
+ "updated": "2026-12-11T23:31:31Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,56 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-92cf5b16918d24",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Cordina ends difficult year with Fury-Joshua undercard win",
+   "title_my": "ဖူရီနှင့် ဂျိုရှူဟာ ပွဲကြိုတွင် ကိုဒီနာ အနိုင်ရရှိကာ ခက်ခဲသည့်နှစ်ကို အဆုံးသတ်",
+   "summary_my": "အစွမ်းထက် မက္ကဆီကိုနိုင်ငံသား မော်ရီစီယို လာရာကို ဒိုင်သုံးဦးစလုံး၏ ဆုံးဖြတ်ချက်ဖြင့် အနိုင်ရခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cqe87kx374ywo",
+   "published": "2026-12-11T23:28:29Z"
+  },
+  {
+   "id": "a-1c8aad50fffc5e",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "title_my": "ဂူเกิล၏ SynthID Detector တွင် C2PA မေတာဒေတာများကို ယခုစစ်ဆေးနိုင်ပြီ",
+   "summary_my": "AI ဖြင့် ဖန်တီးထားသော မီဒီယာများကို ပိုမိုဖော်ထုတ်နိုင်ရန် C2PA အချက်အလက်များကိုပါ ယခုအခါ စစ်ဆေးပေးနိုင်ပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "published": "2026-12-11T23:13:05Z"
+  },
+  {
+   "id": "a-8367f88104ada9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "At least one killed in shooting at Milwaukee Islamic centre",
+   "title_my": "မီဝေါ်ကီ အစ္စလာမ်စင်တာတွင် ပစ်ခတ်မှုဖြစ်ပွားရာ အနည်းဆုံး တစ်ဦး သေဆုံး",
+   "summary_my": "ဝစ်စကွန်ဆင်ပြည်နယ် မီဝေါ်ကီမြို့ရှိ အစ္စလာမ် ဒါဝါစင်တာတွင် ပစ်ခတ်မှုဖြစ်ပွားရာ အနည်းဆုံး လူတစ်ဦး သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+   "published": "2026-12-11T23:04:02Z"
+  },
+  {
+   "id": "a-2df64c822a8117",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Rare bats get £260k home renovation to protect species",
+   "title_my": "မျိုးတုန်းရှားပါး வပ်ဖ် (လင်းနို့) များအတွက် ပေါင် 260k ဖြင့် အိမ်သစ်ပြင်ဆင်",
+   "summary_my": "ရှားပါးလင်းနို့များအတွက် ပိုမိုသင့်လျော်သော နေအိမ်များဖြစ်လာစေရန် ကျောက်သားအဆောက်အအုံနှင့် အိမ်ဟောင်းတစ်ခုကို ပြင်ဆင်နေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo",
+   "published": "2026-12-11T23:01:13Z"
+  },
+  {
+   "id": "a-ae936cd340965a",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Tyson Fury v Anthony Joshua: heavyweight boxing updates – live",
+   "title_my": "တိုင်ဆန် ဖူရီ နှင့် ඇන්තိုနီ ဂျိုရှူဟာ လက်ဝှေ့ပွဲ သတင်းများ",
+   "summary_my": "ပွဲစဉ်ကို ဗြိတိန်စံတော်ချိန် ည ၁ နာရီခွဲတွင် စတင်ရန် စီစဉ်ထားသည်။",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/11/tyson-fury-v-anthony-joshua-heavyweight-boxing-updates-live",
+   "published": "2026-12-11T23:00:19Z"
   },
   {
    "id": "a-6e3b58846b810c",
@@ -31,6 +81,16 @@
    "summary_my": "စာရင်းအင်းသတင်းထောက်များသည် CEO ၃၅၀ ကျော်၏ လက်တွေ့ရရှိခဲ့သော အမြတ်အစွန်းများကို လေ့လာဆန်းစစ်ခဲ့သည်။",
    "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
    "published": "2026-12-11T22:44:19Z"
+  },
+  {
+   "id": "a-5f80175d2f280e",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
+   "title_my": "အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲ: 2027 ပြိုင်ပွဲအတွက် အုပ်စုလိုက် သုံးသပ်ချက်",
+   "summary_my": "အသင်းတစ်သင်းချင်းစီ ခြေစစ်ပွဲအောင်မြင်ပုံနှင့် ရှုံးထွက်အဆင့်သို့ တက်ရောက်ရန် ရေပန်းစားနေသည့် အသင်းများကို ဖော်ပြထားသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
+   "published": "2026-12-11T22:42:40Z"
   },
   {
    "id": "a-426ee388b72682",
@@ -1249,8 +1309,7 @@
    "title_my": "မတင်အား (Lift) ဆိုတာ ဘာလဲ။",
    "summary_my": "မတင်အား (Lift) ဆိုသည်မှာ လေယာဉ်၏ အလေးချိန်ကို တိုက်ရိုက်ဆန့်ကျင်ပြီး လေယာဉ်ကို လေထဲတွင် ထိန်းထားပေးသည့် အားဖြစ်သည်။ ၎င်းသည် လေထုထဲတွင် လေယာဉ်၏ ရွေ့လျားမှုကြောင့် ဖြစ်ပေါ်လာသော စက်မှုဆိုင်ရာ လေကြောင်းဒိုင်းနမစ်အား တစ်ခုဖြစ်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-lift/",
-   "published": "2026-12-11T16:59:08Z",
-   "has_body": true
+   "published": "2026-12-11T16:59:08Z"
   },
   {
    "id": "a-9c8076d5d33b7f",
@@ -1260,8 +1319,7 @@
    "title_my": "ခုခံအား (Drag) ဆိုတာ ဘာလဲ။",
    "summary_my": "ခုခံအား (Drag) ဆိုသည်မှာ လေထုထဲတွင် လေယာဉ်၏ ရွေ့လျားမှုကို ဆန့်ကျင်သည့် လေကြောင်းဒိုင်းနမစ်အား ဖြစ်သည်။ ၎င်းသည် အစောပိုင်း အရာဝတ္ထုတစ်ခုနှင့် အရည် သို့မဟုတ် ဓာတ်ငွေ့တို့ ထိတွေ့ဓာတ်ပြုမှုကြောင့် ဖြစ်ပေါ်လာသည့် စက်မှုဆိုင်ရာ အားတစ်ခုဖြစ်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-drag/",
-   "published": "2026-12-11T16:58:52Z",
-   "has_body": true
+   "published": "2026-12-11T16:58:52Z"
   },
   {
    "id": "a-f6d16334fa7316",
@@ -1271,8 +1329,7 @@
    "title_my": "တွန်းအား (Thrust) ဆိုတာ ဘာလဲ။",
    "summary_my": "တွန်းအား (Thrust) ဆိုသည်မှာ လေယာဉ်ကို လေထုအတွင်း ရွေ့လျားစေသည့် အားဖြစ်သည်။ ၎င်းအား လေယာဉ်၏ ခုခံအားနှင့် ဒုံးပျံ၏ အလေးချိန်ကို ကျော်လွှားရန် အသုံးပြုပြီး လေယာဉ်၏ အင်ဂျင်များမှ ထုတ်လုပ်ပေးခြင်းဖြစ်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-thrust/",
-   "published": "2026-12-11T16:58:36Z",
-   "has_body": true
+   "published": "2026-12-11T16:58:36Z"
   },
   {
    "id": "a-ac599eecad67ce",
@@ -1282,8 +1339,7 @@
    "title_my": "မတင်အားနှင့် ခုခံအား အချိုး",
    "summary_my": "ပျံသန်းနေသော လေယာဉ်တစ်စင်းပေါ်တွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် ခုခံအားဟူ၍ အား 4 မျိုး သက်ရောက်လျက်ရှိသည်။ လေထုအတွင်း လေယာဉ်၏ ရွေ့လျားမှုသည် အဆိုပါ အားအမျိုးမျိုး၏ ပမာဏနှင့် ဦးတည်ရာတို့အပေါ် မူတည်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-to-drag-ratio/",
-   "published": "2026-12-11T16:58:19Z",
-   "has_body": true
+   "published": "2026-12-11T16:58:19Z"
   },
   {
    "id": "a-1320adaaec1efb",
@@ -1293,8 +1349,7 @@
    "title_my": "ပါးပါးလေးနင်းရသည့် အနေအထား- လက်ဘနွန်တွင် ဟစ်ဇဘိုလာနှင့် အစိုးရတို့၏ ရပ်တည်ချက်များ တင်းမာလာ",
    "summary_my": "လက်နက်ကိုင်ဆောင်မှုနှင့် လက်နက်ဖျက်သိမ်းရေး အငြင်းပွားမှုများ ကြီးထွားလာသည်နှင့်အမျှ ဟစ်ဇဘိုလာနှင့် အစိုးရတို့၏ ပြောဆိုပုံများအရ ထိပ်တိုက်ရင်ဆိုင်မှုများ ဖြစ်လာနိုင်သည်ဟု ယူဆရသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss",
-   "published": "2026-12-11T16:57:34Z",
-   "has_body": true
+   "published": "2026-12-11T16:57:34Z"
   },
   {
    "id": "a-59cd946429f679",
@@ -1304,8 +1359,7 @@
    "title_my": "Rosenior ၊ ပါရီဒါဘီနှင့် Ligue 1 ချန်ပီယံဆု စိန်ခေါ်ပွဲ",
    "summary_my": "Liam Rosenior သည် စနေနေ့တွင် ၎င်း၏ Paris FC အသင်းကို ဦးဆောင်၍ ပြိုင်ဘက် PSG အသင်းနှင့် ရင်ဆိုင်ရမည်ဖြစ်ပြီး နှစ်သင်းစလုံးမှာ Ligue 1 ချန်ပီယံဆုကို မျှော်မှန်းထားကြသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko",
-   "published": "2026-12-11T16:57:15Z",
-   "has_body": true
+   "published": "2026-12-11T16:57:15Z"
   },
   {
    "id": "a-a1fb5b4f5ded96",
@@ -3062,70 +3116,6 @@
    "summary_my": "Instinct သည် WhatsApp မှ ဖယ်ရှားခံရသည့် တစ်ခုတည်းသော AI agent မဟုတ်ဘဲ Twin ကဲ့သို့သော startup များလည်း ပါဝင်သည်။",
    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
    "published": "2026-12-11T07:41:20Z"
-  },
-  {
-   "id": "a-665bf3563aecbc",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "The 100 best female footballers in the world 2026",
-   "title_my": "၂၀၂၆ ခုနှစ်အတွက် ကမ္ဘာ့အကောင်းဆုံး အမျိုးသမီးဘောလုံးသမား ၁၀၀",
-   "summary_my": "Alexia Putellas သည် The Guardian ၏ တစ်နှစ်တာအကောင်းဆုံး အမျိုးသမီးဘောလုံးသမားအဖြစ် မဲပေးရွေးချယ်ခံခဲ့ရပြီး Khadija Shaw နှင့် Ewa Pajorတို့က အနီးကပ် ရပ်တည်နေသည်။",
-   "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
-   "published": "2026-12-11T07:30:24Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-296edf304e1b59",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "UK economy sees no growth in October",
-   "title_my": "ဗြိတိန်စီးပွားရေး အောက်တိုဘာလတွင် တိုးတက်မှု မရှိ",
-   "summary_my": "ထုတ်လုပ်ရေးနှင့် ဆောက်လုပ်ရေးကဏ္ဍတို့မှ တိုးတက်မှုများကို ဝန်ဆောင်မှုကဏ္ဍ ကျဆင်းမှုက ပြန်လည် ஈက်ဖယ်သွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
-   "published": "2026-12-11T07:25:08Z"
-  },
-  {
-   "id": "a-e43c50909bb5e1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Today might be the last day' - the bond between Bronze & Putellas",
-   "title_my": "ယနေ့သည် နောက်ဆုံးနေ့ ဖြစ်နိုင်သည် - Bronze နှင့် Putellas တို့၏ ခိုင်မာသော သံယောဇဉ်",
-   "summary_my": "Lucy Bronze နှင့် Alexia Putellas တို့သည် ဤမျိုးဆက်၏ အကောင်းဆုံး ကစားသမားနှစ်ဦးဖြစ်ပြီး နှစ်ပေါင်းများစွာ ခိုင်မာသော သူငယ်ချင်းများ ဖြစ်ခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o",
-   "published": "2026-12-11T06:57:16Z"
-  },
-  {
-   "id": "a-b53cb7c1a609f6",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Nets acquiring Murphy, Poole from Pelicans for Porter, two 1st-round picks",
-   "title_my": "သတင်းရင်းမြစ်များအရ နက်စ်အသင်းသည် ပယ်လီကန်စ်ထံမှ ပေါ်တာနှင့် ပထမအဆင့် ရွေးချယ်မှုနှစ်ခုအတွက် မာဖီနှင့် ပူးလ်တို့ကို ခေါ်ယူနေ",
-   "summary_my": "နက်စ်အသင်းသည် မိုက်ကယ် ပေါ်တာ ဂျူနီယာ၊ တရန့် မန်း၊ ပထမအဆင့် ရွေးချယ်မှုနှစ်ခုနှင့် ဒုတိယအဆင့် ရွေးချယ်မှုနှစ်ခုတို့ကို ပယ်လီကန်စ်အသင်းသို့ ပေးအပ်ကာ တွေ မာဖီ တတိယနှင့် ဂျော်ဒန် ပူးလ်တို့အတွက် လဲလှယ်နေကြောင်း သတင်းရင်းမြစ်များက ဆိုသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks",
-   "published": "2026-12-11T06:53:01Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-64229f409e240a",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Dwyane Wade's son Zaire charged with attempted murder after June arrest",
-   "title_my": "Dwyane Wade ၏ သား Zaire သည် ဇွန်လက ဖမ်းဆီးခံရပြီးနောက် လူသတ်ရန် အားထုတ်မှုဖြင့် စွဲချက်တင်ခံရ",
-   "summary_my": "Los Angeles မြို့တွင် ယခုသسبوعက ထုတ်ပြန်ခဲ့သော တရားစွဲဆိုချက်များအရ Zaire Wade သည် လူသတ်ရန် အားထုတ်မှုနှင့် တိရစ္ဆာန်ညှဉ်းပန်းနှိပ်စက်မှု အပါအဝင် စွဲချက်လေးခုအတွက် အပြစ်မရှိကြောင်း ထွက်ဆိုခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50747556/dwyane-wade-son-zaire-charged-attempted-murder",
-   "published": "2026-12-11T06:53:01Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-7f5017ea03a2d4",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Vikes nab first Thursday road win since '78 despite Cousins' 3 turnovers",
-   "title_my": "Cousins ၏ ဘောလုံးပေးပို့မှုအမှား သုံးကြိမ်ရှိခဲ့သော်လည်း Vikings အသင်းသည် ၁၉၇၈ ခုနှစ်နောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် ကြာသပတေးနေ့ အဝေးကွင်းပွဲစဉ်တွင် အနိုင်ရရှိ",
-   "summary_my": "Vikings အသင်းသည် ကြာသပတေးနေ့ညက အဝေးကွင်းပွဲစဉ်များတွင် ဆက်တိုက်ရှုံးနိမ့်ခဲ့သည့် ကိုးပွဲဆက်စံချိန်ကို ရပ်တန့်နိုင်ခဲ့ပြီး နောက်ထပ်ရှုံးပွဲတစ်ခုနှင့် ရင်ဆိုင်ရမည့်အန္တရာယ်နှင့် ရင်ဆိုင်နေရပုံပေါ်ခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50749665/vikings-overcome-cousins-3-turnovers-squeak-patriots",
-   "published": "2026-12-11T06:53:01Z",
-   "body_skip": true
   }
  ]
 }
