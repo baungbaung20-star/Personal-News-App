@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:33:47Z",
+ "updated": "2026-12-11T20:04:06Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,138 @@
    "body_skip": true
   },
   {
+   "id": "a-e764a43777dfde",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Resident Evil Requiem is half off for the first time for a few more hours",
+   "title_my": "Resident Evil Requiem ဂိမ်းသည် ပထမဆုံးအကြိမ်အဖြစ် နာရီပိုင်းအတွင်း ထက်ဝက်ဈေးလျော့ချရောင်းချနေ",
+   "summary_my": "Capcom ၏ Resident Evil Requiem ဂိမ်းကို Amazon တွင် အရှေ့ပိုင်းစံတော်ချိန် ည 8:00 နာရီအထိ ဈေးနှုန်းထက်ဝက်ဖြင့် ဝယ်ယူနိုင်ပြီဖြစ်သည်။ မူလဈေးနှုန်း 69.99 ဒေါ်လာမှ PlayStation 5၊ Xbox Series X နှင့် Nintendo Switch 2 တို့တွင် 34.99 ဒေါ်လာသို့ လျော့ကျသွားခဲ့သည်။",
+   "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+   "published": "2026-12-11T20:00:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-c47ddd36405cf4",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+   "title_my": "Harley-Davidson ၏ လျှပ်စစ်မော်တော်ဆိုင်ကယ်ခွဲထွက်ကုမ္ပဏီ LiveWire ဒေဝါလီခံကြောင်း တင်သွင်း",
+   "summary_my": "လျှပ်စစ်မော်တော်ဆိုင်ကယ်ကုမ္ပဏီ LiveWire သည် ဆက်လက်လည်ပတ်ရန် သံသယများရှိကြောင်း အောက်တိုဘာလက ပြောကြားခဲ့ပြီးနောက် Chapter 11 ဒေဝါလီခံကြောင်း ကြေညာခဲ့သည်။ လုပ်ငန်းလည်ပတ်မှု ဆုံးရှုံးမှုများနှင့် ငွေကြေးစီးဆင်းမှု အარကဏ္ဍများကြောင့် ကုမ္ပဏီသည် ပြန်လည်ဖွဲ့စည်းရေးကော်မတီကို ဖွဲ့စည်းခဲ့သည်။",
+   "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+   "published": "2026-12-11T19:55:45Z",
+   "has_body": true
+  },
+  {
+   "id": "a-bbfee3c03a9ec1",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+   "title_my": "CDC သည် RFK Jr. က အချက်အလက်အချို့ကို ဖယ်ရှားပြီးနောက် ဝက်သက်ရောဂါကြောင့် သေဆုံးမှုအားလုံးကို နောက်ဆုံးတွင် အစီရင်ခံ",
+   "summary_my": "ပြည်နယ်ကူးစက်ရောဂါဗေဒပညာရှင်များသည် ယခုသัป္ပាហ်တွင် ဝက်သက်ရောဂါကြောင့် သေဆုံးမှုအတွက် တူညီသောသတ်မှတ်ချက်တစ်ခုကို ကြေညာခဲ့သည်။",
+   "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+   "published": "2026-12-11T19:49:32Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-167856fceba6c5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Manchester City vs Chelsea: Premier League – teams, prediction, lineups",
+   "title_my": "မန်ချက်စတာစီးတီးနှင့် ချယ်လ်ဆီး - ပရီးမီးယားလိဂ် လူစာရင်းနှင့် ခန့်မှန်းချက်များ",
+   "summary_my": "မန်ချက်စတာစီးတီးအသင်းသည် ချန်ပီယံပြိုင်ပွဲတွင် ဆက်လက်ရပ်တည်နိုင်ရန် စနေနေ့ ပရီးမီးယားလိဂ်ပွဲစဉ်တွင် ချယ်လ်ဆီးအသင်းကို လက်ခံကစားမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "published": "2026-12-11T19:49:18Z",
+   "has_body": true
+  },
+  {
+   "id": "a-5eaccf4616465f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Senate moves closer to averting US government shutdown",
+   "title_my": "အမေရိကန်အစိုးရ လုပ်ငန်းရပ်ဆိုင်းမည့်ဘေးမှ ရှောင်ရှားနိုင်ရန် ဆီးနိတ်လွှတ်တော် နီးစပ်လာ",
+   "summary_my": "ဆီးနိတ်လွှတ်တော်သည် အောက်လွှတ်တော် အတည်ပြုပြီးသားဖြစ်သော အသုံးစရိတ်ဥပဒေကြမ်းကို ရှေ့တိုးဆောင်ရွက်နေပြီး သောကြာနေ့နှောင်းပိုင်းတွင် နောက်ဆုံးအဆုံးအဖြတ်ပေးမည့် မဲခွဲဆုံးဖြတ်မှုအတွက် လမ်းခင်းပေးလိုက်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+   "published": "2026-12-11T19:48:16Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b74d3117cafe9c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+   "title_my": "အစိုးရလုပ်ငန်းရပ်ဆိုင်းမည့်အရေးတွင် အီရန်စစ်ပွဲရန်ပုံငွေကို ရပ်တန့်ရန် အမေရိကန်ဒီမိုကရက်များ နောက်ဆုံးအချိန်အထိ ကြိုးပမ်း",
+   "summary_my": "အစိုးရလုပ်ငန်းများ ရပ်ဆိုင်းတော့မည့် အနေအထားတွင် ကွန်ဂရက်လွှတ်တော်သည် အီရန်စစ်ပွဲ ကန့်သတ်ချက်များမပါဝင်ဘဲ ရန်ပုံငွေ ယာယီထောက်ပံ့ရေးဥပဒေကြမ်းကို အတည်ပြုရန် ပြင်ဆင်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
+   "published": "2026-12-11T19:44:03Z",
+   "has_body": true
+  },
+  {
+   "id": "a-835831ddeecc7c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
+   "title_my": "ထရပ်၏ ဝါရှင်တန်ဒီစီ ပရောဂျက်များအတွက် သုံးသည့် TikTok ၏ 300 သန်း ဒေါ်လာ အပေးအယူကို အမေရိကန်လွှတ်တော်အမတ်များ စုံစမ်းစစ်ဆေး",
+   "summary_my": "ဒီမိုကရက်တစ်အမတ်များက ဤအစီအစဉ်ကို ဖောက်ပြန်သောနည်းလမ်းဟု ဝေဖန်ခဲ့ကြပြီး အိမ်ဖြူတော်ကမူ အဆိုပါရန်ပုံငွေများကို ဥပဒေနှင့်အညီ စစ်ဆေးပြီးဖြစ်ကြောင်း ထိန်းသိမ်းပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss",
+   "published": "2026-12-11T19:43:48Z",
+   "has_body": true
+  },
+  {
+   "id": "a-a29c1c657e9b02",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener",
+   "title_my": "အိမ်ရှင် ဘရာဇီးအသင်းသည် 2027 ဖီဖာအမျိုးသမီး ကမ္ဘာ့ဖလားဖွင့်ပွဲတွင် နယူးဇီလန်နှင့် ကျဆင်း",
+   "summary_my": "အသင်း 32 သင်းပါဝင်မည့် အဆိုပါပြိုင်ပွဲကို 2027 ခုနှစ် ဇွန်လနှင့် ဇူလိုင်လတွင် ဘရာဇီးနိုင်ငံ၌ ကျင်းပမည်ဖြစ်ပြီး တောင်အမေရိကတိုက်၏ ပထမဆုံးအကြိမ် အမျိုးသမီး ကမ္ဘာ့ဖလားပွဲစဉ် ဖြစ်လာမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
+   "published": "2026-12-11T19:34:57Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-39dd3f5c963b55",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Punch the monkey dies in Japanese zoo",
+   "title_my": "ဂျပန်တိရစ္ဆာန်ဥယျာဉ်ရှိ ပန်ချ်ဆိုသည့် မျောက် သေဆုံး",
+   "summary_my": "ပလတ်စတစ်စွပ်ပြူနာရုပ်ကို တင်းတင်းဖက်တွယ်ထားခြင်းဖြင့် ကမ္ဘာတစ်ဝန်းရှိ လူတို့၏ရင်ကို သိမ်းပိုက်နိုင်ခဲ့သော ဂျပန်ဂျပန်မကာကူမျောက် ပန်ချ် သေဆုံးသွားပြီဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss",
+   "published": "2026-12-11T19:33:26Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-f64f5bdc8f5f6d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+   "title_my": "ဗြိတိန်၏ ဗီဇာပိတ်ပင်မှုအပေါ် အီရီထရီးယားက တုံ့ပြန်အရေးယူမည်ဟု ခြိမ်းခြောက်",
+   "summary_my": "ရွှေ့ပြောင်းနေထိုင်သူများ ပြန်လည်လက်ခံရေးနှင့်ပတ်သက်၍ ၎င်းတို့၏ ရပ်တည်ချက်ကို ပြည်ထဲရေးဝန်ကြီးက လွဲမှားဖော်ပြခဲ့သည်ဟု အီရီထရီးယားအစိုးရက စွပ်စွဲခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o",
+   "published": "2026-12-11T19:32:10Z",
+   "has_body": true
+  },
+  {
+   "id": "a-df2ef94e7b47a0",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Malta fail in request to switch Scotland date",
+   "title_my": "စကော့တလန်နှင့်ပွဲစဉ်ကို ရက်ရွှေ့ပေးရန် မော်လ်တာ၏ တောင်းဆိုမှု ပယ်ချခံရ",
+   "summary_my": "ယူရို 2028 ခြေစစ်ပွဲတွင် စကော့တလန်ကို အိမ်ကွင်း၌ လက်ခံကစားမည့်ပွဲစဉ်ကို Good Friday ရက်မှ ရွှေ့ပြောင်းပေးရန် မော်လ်တာ၏ တောင်းဆိုမှု မအောင်မြင်ခဲ့ပေ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvze72kx04y1o",
+   "published": "2026-12-11T19:27:27Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b2e50da53c8f48",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Kushner says ‘considerable’ work left to end Ukraine war",
+   "title_my": "ယူကရိန်းစစ်ပွဲ အဆုံးသတ်ရန် လုပ်ဆောင်စရာများစွာ ကျန်ရှိသေးဟု కుሽနာ ပြော",
+   "summary_my": "ထရပ်ဖ် အစိုးရအဖွဲ့က ငြိမ်းချမ်းရေးဆွေးနွေးပွဲများကို ပြန်လည်စတင်ရန် ကြိုးပမ်းနေချိန်တွင် အမေရိကန်အထူးကိုယ်စားလှယ်၏ ယခုကဲ့သို့ ပြောဆိုချက် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war?traffic_source=rss",
+   "published": "2026-12-11T19:25:49Z",
+   "has_body": true
+  },
+  {
    "id": "a-382ed8864a4999",
    "source": "Ars Technica",
    "category": "tech",
@@ -21,6 +153,28 @@
    "summary_my": "ဒရုန်းဆူညံသံ ပြဿနာဖြစ်လာသည့်နေရာများနှင့် ၎င်းကို သင်မည်ကဲ့သို့ ခြေရာခံနိုင်သည်ကို ကြည့်ပါ။",
    "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
    "published": "2026-12-11T19:25:36Z",
+   "has_body": true
+  },
+  {
+   "id": "a-5da5767a60c83b",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Historical Wind Tunnel Gallery",
+   "title_my": "သမိုင်းဝင် လေိုဏ်ခေါင်းပြခန်း",
+   "summary_my": "လေကြောင်းပညာ လမ်းညွှန်ချက်အနေဖြင့် လက်ရှိတွင် NASA အသုံးပြုနေသည့် သမိုင်းဝင်လေိုဏ်ခေါင်း ဓာတ်ပုံပြခန်းကို ထည့်သွင်းဖော်ပြထားပါသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+   "published": "2026-12-11T19:22:28Z",
+   "has_body": true
+  },
+  {
+   "id": "a-2950bec5a2fab2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "USA draw rivals Sweden at FIFA Women’s World Cup 2027",
+   "title_my": "2027 ဖီဖာ အမျိုးသမီး ကမ္ဘာ့ဖလားတွင် အမေရိကန်နှင့် ဆွီဒင်တို့ ထိပ်တိုက်တွေ့ဆုံ",
+   "summary_my": "အမေရိကန်နှင့် ဆွီဒင်တို့သည် အုပ်စုအဆင့်ပွဲစဉ်များတွင် ထိပ်ဆုံးမှပါဝင်နေပြီး အိမ်ရှင် ဘရာဇီးအသင်းက နယူးဇီလန်အသင်းနှင့် 2027 ဖီဖာ အမျိုးသမီး ကမ္ဘာ့ဖလားကို စတင်ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss",
+   "published": "2026-12-11T19:15:51Z",
    "has_body": true
   },
   {
@@ -2986,147 +3140,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cv98x29wnxnjo",
    "published": "2026-12-11T00:57:41Z",
    "body_skip": true
-  },
-  {
-   "id": "a-754eb99937fca3",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Inside court as Thomas Markle pleads not guilty",
-   "title_my": "ကြည့်ရှုရန် - သောမတ်စ် မာ့ခ်ကယ် အပြစ်မရှိကြောင်း ငြင်းဆိုခဲ့သည့် တရားရုံးအတွင်းပိုင်း အခြေအနေ",
-   "summary_my": "ဆတ်ဆက်မြို့စားကတော် මේဂန်၏ ဖခင်ဖြစ်သူ တရားရုံးတွင် တရားသူကြီးရှေ့မှောက်သို့ ရောက်ရှိလာစဉ် ဘီဘီစီမှ ရှိုင်မာ ခါလီလ်လည်း ရှိနေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo",
-   "published": "2026-12-11T00:57:03Z"
-  },
-  {
-   "id": "a-55e4423f901062",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Nvidia’s stock gives back its Huang bump entirely",
-   "title_my": "Nvidia ၏ ရှယ်ယာစျေးနှုန်းများသည် Huang ၏ မြှင့်တင်မှုအမြတ်များကို လုံးဝ ပြန်ပေးလိုက်ရ",
-   "summary_my": "Jensen Huang သည် နိုဝင်ဘာ 23 ရက်နေ့တွင် သူရဲကောင်းတစ်ဦးကဲ့သို့ ကြိုဆိုမှုကို ခံခဲ့ရသည်။ သို့သော် သုံးပတ်နီးပါးအကြာတွင် Nvidia ၏ ရှယ်ယာများသည် ထိုစဉ်က ရရှိခဲ့သော အမြတ်အားလုံးနီးပါးကို ပြန်လည် ဆုံးရှုံးခဲ့ရသည်။",
-   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-   "published": "2026-12-11T00:55:42Z"
-  },
-  {
-   "id": "a-3dd14c9368082b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "World reacts as Gadi Eisenkot prepares to lead Israel",
-   "title_my": "Gadi Eisenkot က အစ္စရေးကို ဦးဆောင်ရန် ပြင်ဆင်နေချိန်တွင် ကမ္ဘာ့နိုင်ငံများက တုံ့ပြန်",
-   "summary_my": "နေတန်ယာဟု လက်ထက်တွင် အစ္စရေး၏ နိုင်ငံတကာတွင် အထီးကျန်ဖြစ်ခဲ့ရမှုအပြီးတွင် ကမ္ဘာ့ခေါင်းဆောင်များက ဝန်ကြီးချုပ်သစ်ကို ကြိုဆိုကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
-   "published": "2026-12-11T00:38:41Z"
-  },
-  {
-   "id": "a-ecdfbfa3a9d424",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Game Awards 2026: All the biggest news and trailers",
-   "title_my": "The Game Awards 2026 - အကြီးမားဆုံး သတင်းများနှင့် ရုပ်ရှင်နိတ်ဒ်များ",
-   "summary_my": "ဒီဇင်ဘာလအစပိုင်းသည် အားလပ်ရက်စျေးဝယ်ထွက်ခြင်း၊ အနားယူရန် ပြင်ဆင်ခြင်းနှင့် ဗီဒီယိုဂိမ်းအသစ်များ မိတ်ဆက်ပြသသည့် နာရီပေါင်းများစွာကြာ ရှိုးပွဲကျင်းပချိန်ဖြစ်သည်။ Control Resonant ကဲ့သို့သော အဓိကဂိမ်းကောင်းများပါဝင်သည့် ပြီးခဲ့သည့်နှစ်က ဂိမ်းလောကကို ဂုဏ်ပြုရန် Geoff Keighley ၏ နှစ်စဉ်ကျင်းပမြဲဖြစ်သော ပွဲတော်ကြီးဖြစ်သည်။",
-   "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-   "published": "2026-12-11T00:30:00Z"
-  },
-  {
-   "id": "a-1eb4bcac31b8bd",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Professional footballers face 'double the risk' of motor neurone disease",
-   "title_my": "ပရော်ဖက်ရှင်နယ် ဘောလုံးသမားများသည် မော်တော်နူရွန်ရောဂါ ဖြစ်ပွားနိုင်ခြေ ၂ ဆ ရှိနေ",
-   "summary_my": "အားကစားသမား အများစုတွင် ဤရောဂါ မဖြစ်ပွားသော်လည်း ပရော်ဖက်ရှင်နယ်အဆင့် ကစားနိုင်သူများသည် အဆိုပါရောဂါ ဖြစ်ပွားနိုင်ခြေ ပိုများကြောင်း သီအိုရီတစ်ခုက ဆိုသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o",
-   "published": "2026-12-11T00:18:04Z"
-  },
-  {
-   "id": "a-2bc9b7ee4ebe21",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Kenya’s femicide crisis: When home is no longer safe",
-   "title_my": "ကင်ညာနိုင်ငံ၏ အမျိုးသမီးများ အသတ်ခံရမှု အကျပ်အတည်း- အိမ်သည် လုံခြုံမှုမရှိတော့သည့်အခါ",
-   "summary_my": "ဥပဒေရေးရာ ပြုပြင်ပြောင်းလဲမှုများ ရှိသော်လည်း အကာအကွယ်နှင့် တရားမျှတမှု ရရှိရန် လိုအပ်ချက်များ ရှိနေဆဲဖြစ်ကြောင်း လူ့အခွင့်အရေး တက်ကြွလှုပ်ရှားသူများက ပြောသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
-   "published": "2026-12-11T00:05:14Z"
-  },
-  {
-   "id": "a-c2558de84f8c51",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Why packaging is becoming collectable",
-   "title_my": "ကုန်ပစ္စည်းထုပ်ပိုးမှုများသည် အဘယ်ကြောင့် စုဆောင်းစရာ ပစ္စည်းများ ဖြစ်လာနေသနည်း",
-   "summary_my": "ဝယ်ယူသူများက သိမ်းဆည်းထားရန် သို့မဟုတ် အွန်လိုင်းတွင် ပြသရန်အတွက် ရှာဖွေလာကြခြင်းကြောင့် ကုန်ပစ္စည်းထုပ်ပိုးမှုများသည် ပိုမိုဆန်းပြားလာသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o",
-   "published": "2026-12-11T00:02:31Z"
-  },
-  {
-   "id": "a-8a36c7d68bb99c",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Premier League: 10 things to look out for this weekend",
-   "title_my": "ပရီးမီးယားလိဂ်- ယခု வாரကုန်တွင် စောင့်ကြည့်ရမည့် အဓိကအချက် ၁၀ ချက်",
-   "summary_my": "အန်ដိုနီ အီရာโอลाသည် လီဗာပူးအသင်း၏ ခြေစွမ်းကို ရှာဖွေနေပြီး နယူးကာဆယ်အသင်းမှာလည်း အဆုံးအဖြတ်ပေးမည့် အနေအထားတွင် ရှိနေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
-   "published": "2026-12-11T00:01:41Z"
-  },
-  {
-   "id": "a-60182dd0dab137",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Should you always go to work socials?",
-   "title_my": "လုပ်ငန်းခွင် လူမှုရေးပွဲများကို အမြဲတမ်း တက်ရောက်သင့်သလော",
-   "summary_my": "ပုံမှန်မဟုတ်သော အရက်သောက်ခြင်း၊ အစားအစာစားခြင်း သို့မဟုတ် စီစဉ်ထားသော လုပ်ငန်းခွင်ပါတီပွဲများတွင် လုပ်ဖော်ကိုင်ဖက်များနှင့် အချိန်ဖြုန်းခြင်းသည် အမြင်အမျိုးမျိုး ရှိတတ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo",
-   "published": "2026-12-11T00:01:36Z"
-  },
-  {
-   "id": "a-8e4c7df324387a",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Fury and Joshua carry scars, grief and faded glory into their moment of truth",
-   "title_my": "ဖျူရီနှင့် ဂျိုရှာူတို့၏ အဆုံးအဖြတ်ပေးမည့်အချိန်",
-   "summary_my": "တိုက်ခိုက်ရေးသမား နှစ်ဦးစလုံးသည် အားနည်းချက်များ ရှိနေပြီး ခက်ခဲသောအချိန်များကို ဖြတ်သန်းခဲ့ကြရသည်။ သို့သော် ၎င်းတို့၏ ပြိုင်ဆိုင်မှုက စိတ်လှုပ်ရှားဖွယ်ဖြစ်စေပြီး ဖျူရီက အသာစီးရသွားနိုင်ချေရှိသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/11/tyson-fury-anthony-joshua-scars-grief-faded-glory-boxing",
-   "published": "2026-12-11T00:00:42Z"
-  },
-  {
-   "id": "a-f4b3587871c74f",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "title_my": "ဓာတ်ဆီဆိုင်များတွင် လောင်စာဆီတစ်လီတာလျှင် 12p အထိ ပိုမိုကောက်ခံနေ",
-   "summary_my": "ပြိုင်ဆိုင်မှုနည်းပါးသော ဒေသများရှိ ဂိုဒေါင်များတွင် ဈေးနှုန်းပိုမိုကောက်ခံနေကြောင်း ပြိုင်ဆိုင်မှုဆိုင်ရာ ကြီးကြပ်ရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
-   "published": "2026-12-11T00:00:21Z"
-  },
-  {
-   "id": "a-910ed4d2d0608a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Could Fury-AJ superfight signal new era for boxing?",
-   "title_my": "Fury နှင့် AJ တို့၏ သုံးသပ်ချက်ပွဲကြီးသည် လက်ဝှေ့လောကအတွက် ခေတ်သစ်တစ်ခုကို ညွှန်ပြနေနိုင်သလော",
-   "summary_my": "Tyson Fury နှင့် Anthony Joshua တို့၏ ပွဲစဉ်သည် ဗြိတိန်လက်ဝှေ့လောက၏ မျိုးဆက်သစ်တွင် အကြီးမားဆုံးပွဲအဖြစ် သတ်မှတ်ခံထားရသည်။ BBC အားကစား အယ်ဒီတာ Dan Roan က သက်ဆိုင်ရာ ပုဂ္ဂိုလ်များနှင့် တွေ့ဆုံမေးမြန်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo",
-   "published": "2026-12-11T00:00:15Z"
-  },
-  {
-   "id": "a-6be20b71596bc3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran war live: Tehran closes some schools to save energy as shortages hit",
-   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း- စွမ်းအင်ရှားပါးမှုကြောင့် တီဟီရန်မြို့ရှိ ကျောင်းအချို့ကို ပိတ်ထား",
-   "summary_my": "အမေရိကန်နှင့် ၉ လကြာ ဖြစ်ပွားနေသော စစ်ပွဲအတွင်း စွမ်းအင်ရှားပါးမှု ဆိုးရွားလာသဖြင့် တီဟီရန်မြို့ရှိ ကျောင်းများနှင့် တက္ကသိုလ်အချို့ကို ပိတ်ထားသည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
-   "published": "2026-12-11T00:00:00Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-77cdab72ab4116",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
-   "title_my": "ဆန်ဆီရိုသို့ လည်ပတ်မှုသည် အိပ်မက်ဆိုးတစ်ခု ဖြစ်လာခဲ့သော်လည်း Sunderland အသင်းမှာ ဆက်လက်ရှင်သန်နေဆဲဖြစ်",
-   "summary_my": "AC Milan အသင်းကို ရှုံးနိမ့်ခဲ့မှုမှ သင်ခန်းစာယူမည်ဖြစ်ကြောင်း Regis Le Bris က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o",
-   "published": "2026-12-10T23:55:41Z"
   }
  ]
 }
