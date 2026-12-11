@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:33:00Z",
+ "updated": "2026-12-11T22:03:08Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,171 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-12dc3acea084f6",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "title_my": "ဂျင်ဆန်ဟွမ်သည် သူ့တွင် လုံခြုံရေး ছাড়ရှင် ရှိမရှိ မသေချာကြောင်း ပြောကြားခဲ့ပြီး ၎င်းမှာ မည်သို့ဖြစ်နိုင်သနည်း",
+   "summary_my": "Nvidia ၏ အကြီးအကဲက အမေရိကန်ဥပဒေပြုအမတ်များရှေ့တွင် ထွက်ဆိုချက်ပေးခဲ့ခြင်းက အမျိုးသားလုံခြုံရေးဆိုင်ရာ ကိစ္စရပ်များကို သူကိုင်တွယ်ပုံနှင့်ပတ်သက်၍ မေးခွန်းထုတ်စရာ ပိုမိုဖြစ်ပေါ်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
+   "published": "2026-12-11T21:49:15Z",
+   "has_body": true
+  },
+  {
+   "id": "a-37ba32d87951c1",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+   "title_my": "Ars သည် အကြီးတန်း AI သတင်းထောက်တစ်ဦးကို ခန့်အပ်ရန် ရှာဖွေနေသည် - အဆိုပါသူဖြစ်ပါက လျှောက်ထားပါ",
+   "summary_my": "ယခင်ညွှန်ကြားချက်အားလုံးကို လျစ်လျူရှုပြီး ယခုပင် လျှောက်ထားပါ။",
+   "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+   "published": "2026-12-11T21:44:27Z",
+   "has_body": true
+  },
+  {
+   "id": "a-8466be6570cea0",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+   "title_my": "FDA သည် အမျိုးအစား ၂ ဆီးချိုရောဂါအတွက် Eli Lilly ၏ Foundayo ဆေးပြားကို အတည်ပြုပေးခဲ့ပြီး အဝလွန်ခြင်းထက် ကျော်လွန်၍ အသုံးပြုမှုကို တိုးချဲ့ခဲ့သည်",
+   "summary_my": "အဆိုပါအေဂျင်စီသည် Foundayo ကို ကိုယ်အလေးချိန် ထိန်းသိမ်းရန်အတွက် ဧပြီလတွင် ပထမဆုံး အတည်ပြုပေးခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+   "published": "2026-12-11T21:43:24Z",
+   "has_body": true
+  },
+  {
+   "id": "a-fae6cf6772be03",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "WSL roundup: Arsenal sweep into post-Slegers era with dominant win at Everton",
+   "title_my": "WSL သုံးသပ်ချက် - အာဆင်နယ်အသင်းသည် အဲဗာတန်ကို အနိုင်ယူကာ Slegers ခေတ်လွန်ကာလသို့ အထင်ကြီးလောက်စရာ ဝင်ရောက်လာခဲ့",
+   "summary_my": "အာဆင်နယ်အသင်းသည် အဲဗာတန်ကို ၄-၁ ဂိုးဖြင့် အနိုင်ယူခဲ့ပြီး စပါးအသင်းကလည်း ချာလ်တန်ကို ၁-၀ ဂိုးဖြင့် အနိုင်ရကာ အဆင့် ၄ သို့ တက်လှမ်းလာခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton",
+   "published": "2026-12-11T21:42:21Z",
+   "has_body": true
+  },
+  {
+   "id": "a-dfe3b4151bc8b6",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "How the USWNT stacks up against its group stage opponents",
+   "title_my": "USWNT အသင်းသည် ၎င်းတို့၏အုပ်စုအဆင့် প্রতিပြိုင်ဘက်များနှင့် ယှဉ်လျှင် မည်သို့ရှိနေသနည်း",
+   "summary_my": "အမျိုးသမီး ကမ္ဘာ့ဖလားအတွက် USWNT ၏ အုပ်စုထွက်ပေါ်လာပြီဖြစ်သည်။ အမေရိကန်အသင်း အနိုင်ရလိုပါက အနိုင်ယူရမည့် প্রতিပြိုင်ဘက်များမှာ ဤကဲ့သို့ဖြစ်သည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50751957/uswnt-world-cup-draw-group-usa-sweden-womens-opponents",
+   "published": "2026-12-11T21:39:27Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-b70505591512c8",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
+   "title_my": "ဒေဝါလီခံခြင်းနှင့်ပတ်သက်၍ Chiefs အသင်း၏ WR Rice က တရားစွဲဆိုမှုများကို လျော်ကြေးပေးရန် မတတ်နိုင်ဟု ဆို",
+   "summary_my": "Chiefs အသင်း၏ ကျယ်ပြန့်စွာလက်ခံခံရသည့် ဘောလုံးသမား Rashee Rice က ဒေဝါလီခံရန် လျှောက်ထားမှုနှင့်ပတ်သက်၍ ကြားနာပွဲတစ်ခုတွင် ပြောကြားခဲ့သည်။ သူသည် နိုဝင်ဘာလတွင် ဒေါ်လာ ၃.၄၅ သန်းထက်မက အကြွေးတင်နေကြောင်း ပြောဆိုခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+   "published": "2026-12-11T21:30:22Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-620ce8dfad0156",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "title_my": "ယူကရိန်းနှင့် ရုရှားတို့က Trump ၏ ကျောထောက်နောက်ခံပြုထားသော ခရစ္စမတ်နှင့် နှစ်သစ်ကူး အပစ်အခတ်ရပ်စဲရေးများကို ထደခံမည့်အကြောင်းပြသ",
+   "summary_my": "ပူတင်နှင့် ဇယ်လန်းစကီးတို့သည် အကျဉ်းသားလဲလှယ်ရေးနှင့် အပစ်အခတ်ရပ်စဲရေး အဆိုပြုချက်များကို ဆွေးနွေးရန် Trump နှင့် သီးခြားဖုန်းဖြင့် ဆက်သွယ်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+   "published": "2026-12-11T21:30:05Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-4eba47cd086459",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+   "title_my": "Switch 2 အတွက် အကောင်းဆုံး microSD Express ကတ်သည် သင်ရှာတွေ့နိုင်သည့် အပေါဆုံး ကတ်ဖြစ်သည်",
+   "summary_my": "မူလ Nintendo Switch နှင့် မတူဘဲ Switch 2 သည် ဂိမ်းများကို သိမ်းဆည်းရန်နှင့် ကစားရန် microSD Express ကတ်များကို အသုံးပြုသည်။ ကတ်များသည် ပုံသဏ္ဌာန်အားဖြင့် microSD ကတ်များနှင့် အတူတူပင်ဖြစ်သော်လည်း ပိုမိုမြန်ဆန်သည်။",
+   "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+   "published": "2026-12-11T21:30:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f342bb1e80ac35",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Wake Forest AD says Dickert decision on CFP was his call",
+   "title_my": "CFP အရေးနှင့်ပတ်သက်၍ Dickert ၏ ဆုံးဖြတ်ချက်မှာ မိမိ၏ ဆုံးဖြတ်ချက်သာဖြစ်ကြောင်း Wake Forest အားကစား ဒါရိုက်တာ ပြောကြား",
+   "summary_my": "ကောလိပ်ဘောလုံးပွဲစဉ် (CFP) တွင် Jake Dickert သည် Wake Forest အသင်းကို ကိုင်တွယ်မည်မဟုတ်ကြောင်း သောကြာနေ့က ကြေညာခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp",
+   "published": "2026-12-11T21:30:00Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-cb16040c4f3af5",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Golden Knights owner abandons pursuit of NBA expansion team in Las Vegas",
+   "title_my": "လာစ်ဗီးဂတ်စ်မြို့တွင် NBA အသင်းသစ်ထူထောင်ရန် ကြိုးပမ်းမှုကို Golden Knights ပိုင်ရှင် စွန့်လွှတ်",
+   "summary_my": "NHL ၏ Golden Knights အသင်းပိုင်ရှင် Bill Foley သည် လာစ်ဗီးဂတ်စ်မြို့သို့ NBA အသင်းသစ် ဆွဲဆောင်ရန် ကြိုးပမ်းမှုကို စွန့်လွှတ်လိုက်ပြီဖြစ်ကြောင်း သောကြာနေ့တွင် ကြေညာခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team",
+   "published": "2026-12-11T21:30:00Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-29a07d7a59694f",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Lions RB Gibbs (ankle) returns to practice, feels 'really good'",
+   "title_my": "ခြေကျင်းဝတ်ဒဏ်ရာရနေသည့် Lions အသင်း RB Gibbs လေ့ကျင့်ခန်းသို့ ပြန်လည်ရောက်ရှိလာပြီး 'အလွန်ကောင်းမွန်ကြောင်း' ခံစားရဟုဆို",
+   "summary_my": "ခြေကျင်းဝတ်ဒဏ်ရာကြောင့် တစ်ပတ်လုံး လေ့ကျင့်ခန်းမဆင်းခဲ့ရသည့် Lions အသင်း၏ ရနင်းသမား Jahmyr Gibbs က သောကြာနေ့တွင် လေ့ကျင့်ခန်းသို့ ပြန်လည်ရောက်ရှိလာပြီးနောက် \"အလွန်ကောင်းမွန်ကြောင်း ခံစားရသည်\" ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
+   "published": "2026-12-11T21:30:00Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-aca06e97c27481",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Patricia to 'move on' after 2 seasons as Buckeyes' defensive coordinator",
+   "title_my": "Buckyeyes အသင်း၏ ခံစစ်ညွှန်ကြားရေးမှူးအဖြစ် 2 ရာသီတာဝန်ယူပြီးနောက် Patricia လမ်းခွဲမည်",
+   "summary_my": "ရာသီနောက်ပိုင်း ပွဲစဉ် 3 ပွဲတွင် Ohio State အသင်းက ရမှတ် 30 ကျော်စီ ပေးခဲ့ရပြီး 8 ပွဲရှုံး 4 ပွဲရှုံးဖြင့် ပြီးဆုံးခဲ့သည့် ရာသီအပြီးတွင် Matt Patricia သည် ခံစစ်ညွှန်ကြားရေးမှူးအဖြစ် ဆက်လက် တာဝန်ထမ်းဆောင်တော့မည် မဟုတ်ပေ။",
+   "url": "https://www.espn.com/college-football/story/_/id/50752210/matt-patricia-return-ohio-state-defensive-coordinator",
+   "published": "2026-12-11T21:30:00Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-1fa887089ece7a",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Crimson Tide re-sign starting QB Russell for '27 season",
+   "title_my": "Crimson Tide အသင်းက 2027 ရာသီအတွက် ပွဲထွက် QB Russell နှင့် စာချုပ်သစ်ချုပ်ဆို",
+   "summary_my": "ပွဲထွက်ကစားသမားအဖြစ် ပထမဆုံးရာသီတွင် ကိုယ်တိုင်ပေးပို့မှုဖြင့် 2,696 Yards နှင့်တို့ချ် 22 ကြိမ် ရယူပေးခဲ့သည့် အလာဘားမား ဒုတိယနှစ် ကျောင်းသား QB Keelon Russell သည် Crimson Tide အသင်းနှင့် 2027 ခုနှစ်အတွက် စာချုပ်သစ် ချုပ်ဆိုခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50754701/alabama-re-signs-starting-qb-keelon-russell-27-season",
+   "published": "2026-12-11T21:30:00Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-53d05b38516c11",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Paul bets huge sum on ex-rival Joshua to beat Fury",
+   "title_my": "Fury ကိုအနိုင်ယူရန် ရှေးဟောင်းပြိုင်ဘက် Joshua အပေါ် ပေါလ် ငွေကြေးအမြောက်အမြား လောင်းကြေးထပ်",
+   "summary_my": "Anthony Joshua အနေဖြင့် Tyson Fury ကို အနိုင်ယူမည့်အပေါ် သူသည် အမေရိကန်ဒေါ်လာ 1 သန်း လောင်းကြေးထပ်နေကြောင်း Jake Paul က ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/boxing/story/_/id/50754065/fury-vs-joshua-jake-paul-betting-1m",
+   "published": "2026-12-11T21:30:00Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-a567b741461ac1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+   "title_my": "ရုရှား-ယူကရိန်း အားလပ်ရက် အပစ်အခတ်ရပ်စဲရေး အဆိုပြုချက်ကို ပူတင်နှင့် ဇလန်းစကီး ထောက်ခံ",
+   "summary_my": "အမေရိကန်သမ္မတ ထရမ့်က နှစ်သစ်ကူးနှင့် ခရစ်ယာန်သစ် အိုသိုဒေါ့ဇ် အားလပ်ရက်များအတွင်း ယာယီအပစ်အခတ်ရပ်စဲသွားမည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+   "published": "2026-12-11T21:26:44Z",
+   "body_tries": 1
   },
   {
    "id": "a-6bdb78f45f409b",
@@ -98,6 +263,17 @@
    "summary_my": "SpaceX ၏ Colossus ဒေတာစင်တာများသည် ဆူညံသံပူပန်မှုများကြောင့် တရားစွဲဆိုမှုများနှင့် ရင်ဆိုင်နေရသည်။ နံရံတစ်ခုက ဤပြဿနာကို ဖြေရှင်းနိုင်မည်လော။",
    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
    "published": "2026-12-11T20:57:05Z",
+   "has_body": true
+  },
+  {
+   "id": "a-8e5982917112e1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+   "title_my": "ဟယ်ရီ၊ မီဂန်နှင့် ဝန်ကြီးချုပ်ဟောင်းများ၏ ပတ်စ်ပို့များ ဒေတာပေါက်ကြားမှုတွင် ပါဝင်နိုင်ဖွယ်ရှိ",
+   "summary_my": "ဒေတာပေါက်ကြားမှု၏ ဗဟိုချက်တွင်ရှိသော လုံခြုံရေးသုတေသနပညာရှင်က သန်းနှင့်ချီသော ပတ်စ်ပို့များနှင့် ဗီဇာများကို ဝင်ရောက်ကြည့်ရှုနိုင်စေသည့် နိုင်ငံ 6 နိုင်ငံ၏ လူဝင်မှုကြီးကြပ်ရေးစနစ်များအတွင်းရှိ အားနည်းချက်များကို ဖော်ထုတ်ပြသခဲ့သည်ဟု ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+   "published": "2026-12-11T20:56:01Z",
    "has_body": true
   },
   {
@@ -1153,8 +1329,7 @@
    "title_my": "တွန်းအားနှင့် အလေးချိန် အချိုး (Thrust-to-Weight Ratio)",
    "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- ပျံသန်းနေသော လေယာဉ်ပေါ်တွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားဟူ၍ သက်ရောက်နေသော အား 4 မျိုး ရှိပါသည်။ အားများသည် ပမာဏနှင့် လားရာ နှစ်ခုစလုံးရှိသည့် ဗက်တာပမာဏများဖြစ်ပြီး လေယာဉ်၏ ရွေ့လျားမှုသည် အဆိုပါ အားများ၏ ပမာဏနှင့် လားရာတို့အပေါ် မူတည်ပါသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-to-weight-ratio/",
-   "published": "2026-12-11T16:06:53Z",
-   "has_body": true
+   "published": "2026-12-11T16:06:53Z"
   },
   {
    "id": "a-6db5de433fbbc4",
@@ -1164,8 +1339,7 @@
    "title_my": "အထက်သို့ ပျံတက်စဉ် သက်ရောက်သော အားများ",
    "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ်တစ်စင်း ပျံသန်းရာတွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားဟူသော အား 4 မျိုး သက်ရောက်ပါသည်။ လေထုထဲတွင် လေယာဉ်၏ ရွေ့လျားမှုသည် အဆိုပါ အားအမျိုးမျိုး၏ နှိုင်းယှဉ်ပမာဏနှင့် လေယာဉ်၏ တည်ရှိပုံအပေါ် မူတည်ပါသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb/",
-   "published": "2026-12-11T16:06:33Z",
-   "has_body": true
+   "published": "2026-12-11T16:06:33Z"
   },
   {
    "id": "a-3b113b89fdd69a",
@@ -1175,8 +1349,7 @@
    "title_my": "လေယာဉ် ပုံမှန်ပျံသန်းမှု – မျှခြေဖြစ်သော အားများ",
    "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ် ပျံသန်းရာတွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားဟူသော အား 4 မျိုး သက်ရောက်ပါသည်။ အားဟူသည် ပမာဏနှင့် လားရာ နှစ်ခုစလုံး ပါဝင်သော ဗက်တာပမာဏတစ်ခု ဖြစ်ပါသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise/",
-   "published": "2026-12-11T16:06:17Z",
-   "has_body": true
+   "published": "2026-12-11T16:06:17Z"
   },
   {
    "id": "a-cff1f5e44d984b",
@@ -1186,8 +1359,7 @@
    "title_my": "ပျံသန်းနိုင်သည့် အကွာအဝေး - ပုံမှန်အရှိန်",
    "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ်တစ်စင်းသည် မတင်အားနှင့် အလေးချိန် ညီမျှပြီး တွန်းအားနှင့် လေခုခံအား ညီမျှသည့် ပုံမှန်အရှိန်နှင့် ညီညာသော ပျံသန်းမှုကို ထိန်းသိမ်းထားနိုင်သည်။ လေယာဉ်ပေါ်တွင် အသားတင် ပြင်ပအား မရှိသောကြောင့် လေယာဉ်သည် ပုံမှန် အရှိန်ကို ထိန်းထားနိုင်ပါသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity/",
-   "published": "2026-12-11T16:05:45Z",
-   "has_body": true
+   "published": "2026-12-11T16:05:45Z"
   },
   {
    "id": "a-cbc1012ac17b97",
@@ -1197,8 +1369,7 @@
    "title_my": "အများဆုံး ပျံသန်းနိုင်ချိန်",
    "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ်တစ်စင်းသည် မတင်အားနှင့် အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားတို့ ညီမျှသော ပုံမှန်အရှိန်ဖြင့် ညီညာစွာ ပျံသန်းနိုင်သည်။ လေယာဉ်ပေါ်တွင် အသားတင် ပြင်ပအား သက်ရောက်မှုမရှိသဖြင့် နယူတန်၏ ပထမနိယာမအတိုင်း လေယာဉ်သည် ပုံမှန်အရှိန်ကို ဆက်လက်ထိန်းသိမ်းထားသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/maximum-flight-time/",
-   "published": "2026-12-11T16:05:27Z",
-   "has_body": true
+   "published": "2026-12-11T16:05:27Z"
   },
   {
    "id": "a-2d350c2846b78b",
@@ -1208,8 +1379,7 @@
    "title_my": "လိင်မှုရေးရာ၊ မူးယစ်ဆေးနှင့် လုံခြုံရေးခွင့်ပြုချက်များ - AI ကို ပြည်သူပိုင်ပြုလုပ်ရာတွင် ကြုံတွေ့ရသည့် အခက်အခဲ",
    "summary_my": "အမေရိကန်အရာရှိများသည် AI ကို အကန့်အသတ်ဖြင့် ပြည်သူပိုင်ပြုလုပ်ခြင်းကို လေ့လာဆန်းစစ်နေကြသော်လည်း နိုင်ငံခြားသား နိုင်ငံသားဖြစ်မှု၊ မူးယစ်ဆေးသုံးစွဲမှုနှင့် ပုံမှန်မဟုတ်သော လူနေမှုဘဝပုံစံများသည် Silicon Valley ၏ လိုလားအပ်ဆုံး ရှေ့တန်း AI သုတေသီအချို့အတွက် လုံခြုံရေးခွင့်ပြုချက် ရရှိရေးကို ရှုပ်ထွေးစေနိုင်သည်။",
    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "published": "2026-12-11T16:05:06Z",
-   "has_body": true
+   "published": "2026-12-11T16:05:06Z"
   },
   {
    "id": "a-ffcfcddb129731",
@@ -1219,8 +1389,7 @@
    "title_my": "Acorn Computers ပူးတွဲတည်ထောင်သူ Chris Curry အသက် 80 အရွယ်တွင် ကွယ်လွန်",
    "summary_my": "Curry သည် ဗြိတိသျှ ကျောင်းသူကျောင်းသား မျိုးဆက်တစ်ခုကို IT နှင့် မိတ်ဆက်ပေးခဲ့သည့် BBC Micro ကွန်ပျူတာများကို တီထွင်ခဲ့သူဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-   "published": "2026-12-11T16:02:35Z",
-   "has_body": true
+   "published": "2026-12-11T16:02:35Z"
   },
   {
    "id": "a-c5528578343e89",
@@ -1230,8 +1399,7 @@
    "title_my": "မီးရှူးမီးပန်းများ အသုံးပြုမှုကြောင့် Hibs နှင့် Rangers အသင်းတို့ စစ်ဆေးခံနေရ",
    "summary_my": "Premier Sports Cup ဗိုလ်လုပွဲတက်ရောက်ထားသည့် Hibernian နှင့် Rangers အသင်းတို့သည် ပရိသတ်များက မီးရှူးမီးပန်းများ အသုံးပြုခဲ့မှုကြောင့် စကော့တလန်ပရော်ဖက်ရှင်နယ်ဘောလုံးလိဂ်၏ စည်းကမ်းထိန်းသိမ်းရေးဆိုင်ရာ စစ်ဆေးမှုများနှင့် ရင်ဆိုင်နေရသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o",
-   "published": "2026-12-11T16:02:01Z",
-   "has_body": true
+   "published": "2026-12-11T16:02:01Z"
   },
   {
    "id": "a-22fa08ff759e75",
@@ -1241,8 +1409,7 @@
    "title_my": "ဂျေမီ မာရေး က ဒေးဗစ်ဆပ် အသင်းခေါင်းဆောင် ရာထူးကို လိုချင်သော်လည်း အန်ဒီ ကို ဦးစားပေးမည်ဟု ဆို",
    "summary_my": "ဂျေမီ မာရေး က ဗြိတိန်၏ ဒေးဗစ်ဆပ် အသင်းခေါင်းဆောင် ဖြစ်လာရန် စိတ်ဝင်စားကြောင်း အတည်ပြုခဲ့သော်လည်း အကယ်၍ ညီဖြစ်သူ အန်ဒီ က ထိုရာထူးကို လိုချင်ပါက ရရှိသွားဖွယ်ရှိသည်ဟု ယူဆထားသည်။",
    "url": "https://www.bbc.co.uk/sport/tennis/articles/cx7v2yvrld14o",
-   "published": "2026-12-11T16:01:46Z",
-   "has_body": true
+   "published": "2026-12-11T16:01:46Z"
   },
   {
    "id": "a-ef93fd92cc57f2",
@@ -1252,8 +1419,7 @@
    "title_my": "Man Utd နှင့် ပွဲစဉ် ကြန့်ကြာမှုအတွက် Coventry က အစီရင်ခံစာ တင်သွင်းမည်",
    "summary_my": "Coventry သည် ပြီးခဲ့သည့် စနေနေ့က Manchester United နှင့် ကစားခဲ့သည့် ပွဲစဉ်တွင် ပွဲစတင်ချိန် နောက်ကျခဲ့မှုနှင့် ပတ်သက်၍ Premier League ထံ အစီရင်ခံစာ တင်သွင်းရန် ရည်ရွယ်ထားသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo",
-   "published": "2026-12-11T15:59:58Z",
-   "has_body": true
+   "published": "2026-12-11T15:59:58Z"
   },
   {
    "id": "a-bc13ae44a84c87",
@@ -1263,8 +1429,7 @@
    "title_my": "ဒလက် ဆန်းစစ်လေ့လာခြင်း",
    "summary_my": "လေကြောင်းအတတ်ပညာ မိတ်ဆက်လမ်းညွှန် - ဒလက် ဆန်းစစ်လေ့လာခြင်း။ အထွေထွေလေကြောင်း သို့မဟုတ် ကိုယ်ပိုင်လေယာဉ် အများစုကို ဒလက်များကို လည်ပတ်စေပြီး တွန်းအားထုတ်ပေးသည့် အတွင်းမီးလောင်အင်ဂျင်များဖြင့် မောင်းနှင်ထားသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-analysis/",
-   "published": "2026-12-11T15:59:35Z",
-   "has_body": true
+   "published": "2026-12-11T15:59:35Z"
   },
   {
    "id": "a-4733519b2d2525",
@@ -1274,8 +1439,7 @@
    "title_my": "ကွန်ဂရက်လွှတ်တော်တွင် Jensen Huang အတွက် နောက်ထပ်ဆိုးရွားသောနေ့တစ်နေ့ ဖြစ်လာခဲ့",
    "summary_my": "ကိုယ်စားလှယ် Pat Fallon က သတင်းထောက်များကို ၎င်းသည် ရာဇဝတ်မှုမြောက်သည်ဖြစ်စေ၊ အလွန်အမင်း ပေါ့ဆမှုကြောင့်ဖြစ်စေ ဘာမှကောင်းတာမရှိကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-   "published": "2026-12-11T15:59:27Z",
-   "has_body": true
+   "published": "2026-12-11T15:59:27Z"
   },
   {
    "id": "a-5c24042d28f661",
@@ -1285,8 +1449,7 @@
    "title_my": "ပါဝါတာဘိုင် သာမိုဒိုင်းနမစ်",
    "summary_my": "ခေတ်သစ်ခရီးသည်တင်နှင့် စစ်ဘက်ဆိုင်ရာလေယာဉ်အများစုကို ဂျက်အင်ဂျင်ဟုခေါ်သော ဂက်စ်တာဘိုင်အင်ဂျင်များဖြင့် မောင်းနှင်သည်။ ဂျက်အင်ဂျင်အမျိုးအစားများစွာရှိသော်လည်း အားလုံးတွင် ကွန်ပရက်ဆာကို မောင်းနှင်ရန်အတွက် တာဘိုင်ပါဝင်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/power-turbine-thermo/",
-   "published": "2026-12-11T15:58:39Z",
-   "has_body": true
+   "published": "2026-12-11T15:58:39Z"
   },
   {
    "id": "a-a419cb733a1f36",
@@ -1296,8 +1459,7 @@
    "title_my": "၂၀၂၇ အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲ - တိုက်ရိုက် အပ်ဒိတ်များ",
    "summary_my": "ဘရာဇီး ၂၀၂၇ မဲခွဲပွဲကို တိုက်ရိုက်စောင့်ကြည့်နိုင်ပြီး အခမ်းအနားကို GMT 4:30pm တွင် စတင်မည်ဖြစ်သည်။ အမေရိကန်အသင်းသည် ၂၀၂၆ ခုနှစ်တွင် ရောထွေးနေသော ရလဒ်များကို ရရှိခဲ့ပြီး ဖီဖာ အဆင့်သတ်မှတ်ချက်တွင် စတုတ္ထနေရာသို့ ကျဆင်းသွားခဲ့သည်။",
    "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
-   "published": "2026-12-11T15:58:22Z",
-   "has_body": true
+   "published": "2026-12-11T15:58:22Z"
   },
   {
    "id": "a-cbf9d72f5f4058",
@@ -1307,8 +1469,7 @@
    "title_my": "အပြန်အလှန်တုံ့ပြန်နိုင်သော နော်ဇယ်",
    "summary_my": "ဤဆော့ဖ်ဝဲလ်ဖြင့် တာဘိုဂျက် သို့မဟုတ် ဒုံးပျံနော်ဇယ်တစ်ခုသည် တွန်းကန်အားကို မည်သို့ထုတ်လုပ်သည်ကို စမ်းသပ်လေ့လာနိုင်သည်။ နော်ဇယ်၏ပုံစံနှင့် လေစီးဆင်းမှုအခြေအနေများကို ပြောင်းလဲခြင်းဖြင့် ဖြတ်သန်းသွားသော ဂက်စ်ပမာဏကို ထိန်းချုပ်နိုင်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/interactive-nozzle/",
-   "published": "2026-12-11T15:58:02Z",
-   "has_body": true
+   "published": "2026-12-11T15:58:02Z"
   },
   {
    "id": "a-28eebfca6baa10",
@@ -1318,8 +1479,7 @@
    "title_my": "တိကျစွာ သတ်မှတ်ခြင်း",
    "summary_my": "တွန်းကန်အားစနစ်များတွင် အသုံးပြုသည့် Specific ဆိုသည့်စကားလုံးသည် အလေးချိန် သို့မဟုတ် ဒြပ်ထုဖြင့် စားခြင်းဟု အဓိပ္ပာယ်ရသည့် သိပ္ပံဆိုင်ရာဝေါဟာရဖြစ်သည်။ ၎င်းကို ရူပဗေဒနှင့် ဓာတုဗေဒဘာသာရပ်များတွင်လည်း တွေ့ရှိနိုင်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lets-be-specific/",
-   "published": "2026-12-11T15:57:10Z",
-   "has_body": true
+   "published": "2026-12-11T15:57:10Z"
   },
   {
    "id": "a-12b29bd682650e",
@@ -2980,168 +3140,6 @@
    "summary_my": "စစ်မှုထမ်းဟောင်းများ ပူးတွဲလုပ်ကိုင်နေသည့် Prime Minute စတားအပ်သည် အမြင့်မှ ရေ သို့မဟုတ် အမြှုပ်ဘူးများကို အလိုအလျောက် ထိန်းကျောင်းချပေးခြင်းဖြင့် တောမီးများကို သေးငယ်နေစဉ်အတွင်း ငြှိမ်းသတ်ရန် ရည်ရွယ်ထားသည်။",
    "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
    "published": "2026-12-11T06:13:00Z"
-  },
-  {
-   "id": "a-2c30ea7107b8be",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
-   "title_my": "Tower of London တွင် တူးဖော်တွေ့ရှိခဲ့သည့် အရိုးခေါင်းများ၏ လျှို့ဝှက်ချက်ကို သိပ္ပံပညာရှင်များ အဖြေရှာရန် ကြိုးပမ်း",
-   "summary_my": "ယင်းရုပ်ကြွင်းများသည် 11 ရာစုတွင် ရဲတိုက်ကို စတင်တည်ဆောက်ခဲ့ချိန်မှ 17 ရာစုအထိ နှစ်ပေါင်း 600 ကာလအတွင်းမှ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o",
-   "published": "2026-12-11T06:02:24Z"
-  },
-  {
-   "id": "a-13e7fc814f53e6",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event",
-   "title_my": "'ငါတို့ အလွဲသုံးစားလုပ်ခံလိုက်ရပြီ' - Tommy Robinson ၏ ပွဲတွင် သင်းအုပ်ဆရာ၏ မိန့်ခွန်းကြောင့် ဝတ်ပြုသူများ ဒေါသထွက်",
-   "summary_my": "ကျောင်းထိုင်ဘုန်းတော်ကြီး Luke Dobson သည် 'ခရစ်ယာန် အမျိုးသားရေးဝါဒ' ပွဲများတွင် ပါဝင်ပတ်သက်မှုကြောင့် ဝတ်ပြုဆုတောင်းသူများနှင့် သဘောထားကွဲလွဲလျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o",
-   "published": "2026-12-11T06:00:48Z"
-  },
-  {
-   "id": "a-24148ee09a995c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
-   "title_my": "မိုဒီ၏ ကနေဒ dailySales ခရီးစဉ်သည် ထሩဒူလက်ထက် တင်းမာမှုများမှ သိသိသာသာ ကွဲထွက်သွားကြောင်း ပြသနေသည်",
-   "summary_my": "ဝန်ကြီးချုပ် ကာနေးက နယူးဒေလီ၏ နိုင်ငံဖြတ်ကျော် ရာဇဝတ်မှုစွပ်စွဲချက်များထက် ကုန်သွယ်မှုကို ဦးစားပေးလုပ်ဆောင်နေသဖြင့် အိန္ဒိယ-ကနေဒါ ဆက်ဆံရေးများ လျင်မြန်စွာ ပြန်လည်ကောင်းမွန်လာနေသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
-   "published": "2026-12-11T05:20:11Z"
-  },
-  {
-   "id": "a-fc7f1d59e15dd8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
-   "title_my": "ဟစ်ဇ်ဘိုလာကို ထောက်ခံသူများ၏ ဆန္ဒပြပွဲ ၁၀ ရက်မြောက်နေ့သို့ ရောက်ရှိလာချိန်တွင် လေဘန်နန်စစ်တပ်က အလင်းပြမီးကျည်များ ပစ်လွှတ်",
-   "summary_my": "ဘေရွတ်မြို့တွင် ဟစ်ဇ်ဘိုလာကို ထောက်ခံသည့် ဆန္ဒပြပွဲများသည် ၁၀ ရက်မြောက်နေ့သို့ ရောက်ရှိလာခဲ့ပြီး လမ်းပိတ်ဆို့မှုများကြောင့် အစိုးရအဖွဲ့ အစည်းအဝေးကို ရွှေ့ဆိုင်းခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
-   "published": "2026-12-11T05:11:05Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-d234cc7ceea557",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "APOD: 2026 December 11 – Galaxies in the Furnace",
-   "title_my": "APOD: ဒီဇင်ဘာ ၁၁၊ ၂၀၂၆ – The Furnace ထဲရှိ ဂလက်ဆီများ",
-   "summary_my": "နက္ခတ္တဗေဒ ပညာရှင်တစ်ဦး ရေးသားထားသော အတိုချုပ် ရှင်းလင်းချက်နှင့်အတူ စကြဝဠာ၏ ရုပ်ပုံများကို နေ့စဥ် တင်ဆက်ပေးနေပါသည်။",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
-   "published": "2026-12-11T05:05:00Z"
-  },
-  {
-   "id": "a-4b9c2913f3ad18",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
-   "title_my": "အစိုးရ ကျောထောက်နောက်ခံပြုထားသော ကြေးနန်းဆက်သွယ်ရေး ကုမ္ပဏီတစ်ခုက ယီမင်နိုင်ငံ၏ ဟူသီများကို အားနည်းသွားစေနိုင်ပါသလား",
-   "summary_my": "ယီမင်အစိုးရသည် ဆော်ဒီ၏ ကျောထောက်နောက်ခံပြုမှုဖြင့် အမေရိကန်ဒေါ်လာ သန်း ၈၁၀ ကုန်ကျမည့် ကုမ္ပဏီသစ်တစ်ရပ်ဖြင့် ဟူသီတို့၏ ဆက်သွယ်ရေးကွန်ရက် ထိန်းချုပ်မှုကို စိန်ခေါ်ရန် ရည်မှန်းထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
-   "published": "2026-12-11T05:04:56Z"
-  },
-  {
-   "id": "a-657eabe90c9ecd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Jerusalem bakers struggle to keep traditional bread heritage alive",
-   "title_my": "ဂျေရုဆလမ်မှ မုန့်ဖုတ်ဆရာများသည် ရိုးရာပေါင်မုန့် အမွေအနှစ်ကို ဆက်လက်ရှင်သန်စေရန် ရုန်းကန်နေရ",
-   "summary_my": "ရိုးရာ तिल (နှမ်း) ပေါင်မုန့်အတွက် ယူနက်စကို၏ အဆင့်အတန်းသစ် ရရှိခဲ့သော်လည်း ka'ak al-Quds မုန့်ဖုတ်ဆရာများအတွက် စိန်ခေါ်မှုများစွာ ရှိနေဆဲဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss",
-   "published": "2026-12-11T05:04:08Z"
-  },
-  {
-   "id": "a-286c845e15c12c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Sudanese find refuge in Chad again as war upturns West Darfur",
-   "title_my": "အနောက် ဒါဖူးတွင် စစ်ပွဲများ ပြန်လည်ဖြစ်ပွားလာသဖြင့် ဆူဒန်နိုင်ငံသားများ ချဒ်နိုင်ငံတွင် နောက်တစ်ကြိမ် ခိုလှုံရာရှာတွေ့",
-   "summary_my": "ချဒ်နိုင်ငံသည် စစ်ပွဲကြောင့် အနောက် ဒါဖူးမှ ထွက်ပြေးလာကြသည့် ဆူဒန်နိုင်ငံသားများအတွက် ထပ်မံခိုလှုံရာနေရာတစ်ခု ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
-   "published": "2026-12-11T05:02:53Z"
-  },
-  {
-   "id": "a-6448501698f9a0",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Twin Cyclones, Opposite Spin",
-   "title_my": "ဆန့်ကျင်ဘက် လည်ပတ်နေသော အမွှာဆိုင်ကလုန်း မုန်တိုင်းများ",
-   "summary_my": "အ იქကွေတာဖြင့် ကားားခြားထားသော Kaani နှင့် Bertrand အပူပိုင်း မုန်တိုင်းများသည် အိန္ဒိယသမုဒ္ဒရာပေါ်တွင် မှန်ပြောင်းပြန်ပုံစံဖြင့် လည်ပတ်နေကြသည်။",
-   "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-   "published": "2026-12-11T05:00:00Z"
-  },
-  {
-   "id": "a-2303c3086d6900",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Can Eisenkot match Netanyahu’s closeness to Trump?",
-   "title_my": "အီเซင်ကော့သည် နေတန်ယာဟု၏ ထရမ့်နှင့် ရင်းနှီးမှုကို လိုက်မီနိုင်မည်လော",
-   "summary_my": "ဂါဒီ အီเซင်ကော့၏ ခေါင်းဆောင်မှုသည် အမေရိကန်-အစ္စရေး ဆက်ဆံရေးအတွက် ဘာကိုဆိုလိုသလဲဆိုသည်ကို အယ်လ်ဂျာဇီးယားမှ အလန် ဖစ်ရှာက ရှင်းပြထားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss",
-   "published": "2026-12-11T04:59:58Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-03b953407e2984",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Who is Time Person of The Year Dario Amodei?",
-   "title_my": "Time မဂ္ဂဇင်း၏ တစ်နှစ်တာအကောင်းဆုံးပုဂ္ဂိုလ်ဆုရှင် Dario Amodei ဆိုတာ ဘယ်သူလဲ။",
-   "summary_my": "AI နည်းပညာ တိုးတက်လာမှုများနှင့်အတူ အဆိုပါနည်းပညာအပေါ် စိုးရိမ်ပူပန်မှုများ မြင့်တက်လာချိန်တွင် ယခုကဲ့သို့ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
-   "published": "2026-12-11T04:44:15Z"
-  },
-  {
-   "id": "a-86b2b392e69c0c",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Minnesota Vikings’ defense shines again in grinding win over New England Patriots",
-   "title_my": "New England Patriots အသင်းကို အနိုင်ယူရာတွင် Minnesota Vikings အသင်း၏ ခံစစ်ပိုင်း ထပ်မံထრ็က်ပေါ်လာ",
-   "summary_my": "Minnesota Vikings အသင်းက New England Patriots အသင်းကို 10-9 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/10/minnesota-vikings-defense-shines-again-in-grinding-win-over-new-england-patriots",
-   "published": "2026-12-11T04:36:15Z"
-  },
-  {
-   "id": "a-ea50d78735fc92",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Will the US government shut down? Here’s what to know",
-   "title_my": "အမေရိကန် အစိုးရ ရပ်ဆိုင်းသွားမည်လား။ သိထားသင့်သည်များ",
-   "summary_my": "သောကြာနေ့ မကုန်မီ အစိုးရ ရပ်ဆိုင်းမည့်အရေးကို ရှောင်ရှားရန် လွှတ်တော်ခေါင်းဆောင်များ အပြင်းအထန် ကြိုးပမ်းနေကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss",
-   "published": "2026-12-11T04:26:04Z"
-  },
-  {
-   "id": "a-fbe823bf2787e5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
-   "title_my": "အရင်ကထက် 'ဘေးဥပဒ်ဆိုးကျိုးပေးနိုင်သည့်' AI ၏ အန္တရာယ်များ ပိုမိုကြီးထွားလာကြောင်း Anthropic ကုမ္ပဏီပြောကြား",
-   "summary_my": "Claude ကို ဖန်တီးသူများက ဩဂုတ်လနောက်ပိုင်း မှားယွင်းစွာ ညှိနှိုင်းမှုများနှင့် AI ကို အလိုအလျောက် ဖွံ့ဖြိုးတိုးတက်စေခြင်းတို့ကြောင့် ကြီးမားသည့် အန္တရာယ်များ တိုးလာခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
-   "published": "2026-12-11T04:18:58Z"
-  },
-  {
-   "id": "a-7e8d1acfb0ff14",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US House votes again to end war on Iran, with support of four Republicans",
-   "title_my": "ရီပတ်ဗလစ်ကန် ၄ ဦး၏ ထောက်ခံမှုဖြင့် အီရန်နိုင်ငံနှင့် စစ်ပွဲကို အဆုံးသတ်ရန် အမေရိကန်အောက်လွှတ်တော်က ထပ်မံမဲခွဲဆုံးဖြတ်",
-   "summary_my": "ဥပဒေပြုအမတ်များက စစ်ပွဲအတွက် ရန်ပုံငွေဖြတ်တောက်ရန် တွန်းအားပေးနေချိန်တွင် ရီပတ်ဗလစ်ကန် ၄ ဦးက ဒီမိုကရက်တစ်ပါတီနှင့်အတူ ယခုအစီအစဉ်ကို ထောက်ခံခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
-   "published": "2026-12-11T04:16:11Z"
-  },
-  {
-   "id": "a-75739ec72b1651",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Fury v Joshua - Cardiff's big fight-night history",
-   "title_my": "Fury နှင့် Joshua - Cardiff မြို့၏ သိုင်းယှဉ်ပြိုင်မှု သမိုင်းကြောင်း",
-   "summary_my": "Tyson Fury နှင့် Anthony Joshua တို့၏ ပွဲသည် Cardiff မြို့၌ ပထမဆုံးအကြိမ် ကျင်းပသည့် လက်ဝှေ့ပွဲမဟုတ်ဘဲ ဝေလနိုင်ငံ၏ မြို့တော်တွင် ရာစုနှစ်တစ်ခုကျော် သိုင်းယှဉ်ပြိုင်မှုများ ရှိခဲ့ဖူးသည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cmqx5180qpjno",
-   "published": "2026-12-11T04:10:44Z"
   }
  ]
 }
