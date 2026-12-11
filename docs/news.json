@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:02:34Z",
+ "updated": "2026-12-11T12:32:32Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,68 @@
    "body_skip": true
   },
   {
+   "id": "a-ee9c22dcd4896e",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "We are championing 'overlooked' independent businesses",
+   "title_my": "ကြှနျုပျတို့သညျ လကျလှတျခံထားရသော လွတျလပျသောစကျမှုလုပ်ငန်းများကို ဦးစားပေးဆောင်ရွက်နေပါသည်",
+   "summary_my": "အော့စဖို့ဒ် ကောလိပ် ၄ ခုက စတင်ခဲ့သော ဤစီမံကိန်းသည် ဒေသတွင်းရှိ လွတ်လပ်သော စီးပွားရေးလုပ်ငန်းများကို မြှင့်တင်ရန် ရည်ရွယ်သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o",
+   "published": "2026-12-11T12:29:12Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-e0894b1e8c8272",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Hundreds of head injury claims thrown out of landmark rugby case",
+   "title_my": "ထင်ရှားသော ရပ်ဘီအမှုတွင် ဦးခေါင်းဒဏ်ရာ လျော်ကြေးတောင်းဆိုမှု ရာနှင့်ချီ ပယ်ချခံရ",
+   "summary_my": "ရပ်ဘီအာဏာပိုင်များကို ဦးခေါင်းဒဏ်ရာ လျော်ကြေးတောင်းဆိုခဲ့သော အမှု ၅၀၀ ကျော် ပယ်ချခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo",
+   "published": "2026-12-11T12:22:11Z",
+   "has_body": true
+  },
+  {
+   "id": "a-dbb87f58fb6326",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Rise of Eisenkot, Israel’s first Mizrahi premier, not an ‘Obama moment’",
+   "title_my": "အစ္စရေး၏ ပထမဆုံး မီဇရာဟီ ဝန်ကြီးချုပ် အိုက်ဇန်ကော့ ထွက်ပေါ်လာမှုသည် 'အိုဘားမား အခိုက်အတန့်' မဟုတ်ပါ",
+   "summary_my": "မော်ရိုကိုဂျူးလူမျိုး ရွှေ့ပြောင်းနေထိုင်သူများမှ မွေးဖွားလာသူ အိုက်ဇန်ကော့သည် မြောက်အာဖရိက ဆင်းသက်ရာမှ ပထမဆုံး ဝန်ကြီးချုပ် ဖြစ်လာသူ ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/rise-of-eisenkot-israels-first-mizrahi-premier-not-an-obama-moment?traffic_source=rss",
+   "published": "2026-12-11T12:07:58Z"
+  },
+  {
+   "id": "a-f445374b6375c9",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Fulham lose King and Sessegnon for several weeks",
+   "title_my": "ဖူလ်ဟမ်အသင်း ကစားသမား ကင်းနှင့် ဆက်ဆီညွန်တို့ ဒဏ်ရာကြောင့် ပတ်နှင့်ချီ အနားယူရမည်",
+   "summary_my": "ဂျော့ခ်ျကင်းနှင့် ရိုင်ယန်ဆက်ဆီညွန်တို့သည် တနင်္ဂနွေနေ့က အဲဗာတန်အသင်းနှင့် 2-2 သရေကျခဲ့သည့်ပွဲတွင် ဒဏ်ရာရရှိခဲ့ပြီးနောက် အချိန်ကြာမြင့်စွာ အနားယူရတော့မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqvg250ejgz3o",
+   "published": "2026-12-11T12:06:00Z"
+  },
+  {
+   "id": "a-e08cbb0a4dc91e",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Fury or Joshua? Seven boxing experts predict winner of long-awaited bout",
+   "title_my": "ဖျူရီ လား၊ ဂျိုရှူယာ လား။ ကြာမြင့်စွာ စောင့်ဆိုင်းခဲ့ရသော လက်ဝှေ့ပွဲတွင် အနိုင်ရမည့်သူကို လက်ဝှေ့ကျွမ်းကျင်သူ ၇ ဦး ခန့်မှန်း",
+   "summary_my": "တိုင်းဖျူရီ၏ လိမ္မာပါးနပ်မှု သို့မဟုတ် အန်သိုနီဂျိုရှူယာ၏ အစွမ်းသတ္တိတို့အနက် မည်သည့်အရာက ပို၍ အဆုံးအဖြတ်ပေးမည်နည်း။ စနေနေ့ ရင်ဆိုင်တွေ့ဆုံမှုကို အတွင်းလူများက သုံးသပ်ထားသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/11/tyson-fury-anthony-joshua-seven-boxing-experts-predict-winner",
+   "published": "2026-12-11T12:00:07Z"
+  },
+  {
+   "id": "a-c432b39b1a3c76",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Fifa hopefuls should ‘reassess’ human rights risk of Saudi World Cup, says trade union",
+   "title_my": "ဖီဖာဥက္ကဋ္ဌလောင်းများသည် ဆော်ဒီကမ္ဘာ့ဖလား၏ လူ့အခွင့်အရေး အန္တရာယ်များကို 'ပြန်လည်ဆန်းစစ်' သင့်သည်ဟု အလုပ်သမားသမဂ္ဂ ပြောကြား",
+   "summary_my": "၂၀၃၄ ကမ္ဘာ့ဖလားပြိုင်ပွဲကို ဆော်ဒီအာရေဗียတွင် လက်ခံကျင်းပခြင်း၏ လူ့အခွင့်အရေး အန္တရာယ်များကို ဖီဖာဥက္ကဋ္ဌလောင်းများက ပြန်လည်ဆန်းစစ်ရန် ကတိပြုသင့်ကြောင်း အဓိက အလုပ်သမားသမဂ္ဂက တိုက်တွန်းထားသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/fifa-hopefuls-should-reassess-human-rights-risk-of-saudi-world-cup-says-trade-union",
+   "published": "2026-12-11T12:00:04Z"
+  },
+  {
    "id": "a-be12528e47e8d3",
    "source": "CNBC",
    "category": "business",
@@ -22,6 +84,16 @@
    "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
    "published": "2026-12-11T12:00:01Z",
    "has_body": true
+  },
+  {
+   "id": "a-d596ce3491b8dd",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "2026 was a year for the film nerds",
+   "title_my": "၂၀၂၆ ခုနှစ်သည် ရုပ်ရှင်ဝါသနာရှင်များအတွက် ဖြစ်သည်",
+   "summary_my": "ဟောလီးဝုဒ်တွင် အခြေအနေများ ထူးဆန်းနေပြီး စုစည်းမှုများနှင့် AI နည်းပညာတို့က စိုးရိမ်စရာ ဖြစ်လာနေသည်။",
+   "url": "https://www.theverge.com/entertainment/1048359/film-2026",
+   "published": "2026-12-11T12:00:00Z"
   },
   {
    "id": "a-7067d7ecb865b1",
@@ -66,6 +138,16 @@
    "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
    "published": "2026-12-11T11:26:09Z",
    "has_body": true
+  },
+  {
+   "id": "a-45504126b57fe2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "There is fire in my belly to get better - Kildunne",
+   "title_my": "ပိုမိုကောင်းမွန်လာစေရန် ကျွန်တော့်ရင်ထဲတွင် မီးတောက်နေပါသည် - ကေးလ်ဒန်း",
+   "summary_my": "အင်္ဂလန်အသင်း၏ လူစာရင်းမှ ထုတ်ပယ်ခံခဲ့ရခြင်းက သူမ၏ ကစားပုံကို ပိုမိုတိုးတက်ကောင်းမွန်လာစေရန် တွန်းအားပေးခဲ့ကြောင်း ဘရစ္စတိုလ် နောက်ခံလူ အယ်လီကေးလ်ဒန်းက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck792y8289xgo",
+   "published": "2026-12-11T11:18:31Z"
   },
   {
    "id": "a-6cbf468ee7c504",
@@ -1241,8 +1323,7 @@
    "title_my": "ပရီးမီးယားလိဂ်- ယခု வாரကုန်တွင် စောင့်ကြည့်ရမည့် အဓိကအချက် ၁၀ ချက်",
    "summary_my": "အန်ដိုနီ အီရာโอลाသည် လီဗာပူးအသင်း၏ ခြေစွမ်းကို ရှာဖွေနေပြီး နယူးကာဆယ်အသင်းမှာလည်း အဆုံးအဖြတ်ပေးမည့် အနေအထားတွင် ရှိနေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
-   "published": "2026-12-11T00:01:41Z",
-   "has_body": true
+   "published": "2026-12-11T00:01:41Z"
   },
   {
    "id": "a-60182dd0dab137",
@@ -1252,8 +1333,7 @@
    "title_my": "လုပ်ငန်းခွင် လူမှုရေးပွဲများကို အမြဲတမ်း တက်ရောက်သင့်သလော",
    "summary_my": "ပုံမှန်မဟုတ်သော အရက်သောက်ခြင်း၊ အစားအစာစားခြင်း သို့မဟုတ် စီစဉ်ထားသော လုပ်ငန်းခွင်ပါတီပွဲများတွင် လုပ်ဖော်ကိုင်ဖက်များနှင့် အချိန်ဖြုန်းခြင်းသည် အမြင်အမျိုးမျိုး ရှိတတ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo",
-   "published": "2026-12-11T00:01:36Z",
-   "has_body": true
+   "published": "2026-12-11T00:01:36Z"
   },
   {
    "id": "a-8e4c7df324387a",
@@ -1263,8 +1343,7 @@
    "title_my": "ဖျူရီနှင့် ဂျိုရှာူတို့၏ အဆုံးအဖြတ်ပေးမည့်အချိန်",
    "summary_my": "တိုက်ခိုက်ရေးသမား နှစ်ဦးစလုံးသည် အားနည်းချက်များ ရှိနေပြီး ခက်ခဲသောအချိန်များကို ဖြတ်သန်းခဲ့ကြရသည်။ သို့သော် ၎င်းတို့၏ ပြိုင်ဆိုင်မှုက စိတ်လှုပ်ရှားဖွယ်ဖြစ်စေပြီး ဖျူရီက အသာစီးရသွားနိုင်ချေရှိသည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/11/tyson-fury-anthony-joshua-scars-grief-faded-glory-boxing",
-   "published": "2026-12-11T00:00:42Z",
-   "has_body": true
+   "published": "2026-12-11T00:00:42Z"
   },
   {
    "id": "a-f4b3587871c74f",
@@ -1274,8 +1353,7 @@
    "title_my": "ဓာတ်ဆီဆိုင်များတွင် လောင်စာဆီတစ်လီတာလျှင် 12p အထိ ပိုမိုကောက်ခံနေ",
    "summary_my": "ပြိုင်ဆိုင်မှုနည်းပါးသော ဒေသများရှိ ဂိုဒေါင်များတွင် ဈေးနှုန်းပိုမိုကောက်ခံနေကြောင်း ပြိုင်ဆိုင်မှုဆိုင်ရာ ကြီးကြပ်ရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
-   "published": "2026-12-11T00:00:21Z",
-   "has_body": true
+   "published": "2026-12-11T00:00:21Z"
   },
   {
    "id": "a-910ed4d2d0608a",
@@ -1285,8 +1363,7 @@
    "title_my": "Fury နှင့် AJ တို့၏ သုံးသပ်ချက်ပွဲကြီးသည် လက်ဝှေ့လောကအတွက် ခေတ်သစ်တစ်ခုကို ညွှန်ပြနေနိုင်သလော",
    "summary_my": "Tyson Fury နှင့် Anthony Joshua တို့၏ ပွဲစဉ်သည် ဗြိတိန်လက်ဝှေ့လောက၏ မျိုးဆက်သစ်တွင် အကြီးမားဆုံးပွဲအဖြစ် သတ်မှတ်ခံထားရသည်။ BBC အားကစား အယ်ဒီတာ Dan Roan က သက်ဆိုင်ရာ ပုဂ္ဂိုလ်များနှင့် တွေ့ဆုံမေးမြန်းခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo",
-   "published": "2026-12-11T00:00:15Z",
-   "has_body": true
+   "published": "2026-12-11T00:00:15Z"
   },
   {
    "id": "a-6be20b71596bc3",
@@ -1307,8 +1384,7 @@
    "title_my": "ဆန်ဆီရိုသို့ လည်ပတ်မှုသည် အိပ်မက်ဆိုးတစ်ခု ဖြစ်လာခဲ့သော်လည်း Sunderland အသင်းမှာ ဆက်လက်ရှင်သန်နေဆဲဖြစ်",
    "summary_my": "AC Milan အသင်းကို ရှုံးနိမ့်ခဲ့မှုမှ သင်ခန်းစာယူမည်ဖြစ်ကြောင်း Regis Le Bris က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o",
-   "published": "2026-12-10T23:55:41Z",
-   "has_body": true
+   "published": "2026-12-10T23:55:41Z"
   },
   {
    "id": "a-10f6db99e3a633",
@@ -3083,90 +3159,6 @@
    "summary_my": "၂၀၂၈ နှင့် ၂၀၂၉ ခုနှစ်များတွင် ပြုလုပ်ရန် စီစဉ်ထားသော အကြီးစားအတောင်ပံနှင့် ကိုယ်ထلاပြသမှုများအတွက် ဒီဇိုင်းများကို သဘောတူညီမှုရရှိခဲ့ခြင်းဖြင့် လေယာဉ်ထုတ်လုပ်မှု အရှိန်မြှင့်တင်ရေးတွင် နာဆာ၏ HiCAM စီမံကိန်းသည် အဓိက မှတ်တိုင်တစ်ခုသို့ ရောက်ရှိခဲ့သည်။",
    "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
    "published": "2026-12-10T14:40:16Z"
-  },
-  {
-   "id": "a-0a813b6a388932",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "You can now ask Gemini for Home to remember things you might forget",
-   "title_my": "မေ့သွားနိုင်သည့် အကြောင်းအရာများကို မှတ်သားထားပေးရန် Gemini for Home ကို ယခု ခိုင်းစေနိုင်ပြီ",
-   "summary_my": "Google Home နှင့် Gemini for Home တို့အတွက် အပတ်စဉ်နှစ်ပတ်တစ်ကြိမ် အပ်ဒိတ်ကို မနေ့က ကြေညာခဲ့သည်။ Google သည် Gemini for Home ကို ယခုလနှောင်းပိုင်းတွင် ဘရာဇီး၊ အိန္ဒိယနှင့် တောင်ကိုရီးယား အပါအဝင် အခြားနိုင်ငံများသို့ တိုးချဲ့ပေးသွားမည်ဖြစ်ပြီး အမေရိကန်ရှိ Google Home Premium စာရင်းသွင်းသူများသည် ကိုယ်ရေးကိုယ်တာ အချက်အလက်များကို မှတ်ထားပေးရန် Gemini ကို ခိုင်းစေနိုင်ပြီဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info",
-   "published": "2026-12-10T14:33:51Z"
-  },
-  {
-   "id": "a-86c2ccc5dc3f2e",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Why Gen Z is choosing screen-free gifts this holiday season",
-   "title_my": "ယခု အားလပ်ရက် ရာသီတွင် Gen Z တို့သည် စခရင်မပါသော လက်ဆောင်များကို အဘယ်ကြောင့် ရွေးချယ်နေကြသနည်း",
-   "summary_my": "PwC ၏ အားလပ်ရက် လေ့လာဆန်းစစ်ချက် စာတမ်းအရ Gen Z စားသုံးသူ 80% နီးပါးသည် လွမ်းမောဖွယ်ရာ စခရင်မပါသော လက်ဆောင်များကို ပိုမိုစိတ်ဝင်စားကြသည်ဟု ဆိုသည်။",
-   "url": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
-   "published": "2026-12-10T14:31:54Z"
-  },
-  {
-   "id": "a-e25205c6197fe8",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
-   "title_my": "ချန်ပီယံလိဂ် သုံးသပ်ချက် - Mbappé ၏ အစွမ်း၊ တူရကီ၏ ပြဇာတ်ဆန်မှုနှင့် Bayern ၏ အဆိုးရွားဆုံး ရလဒ်",
-   "summary_my": "လူအင်အား လျော့နည်းနေသည့် Barcelona အသင်းအတွက် Manchester City နှင့် ပွဲတွင် Raphinha က အဓိက အပြောင်းအလဲ ဖြစ်ခဲ့ပြီး Porto အသင်းသည် Anfield ၌ အနိုင်ရရှိကာ 57 နှစ်ကြာ စောင့်ဆိုင်းခဲ့ရမှုကို အဆုံးသတ်ခဲ့သည်။ ပရီးမီးယားလိဂ် အသင်းများအတွက် အနိုင်ပွဲ မရှိဘဲ 3 ပွဲစလုံး ရှုံးနိမ့်ခဲ့သည့် သီတင်းပတ် ဖြစ်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
-   "published": "2026-12-10T14:30:29Z"
-  },
-  {
-   "id": "a-b965c0962d54ad",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NBA 25 under 25 rankings: New era for league's top young stars",
-   "title_my": "NBA အသက် 25 နှစ်အောက် ထိပ်တန်း 25 ယောက် အဆင့်သတ်မှတ်ချက်- လိဂ်၏ ထိပ်တန်း ကြယ်ပွင့်လူငယ်များအတွက် ခေတ်သစ်တစ်ခု",
-   "summary_my": "ESPN ၏ အသက် 25 နှစ်အောက် ထိပ်တန်း 25 ယောက် အဆင့်သတ်မှတ်ချက်ကို ကြီးကြီးမားမား ပြင်ဆင်ခဲ့သည်။ ကျွန်ုပ်တို့၏ 2026 နောက်ဆုံးရ အဆင့်သတ်မှတ်ချက်တွင် မည်သည့် ကြယ်ပွင့်လူငယ်များ ထိပ်ဆုံးမှ ပါဝင်နေပြီး မည်သူများ ကပ်၍ ပါဝင်လာသည်ကို ကြည့်ရှုလိုက်ပါ။",
-   "url": "https://www.espn.com/nba/story/_/id/50715077/ranking-wembanyama-flagg-dybantsa-25-25",
-   "published": "2026-12-10T14:28:59Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-20458d8dcf9c63",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Four big questions on the 2027 NBA draft: Is the race for No. 1 already over?",
-   "title_my": "2027 NBA ဒရပ်ဖ်ပွဲနှင့် ပတ်သက်သည့် မေးခွန်းကြီး 4 ခု- နံပါတ် 1 နေရာအတွက် ပြိုင်ပွဲမှာ ပြီးဆုံးသွားပြီလား",
-   "summary_my": "Jeremy Woo က ထီမဲနှိုက်မှု၏ စောစောစီးစီး ရိုက်ခတ်မှုများ အပါအဝင် 2027 NBA ဒရပ်ဖ်ပွဲနှင့် ပတ်သက်သည့် မေးခွန်းကြီးများကို ဖြေကြားပေးထားသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50732685/2027-nba-draft-questions-lottery-reform",
-   "published": "2026-12-10T14:28:09Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-10930d1ac65f9c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Projecting offseason needs for all 32 NFL teams: Which positions could use an upgrade?",
-   "title_my": "NFL အသင်း 32 စလုံးအတွက် ရာသီပိတ်ကာလ လိုအပ်ချက်များ ခန့်မှန်းချက်- မည်သည့်နေရာများကို အဆင့်မြှင့်တင်ရန် လိုအပ်သနည်း",
-   "summary_my": "Titans အတွက် Edge rusher လိုသလား၊ Rams အတွက် လိုင်းကူညီမှု လိုသလား၊ သို့မဟုတ် Steelers အတွက် DBs တွေ လိုသလား။ အသင်းတိုင်းအတွက် ရာသီပိတ်ကာလ လိုအပ်ချက်များ၊ စောင့်ကြည့်ရမည့် အေးဂျင့်များနှင့် စောစီးစွာ ပစ်မှတ်ထားမည့် ဒရပ်ဖ် ကစားသမားများကို ဖော်ပြပေးထားသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects",
-   "published": "2026-12-10T14:24:53Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-fb27e2b3ebd9ae",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why has Egypt raised petrol prices by 10 percent again?",
-   "title_my": "အီဂျစ်နိုင်ငံသည် ဓာတ်ဆီစျေးနှုန်းများကို 10 ရာခိုင်နှုန်း အဘယ်ကြောင့် ထပ်မံတိုးမြှင့်ခဲ့သနည်း",
-   "summary_my": "ဓာတ်ငွေ့ထုတ်လုပ်မှု ကျဆင်းနေပြီး တင်သွင်းမှု ကုန်ကျစရိတ်များ မြင့်တက်နေသောကြောင့် အီဂျစ်နိုင်ငံသည် အကျပ်အတည်း နှစ်ထပ်ကွမ်းနှင့် ရင်ဆိုင်နေရကြောင်း လေ့လာသူများက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/why-has-egypt-raised-petrol-prices-by-10-percent-again?traffic_source=rss",
-   "published": "2026-12-10T14:22:42Z"
-  },
-  {
-   "id": "a-d1e3e7d7a61edd",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Ranking all 76 teams in CFP history: Where do this year's teams fit?",
-   "title_my": "CFP သမိုင်းတစ်လျှောက် အသင်း 76 သင်းစလုံးကို အဆင့်သတ်မှတ်ခြင်း- ဒီနှစ် အသင်းများ မည်သည့်အဆင့်တွင် ရှိနေသနည်း",
-   "summary_my": "Georgia၊ ရှုံးပွဲမရှိသေးသည့် Utah နှင့် ဒီရာသီ CFP တွင် ပါဝင်သည့် အခြားအသင်းများ မည်သို့ အနေအထား ရှိနေသနည်း။",
-   "url": "https://www.espn.com/college-football/story/_/id/42874905/ranking-every-team-college-football-playoff-history",
-   "published": "2026-12-10T14:22:30Z",
-   "body_skip": true
   }
  ]
 }
