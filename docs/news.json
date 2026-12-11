@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:33:01Z",
+ "updated": "2026-12-11T09:02:55Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,61 @@
    "body_skip": true
   },
   {
+   "id": "a-db8dcf5d767864",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+   "title_my": "ဟိုက်ဘရစ် SUV နှင့် ကားအသစ်များအတွက် အမေရိကန်စက်ရုံများတွင် ဒေါ်လာ ၁.၄ ဘီလီယံ ရင်းနှီးမြှုပ်နှံမည်ဖြစ်သော နစ်ဆန်း",
+   "summary_my": "ယခုအစီအစဉ်အရ တန်ဆာဆီပြည်နယ်ရှိ စက်ရုံနှစ်ရုံတွင် ဒေါ်လာ ၇၀၀ သန်းနှင့် မစ္စစ္စပီပြည်နယ် ကန်တန်မြို့ရှိ နစ်ဆန်းတပ်ဆင်ရေးစက်ရုံတွင် ဒေါ်လာ ၇၀၀ သန်း သုံးစွဲမည်ဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+   "published": "2026-12-11T09:00:01Z",
+   "has_body": true
+  },
+  {
+   "id": "a-9b70e6ddbebfb4",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "When the world stopped for Cardiff's first Battle of Britain",
+   "title_my": "ကာ့ဒิဖ်မြို့၏ ပထမဆုံး ဗြိတိန်တိုက်ပွဲအတွက် ကမ္ဘာကြီး ရပ်တန့်သွားခဲ့ချိန်",
+   "summary_my": "တိုင်ဆန် ဖျူရီနှင့် ඇන්තနီ ဂျိုရှူအာတို့ မတိုင်မီက ကာ့ဒิဖ်မြို့သည် ၁၉၉၃ ခုနှစ် ဖရန့် ဘရူနိုနှင့် လီနော့ဇ် လူးဝစ်တို့၏ ကမ္ဘာ့ချန်ပီယံ လက်ဝှေ့ပွဲ၏ ထူးခြားသော သိုင်းကွက်တစ်ခု ဖြစ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo",
+   "published": "2026-12-11T08:47:39Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-b686276e0a4f9d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US chip controls are alienating allies rather than containing China",
+   "title_my": "အမေရိကန်၏ ချစ်ပ်ပြား ထိန်းချုပ်မှုများသည် တရုတ်ကို တားဆီးမည့်အစား မဟာမိတ်များကို ဝေးကွာစေနေ",
+   "summary_my": "တရုတ်နိုင်ငံ၏ နည်းပညာ တိုးတက်မှုကို ဟန့်တားရန် ဝါရှင်တန်၏ ကြိုးပမ်းမှုများသည် ပြည်တွင်းရော ပြည်ပပါ ကွဲပြားမှုများကို ပေါ်လွင်စေနေသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss",
+   "published": "2026-12-11T08:30:44Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b427393c530e2c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Battle against armed gangs leaves Haitian neighbourhood under siege",
+   "title_my": "လက်နက်ကိုင်ဂိုဏ်းများနှင့် တိုက်ပွဲကြောင့် ဝိုင်းရံခံထားရသော ဟေတီ ရပ်ကွက်",
+   "summary_my": "စစ်တပ်က လက်နက်ကိုင်ဂိုဏ်းများနှင့် တိုက်ခိုက်နေချိန်တွင် ဒေသခံများသည် ပို့အိုပရင့်မြို့ရှိ ကာဖူးတွင် ပိတ်မိနေကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
+   "published": "2026-12-11T08:27:52Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6e4e674c7c7a18",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Why Oliveira's UFC return means more after team-mate's death",
+   "title_my": "အသင်းဖော် ကွယ်လွန်သွားပြီးနောက် အိုလီဗီရာ၏ UFC သို့ ပြန်လာမှုက အဘယ်ကြောင့် ပိုအဓိပ္ပာယ်ရှိသနည်း",
+   "summary_my": "ချာလ်စ် အိုလီဗီရာသည် စနေနေ့ညပိုင်းတွင် ကျင်းပမည့် UFC 335 တွင် ဒီယေဂို လိုပက်စ်နှင့် ရင်ဆိုင်ယှဉ်ပြိုင်ချိန်၌ သင်္ကေတပြ BMF ဘွဲ့ထက် ပိုမို၍ တိုက်ပွဲဝင်ရန် ရှိနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c689433knq9eo",
+   "published": "2026-12-11T08:25:03Z",
+   "has_body": true
+  },
+  {
    "id": "a-8bf94f7f85e522",
    "source": "BBC Sport",
    "category": "sport",
@@ -21,6 +76,17 @@
    "summary_my": "မြောက်အိုင်ယာလန်မှ ဂျပ်စတင် ဒီဗင်နီက ချန်ပီယံရှစ်သို့ ဆင်းရခြင်းမှာ အစပိုင်းတွင် အနည်းငယ် စိုးရိမ်စရာကောင်းသော်လည်း စတော့စီးတီး ကလပ်အသစ်နှင့်အတူ ပရီးမီးယားလိဂ်သို့ အမြန်ဆုံး ပြန်လည်တက်လှမ်းရန် ရည်မှန်းထားကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cjdx1p5zpyv0o",
    "published": "2026-12-11T08:23:27Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e0028eb3486a6d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
+   "title_my": "‘လေဖြတ်ရန် ခုနစ်မိနစ်သာ လိုတော့သည်’ - UK ကာကွယ်ရေးနည်းပညာ အကြီးအကဲ၏ AI တိုက်ခိုက်မှုများအကြောင်း သတိပေးချက်",
+   "summary_my": "‘ခုနစ်မိနစ် စစ်ပွဲ’ သည် နိုင်ငံများကို ရပ်တန့်သွားစေနိုင်ပြီး အစိုးရများအနေဖြင့် ဝင်ရောက်စွက်ဖက်ရန် မစွမ်းသာအောင် ဖြစ်စေနိုင်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
+   "published": "2026-12-11T08:21:20Z",
    "has_body": true
   },
   {
@@ -1285,8 +1351,7 @@
    "title_my": "American Pie သီချင်းဖြင့် ကျော်ကြားသော အဆိုတော် ဒွန် မက်ကလိန်း အသက် ၈၁ နှစ်တွင် ကွယ်လွန်",
    "summary_my": "၁၉၇၁ ခုနှစ်က ထွက်ရှိခဲ့သော American Pie ဟစ်သီချင်း အပါအဝင် သီချင်းများစွာကို သီဆိုခဲ့သည့် အမေရိကန် লোক တေးသံရှင် ဒွန် မက်ကလိန်းသည် အသက် ၈၁ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo",
-   "published": "2026-12-10T21:43:47Z",
-   "has_body": true
+   "published": "2026-12-10T21:43:47Z"
   },
   {
    "id": "a-6db9c61980e37b",
@@ -2295,6 +2360,16 @@
    "published": "2026-12-10T16:12:40Z"
   },
   {
+   "id": "a-be43771c2db75b",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "ChatGPT spots man is having stroke in chat about tech support",
+   "title_my": "နည်းပညာ အကူအညီတောင်းခံသည့် စကားဝိုင်းအတွင်း အမျိုးသားတစ်ဦး လေဖြတ်နေသည်ကို စစ်ဆေးတွေ့ရှိခဲ့သော ChatGPT",
+   "summary_my": "ChatGPT သည် သူ၏ မက်ဆေ့ဂျ်များတွင် စကားလုံးများ ရှုပ်ထွေးနေသည်ကို သတိပြုမိပြီး ဆေးကုသမှုခံယူရန် တိုက်တွန်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
+   "published": "2026-12-10T16:09:02Z"
+  },
+  {
    "id": "a-0270d1ca430304",
    "source": "The Verge",
    "category": "tech",
@@ -3083,76 +3158,6 @@
    "summary_my": "ကုမ္ပဏီက ညွှန်းဆိုထားသည့် ခရက်ဒစ်နှင့် မည်သူမည်ဝါဖြစ်ကြောင်း စောင့်ကြည့်စစ်ဆေးရေး ဝန်ဆောင်မှုကို ဝင်ရောက်အသုံးပြုရန် အခက်အခဲဖြစ်နေကြောင်း သုံးစွဲသူများက BBC သို့ ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo",
    "published": "2026-12-10T12:58:05Z"
-  },
-  {
-   "id": "a-9c63f0a2686ae5",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Royal Mail six-day delivery duty may need to change, regulator says",
-   "title_my": "Royal Mail ၏ တစ်ပတ်လျှင် 6 ရက် စာပို့ရမည့် တာဝန်ကို ပြောင်းလဲရန် လိုအပ်နိုင်ကြောင်း စည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့ ပြောကြား",
-   "summary_my": "Royal Mail သည် လက်ရှိတွင် ယင်း၏ အထွေထွေဝန်ဆောင်မှုတာဝန်အရ UK ရှိ လိပ်စာများသို့ တစ်ပတ်လျှင် 6 ရက် စာပို့ပေးရမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo",
-   "published": "2026-12-10T12:48:14Z"
-  },
-  {
-   "id": "a-5ecf194d09476a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "South Korea parliament votes to impeach Supreme Court chief justice",
-   "title_my": "တရားသူကြီးချုပ်အား စွပ်စွဲပြစ်တင်ရန် တောင်ကိုရီးယား လွှတ်တော် မဲခွဲဆုံးဖြတ်",
-   "summary_my": "စစ်အုပ်ချုပ်ရေး အမှုများနှင့် ပတ်သက်၍ တရားသူကြီးချုပ် Jo Hee-de အား စွပ်စွဲပြစ်တင်ခဲ့သဖြင့် လွှတ်တော်အတွင်း ရှုပ်ထွေးမှုများ ဖြစ်ပေါ်ခဲ့ပြီး ဒါသည် တောင်ကိုရီးယား သမိုင်းတွင် ပထမဆုံးအကြိမ် ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
-   "published": "2026-12-10T12:31:02Z"
-  },
-  {
-   "id": "a-a70544b7a6a34c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel live: Eisenkot faces Knesset vote to form new government",
-   "title_my": "အစ္စရေး တိုက်ရိုက်သတင်း - အစိုးရသစ်ဖွဲ့စည်းရန် Eisenkot က Knesset မဲခွဲမှုကို ရင်ဆိုင်ရမည်",
-   "summary_my": "စစ်ဗိုလ်ချုပ်ဟောင်း Gadi Eisenkot သည် ရွေးကောက်ပွဲအပြီး 6 ပတ်ကျော်အကြာတွင် အနည်းစုအစိုးရတစ်ရပ် ဖွဲ့စည်းရန် ထောက်ခံမဲ ရရှိရေး ကြိုးပမ်းနေသည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss",
-   "published": "2026-12-10T12:30:00Z"
-  },
-  {
-   "id": "a-460766f49fa04d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
-   "title_my": "ယူကရိန်းအရှေ့ပိုင်းကို သိမ်းပိုက်နိုင်ရေးမှာ တိုက်ပွဲများ နှေးကွေးနေသော်လည်း မလွဲမသွေ ဖြစ်လာမည်ဟု ပူတင် ပြောကြား",
-   "summary_my": "နှစ်စဉ်ပြုလုပ်နေကျ တယ်လီဖုန်းမှတဆင့် မေးမြန်းသည့် အစီအစဉ်တွင် ရုရှားခေါင်းဆောင်က အောင်ပွဲမရမချင်း စစ်ပွဲကို ဆက်လက်ဆင်နွှဲမည်ဟု ကတိပြုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
-   "published": "2026-12-10T12:25:53Z"
-  },
-  {
-   "id": "a-1b4dadf0aa12ba",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why is the US Fed raising interest rates and will it curb inflation?",
-   "title_my": "အမေရိကန် ဗဟိုဘဏ်သည် အတိုးနှုန်းများကို အဘယ်ကြောင့် တိုးမြှင့်နေသနည်း၊ ယင်းက ကုန်ဈေးနှုန်းကြီးမြင့်မှုကို ထိန်းချုပ်နိုင်မည်လော",
-   "summary_my": "ယခုလုပ်ဆောင်ချက်သည် မြင့်တက်နေသော ကုန်ဈေးနှုန်းများကို ထိန်းချုပ်ရန် ကူညီပေးနိုင်သော်လည်း အလုပ်လက်မဲ့နှုန်း မြင့်မားလာမှုနှင့် လဲလှယ်ရဖွယ်ရှိကြောင်း လေ့လာဆန်းစစ်သူများက ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
-   "published": "2026-12-10T12:19:49Z"
-  },
-  {
-   "id": "a-7a51350e40634b",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Second terminal to reopen at Holyhead Port in the new year",
-   "title_my": "နှစ်သစ်တွင် Holyhead ဆိပ်ကမ်း၌ ဒုတိယမြောက်ဆိပ်ခံတံတားကို ပြန်လည်ဖွင့်လှစ်မည်",
-   "summary_my": "ဗြိတိန်၏ ဒုတိယအကြီးဆုံးဆိပ်ကမ်းသည် ရာသီဥတုဒဏ်ကြောင့် ထိခိုက်ပျက်စီးမှုများ အပါအဝင် အကြောင်းရင်းများကြောင့် လွန်ခဲ့သည့် ၂ နှစ်ကျော်ကတည်းက အနှောင့်အယှက်များနှင့် ရင်ဆိုင်ခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o",
-   "published": "2026-12-10T12:09:06Z"
-  },
-  {
-   "id": "a-faaae2cc1c849f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Netanyahu out, Eisenkot in: What changes for Iran?",
-   "title_my": "နက်တန်ယာဟု ထွက်ခွာပြီး အိုင်ဆန်ကော့ ဝင်ရောက်လာခြင်း- အီရန်အတွက် ဘာတွေ ပြောင်းလဲသွားမလဲ",
-   "summary_my": "အစ္စရေး၏ စစ်မီးမွှေးမှု အတိုင်းအတာ ပြောင်းလဲသွားခြင်း ရှိမရှိ တဟီရန်က အနီးကပ် စောင့်ကြည့်သွားမည်ဖြစ်သော်လည်း မဟာဗျူဟာမြောက် ပြောင်းလဲမှုကိုတော့ မျှော်လင့်မည် မဟုတ်ပါ။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran?traffic_source=rss",
-   "published": "2026-12-10T12:05:35Z"
   }
  ]
 }
