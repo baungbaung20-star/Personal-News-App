@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:04:42Z",
+ "updated": "2026-12-11T19:33:47Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,50 @@
    "body_skip": true
   },
   {
+   "id": "a-382ed8864a4999",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Rise of US delivery drones spurs record noise complaints, DIY flight trackers",
+   "title_my": "US တွင် ပို့ဆောင်ရေးဒရုန်းများ တိုးလာခြင်းကြောင့် ဆူညံသံ ఫిရိုဆိုမှုများနှင့် ကိုယ်တိုင်ဖန်တီးထားသော လေကြောင်းခြေရာခံကိရိယာများ စံချိန်တင် မြင့်တက်လာ",
+   "summary_my": "ဒရုန်းဆူညံသံ ပြဿနာဖြစ်လာသည့်နေရာများနှင့် ၎င်းကို သင်မည်ကဲ့သို့ ခြေရာခံနိုင်သည်ကို ကြည့်ပါ။",
+   "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+   "published": "2026-12-11T19:25:36Z",
+   "has_body": true
+  },
+  {
+   "id": "a-f929f8dd4b7c12",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Amazon’s newest Kindles just received their first big discount",
+   "title_my": "Amazon ၏ နောက်ဆုံးပေါ် Kindle များသည် ၎င်းတို့၏ ပထမဆုံးအကြိမ် ဈေးနှုန်းလျှော့ချမှုကို ရရှိ",
+   "summary_my": "အောက်တိုဘာလတွင် ထွက်ရှိခဲ့သော Amazon Kindle အသစ်များ၏ ဗားရှင်းများစွာကို ယခုအခါ 30 ဒေါ်လာ လျှော့ချပေးထားပါသည်။ အလွန်အမင်း ဈေးနှုန်းကျဆင်းသွားပြီး စံ Kindle ကို Amazon နှင့် Best Buy တွင် 119.99 ဒေါ်လာဖြင့် ဝယ်ယူနိုင်ပါပြီ။",
+   "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+   "published": "2026-12-11T19:05:53Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e75c6a497fea5c",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+   "title_my": "တရားရုံးက ဆိုင်းငံ့ပေးရန် တောင်းဆိုမှုကို ပယ်ချလိုက်သဖြင့် တြမ့်ခ်၏ FCC ရုပ်မြင်သံကြား ပိုင်ဆိုင်မှု ကန့်သတ်ချက် ဖျက်သိမ်းမှု အသက်ဝင်မည်",
+   "summary_my": "အရေးပေါ် ထိခိုက်မှု မရှိသေးကြောင်း တရားရုံးက ဆိုသော်လည်း FCC ၏ ဖျက်သိမ်းမှု တရားဝင်မှု ရှိမရှိကိုမူ အဆုံးအဖြတ် မပေးသေးပါ။",
+   "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
+   "published": "2026-12-11T19:05:47Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b981da76d36a5b",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "title_my": "GPT-6.3 Astra သည် ဗီဒီယိုနှင့် အသံတို့ကို သဘာဝအတိုင်း နားလည်နိုင်ပြီဟု OpenAI ပြောကြား",
+   "summary_my": "OpenAI သည် အသံနှင့် ဗီဒီယိုများကို ပထမဆုံးအကြိမ် တိုက်ရိုက် ခွဲခြမ်းစိတ်ဖြာနိုင်သည်ဟု ကုမ္ပဏီက ဆိုထားသည့် ၎င်း၏ ပိုမိုထိရောက်သော AI မော်ဒယ်အသစ် GPT-6.3 Astra ကို စတင်ထုတ်ဖော်နေပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00Z",
+   "has_body": true
+  },
+  {
    "id": "a-61fd6cb69ae461",
    "source": "BBC News",
    "category": "world",
@@ -21,7 +65,7 @@
    "summary_my": "အာဏာပိုင်များသည် ကျောင်းထွက်များနှင့် အသက် 70 အရွယ်ရှိသူများကိုပါ ပစ်မှတ်ထားကာ စစ်မှုထမ်းခေါ်ယူမှုကို နှစ်ဆတိုး လုပ်ဆောင်နေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
    "published": "2026-12-11T18:56:18Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-e8fac6294c9c00",
@@ -32,6 +76,17 @@
    "summary_my": "Pelicans အသင်းသည် ဤသဘောတူညီချက်၏ တစ်စိတ်တစ်ပိုင်းအနေဖြင့် ပထမအဆင့် ရွေးချယ်ခွင့်နှစ်ခုကို ရရှိမည်ဖြစ်သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/11/pelicans-trade-trey-murphy-iii-and-jordan-poole-to-nets-for-michael-porter-jr-and-terance-mann",
    "published": "2026-12-11T18:54:51Z",
+   "has_body": true
+  },
+  {
+   "id": "a-12eea4284da79b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
+   "title_my": "မဟာနိုင်ငံကူးလက်မှတ် ဒေတာပေါက်ကြားမှုတွင် မင်းသား ဟယ်ရီ၊ မေဂန်၊ မိုဒီနှင့် အော့လ်မန်တို့ ပါဝင်",
+   "summary_my": "နိုင်ငံ ၆ နိုင်ငံရှိ လူဝင်မှုကြီးကြပ်ရေးစနစ်များတွင် အားနည်းချက်ရှိခြင်းကြောင့် ဟက်ကာတစ်ဦးက နိုင်ငံကူးလက်မှတ် အသေးစိတ်အချက်အလက်များကို ဝင်ရောက်ကြည့်ရှုနိုင်ခဲ့သည်ဟူသော စွပ်စွဲချက်များကို UK အစိုးရက စုံစမ်းစစ်ဆေးနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
+   "published": "2026-12-11T18:50:38Z",
    "has_body": true
   },
   {
@@ -76,7 +131,18 @@
    "summary_my": "တရားရုံးအမိန့်များကို လိုက်နာရန် အကြိမ်ကြိမ် ပျက်ကွက်ခဲ့ခြင်းကြောင့် တရားရုံးခုံရုံးက အဆိုပါ တောင်းဆိုချက်များကို ပယ်ချခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/11/rugby-player-welfare-brain-injury-case-collapse",
    "published": "2026-12-11T18:33:49Z",
-   "body_tries": 1
+   "has_body": true
+  },
+  {
+   "id": "a-cf4f1c6a7ee37a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US House passes a 5-year farm bill with rare buy-in from both parties",
+   "title_my": "US အောက်လွှတ်တော်က နှစ်ဖက်စလုံး၏ ရှားရှားပါးပါး ထောက်ခံမှုဖြင့် ၅ နှစ်တာ စိုက်ပျိုးရေးဆိုင်ရာ ဥပဒေကြမ်းကို အတည်ပြု",
+   "summary_my": "ဥပဒေအဖြစ်သို့ ရောက်ရှိရန် ဤဥပဒေကြမ်းကို အထက်လွှတ်တော်တွင် အတည်ပြုရမည်ဖြစ်ပြီး အထက်လွှတ်တော်သည် လာမည့်အပတ်ကုန်တွင် ရပ်နားမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss",
+   "published": "2026-12-11T18:31:54Z",
+   "has_body": true
   },
   {
    "id": "a-23d41bc0978bbb",
@@ -999,7 +1065,8 @@
    "title_my": "Manchester City အသင်း၏ စာရင်းစစ်များကို စစ်ဆေးမှု စတင်ပြုလုပ်",
    "summary_my": "ဘဏ္ဍာရေးဆိုင်ရာ သတင်းပို့ကောင်စီက စုံစမ်းစစ်ဆေးမှု စတင်ခဲ့ပြီး စာရင်းစစ်လေးဦးကိုလည်း စစ်ဆေးလျက်ရှိသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/investigation-opened-into-auditors-of-manchester-city-accounts",
-   "published": "2026-12-11T15:34:14Z"
+   "published": "2026-12-11T15:34:14Z",
+   "has_body": true
   },
   {
    "id": "a-d652c67f9dea12",
@@ -1009,7 +1076,8 @@
    "title_my": "ယူကရိန်း၏ သိမ်းပိုက်ခံနယ်မြေများရှိ ရုံးခန်းများကို ပိတ်ရန် ရုရှားအား FIA အမိန့်ပေး",
    "summary_my": "ယူကရိန်း၏ သိမ်းပိုက်ခံနယ်မြေများတွင် ဖွင့်လှစ်ထားသည့် မော်တော်ယာဉ်အဖွဲ့ချုပ်၏ ရုံးခန်းများကို ပိတ်သိမ်းရန် ရုရှားကို အမိန့်ပေးထားသည်။",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo",
-   "published": "2026-12-11T15:31:48Z"
+   "published": "2026-12-11T15:31:48Z",
+   "has_body": true
   },
   {
    "id": "a-f98a9cf47fa159",
@@ -1019,7 +1087,8 @@
    "title_my": "လေဝင်ပေါက်များ",
    "summary_my": "လေကြောင်းပညာအစပြုသူများအတွက် လမ်းညွှန်ချက်ဖြစ်ပြီး ခေတ်မီလေယာဉ်အများစုတွင် ဂျက်အင်ဂျင်ဟုလည်းခေါ်သော ဓာတ်ငွေ့တာไบน์အင်ဂျင်များကို အသုံးပြုကြသည်။ ၎င်းတို့အားလုံးတွင် လေကိုအင်ဂျင်တွင်းသို့ သွင်းယူရန် လေဝင်ပေါက်များ ပါရှိသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/inlets/",
-   "published": "2026-12-11T15:29:38Z"
+   "published": "2026-12-11T15:29:38Z",
+   "has_body": true
   },
   {
    "id": "a-efb33d76779fa8",
@@ -1029,7 +1098,8 @@
    "title_my": "လေထန်နှုန်းထက်မြန်သော နော့ဇယ်",
    "summary_my": "လေကြောင်းပညာအစပြုသူများအတွက် လမ်းညွှန်ချက်ဖြစ်ပြီး ခေတ်မီလေယာဉ်များတွင် တွန်းကန်အားထုတ်လုပ်ရန် နော့ဇယ်များ ပါရှိသည်။ ဓာတ်ငွေ့တာไบน์အင်ဂျင်အမျိုးမျိုးရှိသော်လည်း အားလုံးတွင် ဘုံပါဝင်သည့် အစိတ်အပိုင်းများ ရှိကြသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-nozzle/",
-   "published": "2026-12-11T15:29:22Z"
+   "published": "2026-12-11T15:29:22Z",
+   "has_body": true
   },
   {
    "id": "a-8389ac2cce3abe",
@@ -3057,70 +3127,6 @@
    "summary_my": "AC Milan အသင်းကို ရှုံးနိမ့်ခဲ့မှုမှ သင်ခန်းစာယူမည်ဖြစ်ကြောင်း Regis Le Bris က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o",
    "published": "2026-12-10T23:55:41Z"
-  },
-  {
-   "id": "a-10f6db99e3a633",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Raging floods deluge parts of northeast Afghanistan",
-   "title_my": "အာဖဂန်နစ္စတန် အရှေ့မြောက်ပိုင်းတွင် အပြင်းအထန် ရေကြီးနစ်မြုပ်မှုများ ဖြစ်ပွား",
-   "summary_my": "အာဖဂန်နစ္စတန် သတင်းဌာနများသည် အရှေ့မြောက်ပိုင်း بدakhshan ပြည်နယ်တွင် ဆိုးရွားသော ရေကြီးမှုများကို ပြသသည့် ဗီဒီယိုများကို ထုတ်လွှင့်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
-   "published": "2026-12-10T23:47:20Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-d8f43f0e41e695",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-   "title_my": "ကြောက်ရွံ့နေသည့် လူထေုခါင်းဆောင်များကို ကျွန်ုပ်တို့ မလိုပါ - နယူးယောက်စားဖိုမှူး သတ်ဖြတ်ခံရမှုကို ရှုတ်ချရန် တရုတ်နာမည်ကျော်များကို တိုက်တွန်း",
-   "summary_my": "တရုတ် ဆိုရှယ်မီဒီယာ အသုံးပြုသူများသည် Liang Jie Cai အတွက် နာမည်ကျော်များက ပြောဆိုပေးရန် တောင်းဆိုနေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go",
-   "published": "2026-12-10T23:43:05Z"
-  },
-  {
-   "id": "a-84fddde5e8334f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "How Vikings unlocked T.J. Hockenson even before Kirk Cousins arrived",
-   "title_my": "Kirk Cousins မရောက်လာမီကတည်းက Vikings တို့သည် T.J. Hockenson ကို မည်သို့ အသုံးချခဲ့ကြသနည်း",
-   "summary_my": "Hockenson သည် 2023 ဒူးဒဏ်ရာရရှိခဲ့ပြီးနောက် ပုံစံကောင်းပျောက်ဆုံးနေခဲ့သော်လည်း ယခုရာသီတွင် ပြန်လည်ကောင်းမွန်လာခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50731339/vikings-tj-hockenson-kirk-cousins-free-agency",
-   "published": "2026-12-10T23:41:31Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-b94a5b9fbc4313",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump awarded honorary FBI agent title despite felony convictions",
-   "title_my": "ရာဇဝတ်မှုဖြင့် ပြစ်ဒဏ်ချမှတ်ခံထားရသော်လည်း Trump အား FBI ဂုဏ်ထူးဆောင်အေးဂျင့်ဘွဲ့ ချီးမြှင့်",
-   "summary_my": "အမေရိကန်သမ္မတ Donald Trump အား FBI ဘွဲ့နှင်းသဘင် အခမ်းအနားတွင် ဂုဏ်ထူးဆောင် FBI အထူးအေးဂျင့်အဖြစ် အမည်ပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
-   "published": "2026-12-10T23:39:32Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-c2d48c063a1d5b",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'Non-negotiable' - Frank rules out January Palace exit for Mateta",
-   "title_my": "ဇန်နဝါရီလတွင် Palace မှ Mateta ထွက်ခွာခြင်းကို Frank ပယ်ချ",
-   "summary_my": "Crystal Palace မန်နေဂျာ Thomas Frank က တိုက်စစ်မှူး Jean-Philippe Mateta သည် ဇန်နဝါရီလတွင် ကလပ်အသင်းမှ ထွက်ခွာမည်မဟုတ်ကြောင်း အာမခံချက်ပေးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo",
-   "published": "2026-12-10T23:39:26Z"
-  },
-  {
-   "id": "a-21399cd4c5981b",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NFL Week 14 arrivals: Patriots' Mack Hollins wears classic uniform of Pats legend",
-   "title_my": "NFL သီတင်းပတ် 14 ရောက်ရှိလာမှု - Patriots မှ Mack Hollins သည် ဂန္ထဝင်ကစားသမား၏ ယူနီဖောင်းကို ဝတ်ဆင်",
-   "summary_my": "သီတင်းပတ် 14 တွင် လိဂ်တစ်ဝန်းမှ ထိပ်တန်း အကြိုပွဲစဉ်များနှင့် ရောက်ရှိလာမှုများကို စုစည်းတင်ပြထားသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
-   "published": "2026-12-10T23:35:57Z",
-   "body_skip": true
   }
  ]
 }
