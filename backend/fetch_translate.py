@@ -315,6 +315,10 @@ class ModelChain:
             model = self.models[i]
             try:
                 return call_gemini(body, api_key, model)
+            except OverloadError as err:
+                last = err
+                log(f"[model] {model} အလုပ်များနေ (503)၊ ယာယီ နောက် model ကို စမ်းသည်")
+                i += 1  # ယာယီသာ၊ model ကို မဖယ်
             except (QuotaError, ModelNotFoundError) as err:
                 last = err
                 log(f"[model] {model} မသုံးနိုင် ({type(err).__name__})၊ နောက် model သို့ ပြောင်းသည်")
@@ -322,10 +326,6 @@ class ModelChain:
                     self.index += 1  # quota ပြည့်/မရှိ -> ဒီ run တစ်ခုလုံး ကျော်
                 i += 1
                 self._log_available(api_key, log)
-            except OverloadError as err:
-                last = err
-                log(f"[model] {model} အလုပ်များနေ (503)၊ ယာယီ နောက် model ကို စမ်းသည်")
-                i += 1  # ယာယီသာ၊ model ကို မဖယ်
         # model အားလုံး မသုံးနိုင်တော့ -> QuotaError ဖြင့် ရပ် (ကြိုးစားခွင့်မလျှော့၊ နောက် run တွင် ပြန်ကြိုးစား)
         raise QuotaError(f"model အားလုံး မသုံးနိုင်ပါ: {str(last)[:200]}")
 
