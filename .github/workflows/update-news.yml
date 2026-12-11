@@ -41,4 +41,13 @@ jobs:
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
           git commit -m "Update news"
-          git push || (git pull --rebase origin main && git push)
+          if ! git push; then
+            # အခြား run နှင့် တိုက်မိလျှင်: docs ကိုသာ ကိုယ့်ရလဒ်ဖြင့် ထားပြီး အသစ်ဆုံး main ပေါ်တင်ပြန်ရေး
+            git fetch -q origin main
+            rm -rf "$RUNNER_TEMP/docs_keep" && cp -r docs "$RUNNER_TEMP/docs_keep"
+            git reset -q --hard origin/main
+            rm -rf docs && cp -r "$RUNNER_TEMP/docs_keep" docs
+            git add -A docs
+            git diff --cached --quiet || git commit -q -m "Update news"
+            git push
+          fi
