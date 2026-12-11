@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:27:10Z",
+ "updated": "2026-12-11T16:35:50Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,28 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-022f6b0c68f611",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Mosquitoes seem to have a taste for people who party hard",
+   "title_my": "ခြင်များသည် ပါတီပွဲ ပျော်ပါးသူများကို ပိုမိုကိုက်ခဲလိုပုံရ",
+   "summary_my": "\"ခြင်ကိုက်ခံရမှုကို နည်းနိုင်သမျှနည်းအောင် လုပ်ဆောင်လိုပါက ဘီယာသောက်သုံးမှုကို လျှော့ချပြီး နေလောင်ကာခရမ် ထပ်မံလိမ်းပေးသင့်ပါသည်။\"",
+   "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+   "published": "2026-12-11T16:25:10Z",
+   "has_body": true
+  },
+  {
+   "id": "a-7f00cb24c582a1",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Zoe Kleinman: The passport hacker was on our side - we might not be so lucky next time",
+   "title_my": "Zoe Kleinman- ပတ်စပို့ဟက်ကာသည် ကျွန်ုပ်တို့ဘက်တွင် ရှိနေခဲ့သော်လည်း နောက်တစ်ကြိမ်တွင်မူ ကျွန်ုပ်တို့ ဤမျှ ကံကောင်းချင်မှ ကံကောင်းမည်",
+   "summary_my": "Eaton Zveare သည် ရာဇဝတ်သားများထက် အလျင်အမြန်း အားနည်းချက်များကို ရှာဖွေရန် ကြိုးပမ်းသည့် ဟက်ကာတစ်ဦးဖြစ်သော်လည်း AI ကြောင့် အခြေအနေများ ပြောင်းလဲလာနေပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo",
+   "published": "2026-12-11T16:21:44Z",
+   "has_body": true
   },
   {
    "id": "a-e3cb019e5342a5",
@@ -32,7 +54,7 @@
    "summary_my": "အပူပေးပန့် စတက်အပ် Karman Industries သည် ဒေတာစင်တာ အအေးပေးရေးဘက်သို့ ကူးပြောင်းပြီးနောက် ဒေါ်လာ 320 သန်းတန် Series B ရန်ပုံငွေ အမြောက်အမြား ရရှိခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
    "published": "2026-12-11T16:10:27Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-f8e4264d65521e",
@@ -54,7 +76,73 @@
    "summary_my": "ထိုကန့်သတ်ချက်များသည် လွန်ခဲ့သောနှစ်များအတွင်း လျှင်မြန်စွာ ကြီးထွားလာခဲ့သည့် ဆေးခြောက်ပင်အခြေခံ THC ထုတ်ကုန်လုပ်ငန်းကို ခြိမ်းခြောက်လျက်ရှိသည်။",
    "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
    "published": "2026-12-11T16:07:17Z",
-   "body_tries": 1
+   "body_tries": 2
+  },
+  {
+   "id": "a-250b7635a6c5d1",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Vectored Thrust",
+   "title_my": "လမ်းကြောင်းပြောင်းတွန်းအား (Vectored Thrust)",
+   "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ်တစ်စင်း ပျံသန်းရာတွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားဟူသော အား 4 မျိုး သက်ရောက်ပါသည်။ လေထုထဲတွင် လေယာဉ်၏ ရွေ့လျားမှုသည် အဆိုပါ အားအမျိုးမျိုး၏ နှိုင်းယှဉ်ပမာဏနှင့် လေယာဉ်၏ တည်ရှိပုံအပေါ် မူတည်ပြီး ခရီးစဉ်အတိုင်း ပျံသန်းချိန်တွင် အား 4 မျိုးစလုံး မျှခြေဖြစ်ကာ လေယာဉ်သည် ပုံမှန်အရှိန်ဖြင့် ရွေ့လျားပါသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vectored-thrust/",
+   "published": "2026-12-11T16:07:07Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b063b35205faff",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Thrust-to-Weight Ratio",
+   "title_my": "တွန်းအားနှင့် အလေးချိန် အချိုး (Thrust-to-Weight Ratio)",
+   "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- ပျံသန်းနေသော လေယာဉ်ပေါ်တွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားဟူ၍ သက်ရောက်နေသော အား 4 မျိုး ရှိပါသည်။ အားများသည် ပမာဏနှင့် လားရာ နှစ်ခုစလုံးရှိသည့် ဗက်တာပမာဏများဖြစ်ပြီး လေယာဉ်၏ ရွေ့လျားမှုသည် အဆိုပါ အားများ၏ ပမာဏနှင့် လားရာတို့အပေါ် မူတည်ပါသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-to-weight-ratio/",
+   "published": "2026-12-11T16:06:53Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6db5de433fbbc4",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Forces in a Climb",
+   "title_my": "အထက်သို့ ပျံတက်စဉ် သက်ရောက်သော အားများ",
+   "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ်တစ်စင်း ပျံသန်းရာတွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားဟူသော အား 4 မျိုး သက်ရောက်ပါသည်။ လေထုထဲတွင် လေယာဉ်၏ ရွေ့လျားမှုသည် အဆိုပါ အားအမျိုးမျိုး၏ နှိုင်းယှဉ်ပမာဏနှင့် လေယာဉ်၏ တည်ရှိပုံအပေါ် မူတည်ပါသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb/",
+   "published": "2026-12-11T16:06:33Z",
+   "has_body": true
+  },
+  {
+   "id": "a-3b113b89fdd69a",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Airplane Cruise – Balanced Forces",
+   "title_my": "လေယာဉ် ပုံမှန်ပျံသန်းမှု – မျှခြေဖြစ်သော အားများ",
+   "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ် ပျံသန်းရာတွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားဟူသော အား 4 မျိုး သက်ရောက်ပါသည်။ အားဟူသည် ပမာဏနှင့် လားရာ နှစ်ခုစလုံး ပါဝင်သော ဗက်တာပမာဏတစ်ခု ဖြစ်ပါသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise/",
+   "published": "2026-12-11T16:06:17Z",
+   "has_body": true
+  },
+  {
+   "id": "a-cff1f5e44d984b",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Range-Constant Velocity",
+   "title_my": "ပျံသန်းနိုင်သည့် အကွာအဝေး - ပုံမှန်အရှိန်",
+   "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ်တစ်စင်းသည် မတင်အားနှင့် အလေးချိန် ညီမျှပြီး တွန်းအားနှင့် လေခုခံအား ညီမျှသည့် ပုံမှန်အရှိန်နှင့် ညီညာသော ပျံသန်းမှုကို ထိန်းသိမ်းထားနိုင်သည်။ လေယာဉ်ပေါ်တွင် အသားတင် ပြင်ပအား မရှိသောကြောင့် လေယာဉ်သည် ပုံမှန် အရှိန်ကို ထိန်းထားနိုင်ပါသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity/",
+   "published": "2026-12-11T16:05:45Z",
+   "has_body": true
+  },
+  {
+   "id": "a-cbc1012ac17b97",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Maximum Flight Time",
+   "title_my": "အများဆုံး ပျံသန်းနိုင်ချိန်",
+   "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ်တစ်စင်းသည် မတင်အားနှင့် အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားတို့ ညီမျှသော ပုံမှန်အရှိန်ဖြင့် ညီညာစွာ ပျံသန်းနိုင်သည်။ လေယာဉ်ပေါ်တွင် အသားတင် ပြင်ပအား သက်ရောက်မှုမရှိသဖြင့် နယူတန်၏ ပထမနိယာမအတိုင်း လေယာဉ်သည် ပုံမှန်အရှိန်ကို ဆက်လက်ထိန်းသိမ်းထားသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/maximum-flight-time/",
+   "published": "2026-12-11T16:05:27Z",
+   "has_body": true
   },
   {
    "id": "a-2d350c2846b78b",
@@ -65,7 +153,7 @@
    "summary_my": "အမေရိကန်အရာရှိများသည် AI ကို အကန့်အသတ်ဖြင့် ပြည်သူပိုင်ပြုလုပ်ခြင်းကို လေ့လာဆန်းစစ်နေကြသော်လည်း နိုင်ငံခြားသား နိုင်ငံသားဖြစ်မှု၊ မူးယစ်ဆေးသုံးစွဲမှုနှင့် ပုံမှန်မဟုတ်သော လူနေမှုဘဝပုံစံများသည် Silicon Valley ၏ လိုလားအပ်ဆုံး ရှေ့တန်း AI သုတေသီအချို့အတွက် လုံခြုံရေးခွင့်ပြုချက် ရရှိရေးကို ရှုပ်ထွေးစေနိုင်သည်။",
    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
    "published": "2026-12-11T16:05:06Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-ffcfcddb129731",
@@ -75,7 +163,18 @@
    "title_my": "Acorn Computers ပူးတွဲတည်ထောင်သူ Chris Curry အသက် 80 အရွယ်တွင် ကွယ်လွန်",
    "summary_my": "Curry သည် ဗြိတိသျှ ကျောင်းသူကျောင်းသား မျိုးဆက်တစ်ခုကို IT နှင့် မိတ်ဆက်ပေးခဲ့သည့် BBC Micro ကွန်ပျူတာများကို တီထွင်ခဲ့သူဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-   "published": "2026-12-11T16:02:35Z"
+   "published": "2026-12-11T16:02:35Z",
+   "has_body": true
+  },
+  {
+   "id": "a-22fa08ff759e75",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Jamie Murray seeks Davis Cup captaincy but defers to Andy",
+   "title_my": "ဂျေမီ မာရေး က ဒေးဗစ်ဆပ် အသင်းခေါင်းဆောင် ရာထူးကို လိုချင်သော်လည်း အန်ဒီ ကို ဦးစားပေးမည်ဟု ဆို",
+   "summary_my": "ဂျေမီ မာရေး က ဗြိတိန်၏ ဒေးဗစ်ဆပ် အသင်းခေါင်းဆောင် ဖြစ်လာရန် စိတ်ဝင်စားကြောင်း အတည်ပြုခဲ့သော်လည်း အကယ်၍ ညီဖြစ်သူ အန်ဒီ က ထိုရာထူးကို လိုချင်ပါက ရရှိသွားဖွယ်ရှိသည်ဟု ယူဆထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/cx7v2yvrld14o",
+   "published": "2026-12-11T16:01:46Z"
   },
   {
    "id": "a-ef93fd92cc57f2",
@@ -1152,8 +1251,7 @@
    "title_my": "ရာထူးမှဆင်းပေးခဲ့ရသည့် အစ္စရေးဝန်ကြီးချုပ်ဟောင်း နေတန်ယာဟုက Eisenkot ကို ဆန့်ကျင်ဆန္ဒပြရန် တိုက်တွန်း",
    "summary_my": "နိုင်ငံရေးနှင့် တရားဥပဒေအရ ဖိအားပေးမှုများကို ကြည့်ကာ ရာထူးမှကျဆင်းခဲ့သော ခေါင်းဆောင်က 'မကောင်းဆိုးဝါးဆန်ပြီး ဘယ်ယွန်းဆန်ကာ အန္တရာယ်ကြီးမားသော အစိုးရ' ကို ဖြုတ်ချမည်ဟု ကတိပြုခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
-   "published": "2026-12-11T11:26:09Z",
-   "has_body": true
+   "published": "2026-12-11T11:26:09Z"
   },
   {
    "id": "a-45504126b57fe2",
@@ -1184,8 +1282,7 @@
    "title_my": "တတိယမြောက် ကမ္ဘာ့ချန်ပီယံဆုကို လိုလားနေသည့် Wright အပေါ် သံသယရှိသူများ ဖိအားပေးနေ",
    "summary_my": "Peter Wright သည် ခက်ခဲပင်ပန်းသည့် တစ်နှစ်တာကို ဖြတ်သန်းခဲ့ရသော်လည်း PDC ကမ္ဘာ့ဒတ်စ်ချန်ပီယံဆုကို တတိယအကြိမ် ရယူနိုင်စွမ်းရှိကြောင်း သံသယဝင်နေသူများကို သက်သေပြလိုနေသည်။",
    "url": "https://www.bbc.co.uk/sport/darts/articles/c3qj5pdy75kko",
-   "published": "2026-12-11T11:10:31Z",
-   "has_body": true
+   "published": "2026-12-11T11:10:31Z"
   },
   {
    "id": "a-c108feb52a70f7",
@@ -1195,8 +1292,7 @@
    "title_my": "အစ္စရေးဆိပ်ကမ်းများသို့ သွားရောက်သည့် သင်္ဘောများကို ဟော်မုဇ်ရေလက်ကြားတွင် ၂၄ လကြာ ပိတ်ပင်မည့် အီရန်၏ ဆုံးဖြတ်ချက်",
    "summary_my": "အီရန်သည် အစ္စရေးနှင့် သက်ဆိုင်သော သင်္ဘောများကို ဟော်မုဇ်ရေလက်ကြားတွင် ပိတ်ပင်ထားပြီးဖြစ်ရာ ဤပိတ်ပင်မှုအသစ်က အခြေအနေကို မည်သို့ပြောင်းလဲစေမည်နည်း။",
    "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
-   "published": "2026-12-11T11:05:38Z",
-   "has_body": true
+   "published": "2026-12-11T11:05:38Z"
   },
   {
    "id": "a-a4134213e68584",
@@ -1206,8 +1302,7 @@
    "title_my": "နယ်စပ်စနစ်များ၏ အားနည်းချက်များကြောင့် ကမ္ဘာ့ခေါင်းဆောင်များ၏ राहးဝှက်လက်မှတ် အချက်အလက်များ ပေါက်ကြား",
    "summary_my": "အစိုးရအရာရှိများ၊ ထိပ်တန်းအလုပ်အမှုဆောင်များနှင့် နာမည်ကျော်များအပါအဝင် သန်းနှင့်ချီသော ခရီးသွားများ၏ အရေးကြီးအချက်အလက်များ ပေါက်ကြားခဲ့သည်။",
    "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
-   "published": "2026-12-11T11:00:59Z",
-   "has_body": true
+   "published": "2026-12-11T11:00:59Z"
   },
   {
    "id": "a-8f35e9aba62454",
@@ -1228,8 +1323,7 @@
    "title_my": "အင်တာနက်တွင် ကျော်ကြားသော Punch အမည်ရှိ မျောက်ငယ် အသက်တစ်နှစ်အရွယ်တွင် သေဆုံး",
    "summary_my": "မိခင်အစားထိုးပေးထားသည့် အရုပ်ကို ဖက်တွယ်ထားပုံကြောင့် အဆိုပါမျောက်ငယ်သည် အွန်လိုင်းတွင် နာမည်ကြီးလာခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
-   "published": "2026-12-11T10:55:51Z",
-   "has_body": true
+   "published": "2026-12-11T10:55:51Z"
   },
   {
    "id": "a-5b7213443e727a",
@@ -1239,8 +1333,7 @@
    "title_my": "Cummins ၏ အံ့ဩဖွယ် ဖမ်းယူမှု ရှိသော်လည်း နယူးဇီလန်က ဩစတြေးလျကို ဦးဆောင်ထား",
    "summary_my": "အသင်းခေါင်းဆောင် Pat Cummins ၏ အံ့ဩဖွယ် ဖမ်းယူမှုကြောင့် ရမှတ် 100 ပြည့်ခဲ့သူ Henry Nicholls ထွက်ခွာခဲ့ရသော်လည်း Perth တွင် နယူးဇီလန် ပထမအကြိမ် ပွဲထွက်ဦးဆောင်မှုကို ဩစတြေးလျ တားဆီးနိုင်ခဲ့ခြင်း မရှိပါ။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo",
-   "published": "2026-12-11T10:55:50Z",
-   "has_body": true
+   "published": "2026-12-11T10:55:50Z"
   },
   {
    "id": "a-de500fad53a947",
@@ -2991,101 +3084,6 @@
    "url": "https://www.espn.com/wnba/story/_/id/50744396/sources-liberty-hiring-ex-sky-coach-james-wade-new-coach",
    "published": "2026-12-10T20:23:30Z",
    "body_skip": true
-  },
-  {
-   "id": "a-27ad4eedba5540",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "MLB, MLBPA meet for 1st time since lockout, remain far apart on salary cap",
-   "title_my": "MLB နှင့် MLBPA တို့ လော့ခ်အောက်ဖြစ်ပြီးနောက် ပထမဆုံးအကြိမ် တွေ့ဆုံဆွေးနွေးခဲ့သော်လည်း လစာကန့်သတ်ချက်အပေါ် သဘောထားကွဲလွဲဆဲ",
-   "summary_my": "MLB နှင့် MLBPA တို့သည် လော့ခ်အောက်ဖြစ်ပွားပြီးနောက် ကြာသပတေးနေ့တွင် ပထမဆုံးအကြိမ် တွေ့ဆုံခဲ့ကြသော်လည်း လစာကန့်သတ်ချက်ကိစ္စနှင့် ပုံမှန်ရာသီပွဲစဉ်များကို လျှော့ချရေးတို့နှင့်ပတ်သက်၍ တိုးတက်မှုတစ်စုံတစ်ရာ မရှိခဲ့ပေ။",
-   "url": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap",
-   "published": "2026-12-10T20:23:30Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-fb3274af630b4c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Grizzlies' Jerome (hamstring) to be reevaluated in 3 weeks",
-   "title_my": "Grizzlies အသင်းမှ Jerome (ပေါင်ကြွက်သားဒဏ်ရာ) ကို 3 ပတ်အကြာတွင် ထပ်မံစစ်ဆေးမည်",
-   "summary_my": "Grizzlies အသင်း၏ ဂတ်စ်ကစားသမား Ty Jerome တွင် ညာဘက်ပေါင်ကြွက်သား အသင့်အတင့် ဒဏ်ရာရရှိထားကြောင်း စစ်ဆေးတွေ့ရှိခဲ့ပြီး 3 ပတ်အကြာတွင် လူနာအခြေအနေကို ထပ်မံစစ်ဆေးသွားမည်ဖြစ်ကြောင်း အသင်းက ကြာသပတေးနေ့တွင် ကြေညာခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50744140/grizzlies-ty-jerome-least-3-weeks-hamstring-strain",
-   "published": "2026-12-10T20:23:30Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-3a35b342667638",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "U.S. House votes against moving forward with PCSA, likely dooming bill",
-   "title_my": "PCSA ဥပဒေကြမ်း ရှေ့ဆက်ရန် အမေရိကန်အောက်လွှတ်တော်က မဲခွဲပယ်ချခဲ့ပြီး အဆိုပါ ဥပဒေကြမ်းမှာ ပျက်ပြယ်သွားဖွယ်ရှိ",
-   "summary_my": "အမေရိကန်အောက်လွှတ်တော်သည် ကောလိပ်အားကစားကာကွယ်ရေးဥပဒေကြမ်းကို ဆက်လက်မလုပ်ဆောင်ရန် ကြာသပတေးနေ့တွင် မဲခွဲပယ်ချခဲ့ပြီး ယင်းဥပဒေကြမ်းမှာ အဆုံးသတ်သွားဖွယ်ရှိနေသည်။",
-   "url": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
-   "published": "2026-12-10T20:23:29Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-89dc90bb31791a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Who is Israel’s new prime minister, Gadi Eisenkot?",
-   "title_my": "အစ္စရေး၏ ဝန်ကြီးချုပ်သစ် ဂါဒီအီเซန်ကော့ ဆိုသည်မှာ မည်သူနည်း",
-   "summary_my": "IDF ၏ ყოფილიဦးစီးချုပ် ဂါဒီအီเซန်ကော့သည် အစ္စရေး၏ ဝန်ကြီးချုပ်သစ် ဖြစ်လာသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
-   "published": "2026-12-10T20:22:42Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-489ae4dec81295",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
-   "title_my": "ဂါဒီအီเซန်ကော့သည် နေတန်ယာဟု၏နေရာတွင် အစားထိုးဝင်ရောက်ကာ အစ္စရေး၏ ဝန်ကြီးချုပ်သစ် ဖြစ်လာ",
-   "summary_my": "ကနက်ဆက်လွှတ်တော်တွင် မဲပေးခဲ့ကြသော လွှတ်တော်အမတ် ၅၈ ဦးက အီเซန်ကော့ကို ယုံကြည်မှုမဲပေး ထောက်ခံခဲ့ကြပြီး အမတ် ၅၀ က ကန့်ကွက်မဲပေးခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
-   "published": "2026-12-10T20:21:38Z"
-  },
-  {
-   "id": "a-b763b0131bdcf2",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-   "title_my": "Stellantis ကုမ္ပဏီ၏ Maserati အမှတ်တံဆိပ် ပြန်လည်ဦးမော့လာစေရေး အစီအစဉ်တွင် တရုတ်နိုင်ငံနှင့် ပူးပေါင်းမှုများ၊ ထုတ်ကုန်အသစ်များနှင့် ဒူဘိုင်းရှိ ကျွန်းတစ်ကျွန်း ပါဝင်",
-   "summary_my": "Maserati သည် ၂၀၂၈ ခုနှစ်အတွက် Levante SUV အသစ်နှင့် ၂၀၃၀ ခုနှစ်အတွက် Quattroporte ပုံစံတူ ကော့စ်အိုဗာ မော်တော်ယာဉ်တို့ကို စီစဉ်လျက်ရှိသည်။",
-   "url": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
-   "published": "2026-12-10T20:17:50Z"
-  },
-  {
-   "id": "a-91597b56ca7c5c",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Europa League roundup: Høgh’s late penalty lifts Celtic’s hopes as Palace draw in Poland",
-   "title_my": "Europa League ပွဲစဉ်များအကျဉ်းချုပ် - Celtic အသင်း၏ မျှော်လင့်ချက်ကို Høgh ၏ ပွဲချိန်နောက်ပိုင်း പെနယ်တီက မြှင့်တင်ပေးခဲ့ပြီး Palace မှာ ပိုလန်တွင် သရေကျ",
-   "summary_my": "Martin O’Neill ၏ အသင်းသည် နောက်မှလိုက်ကစားရင်း Omonia ကို အနိုင်ယူခဲ့ပြီး Nketiah ၏ သွင်းဂို့ကြောင့် Palace အတွက် ပိုလန်တွင် အမှတ်ရရှိခဲ့သည်။ Kasper Høgh သည် ပွဲချိန် 89 မိနစ် പെနယ်တီဂိုးဖြင့် Celtic အသင်းအား ယူရိုပါလိဂ် သုံးပွဲဆက်တိုက် အနိုင်ရရှိစေခဲ့ပြီး ၎င်း၏ ဂိုးပေါက်ပျောက်ဆုံးမှုကို အဆုံးသတ်နိုင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/10/europa-league-roundup-celtic-omonia-jagiellonia-crystal-palace-bournemouth-viktoria-brighton-monaco",
-   "published": "2026-12-10T20:13:58Z"
-  },
-  {
-   "id": "a-45547830d93a5e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Women in Yemen face growing hardship as war rages on",
-   "title_my": "ယီမင်နိုင်ငံတွင် စစ်ပွဲများ ပြင်းထန်လာသည်နှင့်အမျှ အမျိုးသမီးများသည် အခက်အခဲများနှင့် ရင်ဆိုင်နေရ",
-   "summary_my": "တိုက်ပွဲများ ပြင်းထန်လာသည်နှင့်အမျှ ယီမင်နိုင်ငံအတွင်းရှိ လူသန်းပေါင်းများစွာသည် လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အကျပ်အတည်းကို ရင်ဆိုင်နေကြရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
-   "published": "2026-12-10T20:12:28Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-6adfe9f84492b5",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "See if you can solve the GCHQ Christmas card challenge",
-   "title_my": "GCHQ ခရစ္စမတ်ကတ် စိန်ခေါ်မှုကို သင် ဖြေရှင်းနိုင်မလား ကြည့်ပါ",
-   "summary_my": "ထောက်လှမ်းရေးအေဂျင်စီမှ ထုတ်ပြန်သော နာမည်ကြီး ပဟေဠိများစာရင်းတွင် ရောနှောနေသော ခရစ္စမတ်သီချင်းစာသားများ ပါဝင်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5m2lppz194no",
-   "published": "2026-12-10T20:12:24Z"
   }
  ]
 }
