@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:33:54Z",
+ "updated": "2026-12-11T21:03:02Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,28 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-258b5fbced1788",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "title_my": "SpaceX သည် ၎င်း၏ ဒေတာစင်တာပတ်လည်တွင် 64 ပေအမြင့်ရှိ နံရံတစ်ခုကို တည်ဆောက်နေသည်",
+   "summary_my": "SpaceX ၏ Colossus ဒေတာစင်တာများသည် ဆူညံသံပူပန်မှုများကြောင့် တရားစွဲဆိုမှုများနှင့် ရင်ဆိုင်နေရသည်။ နံရံတစ်ခုက ဤပြဿနာကို ဖြေရှင်းနိုင်မည်လော။",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "published": "2026-12-11T20:57:05Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6545838777c35d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UK PM Burnham details 54 Man City events after criticism of links to club",
+   "title_my": "ယူကေ ဝန်ကြီးချုပ် ဘာနမ်သည် ကလပ်အသင်းနှင့် ပတ်သက်မှုများအပေါ် ဝေဖန်ခံရပြီးနောက် Man City နှင့် ပတ်သက်သည့် အဖြစ်အပျက် 54 ခုကို ရှင်းလင်းပြောကြား",
+   "summary_my": "ပရီးမီးယားလိဂ် ကလပ်အသင်းပိုင်ရှင်များကို ထောက်ခံမှုအပေါ် ဝေဖန်ခံရပြီးနောက် Andy Burnham သည် Manchester City တာဝန်ရှိသူများနှင့် တွေ့ဆုံခဲ့သည့် အဖြစ်အပျက် 54 ခုကို အသေးစိတ် ထုတ်ဖော်ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
+   "published": "2026-12-11T20:23:05Z",
+   "has_body": true
   },
   {
    "id": "a-6833baa7bedad7",
@@ -54,7 +76,7 @@
    "summary_my": "ရွှေ့ဆိုင်းထားသော အာရှဖလားပြိုင်ပွဲမတိုင်မီ Qatar အသင်းနည်းပြ Julen Lopetegui ရာထူးမှ ထွက်ခွာခဲ့ပြီး Roberto Martinez ကို ဆက်လက်ခန့်အပ်ရန် စီစဉ်ထားသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/11/qatar-coach-lopetegui-falls-ahead-of-asian-cup-with-martinez-lined-up?traffic_source=rss",
    "published": "2026-12-11T20:06:26Z",
-   "body_tries": 1
+   "body_tries": 2
   },
   {
    "id": "a-7a9c6a93b1a295",
@@ -120,7 +142,7 @@
    "summary_my": "ပြည်နယ်ကူးစက်ရောဂါဗေဒပညာရှင်များသည် ယခုသัป္ပាហ်တွင် ဝက်သက်ရောဂါကြောင့် သေဆုံးမှုအတွက် တူညီသောသတ်မှတ်ချက်တစ်ခုကို ကြေညာခဲ့သည်။",
    "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
    "published": "2026-12-11T19:49:32Z",
-   "body_tries": 2
+   "body_tries": 3
   },
   {
    "id": "a-167856fceba6c5",
@@ -1307,8 +1329,7 @@
    "title_my": "ယူကရိန်း၏ သိမ်းပိုက်ခံနယ်မြေများရှိ ရုံးခန်းများကို ပိတ်ရန် ရုရှားအား FIA အမိန့်ပေး",
    "summary_my": "ယူကရိန်း၏ သိမ်းပိုက်ခံနယ်မြေများတွင် ဖွင့်လှစ်ထားသည့် မော်တော်ယာဉ်အဖွဲ့ချုပ်၏ ရုံးခန်းများကို ပိတ်သိမ်းရန် ရုရှားကို အမိန့်ပေးထားသည်။",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo",
-   "published": "2026-12-11T15:31:48Z",
-   "has_body": true
+   "published": "2026-12-11T15:31:48Z"
   },
   {
    "id": "a-f98a9cf47fa159",
@@ -1318,8 +1339,7 @@
    "title_my": "လေဝင်ပေါက်များ",
    "summary_my": "လေကြောင်းပညာအစပြုသူများအတွက် လမ်းညွှန်ချက်ဖြစ်ပြီး ခေတ်မီလေယာဉ်အများစုတွင် ဂျက်အင်ဂျင်ဟုလည်းခေါ်သော ဓာတ်ငွေ့တာไบน์အင်ဂျင်များကို အသုံးပြုကြသည်။ ၎င်းတို့အားလုံးတွင် လေကိုအင်ဂျင်တွင်းသို့ သွင်းယူရန် လေဝင်ပေါက်များ ပါရှိသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/inlets/",
-   "published": "2026-12-11T15:29:38Z",
-   "has_body": true
+   "published": "2026-12-11T15:29:38Z"
   },
   {
    "id": "a-efb33d76779fa8",
@@ -3124,26 +3144,6 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
    "published": "2026-12-11T01:50:51Z",
    "body_skip": true
-  },
-  {
-   "id": "a-709d35ce06cdee",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Australia v New Zealand: first men’s Test, day three – live",
-   "title_my": "သြစတြေးလျနှင့် နယူးဇီလန် - ပထမအကြိမ် အမျိုးသား နေ့ချင်း ၁ စမ်းသပ်ပွဲ၊ တတိယနေ့ - တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "ပါ့သ်မြို့ရှိ Optus స్టేਡੀယမ်တွင် ကျင်းပသည့် အဖွင့်ပွဲစဉ်မှ အချက်အလက်များကို တင်ဆက်ပေးနေပါသည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/11/australia-v-new-zealand-first-test-day-three-cricket-optus-stadium-perth-live-updates",
-   "published": "2026-12-11T01:45:46Z"
-  },
-  {
-   "id": "a-aa1ac3f6154c79",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
-   "title_my": "ဥဇဘက်ကစ္စတန်နိုင်ငံမှ ဂျာဗိုခီယာ სින්ဒါရော့ဗ်သည် အသက် 21 နှစ်အရွယ်တွင် ကမ္ဘာ့စစ်တုရင်ချန်ပီယံဆုကို ဆွတ်ခူးရရှိ",
-   "summary_my": "အိန္ဒိယနိုင်ငံမှ ဂူကက်ရှ် ဒိုမာရာဂျူနှင့် ယှဉ်ပြိုင်ကစားသည့် ပွဲစဉ် ၁၄ ပွဲအနက် ပွဲတစ်ပွဲ အလိုတွင်ပင် စင်ဒါရော့ဗ်က ချန်ပီယံဆုကို ရယူနိုင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
-   "published": "2026-12-11T01:42:30Z"
   }
  ]
 }
