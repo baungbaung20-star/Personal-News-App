@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:05:30Z",
+ "updated": "2026-12-11T17:36:25Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -10,6 +10,105 @@
    "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-9a4611e1942d2d",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
+   "title_my": "တရားဝင်ခွင့်ပြုချက်မရှိဘဲ ဖုန်းခေါ်ဆိုမှု စောင့်ကြည့်မှုကို သက်တမ်းတိုးရန် ကြိုးပမ်းချက် လောလောဆယ်တွင် အောင်မြင်မှုမရှိ",
+   "summary_my": "လွှတ်တော်အတွင်းရှိ လုံခြုံရေးလိုလားသူများသည် အမျိုးသားကာကွယ်ရေး အခွင့်အာဏာအက်ဥပဒေ (NDAA) အတွင်း အငြင်းပွားဖွယ်ရာ စောင့်ကြည့်ထောက်လှမ်းရေး အာဏာကို ထည့်သွင်းရန် ကြိုးပမ်းမှု မအောင်မြင်ခဲ့ပါ။ သို့သော် FISA အတွက် တိုက်ပွဲမှာ ပြီးဆုံးသွားခြင်းမရှိသေးဘဲ အောက်လွှတ်တော် စည်းမျဉ်းကော်မတီက ၎င်းကို ပြန်လည်သုံးသပ်မည်ဟု သတင်းများထွက်ပေါ်နေသည်။",
+   "url": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
+   "published": "2026-12-11T17:23:51Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6bde7fd7817bd9",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Will there be clear skies for the peak of the Geminid meteor shower?",
+   "title_my": "Geminid ဥက္ကာခဲမိုး အထွတ်အထိပ်သို့ ရောက်ရှိချိန်တွင် ကောင်းကင်ယံသည် ရှင်းလင်းနေမည်လား",
+   "summary_my": "Geminid ဥက္ကာခဲမိုးသည် မကြာမီ အထွတ်အထိပ်သို့ ရောက်ရှိတော့မည်ဖြစ်ရာ ၎င်းကို မြင်တွေ့ရမည့် အခွင့်အလမ်းများက မည်သို့ရှိသနည်း။",
+   "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
+   "published": "2026-12-11T17:06:23Z",
+   "has_body": true
+  },
+  {
+   "id": "a-a33f0d863b4ec7",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Basic Object Motion",
+   "title_my": "အခြေခံ အရာဝတ္ထုများ ရွေ့လျားမှု",
+   "summary_my": "လေကြောင်းပညာ စတင်လေ့လာသူများအတွက် လမ်းညွှန်ချက်ဖြစ်ပြီး အရာဝတ္ထုများသည် နေရာရွှေ့ပြောင်းခြင်းနှင့် လှည့်ပတ်ခြင်းဟူ၍ နည်းလမ်းနှစ်မျိုးဖြင့် ရွေ့လျားကြသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+   "published": "2026-12-11T17:05:34Z",
+   "has_body": true
+  },
+  {
+   "id": "a-eff0be95d6ba07",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Motion of Free Falling Object",
+   "title_my": "လွတ်လပ်စွာ ကျဆင်းနေသော အရာဝတ္ထုများ၏ ရွေ့လျားမှု",
+   "summary_my": "လေဟာနယ်အတွင်း ကျဆင်းနေသော အရာဝတ္ထုတစ်ခုသည် ဆွဲငင်အားတစ်ခုတည်း၏ သက်ရောက်မှုကိုသာ ခံရပြီး ၎င်း၏ရွေ့လျားမှုကို နယူတန်၏ ဒုတိယနိယာមဖြင့် ရှင်းပြထားသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+   "published": "2026-12-11T17:04:57Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e38876faaafc1c",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Free Fall without Air Resistance",
+   "title_my": "လေထုခုခံအား မရှိဘဲ လွတ်လပ်စွာ ကျဆင်းခြင်း",
+   "summary_my": "လေဟာနယ်အတွင်း ကျဆင်းနေသော အရာဝတ္ထုတစ်ခုသည် အလေးချိန်ညီမျှခြင်းနှင့် ဆွဲငင်အားကို ခံရကာ ဆွဲငင်အားတန်ဖိုးမှာ 9.8 ဖြစ်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+   "published": "2026-12-11T17:04:40Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e2073fb232525b",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Falling Object with Air Resistance",
+   "title_my": "လေထုခုခံအားပါရှိသော ကျဆင်းနေသည့် အရာဝတ္ထု",
+   "summary_my": "လေထုထဲသို့ ကျဆင်းနေသော အရာဝတ္ထုတစ်ခုသည် အလေးချိန်ကို ကိုယ်စားပြုသည့် ဆွဲငင်အားနှင့် လေထုခုခံအားဟူသော ပြင်ပစွမ်းအားနှစ်ရပ်၏ သက်ရောက်မှုကို ခံရသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+   "published": "2026-12-11T17:04:24Z",
+   "has_body": true
+  },
+  {
+   "id": "a-d6cdd79b7c82ee",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Aircraft Motion – Newton’s first law",
+   "title_my": "လေယာဉ်ရွေ့လျားမှု - နယူတန်၏ ပထမနိယာម",
+   "summary_my": "ဆာ အီဇက်နယူတန်သည် 1686 ခုနှစ်တွင် ရွေ့လျားမှုဆိုင်ရာ နိယာមသုံးရပ်ကို တင်ပြခဲ့ပြီး ပထမနိယာមအရ အရာဝတ္ထုတိုင်းသည် ပြင်ပစွမ်းအား သက်ရောက်မှုမရှိပါက ငြိမ်သက်နေခြင်း သို့မဟုတ် တသမတ်တည်း ရွေ့လျားနေခြင်းကို ပြုလုပ်သည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+   "published": "2026-12-11T17:03:30Z",
+   "has_body": true
+  },
+  {
+   "id": "a-c2535ec05fef27",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Aircraft Translations",
+   "title_my": "လေယာဉ် ရွေ့လျားမှုများ",
+   "summary_my": "ကျွန်ုပ်တို့သည် အာကာသ ממדים သုံးခုနှင့် အချိန် ממድတစ်ခုပါဝင်သော ကမ္ဘာပေါ်တွင် နေထိုင်ကြပြီး အရာဝတ္ထုများသည် နေရာရွှေ့ပြောင်းခြင်း သို့မဟုတ် လှည့်ပတ်ခြင်းဖြင့် ရွေ့လျားနိုင်ကြသည်။",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+   "published": "2026-12-11T17:03:11Z",
+   "has_body": true
+  },
+  {
+   "id": "a-02d7ae63e54ec3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia’s Lavrov: West has been ‘absolutely hypocritical’ on Ukraine",
+   "title_my": "ရုရှားနိုင်ငံခြားရေးဝန်ကြီး လက်ဗရော့- အနောက်နိုင်ငံများသည် ယူကရိန်းအရေးတွင် လုံးဝမျက်နှာနှစ်ခုနှင့် ရှိနေသည်",
+   "summary_my": "အနောက်နိုင်ငံများကို ယုံကြည်ခြင်းသည် ရုရှားလူမျိုးများအတွက် အလုပ်မဖြစ်ခဲ့ကြောင်း နိုင်ငံခြားရေးဝန်ကြီး ဆာဂျေ လက်ဗရော့က ဝေဖန်ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss",
+   "published": "2026-12-11T17:00:00Z",
    "body_skip": true
   },
   {
@@ -68,6 +167,17 @@
    "has_body": true
   },
   {
+   "id": "a-1320adaaec1efb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
+   "title_my": "ပါးပါးလေးနင်းရသည့် အနေအထား- လက်ဘနွန်တွင် ဟစ်ဇဘိုလာနှင့် အစိုးရတို့၏ ရပ်တည်ချက်များ တင်းမာလာ",
+   "summary_my": "လက်နက်ကိုင်ဆောင်မှုနှင့် လက်နက်ဖျက်သိမ်းရေး အငြင်းပွားမှုများ ကြီးထွားလာသည်နှင့်အမျှ ဟစ်ဇဘိုလာနှင့် အစိုးရတို့၏ ပြောဆိုပုံများအရ ထိပ်တိုက်ရင်ဆိုင်မှုများ ဖြစ်လာနိုင်သည်ဟု ယူဆရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss",
+   "published": "2026-12-11T16:57:34Z",
+   "has_body": true
+  },
+  {
    "id": "a-59cd946429f679",
    "source": "BBC Sport",
    "category": "sport",
@@ -88,6 +198,17 @@
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/trimmed-aircraft/",
    "published": "2026-12-11T16:57:12Z",
    "has_body": true
+  },
+  {
+   "id": "a-a692e197e7a52a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
+   "title_my": "ဝန်ကြီးချုပ်သစ် အိုင်เซန်ကော့ လက်ထက်တွင် အပြောင်းအလဲဖြစ်လာမည်ကို ဂါဇာရှိ ပါလက်စတိုင်းများ သံသယဝင်နေ",
+   "summary_my": "ဂါဒီ အိုင်เซန်ကော့သည် အစ္စရေးဝန်ကြီးချုပ် ဘန်ဂျမင်နေတန်ယာဟု၏ နေရာတွင် အစားထိုး ဝင်ရောက်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss",
+   "published": "2026-12-11T16:54:56Z",
+   "body_skip": true
   },
   {
    "id": "a-21962a316f3c85",
@@ -306,7 +427,8 @@
    "title_my": "မီးရှူးမီးပန်းများ အသုံးပြုမှုကြောင့် Hibs နှင့် Rangers အသင်းတို့ စစ်ဆေးခံနေရ",
    "summary_my": "Premier Sports Cup ဗိုလ်လုပွဲတက်ရောက်ထားသည့် Hibernian နှင့် Rangers အသင်းတို့သည် ပရိသတ်များက မီးရှူးမီးပန်းများ အသုံးပြုခဲ့မှုကြောင့် စကော့တလန်ပရော်ဖက်ရှင်နယ်ဘောလုံးလိဂ်၏ စည်းကမ်းထိန်းသိမ်းရေးဆိုင်ရာ စစ်ဆေးမှုများနှင့် ရင်ဆိုင်နေရသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o",
-   "published": "2026-12-11T16:02:01Z"
+   "published": "2026-12-11T16:02:01Z",
+   "has_body": true
   },
   {
    "id": "a-22fa08ff759e75",
@@ -316,7 +438,8 @@
    "title_my": "ဂျေမီ မာရေး က ဒေးဗစ်ဆပ် အသင်းခေါင်းဆောင် ရာထူးကို လိုချင်သော်လည်း အန်ဒီ ကို ဦးစားပေးမည်ဟု ဆို",
    "summary_my": "ဂျေမီ မာရေး က ဗြိတိန်၏ ဒေးဗစ်ဆပ် အသင်းခေါင်းဆောင် ဖြစ်လာရန် စိတ်ဝင်စားကြောင်း အတည်ပြုခဲ့သော်လည်း အကယ်၍ ညီဖြစ်သူ အန်ဒီ က ထိုရာထူးကို လိုချင်ပါက ရရှိသွားဖွယ်ရှိသည်ဟု ယူဆထားသည်။",
    "url": "https://www.bbc.co.uk/sport/tennis/articles/cx7v2yvrld14o",
-   "published": "2026-12-11T16:01:46Z"
+   "published": "2026-12-11T16:01:46Z",
+   "has_body": true
   },
   {
    "id": "a-ef93fd92cc57f2",
@@ -326,7 +449,8 @@
    "title_my": "Man Utd နှင့် ပွဲစဉ် ကြန့်ကြာမှုအတွက် Coventry က အစီရင်ခံစာ တင်သွင်းမည်",
    "summary_my": "Coventry သည် ပြီးခဲ့သည့် စနေနေ့က Manchester United နှင့် ကစားခဲ့သည့် ပွဲစဉ်တွင် ပွဲစတင်ချိန် နောက်ကျခဲ့မှုနှင့် ပတ်သက်၍ Premier League ထံ အစီရင်ခံစာ တင်သွင်းရန် ရည်ရွယ်ထားသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo",
-   "published": "2026-12-11T15:59:58Z"
+   "published": "2026-12-11T15:59:58Z",
+   "has_body": true
   },
   {
    "id": "a-bc13ae44a84c87",
@@ -1134,8 +1258,7 @@
    "title_my": "ဖိအားဗဟိုချက် (စွန်များ)",
    "summary_my": "စွန်တစ်စင်း၏ ပျံသန်းမှုလက္ခဏာများသည် စွန်အပေါ်သက်ရောက်နေသော အားများ၏ နှိုင်းယှဉ်ပမာဏနှင့် ထိုအားများ စွန်ပေါ်တွင် သက်ရောက်ရာနေရာတို့အပေါ် မူတည်ပါသည်။ အဆိုပါအားများတွင် ဖိအားဗဟိုချက်မှတစ်ဆင့် သက်ရောက်သော လေခွင်းအား မြှင့်တင်အားနှင့် ဆွဲငင်အား၊ ကြိုးချိတ်အမှတ်မှတစ်ဆင့် သက်ရောက်သော ထိန်းချုပ်ကြိုး၏ တင်းအား၊ နှင့် ဖိအားဗဟိုချက်မှတစ်ဆင့် သက်ရောက်သော အလေးချိန်တို့ ပါဝင်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/center-of-pressure-kites/",
-   "published": "2026-12-11T12:47:03Z",
-   "has_body": true
+   "published": "2026-12-11T12:47:03Z"
   },
   {
    "id": "a-2a6bfc04829405",
@@ -1155,8 +1278,7 @@
    "title_my": "မြှားတံပုံစံစွန်များအတွက် လှည့်အားညီမျှခြင်း",
    "summary_my": "လေကြောင်းပညာ စတင်လေ့လာသူများအတွက် လမ်းညွှန်တွင် နယူတန်၏ ရွေ့လျားမှုနိယာមနှင့် လှည့်အားညီမျှခြင်းတို့ကို ရှင်းပြထားပါသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/torque-equation-kites/",
-   "published": "2026-12-11T12:46:45Z",
-   "has_body": true
+   "published": "2026-12-11T12:46:45Z"
   },
   {
    "id": "a-6df7213b7e72a0",
@@ -1166,8 +1288,7 @@
    "title_my": "မြှားတံပုံစံစွန်များအတွက် လေပေါ်တင်အား ညီမျှခြင်း",
    "summary_my": "လေခွင်းအားများကို ကျောင်းသားများ လက်တွေ့သိရှိစေရန် စွန်လွှတ်ခြင်းသည် အကောင်းဆုံးနည်းလမ်းတစ်ခု ဖြစ်ပါသည်။ စွန်ပုံစံအမျိုးမျိုးရှိသော်လည်း ၎င်းတို့အပေါ် သက်ရောက်သည့် အားများမှာ အတူတူပင် ဖြစ်ပါသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation-kites/",
-   "published": "2026-12-11T12:46:27Z",
-   "has_body": true
+   "published": "2026-12-11T12:46:27Z"
   },
   {
    "id": "a-6873248a2f1069",
@@ -1199,8 +1320,7 @@
    "title_my": "မြှားတံပုံစံစွန်များအတွက် လေဆွဲအား ညီမျှခြင်း",
    "summary_my": "လေခွင်းအားများကို ကျောင်းသားများ လက်တွေ့သိရှိစေရန် စွန်လွှတ်ခြင်းသည် အကောင်းဆုံးနည်းလမ်းတစ်ခု ဖြစ်ပါသည်။ စွန်ပုံစံအမျိုးမျိုးရှိသော်လည်း ၎င်းတို့အပေါ် သက်ရောက်သည့် အားများမှာ အတူတူပင် ဖြစ်ပါသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-equation-kites/",
-   "published": "2026-12-11T12:46:08Z",
-   "has_body": true
+   "published": "2026-12-11T12:46:08Z"
   },
   {
    "id": "a-c72dfcd02bb64f",
@@ -1210,8 +1330,7 @@
    "title_my": "ကျိန်ဆိုပွဲသည် ရုပ်ဆိုးခဲ့သည် - Eisenkot သည် Netanyahu ၏ இஸ்ரவேல் နိုင်ငံကို ပြောင်းလဲနိုင်မည်လော",
    "summary_my": "ပါလက်စတိုင်းများအတွက် ပြောင်းလဲမှုあまりရှိမည်ဟု မထင်ရသဖြင့် အစ္စရေး၏ မဟာမိတ်များအပေါ်တွင် အများကြီး မူတည်နေသည်ဟု လေ့လာသူများက ဆိုသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel?traffic_source=rss",
-   "published": "2026-12-11T12:39:36Z",
-   "has_body": true
+   "published": "2026-12-11T12:39:36Z"
   },
   {
    "id": "a-38a86930aeca6d",
@@ -1396,6 +1515,16 @@
    "summary_my": "အင်္ဂလန်အသင်း၏ လူစာရင်းမှ ထုတ်ပယ်ခံခဲ့ရခြင်းက သူမ၏ ကစားပုံကို ပိုမိုတိုးတက်ကောင်းမွန်လာစေရန် တွန်းအားပေးခဲ့ကြောင်း ဘရစ္စတိုလ် နောက်ခံလူ အယ်လီကေးလ်ဒန်းက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck792y8289xgo",
    "published": "2026-12-11T11:18:31Z"
+  },
+  {
+   "id": "a-6ed573c85ce69f",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+   "title_my": "Nvidia ၏ ချစ်ပ်ရောင်းချမှုများကို ပြုပြင်ပြောင်းလဲမည်ဟု ကတိပြုသော်လည်း ဟွမ်၏ ထွက်ဆိုချက်အပေါ် အမေရိကန်လွှတ်တော်အမတ်များ ဒေါသထွက်",
+   "summary_my": "ကုမ္ပဏီ၏ AI ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ တိတ်တဆိတ်တင်သွင်းခဲ့ကြောင်း ဝန်ခံခဲ့ပြီးနောက် ရက်ပိုင်းအကြာတွင် အမေရိကန်လွှတ်တော်အမတ်များထံ ဟွမ်၏ ပြောကြားချက်များ ထွက်ပေါ်လာခြင်းဖြစ်ကာ နိုင်ငံတော်လုံခြုံရေးဆိုင်ရာ စိုးရိမ်မှုများကို မြင့်တက်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+   "published": "2026-12-11T11:15:53Z"
   },
   {
    "id": "a-6cbf468ee7c504",
@@ -2960,129 +3089,6 @@
    "url": "https://www.espn.com/mlb/story/_/id/50732182/contender-holes-free-agency-lockout",
    "published": "2026-12-10T21:39:29Z",
    "body_skip": true
-  },
-  {
-   "id": "a-0ad6f2f7518297",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "The most important date in lockout? Why TV deadline could make or break 2027 season",
-   "title_my": "လုပ်ငန်းရပ်စဲမှုတွင် အရေးအကြီးဆုံး ရက်စွဲက ဘာလဲ၊ ရုပ်သံ ထုတ်လွှင့်ခွင့် သတ်မှတ်ရက်သည် ၂၀၂၇ ရာသီအပေါ် မည်သို့ သက်ရောက်နိုင်သနည်း",
-   "summary_my": "လုပ်ငန်းရပ်စဲမှု ကြာမြင့်ပါက MLB သည် ဘီလီယံနှင့်ချီ ဆုံးရှုံးသွားနိုင်သည်။ ဤအရာသည် ဘေ့စ်ဘော အလုပ်သမား အရေးအခင်းအတွက် မည်သို့ အဓိပ္ပာယ်သက်ရောက်ကြောင်းကို ဖော်ပြထားသည်။",
-   "url": "https://www.espn.com/mlb/story/_/id/50722858/lockout-tv-rights-deal-2027-season",
-   "published": "2026-12-10T21:39:29Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-a7835e02a3dd05",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-   "title_my": "စတိဗ် ရိုဇင်ဘတ် - ယူကရိန်းဘက်က ဆုံးရှုံးမှုများ ရှိနေသော်လည်း နှစ်ပတ်လည် ဖုန်းဆက်မေးမြန်းခန်းတွင် ပူတင်က ပေါ့ပေါ့ပါးပါး ပုံစံပြသ",
-   "summary_my": "လေးနာရီကြာ ပြုလုပ်ခဲ့သော အစီအစဥ်တွင် ရိုးရာဓလေ့အရ ခြိမ်းခြိမ်းခြောက်ခြောက် ပြောဆိုမှု အနည်းငယ်ပါဝင်ခဲ့ပြီး ယူကရိန်း ငြိမ်းချမ်းရေး ဆွေးနွေးပွဲများနှင့် ပတ်သက်၍မူ အနည်းငယ်သာ ပါဝင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo",
-   "published": "2026-12-10T21:37:53Z"
-  },
-  {
-   "id": "a-b0e6414e5c053a",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Dickert finalizing deal with Michigan; expected to remain with Wake through CFP",
-   "title_my": "သတင်းရင်းမြစ်များအရ Dickert သည် Michigan အသင်းနှင့် သဘောတူညီချက်ကို အပြီးသတ်နေပြီး CFP ပွဲစဉ်များပြီးသည်အထိ Wake အသင်းတွင် ဆက်လက် ရှိနေမည်ဟု မျှော်လင့်ရ",
-   "summary_my": "Wake Forest အသင်းမှ Jake Dickert ကို ကျောင်း၏ နောက်ထပ် အဓိက နည်းပြအဖြစ် ခန့်အပ်ရန်အတွက် Michigan အသင်းက သဘောတူညီချက်ကို အပြီးသတ်နေပြီဖြစ်ကြောင်း ESPN မှ Pete Thamel နှင့် Adam Schefter တို့က သတင်းရင်းမြစ်များကို ကိုးကား၍ ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50744343/sources-michigan-finalizing-deal-wake-forest-dickert",
-   "published": "2026-12-10T21:37:23Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-53252c608cc6c7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US Muslim group demands federal probe after emailed threats sent to mosques",
-   "title_my": "ဗလီများထံ အီးမေးလ်ဖြင့် ခြိမ်းခြိမ်းမှုများ ပေးပို့ခံရပြီးနောက် ဖက်ဒရယ်အစိုးရ၏ စုံစမ်းစစ်ဆေးမှုကို အမေရိကန် မွတ်စလင်အဖွဲ့ တောင်းဆို",
-   "summary_my": "ပြည်နယ်ပေါင်းစုံတွင် တပြိုင်နက်တည်း ပြုလုပ်ခဲ့သော ခြိမ်းခြောက်မှုများ မှတ်တမ်းတင်ခံရပြီးနောက် အစ္စလာမ်ဘာသာရေး စင်တာ တစ်ဒါဇင်ကျော်မှာ အထူးသတိအနေအထားတွင် ရှိနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss",
-   "published": "2026-12-10T21:36:58Z"
-  },
-  {
-   "id": "a-2428f0133924e1",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "title_my": "ချစ်ပ်မှောင်ခိုကူးမှုကို တိုက်ဖျက်ရန် AI ကလောက်စနစ်များ၏ ပိုင်ဆိုင်မှုကို Nvidia က ဆက်လက်ထိန်းသိမ်းမည်ဟု ဂျန်ဆင်ဟွမ် ပြော",
-   "summary_my": "ချစ်ပ်မှောင်ခိုကူးမှုနှင့် ပတ်သက်၍ စိုးရိမ်မှုများကို တုံ့ပြန်ရန် ကုမ္ပဏီအနေဖြင့် လိုက်နာမှုမူဝါဒအသစ်ကို ကျင့်သုံးသွားမည်ဖြစ်ကြောင်း Nvidia ၏ အမှုဆောင်ချုပ် ဂျန်ဆင်ဟွမ်က ပြောကြားခဲ့သည်။ အမေရိကန်အောက်လွှတ်တော် ထောက်လှမ်းရေးကော်မတီ၏ တံခါးပိတ်ကြားနာပွဲအတွက် ပြင်ဆင်ထားသည့် မှတ်ချက်များတွင် Nvidia သည် ဒေသတွင်း ကလောက်လုပ်ငန်းများသို့ ပံ့ပိုးပေးသည့် ကွန်ပျူတာစနစ်များကို ပိုင်ဆိုင်မှုဆက်လက်ထိန်းသိမ်းထားမည်ဖြစ်ကြောင်း ဖော်ပြထားသည်။",
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "published": "2026-12-10T21:28:16Z"
-  },
-  {
-   "id": "a-1ca49d9a9b24a1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
-   "title_my": "ဆက်လက်ဖြစ်ပွားနေသော အစ္စရေး၏ ကျူးကျော်စစ်ကြားတွင် အမေရိကန်သည် လက်ဘနွန်နိုင်ငံသားများအတွက် ယာယီဥပဒေရေးရာ အခြေအနေကို ရပ်စဲလိုက်သည်",
-   "summary_my": "ထရမ့်အစိုးရအဖွဲ့သည် စစ်ပွဲအတွင်း လက်ဘနွန်နိုင်ငံသားများ အမေရိကန်တွင် ဆက်လက်နေထိုင်ခွင့်ပြုထားသည့် ယာယီအကာအကွယ်ပေးထားသည့်အခြေအနေ (TPS) ကို အဆုံးသတ်လိုက်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
-   "published": "2026-12-10T21:23:28Z"
-  },
-  {
-   "id": "a-7c0c07d53168f8",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-   "title_my": "Nvidia ချစ်ပ်များ တရားမဝင်လမ်းကြောင်းလွှဲမှုကို ရပ်တန့်ရန် ဂျန်ဆင်ဟွမ်၏ အစီအစဉ်",
-   "summary_my": "Nvidia ၏ အမှုဆောင်ချုပ်သည် ဤလအတွင်း ကွန်ဂရက်လွှတ်တော်တွင် တတိယအကြိမ်မြောက် သက်သေထွက်ဆိုခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-   "published": "2026-12-10T21:20:03Z"
-  },
-  {
-   "id": "a-8163b3f1051922",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Google engineer resigns over ‘reckless pace of AI development’",
-   "title_my": "AI ဖွံ့ဖြိုးတိုးတက်မှု၏ တာဝန်မဲ့သောနှုန်းထားကို ကန့်ကွက်ကာ Google အင်ဂျင်နီယာ ရာထူးမှနုတ်ထွက်",
-   "summary_my": "Google တွင် 14 နှစ်ကြာ လုပ်ကိုင်ခဲ့ပြီးနောက် အင်ဂျင်နီယာ Jeff Klinger သည် AI လက်နက်များ တည်ဆောက်ခြင်းမပြုတော့သည့် ၎င်း၏ရပ်တည်ချက်ကို ဖောက်ဖျက်မှုနှင့် \"AI ဖွံ့ဖြိုးတိုးတက်မှု၏ တာဝန်မဲ့သောနှုန်းထား\" တို့ကို ကန့်ကွက်သည့်အနေဖြင့် ရာထူးမှ လူသိရှင်ကြား နုတ်ထွက်ခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-   "published": "2026-12-10T21:14:59Z"
-  },
-  {
-   "id": "a-e43ba28f5d887b",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
-   "title_my": "နောက်ဆုံးငွေကြေးရန်ပုံငွေရှာဖွေပြီး 8 လအကြာတွင် AI ဖင်တက်ခ်ကုမ္ပဏီ Rogo ၏ တန်ဖိုး USD 3.75 ဘီလီယံသို့ ရောက်ရှိ",
-   "summary_my": "ရင်းနှီးမြှုပ်နှံမှုဘဏ်များနှင့် အခြားငွေကြေးစီမံခန့်ခွဲသူများအတွက် AI ဖြင့်လုပ်ဆောင်သော ငွေကြေးဆိုင်ရာခွဲခြမ်းစိတ်ဖြာမှုကိရိယာများကို ပံ့ပိုးပေးနေသည့် Rogo သည် Bessemer Venture Partners နှင့် General Catalyst တို့ ပူးတွဲဦးဆောင်၍ USD 400 သန်းတန်ဖိုးရှိ Series E ရန်ပုံငွေကို USD 3.75 ဘီလီယံ တန်ဖိုးဖြတ်မှုဖြင့် ရရှိထားသည်။",
-   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-   "published": "2026-12-10T21:09:57Z"
-  },
-  {
-   "id": "a-862afd1dbf8274",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-   "title_my": "FBI ၏ အချက်အလက်ပေါက်ကြားမှုကြောင့် လူပေါင်း 100,000 ၏ ကိုယ်ရေးကိုယ်တာအချက်အလက်များ ပေါက်ကြားခဲ့ကြောင်း လွှတ်တော်အမတ် ပြော",
-   "summary_my": "အမတ် Jamie Raskin က ယခုနှစ်အတွင်း FBI တွင် ဖြစ်ပွားခဲ့သော ဒုတိယအကြိမ်မြောက် အချက်အလက်ပေါက်ကြားမှုကို ဖုံးကွယ်ရန် FBI ဒါရိုက်တာက ကြိုးပမ်းခဲ့သည်ဟု စွပ်စွဲခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-   "published": "2026-12-10T21:09:39Z"
-  },
-  {
-   "id": "a-e009c9f56e8d37",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Gadi Eisenkot wins vote to become new prime minister of Israel",
-   "title_my": "အစ္စရေးနိုင်ငံ၏ ဝန်ကြီးချုပ်အသစ်ဖြစ်လာရန် Gadi Eisenkot မဲခွဲဆုံးဖြတ်မှုတွင် အနိုင်ရ",
-   "summary_my": "အတိုက်အခံခေါင်းဆောင်နှင့် စစ်ဘက်ဆိုင်ရာ အကြီးအကဲဟောင်း Gadi Eisenkot သည် အစ္စရေးနိုင်ငံ၏ ဝန်ကြီးချုပ်အသစ် ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
-   "published": "2026-12-10T21:08:34Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-2422d9f1aba975",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-   "title_my": "ဒိုင်ယာနာမင်းသမီး၏ USD 5.8 သန်းတန်ဖိုးရှိ 'revenge dress' ဝတ်စုံကို ဝယ်ယူသူအား ထုတ်ဖော်ပြသ",
-   "summary_my": "ဝယ်ယူသူသည် လာမည့်နွေရာသီတွင် ပါရီမြို့၌ ပြုလုပ်မည့် အထူးပြပွဲတစ်ခု၏ အစိတ်အပိုင်းအဖြစ် 1994 ခုနှစ်က ဒိုင်ယာနာမင်းသမီး ဝတ်ဆင်ခဲ့သည့် နာမည်ကျော်ဝတ်စုံကို ပြသရန် စီစဉ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
-   "published": "2026-12-10T21:05:53Z"
   }
  ]
 }
