@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:31:47Z",
+ "updated": "2026-12-11T01:03:16Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,50 @@
    "body_skip": true
   },
   {
+   "id": "a-ac1377fe37566b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'",
+   "title_my": "သတင်းစာများ - တီဗီဧရာမနှင့် ဘုရင်မျိုးဆက်များနှင့် ဝန်ကြီးချုပ်ဟောင်းများ၏ ပတ်စ်ပို့များ ဟက်ခံရ",
+   "summary_my": "သတင်းစာအများစုသည် ဗြိတိန်၏ အသိအမှတ်ပြုခံရဆုံး နေ့ခင်းဘက် တီဗီတင်ဆက်သူတစ်ဦးဖြစ်သည့် Eamonn Holmes ၏ ကွယ်လွန်မှုအပေါ် အဓိကထား ဖော်ပြကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cv98x29wnxnjo",
+   "published": "2026-12-11T00:57:41Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-55e4423f901062",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Nvidia’s stock gives back its Huang bump entirely",
+   "title_my": "Nvidia ၏ ရှယ်ယာစျေးနှုန်းများသည် Huang ၏ မြှင့်တင်မှုအမြတ်များကို လုံးဝ ပြန်ပေးလိုက်ရ",
+   "summary_my": "Jensen Huang သည် နိုဝင်ဘာ 23 ရက်နေ့တွင် သူရဲကောင်းတစ်ဦးကဲ့သို့ ကြိုဆိုမှုကို ခံခဲ့ရသည်။ သို့သော် သုံးပတ်နီးပါးအကြာတွင် Nvidia ၏ ရှယ်ယာများသည် ထိုစဉ်က ရရှိခဲ့သော အမြတ်အားလုံးနီးပါးကို ပြန်လည် ဆုံးရှုံးခဲ့ရသည်။",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "published": "2026-12-11T00:55:42Z",
+   "has_body": true
+  },
+  {
+   "id": "a-3dd14c9368082b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "World reacts as Gadi Eisenkot prepares to lead Israel",
+   "title_my": "Gadi Eisenkot က အစ္စရေးကို ဦးဆောင်ရန် ပြင်ဆင်နေချိန်တွင် ကမ္ဘာ့နိုင်ငံများက တုံ့ပြန်",
+   "summary_my": "နေတန်ယာဟု လက်ထက်တွင် အစ္စရေး၏ နိုင်ငံတကာတွင် အထီးကျန်ဖြစ်ခဲ့ရမှုအပြီးတွင် ကမ္ဘာ့ခေါင်းဆောင်များက ဝန်ကြီးချုပ်သစ်ကို ကြိုဆိုကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+   "published": "2026-12-11T00:38:41Z",
+   "has_body": true
+  },
+  {
+   "id": "a-ecdfbfa3a9d424",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Game Awards 2026: All the biggest news and trailers",
+   "title_my": "The Game Awards 2026 - အကြီးမားဆုံး သတင်းများနှင့် ရုပ်ရှင်နိတ်ဒ်များ",
+   "summary_my": "ဒီဇင်ဘာလအစပိုင်းသည် အားလပ်ရက်စျေးဝယ်ထွက်ခြင်း၊ အနားယူရန် ပြင်ဆင်ခြင်းနှင့် ဗီဒီယိုဂိမ်းအသစ်များ မိတ်ဆက်ပြသသည့် နာရီပေါင်းများစွာကြာ ရှိုးပွဲကျင်းပချိန်ဖြစ်သည်။ Control Resonant ကဲ့သို့သော အဓိကဂိမ်းကောင်းများပါဝင်သည့် ပြီးခဲ့သည့်နှစ်က ဂိမ်းလောကကို ဂုဏ်ပြုရန် Geoff Keighley ၏ နှစ်စဉ်ကျင်းပမြဲဖြစ်သော ပွဲတော်ကြီးဖြစ်သည်။",
+   "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+   "published": "2026-12-11T00:30:00Z",
+   "has_body": true
+  },
+  {
    "id": "a-1eb4bcac31b8bd",
    "source": "BBC News",
    "category": "world",
@@ -20,7 +64,8 @@
    "title_my": "ပရော်ဖက်ရှင်နယ် ဘောလုံးသမားများသည် မော်တော်နူရွန်ရောဂါ ဖြစ်ပွားနိုင်ခြေ ၂ ဆ ရှိနေ",
    "summary_my": "အားကစားသမား အများစုတွင် ဤရောဂါ မဖြစ်ပွားသော်လည်း ပရော်ဖက်ရှင်နယ်အဆင့် ကစားနိုင်သူများသည် အဆိုပါရောဂါ ဖြစ်ပွားနိုင်ခြေ ပိုများကြောင်း သီအိုရီတစ်ခုက ဆိုသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o",
-   "published": "2026-12-11T00:18:04Z"
+   "published": "2026-12-11T00:18:04Z",
+   "has_body": true
   },
   {
    "id": "a-2bc9b7ee4ebe21",
@@ -30,7 +75,8 @@
    "title_my": "ကင်ညာနိုင်ငံ၏ အမျိုးသမီးများ အသတ်ခံရမှု အကျပ်အတည်း- အိမ်သည် လုံခြုံမှုမရှိတော့သည့်အခါ",
    "summary_my": "ဥပဒေရေးရာ ပြုပြင်ပြောင်းလဲမှုများ ရှိသော်လည်း အကာအကွယ်နှင့် တရားမျှတမှု ရရှိရန် လိုအပ်ချက်များ ရှိနေဆဲဖြစ်ကြောင်း လူ့အခွင့်အရေး တက်ကြွလှုပ်ရှားသူများက ပြောသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
-   "published": "2026-12-11T00:05:14Z"
+   "published": "2026-12-11T00:05:14Z",
+   "has_body": true
   },
   {
    "id": "a-c2558de84f8c51",
@@ -40,7 +86,8 @@
    "title_my": "ကုန်ပစ္စည်းထုပ်ပိုးမှုများသည် အဘယ်ကြောင့် စုဆောင်းစရာ ပစ္စည်းများ ဖြစ်လာနေသနည်း",
    "summary_my": "ဝယ်ယူသူများက သိမ်းဆည်းထားရန် သို့မဟုတ် အွန်လိုင်းတွင် ပြသရန်အတွက် ရှာဖွေလာကြခြင်းကြောင့် ကုန်ပစ္စည်းထုပ်ပိုးမှုများသည် ပိုမိုဆန်းပြားလာသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o",
-   "published": "2026-12-11T00:02:31Z"
+   "published": "2026-12-11T00:02:31Z",
+   "has_body": true
   },
   {
    "id": "a-8a36c7d68bb99c",
@@ -50,7 +97,8 @@
    "title_my": "ပရီးမီးယားလိဂ်- ယခု வாரကုန်တွင် စောင့်ကြည့်ရမည့် အဓိကအချက် ၁၀ ချက်",
    "summary_my": "အန်ដိုနီ အီရာโอลाသည် လီဗာပူးအသင်း၏ ခြေစွမ်းကို ရှာဖွေနေပြီး နယူးကာဆယ်အသင်းမှာလည်း အဆုံးအဖြတ်ပေးမည့် အနေအထားတွင် ရှိနေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
-   "published": "2026-12-11T00:01:41Z"
+   "published": "2026-12-11T00:01:41Z",
+   "has_body": true
   },
   {
    "id": "a-60182dd0dab137",
@@ -60,7 +108,8 @@
    "title_my": "လုပ်ငန်းခွင် လူမှုရေးပွဲများကို အမြဲတမ်း တက်ရောက်သင့်သလော",
    "summary_my": "ပုံမှန်မဟုတ်သော အရက်သောက်ခြင်း၊ အစားအစာစားခြင်း သို့မဟုတ် စီစဉ်ထားသော လုပ်ငန်းခွင်ပါတီပွဲများတွင် လုပ်ဖော်ကိုင်ဖက်များနှင့် အချိန်ဖြုန်းခြင်းသည် အမြင်အမျိုးမျိုး ရှိတတ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo",
-   "published": "2026-12-11T00:01:36Z"
+   "published": "2026-12-11T00:01:36Z",
+   "has_body": true
   },
   {
    "id": "a-f4b3587871c74f",
@@ -92,7 +141,8 @@
    "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း- စွမ်းအင်ရှားပါးမှုကြောင့် တီဟီရန်မြို့ရှိ ကျောင်းအချို့ကို ပိတ်ထား",
    "summary_my": "အမေရိကန်နှင့် ၉ လကြာ ဖြစ်ပွားနေသော စစ်ပွဲအတွင်း စွမ်းအင်ရှားပါးမှု ဆိုးရွားလာသဖြင့် တီဟီရန်မြို့ရှိ ကျောင်းများနှင့် တက္ကသိုလ်အချို့ကို ပိတ်ထားသည်။",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
-   "published": "2026-12-11T00:00:00Z"
+   "published": "2026-12-11T00:00:00Z",
+   "body_skip": true
   },
   {
    "id": "a-77cdab72ab4116",
@@ -113,7 +163,8 @@
    "title_my": "အာဖဂန်နစ္စတန် အရှေ့မြောက်ပိုင်းတွင် အပြင်းအထန် ရေကြီးနစ်မြုပ်မှုများ ဖြစ်ပွား",
    "summary_my": "အာဖဂန်နစ္စတန် သတင်းဌာနများသည် အရှေ့မြောက်ပိုင်း بدakhshan ပြည်နယ်တွင် ဆိုးရွားသော ရေကြီးမှုများကို ပြသသည့် ဗီဒီယိုများကို ထုတ်လွှင့်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
-   "published": "2026-12-10T23:47:20Z"
+   "published": "2026-12-10T23:47:20Z",
+   "body_skip": true
   },
   {
    "id": "a-d8f43f0e41e695",
@@ -1278,8 +1329,7 @@
    "title_my": "သာမန်လူများအတွက် ကုဒ်ဝှက်စနစ်",
    "summary_my": "AI ကုမ္ပဏီများသည် အင်တာနက်ကို ကာကွယ်ပေးသည့် ကုဒ်ဝှက်စနစ်တွင် အားနည်းချက်များကို ရှာဖွေတွေ့ရှိခဲ့ကြောင်း ဖက်ဒရယ်အစိုးရက ပြောကြားခဲ့သည်။ သတင်းအချက်အလက်အမျိုးမျိုးကြောင့် AI ကြောင့် လုံခြုံရေးထိခိုက်မည်ကို စိုးရိမ်မှုများ မြင့်တက်လာနေသည်။",
    "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-   "published": "2026-12-10T17:37:01Z",
-   "has_body": true
+   "published": "2026-12-10T17:37:01Z"
   },
   {
    "id": "a-4a1f68ec0f5ca6",
@@ -1289,8 +1339,7 @@
    "title_my": "Sutton ၏ ပရီးမီးယားလိဂ် ခန့်မှန်းချက်များနှင့် The Twang အဆိုတော် Phil Etheridge",
    "summary_my": "BBC Sport ၏ ဘောလုံးကျွမ်းကျင်သူ Chris Sutton သည် ဤ வாரကုန် ပရီးမီးယားလိဂ် ပွဲစဉ်များအတွက် The Twang တေးဂီတအဖွဲ့မှ Phil Etheridge၊ BBC စာဖတ်သူများနှင့် AI တို့နှင့်အတူ ခန့်မှန်းချက်များကို ပြုလုပ်ထားသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo",
-   "published": "2026-12-10T17:35:20Z",
-   "has_body": true
+   "published": "2026-12-10T17:35:20Z"
   },
   {
    "id": "a-d42bd93a5a2a19",
@@ -1300,8 +1349,7 @@
    "title_my": "Sony ၏ XM4C နားကြပ်များသည် Black Friday ကာလထက် ယခုအခါ ပိုမိုဈေးသက်သာနေသည်",
    "summary_my": "Black Friday ကတည်းက Sony နားကြပ်အထူးအစီအစဉ်များကို လွတ်သွားခဲ့ပါက ယခုအခါ အခွင့်အရေးရှိနေပါပြီ။ Prime အဖွဲ့ဝင်များအတွက် WH-1000XM4C နားကြပ်များကို Amazon တွင် ဒေါ်လာ 168 ဖြင့် သက်သာသောဈေးနှုန်းဖြင့် ဝယ်ယူနိုင်ပြီဖြစ်ပါသည်။",
    "url": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale",
-   "published": "2026-12-10T17:30:00Z",
-   "has_body": true
+   "published": "2026-12-10T17:30:00Z"
   },
   {
    "id": "a-b2be9dc685c4c4",
@@ -1311,8 +1359,7 @@
    "title_my": "Gemini Notebook ၏ အဆင့်မြှင့်တင်မှုက မှားယွင်းဖြေဆိုမှုများကို 93 ရာခိုင်နှုန်းအထိ လျှော့ချပေးမည်ဟု ကတိပြု",
    "summary_my": "Google ၏ မော်ဒယ်အဆင့်မြှင့်တင်မှုက Gemini Notebook တွင် ပိုမိုမြန်ဆန်ပြီး ပိုမိုကောင်းမွန်သော အဖြေများကို ပေးစွမ်းမည်ဟု ဆိုထားသည်။",
    "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-   "published": "2026-12-10T17:25:57Z",
-   "has_body": true
+   "published": "2026-12-10T17:25:57Z"
   },
   {
    "id": "a-057c2f8d390e96",
@@ -3098,46 +3145,6 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
    "published": "2026-12-10T06:50:32Z",
    "body_skip": true
-  },
-  {
-   "id": "a-0fafcbda472eaf",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
-   "title_my": "‘ဘဝတွေက ငရဲလိုပါပဲ’: ဂါဇာက ကလေးငယ်များ အရွယ်မတိုင်ခင် လူကြီးဖြစ်လာကြရ",
-   "summary_my": "ဂါဇာရှိ ကလေးငယ်များသည် ဆုံးရှုံးမှု၊ အိုးအိမ်စွန့်ခွာရမှုနှင့် စိတ်ဒဏ်ရာများကြားတွင် လူကြီးများ၏ တာဝန်များကို ထမ်းဆောင်နေကြရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
-   "published": "2026-12-10T06:39:53Z"
-  },
-  {
-   "id": "a-6157e08e2c43a8",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Who am I? Plus today's other quizzes",
-   "title_my": "ငါဟာ ဘယ်သူလဲ? နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
-   "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser တို့တွင် သင်၏ အားကစားဗဟုသုတကို စမ်းသပ်ပါ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po",
-   "published": "2026-12-10T06:37:53Z"
-  },
-  {
-   "id": "a-39c6336e4aa40d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Bowel mesh scandal patients in chronic pain still waiting for treatment",
-   "title_my": "ခွဲစိတ်ကုသမှုဆိုင်ရာ ထိခိုက်ခံစားရသူများ ကုသမှုရရှိရန် ဆက်လက်စောင့်ဆိုင်းနေ",
-   "summary_my": "တိုနီဒီဇုန်၏ ခွဲစိတ်ကုသမှုကြောင့် ထိခိုက်ခံစားခဲ့ရသော အမျိုးသမီးများသည် ကုသမှုနှင့် တရားမျှတမှုကို ဆက်လက်စောင့်ဆိုင်းနေဆဲဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw24e9v691vyo",
-   "published": "2026-12-10T06:30:12Z"
-  },
-  {
-   "id": "a-d1d1f532c09580",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Bangladesh’s BNP is fighting the old regime with a self-inflicted handicap",
-   "title_my": "ဘင်္ဂလားဒေ့ရှ်နိုင်ငံ၏ BNP ပါတီသည် ကိုယ့်ဘက်က အားနည်းချက်ဖြင့် ဟောင်းနွမ်းနေသော အစိုးရဟောင်းကို တိုက်ထုတ်နေ",
-   "summary_my": "မဲဆန္ဒရှင်များ အတည်ပြုထားသော ပြုပြင်ပြောင်းလဲမှုများကို ဆန့်ကျင်ခြင်းဖြင့် BNP သည် ဇူလိုင်လ တော်လှန်ရေး၏ အကျိုးအမြတ်များကို ထိခိုက်စေနေသည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/10/bangladeshs-bnp-is-fighting-the-old-regime-with-a-self-inflicted-handicap?traffic_source=rss",
-   "published": "2026-12-10T06:28:00Z"
   }
  ]
 }
