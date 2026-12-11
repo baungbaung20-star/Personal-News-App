@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:33:40Z",
+ "updated": "2026-12-11T12:02:34Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -10,6 +10,72 @@
    "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-be12528e47e8d3",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Last-mile delivery companies gain ground as retailers diversify carriers",
+   "title_my": "လက်လီရောင်းချသူများ ကုန်စည်ပို့ဆောင်ရေးလုပ်ငန်းများကို ကွဲပြားစွာအသုံးပြုလာကြသဖြင့် နောက်ဆုံးအဆင့် ပို့ဆောင်ရေးကုမ္ပဏီများ နေရာရလာ",
+   "summary_my": "ပစ္စည်းများကို အမြန်ဆုံး အိမ်တိုင်ရာရောက် ပို့ဆောင်ရန် ယှဉ်ပြိုင်မှုများအတွင်း ဈေးကွက်ထဲသို့ ကုမ္ပဏီအသစ်များ ပိုမိုဝင်ရောက်လာကြသဖြင့် နောက်ဆုံးအဆင့် ပို့ဆောင်ရေးကုမ္ပဏီများ တိုးပွားလာခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
+   "published": "2026-12-11T12:00:01Z",
+   "has_body": true
+  },
+  {
+   "id": "a-7067d7ecb865b1",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Rugby concussion case collapses as court throws out all 530 claims",
+   "title_my": "တရားရုံးက တိုင်ကြားချက် 530 ခုစလုံးကို ပယ်ချလိုက်သဖြင့် ရက်ဘီ ဦးနှောက်ထိခိုက်မှုဆိုင်ရာ အမှု ပျက်ပြားသွား",
+   "summary_my": "ဆေးဘက်ဆိုင်ရာ မှတ်တမ်းများကို ထုတ်ဖော်ပြသရန် ပျက်ကွက်ခဲ့မှုကြောင့် အမှုများကို ပယ်ချခဲ့သည်။ ကစားသမားဟောင်းများအနေဖြင့် အယူခံဝင်ရန်သာ လမ်းစရှိတော့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/11/rugby-union-league-concussion-case-collapses-court-throws-out-all-claims",
+   "published": "2026-12-11T11:38:12Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b7cdad1dca5b9d",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "The Championship title race is extremely tight. Who will be promoted to the Premier League?",
+   "title_my": "ချန်ပီယံရှစ် ချန်ပီယံပြိုင်ပွဲ အလွန်ပြင်းထန်နေပြီး မည်သည့်အသင်း ပရီးမီးယားလိဂ်သို့ တက်လှမ်းမည်နည်း",
+   "summary_my": "ဇယားထိပ်ဆုံးမှ ထိပ်သီးလေးသင်းဖြစ်သော Wolves၊ Middlesbrough၊ West Brom နှင့် Stoke တို့သည် ရမှတ် 3 မှတ်သာ ကွာခြားနေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/championship-title-race-premier-league-wolves-middlesbrough-west-brom-stoke-promoted",
+   "published": "2026-12-11T11:34:03Z",
+   "has_body": true
+  },
+  {
+   "id": "a-384ec852deaed5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+   "title_my": "ကိယက်ဗ်မြို့လယ်တွင် ကားဗုံးပေါက်ကွဲမှုကြောင့် လူလေးဦးသေဆုံးပြီး ပစ်မှတ်ထားတိုက်ခိုက်ခံရခြင်းဖြစ်နိုင်",
+   "summary_my": "ကိယက်ဗ်မြို့လယ်ရှိ ပေါက်ကွဲမှုကို အကြမ်းဖက်လုပ်ရပ်အဖြစ် သတ်မှတ်ထားပြီး အခြေအနေများကို စုံစမ်းစစ်ဆေးနေကြောင်း တာဝန်ရှိသူများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+   "published": "2026-12-11T11:32:36Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b103665dece1db",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
+   "title_my": "ရာထူးမှဆင်းပေးခဲ့ရသည့် အစ္စရေးဝန်ကြီးချုပ်ဟောင်း နေတန်ယာဟုက Eisenkot ကို ဆန့်ကျင်ဆန္ဒပြရန် တိုက်တွန်း",
+   "summary_my": "နိုင်ငံရေးနှင့် တရားဥပဒေအရ ဖိအားပေးမှုများကို ကြည့်ကာ ရာထူးမှကျဆင်းခဲ့သော ခေါင်းဆောင်က 'မကောင်းဆိုးဝါးဆန်ပြီး ဘယ်ယွန်းဆန်ကာ အန္တရာယ်ကြီးမားသော အစိုးရ' ကို ဖြုတ်ချမည်ဟု ကတိပြုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
+   "published": "2026-12-11T11:26:09Z",
+   "has_body": true
+  },
+  {
+   "id": "a-6cbf468ee7c504",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sections of huge medieval church are unearthed in Sudan",
+   "title_my": "ဆူဒန်နိုင်ငံတွင် ကြီးမားသည့် အလယ်ခေတ်ဘုရားကျောင်း၏ အစိတ်အပိုင်းများကို တူးဖော်တွေ့ရှိ",
+   "summary_my": "ဆူဒန်နိုင်ငံရှိ ရှေးဟောင်းသုတေသနပညာရှင်များသည် Old Dongola မြို့ရှိ ကျယ်ပြန့်သော အလယ်ခေတ်ကသီဒြယ်ဘုရားကျောင်း၏ အစိတ်အပိုင်းများကို ပိုမိုတူးဖော်တွေ့ရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss",
+   "published": "2026-12-11T11:11:03Z",
    "body_skip": true
   },
   {
@@ -1263,8 +1329,7 @@
    "title_my": "ကြောက်ရွံ့နေသည့် လူထေုခါင်းဆောင်များကို ကျွန်ုပ်တို့ မလိုပါ - နယူးယောက်စားဖိုမှူး သတ်ဖြတ်ခံရမှုကို ရှုတ်ချရန် တရုတ်နာမည်ကျော်များကို တိုက်တွန်း",
    "summary_my": "တရုတ် ဆိုရှယ်မီဒီယာ အသုံးပြုသူများသည် Liang Jie Cai အတွက် နာမည်ကျော်များက ပြောဆိုပေးရန် တောင်းဆိုနေကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go",
-   "published": "2026-12-10T23:43:05Z",
-   "has_body": true
+   "published": "2026-12-10T23:43:05Z"
   },
   {
    "id": "a-84fddde5e8334f",
@@ -1296,8 +1361,7 @@
    "title_my": "ဇန်နဝါရီလတွင် Palace မှ Mateta ထွက်ခွာခြင်းကို Frank ပယ်ချ",
    "summary_my": "Crystal Palace မန်နေဂျာ Thomas Frank က တိုက်စစ်မှူး Jean-Philippe Mateta သည် ဇန်နဝါရီလတွင် ကလပ်အသင်းမှ ထွက်ခွာမည်မဟုတ်ကြောင်း အာမခံချက်ပေးခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo",
-   "published": "2026-12-10T23:39:26Z",
-   "has_body": true
+   "published": "2026-12-10T23:39:26Z"
   },
   {
    "id": "a-21399cd4c5981b",
@@ -1318,8 +1382,7 @@
    "title_my": "သောမတ်စ် မားကတ်စ်သည် ကလေးသူငယ် လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားလုပ်မှု ရုပ်ပုံများ လက်ဝယ်တွေ့ရှိမှုဖြင့် လော့စ်အန်ဂျလိစ်တွင် အပြစ်မရှိကြောင်း လျှောက်လဲ",
    "summary_my": "ဆတ်ဆက်မြို့စားကတော် မေဂန်၏ ဖခင်ဖြစ်ပြီး အဆက်အသွယ်ပြတ်နေသော မားကတ်စ်ကို ကလေးသူငယ် လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားလုပ်မှု ပစ္စည်း ၂ ခု လက်ဝယ်တွေ့ရှိမှုဖြင့် ပြီးခဲ့သည့်လက ဖမ်းဆီးခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6lymen0034zo",
-   "published": "2026-12-10T23:23:08Z",
-   "has_body": true
+   "published": "2026-12-10T23:23:08Z"
   },
   {
    "id": "a-fc1a6c80bed02d",
@@ -3104,69 +3167,6 @@
    "url": "https://www.espn.com/college-football/story/_/id/42874905/ranking-every-team-college-football-playoff-history",
    "published": "2026-12-10T14:22:30Z",
    "body_skip": true
-  },
-  {
-   "id": "a-c70e9cee3e0605",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Mbappé's stunning goal shows why he's the world's best, even without a Ballon d'Or",
-   "title_my": "မဘာပေ၏ အံ့ဩဖွယ် သွင်းဂိုးက Ballon d'Or မရရှိခဲ့လျှင်ပင် ၎င်းသည် ကမ္ဘာ့အကောင်းဆုံးဖြစ်ကြောင်း သက်သေပြနေ",
-   "summary_my": "အာဆင်နယ်နှင့် ပွဲတွင် ကီလီယန် မဘာပေ သွင်းယူခဲ့သည့် ဂိုးသည် ကျွန်ုပ်တို့ အဘယ်ကြောင့် ဘောလုံးပွဲ ကြည့်ရှုကြသည်ကို ပြန်လည် သတိရစေခဲ့သည်။ အထူးကောင်းမွန်သည့် ကစားသမားများသည် အခြားသူများ မလုပ်နိုင်သည်များကို ပြုလုပ်ပြသည့်အခါ ၎င်းတို့သည် အခြားအဆင့်တစ်ခုတွင် ရှိနေကြောင်း ပြသနေသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50739658/champions-league-real-madrid-kylian-mbappe-arsenal-goal",
-   "published": "2026-12-10T14:20:49Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-80d3753b28f33c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Pressure on Man United to sign quality reinforcements in January",
-   "title_my": "ဇန်နဝါရီလတွင် အရည်အသွေးမြင့် ကစားသမားသစ်များ ခေါ်ယူရန် မန်ယူအသင်းအပေါ် ဖိအားရှိနေ",
-   "summary_my": "ဇန်နဝါရီလတွင် အပြောင်းအရွှေ့ ကောင်းကောင်းပြုလုပ်ရန် ခက်ခဲသော်လည်း မန်ယူအသင်း၏ လိုအပ်ချက်များနှင့် တန်းဆင်းရနိုင်သည့် အန္တရာယ်ကြောင့် ၎င်းတို့ လှုပ်ရှားဆောင်ရွက်ရမည်ဖြစ်သည်။ မှန်ကန်သော အပြောင်းအရွှေ့များ ပြုလုပ်ရန်လည်း ဖိအားများ ရှိနေသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
-   "published": "2026-12-10T14:20:49Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-627bd31187f516",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Burnham says BBC funding leaks were unfortunate but could help shape plans",
-   "title_my": "BBC ရန်ပုံငွေဆိုင်ရာ သတင်းပေါက်ကြားမှုများသည် မတော်တဆဖြစ်ခဲ့သော်လည်း အစီအစဉ်များကို ပုံဖော်ရာတွင် ကူညီပေးနိုင်ကြောင်း Burnham က ပြောကြား",
-   "summary_my": "အစိုးရသည် ရှေ့သီတင်းပတ်တွင် BBC ၏ အနာဂတ် ရန်ပုံငွေထောက်ပံ့ရေးဆိုင်ရာ အဖြူရောင်စာတမ်းကို ထုတ်ပြန်ရန် စီစဉ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckqx51e1prvgo",
-   "published": "2026-12-10T14:19:10Z"
-  },
-  {
-   "id": "a-000e29952beffa",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Bad luck or sign of things to come? A.J. Brown's first six months with the Patriots",
-   "title_my": "ကံဆိုးမှုလား သို့မဟုတ် ရှေ့ဆက်ဖြစ်လာမည့် နိမိတ်လား- Patriots နှင့်အတူ A.J. Brown ၏ ပထမဆုံး 6 လတာ",
-   "summary_my": "ဒဏ်ရာကြောင့် ရာသီအများစုကို လွဲချော်ခဲ့ရသည့် Brown ကို အပြောင်းအရွှေ့ လုပ်ခဲ့ပြီးနောက်ပိုင်း Patriots အသင်းအတွက် အစီအစဉ်အတိုင်း ဖြစ်မလာခဲ့ပါ။",
-   "url": "https://www.espn.com/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return",
-   "published": "2026-12-10T14:18:15Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-40dd919fe8a6f4",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-   "title_my": "Iceland စူပါမားကတ်သည် ၎င်း၏ အကြီးအကဲအား ယူကေ ကုန်ကျစရိတ်ဆိုင်ရာ တာဝန်ခံအဖြစ် မခန့်အပ်မီ ဂျက်လေယာဉ် ဝယ်ယူခဲ့",
-   "summary_my": "Iceland စူပါမားကတ်သည် ၎င်း၏ အကြီးအကဲအား အစိုးရ၏ နေထိုင်မှု ကုန်ကျစရိတ်ဆိုင်ရာ တာဝန်ခံအဖြစ် မခန့်အပ်မီ အချိန်အနည်းငယ်အလိုတွင် ကိုယ်ပိုင် ဂျက်လေယာဉ်တစ်စီး ဝယ်ယူခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo",
-   "published": "2026-12-10T14:17:21Z"
-  },
-  {
-   "id": "a-ed3fc63a050e5e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Putin refuses to give timeline for ending Ukraine war",
-   "title_my": "ယူကရိန်စစ်ပွဲ အဆုံးသတ်ရန် အချိန်ဇယားပေးရန် ပူတင် ငြင်းဆန်",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss",
-   "published": "2026-12-10T14:15:32Z"
   }
  ]
 }
