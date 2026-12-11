@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:03:02Z",
+ "updated": "2026-12-11T21:33:00Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,83 @@
    "body_skip": true
   },
   {
+   "id": "a-6bdb78f45f409b",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Ryanair reports data breach, affecting half a million passengers",
+   "title_my": "ခရီးသည် ငါးသိန်းကျော် ထိခိုက်စေခဲ့သည့် ဒေတာပေါက်ကြားမှု Ryanair ကုမ္ပဏီတွင် ဖြစ်ပွား",
+   "summary_my": "ဗြိတိန်အရောင်းအဝယ်ပလက်ဖောင်း Gumtree တွင်လည်း သုံးစွဲသူများ၏ ကိုယ်ရေးအချက်အလက်များကို ထိခိုက်စေခဲ့သည့် ဆိုက်ဘာလုံခြုံရေးဆိုင်ရာ ဖြစ်ရပ်တစ်ခု ဖြစ်ပွားခဲ့ကြောင်း သတင်းထုတ်ပြန်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+   "published": "2026-12-11T21:22:27Z",
+   "has_body": true
+  },
+  {
+   "id": "a-df5b8031f3cd1b",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "VMware now requires “entitlement-verified logins” to access support articles",
+   "title_my": "ပံ့ပိုးကူညီရေး ဆောင်းပါးများကို ကြည့်ရှုရန် VMware သည် ခွင့်ပြုချက်အတည်ပြုထားသည့် လော့ဂ်အင်ဝင်ရောက်မှုများကို ယခုအခါ လိုအပ်လာ",
+   "summary_my": "၎င်းသည် ပလက်ဖောင်းလုံခြုံရေးကို ပိုမိုအားကောင်းလာစေမည်ဖြစ်ကြောင်း Broadcom က Ars သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+   "published": "2026-12-11T21:21:37Z",
+   "has_body": true
+  },
+  {
+   "id": "a-23abc4b6cd160c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Blind BBC News correspondent has surgery to remove both eyes",
+   "title_my": "မျက်စိမမြင်ရသည့် BBC သတင်းထောက် မျက်လုံးနှစ်ဖက်လုံးကို ခွဲစိတ်ဖယ်ရှား",
+   "summary_my": "Sean Dilley သည် မွေးရာပါ မျက်စိကွယ်နေသူဖြစ်ပြီး ၂၀၁၄ ခုနှစ်တွင် ကျန်ရှိနေသေးသော အမြင်အာရုံကိုပါ ဆုံးရှုံးခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kn94j17wo",
+   "published": "2026-12-11T21:21:32Z",
+   "has_body": true
+  },
+  {
+   "id": "a-422af2bc81d1ba",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+   "title_my": "ယူကရိန်းနိုင်ငံ Zaporizhzhia တွင် ရုရှားတို့၏ ဘတ်စ်ကားကို တိုက်ခိုက်မှုကြောင့် လူ ၂၀ သေဆုံး",
+   "summary_my": "ယူကရိန်းနိုင်ငံ Zaporizhzhia ရှိ မြို့ပြဘတ်စ်ကားတစ်စီးအပေါ် ရုရှားတို့၏ တိုက်ခိုက်မှုကြောင့် လူ ၂၀ သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "published": "2026-12-11T21:15:44Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-5f73a811033a73",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Police swarm scene of Milwaukee mosque shooting",
+   "title_my": "மில்ဝေါကီ (Milwaukee) ဗလီတွင် ပစ်ခတ်မှုဖြစ်ပွားရာ ရဲတပ်ဖွဲ့ အလုံးအရင်းဖြင့် ရောက်ရှိ",
+   "summary_my": "အမေရိကန်ပြည်ထောင်စု Wisconsin ပြည်နယ် Milwaukee မြို့ရှိ ဗလီတစ်ဗလီတွင် ဖြစ်ပွားခဲ့သည့် ပစ်ခတ်မှုတစ်ခုကို ရဲတပ်ဖွဲ့က တုံ့ပြန်ဆောင်ရွက်နေသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss",
+   "published": "2026-12-11T21:15:32Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-b4e7ffbbaa7835",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
+   "title_my": "နေတန်ယာဟု ရာထူးမှ ထွက်ခွာခြင်းကို မမ်ဒါနီ ကြိုဆိုပြီး ဂါဇာလူမျိုးတုန်းသတ်ဖြတ်မှုကို အဆုံးသတ်ရန် တောင်းဆို",
+   "summary_my": "နူးယောက်မြို့တော်ဝန် Zohran Mamdani က Benjamin Netanyahu သည် အစ္စရေးဝန်ကြီးချုပ်ရာထူးမှ ထွက်ခွာသွားခြင်းကို ကြိုဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
+   "published": "2026-12-11T21:11:36Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-693dbb411250cd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why India’s Modi visit to Canada is dividing the diaspora",
+   "title_my": "အိန္ဒိယဝန်ကြီးချုပ် မိုဒီ ကနေဒါနိုင်ငံသို့ သွားရောက်လည်ပတ်ခြင်းက Diaspora အသိုက်အဝန်းကြား အဘယ်ကြောင့် ကွဲပြားမှုများ ဖြစ်စေသနည်း",
+   "summary_my": "အိန္ဒိယဝန်ကြီးချုပ် ကနေဒါနိုင်ငံသို့ ရောက်ရှိလာသည်နှင့်အမျှ အချို့သောအသိုက်အဝန်းများက ၎င်း၏ခရီးစဉ်ကို လက်ခံကြိုဆိုခဲ့ကြပြီး အချို့က ကန့်ကွက်ခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
+   "published": "2026-12-11T20:58:33Z",
+   "has_body": true
+  },
+  {
    "id": "a-258b5fbced1788",
    "source": "TechCrunch",
    "category": "tech",
@@ -21,6 +98,39 @@
    "summary_my": "SpaceX ၏ Colossus ဒေတာစင်တာများသည် ဆူညံသံပူပန်မှုများကြောင့် တရားစွဲဆိုမှုများနှင့် ရင်ဆိုင်နေရသည်။ နံရံတစ်ခုက ဤပြဿနာကို ဖြေရှင်းနိုင်မည်လော။",
    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
    "published": "2026-12-11T20:57:05Z",
+   "has_body": true
+  },
+  {
+   "id": "a-2b69aab62f76ab",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
+   "title_my": "Fox ကို ကျော်ဖြတ်၍ အမျိုးသား ကမ္ဘာ့ဖလား ထုတ်လွှင့်ခွင့်ကို Netflix ရရှိ",
+   "summary_my": "အမေရိကန် မီဒီယာများ၏ ကိုးကားဖော်ပြချက်အရ Netflix သည် ကမ္ဘာ့ဖလား ထုတ်လွှင့်ခွင့်အတွက် FIFA သို့ ဒေါ်လာ 3.5 ဘီလီယံမှ 4 ဘီလီယံကြား ပေးချေနေရသည်ဟု သိရသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
+   "published": "2026-12-11T20:36:31Z",
+   "has_body": true
+  },
+  {
+   "id": "a-82a40b9d9f54c0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Police responding to shooting at Milwaukee Islamic centre in US",
+   "title_my": "အမေရိကန်နိုင်ငံ မီלוာကီမြို့ရှိ အစ္စလာမ်ဗဟိုဌာနတွင် သေနတ်ဖြင့် ပစ်ခတ်မှုအတွက် ရဲတပ်ဖွဲ့က တုံ့ပြန်ဆောင်ရွက်နေ",
+   "summary_my": "ဝစ်စကွန်ဆင်ပြည်နယ်ရှိ Islamic Dawa Center တွင် ဖြစ်ပွားခဲ့သော တိုက်ခိုက်မှုကြောင့် လူ ၂ ဦး သေဆုံးကြောင်း Associated Press က ဖော်ပြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+   "published": "2026-12-11T20:32:00Z",
+   "has_body": true
+  },
+  {
+   "id": "a-4072e5d5d86849",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Can Gadi Eisenkot deliver political change in Israel?",
+   "title_my": "ဂါဒီ အိုင်ເຊန်ကော့တ်သည် အစ္စရေးနိုင်ငံတွင် နိုင်ငံရေးအရ အပြောင်းအလဲများ ဖန်တီးပေးနိုင်မည်လော",
+   "summary_my": "အစ္စရေးဝန်ကြီးချုပ်သစ်သည် မတူကွဲပြားသော နိုင်ငံရေး မဟာမိတ်အစိုးရအဖွဲ့ကို ဦးဆောင်နေသည်။",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
+   "published": "2026-12-11T20:31:19Z",
    "has_body": true
   },
   {
@@ -76,7 +186,7 @@
    "summary_my": "ရွှေ့ဆိုင်းထားသော အာရှဖလားပြိုင်ပွဲမတိုင်မီ Qatar အသင်းနည်းပြ Julen Lopetegui ရာထူးမှ ထွက်ခွာခဲ့ပြီး Roberto Martinez ကို ဆက်လက်ခန့်အပ်ရန် စီစဉ်ထားသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/11/qatar-coach-lopetegui-falls-ahead-of-asian-cup-with-martinez-lined-up?traffic_source=rss",
    "published": "2026-12-11T20:06:26Z",
-   "body_tries": 2
+   "has_body": true
   },
   {
    "id": "a-7a9c6a93b1a295",
@@ -1219,8 +1329,7 @@
    "title_my": "ဖန်ရှင်များ",
    "summary_my": "ဖန်ရှင်ဆိုသည်မှာ ပြဿနာတစ်ခုအတွင်းရှိ ကိန်းရှင်တစ်ခု၏တန်ဖိုးကို အခြားကိန်းရှင်တစ်ခု၏တန်ဖိုးနှင့် ဆက်စပ်ပေးသည့် သင်္ချာဆိုင်ရာအရာဝတ္ထုတစ်ခုဖြစ်သည်။ ၎င်းကို ထည့်သွင်းလိုက်သည့်တန်ဖိုးများကို လက်ခံပြီး အဖြေထုတ်ပေးသည့် စက်တစ်ခုအဖြစ် သဘောထားနိုင်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/functions/",
-   "published": "2026-12-11T15:56:50Z",
-   "has_body": true
+   "published": "2026-12-11T15:56:50Z"
   },
   {
    "id": "a-bff5069b17d5de",
@@ -1230,8 +1339,7 @@
    "title_my": "ဧရိယာ",
    "summary_my": "ပုံ ၁ တွင် လေယာဉ်တောင်ပံများနှင့် ဒုံးပျံတောင်ပံများ၏ ပုံစံအမျိုးမျိုးကို ပြသထားသည်။ လေယာဉ်တောင်ပံများသည် စတုဂံ၊ တြိဂံ၊ ထရပီဇွိုက် သို့မဟုတ် ဘဲဥပုံစသည့် ပုံစံအမျိုးမျိုးရှိနိုင်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/area/",
-   "published": "2026-12-11T15:56:34Z",
-   "has_body": true
+   "published": "2026-12-11T15:56:34Z"
   },
   {
    "id": "a-c56581dafff38f",
@@ -1241,8 +1349,7 @@
    "title_my": "နာရီစပိဒ်လွန် မစ်ရှင်များ",
    "summary_my": "လေကြောင်းပညာ အစပြုသူများအတွက် လမ်းညွှန်ချက်ဖြစ်ပြီး မည်သည့်လေယာဉ် သို့မဟုတ် အာကာသယာဉ်ဒီဇိုင်းမဆို မစ်ရှင်သတ်မှတ်ချက်ဖြင့် စတင်သည်။ လေယာဉ်မစ်ရှင်သည် ယာဉ်၏အရွယ်အစား၊ အသုံးပြုရမည့်ပစ္စည်းများနှင့် တွန်းကန်အားစနစ် အမျိုးအစားတို့ကို ဆုံးဖြတ်ပေးသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-missions/",
-   "published": "2026-12-11T15:49:19Z",
-   "has_body": true
+   "published": "2026-12-11T15:49:19Z"
   },
   {
    "id": "a-c8958ea72e14c9",
@@ -1252,8 +1359,7 @@
    "title_my": "အင်ဂျင် ပါရာမီတာ အပြန်အလှန်တုံ့ပြန်မှု",
    "summary_my": "ဤပရိုဂရမ်သည် အပြန်အလှန်တုံ့ပြန်နိုင်ရန် ဒီဇိုင်းထုတ်ထားပြီး အသုံးပြုရန် ဝစ်ဂျက်အမျိုးမျိုး ပါရှိသည်။ ပရိုဂရမ်မျက်နှာပြင်ကို အဓိက အပိုင်း ၄ ပပိုင်း ခွဲခြားထားသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-parameter-interactive/",
-   "published": "2026-12-11T15:48:29Z",
-   "has_body": true
+   "published": "2026-12-11T15:48:29Z"
   },
   {
    "id": "a-766f42d1f6a12b",
@@ -1263,8 +1369,7 @@
    "title_my": "Ramjet တွန်းကန်အားစနစ်",
    "summary_my": "ပတ်ဝန်းကျင်ရှိ လေသည် အလုပ်လုပ်သော အရည်ဖြစ်ပြီး ၎င်းစနစ်တွင် တွန်းကန်အား မထုတ်လွှတ်မီ Ramjet ကို အမြန်နှုန်းရောက်ရှိစေရန် ဒုံးပျံကို အသုံးပြုသည်။ Ramjet သည် အပြင်ဘက်မှလေကို အသုံးပြုသောကြောင့် ဖြစ်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ramjet-propulsion/",
-   "published": "2026-12-11T15:48:13Z",
-   "has_body": true
+   "published": "2026-12-11T15:48:13Z"
   },
   {
    "id": "a-0c616bea8ff0b4",
@@ -1274,8 +1379,7 @@
    "title_my": "Scramjet တွန်းကန်အားစနစ်",
    "summary_my": "ပတ်ဝန်းကျင်ရှိ လေသည် အလုပ်လုပ်သော အရည်ဖြစ်ပြီး ဤလေယာဉ်မှာ လူမပါဘဲ B-52 မှတစ်ဆင့် လွှတ်တင်ခြင်းဖြစ်သည်။ ဒုံးပျံသည် X-43 ကို Mach 7 အနီးအနားသို့ ပို့ဆောင်ပေးပြီးနောက် ခွဲထွက်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/scramjet-propulsion/",
-   "published": "2026-12-11T15:47:55Z",
-   "has_body": true
+   "published": "2026-12-11T15:47:55Z"
   },
   {
    "id": "a-56451719be7115",
@@ -1285,8 +1389,7 @@
    "title_my": "ဒုံးပျံ တွန်းကန်အားစနစ်",
    "summary_my": "ပူပြင်းသော ဒုံးပျံအိတ်ဇောသည် အလုပ်လုပ်သော အရည်ဖြစ်ပြီး ဤစာမျက်နှာတွင် အပေါ်ဘက်ဝဲဘက်၌ X-15 ဒုံးပျံစွမ်းအင်သုံး လေယာဉ်ပုံနှင့် အောက်ဘက်ယာဘက်၌ ဒုံးပျံအင်ဂျင် စမ်းသပ်မှုပုံကို ပြသထားသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-propulsion/",
-   "published": "2026-12-11T15:47:22Z",
-   "has_body": true
+   "published": "2026-12-11T15:47:22Z"
   },
   {
    "id": "a-4efbf24c5efe24",
@@ -1296,8 +1399,7 @@
    "title_my": "Alexa Photo Frame သည် ဈေးနှုန်း 50 ရာခိုင်နှုန်းနီးပါး လျှော့ချပေးထားသဖြင့် လက်ဆောင်ကောင်းတစ်ခု ဖြစ်လာသည်",
    "summary_my": "ယခု ရာသီဥတုတွင် အမှတ်တရလက်ဆောင် ရှာဖွေနေပါက Amazon ၏ Alexa Photo Frame အသစ်သည် ဓာတ်ပုံဟောင်းများကို ပြန်လည်ကြည့်ရှုရန် လွယ်ကူစေသည်။ ၎င်းကို Amazon၊ Best Buy နှင့် Target တို့တွင် 114.99 ဒေါ်လာဖြင့် ဝယ်ယူနိုင်ပြီဖြစ်သည်။",
    "url": "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale",
-   "published": "2026-12-11T15:42:37Z",
-   "has_body": true
+   "published": "2026-12-11T15:42:37Z"
   },
   {
    "id": "a-58ebcae7f18fc4",
@@ -1307,8 +1409,7 @@
    "title_my": "ဥရောပဖြတ်ကျော်နိုင်ငံများ ကာယဗလပြိုင်ပွဲတွင် ပါဝင်ယှဉ်ပြိုင်မည့် ဗြိတိန်ကြယ်ပွင့်များထဲတွင် Muir ပါဝင်",
    "summary_my": "ဗြိတိန်နိုင်ငံမှ Megan Keith၊ Laura Muir နှင့် Innes FitzGerald တို့သည် ဥရောပဖြတ်ကျော်နိုင်ငံများ ကာယဗလပြိုင်ပွဲတွင် ယှဉ်ပြိုင်မည့် အားကစားသမားများထဲတွင် ပါဝင်ကြသည်။",
    "url": "https://www.bbc.co.uk/sport/athletics/articles/c6y49exl4k40o",
-   "published": "2026-12-11T15:36:15Z",
-   "has_body": true
+   "published": "2026-12-11T15:36:15Z"
   },
   {
    "id": "a-6f0895b174760e",
@@ -1318,8 +1419,7 @@
    "title_my": "Manchester City အသင်း၏ စာရင်းစစ်များကို စစ်ဆေးမှု စတင်ပြုလုပ်",
    "summary_my": "ဘဏ္ဍာရေးဆိုင်ရာ သတင်းပို့ကောင်စီက စုံစမ်းစစ်ဆေးမှု စတင်ခဲ့ပြီး စာရင်းစစ်လေးဦးကိုလည်း စစ်ဆေးလျက်ရှိသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/investigation-opened-into-auditors-of-manchester-city-accounts",
-   "published": "2026-12-11T15:34:14Z",
-   "has_body": true
+   "published": "2026-12-11T15:34:14Z"
   },
   {
    "id": "a-d652c67f9dea12",
@@ -3042,108 +3142,6 @@
    "summary_my": "Tyson Fury နှင့် Anthony Joshua တို့၏ ပွဲသည် Cardiff မြို့၌ ပထမဆုံးအကြိမ် ကျင်းပသည့် လက်ဝှေ့ပွဲမဟုတ်ဘဲ ဝေလနိုင်ငံ၏ မြို့တော်တွင် ရာစုနှစ်တစ်ခုကျော် သိုင်းယှဉ်ပြိုင်မှုများ ရှိခဲ့ဖူးသည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cmqx5180qpjno",
    "published": "2026-12-11T04:10:44Z"
-  },
-  {
-   "id": "a-3111193503aa60",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Thai prime minister survives no-confidence vote",
-   "title_my": "ထိုင်းဝန်ကြီးချုပ် ယုံကြည်မှုမရှိကြောင်း အဆိုတင်သွင်းမှုကို အနိုင်ရရှိ",
-   "summary_my": "အနုထင် ချန်ဗီရာကူလ်သည် လွှတ်တော်ကိုယ်စားလှယ် 346 ဦး၏ ထောက်ခံမှုဖြင့် ယုံကြည်မှုမရှိကြောင်း အဆိုတင်သွင်းမှုကို အနိုင်ရရှိခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
-   "published": "2026-12-11T03:25:55Z"
-  },
-  {
-   "id": "a-8e5982917112e1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Government investigating breach appearing to expose royals and ex-PMs' passports",
-   "title_my": "တော်ဝင်မိသားစုနှင့် ဝန်ကြီးချုပ်ဟောင်းများ၏ राह်စပို့စ်များ ပေါက်ကြားမှုအား အစိုးရ စုံစမ်းစစ်ဆေးနေ",
-   "summary_my": "ပေါက်ကြားမှု၏ ဗဟိုချက်တွင်ရှိသော လုံခြုံရေးသုတေသီက ဒုတိယဘုရင်ခံနှင့် ဇနီးတို့ပိုင်ဆိုင်သည်ဟု ဆိုထားသော စာရွက်စာတမ်းများကို မျှဝေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-   "published": "2026-12-11T03:02:59Z"
-  },
-  {
-   "id": "a-821bb1c0fb36f4",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-   "title_my": "The Game Awards ပွဲတွင် Big Walk ဂိမ်းဖန်တီးသူက 'Free Palestine' ဟု ပြောကြားခဲ့ပြီး Xbox ကို သပိတ်မှောက်ရန် တောင်းဆို",
-   "summary_my": "Big Walk ဂိမ်းစတူဒီယို House House သည် The Game Awards ပွဲတွင် Games for Impact ဆုကို ရရှိခဲ့ပြီး ဖန်တီးသူ Jake Strasser က ပရိသတ်ထံမှ 25 စက္ကန့်ကြာ လက်ခုပ်သံများ ရရှိခဲ့သည့် \"Free Palestine\" ဟူသော သတင်းစကားကို ပြောကြားခဲ့သည်။ ပရိသတ်အား လက်ခုပ်တီး အော်ဟစ်ရန် စက္ကန့် 30 နီးပါး အချိန်ပေးပြီးနောက် ၎င်းက ဆက်လက်လှုံ့ဆော်မှုပြုလုပ်ခဲ့သည်။",
-   "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-   "published": "2026-12-11T02:57:18Z"
-  },
-  {
-   "id": "a-be9a1084fc8f21",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Netanyahu is out. So what’s next for Palestinians?",
-   "title_my": "နေတန်ယာဟု ရာထူးမှ ထွက်သွားပြီဖြစ်ရာ ပါလက်စတိုင်းများအတွက် ရှေ့ဆက်ဘာဖြစ်လာမလဲ",
-   "summary_my": "ဂါဒီ အိုက်ဆန်ကော့သည် အစ္စရေးဝန်ကြီးချုပ်အဖြစ် ဗန်ဂျမင် နေတန်ယာဟု၏နေရာကို ဆက်ခံခဲ့သည်။ ပါလက်စတိုင်းများအတွက် အပြောင်းအလဲများ ရှိလာနိုင်ပါသလား။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
-   "published": "2026-12-11T02:45:56Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-a31357fa7e29a7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
-   "title_my": "ဆယ်လ်မန် ရူရှဒီကို တိုက်ခိုက်သူအား ဟစ်ဇ်ဘိုလာကို ကူညီမှုဖြင့် ထောင်ဒဏ် ၁၀ နှစ် ထပ်တိုးချမှတ်",
-   "summary_my": "ဟာဒီ မာတာသည် အမေရိကန်က အကြမ်းဖက်အဖွဲ့အဖြစ် သတ်မှတ်ထားသော ဟစ်ဇ်ဘိုလာအတွက် လုပ်ဆောင်ပေးခဲ့မှုကြောင့် အပြစ်ရှိကြောင်း တွေ့ရှိခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
-   "published": "2026-12-11T02:23:25Z"
-  },
-  {
-   "id": "a-f5b520ca466bdb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US, South Korea agree to resume nuclear submarine and fuel talks",
-   "title_my": "အမေရိကန်နှင့် တောင်ကိုရီးယားတို့ နျူကလီးယားရေငုပ်သင်္ဘောနှင့် လောင်စာဆီဆိုင်ရာ ဆွေးနွေးပွဲများ ပြန်လည်စတင်ရန် သဘောတူ",
-   "summary_my": "ဆိုးလ်မြို့တွင် ပထမအကြိမ် ဆွေးနွေးပွဲများပြုလုပ်ပြီးနောက် ခြောက်လအကြာတွင် အမေရိကန်နှင့် တောင်ကိုရီးယားတို့သည် ရပ်တန့်နေသော နျူကလီးယားဆွေးနွေးပွဲများကို ပြန်လည်စတင်ရန် သဘောတူညီခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
-   "published": "2026-12-11T02:04:58Z"
-  },
-  {
-   "id": "a-fb544e177b85f2",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Fallout season 3 streams in the summer",
-   "title_my": "Fallout ရာသီ 3 ကို နွေရာသီတွင် ထုတ်လွှင့်မည်",
-   "summary_my": "2027 ခုနှစ် နွေရာသီတွင် Fallout စီးရီး၏ တတိယရာသီ စတင်ပြသမည်ဖြစ်ကြောင်း Amazon က ထုတ်ဖော်ပြောကြားခဲ့ပြီး နောင်လာမည့်အခြေအနေများကို အရိပ်အမြွက်ပြသည့် တိုတောင်းသော နမူနာဗီဒီယိုကိုလည်း ထုတ်လွှင့်ခဲ့သည်။",
-   "url": "https://www.theverge.com/entertainment/1054431/fallouts-season-3-trailer-amazon-prime-video",
-   "published": "2026-12-11T01:59:20Z"
-  },
-  {
-   "id": "a-b75a2fafe4a41d",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Fallout season 3 streams in the summer",
-   "title_my": "Fallout ရာသီ 3 ကို နွေရာသီတွင် ထုတ်လွှင့်မည်",
-   "summary_my": "2027 ခုနှစ် နွေရာသီတွင် လူသားတို့၏ ကပ်ဘေးဆိုက်ပြီးနောက်ပိုင်း အခြေအနေများကို မြင်တွေ့ရမည်ဖြစ်သည်။ Amazon က ၎င်း၏ Fallout ဇာတ်လမ်းတွဲ တတိယရာသီကို နွေရာသီတွင် စတင်ပြသမည်ဖြစ်ကြောင်း ထصحဖော်ပြခဲ့သည်။",
-   "url": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
-   "published": "2026-12-11T01:59:20Z"
-  },
-  {
-   "id": "a-b9fffff4d04954",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Chris Mason: Five big moments for PM before Christmas break",
-   "title_my": "ခရစ္စမတ်အားလပ်ရက်မတိုင်မီ ဝန်ကြီးချုပ်အတွက် အရေးကြီးသည့် အချက် ၅ ချက် - ခရစ် မေဆန်",
-   "summary_my": "ဘီဘီစီ အငြင်းပွားမှု၊ မန်ချက်စတာစီးတီး အစည်းအဝေးများနှင့် လူမှုဖူလုံရေးတို့မှာ အန်ဒီဘิร์ဟမ် လာမည့်တစ်ပတ်တွင် ရင်ဆိုင်ရမည့် ဖြေရှင်းရန်ကျန်ရှိနေသော ပြဿနာများထဲတွင် ပါဝင်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo",
-   "published": "2026-12-11T01:53:50Z"
-  },
-  {
-   "id": "a-1241d8d16ef677",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US lawmakers blast Nvidia CEO after classified hearing",
-   "title_my": "အမေရိကန်ဥပဒေပြုအမတ်များက အလုံပိတ်ကြားနာပွဲအပြီးတွင် Nvidia CEO ကို ပြင်းပြင်းထန်ထန် ဝေဖန်",
-   "summary_my": "Nvidia ၏ CEO ဂျင်ဆန်ဟွမ်ကို နီးပါး ၃ နာရီကြာ တံခါးပိတ်ကြားနာပွဲဖြင့် စစ်ဆေးမေးမြန်းပြီးနောက် အမေရိကန် ဥပဒေပြုအမတ်များ တုံ့ပြန်ခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
-   "published": "2026-12-11T01:50:51Z",
-   "body_skip": true
   }
  ]
 }
