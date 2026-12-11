@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:03:54Z",
+ "updated": "2026-12-11T00:31:47Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,56 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-1eb4bcac31b8bd",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Professional footballers face 'double the risk' of motor neurone disease",
+   "title_my": "ပရော်ဖက်ရှင်နယ် ဘောလုံးသမားများသည် မော်တော်နူရွန်ရောဂါ ဖြစ်ပွားနိုင်ခြေ ၂ ဆ ရှိနေ",
+   "summary_my": "အားကစားသမား အများစုတွင် ဤရောဂါ မဖြစ်ပွားသော်လည်း ပရော်ဖက်ရှင်နယ်အဆင့် ကစားနိုင်သူများသည် အဆိုပါရောဂါ ဖြစ်ပွားနိုင်ခြေ ပိုများကြောင်း သီအိုရီတစ်ခုက ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o",
+   "published": "2026-12-11T00:18:04Z"
+  },
+  {
+   "id": "a-2bc9b7ee4ebe21",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Kenya’s femicide crisis: When home is no longer safe",
+   "title_my": "ကင်ညာနိုင်ငံ၏ အမျိုးသမီးများ အသတ်ခံရမှု အကျပ်အတည်း- အိမ်သည် လုံခြုံမှုမရှိတော့သည့်အခါ",
+   "summary_my": "ဥပဒေရေးရာ ပြုပြင်ပြောင်းလဲမှုများ ရှိသော်လည်း အကာအကွယ်နှင့် တရားမျှတမှု ရရှိရန် လိုအပ်ချက်များ ရှိနေဆဲဖြစ်ကြောင်း လူ့အခွင့်အရေး တက်ကြွလှုပ်ရှားသူများက ပြောသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
+   "published": "2026-12-11T00:05:14Z"
+  },
+  {
+   "id": "a-c2558de84f8c51",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Why packaging is becoming collectable",
+   "title_my": "ကုန်ပစ္စည်းထုပ်ပိုးမှုများသည် အဘယ်ကြောင့် စုဆောင်းစရာ ပစ္စည်းများ ဖြစ်လာနေသနည်း",
+   "summary_my": "ဝယ်ယူသူများက သိမ်းဆည်းထားရန် သို့မဟုတ် အွန်လိုင်းတွင် ပြသရန်အတွက် ရှာဖွေလာကြခြင်းကြောင့် ကုန်ပစ္စည်းထုပ်ပိုးမှုများသည် ပိုမိုဆန်းပြားလာသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o",
+   "published": "2026-12-11T00:02:31Z"
+  },
+  {
+   "id": "a-8a36c7d68bb99c",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Premier League: 10 things to look out for this weekend",
+   "title_my": "ပရီးမီးယားလိဂ်- ယခု வாரကုန်တွင် စောင့်ကြည့်ရမည့် အဓိကအချက် ၁၀ ချက်",
+   "summary_my": "အန်ដိုနီ အီရာโอลाသည် လီဗာပူးအသင်း၏ ခြေစွမ်းကို ရှာဖွေနေပြီး နယူးကာဆယ်အသင်းမှာလည်း အဆုံးအဖြတ်ပေးမည့် အနေအထားတွင် ရှိနေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
+   "published": "2026-12-11T00:01:41Z"
+  },
+  {
+   "id": "a-60182dd0dab137",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Should you always go to work socials?",
+   "title_my": "လုပ်ငန်းခွင် လူမှုရေးပွဲများကို အမြဲတမ်း တက်ရောက်သင့်သလော",
+   "summary_my": "ပုံမှန်မဟုတ်သော အရက်သောက်ခြင်း၊ အစားအစာစားခြင်း သို့မဟုတ် စီစဉ်ထားသော လုပ်ငန်းခွင်ပါတီပွဲများတွင် လုပ်ဖော်ကိုင်ဖက်များနှင့် အချိန်ဖြုန်းခြင်းသည် အမြင်အမျိုးမျိုး ရှိတတ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo",
+   "published": "2026-12-11T00:01:36Z"
   },
   {
    "id": "a-f4b3587871c74f",
@@ -35,6 +85,16 @@
    "has_body": true
   },
   {
+   "id": "a-6be20b71596bc3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း- စွမ်းအင်ရှားပါးမှုကြောင့် တီဟီရန်မြို့ရှိ ကျောင်းအချို့ကို ပိတ်ထား",
+   "summary_my": "အမေရိကန်နှင့် ၉ လကြာ ဖြစ်ပွားနေသော စစ်ပွဲအတွင်း စွမ်းအင်ရှားပါးမှု ဆိုးရွားလာသဖြင့် တီဟီရန်မြို့ရှိ ကျောင်းများနှင့် တက္ကသိုလ်အချို့ကို ပိတ်ထားသည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+   "published": "2026-12-11T00:00:00Z"
+  },
+  {
    "id": "a-77cdab72ab4116",
    "source": "BBC News",
    "category": "world",
@@ -44,6 +104,16 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o",
    "published": "2026-12-10T23:55:41Z",
    "has_body": true
+  },
+  {
+   "id": "a-10f6db99e3a633",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Raging floods deluge parts of northeast Afghanistan",
+   "title_my": "အာဖဂန်နစ္စတန် အရှေ့မြောက်ပိုင်းတွင် အပြင်းအထန် ရေကြီးနစ်မြုပ်မှုများ ဖြစ်ပွား",
+   "summary_my": "အာဖဂန်နစ္စတန် သတင်းဌာနများသည် အရှေ့မြောက်ပိုင်း بدakhshan ပြည်နယ်တွင် ဆိုးရွားသော ရေကြီးမှုများကို ပြသသည့် ဗီဒီယိုများကို ထုတ်လွှင့်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
+   "published": "2026-12-10T23:47:20Z"
   },
   {
    "id": "a-d8f43f0e41e695",
@@ -1252,8 +1322,7 @@
    "title_my": "Pavlovich ကို အနိုင်ယူနိုင်ပါက ဟဲဗီးဝိတ် တံခွန်စိုးပွဲ ထိုးသတ်ခွင့်ရရန် Pereira မျှော်လင့်နေ",
    "summary_my": "စနေနေ့ညက UFC 335 တွင် Sergei Pavlovich ကို အနိုင်ယူနိုင်ပါက ဟဲဗီးဝိတ် တံခွန်စိုးပွဲ ထိုးသတ်ခွင့်ကို သေချာပေါက် ရရှိစေမည့် အစီအစဉ်ရှိကြောင်း Alex Pereira က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c920xyzkmpzeo",
-   "published": "2026-12-10T17:11:04Z",
-   "has_body": true
+   "published": "2026-12-10T17:11:04Z"
   },
   {
    "id": "a-63f13379efde85",
@@ -1285,8 +1354,7 @@
    "title_my": "Aston Martin အသင်း၏ အဓိကမန်နေဂျာအဖြစ် Wheatley တာဝန်ယူမည်",
    "summary_my": "Aston Martin သည် ၎င်းတို့၏ Formula 1 လုပ်ငန်းများကို ဦးဆောင်ရန် Audi အသင်း၏ မန်နေဂျာဟောင်း Jonathan Wheatley ကို ခန့်အပ်လိုက်သည်။",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko",
-   "published": "2026-12-10T17:02:49Z",
-   "has_body": true
+   "published": "2026-12-10T17:02:49Z"
   },
   {
    "id": "a-932b02e6978397",
@@ -1296,8 +1364,7 @@
    "title_my": "တရုတ်နည်းပညာ ပိတ်ပင်မှုများ ထပ်မံလာဦးမည်ဟု FCC ဥက္ကဋ္ဌ Brendan Carr အရိပ်အမြွက်ပြောကြား",
    "summary_my": "ဖက်ဒရယ်ဆက်သွယ်ရေးကော်မရှင် (FCC) ဥက္ကဋ္ဌ Brendan Carr သည် တရုတ်နှင့် အခြားနိုင်ငံများမှ နည်းပညာထုတ်ကုန်များ တင်သွင်းမှုကို ရှေ့နှစ်များအထိ ထပ်မံပိတ်ပင်ရန် စီစဉ်နေကြောင်း Reuters က သတင်းဖော်ပြခဲ့သည်။ ဗုဒ္ဓဟူးနေ့က ပြုလုပ်သည့် American Enterprise Institute ပွဲတစ်ခုတွင် Carr က Covered List စာရင်းတွင် ထပ်မံထည့်သွင်းမှုများ ရှိလာမည်ဟု ယုံကြည်ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
-   "published": "2026-12-10T17:01:08Z",
-   "has_body": true
+   "published": "2026-12-10T17:01:08Z"
   },
   {
    "id": "a-d0eafb02853635",
@@ -1307,8 +1374,7 @@
    "title_my": "YouTube ကြော်ငြာများမှ တိုက်ရိုက်ဝယ်ယူနိုင်ရန် Google က ၎င်း၏ စျေးဝယ်စနစ်ကို အဆင့်မြှင့်တင်",
    "summary_my": "အမေရိကန်ရှိ အသုံးပြုသူများသည် အဆင့်အနည်းငယ်မျှဖြင့် YouTube မိုဘိုင်းနှင့် TV တို့မှ တိုက်ရိုက်ငွေချေဝယ်ယူနိုင်တော့မည်ဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-   "published": "2026-12-10T17:00:00Z",
-   "has_body": true
+   "published": "2026-12-10T17:00:00Z"
   },
   {
    "id": "a-24872ed5c634d8",
@@ -3072,78 +3138,6 @@
    "summary_my": "မဲဆန္ဒရှင်များ အတည်ပြုထားသော ပြုပြင်ပြောင်းလဲမှုများကို ဆန့်ကျင်ခြင်းဖြင့် BNP သည် ဇူလိုင်လ တော်လှန်ရေး၏ အကျိုးအမြတ်များကို ထိခိုက်စေနေသည်။",
    "url": "https://www.aljazeera.com/opinions/2026/12/10/bangladeshs-bnp-is-fighting-the-old-regime-with-a-self-inflicted-handicap?traffic_source=rss",
    "published": "2026-12-10T06:28:00Z"
-  },
-  {
-   "id": "a-c396e3bd813d2a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Tyson Fury wins coin toss during face-off with Anthony Joshua",
-   "title_my": "Anthony Joshua နှင့် ရင်ဆိုင်တွေ့ဆုံချိန်တွင် Tyson Fury အကြွေစေ့ပစ်၍ အနိုင်ရရှိ",
-   "summary_my": "စနေနေ့ ဂရင်းနစ်စံတော်ချိန် 01:00 နာရီတွင် ကာဒิဖ်မြို့ရှိ Principality స్టేዲယမ်၌ Joshua က ဦးစွာထွက်လာမည်ဖြစ်ပြီး 'Gypsy King' ဟုခေါ်သည့် Fury ကို စောင့်ဆိုင်းမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss",
-   "published": "2026-12-10T06:20:05Z"
-  },
-  {
-   "id": "a-ea429a193e693f",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Can you trim your Christmas food bill?",
-   "title_my": "ခရစ္စမတ်အစားအစာစရိတ်ကို လျှော့ချနိုင်ပါသလား",
-   "summary_my": "နေထိုင်မှုစရိတ်များ မြင့်တက်လာခြင်းကြောင့် မိသားစုဘတ်ဂျက်အပေါ် ဖိအားဖြစ်စေကာ မိသားစုများသည် ငွေအမြောက်အမြားမသုံးစွဲဘဲ ခရစ္စမတ်ကို ပျော်ရွှင်စွာဖြတ်သန်းရန် နည်းလမ်းများကို ရှာဖွေနေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro",
-   "published": "2026-12-10T06:19:52Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-85c8b260da433d",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Rizwan claims Pakistan police seized his phone in London",
-   "title_my": "လန်ဒန်တွင် ပါကစ္စတန်ရဲတပ်ဖွဲ့က သူ့ဖုန်းကို သိမ်းဆည်းခဲ့ကြောင်း Rizwan ပြောကြား",
-   "summary_my": "သြဂုတ်လအတွင်း အင်္ဂလန်အသင်းနှင့်ကစားခဲ့သည့် Lord's Test ပွဲစဉ်အပြီး လန်ဒန်ဟိုတယ်တစ်ခုတွင် ပါကစ္စတန် ရဲအရာရှိကြီးတစ်ဦးက မိမိ၏ဖုန်းကို ဆန္ဒမပါဘဲ သိမ်းယူသွားခဲ့ကြောင်း ပါကစ္စတန် ခရစ်ကက်ကစားသမား Muhammad Rizwan က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o",
-   "published": "2026-12-10T06:14:18Z"
-  },
-  {
-   "id": "a-787f544ca9ba9b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'I thought I was going to drown': Factory worker's ordeal in pit of cheese waste",
-   "title_my": "'ငါ ရေနစ်တော့မယ်လို့ ထင်ခဲ့တာ': ဒိန်ခဲစွန့်ပစ်ပစ္စည်းကန်ထဲ ကျရောက်ခဲ့ရသည့် စက်ရုံအလုပ်သမား၏ ကြုံတွေ့ရမှုဆိုး",
-   "summary_my": "Ian McLatchie သည် စကော့တလန်နိုင်ငံရှိ နို့ထွက်ပစ္စည်းစက်ရုံတစ်ခုတွင် ရင်ဘတ်အထိ စွန့်ပစ်ပစ္စည်းများအတွင်း မိနစ် ၃၀ ခန့် နစ်မြုပ်နေခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm20qkgk41k3o",
-   "published": "2026-12-10T06:13:37Z"
-  },
-  {
-   "id": "a-2e1567b35e5956",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'I don't want to be like Littler' - meet darts' latest teenage prodigy",
-   "title_my": "'Littler လိုမျိုး ဖြစ်ချင်တာ မဟုတ်ဘူး' - မြားပစ်အားကစား၏ ဆယ်ကျော်သက် ကြယ်ပွင့်သစ်နှင့် ဆုံတွေ့ခြင်း",
-   "summary_my": "ဆယ်ကျော်သက်ကြယ်ပွင့် Archie Self သည် ကမ္ဘာ့မြားပစ်ချန်ပီယံရှစ်ပွဲဦးထွက်အတွက် ပြင်ဆင်နေပြီး Luke Littler နှင့် နှိုင်းယှဉ်ခံနေရသော်လည်း သူ့ကိုယ်ပိုင်လမ်းကြောင်းကို ဖောက်ထွင်ရန် ဆုံးဖြတ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o",
-   "published": "2026-12-10T06:10:49Z"
-  },
-  {
-   "id": "a-8e328afc20f6a0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Colombian president says his helicopter was targeted in fatal drone attack",
-   "title_my": "သူ့၏ ရဟတ်ယာဉ်သည် သေစေနိုင်သော ဒရုန်းဖြင့် တိုက်ခိုက်ခြင်း ခံခဲ့ရကြောင်း ကိုလံဘီယာ သမ္မတ ပြောကြား",
-   "summary_my": "သမ္မတ Abelardo de la Espriella က \"အကြမ်းဖက်တိုက်ခိုက်မှု\" ဟု ခေါ်ဆိုခဲ့သည့် ဖြစ်ရပ်တွင် ဒရုန်းတစ်စင်း အိမ်တစ်လုံးပေါ်သို့ ပျက်ကျခဲ့ရာ အမျိုးသမီးတစ်ဦး သေဆုံးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
-   "published": "2026-12-10T06:07:39Z"
-  },
-  {
-   "id": "a-4c86e06bbc03d3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli who lost parents on October 7 holds government accountable",
-   "title_my": "အောက်တိုဘာ 7 ရက်နေ့တွင် မိဘများကို ဆုံးရှုံးခဲ့ရသည့် အစ္စရေးလူမျိုးက အစိုးရကို တာဝန်ခံခိုင်း",
-   "summary_my": "အောက်တိုဘာ 7 ရက် တိုက်ခိုက်မှုများကို စုံစမ်းစစ်ဆေးရန် Gadi Eisenkot ၏ ကတိကဝတ်သည် బాధిတမိသားစုများအတွက် သက်သာရာရစေမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
-   "published": "2026-12-10T05:57:38Z",
-   "body_skip": true
   }
  ]
 }
