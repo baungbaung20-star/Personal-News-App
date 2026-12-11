@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-11T02:33:05Z",
+ "updated": "2026-12-11T03:02:03Z",
  "articles": [
+  {
+   "id": "a-c7911a7a983e36",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+   "title_my": "ပထမဆုံးအကြိမ် အပိုင်းကို ကြည့်ရှုခြင်း - ထွက်ပေါ်လာသည့် နဂါး၊ သရဲနှင့် စုန်းမတို့အကြောင်း ရယ်စရာဟာသဇာတ်လမ်း",
+   "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
+   "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
+   "published": "2026-12-25T15:36:25Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-821bb1c0fb36f4",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+   "title_my": "The Game Awards ပွဲတွင် Big Walk ဂိမ်းဖန်တီးသူက 'Free Palestine' ဟု ပြောကြားခဲ့ပြီး Xbox ကို သပိတ်မှောက်ရန် တောင်းဆို",
+   "summary_my": "Big Walk ဂိမ်းစတူဒီယို House House သည် The Game Awards ပွဲတွင် Games for Impact ဆုကို ရရှိခဲ့ပြီး ဖန်တီးသူ Jake Strasser က ပရိသတ်ထံမှ 25 စက္ကန့်ကြာ လက်ခုပ်သံများ ရရှိခဲ့သည့် \"Free Palestine\" ဟူသော သတင်းစကားကို ပြောကြားခဲ့သည်။ ပရိသတ်အား လက်ခုပ်တီး အော်ဟစ်ရန် စက္ကန့် 30 နီးပါး အချိန်ပေးပြီးနောက် ၎င်းက ဆက်လက်လှုံ့ဆော်မှုပြုလုပ်ခဲ့သည်။",
+   "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+   "published": "2026-12-11T02:57:18Z"
+  },
   {
    "id": "a-a31357fa7e29a7",
    "source": "Al Jazeera",
@@ -99,17 +120,6 @@
    "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
    "published": "2026-12-11T01:34:40Z",
    "body_tries": 1
-  },
-  {
-   "id": "a-c7911a7a983e36",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
-   "title_my": "ပထမဆုံးအကြိမ် အပိုင်းကို ကြည့်ရှုခြင်း - ထွက်ပေါ်လာသည့် နဂါး၊ သရဲနှင့် စုန်းမတို့အကြောင်း ရယ်စရာဟာသဇာတ်လမ်း",
-   "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
-   "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
-   "published": "2026-12-25T15:36:25Z",
-   "body_skip": true
   },
   {
    "id": "a-d04214f03dd774",
@@ -1318,8 +1328,7 @@
    "title_my": "ဆိုမာเลียနိုင်ငံတွင် အကြမ်းဖက်မှုများ ပြန်လည်ဖြစ်ပွားလာခြင်း၏ သက်ရောက်မှုမှာ အဘယ်နည်း",
    "summary_my": "တိုက်ပွဲများသည် နေရပ်စွန့်ခွာရသူများ အများအပြားထွက်ပြေးခိုလှုံရာ Baidoa မြို့တစ်ဝိုက်တွင် အဓိက ဖြစ်ပွားနေသည်။",
    "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
-   "published": "2026-12-10T19:03:48Z",
-   "has_body": true
+   "published": "2026-12-10T19:03:48Z"
   },
   {
    "id": "a-c92b4cde8e5fdf",
@@ -3131,16 +3140,6 @@
    "summary_my": "ယင်းစည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့သည် အသက် ၁၆ နှစ်အောက် ကလေးငယ်များ အဆိုပါဆိုက်များသို့ မေ ၂၆ ရက်မှစတင်ဝင်ရောက်ခြင်း မရှိစေရန်အတွက် မူကြမ်းလမ်းညွှန်ချက်များကို ရေးဆွဲလျက်ရှိသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo",
    "published": "2026-12-10T08:18:07Z"
-  },
-  {
-   "id": "a-7db389c3fbd32a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Former BBC rugby union correspondent Robertson dies",
-   "title_my": "ဘီဘီစီ၏ ရပ်ဘီယူနီယံသတင်းထောက်ဟောင်း Robertson ကွယ်လွန်",
-   "summary_my": "ဘီဘီစီစပို့စ်အတွက် ရပ်ဘီယူနီယံ၏ အကြီးမားဆုံးပွဲစဉ်များကို မိုက်ခရိုဖုန်းရှေ့မှနေ၍ နှစ် ၄၀ ကျော် တင်ဆက်ခဲ့သူ Ian Robertson ကွယ်လွန်သွားပြီဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko",
-   "published": "2026-12-10T08:15:27Z"
   }
  ]
 }
