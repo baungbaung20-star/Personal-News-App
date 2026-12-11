@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:33:48Z",
+ "updated": "2026-12-11T19:04:42Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -10,6 +10,83 @@
    "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-61fd6cb69ae461",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Eritreans flee to the mountains as military call-up intensifies",
+   "title_my": "စစ်မှုထမ်းခေါ်ယူမှု တိုးမြှင့်လာခြင်းကြောင့် ኤርትြာနိုင်ငံသားများ တောင်တំបន់များသို့ ထွက်ပြေးတိမ်းရှောင်နေကြ",
+   "summary_my": "အာဏာပိုင်များသည် ကျောင်းထွက်များနှင့် အသက် 70 အရွယ်ရှိသူများကိုပါ ပစ်မှတ်ထားကာ စစ်မှုထမ်းခေါ်ယူမှုကို နှစ်ဆတိုး လုပ်ဆောင်နေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
+   "published": "2026-12-11T18:56:18Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-e8fac6294c9c00",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Pelicans trade Trey Murphy III and Jordan Poole to Nets for Michael Porter Jr and Terance Mann",
+   "title_my": "Pelicans အသင်းက Trey Murphy III နှင့် Jordan Poole တို့ကို Nets အသင်းသို့ Michael Porter Jr နှင့် Terance Mann တို့ဖြင့် လဲလှယ်",
+   "summary_my": "Pelicans အသင်းသည် ဤသဘောတူညီချက်၏ တစ်စိတ်တစ်ပိုင်းအနေဖြင့် ပထမအဆင့် ရွေးချယ်ခွင့်နှစ်ခုကို ရရှိမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/11/pelicans-trade-trey-murphy-iii-and-jordan-poole-to-nets-for-michael-porter-jr-and-terance-mann",
+   "published": "2026-12-11T18:54:51Z",
+   "has_body": true
+  },
+  {
+   "id": "a-b0f2598651c6e3",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Burnham releases list of 54 events showing dealings with Manchester City",
+   "title_my": "Manchester City အသင်းနှင့် ဆက်ဆံမှုများကို ပြသသည့် ဖြစ်ရပ် 54 ခုစာရင်းကို Burnham ထုတ်ပြန်",
+   "summary_my": "ကလပ်အသင်းနှင့် ဆက်ဆံမှုဆိုင်ရာ အသေးစိတ်အချက်အလက်များသည် မိမိ၏ မှန်ကန်စွာ လုပ်ဆောင်ခဲ့မှုကို ပြသမည်ဖြစ်ကြောင်း Burnham က အခိုင်အမာ ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o",
+   "published": "2026-12-11T18:46:11Z",
+   "has_body": true
+  },
+  {
+   "id": "a-a2b62b2c9c209c",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+   "title_my": "အသုံးပြုသူများ၏ ဗီဒီယိုမှတ်တမ်းများအတွက် ပြန်လည်ရုပ်သိມမရနိုင်သော အခွင့်အရေးများ တောင်းဆိုပြီးနောက် myQ ဝန်ဆောင်မှုစည်းမျဉ်းများကို ပြင်ဆင်",
+   "summary_my": "ယခင်စည်းမျဉ်းများအရ အသုံးပြုသူများ၏ ဗီဒီယိုများကို AI လေ့ကျင့်ရေးအတွက် အသုံးပြုရန် ခွင့်ပြုခဲ့ရသည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+   "published": "2026-12-11T18:41:06Z",
+   "has_body": true
+  },
+  {
+   "id": "a-fe45f9ed372238",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+   "title_my": "Anthropic ၏ ပူးတွဲတည်ထောင်သူ Tom Brown က AI တိုးတက်မှုတွင် ကလေးငယ်များအတွက် ရှယ်ယာပါဝင်ခွင့်ပေးမည်",
+   "summary_my": "2022 ခုနှစ်မှ 2026 ခုနှစ်အတွင်း မွေးဖွားခဲ့သော အမေရိကန်ကလေးငယ်တိုင်းသည် တည်ထောင်သူတစ်ဦး၏ ကျေးဇူးကြောင့် Anthropic ၏ ရှယ်ယာကို ရရှိတော့မည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+   "published": "2026-12-11T18:35:40Z",
+   "has_body": true
+  },
+  {
+   "id": "a-12e96ccb536719",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "‘There’s no help for us’: safety the priority for 530 claimants in wake of brain injury case collapse",
+   "title_my": "ဦးနှောက်ထိခိုက်မှုဆိုင်ရာ အမှုပျက်ပြားသွားပြီးနောက် လျှောက်ထားသူ 530 ဦးအတွက် လုံခြုံရေးသည် ပထမဦးစားပေးဖြစ်လာ",
+   "summary_my": "တရားရုံးအမိန့်များကို လိုက်နာရန် အကြိမ်ကြိမ် ပျက်ကွက်ခဲ့ခြင်းကြောင့် တရားရုံးခုံရုံးက အဆိုပါ တောင်းဆိုချက်များကို ပယ်ချခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/11/rugby-player-welfare-brain-injury-case-collapse",
+   "published": "2026-12-11T18:33:49Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-23d41bc0978bbb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Are the UK’s border policies making small boat crossings deadlier?",
+   "title_my": "ယူကေ၏ နယ်စပ်မူဝါဒများသည် သေးငယ်သည့်လှေများဖြင့် နယ်စပ်ဖြတ်ကျော်မှုကို ပို၍ အန္တရာယ်ကြီးစေသလော",
+   "summary_my": "ဒီဇင်ဘာ 4 ရက်နေ့က အင်္ဂလိပ်ရေလက်ကြားကို သေးငယ်သည့်လှေဖြင့် ဖြတ်ကུလးရန် ကြိုးပမ်းစဉ် အသက် 11 နှစ်အရွယ် မိန်းကလေးငယ်တစ်ဦး သေဆုံးသွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/are-the-uks-border-policies-making-small-boat-crossings-deadlier?traffic_source=rss",
+   "published": "2026-12-11T18:31:37Z",
    "body_skip": true
   },
   {
@@ -32,7 +109,7 @@
    "summary_my": "နေတန်ယာဟုကို အခိုင်အမာထောက်ခံသူ ယီချီရယ်လိုက်တာသည် ဝန်ကြီးချုပ်သစ် အီเซင်ကော့ထံသို့ နုတ်ထွက်စာ တင်သွင်းခဲ့သည်ဟု သတင်းများက ဆိုသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss",
    "published": "2026-12-11T18:23:22Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-c85bb0728e40bb",
@@ -758,7 +835,7 @@
    "summary_my": "လေကြောင်းအတတ်ပညာ မိတ်ဆက်လမ်းညွှန် - ဒလက် ဆန်းစစ်လေ့လာခြင်း။ အထွေထွေလေကြောင်း သို့မဟုတ် ကိုယ်ပိုင်လေယာဉ် အများစုကို ဒလက်များကို လည်ပတ်စေပြီး တွန်းအားထုတ်ပေးသည့် အတွင်းမီးလောင်အင်ဂျင်များဖြင့် မောင်းနှင်ထားသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-analysis/",
    "published": "2026-12-11T15:59:35Z",
-   "body_tries": 2
+   "has_body": true
   },
   {
    "id": "a-4733519b2d2525",
@@ -878,7 +955,8 @@
    "title_my": "Scramjet တွန်းကန်အားစနစ်",
    "summary_my": "ပတ်ဝန်းကျင်ရှိ လေသည် အလုပ်လုပ်သော အရည်ဖြစ်ပြီး ဤလေယာဉ်မှာ လူမပါဘဲ B-52 မှတစ်ဆင့် လွှတ်တင်ခြင်းဖြစ်သည်။ ဒုံးပျံသည် X-43 ကို Mach 7 အနီးအနားသို့ ပို့ဆောင်ပေးပြီးနောက် ခွဲထွက်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/scramjet-propulsion/",
-   "published": "2026-12-11T15:47:55Z"
+   "published": "2026-12-11T15:47:55Z",
+   "has_body": true
   },
   {
    "id": "a-56451719be7115",
@@ -888,7 +966,8 @@
    "title_my": "ဒုံးပျံ တွန်းကန်အားစနစ်",
    "summary_my": "ပူပြင်းသော ဒုံးပျံအိတ်ဇောသည် အလုပ်လုပ်သော အရည်ဖြစ်ပြီး ဤစာမျက်နှာတွင် အပေါ်ဘက်ဝဲဘက်၌ X-15 ဒုံးပျံစွမ်းအင်သုံး လေယာဉ်ပုံနှင့် အောက်ဘက်ယာဘက်၌ ဒုံးပျံအင်ဂျင် စမ်းသပ်မှုပုံကို ပြသထားသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-propulsion/",
-   "published": "2026-12-11T15:47:22Z"
+   "published": "2026-12-11T15:47:22Z",
+   "has_body": true
   },
   {
    "id": "a-4efbf24c5efe24",
@@ -898,7 +977,8 @@
    "title_my": "Alexa Photo Frame သည် ဈေးနှုန်း 50 ရာခိုင်နှုန်းနီးပါး လျှော့ချပေးထားသဖြင့် လက်ဆောင်ကောင်းတစ်ခု ဖြစ်လာသည်",
    "summary_my": "ယခု ရာသီဥတုတွင် အမှတ်တရလက်ဆောင် ရှာဖွေနေပါက Amazon ၏ Alexa Photo Frame အသစ်သည် ဓာတ်ပုံဟောင်းများကို ပြန်လည်ကြည့်ရှုရန် လွယ်ကူစေသည်။ ၎င်းကို Amazon၊ Best Buy နှင့် Target တို့တွင် 114.99 ဒေါ်လာဖြင့် ဝယ်ယူနိုင်ပြီဖြစ်သည်။",
    "url": "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale",
-   "published": "2026-12-11T15:42:37Z"
+   "published": "2026-12-11T15:42:37Z",
+   "has_body": true
   },
   {
    "id": "a-58ebcae7f18fc4",
@@ -908,7 +988,8 @@
    "title_my": "ဥရောပဖြတ်ကျော်နိုင်ငံများ ကာယဗလပြိုင်ပွဲတွင် ပါဝင်ယှဉ်ပြိုင်မည့် ဗြိတိန်ကြယ်ပွင့်များထဲတွင် Muir ပါဝင်",
    "summary_my": "ဗြိတိန်နိုင်ငံမှ Megan Keith၊ Laura Muir နှင့် Innes FitzGerald တို့သည် ဥရောပဖြတ်ကျော်နိုင်ငံများ ကာယဗလပြိုင်ပွဲတွင် ယှဉ်ပြိုင်မည့် အားကစားသမားများထဲတွင် ပါဝင်ကြသည်။",
    "url": "https://www.bbc.co.uk/sport/athletics/articles/c6y49exl4k40o",
-   "published": "2026-12-11T15:36:15Z"
+   "published": "2026-12-11T15:36:15Z",
+   "has_body": true
   },
   {
    "id": "a-6f0895b174760e",
@@ -1259,8 +1340,7 @@
    "title_my": "အတွင်းပိုင်းမှ သက်ရောက်သည့် အချင်းချင်း ထိန်းညှိအား",
    "summary_my": "လေလှိုင်းစမ်းသပ်ခန်းအချို့တွင် တိုင်းတာသည့်ကိရိယာများကို ပုံစံငယ်၏ အပြင်ဘက်တွင် ထားရှိပြီး အချို့တွင် အတွင်းဘက်၌ ထားရှိသည်။ ကိရိယာ တည်နေရာသည် ပုံစံငယ် တပ်ဆင်သည့်စနစ် ရွေးချယ်မှုအပေါ် သက်ရောက်မှုရှိသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/internal-force-balan/",
-   "published": "2026-12-11T14:06:21Z",
-   "has_body": true
+   "published": "2026-12-11T14:06:21Z"
   },
   {
    "id": "a-6ced5b6a06e9e4",
@@ -3041,78 +3121,6 @@
    "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
    "published": "2026-12-10T23:35:57Z",
    "body_skip": true
-  },
-  {
-   "id": "a-417594ff3c7d5b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images",
-   "title_my": "သောမတ်စ် မားကတ်စ်သည် ကလေးသူငယ် လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားလုပ်မှု ရုပ်ပုံများ လက်ဝယ်တွေ့ရှိမှုဖြင့် လော့စ်အန်ဂျလိစ်တွင် အပြစ်မရှိကြောင်း လျှောက်လဲ",
-   "summary_my": "ဆတ်ဆက်မြို့စားကတော် မေဂန်၏ ဖခင်ဖြစ်ပြီး အဆက်အသွယ်ပြတ်နေသော မားကတ်စ်ကို ကလေးသူငယ် လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားလုပ်မှု ပစ္စည်း ၂ ခု လက်ဝယ်တွေ့ရှိမှုဖြင့် ပြီးခဲ့သည့်လက ဖမ်းဆီးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6lymen0034zo",
-   "published": "2026-12-10T23:23:08Z"
-  },
-  {
-   "id": "a-fc1a6c80bed02d",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "College football betting: Latest odds, one bet to make for every bowl game",
-   "title_my": "ကောလိပ်ဘောလုံး လောင်းကစား- နောက်ဆုံးထွက် အလေးပေးမှုများနှင့် ဘိုးလ်ပွဲတိုင်းအတွက် ပြုလုပ်ရမည့် လောင်းကြေးတစ်မျိုး",
-   "summary_my": "မာ့ခ် ဇီနိုသည် ဒီဇင်ဘာ ၁၅ ရက်မှ ဇန်နဝါရီ ၂ ရက်အထိ ကောလိပ်ဘောလုံး ဘိုးလ်ပွဲတိုင်းအတွက် လောင်းကြေးတစ်မျိုးစီကို တင်ပြထားသည်။",
-   "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make",
-   "published": "2026-12-10T23:14:42Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-b4dbdc48ba871b",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "It shouldn’t be this easy to launch an online smear campaign",
-   "title_my": "အွန်လိုင်းမှ အသရေဖျက် လှုပ်ရှားမှုကို စတင်ရန် ဤမျှလောက် လွယ်ကူမနေသင့်ပါ",
-   "summary_my": "X ပလက်ဖောင်းပေါ်ရှိ Bitcoiners နှင့် CloudFlare ကြားမှ ထူးဆန်းသော အငြင်းပွားမှုသည် လက်တွေ့ကမ္ဘာတွင် အကျိုးဆက်အချို့ ရှိခဲ့သည်။ ဤကဲ့သို့ စိုးရိမ်ပူပန်မှုမျိုးကို ဖန်တီးရန် ဤမျှလောက် မလွယ်ကူသင့်ပေ။",
-   "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-   "published": "2026-12-10T23:08:36Z"
-  },
-  {
-   "id": "a-4e0caba8db757d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
-   "title_my": "ဘရာဇီးနိုင်ငံ၏ တရုတ်နိုင်ငံရှိ ပန်ဒါနှောင်ကြိုးငွေချေးစာချုပ်များသည် US ဒေါ်လာကို ကျဆင်းစေနိုင်ပါသလား",
-   "summary_my": "ဘရာဇီးသည် ပန်ဒါနှောင်ကြိုးငွေချေးစာချုပ်များကို ထုတ်ဝေသည့် ပထမဆုံး ल्याတင်အမေရိကနိုင်ငံ ဖြစ်လာပြီး တရုတ်နိုင်ငံနှင့် စီးပွားရေး ပူးပေါင်းဆောင်ရွက်မှုကို မြှင့်တင်ပေးနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
-   "published": "2026-12-10T23:07:06Z"
-  },
-  {
-   "id": "a-602f7a0beef38b",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-   "title_my": "StrictlyVC သည် Googleplex သəသို့ သွားမည်: ဖေဖော်ဝါရီ 4 ရက်နေ့တွင် Astro Teller နှင့် Gideon Yu တို့နှင့် ပူးပေါင်းပါ",
-   "summary_my": "ဖေဖော်ဝါရီ 4 ရက်နေ့တွင် Googleplex ၌ Astro Teller နှင့် Gideon Yu တို့ပါဝင်သော ကျွန်ုပ်တို့၏ StrictlyVC ပွဲစဉ်များ ပြန်လည်ရောက်ရှိလာမည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
-   "published": "2026-12-10T22:56:36Z"
-  },
-  {
-   "id": "a-e6cf424d06c87e",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Transfer rumors, news: AC Milan looking at Leipzig's Raum to improve defense",
-   "title_my": "ကစားသမား အပြောင်းအရွှေ့ ကောလာဟလများနှင့် သတင်းများ- AC Milan သည် ခံစစ်ပိုင်း မြှင့်တင်ရန် Leipzig မှ Raum ကို စိတ်ဝင်စားနေ",
-   "summary_my": "AC Milan အသင်းသည် RB Leipzig နောက်ခံလူ David Raum ကို ခေါ်ယူရန် စဉ်းစားနေသည်ဟု သတင်းထွက်နေသည်။ Transfer Talk တွင် နောက်ဆုံးရသတင်းများ ရှိသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50739315/transfer-rumors-news-arsenal-nusa-vinicius-jr-leipzig-madrid",
-   "published": "2026-12-10T22:55:25Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-d7d5f8dcac24fd",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-   "title_my": "NASA စေတနာ့ဝန်ထမ်း ၁၀၀၀ ကျော် သိပ္ပံနည်းကျ စာတမ်းများတွင် ပူးတွဲရေးသားသူများ ဖြစ်လာ",
-   "summary_my": "လေ့လာဆန်းစစ်မှုအပြီးတွင် NASA ၏ သိပ္ပံပရောဂျက်များ၌ ကူညီပေးခဲ့ကြသော စေတနာ့ဝန်ထမ်း ၁၀၀၀ ကျော်သည် သိပ္ပံပညာရှင်များနှင့်အတူ သုံးသပ်အတည်ပြုထားသော သုတေသနစာတမ်းများကို ပူးတွဲရေးသားခဲ့ကြကြောင်း ဂုဏ်ယူဝမ်းမြောက်စွာ ထုတ်ပြန်ခဲ့သည်။ ဤစာတမ်းများထဲမှ ၃၀ တွင် စေတနာ့ဝန်ထမ်းများက ပထမဆုံးရေးသားသူများအဖြစ် ပါဝင်ခဲ့ကြသည်။",
-   "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-   "published": "2026-12-10T22:55:00Z"
   }
  ]
 }
