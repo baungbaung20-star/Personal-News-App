@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:32:23Z",
+ "updated": "2026-12-11T00:03:54Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -10,6 +10,94 @@
    "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-f4b3587871c74f",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+   "title_my": "ဓာတ်ဆီဆိုင်များတွင် လောင်စာဆီတစ်လီတာလျှင် 12p အထိ ပိုမိုကောက်ခံနေ",
+   "summary_my": "ပြိုင်ဆိုင်မှုနည်းပါးသော ဒေသများရှိ ဂိုဒေါင်များတွင် ဈေးနှုန်းပိုမိုကောက်ခံနေကြောင်း ပြိုင်ဆိုင်မှုဆိုင်ရာ ကြီးကြပ်ရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
+   "published": "2026-12-11T00:00:21Z",
+   "has_body": true
+  },
+  {
+   "id": "a-910ed4d2d0608a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Could Fury-AJ superfight signal new era for boxing?",
+   "title_my": "Fury နှင့် AJ တို့၏ သုံးသပ်ချက်ပွဲကြီးသည် လက်ဝှေ့လောကအတွက် ခေတ်သစ်တစ်ခုကို ညွှန်ပြနေနိုင်သလော",
+   "summary_my": "Tyson Fury နှင့် Anthony Joshua တို့၏ ပွဲစဉ်သည် ဗြိတိန်လက်ဝှေ့လောက၏ မျိုးဆက်သစ်တွင် အကြီးမားဆုံးပွဲအဖြစ် သတ်မှတ်ခံထားရသည်။ BBC အားကစား အယ်ဒီတာ Dan Roan က သက်ဆိုင်ရာ ပုဂ္ဂိုလ်များနှင့် တွေ့ဆုံမေးမြန်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo",
+   "published": "2026-12-11T00:00:15Z",
+   "has_body": true
+  },
+  {
+   "id": "a-77cdab72ab4116",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+   "title_my": "ဆန်ဆီရိုသို့ လည်ပတ်မှုသည် အိပ်မက်ဆိုးတစ်ခု ဖြစ်လာခဲ့သော်လည်း Sunderland အသင်းမှာ ဆက်လက်ရှင်သန်နေဆဲဖြစ်",
+   "summary_my": "AC Milan အသင်းကို ရှုံးနိမ့်ခဲ့မှုမှ သင်ခန်းစာယူမည်ဖြစ်ကြောင်း Regis Le Bris က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o",
+   "published": "2026-12-10T23:55:41Z",
+   "has_body": true
+  },
+  {
+   "id": "a-d8f43f0e41e695",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+   "title_my": "ကြောက်ရွံ့နေသည့် လူထေုခါင်းဆောင်များကို ကျွန်ုပ်တို့ မလိုပါ - နယူးယောက်စားဖိုမှူး သတ်ဖြတ်ခံရမှုကို ရှုတ်ချရန် တရုတ်နာမည်ကျော်များကို တိုက်တွန်း",
+   "summary_my": "တရုတ် ဆိုရှယ်မီဒီယာ အသုံးပြုသူများသည် Liang Jie Cai အတွက် နာမည်ကျော်များက ပြောဆိုပေးရန် တောင်းဆိုနေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go",
+   "published": "2026-12-10T23:43:05Z",
+   "has_body": true
+  },
+  {
+   "id": "a-84fddde5e8334f",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "How Vikings unlocked T.J. Hockenson even before Kirk Cousins arrived",
+   "title_my": "Kirk Cousins မရောက်လာမီကတည်းက Vikings တို့သည် T.J. Hockenson ကို မည်သို့ အသုံးချခဲ့ကြသနည်း",
+   "summary_my": "Hockenson သည် 2023 ဒူးဒဏ်ရာရရှိခဲ့ပြီးနောက် ပုံစံကောင်းပျောက်ဆုံးနေခဲ့သော်လည်း ယခုရာသီတွင် ပြန်လည်ကောင်းမွန်လာခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50731339/vikings-tj-hockenson-kirk-cousins-free-agency",
+   "published": "2026-12-10T23:41:31Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-b94a5b9fbc4313",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump awarded honorary FBI agent title despite felony convictions",
+   "title_my": "ရာဇဝတ်မှုဖြင့် ပြစ်ဒဏ်ချမှတ်ခံထားရသော်လည်း Trump အား FBI ဂုဏ်ထူးဆောင်အေးဂျင့်ဘွဲ့ ချီးမြှင့်",
+   "summary_my": "အမေရိကန်သမ္မတ Donald Trump အား FBI ဘွဲ့နှင်းသဘင် အခမ်းအနားတွင် ဂုဏ်ထူးဆောင် FBI အထူးအေးဂျင့်အဖြစ် အမည်ပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
+   "published": "2026-12-10T23:39:32Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-c2d48c063a1d5b",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'Non-negotiable' - Frank rules out January Palace exit for Mateta",
+   "title_my": "ဇန်နဝါရီလတွင် Palace မှ Mateta ထွက်ခွာခြင်းကို Frank ပယ်ချ",
+   "summary_my": "Crystal Palace မန်နေဂျာ Thomas Frank က တိုက်စစ်မှူး Jean-Philippe Mateta သည် ဇန်နဝါရီလတွင် ကလပ်အသင်းမှ ထွက်ခွာမည်မဟုတ်ကြောင်း အာမခံချက်ပေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo",
+   "published": "2026-12-10T23:39:26Z",
+   "has_body": true
+  },
+  {
+   "id": "a-21399cd4c5981b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "NFL Week 14 arrivals: Patriots' Mack Hollins wears classic uniform of Pats legend",
+   "title_my": "NFL သီတင်းပတ် 14 ရောက်ရှိလာမှု - Patriots မှ Mack Hollins သည် ဂန္ထဝင်ကစားသမား၏ ယူနီဖောင်းကို ဝတ်ဆင်",
+   "summary_my": "သီတင်းပတ် 14 တွင် လိဂ်တစ်ဝန်းမှ ထိပ်တန်း အကြိုပွဲစဉ်များနှင့် ရောက်ရှိလာမှုများကို စုစည်းတင်ပြထားသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
+   "published": "2026-12-10T23:35:57Z",
    "body_skip": true
   },
   {
@@ -42,7 +130,8 @@
    "title_my": "အွန်လိုင်းမှ အသရေဖျက် လှုပ်ရှားမှုကို စတင်ရန် ဤမျှလောက် လွယ်ကူမနေသင့်ပါ",
    "summary_my": "X ပလက်ဖောင်းပေါ်ရှိ Bitcoiners နှင့် CloudFlare ကြားမှ ထူးဆန်းသော အငြင်းပွားမှုသည် လက်တွေ့ကမ္ဘာတွင် အကျိုးဆက်အချို့ ရှိခဲ့သည်။ ဤကဲ့သို့ စိုးရိမ်ပူပန်မှုမျိုးကို ဖန်တီးရန် ဤမျှလောက် မလွယ်ကူသင့်ပေ။",
    "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-   "published": "2026-12-10T23:08:36Z"
+   "published": "2026-12-10T23:08:36Z",
+   "has_body": true
   },
   {
    "id": "a-4e0caba8db757d",
@@ -52,7 +141,8 @@
    "title_my": "ဘရာဇီးနိုင်ငံ၏ တရုတ်နိုင်ငံရှိ ပန်ဒါနှောင်ကြိုးငွေချေးစာချုပ်များသည် US ဒေါ်လာကို ကျဆင်းစေနိုင်ပါသလား",
    "summary_my": "ဘရာဇီးသည် ပန်ဒါနှောင်ကြိုးငွေချေးစာချုပ်များကို ထုတ်ဝေသည့် ပထမဆုံး ल्याတင်အမေရိကနိုင်ငံ ဖြစ်လာပြီး တရုတ်နိုင်ငံနှင့် စီးပွားရေး ပူးပေါင်းဆောင်ရွက်မှုကို မြှင့်တင်ပေးနေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
-   "published": "2026-12-10T23:07:06Z"
+   "published": "2026-12-10T23:07:06Z",
+   "has_body": true
   },
   {
    "id": "a-602f7a0beef38b",
@@ -73,7 +163,19 @@
    "title_my": "ကစားသမား အပြောင်းအရွှေ့ ကောလာဟလများနှင့် သတင်းများ- AC Milan သည် ခံစစ်ပိုင်း မြှင့်တင်ရန် Leipzig မှ Raum ကို စိတ်ဝင်စားနေ",
    "summary_my": "AC Milan အသင်းသည် RB Leipzig နောက်ခံလူ David Raum ကို ခေါ်ယူရန် စဉ်းစားနေသည်ဟု သတင်းထွက်နေသည်။ Transfer Talk တွင် နောက်ဆုံးရသတင်းများ ရှိသည်။",
    "url": "https://www.espn.com/soccer/story/_/id/50739315/transfer-rumors-news-arsenal-nusa-vinicius-jr-leipzig-madrid",
-   "published": "2026-12-10T22:55:25Z"
+   "published": "2026-12-10T22:55:25Z",
+   "body_skip": true
+  },
+  {
+   "id": "a-d7d5f8dcac24fd",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+   "title_my": "NASA စေတနာ့ဝန်ထမ်း ၁၀၀၀ ကျော် သိပ္ပံနည်းကျ စာတမ်းများတွင် ပူးတွဲရေးသားသူများ ဖြစ်လာ",
+   "summary_my": "လေ့လာဆန်းစစ်မှုအပြီးတွင် NASA ၏ သိပ္ပံပရောဂျက်များ၌ ကူညီပေးခဲ့ကြသော စေတနာ့ဝန်ထမ်း ၁၀၀၀ ကျော်သည် သိပ္ပံပညာရှင်များနှင့်အတူ သုံးသပ်အတည်ပြုထားသော သုတေသနစာတမ်းများကို ပူးတွဲရေးသားခဲ့ကြကြောင်း ဂုဏ်ယူဝမ်းမြောက်စွာ ထုတ်ပြန်ခဲ့သည်။ ဤစာတမ်းများထဲမှ ၃၀ တွင် စေတနာ့ဝန်ထမ်းများက ပထမဆုံးရေးသားသူများအဖြစ် ပါဝင်ခဲ့ကြသည်။",
+   "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+   "published": "2026-12-10T22:55:00Z",
+   "has_body": true
   },
   {
    "id": "a-043307d1afca82",
@@ -83,7 +185,8 @@
    "title_my": "ဂျိမ်းစ် ဝိတ်ဒ်သည် New York Liberty အသင်း၏ နည်းပြသစ်အဖြစ် ဘာကြောင့် သင့်လျော်သလဲ",
    "summary_my": "နူးယောက်မြို့ရှိ ဂျိမ်းစ် ဝိတ်ဒ်အပေါ် မျှော်လင့်ချက်တွေက ဘာတွေလဲ၊ Liberty ရဲ့ ခန့်အပ်မှုက Stephanie White ကို ဘယ်လို အနေအထားမှာ ထားခဲ့လဲ။",
    "url": "https://www.espn.com/wnba/story/_/id/50745054/new-york-liberty-hire-james-wade-coach",
-   "published": "2026-12-10T22:44:05Z"
+   "published": "2026-12-10T22:44:05Z",
+   "body_skip": true
   },
   {
    "id": "a-01db62d20e2eb2",
@@ -93,7 +196,8 @@
    "title_my": "ဂျိတ် ဒီကာ့တ် Ann Arbor သို့ သွားရောက်မည့်အပေါ် Michigan နှင့် Wake Forest တို့၏ နောက်ဆက်တွဲ",
    "summary_my": "ဒီကာ့တ်သည် Demon Deacons အသင်းကို ACC ချန်ပီယံဆုနှင့် လာမည့် CFP တွင် နံပါတ် 4 နေရာသို့ ပို့ဆောင်ပေးခဲ့သည်။",
    "url": "https://www.espn.com/college-football/story/_/id/50744531/jake-dickert-michigan-wake-forest-questions",
-   "published": "2026-12-10T22:42:45Z"
+   "published": "2026-12-10T22:42:45Z",
+   "body_skip": true
   },
   {
    "id": "a-d6443c34e90c8a",
@@ -103,7 +207,8 @@
    "title_my": "Power 4 အဓိကနည်းပြ ခန့်အပ်မှုများကို အဆင့်သတ်မှတ်ခြင်း",
    "summary_my": "နည်းပြသစ်များ လိုအပ်နေသော အသင်းများသည် လှုပ်ရှားမှုများ လုပ်ဆောင်နေကြသည်။ ကျွန်ုပ်တို့သည် ရှေ့ဆက်ကြုံတွေ့ရမည့် စိန်ခေါ်မှုများကို လေ့လာနေပါသည်။",
    "url": "https://www.espn.com/college-football/story/_/id/50744968/grading-coaching-hires",
-   "published": "2026-12-10T22:42:45Z"
+   "published": "2026-12-10T22:42:45Z",
+   "body_skip": true
   },
   {
    "id": "a-ebe1fc65cf24a8",
@@ -147,7 +252,7 @@
    "summary_my": "Runlayer ၏ အဆိုအရ ၎င်းသည် တစ်ပတ်အတွင်း ပြီးမြောက်ခဲ့သော ကြိုတင်ရန်ပုံငွေရှာဖွေမှု တစ်ခုဖြစ်သည်။ ၎င်းသည် တစ်နှစ်အတွင်း အဆိုပါစတတ်အပ်၏ တတိယမြောက် ရန်ပုံငွေရှာဖွေမှုဖြစ်ပြီး စုစုပေါင်း ရန်ပုံငွေ 132 သန်း ရရှိခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
    "published": "2026-12-10T22:26:15Z",
-   "body_tries": 2
+   "has_body": true
   },
   {
    "id": "a-3e62eaa7f92aaf",
@@ -158,7 +263,7 @@
    "summary_my": "ချယ်လ်ဆီးအသင်းသည် Antonio Nusa ကို စိတ်ဝင်စားနေသော်လည်း RB Leipzig က တောင်ပံကစားသမားကို ရောင်းချရန် မည်သည့်အစီအစဉ်မှ မရှိပေ။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo",
    "published": "2026-12-10T22:25:55Z",
-   "body_tries": 1
+   "has_body": true
   },
   {
    "id": "a-6eee4640e6c731",
@@ -1224,8 +1329,7 @@
    "title_my": "ဘီဘီစီ အင်ဆိုက် ဆိုင်းယင့်စ်",
    "summary_my": "ဆန်ဖရန်စစ္စကိုမြို့တွင် ကျင်းပသည့် ၂၀၂၆ ခုနှစ် အမေရိကန်ភူဖီဇီကယ်အသင်း၏ အစည်းအဝေးမှ နောက်ဆုံးရ သတင်းများ။",
    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
-   "published": "2026-12-10T17:00:00Z",
-   "has_body": true
+   "published": "2026-12-10T17:00:00Z"
   },
   {
    "id": "a-5080a1af85f115",
@@ -1246,8 +1350,7 @@
    "title_my": "အစ္စရေးအစိုးရ မဲခွဲဆုံးဖြတ်မှု မပြုလုပ်မီ Eisenkot သည် 'အလွန်ကောင်းမွန်လိမ့်မည်' ဟု Trump ပြောကြား",
    "summary_my": "Netanyahu ၏ သက်တမ်းကို အဆုံးသတ်စေနိုင်သည့် Eisenkot မဟာမိတ်အဖွဲ့အပေါ် အမတ်လွှတ်တော် (Knesset) က အယုံအကြည်ရှိကြောင်း မဲခွဲဆုံးဖြတ်ရန် ပြင်ဆင်နေချိန်တွင် ထိုထုတ်ပြန်ချက် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
-   "published": "2026-12-10T16:52:20Z",
-   "has_body": true
+   "published": "2026-12-10T16:52:20Z"
   },
   {
    "id": "a-b11419773321a9",
@@ -1257,8 +1360,7 @@
    "title_my": "ဟိုတယ်အနီး ပစ်ခတ်မှုဖြစ်ပွားပြီးနောက် အင်္ဂလန်အသင်း သတိထားရန် အကြောင်းကြားခံရ၊ Emilio Gay ဒဏ်ရာစိုးရိမ်မှုနှင့် ရင်ဆိုင်ရ",
    "summary_my": "ကြာသပတေးနေ့ နံနက်စောစောပိုင်းက ဒဗန်မြို့ဆုတောင်းဒေသ Umhlanga ရှိ ရတနာဆိုင်တစ်ဆိုင် ဓားပြတိုက်ခံရပြီးနောက် ဟိုတယ်နှင့် မီတာ 350 အကွာတွင် ဖြစ်ပွားခဲ့သည့် ပစ်ခတ်မှုကြောင့် အင်္ဂလန်အသင်းကို သတိထားရန် သတိပေးထားသည်။ ထိုဖြစ်စဉ်တွင် ရဲအရာရှိ 2 ဦး ဒဏ်ရာရရှိခဲ့ပြီး 1 ဦးမှာ အရေးပေါ်ခွဲစိတ်ကုသမှုခံယူခဲ့ရကာ စိုးရိမ်ရသည့် အခြေအနေတွင် ရှိနေသည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/10/england-told-to-stay-alert-after-shootout-near-hotel-as-emilio-gay-suffers-injury-scare",
-   "published": "2026-12-10T16:50:21Z",
-   "has_body": true
+   "published": "2026-12-10T16:50:21Z"
   },
   {
    "id": "a-dd84cf5cd61e87",
@@ -1268,8 +1370,7 @@
    "title_my": "Apple ၏ စနစ်သစ်အောက်တွင် အရစ်ကျငွေ အချိန်မီမချေပါက iPhone အက်ပ်များကို ပိတ်ထားမည်",
    "summary_my": "Apple ၏ \"Managed Financing\" အစီအစဉ်မှ ဝယ်ယူထားသော iPhone များကို အချိန်မီ ငွေမချေပါက အက်ပ်များကို ပိတ်ထားသည့် Restricted Mode သို့ ပြောင်းလဲသွားနိုင်ကြောင်း ကုမ္ပဏီဝဘ်ဆိုက်ရှိ ကူညီပံ့ပိုးမှု စာရွက်စာတမ်းအရ သိရသည်။ Restricted Mode ပွင့်နေပါက Phone၊ Messages၊ Settings၊ Clock၊ Passwords နှင့် Wallet အပါအဝင် အရေးကြီးအက်ပ်အချို့ကို သုံးနိုင်သေးသော်လည်း အခြားအက်ပ်များကို သုံးနိုင်မည်မဟုတ်ပေ။",
    "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
-   "published": "2026-12-10T16:50:15Z",
-   "has_body": true
+   "published": "2026-12-10T16:50:15Z"
   },
   {
    "id": "a-07ae956dcfe3e5",
@@ -1279,8 +1380,7 @@
    "title_my": "နယူးယောက်မြို့ မြေအောက်ရထားလိုင်းများတွင် ရာဇဝတ်မှု မည်မျှရှိသနည်း",
    "summary_my": "မြေအောက်ရထားဘူတာရုံတစ်ခုတွင် တိုက်ခိုက်ခံရပြီး သေဆုံးသွားခဲ့ရသည့် Liang Jie Cai ၏ အဖြစ်အပျက်ကြောင့် မြို့၏ သယ်ယူပို့ဆောင်ရေးစနစ်အတွင်း ရာဇဝတ်မှုများကို ပိုမိုအာရုံစိုက်လာကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o",
-   "published": "2026-12-10T16:46:44Z",
-   "has_body": true
+   "published": "2026-12-10T16:46:44Z"
   },
   {
    "id": "a-e1c0e8aef067a8",
@@ -1301,8 +1401,7 @@
    "title_my": "Luigi Mangione အနေဖြင့် ပြည်နယ်လူသတ်မှုတရားရင်ဆိုင်ရမည်ဟု နယူးယောက်တရားရုံး ဆုံးဖြတ်",
    "summary_my": "Mangione သည် ကျန်းမာရေးအာမခံ အမှုဆောင်အရာရှိချုပ်ကို သတ်ဖြတ်ခဲ့ကြောင်း ဖက်ဒရယ်တရားရုံးတွင် ဝန်ခံခဲ့သော်လည်း ၎င်း၏ရှေ့နေများက ထိုလူသတ်မှုအတွက် ဒုတိယအကြိမ် တရားရင်ဆိုင်ရန် မလိုဟု လျှောက်လဲခဲ့ကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o",
-   "published": "2026-12-10T16:40:10Z",
-   "has_body": true
+   "published": "2026-12-10T16:40:10Z"
   },
   {
    "id": "a-b8e631073d925b",
@@ -1312,8 +1411,7 @@
    "title_my": "Instinct က RCS ထောက်ပံ့မှုနှင့်အတူ ၎င်း၏ AI အေးဂျင့်ကို Google Messages သို့ ယူဆောင်လာ",
    "summary_my": "အဆိုပါ AI အကူအညီပေးရေးစနစ်သည် Google နှင့် ပူးပေါင်းဆောင်ရွက်မှုမှတစ်ဆင့် မည်သည့်အက်ပ်မျှ ထပ်မံဒေါင်းလုဒ်လုပ်ရန် မလိုဘဲ RCS ဖြင့် အသုံးပြုသူများ မေးမြန်းဆက်သွယ်နိုင်ရန် ချဲ့ထွင်နေသည်။",
    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-   "published": "2026-12-10T16:39:55Z",
-   "has_body": true
+   "published": "2026-12-10T16:39:55Z"
   },
   {
    "id": "a-d9c32c21055ed8",
@@ -3046,102 +3144,6 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
    "published": "2026-12-10T05:57:38Z",
    "body_skip": true
-  },
-  {
-   "id": "a-26d68df7eb8576",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NBA Power Rankings: Lessons learned from the NBA Cup for all 30 teams",
-   "title_my": "NBA Power Rankings: အသင်း 30 စလုံးအတွက် NBA Cup မှ သင်ခန်းစာများ",
-   "summary_my": "ချန်ပူဆုအတွက် ရပ်တည်မည့်သူများလား၊ ဟန်ဆောင်နေသူများလား။ NBA Cup မှ သင်ခန်းစာများနှင့် အသင်း 30 စလုံးအတွက် အဆင့်သတ်မှတ်ချက်အသစ်များ။",
-   "url": "https://www.espn.com/nba/story/_/id/50725768/nba-power-rankings-all-30-nba-cup-lessons",
-   "published": "2026-12-10T05:50:14Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-c4a18be15f6f84",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "'It's complicated': What to make of the NBA's early-season injury wave",
-   "title_my": "'ရှုပ်ထွေးလှပါတယ်': NBA ၏ ရာသီအစ ဒဏ်ရာရရှိမှု ማዕበልအပေါ် သုံးသပ်ချက်",
-   "summary_my": "ကစားသမားများ၊ နည်းပြများနှင့် လိဂ်အတွင်းလူများက NBA ကို နှစ်ပေါင်းများစွာ ထိခိုက်စေခဲ့သည့် ရာသီအစ ဒဏ်ရာရရှိမှုများအပေါ် ၎င်းတို့၏ အမြင်များကို တင်ပြခဲ့ကြသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50658808/nba-early-season-injuries-causes",
-   "published": "2026-12-10T05:50:14Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-2a3ce1f5e0b0d3",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-   "title_my": "အစ္စရေးပါလီမန်သည် အိုက်ဇန်ကော့တ်အား ဝန်ကြီးချုပ်အဖြစ် နေတန်ယာဟုနေရာတွင် အစားထိုးမည့် အစိုးရသစ်ကို အတည်ပြုရန် မျှော်လင့်ရ",
-   "summary_my": "အစ္စရေး၏ သက်တမ်းအရှည်ကြာဆုံး ဝန်ကြီးချုပ်ကို ဖြုတ်ချရန်အတွက် ဂါဒီ အိုက်ဇန်ကော့တ်သည် ကြာသပတေးနေ့ ယုံကြည်မှုဆန္ဒခံယူပွဲတွင် ရိုးရှင်းသော အများစုဆန္ဒမဲသာ လိုအပ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
-   "published": "2026-12-10T05:49:20Z"
-  },
-  {
-   "id": "a-9d7cdf9517b2f9",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Power Rankings: Irish break into top 10",
-   "title_my": "Power Rankings: အိုင်ယာလန် ထိပ်သီး ၁၀ စာရင်းဝင်လာ",
-   "summary_my": "ဘုရားကျောင်းတွင် ဗုဒ္ဓဟူးနေ့၌ Jimmy V Women's Classic ကို လက်ခံကျင်းပမည့်ပွဲမတိုင်မီ Notre Dame သည် အဆင့်တက်လာခဲ့သည်။",
-   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50725390/womens-basketball-2026-2027-power-rankings-notre-dame",
-   "published": "2026-12-10T05:46:13Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-0e6378014eb704",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Champions League talking points: Is Bayern Munich's season falling apart?",
-   "title_my": "ချန်ပီယံလိဂ် ဆွေးနွေးစရာများ - ဘိုင်ယန်မြူးနစ် အသင်း၏ ရာသီချိန် ပျက်စီးနေပြီလား",
-   "summary_my": "ဂတ် မာကိုတီ၊ ဆမ် တိုင်၊ ဘက် လင်ဒေါ့ နှင့် ဂျိမ်း အိုလီတို့က ဆလာဗියා ပရာ့ဂ် အသင်းကို အံ့အားသင့်ဖွယ် ရှုံးနိမ့်ခဲ့သည့် ဘိုင်ယန် အသင်း၏ ပွဲစဉ်အပြင် ပွဲစဉ် 6 ၏ အဓိက အချက်များကို သုံးသပ်ဆွေးနွေးထားသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50732988/champions-league-talking-points-bayern-munich-kylian-mbappe",
-   "published": "2026-12-10T05:29:02Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-ae9f53e29b2a8e",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "How to reach Champions League knockouts: Arsenal, Bayern have work to do",
-   "title_my": "ချန်ပီယံလိဂ် ရှုံးထွက်အဆင့်သို့ မည်သို့ တက်ရောက်မည်နည်း - အာဆင်နယ်နှင့် ဘိုင်ယန်တို့ လုပ်စရာများ ရှိနေ",
-   "summary_my": "လိဂ်အဆင့် ပွဲစဉ် ၂ ပွဲသာ ကျန်ရှိတော့ချိန်တွင် ချန်ပီယံလိဂ် ရှုံးထွက်အဆင့်များ စတင် ပုံဖော်လာနေပြီ ဖြစ်သည်။ အသင်းတိုင်း ရှုံးထွက်သို့ တက်ရန် ဘာတွေ လိုအပ်နေသည်ကို ဖော်ပြထားသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50722930/2026-27-champions-league-knockout-rounds-qualifying-teams",
-   "published": "2026-12-10T05:29:02Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-40d87d6969eadd",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NHL trade tiers: Could we see another superstar on the move?",
-   "title_my": "NHL ကစားသမား အပြောင်းအရွှေ့ အဆင့်သတ်မှတ်ချက်များ - စူပါစတားတစ်ဦး ထပ်မံ ပြောင်းရွှေ့နိုင်ခြေ ရှိမရှိ",
-   "summary_my": "အံ့အားသင့်ဖွယ် စူပါစတား ဖြစ်လာနိုင်ခြေများ၊ စာချုပ်ကုန်တော့မည့် ကစားသမားများနှင့် တန်ဖိုးသင့် ကစားသမားများကို သုံးသပ်ထားသည်။",
-   "url": "https://www.espn.com/nhl/story/_/id/50716840/nhl-2026-27-trades-rankings-tiers-top-players-free-agents-contracts",
-   "published": "2026-12-10T05:28:30Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-dbaf363dc6f729",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Is Lebanon’s political system reaching breaking point?",
-   "title_my": "လက်ဘနွန်၏ နိုင်ငံရေးစနစ်သည် ပြိုကွဲမည့်အမှတ်သို့ ရောက်ရှိနေပြီလား။",
-   "summary_my": "ဟစ်ဇ်ဘိုလာ၏ လက်နက်များနှင့်ပတ်သက်သော ပဋိပက္ခသည် အကျပ်အတည်းများကို ဖြေရှင်းရန် ဆယ်စုနှစ်များစွာ ကျင့်သုံးခဲ့သော နည်းလမ်းကို စမ်းသပ်နေသည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
-   "published": "2026-12-10T05:24:44Z"
-  },
-  {
-   "id": "a-0e8ada236dc13c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
-   "title_my": "Trump ၏ အခွန်စည်းကြပ်မှု నీడအောက်တွင် မိုဒီသည် အဓိက ကုန်သွယ်ရေး သဘောတူညီချက်များအတွက် ဥရောပနှင့် ကနေဒါသို့ သွားရောက်မည်",
-   "summary_my": "သမားရိုးကျ အမေရိကန် မဟာမိတ်များသည် ဝါရှင်တန်အပေါ် မှီခိုအားထားမှုထက် ကျော်လွန်၍ အနာဂတ်ကို ပုံဖော်ရန် တဖြည်းဖြည်း ရှာဖွေလာကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
-   "published": "2026-12-10T05:06:15Z"
   }
  ]
 }
