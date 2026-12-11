@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:01:28Z",
+ "updated": "2026-12-11T09:31:17Z",
  "note": "ငွေလဲနှုန်းများသည် နိုင်ငံတကာ ရည်ညွှန်းနှုန်း (MMK အတွက် တရားဝင်နှုန်း) ဖြစ်ပြီး ပြည်တွင်း ဈေးကွက်ဈေးနှင့် ကွာနိုင်သည်။ ရွှေဈေးမှာ ကမ္ဘာ့ဈေး (USD) ဖြစ်ပြီး ပြည်တွင်းရွှေဈေး မဟုတ်ပါ။",
  "groups": [
   {
@@ -129,44 +129,44 @@
      "label": "ရွှေ (တစ်အောင်စ)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 3714.649902,
+     "value": 3726.77002,
      "decimals": 2,
      "day": "2026-12-11",
      "prev": 3682.0,
-     "change_pct": 0.89
+     "change_pct": 1.22
     },
     {
      "id": "XAU-G",
      "label": "ရွှေ (တစ်ဂရမ်)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 119.42876759038077,
+     "value": 119.81843843258063,
      "decimals": 2,
      "day": "2026-12-11",
      "prev": 118.37904886568823,
-     "change_pct": 0.89
+     "change_pct": 1.22
     },
     {
      "id": "XAG",
      "label": "ငွေ (တစ်အောင်စ)",
      "symbol": "XAG",
      "unit": "USD",
-     "value": 43.547501,
+     "value": 43.7365,
      "decimals": 2,
      "day": "2026-12-11",
      "prev": 43.094501,
-     "change_pct": 1.05
+     "change_pct": 1.49
     },
     {
      "id": "HG",
      "label": "ကြေးနီ (တစ်ပေါင်)",
      "symbol": "HG",
      "unit": "USD",
-     "value": 5.519917,
+     "value": 5.518103,
      "decimals": 3,
      "day": "2026-12-11",
      "prev": 5.56322,
-     "change_pct": -0.78
+     "change_pct": -0.81
     }
    ]
   },
@@ -180,22 +180,22 @@
      "label": "Bitcoin",
      "symbol": "BTC",
      "unit": "USD",
-     "value": 46464.859375,
+     "value": 46531.980469,
      "decimals": 0,
      "day": "2026-12-11",
      "prev": 47193.609375,
-     "change_pct": -1.54
+     "change_pct": -1.4
     },
     {
      "id": "ETH",
      "label": "Ethereum",
      "symbol": "ETH",
      "unit": "USD",
-     "value": 1437.180054,
+     "value": 1442.969971,
      "decimals": 0,
      "day": "2026-12-11",
      "prev": 1452.02002,
-     "change_pct": -1.02
+     "change_pct": -0.62
     }
    ]
   }

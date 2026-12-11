@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:02:55Z",
+ "updated": "2026-12-11T09:36:54Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,58 @@
    "body_skip": true
   },
   {
+   "id": "a-c9b90ec25ea82d",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+   "title_my": "ကျူးကျော်ပေါက်ရောက်သည့် အပင်များကို နှုတ်ပစ်ရခြင်းမှာ 'အလွန်ကျေနပ်စရာကောင်းသည်' ဟု မြစ်ကမ်းပါးသူရဲကောင်း ပြောကြား",
+   "summary_my": "Peebles မှ Nick Cheales သည် Tweed မြစ်တစ်လျှောက်ရှိ Himalayan balsam အပင်အမြောက်အမြားကို ရှင်းလင်းဖယ်ရှားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno",
+   "published": "2026-12-11T09:28:48Z",
+   "body_tries": 1
+  },
+  {
+   "id": "a-a8032d7602d5d5",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Women’s World Cup draw, Premier League latest and more: football news – live",
+   "title_my": "အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲ၊ ပရီးမီးယားလိဂ် နောက်ဆုံးရ သတင်းများနှင့် အခြားသတင်းများ - ဘောလုံးသတင်းများ တိုက်ရိုက်",
+   "summary_my": "စည်ကားလှသည့် သီးတင်းပတ်ကုန် ပွဲစဉ်များ မတိုင်မီ နောက်ဆုံးရ သတင်းအချက်အလက်များဖြစ်ပြီး ပရီးမီးယားလိဂ်တွင် စောင့်ကြည့်ရမည့် အချက် 10 ချက် ပါဝင်သည်။ မီလန်တွင် ဆန်းဒါးလန်း၏ စိတ်ပျက်ဖွယ်ညတစ်ည ဖြစ်ခဲ့ပြီး လာမည့် ရက်အနည်းငယ်အတွင်း စောင့်ကြည့်ရမည့် အကြောင်းအရာများကို ဖော်ပြပေးထားသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live",
+   "published": "2026-12-11T09:20:17Z",
+   "has_body": true
+  },
+  {
+   "id": "a-e4340a93561087",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+   "title_my": "အစ္စရေး ဝန်ကြီးချုပ် Gadi Eisenkot ၏ အစိုးရအဖွဲ့သစ်တွင် မည်သူမည်ဝါ ပါဝင်သနည်း။",
+   "summary_my": "ယခု အစိုးရအဖွဲ့တွင် Shin Bet အကြီးအကဲဟောင်းနှင့် အငြိမ်းစား ဗိုလ်ချုပ်ကြီးတစ်ဦး ပါဝင်သောကြောင့် လုံခြုံရေးဆိုင်ရာ အတွေ့အကြုံ ရင့်ကျက်သူများ ပါဝင်လျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
+   "published": "2026-12-11T09:13:11Z"
+  },
+  {
+   "id": "a-c5732a93a8de8d",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "After outcry, Chamberlain decides it doesn’t own your data",
+   "title_my": "ကန့်ကွက်မှုများ ထွက်ပေါ်လာပြီးနောက် Chamberlain က သုံးစွဲသူများ၏ ဒေတာများကို ပိုင်ဆိုင်မည်မဟုတ်ကြောင်း ဆုံးဖြတ်ခဲ့",
+   "summary_my": "ဂိုဒေါင်တံခါးဖွင့်စက် ထုတ်လုပ်သည့် အဓိကကုမ္ပဏီ Chamberlain သည် ဇန်နဝါရီ 6 ရက်တွင် စတင်မည့် MyQ ဝန်ဆောင်မှု စည်းမျဉ်းသစ်များအရ AI လေ့ကျင့်ပေးခြင်းအပါအဝင် သုံးစွဲသူဒေတာများကို စိတ်ကြိုက်အသုံးပြုရန် အခွင့်အာဏာ ရယူခဲ့ကြောင်း သောကြာနေ့က ဖော်ပြခဲ့သည်။ သို့သော် ယခုအခါ အဆိုပါ ကုမ္ပဏီသည် ထိုဆုံးဖြတ်ချက်ကို ပြန်လည်ပြင်ဆင်လိုက်ပုံရသည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+   "published": "2026-12-11T09:07:13Z"
+  },
+  {
+   "id": "a-367e883417605b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Fury vs Joshua: Unhyped and years late, but ‘huge’ fight is finally here",
+   "title_my": "Fury နှင့် Joshua- ကြော်ငြာအားနည်းပြီး နှစ်ပေါင်းများစွာ ကြာမြင့်ခဲ့သော်လည်း 'ကြီးကျယ်သော' ထိုးသတ်ပွဲ ရောက်ရှိလာပြီဖြစ်",
+   "summary_my": "Tyson Fury နှင့် Anthony Joshua တို့သည် သူတို့၏ အကောင်းဆုံးအချိန်များ ကျော်လွန်သွားခဲ့ပြီ ဖြစ်သော်လည်း ဗြိတိန် ဟဲဗီးဝိတ် ထိုးသတ်သူ နှစ်ဦး၏ ပြိုင်ဆိုင်မှုသည် စိတ်ဝင်စားဖွယ် ကောင်းနေဆဲ ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/11/tyson-fury-vs-anthony-joshua-preview-british-boxing-heavyweight-bout?traffic_source=rss",
+   "published": "2026-12-11T09:04:11Z"
+  },
+  {
    "id": "a-db8dcf5d767864",
    "source": "CNBC",
    "category": "business",
@@ -22,6 +74,16 @@
    "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
    "published": "2026-12-11T09:00:01Z",
    "has_body": true
+  },
+  {
+   "id": "a-c0f7c156f89b97",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: The woman erasing 250 tattoos from her body",
+   "title_my": "ကြည့်ရှုရန်- ခန္ဓာကိုယ်မှ တက်တူး 250 ခုကို ဖျက်ပစ်နေသည့် အမျိုးသမီး",
+   "summary_my": "Joke သည် မတရားဖိအားပေးခံရမှုကြောင့် ထိုးခဲ့ရသည်ဆိုသော တက်တူး 250 ခန့်ကို ပြန်လည်ဖျက်ပစ်နေသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo",
+   "published": "2026-12-11T08:58:59Z"
   },
   {
    "id": "a-9b70e6ddbebfb4",
@@ -1263,8 +1325,7 @@
    "title_my": "The Odyssey 4K Blu-ray သည် ထိုကဲ့သို့ ပုံစံရှိရန် ရည်ရွယ်ထားခြင်း ဖြစ်သည်",
    "summary_my": "Christopher Nolan သည် သူ၏ ရုပ်ရှင်ဒစ်ခ်ထုတ်ဝေမှုများအတွက် ပြုလုပ်သော ရွေးချယ်မှုများနှင့် ပတ်သက်၍ ဝေဖန်မှုများနှင့် မစိမ်းပေ။",
    "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-   "published": "2026-12-10T22:01:48Z",
-   "has_body": true
+   "published": "2026-12-10T22:01:48Z"
   },
   {
    "id": "a-fdcb2aed703afd",
@@ -1274,8 +1335,7 @@
    "title_my": "HomeView ၏ ပထမဆုံး အဓိက အပ်ဒိတ်တွင် ChatGPT နှင့် Claude ကဲ့သို့သော AI လက်ထောက်များနှင့် စကားပြောဆိုနိုင်ပြီ",
    "summary_my": "HomeView Software Version 27.3 အပ်ဒိတ်အသစ်ကြောင့် အသုံးပြုသူများသည် ChatGPT, Gemini နှင့် Claude စသည့် AI ချတ်ဘော့များနှင့် စကားပြောဆိုနိုင်ပြီဖြစ်သည်။ 9to5Mac ၏ ဖော်ပြချက်အရ အဆိုပါ အပ်ဒိတ်ကို ယနေ့တွင် စတင်ဖြန့်ချိခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-   "published": "2026-12-10T21:59:56Z",
-   "has_body": true
+   "published": "2026-12-10T21:59:56Z"
   },
   {
    "id": "a-bc94eb783eab02",
@@ -1285,8 +1345,7 @@
    "title_my": "စန်းဆီရိုတွင် မီလန်အသင်းနှင့် ပထမပိုင်းပွဲစဥ်၌ ဆန်းဒါးလန်းအသင်း၏ အထူးညချမ်းသည် ခါးသီးသွားခဲ့",
    "summary_my": "မီလန်မြို့ကို ဖုံးလွှမ်းနေသော ညဉ့်ဦးပိုင်း မြူခိုးများသည် အလွန်ပါးလွှာသော်လည်း ဆန်းဒါးလန်းအသင်းကမူ ထိုးဖောက်မရနိုင်သော ရေခဲမြူထူကြီးထဲတွင် ပိတ်မိနေသည်ဟု ထင်မှတ်စရာ ရှိနေခဲ့သည်။ ရဲဂစ်လေဘရစ်၏ ကစားသမားများသည် သြဂုတ်လနှောင်းပိုင်းက မဲခွဲဆုံးဖြတ်ခဲ့စဥ်ကတည်းက ဤပွဲစဥ်ကို မျှော်လင့်စောင့်စားခဲ့ကြသော်လည်း ဆန်းဆီရိုကွင်းမှ ထွက်ခွာလာချိန်တွင် မိမိတို့လိုချင်သည်များကို သတိထားဆင်ခြင်ရန် လိုအပ်ကြောင်း ပြန်လည်စဥ်းစားစရာ အကြောင်းရင်းများ ဖြစ်ပေါ်ခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/10/milan-sunderland-europa-league-match-report",
-   "published": "2026-12-10T21:59:34Z",
-   "has_body": true
+   "published": "2026-12-10T21:59:34Z"
   },
   {
    "id": "a-e7debb1af93b21",
@@ -1296,8 +1355,7 @@
    "title_my": "Rocket Money က စာရင်းသွင်းမှု ငွေကြေး သက်သာစေရန် ကတိပေးခဲ့သော်လည်း ယခုအခါ FTC ၏ တိုင်ကြားချက်များကို ဖြေရှင်းရန်အတွက် ဒေါ်လာ ၂၇.၅ သန်း ပေးဆောင်ရတော့မည်",
    "summary_my": "အသုံးမပြုတော့သော စာရင်းသွင်းမှုများကို ဖျက်သိမ်းရန် ကူညီပေးသည့် အဆိုပါ အက်ပ်သည် ၎င်း၏ ကိုယ်ပိုင် စာရင်းသွင်းမှုကို ဖျက်သိမ်းရန်အတွက် အသုံးပြုသူများကို စာမျက်နှာ ၁၅ ခုအထိ ဖြတ်သန်းလုပ်ဆောင်ခိုင်းခဲ့သည်ဟု ဆိုသည်။",
    "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-   "published": "2026-12-10T21:58:08Z",
-   "has_body": true
+   "published": "2026-12-10T21:58:08Z"
   },
   {
    "id": "a-205dce08a4ed2c",
@@ -1307,8 +1365,7 @@
    "title_my": "PlayStation 5 ပစ္စည်း ပြန်လည် ရရှိလာပြီဖြစ်သော်လည်း အချိန်အကန့်အသတ်ဖြင့်သာ ဖြစ်နိုင်ချေရှိ",
    "summary_my": "ဒီရာသီတွင် Sony ၏ PlayStation 5 ကို ဝယ်ယူရန် အလွန်ခက်ခဲခဲ့သည်။ မတ်လက ဈေးနှုန်း မြင့်တက်လာရခြင်း၏ အကြောင်းရင်း တစ်ခုဖြစ်သည့် RAM ပြဿနာများ သို့မဟုတ် Grand Theft Auto VI ဂိမ်းအပေါ် လူကြိုက်များမှု မြင့်မားနေခြင်းတို့ကြောင့် ယခုကဲ့သို့ အခြေအနေ ဖြစ်ပေါ်ခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-   "published": "2026-12-10T21:57:50Z",
-   "has_body": true
+   "published": "2026-12-10T21:57:50Z"
   },
   {
    "id": "a-1cef4d712047e8",
@@ -1318,8 +1375,7 @@
    "title_my": "ဂါဒီ အီဇင်ကော့ ယုံကြည်မှုမဲ အနိုင်ရရှိပြီးနောက် အစ္စရေးဝန်ကြီးချုပ် နက်တန်ယာဟု ရာထူးမှ ထွက်ခွာရ",
    "summary_my": "အစ္စရေး၏ သက်တမ်းအရှည်ကြာဆုံး ဝန်ကြီးချုပ်နေရာကို ဆက်ခံပြီးနောက် နိုင်ငံ၏လမ်းကြောင်းကို \"ပြောင်းလဲမည်\" ဟု တပ်မတော်ဦးစီးချုပ်ဟောင်းက ကတိပြုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-   "published": "2026-12-10T21:51:00Z",
-   "has_body": true
+   "published": "2026-12-10T21:51:00Z"
   },
   {
    "id": "a-baba8fd9d69dd5",
@@ -3098,66 +3154,6 @@
    "summary_my": "မျိုးဆက်တစ်ခု၏ အတော်ဆုံး Flat မြင်းနည်းပြများထဲမှ တစ်ဦးဖြစ်သူ Luca Cumani သည် အသက် 77 နှစ်တွင် ကွယ်လွန်သွားခဲ့ပြီ ဖြစ်သည်။ ဗြိတိန်တွင် အနိုင်ရသူ 2000 ကျော် မွေးထုတ်ပေးခဲ့သူ ၎င်း၏ ထူးခြားသော ဘဝခရီးလမ်းကို မိသားစုက ထုတ်ပြန်ချက်တစ်ခုတွင် ဂုဏ်ပြုပြောကြားခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/10/luca-cumani-legendary-horse-racing-trainer-dies-aged-77",
    "published": "2026-12-10T13:03:15Z"
-  },
-  {
-   "id": "a-adc041c22fbc29",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ainslie to helm final GB America's Cup challenge",
-   "title_my": "ဗြိတိန်၏ နောက်ဆုံးအကြိမ် အမေရိကန်ဖလား စိန်ခေါ်မှုကို အင်စလေ ဦးဆောင်မည်",
-   "summary_my": "ဆာဘင်အင်စလေသည် ၂၀2၇ ခုနှစ်တွင် ဗြိတိန်နိုင်ငံအတွက် ပထမဆုံးအကြိမ်အဖြစ် အမေရိကန်ဖလားကို ဆွတ်ခူးရန် နောက်ဆုံးအကြိမ် ကြိုးပမ်းမည်ဖြစ်ပြီး သူ၏ GB1 အသင်းလှေကို တွဲဖက်ဦးဆောင်မည်ဖြစ်ကြောင်း ကြေညာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/sailing/articles/cqglr3xp4r5ko",
-   "published": "2026-12-10T13:00:43Z"
-  },
-  {
-   "id": "a-5256b98ec76384",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
-   "title_my": "မန်ယူအသင်းသည် ကစားသမားအပြောင်းအရွှေ့ကာလ မပိတ်မီ ဝီလ်ကော့စ်၏နေရာတွင် အစားထိုးခန့်အပ်ရန် မသေချာသေး",
-   "summary_my": "ဖေဖော်ဝါရီ ၁ ရက်နေ့ အပြောင်းအရွှေ့ကာလ ပိတ်သိမ်းပြီးမှသာ ဘောလုံးဒါရိုက်တာ ဂျေဆန်ဝီလ်ကော့စ်၏ နေရာအတွက် လူသစ်ခန့်အပ်ရန် မန်ချက်စတာယူနိုက်တက်အသင်းက မျှော်လင့်ထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo",
-   "published": "2026-12-10T13:00:11Z"
-  },
-  {
-   "id": "a-202b24d2af6a8d",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-   "title_my": "ကမ္ဘာတစ်ဝန်းရှိ အစိုးရ လူဝင်မှုကြီးကြပ်ရေး စနစ်များမှ သန်းပေါင်းများစွာသော လူများ၏ နိုင်ငံကူးလက်မှတ်နှင့် ခရီးသွား အချက်အလက်များ ပေါက်ကြားခဲ့",
-   "summary_my": "ဆိုက်ဘာလုံခြုံရေး သုတေသီတစ်ဦးသည် နိုင်ငံအချို့၏ လူဝင်မှုကြီးကြပ်ရေး စနစ်များ အင်တာနက်ပေါ်တွင် ပွင့်ထွက်နေသည်ကို တွေ့ရှိခဲ့သည်။ ယခုအခါ ပြင်ဆင်ပြီးဖြစ်သည့် ထိုနည်းပညာချို့ယွင်းချက်များကြောင့် လူသန်းပေါင်းများစွာ၏ မှတ်တမ်းများ အွန်လိုင်းတွင် ပေါက်ကြားခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-   "published": "2026-12-10T13:00:08Z"
-  },
-  {
-   "id": "a-29a981084ba67e",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "title_my": "Palantir ဝန်ထမ်းဟောင်းများ၏ ကုမ္ပဏီသည် AI ကုတ်ဒ်ရေးသားသည့် ကိရိယာများ လစ်ဟင်းနေသည့်နေရာကို အာရုံစိုက်ကာ ဒေါ်လာ 1.35 ဘီလီယံ တန်ဖိုးဖြတ်မှု ရရှိခဲ့",
-   "summary_my": "ရင်းနှီးမြှုပ်နှံသူများက စီးပွားရေးလုပ်ငန်းများအတွက် AI အခြေပြု ဆော့ဖ်ဝဲ ခေတ်မီဆန်းသစ်ရေးတွင် ပိုမိုရင်းနှီးမြှုပ်နှံလာကြသဖြင့် 6 လမပြည့်မီ အချိန်အတွင်း Conduct ၏ တန်ဖိုးသည် 4.5 ဆအထိ မြင့်တက်လာခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-   "published": "2026-12-10T13:00:00Z"
-  },
-  {
-   "id": "a-7857e2e4eae664",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Uber launches EV charging features to get more drivers to go electric",
-   "title_my": "ယာဉ်မောင်းများ လျှပ်စစ်ကား ပိုမိုပြောင်းလဲအသုံးပြုလာစေရန် Uber က EV အားသွင်းမှုဆိုင်ရာ လုပ်ဆောင်ချက်များ စတင်လိုက်",
-   "summary_my": "Charge with Uber လုပ်ဆောင်ချက်သည် ယာဉ်မောင်းများအား အသုံးပြုနိုင်သည့် အားသွင်းစက်များကို ရှာဖွေခြင်း၊ ဈေးနှုန်းယှဉ်ပြိုင်ခြင်း၊ အားသွင်းမှု စတင်ခြင်းနှင့် ငွေပေးချေခြင်းတို့ကို Uber Driver အက်ပ်တစ်ခုတည်းတွင်ပင် ဆောင်ရွက်နိုင်စေသည်။",
-   "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
-   "published": "2026-12-10T13:00:00Z"
-  },
-  {
-   "id": "a-fe35553cd0d666",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-   "title_my": "ဆိုက်ဘာတိုက်ခိုက်ခံရပြီးနောက် Hargreaves Lansdown သုံးစွဲသူများသည် စစ်ဆေးရေးဝန်ဆောင်မှုကို ဝင်ရောက်အသုံးပြုရန် အခက်အခဲဖြစ်ပေါ်နေ",
-   "summary_my": "ကုမ္ပဏီက ညွှန်းဆိုထားသည့် ခရက်ဒစ်နှင့် မည်သူမည်ဝါဖြစ်ကြောင်း စောင့်ကြည့်စစ်ဆေးရေး ဝန်ဆောင်မှုကို ဝင်ရောက်အသုံးပြုရန် အခက်အခဲဖြစ်နေကြောင်း သုံးစွဲသူများက BBC သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo",
-   "published": "2026-12-10T12:58:05Z"
   }
  ]
 }
