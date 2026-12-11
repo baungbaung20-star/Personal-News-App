@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:03:08Z",
+ "updated": "2026-12-11T22:31:19Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,76 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-148d18e70ad419",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Discord is ditching Electron for a new Rust-based client",
+   "title_my": "Discord သည် Electron ကိုစွန့်လွှတ်ပြီး Rust ပေါ်အခြေခံသည့် client အသစ်တစ်ခုကို ပြောင်းလဲအသုံးပြုမည်",
+   "summary_my": "Discord Phoenix သည် ပိုမိုမြန်ဆန်သော ဖွင့်ချိန်များနှင့် မှတ်ဉာဏ်သုံးစွဲမှု သက်သာခြင်းကို ကတိပေးထားသည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+   "published": "2026-12-11T22:24:07Z"
+  },
+  {
+   "id": "a-6a1f19a4d49dcb",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Man City & Liverpool eye Kayode - Saturday's gossip",
+   "title_my": "Man City နှင့် Liverpool တို့က Kayode ကို စိတ်ဝင်စားနေ - စနေနေ့ သတင်းများ",
+   "summary_my": "Brentford နောက်ခံလူ Michael Kayode သည် Liverpool နှင့် Manchester City တို့၏ ပစ်မှတ်ဖြစ်လာပြီး Barcelona က City တိုက်စစ်မှူး Erling Haaland ကို ခေါ်ယူရန် စိတ်ညိမ့်နေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo",
+   "published": "2026-12-11T22:11:22Z"
+  },
+  {
+   "id": "a-f48bb0632e642b",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Former France and Spurs keeper Lloris retires at 39",
+   "title_my": "ပြင်သစ်နှင့် Spurs ဂိုးသမားဟောင်း Lloris အသက် 39 နှစ်တွင် အနားယူ",
+   "summary_my": "ပြင်သစ်နှင့် Tottenham ဂိုးသမားဟောင်း Hugo Lloris သည် အသက် 39 နှစ်အရွယ်တွင် ဘောလုံးကစားသမားဘဝမှ အနားယူကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po",
+   "published": "2026-12-11T22:03:32Z"
+  },
+  {
+   "id": "a-0037352c9b68aa",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Northampton seize victory at Stade in Champions Cup",
+   "title_my": "Northampton သည် Champions Cup တွင် Stade ကို အနိုင်ယူ",
+   "summary_my": "ਪារ Paris တွင် Stade Francais ကို အနိုင်ယူခဲ့သည့် ပွဲစဉ်၌ လူငယ်ကစားသမားများဖြစ်ကြသော Archie McParland နှင့် James Pater တို့ ထူးချွန်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo",
+   "published": "2026-12-11T22:01:45Z"
+  },
+  {
+   "id": "a-36432b17279b48",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Hiddleston hat-trick helps Glasgow to Champions Cup win over Pau",
+   "title_my": "Hiddleston ၏ ဟတ်ထริက်ဂိုးများက Glasgow ကို Pau အပေါ် Champions Cup အနိုင်ရရှိစေရန် ကူညီပေး",
+   "summary_my": "Gregor Hiddleston က ဟတ်ထရိတ်သွင်းယူခဲ့ပြီး Glasgow Warriors သည် Champions Cup တွင် ပြင်သစ် Top 14 ဦးဆောင်သူ Pau အသင်းကို အမှတ်ပြည့်ဖြင့် အနိုင်ယူခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cj3vg0k763veo",
+   "published": "2026-12-11T22:01:36Z"
+  },
+  {
+   "id": "a-b98d827a6e8f9b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Driving tests facing disruption from strike action next week",
+   "title_my": "လာမည့်သီတင်းပတ် သပိတ်မှောက်မှုများကြောင့် ယာဉ်မောင်းစာမေးပွဲများ အနှောင့်အယှက်ဖြစ်နိုင်",
+   "summary_my": "ဤလှုပ်ရှားမှုသည် မောင်းနှင်မှုစာမေးပွဲအမျိုးမျိုးကို ထိခိုက်စေနိုင်သော်လည်း သီအိုရီစာမေးပွဲများမှာမူ ပုံမှန်အတိုင်း ဆက်လက်ရှိနေမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po",
+   "published": "2026-12-11T22:00:53Z"
+  },
+  {
+   "id": "a-4b3c601fdb37a1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+   "title_my": "ကနေဒါနိုင်ငံရှိ Modi ၏ လူထုစုဝေးပွဲအပြင်ဘက်တွင် ဆစ်ခ်ဆန္ဒပြသူများ တာဝန်ခံမှုရှိရန် တောင်းဆို",
+   "summary_my": "အိန္ဒိယခေါင်းဆောင်၏ ထောက်ခံသူများက ဆက်ဆံရေးအသစ်များကို ကြိုဆိုနေကြစဉ် ဆစ်ခ်တက်ကြွလှုပ်ရှားသူများက ကနေဒါသည် လုံခြုံရေးထက် ကုန်သွယ်ရေးကို ဦးစားပေးနေသည်ဟု စွပ်စွဲခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
+   "published": "2026-12-11T21:57:05Z"
   },
   {
    "id": "a-12dc3acea084f6",
@@ -277,6 +347,16 @@
    "has_body": true
   },
   {
+   "id": "a-2df6e0fdd6d4d7",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Matic is making a robot with arms",
+   "title_my": "Matic သည် လက်နှစ်ဖက်ပါသည့် ရိုဘော့တစ်ရုပ်ကို တည်ဆောက်နေ",
+   "summary_my": "ကျွန်ုပ်အကြိုက်ဆုံး ရိုဘော့ဖုန်စုပ်စက်နောက်ကွယ်ရှိ ကုမ္ပဏီက အိမ်သန့်ရှင်းရေးလုပ်သည့် ရိုဘော့တစ်ရုပ်ကို ထုတ်လုပ်နေသည်။ Matic ၏ ဝက်ဘ်ဆိုက်နှင့် ဆိုရှယ်မီဒီယာတွင် တင်ထားသော ဗီဒီယိုတစ်ခုတွင် ခေါင်းပြား၊ ကင်မရာနှင့် မျက်လုံးကြီးနှစ်လုံးပါသည့် အဖြူရောင် ရိုဘော့ငယ်တစ်ခုကို ပြသထားသည်။",
+   "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+   "published": "2026-12-11T20:46:00Z"
+  },
+  {
    "id": "a-2b69aab62f76ab",
    "source": "Al Jazeera",
    "category": "world",
@@ -308,6 +388,16 @@
    "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
    "published": "2026-12-11T20:31:19Z",
    "has_body": true
+  },
+  {
+   "id": "a-4cd1a97ecf4c02",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "World's oldest person dies aged 117",
+   "title_my": "ကမ္ဘာ့အသက်အကြီးဆုံးပုဂ္ဂိုလ် အသက် 117 နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "סSurlrey ပြည်နယ် Lightwater မှ Ethel Caterham သည် အသက် 117 နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cj1dv1576x6qo",
+   "published": "2026-12-11T20:27:20Z"
   },
   {
    "id": "a-6545838777c35d",
@@ -1230,8 +1320,7 @@
    "title_my": "McCullum ခေတ်နောက်ပိုင်း အသင်းကို ပြောင်းလဲရန် လိုအပ်နေကြောင်း Duckett ဝန်ခံ",
    "summary_my": "နည်းပြသစ် Stephen Fleming ရောက်ရှိလာခြင်းက စိတ်ဓာတ်သစ်များ ပေးစွမ်းနိုင်မည်ဟု Duckett က မျှော်လင့်နေသည်။ အင်္ဂလန်အသင်းသည် စမ်းသပ်ပွဲစဉ်များတွင် စိတ်ပျက်စရာရလဒ်များ ထွက်ပေါ်ခဲ့ပြီးနောက် အပြောင်းအလဲများ ပြုလုပ်ရန် လိုအပ်နေကြောင်း ၎င်းက ဝန်ခံပြောကြားခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/11/cricket-duckett-admits-england-needed-to-move-on-and-evolve-from-mccullum-era",
-   "published": "2026-12-11T16:25:55Z",
-   "has_body": true
+   "published": "2026-12-11T16:25:55Z"
   },
   {
    "id": "a-022f6b0c68f611",
@@ -1241,8 +1330,7 @@
    "title_my": "ခြင်များသည် ပါတီပွဲ ပျော်ပါးသူများကို ပိုမိုကိုက်ခဲလိုပုံရ",
    "summary_my": "\"ခြင်ကိုက်ခံရမှုကို နည်းနိုင်သမျှနည်းအောင် လုပ်ဆောင်လိုပါက ဘီယာသောက်သုံးမှုကို လျှော့ချပြီး နေလောင်ကာခရမ် ထပ်မံလိမ်းပေးသင့်ပါသည်။\"",
    "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-   "published": "2026-12-11T16:25:10Z",
-   "has_body": true
+   "published": "2026-12-11T16:25:10Z"
   },
   {
    "id": "a-e47b15441a6790",
@@ -1263,8 +1351,7 @@
    "title_my": "Zoe Kleinman- ပတ်စပို့ဟက်ကာသည် ကျွန်ုပ်တို့ဘက်တွင် ရှိနေခဲ့သော်လည်း နောက်တစ်ကြိမ်တွင်မူ ကျွန်ုပ်တို့ ဤမျှ ကံကောင်းချင်မှ ကံကောင်းမည်",
    "summary_my": "Eaton Zveare သည် ရာဇဝတ်သားများထက် အလျင်အမြန်း အားနည်းချက်များကို ရှာဖွေရန် ကြိုးပမ်းသည့် ဟက်ကာတစ်ဦးဖြစ်သော်လည်း AI ကြောင့် အခြေအနေများ ပြောင်းလဲလာနေပါသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo",
-   "published": "2026-12-11T16:21:44Z",
-   "has_body": true
+   "published": "2026-12-11T16:21:44Z"
   },
   {
    "id": "a-e3cb019e5342a5",
@@ -1274,8 +1361,7 @@
    "title_my": "ကက်သရင်းက ဝက်စ်မင်စတာအက်ဘေးတွင် နှစ်စဉ်ပြုလုပ်မြဲ တော်ဝင်ခရစ်စမတ်သီချင်းဆိုပွဲကို အိမ်ရှင်အဖြစ် ကျင်းပမည်",
    "summary_my": "ဝေလမင်းသမီးနှင့်အတူ အဆင့်မြင့်တော်ဝင်မိသားစုဝင်များ၊ ကြယ်ပွင့်များနှင့် ပရဟိတဝန်ထမ်းများ တက်ရောက်ကြမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmvg279qjj4eo",
-   "published": "2026-12-11T16:14:52Z",
-   "has_body": true
+   "published": "2026-12-11T16:14:52Z"
   },
   {
    "id": "a-cae27a30d7f707",
@@ -1285,8 +1371,7 @@
    "title_my": "ဒေတာစင်တာများ အအေးပေးရန် SpaceX မှ စိတ်ကူးဉာဏ်ရယူထားသည့် အပူပေးပန့် စတက်အပ်က ဒေါ်လာ 320 သန်း ရရှိ",
    "summary_my": "အပူပေးပန့် စတက်အပ် Karman Industries သည် ဒေတာစင်တာ အအေးပေးရေးဘက်သို့ ကူးပြောင်းပြီးနောက် ဒေါ်လာ 320 သန်းတန် Series B ရန်ပုံငွေ အမြောက်အမြား ရရှိခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "published": "2026-12-11T16:10:27Z",
-   "has_body": true
+   "published": "2026-12-11T16:10:27Z"
   },
   {
    "id": "a-f8e4264d65521e",
@@ -1296,8 +1381,7 @@
    "title_my": "ပထမဆုံး နေအဖွဲ့အစည်းပြင်ပ လများကို လေ့လာတွေ့ရှိထားဖွယ်ရှိ",
    "summary_my": "၎င်းတို့ လှည့်ပတ်နေသော ဂြိုဟ်သည် ကြယ်တစ်စင်းကို လှည့်ပတ်နေခြင်း ရှိမရှိ ဆိုသည်ကို ကျွန်ုပ်တို့ သေချာမသိရသေးပါ။",
    "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-   "published": "2026-12-11T16:08:58Z",
-   "has_body": true
+   "published": "2026-12-11T16:08:58Z"
   },
   {
    "id": "a-f5619e3a51c7c8",
@@ -1307,8 +1391,7 @@
    "title_my": "ဝယ်ယူသူများ အလုအယှက် ဝယ်ယူစုဆောင်းခဲ့ကြပြီးနောက် အမေရိကန်တွင် ဆေးခြောက်ပင်ထွက် THC ကန့်သတ်ချက်များ စတင်သက်ရောက်",
    "summary_my": "ထိုကန့်သတ်ချက်များသည် လွန်ခဲ့သောနှစ်များအတွင်း လျှင်မြန်စွာ ကြီးထွားလာခဲ့သည့် ဆေးခြောက်ပင်အခြေခံ THC ထုတ်ကုန်လုပ်ငန်းကို ခြိမ်းခြောက်လျက်ရှိသည်။",
    "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-   "published": "2026-12-11T16:07:17Z",
-   "has_body": true
+   "published": "2026-12-11T16:07:17Z"
   },
   {
    "id": "a-250b7635a6c5d1",
@@ -1318,8 +1401,7 @@
    "title_my": "လမ်းကြောင်းပြောင်းတွန်းအား (Vectored Thrust)",
    "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ်တစ်စင်း ပျံသန်းရာတွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားဟူသော အား 4 မျိုး သက်ရောက်ပါသည်။ လေထုထဲတွင် လေယာဉ်၏ ရွေ့လျားမှုသည် အဆိုပါ အားအမျိုးမျိုး၏ နှိုင်းယှဉ်ပမာဏနှင့် လေယာဉ်၏ တည်ရှိပုံအပေါ် မူတည်ပြီး ခရီးစဉ်အတိုင်း ပျံသန်းချိန်တွင် အား 4 မျိုးစလုံး မျှခြေဖြစ်ကာ လေယာဉ်သည် ပုံမှန်အရှိန်ဖြင့် ရွေ့လျားပါသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vectored-thrust/",
-   "published": "2026-12-11T16:07:07Z",
-   "has_body": true
+   "published": "2026-12-11T16:07:07Z"
   },
   {
    "id": "a-b063b35205faff",
@@ -3050,96 +3132,6 @@
    "summary_my": "কার্ডিෆ်မြို့တွင် ကျင်းပမည့် Tyson Fury နှင့် Anthony Joshuaတို့၏ WBA စူပါဟဲဗီးဝိတ် ကမ္ဘာ့ချန်ပီယံရှော့ပွဲစဉ်အကြောင်း သိသင့်သမျှကို ဖော်ပြထားသည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo",
    "published": "2026-12-11T06:42:27Z"
-  },
-  {
-   "id": "a-ef902c441ad1ca",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Why this year's World Darts Championship could be wide open",
-   "title_my": "ယခုနှစ် ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှော့ပွဲစဉ်သည် အဘယ်ကြောင့် အကြိတ်အနယ် ရှိလာနိုင်သနည်း",
-   "summary_my": "Luke Littler နှင့် Luke Humphries တို့သည် မကြာသေးမီနှစ်များအတွင်း စိုးမိုးထားနိုင်ခဲ့သော်လည်း လပိုင်းအတွင်း ပုံစံကောင်းများ ကျဆင်းသွားခဲ့ရာ ၎င်းက ကမ္ဘာ့ချန်ပီယံရှော့ပွဲကို အကြိတ်အနယ် ဖြစ်စေမလား။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o",
-   "published": "2026-12-11T06:34:19Z"
-  },
-  {
-   "id": "a-7827e9159ec34e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Thousands of migrant children were detained in Europe, some alone",
-   "title_my": "ဥရောပတွင် ရွှေ့ပြောင်းအခြေချ ကလေးငယ် ထောင်ပေါင်းများစွာ ဖမ်းဆီးခံခဲ့ရပြီး အချို့မှာ တစ်ဦးတည်း ဖြစ်နေ",
-   "summary_my": "၅ နှစ်တာ ကာလအတွင်း ကလေးငယ် ၂၃၀၀၀ ကျော် ဖမ်းဆီးခံခဲ့ရကြောင်း အစီရင်ခံစာက ဖော်ပြခဲ့ပြီး လူ့အခွင့်အရေး အဖွဲ့များအကြား စိုးရိမ်မှုများ မြင့်တက်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss",
-   "published": "2026-12-11T06:33:16Z"
-  },
-  {
-   "id": "a-426ee388b72682",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "All you need to know about World Darts Championship",
-   "title_my": "ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှော့အကြောင်း သိသင့်သမျှ",
-   "summary_my": "လန်ဒန်မြို့ Alexandra Palace တွင် ကျင်းပမည့် 2027 ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှော့၏ ပြိုင်ပွဲအသေးစိတ် အချက်အလက်များ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o",
-   "published": "2026-12-11T06:31:56Z"
-  },
-  {
-   "id": "a-4a40b7158d0f58",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "What GWR renationalisation means for passengers",
-   "title_my": "GWR ကို နိုင်ငံပိုင်အဖြစ် ပြန်လည်ပြောင်းလဲလိုက်ခြင်းက ခရီးသည်များအတွက် ဘာကို ဆိုလိုသနည်း",
-   "summary_my": "GWR ကို နိုင်ငံပိုင်အဖြစ် ပြန်လည်လွှဲပြောင်းယူနေပြီဖြစ်သော်လည်း ယာဉ်စီးခများ၊ ကြန့်ကြာမှုများနှင့် လူကျပ်တည်းမှုများ တိုးတက်ကောင်းမွန်လာမည်လား။",
-   "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o",
-   "published": "2026-12-11T06:20:05Z"
-  },
-  {
-   "id": "a-d03ab7e7c7147c",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Mice destroy £10k of donated toys before Christmas",
-   "title_my": "ခရစ္စမတ်မတိုင်မီ ကြွက်များက လှူဒါန်းထားသည့် ပေါင် 10k ဖိုးရှိ အရုပ်များကို ဖျက်ဆီးခဲ့",
-   "summary_my": "The Toy Project သည် မလိုချင်တော့သည့် အရုပ်များကို ဆိုင်များမှတစ်ဆင့် ရောင်းချခြင်း သို့မဟုတ် လှူဒါန်းခြင်းဖြင့် နေရာသစ်ရှာဖွေပေးလျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cvkg50y01w5ko",
-   "published": "2026-12-11T06:19:42Z"
-  },
-  {
-   "id": "a-1bd78aea3daadc",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "All-night trains and extra police as city prepares for Fury v Joshua superfight",
-   "title_my": "Fury နှင့် Joshua တို့၏ ပွဲကြီးပွဲကောင်းအတွက် မြို့တော်ပြင်ဆင်နေချိန် တစ်ညလုံး ရထားပြေးဆွဲခြင်းနှင့် ရဲတပ်ဖွဲ့အင်အား တိုးမြှင့်ခြင်းများ ပြုလုပ်",
-   "summary_my": "ဗြိတိန်လက်ဝှေ့သမားနှစ်ဦး၏ ဟဲဗီးဝိတ်ထိုးသတ်ပွဲအတွက် ပရိသတ် 70,000 ကျော် လာရောက်မည်ဟု မျှော်လင့်ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o",
-   "published": "2026-12-11T06:15:38Z"
-  },
-  {
-   "id": "a-1568d72445e050",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Christmas gifts donated for 1,400 children",
-   "title_my": "ကလေးငယ် 1,400 အတွက် ခရစ္စမတ်လက်ဆောင်များ လှူဒါန်း",
-   "summary_my": "Bristol မှ ကလေးငယ်များအတွက် ခရစ္စမတ်လက်ဆောင်များ ပေးအပ်သည့် ပရဟိတအဖွဲ့ထံသို့ ညွှန်းပို့မှု 800 ကျော် ရရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo",
-   "published": "2026-12-11T06:15:25Z"
-  },
-  {
-   "id": "a-6390af363fea35",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Will Fury v Joshua be defining fight of their careers?",
-   "title_my": "Fury နှင့် Joshua တို့၏ ထိုးသတ်ပွဲသည် သူတို့၏ သက်တမ်းတစ်ခုလုံးအတွက် အဓိပ္ပာယ်အဖော်ဆောင်နိုင်ဆုံး ပွဲဖြစ်လာမည်လား",
-   "summary_my": "Anthony Joshua နှင့် Tyson Fury တို့ နောက်ဆုံးတွင် ရင်ဆိုင်ထိုးသတ်ရန် ပြင်ဆင်နေချိန်၌ ယခုရလဒ်က အနာဂတ်အမွေအနှစ်ကို မည်သို့ပုံဖော်နိုင်သည်ကို ကျွမ်းကျင်သူများက လေ့လာသုံးသပ်နေကြသည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/videos/c3wyv7e84489o",
-   "published": "2026-12-11T06:13:04Z"
-  },
-  {
-   "id": "a-5da8ade56e6b45",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-   "title_my": "စစ်တပ်ဗျူဟာများကို သဘာဝဘေးအန္တရာယ်များတွင် အသုံးပြုရန် အထူးတပ်ဖွဲ့ဝင်ဟောင်း တည်ထောင်သူများ ကန်ဒေါ်လာ 24.5M ရန်ပုံငွေရှာဖွေ",
-   "summary_my": "စစ်မှုထမ်းဟောင်းများ ပူးတွဲလုပ်ကိုင်နေသည့် Prime Minute စတားအပ်သည် အမြင့်မှ ရေ သို့မဟုတ် အမြှုပ်ဘူးများကို အလိုအလျောက် ထိန်းကျောင်းချပေးခြင်းဖြင့် တောမီးများကို သေးငယ်နေစဉ်အတွင်း ငြှိမ်းသတ်ရန် ရည်ရွယ်ထားသည်။",
-   "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-   "published": "2026-12-11T06:13:00Z"
   }
  ]
 }
