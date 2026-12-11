@@ -1,13 +1,24 @@
 {
- "updated": "2026-12-11T02:02:37Z",
+ "updated": "2026-12-11T02:03:34Z",
  "articles": [
+  {
+   "id": "a-fb544e177b85f2",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Fallout season 3 streams in the summer",
+   "title_my": "Fallout ရာသီ 3 ကို နွေရာသီတွင် ထုတ်လွှင့်မည်",
+   "summary_my": "2027 ခုနှစ် နွေရာသီတွင် Fallout စီးရီး၏ တတိယရာသီ စတင်ပြသမည်ဖြစ်ကြောင်း Amazon က ထုတ်ဖော်ပြောကြားခဲ့ပြီး နောင်လာမည့်အခြေအနေများကို အရိပ်အမြွက်ပြသည့် တိုတောင်းသော နမူနာဗီဒီယိုကိုလည်း ထုတ်လွှင့်ခဲ့သည်။",
+   "url": "https://www.theverge.com/entertainment/1054431/fallouts-season-3-trailer-amazon-prime-video",
+   "published": "2026-12-11T01:59:20Z",
+   "body_tries": 1
+  },
   {
    "id": "a-b9fffff4d04954",
    "source": "BBC News",
    "category": "world",
    "title_en": "Chris Mason: Five big moments for PM before Christmas break",
-   "title_my": "ခရစ်မေဆန်- ခရစ္စမတ်အားလပ်ရက်မတိုင်မီ ဝန်ကြီးချုပ်အတွက် အဓိကအချက် ၅ ချက်",
-   "summary_my": "ဘီဘီစီ အငြင်းပွားမှု၊ မန်ချက်စတာစီးတီး အစည်းအဝေးများနှင့် လူမှုဖူလုံရေးတို့သည် Andy Burnham လာမည့်အပတ်တွင် ရင်ဆိုင်ရမည့် မဖြေရှင်းရသေးသော ပြဿနာများထဲတွင် ပါဝင်သည်။",
+   "title_my": "ခရစ္စမတ်အားလပ်ရက်မတိုင်မီ ဝန်ကြီးချုပ်အတွက် အရေးကြီးသည့် အချက် ၅ ချက် - ခရစ် မေဆန်",
+   "summary_my": "ဘီဘီစီ အငြင်းပွားမှု၊ မန်ချက်စတာစီးတီး အစည်းအဝေးများနှင့် လူမှုဖူလုံရေးတို့မှာ အန်ဒီဘิร์ဟမ် လာမည့်တစ်ပတ်တွင် ရင်ဆိုင်ရမည့် ဖြေရှင်းရန်ကျန်ရှိနေသော ပြဿနာများထဲတွင် ပါဝင်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo",
    "published": "2026-12-11T01:53:50Z",
    "has_body": true
@@ -17,8 +28,8 @@
    "source": "Al Jazeera",
    "category": "world",
    "title_en": "US lawmakers blast Nvidia CEO after classified hearing",
-   "title_my": "အမေရိကန် ဥပဒေပြုအမတ်များက အတိတ်ပိတ်ကြားနာပွဲအပြီး Nvidia စီအီးအိုကို ပြင်းပြင်းထန်ထန် ဝေဖန်",
-   "summary_my": "Nvidia စီအီးအို Jensen Huang ကို သုံးနာရီနီးပါး အတိတ်ပိတ်စစ်ဆေးခဲ့ပြီးနောက် အမေရိကန် ဥပဒေပြုအမတ်များ တုံ့ပြန်ခဲ့ကြသည်။",
+   "title_my": "အမေရိကန်ဥပဒေပြုအမတ်များက အလုံပိတ်ကြားနာပွဲအပြီးတွင် Nvidia CEO ကို ပြင်းပြင်းထန်ထန် ဝေဖန်",
+   "summary_my": "Nvidia ၏ CEO ဂျင်ဆန်ဟွမ်ကို နီးပါး ၃ နာရီကြာ တံခါးပိတ်ကြားနာပွဲဖြင့် စစ်ဆေးမေးမြန်းပြီးနောက် အမေရိကန် ဥပဒေပြုအမတ်များ တုံ့ပြန်ခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
    "published": "2026-12-11T01:50:51Z",
    "body_skip": true
@@ -28,30 +39,28 @@
    "source": "The Guardian",
    "category": "sport",
    "title_en": "Australia v New Zealand: first men’s Test, day three – live",
-   "title_my": "သိုသရလေးနှင့် နယူးဇီလန်- အမျိုးသား ပထမဆုံး တက်စ်ပွဲစဉ်၊ တတိယနေ့ - တိုက်ရိုက်",
-   "summary_my": "သိုသရလေးနိုင်ငံနှင့် နယူးဇီလန်တို့၏ ပထမဆုံး တက်စ်ပွဲစဉ် တတိယနေ့ တိုက်ရိုက်ထုတ်လွှင့်မှုမှ ကြိုဆိုပါတယ်။ ကွင်းအတွင်း ဝီကက်များ ရယူရန် ခက်ခဲနေချိန်တွင် Black Caps အသင်းက သိုသရလေး၏ ပထမအင်းပွဲ အမှတ် ၃၇၉ ကို ချဉ်းကပ်လျက်ရှိသည်။",
+   "title_my": "သြစတြေးလျနှင့် နယူးဇီလန် - ပထမအကြိမ် အမျိုးသား နေ့ချင်း ၁ စမ်းသပ်ပွဲ၊ တတိယနေ့ - တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "ပါ့သ်မြို့ရှိ Optus స్టేਡੀယမ်တွင် ကျင်းပသည့် အဖွင့်ပွဲစဉ်မှ အချက်အလက်များကို တင်ဆက်ပေးနေပါသည်။",
    "url": "https://www.theguardian.com/sport/live/2026/dec/11/australia-v-new-zealand-first-test-day-three-cricket-optus-stadium-perth-live-updates",
-   "published": "2026-12-11T01:45:46Z",
-   "has_body": true
+   "published": "2026-12-11T01:45:46Z"
   },
   {
    "id": "a-aa1ac3f6154c79",
    "source": "Al Jazeera",
    "category": "world",
    "title_en": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
-   "title_my": "ဥဇဘက်ကစ္စတန်နိုင်ငံသား Javokhir Sindarov သည် အသက် ၂၁ နှစ်အရွယ်တွင် ကမ္ဘာ့စစ်တုရင်ချန်ပီယံဆုကို ဆွတ်ခူးရရှိ",
-   "summary_my": "အိန္ဒိယနိုင်ငံမှ Gukesh Dommaraju နှင့် ယှဉ်ပြိုင်ကစားခဲ့သော ပွဲစဉ် ၁၄ ပွဲအနက် Sindarov သည် တစ်ပွဲအလိုတွင် ချန်ပီယံဆုကို ရယူနိုင်ခဲ့သည်။",
+   "title_my": "ဥဇဘက်ကစ္စတန်နိုင်ငံမှ ဂျာဗိုခီယာ სින්ဒါရော့ဗ်သည် အသက် 21 နှစ်အရွယ်တွင် ကမ္ဘာ့စစ်တုရင်ချန်ပီယံဆုကို ဆွတ်ခူးရရှိ",
+   "summary_my": "အိန္ဒိယနိုင်ငံမှ ဂူကက်ရှ် ဒိုမာရာဂျူနှင့် ယှဉ်ပြိုင်ကစားသည့် ပွဲစဉ် ၁၄ ပွဲအနက် ပွဲတစ်ပွဲ အလိုတွင်ပင် စင်ဒါရော့ဗ်က ချန်ပီယံဆုကို ရယူနိုင်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
-   "published": "2026-12-11T01:42:30Z",
-   "has_body": true
+   "published": "2026-12-11T01:42:30Z"
   },
   {
    "id": "a-a31d1ae29dda7f",
    "source": "Al Jazeera",
    "category": "world",
    "title_en": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
-   "title_my": "တရုတ်နိုင်ငံသို့ ချစ်ပ်ပြားများ တင်ပို့မှုကို တားဆီးရန် Nvidia ၏ Huang က လုံခြုံရေးအစီအမံအသစ်များကို ကြေညာ",
-   "summary_my": "အမေရိကန် ကွန်ဂရက်ရှေ့သို့ Jensen Huang တတိယအကြိမ်မြောက် လာရောက်ခဲ့ခြင်းအပေါ် ဥပဒေပြုအမတ်များက အေးစက်စွာ တုံ့ပြန်ခဲ့ကြသည်။",
+   "title_my": "တရုတ်နိုင်ငံသို့ ချစ်ပ်ပြားများ တင်ပို့မှု တားဆီးရန်အတွက် အသစ်အဆန်း ကာကွယ်ရေးအစီအမံများကို ကြေညာခဲ့သည့် Nvidia ၏ ဟွမ်",
+   "summary_my": "အမေရိကန်ကွန်ဂရက်ရှေ့မှောက်သို့ ဂျင်ဆန်ဟွမ် တတိယအကြိမ် ရောက်ရှိလာမှုသည် ဥပဒေပြုအမတ်များထံမှ အေးစက်စက် တုံ့ပြန်မှုကိုသာ ရရှိခဲ့သည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
    "published": "2026-12-11T01:34:40Z"
   },
@@ -71,8 +80,8 @@
    "source": "BBC News",
    "category": "world",
    "title_en": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-   "title_my": "ကိုဗစ် လိမ်လည်မှုကြောင့် ဆုံးရှုံးခဲ့ရသည့် ပေါင် ၉ ဘီလီယံကျော်ကို ပြန်လည်မရရှိသေးကြောင်း အမတ်များ သတိပေး",
-   "summary_my": "ဝယ်ယူရေးစာချုပ်များတွင် အဂတိလိုက်စားမှုနှင့် ဘက်လိုက်မှု စွပ်စွဲချက်များကို အမတ်များက အပြည့်အဝ စုံစမ်းစစ်ဆေးလိုကြသည်။",
+   "title_my": "ကိုဗစ်ငွေကြေးလိမ်လည်မှုကြောင့် ပေါင် ၉ ဘီလီယံကျော် ဆုံးရှုံးခဲ့ရပြီး ပြန်လည်မရရှိသေးကြောင်း အမတ်များ သတိပေး",
+   "summary_my": "ပါလီမန်အမတ်များက ဝယ်ယူရေးစာချုပ်များတွင် အကျင့်ပျ Admittedly လာဘ်စားမှုနှင့် ဘက်လိုက်မှု စွပ်စွဲချက်များကို အပြည့်အဝ စုံစမ်းစစ်ဆေးရန် တောင်းဆိုနေကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o",
    "published": "2026-12-11T01:34:21Z"
   },
@@ -1316,8 +1325,7 @@
    "title_my": "အင်ဒိုနီးရှားနိုင်ငံတွင် პာပัว လူမျိုးရာပေါင်းများစွာ ဆန္ဒပြကြပြီး လွတ်လပ်ရေးဆန္ဒခံယူပွဲ ပြုလုပ်ပေးရန် တောင်းဆို",
    "summary_my": "တင်းမာမှုများ မြင့်တက်လာနေချိန်တွင် ကျောင်းသားများနှင့် တက်ကြွလှုပ်ရှားသူများက ပာပัว၏ အနာဂတ်ကို ဆုံးဖြတ်ရန် ဆန္ဒခံယူပွဲအသစ် ကျင်းပပေးရန် တောင်းဆိုခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum?traffic_source=rss",
-   "published": "2026-12-10T18:48:30Z",
-   "has_body": true
+   "published": "2026-12-10T18:48:30Z"
   },
   {
    "id": "a-8ac9d576109b2e",
@@ -3130,16 +3138,6 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
    "published": "2026-12-10T08:04:55Z",
    "body_skip": true
-  },
-  {
-   "id": "a-1656705b04f785",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Fifa peace prize will not be awarded this year with future uncertain after Trump backlash",
-   "title_my": "ဒေါ်နယ်ထမ့်ကို ဝေဖန်မှုများဖြစ်ပေါ်ပြီးနောက် ဖီဖာငြိမ်းချမ်းရေးဆုကို ယခုနှစ်တွင် ချီးမြှင့်မည်မဟုတ်ဘဲ အနာဂတ်မှာလည်း မသေချာဖြစ်နေ",
-   "summary_my": "ယခုနှစ်အတွက် ဖီဖာငြိမ်းချမ်းရေးဆုကို ချီးမြှင့်မည်မဟုတ်ဘဲ ဂျာနီအန်ဖန်တီနို၏ အငြင်းပွားဖွယ်ဆုနှင့်ပတ်သက်ပြီး ရေရှည်အနာဂတ် ဆုံးဖြတ်ချက်ကို ၂၀၂၇ ခုနှစ်အထိ ရွှေ့ဆိုင်းထားသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/10/fifa-peace-prize-will-not-be-awarded-this-year-with-future-uncertain-after-trump-backlash",
-   "published": "2026-12-10T08:00:23Z"
   }
  ]
 }
