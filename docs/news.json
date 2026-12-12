@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:01:38Z",
+ "updated": "2026-12-12T05:31:26Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,16 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-a5e9440eba77a4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why Israel’s closure of UNRWA schools continues despite UN demands",
+   "title_my": "UN ၏ တောင်းဆိုမှုများရှိသော်လည်း အစ္စရေးက UNRWA ကျောင်းများကို အဘယ်ကြောင့် ဆက်လက်ပိတ်ထားသနည်း",
+   "summary_my": "UNRWA အပေါ် ကန့်သတ်ချက်များ ရုပ်သိမ်းရန် UN ၏ ဆုံးဖြတ်ချက်က တောင်းဆိုထားသော်လည်း သိမ်းပိုက်ထားသော အရှေ့ဂျေရုဆလမ်ရှိ ကျောင်း ၆ ကျောင်း ဆက်လက် ပိတ်ထားဆဲ ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
+   "published": "2026-12-12T04:48:51Z"
   },
   {
    "id": "a-858fd0f71fc456",
@@ -31,6 +41,16 @@
    "summary_my": "Anthony Joshua သည် ဝေလနိုင်ငံ၊ ကာဒิဖ်မြို့တွင် WBA စူပါဟဲဗီးဝိတ်ချန်ပီယံဘွဲ့အတွက် Tyson Fury ကို အနိုင်ယူခဲ့သည်။",
    "url": "https://www.espn.com/boxing/story/_/id/50750696/tyson-fury-anthony-joshua-live-updates-boxing",
    "published": "2026-12-12T04:41:46Z"
+  },
+  {
+   "id": "a-10b5d69842505c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Joshua beats Fury as Cardiff superfight ends in boos",
+   "title_my": "ကာဒิဖ်မြို့တွင် ထိုးသတ်သည့် အဓိကပွဲစဉ်အပြီး ဖျူရီကို အနိုင်ယူလိုက်သော ဂျိုရှူအာ",
+   "summary_my": "အန်တိုနီ ဂျိုရှူအာသည် တိုင်ဆန် ဖျူရီကို အမှတ်ဖြင့် အနိုင်ယူကာ ကာဒိဖ်မြို့ရှိ ပွဲစဉ်တွင် သုံးကြိမ်မြောက် ဟဲဗီးဝိတ် ကမ္ဘာ့ချန်ပီယံ ဖြစ်လာခဲ့သည်။ သို့သော် ဗြိတိန်လက်ဝှေ့လောက၏ ပြိုင်ဆိုင်မှုအဆုံးသတ်မှာ ပရိသတ်များ၏ ကန့်ကွက်သံများနှင့်အတူ ငြိမ်ကျသွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o",
+   "published": "2026-12-12T04:30:10Z"
   },
   {
    "id": "a-42e9a38b1f2b57",
@@ -1245,8 +1265,7 @@
    "title_my": "မဟာနိုင်ငံကူးလက်မှတ် ဒေတာပေါက်ကြားမှုတွင် မင်းသား ဟယ်ရီ၊ မေဂန်၊ မိုဒီနှင့် အော့လ်မန်တို့ ပါဝင်",
    "summary_my": "နိုင်ငံ ၆ နိုင်ငံရှိ လူဝင်မှုကြီးကြပ်ရေးစနစ်များတွင် အားနည်းချက်ရှိခြင်းကြောင့် ဟက်ကာတစ်ဦးက နိုင်ငံကူးလက်မှတ် အသေးစိတ်အချက်အလက်များကို ဝင်ရောက်ကြည့်ရှုနိုင်ခဲ့သည်ဟူသော စွပ်စွဲချက်များကို UK အစိုးရက စုံစမ်းစစ်ဆေးနေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
-   "published": "2026-12-11T18:50:38Z",
-   "has_body": true
+   "published": "2026-12-11T18:50:38Z"
   },
   {
    "id": "a-b0f2598651c6e3",
@@ -1256,8 +1275,7 @@
    "title_my": "Manchester City အသင်းနှင့် ဆက်ဆံမှုများကို ပြသသည့် ဖြစ်ရပ် 54 ခုစာရင်းကို Burnham ထုတ်ပြန်",
    "summary_my": "ကလပ်အသင်းနှင့် ဆက်ဆံမှုဆိုင်ရာ အသေးစိတ်အချက်အလက်များသည် မိမိ၏ မှန်ကန်စွာ လုပ်ဆောင်ခဲ့မှုကို ပြသမည်ဖြစ်ကြောင်း Burnham က အခိုင်အမာ ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o",
-   "published": "2026-12-11T18:46:11Z",
-   "has_body": true
+   "published": "2026-12-11T18:46:11Z"
   },
   {
    "id": "a-a2b62b2c9c209c",
@@ -3055,27 +3073,6 @@
    "summary_my": "အင်္ဂလန်အသင်း၏ လူစာရင်းမှ ထုတ်ပယ်ခံခဲ့ရခြင်းက သူမ၏ ကစားပုံကို ပိုမိုတိုးတက်ကောင်းမွန်လာစေရန် တွန်းအားပေးခဲ့ကြောင်း ဘရစ္စတိုလ် နောက်ခံလူ အယ်လီကေးလ်ဒန်းက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck792y8289xgo",
    "published": "2026-12-11T11:18:31Z"
-  },
-  {
-   "id": "a-6ed573c85ce69f",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "title_my": "Nvidia ၏ ချစ်ပ်ရောင်းချမှုများကို ပြုပြင်ပြောင်းလဲမည်ဟု ကတိပြုသော်လည်း ဟွမ်၏ ထွက်ဆိုချက်အပေါ် အမေရိကန်လွှတ်တော်အမတ်များ ဒေါသထွက်",
-   "summary_my": "ကုမ္ပဏီ၏ AI ချစ်ပ်များကို တရုတ်နိုင်ငံသို့ တိတ်တဆိတ်တင်သွင်းခဲ့ကြောင်း ဝန်ခံခဲ့ပြီးနောက် ရက်ပိုင်းအကြာတွင် အမေရိကန်လွှတ်တော်အမတ်များထံ ဟွမ်၏ ပြောကြားချက်များ ထွက်ပေါ်လာခြင်းဖြစ်ကာ နိုင်ငံတော်လုံခြုံရေးဆိုင်ရာ စိုးရိမ်မှုများကို မြင့်တက်စေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-   "published": "2026-12-11T11:15:53Z"
-  },
-  {
-   "id": "a-6cbf468ee7c504",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Sections of huge medieval church are unearthed in Sudan",
-   "title_my": "ဆူဒန်နိုင်ငံတွင် ကြီးမားသည့် အလယ်ခေတ်ဘုရားကျောင်း၏ အစိတ်အပိုင်းများကို တူးဖော်တွေ့ရှိ",
-   "summary_my": "ဆူဒန်နိုင်ငံရှိ ရှေးဟောင်းသုတေသနပညာရှင်များသည် Old Dongola မြို့ရှိ ကျယ်ပြန့်သော အလယ်ခေတ်ကသီဒြယ်ဘုရားကျောင်း၏ အစိတ်အပိုင်းများကို ပိုမိုတူးဖော်တွေ့ရှိခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss",
-   "published": "2026-12-11T11:11:03Z",
-   "body_skip": true
   }
  ]
 }
