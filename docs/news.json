@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:31:22Z",
+ "updated": "2026-12-12T01:01:31Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,16 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-c1e60f586bb759",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished",
+   "title_my": "ခင်ပွန်းဖြစ်သူကို သတ်မှုဖြင့် ထောင်ဒဏ် ၃၀ ကျခံနေရစဉ် သမီးအဖြစ် ဟန်ဆောင်ကာ ထွက်ပြေးလွတ်မြောက်သွားသော လူသတ်သမား စိတ်ရောဂါအထူးကုဆရာဝန်မ",
+   "summary_my": "ခင်ပွန်းဖြစ်သူကို သတ်မှုဖြင့် ထောင်ဒဏ် ၃၀ ကျခံနေရသော Jessica Lancini သည် တနင်္ဂနွေနေ့ကတည်းက ထွက်ပြေးတိမ်းရှောင်နေဆဲ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro",
+   "published": "2026-12-12T00:32:35Z"
   },
   {
    "id": "a-346b9d52e1e3ae",
@@ -1283,8 +1293,7 @@
    "title_my": "အထက်လွှတ်တော်အမတ် မတ်ခ်ကယ်လီကို အရေးယူရန် ပင်တဂွန်၏ ကြိုးပမ်းမှုကို အမေရိကန် အယူခံတရားရုံး ပယ်ချ",
    "summary_my": "ဤဆုံးဖြတ်ချက်သည် အစိုးရ၏ မူဝါဒများကို ဝေဖန်သော အငြိမ်းစား အမေရိကန် စစ်မှုထမ်းဟောင်းများအတွက် လွတ်လပ်စွာ ထုတ်ဖော်ပြောဆိုခွင့် အကာအကွယ်များကို ပိုမိုခိုင်မာစေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
-   "published": "2026-12-11T17:28:49Z",
-   "has_body": true
+   "published": "2026-12-11T17:28:49Z"
   },
   {
    "id": "a-9a4611e1942d2d",
@@ -3093,16 +3102,6 @@
    "summary_my": "Tyson Fury နှင့် Anthony Joshua တို့သည် သူတို့၏ အကောင်းဆုံးအချိန်များ ကျော်လွန်သွားခဲ့ပြီ ဖြစ်သော်လည်း ဗြိတိန် ဟဲဗီးဝိတ် ထိုးသတ်သူ နှစ်ဦး၏ ပြိုင်ဆိုင်မှုသည် စိတ်ဝင်စားဖွယ် ကောင်းနေဆဲ ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/11/tyson-fury-vs-anthony-joshua-preview-british-boxing-heavyweight-bout?traffic_source=rss",
    "published": "2026-12-11T09:04:11Z"
-  },
-  {
-   "id": "a-db8dcf5d767864",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-   "title_my": "ဟိုက်ဘရစ် SUV နှင့် ကားအသစ်များအတွက် အမေရိကန်စက်ရုံများတွင် ဒေါ်လာ ၁.၄ ဘီလီယံ ရင်းနှီးမြှုပ်နှံမည်ဖြစ်သော နစ်ဆန်း",
-   "summary_my": "ယခုအစီအစဉ်အရ တန်ဆာဆီပြည်နယ်ရှိ စက်ရုံနှစ်ရုံတွင် ဒေါ်လာ ၇၀၀ သန်းနှင့် မစ္စစ္စပီပြည်နယ် ကန်တန်မြို့ရှိ နစ်ဆန်းတပ်ဆင်ရေးစက်ရုံတွင် ဒေါ်လာ ၇၀၀ သန်း သုံးစွဲမည်ဖြစ်သည်။",
-   "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-   "published": "2026-12-11T09:00:01Z"
   }
  ]
 }
