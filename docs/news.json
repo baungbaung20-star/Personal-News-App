@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:01:32Z",
+ "updated": "2026-12-12T07:31:35Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,96 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-e15f7939a1cb86",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah supporters close Beirut roads overnight before planned march",
+   "title_my": "ဘေרות်မြို့တွင် စီစဉ်ထားသော ဆန္ဒပြချီတက်ပွဲမတိုင်မီ ဟစ်ဇ်ဘိုလာထောက်ခံသူများ လမ်းများကို ပိတ်ဆို့",
+   "summary_my": "ဆန္ဒပြသူများနှင့် လုံခြုံရေးတပ်ဖွဲ့ဝင်များ ထိပ်တိုက်ရင်ဆိုင်မှုများ ဖြစ်ပွားနေစဉ် လက်ဘနွန်အစိုးရနှင့် တင်းမာမှုများ ဆက်လက်ဖြစ်ပေါ်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
+   "published": "2026-12-12T07:21:53Z"
+  },
+  {
+   "id": "a-3cd11f1db23dc3",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Recycling centre looking to make Christmas more affordable",
+   "title_my": "ခရစ္စမတ်ကာလကို ကုန်ကျစရိတ် သက်သာစေရန် လုပ်ဆောင်နေသည့် ပြန်လည်အသုံးချရေးစင်တာ",
+   "summary_my": "လှူဒါန်းထားသော အရုပ်များဖြင့် ကွန်တိန်နာ ၂ ခုကို ဖြည့်တင်းထားပြီး မိသားစုများသည် ၎င်းတို့၏ ကိုယ်ပိုင်အရုပ်များကိုပါ လဲလှယ်ရန် ယူဆောင်လာနိုင်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo",
+   "published": "2026-12-12T07:05:58Z"
+  },
+  {
+   "id": "a-8bbd983450ba24",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Mechanics warn social media DIY car repairs can be dangerous",
+   "title_my": "ဆိုရှယ်မီဒီယာမှတစ်ဆင့် ကိုယ်တိုင်ကားပြင်ဆင်မှုများသည် အန္တရာယ်ရှိနိုင်ကြောင်း စက်ပြင်ဆရာများ သတိပေး",
+   "summary_my": "ယာဉ်မောင်းများသည် ဆိုရှယ်မီဒီယာမှတစ်ဆင့် အကြံဉာဏ်ရယူကာ ကိုယ်တိုင်ကားပြင်ဆင်မှုများ တိုးလာကြောင်း ကားဂိုဒေါင်ပိုင်ရှင်များက ပြောကြားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do",
+   "published": "2026-12-12T07:05:38Z"
+  },
+  {
+   "id": "a-e7fd2e9666fe6a",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "title_my": "ကျွန်ုပ်သည် မည်သူနည်း။ နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
+   "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser ပဟေဠိများတွင် သင့်ဘောလုံးဗဟုသုတကို စမ်းသပ်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko",
+   "published": "2026-12-12T07:01:02Z"
+  },
+  {
+   "id": "a-85e5317a48bc35",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+   "title_my": "ဂါဇာတွင် இஸ்ራเอล၏ တိုက်ခိုက်မှုကြောင့် ပါလက်စတိုင်း ဘတ်စကက်ဘော ကစားသမား Musa သေဆုံး",
+   "summary_my": "ပါလက်စတိုင်းကို ကိုယ်စားပြုကစားခဲ့သူ Musa Khaled Musa သည် ဂါဇာအလယ်ပိုင်း မာဂါဇီ ဒုက္ခသည်စခန်းအား တိုက်ခိုက်မှုအတွင်း သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
+   "published": "2026-12-12T06:59:50Z"
+  },
+  {
+   "id": "a-d37e715b33cc48",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Real-life ‘Up’ house lifts off in California with 600+ balloons",
+   "title_my": "ကယ်လီဖိုးနီးယားတွင် ပူဖောင်း ၆၀၀ ကျော်ဖြင့် လက်တွေ့ဘဝ Up ရုပ်ရှင်ထဲကကဲ့သို့ အိမ်တစ်လုံး ပျံသန်းထွက်ပေါ်",
+   "summary_my": "လေယာဉ်မှူး Jonathan Trappe သည် ဟီလီယမ်ပူဖောင်း ၆၀၀ ကျော် ချည်နှောင်ထားသည့် The Challenge Cluster အိမ်ကို လွှတ်တင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_real-life-up-house-lifts-off-with-600-balloons-121226?traffic_source=rss",
+   "published": "2026-12-12T06:59:33Z"
+  },
+  {
+   "id": "a-87937d5c7d17d5",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "‘Inspiration from Mike Tyson’: Anthony Joshua reveals plot to take down ‘rangy’ Fury",
+   "title_my": "မိုက်ခ်တိုင်းဆင်ထံမှ စိတ်ကူးစိတ်သန်းရယူခဲ့ကြောင်း Anthony Joshua ပြောကြား",
+   "summary_my": "ကာဒิဖ်မြို့တွင် Tyson Fury ကို အနိုင်ယူခဲ့သည့် ပွဲစဉ်အတွက် Mike Tyson ထံမှ စိတ်ကူးစိတ်သန်းများ ရယူခဲ့ကြောင်း Anthony Joshua က ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-fury-fight-mike-tyson-inspiration",
+   "published": "2026-12-12T06:58:05Z"
+  },
+  {
+   "id": "a-f03b6c5af879a6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
+   "title_my": "မလေးရှားနိုင်ငံမှ ပြည်နှင်ဒဏ်ပေးခံရသည့် မြန်မာနိုင်ငံသား ၁,၄၅၀ ရန်ကုန်မြို့သို့ ရောက်ရှိ",
+   "summary_my": "နေရပ်ပြန်လာသူများသည် ဖိနှိပ်ညှဉ်းပန်းမှုများ အပါအဝင် ပြင်းထန်သော အန္တရာယ်များနှင့် ရင်ဆိုင်ရနိုင်ကြောင်း UNHCR နှင့် လူ့အခွင့်အရေးအဖွဲ့များက သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss",
+   "published": "2026-12-12T06:57:58Z"
+  },
+  {
+   "id": "a-91f1dee0f28f71",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "ECOWAS must reclaim authority in West Africa",
+   "title_my": "အနောက်အာဖရိกဒေသတွင် ECOWAS သည် ၎င်း၏အခွင့်အာဏာကို ပြန်လည်ရယူရမည်",
+   "summary_my": "လုံခြုံရေးပြဿနာများနှင့် ဒီမိုကရေစီယိုယွင်းမှုကို ကိုင်တွယ်ဖြေရှင်းနိုင်စွမ်းမှာ အဖွဲ့ဝင်နိုင်ငံများ၏ လုပ်ဆောင်ချက်များကြောင့် အားနည်းလာနေသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/12/ecowas-must-reclaim-authority-in-west-africa?traffic_source=rss",
+   "published": "2026-12-12T06:57:00Z"
   },
   {
    "id": "a-b515fe052433e4",
@@ -1154,8 +1244,7 @@
    "title_my": "Resident Evil Requiem ဂိမ်းသည် ပထမဆုံးအကြိမ်အဖြစ် နာရီပိုင်းအတွင်း ထက်ဝက်ဈေးလျော့ချရောင်းချနေ",
    "summary_my": "Capcom ၏ Resident Evil Requiem ဂိမ်းကို Amazon တွင် အရှေ့ပိုင်းစံတော်ချိန် ည 8:00 နာရီအထိ ဈေးနှုန်းထက်ဝက်ဖြင့် ဝယ်ယူနိုင်ပြီဖြစ်သည်။ မူလဈေးနှုန်း 69.99 ဒေါ်လာမှ PlayStation 5၊ Xbox Series X နှင့် Nintendo Switch 2 တို့တွင် 34.99 ဒေါ်လာသို့ လျော့ကျသွားခဲ့သည်။",
    "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-   "published": "2026-12-11T20:00:00Z",
-   "has_body": true
+   "published": "2026-12-11T20:00:00Z"
   },
   {
    "id": "a-89d2a35976f430",
@@ -1165,8 +1254,7 @@
    "title_my": "The Verge ၏ 2026 ရုံးပိတ်ရက် လက်ဆောင်လမ်းညွှန်",
    "summary_my": "လက်ဆောင်ပေးခြင်းဆိုသည်မှာ သတ်မှတ်ထားသော ဘတ်ဂျက်အတွင်းမှ တစ်ခုခုကို ဝယ်ယူပေးခြင်းသက်သက် မဟုတ်ပါ။ ၎င်းသည် ချစ်ခင်မြတ်နိုးမှုကို ဖော်ပြခြင်းနှင့် တစ်ဖက်သားကို မည်မျှကောင်းစွာ သိရှိကြောင်း ပြသသည့်နည်းလမ်းတစ်ခု ဖြစ်သည်။",
    "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-   "published": "2026-12-11T20:00:00Z",
-   "has_body": true
+   "published": "2026-12-11T20:00:00Z"
   },
   {
    "id": "a-c47ddd36405cf4",
@@ -1176,8 +1264,7 @@
    "title_my": "Harley-Davidson ၏ လျှပ်စစ်မော်တော်ဆိုင်ကယ်ခွဲထွက်ကုမ္ပဏီ LiveWire ဒေဝါလီခံကြောင်း တင်သွင်း",
    "summary_my": "လျှပ်စစ်မော်တော်ဆိုင်ကယ်ကုမ္ပဏီ LiveWire သည် ဆက်လက်လည်ပတ်ရန် သံသယများရှိကြောင်း အောက်တိုဘာလက ပြောကြားခဲ့ပြီးနောက် Chapter 11 ဒေဝါလီခံကြောင်း ကြေညာခဲ့သည်။ လုပ်ငန်းလည်ပတ်မှု ဆုံးရှုံးမှုများနှင့် ငွေကြေးစီးဆင်းမှု အარကဏ္ဍများကြောင့် ကုမ္ပဏီသည် ပြန်လည်ဖွဲ့စည်းရေးကော်မတီကို ဖွဲ့စည်းခဲ့သည်။",
    "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-   "published": "2026-12-11T19:55:45Z",
-   "has_body": true
+   "published": "2026-12-11T19:55:45Z"
   },
   {
    "id": "a-bbfee3c03a9ec1",
@@ -1198,8 +1285,7 @@
    "title_my": "မန်ချက်စတာစီးတီးနှင့် ချယ်လ်ဆီး - ပရီးမီးယားလိဂ် လူစာရင်းနှင့် ခန့်မှန်းချက်များ",
    "summary_my": "မန်ချက်စတာစီးတီးအသင်းသည် ချန်ပီယံပြိုင်ပွဲတွင် ဆက်လက်ရပ်တည်နိုင်ရန် စနေနေ့ ပရီးမီးယားလိဂ်ပွဲစဉ်တွင် ချယ်လ်ဆီးအသင်းကို လက်ခံကစားမည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups?traffic_source=rss",
-   "published": "2026-12-11T19:49:18Z",
-   "has_body": true
+   "published": "2026-12-11T19:49:18Z"
   },
   {
    "id": "a-5eaccf4616465f",
@@ -1209,8 +1295,7 @@
    "title_my": "အမေရိကန်အစိုးရ လုပ်ငန်းရပ်ဆိုင်းမည့်ဘေးမှ ရှောင်ရှားနိုင်ရန် ဆီးနိတ်လွှတ်တော် နီးစပ်လာ",
    "summary_my": "ဆီးနိတ်လွှတ်တော်သည် အောက်လွှတ်တော် အတည်ပြုပြီးသားဖြစ်သော အသုံးစရိတ်ဥပဒေကြမ်းကို ရှေ့တိုးဆောင်ရွက်နေပြီး သောကြာနေ့နှောင်းပိုင်းတွင် နောက်ဆုံးအဆုံးအဖြတ်ပေးမည့် မဲခွဲဆုံးဖြတ်မှုအတွက် လမ်းခင်းပေးလိုက်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-   "published": "2026-12-11T19:48:16Z",
-   "has_body": true
+   "published": "2026-12-11T19:48:16Z"
   },
   {
    "id": "a-b74d3117cafe9c",
@@ -1220,8 +1305,7 @@
    "title_my": "အစိုးရလုပ်ငန်းရပ်ဆိုင်းမည့်အရေးတွင် အီရန်စစ်ပွဲရန်ပုံငွေကို ရပ်တန့်ရန် အမေရိကန်ဒီမိုကရက်များ နောက်ဆုံးအချိန်အထိ ကြိုးပမ်း",
    "summary_my": "အစိုးရလုပ်ငန်းများ ရပ်ဆိုင်းတော့မည့် အနေအထားတွင် ကွန်ဂရက်လွှတ်တော်သည် အီရန်စစ်ပွဲ ကန့်သတ်ချက်များမပါဝင်ဘဲ ရန်ပုံငွေ ယာယီထောက်ပံ့ရေးဥပဒေကြမ်းကို အတည်ပြုရန် ပြင်ဆင်နေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
-   "published": "2026-12-11T19:44:03Z",
-   "has_body": true
+   "published": "2026-12-11T19:44:03Z"
   },
   {
    "id": "a-835831ddeecc7c",
@@ -1231,8 +1315,7 @@
    "title_my": "ထရပ်၏ ဝါရှင်တန်ဒီစီ ပရောဂျက်များအတွက် သုံးသည့် TikTok ၏ 300 သန်း ဒေါ်လာ အပေးအယူကို အမေရိကန်လွှတ်တော်အမတ်များ စုံစမ်းစစ်ဆေး",
    "summary_my": "ဒီမိုကရက်တစ်အမတ်များက ဤအစီအစဉ်ကို ဖောက်ပြန်သောနည်းလမ်းဟု ဝေဖန်ခဲ့ကြပြီး အိမ်ဖြူတော်ကမူ အဆိုပါရန်ပုံငွေများကို ဥပဒေနှင့်အညီ စစ်ဆေးပြီးဖြစ်ကြောင်း ထိန်းသိမ်းပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss",
-   "published": "2026-12-11T19:43:48Z",
-   "has_body": true
+   "published": "2026-12-11T19:43:48Z"
   },
   {
    "id": "a-a29c1c657e9b02",
@@ -2745,6 +2828,16 @@
    "published": "2026-12-11T13:47:05Z"
   },
   {
+   "id": "a-a52ac117aa0cb4",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "NHS contract with Palantir to cost three times original estimate",
+   "title_my": "Palantir နှင့် ချုပ်ဆိုထားသော NHS ၏ စာချုပ်တန်ဖိုးမှာ မူလခန့်မှန်းချက်ထက် သုံးဆ မြင့်တက်လာမည်",
+   "summary_my": "မူလခန့်မှန်းချက်မှာ ၂၀၂٩ ခုနှစ်အထိ ၅ နှစ်အတွက် ပေါင် ၁၆٣ သန်းဖြစ်သော်လည်း ယခုအခါ NHS သည် ပေါင် ၅၇၀ သန်းအထိ သုံးစွဲရန် မျှော်လင့်နေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o",
+   "published": "2026-12-11T13:44:53Z"
+  },
+  {
    "id": "a-90cc7ef8c59856",
    "source": "Ars Technica",
    "category": "tech",
@@ -2956,112 +3049,6 @@
    "summary_my": "လေခွင်းအားများကို ကျောင်းသားများ လက်တွေ့သိရှိစေရန် စွန်လွှတ်ခြင်းသည် အကောင်းဆုံးနည်းလမ်းတစ်ခု ဖြစ်ပါသည်။ စွန်ပုံစံအမျိုးမျိုးရှိသော်လည်း ၎င်းတို့အပေါ် သက်ရောက်သည့် အားများမှာ အတူတူပင် ဖြစ်ပါသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation-kites/",
    "published": "2026-12-11T12:46:27Z"
-  },
-  {
-   "id": "a-6873248a2f1069",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Grading this fascinating Nets-Pelicans trade: What it really means for both teams",
-   "title_my": "စိတ်ဝင်စားစရာကောင်းသော Nets နှင့် Pelicans အသင်းတို့၏ ကစားသမားလဲလှယ်မှုကို သုံးသပ်ခြင်း",
-   "summary_my": "ဖေဖော်ဝါရီ 11 ရက် ကစားသမားလဲလှယ်မှု ကန့်သတ်ရက်နီးကပ်လာချိန်တွင် အသင်းနှစ်သင်းအတွက် ကွင်းတွင်းသက်ရောက်မှုနှင့် ငွေကြေးဆိုင်ရာ အကျိုးဆက်များကို ကျွန်ုပ်တို့ ဆန်းစစ်ထားပါသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50747479/trade-grades-nets-pelicans-porter-murphy",
-   "published": "2026-12-11T12:46:20Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-a671a6b4b2d19f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NBA trade intel: What we're hearing on AD, Zion, Herro and more top targets",
-   "title_my": "NBA ကစားသမားလဲလှယ်မှု သတင်းများ - AD, Zion, Herro နှင့် အခြားသော ထိပ်တန်းပစ်မှတ်များအကြောင်း",
-   "summary_my": "Brian Windhorst နှင့် Tim MacMahon တို့က AD, Zion နှင့် ကြယ်ပွင့်ကစားသမား 6 ဦးတို့၏ ကစားသမားလဲလှယ်မှုဈေးကွက်အခြေအနေများကို လေ့လာသုံးသပ်ထားပါသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis",
-   "published": "2026-12-11T12:46:20Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-a9b4b5cf552d38",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Drag Equation (Kites)",
-   "title_my": "မြှားတံပုံစံစွန်များအတွက် လေဆွဲအား ညီမျှခြင်း",
-   "summary_my": "လေခွင်းအားများကို ကျောင်းသားများ လက်တွေ့သိရှိစေရန် စွန်လွှတ်ခြင်းသည် အကောင်းဆုံးနည်းလမ်းတစ်ခု ဖြစ်ပါသည်။ စွန်ပုံစံအမျိုးမျိုးရှိသော်လည်း ၎င်းတို့အပေါ် သက်ရောက်သည့် အားများမှာ အတူတူပင် ဖြစ်ပါသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-equation-kites/",
-   "published": "2026-12-11T12:46:08Z"
-  },
-  {
-   "id": "a-c72dfcd02bb64f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘The swearing-in was ugly’: Can Eisenkot transform Netanyahu’s Israel?",
-   "title_my": "ကျိန်ဆိုပွဲသည် ရုပ်ဆိုးခဲ့သည် - Eisenkot သည် Netanyahu ၏ இஸ்ரவேல் နိုင်ငံကို ပြောင်းလဲနိုင်မည်လော",
-   "summary_my": "ပါလက်စတိုင်းများအတွက် ပြောင်းလဲမှုあまりရှိမည်ဟု မထင်ရသဖြင့် အစ္စရေး၏ မဟာမိတ်များအပေါ်တွင် အများကြီး မူတည်နေသည်ဟု လေ့လာသူများက ဆိုသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/the-swearing-in-was-ugly-can-eisenkot-transform-netanyahus-israel?traffic_source=rss",
-   "published": "2026-12-11T12:39:36Z"
-  },
-  {
-   "id": "a-38a86930aeca6d",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Our guide to remaining NFL Week 14 games: Matchup previews, predictions, picks and nuggets",
-   "title_my": "ကျန်ရှိနေသေးသော NFL ပွဲစဉ် 14 လမ်းညွှန် - ပွဲကြိုသုံးသပ်ချက်များ၊ ခန့်မှန်းချက်များနှင့် ရွေးချယ်မှုများ",
-   "summary_my": "Patrick Mahomes နှင့် Joe Burrow တို့လား။ ယခု வாரကုန်တွင် ကျန်ရှိနေသေးသော NFL ပွဲစဉ် 14 ခုအတွက် ကျွန်ုပ်တို့တွင် ခန့်မှန်းချက်များနှင့် ရွေးချယ်မှုများ ရှိပါသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
-   "published": "2026-12-11T12:30:14Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-7b3cf677f53ffd",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Solak picks 10 races to watch: NFC North, receiving record, DPOY, more",
-   "title_my": "Solak ၏ ကြည့်ရှုစရာ ပွဲစဉ် 10 ခု - NFC North, ဖမ်းယူမှုစံချိန်၊ DPOY နှင့် အခြားအချက်များ",
-   "summary_my": "NFC North ကို မည်သူအနိုင်ရမည်နည်း။ မည်သည့်အသင်းတွင် နံပါတ် 1 ရွေးချယ်ခွင့် ရှိမည်နည်း။",
-   "url": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding",
-   "published": "2026-12-11T12:30:13Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-ee9c22dcd4896e",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "We are championing 'overlooked' independent businesses",
-   "title_my": "ကြှနျုပျတို့သညျ လကျလှတျခံထားရသော လွတျလပျသောစကျမှုလုပ်ငန်းများကို ဦးစားပေးဆောင်ရွက်နေပါသည်",
-   "summary_my": "အော့စဖို့ဒ် ကောလိပ် ၄ ခုက စတင်ခဲ့သော ဤစီမံကိန်းသည် ဒေသတွင်းရှိ လွတ်လပ်သော စီးပွားရေးလုပ်ငန်းများကို မြှင့်တင်ရန် ရည်ရွယ်သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o",
-   "published": "2026-12-11T12:29:12Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-8b2d05a1bd0c31",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "What to watch for in the FCS quarterfinals",
-   "title_my": "FCS ကွာတားဖိုင်နယ်ပွဲစဉ်များတွင် စောင့်ကြည့်ရမည့်အချက်များ",
-   "summary_my": "FCS ခြေစစ်ပွဲများ အရှိန်အဟုန်ဖြင့် ကျင်းပနေချိန်တွင် ထိပ်သီးအသင်း ၈ သင်းအနက် ၇ သင်း ဆက်လက် ကျန်ရှိနေဆဲဖြစ်သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50742871/fcs-playoffs-quarterfinal-preview",
-   "published": "2026-12-11T12:23:07Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-e0894b1e8c8272",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Hundreds of head injury claims thrown out of landmark rugby case",
-   "title_my": "ထင်ရှားသော ရပ်ဘီအမှုတွင် ဦးခေါင်းဒဏ်ရာ လျော်ကြေးတောင်းဆိုမှု ရာနှင့်ချီ ပယ်ချခံရ",
-   "summary_my": "ရပ်ဘီအာဏာပိုင်များကို ဦးခေါင်းဒဏ်ရာ လျော်ကြေးတောင်းဆိုခဲ့သော အမှု ၅၀၀ ကျော် ပယ်ချခံခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo",
-   "published": "2026-12-11T12:22:11Z"
-  },
-  {
-   "id": "a-66744aed3d5f75",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'No siren, no warning': At scene of Kyiv car bomb attack",
-   "title_my": "ကိယက်ဗ်မြို့ ကားဗုံးပေါက်ကွဲမှုနေရာတွင် - 'အချက်ပေးသံလည်းမရှိ၊ သတိပေးချက်လည်းမရှိ'",
-   "summary_my": "ယူကရိန်း အာဏာပိုင်များက လူတိုင်းကို ခိုလှုံရန် အမိန့်ပေးချိန်တွင် BBC သတင်းထောက် Dan Johnson သည် ကိယက်ဗ်မြို့ရှိ ကားပေါက်ကွဲမှုအကြောင်း သတင်းပေးပို့နေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
-   "published": "2026-12-11T12:20:40Z"
   }
  ]
 }
