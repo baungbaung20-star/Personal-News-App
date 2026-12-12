@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:01:34Z",
+ "updated": "2026-12-12T15:31:20Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,46 @@
    "body_skip": true
   },
   {
+   "id": "a-bc7e30181b5860",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Chelsea go five points clear with statement win against London City Lionesses",
+   "title_my": "လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်းကို အနိုင်ယူပြီး ချယ်ဆီးအသင်းက ထိပ်ဆုံးတွင် ၅ မှတ်ဖြတ်ကာ ဦးဆောင်",
+   "summary_my": "စတန်းဖို့ဒ်ဘရစ်ချ်ကွင်းတွင် အထက်တန်းကျလာသော လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်းကို အနိုင်ယူကာ ချယ်ဆီးအသင်းသည် Women's Super League ၏ ထိပ်ဆုံးနေရာကို ပိုမိုခိုင်မာစေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do",
+   "published": "2026-12-12T15:28:40Z"
+  },
+  {
+   "id": "a-ebe9915fbd1adb",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Ospreys edge Harlequins to boost knockout hopes",
+   "title_my": "ပလေအောက် အိမ်မက်ကို အသက်သွင်းရန် ဟာလေကွင်ကို အနိုင်ယူခဲ့သည့် အော့စပရီးစ်",
+   "summary_my": "ချယ်မှန်းချက်ဖလား ပလေအောက် အိမ်မက်ကို အသက်သွင်းရန် အော့စပရီးစ်အသင်းသည် ဟာလေကွင်ကို အကြိတ်အနယ် ယှဉ်ပြိုင်ပြီး အနိုင်ယူခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6782gzx5v2jo",
+   "published": "2026-12-12T15:18:05Z"
+  },
+  {
+   "id": "a-edb7f714f3e5d6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making",
+   "title_my": "နစ် ရော်ဘင်ဆန်- ဗြိတိန်အတွက် ဘားနမ်၏ ကြီးမားသော အစီအစဉ်သည် တစ်ဘဝတာလုံး ပြင်ဆင်ခဲ့ရခြင်း ဖြစ်သည်",
+   "summary_my": "ဘားနမ်၏ ၁၀ နှစ်တာ အစီအစဉ်ကို လာမည့်သီတင်းပတ်တွင် ထုတ်ပြန်ရန် ရှိနေသော်လည်း ကတိကဝတ်များ၊ ရက်စွဲများနှင့် ဈေးနှုန်းများပါဝင်ကာ ယုံကြည်စိတ်ချရမည်လော။",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo",
+   "published": "2026-12-12T15:14:14Z"
+  },
+  {
+   "id": "a-c97fd40debcc5e",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Madara beats Meetmebythesea in December Gold Cup",
+   "title_my": "ဒီဇင်ဘာ ရွှေဖလားပြိုင်ပွဲတွင် Meetmebythesea ကို အနိုင်ရရှိသွားသော မာဒါရာ",
+   "summary_my": "ဒန် စကယ်လ်တန် လေ့ကျင့်ပေးထားသော မာဒါရာသည် ဒီဇင်ဘာ ရွှေဖလားကို ဆွတ်ခူးခဲ့ပြီး ချယ်လ်တန်ဟမ်တွင် ရှားပါးအောင်မြင်မှု ရယူရန် ကြိုးပမ်းနေသည့် ရေပန်းစားသူ Meetmebythesea ၏ အခွင့်အရေးကို ဖျက်ဆီးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/ckyvdl8gr3j0o",
+   "published": "2026-12-12T15:05:02Z"
+  },
+  {
    "id": "a-95b05a0442b935",
    "source": "The Verge",
    "category": "tech",
@@ -21,6 +61,56 @@
    "summary_my": "ယနေ့တွင် ကျွန်ုပ်တို့သည် Tesla ကို သတင်းယူရန် Wall Street Journal သို့ ရောက်ရှိလာခဲ့သော The Verge သတင်းထောက်ဟောင်း Sean O'Kane နှင့် ဆွေးနွေးထားပါသည်။ ၎င်းသည် Elon Musk ၏ ကမ္ဘာတွင် မမျှော်လင့်ဘဲ ရပ်တန့်သွားခဲ့သော SpaceX နှင့် Tesla တို့ ပူးပေါင်းရန် အဆိုပြုချက်အကြောင်းကို ပြောပြပေးမည် ဖြစ်ပါသည်။",
    "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
    "published": "2026-12-12T15:00:00Z"
+  },
+  {
+   "id": "a-ff6308568ca5c9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+   "title_my": "အစ္စရေးတို့၏ လေကြောင်းတိုက်ခိုက်မှုကြောင့် ကိုယ်ဝန်ဆောင်မိခင် သေဆုံးသွားပြီးနောက် ကလေးငယ်အား ခွဲစိတ်မွေးထုတ်ပေးခဲ့သည့် ဂါဇာမှ ဆရာဝန်များ",
+   "summary_my": "ကိုယ်ဝန်ဆောင်မိခင်နှင့် ဖခင်ဖြစ်သူတို့ သေဆုံးသွားခဲ့ပြီးနောက် ပါလက်စတိုင်းရင်သွေးငယ်တစ်ဦးကို အရေးပေါ် ခွဲစိတ်မွေးထုတ်ပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+   "published": "2026-12-12T14:58:44Z"
+  },
+  {
+   "id": "a-b9af526f2674a3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’",
+   "title_my": "ဂျေရုဆလင် နေ့စဉ်သတင်း- နီတန်ယာဟုက သူ့ကိုယ်သူ 'အစ္စရေး၏ နောက်ထပ်ဝန်ကြီးချုပ်' ဟု ခေါ်ဆို",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/jerusalem-daily-netanyahu-calls-himself-israels-next-prime?traffic_source=rss",
+   "published": "2026-12-12T14:57:17Z"
+  },
+  {
+   "id": "a-4888f6f41c969f",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table",
+   "title_my": "လန်ဒန်စီးတီးကို ၅-၁ ဂရုစိုက်စရာမလိုဘဲ အပြတ်အသတ် နှိမ်နင်းကာ WSL ဇယားထိပ်ဆုံးတွင် အမှီလိုက်ခံရရန် လုပ်ဆောင်ခဲ့သည့် ချယ်ဆီး",
+   "summary_my": "လိဂ်ထိပ်သီး ချယ်ဆီးနှင့် တတိယနေရာရှိ လန်ဒန်စီးတီး လိုင်းနက်စ်တို့၏ ပွဲစဉ်အတွက် လူပြောများခဲ့သည်။ လန်ဒန်စီးတီးအသင်းသည် ထိပ်တန်းလိဂ်တွင် ဒုတိယမြောက်ရာသီကို အထင်ကြီးလောက်စရာ စတင်နိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/12/chelsea-london-city-lionesses-wsl-match-report",
+   "published": "2026-12-12T14:55:38Z"
+  },
+  {
+   "id": "a-3555d94bab06b6",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Manchester City may have avoided paying up to £58m tax, analysis suggests",
+   "title_my": "မန်ချက်စတာစီးတီးအသင်းသည် အခွန်ငွေ ပေါင် ၅၈ သန်းအထိ မဆောင်ဘဲ ရှောင်ရှားခဲ့နိုင်သည်ဟု သုံးသပ်ချက်များက ဖော်ပြ",
+   "summary_my": "ကလပ်အသင်း၏ ပုံရိပ်အခွင့်အရေးအတွက် ကစားသမားများအား တစ်နှစ်လျှင် ပေါင် ၁၀ သန်းစီ ပေးချေမှုများသည် လစာငွေများကို ဖုံးကွယ်ထားခြင်းဖြစ်သည်ဟု သုတေသနအဖွဲ့က ဆိုသည်။ မန်ချက်စတာစီးတီးအသင်းသည် ရာသီ ၈ ခုအတွင်း အခွန်ငွေ ပေါင် ၅၈ သန်းအထိ မဆောင်ဘဲ ရှောင်ရှားခဲ့နိုင်ကြောင်း ကျွမ်းကျင်သူများ၏ သုံးသပ်ချက်အရ သိရသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests",
+   "published": "2026-12-12T14:54:01Z"
+  },
+  {
+   "id": "a-13cd9b1046818f",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Championship roundup: Middlesbrough go top; Galbraith strikes as Stoke beat West Brom",
+   "title_my": "ချန်ပီယံရှစ် ဘောလုံးပွဲ အကျဉ်းချုပ် - Middlesbrough အသင်း ဇယားထိပ်သို့ ရောက်ရှိ၊ Stoke က West Brom ကို အနိုင်ရ",
+   "summary_my": "Middlesbrough သည် Preston ကို 3-1 ဖြင့် အနိုင်ယူကာ ချန်ပီယံရှစ်ဇယားထိပ်သို့ ယာယီတက်လှမ်းနိုင်ခဲ့သည်။ Stoke ကလည်း West Brom ကို 1-0 ဖြင့် အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/12/championship-roundup-middlesbrough-beat-preston-galbraith-scores-stoke-beat-west-brom",
+   "published": "2026-12-12T14:52:02Z"
   },
   {
    "id": "a-5d17619421f5b6",
@@ -2936,96 +3026,6 @@
    "summary_my": "ပတ်ဝန်းကျင်ရှိ လေသည် အလုပ်လုပ်သော အရည်ဖြစ်ပြီး ၎င်းစနစ်တွင် တွန်းကန်အား မထုတ်လွှတ်မီ Ramjet ကို အမြန်နှုန်းရောက်ရှိစေရန် ဒုံးပျံကို အသုံးပြုသည်။ Ramjet သည် အပြင်ဘက်မှလေကို အသုံးပြုသောကြောင့် ဖြစ်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ramjet-propulsion/",
    "published": "2026-12-11T15:48:13Z"
-  },
-  {
-   "id": "a-0c616bea8ff0b4",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Scramjet Propulsion",
-   "title_my": "Scramjet တွန်းကန်အားစနစ်",
-   "summary_my": "ပတ်ဝန်းကျင်ရှိ လေသည် အလုပ်လုပ်သော အရည်ဖြစ်ပြီး ဤလေယာဉ်မှာ လူမပါဘဲ B-52 မှတစ်ဆင့် လွှတ်တင်ခြင်းဖြစ်သည်။ ဒုံးပျံသည် X-43 ကို Mach 7 အနီးအနားသို့ ပို့ဆောင်ပေးပြီးနောက် ခွဲထွက်သည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/scramjet-propulsion/",
-   "published": "2026-12-11T15:47:55Z"
-  },
-  {
-   "id": "a-56451719be7115",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Rocket Propulsion",
-   "title_my": "ဒုံးပျံ တွန်းကန်အားစနစ်",
-   "summary_my": "ပူပြင်းသော ဒုံးပျံအိတ်ဇောသည် အလုပ်လုပ်သော အရည်ဖြစ်ပြီး ဤစာမျက်နှာတွင် အပေါ်ဘက်ဝဲဘက်၌ X-15 ဒုံးပျံစွမ်းအင်သုံး လေယာဉ်ပုံနှင့် အောက်ဘက်ယာဘက်၌ ဒုံးပျံအင်ဂျင် စမ်းသပ်မှုပုံကို ပြသထားသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-propulsion/",
-   "published": "2026-12-11T15:47:22Z"
-  },
-  {
-   "id": "a-4efbf24c5efe24",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off",
-   "title_my": "Alexa Photo Frame သည် ဈေးနှုန်း 50 ရာခိုင်နှုန်းနီးပါး လျှော့ချပေးထားသဖြင့် လက်ဆောင်ကောင်းတစ်ခု ဖြစ်လာသည်",
-   "summary_my": "ယခု ရာသီဥတုတွင် အမှတ်တရလက်ဆောင် ရှာဖွေနေပါက Amazon ၏ Alexa Photo Frame အသစ်သည် ဓာတ်ပုံဟောင်းများကို ပြန်လည်ကြည့်ရှုရန် လွယ်ကူစေသည်။ ၎င်းကို Amazon၊ Best Buy နှင့် Target တို့တွင် 114.99 ဒေါ်လာဖြင့် ဝယ်ယူနိုင်ပြီဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale",
-   "published": "2026-12-11T15:42:37Z"
-  },
-  {
-   "id": "a-58ebcae7f18fc4",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Muir among GB stars at European Cross Country Championships",
-   "title_my": "ဥရောပဖြတ်ကျော်နိုင်ငံများ ကာယဗလပြိုင်ပွဲတွင် ပါဝင်ယှဉ်ပြိုင်မည့် ဗြိတိန်ကြယ်ပွင့်များထဲတွင် Muir ပါဝင်",
-   "summary_my": "ဗြိတိန်နိုင်ငံမှ Megan Keith၊ Laura Muir နှင့် Innes FitzGerald တို့သည် ဥရောပဖြတ်ကျော်နိုင်ငံများ ကာယဗလပြိုင်ပွဲတွင် ယှဉ်ပြိုင်မည့် အားကစားသမားများထဲတွင် ပါဝင်ကြသည်။",
-   "url": "https://www.bbc.co.uk/sport/athletics/articles/c6y49exl4k40o",
-   "published": "2026-12-11T15:36:15Z"
-  },
-  {
-   "id": "a-6f0895b174760e",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Investigation opened into auditors of Manchester City’s accounts",
-   "title_my": "Manchester City အသင်း၏ စာရင်းစစ်များကို စစ်ဆေးမှု စတင်ပြုလုပ်",
-   "summary_my": "ဘဏ္ဍာရေးဆိုင်ရာ သတင်းပို့ကောင်စီက စုံစမ်းစစ်ဆေးမှု စတင်ခဲ့ပြီး စာရင်းစစ်လေးဦးကိုလည်း စစ်ဆေးလျက်ရှိသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/investigation-opened-into-auditors-of-manchester-city-accounts",
-   "published": "2026-12-11T15:34:14Z"
-  },
-  {
-   "id": "a-d652c67f9dea12",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "FIA orders Russia to close offices in occupied Ukraine",
-   "title_my": "ယူကရိန်း၏ သိမ်းပိုက်ခံနယ်မြေများရှိ ရုံးခန်းများကို ပိတ်ရန် ရုရှားအား FIA အမိန့်ပေး",
-   "summary_my": "ယူကရိန်း၏ သိမ်းပိုက်ခံနယ်မြေများတွင် ဖွင့်လှစ်ထားသည့် မော်တော်ယာဉ်အဖွဲ့ချုပ်၏ ရုံးခန်းများကို ပိတ်သိမ်းရန် ရုရှားကို အမိန့်ပေးထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo",
-   "published": "2026-12-11T15:31:48Z"
-  },
-  {
-   "id": "a-f98a9cf47fa159",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Inlets",
-   "title_my": "လေဝင်ပေါက်များ",
-   "summary_my": "လေကြောင်းပညာအစပြုသူများအတွက် လမ်းညွှန်ချက်ဖြစ်ပြီး ခေတ်မီလေယာဉ်အများစုတွင် ဂျက်အင်ဂျင်ဟုလည်းခေါ်သော ဓာတ်ငွေ့တာไบน์အင်ဂျင်များကို အသုံးပြုကြသည်။ ၎င်းတို့အားလုံးတွင် လေကိုအင်ဂျင်တွင်းသို့ သွင်းယူရန် လေဝင်ပေါက်များ ပါရှိသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/inlets/",
-   "published": "2026-12-11T15:29:38Z"
-  },
-  {
-   "id": "a-efb33d76779fa8",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Supersonic Nozzle",
-   "title_my": "လေထန်နှုန်းထက်မြန်သော နော့ဇယ်",
-   "summary_my": "လေကြောင်းပညာအစပြုသူများအတွက် လမ်းညွှန်ချက်ဖြစ်ပြီး ခေတ်မီလေယာဉ်များတွင် တွန်းကန်အားထုတ်လုပ်ရန် နော့ဇယ်များ ပါရှိသည်။ ဓာတ်ငွေ့တာไบน์အင်ဂျင်အမျိုးမျိုးရှိသော်လည်း အားလုံးတွင် ဘုံပါဝင်သည့် အစိတ်အပိုင်းများ ရှိကြသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/supersonic-nozzle/",
-   "published": "2026-12-11T15:29:22Z"
-  },
-  {
-   "id": "a-8389ac2cce3abe",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
-   "title_my": "အင်ဒိုနီးရှားက စိုက်ပျိုးရေးဝန်ကြီး Amran Sulaiman ကို ဒုတိယသမ္မတအသစ်အဖြစ် ရွေးချယ်",
-   "summary_my": "သမ္မတ Prabowo ၏ အစိုးရအဖွဲ့ကို ဖြုတ်ချရန် ကြံစည်မှုဟု စွပ်စွဲခံရသူများကို စုံစမ်းစစ်ဆေးနေစဉ် စိုက်ပျိုးရေးဝန်ကြီးက Gibran နေရာတွင် အစားထိုးဝင်ရောက်လာသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
-   "published": "2026-12-11T15:29:14Z"
   }
  ]
 }
