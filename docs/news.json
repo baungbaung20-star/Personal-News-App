@@ -1,16 +1,105 @@
 {
- "updated": "2026-12-12T17:01:39Z",
+ "updated": "2026-12-12T17:19:23Z",
  "articles": [
   {
-   "id": "a-c7911a7a983e36",
-   "source": "BBC Sport",
+   "id": "a-971b6a2e0e32cc",
+   "source": "The Guardian",
    "category": "sport",
-   "title_en": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
-   "title_my": "ပထမဆုံးအကြိမ် အပိုင်းကို ကြည့်ရှုခြင်း - ထွက်ပေါ်လာသည့် နဂါး၊ သရဲနှင့် စုန်းမတို့အကြောင်း ရယ်စရာဟာသဇာတ်လမ်း",
-   "summary_my": "ခရစ္စမတ်နေ့တွင် ဂျူလီယာ ဒေါ်နယ်ဆန်နှင့် အက်ဇယ် ရှက်ဖ်လာတို့၏ ဇာတ်လမ်းကို ရုပ်ရှင်အဖြစ် ပြောင်းလဲပုံဖော်ထားမှုကို ကြည့်ရှုလိုက်ပါ။",
-   "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
-   "published": "2026-12-25T15:36:25Z",
-   "body_skip": true
+   "title_en": "Liverpool and Leeds go toe-to-toe but fail to land winning blow",
+   "title_my": "လီဗာပူးလ်နှင့် လိဒ်စ်တို့ အကြိတ်အနယ် ကစားခဲ့ကြသော်လည်း အနိုင်ဂိုး မသွင်းနိုင်ခဲ့",
+   "summary_my": "အန်ဖီးလ်ကွင်းတွင် ပွဲပြီးဆုံးချိန်၌ ပွဲကြည့်ပရိသတ်များက ဒိုင်လူကြီးကို ကန့်ကွက်ခဲ့ကြသော်လည်း ယခုကဲ့သို့ ရလဒ်ထွက်ပေါ်ရခြင်းမှာ ဒိုင်လူကြီးကြောင့် မဟုတ်ပေ။ လီဗာပူးလ်တို့၏ ဂိုးပေါက်ကန်သွင်းမှု အားနည်းခြင်းနှင့် လိဒ်စ်တို့၏ ခိုင်မာသော ကစားပုံတို့က ပွဲကို သရေကျစေခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-report",
+   "published": "2026-12-12T17:11:12Z"
+  },
+  {
+   "id": "a-ae76d2cf238fa1",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "European football: Veerman supplies all four goals in breeze for Bundesliga leaders Dortmund",
+   "title_my": "ဥရောပဘောလုံးပွဲစဉ်များ - ဗီးယာမန်၏ ဖန်တီးမှုများဖြင့် ဘွန်ဒေသလစ်ထိပ်သီး ဒေါ့မွန် အနိုင်ရ",
+   "summary_my": "ဂျိုးဗီးယာမန်က ပထမပိုင်းအတွင်း ဘောလုံးတည်ကန်ချက်များမှတစ်ဆင့် ဂိုးဖန်တီးမှု ၄ ကြိမ်ပြုလုပ်ခဲ့ပြီး အော့စ်ဘတ်ကို ၄-၂ ဂိုးဖြင့် အနိုင်ရကာ ဒေါ့မွန်အသင်း ဇယားထိပ်တွင် ဦးဆောင်နေသည်။ ဤအနိုင်ကြောင့် ဒေါ့မွန်သည် ရမှတ် ၃၀ ဖြင့် ထိပ်ဆုံးတွင် ရပ်တည်နေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
+   "published": "2026-12-12T17:10:15Z"
+  },
+  {
+   "id": "a-7e9fc2053a91cf",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Anthony and Lewis-Potter catch Fulham cold to fire Brentford dreams",
+   "title_my": "အန်သိုနီနှင့် လူးဝစ်-ပေါ်တာတို့၏ ဂိုးများဖြင့် ဘรန့်ဖို့ဒ် အနိုင်ရ",
+   "summary_my": "ဘရန့်ဖို့ဒ်အသင်းသည် ချန်ပီယံလိဂ်ဝင်ခွင့်နေရာသို့ ဆက်လက်တက်လှမ်းနိုင်ခဲ့သည်။ ပွဲအစပိုင်းတွင် အန်သိုနီနှင့် လူးဝစ်-ပေါ်တာတို့ သွင်းယူခဲ့သည့် ဂိုးများကို ခိုင်မာစွာ ကာကွယ်နိုင်ခဲ့ခြင်းကြောင့် အနိုင်ရရှိခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/12/fulham-brentford-premier-league-match-report",
+   "published": "2026-12-12T17:10:08Z"
+  },
+  {
+   "id": "a-aa7955de10c308",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Army-Navy 25 years after 9/11: Psychological toll, lives lost, bonds eternal",
+   "title_my": "စက်တင်ဘာ ၁၁ ရက် တိုက်ခိုက်မှုနောက်ပိုင်း နှစ် ၂၅ ပြည့် အာမီ-နေဗီ ပွဲစဉ် - စိတ်ပိုင်းဆိုင်ရာ ထိခိုက်မှုများနှင့် ထာဝရ ချိတ်ဆက်မှုများ",
+   "summary_my": "နှစ်ပတ်လည်နေ့ မတိုင်မီ ESPN သည် ကစားသမားများနှင့်တွေ့ဆုံကာ အသင်းဖော်များကြား ဆက်ဆံရေးနှင့် ဘဝပြောင်းလဲမှုများအကြောင်းကို ဆွေးနွေးခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50700348/army-navy-september-11-25-anniversary",
+   "published": "2026-12-12T17:07:31Z"
+  },
+  {
+   "id": "a-729866a906ab8b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran shuts down schools, offices as energy shortage bites",
+   "title_my": "စွမ်းအင်ပြတ်လပ်မှုကြောင့် အီရန်နိုင်ငံ ကျောင်းများနှင့် ရုံးများကို ပိတ်ပင်",
+   "summary_my": "အီရန်အာဏာပိုင်များသည် တစ်ပတ်အတွင်း ဒုတိယအကြိမ်မြောက် ကျောင်းများနှင့် အစိုးရရုံးများကို ပိတ်သိမ်းခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+   "published": "2026-12-12T17:02:40Z"
+  },
+  {
+   "id": "a-5a5494f6c1b1c3",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Newcastle’s lightning start piles pressure on O’Neil after Fernandez-Pardo double",
+   "title_my": "ဖာနန်เดซ-ပါဒို၏ နှစ်ဂိုးကြောင့် နယူးကာဆယ်၏ အစွမ်းပြမှုက အိုနေးလ်ကို ဖိအားဖြစ်စေ",
+   "summary_my": "ပွဲစပြီး ၇ မိနစ်အတွင်းမှာပင် ပရိသတ်များက နည်းပြကို ထုတ်ပယ်ရန် အသံကုန်ဟစ်ခဲ့ကြသည်။ အရင်ပွဲစဉ်များတွင် အနိုင်မရခဲ့သော အသင်းသည် ယခုပွဲတွင်လည်း အစောပိုင်းကတည်းက ဂိုးများစွာ ပေးလိုက်ရသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/12/ipswich-newcastle-premier-league-match-report",
+   "published": "2026-12-12T17:01:25Z"
+  },
+  {
+   "id": "a-04e9154c08f249",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ben McKenzie: Inside the multibillion-dollar crypto gamble",
+   "title_my": "ဘန် မက်ကင်ဇီ - ဘီလီယံနှင့်ချီသော ကြွေတိုငွေကြေး ရင်းနှီးမြှုပ်နှံမှု အကြောင်း",
+   "summary_my": "မာ့က် လမွန့် ဟေးလ်က သရုပ်ဆောင် ဘန် မက်ကင်ဇီနှင့်အတူ ကြွေတိုငွေကြေးများ၊ ခန့်မှန်းစျေးကွက်များနှင့် နိုင်ငံရေး သက်ရောက်မှုများအကြောင်း ဆွေးနွေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/upfront/2026/12/12/ben-mckenzie-inside-the-multibillion-dollar-crypto-gamble?traffic_source=rss",
+   "published": "2026-12-12T17:00:00Z"
+  },
+  {
+   "id": "a-424a5109dd6c17",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Myanmar nationals returned from Malaysia despite risks of persecution",
+   "title_my": "ဖိနှိပ်ခံရနိုင်ခြေရှိသော်လည်း မြန်မာနိုင်ငံသားများကို မလေးရှားမှ ပြန်လည်ပို့ဆောင်",
+   "summary_my": "မလေးရှားနိုင်ငံသည် ဖိနှိပ်မှုများနှင့် အတင်းအကျပ် စစ်မှုထမ်းရမည့်ဘေးတို့နှင့် ရင်ဆိုင်နေရသော မြန်မာနိုင်ငံသား ၁,၄၅၀ ကို နိုင်ငံတွင်းသို့ ပြန်လည်ပို့ဆောင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss",
+   "published": "2026-12-12T16:58:54Z"
+  },
+  {
+   "id": "a-baba8fd9d69dd5",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "The history of Heisman hype, from billboards and bandages to popcorn and pancakes",
+   "title_my": "ဘေလ်ဘอร์ดနှင့် ပတ်တီးစမှသည် ပေါက်ပေါက်နှင့် ပန်ကိတ်အထိ Heisman မိတ်ဖျားဆုံဆည်းမှု သမိုင်းကြောင်း",
+   "summary_my": "လွန်ခဲ့သော ၂၅ နှစ်က နူးယောက်မြို့တွင် ဂျိုရီဟယ်ရنگတန်၏ ဘေလ်ဘอร์ดတစ်ခု ရှိခဲ့သည်။ သို့သော် ရွေးကောက်ပွဲ ကမ်ပိန်းများမှာ နှစ်များတစ်လျှောက် ပုံစံအမျိုးမျိုး ရှိခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50736107/heisman-trophy-hype-campaigns",
+   "published": "2026-12-12T16:57:45Z"
+  },
+  {
+   "id": "a-9334412d502560",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Wrestlepalooza 2026 takeaways: The 946 aren't done with Seth Rollins",
+   "title_my": "Wrestlepalooza 2026 သုံးသပ်ချက် - 946 အဖွဲ့သည် Seth Rollins ကို လက်မလျှော့သေး",
+   "summary_my": "Seth Rollins နှင့် CM Punk တို့ကို နိုင်ပြီးနောက် 946 အဖွဲ့က \"ဘယ်သူမှ လုံခြုံမှုမရှိ\" ဆိုသည်ကို ဆက်လက်ပြသနေသည်။",
+   "url": "https://www.espn.com/wwe/story/_/id/50760878/wwe-wrestlepalooza-takeaways-946-seth-rollins-sami-zayn",
+   "published": "2026-12-12T16:50:43Z"
   },
   {
    "id": "a-3550383624c2c5",
@@ -21,6 +110,16 @@
    "summary_my": "ကန့်ပြည်နယ် ဂရေ့ဗ်ဇန့်မြို့မှ အသက် ၃၈ နှစ်အရွယ် အမျိုးသားတစ်ဦးကို ဖမ်းဆီးထားကြောင်း လန်ကာရှိုင်းယား ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo",
    "published": "2026-12-12T16:45:54Z"
+  },
+  {
+   "id": "a-6e8f4c189d7458",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
+   "title_my": "ရုပ်ရှင်ရုံဝင်ငွေ - 'Zero A.D.: The Birth of Christ' က ဒေါ်လာ ၆.၂၈ သန်းဖြင့် နံပါတ် ၁ နေရာသို့ ရောက်ရှိလာပြီး သောကြာနေ့တွင် 'The Hunger Games: Sunrise on the Reaping' ကို ကျော်ဖြတ်",
+   "summary_my": "“The Hunger Games: Sunrise on the Reaping” ၏ ရုပ်ရှင်ရုံဝင်ငွေ အောင်ပွဲကာလ ပြီးဆုံးသွားပြီဖြစ်သည်။ Angel Studios ၏ ကျမ်းစာဒရာမာ “Zero A.D.: The Birth of Christ” က သောကြာနေ့တွင် ထိပ်တန်းနေရာအတွက် အဆိုပါဇာတ်ကားကို ကျော်ဖြတ်ခဲ့သည်။",
+   "url": "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/",
+   "published": "2026-12-12T16:44:29Z"
   },
   {
    "id": "a-6f887d6b6b50c7",
@@ -43,6 +142,26 @@
    "published": "2026-12-12T16:35:55Z"
   },
   {
+   "id": "a-0e4e31b595d5a5",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens",
+   "title_my": "ကစားသမား အပြောင်းအရွှေ့ သတင်းများ - Man City မှ ထွက်ခွာမည်ဆိုပါက Haaland သည် Barcelona သို့ သွားရောက်လို",
+   "summary_my": "Erling Haaland သည် Manchester City မှ ထွက်ခွာခဲ့ပါက Barcelona သို့ ပြောင်းရွှေ့ရန် စိတ်ဝင်စားဖွယ် ရှိသည်။ အပြောင်းအရွှေ့သတင်းများတွင် နောက်ဆုံးအခြေအနေများ ပါရှိသည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
+   "published": "2026-12-12T16:31:51Z"
+  },
+  {
+   "id": "a-0a4c84128a07c0",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "NBA Cup winners, losers and all-tourney team: Tatum, Wemby, more Year 4 standouts",
+   "title_my": "NBA Cup အနိုင်ရသူများ၊ ရှုံးနိမ့်သူများနှင့် ပြိုင်ပွဲဝင် အကောင်းဆုံးအသင်း - Tatum၊ Wemby နှင့် စတုတ္ထနှစ် ထင်ရှားသူများ",
+   "summary_my": "2026 NBA Cup ပြီးဆုံးသွားပြီးနောက် Ben Golliver က စတုတ္ထနှစ်၏ အကောင်းဆုံးနှင့် အဆိုးဆုံးများကို သုံးသပ်တင်ပြထားသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
+   "published": "2026-12-12T16:27:52Z"
+  },
+  {
    "id": "a-05f643949492ce",
    "source": "Al Jazeera",
    "category": "world",
@@ -51,6 +170,26 @@
    "summary_my": "ဟူဒီတို့သည် အေဒင်မြို့ရှိ အယ်လ်-တဝါဟီခရိုင်ကို ကိုယ့်ကိုယ်ਸ਼ အသေခံဒရုန်း ၃ စင်းဖြင့် တိုက်ခိုက်ခဲ့ကြောင်း ယီမင်စစ်တပ်က ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
    "published": "2026-12-12T16:27:37Z"
+  },
+  {
+   "id": "a-a478e86b61caef",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "'I don't think Fury should retire': Joshua after dishing out heavyweight defeat",
+   "title_my": "'Fury အနားယူသင့်တယ်လို့ ကျွန်တော် မထင်ပါဘူး' - လေးစားဖွယ် အနိုင်ယူပြီးနောက် Joshua",
+   "summary_my": "Anthony Joshua က Tyson Fury အနားမယူရန် တိုက်တွန်းခဲ့ပြီး သူသည် ပိုမိုလေးစားမှု ခံယူသင့်သည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/boxing/story/_/id/50757992/anthony-joshua-tyson-fury-retire",
+   "published": "2026-12-12T16:24:30Z"
+  },
+  {
+   "id": "a-93a7b8ef769f36",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Oklahoma State's Mestemaker, projected QB1, declaring for NFL draft",
+   "title_my": "Oklahoma State ၏ ခန့်မှန်းခြေ QB1 ဖြစ်သူ Mestemaker သည် NFL ဒရပ်ဖ်သို့ ဝင်ရောက်မည်",
+   "summary_my": "Oklahoma State quarterback Drew Mestemaker သည် 2027 NFL ဒရပ်ဖ်သို့ ဝင်ရောက်မည်ဖြစ်ကြောင်း ESPN သို့ ပြောကြားခဲ့ပြီး ပထမဆုံး ရွေးချယ်ခံရမည့် QB အဖြစ် ရေပန်းစားနေသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
+   "published": "2026-12-12T16:24:11Z"
   },
   {
    "id": "a-755ba7ee7b88bf",
@@ -140,6 +279,16 @@
    "title_my": "Boys Noize ၏ နည်းပညာစွဲလမ်းမှုနှင့် မိမိကိုယ်ကို ရင်းနှီးမြှုပ်နှံခြင်းအကြောင်း",
    "summary_my": "Boys Noize ဟု လူသိများသော Alex Ridha သည် Nine Inch Nails အဖွဲ့နှင့်အတူ ဖျော်ဖြေပွဲများပြုလုပ်ခြင်း၊ တွဲဖက်တေးစီးရီးထုတ်ဝေခြင်းတို့ဖြင့် အလုပ်များခဲ့သည်။ ယခုအခါ သူသည် ကမ္ဘာတစ်ဝန်း ခရီးထွက်ကာ ဖျော်ဖြေပွဲများ ပြုလုပ်လျက်ရှိသည်။",
    "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+   "published": "2026-12-12T16:00:00Z"
+  },
+  {
+   "id": "a-8763aa3b84d3be",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Here’s Where to Watch Dmitry Bivol vs. Callum Smith Light Heavyweight Titles Boxing Match Live Online",
+   "title_my": "Dmitry Bivol နှင့် Callum Smith တို့၏ လိုက်ဟဲဗီးဝိတ် တိုက်ပွဲကို အွန်လိုင်းမှ တိုက်ရိုက်ကြည့်ရှုရန်",
+   "summary_my": "ယခုသီတင်းပတ်အစွန်တွင် Matchroom Boxing သည် ကမ္ဘာ့အဆင့်မီ လက်ဝှေ့သမားနှစ်ဦး၏ ပွဲစဉ်အတွက် ရုရှားနိုင်ငံသို့ သွားရောက်မည်ဖြစ်သည်။ WBA၊ IBF နှင့် WBO ဘွဲ့များအတွက် ရုရှားနိုင်ငံသား Dmitry Bivol နှင့် အင်္ဂလန်လက်ဝှေ့သမား Callum Smith တို့ ယှဉ်ပြိုင်ကြမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/shopping/news/how-to-watch-bivol-vs-smith-boxing-dazn-live-online-1236969933/",
    "published": "2026-12-12T16:00:00Z"
   },
   {
@@ -293,6 +442,16 @@
    "published": "2026-12-12T14:39:43Z"
   },
   {
+   "id": "a-c7cf5288846b53",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Boston Calling Music Festival Postponed Again, Promises 2028 Return",
+   "title_my": "Boston Calling ဂီတပွဲတော်ကို ထပ်မံရွှေ့ဆိုင်းလိုက်ပြီး ၂၀၂၈ ခုနှစ်တွင် ပြန်လည်ကျင်းပမည်ဟု ကတိပြု",
+   "summary_my": "လာမည့် Boston Calling ပွဲတော်အတွက် ပြင်ဆင်ရန် အချိန်အနည်းငယ် ပိုလိုသည်ဟု ပွဲစီစဉ်သူများက ပြောကြားခဲ့ပြီး ပွဲတော်ကို ဆက်တိုက်ဆိုသလို ဒုတိယအကြိမ်မြောက် ရွှေ့ဆိုင်းခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/boston-calling-music-festival-postponed-again-2028-return-1235675032/",
+   "published": "2026-12-12T14:30:10Z"
+  },
+  {
    "id": "a-1fdb823a275a47",
    "source": "Al Jazeera",
    "category": "world",
@@ -360,6 +519,16 @@
    "title_my": "Teenage Engineering ၏ KO-Amp သည် အတော်လေးကောင်းမွန်",
    "summary_my": "KO-Amp 35 သည် Teenage Engineering ၏ ပုံမှန်ထုတ်ကုန်တစ်ခုဖြစ်ပြီး အချို့သော နယ်ပယ်များတွင် မျှော်လင့်ထားသည်ထက် ပိုမိုကောင်းမွန်နေသည်။",
    "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+   "published": "2026-12-12T14:00:00Z"
+  },
+  {
+   "id": "a-c7afce85262035",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies",
+   "title_my": "John Leguizamo နှင့် Jaafar Jackson တို့က ‘The Odyssey’ နှင့် ‘Michael’ ရုပ်ရှင်များ၏ ခက်ခဲကြမ်းတမ်းသော စိန်ခေါ်မှုများကို ဆွေးနွေး",
+   "summary_my": "ဤ အင်တာဗျူးသည် Variety နှင့် CNN တို့၏ Actors on Actors စီးရီး၏ တစ်စိတ်တစ်ပိုင်း ဖြစ်သည်။ အပြည့်အစုံကို CNN.com/Watch တွင် ကြည့်ရှုနိုင်ပါသည်။",
+   "url": "https://variety.com/2026/film/features/john-leguizamo-jaafar-jackson-the-odyssey-michael-challenges-1236966241/",
    "published": "2026-12-12T14:00:00Z"
   },
   {
@@ -453,6 +622,16 @@
    "published": "2026-12-12T12:57:33Z"
   },
   {
+   "id": "a-8917ddb47504a4",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Ruben Ostlund on the Coldplay Kiss-Cam Clip, Gender Cliches and a Room Glued to Phones",
+   "title_my": "Ruben Ostlund က Coldplay ၏ Kiss-Cam ရုပ်သံဖိုင်၊ ကျားမရေးရာ စံပုံစံများနှင့် ဖုန်းကိုသာ စိုက်ကြည့်နေကြသည့် အကြောင်းအရာများကို ပြောကြား",
+   "summary_my": "ဆွီဒင်နိုင်ငံသား Palme d’Or ဆုရှင် Ruben Ostlund သည် ၈ ကြိမ်မြောက် Hainan ကျွန်း အပြည်ပြည်ဆိုင်ရာ ရုပ်ရှင်ပွဲတော်တွင် ၎င်း၏ ရုပ်ရှင်ဖန်တီးပုံ အကြောင်းအရာများကို ရှင်းပြခဲ့သည်။",
+   "url": "https://variety.com/2026/film/festivals/ruben-ostlund-coldplay-kiss-cam-clip-gender-cliches-dilemmas-1236973085/",
+   "published": "2026-12-12T12:40:30Z"
+  },
+  {
    "id": "a-bb97a4df9f3d57",
    "source": "BBC News",
    "category": "world",
@@ -471,6 +650,16 @@
    "summary_my": "ကာလက်စ် ပူဂျီမွန်သည် ၂၀၁၇ ခုနှစ်က ဒေသန္တရအစိုးရက လွတ်လပ်ရေးဆန္ဒခံယူပွဲ ကျင်းပပြီးနောက် ဖမ်းဆီးခံရခြင်းမှ ရှောင်ရှားရန် ဘယ်လ်ဂျီနိုင်ငံသို့ ထွက်ပြေးတိမ်းရှောင်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
    "published": "2026-12-12T12:33:50Z"
+  },
+  {
+   "id": "a-7f19dcf6d2b3d6",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Emmanuel Marre’s ‘A Man of His Time,’ Marine Atlan’s ‘La Gradiva’ Win Louis Delluc Prizes",
+   "title_my": "Emmanuel Marre ၏ ‘A Man of His Time’ နှင့် Marine Atlan ၏ ‘La Gradiva’ ရုပ်ရှင်တို့ Louis Delluc ဆုများ ရရှိ",
+   "summary_my": "ပြင်သစ်နိုင်ငံ ပါရီမြို့တွင် ပြုလုပ်သော ဆုပေးပွဲ၌ Vichy အစိုးရလက်ထက် နောက်ခံဇာတ်လမ်းပါသည့် Emmanuel Marre ၏ 'A Man of His Time' ရုပ်ရှင်က ဂုဏ်ပြုဆု ရရှိခဲ့သည်။",
+   "url": "https://variety.com/2026/film/global/emmanuel-marres-man-of-his-time-gradiva-louis-delluc-prizes-1236973083/",
+   "published": "2026-12-12T12:32:31Z"
   },
   {
    "id": "a-de46c238d48424",
@@ -531,6 +720,16 @@
    "summary_my": "ဘယ်လ်ဂျီယံနိုင်ငံတွင် ၉ နှစ်ကြာ တိမ်းရှောင်နေခဲ့ပြီးနောက် ကတ်တလန် ခေါင်းဆောင်ဟောင်းနှင့် ခွဲထွက်ရေးသမား Carles Puigdemont သည် စပိန်နိုင်ငံသို့ ရောက်ရှိလာခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss",
    "published": "2026-12-12T12:09:36Z"
+  },
+  {
+   "id": "a-c61bba22fdd34c",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "A glam rock band helped me to overcome shyness – then I got to play with my guitar hero",
+   "title_my": "Glam rock တီးဝိုင်းတစ်ခုက ကျွန်တော့်ကို ရှက်တတ်သည့် အကျင့်ပျောက်အောင် ကူညီပေးခဲ့ပြီးနောက် ကျွန်တော့်ရဲ့ ဂစ်တာစံပြပုဂ္ဂိုလ်နဲ့အတူ တီးခတ်ခွင့်ရခဲ့",
+   "summary_my": "ဩစတြေးလျ ရော့ခ်တီးဝိုင်း Hush ကို တီဗီတွင် မြင်တွေ့ခဲ့ရခြင်းက ဤရှက်တတ်သော လူငယ်လေးအား ဂစ်တာတီးတတ်လာစေရန် လမ်းစဖွင့်ပေးခဲ့သည်။",
+   "url": "https://www.theguardian.com/culture/2026/dec/12/my-cultural-awakening-hush-glam-rock-band-steve-harley-brian-may-guitar",
+   "published": "2026-12-12T12:00:34Z"
   },
   {
    "id": "a-20bff81543d8cc",
@@ -653,6 +852,16 @@
    "published": "2026-12-12T11:00:57Z"
   },
   {
+   "id": "a-5dcbccd328c4e7",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "‘I popped my head round the door to ask a question and saw Dandelion perched by the sink‘: Marlee Riddle’s best phone picture",
+   "title_my": "‘ရေစင်ဘေးမှာ ချောင်းကြည့်ပြီး Dandelion ကို တွေ့ခဲ့ရတယ်’: Marlee Riddle ၏ အကောင်းဆုံး ဖုန်းဓာတ်ပုံ",
+   "summary_my": "လိမ္မော်ရောင် ကြောင်ကလေးသည် လမ်းပေါ်မှ ရောက်ရှိလာပြီး ကျောင်းသူနှင့် သူမ၏ သူငယ်ချင်းတို့၏ ဘဝထဲသို့ ဝင်ရောက်လာခဲ့သည်။",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/12/marlee-riddle-best-phone-picture-dandelion-cat",
+   "published": "2026-12-12T11:00:32Z"
+  },
+  {
    "id": "a-e6f62a66d0612b",
    "source": "Al Jazeera",
    "category": "world",
@@ -713,6 +922,16 @@
    "published": "2026-12-12T10:02:37Z"
   },
   {
+   "id": "a-ff6b74fcd690fa",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "McFly’s Harry Judd: ‘We’re still selling tickets and everyone thought our shelf life was about three years’",
+   "title_my": "McFly တီးဝိုင်းမှ Harry Judd: ‘ကျွန်ုပ်တို့ရဲ့ လက်မှတ်တွေ ဆက်လက် ရောင်းချနေရဆဲဖြစ်ပြီး လူတိုင်းက ကျွန်ုပ်တို့ရဲ့ သက်တမ်း သုံးနှစ်လောက်ပဲ ရှိမယ်လို့ ထင်ခဲ့ကြတယ်’",
+   "summary_my": "အသက် ၄၀ အရွယ် Essex တွင် မွေးဖွားခဲ့သူ Harry Judd သည် ၂၀၀၃ ခုနှစ်တွင် McFly တီးဝိုင်း၏ ဒရမ်သမား ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/12/mcfly-harry-judd-interview-still-selling-tickets",
+   "published": "2026-12-12T10:00:32Z"
+  },
+  {
    "id": "a-73a8b1940a35e4",
    "source": "The Guardian",
    "category": "sport",
@@ -741,6 +960,16 @@
    "summary_my": "လူအများအပြား သေဆုံးပြီး ရာနှင့်ချီ ဒဏ်ရာရရှိခဲ့ကြောင်း ဒေသဆိုင်ရာ တာဝန်ရှိသူများက ပြောကြားသည်။",
    "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
    "published": "2026-12-12T09:30:13Z"
+  },
+  {
+   "id": "a-fba7c04d38f793",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "France’s Lumiere Awards: ‘La Gradiva’ and ‘De Gaulle’ Lead Nominations",
+   "title_my": "ပြင်သစ်နိုင်ငံ၏ Lumiere ဆုများအတွက် ‘La Gradiva’ နှင့် ‘De Gaulle’ ရုပ်ရှင်တို့ ထိပ်ဆုံးမှ လျာထားခံရ",
+   "summary_my": "Marine Atlan ၏ ပထမဆုံးဇာတ်ကား 'La Gradiva' နှင့် Antonin Baudry ၏ သမိုင်းဝင်ရုပ်ရှင် 'De Gaulle' တို့သည် ဆုအများဆုံး လျာထားခံရမှုများတွင် ဦးဆောင်နေသည်။",
+   "url": "https://variety.com/2026/film/global/france-lumiere-awards-la-gradiva-de-gaulle-lead-nominations-1236973074/",
+   "published": "2026-12-12T09:26:46Z"
   },
   {
    "id": "a-3e5d8c5c049ba0",
@@ -861,6 +1090,16 @@
    "summary_my": "စနေနေ့၏ အဓိကပွဲစဉ်များ မတိုင်မီ နောက်ဆုံးရသတင်းများအားလုံးကို တင်ဆက်ပေးလိုက်ပါသည်။ ပရီးမียร์လိဂ်ပွဲစဉ်များနှင့် ခန့်မှန်းလူစာရင်းများကို ကြည့်ရှုလိုက်ပါ။",
    "url": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-face-in-form-leeds-and-manchester-city-tackle-chelsea-matchday-live",
    "published": "2026-12-12T08:18:03Z"
+  },
+  {
+   "id": "a-fc77ef01375e68",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "‘A last gasp before the AI banking apocalypse’: our architecture critic on JP Morgan’s plan to erect the biggest pyramid on Earth",
+   "title_my": "AI ဘဏ်လုပ်ငန်း ကပ်ဘေးမတိုင်မီ နောက်ဆုံးအကြိမ် အမောဖောက်ခြင်း - JP Morgan ၏ ကမ္ဘာပေါ်တွင် အကြီးဆုံးပိရမစ် တည်ဆောက်မည့် အစီအစဉ်အပေါ် ကျွန်ုပ်တို့၏ ဗိသုကာဝေဖန်ရေးသမား၏ သုံးသပ်ချက်",
+   "summary_my": "Foster + Partners ရေးဆွဲမည့် ဧရာမတာဝါကျိုးသည် လန်ဒန်မြို့အနေဖြင့် ဧရာမဘဏ်ကြီးများ၏ အလိုကို လိုက်လျောတော့မည်ကို ပြသနေသည်။ ဖာရိုဘုရင်များနှင့် ရှေးခေတ်အက်ဇတက်လူမျိုးများသည် ပိရမစ်များကို ဝိညာဉ်ရေးရာနှင့် လူစတေးရန် တည်ဆောက်ခဲ့ကြသလို ယခုအခါ ကမ္ဘာ့အကြီးဆုံးဘဏ်က လန်ဒန်တွင် အကြီးဆုံးပိရမစ်ကို တည်ဆောက်ရန် စီစဉ်နေသည်။",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/12/jp-morgan-pyramid-canary-wharf-london-norman-foster-partners",
+   "published": "2026-12-12T08:00:28Z"
   },
   {
    "id": "a-862f3d2aaa06bf",
@@ -1093,6 +1332,26 @@
    "published": "2026-12-12T06:00:33Z"
   },
   {
+   "id": "a-8388d3cdd828de",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Hit or miss? Guardian film critics on this week’s UK cinema releases",
+   "title_my": "အောင်မြင်မလား၊ ကျရှုံးမလား - ယခုအပတ် UK ရုပ်ရှင်ရုံများတွင် ပြသမည့်ဇာတ်ကားများအပေါ် Guardian ရုပ်ရှင်ဝေဖန်ရေးသမားများ၏ သုံးသပ်ချက်",
+   "summary_my": "ဟာလင် ရီနေဆွန်း၏ အထူးအဆန်းများ၊ Basquiat ၏ တောက်ပသောဘဝ၊ အီတလီတွင် ဆုံးရှုံးခဲ့ရသော ပရဒိသုနှင့် အကောင်းဆုံး ခရစ္စမတ်ရုပ်ရှင် ပြန်လည်ပြသမှုတို့ ပါဝင်သည်။",
+   "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/12/hit-or-miss-guardian-film-critics-on-this-weeks-uk-cinema-releases",
+   "published": "2026-12-12T06:00:31Z"
+  },
+  {
+   "id": "a-33ffb8bb10bbee",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "From Mārama to Echo and the Bunnymen: your complete entertainment guide to the week ahead",
+   "title_my": "Marama မှ Echo and the Bunnymen အထိ - လာမည့်အပတ်အတွက် သင်၏ အပြည့်အစုံ ဖျော်ဖြေရေးလမ်းညွှန်",
+   "summary_my": "ကြောက်မက်ဖွယ်ကောင်းသော လူမျိုးရေးဆန်သည့် သည်းထိတ်ရင်ဖိုဇာတ်ကားတွင် အိမ်ထိန်းဆရာမတစ်ဦး အန္တရာယ်နှင့် ရင်ဆိုင်နေရပြီး Liverpudlian ရော့ခ်ဘန်းက ၎င်းတို့၏ 13 ခုမြောက် အယ်လ်ဘမ်မှ သီချင်းများကို တိုက်ရိုက်ဖျော်ဖြေမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/culture/2026/dec/12/going-out-staying-in-complete-entertainment-guide-week-ahead-marama-echo-bunnymen",
+   "published": "2026-12-12T06:00:26Z"
+  },
+  {
    "id": "a-d43f0bc8c56503",
    "source": "BBC News",
    "category": "world",
@@ -1301,6 +1560,16 @@
    "summary_my": "အိုမင်းရင့်ရော်မှုကို မည်သို့ ဟန့်တားနိုင်သည်ကို ဘီဘီစီမှ Chloe Hayward နှင့်အတူ လိုက်လံကြည့်ရှုလိုက်ပါ။",
    "url": "https://www.bbc.co.uk/news/articles/cqly4dgdplg3o",
    "published": "2026-12-12T02:03:00Z"
+  },
+  {
+   "id": "a-340939decb22ac",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Britney Spears Isn’t Crying a River Over Justin Timberlake’s Doc",
+   "title_my": "ဂျပ်စတင် တင်ဘာလိတ်၏ မှတ်တမ်းရုပ်ရှင်အပေါ် ဘရစ်နီစပီးယားစ် တုံ့ပြန်ပုံ",
+   "summary_my": "အဆိုတော်မလေးသည် သူမ၏ The Woman in Me မှတ်တမ်းစာအုပ်မှ ကောက်နုတ်ချက်ဖြင့် သူမ၏ ရန်ဟောင်းဖြစ်သူ၏ စီးရီးကို နောက်ပြောင်လှောင်ပြောင်ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-doc-memoir-excerpt-1235675009/",
+   "published": "2026-12-12T02:01:16Z"
   },
   {
    "id": "a-6c4c6b0da5c22e",
@@ -1966,6 +2235,16 @@
    "body_skip": true
   },
   {
+   "id": "a-843520a241b93f",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "The Weeknd, Xaviersobased, and All the Songs You Need to Know This Week",
+   "title_my": "The Weeknd၊ Xaviersobased နှင့် ယခုအပတ်တွင် သင်သိထားသင့်သော သီချင်းများ",
+   "summary_my": "ယခုအပတ်၏ အကောင်းဆုံး တေးဂီတအသစ်များကို ရှာဖွေနေပါသလား။ ကျွန်ုပ်တို့၏ Songs You Need to Know ပလေးလစ်ကို ကြည့်ရှုပါ။",
+   "url": "https://www.rollingstone.com/music/music-features/the-weeknd-justice-xaviersobased-songs-you-need-to-know-1235674478/",
+   "published": "2026-12-11T21:00:53Z"
+  },
+  {
    "id": "a-693dbb411250cd",
    "source": "Al Jazeera",
    "category": "world",
@@ -1974,6 +2253,16 @@
    "summary_my": "အိန္ဒိယဝန်ကြီးချုပ် ကနေဒါနိုင်ငံသို့ ရောက်ရှိလာသည်နှင့်အမျှ အချို့သောအသိုက်အဝန်းများက ၎င်း၏ခရီးစဉ်ကို လက်ခံကြိုဆိုခဲ့ကြပြီး အချို့က ကန့်ကွက်ခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
    "published": "2026-12-11T20:58:33Z"
+  },
+  {
+   "id": "a-e86642dfd3bac7",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Gotye Sues Doechii in $10 Million Lawsuit Over Alleged Unauthorized ‘Anxiety’ Sample",
+   "title_my": "ခွင့်ပြုချက်မရှိဘဲ သီချင်းနမူနာယူမှုအတွက် ဒေါ်လာ 10 သန်းဖြင့် Doechii ကို Gotye တရားစွဲ",
+   "summary_my": "Doechii နှင့် သူမ၏ တေးသלטကုမ္ပဏီတို့သည် 2025 ခုနှစ်၏ ရေပန်းစားသော သီချင်းတွင် Somebody That I Used to Know သီချင်းကို ကျယ်ကျယ်ပြန့်ပြန့် အသုံးပြုခဲ့မှုအတွက် ငွေကြေးပေးချေခြင်း မရှိသေးကြောင်း တရားစွဲဆိုမှုတွင် ဖော်ပြထားသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684/",
+   "published": "2026-12-11T20:57:26Z"
   },
   {
    "id": "a-258b5fbced1788",
@@ -2044,6 +2333,16 @@
    "summary_my": "סSurlrey ပြည်နယ် Lightwater မှ Ethel Caterham သည် အသက် 117 နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cj1dv1576x6qo",
    "published": "2026-12-11T20:27:20Z"
+  },
+  {
+   "id": "a-d445aea64f2c38",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety",
+   "title_my": "ခွင့်ပြုချက်မရှိဘဲ သီချင်းနမူနာယူသည်ဟုဆိုကာ Doechii ကို ဒေါ်လာ 10 သန်းဖြင့် Gotye တရားစွဲ",
+   "summary_my": "Somebody That I Used to Know သီချင်းကို ဖန်တီးသူ ဂီတပညာရှင်သည် 2025 ခုနှစ် ဟစ်သီချင်းမှ ငွေကြေးတစ်ပြားတစ်ချပ်မျှ မရရှိသေးကြောင်း တရားစွဲဆိုထားသည်။ တရားစွဲဆိုမှုနှင့်ပတ်သက်ပြီး သတင်းဌာနများက ဖော်ပြခဲ့ပြီး နှစ်ဖက်စလုံးက Doechii သည် Gotye ၏ 2011 ခုနှစ် ဟစ်သီချင်းကို နမူနာယူခဲ့ခြင်းကို ငြင်းဆိုခြင်းမရှိပါ။",
+   "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
+   "published": "2026-12-11T20:24:34Z"
   },
   {
    "id": "a-6545838777c35d",
@@ -2209,6 +2508,16 @@
    "published": "2026-12-11T19:43:48Z"
   },
   {
+   "id": "a-fe869a8e9516c9",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Cher Drops California Conservatorship Bid for Elijah Blue Allman",
+   "title_my": "Elijah Blue Allman အတွက် ကယ်လီဖိုးနီးယားတွင် တရားဝင်စောင့်ရှောက်ခွင့် တောင်းဆိုမှုကို Cher ရုပ်သိမ်း",
+   "summary_my": "အီလိုင်း၏ ပုံစံတူညီအစ်ကိုများဖြစ်ကြသော Chaz Bono နှင့် Devon Allman တို့သည် ရာဇဝတ်မှုစွဲချက်များနှင့် ရင်ဆိုင်နေရသည့် နယူးဟမ်ပ်ရှားပြည်နယ်တွင် ၎င်းအား ပူးတွဲစောင့်ရှောက်သူများအဖြစ် ယခင်က အမည်စာရင်းတင်သွင်းခံခဲ့ရသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/cher-drops-conservatorship-bid-for-elijah-blue-allman-1235674495/",
+   "published": "2026-12-11T19:37:33Z"
+  },
+  {
    "id": "a-a29c1c657e9b02",
    "source": "Al Jazeera",
    "category": "world",
@@ -2309,6 +2618,16 @@
    "summary_my": "အရေးပေါ် ထိခိုက်မှု မရှိသေးကြောင်း တရားရုံးက ဆိုသော်လည်း FCC ၏ ဖျက်သိမ်းမှု တရားဝင်မှု ရှိမရှိကိုမူ အဆုံးအဖြတ် မပေးသေးပါ။",
    "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
    "published": "2026-12-11T19:05:47Z"
+  },
+  {
+   "id": "a-0f14f1fb3cd329",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "JK Rowling to skip world premiere of Harry Potter TV series amid backlash",
+   "title_my": "ဟယ်ရီပေါ်တာ ရုပ်သံစီးရီး ကမ္ဘာ့ဦးပြပွဲကို ဂျေကေ ရိုးလင်း တက်ရောက်မည်မဟုတ်",
+   "summary_my": "ტრန်းစဂျန်ဒါ အမြင်များကြောင့် ကန့်ကွက်မှုများ ရှိနေသည့်အတွက် စာရေးဆရာမသည် လန်ဒန်မြို့တွင် ကျင်းပမည့် HBO ၏ ရုပ်သံစီးရီး အထူးပြပွဲသို့ လာရောက်မည် မဟုတ်ပေ။",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/11/jk-rowling-harry-potter-tv-series-premiere",
+   "published": "2026-12-11T19:00:39Z"
   },
   {
    "id": "a-b981da76d36a5b",
@@ -2460,6 +2779,16 @@
    "summary_my": "Rivian ၏ UI/UX သည် ကျွန်ုပ်ကို အထင်ကြီးစေသော်လည်း CarPlay မပါဘဲ နေထိုင်ရခြင်းသည် ကုန်ကျစရိတ် ရှိနိုင်ပါသည်။",
    "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
    "published": "2026-12-11T18:13:47Z"
+  },
+  {
+   "id": "a-8ec0011a0cd09c",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "The week around the world in 20 pictures",
+   "title_my": "ဓာတ်ပုံ ၂၀ ဖြင့် ကြည့်ရှုရမည့် တစ်ပတ်တာ ကမ္ဘာ့သတင်းများ",
+   "summary_my": "ဘိုင်ဆန် ကျွဲရိုင်း ကယ်ဆယ်ရေး၊ ဂါဇာကမ်းမြောင် ဒေသတွင်း ရေကြီးမှုများနှင့် ဖက်ရှင်ပွဲတော် အပါအဝင် ဓာတ်ပုံဆရာများ ရိုက်ကူးထားသည့် ပြီးခဲ့သည့် ခုနစ်ရက်တာ ပုံရိပ်များ ဖြစ်ပါသည်။",
+   "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/11/the-week-around-the-world-in-20-pictures",
+   "published": "2026-12-11T18:11:51Z"
   },
   {
    "id": "a-cb2696ac5fa082",
@@ -2644,6 +2973,16 @@
    "published": "2026-12-11T17:23:51Z"
   },
   {
+   "id": "a-f4b4a5f8d1ba22",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Edward Lucie‑Smith: a champion of poets, and a great wit, even if he undervalued Lowry | Letters",
+   "title_my": "အက်ဝิร์တ် လူစီစမစ်- ကဗျာဆရာများ၏ အားကိုးရာနှင့် ထူးချွန်ထက်မြက်သူ",
+   "summary_my": "ဝေဖန်ရေးသမားနှင့် သူ၏ အမွေအနှစ်အကြောင်း စာရေးသူများက မျှဝေထားကြသည်။",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/11/edward-luciesmith-a-champion-of-poets-and-a-great-wit-even-if-he-undervalued-lowry",
+   "published": "2026-12-11T17:22:10Z"
+  },
+  {
    "id": "a-3f3ae69c66a0ba",
    "source": "Al Jazeera",
    "category": "world",
@@ -2652,6 +2991,16 @@
    "summary_my": "ယူကေဘဏ္ဍာရေးအစီရင်ခံစာကောင်စီက မန်စီးတီးနှင့် တစ်ဦးချင်းစာရင်းကိုင် 4 ဦး၏ BDO LLP စာရင်းစစ်ဆေးမှုများကို စုံစမ်းစစ်ဆေးနေသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/11/uk-watchdog-opens-probe-into-bdo-audits-of-manchester-city?traffic_source=rss",
    "published": "2026-12-11T17:22:09Z"
+  },
+  {
+   "id": "a-06505264b49c4b",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Dead Man’s Bones Reflect on Aging on New Ballad ‘Blue Light’",
+   "title_my": "Dead Man’s Bones အဖွဲ့၏ ‘Blue Light’ သီချင်းအသစ်တွင် အိုမင်းခြင်းအကြောင်း ရေးသားထား",
+   "summary_my": "ရိုင်ယန် ဂေါ့စလင်းနှင့် ဇက် ရှီးလ်တို့က ၁၇ နှစ်ကြာ အနားယူပြီးနောက် ဒုတိယမြောက် သီချင်းအသစ်ကို ထုတ်ပြလာသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/dead-mans-bones-new-song-blue-light-ryan-gosling-1235674499/",
+   "published": "2026-12-11T17:21:41Z"
   },
   {
    "id": "a-43b970d993f7ba",
@@ -2672,360 +3021,6 @@
    "summary_my": "အီသီယိုးပီးယားစစ်တပ်၏ အလမာတာနှင့် မိုင်ချူးမြို့များကို လက်နက်ကြီးဖြင့် ပစ်ခတ်မှုကြောင့် အရပ်သား कम् कम 62 ဦး သေဆုံး ဒဏ်ရာရရှိခဲ့ကြောင်း လူ့အခွင့်အရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss",
    "published": "2026-12-11T17:20:13Z"
-  },
-  {
-   "id": "a-18ca3fc77453d2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "After Ocasio-Cortez passes on White House, what do US progressives do now?",
-   "title_my": "အိုကာစီယို-ကော်တက်ဇ် သမ္မတလောင်းအဖြစ်မှ နုတ်ထွက်ပြီးနောက် အမေရိကန် முற்பိုးသမားများ ဘာဆက်လုပ်ကြမည်နည်း",
-   "summary_my": "2028 သမ္မတရွေးကောက်ပွဲ စတင်တော့မည်ဖြစ်ရာ အဆိုပါလှုပ်ရှားမှုအတွက် ခေါင်းဆောင်သစ်အသစ်ကို ရှာဖွေလျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/after-ocasio-cortez-passes-on-white-house-what-do-us-progressives-do-now?traffic_source=rss",
-   "published": "2026-12-11T17:15:39Z"
-  },
-  {
-   "id": "a-8bf526e12018c2",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Premier League news: standards are ‘monster we created’, says Arteta; Alonso’s talks with Palmer and Rogers",
-   "title_my": "ပရီးမီးယားလိဂ်သတင်းများ - စံနှုန်းများသည် ကျွန်ုပ်တို့ဖန်တီးထားသော ဘီလူးတစ်ကောင်ဖြစ်သည်ဟု အာတီတာပြောကြား",
-   "summary_my": "အာဆင်နယ်နည်းပြက ၎င်း၏ အားနည်းနေသော အသင်းထံမှ ပိုမိုကောင်းမွန်မှုကို တောင်းဆိုခဲ့ပြီး ချယ်လ်ဆီးကြယ်ပွင့်များသည် ညဘက်အပြင်ထွက်ခဲ့ပြီးနောက် ၎င်းတို့နှင့် ဆွေးနွေးမှုများ ပြုလုပ်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-news-standards-are-monster-we-created-says-arteta-alonsos-talks-with-palmer-and-rogers",
-   "published": "2026-12-11T17:13:38Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-6bde7fd7817bd9",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Will there be clear skies for the peak of the Geminid meteor shower?",
-   "title_my": "Geminid ဥက္ကာခဲမိုး အထွတ်အထိပ်သို့ ရောက်ရှိချိန်တွင် ကောင်းကင်ယံသည် ရှင်းလင်းနေမည်လား",
-   "summary_my": "Geminid ဥက္ကာခဲမိုးသည် မကြာမီ အထွတ်အထိပ်သို့ ရောက်ရှိတော့မည်ဖြစ်ရာ ၎င်းကို မြင်တွေ့ရမည့် အခွင့်အလမ်းများက မည်သို့ရှိသနည်း။",
-   "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
-   "published": "2026-12-11T17:06:23Z"
-  },
-  {
-   "id": "a-a33f0d863b4ec7",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Basic Object Motion",
-   "title_my": "အခြေခံ အရာဝတ္ထုများ ရွေ့လျားမှု",
-   "summary_my": "လေကြောင်းပညာ စတင်လေ့လာသူများအတွက် လမ်းညွှန်ချက်ဖြစ်ပြီး အရာဝတ္ထုများသည် နေရာရွှေ့ပြောင်းခြင်းနှင့် လှည့်ပတ်ခြင်းဟူ၍ နည်းလမ်းနှစ်မျိုးဖြင့် ရွေ့လျားကြသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-   "published": "2026-12-11T17:05:34Z"
-  },
-  {
-   "id": "a-eff0be95d6ba07",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Motion of Free Falling Object",
-   "title_my": "လွတ်လပ်စွာ ကျဆင်းနေသော အရာဝတ္ထုများ၏ ရွေ့လျားမှု",
-   "summary_my": "လေဟာနယ်အတွင်း ကျဆင်းနေသော အရာဝတ္ထုတစ်ခုသည် ဆွဲငင်အားတစ်ခုတည်း၏ သက်ရောက်မှုကိုသာ ခံရပြီး ၎င်း၏ရွေ့လျားမှုကို နယူတန်၏ ဒုတိယနိယာមဖြင့် ရှင်းပြထားသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-   "published": "2026-12-11T17:04:57Z"
-  },
-  {
-   "id": "a-e38876faaafc1c",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Free Fall without Air Resistance",
-   "title_my": "လေထုခုခံအား မရှိဘဲ လွတ်လပ်စွာ ကျဆင်းခြင်း",
-   "summary_my": "လေဟာနယ်အတွင်း ကျဆင်းနေသော အရာဝတ္ထုတစ်ခုသည် အလေးချိန်ညီမျှခြင်းနှင့် ဆွဲငင်အားကို ခံရကာ ဆွဲငင်အားတန်ဖိုးမှာ 9.8 ဖြစ်သည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-   "published": "2026-12-11T17:04:40Z"
-  },
-  {
-   "id": "a-e2073fb232525b",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Falling Object with Air Resistance",
-   "title_my": "လေထုခုခံအားပါရှိသော ကျဆင်းနေသည့် အရာဝတ္ထု",
-   "summary_my": "လေထုထဲသို့ ကျဆင်းနေသော အရာဝတ္ထုတစ်ခုသည် အလေးချိန်ကို ကိုယ်စားပြုသည့် ဆွဲငင်အားနှင့် လေထုခုခံအားဟူသော ပြင်ပစွမ်းအားနှစ်ရပ်၏ သက်ရောက်မှုကို ခံရသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-   "published": "2026-12-11T17:04:24Z"
-  },
-  {
-   "id": "a-d6cdd79b7c82ee",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Aircraft Motion – Newton’s first law",
-   "title_my": "လေယာဉ်ရွေ့လျားမှု - နယူတန်၏ ပထမနိယာម",
-   "summary_my": "ဆာ အီဇက်နယူတန်သည် 1686 ခုနှစ်တွင် ရွေ့လျားမှုဆိုင်ရာ နိယာមသုံးရပ်ကို တင်ပြခဲ့ပြီး ပထမနိယာមအရ အရာဝတ္ထုတိုင်းသည် ပြင်ပစွမ်းအား သက်ရောက်မှုမရှိပါက ငြိမ်သက်နေခြင်း သို့မဟုတ် တသမတ်တည်း ရွေ့လျားနေခြင်းကို ပြုလုပ်သည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-   "published": "2026-12-11T17:03:30Z"
-  },
-  {
-   "id": "a-c2535ec05fef27",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Aircraft Translations",
-   "title_my": "လေယာဉ် ရွေ့လျားမှုများ",
-   "summary_my": "ကျွန်ုပ်တို့သည် အာကာသ ממדים သုံးခုနှင့် အချိန် ממድတစ်ခုပါဝင်သော ကမ္ဘာပေါ်တွင် နေထိုင်ကြပြီး အရာဝတ္ထုများသည် နေရာရွှေ့ပြောင်းခြင်း သို့မဟုတ် လှည့်ပတ်ခြင်းဖြင့် ရွေ့လျားနိုင်ကြသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-   "published": "2026-12-11T17:03:11Z"
-  },
-  {
-   "id": "a-02d7ae63e54ec3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russia’s Lavrov: West has been ‘absolutely hypocritical’ on Ukraine",
-   "title_my": "ရုရှားနိုင်ငံခြားရေးဝန်ကြီး လက်ဗရော့- အနောက်နိုင်ငံများသည် ယူကရိန်းအရေးတွင် လုံးဝမျက်နှာနှစ်ခုနှင့် ရှိနေသည်",
-   "summary_my": "အနောက်နိုင်ငံများကို ယုံကြည်ခြင်းသည် ရုရှားလူမျိုးများအတွက် အလုပ်မဖြစ်ခဲ့ကြောင်း နိုင်ငံခြားရေးဝန်ကြီး ဆာဂျေ လက်ဗရော့က ဝေဖန်ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss",
-   "published": "2026-12-11T17:00:00Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-7a440001b977a5",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "What is Weight?",
-   "title_my": "အလေးချိန်ဆိုတာ ဘာလဲ။",
-   "summary_my": "အလေးချိန်ဆိုသည်မှာ လေယာဉ်ပေါ်သို့ ကမ္ဘာမြေ၏ ဆွဲအားကြောင့် ဖြစ်ပေါ်လာသည့် အားတစ်ခုဖြစ်သည်။ ကျွန်ုပ်တို့သည် နံနက်တိုင်း အလေးချိန်ချိန်စက်ဖြင့် ချိန်တွယ်နိုင်သည့် မိမိတို့၏ အလေးချိန်ရှိကြသဖြင့် လေယာဉ်ပေါ်တွင် သက်ရောက်နေသော အခြားအားများထက် အလေးချိန်အကြောင်းကို ပိုမိုရင်းနှီးကြသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-weight/",
-   "published": "2026-12-11T16:59:22Z"
-  },
-  {
-   "id": "a-f6ae0c65258a9b",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "What is Lift?",
-   "title_my": "မတင်အား (Lift) ဆိုတာ ဘာလဲ။",
-   "summary_my": "မတင်အား (Lift) ဆိုသည်မှာ လေယာဉ်၏ အလေးချိန်ကို တိုက်ရိုက်ဆန့်ကျင်ပြီး လေယာဉ်ကို လေထဲတွင် ထိန်းထားပေးသည့် အားဖြစ်သည်။ ၎င်းသည် လေထုထဲတွင် လေယာဉ်၏ ရွေ့လျားမှုကြောင့် ဖြစ်ပေါ်လာသော စက်မှုဆိုင်ရာ လေကြောင်းဒိုင်းနမစ်အား တစ်ခုဖြစ်သည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-lift/",
-   "published": "2026-12-11T16:59:08Z"
-  },
-  {
-   "id": "a-9c8076d5d33b7f",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "What is Drag?",
-   "title_my": "ခုခံအား (Drag) ဆိုတာ ဘာလဲ။",
-   "summary_my": "ခုခံအား (Drag) ဆိုသည်မှာ လေထုထဲတွင် လေယာဉ်၏ ရွေ့လျားမှုကို ဆန့်ကျင်သည့် လေကြောင်းဒိုင်းနမစ်အား ဖြစ်သည်။ ၎င်းသည် အစောပိုင်း အရာဝတ္ထုတစ်ခုနှင့် အရည် သို့မဟုတ် ဓာတ်ငွေ့တို့ ထိတွေ့ဓာတ်ပြုမှုကြောင့် ဖြစ်ပေါ်လာသည့် စက်မှုဆိုင်ရာ အားတစ်ခုဖြစ်သည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-drag/",
-   "published": "2026-12-11T16:58:52Z"
-  },
-  {
-   "id": "a-f6d16334fa7316",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "What is Thrust",
-   "title_my": "တွန်းအား (Thrust) ဆိုတာ ဘာလဲ။",
-   "summary_my": "တွန်းအား (Thrust) ဆိုသည်မှာ လေယာဉ်ကို လေထုအတွင်း ရွေ့လျားစေသည့် အားဖြစ်သည်။ ၎င်းအား လေယာဉ်၏ ခုခံအားနှင့် ဒုံးပျံ၏ အလေးချိန်ကို ကျော်လွှားရန် အသုံးပြုပြီး လေယာဉ်၏ အင်ဂျင်များမှ ထုတ်လုပ်ပေးခြင်းဖြစ်သည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/what-is-thrust/",
-   "published": "2026-12-11T16:58:36Z"
-  },
-  {
-   "id": "a-ac599eecad67ce",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Lift to Drag Ratio",
-   "title_my": "မတင်အားနှင့် ခုခံအား အချိုး",
-   "summary_my": "ပျံသန်းနေသော လေယာဉ်တစ်စင်းပေါ်တွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် ခုခံအားဟူ၍ အား 4 မျိုး သက်ရောက်လျက်ရှိသည်။ လေထုအတွင်း လေယာဉ်၏ ရွေ့လျားမှုသည် အဆိုပါ အားအမျိုးမျိုး၏ ပမာဏနှင့် ဦးတည်ရာတို့အပေါ် မူတည်သည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-to-drag-ratio/",
-   "published": "2026-12-11T16:58:19Z"
-  },
-  {
-   "id": "a-1320adaaec1efb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
-   "title_my": "ပါးပါးလေးနင်းရသည့် အနေအထား- လက်ဘနွန်တွင် ဟစ်ဇဘိုလာနှင့် အစိုးရတို့၏ ရပ်တည်ချက်များ တင်းမာလာ",
-   "summary_my": "လက်နက်ကိုင်ဆောင်မှုနှင့် လက်နက်ဖျက်သိမ်းရေး အငြင်းပွားမှုများ ကြီးထွားလာသည်နှင့်အမျှ ဟစ်ဇဘိုလာနှင့် အစိုးရတို့၏ ပြောဆိုပုံများအရ ထိပ်တိုက်ရင်ဆိုင်မှုများ ဖြစ်လာနိုင်သည်ဟု ယူဆရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss",
-   "published": "2026-12-11T16:57:34Z"
-  },
-  {
-   "id": "a-59cd946429f679",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Rosenior, a Paris derby and the Ligue 1 title race",
-   "title_my": "Rosenior ၊ ပါရီဒါဘီနှင့် Ligue 1 ချန်ပီယံဆု စိန်ခေါ်ပွဲ",
-   "summary_my": "Liam Rosenior သည် စနေနေ့တွင် ၎င်း၏ Paris FC အသင်းကို ဦးဆောင်၍ ပြိုင်ဘက် PSG အသင်းနှင့် ရင်ဆိုင်ရမည်ဖြစ်ပြီး နှစ်သင်းစလုံးမှာ Ligue 1 ချန်ပီယံဆုကို မျှော်မှန်းထားကြသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko",
-   "published": "2026-12-11T16:57:15Z"
-  },
-  {
-   "id": "a-a1fb5b4f5ded96",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Trimmed Aircraft",
-   "title_my": "ဟန်ချက်ညီအောင် ညှိထားသော လေယာဉ် (Trimmed Aircraft)",
-   "summary_my": "လေယာဉ်၏ စုစုပေါင်း မတင်အားသည် လေယာဉ်အစိတ်အပိုင်း အားလုံး၏ မတင်အား စုစုပေါင်းဖြစ်ပြီး ဖိအားဗဟိုချက်မှတစ်ဆင့် သက်ရောက်သည်။ လေယာဉ်၏ အစိတ်အပိုင်းတစ်ခုစီတွင် ကိုယ်ပိုင်မတင်အားနှင့် ဖိအားဗဟိုချက်တို့ အသီးသီး ရှိကြသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/trimmed-aircraft/",
-   "published": "2026-12-11T16:57:12Z"
-  },
-  {
-   "id": "a-a692e197e7a52a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
-   "title_my": "ဝန်ကြီးချုပ်သစ် အိုင်เซန်ကော့ လက်ထက်တွင် အပြောင်းအလဲဖြစ်လာမည်ကို ဂါဇာရှိ ပါလက်စတိုင်းများ သံသယဝင်နေ",
-   "summary_my": "ဂါဒီ အိုင်เซန်ကော့သည် အစ္စရေးဝန်ကြီးချုပ် ဘန်ဂျမင်နေတန်ယာဟု၏ နေရာတွင် အစားထိုး ဝင်ရောက်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss",
-   "published": "2026-12-11T16:54:56Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-21962a316f3c85",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
-   "title_my": "နယ်စပ်ထိန်းချုပ်ရေးစနစ် အားနည်းချက်များကို ဖော်ထုတ်ပြီးနောက် သုတေသီတစ်ဦးမှ Sam Altman ၊ Bill Gates နှင့် ကမ္ဘာ့ခေါင်းဆောင်များ၏ နိုင်ငံကူးလက်မှတ်များကို ဝင်ရောက်ကြည့်ရှုခဲ့",
-   "summary_my": "ဆိုင်ဘာလုံခြုံရေး သုတေသီတစ်ဦးသည် နိုင်ငံတကာ နယ်စပ်ထိန်းချုပ်ရေး စနစ်များ၏ အားနည်းချက်များကို တွေ့ရှိခဲ့ပြီးနောက် OpenAI အမှုဆောင်အရာရှိချုပ် Sam Altman ၊ Bill Gates ၊ မင်းသား ဟယ်ရီနှင့် ဇနီး Meghan Markle တို့အပါအဝင် ထင်ရှားကျော်ကြားသူများ၏ နိုင်ငံကူးလက်မှတ် အချက်အလက်များကို ဝင်ရောက်ကြည့်ရှုခဲ့သည်။ အဆိုပါ သုတေသီ Eaton Zveare က ၎င်း၏ ဘလော့ဂ်ပို့စ်တစ်ခုတွင် ထိုအကြောင်းကို ရေးသားထားသည်။",
-   "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
-   "published": "2026-12-11T16:40:45Z"
-  },
-  {
-   "id": "a-eb5d4200412257",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Fifa abandons plans to introduce Folarin Balogun amendment on red cards",
-   "title_my": "အနီကတ်ပြစ်ဒဏ်ဆိုင်ရာ Folarin Balogun ပြင်ဆင်ချက်ကို Fifa ပယ်ဖျက်",
-   "summary_my": "ဥပဒေရေးရာကော်မတီက စည်းမျဉ်းအသစ်ကို သဘောတူညီမှုမရရှိခဲ့သဖြင့် Fifa သည် အဆိုပါပြင်ဆင်ချက်ကို ပယ်ဖျက်လိုက်သည်။ အဆိုပါပြင်ဆင်ချက်သည် တိုက်ရိုက်အနီကတ်ပြခံရသည့် ကစားသမားများအတွက် အလိုအလျောက် ပွဲပယ်ပြစ်ဒဏ်ကို ဖျက်သိမ်းပေးသည့် Fifa ၏ အခွင့်အရေးကို ပိတ်ပင်ရန် ရည်ရွယ်ထားခြင်းဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/fifa-abandons-plans-to-introduce-folarin-balogun-amendment-on-red-cards",
-   "published": "2026-12-11T16:39:52Z"
-  },
-  {
-   "id": "a-3b47e811467b76",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Taylor-Brown sixth in Qatar as she misses out on T100 title",
-   "title_my": "ကာတာတွင် အဆင့် ၆ နေရာသာရရှိခဲ့ပြီး T100 ချန်ပီယံဆုနှင့် လွဲချော်ခဲ့သည့် Taylor-Brown",
-   "summary_my": "ဗြိတိန်အားကစားမယ် Georgia Taylor-Brown သည် ကာတာတွင်ကျင်းပသည့် ရာသီကုန်ပြိုင်ပွဲ၌ အဆင့် ၆ နေရာတွင်သာ ရပ်တည်နိုင်ခဲ့ပြီးနောက် အမျိုးသမီး T100 အဆင့်သတ်မှတ်ချက်တွင် ပထမနေရာမှ ဒုတိယနေရာသို့ ကျဆင်းသွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/triathlon/articles/cv2d9ydr6y8jo",
-   "published": "2026-12-11T16:30:21Z"
-  },
-  {
-   "id": "a-159246084786ea",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Duckett admits England needed to ‘move on’ and ‘evolve’ from McCullum era",
-   "title_my": "McCullum ခေတ်နောက်ပိုင်း အသင်းကို ပြောင်းလဲရန် လိုအပ်နေကြောင်း Duckett ဝန်ခံ",
-   "summary_my": "နည်းပြသစ် Stephen Fleming ရောက်ရှိလာခြင်းက စိတ်ဓာတ်သစ်များ ပေးစွမ်းနိုင်မည်ဟု Duckett က မျှော်လင့်နေသည်။ အင်္ဂလန်အသင်းသည် စမ်းသပ်ပွဲစဉ်များတွင် စိတ်ပျက်စရာရလဒ်များ ထွက်ပေါ်ခဲ့ပြီးနောက် အပြောင်းအလဲများ ပြုလုပ်ရန် လိုအပ်နေကြောင်း ၎င်းက ဝန်ခံပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/11/cricket-duckett-admits-england-needed-to-move-on-and-evolve-from-mccullum-era",
-   "published": "2026-12-11T16:25:55Z"
-  },
-  {
-   "id": "a-022f6b0c68f611",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Mosquitoes seem to have a taste for people who party hard",
-   "title_my": "ခြင်များသည် ပါတီပွဲ ပျော်ပါးသူများကို ပိုမိုကိုက်ခဲလိုပုံရ",
-   "summary_my": "\"ခြင်ကိုက်ခံရမှုကို နည်းနိုင်သမျှနည်းအောင် လုပ်ဆောင်လိုပါက ဘီယာသောက်သုံးမှုကို လျှော့ချပြီး နေလောင်ကာခရမ် ထပ်မံလိမ်းပေးသင့်ပါသည်။\"",
-   "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-   "published": "2026-12-11T16:25:10Z"
-  },
-  {
-   "id": "a-e47b15441a6790",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Jerusalem Daily: Eisenkot Takes Power in Israel",
-   "title_my": "ဂျေရုဆလင်နေ့စဉ်သတင်း - အစ္စရေးတွင် Eisenkot အာဏာရရှိ",
-   "summary_my": "Gadi Eisenkot သည် အစ္စရေး၏ ဝန်ကြီးချုပ်သစ်ဖြစ်လာပြီး Benjamin Netanyahu ၏ ကြာရှည်စွာ အာဏာချုပ်ကိုင်ထားမှုကို အဆုံးသတ်လိုက်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
-   "published": "2026-12-11T16:22:34Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-7f00cb24c582a1",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Zoe Kleinman: The passport hacker was on our side - we might not be so lucky next time",
-   "title_my": "Zoe Kleinman- ပတ်စပို့ဟက်ကာသည် ကျွန်ုပ်တို့ဘက်တွင် ရှိနေခဲ့သော်လည်း နောက်တစ်ကြိမ်တွင်မူ ကျွန်ုပ်တို့ ဤမျှ ကံကောင်းချင်မှ ကံကောင်းမည်",
-   "summary_my": "Eaton Zveare သည် ရာဇဝတ်သားများထက် အလျင်အမြန်း အားနည်းချက်များကို ရှာဖွေရန် ကြိုးပမ်းသည့် ဟက်ကာတစ်ဦးဖြစ်သော်လည်း AI ကြောင့် အခြေအနေများ ပြောင်းလဲလာနေပါသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo",
-   "published": "2026-12-11T16:21:44Z"
-  },
-  {
-   "id": "a-e3cb019e5342a5",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Catherine to host annual royal carol service at Westminster Abbey",
-   "title_my": "ကက်သရင်းက ဝက်စ်မင်စတာအက်ဘေးတွင် နှစ်စဉ်ပြုလုပ်မြဲ တော်ဝင်ခရစ်စမတ်သီချင်းဆိုပွဲကို အိမ်ရှင်အဖြစ် ကျင်းပမည်",
-   "summary_my": "ဝေလမင်းသမီးနှင့်အတူ အဆင့်မြင့်တော်ဝင်မိသားစုဝင်များ၊ ကြယ်ပွင့်များနှင့် ပရဟိတဝန်ထမ်းများ တက်ရောက်ကြမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg279qjj4eo",
-   "published": "2026-12-11T16:14:52Z"
-  },
-  {
-   "id": "a-cae27a30d7f707",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "title_my": "ဒေတာစင်တာများ အအေးပေးရန် SpaceX မှ စိတ်ကူးဉာဏ်ရယူထားသည့် အပူပေးပန့် စတက်အပ်က ဒေါ်လာ 320 သန်း ရရှိ",
-   "summary_my": "အပူပေးပန့် စတက်အပ် Karman Industries သည် ဒေတာစင်တာ အအေးပေးရေးဘက်သို့ ကူးပြောင်းပြီးနောက် ဒေါ်လာ 320 သန်းတန် Series B ရန်ပုံငွေ အမြောက်အမြား ရရှိခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "published": "2026-12-11T16:10:27Z"
-  },
-  {
-   "id": "a-f8e4264d65521e",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "We may have spotted the first exomoons",
-   "title_my": "ပထမဆုံး နေအဖွဲ့အစည်းပြင်ပ လများကို လေ့လာတွေ့ရှိထားဖွယ်ရှိ",
-   "summary_my": "၎င်းတို့ လှည့်ပတ်နေသော ဂြိုဟ်သည် ကြယ်တစ်စင်းကို လှည့်ပတ်နေခြင်း ရှိမရှိ ဆိုသည်ကို ကျွန်ုပ်တို့ သေချာမသိရသေးပါ။",
-   "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-   "published": "2026-12-11T16:08:58Z"
-  },
-  {
-   "id": "a-f5619e3a51c7c8",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-   "title_my": "ဝယ်ယူသူများ အလုအယှက် ဝယ်ယူစုဆောင်းခဲ့ကြပြီးနောက် အမေရိကန်တွင် ဆေးခြောက်ပင်ထွက် THC ကန့်သတ်ချက်များ စတင်သက်ရောက်",
-   "summary_my": "ထိုကန့်သတ်ချက်များသည် လွန်ခဲ့သောနှစ်များအတွင်း လျှင်မြန်စွာ ကြီးထွားလာခဲ့သည့် ဆေးခြောက်ပင်အခြေခံ THC ထုတ်ကုန်လုပ်ငန်းကို ခြိမ်းခြောက်လျက်ရှိသည်။",
-   "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-   "published": "2026-12-11T16:07:17Z"
-  },
-  {
-   "id": "a-250b7635a6c5d1",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Vectored Thrust",
-   "title_my": "လမ်းကြောင်းပြောင်းတွန်းအား (Vectored Thrust)",
-   "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ်တစ်စင်း ပျံသန်းရာတွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားဟူသော အား 4 မျိုး သက်ရောက်ပါသည်။ လေထုထဲတွင် လေယာဉ်၏ ရွေ့လျားမှုသည် အဆိုပါ အားအမျိုးမျိုး၏ နှိုင်းယှဉ်ပမာဏနှင့် လေယာဉ်၏ တည်ရှိပုံအပေါ် မူတည်ပြီး ခရီးစဉ်အတိုင်း ပျံသန်းချိန်တွင် အား 4 မျိုးစလုံး မျှခြေဖြစ်ကာ လေယာဉ်သည် ပုံမှန်အရှိန်ဖြင့် ရွေ့လျားပါသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/vectored-thrust/",
-   "published": "2026-12-11T16:07:07Z"
-  },
-  {
-   "id": "a-b063b35205faff",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Thrust-to-Weight Ratio",
-   "title_my": "တွန်းအားနှင့် အလေးချိန် အချိုး (Thrust-to-Weight Ratio)",
-   "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- ပျံသန်းနေသော လေယာဉ်ပေါ်တွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားဟူ၍ သက်ရောက်နေသော အား 4 မျိုး ရှိပါသည်။ အားများသည် ပမာဏနှင့် လားရာ နှစ်ခုစလုံးရှိသည့် ဗက်တာပမာဏများဖြစ်ပြီး လေယာဉ်၏ ရွေ့လျားမှုသည် အဆိုပါ အားများ၏ ပမာဏနှင့် လားရာတို့အပေါ် မူတည်ပါသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/thrust-to-weight-ratio/",
-   "published": "2026-12-11T16:06:53Z"
-  },
-  {
-   "id": "a-6db5de433fbbc4",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Forces in a Climb",
-   "title_my": "အထက်သို့ ပျံတက်စဉ် သက်ရောက်သော အားများ",
-   "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ်တစ်စင်း ပျံသန်းရာတွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားဟူသော အား 4 မျိုး သက်ရောက်ပါသည်။ လေထုထဲတွင် လေယာဉ်၏ ရွေ့လျားမှုသည် အဆိုပါ အားအမျိုးမျိုး၏ နှိုင်းယှဉ်ပမာဏနှင့် လေယာဉ်၏ တည်ရှိပုံအပေါ် မူတည်ပါသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-in-a-climb/",
-   "published": "2026-12-11T16:06:33Z"
-  },
-  {
-   "id": "a-3b113b89fdd69a",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Airplane Cruise – Balanced Forces",
-   "title_my": "လေယာဉ် ပုံမှန်ပျံသန်းမှု – မျှခြေဖြစ်သော အားများ",
-   "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ် ပျံသန်းရာတွင် မတင်အား၊ အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားဟူသော အား 4 မျိုး သက်ရောက်ပါသည်။ အားဟူသည် ပမာဏနှင့် လားရာ နှစ်ခုစလုံး ပါဝင်သော ဗက်တာပမာဏတစ်ခု ဖြစ်ပါသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-cruise/",
-   "published": "2026-12-11T16:06:17Z"
-  },
-  {
-   "id": "a-cff1f5e44d984b",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Range-Constant Velocity",
-   "title_my": "ပျံသန်းနိုင်သည့် အကွာအဝေး - ပုံမှန်အရှိန်",
-   "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ်တစ်စင်းသည် မတင်အားနှင့် အလေးချိန် ညီမျှပြီး တွန်းအားနှင့် လေခုခံအား ညီမျှသည့် ပုံမှန်အရှိန်နှင့် ညီညာသော ပျံသန်းမှုကို ထိန်းသိမ်းထားနိုင်သည်။ လေယာဉ်ပေါ်တွင် အသားတင် ပြင်ပအား မရှိသောကြောင့် လေယာဉ်သည် ပုံမှန် အရှိန်ကို ထိန်းထားနိုင်ပါသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity/",
-   "published": "2026-12-11T16:05:45Z"
   }
  ]
 }
