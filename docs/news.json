@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:01:31Z",
+ "updated": "2026-12-12T09:32:42Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,96 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-72045f4471698b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "title_my": "'ဒါဟာ ကပ်ဘေးတစ်ခုပဲ' - ဆာဘီးယား ဖောက်ခွဲရေးပစ္စည်းစက်ရုံ ပေါက်ကွဲမှုဖြစ်ပွားသည့် အခိုက်အတန့်",
+   "summary_my": "လူအများအပြား သေဆုံးပြီး ရာနှင့်ချီ ဒဏ်ရာရရှိခဲ့ကြောင်း ဒေသဆိုင်ရာ တာဝန်ရှိသူများက ပြောကြားသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
+   "published": "2026-12-12T09:30:13Z"
+  },
+  {
+   "id": "a-3e5d8c5c049ba0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
+   "title_my": "ဟေတီပြည်သူများ ကာရာဖူးမှ ထွက်ပြေး၊ အစိုးရ၏ ဂိုဏ်းနှိမ်နင်းရေး ကြိုးပမ်းမှုများကို ဝေဖန်",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
+   "published": "2026-12-12T09:24:17Z"
+  },
+  {
+   "id": "a-dc8c22623d208f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
+   "title_my": "သီးသန့်အင်တာဗျူး - ဖခင်ဖြစ်သူအတွက် တိုက်ပွဲဝင်ရင်း မာဒါဂတ်စကာမှ ထွက်ပြေးခဲ့ရသည့် ရှေ့နေ",
+   "summary_my": "မိသားစုတစ်ခု၏ အခက်အခဲဒုက္ခသည် စစ်အုပ်ချုပ်ရေးအောက်တွင် နိုင်ငံရေးဖိနှိပ်မှုများ ရှိလာနိုင်ကြောင်း စိုးရိမ်မှုများ မြင့်တက်စေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/12/exclusive-the-lawyer-who-fled-madagascar-while-fighting-for-her-father?traffic_source=rss",
+   "published": "2026-12-12T09:18:58Z"
+  },
+  {
+   "id": "a-4ea18f58e887a8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Cardiff the big winner of Joshua-Fury fight despite anticlimactic showdown",
+   "title_my": "ဂျော့ရှူးဝါ-ဖျူရီ ပွဲစဉ် မျှော်လင့်သလို ဖြစ်မလာသော်လည်း ကာဒစ်ဖ်မြို့က အဓိက အကျိုးအမြတ်ရရှိသူ ဖြစ်လာ",
+   "summary_my": "ဤပွဲစဉ်သည် မျှော်လင့်ထားသလောက် စိတ်လှုပ်ရှားဖွယ် မဖြစ်ခဲ့သော်လည်း ဝေလပြည်နယ် မြို့တော်ပေါ်၌ စီးပွားရေးအရ အကြီးအကျယ် သက်ရောက်မှု ရှိခဲ့သည်။ အန်သိုနီ ဂျော့ရှူးဝါသည် တိုင်ဆွန် ဖျူရီကို အနိုင်ရရှိပြီး တတိယမြောက် ကမ္ဘာ့ချန်ပီယံဆုကို ဆွတ်ခူးသွားခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/12/cardiff-the-big-winner-of-joshua-fury-fight-despite-anticlimactic-showdown",
+   "published": "2026-12-12T09:18:27Z"
+  },
+  {
+   "id": "a-dc49e433f109f4",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Free kids' Christmas events at 'challenging time'",
+   "title_my": "'အခက်အခဲရှိသော အချိန်' တွင် ပြုလုပ်သည့် အခမဲ့ ကလေး ခရစ္စမတ် ပွဲလမ်းသဘင်များ",
+   "summary_my": "လင်ကွန်းရှိုင်းယား ကောင်တီကောင်စီသည် အခမဲ့ ကျောင်းမုန့် အကူအညီရရှိသည့် ကလေးများအတွက် အစီအစဉ်ကို တိုးချဲ့ရန် မျှော်လင့်နေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo",
+   "published": "2026-12-12T09:17:46Z"
+  },
+  {
+   "id": "a-8814c8174444e1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
+   "title_my": "ဟူသီများက တိဇ်မြို့ ဆက်သွယ်ရေးလိုင်းများကို ဖြတ်တောက် - ရီမင်၏ ဝိုင်းရံပိတ်ဆို့ခံထားရသော မြို့တွင် ဘာတွေဖြစ်ပျက်နေသနည်း",
+   "summary_my": "မြို့ကို ဝိုင်းရံပိတ်ဆို့ထားမှု ရက်ပေါင်း 70 ပြည့်မြောက်လာချိန်တွင် စစ်မျက်နှာအသီးသီးမှ တိုက်ခိုက်မှုများကို တွန်းလှန်နိုင်ခဲ့ကြောင်း အစိုးရတပ်ဖွဲ့များက ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
+   "published": "2026-12-12T09:13:31Z"
+  },
+  {
+   "id": "a-dbbdb5b4fe4af1",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Emotional Joshua reflects on beating Fury",
+   "title_my": "ဖျူရီကို အနိုင်ရရှိမှုအပေါ် စိတ်လှုပ်ရှားစွာဖြင့် ပြန်လည်ပြောကြားသည့် ဂျော့ရှူးဝါ",
+   "summary_my": "အန်သိုနီ ဂျော့ရှူးဝါသည် တိုင်ဆွန် ဖျူရီကို အနိုင်ရရှိခဲ့မှုအပေါ် ပြန်လည်ပြောကြားခဲ့ပြီး ကားမတော်တဆမှုတွင် ဆုံးပါးသွားခဲ့သည့် သူငယ်ချင်းများကို ဂုဏ်ပြုခဲ့ကာ အနားယူရန် အဆင်သင့်မဖြစ်သေးကြောင်း ပြောဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go",
+   "published": "2026-12-12T09:12:19Z"
+  },
+  {
+   "id": "a-2a9d5841d75425",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Food bank fears closure could lead to shoplifting",
+   "title_my": "အစားအစာ ဘဏ် ပိတ်သိမ်းရပါက ပစ္စည်းခိုးယူမှုများ ဖြစ်ပွားလာမည်ကို စိုးရိမ်နေ",
+   "summary_my": "လိုအပ်ချက် မြင့်တက်လာခြင်းနှင့် လှူဒါန်းမှုများ လျော့ကျလာခြင်းတို့ကြောင့် အရှေ့ယော့ခ်ရှိုင်းယား တစ်လွှားရှိ အစားအစာ ဘဏ်များအပေါ် ဖိအားများ ပိုမိုကြီးမားလာနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro",
+   "published": "2026-12-12T09:07:35Z"
+  },
+  {
+   "id": "a-c817ff107eb5d3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "India: When comedy is no laughing matter",
+   "title_my": "အိန္ဒိယ - ဟာသသည် ရယ်စရာကိစ္စမဟုတ်တော့သည့်အခါ",
+   "summary_my": "101 East အစီအစဉ်သည် ဟာသပြောခြင်းသည် အချို့အချိန်များတွင် ရယ်စရာကိစ္စမဟုတ်တော့သည့် အိန္ဒိယ၏ ဖြစ်ထွန်းတိုးတက်နေသော ဟာသလောကအကြောင်းကို လေ့လာဆန်းစစ်ထားသည်။",
+   "url": "https://www.aljazeera.com/video/101-east/2026/12/12/india-when-comedy-is-no-laughing-matter?traffic_source=rss",
+   "published": "2026-12-12T08:51:23Z"
   },
   {
    "id": "a-16b6c67dfa7fdf",
@@ -1161,8 +1251,7 @@
    "title_my": "အိန္ဒိယဝန်ကြီးချုပ် မိုဒီ ကနေဒါနိုင်ငံသို့ သွားရောက်လည်ပတ်ခြင်းက Diaspora အသိုက်အဝန်းကြား အဘယ်ကြောင့် ကွဲပြားမှုများ ဖြစ်စေသနည်း",
    "summary_my": "အိန္ဒိယဝန်ကြီးချုပ် ကနေဒါနိုင်ငံသို့ ရောက်ရှိလာသည်နှင့်အမျှ အချို့သောအသိုက်အဝန်းများက ၎င်း၏ခရီးစဉ်ကို လက်ခံကြိုဆိုခဲ့ကြပြီး အချို့က ကန့်ကွက်ခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
-   "published": "2026-12-11T20:58:33Z",
-   "has_body": true
+   "published": "2026-12-11T20:58:33Z"
   },
   {
    "id": "a-258b5fbced1788",
@@ -1172,8 +1261,7 @@
    "title_my": "SpaceX သည် ၎င်း၏ ဒေတာစင်တာပတ်လည်တွင် 64 ပေအမြင့်ရှိ နံရံတစ်ခုကို တည်ဆောက်နေသည်",
    "summary_my": "SpaceX ၏ Colossus ဒေတာစင်တာများသည် ဆူညံသံပူပန်မှုများကြောင့် တရားစွဲဆိုမှုများနှင့် ရင်ဆိုင်နေရသည်။ နံရံတစ်ခုက ဤပြဿနာကို ဖြေရှင်းနိုင်မည်လော။",
    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "published": "2026-12-11T20:57:05Z",
-   "has_body": true
+   "published": "2026-12-11T20:57:05Z"
   },
   {
    "id": "a-8e5982917112e1",
@@ -1183,8 +1271,7 @@
    "title_my": "ဟယ်ရီ၊ မီဂန်နှင့် ဝန်ကြီးချုပ်ဟောင်းများ၏ ပတ်စ်ပို့များ ဒေတာပေါက်ကြားမှုတွင် ပါဝင်နိုင်ဖွယ်ရှိ",
    "summary_my": "ဒေတာပေါက်ကြားမှု၏ ဗဟိုချက်တွင်ရှိသော လုံခြုံရေးသုတေသနပညာရှင်က သန်းနှင့်ချီသော ပတ်စ်ပို့များနှင့် ဗီဇာများကို ဝင်ရောက်ကြည့်ရှုနိုင်စေသည့် နိုင်ငံ 6 နိုင်ငံ၏ လူဝင်မှုကြီးကြပ်ရေးစနစ်များအတွင်းရှိ အားနည်းချက်များကို ဖော်ထုတ်ပြသခဲ့သည်ဟု ဆိုသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-   "published": "2026-12-11T20:56:01Z",
-   "has_body": true
+   "published": "2026-12-11T20:56:01Z"
   },
   {
    "id": "a-2df6e0fdd6d4d7",
@@ -1204,8 +1291,7 @@
    "title_my": "Fox ကို ကျော်ဖြတ်၍ အမျိုးသား ကမ္ဘာ့ဖလား ထုတ်လွှင့်ခွင့်ကို Netflix ရရှိ",
    "summary_my": "အမေရိကန် မီဒီယာများ၏ ကိုးကားဖော်ပြချက်အရ Netflix သည် ကမ္ဘာ့ဖလား ထုတ်လွှင့်ခွင့်အတွက် FIFA သို့ ဒေါ်လာ 3.5 ဘီလီယံမှ 4 ဘီလီယံကြား ပေးချေနေရသည်ဟု သိရသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
-   "published": "2026-12-11T20:36:31Z",
-   "has_body": true
+   "published": "2026-12-11T20:36:31Z"
   },
   {
    "id": "a-82a40b9d9f54c0",
@@ -1215,8 +1301,7 @@
    "title_my": "အမေရိကန်နိုင်ငံ မီלוာကီမြို့ရှိ အစ္စလာမ်ဗဟိုဌာနတွင် သေနတ်ဖြင့် ပစ်ခတ်မှုအတွက် ရဲတပ်ဖွဲ့က တုံ့ပြန်ဆောင်ရွက်နေ",
    "summary_my": "ဝစ်စကွန်ဆင်ပြည်နယ်ရှိ Islamic Dawa Center တွင် ဖြစ်ပွားခဲ့သော တိုက်ခိုက်မှုကြောင့် လူ ၂ ဦး သေဆုံးကြောင်း Associated Press က ဖော်ပြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-   "published": "2026-12-11T20:32:00Z",
-   "has_body": true
+   "published": "2026-12-11T20:32:00Z"
   },
   {
    "id": "a-4072e5d5d86849",
@@ -1226,8 +1311,7 @@
    "title_my": "ဂါဒီ အိုင်ເຊန်ကော့တ်သည် အစ္စရေးနိုင်ငံတွင် နိုင်ငံရေးအရ အပြောင်းအလဲများ ဖန်တီးပေးနိုင်မည်လော",
    "summary_my": "အစ္စရေးဝန်ကြီးချုပ်သစ်သည် မတူကွဲပြားသော နိုင်ငံရေး မဟာမိတ်အစိုးရအဖွဲ့ကို ဦးဆောင်နေသည်။",
    "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
-   "published": "2026-12-11T20:31:19Z",
-   "has_body": true
+   "published": "2026-12-11T20:31:19Z"
   },
   {
    "id": "a-4cd1a97ecf4c02",
@@ -2951,97 +3035,6 @@
    "summary_my": "ဆယ်စုနှစ်များစွာ နိုင်ငံရေးလုပ်လာပြီးနောက် \"ငါတို့ လက်မလျှော့ဘူး၊ တိုက်ထုတ်တယ်\" ဟူသော မူဝါဒက သူ၏ အတွေးအခေါ်ကို ဆက်လက် လွှမ်းမိုးဆဲဖြစ်ကြောင်း BBC ၏ အဓိက နိုင်ငံတကာ သတင်းထောက်က ရေးသားထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo",
    "published": "2026-12-11T13:18:53Z"
-  },
-  {
-   "id": "a-0a8d2b512ac55d",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "All you need to know about Sports Personality of the Year 2026",
-   "title_my": "2026 Sports Personality of the Year ဆုအကြောင်း သင်သိလိုသမျှ",
-   "summary_my": "ကျွန်ုပ်တို့၏ Ask Me Anything အဖွဲ့က ယခုနှစ် Sports Personality of the Year ဆုနှင့်ပတ်သက်၍ သင်သိလိုသမျှကို ပြောပြပေးထားပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo",
-   "published": "2026-12-11T13:14:42Z"
-  },
-  {
-   "id": "a-ef12f3c384858c",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "McCloskey one of nine Ulster changes for Bayonne game",
-   "title_my": "Bayonne အသင်းနှင့်ပွဲအတွက် လူစာရင်း ၉ ဦးပြောင်းလဲရာတွင် McCloskey ပါဝင်",
-   "summary_my": "အိုင်ယာလန်စင်တာကစားသမား Stuart McCloskey သည် စနေနေ့တွင် Bayonne အသင်းနှင့် ယှဉ်ပြိုင်မည့် Challenge Cup ပွဲအတွက် Ulster အသင်း၏ လူစာရင်း ၉ ဦးပြောင်းလဲမှုတွင် ပြန်လည်ပါလာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwj3kg45z0v7o",
-   "published": "2026-12-11T13:04:06Z"
-  },
-  {
-   "id": "a-324bfdd005882e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "China shows armed humanoid robots: Are these the soldiers of tomorrow?",
-   "title_my": "တရုတ်နိုင်ငံက လက်နက်ကိုင် လူပုံစံ ရိုဘော့များကို ပြသ: ၎င်းတို့သည် နက်ဖြန်ခါ၏ စစ်သားများ ဖြစ်လာမည်လား",
-   "summary_my": "တရုတ်နိုင်ငံသည် ယခုအပတ် လေကြောင်းပြပွဲတွင် အဆင့်မြှင့်တင်ထားသော ရေငုပ်သင်္ဘောဖျက် လေယာဉ်များ၊ ဒရုန်းလက်နက်အသစ်များနှင့် စွမ်းရည်များကိုပါ ပြသခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
-   "published": "2026-12-11T13:00:14Z"
-  },
-  {
-   "id": "a-4a3c1f68560fd3",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Two young US runners’ shock deaths were blamed on ‘rhabdo’ – some physicians say ‘it’s very unlikely’",
-   "title_my": "အမေရိကန် လူငယ်ပြေးသမား ၂ ဦး ရုတ်တရက် သေဆုံးရခြင်းမှာ rhabdo ကြောင့်ဟု ဆိုသော်လည်း ဆရာဝန်အချို့က ဖြစ်နိုင်ခြေ အလွန်နည်းဟုဆို",
-   "summary_my": "rhabdo ကြောင့် သေဆုံးသည်ဟု မှားယွင်းယူဆခြင်းက နှလုံးနှင့်ဆိုင်သော ဖြစ်ရပ်များကဲ့သို့ ပိုမိုအန္တရာယ်ရှိသည့် အခြားပြဿနာများအပေါ် အာရုံစိုက်မှုကို လျော့နည်းစေနိုင်ကြောင်း ကျွမ်းကျင်သူများက ပြောသည်။ အမေရိကန်နိုင်ငံတွင် မာရသွန်ပြေးသမား လူငယ်နှစ်ဦး ရုတ်တရက်သေဆုံးခဲ့မှုကြောင့် ဆေးဘက်ဆိုင်ရာဝန်ထမ်းများက ရှားပါးသည့် ကြွက်သားဒဏ်ရာကြောင့် ဖြစ်သည်ဟု မိသားစုဝင်များကို ပြောကြားခဲ့ရာတွင် ကျွမ်းကျင်သူအချို့က ယင်းကောက်ချက်ကို သံသယဝင်လျက်ရှိသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/11/us-runners-deaths-rhabdo-cardiac",
-   "published": "2026-12-11T13:00:06Z"
-  },
-  {
-   "id": "a-2e75e39e5d59c7",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Meta’s Muse Charm is a little too cute",
-   "title_my": "Meta ၏ Muse Charm က အလွန်အမင်း ချစ်စရာကောင်းနေသည်",
-   "summary_my": "Muse Charm သည် ၎င်း၏အမည်နှင့်အညီ အလွန်နှစ်လိုဖွယ်ကောင်းသည်။ သို့သော် တစ်ပတ်မျှ အသုံးပြုပြီးနောက် ဤပစ္စည်းသည် မည်သူ့အတွက်ည်ဆိုသည်ကို ကျွန်ုပ် အသေအချာ မပြောနိုင်တော့ပါ။",
-   "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-   "published": "2026-12-11T13:00:00Z"
-  },
-  {
-   "id": "a-54204154201bc8",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Elizabeth Warren is sharpening her knives for the AI industry",
-   "title_my": "Elizabeth Warren သည် AI လုပ်ငန်းများကို တိုက်ခိုက်ရန် ပြင်ဆင်နေ",
-   "summary_my": "အထက်လွှတ်တော်အမတ် Elizabeth Warren သည် အထက်လွှတ်တော် ဘဏ်လုပ်ငန်းကော်မတီ၏ ဥက္ကဋ္ဌအသစ်အနေဖြင့် AI ကို ထိန်းချုပ်ရန် သူမ၏အာဏာကို အသုံးပြုရန် အဆင်သင့်ဖြစ်နေပြီဖြစ်သည်။",
-   "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-   "published": "2026-12-11T13:00:00Z"
-  },
-  {
-   "id": "a-58dbfe4159c675",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
-   "title_my": "ရီယားမားမြို့ကို ဟူသီတို့ တင်းကျပ်ထားမှုနှင့်အတူ ယီမင်နိုင်ငံတွင် တိုက်ပွဲများ အရှိန်မြင့်လာ",
-   "summary_my": "သူပုန်အုပ်စုက ဝိုင်းရံထားသော မြို့တွင်းသို့ ကားလမ်းများကို ပိတ်ဆို့ထားပြီး တယ်လီဖုန်းနှင့် အင်တာနက်ဝန်ဆောင်မှုများကိုပါ ဖြတ်တောက်ထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
-   "published": "2026-12-11T12:58:21Z"
-  },
-  {
-   "id": "a-569ac00a458b59",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel did not commit genocide alone: Complicity demands consequences",
-   "title_my": "အစ္စရေးသည် လူမျိုးတုံးသတ်ဖြတ်မှုကို တစ်ဦးတည်း ကျူးလွန်ခဲ့ခြင်း မဟုတ်ပါ - ပူးပေါင်းပါဝင်မှုအတွက် တာဝန်ခံရမည်",
-   "summary_my": "ပြည်သူများဦးဆောင်သော ခုံရုံးများသည် ဂါဇာကိစ္စတွင် ပူးပေါင်းပါဝင်ပတ်သက်နေသည့် ကမ္ဘာတစ်ဝန်းရှိ အစိုးရများကို တာဝန်ခံစေရန် ကူညီပေးနိုင်ပါသည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/11/israel-did-not-commit-genocide-alone-complicity-demands-consequences?traffic_source=rss",
-   "published": "2026-12-11T12:53:23Z"
-  },
-  {
-   "id": "a-665de87af7dc42",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "UFC 335 preview, picks for Oliveira vs. Lopes and Pereira vs. Pavlovich",
-   "title_my": "UFC 335 သုံးသပ်ချက်နှင့် Oliveira နှင့် Lopes အပြင် Pereira နှင့် Pavlovich တို့အတွက် ရွေးချယ်မှုများ",
-   "summary_my": "အလက်ဇ် ပီရဲရားသည် UFC 335 တွင် သူ၏နောက်ထပ်ပွဲစဉ်နှင့် လိုက်ဖ်ဟဲဗီးဝိတ်တန်းသို့ ပြန်လာနိုင်ခြေရှိသည့်အကြောင်း ဆွေးနွေးခဲ့သည်။",
-   "url": "https://www.espn.com/mma/story/_/id/50743666/ufc-335-preview-picks-oliveira-lopes-pereira",
-   "published": "2026-12-11T12:52:16Z",
-   "body_skip": true
   }
  ]
 }
