@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:02:07Z",
+ "updated": "2026-12-12T11:31:19Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,46 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-c09ac696c142bf",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
+   "title_my": "‘သူတို့က ဖက်ဆစ်တွေ မဟုတ်ပါဘူး’ - ဂျာမနီနိုင်ငံတွင် AfD ပါတီ အနိုင်ရမှုကို အချို့က ကြိုဆို",
+   "summary_my": "ακွံဖက်ဆစ်ဝါဒီ ဂျာမနီအတွက် အစားထိုးပါတီ (AfD) သည် ဆက်ဆွန်နီ-အန်ဟောလ် ပြည်နယ်၏ အုပ်ချုပ်မှုကို ရရှိသွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
+   "published": "2026-12-12T11:21:42Z"
+  },
+  {
+   "id": "a-fe84fad733545a",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "‘A shadow of myself:’ Kyrgios back from ban for cocaine use but with wildcard talk in the air",
+   "title_my": "ကိုကင်းသုံးစွဲမှုဖြင့် ပိတ်ပင်ခံရပြီးနောက် နစ် ကာဂျီယော့စ် ပြန်လည်ရောက်ရှိလာ",
+   "summary_my": "ဩစတြေးလျအိုးပင်း ပြိုင်ပွဲဝင်ခွင့်သည် Tennis Australia အပေါ်တွင် မူတည်နေသည်။ တစ်လကြာ တားမြစ်ပိတ်ပင်ခံရပြီးနောက် သူသည် ပေးဆစရာများ ကျန်ရှိသေးကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/12/nick-kyrgios-returns-from-ban-for-cocaine-use-australian-open-wildcard",
+   "published": "2026-12-12T11:10:17Z"
+  },
+  {
+   "id": "a-274af26fc8b7aa",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Mourners pay tribute to Punch the lonely monkey in Japan",
+   "title_my": "ဂျပန်နိုင်ငံတွင် တစ်ကိုယ်တည်းဖြစ်နေသော ပန့်ချ် ခေါ် ရေအဝင်မျောက်အတွက် ဝမ်းနည်းပူဆွေး",
+   "summary_my": "အသက် 16 လရှိသော ဤမကာ့ခ်မျောက်ငယ်သည် IKEA orangutan အရုပ်ကို တွယ်ဖက်ထားခြင်းဖြင့် အင်တာနက်တွင် ရေပန်းစားလာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
+   "published": "2026-12-12T11:03:56Z"
+  },
+  {
+   "id": "a-c2bc261366ecec",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+   "title_my": "အာသာ စီ ကလက်ခ် ထံသို့ ပေးပို့ခဲ့သော အာကာသယာဉ်မှူးနှင့် အခြားသူများ၏ စာများကို ဒစ်ဂျစ်တယ်ပြောင်းရန် အကူအညီလိုနေ",
+   "summary_my": "စာမျက်နှာ 95,000 ပါဝင်ပြီး ၎င်းသည် စာသားကူးယူရမည့် ခရီးရှည်တစ်ခု ဖြစ်သည်။",
+   "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+   "published": "2026-12-12T11:00:57Z"
   },
   {
    "id": "a-e6f62a66d0612b",
@@ -1177,8 +1217,7 @@
    "title_my": "Switch 2 အတွက် အကောင်းဆုံး microSD Express ကတ်သည် သင်ရှာတွေ့နိုင်သည့် အပေါဆုံး ကတ်ဖြစ်သည်",
    "summary_my": "မူလ Nintendo Switch နှင့် မတူဘဲ Switch 2 သည် ဂိမ်းများကို သိမ်းဆည်းရန်နှင့် ကစားရန် microSD Express ကတ်များကို အသုံးပြုသည်။ ကတ်များသည် ပုံသဏ္ဌာန်အားဖြင့် microSD ကတ်များနှင့် အတူတူပင်ဖြစ်သော်လည်း ပိုမိုမြန်ဆန်သည်။",
    "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-   "published": "2026-12-11T21:30:00Z",
-   "has_body": true
+   "published": "2026-12-11T21:30:00Z"
   },
   {
    "id": "a-f342bb1e80ac35",
@@ -2992,46 +3031,6 @@
    "summary_my": "မန်ချက်စတာစီးတီးအသင်းသည် ပရီးမီးယားလိဂ်တွင် ချယ်ဆီးအသင်းနှင့် ရင်ဆိုင်ရမည်ဖြစ်သော်လည်း အင်ဇို မာရက်စကာက သူ၏ အခက်ခဲဆုံးအချိန်များနှင့် ပတ်သက်ပြီး ထပ်မံပြောဆိုခြင်း မပြုနိုင်ပေ။",
    "url": "https://www.aljazeera.com/sports/2026/12/11/man-city-boss-maresca-cannot-speak-about-chelsea-exit-ahead-of-reunion?traffic_source=rss",
    "published": "2026-12-11T14:03:39Z"
-  },
-  {
-   "id": "a-cfe794aab97199",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why is Canada launching its first foreign spy agency?",
-   "title_my": "ကနေဒါနိုင်ငံက ၎င်း၏ ပထမဆုံး ပြည်ပသူလျှိုအေဂျင်စီကို အဘယ်ကြောင့် စတင်ဖွဲ့စည်းသနည်း",
-   "summary_my": "ထရပ်၏ အမေရိကန်အစိုးရနှင့် တင်းမာနေသော ဆက်ဆံရေးများကြောင့် အိုတားဝါးအစိုးရသည် အမေရိကန်၏ ထောက်လှမ်းရေးအပေါ် မှီခိုအားထားမှုကို လျှော့ချလာကြသည်ဟု လေ့လာသူများက ပြောသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
-   "published": "2026-12-11T14:02:06Z"
-  },
-  {
-   "id": "a-96671689cfbe8c",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Everything looks like GTA VI now",
-   "title_my": "အရာရာတိုင်းသည် ယခုအခါ GTA VI ကဲ့သို့ ထင်မှတ်စရာ ဖြစ်လာသည်",
-   "summary_my": "Grand Theft Auto VI ဂိမ်းကို အလွန်အကျွံ ကစားမိပါက ထူးဆန်းသော လက္ခဏာအချို့ကို ခံစားရနိုင်ပါသည်။ ဂိမ်းထဲကကဲ့သို့ လွတ်လွတ်လပ်လပ် မောင်းနှင်မရသဖြင့် လက်တွေ့လမ်းမပေါ်တွင် စိတ်တိုလာခြင်းမျိုး ဖြစ်နိုင်ပါသည်။",
-   "url": "https://www.theverge.com/entertainment/1054067/gta-6-real-world",
-   "published": "2026-12-11T14:00:00Z"
-  },
-  {
-   "id": "a-4ca47aef36ebb4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "LIVE: FIFA Women’s World Cup 2027 draw",
-   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှု - ၂၀၂၇ ဖီဖာ အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲ",
-   "summary_my": "ဘရာဇီးနိုင်ငံတွင် ကျင်းပမည့် ၂၀၂၇ ဖီဖာ အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲအတွက် နောက်ဆုံးရ သတင်းများနှင့် ပြင်ဆင်မှုများကို ဆက်လက်ဖတ်ရှုပါ။",
-   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/11/live-fifa-womens-world-up-2027-draw?traffic_source=rss",
-   "published": "2026-12-11T13:57:45Z"
-  },
-  {
-   "id": "a-054d4a07761201",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Four killed in suspected car bombing in central Kyiv",
-   "title_my": "ကိယက်ဖ်မြို့လယ်တွင် ကားဗုံးခွဲသည်ဟု ယူဆရသည့် တိုက်ခိုက်မှုကြောင့် လူလေးဦး သေဆုံး",
-   "summary_my": "ကိယက်ဖ်မြို့လယ်ရှိ ကားပေါက်ကွဲမှုတစ်ခုကြောင့် လူလေးဦး သေဆုံးပြီး တစ်ဦး ဒဏ်ရာရရှိခဲ့ကာ ရဲတပ်ဖွဲ့က အဓိက စုံစမ်းစစ်ဆေးမှုများ စတင်နေပြီ ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
-   "published": "2026-12-11T13:55:20Z"
   }
  ]
 }
