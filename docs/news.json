@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:01:33Z",
+ "updated": "2026-12-12T02:31:25Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,36 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-d0eacf57ee1874",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ryanair confirms data breach affecting 500,000 customers",
+   "title_my": "ဖောက်ထွင်းဝင်ရောက်ခံရမှုကြောင့် ဝယ်ယူသူ ၅၀၀,၀၀၀ ၏ အချက်အလက်များ လုံခြုံရေး ထိခိုက်ခဲ့ကြောင်း Ryanair အတည်ပြု",
+   "summary_my": "ငွေပေးချေမှု အချက်အလက်များ ပေါက်ကြားခြင်း မရှိကြောင်း အိုင်ယာလန်လေကြောင်းလိုင်းက ဆိုသည်။ အခြားစီးပွားရေးလုပ်ငန်းများလည်း အလားတူ ဆိုက်ဘာတိုက်ခိုက်မှုများကို ကြုံတွေ့နေရကြောင်း သတင်းပို့ထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
+   "published": "2026-12-12T02:05:27Z"
+  },
+  {
+   "id": "a-f2fdc127b28ad4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: 'Slippery Burnham at 54 events' and 'Princesses return'",
+   "title_my": "သတင်းစာမျက်နှာများ - ဇာတ်လမ်းစုံများနှင့် မင်းသမီးများ ပြန်လည်ရောက်ရှိလာခြင်း",
+   "summary_my": "စနေနေ့ထုတ် သတင်းစာများတွင် Andy Burnham နှင့် Man City ပွဲများအကြောင်းအပြင် မင်းသမီး Beatrice နှင့် Eugenie တို့ ပြန်လည်ရောက်ရှိလာမှုများကို ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqp86x7ddnddo",
+   "published": "2026-12-12T02:03:57Z"
+  },
+  {
+   "id": "a-d42a7a73a6a23a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "I tried to lower my biological age by 10 years in 10 weeks - here's how",
+   "title_my": "ကျွန်မရဲ့ ဇီဝဗေဒအရ အသက်ကို ၁၀ ပတ်အတွင်း ၁၀ နှစ် ငယ်အောင် ဘယ်လိုကြိုးစားခဲ့လဲ",
+   "summary_my": "အိုမင်းရင့်ရော်မှုကို မည်သို့ ဟန့်တားနိုင်သည်ကို ဘီဘီစီမှ Chloe Hayward နှင့်အတူ လိုက်လံကြည့်ရှုလိုက်ပါ။",
+   "url": "https://www.bbc.co.uk/news/articles/cqly4dgdplg3o",
+   "published": "2026-12-12T02:03:00Z"
   },
   {
    "id": "a-6c4c6b0da5c22e",
@@ -71,6 +101,16 @@
    "summary_my": "နည်းပညာများသည် တောကျွဲရိုင်းထိန်းသိမ်းသူများကို မည်သို့ကူညီပေးနေသည်ကို လေ့လာရန် Adrienne Murray သည် ဖင်လန်နိုင်ငံသို့ ရောက်ရှိနေသည်။",
    "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5",
    "published": "2026-12-12T01:00:00Z"
+  },
+  {
+   "id": "a-ae6bf3b6e4e9de",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Move over, James Bond: Canada finally gets its own real-life spies",
+   "title_my": "ဂျိမ်းစ်ဘွန်းကို မေ့ထားလိုက်ပါ၊ ကနေဒါနိုင်ငံတွင် ကိုယ်ပိုင်ထောက်လှမ်းရေးများ တရားဝင် ရှိလာပြီ",
+   "summary_my": "ကနေဒါနိုင်ငံသည် ယခုအချိန်အထိ သီးသန့်နိုင်ငံခြား လူသားထောက်လှမ်းရေး အေဂျင်စီ မရှိသေးသည့် တစ်ခုတည်းသော G7 နိုင်ငံ ဖြစ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo",
+   "published": "2026-12-12T00:50:33Z"
   },
   {
    "id": "a-c1e60f586bb759",
@@ -1241,8 +1281,7 @@
    "title_my": "Snap ၏ Specs AR မျက်မှန်များကို ပြင်ဆင်ရန် မလွယ်ကူကြောင်း iFixit ၏ စစ်ဆေးတွေ့ရှိချက်များက ဖော်ပြ",
    "summary_my": "Snap ၏ Specs AR စမတ်မျက်မှန်များအတွက် ကြိုတင်မှာယူမှုများကို ယခုလအစောပိုင်းက စတင်ခဲ့ပြီး အဆိုပါ ဝတ်ဆင်နိုင်သော ပစ္စည်းအတွက် ဒေါ်လာ 2,195 သုံးစွဲမည်ဆိုပါက ပျက်စီးမှုမရှိအောင် အစွမ်းကုန် ကြိုးပမ်းသင့်သည်။",
    "url": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-   "published": "2026-12-11T18:02:18Z",
-   "has_body": true
+   "published": "2026-12-11T18:02:18Z"
   },
   {
    "id": "a-b86f2bbe5e75db",
@@ -1263,8 +1302,7 @@
    "title_my": "Netflix သည် ၂၀၃၀ နှင့် ၂၀၃၄ ကမ္ဘာ့ဖလားများအတွက် အမေရိကန်ပြည်ထောင်စု၏ သီးသန့်ထုတ်လွှင့်ခွင့်ကို ရရှိ",
    "summary_my": "စထရိမ်းမင်းပလပ်ဖောင်း Netflix သည် အမေရိကန်နိုင်ငံအတွင်း နောက်ထပ်အမျိုးသားကမ္ဘာ့ဖလားနှစ်ခုကို သီးသန့်ထုတ်လွှင့်ခွင့် ရရှိခဲ့သည်။ ဤသည်မှာ ဖီဖာ၏ ရေရှည်အမေရိကန် မိတ်ဖက်ဖြစ်သော Fox Sports အတွက် ကြီးမားသော ထိုးနှက်ချက်တစ်ခု ဖြစ်လာသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups",
-   "published": "2026-12-11T17:49:08Z",
-   "has_body": true
+   "published": "2026-12-11T17:49:08Z"
   },
   {
    "id": "a-1a92ad393680df",
@@ -1274,8 +1312,7 @@
    "title_my": "လာမည့် ကမ္ဘာ့ဖလားပွဲစဉ်နှစ်ခုကို ထုတ်လွှင့်ရန် Netflix သည် ဒေါ်လာ ၄ ဘီလီယံအထိ ပေးချေနေရသည်ဟု သတင်းထွက်ပေါ်",
    "summary_my": "Bloomberg ၏ ဖော်ပြချက်အရ Netflix သည် 2030 နှင့် 2034 FIFA အမျိုးသား ကမ္ဘာ့ဖလားပွဲစဉ်များကို Fox နှင့် Amazon ကဲ့သို့သော ပြိုင်ဘက်များကို ကျော်လွန်၍ ထုတ်လွှင့်ခွင့် ရရှိမည်ဖြစ်သည်။",
    "url": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
-   "published": "2026-12-11T17:49:08Z",
-   "has_body": true
+   "published": "2026-12-11T17:49:08Z"
   },
   {
    "id": "a-85aa82cb7515a0",
@@ -3054,46 +3091,6 @@
    "summary_my": "ပရိသတ်များသည် တာဝန်ရှိသူများနှင့် မန်နေဂျာများကို ဦးတည်နေသည့် ဒေါသများကို အမှန်တကယ်တာဝန်ရှိသော သူဌေးကြီးများဆီသို့ လှည့်သင့်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/growing-rage-with-soccers-technocrats-allows-the-real-disruptors-off-the-hook",
    "published": "2026-12-11T10:00:02Z"
-  },
-  {
-   "id": "a-09ad83bcf10ba7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
-   "title_my": "ကိုလံဘီယာသမ္မတ၏ တိုက်ခိုက်မှုကြောင့် သူပုန်စခန်းရှိ FARC သူပုန် ၂၀ သေဆုံးကြောင်း ကြေညာ",
-   "summary_my": "သမ္မต Abelardo De La Espriella သည် အာဏာရလာပြီးနောက် သူပုန်အုပ်စုများနှင့် မူးယစ်ဂိုဏ်းများကို ဖိနှိပ်ချေမှုန်းမှုများကို ဦးဆောင်လုပ်ဆောင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
-   "published": "2026-12-11T09:57:12Z"
-  },
-  {
-   "id": "a-da6c1b7fc1b3b0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "School spent £10k on mentors trained in Apprentice star's unproven technique",
-   "title_my": "ကျောင်းက အပရန့်တစ် (The Apprentice) ကြယ်ပွင့်၏ အတည်မပြုရသေးသော နည်းပညာဖြင့် လေ့ကျင့်ပေးထားသည့် မန်တာများအတွက် ပေါင် ၁၀,၀၀၀ သုံးစွဲခဲ့",
-   "summary_my": "ပရက်စတွန်မြို့ရှိ လောင်ဂရစ် အထက်တန်းကျောင်းသည် Belief Coding ကျန်းမာရေးအမှတ်တံဆိပ်နှင့် ဆက်စပ်နေသော ကျွမ်းကျင်သူများကို ငွေကြေးပေးချေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o",
-   "published": "2026-12-11T09:55:10Z"
-  },
-  {
-   "id": "a-06821550478cce",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "207, 77 or 42? Calculating how many points Man City could be deducted",
-   "title_my": "၂၀၇၊ ၇၇ သို့မဟုတ် ၄၂ လား။ Man City အသင်း နုတ်ပယ်ခံရနိုင်သည့် ရမှတ်များကို တွက်ချက်ခြင်း",
-   "summary_my": "အမြတ်အစွန်းနှင့် ရေရှည်တည်တံ့မှုဆိုင်ရာ စည်းမျဉ်းများကို ဖောက်ဖျက်မှုအပေါ် အယူခံဝင်မှု ရှုံးနိမ့်ပါက Man City အသင်းသည် မည်ကဲ့သို့သော အပြစ်ဒဏ်နှင့် ရင်ဆိုင်ရမည်နည်း။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo",
-   "published": "2026-12-11T09:48:36Z"
-  },
-  {
-   "id": "a-4a208cf83792b6",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-   "title_my": "ကြည့်ရှုရန်: လူဝင်မှုကြီးကြပ်ရေးစနစ်များ၏ လုံခြုံရေး အားနည်းချက်များကို ဖော်ထုတ်လိုရသည့် အကြောင်းရင်းကို သုတေသီက BBC သို့ ရှင်းပြ",
-   "summary_my": "ဆိုက်ဘာလုံခြုံရေး လေ့လာသုံးသပ်သူ ဧတန် ဇာဗီယာက သူတွေ့ရှိခဲ့သည်များကို BBC ၏ Today အစီအစဉ်တွင် ရှင်းပြခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o",
-   "published": "2026-12-11T09:45:23Z"
   }
  ]
 }
