@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:31:26Z",
+ "updated": "2026-12-12T06:01:51Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,36 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-d43f0bc8c56503",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Burnham insists 10-year-plan will show he can face up to decisions",
+   "title_my": "၁၀ နှစ်တာစီမံကိန်းသည် ဆုံးဖြတ်ချက်များကို ရင်ဆိုင်နိုင်ကြောင်း ပြသလိမ့်မည်ဟု Burnham အခိုင်အမာပြောကြား",
+   "summary_my": "ဝန်ကြီးချုပ်သည် လာမည့်သီတင်းပတ်တွင် နိုင်ငံအတွက် ၎င်း၏ ရေရှည်မျှော်မှန်းချက်ကို ချပြရန် စီစဉ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no",
+   "published": "2026-12-12T06:00:06Z"
+  },
+  {
+   "id": "a-746ec120cc2ed4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Muslim leaders respond to Milwaukee shooting",
+   "title_my": "Milwaukee ပစ်ခတ်မှုအပေါ် မွတ်စလင်ခေါင်းဆောင်များ တုံ့ပြန်",
+   "summary_my": "Milwaukee ရှိ အစ္စလာမ်အဖွဲ့အစည်းမှ ခေါင်းဆောင်များသည် ၎င်းတို့၏ ဗလီအပြင်ဘက်တွင် ဖြစ်ပွားခဲ့သော လူသေဆုံးမှုဖြစ်စဉ်နှင့် ပတ်သက်၍ တုံ့ပြန်ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
+   "published": "2026-12-12T05:23:26Z"
+  },
+  {
+   "id": "a-0d37df0cd30417",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "APOD: 2026 December 12 – Phaethon’s Brood",
+   "title_my": "APOD: ၂၀၂၆ ဒီဇင်ဘာ ၁၂ - Phaethon’s Brood",
+   "summary_my": "နက္ခတ္တဗေဒပညာရှင်များက စကြဝဠာ၏ စိတ်ဝင်စားဖွယ်ပုံရိပ်များကို နေ့စဉ်တင်ပြပေးနေသည့် Astronomy Picture of the Day (APOD) ၏ ယနေ့တင်ဆက်မှုဖြစ်သည်။",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+   "published": "2026-12-12T05:05:00Z"
   },
   {
    "id": "a-a5e9440eba77a4",
@@ -1232,8 +1262,7 @@
    "title_my": "GPT-6.3 Astra သည် ဗီဒီယိုနှင့် အသံတို့ကို သဘာဝအတိုင်း နားလည်နိုင်ပြီဟု OpenAI ပြောကြား",
    "summary_my": "OpenAI သည် အသံနှင့် ဗီဒီယိုများကို ပထမဆုံးအကြိမ် တိုက်ရိုက် ခွဲခြမ်းစိတ်ဖြာနိုင်သည်ဟု ကုမ္ပဏီက ဆိုထားသည့် ၎င်း၏ ပိုမိုထိရောက်သော AI မော်ဒယ်အသစ် GPT-6.3 Astra ကို စတင်ထုတ်ဖော်နေပြီဖြစ်သည်။",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-   "published": "2026-12-11T19:00:00Z",
-   "has_body": true
+   "published": "2026-12-11T19:00:00Z"
   },
   {
    "id": "a-61fd6cb69ae461",
@@ -1243,8 +1272,7 @@
    "title_my": "စစ်မှုထမ်းခေါ်ယူမှု တိုးမြှင့်လာခြင်းကြောင့် ኤርትြာနိုင်ငံသားများ တောင်တំបន់များသို့ ထွက်ပြေးတိမ်းရှောင်နေကြ",
    "summary_my": "အာဏာပိုင်များသည် ကျောင်းထွက်များနှင့် အသက် 70 အရွယ်ရှိသူများကိုပါ ပစ်မှတ်ထားကာ စစ်မှုထမ်းခေါ်ယူမှုကို နှစ်ဆတိုး လုပ်ဆောင်နေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
-   "published": "2026-12-11T18:56:18Z",
-   "has_body": true
+   "published": "2026-12-11T18:56:18Z"
   },
   {
    "id": "a-e8fac6294c9c00",
@@ -1254,8 +1282,7 @@
    "title_my": "Pelicans အသင်းက Trey Murphy III နှင့် Jordan Poole တို့ကို Nets အသင်းသို့ Michael Porter Jr နှင့် Terance Mann တို့ဖြင့် လဲလှယ်",
    "summary_my": "Pelicans အသင်းသည် ဤသဘောတူညီချက်၏ တစ်စိတ်တစ်ပိုင်းအနေဖြင့် ပထမအဆင့် ရွေးချယ်ခွင့်နှစ်ခုကို ရရှိမည်ဖြစ်သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/11/pelicans-trade-trey-murphy-iii-and-jordan-poole-to-nets-for-michael-porter-jr-and-terance-mann",
-   "published": "2026-12-11T18:54:51Z",
-   "has_body": true
+   "published": "2026-12-11T18:54:51Z"
   },
   {
    "id": "a-12eea4284da79b",
@@ -3043,36 +3070,6 @@
    "summary_my": "ဇယားထိပ်ဆုံးမှ ထိပ်သီးလေးသင်းဖြစ်သော Wolves၊ Middlesbrough၊ West Brom နှင့် Stoke တို့သည် ရမှတ် 3 မှတ်သာ ကွာခြားနေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/championship-title-race-premier-league-wolves-middlesbrough-west-brom-stoke-promoted",
    "published": "2026-12-11T11:34:03Z"
-  },
-  {
-   "id": "a-384ec852deaed5",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
-   "title_my": "ကိယက်ဗ်မြို့လယ်တွင် ကားဗုံးပေါက်ကွဲမှုကြောင့် လူလေးဦးသေဆုံးပြီး ပစ်မှတ်ထားတိုက်ခိုက်ခံရခြင်းဖြစ်နိုင်",
-   "summary_my": "ကိယက်ဗ်မြို့လယ်ရှိ ပေါက်ကွဲမှုကို အကြမ်းဖက်လုပ်ရပ်အဖြစ် သတ်မှတ်ထားပြီး အခြေအနေများကို စုံစမ်းစစ်ဆေးနေကြောင်း တာဝန်ရှိသူများက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-   "published": "2026-12-11T11:32:36Z"
-  },
-  {
-   "id": "a-b103665dece1db",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-   "title_my": "ရာထူးမှဆင်းပေးခဲ့ရသည့် အစ္စရေးဝန်ကြီးချုပ်ဟောင်း နေတန်ယာဟုက Eisenkot ကို ဆန့်ကျင်ဆန္ဒပြရန် တိုက်တွန်း",
-   "summary_my": "နိုင်ငံရေးနှင့် တရားဥပဒေအရ ဖိအားပေးမှုများကို ကြည့်ကာ ရာထူးမှကျဆင်းခဲ့သော ခေါင်းဆောင်က 'မကောင်းဆိုးဝါးဆန်ပြီး ဘယ်ယွန်းဆန်ကာ အန္တရာယ်ကြီးမားသော အစိုးရ' ကို ဖြုတ်ချမည်ဟု ကတိပြုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
-   "published": "2026-12-11T11:26:09Z"
-  },
-  {
-   "id": "a-45504126b57fe2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "There is fire in my belly to get better - Kildunne",
-   "title_my": "ပိုမိုကောင်းမွန်လာစေရန် ကျွန်တော့်ရင်ထဲတွင် မီးတောက်နေပါသည် - ကေးလ်ဒန်း",
-   "summary_my": "အင်္ဂလန်အသင်း၏ လူစာရင်းမှ ထုတ်ပယ်ခံခဲ့ရခြင်းက သူမ၏ ကစားပုံကို ပိုမိုတိုးတက်ကောင်းမွန်လာစေရန် တွန်းအားပေးခဲ့ကြောင်း ဘရစ္စတိုလ် နောက်ခံလူ အယ်လီကေးလ်ဒန်းက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck792y8289xgo",
-   "published": "2026-12-11T11:18:31Z"
   }
  ]
 }
