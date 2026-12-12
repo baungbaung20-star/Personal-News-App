@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:31:25Z",
+ "updated": "2026-12-12T03:01:29Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -391,6 +391,16 @@
    "summary_my": "Discord Phoenix သည် ပိုမိုမြန်ဆန်သော ဖွင့်ချိန်များနှင့် မှတ်ဉာဏ်သုံးစွဲမှု သက်သာခြင်းကို ကတိပေးထားသည်။",
    "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
    "published": "2026-12-11T22:24:07Z"
+  },
+  {
+   "id": "a-e48e710de9ecbf",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Luke Littler’s world title defence starts with Kist cruise at Ally Pally’s Great Hall",
+   "title_my": "Luke Littler ၏ ကမ္ဘာ့ချန်ပီယံကာကွယ်ပွဲကို Ally Pally တွင် Kist ကို အနိုင်ယူကာ စတင်",
+   "summary_my": "ခုခံကာကွယ်မည့် ချန်ပီယံသည် မျှော်လင့်ထားသည့်အတိုင်း အစောပိုင်းပွဲစဉ်များတွင် အဆင်ပြေချောမွေ့စွာ စတင်နိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/11/luke-littler-world-darts-championship-title-defence-first-round-christian-kist-alexandra-palace-great-hall",
+   "published": "2026-12-11T22:15:34Z"
   },
   {
    "id": "a-6a1f19a4d49dcb",
@@ -1270,8 +1280,7 @@
    "title_my": "BBC ရန်ပုံငွေနှင့် ပတ်သက်၍ မည်သည့် ဆုံးဖြတ်ချက်မှ မချရသေးဟု Burnham ပြော",
    "summary_my": "ကော်ပိုရေးရှင်းအတွက် ပြည်သူ့ထောက်ခံမှု အများဆုံးရရှိမည့် ဖြေရှင်းနည်းလမ်းကို ရှာဖွေလိုကြောင်း ဝန်ကြီးချုပ်က BBC ကို ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo",
-   "published": "2026-12-11T18:06:30Z",
-   "has_body": true
+   "published": "2026-12-11T18:06:30Z"
   },
   {
    "id": "a-b0df6e261d400e",
@@ -3080,16 +3089,6 @@
    "title_my": "NFL ပလေးအော့ဖ်ပြိုင်ပွဲ: ပက်ကာ့စ်၊ ဆီးဟော့ခ်နှင့် ရမ်စ်အသင်းတို့ NFC ဝိုင်ဖဲလ်ကတ်နေရာအတွက် ယှဉ်ပြိုင်နေ",
    "summary_my": "NFC အသင်းသုံးသပ်ချက်တွင် ပက်ကာ့စ်၊ ဆီးဟော့ခ်နှင့် ရမ်စ်အသင်းတို့သည် ရမှတ်တူညီနေကြပြီး နောက်ဆုံးဝိုင်ဖဲလ်ကတ်နေရာအတွက် အပြိုင်အဆိုင် ကြိုးပမ်းနေကြသည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers",
-   "published": "2026-12-11T10:00:02Z"
-  },
-  {
-   "id": "a-b42b5e0d0f25b6",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Growing rage with soccer’s technocrats allows the real disruptors off the hook | Aaron Timms",
-   "title_my": "ဘောလုံးလောက၏ နည်းပညာပညာရှင်များအပေါ် ဒေါသထွက်မှုများက တကယ့်ဖျက်သိမ်းရေးသမားများကို လွတ်မြောက်သွားစေသည်",
-   "summary_my": "ပရိသတ်များသည် တာဝန်ရှိသူများနှင့် မန်နေဂျာများကို ဦးတည်နေသည့် ဒေါသများကို အမှန်တကယ်တာဝန်ရှိသော သူဌေးကြီးများဆီသို့ လှည့်သင့်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/growing-rage-with-soccers-technocrats-allows-the-real-disruptors-off-the-hook",
    "published": "2026-12-11T10:00:02Z"
   }
  ]
