@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:31:21Z",
+ "updated": "2026-12-12T17:01:39Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,56 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-3550383624c2c5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Arrest made over Strictly Come Dancing lewd noises",
+   "title_my": "Strictly Come Dancing အစီအစဉ်တွင် ရွံရှာဖွယ် အသံများ ထွက်ပေါ်မှုနှင့် ပတ်သက်၍ ဖမ်းဆီးစစ်ဆေး",
+   "summary_my": "ကန့်ပြည်နယ် ဂရေ့ဗ်ဇန့်မြို့မှ အသက် ၃၈ နှစ်အရွယ် အမျိုးသားတစ်ဦးကို ဖမ်းဆီးထားကြောင်း လန်ကာရှိုင်းယား ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo",
+   "published": "2026-12-12T16:45:54Z"
+  },
+  {
+   "id": "a-6f887d6b6b50c7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Chelsea hammer rivals Lionesses as London remains royal blue",
+   "title_my": "လန်ဒန်မြို့တွင် ချယ်လ်ဆီးက လိုင်းနက်စ်ကို အပြတ်အသတ် အနိုင်ယူ",
+   "summary_my": "အမျိုးသမီး စူပါလိဂ်၏ ထိပ်သီးနေရာတွင် ရှိနေသည့် ချယ်လ်ဆီးအသင်းက လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်းကို သင်ခန်းစာပေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo",
+   "published": "2026-12-12T16:36:17Z"
+  },
+  {
+   "id": "a-fe051d80485d33",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "The best apps for tracking your reading and discovering new books",
+   "title_my": "စာအုပ်ဖတ်ရှုမှုများကို မှတ်တမ်းတင်ရန်နှင့် စာအုပ်အသစ်များ ရှာဖွေရန် အကောင်းဆုံး အက်ပ်များ",
+   "summary_my": "ယင်းကဲ့သို့ ဆောင်ရွက်ပေးနိုင်မည်ဟု ကတိပြုထားသည့် အက်ပ်များစွာရှိရာ သင့်အတွက် သင့်တော်မည့်အရာကို ရွေးချယ်နိုင်ရန် အကောင်းဆုံးအချို့ကို စုစည်းတင်ပြထားပါသည်။",
+   "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+   "published": "2026-12-12T16:35:55Z"
+  },
+  {
+   "id": "a-05f643949492ce",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+   "title_my": "ယီမင်နိုင်ငံ အေဒင်မြို့ရှိ ကမ်းခြေစောင့်တပ် ရုံးချုပ်ကို ဒရုန်းဖြင့် တိုက်ခိုက်မှုကြောင့် ၄ ဦး သေဆုံး",
+   "summary_my": "ဟူဒီတို့သည် အေဒင်မြို့ရှိ အယ်လ်-တဝါဟီခရိုင်ကို ကိုယ့်ကိုယ်ਸ਼ အသေခံဒရုန်း ၃ စင်းဖြင့် တိုက်ခိုက်ခဲ့ကြောင်း ယီမင်စစ်တပ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+   "published": "2026-12-12T16:27:37Z"
+  },
+  {
+   "id": "a-755ba7ee7b88bf",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+   "title_my": "ဘရာဇီးနိုင်ငံရှိ အမျိုးသမီး ကမ္ဘာ့ဖလား လေ့ကျင့်ရေးစခန်းတွင် အင်္ဂလန်အသင်းက ၎င်းတို့၏ ပုံစံအတိုင်း လိုက်နာမည်",
+   "summary_my": "အင်္ဂလန်အမျိုးသမီးအသင်းသည် နွေရာသီတွင် ကစားမည့်ပွဲများအတွက် တစ်နေရာတည်းတွင်သာ အခြေစိုက်ကာ ခရီးသွားလာရေး အစီအစဉ်များကို လုပ်ဆောင်သွားမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+   "published": "2026-12-12T16:23:43Z"
   },
   {
    "id": "a-0cf9026d579a98",
@@ -2976,56 +3026,6 @@
    "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ်တစ်စင်းသည် မတင်အားနှင့် အလေးချိန် ညီမျှပြီး တွန်းအားနှင့် လေခုခံအား ညီမျှသည့် ပုံမှန်အရှိန်နှင့် ညီညာသော ပျံသန်းမှုကို ထိန်းသိမ်းထားနိုင်သည်။ လေယာဉ်ပေါ်တွင် အသားတင် ပြင်ပအား မရှိသောကြောင့် လေယာဉ်သည် ပုံမှန် အရှိန်ကို ထိန်းထားနိုင်ပါသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/range-constant-velocity/",
    "published": "2026-12-11T16:05:45Z"
-  },
-  {
-   "id": "a-cbc1012ac17b97",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Maximum Flight Time",
-   "title_my": "အများဆုံး ပျံသန်းနိုင်ချိန်",
-   "summary_my": "လေကြောင်းအတတ်ပညာ အခြေခံလမ်းညွှန်- လေယာဉ်တစ်စင်းသည် မတင်အားနှင့် အလေးချိန်၊ တွန်းအားနှင့် လေခုခံအားတို့ ညီမျှသော ပုံမှန်အရှိန်ဖြင့် ညီညာစွာ ပျံသန်းနိုင်သည်။ လေယာဉ်ပေါ်တွင် အသားတင် ပြင်ပအား သက်ရောက်မှုမရှိသဖြင့် နယူတန်၏ ပထမနိယာမအတိုင်း လေယာဉ်သည် ပုံမှန်အရှိန်ကို ဆက်လက်ထိန်းသိမ်းထားသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/maximum-flight-time/",
-   "published": "2026-12-11T16:05:27Z"
-  },
-  {
-   "id": "a-2d350c2846b78b",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "title_my": "လိင်မှုရေးရာ၊ မူးယစ်ဆေးနှင့် လုံခြုံရေးခွင့်ပြုချက်များ - AI ကို ပြည်သူပိုင်ပြုလုပ်ရာတွင် ကြုံတွေ့ရသည့် အခက်အခဲ",
-   "summary_my": "အမေရိကန်အရာရှိများသည် AI ကို အကန့်အသတ်ဖြင့် ပြည်သူပိုင်ပြုလုပ်ခြင်းကို လေ့လာဆန်းစစ်နေကြသော်လည်း နိုင်ငံခြားသား နိုင်ငံသားဖြစ်မှု၊ မူးယစ်ဆေးသုံးစွဲမှုနှင့် ပုံမှန်မဟုတ်သော လူနေမှုဘဝပုံစံများသည် Silicon Valley ၏ လိုလားအပ်ဆုံး ရှေ့တန်း AI သုတေသီအချို့အတွက် လုံခြုံရေးခွင့်ပြုချက် ရရှိရေးကို ရှုပ်ထွေးစေနိုင်သည်။",
-   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "published": "2026-12-11T16:05:06Z"
-  },
-  {
-   "id": "a-ffcfcddb129731",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Acorn Computers co-founder Chris Curry dies aged 80",
-   "title_my": "Acorn Computers ပူးတွဲတည်ထောင်သူ Chris Curry အသက် 80 အရွယ်တွင် ကွယ်လွန်",
-   "summary_my": "Curry သည် ဗြိတိသျှ ကျောင်းသူကျောင်းသား မျိုးဆက်တစ်ခုကို IT နှင့် မိတ်ဆက်ပေးခဲ့သည့် BBC Micro ကွန်ပျူတာများကို တီထွင်ခဲ့သူဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-   "published": "2026-12-11T16:02:35Z"
-  },
-  {
-   "id": "a-c5528578343e89",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Hibs & Rangers investigated over pyro incidents",
-   "title_my": "မီးရှူးမီးပန်းများ အသုံးပြုမှုကြောင့် Hibs နှင့် Rangers အသင်းတို့ စစ်ဆေးခံနေရ",
-   "summary_my": "Premier Sports Cup ဗိုလ်လုပွဲတက်ရောက်ထားသည့် Hibernian နှင့် Rangers အသင်းတို့သည် ပရိသတ်များက မီးရှူးမီးပန်းများ အသုံးပြုခဲ့မှုကြောင့် စကော့တလန်ပရော်ဖက်ရှင်နယ်ဘောလုံးလိဂ်၏ စည်းကမ်းထိန်းသိမ်းရေးဆိုင်ရာ စစ်ဆေးမှုများနှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o",
-   "published": "2026-12-11T16:02:01Z"
-  },
-  {
-   "id": "a-22fa08ff759e75",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Jamie Murray seeks Davis Cup captaincy but defers to Andy",
-   "title_my": "ဂျေမီ မာရေး က ဒေးဗစ်ဆပ် အသင်းခေါင်းဆောင် ရာထူးကို လိုချင်သော်လည်း အန်ဒီ ကို ဦးစားပေးမည်ဟု ဆို",
-   "summary_my": "ဂျေမီ မာရေး က ဗြိတိန်၏ ဒေးဗစ်ဆပ် အသင်းခေါင်းဆောင် ဖြစ်လာရန် စိတ်ဝင်စားကြောင်း အတည်ပြုခဲ့သော်လည်း အကယ်၍ ညီဖြစ်သူ အန်ဒီ က ထိုရာထူးကို လိုချင်ပါက ရရှိသွားဖွယ်ရှိသည်ဟု ယူဆထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/cx7v2yvrld14o",
-   "published": "2026-12-11T16:01:46Z"
   }
  ]
 }
