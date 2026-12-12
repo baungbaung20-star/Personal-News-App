@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-12T17:19:23Z",
+ "updated": "2026-12-12T17:31:35Z",
  "articles": [
+  {
+   "id": "a-77edadc1211cf3",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "OpenAI reportedly sees major revenue slowdown",
+   "title_my": "OpenAI ၏ ဝင်ငွေတိုးတက်မှု သိသိသာသာ နှေးကွေးသွားကြောင်း သတင်းထွက်ပေါ်",
+   "summary_my": "OpenAI သည် နိုဝင်ဘာလအတွင်း ဝင်ငွေမှန်းဆချက်အများစုကို လွဲချော်ခဲ့ကြောင်း သတင်းထွက်ပေါ်နေသည်။",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "published": "2026-12-12T17:27:55Z"
+  },
+  {
+   "id": "a-063a06b4f0e61b",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Bailey double helps Tigers overcome Clermont",
+   "title_my": "Clermont ကို အနိုင်ယူရာတွင် Tigers အသင်းအတွက် Bailey ၏ သွင်းဂိုးများ အထောက်အကူပြု",
+   "summary_my": "ပွဲချိန်ဒုတိယပိုင်းတွင် အော်လန်ဒို ဘေလေ (Orlando Bailey) သွင်းယူခဲ့သည့် သွင်းဂိုးနှစ်ဂိုးက လီစတာ တိုင်းမ်စ် (Leicester Tigers) အသင်း Investec Champions Cup ပြိုင်ပွဲတွင် Clermont Auvergne အသင်းကို အနိုင်ရရှိစေရန် အဓိက အထောက်အကူပြုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm62p1pd0knwo",
+   "published": "2026-12-12T17:26:43Z"
+  },
+  {
+   "id": "a-be3cd8a1227fed",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "OpenAI’s new water and power numbers are missing the big picture",
+   "title_my": "OpenAI ၏ ရေနှင့် လျှပ်စစ်သုံးစွဲမှု အချက်အလက်များတွင် အဓိကအချက်များ လိုအပ်နေ",
+   "summary_my": "OpenAI သည် ဒေတာစင်တာများက ဒေသန္တရအသိုက်အဝန်းအပေါ် အမှန်တကယ် သက်ရောက်မှုရှိနေသည်များကို ဖော်ပြခြင်းမရှိဘဲ သဘာဝပတ်ဝန်းကျင်ဆိုင်ရာ ထိခိုက်မှုကိုသာ တိုင်းတာနေသည်။ ChatGPT ၏ မေးမြန်းမှုတစ်ခုလျှင် စွမ်းအင် 0.33 Wh သို့မဟုတ် ရုပ်မြင်သံကြား ၁၅ စက္ခာချိန်ခန့် သုံးစွဲကြောင်း ကုမ္ပဏီက ထုတ်ပြန်ထားသည်။",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "published": "2026-12-12T17:24:57Z"
+  },
+  {
+   "id": "a-0d98c4fff1bcf9",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Ranked: How are the Premier League's new managers doing? Chelsea, Liverpool and more",
+   "title_my": "ပရီးမီးယားလိဂ်၏ မန်နေဂျာသစ်များ မည်သို့ စွမ်းဆောင်နေကြသနည်း",
+   "summary_my": "နွေရာသီက တာဝန်ယူခဲ့ကြသည့် ပရီးမီးယားလိဂ် မန်နေဂျာ ၈ ဦးအနက် မည်သူက အသင်းကို ပိုမိုကောင်းမွန်လာအောင် လုပ်ဆောင်နေသနည်း။ မည်သူက အသင်းကို ပိုဆိုးသွားစေသနည်း။",
+   "url": "https://www.espn.com/soccer/story/_/id/50740239/ranked-new-premier-league-managers-arsenal-liverpool-man-city",
+   "published": "2026-12-12T17:24:52Z"
+  },
+  {
+   "id": "a-80d3753b28f33c",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "The pressure's on Man United to sign quality reinforcements in January",
+   "title_my": "ဇန်နဝါရီလတွင် အရည်အသွေးမြင့် ကစားသမားသစ်များ ခေါ်ယူရန် မန်ယူအသင်းအပေါ် ဖိအားများ ရှိနေ",
+   "summary_my": "ဇန်နဝါရီလ အပြောင်းအရွှေ့ကာလတွင် ကစားသမားကောင်းများ ခေါ်ယူရန် ခက်ခဲသော်လည်း မန်ယူအသင်း၏ လိုအပ်ချက်နှင့် တန်းဆင်းရမည့် အန္တရာယ်တို့ကြောင့် အရေးယူဆောင်ရွက်ရမည်ဖြစ်သည်။ ထို့ပြင် မှန်ကန်သော ဆုံးဖြတ်ချက်များ ချမှတ်ရန်လည်း ဖိအားများ ရှိနေသည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
+   "published": "2026-12-12T17:24:52Z"
+  },
+  {
+   "id": "a-b23c4543da30ed",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Ledger tells Taproot users to move funds",
+   "title_my": "ရန်ပုံငွေများ ရွှေ့ပြောင်းကြရန် Taproot အသုံးပြုသူများကို Ledger ကုမ္ပဏီ သတိပေး",
+   "summary_my": "ခရစ်တိုပိုက်ဆံအိတ်ထုတ်လုပ်သည့် Ledger ကုမ္ပဏီသည် Bitcoin အက်ပ်၏ ဗားရှင်းဟောင်းများတွင် Taproot လိပ်စာအသုံးပြုသူများကို ထိခိုက်စေနိုင်သည့် အားနည်းချက်တစ်ခု ရှိနေကြောင်း အတည်ပြုခဲ့သည်။ အသုံးပြုသူများသည် Bitcoin Taproot ကို အသုံးပြုပြီး ဗားရှင်း 2.6.0 အောက်ရှိ Bitcoin အက်ပ်မှ လိပ်စာဖြင့် ပို့ဆောင်ဖူးပါက အကောင့်တစ်ခုလုံးကို ဂရုစိုက်ကြရန် ကုမ္ပဏီက ပြောကြားခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+   "published": "2026-12-12T17:20:14Z"
+  },
+  {
+   "id": "a-ac8f56e73f4b41",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "NHL Tonight: Devils-Bruins, Oilers-Senators, Capitals-Avs highlight massive Saturday slate",
+   "title_my": "စနေနေ့၏ အဓိကပွဲစဉ်များဖြစ်သော ဒီဗิลစ်နှင့် ဘရူအင်၊ အိုလာနှင့် ဆီနေတာ၊ ကက်ပစ်တယ်နှင့် အေဗီအက်စ် ပွဲစဉ်များ",
+   "summary_my": "ပွဲကြိုသုံးသပ်ချက်များ၊ လောင်းကစားဆိုင်ရာ အချက်အလက်များ၊ ရုပ်သံလွှင့်မှု အချက်အလက်များ၊ စာရင်းအင်းများနှင့် ပွဲစဉ်အနှစ်ချုပ်များကို ဤနေရာတွင် ကြည့်ရှုနိုင်ပါသည်။",
+   "url": "https://www.espn.com/nhl/story/_/id/50753750/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+   "published": "2026-12-12T17:18:42Z"
+  },
+  {
+   "id": "a-bffda7928baaee",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "NHL Power Rankings: 32 teams, 32 categories in which each leads",
+   "title_my": "NHL အဆင့်သတ်မှတ်ချက်များ- အသင်း ၃၂ သင်း၊ တစ်သင်းချင်းစီ ဦးဆောင်နေသည့် ကဏ္ဍ ၃၂ ခု",
+   "summary_my": "ဟာရီကိန်း အသင်းသည် ကျွန်ုပ်တို့၏ အဆင့်သတ်မှတ်ချက်တွင် နံပါတ် ၁ နေရာ၌ ဆက်လက် ရပ်တည်နေသည်။ သို့သော် အသင်း ၃၂ သင်းစလုံးအတွက် နံပါတ် ၁ ဖြစ်နေသည့် စာရင်းအင်းတစ်ခုစီကို ကျွန်ုပ်တို့ ရှာဖွေတွေ့ရှိခဲ့သည်။",
+   "url": "https://www.espn.com/nhl/story/_/id/50742424/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections",
+   "published": "2026-12-12T17:18:42Z"
+  },
+  {
+   "id": "a-bd0d8598958d50",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "PDC World Championship: Debutant Drayton switches from golf to down Menzies",
+   "title_my": "PDC ကမ္ဘာ့ဒတ်ဇ်ပြိုင်ပွဲ - ဂေါ့ဖ်မှ ဒတ်ဇ်ကစားနည်းသို့ ကူးပြောင်းလာသူ ဂျက်ဒရေးတန် အနိုင်ရရှိ",
+   "summary_my": "ပထမဆုံးအကြိမ် ယှဉ်ပြိုင်သည့် အသက် 20 နှစ်အရွယ် ဂျက်ဒရေးတန်သည် ကင်မရွန် မန်ဇီ့စ်ကို 3-0 ဖြင့် အနိုင်ယူကာ ပြိုင်ပွဲကို အစပြုခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/12/pdc-darts-world-championship-jack-drayton-cameron-menzies-james-wade-beau-graves",
+   "published": "2026-12-12T17:18:18Z"
+  },
   {
    "id": "a-971b6a2e0e32cc",
    "source": "The Guardian",
@@ -40,6 +130,16 @@
    "summary_my": "နှစ်ပတ်လည်နေ့ မတိုင်မီ ESPN သည် ကစားသမားများနှင့်တွေ့ဆုံကာ အသင်းဖော်များကြား ဆက်ဆံရေးနှင့် ဘဝပြောင်းလဲမှုများအကြောင်းကို ဆွေးနွေးခဲ့သည်။",
    "url": "https://www.espn.com/college-football/story/_/id/50700348/army-navy-september-11-25-anniversary",
    "published": "2026-12-12T17:07:31Z"
+  },
+  {
+   "id": "a-f0a4e742e58e64",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+   "title_my": "ဆားဘီးယားနိုင်ငံရှိ ပေါက်ကွဲမှုဖြစ်ပွားရာနေရာ၌ ကြောက်မက်ဖွယ်မြင်ကွင်းများရှိကြောင်း BBC သတင်းထောက်ပြော",
+   "summary_my": "ဆားဘီးယားနိုင်ငံရှိယမ်းစွမ်းအားပြင်းစက်ရုံတစ်ရုံတွင် ပေါက်ကွဲမှုကြီးတစ်ခုဖြစ်ပွားခဲ့ရာ လူ 11 ဦး သေဆုံးပြီး 1,800 နီးပါး ဒဏ်ရာရရှိခဲ့ကြောင်း ဝန်ကြီးချုပ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo",
+   "published": "2026-12-12T17:03:36Z"
   },
   {
    "id": "a-729866a906ab8b",
@@ -2580,6 +2680,16 @@
    "published": "2026-12-11T19:25:36Z"
   },
   {
+   "id": "a-f5619e3a51c7c8",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+   "title_my": "ဝယ်ယူသူများ အလုအယက်စုဆောင်းကြပြီးနောက် အမေရိကန်၏ ဟင်းသီးဟင်းရွက်အခြေခံ THC ကန့်သတ်ချက်များ စတင်သက်ရောက်",
+   "summary_my": "ယင်းကန့်သတ်ချက်များသည် မကြာသေးལོ་များအတွင်း လျင်မြန်စွာ ကြီးထွားလာခဲ့သော ဟင်းသီးဟင်းရွက်အခြေခံ THC ထုတ်ကုန်လုပ်ငန်းများကို ခြိမ်းခြောက်နေသည်။",
+   "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+   "published": "2026-12-11T19:25:30Z"
+  },
+  {
    "id": "a-5da5767a60c83b",
    "source": "NASA",
    "category": "science",
@@ -2911,116 +3021,6 @@
    "summary_my": "Threads ၏ အင်္ဂါရပ်အသစ်က အသုံးပြုသူများအား လူ ၅၀ အထိပါဝင်သော ရွေးချယ်ထားသည့် အုပ်စုငယ်တစ်ခုနှင့် ပိုမိုကိုယ်ရေးကိုယ်တာ သို့မဟုတ် ပုံမှန်အတိုင်းတင်သည့် ပို့စ်များကို မျှဝေခွင့်ပြုသည်။",
    "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
    "published": "2026-12-11T17:45:13Z"
-  },
-  {
-   "id": "a-9997c80c45e855",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "England drawn with Colombia for 2027 Women's World Cup",
-   "title_my": "အင်္ဂလန်သည် ၂၀၂၇ အမျိုးသမီးကမ္ဘာ့ဖလားအတွက် ကိုလံဘီယာနှင့် အုပ်စုတူကျ",
-   "summary_my": "အင်္ဂလန်သည် ၂၀၂၇ အမျိုးသမီးကမ္ဘာ့ဖလားအတွက် ဒိန်းမတ်၊ ကိုလံဘီယာ၊ မော်ရိုကိုတို့နှင့် အုပ်စုတူ ကျရောက်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo",
-   "published": "2026-12-11T17:44:45Z"
-  },
-  {
-   "id": "a-5403b88f86de3c",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Women’s World Cup 2027 draw: USWNT to face Sweden, Republic of Ireland, and Philippines in group stage",
-   "title_my": "၂၀၂၇ အမျိုးသမီးကမ္ဘာ့ဖလား မဲခွဲပွဲ - အမေရိကန်အမျိုးသမီးအသင်းသည် အုပ်စုအဆင့်တွင် ဆွီဒင်၊ အိုင်ယာလန်၊ ဖိလစ်ပိုင်တို့နှင့် ရင်ဆိုင်ရမည်",
-   "summary_my": "အမေရိကန်အမျိုးသမီးအသင်းသည် လာမည့်နွေရာသီ ဘရာဇီးနိုင်ငံတွင် ကျင်းပမည့် ကမ္ဘာ့ဖလားအုပ်စုအဆင့်တွင် ရန်သူဟောင်း ဆွီဒင်၊ အိုင်ယာလန်သမ္မတနိုင်ငံ၊ ဖိလစ်ပိုင်တို့နှင့် ရင်ဆိုင်ရမည်ဖြစ်သည်။ ဒုတိယအုပ်စုအဆင့်ပွဲစဉ်သည် ၂၀၂၇ ခုနှစ် ဇူလိုင် ၄ ရက် လွတ်လပ်ရေးနေ့တွင် ကျရောက်နေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-uswnt",
-   "published": "2026-12-11T17:42:24Z"
-  },
-  {
-   "id": "a-c084b094a7ffef",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Clubs reminded kicking spare balls will be punished",
-   "title_my": "ပိုလျှံနေသောဘောလုံးများကို ကန်ထုတ်ပါက အရေးယူမည်ဖြစ်ကြောင်း ကလပ်အသင်းများကို သတိပေး",
-   "summary_my": "ကွန်တိန်နာများပေါ်မှ ဘောလုံးများကို ကန်ထုတ်သည့် ကစားသမားများကို အဝါကတ်ပြသမှု ဆက်လက်လုပ်ဆောင်သွားမည်ဖြစ်ကြောင်း ပရီးမီးယားလိဂ်က သတိပေးထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o",
-   "published": "2026-12-11T17:42:04Z"
-  },
-  {
-   "id": "a-b33165c691cfa0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Duckett relishing 'fresh start' post Bazball",
-   "title_my": "Bazball ခေတ်နောက်ပိုင်း အစသစ်တစ်ခုအတွက် ရင်ခုန်နေသည့် ဒက်ကတ်",
-   "summary_my": "တက်စ်အသင်းအနေဖြင့် Bazball ခေတ်မှ ပြောင်းလဲတိုးတက်ရန် လိုအပ်သည်ဟု လက်ခံပြီးနောက် အင်္ဂလန်အဖွင့်ဘက်ဆမ်းကစားသမား ဘန်ဒက်ကတ်သည် နည်းပြသစ် စတီဖင်ဖလန်းမင်း လက်ထက်တွင် အစသစ်တစ်ခုအတွက် ရင်ခုန်လျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no",
-   "published": "2026-12-11T17:38:04Z"
-  },
-  {
-   "id": "a-2e8203642270a3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly",
-   "title_my": "အထက်လွှတ်တော်အမတ် မတ်ခ်ကယ်လီကို အရေးယူရန် ပင်တဂွန်၏ ကြိုးပမ်းမှုကို အမေရိကန် အယူခံတရားရုံး ပယ်ချ",
-   "summary_my": "ဤဆုံးဖြတ်ချက်သည် အစိုးရ၏ မူဝါဒများကို ဝေဖန်သော အငြိမ်းစား အမေရိကန် စစ်မှုထမ်းဟောင်းများအတွက် လွတ်လပ်စွာ ထုတ်ဖော်ပြောဆိုခွင့် အကာအကွယ်များကို ပိုမိုခိုင်မာစေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
-   "published": "2026-12-11T17:28:49Z"
-  },
-  {
-   "id": "a-9a4611e1942d2d",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-   "title_my": "တရားဝင်ခွင့်ပြုချက်မရှိဘဲ ဖုန်းခေါ်ဆိုမှု စောင့်ကြည့်မှုကို သက်တမ်းတိုးရန် ကြိုးပမ်းချက် လောလောဆယ်တွင် အောင်မြင်မှုမရှိ",
-   "summary_my": "လွှတ်တော်အတွင်းရှိ လုံခြုံရေးလိုလားသူများသည် အမျိုးသားကာကွယ်ရေး အခွင့်အာဏာအက်ဥပဒေ (NDAA) အတွင်း အငြင်းပွားဖွယ်ရာ စောင့်ကြည့်ထောက်လှမ်းရေး အာဏာကို ထည့်သွင်းရန် ကြိုးပမ်းမှု မအောင်မြင်ခဲ့ပါ။ သို့သော် FISA အတွက် တိုက်ပွဲမှာ ပြီးဆုံးသွားခြင်းမရှိသေးဘဲ အောက်လွှတ်တော် စည်းမျဉ်းကော်မတီက ၎င်းကို ပြန်လည်သုံးသပ်မည်ဟု သတင်းများထွက်ပေါ်နေသည်။",
-   "url": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-   "published": "2026-12-11T17:23:51Z"
-  },
-  {
-   "id": "a-f4b4a5f8d1ba22",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Edward Lucie‑Smith: a champion of poets, and a great wit, even if he undervalued Lowry | Letters",
-   "title_my": "အက်ဝิร์တ် လူစီစမစ်- ကဗျာဆရာများ၏ အားကိုးရာနှင့် ထူးချွန်ထက်မြက်သူ",
-   "summary_my": "ဝေဖန်ရေးသမားနှင့် သူ၏ အမွေအနှစ်အကြောင်း စာရေးသူများက မျှဝေထားကြသည်။",
-   "url": "https://www.theguardian.com/artanddesign/2026/dec/11/edward-luciesmith-a-champion-of-poets-and-a-great-wit-even-if-he-undervalued-lowry",
-   "published": "2026-12-11T17:22:10Z"
-  },
-  {
-   "id": "a-3f3ae69c66a0ba",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UK watchdog opens probe into BDO audits of Manchester City",
-   "title_my": "မန်စီးတီးအသင်း၏ BDO စာရင်းစစ်ဆေးမှုများကို ယူကေစောင့်ကြည့်ရေးအဖွဲ့ စုံစမ်းစစ်ဆေး",
-   "summary_my": "ယူကေဘဏ္ဍာရေးအစီရင်ခံစာကောင်စီက မန်စီးတီးနှင့် တစ်ဦးချင်းစာရင်းကိုင် 4 ဦး၏ BDO LLP စာရင်းစစ်ဆေးမှုများကို စုံစမ်းစစ်ဆေးနေသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/11/uk-watchdog-opens-probe-into-bdo-audits-of-manchester-city?traffic_source=rss",
-   "published": "2026-12-11T17:22:09Z"
-  },
-  {
-   "id": "a-06505264b49c4b",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Dead Man’s Bones Reflect on Aging on New Ballad ‘Blue Light’",
-   "title_my": "Dead Man’s Bones အဖွဲ့၏ ‘Blue Light’ သီချင်းအသစ်တွင် အိုမင်းခြင်းအကြောင်း ရေးသားထား",
-   "summary_my": "ရိုင်ယန် ဂေါ့စလင်းနှင့် ဇက် ရှီးလ်တို့က ၁၇ နှစ်ကြာ အနားယူပြီးနောက် ဒုတိယမြောက် သီချင်းအသစ်ကို ထုတ်ပြလာသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/dead-mans-bones-new-song-blue-light-ryan-gosling-1235674499/",
-   "published": "2026-12-11T17:21:41Z"
-  },
-  {
-   "id": "a-43b970d993f7ba",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Chelsea’s Alonso speaks to Palmer, Rogers over reported hotel incident",
-   "title_my": "ဟိုတယ်တွင် ဖြစ်ပွားခဲ့သည်ဆိုသော ဖြစ်ရပ်နှင့်ပတ်သက်၍ ပါမာနှင့် ရော်ဂျာတို့နှင့် ဆွေးနွေးခဲ့သည့် ချယ်လ်ဆီးမှ အလွန်ဆို",
-   "summary_my": "ကိုလ်ပါမာနှင့် မော်ဂန်ရော်ဂျာတို့ ရှိနေခဲ့သည့် လန်ဒန်ရှိ ဟိုတယ်သို့ ရဲတပ်ဖွဲ့ဝင်များ ရောက်ရှိလာခဲ့သည်ဟု ဗြိတိန်မီဒီယာများက ဖော်ပြခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/11/chelseas-alonso-speaks-to-palmer-rogers-over-reported-hotel-incident?traffic_source=rss",
-   "published": "2026-12-11T17:21:30Z"
-  },
-  {
-   "id": "a-8d20747ed8e669",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
-   "title_my": "အီသီယိုးပီးယားနိုင်ငံ တီဂရေးဒေသတွင်း စစ်ရာဇဝတ်မှု စွပ်စွဲချက်များကို စုံစမ်းစစ်ဆေးရန် Human Rights Watch တိုက်တွန်း",
-   "summary_my": "အီသီယိုးပီးယားစစ်တပ်၏ အလမာတာနှင့် မိုင်ချူးမြို့များကို လက်နက်ကြီးဖြင့် ပစ်ခတ်မှုကြောင့် အရပ်သား कम् कम 62 ဦး သေဆုံး ဒဏ်ရာရရှိခဲ့ကြောင်း လူ့အခွင့်အရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss",
-   "published": "2026-12-11T17:20:13Z"
   }
  ]
 }
