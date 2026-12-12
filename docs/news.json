@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-12T19:01:53Z",
+ "updated": "2026-12-12T19:31:31Z",
  "articles": [
+  {
+   "id": "a-4ef538faf2b527",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Lacey Turner forced to withdraw from Strictly after injury",
+   "title_my": "ထိခိုက်ဒဏ်ရာရရှိမှုကြောင့် Strictly ပြိုင်ပွဲမှ နုတ်ထွက်ခဲ့ရသည့် Lacey Turner",
+   "summary_my": "EastEnders သရုပ်ဆောင်နှင့် သူမ၏ ပရော်ဖက်ရှင်နယ် အကဖက်တွဲဖက် Vito Coppola တို့သည် စနေနေ့ ဆီမီးဖိုင်နယ်ပွဲစဉ်တွင် ပါဝင်ယှဉ်ပြိုင်ရန် စီစဉ်ထားခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo",
+   "published": "2026-12-12T19:24:56Z"
+  },
+  {
+   "id": "a-77b748312b4e54",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump signs spending bill, averting last-minute government shutdown",
+   "title_my": "နောက်ဆုံးမိနစ် အစိုးရ ရပ်ဆိုင်းမှုကို ရှောင်ရှားနိုင်ရန် သမ္မတ ထရမ့်က အသုံးစရိတ် ဥပဒေကြမ်းကို လက်မှတ်ရေးထိုး",
+   "summary_my": "ယာယီ အစီအမံသည် အစိုးရရန်ပုံငွေကို သုံးလသာ သက်တမ်းတိုးပေးမည် ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+   "published": "2026-12-12T19:21:06Z"
+  },
+  {
+   "id": "a-25d6a677a906db",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+   "title_my": "အစ္စရေး၏ အမေရိကန်သံအမတ်အဖြစ် Eisenkot ၏ ရွေးချယ်မှုခံရသူ Ron Prosor သည် မည်သူနည်း",
+   "summary_my": "အသက် 68 နှစ်ရှိပြီဖြစ်သော Prosor သည် ဗြိတိန်၊ အမေရိကန်နှင့် ကုလသမဂ္ဂတို့တွင် သံတမန်ရာထူးများကို ထမ်းဆောင်ခဲ့ဖူးပြီး မကြာသေးမီက ဂျာမနီနိုင်ငံဆိုင်ရာ အစ္စရေးသံအမတ်အဖြစ် တာဝန်ထမ်းဆောင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
+   "published": "2026-12-12T19:16:45Z"
+  },
+  {
+   "id": "a-ebd310db479d80",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "What does league meeting tell us about Hibs v Rangers final?",
+   "title_my": "လိဂ်ပွဲစဉ်က Hibs နှင့် Rangers ဖိုင်နယ်ပွဲအတွက် ကျွန်ုပ်တို့အား ဘာတွေပြသနေသနည်း",
+   "summary_my": "VAR အငြင်းပွားမှုများကို ဖယ်ထားလိုက်လျှင် Hibs နှင့် Rangers တို့၏ လိဂ်ပွဲစဉ်က တနင်္ဂနွေနေ့တွင် ပြန်လည်ယှဉ်ပြိုင်မည့် လိဂ်ဖိုင်နယ်ပွဲအတွက် မေးခွန်းထုတ်စရာများကို ဖြစ်ပေါ်စေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o",
+   "published": "2026-12-12T19:16:03Z"
+  },
+  {
+   "id": "a-1221b6ac423178",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Researchers derailed AI cyberattacks with video games",
+   "title_my": "သုတေသီများက ဗီဒီယိုဂိမ်းများသုံး၍ AI ဆိုက်ဘာတိုက်ခိုက်မှုများကို လမ်းကြောင်းလွဲစေခဲ့",
+   "summary_my": "လုံခြုံရေးကုမ္ပဏီ Tracebit က အချို့သောကိစ္စရပ်များတွင် ဗီဒီယိုဂိမ်းများသည် ဆိုက်ဘာတိုက်ခိုက်မှုများကို လုပ်ဆောင်ရန် တာဝန်ပေးထားသည့် AI ကိုယ်စားလှယ်များ၏ အာရုံကို လွှဲပြောင်းပေးနိုင်ကြောင်း ပြသခဲ့သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "published": "2026-12-12T19:13:02Z"
+  },
+  {
+   "id": "a-2cddcdb5b58a6c",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "I'd rather sing Welsh anthem, says Katherine Jenkins after Fury v Joshua",
+   "title_my": "ဝေလအမျိုးသားသီချင်းကိုသာ ဆိုချင်သည်ဟု Fury နှင့် Joshua ပွဲအပြီးတွင် Katherine Jenkins ပြော",
+   "summary_my": "ယင်းအဆိုတော်သည် Joshua နှင့် Fury ပွဲစဉ်တွင် God Save The King သီချင်းကို သီဆိုဖျော်ဖြေခဲ့ပြီးနောက် ယခုကဲ့သို့ ပြောကြားခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqn4enddgg4wo",
+   "published": "2026-12-12T19:07:21Z"
+  },
+  {
+   "id": "a-7b46e81e131587",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Liverpool's goal-scoring problems prove costly for Iraola",
+   "title_my": "လီဗာပူးလ်အသင်း၏ ဂိုးသွင်းယူနိုင်မှု ပြဿနာများက Iraola အတွက် စရိတ်ကြီးမားခဲ့",
+   "summary_my": "လီဗာပူးလ်အသင်းသည် လိဒ်စ်အသင်းနှင့် သရေကျခဲ့သည့်ပွဲတွင် ယခုဘောလုံးရာသီ ပရီးမီးယားလိဂ်၌ အန်ဖീလ်၌ စတုတ္ထအကြိမ်မြောက် ဂိုးမသွင်းနိုင်ခဲ့ပေ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro",
+   "published": "2026-12-12T19:03:24Z"
+  },
   {
    "id": "a-48241bf1a03bbf",
    "source": "Variety",
@@ -40,6 +110,16 @@
    "summary_my": "အစ္စရေး၏ ထိပ်တန်းမဟာမိတ်နှင့် ဆက်ဆံရေးကို မြှင့်တင်ရန် ရည်ရွယ်၍ အစ္စရေးခေါင်းဆောင်သစ် ဂါဒီ အီเซန်ကော့က ယခုခန့်အပ်မှုကို ကြေညာခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
    "published": "2026-12-12T18:28:55Z"
+  },
+  {
+   "id": "a-cfde6d67e7ca6c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+   "title_my": "ဆားဘီးယားနိုင်ငံ ဖောက်ခွဲရေးပစ္စည်းစက်ရုံ ပေါက်ကွဲမှုကြောင့် လူ 11 ဦး သေဆုံးပြီး 1,700 ကျော် ဒဏ်ရာရ",
+   "summary_my": "ဘယ်ဂရိတ်အနီး Barič တွင် ညတွင်းချင်း ဖြစ်ပွားခဲ့သော ပေါက်ကွဲမှုအပြီး သုံးရက်တာ အမျိုးသား ဝမ်းနည်းခြင်းအထိမ်းအမှတ်နေ့ကို ကြေညာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+   "published": "2026-12-12T18:15:40Z"
   },
   {
    "id": "a-6da7e0285c3e20",
@@ -2938,87 +3018,6 @@
    "summary_my": "နိုင်ငံ ၆ နိုင်ငံရှိ လူဝင်မှုကြီးကြပ်ရေးစနစ်များတွင် အားနည်းချက်ရှိခြင်းကြောင့် ဟက်ကာတစ်ဦးက နိုင်ငံကူးလက်မှတ် အသေးစိတ်အချက်အလက်များကို ဝင်ရောက်ကြည့်ရှုနိုင်ခဲ့သည်ဟူသော စွပ်စွဲချက်များကို UK အစိုးရက စုံစမ်းစစ်ဆေးနေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
    "published": "2026-12-11T18:50:38Z"
-  },
-  {
-   "id": "a-b0f2598651c6e3",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Burnham releases list of 54 events showing dealings with Manchester City",
-   "title_my": "Manchester City အသင်းနှင့် ဆက်ဆံမှုများကို ပြသသည့် ဖြစ်ရပ် 54 ခုစာရင်းကို Burnham ထုတ်ပြန်",
-   "summary_my": "ကလပ်အသင်းနှင့် ဆက်ဆံမှုဆိုင်ရာ အသေးစိတ်အချက်အလက်များသည် မိမိ၏ မှန်ကန်စွာ လုပ်ဆောင်ခဲ့မှုကို ပြသမည်ဖြစ်ကြောင်း Burnham က အခိုင်အမာ ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o",
-   "published": "2026-12-11T18:46:11Z"
-  },
-  {
-   "id": "a-a2b62b2c9c209c",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
-   "title_my": "အသုံးပြုသူများ၏ ဗီဒီယိုမှတ်တမ်းများအတွက် ပြန်လည်ရုပ်သိມမရနိုင်သော အခွင့်အရေးများ တောင်းဆိုပြီးနောက် myQ ဝန်ဆောင်မှုစည်းမျဉ်းများကို ပြင်ဆင်",
-   "summary_my": "ယခင်စည်းမျဉ်းများအရ အသုံးပြုသူများ၏ ဗီဒီယိုများကို AI လေ့ကျင့်ရေးအတွက် အသုံးပြုရန် ခွင့်ပြုခဲ့ရသည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-   "published": "2026-12-11T18:41:06Z"
-  },
-  {
-   "id": "a-fe45f9ed372238",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-   "title_my": "Anthropic ၏ ပူးတွဲတည်ထောင်သူ Tom Brown က AI တိုးတက်မှုတွင် ကလေးငယ်များအတွက် ရှယ်ယာပါဝင်ခွင့်ပေးမည်",
-   "summary_my": "2022 ခုနှစ်မှ 2026 ခုနှစ်အတွင်း မွေးဖွားခဲ့သော အမေရိကန်ကလေးငယ်တိုင်းသည် တည်ထောင်သူတစ်ဦး၏ ကျေးဇူးကြောင့် Anthropic ၏ ရှယ်ယာကို ရရှိတော့မည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-   "published": "2026-12-11T18:35:40Z"
-  },
-  {
-   "id": "a-12e96ccb536719",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘There’s no help for us’: safety the priority for 530 claimants in wake of brain injury case collapse",
-   "title_my": "ဦးနှောက်ထိခိုက်မှုဆိုင်ရာ အမှုပျက်ပြားသွားပြီးနောက် လျှောက်ထားသူ 530 ဦးအတွက် လုံခြုံရေးသည် ပထမဦးစားပေးဖြစ်လာ",
-   "summary_my": "တရားရုံးအမိန့်များကို လိုက်နာရန် အကြိမ်ကြိမ် ပျက်ကွက်ခဲ့ခြင်းကြောင့် တရားရုံးခုံရုံးက အဆိုပါ တောင်းဆိုချက်များကို ပယ်ချခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/11/rugby-player-welfare-brain-injury-case-collapse",
-   "published": "2026-12-11T18:33:49Z"
-  },
-  {
-   "id": "a-cf4f1c6a7ee37a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US House passes a 5-year farm bill with rare buy-in from both parties",
-   "title_my": "US အောက်လွှတ်တော်က နှစ်ဖက်စလုံး၏ ရှားရှားပါးပါး ထောက်ခံမှုဖြင့် ၅ နှစ်တာ စိုက်ပျိုးရေးဆိုင်ရာ ဥပဒေကြမ်းကို အတည်ပြု",
-   "summary_my": "ဥပဒေအဖြစ်သို့ ရောက်ရှိရန် ဤဥပဒေကြမ်းကို အထက်လွှတ်တော်တွင် အတည်ပြုရမည်ဖြစ်ပြီး အထက်လွှတ်တော်သည် လာမည့်အပတ်ကုန်တွင် ရပ်နားမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss",
-   "published": "2026-12-11T18:31:54Z"
-  },
-  {
-   "id": "a-23d41bc0978bbb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Are the UK’s border policies making small boat crossings deadlier?",
-   "title_my": "ယူကေ၏ နယ်စပ်မူဝါဒများသည် သေးငယ်သည့်လှေများဖြင့် နယ်စပ်ဖြတ်ကျော်မှုကို ပို၍ အန္တရာယ်ကြီးစေသလော",
-   "summary_my": "ဒီဇင်ဘာ 4 ရက်နေ့က အင်္ဂလိပ်ရေလက်ကြားကို သေးငယ်သည့်လှေဖြင့် ဖြတ်ကུလးရန် ကြိုးပမ်းစဉ် အသက် 11 နှစ်အရွယ် မိန်းကလေးငယ်တစ်ဦး သေဆုံးသွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/are-the-uks-border-policies-making-small-boat-crossings-deadlier?traffic_source=rss",
-   "published": "2026-12-11T18:31:37Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-d047ee47ef10d7",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Matildas draw world champions Spain and Argentina in World Cup group",
-   "title_my": "မာတီဒါအသင်းသည် ကမ္ဘာ့ချန်ပီယံ စပိန်နှင့် အာဂျင်တီးနားတို့နှင့် ကမ္ဘာ့ဖလားအုပ်စုတူ ကျရောက်",
-   "summary_my": "မာလဝီအသင်းသည် C အုပ်စု၏ စတုတ္ထမြောက်အသင်း ဖြစ်လာပြီး ဇွန်လ ၂၆ ရက်နေ့တွင် စပိန်အသင်းနှင့် စတင်ယှဉ်ပြိုင်ရမည်ဖြစ်သည်။ ဘရာဇီးနိုင်ငံ၌ ကျင်းပမည့် ၂၀၂၇ အမျိုးသမီး ကမ္ဘာ့ဖလားပြိုင်ပွဲတွင် ဩစတြေးလျအသင်းသည် ချန်ပီယံစပိန်အသင်းနှင့် အုပ်စုတူ ကျရောက်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/matildas-draw-world-champions-spain-and-argentina-in-world-cup-group",
-   "published": "2026-12-11T18:24:08Z"
-  },
-  {
-   "id": "a-85742db592f3ea",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel’s ambassador to the US to resign amid change of gov’t: Reports",
-   "title_my": "အစ္စရေးဝန်ကြီးချုပ်သစ် လက်ထက်တွင် အမေရိကန်ဆိုင်ရာ အစ္စရေးသံအမတ် ရာထူးမှနုတ်ထွက်မည်ဟု သတင်းထွက်ပေါ်",
-   "summary_my": "နေတန်ယာဟုကို အခိုင်အမာထောက်ခံသူ ယီချီရယ်လိုက်တာသည် ဝန်ကြီးချုပ်သစ် အီเซင်ကော့ထံသို့ နုတ်ထွက်စာ တင်သွင်းခဲ့သည်ဟု သတင်းများက ဆိုသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss",
-   "published": "2026-12-11T18:23:22Z"
   }
  ]
 }
