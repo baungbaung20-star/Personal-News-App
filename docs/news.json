@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:32:24Z",
+ "updated": "2026-12-12T11:02:07Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,36 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-e6f62a66d0612b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
+   "title_my": "အမေရိကန်နိုင်ငံ Milwaukee မြို့ ပစ်ခတ်မှုတွင် သع်ကသ်ခံရသူ David Alston ကို စစ်မှန်သောသူရဲကောင်းတစ်ဦးအဖြစ် အမှတ်ရနေကြ",
+   "summary_my": "အမေရိကန်နိုင်ငံ Wisconsin ပြည်နယ်ရှိ မွတ်ဆလင်အသိုင်းအဝိုင်းကို ရည်ရွယ်ချက်ရှိရှိ တိုက်ခိုက်ခြင်းဖြစ်ကြောင်း ရဲအရာရှိများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
+   "published": "2026-12-12T10:42:58Z"
+  },
+  {
+   "id": "a-98c676e096ffa8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
+   "title_my": "Milwaukee ဗလီပစ်ခတ်မှု - လက်ယာစွန်းဝါဒ၏ ဟောပြောမှုများက မုန်းတီးမှုကို ဖန်တီးခဲ့သလော",
+   "summary_my": "စောင့်ကြည့်ရေးအဖွဲ့အချို့၏ အဆိုအရ ၂၀၂၆ ခုနှစ်တွင် အမေရိကန်၌ အစ္စလာမ်မုန်းတီးရေး ပိုမိုမြင့်တက်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss",
+   "published": "2026-12-12T10:40:43Z"
+  },
+  {
+   "id": "a-cadca142ddedf1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Australia face battle to save first Test against New Zealand",
+   "title_my": "နယူးဇီလန်နှင့် ပထမအကြိမ် Test ပွဲကို ကယ်တင်ရန် သြစတြေးလျ ရုန်းကန်နေရ",
+   "summary_my": "စတုတ္ထမြောက်နေ့တွင် ပထမအ இன்னင်းအတွက် ၁၀၁ မှတ် အသာစီးပေးလိုက်ရပြီးနောက် ၁၈၅-၄ ဖြစ်သွားသော သြစတြေးလျအသင်းသည် ပွဲကိုကယ်တင်ရန် ရုန်းကန်နေရသည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo",
+   "published": "2026-12-12T10:37:38Z"
   },
   {
    "id": "a-493f8cf948208d",
@@ -3002,36 +3032,6 @@
    "summary_my": "ကိယက်ဖ်မြို့လယ်ရှိ ကားပေါက်ကွဲမှုတစ်ခုကြောင့် လူလေးဦး သေဆုံးပြီး တစ်ဦး ဒဏ်ရာရရှိခဲ့ကာ ရဲတပ်ဖွဲ့က အဓိက စုံစမ်းစစ်ဆေးမှုများ စတင်နေပြီ ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
    "published": "2026-12-11T13:55:20Z"
-  },
-  {
-   "id": "a-6029f52a2320f1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Oil price falls to lowest since August on US-Iran war peace hopes",
-   "title_my": "အမေရိကန်-အီရန် စစ်ပွဲ ငြိမ်းချမ်းရေး မျှော်လင့်ချက်များကြောင့် ရေနံဈေးနှုန်း သြဂုတ်လနောက်ပိုင်း အနိမ့်ဆုံးသို့ ကျဆင်း",
-   "summary_my": "အမေရိကန်နှင့် အစ္စရေးတို့တွင် ဖြစ်ပွားခဲ့သော အဖြစ်အပျက်များကြောင့် အ மத்தியအရှေ့ပိုင်း ပဋိပက္ခများ လျော့ပါးသွားမည်ဟူသော မျှော်လင့်ချက်များ ပေါ်ပေါက်လာပြီးနောက် စံချိန်တင် ရေနံဈေးနှုန်းများ ကျဆင်းသွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-   "published": "2026-12-11T13:53:36Z"
-  },
-  {
-   "id": "a-53a8a2d430acc9",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Middlesbrough's Lankshear set to miss festive period",
-   "title_my": "Middlesbrough အသင်း၏ Lankshear အားလပ်ရက်ကာလအတွင်း ပွဲစဉ်များ လွဲချော်မည်",
-   "summary_my": "Championship ပြိုင်ပွဲ၏ ဂိုးသွင်းအများဆုံးကစားသမား Will Lankshear သည် ပေါင်ကြွက်သားဒဏ်ရာကြောင့် Middlesbrough အသင်း၏ လာမည့်ပွဲစဉ်အချို့ကို လွဲချော်မည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2728zz8lo",
-   "published": "2026-12-11T13:53:22Z"
-  },
-  {
-   "id": "a-ee1bcd0a3899dd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Drones and elephants join India’s chaotic hunt for escaped wild tiger",
-   "title_my": "လွတ်မြောက်သွားသော ကျားရိုင်းကို ရှာဖွေရာတွင် အိန္ဒိယနိုင်ငံက ဒရုန်းများနှင့် ဆင်များကိုပါ အသုံးပြု",
-   "summary_my": "T37 ဟု လူသိများသော အသက် ၁၂ နှစ်အရွယ် အထီးကျားသည် တောင်ပိုင်းအိန္ဒိယရှိ Arignar Anna တိရစ္ဆာန်ဥယျာဉ်ရှိ ၎င်း၏လှောင်အိမ်မှ လွတ်မြောက်သွားခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/drones-and-elephants-join-indias-chaotic-hunt-for-escaped-wild-tiger?traffic_source=rss",
-   "published": "2026-12-11T13:52:16Z"
   }
  ]
 }
