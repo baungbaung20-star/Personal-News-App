@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-12T20:31:46Z",
+ "updated": "2026-12-12T21:01:42Z",
  "articles": [
+  {
+   "id": "a-63cd5768ea9a71",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
+   "title_my": "မီလေး၏ အာဂျင်တီးနားနိုင်ငံတွင် ဆင်းရဲမွဲတေမှု ထပ်မံမြင့်တက်လာ",
+   "summary_my": "ငွေကြေးဖောင်းပွမှု ကျဆင်းသွားသော်လည်း အာဂျင်တီးနား ရွေးကောက်ပွဲကျင်းပရန် တစ်နှစ်နီးပါးသာ လိုတော့ချိန်တွင် ဆင်းရဲမွဲတေမှုနှုန်း မြင့်တက်လာနေသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
+   "published": "2026-12-12T20:51:05Z"
+  },
+  {
+   "id": "a-1092c7a737a343",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Google may have paused its work with data labeling startup Mercor",
+   "title_my": "Google သည် ဒေတာတံဆိပ်ကပ်သည့် Mercor ကုမ္ပဏီနှင့် လုပ်ငန်းလုပ်ကိုင်မှုကို ရပ်ဆိုင်းထားဖွယ်ရှိ",
+   "summary_my": "ဤသတင်းသည် Mercor ၏ တရုတ်နိုင်ငံတွင်း လုပ်ငန်းဆောင်ရွက်မှုများနှင့် ပတ်သက်သည့် စွပ်စွဲချက်များနှင့် သက်ဆိုင်ခြင်း မရှိပေ။",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "published": "2026-12-12T20:50:56Z"
+  },
+  {
+   "id": "a-5ce751ca1f9f4a",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Jesus scores double as Barcelona put six past Malaga",
+   "title_my": "ဘာစီလိုနာအသင်းက မာလာဂါအသင်းကို ၆ ဂိုးပြတ်ဖြင့် အနိုင်ယူရာတွင် ဂျီးဆပ်စ် ၂ ဂိုး သွင်းယူ",
+   "summary_my": "ဖာမင် လိုပက်ဇ်နှင့် ဂါဘရီယယ် ဂျီးဆပ်စ်တို့ နှစ်ဦးစလုံး ၂ ဂိုးစီ သွင်းယူခဲ့ကြပြီး ဘာစီလိုနာအသင်းက အမှတ်ပေးဇယားထိပ်ဆုံးတွင် ၁၁ မှတ်ဖြတ်ကာ အနိုင်ရခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo",
+   "published": "2026-12-12T20:42:26Z"
+  },
+  {
+   "id": "a-b5fb5d796ad9f1",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Verbruggen on Man Utd radar - Sunday's gossip",
+   "title_my": "မန်ချက်စတာယူနိုက်တက်၏ စိတ်ဝင်စားမှုကို ခံနေရသည့် ဗာဘရူဂန် - တနင်္ဂနွေနေ့ သတင်းများ",
+   "summary_my": "ဘရိုက်တန်ဂိုးသမား ဘာဘရူဂန်သည် မန်ချက်စတာယူနိုက်တက်၏ ပစ်မှတ်ဖြစ်နေပြီး ဂျူဗင်တပ်စ်အသင်းက နော်တင်ဟမ်ဖောရက်စ်မှ လီယမ် ဒီလက်ကို စောင့်ကြည့်နေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o",
+   "published": "2026-12-12T20:33:13Z"
+  },
+  {
+   "id": "a-07cd422edd3ef0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
+   "title_my": "ဂျက်ကီ လီယမ်အတွက် ဝမ်းနည်းပူဆွေးနေကြပြီး အာရှနယူးယောက်သားများ တရားမျှတမှုအပေါ် သုံးသပ်နေကြ",
+   "summary_my": "လီယမ်ဂျယ်ကိုင်၏ သေဆုံးမှုကို လူမျိုးရေးပဋိပက္ခများ ဖြစ်ပွားစေရန် မသုံးသင့်ကြောင်း ရပ်ကွက်ခေါင်းဆောင်များက သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
+   "published": "2026-12-12T20:28:26Z"
+  },
+  {
+   "id": "a-1987414ee0f541",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Manchester City and Chelsea share 6-goals as Haaland misses late sitter",
+   "title_my": "မန်ချက်စတာစီးတီးနှင့် ချယ်လ်ဆီးတို့ ဂိုးအမြောက်အမြားဖြင့် သရေကျခဲ့ပြီး ဟာလန်း ဂိုးသွင်းခွင့် လက်လွတ်ခဲ့",
+   "summary_my": "ပရီးမီးယားလိဂ်တွင် စီးတီးအသင်းက ချယ်လ်ဆီး၏ ပြန်တိုက်စစ်ကို ရင်ဆိုင်ခဲ့ရပြီး အာဆင်နယ်ကို အမီလိုက်နိုင်ရန် လွဲချော်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/12/manchester-city-and-chelsea-share-6-goals-as-haaland-misses-late-sitter?traffic_source=rss",
+   "published": "2026-12-12T20:23:25Z"
+  },
   {
    "id": "a-3b81264e8ecf2c",
    "source": "Variety",
@@ -2955,67 +3015,6 @@
    "url": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
    "published": "2026-12-11T20:01:36Z",
    "body_skip": true
-  },
-  {
-   "id": "a-f933ce1e131f42",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Enzo Maresca relishing Chelsea reunion after ‘divorce’ and happy despite City strife",
-   "title_my": "Enzo Maresca သည် Chelsea နှင့် လမ်းခွဲခဲ့ရမှုအပြီး ပြန်လည်ရင်ဆိုင်ရမည့်အပေါ် စိတ်လှုပ်ရှားနေပြီး City တွင် ပျော်ရွှင်နေ",
-   "summary_my": "သူ့ကို စတင်ခန့်အပ်ခဲ့သည့် ကလပ်အသင်းနှင့် ပြန်လည်ရင်ဆိုင်ရန် ပြင်ဆင်နေချိန်တွင် မန်နေဂျာသည် Manchester City ရှိ ဘဝကို ကျေနပ်အားရလျက်ရှိသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/enzo-maresca-chelsea-reunion-manchester-city-no-regrets",
-   "published": "2026-12-11T20:00:14Z"
-  },
-  {
-   "id": "a-e764a43777dfde",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Resident Evil Requiem is half off for the first time for a few more hours",
-   "title_my": "Resident Evil Requiem ဂိမ်းသည် ပထမဆုံးအကြိမ်အဖြစ် နာရီပိုင်းအတွင်း ထက်ဝက်ဈေးလျော့ချရောင်းချနေ",
-   "summary_my": "Capcom ၏ Resident Evil Requiem ဂိမ်းကို Amazon တွင် အရှေ့ပိုင်းစံတော်ချိန် ည 8:00 နာရီအထိ ဈေးနှုန်းထက်ဝက်ဖြင့် ဝယ်ယူနိုင်ပြီဖြစ်သည်။ မူလဈေးနှုန်း 69.99 ဒေါ်လာမှ PlayStation 5၊ Xbox Series X နှင့် Nintendo Switch 2 တို့တွင် 34.99 ဒေါ်လာသို့ လျော့ကျသွားခဲ့သည်။",
-   "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-   "published": "2026-12-11T20:00:00Z"
-  },
-  {
-   "id": "a-89d2a35976f430",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Verge’s 2026 holiday gift guide",
-   "title_my": "The Verge ၏ 2026 ရုံးပိတ်ရက် လက်ဆောင်လမ်းညွှန်",
-   "summary_my": "လက်ဆောင်ပေးခြင်းဆိုသည်မှာ သတ်မှတ်ထားသော ဘတ်ဂျက်အတွင်းမှ တစ်ခုခုကို ဝယ်ယူပေးခြင်းသက်သက် မဟုတ်ပါ။ ၎င်းသည် ချစ်ခင်မြတ်နိုးမှုကို ဖော်ပြခြင်းနှင့် တစ်ဖက်သားကို မည်မျှကောင်းစွာ သိရှိကြောင်း ပြသသည့်နည်းလမ်းတစ်ခု ဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-   "published": "2026-12-11T20:00:00Z"
-  },
-  {
-   "id": "a-c47ddd36405cf4",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
-   "title_my": "Harley-Davidson ၏ လျှပ်စစ်မော်တော်ဆိုင်ကယ်ခွဲထွက်ကုမ္ပဏီ LiveWire ဒေဝါလီခံကြောင်း တင်သွင်း",
-   "summary_my": "လျှပ်စစ်မော်တော်ဆိုင်ကယ်ကုမ္ပဏီ LiveWire သည် ဆက်လက်လည်ပတ်ရန် သံသယများရှိကြောင်း အောက်တိုဘာလက ပြောကြားခဲ့ပြီးနောက် Chapter 11 ဒေဝါလီခံကြောင်း ကြေညာခဲ့သည်။ လုပ်ငန်းလည်ပတ်မှု ဆုံးရှုံးမှုများနှင့် ငွေကြေးစီးဆင်းမှု အარကဏ္ဍများကြောင့် ကုမ္ပဏီသည် ပြန်လည်ဖွဲ့စည်းရေးကော်မတီကို ဖွဲ့စည်းခဲ့သည်။",
-   "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-   "published": "2026-12-11T19:55:45Z"
-  },
-  {
-   "id": "a-bbfee3c03a9ec1",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
-   "title_my": "CDC သည် RFK Jr. က အချက်အလက်အချို့ကို ဖယ်ရှားပြီးနောက် ဝက်သက်ရောဂါကြောင့် သေဆုံးမှုအားလုံးကို နောက်ဆုံးတွင် အစီရင်ခံ",
-   "summary_my": "ပြည်နယ်ကူးစက်ရောဂါဗေဒပညာရှင်များသည် ယခုသัป္ပាហ်တွင် ဝက်သက်ရောဂါကြောင့် သေဆုံးမှုအတွက် တူညီသောသတ်မှတ်ချက်တစ်ခုကို ကြေညာခဲ့သည်။",
-   "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
-   "published": "2026-12-11T19:49:32Z",
-   "body_tries": 3
-  },
-  {
-   "id": "a-167856fceba6c5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Manchester City vs Chelsea: Premier League – teams, prediction, lineups",
-   "title_my": "မန်ချက်စတာစီးတီးနှင့် ချယ်လ်ဆီး - ပရီးမီးယားလိဂ် လူစာရင်းနှင့် ခန့်မှန်းချက်များ",
-   "summary_my": "မန်ချက်စတာစီးတီးအသင်းသည် ချန်ပီယံပြိုင်ပွဲတွင် ဆက်လက်ရပ်တည်နိုင်ရန် စနေနေ့ ပရီးမီးယားလိဂ်ပွဲစဉ်တွင် ချယ်လ်ဆီးအသင်းကို လက်ခံကစားမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups?traffic_source=rss",
-   "published": "2026-12-11T19:49:18Z"
   }
  ]
 }
