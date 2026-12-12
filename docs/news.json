@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:01:31Z",
+ "updated": "2026-12-12T01:31:17Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,36 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-5a82cbcab7873b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ministers urged to 'get a grip' on wellness industry",
+   "title_my": "ကျန်းမာရေးနှင့် ပတ်သက်သော စီးပွားရေးလုပ်ငန်းများကို တင်းတင်းကျပ်ကျပ် ကိုင်တွယ်ရန် ဝန်ကြီးများကို တိုက်တွန်း",
+   "summary_my": "အစိုးရကသာ အရေးယူဆောင်ရွက်ခြင်းမရှိပါက အသက်အန္တရာယ်များစွာ ရှိလာနိုင်သည်ဟု ကျန်းမာရေးကော်မတီဥက္ကဋ္ဌ Layla Moran က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw1mdyvekl0jo",
+   "published": "2026-12-12T01:24:32Z"
+  },
+  {
+   "id": "a-2917f4540babd2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
+   "title_my": "ယူကေနိုင်ငံတွင် ပုံမှန်မဟုတ်ဘဲ ရာသီဥတု နွေးထွေးလာနိုင်ပြီး အပူချိန် 17 ဒီဂရီ စင်တီဂรိတ်အထိ ရောက်ရှိနိုင်",
+   "summary_my": "လတ်တလော အေးခဲနေသည့် ရာသီဥတုအပြီးတွင် စနေတနင်္ဂနွေနှင့် လာမည့်အပတ်အစောပိုင်းတို့၌ အပူချိန်များ မြင့်တက်လာမည်ဖြစ်ကြောင်း Simon King က ရှင်းပြထားသည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o",
+   "published": "2026-12-12T01:03:27Z"
+  },
+  {
+   "id": "a-f1c33b68d397ae",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Tech Now",
+   "title_my": "ယခုခေတ် နည်းပညာ",
+   "summary_my": "နည်းပညာများသည် တောကျွဲရိုင်းထိန်းသိမ်းသူများကို မည်သို့ကူညီပေးနေသည်ကို လေ့လာရန် Adrienne Murray သည် ဖင်လန်နိုင်ငံသို့ ရောက်ရှိနေသည်။",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5",
+   "published": "2026-12-12T01:00:00Z"
   },
   {
    "id": "a-c1e60f586bb759",
@@ -1260,8 +1290,7 @@
    "title_my": "၂၀၂၇ အမျိုးသမီးကမ္ဘာ့ဖလား မဲခွဲပွဲ - အမေရိကန်အမျိုးသမီးအသင်းသည် အုပ်စုအဆင့်တွင် ဆွီဒင်၊ အိုင်ယာလန်၊ ဖိလစ်ပိုင်တို့နှင့် ရင်ဆိုင်ရမည်",
    "summary_my": "အမေရိကန်အမျိုးသမီးအသင်းသည် လာမည့်နွေရာသီ ဘရာဇီးနိုင်ငံတွင် ကျင်းပမည့် ကမ္ဘာ့ဖလားအုပ်စုအဆင့်တွင် ရန်သူဟောင်း ဆွီဒင်၊ အိုင်ယာလန်သမ္မတနိုင်ငံ၊ ဖိလစ်ပိုင်တို့နှင့် ရင်ဆိုင်ရမည်ဖြစ်သည်။ ဒုတိယအုပ်စုအဆင့်ပွဲစဉ်သည် ၂၀၂၇ ခုနှစ် ဇူလိုင် ၄ ရက် လွတ်လပ်ရေးနေ့တွင် ကျရောက်နေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-uswnt",
-   "published": "2026-12-11T17:42:24Z",
-   "has_body": true
+   "published": "2026-12-11T17:42:24Z"
   },
   {
    "id": "a-c084b094a7ffef",
@@ -1271,8 +1300,7 @@
    "title_my": "ပိုလျှံနေသောဘောလုံးများကို ကန်ထုတ်ပါက အရေးယူမည်ဖြစ်ကြောင်း ကလပ်အသင်းများကို သတိပေး",
    "summary_my": "ကွန်တိန်နာများပေါ်မှ ဘောလုံးများကို ကန်ထုတ်သည့် ကစားသမားများကို အဝါကတ်ပြသမှု ဆက်လက်လုပ်ဆောင်သွားမည်ဖြစ်ကြောင်း ပရီးမီးယားလိဂ်က သတိပေးထားသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o",
-   "published": "2026-12-11T17:42:04Z",
-   "has_body": true
+   "published": "2026-12-11T17:42:04Z"
   },
   {
    "id": "a-b33165c691cfa0",
@@ -1282,8 +1310,7 @@
    "title_my": "Bazball ခေတ်နောက်ပိုင်း အစသစ်တစ်ခုအတွက် ရင်ခုန်နေသည့် ဒက်ကတ်",
    "summary_my": "တက်စ်အသင်းအနေဖြင့် Bazball ခေတ်မှ ပြောင်းလဲတိုးတက်ရန် လိုအပ်သည်ဟု လက်ခံပြီးနောက် အင်္ဂလန်အဖွင့်ဘက်ဆမ်းကစားသမား ဘန်ဒက်ကတ်သည် နည်းပြသစ် စတီဖင်ဖလန်းမင်း လက်ထက်တွင် အစသစ်တစ်ခုအတွက် ရင်ခုန်လျက်ရှိသည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no",
-   "published": "2026-12-11T17:38:04Z",
-   "has_body": true
+   "published": "2026-12-11T17:38:04Z"
   },
   {
    "id": "a-2e8203642270a3",
@@ -3072,36 +3099,6 @@
    "summary_my": "စည်ကားလှသည့် သီးတင်းပတ်ကုန် ပွဲစဉ်များ မတိုင်မီ နောက်ဆုံးရ သတင်းအချက်အလက်များဖြစ်ပြီး ပရီးမီးယားလိဂ်တွင် စောင့်ကြည့်ရမည့် အချက် 10 ချက် ပါဝင်သည်။ မီလန်တွင် ဆန်းဒါးလန်း၏ စိတ်ပျက်ဖွယ်ညတစ်ည ဖြစ်ခဲ့ပြီး လာမည့် ရက်အနည်းငယ်အတွင်း စောင့်ကြည့်ရမည့် အကြောင်းအရာများကို ဖော်ပြပေးထားသည်။",
    "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live",
    "published": "2026-12-11T09:20:17Z"
-  },
-  {
-   "id": "a-e4340a93561087",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
-   "title_my": "အစ္စရေး ဝန်ကြီးချုပ် Gadi Eisenkot ၏ အစိုးရအဖွဲ့သစ်တွင် မည်သူမည်ဝါ ပါဝင်သနည်း။",
-   "summary_my": "ယခု အစိုးရအဖွဲ့တွင် Shin Bet အကြီးအကဲဟောင်းနှင့် အငြိမ်းစား ဗိုလ်ချုပ်ကြီးတစ်ဦး ပါဝင်သောကြောင့် လုံခြုံရေးဆိုင်ရာ အတွေ့အကြုံ ရင့်ကျက်သူများ ပါဝင်လျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
-   "published": "2026-12-11T09:13:11Z"
-  },
-  {
-   "id": "a-c5732a93a8de8d",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "After outcry, Chamberlain decides it doesn’t own your data",
-   "title_my": "ကန့်ကွက်မှုများ ထွက်ပေါ်လာပြီးနောက် Chamberlain က သုံးစွဲသူများ၏ ဒေတာများကို ပိုင်ဆိုင်မည်မဟုတ်ကြောင်း ဆုံးဖြတ်ခဲ့",
-   "summary_my": "ဂိုဒေါင်တံခါးဖွင့်စက် ထုတ်လုပ်သည့် အဓိကကုမ္ပဏီ Chamberlain သည် ဇန်နဝါရီ 6 ရက်တွင် စတင်မည့် MyQ ဝန်ဆောင်မှု စည်းမျဉ်းသစ်များအရ AI လေ့ကျင့်ပေးခြင်းအပါအဝင် သုံးစွဲသူဒေတာများကို စိတ်ကြိုက်အသုံးပြုရန် အခွင့်အာဏာ ရယူခဲ့ကြောင်း သောကြာနေ့က ဖော်ပြခဲ့သည်။ သို့သော် ယခုအခါ အဆိုပါ ကုမ္ပဏီသည် ထိုဆုံးဖြတ်ချက်ကို ပြန်လည်ပြင်ဆင်လိုက်ပုံရသည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-   "published": "2026-12-11T09:07:13Z"
-  },
-  {
-   "id": "a-367e883417605b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Fury vs Joshua: Unhyped and years late, but ‘huge’ fight is finally here",
-   "title_my": "Fury နှင့် Joshua- ကြော်ငြာအားနည်းပြီး နှစ်ပေါင်းများစွာ ကြာမြင့်ခဲ့သော်လည်း 'ကြီးကျယ်သော' ထိုးသတ်ပွဲ ရောက်ရှိလာပြီဖြစ်",
-   "summary_my": "Tyson Fury နှင့် Anthony Joshua တို့သည် သူတို့၏ အကောင်းဆုံးအချိန်များ ကျော်လွန်သွားခဲ့ပြီ ဖြစ်သော်လည်း ဗြိတိန် ဟဲဗီးဝိတ် ထိုးသတ်သူ နှစ်ဦး၏ ပြိုင်ဆိုင်မှုသည် စိတ်ဝင်စားဖွယ် ကောင်းနေဆဲ ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/11/tyson-fury-vs-anthony-joshua-preview-british-boxing-heavyweight-bout?traffic_source=rss",
-   "published": "2026-12-11T09:04:11Z"
   }
  ]
 }
