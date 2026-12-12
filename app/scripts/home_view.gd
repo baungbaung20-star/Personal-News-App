@@ -57,7 +57,7 @@ func _ready() -> void:
 	icons.add_theme_constant_override("separation", 8)
 	icons.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	header.add_child(icons)
-	_home_button.setup(IconButton.Kind.HOME, _on_mode_pressed.bind("latest"))
+	_home_button.setup(IconButton.Kind.HOME, _on_home_pressed)
 	_fav_button.setup(IconButton.Kind.STAR, _on_mode_pressed.bind("favs"))
 	_refresh_button.setup(IconButton.Kind.REFRESH, _on_refresh_pressed)
 	var settings_button := IconButton.new()
@@ -162,7 +162,26 @@ func _on_category_selected(category: String) -> void:
 		_show_news()
 
 
-## Home / ကြယ် ခလုတ်: ဈေးကွက်ထဲရောက်နေလျှင် "အားလုံး" သို့ ပြန်ထွက်ပြီး mode ပြောင်း
+## Home ခလုတ်: ဘယ်နေရာရောက်နေသည်ဖြစ်စေ (Favourites၊ ဈေးကွက်၊ တခြား category) "အားလုံး" ၏ UpToDate သို့ ပြန်ပြီး
+## ထိပ်ဆုံးသတင်းသို့ scroll တင်ပေးသည်။ ထိပ်ဆုံးမဟုတ်သေးလျှင် ချောချောမွေ့မွေ့ ပြန်တက်သည်။
+func _on_home_pressed() -> void:
+	var already_home: bool = _mode == "latest" and _bar.current == Categories.ALL and _page == 0
+	_mode = "latest"
+	_home_button.active = true
+	_fav_button.active = false
+	_bar.scroll_horizontal = 0  # category တန်းကို "အားလုံး" ရှိရာ ဘယ်ဘက်စွန်းသို့
+	if already_home:
+		create_tween().tween_property(_list, "scroll_vertical", 0, 0.25).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+		return
+	_page = 0
+	if _bar.current != Categories.ALL:
+		_bar.select(Categories.ALL)  # category ပြောင်းသဖြင့် _show_news() ကိုယ်တိုင် ခေါ်သွားမည်
+	else:
+		_show_news()
+	_list.scroll_vertical = 0
+
+
+## ကြယ် ခလုတ်: ဈေးကွက်ထဲရောက်နေလျှင် "အားလုံး" သို့ ပြန်ထွက်ပြီး mode ပြောင်း
 func _on_mode_pressed(mode: String) -> void:
 	_mode = mode
 	_home_button.active = mode == "latest"

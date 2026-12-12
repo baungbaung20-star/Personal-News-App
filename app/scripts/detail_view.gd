@@ -22,6 +22,8 @@ var _url := ""
 var _article_id := ""
 var _article: Dictionary = {}
 var _fav_button := Button.new()
+var _copy_button := Button.new()
+var _paragraphs: Array = []  ## ဘာသာပြန်ပြီးသော စာအပြည့်အစုံ (ရှိလျှင်)
 
 
 func _ready() -> void:
@@ -36,6 +38,9 @@ func _ready() -> void:
 	var spacer := Control.new()
 	spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	top.add_child(spacer)
+	_copy_button.text = "⧉ ကူးယူ"
+	_copy_button.pressed.connect(_on_copy_pressed)
+	top.add_child(_copy_button)
 	_fav_button.pressed.connect(_on_fav_pressed)
 	top.add_child(_fav_button)
 
@@ -133,6 +138,7 @@ func show_article(article: Dictionary) -> void:
 	_scroll.scroll_vertical = 0
 
 	_clear_body()
+	_paragraphs = []
 	_body_status.visible = false
 	_retry_button.visible = false
 	if not _article_id.is_empty():
@@ -154,6 +160,7 @@ func show_body(article_id: String, paragraphs: Array) -> void:
 	if article_id != _article_id:
 		return  # သတင်းတစ်ပုဒ်ပြောင်းသွားပြီ၊ ဟောင်းသောအဖြေကို လျစ်လျူရှု
 	_clear_body()
+	_paragraphs = paragraphs.duplicate()
 	for text in paragraphs:
 		var label := Label.new()
 		label.text = str(text)
@@ -181,6 +188,21 @@ func show_body_failed(article_id: String, reason: String = "other") -> void:
 	_body_status.text = msgs.get(reason, "စာအပြည့်အစုံ မရယူနိုင်ပါ၊ အကျဉ်းချုပ်ကိုသာ ပြထားသည်။")
 	_body_status.visible = true
 	_retry_button.visible = reason in ["region", "net", "quota", "page", "badresult", "other"]
+
+
+## သတင်းစာကို clipboard ထဲ ကူးသည်: ခေါင်းစဉ် + စာအပြည့်အစုံ (မရှိသေးလျှင် အကျဉ်းချုပ်) + မူရင်းလင့်ခ်
+func _on_copy_pressed() -> void:
+	var parts: Array[String] = [str(_article.get("title_my", ""))]
+	if not _paragraphs.is_empty():
+		for p: Variant in _paragraphs:
+			parts.append(str(p))
+	elif not str(_article.get("summary_my", "")).is_empty():
+		parts.append(str(_article.get("summary_my", "")))
+	if not _url.is_empty():
+		parts.append("မူရင်း: " + _url)
+	DisplayServer.clipboard_set("\n\n".join(parts))
+	_copy_button.text = "✓ ကူးပြီး"
+	get_tree().create_timer(1.6).timeout.connect(func() -> void: _copy_button.text = "⧉ ကူးယူ")
 
 
 func _on_fav_pressed() -> void:
