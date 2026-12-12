@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:31:20Z",
+ "updated": "2026-12-12T16:01:34Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,26 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-ccca65fc33f466",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
+   "title_my": "အသင်းတိုင်းက ကျွန်တော်တို့ကို နိုင်ချင်ကြတယ်လို့ ဘရွန်းဇ်က ချယ်ဆီးအသင်းရဲ့ စိတ်ဓာတ်ကို ချီးကျူး",
+   "summary_my": "လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်းကို 5-1 ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး ဝီမင်ဇာ့စ် စူပါလိဂ်တွင် ၅ မှတ်ဖြတ်ကာ ထိပ်ဆုံးမှ ရပ်တည်နိုင်ခဲ့သဖြင့် ချယ်ဆီးအသင်းအနေဖြင့် စံချိန်စံညွှန်းကောင်းများကို ဆက်လက်ထိန်းသိမ်းထားရမည်ဖြစ်ကြောင်း ਲൂစီ ဘရွန်းဇ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o",
+   "published": "2026-12-12T15:45:29Z"
+  },
+  {
+   "id": "a-fd710e6a38f884",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Germany’s far-right says Tesla looking to invest in Saxony-Anhalt",
+   "title_my": "ဆက်ဆွန်နီ-အန်ဟားလ်တွင် ရင်းနှီးမြှုပ်နှံရန် Tesla ကုမ္ပဏီက ရှာဖွေနေကြောင်း ဂျာမနီနိုင်ငံ၏ ακροδεξιά အဖွဲ့ ပြောကြား",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt?traffic_source=rss",
+   "published": "2026-12-12T15:29:47Z"
   },
   {
    "id": "a-bc7e30181b5860",
@@ -41,6 +61,16 @@
    "summary_my": "ဘားနမ်၏ ၁၀ နှစ်တာ အစီအစဉ်ကို လာမည့်သီတင်းပတ်တွင် ထုတ်ပြန်ရန် ရှိနေသော်လည်း ကတိကဝတ်များ၊ ရက်စွဲများနှင့် ဈေးနှုန်းများပါဝင်ကာ ယုံကြည်စိတ်ချရမည်လော။",
    "url": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo",
    "published": "2026-12-12T15:14:14Z"
+  },
+  {
+   "id": "a-9162caa6466f7a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
+   "title_my": "ဟစ်ဇ်ဘိုလာနှင့် လက်ဘနွန်အစိုးရအကြား တင်းမာမှုများ 왜 မြင့်တက်လာရသနည်း။",
+   "summary_my": "ဟစ်ဇ်ဘိုလာနှင့် လက်ဘနွန်အစိုးရအကြား တင်းမာမှုများ မြင့်တက်လာခြင်းကြောင့် လက်ဘနွန်တစ်ဝန်းတွင် ဆန္ဒပြပွဲများ ဖြစ်ပွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
+   "published": "2026-12-12T15:05:46Z"
   },
   {
    "id": "a-c97fd40debcc5e",
@@ -2996,36 +3026,6 @@
    "summary_my": "ပုံ ၁ တွင် လေယာဉ်တောင်ပံများနှင့် ဒုံးပျံတောင်ပံများ၏ ပုံစံအမျိုးမျိုးကို ပြသထားသည်။ လေယာဉ်တောင်ပံများသည် စတုဂံ၊ တြိဂံ၊ ထရပီဇွိုက် သို့မဟုတ် ဘဲဥပုံစသည့် ပုံစံအမျိုးမျိုးရှိနိုင်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/area/",
    "published": "2026-12-11T15:56:34Z"
-  },
-  {
-   "id": "a-c56581dafff38f",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Hypersonic Missions",
-   "title_my": "နာရီစပိဒ်လွန် မစ်ရှင်များ",
-   "summary_my": "လေကြောင်းပညာ အစပြုသူများအတွက် လမ်းညွှန်ချက်ဖြစ်ပြီး မည်သည့်လေယာဉ် သို့မဟုတ် အာကာသယာဉ်ဒီဇိုင်းမဆို မစ်ရှင်သတ်မှတ်ချက်ဖြင့် စတင်သည်။ လေယာဉ်မစ်ရှင်သည် ယာဉ်၏အရွယ်အစား၊ အသုံးပြုရမည့်ပစ္စည်းများနှင့် တွန်းကန်အားစနစ် အမျိုးအစားတို့ကို ဆုံးဖြတ်ပေးသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-missions/",
-   "published": "2026-12-11T15:49:19Z"
-  },
-  {
-   "id": "a-c8958ea72e14c9",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Engine Parameter Interactive",
-   "title_my": "အင်ဂျင် ပါရာမီတာ အပြန်အလှန်တုံ့ပြန်မှု",
-   "summary_my": "ဤပရိုဂရမ်သည် အပြန်အလှန်တုံ့ပြန်နိုင်ရန် ဒီဇိုင်းထုတ်ထားပြီး အသုံးပြုရန် ဝစ်ဂျက်အမျိုးမျိုး ပါရှိသည်။ ပရိုဂရမ်မျက်နှာပြင်ကို အဓိက အပိုင်း ၄ ပပိုင်း ခွဲခြားထားသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-parameter-interactive/",
-   "published": "2026-12-11T15:48:29Z"
-  },
-  {
-   "id": "a-766f42d1f6a12b",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Ramjet Propulsion",
-   "title_my": "Ramjet တွန်းကန်အားစနစ်",
-   "summary_my": "ပတ်ဝန်းကျင်ရှိ လေသည် အလုပ်လုပ်သော အရည်ဖြစ်ပြီး ၎င်းစနစ်တွင် တွန်းကန်အား မထုတ်လွှတ်မီ Ramjet ကို အမြန်နှုန်းရောက်ရှိစေရန် ဒုံးပျံကို အသုံးပြုသည်။ Ramjet သည် အပြင်ဘက်မှလေကို အသုံးပြုသောကြောင့် ဖြစ်သည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ramjet-propulsion/",
-   "published": "2026-12-11T15:48:13Z"
   }
  ]
 }
