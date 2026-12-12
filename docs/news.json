@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:01:36Z",
+ "updated": "2026-12-12T12:31:22Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,46 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-7f48a9a89866de",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Horse racing: Cheltenham’s December meeting continues but Doncaster frozen out – live",
+   "title_my": "မြင်းပြိုင်ပွဲ: Cheltenham ဒီဇင်ဘာပွဲစဉ်များ ဆက်လက်ကျင်းပနေပြီး Doncaster ပွဲစဉ် ရပ်ဆိုင်း - တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "မြေပြင် ရေခဲခဲနေမှုကြောင့် Doncaster ပွဲစဉ်ကို ဖျက်သိမ်းခဲ့ရပြီး Cheltenham ပြိုင်ကွင်းမှ ဒုတိယနေ့ ပွဲစဉ်များကို တိုက်ရိုက်ထုတ်လွှင့်တင်ဆက်ပေးနေပါသည်။",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/12/horse-racing-cheltenhams-december-meeting-continues-but-doncaster-frozen-out-live",
+   "published": "2026-12-12T12:19:20Z"
+  },
+  {
+   "id": "a-231c4e61d3adb5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+   "title_my": "ရုရှားနှင့် ယူကရိန်းတို့ အားလပ်ရက် အပစ်အခတ်ရပ်စဲရေး သဘောတူညီ: တည်မြဲနိုင်ပါ့မလား?",
+   "summary_my": "ထရမ့်က ပူတင်နှင့် ဇလန်းစကီးတို့ကို ဖုန်းခေါ်ဆိုပြီးနောက် မော်စကိုနှင့် ကိယက်ဗ်တို့က အပစ်အခတ်ရပ်စဲရေး နှစ်ရပ်နှင့် လူ 3,404 ဦး လဲလှယ်ရန် သဘောတူညီခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
+   "published": "2026-12-12T12:14:09Z"
+  },
+  {
+   "id": "a-0d0bc543c378f0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "The daily struggle of Sudanese families to access safe drinking water",
+   "title_my": "သန့်ရှင်းသော သောက်သုံးရေ ရရှိရေးအတွက် နေ့စဉ် ရုန်းကန်နေရသော ဆူဒန်မိသားစုများ",
+   "summary_my": "အွန်ဘာဒါတွင် ရေပိုက်များ ခန်းခြောက်သွားသောအခါ အီဘရာဟင် အာမက်သည် သောက်သုံးရန် စိတ်ချရခြင်း ရှိမရှိ မသိဘဲ မိသားစုအတွက် ရေဝယ်ယူနေရသည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/12/the-daily-struggle-of-sudanese-families-to-access-safe-drinking-water?traffic_source=rss",
+   "published": "2026-12-12T12:13:12Z"
+  },
+  {
+   "id": "a-74df9a2078f60c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Exiled Catalan separatist leader returns to Spain",
+   "title_my": "နိုင်ငံရပ်ခြားသို့ တိမ်းရှောင်နေရသော ကတ်တလန် ခွဲထွက်ရေး ခေါင်းဆောင် စပိန်နိုင်ငံသို့ ပြန်လည်ရောက်ရှိ",
+   "summary_my": "ဘယ်လ်ဂျီယံနိုင်ငံတွင် ၉ နှစ်ကြာ တိမ်းရှောင်နေခဲ့ပြီးနောက် ကတ်တလန် ခေါင်းဆောင်ဟောင်းနှင့် ခွဲထွက်ရေးသမား Carles Puigdemont သည် စပိန်နိုင်ငံသို့ ရောက်ရှိလာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss",
+   "published": "2026-12-12T12:09:36Z"
   },
   {
    "id": "a-20bff81543d8cc",
@@ -2986,46 +3026,6 @@
    "summary_my": "တက္ကသိုလ်ကျောင်းသူ Niamh Grant က သူမအား King’s College London က ဗြိတိန်၏ Prevent အစီအစဉ်သို့ လွှဲပြောင်းခဲ့ကြောင်း Al Jazeera သို့ ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/muslim-student-referred-to-counter-terrorism-unit-after-palestine-protests?traffic_source=rss",
    "published": "2026-12-11T14:46:43Z"
-  },
-  {
-   "id": "a-8a7a610f87c52e",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
-   "title_my": "မန်းစဖီးလ်-စပါးနှင့် ဖောရက်စ်-လီဗာပူး ပွဲစဉ်များကို BBC တွင် ထုတ်လွှင့်မည်",
-   "summary_my": "BBC Sport သည် ဇန်နဝါရီလတွင် FA ဖလား တတိယအဆင့် ပွဲစဉ်နှစ်ခုကို တိုက်ရိုက်ထုတ်လွှင့်ပြသမည်ဖြစ်ပြီး မန်းစဖီးလ်နှင့် တော့တင်ဟမ်ဟော့စပါး၊ နော်တင်ဟမ်ဖောရက်စ်နှင့် လီဗာပူးတို့၏ ပွဲစဉ်များကို ရွေးချယ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o",
-   "published": "2026-12-11T14:42:38Z"
-  },
-  {
-   "id": "a-7de3538662ba9d",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘Quad God’ Ilia Malinin lands highest-scoring element in ⁠figure skating history",
-   "title_my": "အမ်ပီအက်ဖ် ရုပ်သံလွှင့်ဌာနမှ နိုင်ငံတကာ သတင်းများ",
-   "summary_my": "အილიယာ မာလီနင်သည် တရုတ်နိုင်ငံ ချုံချုံမြို့တွင် ကျင်းပသည့် ပြိုင်ပွဲ၌ ရေခဲပြင်စကိတ်သမိုင်းတွင် အမှတ်အများဆုံးရရှိသည့် နည်းစနစ်ကို ဖန်တီးနိုင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/11/quad-god-ilia-malinin-lands-highest-scoring-element-in-figure-skating-history",
-   "published": "2026-12-11T14:30:05Z"
-  },
-  {
-   "id": "a-e04daf07d68981",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
-   "title_my": "ပူတင်က ယူကရိန်းကို သိမ်းပိုက်မှုများအကြောင်း ပြောကြားပြီး စီအိုင်အေ အကြီးအကဲက ရုရှားအခြေအနေ မကောင်းကြောင်း ပြော",
-   "summary_my": "ယူကရိန်းနိုင်ငံအတွင်း နယ်မြေသိမ်းပိုက်မှုများနှင့်ပတ်သက်၍ ရုရှား၏ ပြောဆိုချက်များကို စစ်ရေးစောင့်ကြည့်သူများက သံသယရှိနေကြပြီး လူဒါဇင်နှင့်ချီ၍ ထပ်မံသေဆုံးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss",
-   "published": "2026-12-11T14:27:56Z"
-  },
-  {
-   "id": "a-d9a7d2dd89fdec",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Football Daily | The kind of upwardly mobile humiliation most Mackems can get behind",
-   "title_my": "ဘောလုံးနေ့စဉ်သတင်း | နယူးကာဆယ် ပရိသတ်များ၏ ခါးသီးသော အတွေ့အကြုံများ",
-   "summary_my": "ဘောလုံးပရိသတ်များအကြား ပြိုင်ဆိုင်မှုနှင့် ရန်ငြိုးဖွဲ့မှုများသည် ငွေကြေးနှင့် စိတ်ပိုင်းဆိုင်ရာ ဆုံးရှုံးမှုများ ရှိစေကာမူ ထင်ရှားဆဲဖြစ်သည်။ နယူးကာဆယ်ပရိသတ်များသည် ၎င်းတို့၏အသင်း ပရီးမီးယားလိဂ်ပွဲစဉ်တွင် ရှုံးနိမ့်ခဲ့မှုကို ကြည့်ရှုခဲ့ရသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/football-daily-email-sunderland-milan",
-   "published": "2026-12-11T14:20:07Z"
   }
  ]
 }
