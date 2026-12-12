@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-12T23:01:58Z",
+ "updated": "2026-12-12T23:31:34Z",
  "articles": [
+  {
+   "id": "a-6e853ba4170f6f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+   "title_my": "အသတ်ခံရသော စားဖိုမှူး Liang Jie Cai ၏ မိသားစုက အမေရိကန်နိုင်ငံတစ်ဝှမ်း ဆန္ဒပြပွဲများတွင် စည်းလုံးညီညွတ်ကြရန် တိုက်တွန်း",
+   "summary_my": "Jacky ၏ သေဆုံးမှုအတွက် တာဝန်ယူမှုရှိရန်နှင့် ပြည်သူ့လုံခြုံရေး ပိုမိုကောင်းမွန်လာစေရန် ဆန္ဒပြသူများက မြို့ကြီးပေါင်း အနည်းဆုံး 84 မြို့၌ စနေနေ့က ဆန္ဒပြပွဲပေါင်း 100 ကျော် ကျင်းပခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
+   "published": "2026-12-12T23:17:00Z"
+  },
+  {
+   "id": "a-dd26502f3bc881",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+   "title_my": "အစွန်းရောက်ဆန့်ကျင်ရေး ဆန္ဒပြပွဲအတွင်း Ben-Gvir အား မိလ္လာရေ ပက်ဖျန်းခံရ",
+   "summary_my": "အစ္စရေးနိုင်ငံ၏ အမျိုးသားလုံခြုံရေးဝန်ကြီးဟောင်း Ben-Gvir သည် Eisenkot ၏ အစိုးရကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲများတွင် ရေပက်ကားဖြင့် ပက်ဖျန်းခြင်း ခံခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
+   "published": "2026-12-12T23:06:57Z"
+  },
+  {
+   "id": "a-a7afcf8656a093",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Tens of thousands rally against far-right AfD across Germany",
+   "title_my": "ဂျာမနီနိုင်ငံတစ်ဝှမ်း အစွန်းရောက်လက်ယာစွယ် AfD ကို ဆန့်ကျင်သူ သောင်းနှင့်ချီ ဆန္ဒပြ",
+   "summary_my": "နာဇီခေတ်နောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် အစွန်းရောက်လက်ယာစွယ် နိုင်ငံရေးသမားတစ်ဦး ပြည်နယ်ဝန်ကြီးချုပ်အဖြစ် ရွေးချယ်ခံရပြီးနောက် လူထုဆန္ဒပြပွဲကြီးများ ကျင်းပခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
+   "published": "2026-12-12T22:55:58Z"
+  },
+  {
+   "id": "a-0a99a3df185005",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Western Michigan names Brian Kelly next head coach on 5-year deal, sources say",
+   "title_my": "Western Michigan အသင်းသည် 5 နှစ်စာချုပ်ဖြင့် Brian Kelly အား နည်းပြချုပ်အသစ်အဖြစ် ခန့်အပ်ကြောင်း သတင်းရင်းမြစ်များဆို",
+   "summary_my": "Western Michigan အသင်းသည် Notre Dame နှင့် LSU အသင်းတို့၏ နည်းပြဟောင်း Brian Kelly အား စနေနေ့က ခန့်အပ်ခဲ့ပြီး သူ၏ လက်ထောက်ဘဝအများစုကို ဖြတ်သန်းခဲ့ရာ ဒေသသို့ ပြန်လည်ခေါ်ဆောင်လာခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan",
+   "published": "2026-12-12T22:41:29Z"
+  },
+  {
+   "id": "a-91e873c6e1a2d7",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Projected lottery pick Holt scores 40 as No. 13 Arizona beats Tennessee Tech",
+   "title_my": "အမှတ် ၁၃ ရှိ Arizona အသင်းက Tennessee Tech ကို အနိုင်ရရှိရာတွင် ဝင်ခွင့်ရမည်ဟု ခန့်မှန်းရသော Holt က 40 မှတ် ရယူ",
+   "summary_my": "စနေနေ့က ယှဉ်ပြိုင်ရာတွင် Caleb Holt သည် ကျောင်းစံချိန်တင် freshman အမှတ် 40 ရယူခဲ့ပြီး Motiejus Krivas ကလည်း ထူးကဲသော မှတ်တမ်းကောင်းများ ရရှိခဲ့ကာ အမှတ် ၁၃ ရှိ Arizona အသင်းက Tennessee Tech ကို 132-101 ဖြင့် အနိုင်ရခဲ့သည်။",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50763819/holt-scores-40-points-no-13-arizona-beats-tennessee-tech",
+   "published": "2026-12-12T22:41:29Z"
+  },
+  {
+   "id": "a-7b71e655b06d55",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Reports: Michigan's Dickert fires Whittingham's remaining staff",
+   "title_my": "သတင်းများအရ Michigan အသင်းမှ Dickert သည် Whittingham ၏ ကျန်ရှိနေသော ဝန်ထမ်းများကို ရာထူးမှ ထုတ်ပယ်",
+   "summary_my": "Michigan အသင်း၏ နည်းပြအသစ် Jake Dickert သည် Kyle Whittingham ၏ တစ်နှစ်တာ တာဝန်ထမ်းဆောင်မှုမှ ကျန်ရှိနေသော လက်ထောက်နည်းပြများနှင့် ကြံ့ခိုင်ရေးဝန်ထမ်းအားလုံးကို ရာထူးမှ ထုတ်ပယ်လိုက်သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50764105/reports-michigan-dickert-fires-whittingham-assistants",
+   "published": "2026-12-12T22:41:29Z"
+  },
+  {
+   "id": "a-baacbb78d65b8d",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "South Carolina's Tournebize records 1st dunk in women's college hoops in 2 years",
+   "title_my": "South Carolina မှ Tournebize သည် အမျိုးသမီးကောလိပ် ဘတ်စကက်ဘောတွင် ၂ နှစ်အတွင်း ပထမဆုံးအကြိမ်ဘောလုံးကို အထက်မှ ငုံ့စိုက်သွင်းနိုင်ခဲ့",
+   "summary_my": "South Carolina အသင်းမှ Alicia Tournebize သည် Wofford အသင်းနှင့်ပွဲစဉ်တွင် နှစ်လက်ဖြင့် ဘောလုံးကို အထက်မှ ငုံ့စိုက်သွင်းခဲ့ပြီး နှစ်နှစ်အတွင်း ပထမဆုံးအကြိမ် ယင်းကဲ့သို့သွင်းနိုင်သည့် အမျိုးသမီးကောလိပ် ဘတ်စကက်ဘော ကစားသမား ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50762329/south-carolina-alicia-tournebize-dunks-wofford",
+   "published": "2026-12-12T22:41:29Z"
+  },
+  {
+   "id": "a-4fa31c5d8e4ff0",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "VAR drama, bizarre own goal as Man City and Chelsea play out thrilling 3-3 draw",
+   "title_my": "Man City နှင့် Chelsea တို့ အကြိတ်အနယ် 3-3 ဂိုးစီဖြင့် သရေကျရာတွင် VAR ပြဿနာများနှင့် ထူးဆန်းသော ကိုယ့်ဂိုးကိုယ်သွင်းမှုများ ဖြစ်ပေါ်",
+   "summary_my": "Manchester City နှင့် Chelsea တို့သည် စနေနေ့ပွဲစဉ်တွင် VAR စစ်ဆေးမှုများနှင့် ဦးဆောင်ဂိုးများ အပြန်အလှန် ပြောင်းလဲမှုများဖြင့် အကြိတ်အနယ်ရှိခဲ့ကာ 3-3 ဂိုးစီဖြင့် သရေကျခဲ့ကြသည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50762482/man-city-chelsea-premier-league",
+   "published": "2026-12-12T22:41:29Z"
+  },
+  {
+   "id": "a-d16d2732c90237",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Jaguars rule out Washington; Dobbins to play vs. Steelers on MNF",
+   "title_my": "ဂျေဂွာစ်အသင်းမှ ဝါရှင်တန်ကို ပယ်ချလိုက်ပြီး ဒေါဘင်စ်မှာ စတီလာစ်နှင့်ပွဲတွင် ပါဝင်ကစားမည်",
+   "summary_my": "ဂျေဂွာစ်အသင်းမှ WR ပါကာ ဝါရှင်တန်သည် ပခုံးဒဏ်ရာကြောင့် တနင်္လာနေ့ညတွင် ပါဝင်ကစားမည်မဟုတ်ဘဲ အသင်းသို့ အသစ်ရောက်ရှိလာသည့် RB J.K. ဒေါဘင်စ်မှာ စတီလာစ်အသင်းနှင့်ပွဲ၌ ပါဝင်ကစားမည်ဖြစ်သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+   "published": "2026-12-12T22:41:29Z"
+  },
   {
    "id": "a-f8520bbe091f1b",
    "source": "BBC Sport",
@@ -2919,100 +3009,6 @@
    "url": "https://www.espn.com/boxing/story/_/id/50754065/fury-vs-joshua-jake-paul-betting-1m",
    "published": "2026-12-11T21:30:00Z",
    "body_skip": true
-  },
-  {
-   "id": "a-a567b741461ac1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-   "title_my": "ရုရှား-ယူကရိန်း အားလပ်ရက် အပစ်အခတ်ရပ်စဲရေး အဆိုပြုချက်ကို ပူတင်နှင့် ဇလန်းစကီး ထောက်ခံ",
-   "summary_my": "အမေရိကန်သမ္မတ ထရမ့်က နှစ်သစ်ကူးနှင့် ခရစ်ယာန်သစ် အိုသိုဒေါ့ဇ် အားလပ်ရက်များအတွင်း ယာယီအပစ်အခတ်ရပ်စဲသွားမည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
-   "published": "2026-12-11T21:26:44Z",
-   "body_tries": 1
-  },
-  {
-   "id": "a-6bdb78f45f409b",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Ryanair reports data breach, affecting half a million passengers",
-   "title_my": "ခရီးသည် ငါးသိန်းကျော် ထိခိုက်စေခဲ့သည့် ဒေတာပေါက်ကြားမှု Ryanair ကုမ္ပဏီတွင် ဖြစ်ပွား",
-   "summary_my": "ဗြိတိန်အရောင်းအဝယ်ပလက်ဖောင်း Gumtree တွင်လည်း သုံးစွဲသူများ၏ ကိုယ်ရေးအချက်အလက်များကို ထိခိုက်စေခဲ့သည့် ဆိုက်ဘာလုံခြုံရေးဆိုင်ရာ ဖြစ်ရပ်တစ်ခု ဖြစ်ပွားခဲ့ကြောင်း သတင်းထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-   "published": "2026-12-11T21:22:27Z"
-  },
-  {
-   "id": "a-df5b8031f3cd1b",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "VMware now requires “entitlement-verified logins” to access support articles",
-   "title_my": "ပံ့ပိုးကူညီရေး ဆောင်းပါးများကို ကြည့်ရှုရန် VMware သည် ခွင့်ပြုချက်အတည်ပြုထားသည့် လော့ဂ်အင်ဝင်ရောက်မှုများကို ယခုအခါ လိုအပ်လာ",
-   "summary_my": "၎င်းသည် ပလက်ဖောင်းလုံခြုံရေးကို ပိုမိုအားကောင်းလာစေမည်ဖြစ်ကြောင်း Broadcom က Ars သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-   "published": "2026-12-11T21:21:37Z"
-  },
-  {
-   "id": "a-23abc4b6cd160c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Blind BBC News correspondent has surgery to remove both eyes",
-   "title_my": "မျက်စိမမြင်ရသည့် BBC သတင်းထောက် မျက်လုံးနှစ်ဖက်လုံးကို ခွဲစိတ်ဖယ်ရှား",
-   "summary_my": "Sean Dilley သည် မွေးရာပါ မျက်စိကွယ်နေသူဖြစ်ပြီး ၂၀၁၄ ခုနှစ်တွင် ကျန်ရှိနေသေးသော အမြင်အာရုံကိုပါ ဆုံးရှုံးခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6n4kn94j17wo",
-   "published": "2026-12-11T21:21:32Z"
-  },
-  {
-   "id": "a-422af2bc81d1ba",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-   "title_my": "ယူကရိန်းနိုင်ငံ Zaporizhzhia တွင် ရုရှားတို့၏ ဘတ်စ်ကားကို တိုက်ခိုက်မှုကြောင့် လူ ၂၀ သေဆုံး",
-   "summary_my": "ယူကရိန်းနိုင်ငံ Zaporizhzhia ရှိ မြို့ပြဘတ်စ်ကားတစ်စီးအပေါ် ရုရှားတို့၏ တိုက်ခိုက်မှုကြောင့် လူ ၂၀ သေဆုံးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
-   "published": "2026-12-11T21:15:44Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-5f73a811033a73",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Police swarm scene of Milwaukee mosque shooting",
-   "title_my": "மில்ဝေါကီ (Milwaukee) ဗလီတွင် ပစ်ခတ်မှုဖြစ်ပွားရာ ရဲတပ်ဖွဲ့ အလုံးအရင်းဖြင့် ရောက်ရှိ",
-   "summary_my": "အမေရိကန်ပြည်ထောင်စု Wisconsin ပြည်နယ် Milwaukee မြို့ရှိ ဗလီတစ်ဗလီတွင် ဖြစ်ပွားခဲ့သည့် ပစ်ခတ်မှုတစ်ခုကို ရဲတပ်ဖွဲ့က တုံ့ပြန်ဆောင်ရွက်နေသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss",
-   "published": "2026-12-11T21:15:32Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-b4e7ffbbaa7835",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
-   "title_my": "နေတန်ယာဟု ရာထူးမှ ထွက်ခွာခြင်းကို မမ်ဒါနီ ကြိုဆိုပြီး ဂါဇာလူမျိုးတုန်းသတ်ဖြတ်မှုကို အဆုံးသတ်ရန် တောင်းဆို",
-   "summary_my": "နူးယောက်မြို့တော်ဝန် Zohran Mamdani က Benjamin Netanyahu သည် အစ္စရေးဝန်ကြီးချုပ်ရာထူးမှ ထွက်ခွာသွားခြင်းကို ကြိုဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
-   "published": "2026-12-11T21:11:36Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-843520a241b93f",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "The Weeknd, Xaviersobased, and All the Songs You Need to Know This Week",
-   "title_my": "The Weeknd၊ Xaviersobased နှင့် ယခုအပတ်တွင် သင်သိထားသင့်သော သီချင်းများ",
-   "summary_my": "ယခုအပတ်၏ အကောင်းဆုံး တေးဂီတအသစ်များကို ရှာဖွေနေပါသလား။ ကျွန်ုပ်တို့၏ Songs You Need to Know ပလေးလစ်ကို ကြည့်ရှုပါ။",
-   "url": "https://www.rollingstone.com/music/music-features/the-weeknd-justice-xaviersobased-songs-you-need-to-know-1235674478/",
-   "published": "2026-12-11T21:00:53Z"
-  },
-  {
-   "id": "a-693dbb411250cd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why India’s Modi visit to Canada is dividing the diaspora",
-   "title_my": "အိန္ဒိယဝန်ကြီးချုပ် မိုဒီ ကနေဒါနိုင်ငံသို့ သွားရောက်လည်ပတ်ခြင်းက Diaspora အသိုက်အဝန်းကြား အဘယ်ကြောင့် ကွဲပြားမှုများ ဖြစ်စေသနည်း",
-   "summary_my": "အိန္ဒိယဝန်ကြီးချုပ် ကနေဒါနိုင်ငံသို့ ရောက်ရှိလာသည်နှင့်အမျှ အချို့သောအသိုက်အဝန်းများက ၎င်း၏ခရီးစဉ်ကို လက်ခံကြိုဆိုခဲ့ကြပြီး အချို့က ကန့်ကွက်ခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
-   "published": "2026-12-11T20:58:33Z"
   }
  ]
 }
