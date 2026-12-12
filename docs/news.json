@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:31:12Z",
+ "updated": "2026-12-12T04:01:33Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,36 @@
    "body_skip": true
   },
   {
+   "id": "a-3e2ead96b904b0",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Anthony Joshua beats Tyson Fury on points as heavyweight grudge match falls flat",
+   "title_my": "အန်တိုနီ ဂျိုရွှာူးသည် တိုင်ဆန် ဖျူရီကို အမှတ်ဖြင့် အနိုင်ယူ",
+   "summary_my": "ဂျိုရွှာူးသည် အများစုဆန္ဒမဲဖြင့် အနိုင်ရရှိကာ သုံးကြိမ်မြောက် ကမ္ဘာ့ချန်ပီယံ ဖြစ်လာခဲ့သည်။ ပွဲစဉ်မှာ မျှော်လင့်ထားသလို အပြတ်အသတ် အနိုင်အရှုံး မပေါ်ဘဲ ငြီးငွေ့စရာကောင်းသည့် ပုံစံဖြင့် ပြီးဆုံးခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-beats-tyson-fury-on-points-as-heavyweight-grudge-match-falls-flat",
+   "published": "2026-12-12T03:50:48Z"
+  },
+  {
+   "id": "a-ae3f0d9ec9f271",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Milwaukee mosque shooting: What to know about gunman",
+   "title_my": "မီလ်ဝေါကီ ဗလီပစ်ခတ်မှု၊ သေနတ်သမားအကြောင်း သိကောင်းစရာများ",
+   "summary_my": "အမေရိကန် မီဒီယာများက တရားဥပဒေစိုးမိုးရေး အရာရှိများကို ကိုးကား၍ အသက် ၁၉ နှစ်အရွယ် သေနတ်သမားမှာ ကိုင်ဒန် ဖစ်တရယ် ဖြစ်ကြောင်း ဖော်ပြခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+   "published": "2026-12-12T03:41:25Z"
+  },
+  {
+   "id": "a-bf67330278220a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
+   "title_my": "အန်တိုနီ ဂျိုရွှာူးသည် ဟဲဗီးဝိတ် လက်ဝှေ့ပွဲတွင် တိုင်ဆန် ဖျူရီကို အမှတ်ဖြင့် အနိုင်ယူ",
+   "summary_my": "ဂျိုရွှာူးက ဖျူရီကို 114-114၊ 116-112 နှင့် 116-112 ဖြင့် အနိုင်ရရှိခဲ့ပြီး လစ်လပ်နေသော WBA ခါးပတ်ကို ရယူကာ သုံးကြိမ်မြောက် ကမ္ဘာ့ချန်ပီယံ ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss",
+   "published": "2026-12-12T03:37:10Z"
+  },
+  {
    "id": "a-56658a3c8b215c",
    "source": "BBC News",
    "category": "world",
@@ -21,6 +51,16 @@
    "summary_my": "ကာဒิဖ်မြို့တွင် ကျင်းပခဲ့သော စိတ်လှုပ်ရှားစရာမရှိသည့် ပွဲစဉ်၌ အန်တိုနီဂျိုရှူဝါက တိုက်စစ်မပြနိုင်သည့် တိုင်ဆန်ဖူဂျူကို အမှတ်ဖြင့် အနိုင်ယူခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo",
    "published": "2026-12-12T03:26:18Z"
+  },
+  {
+   "id": "a-6d9a7d548488ef",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Maryland declares State of Emergency over cyberattacks",
+   "title_my": "မေရီလန်းပြည်နယ်တွင် ဆိုက်ဘာတိုက်ခိုက်မှုများကြောင့် အရေးပေါ်အခြေအနေ ကြေညာ",
+   "summary_my": "အမေရိကန်နိုင်ငံတစ်ဝှမ်းရှိ အစိုးရ ဝက်ဘ်ဆိုက်များကို ဆိုက်ဘာတိုက်ခိုက်မှုများက ပိတ်ဆို့သွားစေပြီးနောက် မေရီလန်းပြည်နယ် အုပ်ချုပ်ရေးမှူး ဝက်စ် မိုးက အရေးပေါ်အခြေအနေ ကြေညာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+   "published": "2026-12-12T03:14:14Z"
   },
   {
    "id": "a-d0eacf57ee1874",
@@ -1235,8 +1275,7 @@
    "title_my": "အချက်အလက် ဟက်ခ်ခံရပြီးနောက် Labour ပါတီ၏ စနစ်များ သီတင်းပတ်ကုန်တွင် အလုပ်မလုပ်တော့",
    "summary_my": "သတင်းအချက်အလက် ကော်မရှင်နာရုံး (ICO) က Labour ပါတီသည် အချက်အလက် ပေါက်ကြားမှုနှင့်ပတ်သက်၍ တရားဝင်အစီရင်ခံစာ တင်သွင်းခဲ့ကြောင်း အတည်ပြုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o",
-   "published": "2026-12-11T18:21:16Z",
-   "has_body": true
+   "published": "2026-12-11T18:21:16Z"
   },
   {
    "id": "a-77247b0cf1c278",
@@ -1246,8 +1285,7 @@
    "title_my": "Rivian R2 ကို မောင်းနှင်စဉ် CarPlay ကို အဘယ်ကြောင့် လက်မလွတ်ခဲ့ရသနည်း",
    "summary_my": "Rivian ၏ UI/UX သည် ကျွန်ုပ်ကို အထင်ကြီးစေသော်လည်း CarPlay မပါဘဲ နေထိုင်ရခြင်းသည် ကုန်ကျစရိတ် ရှိနိုင်ပါသည်။",
    "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-   "published": "2026-12-11T18:13:47Z",
-   "has_body": true
+   "published": "2026-12-11T18:13:47Z"
   },
   {
    "id": "a-cb2696ac5fa082",
@@ -1257,8 +1295,7 @@
    "title_my": "ဤသည်မှာ Microsoft ၏ Windows 11 နောက်ခံပုံအသစ် ဖြစ်သည်",
    "summary_my": "လအစောပိုင်းက Windows 11 ၏ မူလနောက်ခံပုံကို ပြောင်းလဲရန် စီစဉ်နေကြောင်း ကျွန်ုပ်ဖော်ပြခဲ့သည်။ ယနေ့တွင် Microsoft သည် Bloom နောက်ခံပုံနေရာတွင် အစားထိုးမည့် ဒီဇိုင်းအသစ်များကို ပြသနေပြီ ဖြစ်သည်။",
    "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-   "published": "2026-12-11T18:10:38Z",
-   "has_body": true
+   "published": "2026-12-11T18:10:38Z"
   },
   {
    "id": "a-dadb383070afd7",
@@ -1268,8 +1305,7 @@
    "title_my": "ဆာဗာပြဿနာကြောင့် Logitech ၏ Harmony ရီမုတ်များသည် တုံ့ပြန်မှုမရှိတော့ခြင်း သို့မဟုတ် နှေးကွေးနေခြင်း",
    "summary_my": "လွန်ခဲ့သည့် နှစ်ရက်အတွင်း Logitech Harmony Reddit တွင် အသုံးပြုသူများက ၎င်းတို့၏ ရီမုတ်များ နှေးကွေးသွားကြောင်း သတင်းပို့ခဲ့ကြသည်။",
    "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-   "published": "2026-12-11T18:09:24Z",
-   "has_body": true
+   "published": "2026-12-11T18:09:24Z"
   },
   {
    "id": "a-9be0391b1c9f10",
@@ -3049,46 +3085,6 @@
    "summary_my": "ပထမဆုံး ကလေးငယ်ကို မျှော်လင့်နေသည့် အမျိုးသမီးငယ်တစ်ဦးအတွက် အရိုးရှင်းဆုံး အစားအစာများပင်လျှင် အိမ်မက်တစ်ခု ဖြစ်လာခဲ့သည်။",
    "url": "https://www.aljazeera.com/features/longform/2026/12/11/in-gaza-i-dream-of-tomatoes-and-baby-clothes?traffic_source=rss",
    "published": "2026-12-11T10:27:09Z"
-  },
-  {
-   "id": "a-79a4d8a2003cdd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russian strikes kill six, target key infrastructure across Ukraine",
-   "title_my": "ရုရှား၏ တိုက်ခိုက်မှုများကြောင့် 6 ဦး သေဆုံး၊ ယူကရိန်းတစ်ဝန်းရှိ အဓိက အခြေခံအဆောက်အအုံများကို ပစ်မှတ်ထား",
-   "summary_my": "ရုရှားသည် နိုင်ငံကို ပိုင်းခြားထားသည့် အဓိက တံတားများကို တိုက်ခိုက်ခြင်းဖြင့် ယူကရိန်းကို နှစ်ပိုင်း ခွဲခြားရန် ကြိုးပမ်းနေကြောင်း သမ္မတ Zelenskyy က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
-   "published": "2026-12-11T10:26:24Z"
-  },
-  {
-   "id": "a-e3fa07a1816ada",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Reframing Morocco: Fatna’s Story",
-   "title_my": "မော်ရိုကိုကို အမြင်သစ်ဖြင့် ရှုမြင်ခြင်း- Fatna ၏ ဇာတ်လမ်း",
-   "summary_my": "လူ့အခွင့်အရေး လှုပ်ရှားသူတစ်ဦးသည် 1970 ပြည့်လွန်နှစ်များက မော်ရိုကိုတွင် မိမိကိုယ်တိုင် ထောင်ဒဏ်ကျခံခဲ့ရမှုကို ရင်ဆိုင်ရင်း အကျဉ်းသားလူငယ်များထံ ရုပ်ရှင်အတတ်ပညာကို ယူဆောင်ပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/witness/2026/12/11/reframing-morocco-fatnas-story?traffic_source=rss",
-   "published": "2026-12-11T10:19:00Z"
-  },
-  {
-   "id": "a-8aa1e39c87dd18",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Jazz’s Keyonte George sinks Lakers in final second thriller – NBA roundup",
-   "title_my": "ဂျက်ဇ်အသင်း၏ ကီးယွန်တီ ဂျော့ချ်က နောက်ဆုံးစက္ကန့်တွင် လޭကာ့စ်ကို အနိုင်ယူ - NBA သုံးသပ်ချက်",
-   "summary_my": "ယူတာဂျက်ဇ်အသင်းသည် ၁၂၀-၁၁၉ ဂိုးဖြင့် လော့စ်အိန်ဂျလိစ် လޭကာ့စ်အသင်းကို အနိုင်ယူခဲ့ပြီး ရော့ကက်စ်၊ ဝါริယာ့စ်နှင့် မာဗရစ်ခ်စ်အသင်းတို့လည်း အနိုင်ရရှိခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/11/jazzs-keyonte-george-sinks-lakers-in-final-second-of-nba-thriller?traffic_source=rss",
-   "published": "2026-12-11T10:13:45Z"
-  },
-  {
-   "id": "a-d3a3bf16ba7fc1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Eamonn Holmes death like losing a member of my family, says Hunniford",
-   "title_my": "အီမွန် ဟုန်း သေဆုံးရခြင်းသည် မိသားစုဝင်တစ်ဦး ဆုံးရှုံးရသကဲ့သို့ပင်ဖြစ်သည်ဟု ဟန်နီဖို့ဒ် ပြော",
-   "summary_my": "ကြာသပတေးနေ့တွင် ကွယ်လွန်သွားခဲ့သည့် အသက် ၆၇ နှစ်အရွယ်ရှိ သူသည် ၂၀၂၆ ခုနှစ် ဧပြီလက ရရှိခဲ့သော လေဖြတ်ရောဂါမှ ပြန်လည်သက်သာလာခဲ့သူဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro",
-   "published": "2026-12-11T10:07:10Z"
   }
  ]
 }
