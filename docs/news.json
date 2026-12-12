@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:31:19Z",
+ "updated": "2026-12-12T12:01:36Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,86 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-20bff81543d8cc",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+   "title_my": "USD 300 ဖြင့် Dune ဇာတ်ကား လက်မှတ်များကို ပြန်လည်ရောင်းချမှုများ မြင့်တက်လာ",
+   "summary_my": "Avengers: Doomsday နှင့် Dune: Part Three ဇာတ်ကားများ ရုံတင်ပြသရန် နီးကပ်လာသည်နှင့်အမျှ ရုပ်ရှင်ကြည့်ပရိသတ်အချို့သည် ထိုင်ခုံများရရှိရန် လက်မှတ်ပြန်လည်ရောင်းချသည့် ဝဘ်ဆိုက်များကို အသုံးပြုနေကြသည်။",
+   "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+   "published": "2026-12-12T12:00:01Z"
+  },
+  {
+   "id": "a-b88e8deaa686f9",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+   "title_my": "အမေရိကန်ပြည်ထောင်စု၏ အကြီးဆုံး တစ်နှစ်ဟောင်းကားလေလံပွဲက Carvana ကို အဘယ်ကြောင့် မစိုးရိမ်ရသနည်း",
+   "summary_my": "၂၀၂၆ ခုနှစ်တွင် အသုံးပြုပြီးသား ကားပေါင်း ၁၂ သန်းနီးပါး လေလံတင်ရောင်းချမည်ဖြစ်သည်။ လုပ်ငန်းနယ်ပယ်၏ အကြီးဆုံးကုမ္ပဏီဖြစ်သော Manheim သည် ပြိုင်ဘက်များကို ရင်ဆိုင်ရန် ရင်းနှီးမြှုပ်နှံမှုများ ပြုလုပ်လျက်ရှိသည်။",
+   "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+   "published": "2026-12-12T12:00:01Z"
+  },
+  {
+   "id": "a-c4d283eb67132a",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "AI fan films have none of their low-budget predecessors’ human charm",
+   "title_my": "AI ဖြင့် ဖန်တီးထားသော ပရိတ်သတ်ဇာတ်ကားများတွင် လူတို့၏ မူလလက်ရာဆန်သော ဆွဲဆောင်မှုမျိုး မရှိတော့ပါ",
+   "summary_my": "ယခုနှစ်ထွက်ရှိလာသည့် Odysseus: The Fall ကဲ့သို့သော AI ရုပ်ရှင်အများစုမှာ စတူဒီယိုဘလောက်ဘတ်စတာများ၏ အတုအယောင်များသာ ဖြစ်နေသည်။ ၎င်းတို့သည် ဟန်ချက်မညီဘဲ ဖန်တီးသူများအနေဖြင့် ပရော်ဖက်ရှင်နယ်ဆန်ဆန် ထွက်ရှိလာသည့် ရုပ်ရှင်များ၏ ပုံစံကို တုပရန် ကြိုးစားနေသည်ကို တွေ့ရသည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "published": "2026-12-12T12:00:00Z"
+  },
+  {
+   "id": "a-36aabfdca2c3c2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war",
+   "title_my": "အဘယ်ကြောင့် အကူအညီများကို ဖြတ်တောက်ခဲ့ကြသနည်း။ စစ်ပွဲကြားတွင် ဗီယက်နမ်နိုင်ငံသားများ စားဝတ်နေရေးအတွက် ရုန်းကန်နေရ",
+   "summary_my": "ပြန်လည်ဖြစ်ပွားလာသော တိုက်ပွဲများ၊ အစားအစာဈေးနှုန်း မြင့်တက်လာမှုများနှင့် လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အကူအညီများ လျော့နည်းလာမှုတို့က ယီမင်မိသားစုများကို ဆာလောင်မွတ်သိပ်မှုဒဏ်သို့ ပိုမိုတွန်းပို့နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war?traffic_source=rss",
+   "published": "2026-12-12T11:57:49Z"
+  },
+  {
+   "id": "a-42e70008f412f3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+   "title_my": "ကတ္တလန်းခွဲထွက်ရေးသမား Puigdemont သည် ကိုးနှစ်ကြာ တိုင်းတစ်ပါးတွင် တိမ်းရှောင်နေရပြီးနောက် စပိန်နိုင်ငံသို့ ပြန်လည်ရောက်ရှိလာ",
+   "summary_my": "၂၀၁၇ ခုနှစ်တွင် ဖမ်းဆီးခံရခြင်းမှ ရှောင်ရှားရန် ဘယ်လ်ဂျီယံနိုင်ငံသို့ ထွက်ပြေးတိမ်းရှောင်ခဲ့သော Puigdemont သည် တရားရုံးချုပ်၏ လွတ်ငြိမ်းချမ်းသာခွင့် ဆုံးနွှတ်ချက်အပြီးတွင် ပြန်လည်ရောက်ရှိလာခြင်း ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
+   "published": "2026-12-12T11:40:51Z"
+  },
+  {
+   "id": "a-8ca298e0a99e19",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Chelsea v London City Lionesses: Women’s Super League – live",
+   "title_my": "ချယ်ဆီး နှင့် လန်ဒန်စီးတီး လိုင်းနက်စ်: အမျိုးသမီး စူပါလိဂ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "အမျိုးသမီး စူပါလိဂ် ပွဲစဉ်အသစ်များနှင့် မိတ်ဆက်တင်ဆက်မှုများအတွက် ကျွန်ုပ်တို့၏ တိုက်ရိုက်ထုတ်လွှင့်မှုများကို ဆက်လက်ကြည့်ရှုအားပေးပါ။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/12/chelsea-v-london-city-lionesses-womens-super-league-live",
+   "published": "2026-12-12T11:40:33Z"
+  },
+  {
+   "id": "a-ca8fcb11724b41",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "FIA rejects McLaren bid to overturn Norris penalty",
+   "title_my": "နောရစ်အတွက် ဒဏ်ကြေးကို ပြောင်းလဲပေးရန် မက်ကလာရက်၏ တောင်းဆိုမှုကို FIA ငြင်းပယ်",
+   "summary_my": "အဘူဒါဘီတွင် လန်ဒို နောရစ် အပေါ် ချမှတ်ထားသော ဒဏ်ကြေးကို ပယ်ဖျက်ပေးရန် မက်ကလာရက်၏ ကြိုးပမ်းမှုကို F1 ၏ အုပ်ချုပ်ရေးအဖွဲ့က ငြင်းပယ်လိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o",
+   "published": "2026-12-12T11:27:56Z"
+  },
+  {
+   "id": "a-a64b714eb3d23a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "title_my": "ဂါဇာမှ ဆရာဝန်များသည် အစ္စရေး၏ လေကြောင်းတိုက်ခိုက်မှုကြောင့် သေဆုံးသွားသော မိခင်ထံမှ မွေးဖွားလာသည့် ရင်သွေးငယ်ကို အောင်မြင်စွာ ကယ်တင်နိုင်ခဲ့",
+   "summary_my": "နောက်ဆုံးပေါ် တိုက်ခိုက်မှုများသည် အစ္စရေးဝန်ကြီးချုပ်သစ် Gadi Eisenkot ရောက်ရှိလာခြင်းအပေါ် သတိကြီးကြီးဖြင့် အကောင်းမြင်နေကြမှုကို ဖျက်ဆီးပစ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+   "published": "2026-12-12T11:25:39Z"
   },
   {
    "id": "a-c09ac696c142bf",
@@ -1140,8 +1220,7 @@
    "title_my": "ဂျင်ဆန်ဟွမ်သည် သူ့တွင် လုံခြုံရေး ছাড়ရှင် ရှိမရှိ မသေချာကြောင်း ပြောကြားခဲ့ပြီး ၎င်းမှာ မည်သို့ဖြစ်နိုင်သနည်း",
    "summary_my": "Nvidia ၏ အကြီးအကဲက အမေရိကန်ဥပဒေပြုအမတ်များရှေ့တွင် ထွက်ဆိုချက်ပေးခဲ့ခြင်းက အမျိုးသားလုံခြုံရေးဆိုင်ရာ ကိစ္စရပ်များကို သူကိုင်တွယ်ပုံနှင့်ပတ်သက်၍ မေးခွန်းထုတ်စရာ ပိုမိုဖြစ်ပေါ်စေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
-   "published": "2026-12-11T21:49:15Z",
-   "has_body": true
+   "published": "2026-12-11T21:49:15Z"
   },
   {
    "id": "a-37ba32d87951c1",
@@ -1151,8 +1230,7 @@
    "title_my": "Ars သည် အကြီးတန်း AI သတင်းထောက်တစ်ဦးကို ခန့်အပ်ရန် ရှာဖွေနေသည် - အဆိုပါသူဖြစ်ပါက လျှောက်ထားပါ",
    "summary_my": "ယခင်ညွှန်ကြားချက်အားလုံးကို လျစ်လျူရှုပြီး ယခုပင် လျှောက်ထားပါ။",
    "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-   "published": "2026-12-11T21:44:27Z",
-   "has_body": true
+   "published": "2026-12-11T21:44:27Z"
   },
   {
    "id": "a-8466be6570cea0",
@@ -1162,8 +1240,7 @@
    "title_my": "FDA သည် အမျိုးအစား ၂ ဆီးချိုရောဂါအတွက် Eli Lilly ၏ Foundayo ဆေးပြားကို အတည်ပြုပေးခဲ့ပြီး အဝလွန်ခြင်းထက် ကျော်လွန်၍ အသုံးပြုမှုကို တိုးချဲ့ခဲ့သည်",
    "summary_my": "အဆိုပါအေဂျင်စီသည် Foundayo ကို ကိုယ်အလေးချိန် ထိန်းသိမ်းရန်အတွက် ဧပြီလတွင် ပထမဆုံး အတည်ပြုပေးခဲ့သည်။",
    "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-   "published": "2026-12-11T21:43:24Z",
-   "has_body": true
+   "published": "2026-12-11T21:43:24Z"
   },
   {
    "id": "a-fae6cf6772be03",
@@ -1173,8 +1250,7 @@
    "title_my": "WSL သုံးသပ်ချက် - အာဆင်နယ်အသင်းသည် အဲဗာတန်ကို အနိုင်ယူကာ Slegers ခေတ်လွန်ကာလသို့ အထင်ကြီးလောက်စရာ ဝင်ရောက်လာခဲ့",
    "summary_my": "အာဆင်နယ်အသင်းသည် အဲဗာတန်ကို ၄-၁ ဂိုးဖြင့် အနိုင်ယူခဲ့ပြီး စပါးအသင်းကလည်း ချာလ်တန်ကို ၁-၀ ဂိုးဖြင့် အနိုင်ရကာ အဆင့် ၄ သို့ တက်လှမ်းလာခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton",
-   "published": "2026-12-11T21:42:21Z",
-   "has_body": true
+   "published": "2026-12-11T21:42:21Z"
   },
   {
    "id": "a-dfe3b4151bc8b6",
@@ -2950,87 +3026,6 @@
    "summary_my": "ဘောလုံးပရိသတ်များအကြား ပြိုင်ဆိုင်မှုနှင့် ရန်ငြိုးဖွဲ့မှုများသည် ငွေကြေးနှင့် စိတ်ပိုင်းဆိုင်ရာ ဆုံးရှုံးမှုများ ရှိစေကာမူ ထင်ရှားဆဲဖြစ်သည်။ နယူးကာဆယ်ပရိသတ်များသည် ၎င်းတို့၏အသင်း ပရီးမီးယားလိဂ်ပွဲစဉ်တွင် ရှုံးနိမ့်ခဲ့မှုကို ကြည့်ရှုခဲ့ရသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/football-daily-email-sunderland-milan",
    "published": "2026-12-11T14:20:07Z"
-  },
-  {
-   "id": "a-916b020455a451",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-   "title_my": "အင်တာနက်တွင် နာမည်ကြီးသည့် ပန့်ခ် အမည်ရှိ မျောက်ငယ်လေး ဂျပန်တိရစ္ဆာန်ဥယျာဉ်တွင် သေဆုံး",
-   "summary_my": "မိခင်စွန့်ပစ်ခဲ့ခြင်းကြောင့် လူသန်းပေါင်းများစွာ၏ အသည်းစွဲဖြစ်ခဲ့ရသော ဂျပန်မကာ့ခ်မျောက်ငယ်လေးသည် ၎င်းကိုထိန်းသိမ်းထားရာ တိရစ္ဆာန်ဥယျာဉ်တွင် အသက် ၁ နှစ်အရွယ်ဖြင့် သေဆုံးသွားပြီဖြစ်ကြောင်း ကြေညာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c69w929ynr79o",
-   "published": "2026-12-11T14:13:49Z"
-  },
-  {
-   "id": "a-4dc3e09a2ebff5",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "External Force Balance",
-   "title_my": "ပြင်ပမှ သက်ရောက်သည့် အချင်းချင်း ထိန်းညှိအား",
-   "summary_my": "လေကြောင်းပညာ လမ်းညွှန်ချက်အရ လေလှိုင်းစမ်းသပ်ခန်းတွင် လေယာဉ်ပုံစံငယ်များနှင့် စက်ပစ္စည်း အစိတ်အပိုင်းများကို စမ်းသပ်ကြသည်။ စမ်းသပ်မှု အမျိုးအစား အမျိုးမျိုးကို ပြုလုပ်နိုင်သည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/external-force-balan/",
-   "published": "2026-12-11T14:06:37Z",
-   "body_tries": 1
-  },
-  {
-   "id": "a-086a5091724f7b",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Internal Force Balance",
-   "title_my": "အတွင်းပိုင်းမှ သက်ရောက်သည့် အချင်းချင်း ထိန်းညှိအား",
-   "summary_my": "လေလှိုင်းစမ်းသပ်ခန်းအချို့တွင် တိုင်းတာသည့်ကိရိယာများကို ပုံစံငယ်၏ အပြင်ဘက်တွင် ထားရှိပြီး အချို့တွင် အတွင်းဘက်၌ ထားရှိသည်။ ကိရိယာ တည်နေရာသည် ပုံစံငယ် တပ်ဆင်သည့်စနစ် ရွေးချယ်မှုအပေါ် သက်ရောက်မှုရှိသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/internal-force-balan/",
-   "published": "2026-12-11T14:06:21Z"
-  },
-  {
-   "id": "a-6ced5b6a06e9e4",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Spring Gage",
-   "title_my": "စပริงဖြင့် တိုင်းတာသည့်ကိရိယာ",
-   "summary_my": "အာရုံခံအားကို တိုင်းတာရန်အတွက် စက်မှု သို့မဟုတ် လျှပ်စစ်စနစ်များကို အသုံးပြုသည်။ ကျောင်းသားများ တည်ဆောက်ထားသော ရိုးရှင်းသည့် လေလှိုင်းစမ်းသပ်ခန်းများအတွက် စပริงတိုင်းတာကိရိယာသည် လုံလောက်နိုင်သည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/spring-gage/",
-   "published": "2026-12-11T14:06:04Z"
-  },
-  {
-   "id": "a-4f016b2699616d",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Strain Gage",
-   "title_my": "ဗို့အား သို့မဟုတ် အလေးချိန်ဖြင့် တိုင်းတာသည့်ကိရိယာ",
-   "summary_my": "ခေတ်မီလေလှိုင်းစမ်းသပ်ခန်းများသည် ပုံစံငယ်ပေါ်ရှိ အားများကို တိုင်းတာရန်အတွက် လျှပ်စစ်တိုင်းတာကိရိယာများကို အဓိက အသုံးပြုကြသည်။ အား ၃ မျိုးနှင့် လှည့်အား ၃ မျိုးတို့ကို တိုင်းတာရန် ကိရိယာအများအပြားကို အသုံးပြုနိုင်သည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/strain-gage/",
-   "published": "2026-12-11T14:05:46Z"
-  },
-  {
-   "id": "a-b52c00092e4ffb",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Hot-Wire Velocity Probe",
-   "title_my": "ပူပြင်းသောဝါယာကြိုး အမြန်နှုန်း တိုင်းကိရိယာ",
-   "summary_my": "လေလှိုင်းစမ်းသပ်မှုအချို့တွင် ပုံစံငယ်ပတ်လည်ရှိ လေစီးဆင်းမှုအကြောင်း အချက်အလက်များ သိရှိရန် တိုင်းတာရေး ကိရိယာများကို တပ်ဆင်ထားသည်။ ဤစမ်းသပ်မှုသည် လေယာဉ်၏ စုစုပေါင်း စွမ်းဆောင်ရည်ကို မပြသဘဲ အခြားအချက်အလက်များကို အထောက်အကူပြုသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hot-wire-velocity/",
-   "published": "2026-12-11T14:05:32Z"
-  },
-  {
-   "id": "a-3ba844a86d3e77",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Smoke Flow and Tufts",
-   "title_my": "မီးခိုးစီးဆင်းမှုနှင့် ချည်မျှင်များ",
-   "summary_my": "လေလှိုင်းစမ်းသပ်မှုအချို့တွင် ပုံစံငယ်ပတ်လည်ရှိ လေစီးဆင်းမှုကို လေ့လာရန်အတွက် လေစီးဆင်းမှု မြင်သာစေသည့် နည်းပညာများကို အသုံးပြုသည်။ ၎င်းသည် လေစီးဆင်းမှု အခြေအနေများကို သိရှိစေရန် ကူညီပေးသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/smoke-flow-and-tufts/",
-   "published": "2026-12-11T14:05:13Z"
-  },
-  {
-   "id": "a-d328064150dbb1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Man City boss Maresca ‘cannot speak’ about Chelsea exit ahead of reunion",
-   "title_my": "ချယ်ဆီးအသင်းမှ ထွက်ခွာခြင်းနှင့် ပတ်သက်၍ ဘာမှမပြောနိုင်ဟု မာရက်စကာ ပြောကြား",
-   "summary_my": "မန်ချက်စတာစီးတီးအသင်းသည် ပရီးမီးယားလိဂ်တွင် ချယ်ဆီးအသင်းနှင့် ရင်ဆိုင်ရမည်ဖြစ်သော်လည်း အင်ဇို မာရက်စကာက သူ၏ အခက်ခဲဆုံးအချိန်များနှင့် ပတ်သက်ပြီး ထပ်မံပြောဆိုခြင်း မပြုနိုင်ပေ။",
-   "url": "https://www.aljazeera.com/sports/2026/12/11/man-city-boss-maresca-cannot-speak-about-chelsea-exit-ahead-of-reunion?traffic_source=rss",
-   "published": "2026-12-11T14:03:39Z"
   }
  ]
 }
