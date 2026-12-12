@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:02:00Z",
+ "updated": "2026-12-12T08:31:16Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,16 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-50bad655b37d58",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Liverpool face in-form Leeds and Manchester City tackle Chelsea – matchday live",
+   "title_my": "လီဗာပူးလ်အသင်း ဖောင်ကောင်းနေသော လိဒ်စ်နှင့် ရင်ဆိုင်ရမည်ဖြစ်ပြီး မန်ချက်စတာစီးတီးက ချယ်ဆီးကို ရင်ဆိုင်ရမည်",
+   "summary_my": "စနေနေ့၏ အဓိကပွဲစဉ်များ မတိုင်မီ နောက်ဆုံးရသတင်းများအားလုံးကို တင်ဆက်ပေးလိုက်ပါသည်။ ပရီးမียร์လိဂ်ပွဲစဉ်များနှင့် ခန့်မှန်းလူစာရင်းများကို ကြည့်ရှုလိုက်ပါ။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-face-in-form-leeds-and-manchester-city-tackle-chelsea-matchday-live",
+   "published": "2026-12-12T08:18:03Z"
   },
   {
    "id": "a-862f3d2aaa06bf",
@@ -3035,16 +3045,6 @@
    "summary_my": "Jake Strasser သည် Microsoft နှင့် အစ္စရေးစစ်တပ်တို့အကြား ဆက်နွှယ်မှုများကို အကြောင်းပြု၍ Xbox ကို သပိတ်မှောက်ရန် တိုက်တွန်းခဲ့ရာ The Game Awards တွင် အားပေးလက်ခုပ်သံများ ထွက်ပေါ်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss",
    "published": "2026-12-11T12:49:26Z"
-  },
-  {
-   "id": "a-6446a40bb72e61",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Aerodynamics of Kites",
-   "title_my": "စွန်များ၏ လေခွင်းအားပညာ",
-   "summary_my": "လေခွင်းအားပညာအတွက် စတင်လေ့လာသူများလမ်းညွှန်အရ ကျောင်းသားများသည် လေခွင်းအားများကို ခံစားသိရှိရန် စွန်လွှင့်ခြင်းသည် အကောင်းဆုံးနည်းလမ်းတစ်ခုဖြစ်သည်။ စွန်များသည် ၎င်း၏အစိတ်အပိုင်းများအပေါ် သက်ရောက်နေသော အားများကြောင့် ပျံသန်းနိုင်ကြသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aerodynamics-kites/",
-   "published": "2026-12-11T12:47:38Z"
   }
  ]
 }
