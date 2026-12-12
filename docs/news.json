@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:31:35Z",
+ "updated": "2026-12-12T08:02:00Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,56 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-862f3d2aaa06bf",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Maresca faces Chelsea reunion after bitter separation",
+   "title_my": "မာရက်စကာသည် ခါးသီးသောလမ်းခွဲမှုအပြီး ချယ်လ်ဆီးနှင့် ပြန်လည်ဆုံတွေ့မှုကို ရင်ဆိုင်ရမည်",
+   "summary_my": "မန်ချက်စတာစီးတီးမန်နေဂျာ အင်ဇိုမာရက်စကာက ချယ်လ်ဆီးတွင် ရှိခဲ့စဉ်က အတွေ့အကြုံအတွက် \"အလွန်ပျော်ရွှင်ရသည်\" ဟု ဆိုခဲ့သော်လည်း စနေနေ့တွင် သူ၏ဟောင်းကစားသမားဘဝကလပ်ကို အနိုင်ရပါက အောင်ပွဲခံမည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro",
+   "published": "2026-12-12T07:54:23Z"
+  },
+  {
+   "id": "a-bbb5d97a15df2c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US Senate passes bill to avert government shutdown, sending it to Trump",
+   "title_my": "အစိုးရ ရပ်ဆိုင်းမှုကို ရှောင်ရှားရန် ဘီလ်ကို အမေရိကန် ਸעနိတ် လွှတ်တော် အတည်ပြုပြီး ထရမ့်ထံ ပေးပို့",
+   "summary_my": "ဒီမိုကရက်တစ်များက အောက်လွှတ်တော်နှင့် ဆီးနိတ်လွှတ်တော်နှစ်ရပ်စလုံးကို ထိန်းချုပ်မည့် မတ်လ 19 ရက်နေ့အထိ ဖက်ဒရယ်အေဂျင်စီများအတွက် ရန်ပုံငွေကို အဆိုပါဘီလ်က သက်တမ်းတိုးပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
+   "published": "2026-12-12T07:47:21Z"
+  },
+  {
+   "id": "a-606b0a48b7f644",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+   "title_my": "Somebody That I Used To Know သီချင်း နမူနာယူသုံးမှုအတွက် ဂေါတီက ဒိုချီကို တရားစွဲ",
+   "summary_my": "အဆိုတော်၏ သီချင်းကို ရက်ပ်ပါ၏ အောင်မြင်သော Anxiety သီချင်းတွင် အသုံးပြုရန်အတွက် သင့်လျော်စွာ ခွင့်ပြုချက်ရယူထားခြင်း မရှိကြောင်း အဆိုပါအဆိုတော်က ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
+   "published": "2026-12-12T07:42:08Z"
+  },
+  {
+   "id": "a-abb9d74cf23f37",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Busy schedule exposes Liverpool squad - will they act in January?",
+   "title_my": "အလုပ်များသော အချိန်ဇယားက လီဗာပူးလူစာရင်း၏ အားနည်းချက်ကို ပေါ်လွင်စေ - ဇန်နဝါရီတွင် အရေးယူမည်လော",
+   "summary_my": "ပြီးခဲ့သော ၂ ပတ်အတွင်း လီဗာပူးအသင်း၏ လူစာရင်း အားနည်းမှုနှင့် ဖြေရှင်းရမည့် အားနည်းချက်များကို မီးမောင်းထိုးပြနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo",
+   "published": "2026-12-12T07:33:23Z"
+  },
+  {
+   "id": "a-1a47c95c2cf266",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Javokhir Sindarov is the world chess champion. Now bring on Magnus Carlsen | Bryan Armen Graham",
+   "title_my": "ဂျာဗိုခီယာ ሲნდაရော့ဗ်သည် ကမ္ဘာ့စစ်တုရင်ချန်ပီယံ ဖြစ်လာပြီး မက်ဂ်နပ်စ် ကာဆန်ကိုပါ ရင်ဆိုင်ရန် အဆင်သင့်ဖြစ်နေပြီ",
+   "summary_my": "စစ်တုရင်ချန်ပီယံအသစ်နှင့် ကမ္ဘာ့နံပါတ် ၁ ကစားသမားဟောင်းတို့သည် ဖစ်ရှာနှင့် စပါစကီးနောက်ပိုင်း အကြီးမားဆုံးပွဲစဉ်ကို ဖန်တီးပေးနိုင်မည်ဖြစ်သည်။ နက်ဖလစ်နှင့် အခြားကုမ္ပဏီများအနေဖြင့်လည်း ယင်းအတွက် ပြင်ဆင်သင့်ပြီဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/12/javokhir-sindarov-magnus-carlsen-chess-match",
+   "published": "2026-12-12T07:30:28Z"
   },
   {
    "id": "a-e15f7939a1cb86",
@@ -1190,8 +1240,7 @@
    "title_my": "Voyager 1 အဆက်အသွယ်ပြတ်တောက်သွားသဖြင့် NASA က ပါဝါပိတ်ပြီး ပြန်ဖွင့်ခဲ့",
    "summary_my": "Voyager 1 သည် ယခုအခါ ကမ္ဘာမြေမှ အလင်းတစ်ရက်ခရီးထက် ပိုမိုဝေးကွာသောနေရာတွင် ရှိနေပြီဖြစ်သည်။",
    "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
-   "published": "2026-12-11T20:07:30Z",
-   "has_body": true
+   "published": "2026-12-11T20:07:30Z"
   },
   {
    "id": "a-1403d91cacece0",
@@ -1201,8 +1250,7 @@
    "title_my": "အာရှဖလားပြိုင်ပွဲမတိုင်မီ Qatar နည်းပြ Lopetegui ရထိုက်မှထွက်ခွာပြီး Martinez ကို အစားထိုးခန့်အပ်ရန် စီစဉ်နေ",
    "summary_my": "ရွှေ့ဆိုင်းထားသော အာရှဖလားပြိုင်ပွဲမတိုင်မီ Qatar အသင်းနည်းပြ Julen Lopetegui ရာထူးမှ ထွက်ခွာခဲ့ပြီး Roberto Martinez ကို ဆက်လက်ခန့်အပ်ရန် စီစဉ်ထားသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/11/qatar-coach-lopetegui-falls-ahead-of-asian-cup-with-martinez-lined-up?traffic_source=rss",
-   "published": "2026-12-11T20:06:26Z",
-   "has_body": true
+   "published": "2026-12-11T20:06:26Z"
   },
   {
    "id": "a-1bd78aea3daadc",
@@ -1233,8 +1281,7 @@
    "title_my": "Enzo Maresca သည် Chelsea နှင့် လမ်းခွဲခဲ့ရမှုအပြီး ပြန်လည်ရင်ဆိုင်ရမည့်အပေါ် စိတ်လှုပ်ရှားနေပြီး City တွင် ပျော်ရွှင်နေ",
    "summary_my": "သူ့ကို စတင်ခန့်အပ်ခဲ့သည့် ကလပ်အသင်းနှင့် ပြန်လည်ရင်ဆိုင်ရန် ပြင်ဆင်နေချိန်တွင် မန်နေဂျာသည် Manchester City ရှိ ဘဝကို ကျေနပ်အားရလျက်ရှိသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/enzo-maresca-chelsea-reunion-manchester-city-no-regrets",
-   "published": "2026-12-11T20:00:14Z",
-   "has_body": true
+   "published": "2026-12-11T20:00:14Z"
   },
   {
    "id": "a-e764a43777dfde",
@@ -2998,57 +3045,6 @@
    "summary_my": "လေခွင်းအားပညာအတွက် စတင်လေ့လာသူများလမ်းညွှန်အရ ကျောင်းသားများသည် လေခွင်းအားများကို ခံစားသိရှိရန် စွန်လွှင့်ခြင်းသည် အကောင်းဆုံးနည်းလမ်းတစ်ခုဖြစ်သည်။ စွန်များသည် ၎င်း၏အစိတ်အပိုင်းများအပေါ် သက်ရောက်နေသော အားများကြောင့် ပျံသန်းနိုင်ကြသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aerodynamics-kites/",
    "published": "2026-12-11T12:47:38Z"
-  },
-  {
-   "id": "a-9a1b5abfe28b0f",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Dynamic Pressure",
-   "title_my": "ဒိုင်းနမစ် ဖိအား",
-   "summary_my": "လေခွင်းအားပညာအတွက် စတင်လေ့လာသူများလမ်းညွှန်အရ ဓာတ်ငွေ့တစ်ခုခု၏ အရေးကြီးဆုံး ဂုဏ်သတ္တိမှာ ၎င်း၏ ဖိအားဖြစ်သည်။ ဖိအားဆိုသည်မှာ အဘယ်နည်းနှင့် ၎င်းမည်ကဲ့သို့ အလုပ်လုပ်သည်ကို နားလည်ခြင်းသည် လေခွင်းအားပညာနှင့် တွန်းကန်အားကို နားလည်ရန် အလွန်အခြေခံကျသောကြောင့် ကျွန်ုပ်တို့သည် ဖိအားဆိုင်ရာ ဆလိုက်အချို့ကို ထည့်သွင်းထားပါသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/dynamic-pressure/",
-   "published": "2026-12-11T12:47:20Z",
-   "body_tries": 1
-  },
-  {
-   "id": "a-5cc9f9143b202f",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Center of Pressure (Kites)",
-   "title_my": "ဖိအားဗဟိုချက် (စွန်များ)",
-   "summary_my": "စွန်တစ်စင်း၏ ပျံသန်းမှုလက္ခဏာများသည် စွန်အပေါ်သက်ရောက်နေသော အားများ၏ နှိုင်းယှဉ်ပမာဏနှင့် ထိုအားများ စွန်ပေါ်တွင် သက်ရောက်ရာနေရာတို့အပေါ် မူတည်ပါသည်။ အဆိုပါအားများတွင် ဖိအားဗဟိုချက်မှတစ်ဆင့် သက်ရောက်သော လေခွင်းအား မြှင့်တင်အားနှင့် ဆွဲငင်အား၊ ကြိုးချိတ်အမှတ်မှတစ်ဆင့် သက်ရောက်သော ထိန်းချုပ်ကြိုး၏ တင်းအား၊ နှင့် ဖိအားဗဟိုချက်မှတစ်ဆင့် သက်ရောက်သော အလေးချိန်တို့ ပါဝင်သည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/center-of-pressure-kites/",
-   "published": "2026-12-11T12:47:03Z"
-  },
-  {
-   "id": "a-2a6bfc04829405",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Resurgent Wirtz named Premier League player of month",
-   "title_my": "ခြေစွမ်းပြန်တက်လာသည့် Wirtz တစ်လတာအကောင်းဆုံး ပရီးမီးယားလိဂ် ကစားသမားအဖြစ် ရွေးချယ်ခံရ",
-   "summary_my": "လီဗာပူးလ် ဂန္ထဝင် Steven Gerrard က ကွင်းလယ်ဖန်တီးရှင် Florian Wirtz ၏ ခြေစွမ်းတိုးတက်လာရသည့် အကြောင်းရင်းများကို ထောက်ပြပြောဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o",
-   "published": "2026-12-11T12:46:58Z"
-  },
-  {
-   "id": "a-965805139d0758",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Torque Equation (Kites)",
-   "title_my": "မြှားတံပုံစံစွန်များအတွက် လှည့်အားညီမျှခြင်း",
-   "summary_my": "လေကြောင်းပညာ စတင်လေ့လာသူများအတွက် လမ်းညွှန်တွင် နယူတန်၏ ရွေ့လျားမှုနိယာមနှင့် လှည့်အားညီမျှခြင်းတို့ကို ရှင်းပြထားပါသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/torque-equation-kites/",
-   "published": "2026-12-11T12:46:45Z"
-  },
-  {
-   "id": "a-6df7213b7e72a0",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Lift Equation (Kites)",
-   "title_my": "မြှားတံပုံစံစွန်များအတွက် လေပေါ်တင်အား ညီမျှခြင်း",
-   "summary_my": "လေခွင်းအားများကို ကျောင်းသားများ လက်တွေ့သိရှိစေရန် စွန်လွှတ်ခြင်းသည် အကောင်းဆုံးနည်းလမ်းတစ်ခု ဖြစ်ပါသည်။ စွန်ပုံစံအမျိုးမျိုးရှိသော်လည်း ၎င်းတို့အပေါ် သက်ရောက်သည့် အားများမှာ အတူတူပင် ဖြစ်ပါသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-equation-kites/",
-   "published": "2026-12-11T12:46:27Z"
   }
  ]
 }
