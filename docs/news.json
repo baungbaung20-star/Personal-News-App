@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:01:51Z",
+ "updated": "2026-12-12T06:31:15Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,46 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-aed8e3979ea657",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Tottenham boost European hopes with narrow win over Charlton",
+   "title_my": "ချာလ်တန်ကို အနိုင်ရရှိပြီးနောက် တော့တင်ဟမ် အသင်း ဥရောပဝင်ခွင့် မျှော်လင့်ချက် ပြန်လည်ရှင်သန်လာ",
+   "summary_my": "တော့တင်ဟမ်အသင်းသည် ဝီမန်းစ်စူပါလိဂ် ရမှတ်အောက်ဆုံးမှ ချာလ်တန်အသင်းကို အိမ်ကွင်းတွင် ရုန်းကန်အနိုင်ယူခဲ့ပြီး ချန်ပီယံလိဂ် ခြေစစ်ပွဲဝင်ခွင့်နေရာအတွက် လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်းနှင့် ရမှတ်တူညီသွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmwy8j40x5ljo",
+   "published": "2026-12-12T06:21:26Z"
+  },
+  {
+   "id": "a-b8039fa684f0d8",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Arsenal hit four in win over Everton",
+   "title_my": "အာဆင်နယ်အသင်း အဲဗာတန်ကို ၄ ဂိုးပြတ်ဖြင့် အနိုင်ယူ",
+   "summary_my": "အာဆင်နယ်အသင်းသည် ရီနီ စလက်ဂါစ် မရှိတော့ချိန်တွင် ဝီမန်းစ်စူပါလိဂ်၌ အဲဗာတန်ကို အထင်ကြီးလောက်စရာ အနိုင်ရရှိခဲ့ပြီး တေလာ ဟိုင်းစ်က အလွန်ကောင်းမွန်သော တစ်ကိုယ်တော်ဂိုး သွင်းယူခဲ့ကာ အလက်စီယာ ရူဆိုက နှစ်ဂိုး သွင်းယူခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo",
+   "published": "2026-12-12T06:18:26Z"
+  },
+  {
+   "id": "a-7d8651a0ddf380",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "How quiet man Morrison put the boing back in the Baggies",
+   "title_my": "တိတ်ဆိတ်သူ မော်ရီဆန်က ဘက်ဂီစ်အသင်းကို မည်သို့ ပြန်လည်ရှင်သန်စေခဲ့သနည်း",
+   "summary_my": "ဝက်စ်ဘရွန်းဝစ် အယ်လ်ဘီယန်အသင်း၏ ဂျိမ်းစ် မော်ရီဆန်အတွက် နည်းပြဘဝကို နှိုင်းယှဉ်ချက်အရ ရိုးရှင်းစေပုံပေါ်စေသည့် အရည်အချင်းများမှာ အဘယ်နည်း။ BBC Sport က လေ့လာသုံးသပ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo",
+   "published": "2026-12-12T06:11:05Z"
+  },
+  {
+   "id": "a-4047aa940278a8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+   "title_my": "ဆော်ဒီအာရေဗျ ၂၀၃၄ သည် ရာသီဥတု ကမ္ဘာ့ဖလား ဖြစ်လာမည်ဖြစ်ပြီး အပူချိန်များ မြင့်တက်လာနေပြီ | ဘာနီ ရိုနေး",
+   "summary_my": "အသစ်တည်ဆောက်မည့် အားကစားကွင်း ၁၄ ခုအနက် ပထမဆုံးကွင်းကို ယခုသัปပာတ်တွင် တည်ဆောက်ပြီးစီးခဲ့ပြီး Aramco Stadium ဟု အမည်ပေးထားခြင်းမှာ စိတ်ဝင်စားစရာ ကောင်းသော သံယောဇဉ်တစ်ခုဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+   "published": "2026-12-12T06:00:33Z"
   },
   {
    "id": "a-d43f0bc8c56503",
@@ -1218,8 +1258,7 @@
    "title_my": "သမိုင်းဝင် လေိုဏ်ခေါင်းပြခန်း",
    "summary_my": "လေကြောင်းပညာ လမ်းညွှန်ချက်အနေဖြင့် လက်ရှိတွင် NASA အသုံးပြုနေသည့် သမိုင်းဝင်လေိုဏ်ခေါင်း ဓာတ်ပုံပြခန်းကို ထည့်သွင်းဖော်ပြထားပါသည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-   "published": "2026-12-11T19:22:28Z",
-   "has_body": true
+   "published": "2026-12-11T19:22:28Z"
   },
   {
    "id": "a-2950bec5a2fab2",
@@ -1229,8 +1268,7 @@
    "title_my": "2027 ဖီဖာ အမျိုးသမီး ကမ္ဘာ့ဖလားတွင် အမေရိကန်နှင့် ဆွီဒင်တို့ ထိပ်တိုက်တွေ့ဆုံ",
    "summary_my": "အမေရိကန်နှင့် ဆွီဒင်တို့သည် အုပ်စုအဆင့်ပွဲစဉ်များတွင် ထိပ်ဆုံးမှပါဝင်နေပြီး အိမ်ရှင် ဘရာဇီးအသင်းက နယူးဇီလန်အသင်းနှင့် 2027 ဖီဖာ အမျိုးသမီး ကမ္ဘာ့ဖလားကို စတင်ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/11/usa-draw-rivals-sweden-at-fifa-womens-world-cup-2027?traffic_source=rss",
-   "published": "2026-12-11T19:15:51Z",
-   "has_body": true
+   "published": "2026-12-11T19:15:51Z"
   },
   {
    "id": "a-f929f8dd4b7c12",
@@ -1240,8 +1278,7 @@
    "title_my": "Amazon ၏ နောက်ဆုံးပေါ် Kindle များသည် ၎င်းတို့၏ ပထမဆုံးအကြိမ် ဈေးနှုန်းလျှော့ချမှုကို ရရှိ",
    "summary_my": "အောက်တိုဘာလတွင် ထွက်ရှိခဲ့သော Amazon Kindle အသစ်များ၏ ဗားရှင်းများစွာကို ယခုအခါ 30 ဒေါ်လာ လျှော့ချပေးထားပါသည်။ အလွန်အမင်း ဈေးနှုန်းကျဆင်းသွားပြီး စံ Kindle ကို Amazon နှင့် Best Buy တွင် 119.99 ဒေါ်လာဖြင့် ဝယ်ယူနိုင်ပါပြီ။",
    "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
-   "published": "2026-12-11T19:05:53Z",
-   "has_body": true
+   "published": "2026-12-11T19:05:53Z"
   },
   {
    "id": "a-e75c6a497fea5c",
@@ -1251,8 +1288,7 @@
    "title_my": "တရားရုံးက ဆိုင်းငံ့ပေးရန် တောင်းဆိုမှုကို ပယ်ချလိုက်သဖြင့် တြမ့်ခ်၏ FCC ရုပ်မြင်သံကြား ပိုင်ဆိုင်မှု ကန့်သတ်ချက် ဖျက်သိမ်းမှု အသက်ဝင်မည်",
    "summary_my": "အရေးပေါ် ထိခိုက်မှု မရှိသေးကြောင်း တရားရုံးက ဆိုသော်လည်း FCC ၏ ဖျက်သိမ်းမှု တရားဝင်မှု ရှိမရှိကိုမူ အဆုံးအဖြတ် မပေးသေးပါ။",
    "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
-   "published": "2026-12-11T19:05:47Z",
-   "has_body": true
+   "published": "2026-12-11T19:05:47Z"
   },
   {
    "id": "a-b981da76d36a5b",
@@ -3030,46 +3066,6 @@
    "summary_my": "၂၀၃၄ ကမ္ဘာ့ဖလားပြိုင်ပွဲကို ဆော်ဒီအာရေဗียတွင် လက်ခံကျင်းပခြင်း၏ လူ့အခွင့်အရေး အန္တရာယ်များကို ဖီဖာဥက္ကဋ္ဌလောင်းများက ပြန်လည်ဆန်းစစ်ရန် ကတိပြုသင့်ကြောင်း အဓိက အလုပ်သမားသမဂ္ဂက တိုက်တွန်းထားသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/fifa-hopefuls-should-reassess-human-rights-risk-of-saudi-world-cup-says-trade-union",
    "published": "2026-12-11T12:00:04Z"
-  },
-  {
-   "id": "a-be12528e47e8d3",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Last-mile delivery companies gain ground as retailers diversify carriers",
-   "title_my": "လက်လီရောင်းချသူများ ကုန်စည်ပို့ဆောင်ရေးလုပ်ငန်းများကို ကွဲပြားစွာအသုံးပြုလာကြသဖြင့် နောက်ဆုံးအဆင့် ပို့ဆောင်ရေးကုမ္ပဏီများ နေရာရလာ",
-   "summary_my": "ပစ္စည်းများကို အမြန်ဆုံး အိမ်တိုင်ရာရောက် ပို့ဆောင်ရန် ယှဉ်ပြိုင်မှုများအတွင်း ဈေးကွက်ထဲသို့ ကုမ္ပဏီအသစ်များ ပိုမိုဝင်ရောက်လာကြသဖြင့် နောက်ဆုံးအဆင့် ပို့ဆောင်ရေးကုမ္ပဏီများ တိုးပွားလာခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
-   "published": "2026-12-11T12:00:01Z"
-  },
-  {
-   "id": "a-d596ce3491b8dd",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "2026 was a year for the film nerds",
-   "title_my": "၂၀၂၆ ခုနှစ်သည် ရုပ်ရှင်ဝါသနာရှင်များအတွက် ဖြစ်သည်",
-   "summary_my": "ဟောလီးဝုဒ်တွင် အခြေအနေများ ထူးဆန်းနေပြီး စုစည်းမှုများနှင့် AI နည်းပညာတို့က စိုးရိမ်စရာ ဖြစ်လာနေသည်။",
-   "url": "https://www.theverge.com/entertainment/1048359/film-2026",
-   "published": "2026-12-11T12:00:00Z"
-  },
-  {
-   "id": "a-7067d7ecb865b1",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Rugby concussion case collapses as court throws out all 530 claims",
-   "title_my": "တရားရုံးက တိုင်ကြားချက် 530 ခုစလုံးကို ပယ်ချလိုက်သဖြင့် ရက်ဘီ ဦးနှောက်ထိခိုက်မှုဆိုင်ရာ အမှု ပျက်ပြားသွား",
-   "summary_my": "ဆေးဘက်ဆိုင်ရာ မှတ်တမ်းများကို ထုတ်ဖော်ပြသရန် ပျက်ကွက်ခဲ့မှုကြောင့် အမှုများကို ပယ်ချခဲ့သည်။ ကစားသမားဟောင်းများအနေဖြင့် အယူခံဝင်ရန်သာ လမ်းစရှိတော့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/11/rugby-union-league-concussion-case-collapses-court-throws-out-all-claims",
-   "published": "2026-12-11T11:38:12Z"
-  },
-  {
-   "id": "a-b7cdad1dca5b9d",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "The Championship title race is extremely tight. Who will be promoted to the Premier League?",
-   "title_my": "ချန်ပီယံရှစ် ချန်ပီယံပြိုင်ပွဲ အလွန်ပြင်းထန်နေပြီး မည်သည့်အသင်း ပရီးမီးယားလိဂ်သို့ တက်လှမ်းမည်နည်း",
-   "summary_my": "ဇယားထိပ်ဆုံးမှ ထိပ်သီးလေးသင်းဖြစ်သော Wolves၊ Middlesbrough၊ West Brom နှင့် Stoke တို့သည် ရမှတ် 3 မှတ်သာ ကွာခြားနေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/championship-title-race-premier-league-wolves-middlesbrough-west-brom-stoke-promoted",
-   "published": "2026-12-11T11:34:03Z"
   }
  ]
 }
