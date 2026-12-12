@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:31:16Z",
+ "updated": "2026-12-12T09:01:31Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,36 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-16b6c67dfa7fdf",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Large blasts in explosives factory near Belgrade",
+   "title_my": "ဘိုဂရိတ်အနီးရှိ ဖောက်ခွဲရေးပစ္စည်းစက်ရုံတွင် ကြီးမားသည့် ပေါက်ကွဲမှုများဖြစ်ပွား",
+   "summary_my": "ဆားဘီးယားနိုင်ငံ ဘိုဂရိတ်မြို့အနီးရှိ Prva Iskra ဖောက်ခွဲရေးပစ္စည်းစက်ရုံတွင် အပြင်းစားပေါက်ကွဲမှုများ ဆက်တိုက်ဖြစ်ပွားခဲ့ပြီး စက်မှုဇုန်ကို လင်းထိန်သွားစေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
+   "published": "2026-12-12T08:38:21Z"
+  },
+  {
+   "id": "a-67cf5d57336f5d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Serbia live: Explosion at Serbia defence facility injures 700",
+   "title_my": "ဆားဘီးယား တိုက်ရိုက်သတင်း - ကာကွယ်ရေးစက်ရုံ ပေါက်ကွဲမှုကြောင့် လူ 700 ဒဏ်ရာရ",
+   "summary_my": "လူဦးရေ 6,000 ခန့်နေထိုင်ရာ မြို့ငယ်လေးတွင် ပေါက်ကွဲမှုဖြစ်ပွားပြီးနောက် လူရာပေါင်းများစွာ ဒဏ်ရာရရှိကာ သေဆုံးသူများလည်း ရှိလာမည်ကို စိုးရိမ်နေကြသည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+   "published": "2026-12-12T08:35:15Z"
+  },
+  {
+   "id": "a-ebf60251c4d11e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Is teenage superstar Lamine Yamal at risk of burnout?",
+   "title_my": "ဆယ်ကျော်သက် စူပါစတား Lamine Yamal ပင်ပန်းနွမ်းနယ်လွန်ကူခြင်းဒဏ် ခံရနိုင်ခြေရှိသလား",
+   "summary_my": "ဘာစီလိုနာနှင့် စပိန်အသင်းတို့တွင် မျိုးဆက်သစ်ထူးချွန်သူ Lamine Yamal ရှိသော်လည်း ကြံ့ခိုင်ရေးပြဿနာများနှင့် အလုပ်လုပ်ရချိန် များပြားလာခြင်းကြောင့် သူ့ကို မည်ကဲ့သို့ စောင့်ရှောက်ထိန်းသိမ်းနေသနည်းဟူသော မေးခွန်းများ ထွက်ပေါ်လာနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo",
+   "published": "2026-12-12T08:31:45Z"
   },
   {
    "id": "a-50bad655b37d58",
@@ -1217,8 +1247,7 @@
    "title_my": "ယူကေ ဝန်ကြီးချုပ် ဘာနမ်သည် ကလပ်အသင်းနှင့် ပတ်သက်မှုများအပေါ် ဝေဖန်ခံရပြီးနောက် Man City နှင့် ပတ်သက်သည့် အဖြစ်အပျက် 54 ခုကို ရှင်းလင်းပြောကြား",
    "summary_my": "ပရီးမီးယားလိဂ် ကလပ်အသင်းပိုင်ရှင်များကို ထောက်ခံမှုအပေါ် ဝေဖန်ခံရပြီးနောက် Andy Burnham သည် Manchester City တာဝန်ရှိသူများနှင့် တွေ့ဆုံခဲ့သည့် အဖြစ်အပျက် 54 ခုကို အသေးစိတ် ထုတ်ဖော်ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
-   "published": "2026-12-11T20:23:05Z",
-   "has_body": true
+   "published": "2026-12-11T20:23:05Z"
   },
   {
    "id": "a-6833baa7bedad7",
@@ -1228,8 +1257,7 @@
    "title_my": "Manchester City အသင်း၏ စာရင်းစစ်ကို ဘဏ္ဍာရေးထိန်းသိမ်းရေးအဖွဲ့ စစ်ဆေးနေ",
    "summary_my": "ပရီးမီးယားလိဂ် ဘဏ္ဍာရေးစည်းကမ်းများကို ဖောက်ဖျက်ကျူးလွန်ကြောင်း တွေ့ရှိခဲ့သည့် ကာလအတွင်း Manchester City ၏ စာရင်းများကို စစ်ဆေးခဲ့သော စာရင်းစစ်များကို ဘဏ္ဍာရေးထိန်းသိမ်းရေးအဖွဲ့က စစ်ဆေးနေသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o",
-   "published": "2026-12-11T20:17:01Z",
-   "has_body": true
+   "published": "2026-12-11T20:17:01Z"
   },
   {
    "id": "a-e7ea7d95dd5e8f",
@@ -3014,37 +3042,6 @@
    "url": "https://www.espn.com/mma/story/_/id/50743666/ufc-335-preview-picks-oliveira-lopes-pereira",
    "published": "2026-12-11T12:52:16Z",
    "body_skip": true
-  },
-  {
-   "id": "a-e9b4637486dd7c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas",
-   "title_my": "ထိုင်းနိုင်ငံတွင် 'ဖုန်းအလွဲယူမိမှု' ဖြင့် အပြစ်ပေးခံရသော စကော့လူမျိုးမှာ ခရစ္စမတ်ပွဲတော်အတွက် အိမ်ပြန်နိုင်ရန် မျှော်လင့်နေ",
-   "summary_my": "ဂျာမန်ခရီးသွားတစ်ဦး၏ဖုန်းကို မှားယွင်းယူမိခဲ့သည်ဟု ဆိုပြီးနောက် ရိုရီ မက်ကောကို ထောင်ဒဏ်ဆိုင်းငံ့ ပြစ်ဒဏ်ချမှတ်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cx30gy550r0eo",
-   "published": "2026-12-11T12:51:53Z"
-  },
-  {
-   "id": "a-3128a8eee17d3f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "WWE Wrestlepalooza 2026 preview: Who will Seth Rollins partner with against The 946?",
-   "title_my": "WWE Wrestlepalooza 2026 သုံးသပ်ချက်- The 946 ကို ရင်ဆိုင်ရန် Seth Rollins နှင့် မည်သူတွဲဖက်မည်နည်း",
-   "summary_my": "ဂရက် ဝှစ်ရှင်စကီးသည် ဩစတြေးလျနိုင်ငံ ပါ့တ်မြို့တွင် ကျင်းပမည့် Wrestlepalooza 2026 မတိုင်မီ WWE ၏ နောက်ဆုံးအခြေအနေများကို ပရိသတ်များအား တင်ဆက်ပေးထားသည်။",
-   "url": "https://www.espn.com/wwe/story/_/id/50746922/wwe-wrestlepalooza-2026-lapsed-fan-guide",
-   "published": "2026-12-11T12:49:39Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-4de0c0a32a0512",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘Free Palestine’: Gaming award winner calls for Xbox boycott",
-   "title_my": "ဂိမ်းဆုရှင်က ‘Free Palestine’ ဟုဆိုကာ Xbox ကို သပိတ်မှောက်ရန် တိုက်တွန်း",
-   "summary_my": "Jake Strasser သည် Microsoft နှင့် အစ္စရေးစစ်တပ်တို့အကြား ဆက်နွှယ်မှုများကို အကြောင်းပြု၍ Xbox ကို သပိတ်မှောက်ရန် တိုက်တွန်းခဲ့ရာ The Game Awards တွင် အားပေးလက်ခုပ်သံများ ထွက်ပေါ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss",
-   "published": "2026-12-11T12:49:26Z"
   }
  ]
 }
