@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:01:29Z",
+ "updated": "2026-12-12T10:32:24Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,46 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-493f8cf948208d",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who are Republic of Ireland's World Cup opponents?",
+   "title_my": "အ அယာလန်သမ္မတနိုင်ငံ၏ ကမ္ဘာ့ဖလားပြိုင်ဘက်များမှာ မည်သူ들နည်း",
+   "summary_my": "BBC Sport NI က အယာလန်သမ္မတနိုင်ငံ၏ ကမ္ဘာ့ဖလား အုပ်စု H ပါ ပြိုင်ဘက်များဖြစ်သော USA၊ ဆွီဒင်နှင့် ဖိလစ်နိုင်ငံတို့ကို သုံးသပ်တင်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cj1dvylllygxo",
+   "published": "2026-12-12T10:18:49Z"
+  },
+  {
+   "id": "a-7d850c7014721a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Sports presenter Mike Bushell leaving BBC after 37 years",
+   "title_my": "အားကစားတင်ဆက်သူ Mike Bushell သည် 37 နှစ်အကြာတွင် BBC မှ ထွက်ခွာမည်",
+   "summary_my": "Bushell သည် BBC Breakfast တွင် အားကစားတင်ဆက်သူအဖြစ် 25 နှစ်နှင့် BBC တွင် 37 နှစ်ကြာ တာဝန်ထမ်းဆောင်ခဲ့ပြီး Strictly Come Dancing ပြိုင်ပွဲတွင် ပရိသတ်အကြိုက်တွေ့ခဲ့သူ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o",
+   "published": "2026-12-12T10:08:37Z"
+  },
+  {
+   "id": "a-e4fc33986fcada",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+   "title_my": "ဂါဇာသို့ အစ္စရေး၏ တိုက်ခိုက်မှုများကြောင့် ကိုယ်ဝန်ဆောင်အမျိုးသမီးနှင့် ခင်ပွန်းအပါအဝင် ငါးဦးသေဆုံး",
+   "summary_my": "Eisenkot အာဏာရယူသည့် ဒုတိယမြောက်နေ့တွင် ဂါဇာဒေသကို အစ္စရေး၏ တိုက်ခိုက်မှုများ ဆက်လက်ဖြစ်ပွားနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+   "published": "2026-12-12T10:02:37Z"
+  },
+  {
+   "id": "a-73a8b1940a35e4",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Jack Iscaro: ‘That was a dark period. I was made fun of for three years’",
+   "title_my": "Jack Iscaro - ထိုအချိန်က အမှောင်မိုက်ဆုံးကာလဖြစ်ပြီး 3 နှစ်တိုင်အောင် အနှိမ်ခံခဲ့ရသည်",
+   "summary_my": "US Eagles အသင်းနှင့်အတူ ကမ္ဘာ့ဖလားတွင် အရှက်ကွဲခဲ့ရခြင်းမှ ပြန်လည်ရုန်းထွက်လာပုံနှင့် ပါရီမြို့ရှိ ဘဝ၏ အကောင်းအဆိုးများကို Jack Iscaro က ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/12/jack-iscaro-that-was-a-dark-period-i-was-made-fun-of-for-three-years",
+   "published": "2026-12-12T10:00:31Z"
   },
   {
    "id": "a-a8d8511c0c1676",
@@ -1195,8 +1235,7 @@
    "title_my": "ခရီးသည် ငါးသိန်းကျော် ထိခိုက်စေခဲ့သည့် ဒေတာပေါက်ကြားမှု Ryanair ကုမ္ပဏီတွင် ဖြစ်ပွား",
    "summary_my": "ဗြိတိန်အရောင်းအဝယ်ပလက်ဖောင်း Gumtree တွင်လည်း သုံးစွဲသူများ၏ ကိုယ်ရေးအချက်အလက်များကို ထိခိုက်စေခဲ့သည့် ဆိုက်ဘာလုံခြုံရေးဆိုင်ရာ ဖြစ်ရပ်တစ်ခု ဖြစ်ပွားခဲ့ကြောင်း သတင်းထုတ်ပြန်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-   "published": "2026-12-11T21:22:27Z",
-   "has_body": true
+   "published": "2026-12-11T21:22:27Z"
   },
   {
    "id": "a-df5b8031f3cd1b",
@@ -1206,8 +1245,7 @@
    "title_my": "ပံ့ပိုးကူညီရေး ဆောင်းပါးများကို ကြည့်ရှုရန် VMware သည် ခွင့်ပြုချက်အတည်ပြုထားသည့် လော့ဂ်အင်ဝင်ရောက်မှုများကို ယခုအခါ လိုအပ်လာ",
    "summary_my": "၎င်းသည် ပလက်ဖောင်းလုံခြုံရေးကို ပိုမိုအားကောင်းလာစေမည်ဖြစ်ကြောင်း Broadcom က Ars သို့ ပြောကြားခဲ့သည်။",
    "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-   "published": "2026-12-11T21:21:37Z",
-   "has_body": true
+   "published": "2026-12-11T21:21:37Z"
   },
   {
    "id": "a-23abc4b6cd160c",
@@ -1217,8 +1255,7 @@
    "title_my": "မျက်စိမမြင်ရသည့် BBC သတင်းထောက် မျက်လုံးနှစ်ဖက်လုံးကို ခွဲစိတ်ဖယ်ရှား",
    "summary_my": "Sean Dilley သည် မွေးရာပါ မျက်စိကွယ်နေသူဖြစ်ပြီး ၂၀၁၄ ခုနှစ်တွင် ကျန်ရှိနေသေးသော အမြင်အာရုံကိုပါ ဆုံးရှုံးခဲ့ရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6n4kn94j17wo",
-   "published": "2026-12-11T21:21:32Z",
-   "has_body": true
+   "published": "2026-12-11T21:21:32Z"
   },
   {
    "id": "a-422af2bc81d1ba",
@@ -2995,46 +3032,6 @@
    "summary_my": "T37 ဟု လူသိများသော အသက် ၁၂ နှစ်အရွယ် အထီးကျားသည် တောင်ပိုင်းအိန္ဒိယရှိ Arignar Anna တိရစ္ဆာန်ဥယျာဉ်ရှိ ၎င်း၏လှောင်အိမ်မှ လွတ်မြောက်သွားခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/drones-and-elephants-join-indias-chaotic-hunt-for-escaped-wild-tiger?traffic_source=rss",
    "published": "2026-12-11T13:52:16Z"
-  },
-  {
-   "id": "a-f4b3587871c74f",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "title_my": "ဓာတ်ဆီဆိုင်ရှားပါးသည့်နေရာများတွင် ယာဉ်မောင်းများအား ဓာတ်ဆီတစ်လီတာလျှင် 12p အထိ ပိုမိုကောက်ခံနေ",
-   "summary_my": "ပြိုင်ဆိုင်မှုမရှိသော နယ်မြေများရှိ ဓာတ်ဆီဆိုင်များသည် ဈေးနှုန်းပိုမိုကောက်ခံနေကြောင်း ပြိုင်ဆိုင်မှုထိန်းသိမ်းရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
-   "published": "2026-12-11T13:47:05Z"
-  },
-  {
-   "id": "a-a52ac117aa0cb4",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "NHS contract with Palantir to cost three times original estimate",
-   "title_my": "Palantir နှင့် ချုပ်ဆိုထားသော NHS ၏ စာချုပ်တန်ဖိုးမှာ မူလခန့်မှန်းချက်ထက် သုံးဆ မြင့်တက်လာမည်",
-   "summary_my": "မူလခန့်မှန်းချက်မှာ ၂၀၂٩ ခုနှစ်အထိ ၅ နှစ်အတွက် ပေါင် ၁၆٣ သန်းဖြစ်သော်လည်း ယခုအခါ NHS သည် ပေါင် ၅၇၀ သန်းအထိ သုံးစွဲရန် မျှော်လင့်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o",
-   "published": "2026-12-11T13:44:53Z"
-  },
-  {
-   "id": "a-90cc7ef8c59856",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
-   "title_my": "ဒုံးပျံသတင်းများ - Starlink သည် Falcon 9 ကို အားမကိုတော့ဘဲ၊ Super Heavy သည် KSC သို့ ဦးတည်နေ",
-   "summary_my": "လာမည့်နှစ် ပြင်သစ်သမ္မတရွေးကောက်ပွဲတွင် ဝင်ရောက်ယှဉ်ပြိုင်မည့် ပါတီတစ်ခုက ArianeGroup ကို နိုင်ငံပိုင်အဖြစ် သိမ်းပိုက်လိုနေသည်။",
-   "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
-   "published": "2026-12-11T13:34:23Z"
-  },
-  {
-   "id": "a-42f81f969b7814",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-   "title_my": "အစ္စရေးက ဂါဇာနှင့် Արևմտյան όχθη တွင် အသေအပျောက်များသည့် တိုက်ခိုက်မှုများ ပြုလုပ်ပြီး Eisenkot အာဏာရလာ",
-   "summary_my": "ဆက်လက်ဖြစ်ပွားနေသော အကြမ်းဖက်မှုများက အစ္စရေးခေါင်းဆောင်မှု အပြောင်းအလဲသည် မြေပြင်အခြေအနေကို တိုးတက်ကောင်းမွန်လာစေရန် မဖြစ်နိုင်ချေဟူသော စိုးရိမ်ပူပန်မှုများကို ပိုမိုမြင့်တက်စေပါသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
-   "published": "2026-12-11T13:24:53Z"
   }
  ]
 }
