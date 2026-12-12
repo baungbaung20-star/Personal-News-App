@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:31:22Z",
+ "updated": "2026-12-12T15:01:34Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -13,6 +13,36 @@
    "body_skip": true
   },
   {
+   "id": "a-95b05a0442b935",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Why the SpaceX-Tesla merger fell apart",
+   "title_my": "SpaceX နှင့် Tesla ကုမ္ပဏီတို့ ပူးပေါင်းရန် ပျက်ပြားသွားရခြင်း အကြောင်းရင်း",
+   "summary_my": "ယနေ့တွင် ကျွန်ုပ်တို့သည် Tesla ကို သတင်းယူရန် Wall Street Journal သို့ ရောက်ရှိလာခဲ့သော The Verge သတင်းထောက်ဟောင်း Sean O'Kane နှင့် ဆွေးနွေးထားပါသည်။ ၎င်းသည် Elon Musk ၏ ကမ္ဘာတွင် မမျှော်လင့်ဘဲ ရပ်တန့်သွားခဲ့သော SpaceX နှင့် Tesla တို့ ပူးပေါင်းရန် အဆိုပြုချက်အကြောင်းကို ပြောပြပေးမည် ဖြစ်ပါသည်။",
+   "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+   "published": "2026-12-12T15:00:00Z"
+  },
+  {
+   "id": "a-5d17619421f5b6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iraq denies it is seeking to buy Russian S-400 air defences",
+   "title_my": "ရုရှားလုပ် S-400 လေကြောင်းရန် ကာကွယ်ရေးစနစ်များကို ဝယ်ယူရန် ကြိုးပမ်းနေခြင်း မရှိကြောင်း အီรักငြင်းဆို",
+   "summary_my": "အမေရိကန်သမ္မတ ထရမ့်က အီရတ်သည် ထުރުကီနိုင်ငံထံမှ ထိုစနစ်များကို ဝယ်ယူရန် စဉ်းစားနေသည်ဟု ပြောကြားပြီးနောက် ဘაღဒాဒ်မြို့က ယခုသတင်းမှာ အခြေအမြစ်မရှိကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss",
+   "published": "2026-12-12T14:39:43Z"
+  },
+  {
+   "id": "a-1fdb823a275a47",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "BBC funding row: Can traditional TV survive the streaming era?",
+   "title_my": "BBC ရန်ပုံငွေ အငြင်းပွားမှု- ရိုးရာတီဗီသည် စထရိမ်းမင်းခေတ်ကို ကျော်ဖြတ်ရပ်တည်နိုင်မည်လော",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/bbc-funding-row-can-traditional-tv-survive-the-streaming-era?traffic_source=rss",
+   "published": "2026-12-12T14:28:26Z"
+  },
+  {
    "id": "a-93e9f6cf8a0085",
    "source": "BBC News",
    "category": "science",
@@ -21,6 +51,26 @@
    "summary_my": "ပတ်ဝန်းကျင်ထိန်းသိမ်းရေး အေဂျင်စီက ရေလမ်းကြောင်းတွင် အခြားပြင်ပအဖွဲ့အစည်းတစ်ခု၏ ပြုပြင်ရေးလုပ်ငန်းများ မကြာသေးမီက ရှိခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro",
    "published": "2026-12-12T14:20:27Z"
+  },
+  {
+   "id": "a-411e9f4260414d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Manchester City vs Chelsea LIVE: Premier League",
+   "title_my": "မန်ချက်စတာစီးတီးနှင့် ချယ်လ်ဆီး ပွဲစဉ် တိုက်ရိုက်ထုတ်လွှင့်မှု- ပရီးမီးယားလိဂ်",
+   "summary_my": "အာလင်း ဟားလန်း ပါဝင်အားဖြည့်မည့် ဤပွဲစဉ်အတွက် အသင်းသတင်းများနှင့် တိုက်ရိုက်သုံးသပ်ချက်များကို ဆက်လက်ဖတ်ရှုပါ။",
+   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/12/manchester-city-vs-chelsea-live-premier-league?traffic_source=rss",
+   "published": "2026-12-12T14:15:40Z"
+  },
+  {
+   "id": "a-14a2314d077d89",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Palestinian triathlete chases Olympic dream in brother’s memory",
+   "title_my": "မောင်ဖြစ်သူ၏ အမှတ်တရအတွက် အိုလံပစ်အိပ်မက်ကို လိုက်ပျံနေသော ဖልစတိုင်း သက်လတ်ပိုင်း ထရီယာသလွန် အားကစားသမား",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss",
+   "published": "2026-12-12T14:14:53Z"
   },
   {
    "id": "a-01a1c5ba2dfa1a",
@@ -2976,56 +3026,6 @@
    "summary_my": "သမ္မတ Prabowo ၏ အစိုးရအဖွဲ့ကို ဖြုတ်ချရန် ကြံစည်မှုဟု စွပ်စွဲခံရသူများကို စုံစမ်းစစ်ဆေးနေစဉ် စိုက်ပျိုးရေးဝန်ကြီးက Gibran နေရာတွင် အစားထိုးဝင်ရောက်လာသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
    "published": "2026-12-11T15:29:14Z"
-  },
-  {
-   "id": "a-05871a27277597",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Aircraft Nozzle Interactive",
-   "title_my": "လေယာဉ်နော့ဇယ် အပြန်အလှန်တုံ့ပြန်မှုဆိုင်ရာ စမ်းသပ်ချက်",
-   "summary_my": "ဤဆော့ဖ်ဝဲ სიმူလေးရှင်းဖြင့် လေယာဉ်နော့ဇယ်က တွန်းကန်အားကို မည်သို့ထုတ်လုပ်သည်ကို စမ်းသပ်လေ့လာနိုင်ပါသည်။ ပြဿနာ၊ ခွဲခြမ်းစိတ်ဖြာမှုနှင့် ရလဒ်ပြသမှုတို့နှင့် ပတ်သက်၍ အမျိုးမျိုးသော ရွေးချယ်မှုများကို ပြုလုပ်နိုင်ပါသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-nozzle-interactive/",
-   "published": "2026-12-11T15:28:57Z"
-  },
-  {
-   "id": "a-9ef6336207e3e1",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Sound Waves Interactive",
-   "title_my": "ध्वनिလှိုင်းများ အပြန်အလှန်တုံ့ပြန်မှုဆိုင်ရာ စမ်းသပ်ချက်",
-   "summary_my": "ဤဆော့ဖ်ဝဲ სიმူလေးရှင်းဖြင့် ध्वनिလှိုင်းများ လေထုထဲတွင် မည်သို့သွားလာသည်ကို လေ့လာနိုင်ပါသည်။ ပရိုแกรมနှင့် ရူပဗေဒသဘောတရားများကို ကျွမ်းကျင်လာသောအခါ အွန်လိုင်းတွင် ပိုမိုမြန်ဆန်စွာ အလုပ်လုပ်သော ဗားရှင်းကို အသုံးပြုနိုင်ပါသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/sound-waves/",
-   "published": "2026-12-11T15:28:40Z"
-  },
-  {
-   "id": "a-776adb863b88bf",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Low Subsonic",
-   "title_my": "အသံထက်နှေးသော အမြန်နှုန်း",
-   "summary_my": "လေယာဉ်တစ်စင်း လေထုထဲဖြတ်သန်းသွားသည့်အခါ အနီးရှိလေမော်ကျူးများ ရွေ့လျားမှုကို ထိခိုက်စေသည်။ လေယာဉ်၏အမြန်နှုန်းနှင့် အသံအမြန်နှုန်းတို့၏ အချိုးပေါ်မူတည်၍ လေထု၏တုံ့ပြန်မှု ကွာခြားသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/low-subsonic/",
-   "published": "2026-12-11T15:22:22Z"
-  },
-  {
-   "id": "a-a1a9269f995963",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Transonic",
-   "title_my": "အသံမြန်နှုန်းအနီး",
-   "summary_my": "လေယာဉ်တစ်စင်း လေထုထဲဖြတ်သန်းသွားသည့်အခါ အနီးရှိလေမော်ကျူးများ ရွေ့လျားမှုကို ထိခိုက်စေသည်။ ဤဖြစ်စဉ်သည် လေယာဉ်အမြန်နှုန်းနှင့် အသံအမြန်နှုန်းတို့၏ အချိုးအပေါ်တွင် တိုက်ရိုက်မူတည်နေသည်။",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/transonic/",
-   "published": "2026-12-11T15:22:06Z"
-  },
-  {
-   "id": "a-28c6128db23f5c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-   "title_my": "ဂျာမနီသစ်တောအတွင်းတွေ့ရှိခဲ့သော ယူရို 28,000 တန်ဖိုးရှိ ရွှေလက်ဝတ်ရတနာများကို ကလေးငယ်များ သိမ်းဆည်းခွင့်ရရှိ",
-   "summary_my": "ကလေးငယ်များသည် မေလအတွင်းက ပလတ်စติกအိတ်နှစ်ထပ်ဖြင့် ထုပ်ပိုးထားသော ဖန်ပုလင်းတစ်လုံးအတွင်း ဝှက်ထားသည့် လက်ဝတ်ရတနာများကို တွေ့ရှိခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
-   "published": "2026-12-11T15:11:21Z"
   }
  ]
 }
