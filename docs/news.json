@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:02:03Z",
+ "updated": "2026-12-12T14:31:22Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,56 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-93e9f6cf8a0085",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Investigation after hundreds of fish found dead",
+   "title_my": "ငါးရာနှင့်ချီ သေဆုံးနေသည်ကို တွေ့ရှိရပြီးနောက် စစ်ဆေးမှုများပြုလုပ်",
+   "summary_my": "ပတ်ဝန်းကျင်ထိန်းသိမ်းရေး အေဂျင်စီက ရေလမ်းကြောင်းတွင် အခြားပြင်ပအဖွဲ့အစည်းတစ်ခု၏ ပြုပြင်ရေးလုပ်ငန်းများ မကြာသေးမီက ရှိခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro",
+   "published": "2026-12-12T14:20:27Z"
+  },
+  {
+   "id": "a-01a1c5ba2dfa1a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Rare baby rhino makes first public appearance",
+   "title_my": "ရှားပါးသစ်ကျားငယ်လေး ပထမဆုံးအကြိမ် လူအများရှေ့သို့ ထွက်ပေါ်လာ",
+   "summary_my": "တစ်လသားအရွယ် သစ်ကျားငယ်လေးသည် ခြံဝင်းအကျယ်ကြီးထဲတွင် စူးစမ်းလေ့လာနေပြီး လူထုက ၎င်း၏အမည်ကို ရွေးချယ်ကူညီပေးနိုင်ပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cx7v2g1y22meo",
+   "published": "2026-12-12T14:07:29Z"
+  },
+  {
+   "id": "a-80ec4b5f74b606",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Parents want answers over death of baby sent home from hospital twice",
+   "title_my": "ဆေးရုံမှ နှစ်ကြိမ်တိုင်တိုင် ပြန်လွှတ်လိုက်ရသည့် ကလေးငယ် သေဆုံးမှုအတွက် မိဘများ အကြောင်းရင်းကို သိလို",
+   "summary_my": "ဆရာဝန်များက သားဖြစ်သူတွင် တုပ်ကွေးနှင့် အပူနာဖြစ်သည်ဟု ယူဆကာ အိမ်သို့ ပြန်လွှတ်ခဲ့ကြောင်း ကလေး၏ ဖခင်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c81dvyl5w21qo",
+   "published": "2026-12-12T14:05:00Z"
+  },
+  {
+   "id": "a-b489da9f9aa8d1",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Teenage Engineering’s KO-Amp is almost a knockout",
+   "title_my": "Teenage Engineering ၏ KO-Amp သည် အတော်လေးကောင်းမွန်",
+   "summary_my": "KO-Amp 35 သည် Teenage Engineering ၏ ပုံမှန်ထုတ်ကုန်တစ်ခုဖြစ်ပြီး အချို့သော နယ်ပယ်များတွင် မျှော်လင့်ထားသည်ထက် ပိုမိုကောင်းမွန်နေသည်။",
+   "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+   "published": "2026-12-12T14:00:00Z"
+  },
+  {
+   "id": "a-14e5890bea498c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UK downplays China’s suggestions of new military ties: What that means",
+   "title_my": "ဗြိတိန်က တရုတ်၏ စစ်ရေးဆက်ဆံရေးသစ် အဆိုပြုချက်များကို လျှော့တွက်",
+   "summary_my": "ဆက်ဆံရေးကောင်းမွန်စေရန် ကြိုးပမ်းမှုများ ရှိခဲ့သော်လည်း နှစ်နိုင်ငံကြားတွင် အငြင်းပွားဖွယ်ရာ အချက်အလက်အချို့ ကျန်ရှိနေဆဲဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means?traffic_source=rss",
+   "published": "2026-12-12T13:51:50Z"
   },
   {
    "id": "a-866da6cd02501f",
@@ -1411,6 +1461,16 @@
    "summary_my": "အာဆင်နယ်အသင်းသည် အဲဗာတန်ကို ၄-၁ ဂိုးဖြင့် အနိုင်ယူခဲ့ပြီး စပါးအသင်းကလည်း ချာလ်တန်ကို ၁-၀ ဂိုးဖြင့် အနိုင်ရကာ အဆင့် ၄ သို့ တက်လှမ်းလာခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton",
    "published": "2026-12-11T21:42:21Z"
+  },
+  {
+   "id": "a-aa6c019c15748b",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+   "title_my": "Principal ဝန်ဆောင်မှုပြတ်တောက်မှုကြောင့် အမေရိကန်အိတ်ဇက်စ်နှင့် McCormick တို့ သတိပေး",
+   "summary_my": "ကုမ္ပဏီများ၏ 401(k) ဝန်ဆောင်မှုပေးသူ Principal Financial Group ၏ ဝန်ဆောင်မှုပြတ်တောက်မှုနှင့် ကြုံတွေ့ရပြီးနောက် ကုမ္ပဏီများစွာက ၎င်းတို့၏ ဝန်ထမ်းများထံ အသိပေးချက်များ ထုတ်ပြန်ခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+   "published": "2026-12-11T21:41:41Z"
   },
   {
    "id": "a-dfe3b4151bc8b6",
@@ -2966,66 +3026,6 @@
    "summary_my": "ကလေးငယ်များသည် မေလအတွင်းက ပလတ်စติกအိတ်နှစ်ထပ်ဖြင့် ထုပ်ပိုးထားသော ဖန်ပုလင်းတစ်လုံးအတွင်း ဝှက်ထားသည့် လက်ဝတ်ရတနာများကို တွေ့ရှိခဲ့ကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
    "published": "2026-12-11T15:11:21Z"
-  },
-  {
-   "id": "a-c22192a0625eb7",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Marvel’s Wolverine for PS5 is half off for the next several hours",
-   "title_my": "PS5 အတွက် Marvel’s Wolverine ဂိမ်းကို လာမည့်နာရီအနည်းငယ်အတွင်း တစ်ဝက်ဈေးဖြင့် ဝယ်ယူနိုင်",
-   "summary_my": "Amazon သည် Prime အဖွဲ့ဝင်များအတွက် Marvel’s Wolverine ဂိမ်းကို အထူးဈေးနှုန်းဖြင့် ကန့်သတ်ကာလအဖြစ် ရောင်းချပေးနေသည်။ မူလဈေးနှုန်းမှာ 69.99 ဒေါ်လာဖြစ်ပြီး ယခုအခါ ရုံးပိတ်ရက်အထူးအစီအစဉ်အဖြစ် ထပ်မံလျှော့ချပေးထားသည်။",
-   "url": "https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale",
-   "published": "2026-12-11T15:03:52Z"
-  },
-  {
-   "id": "a-1fd780c7a0bde5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Al Jazeera reports from scene of suspected Kyiv car bomb",
-   "title_my": "ကိယက်ဗ်မြို့တွင် မသင်္ကာဖွယ် ကားဗုံးပေါက်ကွဲမှုဖြစ်ပွားရာနေရာမှ Al Jazeera သတင်းပေးပို့",
-   "summary_my": "ကိယက်ဗ်မြို့တွင် ဖြစ်ပွားခဲ့သော ပေါက်ကွဲမှုကြောင့် ထိပ်တန်းစစ်ဘက်အရာရှိ သုံးဦး အပါအဝင် လူလေးဦး သေဆုံးခဲ့ကြောင်း ယူကရိန်းမှ သတင်းများက ဖော်ပြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss",
-   "published": "2026-12-11T15:03:03Z"
-  },
-  {
-   "id": "a-e311211d025658",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
-   "title_my": "ဒီမိုကရက်တစ် ကွန်ဂိုသမ္မတနိုင်ငံတွင် အီဘိုလာရောဂါ ဖြစ်ပွားသူ 13,000 ကျော်လွန်လာပြီး လုံခြုံရေးမရှိမှုများ ကြုံတွေ့နေရ",
-   "summary_my": "အကြမ်းဖက်မှုများ မြင့်တက်လာခြင်းနှင့် Bundibugyo ဗိုင်းရပ်စ်အတွက် ကာကွယ်ဆေး မရှိခြင်းတို့က ရောဂါပျံ့နှံ့မှုကို ထိန်းချုပ်ရန် ကြိုးပမ်းမှုများကို အဟန့်အတားဖြစ်စေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
-   "published": "2026-12-11T15:02:33Z"
-  },
-  {
-   "id": "a-b73a859f7e5a08",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
-   "title_my": "Epilogue ၏ ကျေးဇူးကြောင့် Nintendo ဂိမ်းခွေများသည် vibe-coding လောကထဲသို့ ဝင်ရောက်လာပြီဖြစ်သည်",
-   "summary_my": "ကျွန်ုပ်သည် အမှန်တကယ် Nintendo ဂိမ်းခွေများကို CD ခွေများကဲ့သို့ ဖွင့်ကာ အံ့မခန်း Game Boy တေးဂီတများကို နာရီပေါင်းများစွာ နားဆင်နေခဲ့သည်။ ထို့နောက် မကြာသေးမီက Metal Gear Solid ဖန်တီးသူ Hideo Kojima ၏ Boktai ဗင်ပိုင်းယားလိုက်ဂိမ်းပါ ဆိုလာဆင်ဆာကို ကျွန်ုပ်၏ PC အတွက် ဆိုလာစွမ်းအင်သုံး ခလုတ်တစ်ခုအဖြစ် ပြောင်းလဲခဲ့သည်။",
-   "url": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam",
-   "published": "2026-12-11T15:00:00Z"
-  },
-  {
-   "id": "a-34b91454b0bcf0",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The minimalist phones are starting to figure it out",
-   "title_my": "ရိုးရှင်းသော ဖုန်းများသည် တိုးတက်မှုများ စတင်လာနေပြီဖြစ်သည်",
-   "summary_my": "ဆယ်စုနှစ်တစ်ခုကျော်ကြာအောင် Light Phone တည်ဆောက်သူအဖွဲ့သည် တုံ့ပြန်ချက်အမျိုးမျိုးကို ထပ်ခါတလဲလဲ ကြားနေခဲ့ရသည်။ လူများက ၎င်းတို့၏ဖုန်းကို ကြိုက်နှစ်သက်ကြောင်းနှင့် ဤအင်္ဂါရပ်တစ်ခု ထပ်ပါလာပါက သုံးမည်ဖြစ်ကြောင်း အမြဲပြောလေ့ရှိသည်။ အချိန်ကြာလာသည်နှင့်အမျှ Light သည် ၎င်း၏ဖုန်းများတွင် ထိုအင်္ဂါရပ်အချို့ကို ထည့်သွင်းလာခဲ့သည်။",
-   "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-   "published": "2026-12-11T15:00:00Z"
-  },
-  {
-   "id": "a-2621e7629d4582",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Hibs can 'write history' in final, says Reedijk",
-   "title_my": "Hibs အသင်းသည် ဗိုလ်လုပွဲတွင် သမိုင်းသစ်ရေးထိုးနိုင်သည်ဟု Reedijk က ပြောကြား",
-   "summary_my": "Hibernian အသင်းသည် တနင်္ဂနွေနေ့တွင် Hampden ၌ Rangers အသင်းနှင့် ယှဉ်ပြိုင်မည့် Scottish League Cup ဗိုလ်လုပွဲတွင် သမိုင်းသစ်ရေးထိုးရန် အခွင့်အရေးရှိကြောင်း မန်နေဂျာ Marink Reedijk က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o",
-   "published": "2026-12-11T14:58:46Z"
   }
  ]
 }
