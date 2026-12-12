@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:45:00Z",
+ "updated": "2026-12-12T10:01:29Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,16 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-a8d8511c0c1676",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Tributes to world's oldest person after death at 117",
+   "title_my": "ကမ္ဘာ့အသက်အကြီးဆုံး ပုဂ္ဂိုလ် အသက် 117 နှစ်အရွယ်တွင် ကွယ်လွန်ခြင်းအတွက် ဝမ်းနည်းဂုဏ်ပြုစကားများ ဆို",
+   "summary_my": "အီသယ် ကာတာဟမ်၏ မိသားစုက သူမသည် သူမ၏ဘဝတွင် ကံကောင်းထောက်မစွာ ပါဝင်ခွင့်ရခဲ့ကြသူတိုင်းအတွက် လွမ်းဆွတ်တမ်းတနေမည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c623j5g7d0xro",
+   "published": "2026-12-12T09:34:07Z"
   },
   {
    "id": "a-72045f4471698b",
@@ -3025,16 +3035,6 @@
    "summary_my": "ဆက်လက်ဖြစ်ပွားနေသော အကြမ်းဖက်မှုများက အစ္စရေးခေါင်းဆောင်မှု အပြောင်းအလဲသည် မြေပြင်အခြေအနေကို တိုးတက်ကောင်းမွန်လာစေရန် မဖြစ်နိုင်ချေဟူသော စိုးရိမ်ပူပန်မှုများကို ပိုမိုမြင့်တက်စေပါသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
    "published": "2026-12-11T13:24:53Z"
-  },
-  {
-   "id": "a-88633f017c6cc5",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
-   "title_my": "လစ်ဆီ ឌူဆက် - ရာထူးမှ ဖယ်ရှားခံရပြီး အတိုက်အခံဘက် ရောက်ရှိနေသည့် နေတန်ယာဟုက ပြန်လာရန် စီစဉ်နေဆဲဖြစ်",
-   "summary_my": "ဆယ်စုနှစ်များစွာ နိုင်ငံရေးလုပ်လာပြီးနောက် \"ငါတို့ လက်မလျှော့ဘူး၊ တိုက်ထုတ်တယ်\" ဟူသော မူဝါဒက သူ၏ အတွေးအခေါ်ကို ဆက်လက် လွှမ်းမိုးဆဲဖြစ်ကြောင်း BBC ၏ အဓိက နိုင်ငံတကာ သတင်းထောက်က ရေးသားထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo",
-   "published": "2026-12-11T13:18:53Z"
   }
  ]
 }
