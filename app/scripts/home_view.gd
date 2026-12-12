@@ -7,7 +7,7 @@ const CategoryBar := preload("res://scripts/category_bar.gd")
 const ListView := preload("res://scripts/list_view.gd")
 const MarketView := preload("res://scripts/market_view.gd")
 const Pager := preload("res://scripts/pager.gd")
-const ModeBar := preload("res://scripts/mode_bar.gd")
+const IconButton := preload("res://scripts/icon_button.gd")
 const Favorites := preload("res://scripts/favorites.gd")
 const Logo := preload("res://scripts/logo.gd")
 
@@ -20,8 +20,10 @@ signal market_requested
 signal settings_requested
 
 var _status := Label.new()
-var _refresh_button := Button.new()
-var _modes: HBoxContainer = ModeBar.new()
+var _refresh_button := IconButton.new()
+var _home_button := IconButton.new()
+var _fav_button := IconButton.new()
+var _mode := "latest"  ## latest | favs
 var _bar: ScrollContainer = CategoryBar.new()
 var _list: ScrollContainer = ListView.new()
 var _market: ScrollContainer = MarketView.new()
@@ -50,17 +52,20 @@ func _ready() -> void:
 	subtitle.text = "AI ဘာသာပြန်သတင်း"
 	subtitle.theme_type_variation = &"MutedLabel"
 	titles.add_child(subtitle)
-	var settings_button := Button.new()
-	settings_button.text = "ဆက်တင်"
-	settings_button.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-	settings_button.pressed.connect(settings_requested.emit)
-	header.add_child(settings_button)
-	_refresh_button.text = "ပြန်ယူ"
-	_refresh_button.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-	_refresh_button.pressed.connect(_on_refresh_pressed)
-	header.add_child(_refresh_button)
+	# Home / ကြယ် (mode) နှင့် Refresh / Gear (လုပ်ဆောင်ချက်) ကို တစ်တန်းထဲ
+	var icons := HBoxContainer.new()
+	icons.add_theme_constant_override("separation", 8)
+	icons.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	header.add_child(icons)
+	_home_button.setup(IconButton.Kind.HOME, _on_mode_pressed.bind("latest"))
+	_fav_button.setup(IconButton.Kind.STAR, _on_mode_pressed.bind("favs"))
+	_refresh_button.setup(IconButton.Kind.REFRESH, _on_refresh_pressed)
+	var settings_button := IconButton.new()
+	settings_button.setup(IconButton.Kind.GEAR, settings_requested.emit)
+	for b: Control in [_home_button, _fav_button, _refresh_button, settings_button]:
+		icons.add_child(b)
+	_home_button.active = true
 
-	add_child(_modes)
 	add_child(_bar)
 	_status.theme_type_variation = &"MutedLabel"
 	add_child(_status)
@@ -71,7 +76,6 @@ func _ready() -> void:
 	_market.visible = false
 	add_child(_pager)
 
-	_modes.selected.connect(_on_mode_selected)
 	_bar.selected.connect(_on_category_selected)
 	_list.article_selected.connect(article_selected.emit)
 	_list.favorite_changed.connect(_on_favorite_changed)
@@ -120,10 +124,10 @@ func set_market_failed() -> void:
 	_status.text = ""
 
 
-## Back ခလုတ်: Upcoming/Favourites -> UpToDate -> category "အားလုံး" -> false (= app ထွက်နိုင်)
+## Back ခလုတ်: Favourites -> UpToDate -> category "အားလုံး" -> false (= app ထွက်နိုင်)
 func handle_back() -> bool:
-	if _modes.current != "latest":
-		_modes.select("latest")
+	if _mode != "latest":
+		_on_mode_pressed("latest")
 		return true
 	if _bar.current != Categories.ALL:
 		_bar.select(Categories.ALL)
@@ -148,7 +152,6 @@ func _on_category_selected(category: String) -> void:
 	_market.visible = market
 	_list.visible = not market
 	_pager.visible = not market
-	_modes.visible = not market  # ဈေးကွက်သည် သတင်းမဟုတ်၍ mode ခွဲမရှိ
 	_page = 0
 	if market:
 		if _market_loaded_once:
@@ -159,14 +162,21 @@ func _on_category_selected(category: String) -> void:
 		_show_news()
 
 
-func _on_mode_selected(_mode: String) -> void:
+## Home / ကြယ် ခလုတ်: ဈေးကွက်ထဲရောက်နေလျှင် "အားလုံး" သို့ ပြန်ထွက်ပြီး mode ပြောင်း
+func _on_mode_pressed(mode: String) -> void:
+	_mode = mode
+	_home_button.active = mode == "latest"
+	_fav_button.active = mode == "favs"
 	_page = 0
-	_show_news()
+	if _is_market():
+		_bar.select(Categories.ALL)  # category ပြောင်းသဖြင့် _show_news() ကိုယ်တိုင် ခေါ်သွားမည်
+	else:
+		_show_news()
 
 
 ## Favourites မှာ ★ ဖြုတ်လိုက်လျှင် စာရင်းမှ ချက်ချင်းပျောက်စေရန် ပြန်ဆွဲ (ကျန်သည့် mode တွင် ကတ်ကိုယ်တိုင်က ★ ပြောင်းပြီး)
 func _on_favorite_changed(_article: Dictionary, _is_fav: bool) -> void:
-	if _modes.current == "favs":
+	if _mode == "favs":
 		var keep := _list.scroll_vertical
 		_show_news()
 		_list.scroll_vertical = keep
@@ -178,29 +188,23 @@ func _go_page(page: int) -> void:
 
 
 ## mode (UpToDate/Upcoming/Favourites) + category ဖြင့် စစ်ထုတ်ပြီး စာမျက်နှာခွဲ ပြသည်။
+## mode (UpToDate/Favourites) + category ဖြင့် စစ်ထုတ်ပြီး စာမျက်နှာခွဲ ပြသည်။
+## ရက်စွဲအနာဂတ် (မရောက်သေးသော) သတင်းကို မပြ။
 func _show_news() -> void:
-	var mode: String = _modes.current
+	var mode := _mode
 	var category: String = _bar.current
 	var source: Array = Favorites.all() if mode == "favs" else _articles
 	var items := source.filter(
 		func(a: Dictionary) -> bool:
 			if category != Categories.ALL and a.get("category", "world") != category:
 				return false
-			var future := Fmt.is_future(str(a.get("published", "")))
-			return future if mode == "upcoming" else (mode == "favs" or not future)
+			return mode == "favs" or not Fmt.is_future(str(a.get("published", "")))
 	)
-	# UpToDate/Favourites = အသစ်ဆုံးအရင်၊ Upcoming = အနီးဆုံးရက်စွဲအရင်
-	items.sort_custom(
-		func(a: Dictionary, b: Dictionary) -> bool:
-			var pa := str(a.get("published", ""))
-			var pb := str(b.get("published", ""))
-			return pa < pb if mode == "upcoming" else pa > pb
-	)
+	items.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return str(a.get("published", "")) > str(b.get("published", "")))
 	var pages := maxi(ceili(items.size() / float(PAGE_SIZE)), 1)
 	_page = clampi(_page, 0, pages - 1)
 	var empty := {
 		"latest": "ဤအမျိုးအစားတွင် သတင်း မရှိသေးပါ",
-		"upcoming": "ရက်စွဲအနာဂတ်ပါသော သတင်း မရှိသေးပါ",
 		"favs": "နှစ်သက်ရာ သတင်း မရှိသေးပါ။ သတင်းကတ်ပေါ်က ☆ ကို နှိပ်ပြီး သိမ်းပါ။",
 	}
 	_list.show_articles(items.slice(_page * PAGE_SIZE, (_page + 1) * PAGE_SIZE), empty[mode])
@@ -209,8 +213,6 @@ func _show_news() -> void:
 
 
 func _status_text(mode: String, count: int) -> String:
-	if mode == "upcoming":
-		return "ကြိုတင်ကြော်ငြာ/အနာဂတ်ရက်စွဲ သတင်း %s ပုဒ်" % Fmt.digits(count)
 	if mode == "favs":
 		return "သိမ်းထားသော သတင်း %s ပုဒ်" % Fmt.digits(count)
 	match _origin:

@@ -15,7 +15,7 @@ static func to_unix(iso: String) -> float:
 	return Time.get_unix_time_from_datetime_string(iso.trim_suffix("Z")) if not iso.is_empty() else 0.0
 
 
-## ရက်စွဲက အနာဂတ် (Upcoming) ဖြစ်သလား။ ၁ မိနစ်အထိ နာရီကွာဟမှု ခွင့်ပြု။
+## ရက်စွဲက အနာဂတ် (မရောက်သေးသော) ဖြစ်သလား။ ၁ မိနစ်အထိ နာရီကွာဟမှု ခွင့်ပြု။
 static func is_future(iso: String) -> bool:
 	return to_unix(iso) > Time.get_unix_time_from_system() + 60.0
 

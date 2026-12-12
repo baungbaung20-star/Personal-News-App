@@ -13,5 +13,12 @@
   {"id": "espn", "name": "ESPN", "url": "https://www.espn.com/espn/rss/news", "category": "sport", "limit": 8},
   {"id": "guardian-sport", "name": "The Guardian", "url": "https://www.theguardian.com/sport/rss", "category": "sport", "limit": 6},
   {"id": "bbc-biz", "name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "category": "business", "limit": 8},
-  {"id": "cnbc", "name": "CNBC", "url": "https://www.cnbc.com/id/10001147/device/rss/rss.html", "category": "business", "limit": 8}
+  {"id": "cnbc", "name": "CNBC", "url": "https://www.cnbc.com/id/10001147/device/rss/rss.html", "category": "business", "limit": 8},
+  {"id": "bbc-ent", "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml", "category": "entertainment", "limit": 8},
+  {"id": "guardian-film", "name": "The Guardian", "url": "https://www.theguardian.com/film/rss", "category": "entertainment", "limit": 5},
+  {"id": "variety", "name": "Variety", "url": "https://variety.com/feed/", "category": "entertainment", "limit": 6},
+  {"id": "guardian-music", "name": "The Guardian", "url": "https://www.theguardian.com/music/rss", "category": "music", "limit": 6},
+  {"id": "rollingstone-music", "name": "Rolling Stone", "url": "https://www.rollingstone.com/music/feed/", "category": "music", "limit": 6},
+  {"id": "guardian-art", "name": "The Guardian", "url": "https://www.theguardian.com/artanddesign/rss", "category": "arts", "limit": 5},
+  {"id": "guardian-culture", "name": "The Guardian", "url": "https://www.theguardian.com/culture/rss", "category": "arts", "limit": 5}
 ]

@@ -53,6 +53,7 @@ MAX_BODY_CHARS = 4000  # ဘာသာမပြန်ခင် မူရင်း
 MIN_BODY_CHARS = 400  # ဒီထက်တိုလျှင် "ဆွဲမရ" ဟု သတ်မှတ် (paywall, bot ပိတ်ထား စသည်)
 BODY_SLEEP_SECONDS = 4  # Gemini request များကြား နားချိန် (rate limit ကာကွယ်ရန်)
 MAX_BODY_SECONDS = 420  # စာအပြည့်အစုံ အပိုင်းကို ဒီစက္ကန့်ထက် မကြာစေရန် (workflow timeout မတိုင်ခင်)
+FUTURE_TOLERANCE_MINUTES = 10  # နာရီကွာဟမှု ခွင့်ပြုချက်၊ ဒီထက်ကျော် အနာဂတ်ရက်စွဲ သတင်းကို မသိမ်း
 FULL_TEXT_IN_BACKEND = False  # False: စာအပြည့်အစုံကို app က ဖွင့်ကြည့်သည့်အခါ ဖုန်းကနေ ဘာသာပြန် (Gemini quota ချွေတာ)
 MAX_BODY_TRIES = 3  # ယာယီအမှား (network, Gemini ရလဒ်ညံ့) အတွက် ကြိုးစားခွင့် အကြိမ်ရေ
 GEMINI_ATTEMPTS = 2  # model တစ်ခုချင်းကို ကြိုးစားမည့် အကြိမ်ရေ (ပြီးလျှင် နောက် model သို့ပြောင်း)
@@ -186,7 +187,7 @@ def parse_feed(raw, feed, now=None):
                 "title_en": title,
                 "summary_en": summary,
                 "url": url,
-                "published": parse_date(date_text) or now,  # အနာဂတ်ရက်စွဲလည်း ထိန်းထားသည် (app ၏ Upcoming တွင် ပြ)
+                "published": parse_date(date_text) or now,
             }
         )
     items.sort(key=lambda i: i["published"], reverse=True)
@@ -403,6 +404,9 @@ def build(feeds, existing, fetch, translate, now=None, log=print, translate_enab
     """(အားလုံးသော သတင်းစာရင်း, အသစ်ထည့်သော အရေအတွက်, ဘာသာပြန်ရန် ကြိုးစားသော အရေအတွက်) ကို ပြန်ပေးသည်။"""
     now = now or datetime.now(timezone.utc)
     oldest = now - timedelta(days=MAX_AGE_DAYS)
+    future_limit = now + timedelta(minutes=FUTURE_TOLERANCE_MINUTES)
+    # မရောက်သေးသော အနာဂတ်ရက်စွဲ သတင်းကို မသိမ်း (ရက်စွဲရောက်မှ feed ထဲက ပြန်ယူမည်)
+    existing = [a for a in existing if str(a.get("published", "")) <= future_limit.strftime("%Y-%m-%dT%H:%M:%SZ")]
     known_ids = {a["id"] for a in existing}
     candidates = {}  # id -> item (feed အစဉ်အတိုင်း ပထမဆုံးတွေ့တာ အနိုင်ရ)
 
@@ -414,7 +418,7 @@ def build(feeds, existing, fetch, translate, now=None, log=print, translate_enab
             continue
         fresh = 0
         for item in items[: int(feed.get("limit", 10))]:
-            if item["published"] < oldest or item["id"] in known_ids:
+            if item["published"] < oldest or item["published"] > future_limit or item["id"] in known_ids:
                 continue
             if item["id"] not in candidates:
                 candidates[item["id"]] = item
