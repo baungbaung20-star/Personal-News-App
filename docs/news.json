@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:01:29Z",
+ "updated": "2026-12-12T03:31:12Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,16 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-56658a3c8b215c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+   "title_my": "ဂျိုရှူဝါသည် ဖျူရီကို အမှတ်ဖြင့်အနိုင်ရကာ တတိယအကြိမ် ဟဲဗီးဝိတ် ကမ္ဘာ့ချန်ပီယံဖြစ်လာ",
+   "summary_my": "ကာဒิဖ်မြို့တွင် ကျင်းပခဲ့သော စိတ်လှုပ်ရှားစရာမရှိသည့် ပွဲစဉ်၌ အန်တိုနီဂျိုရှူဝါက တိုက်စစ်မပြနိုင်သည့် တိုင်ဆန်ဖူဂျူကို အမှတ်ဖြင့် အနိုင်ယူခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo",
+   "published": "2026-12-12T03:26:18Z"
   },
   {
    "id": "a-d0eacf57ee1874",
@@ -1269,8 +1279,7 @@
    "title_my": "အမျိုးသမီး ကမ္ဘာ့ဖလားအုပ်စုအဆင့်တွင် အင်္ဂလန်သည် ဒိန်းမတ်နှင့် တစ်အုပ်စုတည်းကျပြီး အိုင်ယာလန်သည် USA နှင့် ရင်ဆိုင်ရမည်",
    "summary_my": "အင်္ဂလန်အသင်းသည် B အုပ်စုတွင် ဒိန်းမတ်၊ ኮလံဘီယာ၊ မော်ရိုကိုတို့နှင့် တစ်အုပ်စုတည်း ကျရောက်ခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-england-denmark-ireland-usa-spain",
-   "published": "2026-12-11T18:07:53Z",
-   "has_body": true
+   "published": "2026-12-11T18:07:53Z"
   },
   {
    "id": "a-1500c7a788662a",
@@ -3080,16 +3089,6 @@
    "summary_my": "ကြာသပတေးနေ့တွင် ကွယ်လွန်သွားခဲ့သည့် အသက် ၆၇ နှစ်အရွယ်ရှိ သူသည် ၂၀၂၆ ခုနှစ် ဧပြီလက ရရှိခဲ့သော လေဖြတ်ရောဂါမှ ပြန်လည်သက်သာလာခဲ့သူဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro",
    "published": "2026-12-11T10:07:10Z"
-  },
-  {
-   "id": "a-ddc2f2220834cb",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "NFL playoff race: Packers, Seahawks and Rams battle for NFC wildcard spot",
-   "title_my": "NFL ပလေးအော့ဖ်ပြိုင်ပွဲ: ပက်ကာ့စ်၊ ဆီးဟော့ခ်နှင့် ရမ်စ်အသင်းတို့ NFC ဝိုင်ဖဲလ်ကတ်နေရာအတွက် ယှဉ်ပြိုင်နေ",
-   "summary_my": "NFC အသင်းသုံးသပ်ချက်တွင် ပက်ကာ့စ်၊ ဆီးဟော့ခ်နှင့် ရမ်စ်အသင်းတို့သည် ရမှတ်တူညီနေကြပြီး နောက်ဆုံးဝိုင်ဖဲလ်ကတ်နေရာအတွက် အပြိုင်အဆိုင် ကြိုးပမ်းနေကြသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/11/nfl-playoff-race-packers-seahawks-rams-49ers",
-   "published": "2026-12-11T10:00:02Z"
   }
  ]
 }
