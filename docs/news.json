@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-12T18:03:56Z",
+ "updated": "2026-12-12T18:31:42Z",
  "articles": [
+  {
+   "id": "a-0deecd9c1885fd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
+   "title_my": "အစ္စရေးဝန်ကြီးချုပ် အီเซန်ကော့က သံတမန် ရွန်ပรอဆိုကို အမေရိကန်သံအမတ်ကြီးအဖြစ် ခန့်အပ်",
+   "summary_my": "အစ္စရေး၏ ထိပ်တန်းမဟာမိတ်နှင့် ဆက်ဆံရေးကို မြှင့်တင်ရန် ရည်ရွယ်၍ အစ္စရေးခေါင်းဆောင်သစ် ဂါဒီ အီเซန်ကော့က ယခုခန့်အပ်မှုကို ကြေညာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
+   "published": "2026-12-12T18:28:55Z"
+  },
+  {
+   "id": "a-6da7e0285c3e20",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+   "title_my": "ဗြိတိန် အტომစွမ်းအင်အာဏာပိုင်အဖွဲ့ 'ဆိုက်ဘာလုံခြုံရေး ဖြစ်ရပ်' တစ်ခုနှင့် ရင်ဆိုင်ရ",
+   "summary_my": "နျူကလီးယား ပေါင်းစပ်စွမ်းအင် သုတေသနအေဂျင်စီကို ကူညီရန် ဗြိတိန်၏ ဆိုက်ဘာလုံခြုံရေး အေဂျင်စီက လုပ်ဆောင်နေပြီး ၎င်း၏ အဆောက်အအုံများမှာ လုံခြုံဆဲဖြစ်ကြောင်း ဆိုသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+   "published": "2026-12-12T18:12:54Z"
+  },
+  {
+   "id": "a-32d40b6f8d0846",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Britain's Smith beaten by Bivol as two-weight world title dream dashed",
+   "title_my": "ဗြိတိန်မှ စမစ်သည် ဘီဗိုလ်အား ရှုံးနိမ့်ခဲ့ပြီး နှစ်တန်းစား ကမ္ဘာ့ချန်ပီယံ ဖြစ်လာမည့် အိမ်မက် ပျက်ပြားခဲ့",
+   "summary_my": "ဒီမစ်ထရီ ဘီဗိုလ်၏ ရှင်းလင်းပြတ်သားသော အမှတ်ဖြင့် အနိုင်ရခြင်းကို ခံခဲ့ရပြီးနောက် ကလမ် စမစ်၏ နှစ်တန်းစား ကမ္ဘာ့ချန်ပီယံ ဖြစ်လာမည့် အိမ်မက်မှာ ပြီးဆုံးသွားပြီ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo",
+   "published": "2026-12-12T18:06:22Z"
+  },
+  {
+   "id": "a-7ac214802b1fc4",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+   "title_my": "Rivian ၏ စွန့်စားလိုသော စိတ်ဓာတ်သည် ရိုဘိုတက်စီခေတ်တွင် ဆက်လက်ရှင်သန်နိုင်မည်လော",
+   "summary_my": "Rivian ၏ အပြင်ထွက်ခရီးထွက်မှုကို ဦးစားပေးသည့် အမှတ်တံဆိပ်သည် ၎င်း၏ ကိုယ်ပိုင်မောင်းနှင်သည့် Uber အသစ်ဖြစ်သော D2 နှင့် ဆန့်ကျင်ဘက် ဖြစ်နေသည်။",
+   "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+   "published": "2026-12-12T18:06:17Z"
+  },
+  {
+   "id": "a-6f7283549ac4d9",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "title_my": "ဆားဘီးယား ပေါက်ကွဲမှုမှ အသက်ရှင်ကျန်ရစ်သူများက အိမ်များကို တုန်ခါစေသည့် အော်ဟစ်သံများနှင့် ပေါက်ကွဲသံများဖြင့် နိုးထလာရပုံကို ဖော်ပြ",
+   "summary_my": "အဆိုပါ ဒေသအတွင်း ၁၅ မိနစ်အတွင်း ပေါက်ကွဲမှု အကြိမ်ရေ ၁၀ ကျော်ကို မှတ်တမ်းတင်နိုင်ခဲ့ကြောင်း နိုင်ငံ၏ မြေငလျင်တိုင်းတာရေးဌာနက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
+   "published": "2026-12-12T18:04:30Z"
+  },
+  {
+   "id": "a-0ef9bc61f478fd",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Azealia Banks Concert ‘Postponed’ Following Outrage Over Racist Remarks About Murdered Chinese Chef Jack Liang",
+   "title_my": "သတ်ဖြတ်ခံရသော တရုတ်စားဖိုမှူး Jack Liang အပေါ် လူမျိုးရေးခွဲခြားသည့် မှတ်ချက်များကြောင့် Azealia Banks ၏ ဖျော်ဖြေပွဲ 'ရွှေ့ဆိုင်း'",
+   "summary_my": "တရုတ်စားဖိုမှူး Jacky Liang ၏ မကြာသေးမီက သတ်ဖြတ်ခံရမှုအပေါ် လူမျိုးရေးခွဲခြားသည့် မှတ်ချက်များနှင့် ဆိုရှယ်မီဒီယာ ပို့စ်များကြောင့် ဒေါသထွက်စရာများ ဖြစ်ပေါ်စေခဲ့ပြီးနောက် ဖျော်ဖြေပွဲကို ရွှေ့ဆိုင်းလိုက်ကြောင်း ရက်ပ်ပါက ပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/music/news/azealia-banks-concert-postponed-racist-comments-jack-liang-1236973136/",
+   "published": "2026-12-12T18:01:36Z"
+  },
   {
    "id": "a-2f46df91b6db51",
    "source": "TechCrunch",
@@ -20,6 +80,26 @@
    "summary_my": "နိုဝင်ဘာလကုန်ပိုင်းတွင် ကျင်းပခဲ့သော UFC 334 ၌ Ciryl Gane က Josh Hokit ကို တခဲနက် ဆုံးဖြတ်ချက်ဖြင့် TKO ဖြင့် အနိုင်ရပြီး ဟဲဗီးဝိတ် ချန်ပီယံဆုကို ထိန်းသိမ်းထားပြီးနောက် Ultimate Fighting Championship သည် ဒီဇင်ဘာ 12 ရက် စနေနေ့တွင် ကျင်းပမည့် UFC 335 အတွက် နယူးယောက်မြို့မှ လက်ဗေးဂတ်စ်သို့ ရွှေ့ပြောင်းကျင်းပမည်ဖြစ်သည်။ ပဓာနပွဲစဉ်အဖြစ် Charles Oliveira (37-11-0) သည် သူ၏ BMF ချန်ပီယံခါးပတ်ကို ကာကွယ်ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/shopping/news/how-to-watch-ufc-335-oliveira-vs-lopes-live-online-free-1236969897/",
    "published": "2026-12-12T18:00:00Z"
+  },
+  {
+   "id": "a-5b9300184c5d14",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+   "title_my": "ကျွန်ုပ် Switch 2 စခရင်အကာအရံအချို့ကို စမ်းသပ်ခဲ့ပြီး ဤအရာများသည် အကောင်းဆုံးများ ဖြစ်သည်",
+   "summary_my": "ဖန်သားစခရင် အကာအရံသည် Nintendo Switch 2 ပိုင်ရှင်တိုင်းအတွက် အလွန်အမင်း အကြံပြုလိုသည့် မရှိမဖြစ် ပစ္စည်းအနည်းငယ်ထဲမှ တစ်ခုဖြစ်သည်။ မတော်တဆ ခြစ်ရာများ မဖြစ်ပေါ်စေရန် ကွန်ဆိုးလ်၏ စခရင်ပေါ်တွင် ချက်ချင်း ကပ်ထားသင့်သည်။",
+   "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+   "published": "2026-12-12T18:00:00Z"
+  },
+  {
+   "id": "a-52daaa19838bd5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack",
+   "title_my": "နယူးယောက်မြို့ υπόγεια ရထားလမ်း တိုက်ခိုက်မှုတွင် အသက် ၁၅ နှစ်အရွယ် မိန်းကလေးကို တရားသူကြီးက ဆက်လက် ဖမ်းဆီးထား",
+   "summary_my": "မိသားစုက အစောင့်အရှောက် စီစဉ်ပေးနိုင်ပါက တနင်္လာနေ့တွင် ယင်းဆယ်ကျော်သက်ငယ် ပြန်လည်လွတ်မြောက်ရေးကို ပြန်လည် စဉ်းစားပေးနိုင်ကြောင်း တရားသူကြီးက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack?traffic_source=rss",
+   "published": "2026-12-12T17:56:52Z"
   },
   {
    "id": "a-8f95f2acc1c6fb",
@@ -2939,87 +3019,6 @@
    "summary_my": "Rivian ၏ UI/UX သည် ကျွန်ုပ်ကို အထင်ကြီးစေသော်လည်း CarPlay မပါဘဲ နေထိုင်ရခြင်းသည် ကုန်ကျစရိတ် ရှိနိုင်ပါသည်။",
    "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
    "published": "2026-12-11T18:13:47Z"
-  },
-  {
-   "id": "a-8ec0011a0cd09c",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "The week around the world in 20 pictures",
-   "title_my": "ဓာတ်ပုံ ၂၀ ဖြင့် ကြည့်ရှုရမည့် တစ်ပတ်တာ ကမ္ဘာ့သတင်းများ",
-   "summary_my": "ဘိုင်ဆန် ကျွဲရိုင်း ကယ်ဆယ်ရေး၊ ဂါဇာကမ်းမြောင် ဒေသတွင်း ရေကြီးမှုများနှင့် ဖက်ရှင်ပွဲတော် အပါအဝင် ဓာတ်ပုံဆရာများ ရိုက်ကူးထားသည့် ပြီးခဲ့သည့် ခုနစ်ရက်တာ ပုံရိပ်များ ဖြစ်ပါသည်။",
-   "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/11/the-week-around-the-world-in-20-pictures",
-   "published": "2026-12-11T18:11:51Z"
-  },
-  {
-   "id": "a-cb2696ac5fa082",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "This is Microsoft’s new Windows 11 wallpaper",
-   "title_my": "ဤသည်မှာ Microsoft ၏ Windows 11 နောက်ခံပုံအသစ် ဖြစ်သည်",
-   "summary_my": "လအစောပိုင်းက Windows 11 ၏ မူလနောက်ခံပုံကို ပြောင်းလဲရန် စီစဉ်နေကြောင်း ကျွန်ုပ်ဖော်ပြခဲ့သည်။ ယနေ့တွင် Microsoft သည် Bloom နောက်ခံပုံနေရာတွင် အစားထိုးမည့် ဒီဇိုင်းအသစ်များကို ပြသနေပြီ ဖြစ်သည်။",
-   "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-   "published": "2026-12-11T18:10:38Z"
-  },
-  {
-   "id": "a-dadb383070afd7",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-   "title_my": "ဆာဗာပြဿနာကြောင့် Logitech ၏ Harmony ရီမုတ်များသည် တုံ့ပြန်မှုမရှိတော့ခြင်း သို့မဟုတ် နှေးကွေးနေခြင်း",
-   "summary_my": "လွန်ခဲ့သည့် နှစ်ရက်အတွင်း Logitech Harmony Reddit တွင် အသုံးပြုသူများက ၎င်းတို့၏ ရီမုတ်များ နှေးကွေးသွားကြောင်း သတင်းပို့ခဲ့ကြသည်။",
-   "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-   "published": "2026-12-11T18:09:24Z"
-  },
-  {
-   "id": "a-9be0391b1c9f10",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "England drawn with Denmark in Women’s World Cup group stage while Ireland face USA challenge",
-   "title_my": "အမျိုးသမီး ကမ္ဘာ့ဖလားအုပ်စုအဆင့်တွင် အင်္ဂလန်သည် ဒိန်းမတ်နှင့် တစ်အုပ်စုတည်းကျပြီး အိုင်ယာလန်သည် USA နှင့် ရင်ဆိုင်ရမည်",
-   "summary_my": "အင်္ဂလန်အသင်းသည် B အုပ်စုတွင် ဒိန်းမတ်၊ ኮလံဘီယာ၊ မော်ရိုကိုတို့နှင့် တစ်အုပ်စုတည်း ကျရောက်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-england-denmark-ireland-usa-spain",
-   "published": "2026-12-11T18:07:53Z"
-  },
-  {
-   "id": "a-1500c7a788662a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "No decision has been made on BBC funding yet, says Burnham",
-   "title_my": "BBC ရန်ပုံငွေနှင့် ပတ်သက်၍ မည်သည့် ဆုံးဖြတ်ချက်မှ မချရသေးဟု Burnham ပြော",
-   "summary_my": "ကော်ပိုရေးရှင်းအတွက် ပြည်သူ့ထောက်ခံမှု အများဆုံးရရှိမည့် ဖြေရှင်းနည်းလမ်းကို ရှာဖွေလိုကြောင်း ဝန်ကြီးချုပ်က BBC ကို ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo",
-   "published": "2026-12-11T18:06:30Z"
-  },
-  {
-   "id": "a-b0df6e261d400e",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
-   "title_my": "Snap ၏ Specs AR မျက်မှန်များကို ပြင်ဆင်ရန် မလွယ်ကူကြောင်း iFixit ၏ စစ်ဆေးတွေ့ရှိချက်များက ဖော်ပြ",
-   "summary_my": "Snap ၏ Specs AR စမတ်မျက်မှန်များအတွက် ကြိုတင်မှာယူမှုများကို ယခုလအစောပိုင်းက စတင်ခဲ့ပြီး အဆိုပါ ဝတ်ဆင်နိုင်သော ပစ္စည်းအတွက် ဒေါ်လာ 2,195 သုံးစွဲမည်ဆိုပါက ပျက်စီးမှုမရှိအောင် အစွမ်းကုန် ကြိုးပမ်းသင့်သည်။",
-   "url": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-   "published": "2026-12-11T18:02:18Z"
-  },
-  {
-   "id": "a-b86f2bbe5e75db",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Putin appears to forget Russian national anthem on live television",
-   "title_my": "ပူတင်သည် တိုက်ရိုက်ထုတ်လွှင့်သည့် ရုပ်မြင်သံကြားတွင် ရုရှားနိုင်ငံတော်သီချင်းကို မေ့သွားပုံပေါ်",
-   "summary_my": "ရုရှားသမ္မတ ပူတင်သည် ရုရှားနိုင်ငံတော်သီချင်း၏ စာသားများကို မေ့သွားပုံပေါ်ကာ တိုက်ရိုက်ထုတ်လွှင့်နေစဉ် အတွင်း ငေးကြောင်သွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/putin-appears-to-forget-russian-national-anthem-on-live-television?traffic_source=rss",
-   "published": "2026-12-11T17:51:00Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-f50c5d8368665b",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Netflix wins exclusive US broadcast rights for 2030 and 2034 World Cups",
-   "title_my": "Netflix သည် ၂၀၃၀ နှင့် ၂၀၃၄ ကမ္ဘာ့ဖလားများအတွက် အမေရိကန်ပြည်ထောင်စု၏ သီးသန့်ထုတ်လွှင့်ခွင့်ကို ရရှိ",
-   "summary_my": "စထရိမ်းမင်းပလပ်ဖောင်း Netflix သည် အမေရိကန်နိုင်ငံအတွင်း နောက်ထပ်အမျိုးသားကမ္ဘာ့ဖလားနှစ်ခုကို သီးသန့်ထုတ်လွှင့်ခွင့် ရရှိခဲ့သည်။ ဤသည်မှာ ဖီဖာ၏ ရေရှည်အမေရိကန် မိတ်ဖက်ဖြစ်သော Fox Sports အတွက် ကြီးမားသော ထိုးနှက်ချက်တစ်ခု ဖြစ်လာသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups",
-   "published": "2026-12-11T17:49:08Z"
   }
  ]
 }
