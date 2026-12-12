@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:31:22Z",
+ "updated": "2026-12-12T13:02:02Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,46 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-4429d9be47df31",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Time to get back into Fortnite",
+   "title_my": "Fortnite ဂိမ်းဆီသို့ ပြန်လည်ဝင်ရောက်ရမည့်အချိန်",
+   "summary_my": "မင်္ဂလာပါ သူငယ်ချင်းတို့ရေ။ ဤသည်မှာ Installer အမှတ် ၁၅၅ ဖြစ်ပြီး ကမ္ဘာပေါ်ရှိ အကောင်းဆုံးနှင့် အသင့်တော်ဆုံး အရာများအတွက် သင့်လမ်းညွှန်ချက် ဖြစ်ပါသည်။",
+   "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+   "published": "2026-12-12T13:00:00Z"
+  },
+  {
+   "id": "a-bb97a4df9f3d57",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
+   "title_my": "ခရစ် မေဆင် - ဘာဟမ်၏ မန်ချက်စတာစီးတီးနှင့် ဆက်ဆံမှုများသည် ဘောလုံးရေးရာထက် ပိုမိုပါဝင်နေ",
+   "summary_my": "ဝန်ကြီးချုပ်သည် သဘောတူညီချက်အရ အဆိုပါကလပ်အသင်းမှ ပုဂ္ဂိုလ်များပါဝင်သည့် အခမ်းအနားနှင့် အစည်းအဝေး ၅၄ ခုစာရင်းကို သောကြာနေ့က ထုတ်ပြန်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o",
+   "published": "2026-12-12T12:37:23Z"
+  },
+  {
+   "id": "a-a0aaf7571d447e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ex-Catalan separatist leader returns to Spain from self-imposed exile",
+   "title_my": "ကတ္တလန်း ခွဲထွက်ရေးခေါင်းဆောင်ဟောင်း ပြည်ပတိမ်းရှောင်ရာမှ စပိန်နိုင်ငံသို့ ပြန်လည်ရောက်ရှိ",
+   "summary_my": "ကာလက်စ် ပူဂျီမွန်သည် ၂၀၁၇ ခုနှစ်က ဒေသန္တရအစိုးရက လွတ်လပ်ရေးဆန္ဒခံယူပွဲ ကျင်းပပြီးနောက် ဖမ်းဆီးခံရခြင်းမှ ရှောင်ရှားရန် ဘယ်လ်ဂျီနိုင်ငံသို့ ထွက်ပြေးတိမ်းရှောင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko",
+   "published": "2026-12-12T12:33:50Z"
+  },
+  {
+   "id": "a-de46c238d48424",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man arrested over Streatham attempted kidnapping",
+   "title_my": "စထရီသမ်တွင် လူတစ်ဦးကို လူမျိုးစုပြန်ပေးဆွဲရန် ကြိုးပမ်းမှုဖြင့် ဖမ်းဆီး",
+   "summary_my": "စထရီသမ်တွင် လူမျိုးစုပြန်ပေးဆွဲရန် ကြိုးပမ်းမှုတစ်ခု ဖြစ်ပွားပြီးနောက် အသက် ၂၄ နှစ်အရွယ် အမျိုးသားတစ်ဦးကို စိတ်ကျန်းမာရေးဥပဒေဖြင့် ထိန်းသိမ်းထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o",
+   "published": "2026-12-12T12:29:00Z"
   },
   {
    "id": "a-7f48a9a89866de",
@@ -41,6 +81,16 @@
    "summary_my": "အွန်ဘာဒါတွင် ရေပိုက်များ ခန်းခြောက်သွားသောအခါ အီဘရာဟင် အာမက်သည် သောက်သုံးရန် စိတ်ချရခြင်း ရှိမရှိ မသိဘဲ မိသားစုအတွက် ရေဝယ်ယူနေရသည်။",
    "url": "https://www.aljazeera.com/features/2026/12/12/the-daily-struggle-of-sudanese-families-to-access-safe-drinking-water?traffic_source=rss",
    "published": "2026-12-12T12:13:12Z"
+  },
+  {
+   "id": "a-29b74d651fbb3e",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "For sale: Custom space program, ready to launch",
+   "title_my": "ရောင်းရန်ရှိသည် - အသင့်လွှင့်တင်နိုင်သော ကိုယ်ပိုင် အာကာသ အစီအစဉ်",
+   "summary_my": "နိုင်ငံများသည် အမျိုးသားအာကာသ အစီအစဉ်တစ်ခု ကိုယ်တိုင် ရှိရန် မလိုအပ်တော့ပေ။ ၎င်းသည် ကမ္ဘာ့နိုင်ငံရေးအတွက် မည်သို့ အဓိပ္ပာယ်သက်ရောက်သနည်း။",
+   "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+   "published": "2026-12-12T12:11:14Z"
   },
   {
    "id": "a-74df9a2078f60c",
@@ -2976,56 +3026,6 @@
    "summary_my": "ကျွန်ုပ်တို့သည် အာကာသ ממדים ၃ ခုနှင့် အချိန် ממድ ၁ ခုတို့ ပါဝင်သော ကမ္ဘာကြီးတွင် နေထိုင်ကြသည်။ အရာဝတ္ထုများသည် ဤနယ်ပယ်အတွင်း ရွေ့လျားနိုင်သည် သို့မဟုတ် တည်နေရာကို ပြောင်းလဲနိုင်သည်။",
    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-translations/",
    "published": "2026-12-11T14:56:10Z"
-  },
-  {
-   "id": "a-3c0b63ae45c9f0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘The era of colonial domination is over’ says Ghana’s president",
-   "title_my": "‘ကိုလိုနီစိုးမိုးချုပ်ကိုင်မှုခေတ် ကုန်ဆုံးသွားပြီ’ ဟု ဂါနာသမ္မတ ပြောကြား",
-   "summary_my": "ဂါနာသမ္မတ John Mahama က အာဖရိကအနေဖြင့် မိမိ၏ သတ္တုသယံဇာတ ကြွယ်ဝမှုကို ကိုယ်တိုင် အကျိုးအမြတ် ထုတ်ယူရန် တိုက်တွန်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss",
-   "published": "2026-12-11T14:55:38Z"
-  },
-  {
-   "id": "a-58f2bd61cccdfe",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
-   "title_my": "ဘုရားသခင်၊ မူးယစ်ဆေးနှင့် ရော့ခ်အန်းရောလ် - Don McLean ၏ American Pie သီချင်း၏ အဓိပ္ပာယ်အမှန်",
-   "summary_my": "ထိုသီချင်းစာသားများသည် ပြင်းထန်သော ခန့်မှန်းချက်များကို မြင့်တက်စေခဲ့သော်လည်း McLean သည် မကွယ်လွန်မီ ၎င်းတို့၏ အဓိပ္ပာယ်ကို ထုတ်ဖော်ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
-   "published": "2026-12-11T14:55:06Z"
-  },
-  {
-   "id": "a-c425a2ab4d953e",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Android Auto’s big redesign is starting to roll out",
-   "title_my": "Android Auto ၏ ကြီးမားသော ဒီဇိုင်းအသစ်ကို စတင်ထုတ်လုပ်နေပြီ",
-   "summary_my": "Google မှ မေလတွင် ပထမဆုံးပြသခဲ့သော Android Auto ဒီဇိုင်းအသစ်ကို စတင်ဖြန့်ချိနေပြီဖြစ်သည်။ အသုံးပြုသူအချို့သည် ကား၏ infotainment စနစ်တွင် ဒီဇိုင်းအသစ်ကို စတင်တွေ့ရှိခဲ့ကြသည်။",
-   "url": "https://www.theverge.com/tech/1054724/android-auto-redesign-beta",
-   "published": "2026-12-11T14:52:05Z"
-  },
-  {
-   "id": "a-9f5d07e32659c6",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man Utd 'on a race to believe' - Pochettino",
-   "title_my": "မန်ချက်စတာယူနိုက်တက်သည် ယုံကြည်မှုအတွက် ယှဉ်ပြိုင်နေရသည်ဟု ပိုချက်တီနို ပြော",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက် နည်းပြချုပ် မာရစ်စီယို ပိုချက်တီနိုက သူ့ရဲ့နည်းလမ်းတွေကို ကစားသမားတွေ ယုံကြည်လာအောင် ရလဒ်တွေ လိုအပ်နေတယ်လို့ ပြောပါတယ်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o",
-   "published": "2026-12-11T14:49:35Z"
-  },
-  {
-   "id": "a-b69b155842f40c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Muslim student referred to counter-terrorism unit after Palestine protests",
-   "title_my": "ပါလက်စတိုင်း ဆန္ဒပြပွဲများအပြီးတွင် မွတ်စလင် ကျောင်းသူတစ်ဦး အကြမ်းဖက်မှုတိုက်ဖျက်ရေး ဌာနသို့ လွှဲပြောင်းခံရ",
-   "summary_my": "တက္ကသိုလ်ကျောင်းသူ Niamh Grant က သူမအား King’s College London က ဗြိတိန်၏ Prevent အစီအစဉ်သို့ လွှဲပြောင်းခဲ့ကြောင်း Al Jazeera သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/muslim-student-referred-to-counter-terrorism-unit-after-palestine-protests?traffic_source=rss",
-   "published": "2026-12-11T14:46:43Z"
   }
  ]
 }
