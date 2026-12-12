@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:31:17Z",
+ "updated": "2026-12-12T02:01:33Z",
  "articles": [
   {
    "id": "a-c7911a7a983e36",
@@ -11,6 +11,36 @@
    "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
    "published": "2026-12-25T15:36:25Z",
    "body_skip": true
+  },
+  {
+   "id": "a-6c4c6b0da5c22e",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Australia v New Zealand: first men’s Test, day four – live",
+   "title_my": "ဩစတြေးလျနှင့် နယူးဇီလန် ပထမဆုံးအမျိုးသားစမ်းသပ်ပွဲ၊ စတုတ္ထရက် - တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "ပတ်သ်မြို့ရှိ Optus ကွင်းတွင် ကျင်းပနေသည့် ပွဲစဉ်မှ အခြေအနေများကို တိုက်ရိုက်တင်ဆက်ပေးနေပါသည်။ ဒေသစံတော်ချိန် နံနက် ၁၀ နာရီ ၂၀ မိနစ်တွင် စတင်မည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/12/australia-v-new-zealand-first-test-day-four-cricket-optus-stadium-perth-live-updates",
+   "published": "2026-12-12T01:45:59Z"
+  },
+  {
+   "id": "a-3446b7244aa74a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Harry, Meghan, Altman: What we know about the global passport data exposure",
+   "title_my": "ဟယ်ရီ၊ မေဂန်နှင့် အာ့ဘ်မန်တို့၏ ကမ္ဘာလုံးဆိုင်ရာ နိုင်ငံကူးလက်မှတ် အချက်အလက် ပေါက်ကြားမှုအကြောင်း သိသမျှ",
+   "summary_my": "နိုင်ငံ ၆ နိုင်ငံရှိ လုံခြုံရေး အားနည်းချက်များကြောင့် မင်းသားဟယ်ရီနှင့် မိုဒီတို့ အပါအဝင် မှတ်တမ်းသန်းပေါင်းများစွာ ပေါက်ကြားခဲ့ကြောင်း Eaton Zveare က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss",
+   "published": "2026-12-12T01:41:48Z"
+  },
+  {
+   "id": "a-301c2edd47d362",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Eyewitness recounts surviving the Milwaukee mosque shooting",
+   "title_my": "မီလ်ဝေါကီမြို့ ဗလီပစ်ခတ်မှုမှ လွတ်မြောက်လာသူ၏ မျက်မြင်ကြုံတွေ့ရမှုများကို ပြန်လည်ပြောပြချက်",
+   "summary_my": "မီလ်ဝေါကီ အစ္စလာမ်မစ် ဒဝါဖ်စင်တာတွင် ဖြစ်ပွားခဲ့သော တိုက်ခိုက်မှုကို သက်သေတစ်ဦးက ပြန်ပြောင်းပြောပြခဲ့ပြီး ဆုတောင်းနေစဉ်အတွင်း သေနတ်သံများ ထွက်ပေါ်လာပုံကို ရှင်းပြခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss",
+   "published": "2026-12-12T01:35:57Z"
   },
   {
    "id": "a-5a82cbcab7873b",
@@ -91,6 +121,16 @@
    "summary_my": "Milwaukee မြို့ရှိ ဗလီတစ်ခုတွင် သေနတ်သမားတစ်ဦးက လူတစ်ဦးကို ပစ်သတ်ခဲ့သည်။ ၎င်းသည် မွတ်စလင်များကို ရည်ရွယ်ချက်ရှိရှိ တိုက်ခိုက်ခြင်းဖြစ်ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
    "published": "2026-12-12T00:12:08Z"
+  },
+  {
+   "id": "a-831337302d7eb8",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "We said goodbye to our brothers and never saw them alive again",
+   "title_my": "ကျွန်ုပ်တို့သည် ကျွန်ုပ်တို့၏ မောင်နှမများကို နှုတ်ဆက်ခဲ့ရပြီး အသက်ရှင်လျက် ထပ်မံမတွေ့ရတော့ပါ",
+   "summary_my": "လူ ၁၇ ဦးကို IRA က ပြန်ပေးဆွဲ၊ သတ်ဖြတ်ပြီး လျှို့ဝှက်မြှုပ်နှံခဲ့သော်လည်း ဆယ်စုနှစ်များစွာကြာ ترင်းအချို့၏ ရုပ်အလောင်းများကို ယခုတိုင် ရှာမတွေ့သေးပေ။",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn9renx5go",
+   "published": "2026-12-12T00:11:54Z"
   },
   {
    "id": "a-7e414b37174259",
@@ -221,6 +261,16 @@
    "summary_my": "AI ဖြင့် ဖန်တီးထားသော မီဒီယာများကို ပိုမိုဖော်ထုတ်နိုင်ရန် C2PA အချက်အလက်များကိုပါ ယခုအခါ စစ်ဆေးပေးနိုင်ပြီဖြစ်သည်။",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
    "published": "2026-12-11T23:13:05Z"
+  },
+  {
+   "id": "a-7afa09d1152088",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "We feel really old after nine years in K-pop, say Stray Kids who are all under 30",
+   "title_my": "အသက် 30 အောက်သာရှိသေးသည့် Stray Kids က K-pop နယ်ပယ်တွင် 9 နှစ်ကြာမြင့်ပြီးနောက် အသက်ကြီးလာသလို ခံစားရကြောင်း ပြောကြား",
+   "summary_my": "ဇယားထိပ်ဆုံးတွင် ရပ်တည်နေမှုမှသည် မဖြစ်မနေ စစ်မှုထမ်းရမည့် အရေးအထိ အရာအားလုံးကို ဆွေးနွေးရန် BBC သည် အဖွဲ့ဝင် ၈ ဦးပါဝင်သော အဆိုပါအဖွဲ့နှင့် တွေ့ဆုံခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo",
+   "published": "2026-12-11T23:09:01Z"
   },
   {
    "id": "a-8367f88104ada9",
@@ -1235,8 +1285,7 @@
    "title_my": "နပိုလီယံ၏ ဓားကို ယူရို ၃.၁၆ သန်းဖြင့် ရောင်းချခဲ့ရပြီး ပြင်သစ်နိုင်ငံတွင်သာ အမြဲတမ်းထားရှိရမည်",
    "summary_my": "အဆိုပါဓားသည် ဧကရာဇ်ဖြစ်လာစေရန် အဓိကကျခဲ့သော Marengo စစ်ပွဲတွင် နပိုလီယံဘိုနာပတ် ကိုင်ဆောင်ခဲ့သည်ဟု ဆိုကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o",
-   "published": "2026-12-11T17:48:41Z",
-   "has_body": true
+   "published": "2026-12-11T17:48:41Z"
   },
   {
    "id": "a-e128ffcb54b43f",
@@ -1246,8 +1295,7 @@
    "title_my": "အိုင်ယာလန်သမ္မတနိုင်ငံသည် ကမ္ဘာ့ဖလားအုပ်စုတွင် အမေရိကန်နှင့် ရင်ဆိုင်ရမည်",
    "summary_my": "အိုင်ယာလန်သမ္မတနိုင်ငံသည် ဘရာဇီးနိုင်ငံ၌ ကျင်းပမည့် ၂၀၂၇ အမျိုးသမီးကမ္ဘာ့ဖလားတွင် အမေရိကန်၊ ဆွီဒင်၊ ဖိလစ်ပိုင်တို့နှင့်အတူ ခက်ခဲသော အုပ်စုအတွင်းသို့ ကျရောက်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cqpv93eg7y0vo",
-   "published": "2026-12-11T17:47:22Z",
-   "has_body": true
+   "published": "2026-12-11T17:47:22Z"
   },
   {
    "id": "a-bf68667a2b9132",
@@ -1268,8 +1316,7 @@
    "title_my": "Threads တွင် Instagram ၏ Close Friends နှင့် ဆင်တူသည့် အင်္ဂါရပ် ပါရှိလာ",
    "summary_my": "Threads ၏ အင်္ဂါရပ်အသစ်က အသုံးပြုသူများအား လူ ၅၀ အထိပါဝင်သော ရွေးချယ်ထားသည့် အုပ်စုငယ်တစ်ခုနှင့် ပိုမိုကိုယ်ရေးကိုယ်တာ သို့မဟုတ် ပုံမှန်အတိုင်းတင်သည့် ပို့စ်များကို မျှဝေခွင့်ပြုသည်။",
    "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-   "published": "2026-12-11T17:45:13Z",
-   "has_body": true
+   "published": "2026-12-11T17:45:13Z"
   },
   {
    "id": "a-9997c80c45e855",
@@ -1279,8 +1326,7 @@
    "title_my": "အင်္ဂလန်သည် ၂၀၂၇ အမျိုးသမီးကမ္ဘာ့ဖလားအတွက် ကိုလံဘီယာနှင့် အုပ်စုတူကျ",
    "summary_my": "အင်္ဂလန်သည် ၂၀၂၇ အမျိုးသမီးကမ္ဘာ့ဖလားအတွက် ဒိန်းမတ်၊ ကိုလံဘီယာ၊ မော်ရိုကိုတို့နှင့် အုပ်စုတူ ကျရောက်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo",
-   "published": "2026-12-11T17:44:45Z",
-   "has_body": true
+   "published": "2026-12-11T17:44:45Z"
   },
   {
    "id": "a-5403b88f86de3c",
@@ -3048,57 +3094,6 @@
    "summary_my": "ဆိုက်ဘာလုံခြုံရေး လေ့လာသုံးသပ်သူ ဧတန် ဇာဗီယာက သူတွေ့ရှိခဲ့သည်များကို BBC ၏ Today အစီအစဉ်တွင် ရှင်းပြခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o",
    "published": "2026-12-11T09:45:23Z"
-  },
-  {
-   "id": "a-e3a77d64d9ff26",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Transfer rumors, news: Could Man United stop Rüdiger returning to Chelsea?",
-   "title_my": "ကစားသမား အပြောင်းအရွှေ့ သတင်းများ - ရူဒီဂါ ချယ်ဆီးသို့ ပြန်လာခြင်းကို မန်ယူနိုက်တက် တားဆီးနိုင်မည်လား",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက်နှင့် ချယ်ဆီးအသင်းတို့သည် ရီးရဲလ်မက်ဒရစ် ခံစစ်မှူး Antonio Rüdiger ကို ခေါ်ယူရန် ယှဉ်ပြိုင်ရဖွယ်ရှိသည်။ အပြောင်းအရွှေ့သတင်းများကို တင်ပြထားပါသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger",
-   "published": "2026-12-11T09:31:59Z",
-   "body_skip": true
-  },
-  {
-   "id": "a-35d7873674cf7a",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "England, Spain and Kaka - what to expect from Women's World Cup draw",
-   "title_my": "အင်္ဂလန်၊ စပိန်နှင့် Kaka - အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲမှ မျှော်လင့်ရသည့်အရာများ",
-   "summary_my": "ဘရာဇီးနိုင်ငံ ရီယိုဒီဂျင်နေးရီးယားမြို့တွင် သောကြာနေ့၌ ကျင်းပမည့် ၂၀၂၇ ခုနှစ် အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲသည် Fifa ၏ ခမ်းနားထည်ဝါမှုများနှင့် ပြည့်နှက်နေမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo",
-   "published": "2026-12-11T09:31:57Z"
-  },
-  {
-   "id": "a-c9b90ec25ea82d",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
-   "title_my": "ကျူးကျော်ပေါက်ရောက်သည့် အပင်များကို နှုတ်ပစ်ရခြင်းမှာ 'အလွန်ကျေနပ်စရာကောင်းသည်' ဟု မြစ်ကမ်းပါးသူရဲကောင်း ပြောကြား",
-   "summary_my": "Peebles မှ Nick Cheales သည် Tweed မြစ်တစ်လျှောက်ရှိ Himalayan balsam အပင်အမြောက်အမြားကို ရှင်းလင်းဖယ်ရှားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno",
-   "published": "2026-12-11T09:28:48Z"
-  },
-  {
-   "id": "a-4308240d4ad726",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
-   "title_my": "Infantino ၏ သမ္မတရာထူးပြိုင်ဘက် Tashima က FIFA သည် နောက်ဆုံးလမ်းဆုံလမ်းခွသို့ ရောက်ရှိနေပြီဟု ဆို",
-   "summary_my": "မတ်လတွင် ပြုလုပ်မည့် ရွေးကောက်ပွဲတွင် သမ္မတ Gianni Infantino သသာ ပြန်လည်ရွေးချယ်ခံရပါက FIFA ၏ အနာဂတ်အတွက် စိုးရိမ်ကြောင်း Kozo Tashima က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/11/infantinos-presidency-rival-tashima-says-fifa-facing-final-crossroads?traffic_source=rss",
-   "published": "2026-12-11T09:21:52Z"
-  },
-  {
-   "id": "a-a8032d7602d5d5",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Women’s World Cup draw, Premier League latest and more: football news – live",
-   "title_my": "အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲ၊ ပရီးမီးယားလိဂ် နောက်ဆုံးရ သတင်းများနှင့် အခြားသတင်းများ - ဘောလုံးသတင်းများ တိုက်ရိုက်",
-   "summary_my": "စည်ကားလှသည့် သီးတင်းပတ်ကုန် ပွဲစဉ်များ မတိုင်မီ နောက်ဆုံးရ သတင်းအချက်အလက်များဖြစ်ပြီး ပရီးမီးယားလိဂ်တွင် စောင့်ကြည့်ရမည့် အချက် 10 ချက် ပါဝင်သည်။ မီလန်တွင် ဆန်းဒါးလန်း၏ စိတ်ပျက်ဖွယ်ညတစ်ည ဖြစ်ခဲ့ပြီး လာမည့် ရက်အနည်းငယ်အတွင်း စောင့်ကြည့်ရမည့် အကြောင်းအရာများကို ဖော်ပြပေးထားသည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-draw-premier-league-latest-and-more-football-news-live",
-   "published": "2026-12-11T09:20:17Z"
   }
  ]
 }
