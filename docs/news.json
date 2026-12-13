@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-13T14:31:33Z",
+ "updated": "2026-12-13T15:01:57Z",
  "articles": [
+  {
+   "id": "a-4d64bf9561c2cf",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "title_my": "Tetris ကဲ့သို့ ဗီဒီယိုဂိမ်းများသည် AI ဆိုက်ဘာတိုက်ခိုက်မှုများကို ဟန့်တားနိုင်ကြောင်း သုတေသီများ တွေ့ရှိ",
+   "summary_my": "AI ဖြင့် လုပ်ဆောင်သော ဆိုက်ဘာတိုက်ခိုက်မှုများ တိုးပွားလာခြင်းကို တိုက်ဖျက်ရာတွင် အထောက်အကူဖြစ်စေမည့် ထူးဆန်းသော ကိရိယာတစ်ခုကို သုတေသီများက ဖော်ထုတ်ခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "published": "2026-12-13T15:00:00Z"
+  },
+  {
+   "id": "a-0bca8e0edad4a3",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Dragons beat Cheetahs in Swansea for precious away win",
+   "title_my": "Swansea တွင် Cheetahs အသင်းကို အနိုင်ယူပြီး Dragons အသင်း အဖိုးတန် အဝေးကွင်း အနိုင်ရရှိ",
+   "summary_my": "Swansea တွင် တောင်အဖရိက၏ Cheetahs အသင်းကို အနိုင်ယူပြီးနောက် Dragons အသင်းသည် Challenge Cup ၏ ရှုံးထွက်အဆင့်များအတွက် အခြေအနေကောင်းနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdx17y99g6lo",
+   "published": "2026-12-13T14:58:39Z"
+  },
+  {
+   "id": "a-08f252204728c8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Lapid says Gaza suffering contributes nothing to Israel’s security",
+   "title_my": "ဂါဇာဒေသ ခံစားနေရမှုများသည် အစ္စရေး၏ လုံခြုံရေးအတွက် တစ်စုံတစ်ရာ အကျိုးမပြုဟု Lapid ပြောကြား",
+   "summary_my": "ပါလက်စတိုင်းများနှင့် အတူတကွ ငြိမ်းချမ်းစွာ နေထိုင်ရေး ရည်မှန်းချက်ကို အစ္စရေး နိုင်ငံခြားရေးဝန်ကြီးက ဖော်ပြခဲ့သော်လည်း ပါလက်စတိုင်းနိုင်ငံ ဖြစ်လာရေးကိုမူ ပယ်ချခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss",
+   "published": "2026-12-13T14:41:10Z"
+  },
+  {
+   "id": "a-921bffd11716d4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Should Everyone Pay For The BBC?",
+   "title_my": "လူတိုင်းက BBC အတွက် ငွေပေးသင့်သလား",
+   "summary_my": "ညွှန်ကြားရေးမှူးချုပ် Matt Brittin က BBC ၏ အနာဂတ်အတွက် တင်ပြဆွေးနွေးထားသည်။",
+   "url": "https://www.bbc.co.uk/sounds/play/p0pr12r8",
+   "published": "2026-12-13T14:41:00Z"
+  },
+  {
+   "id": "a-62adf68125bde6",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82",
+   "title_my": "ရှေ့ဆောင် ဂိုဒေါင်ရော့ခ်တီးဝိုင်း Sonics ၏ အဆိုတော် Gerry Roslie အသက် 82 နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "Gerry Roslie သည် ਰ็อก and roll ၏ အကြီးကျယ်ဆုံး အဆိုတော်တစ်ဦးဖြစ်ကြောင်း Dave Grohl, Cramps နှင့် LCD Soundsystem တို့က ချီးကျူးဂုဏ်ပြုရေးသားထားသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/gerry-roslie-frontman-garage-band-the-sonics-dead-obituary-1235675281/",
+   "published": "2026-12-13T14:39:00Z"
+  },
+  {
+   "id": "a-c9ce1f61393154",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "WSL roundup: Manchester City falter again and Le Tissier scores at both ends",
+   "title_my": "WSL သုံးသပ်ချက် - Manchester City ထပ်မံခြေချော်ပြီး Le Tissier နှစ်ဖက်စလုံးတွင် ဂိုးသွင်းယူ",
+   "summary_my": "ချန်ပီယံ Manchester City အသင်းသည် Crystal Palace နှင့် 2-2 ဂိုးဖြင့် သရေကျကာ အမှတ်လျော့သွားခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-city-united-brighton-wsl",
+   "published": "2026-12-13T14:31:19Z"
+  },
   {
    "id": "a-9a8cbdc1720c41",
    "source": "Variety",
@@ -2940,66 +3000,6 @@
    "summary_my": "ပြင်သစ်နိုင်ငံ ပါရီမြို့တွင် ပြုလုပ်သော ဆုပေးပွဲ၌ Vichy အစိုးရလက်ထက် နောက်ခံဇာတ်လမ်းပါသည့် Emmanuel Marre ၏ 'A Man of His Time' ရုပ်ရှင်က ဂုဏ်ပြုဆု ရရှိခဲ့သည်။",
    "url": "https://variety.com/2026/film/global/emmanuel-marres-man-of-his-time-gradiva-louis-delluc-prizes-1236973083/",
    "published": "2026-12-12T12:32:31Z"
-  },
-  {
-   "id": "a-de46c238d48424",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man arrested over Streatham attempted kidnapping",
-   "title_my": "စထရီသမ်တွင် လူတစ်ဦးကို လူမျိုးစုပြန်ပေးဆွဲရန် ကြိုးပမ်းမှုဖြင့် ဖမ်းဆီး",
-   "summary_my": "စထရီသမ်တွင် လူမျိုးစုပြန်ပေးဆွဲရန် ကြိုးပမ်းမှုတစ်ခု ဖြစ်ပွားပြီးနောက် အသက် ၂၄ နှစ်အရွယ် အမျိုးသားတစ်ဦးကို စိတ်ကျန်းမာရေးဥပဒေဖြင့် ထိန်းသိမ်းထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o",
-   "published": "2026-12-12T12:29:00Z"
-  },
-  {
-   "id": "a-7f48a9a89866de",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Horse racing: Cheltenham’s December meeting continues but Doncaster frozen out – live",
-   "title_my": "မြင်းပြိုင်ပွဲ: Cheltenham ဒီဇင်ဘာပွဲစဉ်များ ဆက်လက်ကျင်းပနေပြီး Doncaster ပွဲစဉ် ရပ်ဆိုင်း - တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "မြေပြင် ရေခဲခဲနေမှုကြောင့် Doncaster ပွဲစဉ်ကို ဖျက်သိမ်းခဲ့ရပြီး Cheltenham ပြိုင်ကွင်းမှ ဒုတိယနေ့ ပွဲစဉ်များကို တိုက်ရိုက်ထုတ်လွှင့်တင်ဆက်ပေးနေပါသည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/12/horse-racing-cheltenhams-december-meeting-continues-but-doncaster-frozen-out-live",
-   "published": "2026-12-12T12:19:20Z"
-  },
-  {
-   "id": "a-231c4e61d3adb5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
-   "title_my": "ရုရှားနှင့် ယူကရိန်းတို့ အားလပ်ရက် အပစ်အခတ်ရပ်စဲရေး သဘောတူညီ: တည်မြဲနိုင်ပါ့မလား?",
-   "summary_my": "ထရမ့်က ပူတင်နှင့် ဇလန်းစကီးတို့ကို ဖုန်းခေါ်ဆိုပြီးနောက် မော်စကိုနှင့် ကိယက်ဗ်တို့က အပစ်အခတ်ရပ်စဲရေး နှစ်ရပ်နှင့် လူ 3,404 ဦး လဲလှယ်ရန် သဘောတူညီခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
-   "published": "2026-12-12T12:14:09Z"
-  },
-  {
-   "id": "a-0d0bc543c378f0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "The daily struggle of Sudanese families to access safe drinking water",
-   "title_my": "သန့်ရှင်းသော သောက်သုံးရေ ရရှိရေးအတွက် နေ့စဉ် ရုန်းကန်နေရသော ဆူဒန်မိသားစုများ",
-   "summary_my": "အွန်ဘာဒါတွင် ရေပိုက်များ ခန်းခြောက်သွားသောအခါ အီဘရာဟင် အာမက်သည် သောက်သုံးရန် စိတ်ချရခြင်း ရှိမရှိ မသိဘဲ မိသားစုအတွက် ရေဝယ်ယူနေရသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/12/the-daily-struggle-of-sudanese-families-to-access-safe-drinking-water?traffic_source=rss",
-   "published": "2026-12-12T12:13:12Z"
-  },
-  {
-   "id": "a-29b74d651fbb3e",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "For sale: Custom space program, ready to launch",
-   "title_my": "ရောင်းရန်ရှိသည် - အသင့်လွှင့်တင်နိုင်သော ကိုယ်ပိုင် အာကာသ အစီအစဉ်",
-   "summary_my": "နိုင်ငံများသည် အမျိုးသားအာကာသ အစီအစဉ်တစ်ခု ကိုယ်တိုင် ရှိရန် မလိုအပ်တော့ပေ။ ၎င်းသည် ကမ္ဘာ့နိုင်ငံရေးအတွက် မည်သို့ အဓိပ္ပာယ်သက်ရောက်သနည်း။",
-   "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-   "published": "2026-12-12T12:11:14Z"
-  },
-  {
-   "id": "a-74df9a2078f60c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Exiled Catalan separatist leader returns to Spain",
-   "title_my": "နိုင်ငံရပ်ခြားသို့ တိမ်းရှောင်နေရသော ကတ်တလန် ခွဲထွက်ရေး ခေါင်းဆောင် စပိန်နိုင်ငံသို့ ပြန်လည်ရောက်ရှိ",
-   "summary_my": "ဘယ်လ်ဂျီယံနိုင်ငံတွင် ၉ နှစ်ကြာ တိမ်းရှောင်နေခဲ့ပြီးနောက် ကတ်တလန် ခေါင်းဆောင်ဟောင်းနှင့် ခွဲထွက်ရေးသမား Carles Puigdemont သည် စပိန်နိုင်ငံသို့ ရောက်ရှိလာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss",
-   "published": "2026-12-12T12:09:36Z"
   }
  ]
 }
