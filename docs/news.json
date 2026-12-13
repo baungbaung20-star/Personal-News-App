@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-13T10:35:45Z",
+ "updated": "2026-12-13T11:01:42Z",
  "articles": [
+  {
+   "id": "a-179a1f50a3b2ed",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+   "title_my": "တရုတ်ရေနံချက်စက်ရုံက ရေနံဝယ်လိုအား အထွတ်အထိပ်သို့ ရောက်ရှိသွားပြီဟုဆို၊ ပင်လယ်ကွေ့နှင့် အခြားနိုင်ငံများအတွက် မည်သို့အဓိပ္ပာယ်သက်ရောက်သနည်း။",
+   "summary_my": "ပင်လယ်ကွေ့ဒေသမှသည် လက်တင်အမေရိកအထိ ရေနံထုတ်လုပ်သူများသည် တရုတ်၏ ဝယ်လိုအားကို ဆယ်စုနှစ် ၂ ခုကြာ မှီခိုအားထားခဲ့ကြသည်။ ယခုအခါ မည်သို့ဖြစ်လာမည်နည်း။",
+   "url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
+   "published": "2026-12-13T10:42:33Z"
+  },
+  {
+   "id": "a-0e1899bf55249d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira",
+   "title_my": "UFC 335 - ချားလ်စ် အိုလီဗီရာကို ၅၈ စက္ကန့်အတွင်း အလဲထိုးကာ ဒီယေဂို လိုပက်ဇ် BMF ခေါင်းစဉ်ကို ဆွတ်ခူး",
+   "summary_my": "ဖယ်သာဝိတ်တန်းမှ လိုက်ဝိတ်တန်းသို့ ပြောင်းလာခဲ့ပြီးနောက် လိုက်ဝိတ်တန်းတွင် မိမိအနေဖြင့် \"အခြေအနေကောင်းတွင်\" ရှိနေကြောင်း လိုပက်ဇ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss",
+   "published": "2026-12-13T10:39:11Z"
+  },
+  {
+   "id": "a-3e613d0f3f588a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Smoke rises from site of Serbia blast as cause remains unclear",
+   "title_my": "ဆားဘီးယား ပေါက်ကွဲမှုဖြစ်ပွားရာနေရာမှ မီးခိုးများထွက်ပေါ်နေမှုကို ကြည့်ရှု၊ အကြောင်းရင်းမှာမူ ရှင်းလင်းစွာ မသိရသေး",
+   "summary_my": "ယင်းပေါက်ကွဲမှုကြောင့် လူ ၁၃ ဦး သေဆုံးပြီး လူ ၁,၈၀၀ နီးပါး ဒဏ်ရာရရှိခဲ့ကာ ဒေသခံများကို နေအိမ်များသို့ ပြန်ခွင့် تרမပြုသေးပေ။",
+   "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o",
+   "published": "2026-12-13T10:38:08Z"
+  },
+  {
+   "id": "a-9a864c7871e89b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
+   "title_my": "သိမ်းပိုက်ခံ ဂျော်ဒန်မြစ်အနောက်ဘက်ကမ်းတွင် Google Maps က ပါလက်စတိုင်းများကို တံတိုင်းနှင့် စစ်ဆေးရေးဂိတ်များဆီသို့ လမ်းညွှန်ပြသနေ",
+   "summary_my": "Google Maps သည် ယာဉ်မောင်းများကို အစ္စရေးအခြေချစခန်းများဆီသို့ လမ်းညွှန်ပြသပေးသော်လည်း သိမ်းပိုက်ခံ အနောက်ဘက်ကမ်းတွင် ပါလက်စတိုင်းများ ရင်ဆိုင်နေရသော စစ်ဆေးရေးဂိတ်အများစုကိုမူ ဖော်ပြထားခြင်း မရှိပေ။",
+   "url": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints?traffic_source=rss",
+   "published": "2026-12-13T10:33:18Z"
+  },
   {
    "id": "a-a513e565002e28",
    "source": "Al Jazeera",
@@ -330,6 +370,16 @@
    "summary_my": "အဆိုပါ အုပ်စု၏ சிက္ခာဝါဒက ယီမင်စစ်ပွဲတွင် ၎င်းတို့၏ နောက်ဆုံးရည်မှန်းချက်ကို ဖော်ပြနေသည်။",
    "url": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
    "published": "2026-12-13T06:28:21Z"
+  },
+  {
+   "id": "a-51cf7bf44bf0b1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Folic acid's addition to white flour may now save lives, says dad of boy with spina bifida",
+   "title_my": "အဖြူရောင်မုန့်ညက်တွင် ဖောလစ်အက်ဆစ် ထည့်သွင်းခြင်းက အသက်များကို ကယ်တင်နိုင်ဖွယ်ရှိဟု ကျောရိုးချို့ယွင်းချက်ဖြင့် ကလေးငယ်၏ ဖခင်ဖြစ်သူ ပြော",
+   "summary_my": "ကျွမ်းကျင်သူများက အကြံပြုပြီးနောက် အစားအစာထုတ်လုပ်သူများသည် ပြည့်ဝဆန်စေ့ မပါဝင်သော မုန့်ညက်များတွင် ဖောလစ်အက်ဆစ်ကို မဖြစ်မနေ ထည့်သွင်းရမည် ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo",
+   "published": "2026-12-13T06:27:44Z"
   },
   {
    "id": "a-9dacc191d4450c",
@@ -2950,56 +3000,6 @@
    "summary_my": "Lego ၏ မိခင်ကုမ္ပဏီ Kirkbi သည် ၎င်းတို့ လက်ဝယ်မရှိသေးသည့် Merlin ၏ ရှယ်ယာ 52.5% ကို ဝယ်ယူလွှဲပြောင်းယူရန် ပြင်ဆင်နေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo",
    "published": "2026-12-12T07:25:38Z"
-  },
-  {
-   "id": "a-e15f7939a1cb86",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah supporters close Beirut roads overnight before planned march",
-   "title_my": "ဘေרות်မြို့တွင် စီစဉ်ထားသော ဆန္ဒပြချီတက်ပွဲမတိုင်မီ ဟစ်ဇ်ဘိုလာထောက်ခံသူများ လမ်းများကို ပိတ်ဆို့",
-   "summary_my": "ဆန္ဒပြသူများနှင့် လုံခြုံရေးတပ်ဖွဲ့ဝင်များ ထိပ်တိုက်ရင်ဆိုင်မှုများ ဖြစ်ပွားနေစဉ် လက်ဘနွန်အစိုးရနှင့် တင်းမာမှုများ ဆက်လက်ဖြစ်ပေါ်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
-   "published": "2026-12-12T07:21:53Z"
-  },
-  {
-   "id": "a-2df64c822a8117",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Rare bats get £260,000 home renovation to protect species",
-   "title_my": "မျိုးသုဉ်းရန်ရှားပါးသော လင်းနို့များအတွက် £260,000 အကုန်အကျခံကာ နေအိမ်ကို ပြန်လည်ပြုပြင်",
-   "summary_my": "ရှားပါးလင်းနို့များအတွက် ပိုမိုကောင်းမွန်သော နေအိမ်များဖြစ်လာစေရန် ကျောက်သားအဆောက်အအုံနှင့် တဲဟောင်းတစ်လုံးကို ပြန်လည်ပြုပြင်နေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo",
-   "published": "2026-12-12T07:12:44Z"
-  },
-  {
-   "id": "a-3cd11f1db23dc3",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Recycling centre looking to make Christmas more affordable",
-   "title_my": "ခရစ္စမတ်ကာလကို ကုန်ကျစရိတ် သက်သာစေရန် လုပ်ဆောင်နေသည့် ပြန်လည်အသုံးချရေးစင်တာ",
-   "summary_my": "လှူဒါန်းထားသော အရုပ်များဖြင့် ကွန်တိန်နာ ၂ ခုကို ဖြည့်တင်းထားပြီး မိသားစုများသည် ၎င်းတို့၏ ကိုယ်ပိုင်အရုပ်များကိုပါ လဲလှယ်ရန် ယူဆောင်လာနိုင်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo",
-   "published": "2026-12-12T07:05:58Z"
-  },
-  {
-   "id": "a-8bbd983450ba24",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Mechanics warn social media DIY car repairs can be dangerous",
-   "title_my": "ဆိုရှယ်မီဒီယာမှတစ်ဆင့် ကိုယ်တိုင်ကားပြင်ဆင်မှုများသည် အန္တရာယ်ရှိနိုင်ကြောင်း စက်ပြင်ဆရာများ သတိပေး",
-   "summary_my": "ယာဉ်မောင်းများသည် ဆိုရှယ်မီဒီယာမှတစ်ဆင့် အကြံဉာဏ်ရယူကာ ကိုယ်တိုင်ကားပြင်ဆင်မှုများ တိုးလာကြောင်း ကားဂိုဒေါင်ပိုင်ရှင်များက ပြောကြားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do",
-   "published": "2026-12-12T07:05:38Z"
-  },
-  {
-   "id": "a-e7fd2e9666fe6a",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Who am I? Plus today's other quizzes",
-   "title_my": "ကျွန်ုပ်သည် မည်သူနည်း။ နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
-   "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser ပဟေဠိများတွင် သင့်ဘောလုံးဗဟုသုတကို စမ်းသပ်ပါ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko",
-   "published": "2026-12-12T07:01:02Z"
   }
  ]
 }
