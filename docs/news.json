@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-13T02:01:39Z",
+ "updated": "2026-12-13T02:31:29Z",
  "articles": [
+  {
+   "id": "a-1215b24c22229e",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Escaped tiger recaptured alive in India after a week on loose",
+   "title_my": "အိန္ဒိယနိုင်ငံတွင် တစ်ပတ်နီးပါး လွတ်မြောက်နေခဲ့သော ကျားတစ်ကောင်ကို အရှင်ပြန်လည်ဖမ်းဆီးရမိ",
+   "summary_my": "လွတ်မြောက်နေသောကျားကို ဆင်များ၊ လက်နက်ကိုင်တပ်ဖွဲ့ဝင်များ၊ အပူချိန်တိုင်းဒရုန်းများနှင့် ဆိတ်အရှင်များအသုံးပြုကာ အပြင်းအထန်ရှာဖွေခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
+   "published": "2026-12-13T02:25:54Z"
+  },
+  {
+   "id": "a-bd3ac88ab3ffe1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?",
+   "title_my": "ဖင်မင်နစ်ဆန်ဆန် ရိုက်ကွက်ကြောင့် Pride and Prejudice ပရိသတ်များ ဒေါသထွက်နေကြပြီး ဂန္ထဝင်လက်ရာများကို ပြန်လည်ဆန်းသစ်ရာတွင် မည်သည့်အရာက အလွန်အကျွံဖြစ်သွားနိုင်သနည်း",
+   "summary_my": "ဇာတ်ကောင်အချို့ကို ပြန်လည်ရေးသားခဲ့ခြင်းကြောင့် စီးရီးအသစ်သည် ဝေဖန်မှုများနှင့် ရင်ဆိုင်နေရချိန်တွင် ဂျိန်းအော်စတင်၏ ပရိသတ်တစ်ဦးက လုံးဝမှားယွင်းနေကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo",
+   "published": "2026-12-13T02:21:28Z"
+  },
+  {
+   "id": "a-4a8aeef105a945",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
+   "title_my": "ဖောက်ထွင်းဝင်ရောက်မှုဖြစ်ပွားစဉ် ကလေးငယ်ကိုပွေ့ချီကာ ပြတင်းပေါက်မှခုန်ချခဲ့ကြောင်း The Killers တီးဝိုင်းဂีတပညာရှင်၏ဇနီးပြောကြား",
+   "summary_my": "လော့စ်အိန်ဂျလိစ်ရဲတပ်ဖွဲ့က ဘရန့်ဝုဒ်ဒေသရှိနေအိမ်တစ်หลังတွင် ဖောက်ထွင်းမှုဖြစ်ပွားခဲ့ကြောင်း အတည်ပြုခဲ့သော်လည်း బాထိကန်များကို ထုတ်ဖော်ပြောကြားရန် ငြင်းဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo",
+   "published": "2026-12-13T02:20:50Z"
+  },
+  {
+   "id": "a-7393f6167d3f88",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'My plan will reverse austerity' and 'Levy fears'",
+   "title_my": "ကျွန်ုပ်၏အစီအစဉ်သည် ချွေတာရေးဝါဒကို ပြောင်းပြန်လှန်မည်ဖြစ်ပြီး အခွန်ကောက်ခံမှုနှင့်ပတ်သက်၍ စိုးရိမ်မှုများရှိနေ",
+   "summary_my": "အန်ဒီဘิร์နမ်၏ လာမည့် ၁၀ နှစ်တာအစီအစဉ်အသေးစိတ်နှင့် ဘီဘီစီအတွက် ရန်ပုံငွေရှာဖွေသည့် ဖြစ်နိုင်ခြေရှိသောနည်းလမ်းများနှင့်ပတ်သက်သည့် စိုးရိမ်မှုများသည် တနင်္ဂနွေနေ့သတင်းစာများ၏ ဦးဆောင်သတင်းများ ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgm3p4y5lvo",
+   "published": "2026-12-13T02:14:33Z"
+  },
+  {
+   "id": "a-1fe3bc5d8d60cd",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "New England Revolution return to MLS Cup with 2-0 win over Charlotte",
+   "title_my": "ချာလော့တ်အသင်းကို ၂ ဂိုး ဂိုးမရှိဖြင့် အနိုင်ယူကာ MLS ဖလားဗိုလ်လုပွဲသို့ New England Revolution အသင်း ပြန်လည်ရောက်ရှိ",
+   "summary_my": "ပထမပိုင်းတွင် သွင်းယူခဲ့သောဂိုးများက အသင်းကို MLS ဖလားဗိုလ်လုပွဲသို့ ဆဋ္ဌမအကြိမ်မြောက် ပို့ဆောင်ပေးနိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/12/mls-playoffs-new-england-revolution-charlotte-fc-vancouver-whitecaps-st-louis",
+   "published": "2026-12-13T02:13:59Z"
+  },
+  {
+   "id": "a-e1906d1eda5620",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Australia v New Zealand: first men’s Test, day five – live",
+   "title_my": "ဩစတြေးလျနှင့် နယူးဇီလန် Men Test ပထမပွဲစဉ် ပဉ္စမနေ့ တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "Optus స్టేడిယမ်တွင် ကျင်းပနေသည့် အဖွင့်ပွဲစဉ်မှ နောက်ဆုံးအခြေအနေများဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/13/australia-v-new-zealand-first-test-day-five-cricket-optus-stadium-perth-live-updates",
+   "published": "2026-12-13T02:06:47Z"
+  },
   {
    "id": "a-62983a69981752",
    "source": "Al Jazeera",
@@ -2940,66 +3000,6 @@
    "summary_my": "ရියා့တ်မြို့အနီးတွင် ဟူသီဒုံးကျည်များ ပစ်ချခံခဲ့ရပြီး ယီမင်နိုင်ငံတွင် တိုက်ပွဲများ မြင့်တက်လာကာ ဝိုင်းရံခံထားရသော တိုက်ဇ်မြို့အပေါ် ဖိအားများ တိုးလာနေသည်။",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
    "published": "2026-12-12T00:00:00Z"
-  },
-  {
-   "id": "a-a9007e0d148aca",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "title_my": "မီဝေါကီမြို့ ဗလီတွင်ဖြစ်ပွားခဲ့သော 'မွတ်စလင်အသိုက်အဝန်းကို ရည်ရွယ်တိုက်ခိုက်မှု' ကြောင့် တစ်ဦးသေဆုံး",
-   "summary_my": "လက်နက်ကိုင်တစ်ဦး၏ ပစ်ခတ်မှုကြောင့် သေဆုံးသွားခဲ့သည့် အသက် 19 နှစ်အရွယ် သံသယရှိသူသည် နာဇီသင်္ကေတပါသော ကိုယ်ထည်ချပ်ဝတ်ကို ဝတ်ဆင်ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-   "published": "2026-12-11T23:53:09Z"
-  },
-  {
-   "id": "a-53f8e70e603704",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why some Sikhs say Modi isn’t welcome in Canada",
-   "title_my": "မိုဒီ ကနေဒါသို့ လာရောက်ခြင်းကို ဆစ်ခ်အချို့က အဘယ်ကြောင့် မနှစ်မြို့ကြသနည်း",
-   "summary_my": "အိန္ဒိယဝန်ကြီးချုပ် နာရန်ဒြាမိုဒီ ကနေဒါသို့ သွားရောက်လည်ပတ်နေသော်လည်း 2023 ခုနှစ်က ဆစ်ခ်ခေါင်းဆောင်တစ်ဦး သတ်ဖြတ်ခံရမှုအပြီးတွင် တက်ကြွလှုပ်ရှားသူများက သူ့ကို ကြိုဆိုမည်မဟုတ်ကြောင်း ပြောကြားကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss",
-   "published": "2026-12-11T23:49:15Z"
-  },
-  {
-   "id": "a-c4b5956377bdc0",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NBA admits costly missed call by referee late in Lakers' loss to Jazz",
-   "title_my": "Lakers အသင်း ရှုံးပွဲတွင် ကွင်းဒိုင်များ လူနာမည်လွဲခဲ့ကြောင်း NBA ဝန်ခံ",
-   "summary_my": "ကြာသပတေးနေ့ညက Lakers နှင့် Jazz တို့ ကစားခဲ့သည့် ပွဲအပြီးတွင် အရေးပါသော လူနာမည်လွဲမှားမှုကို ဒိုင်လူကြီးများ လုပ်မိခဲ့ကြောင်း NBA က ဝန်ခံခဲ့ပြီး အဆိုပါပွဲကို ယူတားအသင်းက ပွဲပြီးခါနီး 3-pointer ဖြင့် အနိုင်ရခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
-   "published": "2026-12-11T23:43:15Z"
-  },
-  {
-   "id": "a-a75fd622c6be6a",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Alabama hires longtime Kiffin assistant Weis Jr. for OC vacancy",
-   "title_my": "Alabama အသင်းက Kiffin ၏ လက်ထောက်ဟောင်း Weis Jr. ကို တိုက်စစ်နည်းပြချုပ်အဖြစ် ခန့်အပ်",
-   "summary_my": "Alabama အသင်းသည် LSU တိုက်စစ်နည်းပြချုပ် Charlie Weis Jr. ကို Crimson Tide တွင် အလားတူရာထူးအတွက် ခန့်အပ်လိုက်သည်။ သူသည် အသင်းသုံးသင်းအတွက် Lane Kiffin ၏ တိုက်စစ်နည်းပြချုပ်အဖြစ် တာဝန်ထမ်းဆောင်ခဲ့ဖူးသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50755445/sources-alabama-targets-lsu-charlie-weis-jr-oc-job",
-   "published": "2026-12-11T23:43:15Z"
-  },
-  {
-   "id": "a-735eba66d64d53",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "What time are the ringwalks? All you need to know about Fury v Joshua",
-   "title_my": "လက်ဝှေ့ကြိုးဝိုင်းသို့ ထွက်မည့်အချိန်က ဘယ်အချိန်လဲ။ Fury နှင့် Joshua ပွဲအကြောင်း သိသင့်သည်များ",
-   "summary_my": "Cardiff မြို့တွင် ကျင်းပမည့် Tyson Fury နှင့် Anthony Joshuaတို့၏ WBA စူပါဟဲဗီးဝိတ် ကမ္ဘာ့ချန်ပီယံပွဲစဉ်အကြောင်း သင်သိသင့်သည်များ။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo",
-   "published": "2026-12-11T23:38:52Z"
-  },
-  {
-   "id": "a-3ce0f6c4ea0540",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Scene inside mosque moments after Milwaukee shooter stopped",
-   "title_my": "မီဝေါကီ သေနတ်သမား ဖမ်းဆီးခံရပြီးနောက် မိနစ်ပိုင်းအတွင်း ဗလီအတွင်းပိုင်းမြင်ကွင်း",
-   "summary_my": "မီဝေါကီ အစ္စလာမ်မစ်ဒါဝါစင်တာအတွင်းမှ ဗီဒီယိုဖိုင်တွင် သေနတ်သမားတစ်ဦး ထိန်းသိမ်းခံရပြီးနောက်ပိုင်း အခြေအနေများကို ပြသထားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss",
-   "published": "2026-12-11T23:38:40Z"
   }
  ]
 }
