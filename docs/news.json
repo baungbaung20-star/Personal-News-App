@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-13T16:31:30Z",
+ "updated": "2026-12-13T17:02:33Z",
  "articles": [
+  {
+   "id": "a-b1cde6c15d2aa7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "France’s Greens vote to back Melenchon for president",
+   "title_my": "သမ္မတရာထူးအတွက် မီလန်ချွန်ကို ထောက်ခံရန် ပြင်သစ်အစိမ်းရောင်ပါတီ မဲခွဲဆုံးဖြတ်",
+   "summary_my": "အစိမ်းရောင်ပါတီခေါင်းဆောင် မာရင်းတွန်ဒီလီယာသည် သမ္မတရွေးကောက်ပွဲမှ နုတ်ထွက်ခဲ့ပြီး ακροδεξι အစွန်းရောက်များကို ရှုံးနိမ့်စေရန် မီလန်ချွန်ကို ထောက်ခံအားပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
+   "published": "2026-12-13T16:47:06Z"
+  },
+  {
+   "id": "a-ec2457a6139448",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Brighton rediscover goalscoring touch to sink Everton and soar back up to third",
+   "title_my": "အဲဗာတန်ကို အနိုင်ယူပြီး အဆင့် 3 နေရာသို့ ပြန်တက်လာသည့် ဘရိုက်တန်",
+   "summary_my": "အဲဗာတန်ကို 2-1 ဖြင့် အနိုင်ယူကာ အနိုင်ရရှိသည့်လမ်းကြောင်းပေါ်သို့ ပြန်လည်ရောက်ရှိလာပြီးနောက် ဘရိုက်တန်အသင်းသည် ပရီးမီးယားလိဂ်အဆင့် 3 သို့ တက်လှမ်းလာခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/13/brighton-everton-premier-league-match-report",
+   "published": "2026-12-13T16:45:11Z"
+  },
+  {
+   "id": "a-b07290c3abfcf5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran’s FM makes historic Libya visit in push for African ties",
+   "title_my": "အာဖရိကနှင့် ဆက်ဆံရေး တိုးမြှင့်ရန်အတွက် အီရန်နိုင်ငံခြားရေးဝန်ကြီး လစ်ဗျားနိုင်ငံသို့ သမိုင်းဝင် ခရီးစဉ်သွားရောက်",
+   "summary_my": "အမေရိကန်၏ ရေတပ်ပိတ်ဆို့မှုကြားတွင် တီဟီရန်အစိုးရက စျေးကွက်သစ်များ ရှာဖွေနေစဉ် အီရန်နိုင်ငံခြားရေးဝန်ကြီး အဘတ်စ်အာရပ်ချီသည် လစ်ဗျားနှင့် နိုင်ဂျာနိုင်ငံများသို့ သွားရောက်လျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+   "published": "2026-12-13T16:41:14Z"
+  },
+  {
+   "id": "a-e90830a27b1f72",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+   "title_my": "အနောက်ဘက်ကမ်းခြေရှိ အကြမ်းဖက်အခြေချနေထိုင်သူများသည် 'အကြမ်းဖက်သမားများ' ဖြစ်သည်ဟု အစ္စရေးနိုင်ငံခြားရေးဝန်ကြီး လက်ပစ် ပြောကြား",
+   "summary_my": "နိုင်ငံခြားရေးဝန်ကြီးက အစ္စရေး၏ လူမျိုးခွဲခြားမှု၊ လူမျိုးသုဉ်းသတ်ဖြတ်မှုနှင့် ပါလက်စတိုင်းနိုင်ငံ ထူထောင်ရေးတို့နှင့်ပတ်သက်၍လည်း ငြင်းဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
+   "published": "2026-12-13T16:39:22Z"
+  },
+  {
+   "id": "a-41df6b61d0a064",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jerusalem Daily: Israelis protest new government",
+   "title_my": "ဂျေရုဆလင်နေ့စဉ်သတင်းစာ - အစ္စရေးများ အစိုးရအသစ်ကို ဆန္ဒပြ",
+   "summary_my": "ရာထူးမှ ဖယ်ရှားခံခဲ့ရသော နိုင်ငံရေးသမား အီတမာဘန်ဂဗီးသည် အိုင်เซန်ကော့၏ အစိုးရအသစ်ကို ဆန္ဒပြနေကြသည့် အစ္စရေးနိုင်ငံသားများထဲတွင် ပါဝင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss",
+   "published": "2026-12-13T16:32:36Z"
+  },
   {
    "id": "a-02444371cefac1",
    "source": "Variety",
@@ -30,6 +80,16 @@
    "summary_my": "ဘယ်ဂရိတ်မြို့မှ အထူးအမှတ်ရစရာများကို ဗြိတိန်၏ အကောင်းဆုံး အားကစားသမားများက ဖြတ်ကျော်အပြေးပြိုင်ပွဲတွင် ယှဉ်ပြိုင်ခဲ့မှုများနှင့်အတူ တင်ဆက်ထားသည်။",
    "url": "https://www.bbc.co.uk/iplayer/episode/m0035lly",
    "published": "2026-12-13T16:20:15Z"
+  },
+  {
+   "id": "a-b6c67cae13a045",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "O’Nien earns point for Sunderland against Nottingham Forest after Delap delivers",
+   "title_my": "နော်တင်ဟမ်ဖောရესတ်နှင့်ပွဲတွင် ဆန်းဒါလန်းအတွက် အိုနီယန် ချေပဂိုး သွင်းယူပေး",
+   "summary_my": "ပွဲချိန်ကုန်ဆုံးခါနီးတွင် ဆန်းဒါလန်းအသင်းခေါင်းဆောင် လူ့အိုနီယန်က ချေပဂိုးကို သွင်းယူပေးခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/13/sunderland-nottingham-forest-premier-league-match-report",
+   "published": "2026-12-13T16:18:43Z"
   },
   {
    "id": "a-d852333fccefbd",
@@ -2940,66 +3000,6 @@
    "summary_my": "",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt?traffic_source=rss",
    "published": "2026-12-12T15:29:47Z"
-  },
-  {
-   "id": "a-bc7e30181b5860",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Chelsea go five points clear with statement win against London City Lionesses",
-   "title_my": "လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်းကို အနိုင်ယူပြီး ချယ်ဆီးအသင်းက ထိပ်ဆုံးတွင် ၅ မှတ်ဖြတ်ကာ ဦးဆောင်",
-   "summary_my": "စတန်းဖို့ဒ်ဘရစ်ချ်ကွင်းတွင် အထက်တန်းကျလာသော လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်းကို အနိုင်ယူကာ ချယ်ဆီးအသင်းသည် Women's Super League ၏ ထိပ်ဆုံးနေရာကို ပိုမိုခိုင်မာစေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do",
-   "published": "2026-12-12T15:28:40Z"
-  },
-  {
-   "id": "a-ebe9915fbd1adb",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Ospreys edge Harlequins to boost knockout hopes",
-   "title_my": "ပလေအောက် အိမ်မက်ကို အသက်သွင်းရန် ဟာလေကွင်ကို အနိုင်ယူခဲ့သည့် အော့စပရီးစ်",
-   "summary_my": "ချယ်မှန်းချက်ဖလား ပလေအောက် အိမ်မက်ကို အသက်သွင်းရန် အော့စပရီးစ်အသင်းသည် ဟာလေကွင်ကို အကြိတ်အနယ် ယှဉ်ပြိုင်ပြီး အနိုင်ယူခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6782gzx5v2jo",
-   "published": "2026-12-12T15:18:05Z"
-  },
-  {
-   "id": "a-edb7f714f3e5d6",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making",
-   "title_my": "နစ် ရော်ဘင်ဆန်- ဗြိတိန်အတွက် ဘားနမ်၏ ကြီးမားသော အစီအစဉ်သည် တစ်ဘဝတာလုံး ပြင်ဆင်ခဲ့ရခြင်း ဖြစ်သည်",
-   "summary_my": "ဘားနမ်၏ ၁၀ နှစ်တာ အစီအစဉ်ကို လာမည့်သီတင်းပတ်တွင် ထုတ်ပြန်ရန် ရှိနေသော်လည်း ကတိကဝတ်များ၊ ရက်စွဲများနှင့် ဈေးနှုန်းများပါဝင်ကာ ယုံကြည်စိတ်ချရမည်လော။",
-   "url": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo",
-   "published": "2026-12-12T15:14:14Z"
-  },
-  {
-   "id": "a-9162caa6466f7a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
-   "title_my": "ဟစ်ဇ်ဘိုလာနှင့် လက်ဘနွန်အစိုးရအကြား တင်းမာမှုများ 왜 မြင့်တက်လာရသနည်း။",
-   "summary_my": "ဟစ်ဇ်ဘိုလာနှင့် လက်ဘနွန်အစိုးရအကြား တင်းမာမှုများ မြင့်တက်လာခြင်းကြောင့် လက်ဘနွန်တစ်ဝန်းတွင် ဆန္ဒပြပွဲများ ဖြစ်ပွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
-   "published": "2026-12-12T15:05:46Z"
-  },
-  {
-   "id": "a-c97fd40debcc5e",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Madara beats Meetmebythesea in December Gold Cup",
-   "title_my": "ဒီဇင်ဘာ ရွှေဖလားပြိုင်ပွဲတွင် Meetmebythesea ကို အနိုင်ရရှိသွားသော မာဒါရာ",
-   "summary_my": "ဒန် စကယ်လ်တန် လေ့ကျင့်ပေးထားသော မာဒါရာသည် ဒီဇင်ဘာ ရွှေဖလားကို ဆွတ်ခူးခဲ့ပြီး ချယ်လ်တန်ဟမ်တွင် ရှားပါးအောင်မြင်မှု ရယူရန် ကြိုးပမ်းနေသည့် ရေပန်းစားသူ Meetmebythesea ၏ အခွင့်အရေးကို ဖျက်ဆီးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/ckyvdl8gr3j0o",
-   "published": "2026-12-12T15:05:02Z"
-  },
-  {
-   "id": "a-95b05a0442b935",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Why the SpaceX-Tesla merger fell apart",
-   "title_my": "SpaceX နှင့် Tesla ကုမ္ပဏီတို့ ပူးပေါင်းရန် ပျက်ပြားသွားရခြင်း အကြောင်းရင်း",
-   "summary_my": "ယနေ့တွင် ကျွန်ုပ်တို့သည် Tesla ကို သတင်းယူရန် Wall Street Journal သို့ ရောက်ရှိလာခဲ့သော The Verge သတင်းထောက်ဟောင်း Sean O'Kane နှင့် ဆွေးနွေးထားပါသည်။ ၎င်းသည် Elon Musk ၏ ကမ္ဘာတွင် မမျှော်လင့်ဘဲ ရပ်တန့်သွားခဲ့သော SpaceX နှင့် Tesla တို့ ပူးပေါင်းရန် အဆိုပြုချက်အကြောင်းကို ပြောပြပေးမည် ဖြစ်ပါသည်။",
-   "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-   "published": "2026-12-12T15:00:00Z"
   }
  ]
 }
