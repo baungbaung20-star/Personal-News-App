@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-13T22:31:50Z",
+ "updated": "2026-12-13T23:04:34Z",
  "articles": [
+  {
+   "id": "a-2c9ddfacf87d86",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "England's Fitzpatrick and Woad win Grant Thornton Invitational",
+   "title_my": "အင်္ဂလန်မှ Fitzpatrick နှင့် Woad တို့ Grant Thornton Invitational ပြိုင်ပွဲတွင် ဗိုလ်စွဲ",
+   "summary_my": "အင်္ဂလန် ကစားသမားနှစ်ဦးဖြစ်သည့် Alex Fitzpatrick နှင့် Lottie Woad တို့သည် 28 Under ဖြင့် ပြီးဆုံးခဲ့ပြီး 2026 Grant Thornton Invitational ပြိုင်ပွဲတွင် ဗိုလ်စွဲခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko",
+   "published": "2026-12-13T22:33:12Z"
+  },
+  {
+   "id": "a-a5fc7fb9406619",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+   "title_my": "Trump ၏ G20 ထိပ်သီးအစည်းအဝေးတွင် Lula က ရှီကျင့်ဖိန်၊ Carney နှင့် Sheinbaum တို့နှင့် ဘာကြောင့် တွေ့ဆုံရသနည်း။",
+   "summary_my": "ဘရာဇီး သမ္မတ Lula သည် တရုတ်နိုင်ငံနှင့် ဆွေးနွေးပွဲများပြုလုပ်ရန်နှင့် ကနေဒါ၊ မက္ကဆီကိုတို့နှင့် သုံးပွင့်ဆိုင်တွေ့ဆုံရန် အတည်ပြုထားသော်လည်း Trump နှင့် သီးသန့်တွေ့ဆုံရန် စီစဉ်ထားခြင်း မရှိပေ။",
+   "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
+   "published": "2026-12-13T22:29:02Z"
+  },
   {
    "id": "a-2699fc6095fed1",
    "source": "BBC Sport",
@@ -2979,26 +2999,6 @@
    "title_my": "သတင်းများအရ Michigan အသင်းမှ Dickert သည် Whittingham ၏ ကျန်ရှိနေသော ဝန်ထမ်းများကို ရာထူးမှ ထုတ်ပယ်",
    "summary_my": "Michigan အသင်း၏ နည်းပြအသစ် Jake Dickert သည် Kyle Whittingham ၏ တစ်နှစ်တာ တာဝန်ထမ်းဆောင်မှုမှ ကျန်ရှိနေသော လက်ထောက်နည်းပြများနှင့် ကြံ့ခိုင်ရေးဝန်ထမ်းအားလုံးကို ရာထူးမှ ထုတ်ပယ်လိုက်သည်။",
    "url": "https://www.espn.com/college-football/story/_/id/50764105/reports-michigan-dickert-fires-whittingham-assistants",
-   "published": "2026-12-12T22:41:29Z"
-  },
-  {
-   "id": "a-baacbb78d65b8d",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "South Carolina's Tournebize records 1st dunk in women's college hoops in 2 years",
-   "title_my": "South Carolina မှ Tournebize သည် အမျိုးသမီးကောလိပ် ဘတ်စကက်ဘောတွင် ၂ နှစ်အတွင်း ပထမဆုံးအကြိမ်ဘောလုံးကို အထက်မှ ငုံ့စိုက်သွင်းနိုင်ခဲ့",
-   "summary_my": "South Carolina အသင်းမှ Alicia Tournebize သည် Wofford အသင်းနှင့်ပွဲစဉ်တွင် နှစ်လက်ဖြင့် ဘောလုံးကို အထက်မှ ငုံ့စိုက်သွင်းခဲ့ပြီး နှစ်နှစ်အတွင်း ပထမဆုံးအကြိမ် ယင်းကဲ့သို့သွင်းနိုင်သည့် အမျိုးသမီးကောလိပ် ဘတ်စကက်ဘော ကစားသမား ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50762329/south-carolina-alicia-tournebize-dunks-wofford",
-   "published": "2026-12-12T22:41:29Z"
-  },
-  {
-   "id": "a-4fa31c5d8e4ff0",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "VAR drama, bizarre own goal as Man City and Chelsea play out thrilling 3-3 draw",
-   "title_my": "Man City နှင့် Chelsea တို့ အကြိတ်အနယ် 3-3 ဂိုးစီဖြင့် သရေကျရာတွင် VAR ပြဿနာများနှင့် ထူးဆန်းသော ကိုယ့်ဂိုးကိုယ်သွင်းမှုများ ဖြစ်ပေါ်",
-   "summary_my": "Manchester City နှင့် Chelsea တို့သည် စနေနေ့ပွဲစဉ်တွင် VAR စစ်ဆေးမှုများနှင့် ဦးဆောင်ဂိုးများ အပြန်အလှန် ပြောင်းလဲမှုများဖြင့် အကြိတ်အနယ်ရှိခဲ့ကာ 3-3 ဂိုးစီဖြင့် သရေကျခဲ့ကြသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50762482/man-city-chelsea-premier-league",
    "published": "2026-12-12T22:41:29Z"
   }
  ]
