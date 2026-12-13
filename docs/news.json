@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-13T21:31:37Z",
+ "updated": "2026-12-13T22:02:17Z",
  "articles": [
+  {
+   "id": "a-6f9783a63bab94",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Follow live: Sullivan, Hall goals have USMNT in control",
+   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှုကို ကြည့်ရှုရန် - ဆူလဗန်နှင့် ဟောလ်တို့၏ ဂိုးများဖြင့် USMNT အသင်း ဦးဆောင်နေ",
+   "summary_my": "",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401930977/jamaica-united-states",
+   "published": "2026-12-13T21:53:20Z"
+  },
+  {
+   "id": "a-8f5741f38e6205",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Next year, Apple could launch smart glasses and so many iPhones",
+   "title_my": "လာမည့်နှစ်တွင် Apple သည် စမတ်မျက်မှန်များနှင့် iPhone အမြောက်အမြားကို မိတ်ဆက်ဖွယ်ရှိ",
+   "summary_my": "Apple သည် iPhone ၏ နှစ် ၂၀ ပြည့် နှစ်ပတ်လည်ကို ထုတ်ကုန်အသစ်များစွာဖြင့် အထိမ်းအမှတ်ပြုမည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "published": "2026-12-13T21:51:05Z"
+  },
+  {
+   "id": "a-37b549da83f43e",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Bundesliga",
+   "title_my": "ဘွန်ဒက်လီဂါ",
+   "summary_my": "ဘွန်ဒက်လီဂါ ပွဲစဉ် ၁၃ ၏ အထူးအသားပေး အချက်အလက်များကို ကြည့်ရှုပါ။",
+   "url": "https://www.bbc.co.uk/iplayer/episode/l005953j",
+   "published": "2026-12-13T21:50:21Z"
+  },
+  {
+   "id": "a-12a436b7101cd3",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "NFL roundup: Bengals overcome sloppy Chiefs; furious Clark restrained by Lions teammates",
+   "title_my": "NFL သုံးသပ်ချက် - ဘင်္ဂါးလ်စ်အသင်းက ချိဖ်စ်ကို ကျော်ဖြတ်နိုင်ခဲ့ပြီး လိုင်းယွန်းစ်အသင်းဖော်များ၏ တားဆီးမှုကို ခံခဲ့ရသည့် ကလာ့ခ်",
+   "summary_my": "မိုးရွာသွန်းမှုကြားမှ ကန်ဆပ်ချိဖ်စ်အသင်းကို ၃၀-20 ဖြင့် အနိုင်ယူကာ Cincinnati အသင်းသည် AFC North ဇယားထိပ်သို့ တက်လှမ်းလာခဲ့သည်။ ပွဲပြီးရန် ၄ မိနစ်အလိုတွင် ဘရိုင်န်ကုခ်က ပတ်ထริခ် မာဟូមစ်၏ ပေးပို့မှုကို ကြားဖြတ်ဟန့်တားနိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/13/nfl-roundup-sunday-football-scores",
+   "published": "2026-12-13T21:45:54Z"
+  },
+  {
+   "id": "a-ebdf011a973342",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+   "title_my": "ဇယားအောက်ဆုံးမှ ပါလေ့စ်ကို ရှုံးနိမ့်ပြီးနောက် တန်းဆင်းဇယားတွင် ဆက်လက်ရှိနေဆဲ မန်ယူအသင်း",
+   "summary_my": "ဂျွန်ဖိလစ်ပီ မာတီတာ၏ သွင်းဂိုးနှစ်ဂိုးကြောင့် ပရီးမီးယားလိဂ် တန်းဆင်းဇယားတွင် မန်ချက်စတာယူနိုက်တက်အသင်း ဆက်လက်ရပ်တည်နေရသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o",
+   "published": "2026-12-13T21:37:00Z"
+  },
+  {
+   "id": "a-6378a27054f7f5",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Manchester City and Chelsea thrill but Arsenal’s lead looks unassailable in title race | Barney Ronay",
+   "title_my": "မန်စီးတီးနှင့် ချယ်လ်ဆီးတို့ အကြိတ်အနယ် ကစားခဲ့ကြသော်လည်း ချန်ပီယံပြိုင်ပွဲတွင် အာဆင်နယ်၏ ဦးဆောင်မှုမှာ လိုက်မီနိုင်ဖွယ် မရှိတော့ပါ | Barney Ronay",
+   "summary_my": "ရုန်းကန်နေရသည့် သရေပွဲမှာ ကြေကွဲစရာ ရုပ်ရှင်ဇာတ်ကားကြီးတစ်ခု၏ နောက်ဆုံးဇာတ်ဝင်ခန်းကဲ့သို့ ရှိနေပြီး မီเกล အာတီတာ၏ ဦးဆောင်သူများကလည်း ၎င်းတို့၏ တာဝန်ကို ထပ်မံလုပ်ဆောင်နိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/13/manchester-city-chelsea-arsenal-premier-league-title-race",
+   "published": "2026-12-13T21:30:07Z"
+  },
+  {
+   "id": "a-cf2d376c2ea982",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Crystal Palace beat Manchester United 2-1 in Premier League relegation spar",
+   "title_my": "ပရီးမီးယားလိဂ် တန်းဆင်းဇယား တိုက်ပွဲတွင် မန်ချက်စတာယူနိုက်တက်ကို ၂-၁ ဖြင့် အနိုင်ရရှိခဲ့သည့် ക്ริစတယ် ပါလေ့စ်",
+   "summary_my": "ဇယားအောက်ဆုံးမှ ခရစ်စတယ်ပါလေ့စ်အသင်းသည် ပရီးမီးယားလိဂ်၏ နာမည်ကြီးအသင်းတစ်သင်းဖြစ်သော မန်ယူနှင့် ရမှတ်တူညီသွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/13/crystal-palace-beat-manchester-united-2-1-in-premier-league-relegation-spar?traffic_source=rss",
+   "published": "2026-12-13T21:29:51Z"
+  },
   {
    "id": "a-451715d51bdd21",
    "source": "BBC Sport",
@@ -62,6 +132,16 @@
    "published": "2026-12-13T21:27:26Z"
   },
   {
+   "id": "a-0c46880894f964",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Answering NFL Week 14's big questions: Browns' ceiling with Shedeur Sanders? Colts keeping Anthony Richardson?",
+   "title_my": "NFL ပွဲစဉ် ၁၄ ၏ အဓိက မေးခွန်းများ - ရှီဒူး ဆန်းဒါးစ်နှင့်အတူ ဘရောက်ဗ်စ်အသင်း၏ အမြင့်ဆုံး အလားအလာ မည်မျှရှိသနည်း။",
+   "summary_my": "ကျွန်ုပ်တို့၏ NFL သတင်းထောက်များသည် တနင်္ဂနွေနေ့ပွဲစဉ်တိုင်းမှ ထွက်ပေါ်လာသည့် အဓိကမေးခွန်းများကို ပြန်လည်ဖြေကြားပေးခဲ့သည်။ ပွဲစဉ် ၁၄ မှ ကျွန်ုပ်တို့ သိရှိခဲ့ရသည်များမှာ ဤကဲ့သို့ပင် ဖြစ်သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+   "published": "2026-12-13T21:25:03Z"
+  },
+  {
    "id": "a-78499f01853416",
    "source": "BBC News",
    "category": "world",
@@ -90,6 +170,36 @@
    "summary_my": "პრემიერ ლიგის ბოლოနှစ်သัด අතර მატჩში Crystal Palace က Man Utd ကို အနိုင်ရရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo",
    "published": "2026-12-13T21:01:31Z"
+  },
+  {
+   "id": "a-e73f3aed9a3575",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Lions' Clark ejected for throwing punches, then flips birds, chair",
+   "title_my": "Lions အသင်းမှ Clark သည် လက်သီးဖြင့်ထိုးမှုကြောင့် ထုတ်ပယ်ခံရပြီးနောက် လက်ညှိုးထောင်ပြကာ ကုလားထိုင်ကို ပစ်ပေါက်ခဲ့",
+   "summary_my": "Lions အသင်းမှ လုံခြုံရေးကစားသမား Chuck Clark သည် တနင်္ဂနွေနေ့က Titans အသင်းမှ တိုက်စစ်ကစားသမား JC Latham ကို လက်သီးဖြင့်ထိုးခဲ့ပြီးနောက် ပွဲမှထုတ်ပယ်ခံခဲ့ရသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches",
+   "published": "2026-12-13T21:01:02Z"
+  },
+  {
+   "id": "a-db10dbd4c2d7bb",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Bears LB Bush carted off field against Dolphins with knee injury",
+   "title_my": "Bears အသင်း၏ နေရာလပ်ထိန်းကစားသမား Bush သည် Dolphins နှင့်ပွဲတွင် ဒူးဒဏ်ရာကြောင့် လူနာတင်လှည်းဖြင့် ခေါ်ဆောင်သွားရ",
+   "summary_my": "Bears အသင်း၏ လိုင်းနောက်ခံကစားသမား Devin Bush သည် ညာဘက်ဒူးဒဏ်ရာကြောင့် ပွဲကစားခွင့်မှ ပယ်ချခံခဲ့ရသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50771895/bears-lb-devin-bush-carted-field-knee-injury",
+   "published": "2026-12-13T21:01:02Z"
+  },
+  {
+   "id": "a-bd9c4265f18883",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Italy taste rare World Cup success, beat Spain to win U17 title",
+   "title_my": "အီတလီအသင်း ကမ္ဘာ့ဖလားပြိုင်ပွဲတွင် ရှားရှားပါးပါး အောင်ပွဲခံကာ စပိန်ကိုအနိုင်ယူပြီး ယူ-17 ချန်ပီယံဆု ရရှိ",
+   "summary_my": "အီတလီအသင်းသည် တနင်္ဂနွေနေ့က ကမ္ဘာ့ဖလားပြိုင်ပွဲတွင် ရှားရှားပါးပါး အောင်မြင်မှုရရှိခဲ့ပြီး နှစ်စဉ်ကျင်းပမြဲဖြစ်သော အသက် 17 နှစ်အောက် ပြိုင်ပွဲဗိုလ်လုပွဲတွင် စပိန်ကို 3-1 ဖြင့် အနိုင်ယူခဲ့သည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50771021/italy-spain-17-world-cup",
+   "published": "2026-12-13T21:01:02Z"
   },
   {
    "id": "a-1ccc533a678772",
@@ -2890,116 +3000,6 @@
    "summary_my": "အမေရိကန်သမ္မတ ဒေါ်နယ်ထရမ့်က ယူကရိန်းသမ္မတ ဗိုလိုဒီမာ ဇလန်းစကီးအား ရုရှားနှင့် ငြိမ်းချမ်းရေး သဘောတူညီချက်တစ်ခု ရယူရန် တိုက်တွန်းခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
    "published": "2026-12-12T21:35:21Z"
-  },
-  {
-   "id": "a-fa310b992ea5a9",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Post Malone on His New ‘Nerd’ Video Game, Being Blocked by Etsy and What ‘Star Wars’ Magic: The Gathering Card He Would Buy for $1 Million",
-   "title_my": "Post Malone ၏ ဗิดယိုဂိမ်းသစ်၊ Etsy မှ ပိတ်ပင်ခံရမှုနှင့့် ဒေါ်လာ 1 သန်းပေး၍ ဝယ်ယူမည့် Star Wars Magic: The Gathering ကတ်ပြားအကြောင်း ပြောကြား",
-   "summary_my": "Post Malone သည် ၎င်း၏ ကိုယ်ပိုင်ဗီဒီယိုဂိမ်းအသစ် \"Sundown\" ကို ထုတ်ဖော်ပြသခဲ့သည်။ ၎င်းသည် စားပွဲတင် စုဆောင်းရသည့် ကတ်ပြားဂိမ်းများကို ဝါသနာပါရာမှ ယခုကဲ့သို့ ဖန်တီးခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://variety.com/2026/gaming/news/post-malone-magic-the-gathering-new-game-star-cards-etsy-1236973053/",
-   "published": "2026-12-12T21:27:28Z"
-  },
-  {
-   "id": "a-5e4bdd10de98ee",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
-   "title_my": "ပြန်လည်ရောက်ရှိလာချိန်တွင် ကာတာလန်ခွဲထွက်ရေး ခေါင်းဆောင်က 'ကျွန်ုပ်တို့၏ အနိုင်နှင့် သူတို့၏ အရှုံး' ဟု ဆို",
-   "summary_my": "စပိန်နိုင်ငံသို့ ပြန်လည်ရောက်ရှိလာသော ကာတာလန်သမ္မတဟောင်း ကာလက်စ် ပူ့ဂျ်ဒ်မောင် ကို လူရာပေါင်းများစွာက ကြိုဆိုခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss",
-   "published": "2026-12-12T21:24:37Z"
-  },
-  {
-   "id": "a-340b0652835a50",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74",
-   "title_my": "\"Die Hard\" နှင့် \"Lethal Weapon\" ရုပ်ရှင်များမှ သရုပ်ဆောင်နှင့် ကိုယ်ခံပညာရှင် Al Leong အသက် 74 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "ဟောလီးဝုဒ်ရုပ်ရှင်များတွင် လူဆိုးဇာတ်ကောင်များဖြင့် ကျော်ကြားခဲ့သည့် ကိုယ်ခံပညာရှင်နှင့် သရုပ်ဆောင် Al Leong သည် ကြေညာချက်အရ ကွယ်လွန်သွားပြီဖြစ်သည်။ ၎င်းသည် လေဖြတ်သည့် ဝေဒနာကြောင့် ကယ်လီဖိုးနီးယားပြည်နယ်တွင် ကွယ်လွန်ခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/al-leong-dead-die-hard-lethal-weapon-actor-1236973206/",
-   "published": "2026-12-12T21:23:21Z"
-  },
-  {
-   "id": "a-c4d1c8f6851848",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Drama, chaos and uncertainty - a game to sum up Man City's season",
-   "title_my": "ဒရာမာဆန်မှု၊ ရှုပ်ထွေးမှုနှင့် မသေချာမှု - မန်စီးတီး၏ ရာသီကို အနှစ်ချုပ်ပြသည့် ပွဲစဉ်",
-   "summary_my": "ချယ်ဆီးအသင်းနှင့် 3-3 ဂိုးဖြင့် သရေကျခဲ့သည့် မန်ချက်စတာစီးတီး၏ ပွဲစဉ်သည် အင်ဇို မာရက်စ်ကာ၏ အသင်း ရှုပ်ထွေးနေသည့် ရာသီကို ဖော်ပြနေသည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo",
-   "published": "2026-12-12T21:19:01Z"
-  },
-  {
-   "id": "a-c4227fe0b13d17",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Manchester City’s Enzo Maresca happy with lengthy VAR delays if decisions are correct",
-   "title_my": "မှန်ကန်သော ဆုံးဖြတ်ချက်ရရှိမည်ဆိုပါက VAR စစ်ဆေးမှု ကြန့်ကြာခြင်းကို လက်ခံကြောင်း Manchester City ၏ ပြိုင်ဘက်ကလပ်မန်နေဂျာ Enzo Maresca ပြောကြား",
-   "summary_my": "VAR ဆုံးဖြတ်ချက်များ မှန်ကန်ရန်အတွက် အချိန်စောင့်ဆိုင်းရခြင်းကို ကျေနပ်ကြောင်း Enzo Maresca က ပြောကြားခဲ့သည်။ Manchester City နှင့် Chelsea တို့ သရေကျခဲ့သည့် ပွဲစဉ်တွင် VAR စစ်ဆေးမှုများကြောင့် အချိန်အများအပြား ကြန့်ကြာခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-enzo-maresca-happy-lengthy-var-delays-if-decisions-correct-chelsea",
-   "published": "2026-12-12T21:15:24Z"
-  },
-  {
-   "id": "a-2fea7e8804c196",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
-   "title_my": "မြေအောက်ရထား တိုက်ခိုက်မှုတွင် သေဆုံးသူအပေါ် လူမျိုးရေးခွဲခြားသည့် မှတ်ချက်ပေးခဲ့မှုကြောင့် Azealia Banks ၏ ဖျော်ဖြေပွဲ ရွှေ့ဆိုင်း",
-   "summary_my": "နူးယောက်မြို့မှ နိုင်ငံရေးသမားများသည် ရက်ပ်ပါ၏ ဖျော်ဖြေပွဲကို ဖျက်သိမ်းရန် တောင်းဆိုခဲ့ကြသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/azealia-banks-show-postponed-racist-comments-subway-attack-1235675165/",
-   "published": "2026-12-12T21:09:27Z"
-  },
-  {
-   "id": "a-34adab7ea7a6b4",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Man City draw with Chelsea in six-goal thriller after late own goal",
-   "title_my": "နောက်ကျဂိုးကြောင့် Manchester City နှင့် Chelsea တို့ ၆ ဂိုးစီ သရေကျ",
-   "summary_my": "ပွဲပြီးခါနီးတွင် Levi Colwill သွင်းယူမိခဲ့သည့် ကိုယ့်ဂိုးကိုယ်သွင်းဂိုးကြောင့် Manchester City အသင်းသည် Chelsea အသင်းနှင့် 3-3 ဂိုးဖြင့် သရေကျခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo",
-   "published": "2026-12-12T21:01:48Z"
-  },
-  {
-   "id": "a-a8ce0bacc6cb56",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Italian police fire water cannon as clashes erupt at Rome protest",
-   "title_my": "ရောမမြို့ ဆန္ဒပြပွဲတွင် ပဋိပက္ခများဖြစ်ပွားရာ အီတလီရဲတပ်ဖွဲ့က ရေပိုက်ဖြင့် လူစုခွဲ",
-   "summary_my": "ဆန္ဒပြသူ ထောင်ပေါင်းများစွာက လစာတိုးမြှင့်ပေးရန်၊ တတ်နိုင်သောဈေးနှုန်းဖြင့် အိမ်ရာရရှိရန်နှင့် ဝန်ကြီးချုပ် Giorgia Meloni ၏ အစိုးရကို ရာထူးမှနုတ်ထွက်ပေးရန် တောင်းဆိုခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
-   "published": "2026-12-12T20:55:33Z"
-  },
-  {
-   "id": "a-63cd5768ea9a71",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
-   "title_my": "မီလေး၏ အာဂျင်တီးနားနိုင်ငံတွင် ဆင်းရဲမွဲတေမှု ထပ်မံမြင့်တက်လာ",
-   "summary_my": "ငွေကြေးဖောင်းပွမှု ကျဆင်းသွားသော်လည်း အာဂျင်တီးနား ရွေးကောက်ပွဲကျင်းပရန် တစ်နှစ်နီးပါးသာ လိုတော့ချိန်တွင် ဆင်းရဲမွဲတေမှုနှုန်း မြင့်တက်လာနေသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
-   "published": "2026-12-12T20:51:05Z"
-  },
-  {
-   "id": "a-1092c7a737a343",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Google may have paused its work with data labeling startup Mercor",
-   "title_my": "Google သည် ဒေတာတံဆိပ်ကပ်သည့် Mercor ကုမ္ပဏီနှင့် လုပ်ငန်းလုပ်ကိုင်မှုကို ရပ်ဆိုင်းထားဖွယ်ရှိ",
-   "summary_my": "ဤသတင်းသည် Mercor ၏ တရုတ်နိုင်ငံတွင်း လုပ်ငန်းဆောင်ရွက်မှုများနှင့် ပတ်သက်သည့် စွပ်စွဲချက်များနှင့် သက်ဆိုင်ခြင်း မရှိပေ။",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "published": "2026-12-12T20:50:56Z"
-  },
-  {
-   "id": "a-5ce751ca1f9f4a",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Jesus scores double as Barcelona put six past Malaga",
-   "title_my": "ဘာစီလိုနာအသင်းက မာလာဂါအသင်းကို ၆ ဂိုးပြတ်ဖြင့် အနိုင်ယူရာတွင် ဂျီးဆပ်စ် ၂ ဂိုး သွင်းယူ",
-   "summary_my": "ဖာမင် လိုပက်ဇ်နှင့် ဂါဘရီယယ် ဂျီးဆပ်စ်တို့ နှစ်ဦးစလုံး ၂ ဂိုးစီ သွင်းယူခဲ့ကြပြီး ဘာစီလိုနာအသင်းက အမှတ်ပေးဇယားထိပ်ဆုံးတွင် ၁၁ မှတ်ဖြတ်ကာ အနိုင်ရခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo",
-   "published": "2026-12-12T20:42:26Z"
   }
  ]
 }
