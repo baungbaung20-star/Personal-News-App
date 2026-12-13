@@ -4,6 +4,7 @@ extends VBoxContainer
 
 const Fmt := preload("res://scripts/fmt.gd")
 const AppTheme := preload("res://scripts/app_theme.gd")
+const Hashtags := preload("res://scripts/hashtags.gd")
 const Favorites := preload("res://scripts/favorites.gd")
 
 signal back_pressed
@@ -195,7 +196,7 @@ func show_body_failed(article_id: String, reason: String = "other") -> void:
 	_retry_button.visible = reason in ["region", "net", "quota", "page", "badresult", "other"]
 
 
-## သတင်းစာကို clipboard ထဲ ကူးသည်: ခေါင်းစဉ် + စာအပြည့်အစုံ (မရှိသေးလျှင် အကျဉ်းချုပ်) + မူရင်းလင့်ခ်
+## သတင်းစာကို clipboard ထဲ ကူးသည်: ခေါင်းစဉ် + စာအပြည့်အစုံ (မရှိသေးလျှင် အကျဉ်းချုပ်) + မူရင်းလင့်ခ် + hashtag
 func _on_copy_pressed() -> void:
 	var parts: Array[String] = [str(_article.get("title_my", ""))]
 	if not _paragraphs.is_empty():
@@ -205,6 +206,9 @@ func _on_copy_pressed() -> void:
 		parts.append(str(_article.get("summary_my", "")))
 	if not _url.is_empty():
 		parts.append("မူရင်း: " + _url)
+	var tags := Hashtags.for_article(_article)
+	if not tags.is_empty():
+		parts.append(tags)
 	DisplayServer.clipboard_set("\n\n".join(parts))
 	_copy_button.text = "✓ ကူးပြီး"
 	get_tree().create_timer(1.6).timeout.connect(func() -> void: _copy_button.text = "ကူးယူ")
