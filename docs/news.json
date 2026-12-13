@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-13T01:37:47Z",
+ "updated": "2026-12-13T02:01:39Z",
  "articles": [
+  {
+   "id": "a-62983a69981752",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Nearly 1,000 Santas take over London streets for charity ride",
+   "title_my": "ပရဟိတစက်ဘီးစီးရန် လန်ဒန်မြို့လယ်တွင် ဆန်တာဝတ်စုံဝတ်ဆင်ထားသူ ၁၀၀၀ နီးပါး စုဝေး",
+   "summary_my": "ပွဲတော်ရာသီ ပရဟိတစက်ဘီးစီးရန်အတွက် ဆန်တာကလော့စ်ဝတ်စုံဝတ်ဆင်ထားသူ ၁၀၀၀ နီးပါးသည် ဗဟိုလန်ဒန်မြို့လမ်းမများပေါ်သို့ ထွက်လာခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss",
+   "published": "2026-12-13T01:44:50Z"
+  },
   {
    "id": "a-7e6d0a9328898f",
    "source": "BBC News",
@@ -290,6 +300,16 @@
    "summary_my": "မန်ချက်စတာစီးတီးနှင့် 3-3 ဂိုးဖြင့် သရေကျခဲ့သည့်ပွဲစဉ်အပြီးတွင် ချယ်လ်ဆီးအသင်း၏ ဘောလုံးကန်ချက်များ မည်မျှ ထိရောက်ခဲ့သည်ကို ကော်နာ ကိုဒီနှင့် သောမတ်စ် ဟစ်ဇ်စပါဂါတို့က သုံးသပ်ခဲ့ကြသည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/cqp9delrkm3po",
    "published": "2026-12-12T23:30:45Z"
+  },
+  {
+   "id": "a-426ee388b72682",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "All you need to know about World Darts Championship",
+   "title_my": "ကမ္ဘာ့ဒတ်စ်ပြိုင်ပွဲအကြောင်း သင်သိထားသင့်သမျှ",
+   "summary_my": "လန်ဒန်မြို့ရှိ Alexandra Palace တွင် ကျင်းပမည့် ၂၀၂၇ ကမ္ဘာ့ဒတ်စ်ပြိုင်ပွဲအတွက် ပြိုင်ပွဲဆိုင်ရာအသေးစိတ်အချက်အလက်များ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o",
+   "published": "2026-12-12T23:24:25Z"
   },
   {
    "id": "a-6e853ba4170f6f",
@@ -2322,6 +2342,16 @@
    "published": "2026-12-12T07:21:53Z"
   },
   {
+   "id": "a-2df64c822a8117",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Rare bats get £260,000 home renovation to protect species",
+   "title_my": "မျိုးသုဉ်းရန်ရှားပါးသော လင်းနို့များအတွက် £260,000 အကုန်အကျခံကာ နေအိမ်ကို ပြန်လည်ပြုပြင်",
+   "summary_my": "ရှားပါးလင်းနို့များအတွက် ပိုမိုကောင်းမွန်သော နေအိမ်များဖြစ်လာစေရန် ကျောက်သားအဆောက်အအုံနှင့် တဲဟောင်းတစ်လုံးကို ပြန်လည်ပြုပြင်နေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo",
+   "published": "2026-12-12T07:12:44Z"
+  },
+  {
    "id": "a-3cd11f1db23dc3",
    "source": "BBC Business",
    "category": "business",
@@ -2970,36 +3000,6 @@
    "summary_my": "မီဝေါကီ အစ္စလာမ်မစ်ဒါဝါစင်တာအတွင်းမှ ဗီဒီယိုဖိုင်တွင် သေနတ်သမားတစ်ဦး ထိန်းသိမ်းခံရပြီးနောက်ပိုင်း အခြေအနေများကို ပြသထားသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss",
    "published": "2026-12-11T23:38:40Z"
-  },
-  {
-   "id": "a-92cf5b16918d24",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Cordina ends difficult year with Fury-Joshua undercard win",
-   "title_my": "ဖူရီနှင့် ဂျိုရှူဟာ ပွဲကြိုတွင် ကိုဒီနာ အနိုင်ရရှိကာ ခက်ခဲသည့်နှစ်ကို အဆုံးသတ်",
-   "summary_my": "အစွမ်းထက် မက္ကဆီကိုနိုင်ငံသား မော်ရီစီယို လာရာကို ဒိုင်သုံးဦးစလုံး၏ ဆုံးဖြတ်ချက်ဖြင့် အနိုင်ရခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cqe87kx374ywo",
-   "published": "2026-12-11T23:28:29Z"
-  },
-  {
-   "id": "a-1c8aad50fffc5e",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "title_my": "ဂူเกิล၏ SynthID Detector တွင် C2PA မေတာဒေတာများကို ယခုစစ်ဆေးနိုင်ပြီ",
-   "summary_my": "AI ဖြင့် ဖန်တီးထားသော မီဒီယာများကို ပိုမိုဖော်ထုတ်နိုင်ရန် C2PA အချက်အလက်များကိုပါ ယခုအခါ စစ်ဆေးပေးနိုင်ပြီဖြစ်သည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "published": "2026-12-11T23:13:05Z"
-  },
-  {
-   "id": "a-7afa09d1152088",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "We feel really old after nine years in K-pop, say Stray Kids who are all under 30",
-   "title_my": "အသက် 30 အောက်သာရှိသေးသည့် Stray Kids က K-pop နယ်ပယ်တွင် 9 နှစ်ကြာမြင့်ပြီးနောက် အသက်ကြီးလာသလို ခံစားရကြောင်း ပြောကြား",
-   "summary_my": "ဇယားထိပ်ဆုံးတွင် ရပ်တည်နေမှုမှသည် မဖြစ်မနေ စစ်မှုထမ်းရမည့် အရေးအထိ အရာအားလုံးကို ဆွေးနွေးရန် BBC သည် အဖွဲ့ဝင် ၈ ဦးပါဝင်သော အဆိုပါအဖွဲ့နှင့် တွေ့ဆုံခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo",
-   "published": "2026-12-11T23:09:01Z"
   }
  ]
 }
