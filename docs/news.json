@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-13T19:02:13Z",
+ "updated": "2026-12-13T19:31:54Z",
  "articles": [
+  {
+   "id": "a-d730edb001a6d8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Arteta praises players for ‘taking ownership’ of their form in Bournemouth victory",
+   "title_my": "ဘုန်းမောက်ကို အနိုင်ရရှိခဲ့မှုအပေါ် ကစားသမားများ၏ တာဝန်ယူမှုကို အာတီတာ ချီးကျူး",
+   "summary_my": "အာဆင်ናልအသင်းသည် ဘုန်းမောက်ကို 4-1 ဖြင့် အနိုင်ယူကာ ခရစ္စမတ်ကာလတွင် အမှတ်ပေးဇယားထိပ်ဆုံး၌ ရပ်တည်နိုင်ခဲ့သည်။ မန်နေဂျာ အာတီတာက ကစားသမားများ၏ စွမ်းဆောင်ရည်အတွက် တာဝန်ယူမှုရှိကြခြင်းကို ချီးကျူးခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/13/mikel-arteta-martin-odegaard-arsenal-bournemouth-premier-league",
+   "published": "2026-12-13T19:25:01Z"
+  },
+  {
+   "id": "a-180039c4b9f7bd",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Kane wins BBC Sports Personality of the Year 2026",
+   "title_my": "BBC ၏ 2026 ခုနှစ် အားကစားထူးချွန်ဆုကို ဟယ်ရီကိန်း ရရှိ",
+   "summary_my": "ဟယ်ရီကိန်းသည် 2026 ခုနှစ်အတွက် BBC ၏ အားကစားထူးချွန်ဆုနှင့် အမျိုးသားဘောလုံးသမားဆုကို ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo",
+   "published": "2026-12-13T19:24:20Z"
+  },
+  {
+   "id": "a-29b941e037f467",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "All of the winners from Sports Personality 2026",
+   "title_my": "2026 ခုနှစ် အားကစားထူးချွန်ဆု ဆုရရှိသူများ",
+   "summary_my": "2026 ခုနှစ် BBC အားကစားထူးချွန်ဆုပေးပွဲတွင် မည်သူများ ဂုဏ်ပြုခံခဲ့ရသည်ကို ကြည့်ရှုပါ။",
+   "url": "https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo",
+   "published": "2026-12-13T19:23:29Z"
+  },
+  {
+   "id": "a-38f7b8a13c281f",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "How ‘Wild Horse Nine’ Captured ‘the Essence and Spirit’ of Rapa Nui, One of the World’s Most Isolated Islands",
+   "title_my": "ကမ္ဘာ့အထီးကျန်ဆန်ဆုံးကျွန်းများထဲမှ တစ်ခုဖြစ်သည့် ရပါနူအီ၏ အနှစ်သာရကို 'Wild Horse Nine' က မည်သို့ဖမ်းဆုပ်ပြခဲ့သနည်း",
+   "summary_my": "ဒါရိုက်တာ မာတင် မက်ဒိုနက်အတွက် အီးစတာကျွန်းတွင် ရိုက်ကူးရန်မှာ မဖြစ်မနေ လုပ်ဆောင်ရမည့်အရာ ဖြစ်ခဲ့သည်။ ပစိဖိတ်သမုဒ္ဒရာအလယ်တွင် တည်ရှိသော အီးစတာကျွန်းသည် ကမ္ဘာ့အထီးကျန်ဆန်ဆုံး လူနေထိုင်ရာ ကျွန်းတစ်ကျွန်းဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/global/wild-horse-nine-rapa-nui-1236973500/",
+   "published": "2026-12-13T19:13:37Z"
+  },
+  {
+   "id": "a-2a6ac5691f9911",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "A year on from Bondi shooting, a divided Australia looks for hope",
+   "title_my": "ဘွန်ဒီပစ်ခတ်မှု ဖြစ်ပွားပြီးတစ်နှစ်အကြာတွင် အပိုင်းပိုင်းကွဲနေသော ဩစတြေးလျက မျှော်လင့်ချက်ကို ရှာဖွေနေ",
+   "summary_my": "သဟဇာတဖြစ်ပြီး လုံခြုံသောနိုင်ငံဟူသည့် ဩစတြေးလျ၏ ပုံရိပ်သည် ယင်းအဖြစ်ဆိုးကြောင့် ဆက်လက်ပျက်ပြားနေဆဲ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno",
+   "published": "2026-12-13T19:02:42Z"
+  },
   {
    "id": "a-dddcf672ae2fb0",
    "source": "Variety",
@@ -30,6 +80,16 @@
    "summary_my": "အိုင်ယာလန် လက်ဝှေ့သမား ကေတီ တေလာက BBC ၏ 2026 ခုနှစ် Sports Personality of the Year တွင် တစ်သက်တာ အောင်မြင်မှုဆုကို လက်ခံရရှိခဲ့စဉ်က အမျိုးသမီး လက်ဝှေ့လောက တိုးတက်ရေးအတွက် ပါဝင်ခွင့်ရခဲ့သည့်အတွက် ဂုဏ်ယူမိကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/videos/c6742kepeypqo",
    "published": "2026-12-13T18:58:11Z"
+  },
+  {
+   "id": "a-a34e3fd21e736a",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Remembering the sports figures we lost in 2026",
+   "title_my": "2026 ခုနှစ်တွင် ကွယ်လွန်သွားခဲ့ကြသည့် အားကစားသမားများကို အမှတ်ရခြင်း",
+   "summary_my": "2026 ခုနှစ်အတွင်း ကွယ်လွန်သွားခဲ့ကြသည့် အားကစားလောကမှ ပုဂ္ဂိုလ်များကို အမှတ်ရဂုဏ်ပြုခြင်း။",
+   "url": "https://www.bbc.co.uk/sport/articles/c6y4j24mymj7o",
+   "published": "2026-12-13T18:57:54Z"
   },
   {
    "id": "a-75e2350d1958cb",
@@ -102,6 +162,16 @@
    "published": "2026-12-13T18:47:04Z"
   },
   {
+   "id": "a-a53e858f3d3411",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+   "title_my": "Megaspeed ကို ဖော်ထုတ်ရာတွင် ကူညီပေးခဲ့သည့် DC အဖွဲ့က ၎င်းသည် ရေခဲတောင်ထိပ်ဖျားမျှသာဖြစ်ဟု ဆို",
+   "summary_my": "လူ 60 ပါဝင်သည့် DC အဖွဲ့က Megaspeed ကို ဖော်ထုတ်ရာတွင် ကူညီပေးခဲ့ပြီး ချစ်ပ် မှောင်ခိုကူးမှု ပြဿနာမှာ လူများထင်ထားသည်ထက် ပိုမိုကြီးမားကြောင်း ၎င်းတို့က ဆိုသည်။",
+   "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+   "published": "2026-12-13T18:46:34Z"
+  },
+  {
    "id": "a-af1ce729597acb",
    "source": "BBC News",
    "category": "world",
@@ -150,6 +220,16 @@
    "summary_my": "ဘယ်ဂရိတ်အနီးရှိ စက်ရုံပေါက်ကွဲမှုများ ဖြစ်ပွားခဲ့ပြီးနောက် အားကစားရုံတစ်ရုံသည် ဒေသခံများ၏ ကြီးမားသော ကူညီကယ်ဆယ်ရေးလုပ်ငန်းများ၏ အဓိကဗဟိုချက်ဖြစ်လာခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
    "published": "2026-12-13T18:21:32Z"
+  },
+  {
+   "id": "a-34a2c12a90d17e",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Can you name every Sports Personality of the Year winner?",
+   "title_my": "အားကစားထူးချွန်ဆုရှင်အားလုံးကို သင် အမည်ဖော်ပြနိုင်ပါသလား",
+   "summary_my": "ပထမအကြိမ် ဆုပေးပွဲကို 1954 ခုနှစ်တွင် ကျင်းပခဲ့ပြီး ဆုရရှိသူမည်မျှကို သင် အမည်ဖော်ပြနိုင်သနည်း။",
+   "url": "https://www.bbc.co.uk/sport/articles/cgjn65n2977o",
+   "published": "2026-12-13T18:18:19Z"
   },
   {
    "id": "a-804ab07116ec54",
@@ -2920,86 +3000,6 @@
    "summary_my": "စခရက်ချ် ဂေါက်သီးသမား Jack Drayton သည် ကမ္ဘာ့ဒဿပစ် ချန်ပီယံရှစ် ပြိုင်ပွဲတွင် Cameron Menzies ကို 3-0 ဖြင့် အနိုင်ရရှိကာ အိပ်မက်ဆန်သော ပွဲထွက်ကစားပွဲကို ပိုင်ဆိုင်ခဲ့ပြီး အသက် 16 နှစ်အရွယ် Kaya Baysal ကလည်း ရှုံးနိမ့်ခဲ့သော်လည်း ပရိသတ်ကို စွဲဆောင်နိုင်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo",
    "published": "2026-12-12T17:32:53Z"
-  },
-  {
-   "id": "a-77edadc1211cf3",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "OpenAI reportedly sees major revenue slowdown",
-   "title_my": "OpenAI ၏ ဝင်ငွေတိုးတက်မှု သိသိသာသာ နှေးကွေးသွားကြောင်း သတင်းထွက်ပေါ်",
-   "summary_my": "OpenAI သည် နိုဝင်ဘာလအတွင်း ဝင်ငွေမှန်းဆချက်အများစုကို လွဲချော်ခဲ့ကြောင်း သတင်းထွက်ပေါ်နေသည်။",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "published": "2026-12-12T17:27:55Z"
-  },
-  {
-   "id": "a-063a06b4f0e61b",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Bailey double helps Tigers overcome Clermont",
-   "title_my": "Clermont ကို အနိုင်ယူရာတွင် Tigers အသင်းအတွက် Bailey ၏ သွင်းဂိုးများ အထောက်အကူပြု",
-   "summary_my": "ပွဲချိန်ဒုတိယပိုင်းတွင် အော်လန်ဒို ဘေလေ (Orlando Bailey) သွင်းယူခဲ့သည့် သွင်းဂိုးနှစ်ဂိုးက လီစတာ တိုင်းမ်စ် (Leicester Tigers) အသင်း Investec Champions Cup ပြိုင်ပွဲတွင် Clermont Auvergne အသင်းကို အနိုင်ရရှိစေရန် အဓိက အထောက်အကူပြုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm62p1pd0knwo",
-   "published": "2026-12-12T17:26:43Z"
-  },
-  {
-   "id": "a-be3cd8a1227fed",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "OpenAI’s new water and power numbers are missing the big picture",
-   "title_my": "OpenAI ၏ ရေနှင့် လျှပ်စစ်သုံးစွဲမှု အချက်အလက်များတွင် အဓိကအချက်များ လိုအပ်နေ",
-   "summary_my": "OpenAI သည် ဒေတာစင်တာများက ဒေသန္တရအသိုက်အဝန်းအပေါ် အမှန်တကယ် သက်ရောက်မှုရှိနေသည်များကို ဖော်ပြခြင်းမရှိဘဲ သဘာဝပတ်ဝန်းကျင်ဆိုင်ရာ ထိခိုက်မှုကိုသာ တိုင်းတာနေသည်။ ChatGPT ၏ မေးမြန်းမှုတစ်ခုလျှင် စွမ်းအင် 0.33 Wh သို့မဟုတ် ရုပ်မြင်သံကြား ၁၅ စက္ခာချိန်ခန့် သုံးစွဲကြောင်း ကုမ္ပဏီက ထုတ်ပြန်ထားသည်။",
-   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "published": "2026-12-12T17:24:57Z"
-  },
-  {
-   "id": "a-0d98c4fff1bcf9",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Ranked: How are the Premier League's new managers doing? Chelsea, Liverpool and more",
-   "title_my": "ပရီးမီးယားလိဂ်၏ မန်နေဂျာသစ်များ မည်သို့ စွမ်းဆောင်နေကြသနည်း",
-   "summary_my": "နွေရာသီက တာဝန်ယူခဲ့ကြသည့် ပရီးမီးယားလိဂ် မန်နေဂျာ ၈ ဦးအနက် မည်သူက အသင်းကို ပိုမိုကောင်းမွန်လာအောင် လုပ်ဆောင်နေသနည်း။ မည်သူက အသင်းကို ပိုဆိုးသွားစေသနည်း။",
-   "url": "https://www.espn.com/soccer/story/_/id/50740239/ranked-new-premier-league-managers-arsenal-liverpool-man-city",
-   "published": "2026-12-12T17:24:52Z"
-  },
-  {
-   "id": "a-80d3753b28f33c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "The pressure's on Man United to sign quality reinforcements in January",
-   "title_my": "ဇန်နဝါရီလတွင် အရည်အသွေးမြင့် ကစားသမားသစ်များ ခေါ်ယူရန် မန်ယူအသင်းအပေါ် ဖိအားများ ရှိနေ",
-   "summary_my": "ဇန်နဝါရီလ အပြောင်းအရွှေ့ကာလတွင် ကစားသမားကောင်းများ ခေါ်ယူရန် ခက်ခဲသော်လည်း မန်ယူအသင်း၏ လိုအပ်ချက်နှင့် တန်းဆင်းရမည့် အန္တရာယ်တို့ကြောင့် အရေးယူဆောင်ရွက်ရမည်ဖြစ်သည်။ ထို့ပြင် မှန်ကန်သော ဆုံးဖြတ်ချက်များ ချမှတ်ရန်လည်း ဖိအားများ ရှိနေသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
-   "published": "2026-12-12T17:24:52Z"
-  },
-  {
-   "id": "a-b23c4543da30ed",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Ledger tells Taproot users to move funds",
-   "title_my": "ရန်ပုံငွေများ ရွှေ့ပြောင်းကြရန် Taproot အသုံးပြုသူများကို Ledger ကုမ္ပဏီ သတိပေး",
-   "summary_my": "ခရစ်တိုပိုက်ဆံအိတ်ထုတ်လုပ်သည့် Ledger ကုမ္ပဏီသည် Bitcoin အက်ပ်၏ ဗားရှင်းဟောင်းများတွင် Taproot လိပ်စာအသုံးပြုသူများကို ထိခိုက်စေနိုင်သည့် အားနည်းချက်တစ်ခု ရှိနေကြောင်း အတည်ပြုခဲ့သည်။ အသုံးပြုသူများသည် Bitcoin Taproot ကို အသုံးပြုပြီး ဗားရှင်း 2.6.0 အောက်ရှိ Bitcoin အက်ပ်မှ လိပ်စာဖြင့် ပို့ဆောင်ဖူးပါက အကောင့်တစ်ခုလုံးကို ဂရုစိုက်ကြရန် ကုမ္ပဏီက ပြောကြားခဲ့သည်။",
-   "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-   "published": "2026-12-12T17:20:14Z"
-  },
-  {
-   "id": "a-ac8f56e73f4b41",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NHL Tonight: Devils-Bruins, Oilers-Senators, Capitals-Avs highlight massive Saturday slate",
-   "title_my": "စနေနေ့၏ အဓိကပွဲစဉ်များဖြစ်သော ဒီဗิลစ်နှင့် ဘရူအင်၊ အိုလာနှင့် ဆီနေတာ၊ ကက်ပစ်တယ်နှင့် အေဗီအက်စ် ပွဲစဉ်များ",
-   "summary_my": "ပွဲကြိုသုံးသပ်ချက်များ၊ လောင်းကစားဆိုင်ရာ အချက်အလက်များ၊ ရုပ်သံလွှင့်မှု အချက်အလက်များ၊ စာရင်းအင်းများနှင့် ပွဲစဉ်အနှစ်ချုပ်များကို ဤနေရာတွင် ကြည့်ရှုနိုင်ပါသည်။",
-   "url": "https://www.espn.com/nhl/story/_/id/50753750/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-   "published": "2026-12-12T17:18:42Z"
-  },
-  {
-   "id": "a-bffda7928baaee",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NHL Power Rankings: 32 teams, 32 categories in which each leads",
-   "title_my": "NHL အဆင့်သတ်မှတ်ချက်များ- အသင်း ၃၂ သင်း၊ တစ်သင်းချင်းစီ ဦးဆောင်နေသည့် ကဏ္ဍ ၃၂ ခု",
-   "summary_my": "ဟာရီကိန်း အသင်းသည် ကျွန်ုပ်တို့၏ အဆင့်သတ်မှတ်ချက်တွင် နံပါတ် ၁ နေရာ၌ ဆက်လက် ရပ်တည်နေသည်။ သို့သော် အသင်း ၃၂ သင်းစလုံးအတွက် နံပါတ် ၁ ဖြစ်နေသည့် စာရင်းအင်းတစ်ခုစီကို ကျွန်ုပ်တို့ ရှာဖွေတွေ့ရှိခဲ့သည်။",
-   "url": "https://www.espn.com/nhl/story/_/id/50742424/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections",
-   "published": "2026-12-12T17:18:42Z"
   }
  ]
 }
