@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-13T09:33:48Z",
+ "updated": "2026-12-13T10:02:02Z",
  "articles": [
+  {
+   "id": "a-2c933dbea734f8",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Massive screens and gen Z teens: how cinema came back from the brink",
+   "title_my": "ဧရာမမျက်နှာပြင်များနှင့် Gen Z လူငယ်များ - ရုပ်ရှင်လောက ပြန်လည်ဦးမော့လာပုံ",
+   "summary_my": "Imax ရုပ်ရှင်ရုံများတွင် ပရိသတ်ပြည့်နှက်နေပြီး လူငယ်ပရိသတ်များ တိုးပွားလာကာ ကပ်ရောဂါမတိုင်မီက အမြတ်ငွေပမာဏသို့ ပြန်လည်ရောက်ရှိလာသည်။ သို့သော် ရုပ်ရှင်လုပ်ငန်းသည် စိုးရိမ်မှုများရှိနေဆဲဖြစ်ပြီး အခြေအနေမှာ မည်သို့ရှိသနည်း။",
+   "url": "https://www.theguardian.com/film/2026/dec/13/cinema-box-office-odyssey-obsession-dune-three-avengers-doomsday-spider-man",
+   "published": "2026-12-13T10:00:01Z"
+  },
+  {
+   "id": "a-90f9cd88b9ba07",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
+   "title_my": "နယူးဇီလန်နှင့် ပထမဆုံးပွဲစဉ်တွင် သရေရလဒ်အတွက် သြစတြေးလျမှ Carey နှင့် Cummins တို့ ကြိုးပမ်း",
+   "summary_my": "နောက်ဆုံးအကြိမ်တွင် သရေရလဒ်ထွက်ပေါ်ချိန်၌ သြစတြေးလျအသင်းသည် ၆ ဝစ်ကက်အတွက် ၃၀၇ မှတ်ရရှိထားပြီး Carey က ၆၀ မှတ်နှင့် Cummins က ဘောလုံး ၁၅၁ လုံးတွင် ၁၆ မှတ်ဖြင့် အသီးသီးရှိနေသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/13/australias-carey-and-cummins-dig-in-to-draw-tough-first-new-zealand-test?traffic_source=rss",
+   "published": "2026-12-13T09:33:25Z"
+  },
+  {
+   "id": "a-4d73a8f8932e80",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Australia’s Mitch Marsh quits lengthy IPL to play five-week PSL instead",
+   "title_my": "သြစတြေးလျမှ Mitch Marsh သည် ၅ ပတ်ကြာ PSL ပြိုင်ပွဲတွင် ပါဝင်ရန် IPL မှ နုတ်ထွက်",
+   "summary_my": "Lucknow Super Giants အသင်းတွင် ဆက်လက်ရှိနေခဲ့သည့် Marsh သည် မိသားစုအကြောင်းပြချက်ဖြင့် အမြတ်များသော IPL ပြိုင်ပွဲမှ နုတ်ထွက်ကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/13/australias-mitch-marsh-quits-lengthy-ipl-to-play-5-week-psl-instead?traffic_source=rss",
+   "published": "2026-12-13T09:25:52Z"
+  },
+  {
+   "id": "a-4da9ec6289151d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Photos: Drought and war leave Darfur struggling for survival",
+   "title_my": "ဓာတ်ပုံများ - မိုးခေါင်ရေရှားမှုနှင့် စစ်ပွဲများကြောင့် ဒါဖာဒေသတွင် အသက်ရှင်ရပ်တည်ရန် ရုန်းကန်နေရ",
+   "summary_my": "ဆူဒန်နိုင်ငံ အနောက်ပိုင်းဒေသတွင် လူသန်းပေါင်းများစွာသည် ငတ်မွတ်ခေါင်းပါးမှုနှင့် အကြမ်းဖက်မှုများမှ လွတ်မြောက်ရန် ဒုက္ခသည်စခန်းများသို့ ထွက်ပြေးတိမ်းရှောင်နေကြရသည်။",
+   "url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
+   "published": "2026-12-13T09:22:37Z"
+  },
+  {
+   "id": "a-d692c7051cdd44",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Teen female driver targeting Formula 1 history",
+   "title_my": "Formula 1 သမိုင်းတွင် မှတ်တမ်းတင်ရန် ကြိုးပမ်းနေသည့် ဆယ်ကျော်သက် အမျိုးသမီးကားမောင်းသူ",
+   "summary_my": "F1 ပြိုင်ပွဲသို့ လမ်းကြောင်းသည် လူငယ်ပြိုင်ပွဲများမှ စတင်ပြီး ထိုနေရာတွင် အမျိုးသမီးပြိုင်ကားမောင်းသူများ၏ မျိုးဆက်သစ်တို့သည် အောင်မြင်မှုရရှိရန် ကြိုးပမ်းနေကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/teen-female-driver-targeting-formula-1-history?traffic_source=rss",
+   "published": "2026-12-13T09:14:02Z"
+  },
   {
    "id": "a-af729957bbbab2",
    "source": "BBC News",
@@ -19,6 +69,16 @@
    "title_my": "'ကျွန်မ 11 နှစ်သားအရွယ်ကတည်းက Elton John ရဲ့ သီချင်းတိုင်းကို အလွတ်ရခဲ့တယ်' - Brandi Carlile ရဲ့ ပွင့်လင်းသော သီချင်းစာရင်း",
    "summary_my": "ကာရာအိုကေတွင် အစွမ်းကုန် သီဆိုလေ့ရှိသော အဆိုပါ ကန်းထရီးစတားသည် George Michael နှင့် သူငယ်ချင်း ဖြစ်ချင်ခဲ့သော်လည်း မည်သည့်သီချင်းကို မုန်းတီးသည်ဟု လွန်လွန်ကဲကဲ ငြင်းဆိုခဲ့သနည်း။ သူမ ငယ်စဉ်က ကန်းထရီးဂီတမှအပ အခြားဂီတများကို နားထောင်ခွင့် သိပ်မရခဲ့သော်လည်း မိသားစုဆန္ဒကို ဆန့်ကျင်ပြီး Mariah Carey ရဲ့ Hero သီချင်းကို စတင် သဘောကျခဲ့သည်။",
    "url": "https://www.theguardian.com/music/2026/dec/13/brandi-carlile-honest-playlist-elton-john-mariah-carey-george-michael",
+   "published": "2026-12-13T09:00:03Z"
+  },
+  {
+   "id": "a-d6b26cf57b8d4b",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Anthony Joshua finally beat Tyson Fury. What more does he have to prove?",
+   "title_my": "Anthony Joshua သည် Tyson Fury ကို အနိုင်ယူခဲ့ပြီ - သူ ထပ်မံသက်သေပြရန် လိုအပ်သေးသလား",
+   "summary_my": "နှစ်ပေါင်းများစွာ စောင့်ဆိုင်းခဲ့ရသည့် Tyson Fury နှင့် Joshua တို့၏ ပွဲစဉ်သည် ငြီးငွေ့ဖွယ်ကောင်းခဲ့ပြီး Joshua က ၁၂ ချီအပြီးတွင် အမှတ်ဖြင့် အနိုင်ရရှိခဲ့သည်။ ပရိသတ် ၇၄၀၇၅ ဦး တက်ရောက်ခဲ့သော်လည်း ပွဲစဉ်အများစုတွင် ပရိသတ်များက မကျေနပ်မှုများ ပြသခဲ့ကြသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/13/anthony-joshua-tyson-fury-lennox-lewis-retirement",
    "published": "2026-12-13T09:00:03Z"
   },
   {
@@ -2940,66 +3000,6 @@
    "summary_my": "ကာဒิဖ်မြို့တွင် Tyson Fury ကို အနိုင်ယူခဲ့သည့် ပွဲစဉ်အတွက် Mike Tyson ထံမှ စိတ်ကူးစိတ်သန်းများ ရယူခဲ့ကြောင်း Anthony Joshua က ပြောကြားခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-fury-fight-mike-tyson-inspiration",
    "published": "2026-12-12T06:58:05Z"
-  },
-  {
-   "id": "a-f03b6c5af879a6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
-   "title_my": "မလေးရှားနိုင်ငံမှ ပြည်နှင်ဒဏ်ပေးခံရသည့် မြန်မာနိုင်ငံသား ၁,၄၅၀ ရန်ကုန်မြို့သို့ ရောက်ရှိ",
-   "summary_my": "နေရပ်ပြန်လာသူများသည် ဖိနှိပ်ညှဉ်းပန်းမှုများ အပါအဝင် ပြင်းထန်သော အန္တရာယ်များနှင့် ရင်ဆိုင်ရနိုင်ကြောင်း UNHCR နှင့် လူ့အခွင့်အရေးအဖွဲ့များက သတိပေးထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss",
-   "published": "2026-12-12T06:57:58Z"
-  },
-  {
-   "id": "a-91f1dee0f28f71",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "ECOWAS must reclaim authority in West Africa",
-   "title_my": "အနောက်အာဖရိกဒေသတွင် ECOWAS သည် ၎င်း၏အခွင့်အာဏာကို ပြန်လည်ရယူရမည်",
-   "summary_my": "လုံခြုံရေးပြဿနာများနှင့် ဒီမိုကရေစီယိုယွင်းမှုကို ကိုင်တွယ်ဖြေရှင်းနိုင်စွမ်းမှာ အဖွဲ့ဝင်နိုင်ငံများ၏ လုပ်ဆောင်ချက်များကြောင့် အားနည်းလာနေသည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/12/ecowas-must-reclaim-authority-in-west-africa?traffic_source=rss",
-   "published": "2026-12-12T06:57:00Z"
-  },
-  {
-   "id": "a-b515fe052433e4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Huge blasts at Serbian explosives factory force evacuation of residents",
-   "title_my": "ဆားဘီးယားနိုင်ငံရှိ ဖောက်ခွဲရေးပစ္စည်းစက်ရုံ၌ ကြီးမားသော ပေါက်ကွဲမှုများဖြစ်ပွားပြီး ဒေသခံများကို ဘေးလွတ်ရာသို့ ရွှေ့ပြောင်းခိုင်းထား",
-   "summary_my": "မြို့တော်၏ အနောက်တောင်ဘက်ဆင်ခြေဖုံးဖြစ်သော Baric ဒေသတွင် ဖြစ်ပွားခဲ့သည့် အဆိုပါဖြစ်ရပ်ကြောင့် ထိခိုက်ဒဏ်ရာရရှိသူရှိကြောင်း ချက်ချင်းသတင်းထုတ်ပြန်ချက် မရှိသေးပါ။",
-   "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
-   "published": "2026-12-12T06:51:55Z"
-  },
-  {
-   "id": "a-334c8909564142",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Muslims are (allegedly) cancelling Christmas again",
-   "title_my": "မွတ်ဆလင်များက ခရစ္စမတ်ပွဲတော်ကို (စွပ်စွဲချက်များအရ) ထပ်မံဖျက်သိမ်းနေကြသည်",
-   "summary_my": "ယခုကဲ့သို့ နှစ်စဉ် လုပ်ကြံဖန်တီးထားသော ဒေါသထွက်မှုများသည် ခရစ်ယာန်တန်ဖိုးများကို အစွန်းရောက်လက်ယာသမားများက မည်မျှအလေးမထားကြောင်း ဖော်ပြနေပါသည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/12/muslims-are-allegedly-cancelling-christmas-again?traffic_source=rss",
-   "published": "2026-12-12T06:47:40Z"
-  },
-  {
-   "id": "a-fd971abac5678c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "India’s Modi faces Sikh protesters at Toronto rally",
-   "title_my": "တိုရွန်တိုမြို့ စုဝေးပွဲတွင် အိန္ဒိယဝန်ကြီးချုပ် မိုဒီ ဆစ်ခ်ဆန္ဒပြသူများနှင့် ရင်ဆိုင်ရ",
-   "summary_my": "ကနေဒါနိုင်ငံ၊ တိုရွန်တိုမြို့ရှိ စုဝေးပွဲတွင် အိန္ဒိယဝန်ကြီးချုပ် နာရန်ဒြာမိုဒီကို ဆန္ဒပြရန် ကြိုးပမ်းခဲ့ကြသည့် ဆစ်ခ်ခွဲထွက်ရေး တက်ကြွလှုပ်ရှားသူများ ကန့်ကွက်ခံခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss",
-   "published": "2026-12-12T06:39:01Z"
-  },
-  {
-   "id": "a-d61b8d45a5b974",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Puigdemont returns to Catalonia. Can he revive its independence push?",
-   "title_my": "ကတ်တလိုနီးယားသို့ ပွတ်ဂ်ဒီမွန် ပြန်လည်ရောက်ရှိလာပြီး လွတ်လပ်ရေးကြိုးပမ်းမှုကို ပြန်လည်အသက်သွင်းနိုင်မည်လော",
-   "summary_my": "ဘယ်လ်ဂျီယံနိုင်ငံသို့ ထွက်ပြေးတိမ်းရှောင်ခဲ့ရသည်မှာ ၉ နှစ်နီးပါးအကြာတွင် ကတ်တလိုနီးယား သမ္မတဟောင်းသည် ၎င်း၏ပါတီက မက်ဒရစ်မြို့တွင် သြဇာအာဏာ ကျဆင်းချိန်၌ အိမ်သို့ ပြန်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push?traffic_source=rss",
-   "published": "2026-12-12T06:34:14Z"
   }
  ]
 }
