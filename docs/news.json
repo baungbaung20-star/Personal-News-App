@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-13T05:32:08Z",
+ "updated": "2026-12-13T06:01:52Z",
  "articles": [
+  {
+   "id": "a-468f942a954a53",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Protests in Italy call for Meloni’s resignation over high cost of living",
+   "title_my": "ကုန်ကျစရိတ်ကြီးမြင့်မှုကြောင့် ဝန်ကြီးချုပ် မီလိုနီ နုတ်ထွက်ရန် အီတလီတွင် ဆန္ဒပြ",
+   "summary_my": "ကုန်ကျစရိတ်ကြီးမြင့်မှုနှင့် လစာနှုန်းထားများ တန့်နေခြင်းတို့ကြောင့် ဝန်ကြီးချုပ် ဂျော်ဂျီယာ မီလိုနီ၏ အစိုးရအဖွဲ့ နုတ်ထွက်ပေးရန် အီတလီနိုင်ငံရှိ ဆန္ဒပြသူများက တောင်းဆိုနေကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-italy-call-for-melonis-resignation-over-high-cost-of-living?traffic_source=rss",
+   "published": "2026-12-13T05:32:43Z"
+  },
   {
    "id": "a-d2917c81caaf05",
    "source": "Variety",
@@ -10,6 +20,16 @@
    "summary_my": "အိမ်ဖြူတော် ခရစ္စမတ်ပါတီအကြောင်းနှင့် Taxi Driver ကို ရည်ညွှန်းသည့် ဟာသတင်ဆက်မှုများအပြီးတွင် တင်ဆက်သူ Robert De Niro က SNL အစီအစဉ်၏ ဟာသကွက်တစ်ခုတွင် ပါဝင်ခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/robert-de-niro-snl-bash-trupm-destroying-this-country-1236973308/",
    "published": "2026-12-13T05:27:26Z"
+  },
+  {
+   "id": "a-48895e9bd38bc5",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+   "title_my": "APOD: ၂၀၂၆ ဒီဇင်ဘာ ၁၃ - MAGIC တယ်လီစကုပ်များပေါ်ရှိ ဂျီမီနစ် ကြယ်ပစ်ခတ်မှုများ",
+   "summary_my": "စကြဝဠာကို လေ့လာရှာဖွေရန် ကျွမ်းကျင် နက္ခတ္ตဗေဒပညာရှင် ရေးသားထားသော ရှင်းလាချက်နှင့်အတူ နေ့စဉ်ပုံရိပ်အသစ်များကို ဖော်ပြပေးနေပါသည်။",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+   "published": "2026-12-13T05:05:00Z"
   },
   {
    "id": "a-ca761eea8cd03a",
@@ -2980,26 +3000,6 @@
    "summary_my": "မီလ်ဝေါကီ အစ္စလာမ်မစ် ဒဝါဖ်စင်တာတွင် ဖြစ်ပွားခဲ့သော တိုက်ခိုက်မှုကို သက်သေတစ်ဦးက ပြန်ပြောင်းပြောပြခဲ့ပြီး ဆုတောင်းနေစဉ်အတွင်း သေနတ်သံများ ထွက်ပေါ်လာပုံကို ရှင်းပြခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss",
    "published": "2026-12-12T01:35:57Z"
-  },
-  {
-   "id": "a-5a82cbcab7873b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ministers urged to 'get a grip' on wellness industry",
-   "title_my": "ကျန်းမာရေးနှင့် ပတ်သက်သော စီးပွားရေးလုပ်ငန်းများကို တင်းတင်းကျပ်ကျပ် ကိုင်တွယ်ရန် ဝန်ကြီးများကို တိုက်တွန်း",
-   "summary_my": "အစိုးရကသာ အရေးယူဆောင်ရွက်ခြင်းမရှိပါက အသက်အန္တရာယ်များစွာ ရှိလာနိုင်သည်ဟု ကျန်းမာရေးကော်မတီဥက္ကဋ္ဌ Layla Moran က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw1mdyvekl0jo",
-   "published": "2026-12-12T01:24:32Z"
-  },
-  {
-   "id": "a-2917f4540babd2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
-   "title_my": "ယူကေနိုင်ငံတွင် ပုံမှန်မဟုတ်ဘဲ ရာသီဥတု နွေးထွေးလာနိုင်ပြီး အပူချိန် 17 ဒီဂရီ စင်တီဂรိတ်အထိ ရောက်ရှိနိုင်",
-   "summary_my": "လတ်တလော အေးခဲနေသည့် ရာသီဥတုအပြီးတွင် စနေတနင်္ဂနွေနှင့် လာမည့်အပတ်အစောပိုင်းတို့၌ အပူချိန်များ မြင့်တက်လာမည်ဖြစ်ကြောင်း Simon King က ရှင်းပြထားသည်။",
-   "url": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o",
-   "published": "2026-12-12T01:03:27Z"
   }
  ]
 }
