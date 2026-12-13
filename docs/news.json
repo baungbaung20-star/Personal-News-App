@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-13T11:01:42Z",
+ "updated": "2026-12-13T11:31:29Z",
  "articles": [
+  {
+   "id": "a-bc1c1a91ec0083",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "LIVE: Arsenal vs Bournemouth – Premier League",
+   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှု - အာဆင်နယ် နှင့် ဘોર્န်မောက် (ပရီးမီးယားလိဂ်)",
+   "summary_my": "အာဆင်နယ်အသင်းက ဘોર્န်မောက်အသင်းကို အိမ်ကွင်းတွင် လက်ခံယှဉ်ပြိုင်မည့် အင်္ဂလိပ်ပရီးမီးယားလိဂ် ဘောလုံးပွဲစဉ်အတွက် ပွဲကြိုသုံးသပ်ချက်များ၊ လူစာရင်းသတင်းများနှင့် တိုက်ရိုက်စာသားမှတ်ချက်များကို ဖော်ပြထားပါသည်။",
+   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/13/live-arsenal-vs-bournemouth-premier-league?traffic_source=rss",
+   "published": "2026-12-13T11:05:33Z"
+  },
+  {
+   "id": "a-d9e25e835bcaaa",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+   "title_my": "အာရာချီ လစ်ဗျားနှင့် နိုင်ဂျာသို့ သွားရောက်လည်ပတ် - အီရန်နိုင်ငံက ထရီပိုလီနှင့် ဆာဟယ်ဒေသကို အဘယ်ကြောင့် ချဉ်းကပ်နေသနည်း",
+   "summary_my": "အနောက်နိုင်ငံများနှင့် ဝေးကွာသွားကြသည့် အာဖရိကနိုင်ငံများနှင့် ရင်းနှီးသောဆက်ဆံရေးနှင့် စျေးကွက်သစ်များကို တီဟီရန်က ရှာဖွေနေကြောင်း ကျွမ်းကျင်သူများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
+   "published": "2026-12-13T10:53:09Z"
+  },
   {
    "id": "a-179a1f50a3b2ed",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "ပြီးခဲ့သော ၂ ပတ်အတွင်း လီဗာပူးအသင်း၏ လူစာရင်း အားနည်းမှုနှင့် ဖြေရှင်းရမည့် အားနည်းချက်များကို မီးမောင်းထိုးပြနေသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo",
    "published": "2026-12-12T07:33:23Z"
-  },
-  {
-   "id": "a-1a47c95c2cf266",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Javokhir Sindarov is the world chess champion. Now bring on Magnus Carlsen | Bryan Armen Graham",
-   "title_my": "ဂျာဗိုခီယာ ሲნდაရော့ဗ်သည် ကမ္ဘာ့စစ်တုရင်ချန်ပီယံ ဖြစ်လာပြီး မက်ဂ်နပ်စ် ကာဆန်ကိုပါ ရင်ဆိုင်ရန် အဆင်သင့်ဖြစ်နေပြီ",
-   "summary_my": "စစ်တုရင်ချန်ပီယံအသစ်နှင့် ကမ္ဘာ့နံပါတ် ၁ ကစားသမားဟောင်းတို့သည် ဖစ်ရှာနှင့် စပါစကီးနောက်ပိုင်း အကြီးမားဆုံးပွဲစဉ်ကို ဖန်တီးပေးနိုင်မည်ဖြစ်သည်။ နက်ဖလစ်နှင့် အခြားကုမ္ပဏီများအနေဖြင့်လည်း ယင်းအတွက် ပြင်ဆင်သင့်ပြီဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/12/javokhir-sindarov-magnus-carlsen-chess-match",
-   "published": "2026-12-12T07:30:28Z"
-  },
-  {
-   "id": "a-70de2c08d5f6d8",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Lego owner set to take over UK theme park giant",
-   "title_my": "Lego ပိုင်ရှင်က ဗြိတိန် ကစားကွင်း နာမည်ကြီး ကုမ္ပဏီကြီးကို လွှဲပြောင်းရယူရန် ပြင်ဆင်နေ",
-   "summary_my": "Lego ၏ မိခင်ကုမ္ပဏီ Kirkbi သည် ၎င်းတို့ လက်ဝယ်မရှိသေးသည့် Merlin ၏ ရှယ်ယာ 52.5% ကို ဝယ်ယူလွှဲပြောင်းယူရန် ပြင်ဆင်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo",
-   "published": "2026-12-12T07:25:38Z"
   }
  ]
 }
