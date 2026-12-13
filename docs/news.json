@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-13T00:02:04Z",
+ "updated": "2026-12-13T00:31:59Z",
  "articles": [
+  {
+   "id": "a-1e0b39001831ee",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israelis hold rival rallies for and against Eisenkot’s new government",
+   "title_my": "အိုက်ဆန်ကော့၏ အစိုးရသစ်ကို ထောက်ခံသူများနှင့် ကန့်ကွက်သူများ ဆန္ဒပြပွဲများ ပြုလုပ်",
+   "summary_my": "အစ္စရေးဝန်ကြီးချုပ်သစ် ဂါဒီ အိုက်ဆန်ကော့၏ တာဝန်ထမ်းဆောင်သည့် ဒုတိယမြောက်ရက်အပြီးတွင် လူထောင်ပေါင်းများစွာ ဆန္ဒပြခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
+   "published": "2026-12-13T00:28:53Z"
+  },
+  {
+   "id": "a-5ffff2b7f55c5d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
+   "title_my": "ဂျွန်ကလိစ်နှင့် အဲရစ်အိုင်เดယ်တို့၏ အငြင်းပွားမှုအပေါ် အပစ်အခတ်ရပ်စဲရေး ဖြစ်နိုင်ခြေမရှိဟု မိုက်ကယ်ပယ်လင် ပြော",
+   "summary_my": "ဟာသသရုပ်ဆောင်များသည် အောင်မြင်သော Monty Python အဖွဲ့တွင် ပါဝင်ခဲ့ကြသော်လည်း မကြာသေးမီနှစ်များအတွင်း သဘောထားကွဲလွဲမှုများ ရှိနေကြောင်း သတင်းများထွက်ပေါ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo",
+   "published": "2026-12-13T00:28:39Z"
+  },
+  {
+   "id": "a-912271d63d64f7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Christmas rail travel and last day for post: Your essential guide to the festive period",
+   "title_my": "ခရစ္စမတ်ရထားခရီးသွားလာမှုနှင့် စာတိုက်နောက်ဆုံးနေ့ - ပွဲတော်ကာလအတွက် မရှိမဖြစ်လမ်းညွှန်ချက်",
+   "summary_my": "လမ်းများ၊ စူပါမားကက်များမှသည် ဆရာဝန်များနှင့် သွားဆရာဝန်များအထိ ခရစ္စမတ်နှင့် နှစ်သစ်ကူးကာလအကြောင်း သိသင့်သမျှကို ဤနေရာတွင် ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no",
+   "published": "2026-12-13T00:10:35Z"
+  },
+  {
+   "id": "a-a4f039ce0ea1cd",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Should Liverpool be concerned about a lack of goals at home?",
+   "title_my": "လီဗာပူးလ်အသင်းသည် အိမ်ကွင်းတွင် ဂိုးသွင်းယူနိုင်မှု အားနည်းနေခြင်းအတွက် စိုးရိမ်သင့်ပါသလား",
+   "summary_my": "ပရီးမီးယားလိဂ်တွင် အန်ဖീလ်၌ ဂိုးမသွင်းနိုင်ခဲ့သည့် နောက်ထပ်ပွဲစဉ်တစ်ခုအပြီးတွင် လီဗာပူးလ်အသင်း၏ အိမ်ကွင်းခြေစွမ်းအတွက် စိုးရိမ်သင့်မသင့်ကို Match of the Day အစီအစဉ်တွင် သောမတ်စ် ဟစ်ဇ်ပါဂါက ဆွေးနွေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmzx9eq01kv4o",
+   "published": "2026-12-13T00:08:02Z"
+  },
+  {
+   "id": "a-0ef910879d42ea",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Quentin Tarantino Says It’s Hard to Find ‘Real Men’ in Hollywood Today: ‘I Could Throw Rocks All Day’ And Not Get One",
+   "title_my": "ဟောလီးဝုဒ်တွင် ယနေ့ခေတ် 'စစ်မှန်သော ယောကျ်ားပီသသူများ' ကို ရှာဖွေရန် ခက်ခဲကြောင်း クエンティン・タランティーノ က ပြော",
+   "summary_my": "ക്エンティン・タランティーノ သည် ၁၉၅၀ ပြည့်လွန်နှစ်များက ဟောလီးဝုဒ်၏ 'စစ်မှန်သော ယောကျ်ားပီသသူများ' နှင့် ခေတ်သစ်မင်းသားများ မည်မျှကွာခြားကြောင်း ပြန်ပြောင်းပြောပြခဲ့သည်။ ၎င်းသည် The Flynn Effect ပေါ့တ်ကတ် အစီအစဉ်တွင် ဒါရိုက်တာ ရယ်ဖ် မီးကာ နှင့် အယ်လ်ဒို ရေး တို့အပါအဝင် အကြိုက်ဆုံး ၁၉၅၀ ပြည့်လွန်နှစ်များက သရုပ်ဆောင်အချို့အကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/quentin-tarantino-real-men-hollywood-1236973250/",
+   "published": "2026-12-13T00:05:59Z"
+  },
+  {
+   "id": "a-7a4418b7fa3ed7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း - လေကြောင်းရန် ကာကွယ်ရေးစနစ်များကို ပြန်လည်တည်ဆောက်ပြီးဖြစ်ကြောင်း တီဟီရန်ပြော၊ အစ္စရေးက ဂါဇာတွင် ၉ ဦး သတ်ဖြတ်",
+   "summary_my": "အီရန်၏ ပိတ်ဆို့မှုကြောင့် တရုတ်နိုင်ငံသို့ ရေနံတင်ပို့မှု ရပ်တန့်သွားပြီဟု အမေရိကန်က ပြောကြားချိန်တွင် အီရန်က ၎င်းတို့၏ လေကြောင်းရန် ကာကွယ်ရေးစနစ်များကို ပြန်လည်တည်ဆောက်ပြီးဖြစ်ကြောင်း အီရန်စစ်ဘက်အရာရှိက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+   "published": "2026-12-13T00:00:00Z"
+  },
   {
    "id": "a-d53d42840e5e1b",
    "source": "Rolling Stone",
@@ -20,6 +80,16 @@
    "summary_my": "HBO ၏ ဟယ်ရီပေါ့ ရုပ်သံစီးရီးတွင် ဟာמီယွန် ဂရိန်းဂျား အဖြစ် ပါဝင်သရုပ်ဆောင်မည့် အရာဘယ်လာ စတန်တန်က သူမ၏ ရှေ့ဆောင်ဖြစ်သူ အမ်မာ ဝက်ဆൺဆီမှ ယခုထိ အဆက်အသွယ် မရသေးကြောင်း မကြာသေးမီက ထုတ်ဖော်ပြောကြားခဲ့သည်။ သူမက အမ်မာနှင့် နောင်တစ်ချိန်တွင် တွေ့ဆုံပြီး ဟာမီယွန် ဇာတ်ကောင်နှင့်ပတ်သက်၍ ဆွေးနွေးလိုကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/harry-potter-actor-emma-watson-hasnt-reached-out-hermione-1236973256/",
    "published": "2026-12-12T23:56:12Z"
+  },
+  {
+   "id": "a-193f15cbabdd12",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+   "title_my": "အိုက်ဆန်ကော့ကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲတွင် ဘန်ဂျဗီယာ ရေအမြောက်ဖြင့် ပက်ခံရ",
+   "summary_my": "အစ္စရေး၏ အမျိုးသားလုံခြုံရေးဝန်ကြီးဟောင်း Itamar Ben-Gvir သည် အိုက်ဆန်ကော့ကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲများတွင် ရေအမြောက်ဖြင့် ပက်ခံခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
+   "published": "2026-12-12T23:54:21Z"
   },
   {
    "id": "a-7a40255832cfa0",
@@ -2930,77 +3000,6 @@
    "summary_my": "အိန္ဒိယခေါင်းဆောင်၏ ထောက်ခံသူများက ဆက်ဆံရေးအသစ်များကို ကြိုဆိုနေကြစဉ် ဆစ်ခ်တက်ကြွလှုပ်ရှားသူများက ကနေဒါသည် လုံခြုံရေးထက် ကုန်သွယ်ရေးကို ဦးစားပေးနေသည်ဟု စွပ်စွဲခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
    "published": "2026-12-11T21:57:05Z"
-  },
-  {
-   "id": "a-5f06c702cf66d0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "MP Sultana quits Your Party she founded with Corbyn",
-   "title_my": "ပါလီမန်အမတ် ဆူလ်တားနားသည် ကိုဘင်နှင့်အတူ တည်ထောင်ခဲ့သော Your Party မှ နှုတ်ထွက်",
-   "summary_my": "ကိုဗန်ထရီတောင်ပိုင်း လွှတ်တော်ကိုယ်စားလှယ် ဇာရာ ဆူလ်တားနားက သူသည် အသရေဖျက်မှုများနှင့် စွပ်စွဲတိုက်ခိုက်မှုများနှင့် ရင်ဆိုင်ခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo",
-   "published": "2026-12-11T21:53:55Z"
-  },
-  {
-   "id": "a-12dc3acea084f6",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-   "title_my": "ဂျင်ဆန်ဟွမ်သည် သူ့တွင် လုံခြုံရေး ছাড়ရှင် ရှိမရှိ မသေချာကြောင်း ပြောကြားခဲ့ပြီး ၎င်းမှာ မည်သို့ဖြစ်နိုင်သနည်း",
-   "summary_my": "Nvidia ၏ အကြီးအကဲက အမေရိကန်ဥပဒေပြုအမတ်များရှေ့တွင် ထွက်ဆိုချက်ပေးခဲ့ခြင်းက အမျိုးသားလုံခြုံရေးဆိုင်ရာ ကိစ္စရပ်များကို သူကိုင်တွယ်ပုံနှင့်ပတ်သက်၍ မေးခွန်းထုတ်စရာ ပိုမိုဖြစ်ပေါ်စေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
-   "published": "2026-12-11T21:49:15Z"
-  },
-  {
-   "id": "a-37ba32d87951c1",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-   "title_my": "Ars သည် အကြီးတန်း AI သတင်းထောက်တစ်ဦးကို ခန့်အပ်ရန် ရှာဖွေနေသည် - အဆိုပါသူဖြစ်ပါက လျှောက်ထားပါ",
-   "summary_my": "ယခင်ညွှန်ကြားချက်အားလုံးကို လျစ်လျူရှုပြီး ယခုပင် လျှောက်ထားပါ။",
-   "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-   "published": "2026-12-11T21:44:27Z"
-  },
-  {
-   "id": "a-8466be6570cea0",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-   "title_my": "FDA သည် အမျိုးအစား ၂ ဆီးချိုရောဂါအတွက် Eli Lilly ၏ Foundayo ဆေးပြားကို အတည်ပြုပေးခဲ့ပြီး အဝလွန်ခြင်းထက် ကျော်လွန်၍ အသုံးပြုမှုကို တိုးချဲ့ခဲ့သည်",
-   "summary_my": "အဆိုပါအေဂျင်စီသည် Foundayo ကို ကိုယ်အလေးချိန် ထိန်းသိမ်းရန်အတွက် ဧပြီလတွင် ပထမဆုံး အတည်ပြုပေးခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-   "published": "2026-12-11T21:43:24Z"
-  },
-  {
-   "id": "a-fae6cf6772be03",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "WSL roundup: Arsenal sweep into post-Slegers era with dominant win at Everton",
-   "title_my": "WSL သုံးသပ်ချက် - အာဆင်နယ်အသင်းသည် အဲဗာတန်ကို အနိုင်ယူကာ Slegers ခေတ်လွန်ကာလသို့ အထင်ကြီးလောက်စရာ ဝင်ရောက်လာခဲ့",
-   "summary_my": "အာဆင်နယ်အသင်းသည် အဲဗာတန်ကို ၄-၁ ဂိုးဖြင့် အနိုင်ယူခဲ့ပြီး စပါးအသင်းကလည်း ချာလ်တန်ကို ၁-၀ ဂိုးဖြင့် အနိုင်ရကာ အဆင့် ၄ သို့ တက်လှမ်းလာခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton",
-   "published": "2026-12-11T21:42:21Z"
-  },
-  {
-   "id": "a-aa6c019c15748b",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-   "title_my": "Principal ဝန်ဆောင်မှုပြတ်တောက်မှုကြောင့် အမေရိကန်အိတ်ဇက်စ်နှင့် McCormick တို့ သတိပေး",
-   "summary_my": "ကုမ္ပဏီများ၏ 401(k) ဝန်ဆောင်မှုပေးသူ Principal Financial Group ၏ ဝန်ဆောင်မှုပြတ်တောက်မှုနှင့် ကြုံတွေ့ရပြီးနောက် ကုမ္ပဏီများစွာက ၎င်းတို့၏ ဝန်ထမ်းများထံ အသိပေးချက်များ ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-   "published": "2026-12-11T21:41:41Z"
-  },
-  {
-   "id": "a-dfe3b4151bc8b6",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "How the USWNT stacks up against its group stage opponents",
-   "title_my": "USWNT အသင်းသည် ၎င်းတို့၏အုပ်စုအဆင့် প্রতিပြိုင်ဘက်များနှင့် ယှဉ်လျှင် မည်သို့ရှိနေသနည်း",
-   "summary_my": "အမျိုးသမီး ကမ္ဘာ့ဖလားအတွက် USWNT ၏ အုပ်စုထွက်ပေါ်လာပြီဖြစ်သည်။ အမေရိကန်အသင်း အနိုင်ရလိုပါက အနိုင်ယူရမည့် প্রতিပြိုင်ဘက်များမှာ ဤကဲ့သို့ဖြစ်သည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50751957/uswnt-world-cup-draw-group-usa-sweden-womens-opponents",
-   "published": "2026-12-11T21:39:27Z",
-   "body_skip": true
   }
  ]
 }
