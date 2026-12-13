@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-13T18:01:55Z",
+ "updated": "2026-12-13T18:31:46Z",
  "articles": [
+  {
+   "id": "a-804ab07116ec54",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Le Tissier scores at both ends as Man Utd held by Brighton",
+   "title_my": "ဘရိုက်တန်နှင့် သရေကျချိန်တွင် မန်ယူအတွက် လီတစ်စီယာ နှစ်ဖက်စလုံး၌ ဂိုးသွင်းယူ",
+   "summary_my": "ဘရိုက်တန်နှင့် သရေကျခဲ့ခြင်းကြောင့် မန်ချက်စတာယူနိုက်တက်အသင်းသည် ဝီမင်ဆူပါလိဂ်တွင် အဆင့် 3 သို့ တက်လှမ်းရန် အခွင့်အရေး လက်လွတ်ခဲ့ရသည်။ အသင်းခေါင်းဆောင် မာယာလီတစ်စီယာက ပွဲချိန်အတွင်း ကိုယ့်ဂိုးကိုယ်ရော ပြိုင်ဘက်ဂိုးပါ သွင်းယူခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo",
+   "published": "2026-12-13T18:04:34Z"
+  },
+  {
+   "id": "a-b9bccfe7e5ef5f",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Palace hold defending champions Man City in entertaining draw",
+   "title_my": "ချန်ပီယံ မန်စီးတီးကို ခရစ်စတယ်ပဲလေ့စ်အသင်း အကြိတ်အနယ် ကစားကာ သရေဖမ်း",
+   "summary_my": "ခရစ်စတယ်ပဲလေ့စ်အသင်း၏ ခံစစ်ကောင်းမွန်မှုကြောင့် ချန်ပီယံ မန်စီးတီးအသင်းသည် ဝီမင်ဆူပါလိဂ်တွင် 3 ပွဲဆက်တိုက် အနိုင်မရရှိခဲ့ပေ။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwnv4l3d146ro",
+   "published": "2026-12-13T18:03:08Z"
+  },
   {
    "id": "a-234c9955f4db1f",
    "source": "The Guardian",
@@ -2980,26 +3000,6 @@
    "summary_my": "အမျိုးသမီး စူပါလိဂ်၏ ထိပ်သီးနေရာတွင် ရှိနေသည့် ချယ်လ်ဆီးအသင်းက လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်းကို သင်ခန်းစာပေးခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo",
    "published": "2026-12-12T16:36:17Z"
-  },
-  {
-   "id": "a-fe051d80485d33",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "The best apps for tracking your reading and discovering new books",
-   "title_my": "စာအုပ်ဖတ်ရှုမှုများကို မှတ်တမ်းတင်ရန်နှင့် စာအုပ်အသစ်များ ရှာဖွေရန် အကောင်းဆုံး အက်ပ်များ",
-   "summary_my": "ယင်းကဲ့သို့ ဆောင်ရွက်ပေးနိုင်မည်ဟု ကတိပြုထားသည့် အက်ပ်များစွာရှိရာ သင့်အတွက် သင့်တော်မည့်အရာကို ရွေးချယ်နိုင်ရန် အကောင်းဆုံးအချို့ကို စုစည်းတင်ပြထားပါသည်။",
-   "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
-   "published": "2026-12-12T16:35:55Z"
-  },
-  {
-   "id": "a-0e4e31b595d5a5",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Transfer rumors, news: Haaland wants Barcelona if Man City exit happens",
-   "title_my": "ကစားသမား အပြောင်းအရွှေ့ သတင်းများ - Man City မှ ထွက်ခွာမည်ဆိုပါက Haaland သည် Barcelona သို့ သွားရောက်လို",
-   "summary_my": "Erling Haaland သည် Manchester City မှ ထွက်ခွာခဲ့ပါက Barcelona သို့ ပြောင်းရွှေ့ရန် စိတ်ဝင်စားဖွယ် ရှိသည်။ အပြောင်းအရွှေ့သတင်းများတွင် နောက်ဆုံးအခြေအနေများ ပါရှိသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
-   "published": "2026-12-12T16:31:51Z"
   }
  ]
 }
