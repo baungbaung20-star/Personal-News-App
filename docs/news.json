@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-13T07:02:03Z",
+ "updated": "2026-12-13T07:31:32Z",
  "articles": [
+  {
+   "id": "a-ea40201db2d416",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+   "title_my": "အားလုံးက သုံးဆလောက် ပိုဈေးကြီးနေတယ် - ခရစ္စမတ်ကို စျေးသက်သက်သာသာနဲ့ ဘယ်လိုဖြတ်သန်းမလဲ",
+   "summary_my": "ဘတ်ဂျက်ကန့်သတ်ချက်ရှိသော မိသားစုများသည် တီထွင်ဖန်တီးမှုများလုပ်ဆောင်ကာ ဈေးပိုသက်သာသည့် အခြားရွေးချယ်စရာများကို ရှာဖွေနေကြကြောင်း ပရဟိတအဖွဲ့များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o",
+   "published": "2026-12-13T07:12:23Z"
+  },
+  {
+   "id": "a-febbe41482f292",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "title_my": "ကျွန်တော်က ဘယ်သူလဲ။ နှင့် ယနေ့ခေတ် အခြားပဟေဠိများ",
+   "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser တို့တွင် သင်၏ အားကစားဗဟုသုတကို စမ်းသပ်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o",
+   "published": "2026-12-13T07:10:23Z"
+  },
+  {
+   "id": "a-3e6360dedb9d97",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "‘It’s an invitation to pleasure’: Sam Green on his live documentary Trees",
+   "title_my": "‘ဒါက ပျော်ရွှင်မှုအတွက် ဖိတ်ခေါ်ချက်တစ်ခုပါ’: သူ၏ Trees တိုက်ရိုက် မှတ်တမ်းရုပ်ရှင်အကြောင်း ပြောပြသည့် Sam Green",
+   "summary_my": "သူ့အစ်ကို ကွယ်လွန်သွားပြီးနောက် နယူးယောက်လမ်းမပေါ်ရှိ သစ်ပင်တစ်ပင်ကို ဖက်တွယ်ခဲ့ခြင်းက အော်စကာဆန်ခါတင် ဒါရိုက်တာကို Judi Dench ၏ ဥယျာဉ်နှင့် တိုက်ရိုက်ရုပ်ရှင်ပရောဂျက်တစ်ခုဆီသို့ မည်သို့ပို့ဆောင်ပေးခဲ့ပုံကို ဖော်ပြထားသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/13/sam-green-on-his-live-documentary-trees",
+   "published": "2026-12-13T07:00:03Z"
+  },
+  {
+   "id": "a-9ee3bac18334f0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Escaped tiger captured in India after eight-day search",
+   "title_my": "အိန္ဒိယတွင် ၈ ရက်ကြာ ရှာဖွေပြီးနောက် လွတ်မြောက်သွားသော ကျားတစ်ကောင်ကို ဖမ်းဆီးရမိ",
+   "summary_my": "ကယ်ဆယ်ရေးသမားများသည် ဒရုန်းများ၊ ဆင်များနှင့် သက်ရှိစာများကို အသုံးပြုကာ ခြေရာခံပြီးနောက် ကျားကို မေ့ဆေးပစ်ခတ်သည့် သေနတ်ဖြင့် အိပ်မောကျစေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss",
+   "published": "2026-12-13T06:59:45Z"
+  },
   {
    "id": "a-3d13ac3b2965c3",
    "source": "BBC Sport",
@@ -10,6 +50,56 @@
    "summary_my": "လက်ဗิဂတ်စ်မြို့တွင် ကျင်းပသည့် UFC 335 ပြိုင်ပွဲ၌ ဒီယေဂို လိုပက်ဇ်သည် ချန်ပီယံ ချာလ်စ် အိုလစ်ဗေးရာကို ၅၈ စက္ကန့်အတွင်း အနိုင်ထိုးသတ်ကာ BMF ချန်ပီယံဆုကို ဆွတ်ခူးခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo",
    "published": "2026-12-13T06:56:33Z"
+  },
+  {
+   "id": "a-3a544e6f8ecc95",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Lopes needs just 58 seconds to KO Oliveira, claim BMF title at UFC 335",
+   "title_my": "UFC 335 တွင် Oliveira ကို စက္ကန့် 58 သာဖြင့် အနိုင်ယူပြီး BMF ချန်ပီယံဆု ရရှိသွားသည့် Lopes",
+   "summary_my": "Diego Lopes သည် စနေနေ့ညက ယှဉ်ပြိုင်ခဲ့သည့် UFC 335 BMF ချန်ပီယံပွဲစဉ်တွင် Charles Oliveira ကို ကြမ်းတမ်းသော ပုံစံဖြင့် စက္ကန့် 58 အတွင်း အနိုင်ယူခဲ့သည်။",
+   "url": "https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335",
+   "published": "2026-12-13T06:40:48Z"
+  },
+  {
+   "id": "a-0643f0173d6e51",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Pereira knocks Pavlovich out cold, storms back into UFC heavyweight title hunt",
+   "title_my": "Pavlovich ကို အသိလွတ်သွားအောင် အနိုင်ယူပြီး UFC လေးလံသောတန်း ချန်ပီယံပြိုင်ပွဲသို့ ပြန်လည်ဝင်ရောက်လာသည့် Pereira",
+   "summary_my": "Alex Pereira သည် စနေနေ့ညက ယှဉ်ပြိုင်ခဲ့သည့် UFC 335 ပွဲစဉ်တွင် Sergei Pavlovich ကို ဒုတိယအချို့၌ အပြတ်အသတ် အနိုင်ယူကာ လေးလံသောတန်း ချန်ပီယံပြိုင်ပွဲဆီသို့ ပြန်လည်ဝင်ရောက်လာခဲ့သည်။",
+   "url": "https://www.espn.com/mma/story/_/id/50767243/alex-pereira-brutally-knocks-sergei-pavlovich-ufc-335",
+   "published": "2026-12-13T06:40:48Z"
+  },
+  {
+   "id": "a-53136cd0b4e8a6",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Brown remains optimistic as Knicks' struggles against East's elite mount",
+   "title_my": "အရှေ့ပိုင်း ထိပ်သီးအသင်းများနှင့်တွေ့ဆုံရာတွင် ရုန်းကန်နေရသော်လည်း အကောင်းမြင်ဝါဒကို ဆက်လက်ထိန်းသိမ်းထားဆဲဖြစ်သည့် Brown",
+   "summary_my": "ချန်ပီယံဟောင်း Knicks အသင်းသည် စနေနေ့က မိုင်ယာမီအသင်းကို ရှုံးနိမ့်ခဲ့ခြင်းကြောင့် အရှေ့ပိုင်း ထိပ်သီး 6 သင်းနှင့်ပွဲစဉ်များတွင် 1-6 ရလဒ်ဖြင့် ရုန်းကန်နေရသော်လည်း နည်းပြ Mike Brown က အသင်းသည် ဖြေရှင်းနိုင်လိမ့်မည်ဟု ယုံကြည်နေဆဲဖြစ်သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50767822/brown-optimistic-knicks-struggles-east-elite-mount",
+   "published": "2026-12-13T06:40:48Z"
+  },
+  {
+   "id": "a-c437905534d92f",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Scuffling Sixers booed after 'hard to watch' loss to Magic",
+   "title_my": "Magic အသင်းကို 'ကြည့်ရခက်လောက်အောင်' ရှုံးနိမ့်ခဲ့ပြီးနောက် ပရိသတ်များ၏ ကဲ့ရဲ့ရှုတ်ချမှုကို ခံခဲ့ရသော Sixers အသင်း",
+   "summary_my": "Sixers အသင်းသည် စနေနေ့က Magic အသင်းကို 118-100 ဖြင့် ရှုံးနိမ့်ခဲ့ပြီး သုံးပွဲဆက်တိုက် ရှုံးပွဲကြုံခဲ့ရကာ စိတ်ဓာတ်ကျစရာ ကောင်းသည့် ကစားပုံကြောင့် ပွဲချိန်အများစုတွင် ပရိသတ်များ၏ ကဲ့ရဲ့ရှုတ်ချမှုကို ခံခဲ့ရသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50767389/scuffling-76ers-booed-hard-watch-loss-magic",
+   "published": "2026-12-13T06:40:48Z"
+  },
+  {
+   "id": "a-da0eec8604c7fc",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Cavs shrug off boos, have 'no doubt' they will overcome slump",
+   "title_my": "ကက်ဗလီးယားစ် အသင်း ပရိသတ်များ၏ ကဲ့ရဲ့မှုကို ဂရုမစိုက်ဘဲ ယခုကြုံတွေ့နေရသော အကျပ်အတည်းကို ကျော်ဖြတ်နိုင်မည်ဟု ယုံကြည်နေ",
+   "summary_my": "ကက်ဗလီးယားစ် အသင်းသည် အိမ်ကွင်းတွင် ဆက်တိုက်ဆိုသလို ၄ ပွဲမြောက် ရှုံးနိမ့်ခဲ့ပြီးနောက် ပရိသတ်များ၏ ကဲ့ရဲ့မှုကို ခံခဲ့ရသော်လည်း ၎င်းတို့၏ လက်ရှိ အကျပ်အတည်းကို ကျော်ဖြတ်နိုင်စွမ်းရှိသည်ဟု ဆက်လက် ထိန်းသိမ်းထားသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50767516/cavs-shrug-boos-no-doubt-overcome-slump",
+   "published": "2026-12-13T06:40:48Z"
   },
   {
    "id": "a-28046050d678c5",
@@ -2910,96 +3000,6 @@
    "summary_my": "Anthony Joshua သည် Tyson Fury ကို ရင်ဆိုင်ရာတွင် အားမာန်အသစ်ပြည့်ဝနေပြီး ကမ္ဘာ့ချန်ပီယံဘွဲ့ကို သုံးကြိမ်မြောက် ဆွတ်ခူးနိုင်ခဲ့သည်။ ဤတိုက်ပွဲအပြီးတွင် ၎င်းတို့နှစ်ဦးအတွက် နောက်ထပ်ဘာတွေဆက်ဖြစ်လာမည်နည်း။",
    "url": "https://www.espn.com/boxing/story/_/id/50757572/joshua-fury-whats-next-rematch",
    "published": "2026-12-12T04:41:46Z"
-  },
-  {
-   "id": "a-499a2b08a0b5a3",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Fight results: Joshua defeats Fury to win WBA heavyweight title",
-   "title_my": "ပွဲစဉ်ရလဒ်များ - WBA လေးလံသောကိုယ်အလေးချိန်တန်း ချန်ပီယံဘွဲ့အတွက် Fury ကို Joshua အနိုင်ယူ",
-   "summary_my": "Anthony Joshua သည် ဝေလနိုင်ငံ၊ ကာဒิဖ်မြို့တွင် WBA စူပါဟဲဗီးဝိတ်ချန်ပီယံဘွဲ့အတွက် Tyson Fury ကို အနိုင်ယူခဲ့သည်။",
-   "url": "https://www.espn.com/boxing/story/_/id/50750696/tyson-fury-anthony-joshua-live-updates-boxing",
-   "published": "2026-12-12T04:41:46Z"
-  },
-  {
-   "id": "a-10b5d69842505c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Joshua beats Fury as Cardiff superfight ends in boos",
-   "title_my": "ကာဒิဖ်မြို့တွင် ထိုးသတ်သည့် အဓိကပွဲစဉ်အပြီး ဖျူရီကို အနိုင်ယူလိုက်သော ဂျိုရှူအာ",
-   "summary_my": "အန်တိုနီ ဂျိုရှူအာသည် တိုင်ဆန် ဖျူရီကို အမှတ်ဖြင့် အနိုင်ယူကာ ကာဒိဖ်မြို့ရှိ ပွဲစဉ်တွင် သုံးကြိမ်မြောက် ဟဲဗီးဝိတ် ကမ္ဘာ့ချန်ပီယံ ဖြစ်လာခဲ့သည်။ သို့သော် ဗြိတိန်လက်ဝှေ့လောက၏ ပြိုင်ဆိုင်မှုအဆုံးသတ်မှာ ပရိသတ်များ၏ ကန့်ကွက်သံများနှင့်အတူ ငြိမ်ကျသွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o",
-   "published": "2026-12-12T04:30:10Z"
-  },
-  {
-   "id": "a-42e9a38b1f2b57",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US agents search Shen Yun headquarters in New York",
-   "title_my": "အမေရိကန် အေးဂျင့်များသည် ਨਿူးယর্কရှိ Shen Yun ရုံးချုပ်ကို ရှာဖွေစစ်ဆေး",
-   "summary_my": "နယူးယর্কပြည်နယ်မြောက်ပိုင်းရှိ ဖာလွန်ဂေါင်နှင့် ဆက်စပ်နေသော အကအဖွဲ့၏ ရုံးချုပ်ကို ဖက်ဒရယ်အရာရှိများက ဝင်ရောက်စီးနင်းခဲ့သည်ဟု ၎င်း၏ရှေ့နေက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss",
-   "published": "2026-12-12T04:25:13Z"
-  },
-  {
-   "id": "a-5a94093a39912b",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Joshua defeats Fury to settle rivalry, but fans left unimpressed",
-   "title_my": "ဂျိုရှူဝါသည် ဖျူရီကို အနိုင်ယူပြီး ပြိုင်ဆိုင်မှုကို အဆုံးသတ်ခဲ့သော်လည်း ပရိသတ်များ စိတ်ကျေနပ်မှု မရှိကြပေ",
-   "summary_my": "အန်သိုနီဂျိုရှူဝါသည် ၎င်းတို့၏ ဆယ်စုနှစ်ကြာ ရန်ငြိုးကို အဆုံးသတ်ရန်အတွက် တိုင်ဆန်ဖျူရီကို အများစု၏ ဆုံးဖြတ်ချက်ဖြင့် အနိုင်ယူခဲ့သော်လည်း ယင်းပွဲစဉ်သည် မျှော်လင့်ထားသည်နှင့် ကိုက်ညီမှု မရှိခဲ့ပေ။",
-   "url": "https://www.espn.com/boxing/story/_/id/50756246/tyson-fury-anthony-joshua-cardiff-fight-boxing",
-   "published": "2026-12-12T04:05:46Z"
-  },
-  {
-   "id": "a-1589db46de7011",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Buckeyes' Smith claims Maxwell, Biletnikoff awards on eve of Heisman ceremony",
-   "title_my": "ဟစ်စမန်ဆုပေးပွဲအကြိုတွင် ဘက်ကိုယားစ်အသင်းမှ စမစ်သည် Maxwell နှင့် Biletnikoff ဆုများကို ဆွတ်ခူးရရှိ",
-   "summary_my": "အိုဟိုင်းယိုးစတိတ်တက္ကသိုလ်မှ ဂျယ်ရီမိုင်းစမစ်သည် ကောလိပ်ဘောလုံးပွဲ၏ ထူးချွန်ဆုံးကစားသမားဆုဖြစ်သော Maxwell ဆုနှင့် အကောင်းဆုံးလက်ခံကစားသမားဆုဖြစ်သော Biletnikoff ဆုတို့ကို ESPN ၏ ကောလိပ်ဘောလုံးဆုပေးပွဲတွင် ရရှိခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50757237/ohio-state-jeremiah-smith-wins-maxwell-biletnikoff-awards",
-   "published": "2026-12-12T04:05:46Z"
-  },
-  {
-   "id": "a-5638a88e60ec4f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "UMass, Martin agree to part ways after leak of profanity-laced recording",
-   "title_my": "မားတင်း၏ ဆဲဆိုထားသော အသံဖိုင် ပေါက်ကြားပြီးနောက် UMass နှင့် မားတင်းတို့ လမ်းခွဲရန် သဘောတူညီ",
-   "summary_my": "UMass နှင့် အမျိုးသားဘတ်စကတ်ဘောနည်းပြ ဖရန့်မားတင်းတို့သည် သူ၏ကစားသမားများအား ဆဲဆိုပြောဆိုထားသည့် အသံဖိုင် ပေါက်ကြားပြီး တစ်ပတ်အကြာ သောကြာနေ့တွင် အပြန်အလှန် သဘောတူညီချက်ဖြင့် လမ်းခွဲခဲ့ကြကြောင်း ကြေညာခဲ့သည်။",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50756434/umass-parts-ways-frank-martin-leaked-recording",
-   "published": "2026-12-12T04:05:46Z"
-  },
-  {
-   "id": "a-70ebf90f959903",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Silver anticipates vote on NBA expansion to come in 'relatively near term'",
-   "title_my": "NBA တွင် အသင်းသစ်များ တိုးချဲ့ရေးအတွက် မဲခွဲမှုကို မကြာမီ ပြုလုပ်သွားမည်ဟု ဆီလ်ဗာ ခန့်မှန်း",
-   "summary_my": "NBA ကော်မရှင်နာ အဒမ်ဆီလ်ဗာက လတ်စ်ဗီးဂတ်စ်နှင့် ဆီယက်တဲလ်မြို့များတွင် အသင်းသစ်များ တိုးချဲ့ရေးဆိုင်ရာ နောက်ဆုံးပေါ် တိုးတက်မှုများကို ဆွေးနွေးရန် အသင်းအုပ်ချုပ်ရေးဘုတ်အဖွဲ့သည် လာမည့်သီတင်းပတ်တွင် တွေ့ဆုံမည်ဖြစ်ကြောင်း သောကြာနေ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term",
-   "published": "2026-12-12T04:05:46Z"
-  },
-  {
-   "id": "a-8c151b85e7d82f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-   "title_my": "ရုရှားနှင့် ယူကရိန်းတို့သည် ထရမ့် मध्यဝက္ခပြုလုပ်ပေးသော အားလပ်ရက် အပစ်အခတ်ရပ်စဲရေးကို သဘောတူညီ",
-   "summary_my": "အမေရိကန်သမ္မတ ဒေါ်နယ်ထရမ့်က ရုရှားနိုင်ငံသည် အားလပ်ရက် အပစ်အခတ်ရပ်စဲရေး နှစ်ရပ်ကို သဘောတူညီခဲ့ပြီဟု ပြောကြားခဲ့သည်။ ယူကရိန်းနိုင်ငံကလည်း ယင်းအဆိုပြုချက်များကို ထောက်ခံခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-   "published": "2026-12-12T04:05:40Z"
-  },
-  {
-   "id": "a-3e2ead96b904b0",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Anthony Joshua beats Tyson Fury on points as heavyweight grudge match falls flat",
-   "title_my": "အန်တိုနီ ဂျိုရွှာူးသည် တိုင်ဆန် ဖျူရီကို အမှတ်ဖြင့် အနိုင်ယူ",
-   "summary_my": "ဂျိုရွှာူးသည် အများစုဆန္ဒမဲဖြင့် အနိုင်ရရှိကာ သုံးကြိမ်မြောက် ကမ္ဘာ့ချန်ပီယံ ဖြစ်လာခဲ့သည်။ ပွဲစဉ်မှာ မျှော်လင့်ထားသလို အပြတ်အသတ် အနိုင်အရှုံး မပေါ်ဘဲ ငြီးငွေ့စရာကောင်းသည့် ပုံစံဖြင့် ပြီးဆုံးခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/12/anthony-joshua-beats-tyson-fury-on-points-as-heavyweight-grudge-match-falls-flat",
-   "published": "2026-12-12T03:50:48Z"
   }
  ]
 }
