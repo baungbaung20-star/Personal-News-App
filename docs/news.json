@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-13T23:04:34Z",
+ "updated": "2026-12-13T23:32:06Z",
  "articles": [
+  {
+   "id": "a-8d336bebd7b94f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+   "title_my": "ခုခံကာကွယ်မှု အားနည်းချက်များနှင့် လွဲချော်ခဲ့သော အခွင့်အရေးများ - မန်ယူအသင်း တန်းဆင်းရမည့်အရေး ပြင်းထန်စွာ စိုးရိမ်ရ",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်းသည် ခရစ္စမတ်နေ့တွင် ပရီးမီးယားလိဂ် အောက်ဆုံးသို့ ရောက်ရှိသွားနိုင်သည့် အမှန်တကယ် ဖြစ်လာနိုင်ခြေနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo",
+   "published": "2026-12-13T23:23:53Z"
+  },
+  {
+   "id": "a-4f78988083f0ab",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up",
+   "title_my": "မန်ယူအသင်း ‘လက်မမြှောက်သင့်ဘဲ’ တန်းမဆင်းရအောင် ဆက်လက်ရပ်တည်နိုင်သည့် အရည်အချင်းရှိကြောင်း ပိုချက်တီနို အခိုင်အမာဆို",
+   "summary_my": "ခရစ္စမတ်ပဲလေ့စ်ကို ရှုံးနိမ့်ခဲ့ခြင်းကြောင့် အသင်းသည် ဂိုးကွာခြားချက်ဖြင့်သာ အောက်ဆုံးမှ လွတ်မြောက်နေသည်။ ပိုချက်တီနိုက မန်ယူအသင်းအနေဖြင့် ခရစ္စမတ်ပဲလေ့စ်ကို ရှုံးနိမ့်ခဲ့မှုမှ သင်ခန်းစာယူရမည်ဖြစ်ပြီး တန်းဆင်းရမည့်အရေးမှ ရှောင်ရှားနိုင်ရန် အရည်အချင်း လုံလောက်စွာရှိကြောင်း အခိုင်အမာ ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-crystal-palace-manchester-united-premier-league",
+   "published": "2026-12-13T23:22:47Z"
+  },
+  {
+   "id": "a-bd4ee527f8ce27",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Van Veen gives Fred Krueger a nightmare with rout at World Darts Championship",
+   "title_my": "ကမ္ဘာ့ဒတ်ဇ်ချန်ပီယံရှစ်ပြိုင်ပွဲတွင် ဗန်ဗီးန်က ဖရက်ခရူဂါကို အပြတ်အသတ် အနိုင်ယူ",
+   "summary_my": "၂၀၂၅/၂၆ ရာသီ ဒုတိယဆုရှင်က အမေရိကန်ကစားသမားကို ၃-၀ ဖြင့် အနိုင်ယူကာ ဒုတိယအဆင့်သို့ တက်လှမ်းခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/13/van-veen-gives-fred-krueger-a-nightmare-with-rout-at-world-darts-championship",
+   "published": "2026-12-13T23:22:43Z"
+  },
+  {
+   "id": "a-194fdb62595c8c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
+   "title_my": "‘မတည်ငြိမ်သော်လည်း အားကောင်းချက်ရှိ’ - အမ်မာရီ၏ ဗီလာအသင်းသစ်အတွက် အဘယ်ကြောင့် အနာဂတ်တောက်ပနေသနည်း",
+   "summary_my": "Match of the Day မှ ဘောလုံးသုံးသပ်သူ ဒါနီမာဖီက ရာသီဆက်သွားသည်နှင့်အမျှ အက်စတွန်ဗီလာ၏ ပုံစံသစ်အသင်းသည် သိသိသာသာ တိုးတက်လာမည်ဟု ယုံကြည်နေရသည့် အကြောင်းရင်းကို ရှင်းပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo",
+   "published": "2026-12-13T23:19:04Z"
+  },
+  {
+   "id": "a-5bfdb2bb3aafb8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Tim Tszyu cleared of serious brain injury but urged to retire after brutal defeat to Lara",
+   "title_my": "တိမ်ဇူးတွင် ဦးနှောက်ထိခိုက်ဒဏ်ရာ ပြင်းထန်မှုမရှိကြောင်း စစ်ဆေးတွေ့ရှိသော်လည်း လာရာကို အပြင်းအထန် ရှုံးနိမ့်ခဲ့ပြီးနောက် အနားယူရန် တိုက်တွန်းခံရ",
+   "summary_my": "ဩစတြေးလျ လက်ဝှေ့သမား တိမ်ဇူးသည် အဲရစ်စလန်ဒီလာရာနှင့် ပွဲတွင် အပြင်းအထန် အိုးကောက်ခံရပြီးနောက် ဆေးရုံသို့ ပို့ဆောင်ခံခဲ့ရသည်။ သို့သော် သူ့တွင် ဦးနှောက်ထိခိုက်ဒဏ်ရာ ပြင်းထန်မှု မရှိကြောင်း စစ်ဆေးတွေ့ရှိခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/14/boxing-tim-tszyu-cleared-of-serious-brain-injury-erislandy-lara-urged-to-retire-jermell-charlo",
+   "published": "2026-12-13T23:13:59Z"
+  },
+  {
+   "id": "a-25f3b3ff2ba1af",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "title_my": "ကနေဒါဝန်ကြီးချုပ်ဟောင်း ပေါလ်မာတင် အသက် ၈၈ နှစ်အရွယ်တွင် ကွယ်လွန်",
+   "summary_my": "ဝန်ကြီးချုပ် မာ့ခ်ကာနေးက မာတင်သည် “နိုင်ငံအတွက် အစွမ်းကုန် ဆောင်ရွက်ခဲ့ပြီး ထူးကဲသော ပြည်သူ့ဝန်ဆောင်မှု အမွေအနှစ်များကို ချန်ရစ်ခဲ့သည်” ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o",
+   "published": "2026-12-13T23:00:50Z"
+  },
   {
    "id": "a-2c9ddfacf87d86",
    "source": "BBC News",
@@ -2940,66 +3000,6 @@
    "summary_my": "Jacky ၏ သေဆုံးမှုအတွက် တာဝန်ယူမှုရှိရန်နှင့် ပြည်သူ့လုံခြုံရေး ပိုမိုကောင်းမွန်လာစေရန် ဆန္ဒပြသူများက မြို့ကြီးပေါင်း အနည်းဆုံး 84 မြို့၌ စနေနေ့က ဆန္ဒပြပွဲပေါင်း 100 ကျော် ကျင်းပခဲ့ကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
    "published": "2026-12-12T23:17:00Z"
-  },
-  {
-   "id": "a-dd26502f3bc881",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
-   "title_my": "အစွန်းရောက်ဆန့်ကျင်ရေး ဆန္ဒပြပွဲအတွင်း Ben-Gvir အား မိလ္လာရေ ပက်ဖျန်းခံရ",
-   "summary_my": "အစ္စရေးနိုင်ငံ၏ အမျိုးသားလုံခြုံရေးဝန်ကြီးဟောင်း Ben-Gvir သည် Eisenkot ၏ အစိုးရကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲများတွင် ရေပက်ကားဖြင့် ပက်ဖျန်းခြင်း ခံခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
-   "published": "2026-12-12T23:06:57Z"
-  },
-  {
-   "id": "a-9e56bae5d63327",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "500 applications and no luck: A top student's battle to find a job in China",
-   "title_my": "လျှောက်လွှာ 500 ကျော်တင်သော်လည်း အလုပ်မရခဲ့ပါ - တရုတ်နိုင်ငံမှ ထူးချွန်ကျောင်းသားတစ်ဦး၏ အလုပ်အကိုင်ရှာဖွေမှု ရုန်းကန်ရမှု",
-   "summary_my": "တရုတ်နိုင်ငံမှ ဘွဲ့ရများအတွက် ဘွဲ့ရရှိခြင်းက ပိုမိုကောင်းမွန်သော ဘဝကို ပိုင်ဆိုင်စေမည်ဆိုသည့် ယုံကြည်ချက်မှာ စီးပွားရေးနှေးကွေးလာမှုနှင့်အတူ ပြိုကွဲစပြုလာသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o",
-   "published": "2026-12-12T22:59:55Z"
-  },
-  {
-   "id": "a-a7afcf8656a093",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Tens of thousands rally against far-right AfD across Germany",
-   "title_my": "ဂျာမနီနိုင်ငံတစ်ဝှမ်း အစွန်းရောက်လက်ယာစွယ် AfD ကို ဆန့်ကျင်သူ သောင်းနှင့်ချီ ဆန္ဒပြ",
-   "summary_my": "နာဇီခေတ်နောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် အစွန်းရောက်လက်ယာစွယ် နိုင်ငံရေးသမားတစ်ဦး ပြည်နယ်ဝန်ကြီးချုပ်အဖြစ် ရွေးချယ်ခံရပြီးနောက် လူထုဆန္ဒပြပွဲကြီးများ ကျင်းပခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
-   "published": "2026-12-12T22:55:58Z"
-  },
-  {
-   "id": "a-0a99a3df185005",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Western Michigan names Brian Kelly next head coach on 5-year deal, sources say",
-   "title_my": "Western Michigan အသင်းသည် 5 နှစ်စာချုပ်ဖြင့် Brian Kelly အား နည်းပြချုပ်အသစ်အဖြစ် ခန့်အပ်ကြောင်း သတင်းရင်းမြစ်များဆို",
-   "summary_my": "Western Michigan အသင်းသည် Notre Dame နှင့် LSU အသင်းတို့၏ နည်းပြဟောင်း Brian Kelly အား စနေနေ့က ခန့်အပ်ခဲ့ပြီး သူ၏ လက်ထောက်ဘဝအများစုကို ဖြတ်သန်းခဲ့ရာ ဒေသသို့ ပြန်လည်ခေါ်ဆောင်လာခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan",
-   "published": "2026-12-12T22:41:29Z"
-  },
-  {
-   "id": "a-91e873c6e1a2d7",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Projected lottery pick Holt scores 40 as No. 13 Arizona beats Tennessee Tech",
-   "title_my": "အမှတ် ၁၃ ရှိ Arizona အသင်းက Tennessee Tech ကို အနိုင်ရရှိရာတွင် ဝင်ခွင့်ရမည်ဟု ခန့်မှန်းရသော Holt က 40 မှတ် ရယူ",
-   "summary_my": "စနေနေ့က ယှဉ်ပြိုင်ရာတွင် Caleb Holt သည် ကျောင်းစံချိန်တင် freshman အမှတ် 40 ရယူခဲ့ပြီး Motiejus Krivas ကလည်း ထူးကဲသော မှတ်တမ်းကောင်းများ ရရှိခဲ့ကာ အမှတ် ၁၃ ရှိ Arizona အသင်းက Tennessee Tech ကို 132-101 ဖြင့် အနိုင်ရခဲ့သည်။",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50763819/holt-scores-40-points-no-13-arizona-beats-tennessee-tech",
-   "published": "2026-12-12T22:41:29Z"
-  },
-  {
-   "id": "a-7b71e655b06d55",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Reports: Michigan's Dickert fires Whittingham's remaining staff",
-   "title_my": "သတင်းများအရ Michigan အသင်းမှ Dickert သည် Whittingham ၏ ကျန်ရှိနေသော ဝန်ထမ်းများကို ရာထူးမှ ထုတ်ပယ်",
-   "summary_my": "Michigan အသင်း၏ နည်းပြအသစ် Jake Dickert သည် Kyle Whittingham ၏ တစ်နှစ်တာ တာဝန်ထမ်းဆောင်မှုမှ ကျန်ရှိနေသော လက်ထောက်နည်းပြများနှင့် ကြံ့ခိုင်ရေးဝန်ထမ်းအားလုံးကို ရာထူးမှ ထုတ်ပယ်လိုက်သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50764105/reports-michigan-dickert-fires-whittingham-assistants",
-   "published": "2026-12-12T22:41:29Z"
   }
  ]
 }
