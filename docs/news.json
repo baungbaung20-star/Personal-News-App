@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-13T12:31:37Z",
+ "updated": "2026-12-13T13:01:55Z",
  "articles": [
+  {
+   "id": "a-67cae3928db747",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "AI is changing how shoppers find gifts this holiday season",
+   "title_my": "ယခုနှစ် အားလပ်ရက်ရာသီတွင် ဈေးဝယ်သူများ လက်ဆောင်ရှာဖွေပုံကို AI က ပြောင်းလဲနေ",
+   "summary_my": "စားသုံးသူများ AI ကိုသုံး၍ ဈေးဝယ်မှု ပိုမိုပြုလုပ်လာသည်နှင့်အမျှ ၎င်းတို့သည် လက်လီရောင်းချသူများနှင့် ၎င်းတို့၏ ကုန်ပစ္စည်းများနှင့် ဆက်ဆံပုံ ပြောင်းလဲလာသည်။",
+   "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+   "published": "2026-12-13T13:00:01Z"
+  },
+  {
+   "id": "a-d64c833a2478c9",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Rare species of spider found in Wales for the first time",
+   "title_my": "ဝေလနိုင်ငံတွင် ပထမဆုံးအကြိမ်အဖြစ် ရှားပါး ပင့်ကူမျိုးစိတ်ကို တွေ့ရှိ",
+   "summary_my": "ဝေလနိုင်ငံရှိ Crymlyn Bog ရွှံ့နွံဒေသတွင် Rosser ၏ အိတ်ပင့်ကူကို ပထမဆုံးအကြိမ် တွေ့ရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o",
+   "published": "2026-12-13T12:50:20Z"
+  },
+  {
+   "id": "a-b149426bfdcbf7",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Arsenal v Bournemouth: Premier League – live",
+   "title_my": "အာဆင်နယ်နှင့် ဘોર્នမောက် - ပรีမီးယားလိဂ် တိုက်ရိုက်ပွဲစဉ်",
+   "summary_my": "မြောက်လန်ဒန်တွင် မွန်းလွဲ ၂ နာရီ (ဂရင်းနစ်စံတော်ချိန်) စတင်မည့်ပွဲစဉ်အတွက် အပ်ဒိတ်များကို တင်ဆက်ပေးနေပါသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live",
+   "published": "2026-12-13T12:48:53Z"
+  },
+  {
+   "id": "a-4ca2bbf6c5bd8f",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Amelie’ Star Audrey Tautou Writing Animated Feature, Eyes Chinese Collaborators",
+   "title_my": "Amelie မင်းသမီး Audrey Tautou သည် ကာတွန်းဇာတ်ကား ရေးသားနေပြီး တရုတ်လုပ်ဖော်ကိုင်ဖက်များကို ရှာဖွေနေ",
+   "summary_my": "Sanya မြို့တွင် ကျင်းပသည့် အဋ္ဌမအကြိမ် Hainan ကျွန်း အပြည်ပြည်ဆိုင်ရာ ရုပ်ရှင်ပွဲတော်၌ Amelie မင်းသမီးက ကာတွန်းဇာတ်ကား ဇာတ်ညွှန်းရေးနေကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362/",
+   "published": "2026-12-13T12:42:26Z"
+  },
+  {
+   "id": "a-091d808fe48a5b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How war is reshaping business, trade and the economy in Sudan",
+   "title_my": "စစ်ပွဲက ဆူဒန်နိုင်ငံရှိ စီးပွားရေးနှင့် ကုန်သွယ်မှုကို မည်ကဲ့သို့ ပြောင်းလဲနေပုံ",
+   "summary_my": "ဆူဒန်နိုင်ငံရှိ ကုမ္ပဏီများသည် စစ်ပွဲကြောင့် ကွဲပြားနေသော နိုင်ငံအတွင်း စီးပွားရေးလုပ်ကိုင်ရန် ရုန်းကန်နေရသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
+   "published": "2026-12-13T12:37:55Z"
+  },
+  {
+   "id": "a-5ef52f6c9d6559",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Serbia mourns as factory explosions death toll rises to 13",
+   "title_my": "စက်ရုံပေါက်ကွဲမှုကြောင့် သေဆုံးသူ ၁၃ ဦးအထိ မြတက်လာသဖြင့် ဆားဘီးယား ဝမ်းနည်းကြေကွဲ",
+   "summary_my": "ဘယ်ဂရိတ်အနီး ပေါက်ကွဲမှုများကြောင့် လူ ၁၇၀၀ ကျော် ဒဏ်ရာရရှိခဲ့ပြီးနောက် သုံးရက်တာ ဝမ်းနည်းကြေကွဲပွဲ စတင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+   "published": "2026-12-13T12:25:50Z"
+  },
+  {
+   "id": "a-5b78657a8cf64b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
+   "title_my": "‘ကျွနု်ပ်တို့ အသက်ရှင်နေသေးတာ တိုက်ဆိုင်မှုသက်သက်ပါပဲ’ - ဆားဘီးယား ပေါက်ကွဲမှုမှ အသက်ရှင်ကျန်ရစ်သူများ ပြောပြ",
+   "summary_my": "ပေါက်ကွဲမှုဖြစ်ပွားရာနေရာပတ်ဝန်းကျင် ကီလိုမီတာများစွာတွင် ပျက်စီးဆုံးရှုံးမှုများကို မြင်တွေ့ရပြီး ထိတ်လန့်နေကြသော ဒေသခံများက နေအိမ်သို့ မည်သည့်အခါ ပြန်နိုင်မည်ကို စဉ်းစားနေကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss",
+   "published": "2026-12-13T12:25:07Z"
+  },
   {
    "id": "a-9868ea250139c0",
    "source": "ESPN",
@@ -50,6 +120,16 @@
    "summary_my": "NFL တွင် အပြေးအကောင်းဆုံး ကစားသမား Jahmyr Gibbs သည် ခြေကျင်းဝတ်ဒဏ်ရာကြောင့် တနင်္ဂနွေနေ့ Lions အသင်း၏ပွဲစဉ်တွင် ပါဝင်ရန် မသေချာကြောင်း သတင်းရင်းမြစ်များက NFL Network မှ Ian Rapoport နှင့် ESPN မှ Adam Schefter တို့ကို ပြောကြားခဲ့သည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say",
    "published": "2026-12-13T12:18:12Z"
+  },
+  {
+   "id": "a-ad5be514f40fdb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Nigerian presidential candidate survives assassination attempt, party says",
+   "title_my": "နိုင်ဂျီးရီးယား သမ္မတလောင်း လုပ်ကြံခံရမှုမှ လွတ်မြောက်ခဲ့ကြောင်း ပါတီပြော",
+   "summary_my": "သမ္မတဟောင်း Atiku Abubakar သည် ဇန်နဝါရီလ ရွေးကောက်ပွဲတွင် လက်ရှိသမ္မတ Bola Tinubu ကို ယှဉ်ပြိုင်ရန် စီစဉ်ထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss",
+   "published": "2026-12-13T12:12:04Z"
   },
   {
    "id": "a-7a1aaebd3320a2",
@@ -380,6 +460,16 @@
    "summary_my": "မန်ချက်စတားယူနိုက်တက်အသင်းတွင် မော်ရီစီယို ပိုချက်တီနို၏ အခြေအနေက မန်နေဂျာများသည် နည်းဗျူဟာပညာရှင်နှင့် စိတ်ပညာရှင်များ သက်သက်မဟုတ်ဘဲ နိုင်ငံရေးသမားများနှင့် ငြိမ်းချမ်းရေးဖော်ဆောင်သူများလည်း ဖြစ်ရကြောင်း ဘီဘီစီစပို့စ် ကော်လံဆရာ တွန်နီပူလစ်က ရှင်းပြခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo",
    "published": "2026-12-13T07:39:01Z"
+  },
+  {
+   "id": "a-ee7008aa9222be",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+   "title_my": "သွားကိုက်တာကို ကုသဖို့ထက် ကျွန်တော့်သားအတွက် ခရစ္စမတ်ကိုပဲ ရွေးချယ်လိုက်ပါတယ် - နှစ်ခုလုံးအတွက် ငွေကြေးမတတ်နိုင်ပါဘူး",
+   "summary_my": "לוစီ မက်သူးစ် သည် အလုပ်လုပ်ပြီး လူမှုဖူလုံရေးထောက်ပံ့ကြေးကို ရရှိသော်လည်း သူမ၏သွားကို ကုသရန် ငွေကြေးမတတ်နိုင်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo",
+   "published": "2026-12-13T07:13:08Z"
   },
   {
    "id": "a-ea40201db2d416",
@@ -2910,96 +3000,6 @@
    "summary_my": "US Eagles အသင်းနှင့်အတူ ကမ္ဘာ့ဖလားတွင် အရှက်ကွဲခဲ့ရခြင်းမှ ပြန်လည်ရုန်းထွက်လာပုံနှင့် ပါရီမြို့ရှိ ဘဝ၏ အကောင်းအဆိုးများကို Jack Iscaro က ပြောကြားခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/12/jack-iscaro-that-was-a-dark-period-i-was-made-fun-of-for-three-years",
    "published": "2026-12-12T10:00:31Z"
-  },
-  {
-   "id": "a-a8d8511c0c1676",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Tributes to world's oldest person after death at 117",
-   "title_my": "ကမ္ဘာ့အသက်အကြီးဆုံး ပုဂ္ဂိုလ် အသက် 117 နှစ်အရွယ်တွင် ကွယ်လွန်ခြင်းအတွက် ဝမ်းနည်းဂုဏ်ပြုစကားများ ဆို",
-   "summary_my": "အီသယ် ကာတာဟမ်၏ မိသားစုက သူမသည် သူမ၏ဘဝတွင် ကံကောင်းထောက်မစွာ ပါဝင်ခွင့်ရခဲ့ကြသူတိုင်းအတွက် လွမ်းဆွတ်တမ်းတနေမည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c623j5g7d0xro",
-   "published": "2026-12-12T09:34:07Z"
-  },
-  {
-   "id": "a-72045f4471698b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-   "title_my": "'ဒါဟာ ကပ်ဘေးတစ်ခုပဲ' - ဆာဘီးယား ဖောက်ခွဲရေးပစ္စည်းစက်ရုံ ပေါက်ကွဲမှုဖြစ်ပွားသည့် အခိုက်အတန့်",
-   "summary_my": "လူအများအပြား သေဆုံးပြီး ရာနှင့်ချီ ဒဏ်ရာရရှိခဲ့ကြောင်း ဒေသဆိုင်ရာ တာဝန်ရှိသူများက ပြောကြားသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
-   "published": "2026-12-12T09:30:13Z"
-  },
-  {
-   "id": "a-fba7c04d38f793",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "France’s Lumiere Awards: ‘La Gradiva’ and ‘De Gaulle’ Lead Nominations",
-   "title_my": "ပြင်သစ်နိုင်ငံ၏ Lumiere ဆုများအတွက် ‘La Gradiva’ နှင့် ‘De Gaulle’ ရုပ်ရှင်တို့ ထိပ်ဆုံးမှ လျာထားခံရ",
-   "summary_my": "Marine Atlan ၏ ပထမဆုံးဇာတ်ကား 'La Gradiva' နှင့် Antonin Baudry ၏ သမိုင်းဝင်ရုပ်ရှင် 'De Gaulle' တို့သည် ဆုအများဆုံး လျာထားခံရမှုများတွင် ဦးဆောင်နေသည်။",
-   "url": "https://variety.com/2026/film/global/france-lumiere-awards-la-gradiva-de-gaulle-lead-nominations-1236973074/",
-   "published": "2026-12-12T09:26:46Z"
-  },
-  {
-   "id": "a-3e5d8c5c049ba0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
-   "title_my": "ဟေတီပြည်သူများ ကာရာဖူးမှ ထွက်ပြေး၊ အစိုးရ၏ ဂိုဏ်းနှိမ်နင်းရေး ကြိုးပမ်းမှုများကို ဝေဖန်",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
-   "published": "2026-12-12T09:24:17Z"
-  },
-  {
-   "id": "a-dc8c22623d208f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
-   "title_my": "သီးသန့်အင်တာဗျူး - ဖခင်ဖြစ်သူအတွက် တိုက်ပွဲဝင်ရင်း မာဒါဂတ်စကာမှ ထွက်ပြေးခဲ့ရသည့် ရှေ့နေ",
-   "summary_my": "မိသားစုတစ်ခု၏ အခက်အခဲဒုက္ခသည် စစ်အုပ်ချုပ်ရေးအောက်တွင် နိုင်ငံရေးဖိနှိပ်မှုများ ရှိလာနိုင်ကြောင်း စိုးရိမ်မှုများ မြင့်တက်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/12/exclusive-the-lawyer-who-fled-madagascar-while-fighting-for-her-father?traffic_source=rss",
-   "published": "2026-12-12T09:18:58Z"
-  },
-  {
-   "id": "a-4ea18f58e887a8",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Cardiff the big winner of Joshua-Fury fight despite anticlimactic showdown",
-   "title_my": "ဂျော့ရှူးဝါ-ဖျူရီ ပွဲစဉ် မျှော်လင့်သလို ဖြစ်မလာသော်လည်း ကာဒစ်ဖ်မြို့က အဓိက အကျိုးအမြတ်ရရှိသူ ဖြစ်လာ",
-   "summary_my": "ဤပွဲစဉ်သည် မျှော်လင့်ထားသလောက် စိတ်လှုပ်ရှားဖွယ် မဖြစ်ခဲ့သော်လည်း ဝေလပြည်နယ် မြို့တော်ပေါ်၌ စီးပွားရေးအရ အကြီးအကျယ် သက်ရောက်မှု ရှိခဲ့သည်။ အန်သိုနီ ဂျော့ရှူးဝါသည် တိုင်ဆွန် ဖျူရီကို အနိုင်ရရှိပြီး တတိယမြောက် ကမ္ဘာ့ချန်ပီယံဆုကို ဆွတ်ခူးသွားခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/12/cardiff-the-big-winner-of-joshua-fury-fight-despite-anticlimactic-showdown",
-   "published": "2026-12-12T09:18:27Z"
-  },
-  {
-   "id": "a-dc49e433f109f4",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Free kids' Christmas events at 'challenging time'",
-   "title_my": "'အခက်အခဲရှိသော အချိန်' တွင် ပြုလုပ်သည့် အခမဲ့ ကလေး ခရစ္စမတ် ပွဲလမ်းသဘင်များ",
-   "summary_my": "လင်ကွန်းရှိုင်းယား ကောင်တီကောင်စီသည် အခမဲ့ ကျောင်းမုန့် အကူအညီရရှိသည့် ကလေးများအတွက် အစီအစဉ်ကို တိုးချဲ့ရန် မျှော်လင့်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo",
-   "published": "2026-12-12T09:17:46Z"
-  },
-  {
-   "id": "a-8814c8174444e1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
-   "title_my": "ဟူသီများက တိဇ်မြို့ ဆက်သွယ်ရေးလိုင်းများကို ဖြတ်တောက် - ရီမင်၏ ဝိုင်းရံပိတ်ဆို့ခံထားရသော မြို့တွင် ဘာတွေဖြစ်ပျက်နေသနည်း",
-   "summary_my": "မြို့ကို ဝိုင်းရံပိတ်ဆို့ထားမှု ရက်ပေါင်း 70 ပြည့်မြောက်လာချိန်တွင် စစ်မျက်နှာအသီးသီးမှ တိုက်ခိုက်မှုများကို တွန်းလှန်နိုင်ခဲ့ကြောင်း အစိုးရတပ်ဖွဲ့များက ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
-   "published": "2026-12-12T09:13:31Z"
-  },
-  {
-   "id": "a-dbbdb5b4fe4af1",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Emotional Joshua reflects on beating Fury",
-   "title_my": "ဖျူရီကို အနိုင်ရရှိမှုအပေါ် စိတ်လှုပ်ရှားစွာဖြင့် ပြန်လည်ပြောကြားသည့် ဂျော့ရှူးဝါ",
-   "summary_my": "အန်သိုနီ ဂျော့ရှူးဝါသည် တိုင်ဆွန် ဖျူရီကို အနိုင်ရရှိခဲ့မှုအပေါ် ပြန်လည်ပြောကြားခဲ့ပြီး ကားမတော်တဆမှုတွင် ဆုံးပါးသွားခဲ့သည့် သူငယ်ချင်းများကို ဂုဏ်ပြုခဲ့ကာ အနားယူရန် အဆင်သင့်မဖြစ်သေးကြောင်း ပြောဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go",
-   "published": "2026-12-12T09:12:19Z"
   }
  ]
 }
