@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-13T08:31:47Z",
+ "updated": "2026-12-13T09:01:46Z",
  "articles": [
+  {
+   "id": "a-c6f617d9975089",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "JK Rowling to skip Harry Potter premiere citing 'family stuff'",
+   "title_my": "JK Rowling က မိသားစုကိစ္စကြောင့် ဟယ်ရီပေါ်တာ ပွဲဦးထွက်ကို မတက်ရောက်မည်",
+   "summary_my": "နာမည်ကြီး စာအုပ်စီးရီးကို ဖန်တီးခဲ့သူ စာရေးဆရာမသည် မိသားစုကိစ္စရှိနေသဖြင့် Leicester Square တွင် ပြုလုပ်မည့် ပွဲဦးထွက် အနီရောင် ကော်ဇောပေါ်သို့ လျှောက်လှမ်းမည် မဟုတ်ပါ။",
+   "url": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro",
+   "published": "2026-12-13T08:38:41Z"
+  },
+  {
+   "id": "a-0f2c6b8c2244df",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
+   "title_my": "SNL အစီအစဉ်တွင် Slayyyter ၏ 'Brand New Chanel$' နှင့် 'Crank' သီချင်းဖျော်ဖြေမှုကို ကြည့်ရှုပါ",
+   "summary_my": "အဆိုတော်နှင့် သီချင်းရေးဆရာမသည် ယခုနှစ်တွင် ထွက်ရှိခဲ့သော ඇလ်ဘမ်နှစ်ချပ်မှ သီချင်းများဖြင့် SNL တွင် ပထမဆုံးအကြိမ် ဖျော်ဖြေခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/snl-watch-slayyyter-performs-brand-new-chanel-crank-1235675126/",
+   "published": "2026-12-13T08:38:20Z"
+  },
   {
    "id": "a-9b785661ea619e",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "အာဆင်နယ်အသင်းသည် ရီနီ စလက်ဂါစ် မရှိတော့ချိန်တွင် ဝီမန်းစ်စူပါလိဂ်၌ အဲဗာတန်ကို အထင်ကြီးလောက်စရာ အနိုင်ရရှိခဲ့ပြီး တေလာ ဟိုင်းစ်က အလွန်ကောင်းမွန်သော တစ်ကိုယ်တော်ဂိုး သွင်းယူခဲ့ကာ အလက်စီယာ ရူဆိုက နှစ်ဂိုး သွင်းယူခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo",
    "published": "2026-12-12T06:18:26Z"
-  },
-  {
-   "id": "a-7d8651a0ddf380",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "How quiet man Morrison put the boing back in the Baggies",
-   "title_my": "တိတ်ဆိတ်သူ မော်ရီဆန်က ဘက်ဂီစ်အသင်းကို မည်သို့ ပြန်လည်ရှင်သန်စေခဲ့သနည်း",
-   "summary_my": "ဝက်စ်ဘရွန်းဝစ် အယ်လ်ဘီယန်အသင်း၏ ဂျိမ်းစ် မော်ရီဆန်အတွက် နည်းပြဘဝကို နှိုင်းယှဉ်ချက်အရ ရိုးရှင်းစေပုံပေါ်စေသည့် အရည်အချင်းများမှာ အဘယ်နည်း။ BBC Sport က လေ့လာသုံးသပ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo",
-   "published": "2026-12-12T06:11:05Z"
-  },
-  {
-   "id": "a-4047aa940278a8",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
-   "title_my": "ဆော်ဒီအာရေဗျ ၂၀၃၄ သည် ရာသီဥတု ကမ္ဘာ့ဖလား ဖြစ်လာမည်ဖြစ်ပြီး အပူချိန်များ မြင့်တက်လာနေပြီ | ဘာနီ ရိုနေး",
-   "summary_my": "အသစ်တည်ဆောက်မည့် အားကစားကွင်း ၁၄ ခုအနက် ပထမဆုံးကွင်းကို ယခုသัปပာတ်တွင် တည်ဆောက်ပြီးစီးခဲ့ပြီး Aramco Stadium ဟု အမည်ပေးထားခြင်းမှာ စိတ်ဝင်စားစရာ ကောင်းသော သံယောဇဉ်တစ်ခုဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
-   "published": "2026-12-12T06:00:33Z"
   }
  ]
 }
