@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-13T13:01:55Z",
+ "updated": "2026-12-13T13:31:28Z",
  "articles": [
+  {
+   "id": "a-aa5a5bdcfd6885",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Sensible that BBC is funded by 'everyone', director general says",
+   "title_my": "BBC ကို လူတိုင်းက ရန်ပုံငွေထည့်ဝင်ခြင်းသည် သင့်လျော်ကြောင်း ညွှန်ကြားရေးမှူးချုပ် ပြောကြား",
+   "summary_my": "အစိုးရသည် တစ်နှစ်လျှင် ၁၈၀ ပေါင်ရှိသော လိုင်စင်ကြေးစနစ်ကို ပြန်လည်ပြင်ဆင်နိုင်သည့် မူဝါဒစာတမ်းတစ်ရပ်ကို ထုတ်ပြန်ရန် ရှိနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go",
+   "published": "2026-12-13T13:21:44Z"
+  },
+  {
+   "id": "a-0560765f499135",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "GB's Keith seals European cross country silver",
+   "title_my": "ဗြိတိန်မှ ကိသ် ဥရောပဖြတ်ကျော် နိုင်ငံတကာပြိုင်ပွဲတွင် ငွေတံဆိပ်ဆွတ်ခူး",
+   "summary_my": "ဗြိတိန်နိုင်ငံမှ မီဂန်ကိသ်သည် ဥရောပဖြတ်ကျော် ပြေးခုန်ပစ်ချန်ပီယံရှစ် အမျိုးသမီးလူကြီးပြိုင်ပွဲတွင် အီတလီနိုင်ငံမှ နာဒီယာ ဘာတိုလက်တီ၏နောက်မှ လိုက်၍ ငွေတံဆိပ်ကို ဒုတိယနှစ်ဆက်တိုက် ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o",
+   "published": "2026-12-13T13:21:00Z"
+  },
+  {
+   "id": "a-252c2539c30fdd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
+   "title_my": "ဟစ်ဇ်ဘိုလာ ပေါက်ကွဲစေတတ်သောပစ္စည်းများအမှုက ဘေရွတ်မြို့ လမ်းမပေါ်ဆန္ဒပြပွဲများနှင့် အကျပ်အတည်းကို အဘယ်ကြောင့် ဖြစ်ပေါ်စေခဲ့သနည်း",
+   "summary_my": "ယခုအမှုကို လွှဲပြောင်းပေးခြင်းသည် ဟစ်ဇ်ဘိုလာတို့အတွက် တည်ရှိရေးကို ခြိမ်းခြောက်နေသကဲ့သို့ စိုးရိမ်နေကြကြောင်း လေ့လာသုံးသပ်သူများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
+   "published": "2026-12-13T13:04:15Z"
+  },
   {
    "id": "a-67cae3928db747",
    "source": "CNBC",
@@ -182,6 +212,16 @@
    "published": "2026-12-13T11:33:40Z"
   },
   {
+   "id": "a-72af7fd53e832a",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Ocean Colour Scene pull out just hours before gig",
+   "title_my": "Ocean Colour Scene အဖွဲ့ ဖျော်ဖြေပွဲမစတင်မီ နာရီပိုင်းအလိုတွင် ဖျက်သိမ်း",
+   "summary_my": "ဂီတအဖွဲ့က ပရိသတ်များကို တောင်းပန်ခဲ့ပြီး ၂၀၂٧ ခုနှစ် အစောပိုင်းတွင် ဖျော်ဖြေပွဲကို ပြန်လည်ကျင်းပနိုင်ရန် မျှော်လင့်ထားကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy0z41x5v0o",
+   "published": "2026-12-13T11:29:59Z"
+  },
+  {
    "id": "a-7951743e015fe0",
    "source": "BBC News",
    "category": "world",
@@ -360,6 +400,16 @@
    "summary_my": "နှစ်ပေါင်းများစွာ စောင့်ဆိုင်းခဲ့ရသည့် Tyson Fury နှင့် Joshua တို့၏ ပွဲစဉ်သည် ငြီးငွေ့ဖွယ်ကောင်းခဲ့ပြီး Joshua က ၁၂ ချီအပြီးတွင် အမှတ်ဖြင့် အနိုင်ရရှိခဲ့သည်။ ပရိသတ် ၇၄၀၇၅ ဦး တက်ရောက်ခဲ့သော်လည်း ပွဲစဉ်အများစုတွင် ပရိသတ်များက မကျေနပ်မှုများ ပြသခဲ့ကြသည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/13/anthony-joshua-tyson-fury-lennox-lewis-retirement",
    "published": "2026-12-13T09:00:03Z"
+  },
+  {
+   "id": "a-9bfdfc16ebf6ea",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Does the demise of TRNSMT mean the end of big music festivals in Scotland?",
+   "title_my": "TRNSMT ဖျော်ဖြေပွဲ ပျက်ပြားသွားခြင်းသည် စကော့တလန်နိုင်ငံရှိ ကြီးမားသော ဂီတပွဲတော်များ ပြီးဆုံးသွားခြင်းကို ဆိုလိုသလော",
+   "summary_my": "TRNSMT ပွဲတော်မှာ ဆက်လက်ရှိတော့မည်မဟုတ်ကြောင်းနှင့် အစားထိုးမည့်ပွဲလည်း မရှိတော့ကြောင်း DF Concerts က ယခုအပတ်တွင် အတည်ပြုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crx20vxdp5j5o",
+   "published": "2026-12-13T08:59:07Z"
   },
   {
    "id": "a-601cbd74ede5e0",
@@ -2950,56 +3000,6 @@
    "summary_my": "စတုတ္ထမြောက်နေ့တွင် ပထမအ இன்னင်းအတွက် ၁၀၁ မှတ် အသာစီးပေးလိုက်ရပြီးနောက် ၁၈၅-၄ ဖြစ်သွားသော သြစတြေးလျအသင်းသည် ပွဲကိုကယ်တင်ရန် ရုန်းကန်နေရသည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo",
    "published": "2026-12-12T10:37:38Z"
-  },
-  {
-   "id": "a-493f8cf948208d",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Who are Republic of Ireland's World Cup opponents?",
-   "title_my": "အ அယာလန်သမ္မတနိုင်ငံ၏ ကမ္ဘာ့ဖလားပြိုင်ဘက်များမှာ မည်သူ들နည်း",
-   "summary_my": "BBC Sport NI က အယာလန်သမ္မတနိုင်ငံ၏ ကမ္ဘာ့ဖလား အုပ်စု H ပါ ပြိုင်ဘက်များဖြစ်သော USA၊ ဆွီဒင်နှင့် ဖိလစ်နိုင်ငံတို့ကို သုံးသပ်တင်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cj1dvylllygxo",
-   "published": "2026-12-12T10:18:49Z"
-  },
-  {
-   "id": "a-7d850c7014721a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Sports presenter Mike Bushell leaving BBC after 37 years",
-   "title_my": "အားကစားတင်ဆက်သူ Mike Bushell သည် 37 နှစ်အကြာတွင် BBC မှ ထွက်ခွာမည်",
-   "summary_my": "Bushell သည် BBC Breakfast တွင် အားကစားတင်ဆက်သူအဖြစ် 25 နှစ်နှင့် BBC တွင် 37 နှစ်ကြာ တာဝန်ထမ်းဆောင်ခဲ့ပြီး Strictly Come Dancing ပြိုင်ပွဲတွင် ပရိသတ်အကြိုက်တွေ့ခဲ့သူ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o",
-   "published": "2026-12-12T10:08:37Z"
-  },
-  {
-   "id": "a-e4fc33986fcada",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
-   "title_my": "ဂါဇာသို့ အစ္စရေး၏ တိုက်ခိုက်မှုများကြောင့် ကိုယ်ဝန်ဆောင်အမျိုးသမီးနှင့် ခင်ပွန်းအပါအဝင် ငါးဦးသေဆုံး",
-   "summary_my": "Eisenkot အာဏာရယူသည့် ဒုတိယမြောက်နေ့တွင် ဂါဇာဒေသကို အစ္စရေး၏ တိုက်ခိုက်မှုများ ဆက်လက်ဖြစ်ပွားနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
-   "published": "2026-12-12T10:02:37Z"
-  },
-  {
-   "id": "a-ff6b74fcd690fa",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "McFly’s Harry Judd: ‘We’re still selling tickets and everyone thought our shelf life was about three years’",
-   "title_my": "McFly တီးဝိုင်းမှ Harry Judd: ‘ကျွန်ုပ်တို့ရဲ့ လက်မှတ်တွေ ဆက်လက် ရောင်းချနေရဆဲဖြစ်ပြီး လူတိုင်းက ကျွန်ုပ်တို့ရဲ့ သက်တမ်း သုံးနှစ်လောက်ပဲ ရှိမယ်လို့ ထင်ခဲ့ကြတယ်’",
-   "summary_my": "အသက် ၄၀ အရွယ် Essex တွင် မွေးဖွားခဲ့သူ Harry Judd သည် ၂၀၀၃ ခုနှစ်တွင် McFly တီးဝိုင်း၏ ဒရမ်သမား ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/12/mcfly-harry-judd-interview-still-selling-tickets",
-   "published": "2026-12-12T10:00:32Z"
-  },
-  {
-   "id": "a-73a8b1940a35e4",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Jack Iscaro: ‘That was a dark period. I was made fun of for three years’",
-   "title_my": "Jack Iscaro - ထိုအချိန်က အမှောင်မိုက်ဆုံးကာလဖြစ်ပြီး 3 နှစ်တိုင်အောင် အနှိမ်ခံခဲ့ရသည်",
-   "summary_my": "US Eagles အသင်းနှင့်အတူ ကမ္ဘာ့ဖလားတွင် အရှက်ကွဲခဲ့ရခြင်းမှ ပြန်လည်ရုန်းထွက်လာပုံနှင့် ပါရီမြို့ရှိ ဘဝ၏ အကောင်းအဆိုးများကို Jack Iscaro က ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/12/jack-iscaro-that-was-a-dark-period-i-was-made-fun-of-for-three-years",
-   "published": "2026-12-12T10:00:31Z"
   }
  ]
 }
