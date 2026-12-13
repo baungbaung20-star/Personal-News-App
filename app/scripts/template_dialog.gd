@@ -146,7 +146,8 @@ func generate() -> void:
 	var plugin := _plugin
 	var account := Settings.get_cf_account()
 	var prompt := Composer.make_prompt(article)
-	var seed := randi() % 2000000000 + 1
+	var seed := randi() % 2000000000 + 1  # Cloudflare သို့ မပို့ (schema မခွင့်ပြု)၊ prompt ကွဲပြားစေရန်သာ သုံး
+	prompt += " Variation %d." % (seed % 1000)
 	var path := ProjectSettings.globalize_path(BG_PATH)
 	var thread := Thread.new()
 	thread.start(func() -> void:

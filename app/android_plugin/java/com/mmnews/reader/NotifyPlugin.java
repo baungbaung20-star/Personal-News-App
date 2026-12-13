@@ -330,7 +330,7 @@ public class NotifyPlugin extends GodotPlugin {
 			org.json.JSONObject body = new org.json.JSONObject();
 			body.put("prompt", prompt);
 			body.put("steps", 6);
-			body.put("seed", seed);
+			// seed ကို Cloudflare schema က လက်မခံ (400 "/seed not allowed")၊ မပို့ပါ — ပုံအသစ်ကို prompt ၏ အသေးစား ကွဲပြားမှုဖြင့် ရသည်
 			conn = (HttpURLConnection) new URL("https://api.cloudflare.com/client/v4/accounts/" + accountId
 					+ "/ai/run/@cf/black-forest-labs/flux-1-schnell").openConnection();
 			conn.setConnectTimeout(15000);
