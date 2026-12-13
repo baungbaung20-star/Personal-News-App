@@ -21,7 +21,7 @@ import javax.crypto.spec.GCMParameterSpec;
 final class SecureStore {
 	private static final String ALIAS = "mm_gemini_key_v1";
 	private static final String PREFS = "mm_secure";
-	private static final String KEY_CT = "gemini_ct";
+	private static final String KEY_CT = "gemini_ct";  // အရင် version နှင့် တွဲသုံးနိုင်ရန် "gemini" ၏ prefs key ကို မပြောင်း
 
 	private SecureStore() {
 	}
@@ -45,7 +45,28 @@ final class SecureStore {
 		return c.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
 	}
 
+	/** secret တစ်ခုစီ၏ prefs key: "gemini" သည် အရင်အတိုင်း၊ ကျန်သည် "secret_<name>" */
+	private static String slot(String name) {
+		return "gemini".equals(name) ? KEY_CT : "secret_" + name;
+	}
+
 	static boolean save(Context c, String plain) {
+		return save(c, "gemini", plain);
+	}
+
+	static String load(Context c) {
+		return load(c, "gemini");
+	}
+
+	static void clear(Context c) {
+		clear(c, "gemini");
+	}
+
+	static boolean has(Context c) {
+		return has(c, "gemini");
+	}
+
+	static boolean save(Context c, String name, String plain) {
 		try {
 			Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
 			cipher.init(Cipher.ENCRYPT_MODE, secretKey());
@@ -55,7 +76,7 @@ final class SecureStore {
 			all[0] = (byte) iv.length;
 			System.arraycopy(iv, 0, all, 1, iv.length);
 			System.arraycopy(ct, 0, all, 1 + iv.length, ct.length);
-			prefs(c).edit().putString(KEY_CT, Base64.encodeToString(all, Base64.NO_WRAP)).apply();
+			prefs(c).edit().putString(slot(name), Base64.encodeToString(all, Base64.NO_WRAP)).apply();
 			return true;
 		} catch (Exception e) {
 			return false;
@@ -63,8 +84,8 @@ final class SecureStore {
 	}
 
 	/** မရှိ / decrypt မရ (ဥပမာ backup မှ ပြန်ထည့်ထားသော ဖုန်းအသစ်) ဆိုလျှင် "" */
-	static String load(Context c) {
-		String enc = prefs(c).getString(KEY_CT, "");
+	static String load(Context c, String name) {
+		String enc = prefs(c).getString(slot(name), "");
 		if (enc.isEmpty()) {
 			return "";
 		}
@@ -80,11 +101,11 @@ final class SecureStore {
 		}
 	}
 
-	static void clear(Context c) {
-		prefs(c).edit().remove(KEY_CT).apply();
+	static void clear(Context c, String name) {
+		prefs(c).edit().remove(slot(name)).apply();
 	}
 
-	static boolean has(Context c) {
-		return !load(c).isEmpty();
+	static boolean has(Context c, String name) {
+		return !load(c, name).isEmpty();
 	}
 }

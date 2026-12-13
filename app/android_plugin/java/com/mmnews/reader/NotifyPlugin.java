@@ -8,6 +8,9 @@ import android.content.pm.PackageManager;
 import android.os.Build;
 
 import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
 import java.io.InputStream;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
@@ -275,6 +278,166 @@ public class NotifyPlugin extends GodotPlugin {
 			if (conn != null) {
 				conn.disconnect();
 			}
+		}
+	}
+
+
+	// ------------------------------------------------------------------ ပုံပြုလုပ်ခြင်း (Cloudflare) / ပုံသိမ်း / မျှဝေ
+
+	private static boolean allowedSecret(String name) {
+		return "cf_token".equals(name);
+	}
+
+	@UsedByGodot
+	public boolean saveSecret(String name, String value) {
+		Activity a = getActivity();
+		String v = value == null ? "" : value.trim();
+		return a != null && allowedSecret(name) && !v.isEmpty() && SecureStore.save(a, name, v);
+	}
+
+	@UsedByGodot
+	public boolean hasSecret(String name) {
+		Activity a = getActivity();
+		return a != null && allowedSecret(name) && SecureStore.has(a, name);
+	}
+
+	@UsedByGodot
+	public void clearSecret(String name) {
+		Activity a = getActivity();
+		if (a != null && allowedSecret(name)) {
+			SecureStore.clear(a, name);
+		}
+	}
+
+	/**
+	 * Cloudflare Workers AI (flux-1-schnell) ဖြင့် ပုံထုတ်ပြီး outPath သို့ ရေးသည်။
+	 * Token ကို Keystore ထဲမှ ဒီအတွင်းမှာပဲ ဖတ်သည်။ ပျက်လျှင် false + getLastHttpError()။
+	 */
+	@UsedByGodot
+	public boolean cloudflareImage(String accountId, String prompt, int seed, String outPath) {
+		Activity a = getActivity();
+		if (a == null || accountId == null || !accountId.matches("[A-Za-z0-9]{8,64}")) {
+			lastHttpError = "bad account";
+			return false;
+		}
+		String token = SecureStore.load(a, "cf_token");
+		if (token.isEmpty()) {
+			lastHttpError = "nokey";
+			return false;
+		}
+		HttpURLConnection conn = null;
+		try {
+			org.json.JSONObject body = new org.json.JSONObject();
+			body.put("prompt", prompt);
+			body.put("steps", 6);
+			body.put("seed", seed);
+			conn = (HttpURLConnection) new URL("https://api.cloudflare.com/client/v4/accounts/" + accountId
+					+ "/ai/run/@cf/black-forest-labs/flux-1-schnell").openConnection();
+			conn.setConnectTimeout(15000);
+			conn.setReadTimeout(120000);
+			conn.setRequestMethod("POST");
+			conn.setDoOutput(true);
+			conn.setRequestProperty("Content-Type", "application/json");
+			conn.setRequestProperty("Authorization", "Bearer " + token);
+			OutputStream os = conn.getOutputStream();
+			os.write(body.toString().getBytes(StandardCharsets.UTF_8));
+			os.close();
+			int code = conn.getResponseCode();
+			if (code != 200) {
+				String detail = "";
+				try {
+					InputStream es = conn.getErrorStream();
+					if (es != null) {
+						detail = readAll(es, 2000);
+					}
+				} catch (Exception ignored) {
+				}
+				lastHttpError = "http " + code + ": " + detail.replace(token, "***");
+				return false;
+			}
+			String json = readAll(conn.getInputStream(), 12_000_000);
+			org.json.JSONObject root = new org.json.JSONObject(json);
+			String b64 = root.getJSONObject("result").getString("image");
+			byte[] bytes = android.util.Base64.decode(b64, android.util.Base64.DEFAULT);
+			FileOutputStream fos = new FileOutputStream(outPath);
+			fos.write(bytes);
+			fos.close();
+			lastHttpError = "";
+			return true;
+		} catch (Exception e) {
+			lastHttpError = "net " + e.getClass().getSimpleName() + ": " + String.valueOf(e.getMessage()).replace(token, "***");
+			return false;
+		} finally {
+			if (conn != null) {
+				conn.disconnect();
+			}
+		}
+	}
+
+	/** PNG ဖိုင်ကို ဖုန်း gallery (Pictures/News4Myanmar) ထဲ သိမ်းသည်။ အောင်မြင်လျှင် content:// uri၊ မအောင်လျှင် "" */
+	@UsedByGodot
+	public String saveImageToGallery(String filePath, String displayName) {
+		Activity a = getActivity();
+		if (a == null || android.os.Build.VERSION.SDK_INT < 29) {
+			lastHttpError = "gallery unsupported";
+			return "";
+		}
+		try {
+			android.content.ContentValues v = new android.content.ContentValues();
+			v.put(android.provider.MediaStore.Images.Media.DISPLAY_NAME, displayName);
+			v.put(android.provider.MediaStore.Images.Media.MIME_TYPE, "image/png");
+			v.put(android.provider.MediaStore.Images.Media.RELATIVE_PATH, "Pictures/News4Myanmar");
+			v.put(android.provider.MediaStore.Images.Media.IS_PENDING, 1);
+			android.net.Uri uri = a.getContentResolver().insert(android.provider.MediaStore.Images.Media.EXTERNAL_CONTENT_URI, v);
+			if (uri == null) {
+				lastHttpError = "insert failed";
+				return "";
+			}
+			OutputStream os = a.getContentResolver().openOutputStream(uri);
+			InputStream in = new FileInputStream(new File(filePath));
+			byte[] buf = new byte[65536];
+			int n;
+			while ((n = in.read(buf)) > 0) {
+				os.write(buf, 0, n);
+			}
+			in.close();
+			os.close();
+			v.clear();
+			v.put(android.provider.MediaStore.Images.Media.IS_PENDING, 0);
+			a.getContentResolver().update(uri, v, null, null);
+			lastHttpError = "";
+			return uri.toString();
+		} catch (Exception e) {
+			lastHttpError = "save " + e.getClass().getSimpleName() + ": " + e.getMessage();
+			return "";
+		}
+	}
+
+	/** gallery ထဲ သိမ်းပြီးသား ပုံ (content uri) ကို Facebook စသော app များသို့ မျှဝေသည် (Android share sheet)။ */
+	@UsedByGodot
+	public boolean shareImage(String uriString, String text) {
+		final Activity a = getActivity();
+		if (a == null || uriString == null || !uriString.startsWith("content://")) {
+			return false;
+		}
+		try {
+			final android.content.Intent send = new android.content.Intent(android.content.Intent.ACTION_SEND);
+			send.setType("image/png");
+			send.putExtra(android.content.Intent.EXTRA_STREAM, android.net.Uri.parse(uriString));
+			if (text != null && !text.isEmpty()) {
+				send.putExtra(android.content.Intent.EXTRA_TEXT, text);
+			}
+			send.addFlags(android.content.Intent.FLAG_GRANT_READ_URI_PERMISSION);
+			a.runOnUiThread(new Runnable() {
+				@Override
+				public void run() {
+					a.startActivity(android.content.Intent.createChooser(send, null));
+				}
+			});
+			return true;
+		} catch (Exception e) {
+			lastHttpError = "share " + e.getClass().getSimpleName();
+			return false;
 		}
 	}
 

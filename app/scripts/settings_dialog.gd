@@ -8,6 +8,7 @@ const Notifier := preload("res://scripts/notifier.gd")
 const Settings := preload("res://scripts/settings.gd")
 const Tap := preload("res://scripts/tap.gd")
 const BodyTranslator := preload("res://scripts/body_translator.gd")
+const CloudflareSection := preload("res://scripts/cloudflare_section.gd")
 
 signal closed
 
@@ -62,6 +63,7 @@ func _ready() -> void:
 
 	box.add_child(_section("သတင်းအသစ် အသိပေးချက်", _notify_section()))
 	box.add_child(_section("စာအပြည့်အစုံ ဘာသာပြန်ခြင်း (Gemini)", _key_section()))
+	box.add_child(_section("Social Media ပုံပြုလုပ်ခြင်း (Cloudflare)", CloudflareSection.new()))
 	box.add_child(_section("စာလုံးအရွယ်အစား", _scale_section()))
 	box.add_child(_section("သိမ်းဆည်းမှု", _storage_section()))
 	_let_scroll_through(box)

@@ -5,7 +5,7 @@ const PATH := "user://settings.cfg"
 const SCALES: Array[float] = [0.9, 1.0, 1.2]  ## UI အရွယ်အစား: သေး / ပုံမှန် / ကြီး
 const SCALE_LABELS: Array[String] = ["သေး", "ပုံမှန်", "ကြီး"]
 ## အသိပေးချက်ရွေးနိုင်သော category များ (ဈေးကွက်သည် သတင်းမဟုတ်၍ မပါ)
-const NOTIFY_CATEGORIES: Array[String] = ["world", "tech", "science", "sport", "business"]
+const NOTIFY_CATEGORIES: Array[String] = ["world", "tech", "science", "sport", "business", "entertainment", "music", "arts"]
 
 
 static func _cfg() -> ConfigFile:
@@ -32,4 +32,15 @@ static func get_notify_categories() -> Array:
 static func set_notify_categories(cats: Array) -> void:
 	var cfg := _cfg()
 	cfg.set_value("notify", "categories", cats)
+	cfg.save(PATH)
+
+
+## Cloudflare account id (လျှို့ဝှက်မဟုတ်၍ ဤနေရာတွင် သိမ်းသည်၊ API token ကိုတော့ Keystore ထဲ)
+static func get_cf_account() -> String:
+	return str(_cfg().get_value("image", "cf_account", ""))
+
+
+static func set_cf_account(id: String) -> void:
+	var cfg := _cfg()
+	cfg.set_value("image", "cf_account", id.strip_edges())
 	cfg.save(PATH)

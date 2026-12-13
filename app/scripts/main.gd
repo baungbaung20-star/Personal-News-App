@@ -9,6 +9,7 @@ const BodyTranslator := preload("res://scripts/body_translator.gd")
 const Notifier := preload("res://scripts/notifier.gd")
 const SettingsDialog := preload("res://scripts/settings_dialog.gd")
 const Settings := preload("res://scripts/settings.gd")
+const TemplateDialog := preload("res://scripts/template_dialog.gd")
 
 var _client := NewsClient.new()
 var _home: VBoxContainer = HomeView.new()
@@ -47,6 +48,7 @@ func _ready() -> void:
 	_home.market_requested.connect(_client.fetch_market)
 	_detail.back_pressed.connect(_show_home)
 	_detail.body_requested.connect(_on_body_requested)
+	_detail.template_requested.connect(_open_template)
 	_client.loaded.connect(
 		func(articles: Array, updated: String, origin: String) -> void:
 			_home.set_error_note(_client.last_error if origin != "remote" else "")
@@ -91,6 +93,15 @@ func _open_settings() -> void:
 		return
 	_dialog = SettingsDialog.new()
 	add_child(_dialog)
+
+
+func _open_template(article: Dictionary) -> void:
+	if is_instance_valid(_dialog):
+		return
+	var dlg := TemplateDialog.new()
+	dlg.article = article
+	_dialog = dlg
+	add_child(dlg)
 
 
 func _show_detail(article: Dictionary) -> void:

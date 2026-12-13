@@ -8,6 +8,7 @@ const Favorites := preload("res://scripts/favorites.gd")
 
 signal back_pressed
 signal body_requested(article: Dictionary)
+signal template_requested(article: Dictionary)
 
 var _scroll: ScrollContainer
 var _chip_row: HBoxContainer
@@ -23,6 +24,7 @@ var _article_id := ""
 var _article: Dictionary = {}
 var _fav_button := Button.new()
 var _copy_button := Button.new()
+var _image_button := Button.new()
 var _paragraphs: Array = []  ## ဘာသာပြန်ပြီးသော စာအပြည့်အစုံ (ရှိလျှင်)
 
 
@@ -38,7 +40,10 @@ func _ready() -> void:
 	var spacer := Control.new()
 	spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	top.add_child(spacer)
-	_copy_button.text = "⧉ ကူးယူ"
+	_image_button.text = "ပုံပြုလုပ်"
+	_image_button.pressed.connect(func() -> void: template_requested.emit(_article))
+	top.add_child(_image_button)
+	_copy_button.text = "ကူးယူ"
 	_copy_button.pressed.connect(_on_copy_pressed)
 	top.add_child(_copy_button)
 	_fav_button.pressed.connect(_on_fav_pressed)
@@ -202,7 +207,7 @@ func _on_copy_pressed() -> void:
 		parts.append("မူရင်း: " + _url)
 	DisplayServer.clipboard_set("\n\n".join(parts))
 	_copy_button.text = "✓ ကူးပြီး"
-	get_tree().create_timer(1.6).timeout.connect(func() -> void: _copy_button.text = "⧉ ကူးယူ")
+	get_tree().create_timer(1.6).timeout.connect(func() -> void: _copy_button.text = "ကူးယူ")
 
 
 func _on_fav_pressed() -> void:
