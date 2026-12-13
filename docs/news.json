@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-13T01:31:40Z",
+ "updated": "2026-12-13T01:37:47Z",
  "articles": [
+  {
+   "id": "a-7e6d0a9328898f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "How to keep your parcels safe from thieves ahead of Christmas",
+   "title_my": "ခရစ္စမတ်မတိုင်မီ သင့်ပါဆယ်ထုပ်များကို ခိုးဆိုးလုနှိုက်တို့ထံမှ မည်သို့ ကာကွယ်ရမည်နည်း",
+   "summary_my": "အိမ်တံခါးဝရှိ ပါဆယ်ထုပ်များ ခိုးယူခံရခြင်းမှ ကာကွယ်ရန်နှင့် ပါဆယ်ထုပ် ပျောက်ဆုံးပါက မည်သို့လုပ်ဆောင်ရမည်ကို ကျွမ်းကျင်သူများက အကြံပြုထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
+   "published": "2026-12-13T01:30:35Z"
+  },
+  {
+   "id": "a-e589fd9e882453",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Ohio State WR Smith adds Heisman Trophy to distinguished résumé",
+   "title_my": "Ohio State အသင်းမှ WR Smith သည် ၎င်း၏ ဂုဏ်ယူဖွယ်မှတ်တမ်းတွင် Heisman Trophy ဆုကို ထပ်လောင်းရရှိ",
+   "summary_my": "စံချိန်တင် Ohio State တိုက်စစ်ကစားသမား Jeremiah Smith သည် စနေနေ့က Heisman Trophy ဆုကို ရရှိခဲ့ခြင်းဖြင့် ၎င်း၏မှတ်တမ်းတွင် ဂုဏ်ပြုဆုတစ်ခု ထပ်မံဆွတ်ခူးနိုင်ခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume",
+   "published": "2026-12-13T01:29:00Z"
+  },
+  {
+   "id": "a-b67b8103d75034",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Who will hoist the Heisman in 2027? A way-too-early list",
+   "title_my": "၂၀၂၇ ခုနှစ်တွင် Heisman ဆုကို မည်သူ ရရှိမည်နည်း။ အစောပိုင်း ခန့်မှန်းစာရင်း",
+   "summary_my": "ကောလိပ်ဘောလုံးပွဲ၏ အမြင့်ဆုံး တစ်ဦးချင်းဆုအတွက် လာမည့်ရာသီတွင် အလားအလာအရှိဆုံး ပြိုင်ဘက်များကို ကျွန်ုပ်တို့ သုံးသပ်ထားသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50744698/way-too-early-look-2027-heisman-trophy-race",
+   "published": "2026-12-13T01:28:55Z"
+  },
   {
    "id": "a-98d875e17cfd85",
    "source": "Variety",
@@ -80,6 +110,46 @@
    "summary_my": "မလေးရှားလေယာဉ်သည် 2014 ခုနှစ်ကတည်းက ပျောက်ဆုံးနေခဲ့သည်။ အကယ်၍သာ ယနေ့ခေတ်တွင် လေယာဉ်အပျက်အစီးများကို တွေ့ရှိခဲ့ပါက ထိုစဉ်က ဖြစ်ပျက်ခဲ့သည်များကို ကျွန်ုပ်တို့အား ပြောပြနိုင်မည်လော။",
    "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
    "published": "2026-12-13T00:27:57Z"
+  },
+  {
+   "id": "a-4804720929b35f",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Hellums, Army beat Navy in rare offensive showcase",
+   "title_my": "တိုက်စစ်ကစားပုံ ကောင်းမွန်ခဲ့သည့်ပွဲတွင် Army အသင်းက Navy ကို အနိုင်ရ",
+   "summary_my": "စနေနေ့က ယှဉ်ပြိုင်ကစားခဲ့ပြီး Army က Navy ကို 27-24 ဖြင့် အနိုင်ရရှိခဲ့သည့်ပွဲတွင် QB Cale Hellums က TD ပတ်စ် နှစ်ခု ပေးပို့ခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50764776/army-beats-navy-teams-combine-5-tds-showcase",
+   "published": "2026-12-13T00:27:53Z"
+  },
+  {
+   "id": "a-47017d3ef23376",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sources: Veteran F Harris set to make season debut Sunday for depleted Spurs",
+   "title_my": "ဝါရင့် F Harris သည် ကစားသမားရှားပါးနေသည့် Spurs အသင်းအတွက် တနင်္ဂနွေနေ့တွင် ရာသီပထမဆုံး ပွဲထွက်ကစားမည်",
+   "summary_my": "ဘယ်ဘက်နွားခြေသလုံးကြွက်သား ဒဏ်ရာကြောင့် ရာသီအစပိုင်း ပွဲများကို လွဲချော်ခဲ့ရပြီးနောက် Tobias Harris သည် တနင်္ဂနွေနေ့တွင် Clippers အသင်းနှင့် ကစားမည့်ပွဲ၌ Spurs အတွက် ပထမဆုံး ပွဲထွက်ကစားမည်ဟု မျှော်လင့်ရကြောင်း သတင်းရင်းမြစ်များက ဆိုသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
+   "published": "2026-12-13T00:27:53Z"
+  },
+  {
+   "id": "a-1b8cd9ff53f320",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Hey mom, look: Spartans' Scott scores career-high 20 with mom working as TV analyst",
+   "title_my": "အမေ ရေ ကြည့်ပါ၊ Spartans အသင်းမှ Scott သည် တီဗီသုံးသပ်သူအဖြစ် လုပ်ကိုင်နေသည့် မိခင်ရှေ့တွင် ကိုယ်ပိုင်အကောင်းဆုံး ရမှတ် ၂၀ ရရှိ",
+   "summary_my": "နံပါတ် 4 အသင်း Michigan State က Merrimack ကို အနိုင်ရရှိခဲ့သည့် စနေနေ့ပွဲစဉ်တွင် Big Ten Network အတွက် ကွင်းဘေး၌ အလုပ်လုပ်နေသော မိခင်ဖြစ်သူရှေ့တွင် ကစားခဲ့သည့် Jordan Scott သည် ကိုယ်ပိုင်အကောင်းဆုံး ရမှတ် ၂၀ ရရှိခဲ့သည်။",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50764450/michigan-state-scott-scores-20-mom-works-analyst",
+   "published": "2026-12-13T00:27:53Z"
+  },
+  {
+   "id": "a-26035a54e232e6",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Former Florida RB Rainey arrested on battery charges amid CTE concerns",
+   "title_my": "Florida အသင်း၏ တိုက်စစ်မှူးဟောင်း Rainey သည် CTE စိုးရိမ်မှုများကြားတွင် ရိုက်နှက်မှုစွဲချက်ဖြင့် ဖမ်းဆီးခံရ",
+   "summary_my": "NFL ပြေးပေါက်ကစားသမားဟောင်းနှင့် Florida အသင်း၏ ထူးချွန်ကစားသမားဟောင်း Chris Rainey သည် ဖြစ်နိုင်ချေရှိသော CTE ရောဂါလက္ခဏာများအတွက် စိုးရိမ်နေရချိန်တွင် ယခုသប္ပာယ်အတွင်း ရိုက်နှက်မှုစွဲချက် နှစ်ရပ်ဖြင့် ဖမ်းဆီးခံခဲ့ရသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50762663/former-florida-rb-chris-rainey-arrested-battery-charges",
+   "published": "2026-12-13T00:27:53Z"
   },
   {
    "id": "a-912271d63d64f7",
@@ -2930,76 +3000,6 @@
    "summary_my": "ဇယားထိပ်ဆုံးတွင် ရပ်တည်နေမှုမှသည် မဖြစ်မနေ စစ်မှုထမ်းရမည့် အရေးအထိ အရာအားလုံးကို ဆွေးနွေးရန် BBC သည် အဖွဲ့ဝင် ၈ ဦးပါဝင်သော အဆိုပါအဖွဲ့နှင့် တွေ့ဆုံခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo",
    "published": "2026-12-11T23:09:01Z"
-  },
-  {
-   "id": "a-8367f88104ada9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "At least one killed in shooting at Milwaukee Islamic centre",
-   "title_my": "မီဝေါ်ကီ အစ္စလာမ်စင်တာတွင် ပစ်ခတ်မှုဖြစ်ပွားရာ အနည်းဆုံး တစ်ဦး သေဆုံး",
-   "summary_my": "ဝစ်စကွန်ဆင်ပြည်နယ် မီဝေါ်ကီမြို့ရှိ အစ္စလာမ် ဒါဝါစင်တာတွင် ပစ်ခတ်မှုဖြစ်ပွားရာ အနည်းဆုံး လူတစ်ဦး သေဆုံးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-   "published": "2026-12-11T23:04:02Z"
-  },
-  {
-   "id": "a-2df64c822a8117",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Rare bats get £260k home renovation to protect species",
-   "title_my": "မျိုးတုန်းရှားပါး வပ်ဖ် (လင်းနို့) များအတွက် ပေါင် 260k ဖြင့် အိမ်သစ်ပြင်ဆင်",
-   "summary_my": "ရှားပါးလင်းနို့များအတွက် ပိုမိုသင့်လျော်သော နေအိမ်များဖြစ်လာစေရန် ကျောက်သားအဆောက်အအုံနှင့် အိမ်ဟောင်းတစ်ခုကို ပြင်ဆင်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo",
-   "published": "2026-12-11T23:01:13Z"
-  },
-  {
-   "id": "a-ae936cd340965a",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Tyson Fury v Anthony Joshua: heavyweight boxing updates – live",
-   "title_my": "တိုင်ဆန် ဖူရီ နှင့် ඇන්තိုနီ ဂျိုရှူဟာ လက်ဝှေ့ပွဲ သတင်းများ",
-   "summary_my": "ပွဲစဉ်ကို ဗြိတိန်စံတော်ချိန် ည ၁ နာရီခွဲတွင် စတင်ရန် စီစဉ်ထားသည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/11/tyson-fury-v-anthony-joshua-heavyweight-boxing-updates-live",
-   "published": "2026-12-11T23:00:19Z"
-  },
-  {
-   "id": "a-6e3b58846b810c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Littler sweeps past Kist to start Worlds title defence",
-   "title_my": "ကမ္ဘာ့ချန်ပီယံဆု ကာကွယ်ရေးပွဲတွင် လစ်တလာက ခစ်စ်ကို အနိုင်ယူ",
-   "summary_my": "လူ့လစ်တလာသည် ခရစ်စတီယန် ခစ်စ်ကို ၃-၀ ဂိုးဖြင့် အနိုင်ယူကာ PDC ကမ္ဘာ့ဒတ်စ်ချန်ပီယံဆု ကာကွယ်ရေးပွဲကို အဆင်ပြေပြေ စတင်လိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o",
-   "published": "2026-12-11T22:52:14Z"
-  },
-  {
-   "id": "a-eaec5629e3fc1b",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-   "title_my": "အမေရိကန်များ ဆေးကုသစရိတ်ကြောင့် ဒုက္ခရောက်နေချိန်တွင် ကျန်းမာရေးစီအီးအိုများက ဒေါ်လာ ၄.၃ ဘီလီယံ ရယူသွားကြောင်း အစီရင်ခံစာဖော်ပြ",
-   "summary_my": "စာရင်းအင်းသတင်းထောက်များသည် CEO ၃၅၀ ကျော်၏ လက်တွေ့ရရှိခဲ့သော အမြတ်အစွန်းများကို လေ့လာဆန်းစစ်ခဲ့သည်။",
-   "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-   "published": "2026-12-11T22:44:19Z"
-  },
-  {
-   "id": "a-5f80175d2f280e",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
-   "title_my": "အမျိုးသမီး ကမ္ဘာ့ဖလား မဲခွဲပွဲ: 2027 ပြိုင်ပွဲအတွက် အုပ်စုလိုက် သုံးသပ်ချက်",
-   "summary_my": "အသင်းတစ်သင်းချင်းစီ ခြေစစ်ပွဲအောင်မြင်ပုံနှင့် ရှုံးထွက်အဆင့်သို့ တက်ရောက်ရန် ရေပန်းစားနေသည့် အသင်းများကို ဖော်ပြထားသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
-   "published": "2026-12-11T22:42:40Z"
-  },
-  {
-   "id": "a-426ee388b72682",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "All you need to know about World Darts Championship",
-   "title_my": "ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှုပွဲအကြောင်း သိသင့်သမျှ",
-   "summary_my": "လန်ဒန်မြို့ရှိ Alexandra Palace တွင် ကျင်းပမည့် ၂၀၂၇ ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှုပွဲအတွက် ပြိုင်ပွဲဆိုင်ရာ အသေးစိတ်အချက်အလက်များ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o",
-   "published": "2026-12-11T22:42:07Z"
   }
  ]
 }
