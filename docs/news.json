@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-14T02:31:32Z",
+ "updated": "2026-12-14T03:02:01Z",
  "articles": [
+  {
+   "id": "a-8eac1166678836",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: 'I will call out Putin' and 'Kane hits target'",
+   "title_my": "သတင်းစာများ - 'ကျွန်ုပ် ပူတင်ကို ဝေဖန်မည်' နှင့် 'ကိန်း ပစ်မှတ်ကို ထိမှန်'",
+   "summary_my": "G20 ထိပ်သီးဆွေးနွေးပွဲမှ တင်းမာမှုများနှင့် ဟယ်ရီကိန်း၏ ထိပ်တန်းအားကစားဆုတို့မှာ တနင်္လာနေ့ထုတ် သတင်းစာများ၏ မျက်နှာဖုံးသတင်းများ ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo",
+   "published": "2026-12-14T02:32:54Z"
+  },
   {
    "id": "a-44cfd7ccdbccdc",
    "source": "Variety",
@@ -10,6 +20,36 @@
    "summary_my": "မိဘများဖြစ်ကြသော Rob နှင့် Michele Reiner တို့ လွန်ခဲ့သောတစ်နှစ်က ၎င်းတို့၏နေအိမ်တွင် အသတ်ခံခဲ့ရပြီးနောက် Jake Reiner က ဖွင့်ဟပြောကြားခဲ့သည်။ Rob Reiner ၏သားနှင့် Jake ၏မောင်ဖြစ်သူ Nick Reiner က ၂၀٢၅ ခုနှစ် ဒီဇင်ဘာ ၁٤ ရက်နေ့တွင် ဖြစ်ပွားခဲ့သော မိဘများအား သတ်မှုအတွက် စွဲချက်များကို ငြင်းဆိုထားသည်။",
    "url": "https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638/",
    "published": "2026-12-14T02:30:19Z"
+  },
+  {
+   "id": "a-a19492a54af955",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Forty Indian coal miners feared trapped after mine explosion",
+   "title_my": "အိန္ဒိယကျောက်မီးသွေးသတ္တုတွင်း ပေါက်ကွဲမှုကြောင့် သတ္တုတွင်းလုပ်သား ၄၀ ဦး ပိတ်မိနေစိုးရိမ်ရ",
+   "summary_my": "အနောက်ဘင်္ဂလားပြည်နယ်တွင် တနင်္ဂာနေ့ညနေပိုင်းက ပေါက်ကွဲမှုဖြစ်ပွားပြီးနောက် ကယ်ဆယ်ရေးလုပ်ငန်းများ လုပ်ဆောင်နေကြောင်း တာဝန်ရှိသူများက ပြောကြားခဲ့ပြီး ဒေသတွင်းသတင်းဌာနများက လူ ၂ ဦး သေဆုံးကြောင်း ဖော်ပြခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+   "published": "2026-12-14T02:15:28Z"
+  },
+  {
+   "id": "a-e20abc74a2f11a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli teens confronted after spitting at Armenian monastery",
+   "title_my": "အာမေးနီးယားကျောင်းဝင်းကို တံတွေးထွေးခဲ့သည့် အစ္စရေးဆယ်ကျော်သက်များ ရင်ဆိုင်ဖြေရှင်းရ",
+   "summary_my": "ဂျေရုဆလင်မြို့ရှိ St. James ကျောင်းတော်တွင် အစ္စရေးဆယ်ကျော်သက်နှစ်ဦးက တံတွေးထွေးနေသည်ကို ဗီဒီယိုဖိုင်တွင် တွေ့ရှိရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss",
+   "published": "2026-12-14T02:12:27Z"
+  },
+  {
+   "id": "a-cd4ae406b263e0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Le Pen’s curious far-right campaign in France’s far-flung Mayotte",
+   "title_my": "ပြင်သစ်နိုင်ငံ၏ အလှမ်းဝေးသော မာယော့ကျွန်းတွင် လီပန်၏ ထူးဆန်းသော လက်ယာစွန်း မဲဆွယ်စည်းရုံးမှု",
+   "summary_my": "ပြင်သစ်လက်ယာစွန်းခေါင်းဆောင် မာရင်း လီပန်သည် မာယော့ကျွန်းသို့ သွားရောက်လည်ပတ်စဉ် စာရွက်စာတမ်းအထောက်အထားမရှိသော ရွှေ့ပြောင်းနေထိုင်သူများကို ပြင်းပြင်းထန်ထန် ဝေဖန်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/le-pens-curious-far-right-campaign-in-frances-far-flung-mayotte?traffic_source=rss",
+   "published": "2026-12-14T02:10:26Z"
   },
   {
    "id": "a-c4d91552f7b91a",
@@ -2960,46 +3000,6 @@
    "summary_my": "ပွဲတော်ရာသီ ပရဟိတစက်ဘီးစီးရန်အတွက် ဆန်တာကလော့စ်ဝတ်စုံဝတ်ဆင်ထားသူ ၁၀၀၀ နီးပါးသည် ဗဟိုလန်ဒန်မြို့လမ်းမများပေါ်သို့ ထွက်လာခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss",
    "published": "2026-12-13T01:44:50Z"
-  },
-  {
-   "id": "a-7e6d0a9328898f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "How to keep your parcels safe from thieves ahead of Christmas",
-   "title_my": "ခရစ္စမတ်မတိုင်မီ သင့်ပါဆယ်ထုပ်များကို ခိုးဆိုးလုနှိုက်တို့ထံမှ မည်သို့ ကာကွယ်ရမည်နည်း",
-   "summary_my": "အိမ်တံခါးဝရှိ ပါဆယ်ထုပ်များ ခိုးယူခံရခြင်းမှ ကာကွယ်ရန်နှင့် ပါဆယ်ထုပ် ပျောက်ဆုံးပါက မည်သို့လုပ်ဆောင်ရမည်ကို ကျွမ်းကျင်သူများက အကြံပြုထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
-   "published": "2026-12-13T01:30:35Z"
-  },
-  {
-   "id": "a-e589fd9e882453",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Ohio State WR Smith adds Heisman Trophy to distinguished résumé",
-   "title_my": "Ohio State အသင်းမှ WR Smith သည် ၎င်း၏ ဂုဏ်ယူဖွယ်မှတ်တမ်းတွင် Heisman Trophy ဆုကို ထပ်လောင်းရရှိ",
-   "summary_my": "စံချိန်တင် Ohio State တိုက်စစ်ကစားသမား Jeremiah Smith သည် စနေနေ့က Heisman Trophy ဆုကို ရရှိခဲ့ခြင်းဖြင့် ၎င်း၏မှတ်တမ်းတွင် ဂုဏ်ပြုဆုတစ်ခု ထပ်မံဆွတ်ခူးနိုင်ခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume",
-   "published": "2026-12-13T01:29:00Z"
-  },
-  {
-   "id": "a-b67b8103d75034",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Who will hoist the Heisman in 2027? A way-too-early list",
-   "title_my": "၂၀၂၇ ခုနှစ်တွင် Heisman ဆုကို မည်သူ ရရှိမည်နည်း။ အစောပိုင်း ခန့်မှန်းစာရင်း",
-   "summary_my": "ကောလိပ်ဘောလုံးပွဲ၏ အမြင့်ဆုံး တစ်ဦးချင်းဆုအတွက် လာမည့်ရာသီတွင် အလားအလာအရှိဆုံး ပြိုင်ဘက်များကို ကျွန်ုပ်တို့ သုံးသပ်ထားသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50744698/way-too-early-look-2027-heisman-trophy-race",
-   "published": "2026-12-13T01:28:55Z"
-  },
-  {
-   "id": "a-98d875e17cfd85",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Zero A.D.: The Birth of Christ’ Review: A Handsome but Dreary Nativity Story",
-   "title_my": "‘Zero A.D.: The Birth of Christ’ သုံးသပ်ချက် - ရုပ်ထွက်ကောင်းသော်လည်း ငြီးငွေ့စရာကောင်းသော ခရစ္စမတ်ဇာတ်လမ်းတစ်ပုဒ်",
-   "summary_my": "တနင်္ဂနွေကျောင်း သရုပ်ဖော်ပွဲများမှ ခရစ္စမတ်ဇာတ်လမ်းများကို မရبعသေးသော ခရစ်ယာန်မိသားစုများအတွက် ဤဇာတ်ကားက နောက်ထပ် အတွေ့အကြုံသစ်တစ်ခုကို ပေးစွမ်းမည်ဖြစ်ပြီး သမ္မာကျမ်းစာ ဒရာမာများနှင့် PG-13 အဆင့်ရှိ အကြမ်းဖက်မှု အနည်းငယ်ပါဝင်သည်။",
-   "url": "https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/",
-   "published": "2026-12-13T01:21:09Z"
   }
  ]
 }
