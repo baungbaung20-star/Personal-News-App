@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-14T21:31:56Z",
+ "updated": "2026-12-14T22:01:54Z",
  "articles": [
+  {
+   "id": "a-7b20c8fa65c988",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Kodiak launches daily driverless freight runs in Texas",
+   "title_my": "တက္ကဆัสပြည်နယ်တွင် Kodiak သည် လူမပါဘဲ နေ့စဉ်ကုန်တင်ယာဉ်များကို စတင်ပြေးဆွဲ",
+   "summary_my": "Kodiak AI သည် ဒယ်လာနှင့် ဟူสตန်မြို့ကြားရှိ Ikea အတွက် လူမပါဘဲ ကုန်တင်ယာဉ်များကို အများပြည်သူသုံး အဝေးပြလမ်းမကြီးများပေါ်တွင် စတင်ပြေးဆွဲနေပြီဖြစ်သည်။ ဒီဇင်ဘာ 5 ရက်နေ့တွင် ပထမဆုံးအကြိမ်အဖြစ် စတင်ပြေးဆွဲခဲ့ပြီး နှစ်ပေါင်း 4 ကြာ စမ်းသပ်မှုများကို ဖြတ်သန်းခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+   "published": "2026-12-14T22:00:00Z"
+  },
+  {
+   "id": "a-08b6be0c3841e5",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "John Travolta to Be Honored by Princess Grace Foundation (EXCLUSIVE) – Film News in Brief",
+   "title_my": "John Travolta ကို Princess Grace Foundation မှ ဂုဏ်ပြုမည်",
+   "summary_my": "အနုပညာလောကအတွက် ပံ့ပိုးကူညီမှုများကို အသိအမှတ်ပြုသည့်အနေဖြင့် Princess Grace Foundation-USA က John Travolta အား Prince Rainier III ဆုဖြင့် ဂုဏ်ပြုမည်ဖြစ်သည်။ သူ၏ ရုပ်ရှင်သက်တမ်းတစ်လျှောက် Pulp Fiction နှင့် Saturday Night Fever ကဲ့သို့သော နာမည်ကြီးဇာတ်ကားများတွင် ပါဝင်သရုပ်ဆောင်ခဲ့သည်။",
+   "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-14-2026-1236973926/",
+   "published": "2026-12-14T21:59:33Z"
+  },
+  {
+   "id": "a-26cb4de7790c66",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Noah Kahan, Olivia Rodrigo, Chappell Roan Give Support to Massachusetts Ticket Resale Cap Bill",
+   "title_my": "Noah Kahan, Olivia Rodrigo နှင့် Chappell Roan တို့က မက်ဆာချူးဆက် လက်မှတ်ပြန်လည်ရောင်းချခွင့် ကန့်သတ်ဥပဒေကို ထောက်ခံ",
+   "summary_my": "Billie Eilish, Mitski, Public Enemy နှင့် Tears for Fears အပါအဝင် အနုပညာရှင် 250 ကျော်သည် Great Divide Act ကို ထောက်ခံလက်မှတ်ရေးထိုးခဲ့ကြသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/noah-kahan-olivia-rodrigo-chappell-roan-great-divide-bill-1235675960/",
+   "published": "2026-12-14T21:54:43Z"
+  },
+  {
+   "id": "a-702d2868e612ac",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US and India announce trade deal at G20 summit",
+   "title_my": "G20 ထိပ်သီးဆွေးနွေးပွဲတွင် အမေရိကန်နှင့် အိန္ဒိယတို့ ကုန်သွယ်ရေးသဘောတူညီချက်ကို ကြေညာ",
+   "summary_my": "ဤသဘောတူညီချက်သည် လနဲ့ချီ၍ ပြင်ဆင်ခဲ့ခြင်းဖြစ်ပြီး လာမည့်ငါးနှစ်အတွင်း အိန္ဒိယနိုင်ငံက ဒေါ်လာ 500 ဘီလီယံတန်ဖိုးရှိ ကုန်ပစ္စည်းများကို ဝယ်ယူသွားမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
+   "published": "2026-12-14T21:47:25Z"
+  },
+  {
+   "id": "a-8db8fa4c16d310",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Don Garber says Netflix World Cup deal encapsulates ‘disruptive’ sports media environment",
+   "title_my": "Netflix ၏ ကမ္ဘာ့ဖလားသဘောတူညီချက်သည် အားကစားမီဒီယာဈေးကွက်ကို ပြောင်းလဲစေသည်ဟု Don Garber ပြောကြား",
+   "summary_my": "ကမ္ဘာ့ဖလားပြိုင်ပွဲ၏ အမေရိကန်ထုတ်လွှင့်ခွင့်ကို Netflix က ရရှိခဲ့ခြင်းသည် အားကစားမီဒီယာကဏ္ဍတွင် အပြောင်းအလဲများစွာ ဖြစ်ပေါ်နေကြောင်း ပြသနေသည့် သာဓကကောင်းတစ်ခုဖြစ်သည်ဟု MLS ကော်မရှင်နာ Don Garber က ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
+   "published": "2026-12-14T21:46:13Z"
+  },
+  {
+   "id": "a-7153cafbc1b409",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Cruz Hewitt handed Australian Open wildcard for ‘dream’ grand slam debut",
+   "title_my": "အစဥ်အလာကြီးမားသည့် Australian Open ပြိုင်ပွဲအတွက် Cruz Hewitt ကို ဝိုင်းဒ်ကတ် ပေးအပ်",
+   "summary_my": "ဒဏ္ဍာရီလာ Lleyton ၏သားဖြစ်သူ Cruz Hewitt သည် 2027 Australian Open ပြိုင်ပွဲတွင် ပထမဆုံးအကြိမ် ပါဝင်ယှဉ်ပြိုင်ခွင့်ရရှိသွားပြီဖြစ်သည်။ ၎င်းသည် အခြားသော ကစားသမားများနှင့်အတူ အဓိကပြိုင်ပွဲအတွက် ရွေးချယ်ခံခဲ့ရခြင်း ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/15/cruz-hewitt-australian-open-tennis-wildcard-grand-slam-debut",
+   "published": "2026-12-14T21:45:26Z"
+  },
+  {
+   "id": "a-f28e5f7f4250af",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Harry Brook’s request to pursue £3.9m Pakistan T20 league deal rejected by ECB",
+   "title_my": "ਪಾકિસ્તાਨ T20 ਲੀਗ သဘောတူညီချက်အတွက် Harry Brook ၏ တောင်းဆိုမှုကို ECB ပယ်ချ",
+   "summary_my": "Multan Sultans အသင်းနှင့် ဒေါ်လာ 5 သန်းကျော် တန်ဖိုးရှိသော စာချုပ်ချုပ်ဆိုရန် Harry Brook ၏ တောင်းဆိုမှုကို England and Wales Cricket Board က ပယ်ချခဲ့သည်။ အဆိုပါ ကမ်းလှမ်းချက်သည် ကောင်တီရာသီနှင့် တိုက်ဆိုင်နေသောကြောင့် ECB က ယခုကဲ့သို့ ဆုံးဖြတ်ခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
+   "published": "2026-12-14T21:45:01Z"
+  },
+  {
+   "id": "a-d885657d6c5cc7",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Stylish people are hard to shop for – the 21 best gifts guaranteed to please",
+   "title_my": "စတိုင်လ်ကျသူများအတွက် လက်ဆောင်ဝယ်ရန် ခက်ခဲချိန်တွင် အကောင်းဆုံးလက်ဆောင် 21 မျိုး",
+   "summary_my": "လှပသော အိမ်တွင်းအလှဆင်ပစ္စည်းများနှင့် အသုံးအဆောင်ပစ္စည်းများကို နှစ်သက်သူများအတွက် အကောင်းဆုံးလက်ဆောင်ရွေးချယ်စရာများကို ဖော်ပြထားပါသည်။ ခရစ္စမတ်နှင့် နှစ်သစ်ကူးရာသီများအတွက် လက်ဆောင်ရွေးချယ်ရခက်နေသူများအတွက် အထောက်အကူဖြစ်စေမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/thefilter-us/2026/dec/01/best-stylish-home-design-gift-ideas",
+   "published": "2026-12-14T21:42:58Z"
+  },
+  {
+   "id": "a-23e05a0a597a8d",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+   "title_my": "အပြင်းထန်ဆုံး Windows လုံခြုံရေး အားနည်းချက်များထဲမှ တစ်ခုကို ဆက်လက် တိုက်ခိုက်ခံနေရ",
+   "summary_my": "NemesIIS ၏ နောက်ဆက်တွဲ သက်ရောက်မှုများသည် ဆက်လက် ရှိနေဆဲ ဖြစ်သည်။",
+   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+   "published": "2026-12-14T21:38:06Z"
+  },
+  {
+   "id": "a-2a6db78d635524",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
+   "title_my": "ဘေရွတ်ဆိပ်ကမ်း ပေါက်ကွဲမှုအတွက် လက်ဘနွန်တရားသူကြီး အရေးယူဆောင်ရွက်၊ မည်သူတို့ တာဝန်ရှိနိုင်သနည်း",
+   "summary_my": "ဆိုးရွားလှသည့် ပေါက်ကွဲမှုကြီး ဖြစ်ပွားပြီးနောက် ၆ နှစ်အကြာတွင် ဖိအားများနှင့် ရင်ဆိုင်နေရသော တရားသူကြီးက အလွန်အမင်း အရေးကြီးသည့် ဤအမှုအတွက် ခေါ်စာများစွာ ထုတ်ပြန်ထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
+   "published": "2026-12-14T21:30:34Z"
+  },
   {
    "id": "a-c158a0967d8e1e",
    "source": "Variety",
@@ -20,6 +120,26 @@
    "summary_my": "ဩစတြေးလျဂီတပညာရှင်၏အဖွဲ့သည် အဆိုတော် Doechii ၏ 2025 ခုနှစ်တွင် ထွက်ရှိခဲ့သည့် Anxiety သီချင်းနှင့်ပတ်သက်၍ မူပိုင်ခွင့်ချိုးဖောက်မှုဖြင့် တရားစွဲဆိုထားသည်။",
    "url": "https://www.rollingstone.com/music/music-news/gotye-doechii-somebody-that-you-used-lawsuit-explained-1235675692/",
    "published": "2026-12-14T21:29:46Z"
+  },
+  {
+   "id": "a-9e8863d4cbefc2",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+   "title_my": "SpaceX ၏ နောက်လာမည့် Starship ဂြိုလ်တုယာဉ် ပျံသန်းမှုတွင် ပင်မစက်များကို ၁ စက္ကန့် ပိုစော၍ ပိတ်မည်",
+   "summary_my": "ဒုံးပျံတွန်းကန်အားပေးစက်သည် လောင်စာအကြွင်းအကျန်အနည်းငယ်ဖြင့် ဆင်းသက်ရန် ရည်ရွယ်ထားသည်။",
+   "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+   "published": "2026-12-14T21:28:02Z"
+  },
+  {
+   "id": "a-544edf2a914dc7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "EU’s Kallas headed to Israel for talks with new gov’t on potential reset",
+   "title_my": "အီးယူ၏ Kallas သည် အစိုးရသစ်နှင့် ဖြစ်နိုင်ခြေရှိသော ဆက်ဆံရေးအသစ် တည်ဆောက်ရန် ဆွေးနွေးရန် အစ္စရေးသို့ ထွက်ခွာ",
+   "summary_my": "ဂါဇာနှင့် အနောက်ဘက်ကမ်းမြောင်ဒေသတို့နှင့် ပတ်သက်၍ အစ္စရေးအစိုးရသစ်၏ ပထမဆုံး လက္ခဏာများသည် အပြုသဘောဆောင်ကြောင်း အီးယူ၏ ထိပ်တန်းသံတမန်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss",
+   "published": "2026-12-14T21:27:46Z"
   },
   {
    "id": "a-3d6433f5d2dc10",
@@ -2022,6 +2142,16 @@
    "published": "2026-12-14T12:36:25Z"
   },
   {
+   "id": "a-57787548e93868",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+   "title_my": "ဘီပီ (BP) သည် နှစ် ၆၀ အကြာတွင် မြောက်ပင်လယ်မှ ထွက်ခွာရန် ဒေါ်လာ ၃.၆ ဘီလီယံ သဘောတူညီချက် ရရှိ",
+   "summary_my": "ဤလုပ်ရပ်သည် ဗြိတိန်၏ စွမ်းအင် မဟာဗျူဟာနှင့် ၎င်း၏ ရေနံနှင့် သဘာဝဓာတ်ငွေ့ လုပ်ငန်း၏ အနာဂတ်နှင့် ပတ်သက်၍ ဆွေးနွေးမှုအသစ်များကို ဖြစ်ပေါ်စေဖွယ် ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+   "published": "2026-12-14T12:31:22Z"
+  },
+  {
    "id": "a-eea6a946f127b6",
    "source": "The Guardian",
    "category": "sport",
@@ -2870,136 +3000,6 @@
    "summary_my": "ဆစ်ဒနီမြို့၏ ဘွန်ဒီကမ်းခြေတွင် ရေကူးကယ်ဆယ်ရေးသမားများသည် ဟန်နူကာ လူသတ်ပွဲ တစ်နှစ်ပြည့် အထိမ်းအမှတ်အဖြစ် ခေတ္တရပ်တန့် ဂါရဝပြုခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss",
    "published": "2026-12-14T06:04:00Z"
-  },
-  {
-   "id": "a-1f03cc2c76e6d0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch Joanne Young in BBC interview: 'I could have died'",
-   "title_my": "ဘီဘီစီနှင့် အင်တာဗျူးတွင် ဂျိုအန် ယန်းက 'ငါ သေဆုံးသွားနိုင်တယ်' ဟု ပြောကြားချက်ကို ကြည့်ရှုပါ",
-   "summary_my": "ထိုမိခင်က ခင်ပွန်းဖြစ်သူ၏ လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားလုပ်မှုကို မည်သည့်အခါကမျှ မသံသယဝင်ခဲ့ကြောင်းနှင့် မိမိကြုံတွေ့ခဲ့ရသည်များမှာ \"မည်သူမဆို ဖြစ်လာနိုင်သည်\" ဟု BBC Newsnight သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o",
-   "published": "2026-12-14T06:02:20Z"
-  },
-  {
-   "id": "a-d594ff97f5b4dc",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Best films of 2026 in the UK: No 5 – Possible Love",
-   "title_my": "ယူကေရှိ ၂၀၂၆ ခုနှစ်၏ အကောင်းဆုံးရုပ်ရှင်များ - နံပါတ် ၅ - Possible Love",
-   "summary_my": "လီချန်းဒေါင်း၏ တတိယမြောက်ဇာတ်ကားသည် လူတို့သည် လောကကြီးကြောင့် စိတ်ပျက်ရခြင်းနှင့် သိမ်မွေ့သော ပျော်ရွှင်မှုများကို ကြုံတွေ့ရသည့်အခါ ဖြစ်ပျက်သမျှကို စူးစမ်းဖော်ပြထားခြင်း ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/14/best-films-of-2026-in-the-uk-no-5-possible-love",
-   "published": "2026-12-14T06:00:26Z"
-  },
-  {
-   "id": "a-55dc8923bf31ad",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Joanne Young tells BBC her 13-year drug-rape ordeal 'could happen to anybody'",
-   "title_my": "ဂျိုအန်ယန်းက သူမ၏ အသက် 13 နှစ်အရွယ် မူးယစ်ဆေးသုံး အဓမ္မပြုကျင့်ခံရမှုသည် မည်သူမဆိုနှင့် ကြုံရနိုင်သည်ဟု BBC သို့ ပြောကြား",
-   "summary_my": "BBC Newsnight နှင့် သီးသန့်အင်တာဗျူးတွင် ဂျိုအန်ယန်းက သူမ၏ 20 နှစ်တာ အိမ်ထောင်ရေးသည် ယခင်က \"ပျော်စရာကောင်းသည်\" ဟု ထင်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3grek95n90xo",
-   "published": "2026-12-14T06:00:13Z"
-  },
-  {
-   "id": "a-fc2d0628ceda8a",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Landslip leaves 3ft cracks on fast-eroding coast",
-   "title_my": "ကမ်းရိုးတန်း ပြိုကျမှုကြောင့် မြေနိမ့်ပိုင်းတွင် 3 ပေခန့် အကွာအဝေးထိ အက်ကြောင်းများ ဖြစ်ပေါ်",
-   "summary_my": "အယ်လ်ဘရို လမ်းသည် နေရာအချို့တွင် ပြိုကျသွားခဲ့သော်လည်း ဒေသခံများကမူ ထိုပြဿနာနှင့် \"ရှင်သန်နေထိုင်ရန် ရင်းနှီးပြီးသား\" ဖြစ်နေပြီဟု ဆိုကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro",
-   "published": "2026-12-14T05:59:52Z"
-  },
-  {
-   "id": "a-03467cb53e8b45",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran claims drone attack on Kuwaiti airbase",
-   "title_my": "ကူဝိတ်လေတပ်စခန်းကို ဒရုန်းဖြင့် တိုက်ခိုက်ခဲ့ကြောင်း အီရန်က ကြေညာ",
-   "summary_my": "ကူဝိတ်နိုင်ငံရှိ Ali Al Salem လေတပ်စခန်းကို အမေရိကန်ဒရုန်းများ လမ်းညွှန်ရန်အတွက် အသုံးပြုနေကြောင်း အီရန်တော်လှန်ရေးအစောင့်တပ်ဖွဲ့ (IRGC) က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-   "published": "2026-12-14T05:35:32Z"
-  },
-  {
-   "id": "a-8506576c0e66d0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "How anti-Muslim hatred was made respectable in the US",
-   "title_my": "အမေရိကန်တွင် မွတ်ဆလင်ဆန့်ကျင်ရေး အမုန်းတရားများကို မည်သို့ လက်ခံလာကြစေခဲ့သနည်း",
-   "summary_my": "အမေရိကန် မွတ်ဆလင်များအပေါ် ဦးတည်သော အကြမ်းဖက်မှုများကို မွတ်ဆလင်ဆန့်ကျင်ရေး အမုန်းတရား သာမန်ဖြစ်လာခြင်းမှ ခွဲထုတ်၍ မရနိုင်ပါ။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/14/how-anti-muslim-hatred-was-made-respectable-in-the-us?traffic_source=rss",
-   "published": "2026-12-14T05:32:24Z"
-  },
-  {
-   "id": "a-29451a333d11bf",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
-   "title_my": "G20 မိုင်ယာမီ ထိပ်သီးအစည်းအဝေး- မည်သူတွေ တက်ရောက်မည်နည်း၊ မည်သူတွေ မတက်ရောက်ဘဲ အစီအစဉ်တွင် မည်သည့်အချက်များ ပါဝင်သနည်း",
-   "summary_my": "ပါဝင်ခွင့်မရသည့် နိုင်ငံများနှင့် နိုင်ငံတကာ အဖွဲ့အစည်းများအပေါ် အငြင်းပွားမှုများ ဖြစ်ပွားနေစဉ် ထရမ့်က ကမ္ဘာ့ခေါင်းဆောင်များကို လက်ခံတွေ့ဆုံခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
-   "published": "2026-12-14T05:31:51Z"
-  },
-  {
-   "id": "a-6b1b6b07eb04bb",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Coulson's unconventional route to darts' biggest stage",
-   "title_my": "ဒတ်စ်ကစားသမား Coulson ၏ ထူးခြားသော အောင်မြင်မှုလမ်းကြောင်း",
-   "summary_my": "Derek Coulson သည် World Darts Championship သို့ ထူးခြားသောနည်းလမ်းဖြင့် ရောက်ရှိလာခဲ့ပြီး ဝေလနိုင်ငံသားတစ်ဦးဖြစ်သူ သူသည် Rob Cross နှင့် ပွဲဦးထွက်ယှဉ်ပြိုင်ရမည့်အပေါ် မျှော်လင့်ချက်ထားရှိသည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/ckvg2494gn34o",
-   "published": "2026-12-14T05:18:16Z"
-  },
-  {
-   "id": "a-256272414ee05e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Death tolls rises after earthquake hits northwest China",
-   "title_my": "တရုတ်နိုင်ငံ အနောက်မြောက်ပိုင်းတွင် ငလျင်လှုပ်ခတ်မှုကြောင့် သေဆုံးသူအရေအတွက် မြင့်တက်လာ",
-   "summary_my": "တရုတ်နိုင်ငံ အနောက်မြောက်ပိုင်း ဂါ့န်ဆူပြည်နယ်တွင် ရစ်ချ်စကေး ၅.၈ အဆင့်ရှိ ငလျင်လှုပ်ခတ်ခဲ့ရာ လူ ၆၀ ကျော် သေဆုံးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
-   "published": "2026-12-14T05:17:33Z"
-  },
-  {
-   "id": "a-de2735d5bafec1",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Uncapped Owen fuelled by tough month with Wales",
-   "title_my": "ဝေလအသင်းနှင့် ခက်ခဲခဲ့ရသည့် တစ်လတာကာလကြောင့် ဇွဲထက်လာသူ အိုဝင်",
-   "summary_my": "ဝေလအသင်း၏ နိုင်ငံများချန်ပီယံရှစ် လူစာရင်းတွင် ပါဝင်ခဲ့ပြီးနောက် နဂါးအသင်းမှ ဗဟိုခံစစ်ကစားသမား အန်နရိုအိုဝင်က ပိုမိုအောင်မြင်လိုစိတ် ပြင်းပြနေသည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9143dnnp00lo",
-   "published": "2026-12-14T05:17:06Z"
-  },
-  {
-   "id": "a-dbca27633f25e1",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-   "title_my": "APOD - ၂၀၂၆ ဒီဇင်ဘာ ၁၄ - ဆယ်ဂတ် နက်ဗျူလာ၏ အတောင်ပံများ",
-   "summary_my": "စကြာဝဠာကို ဖော်ထုတ်လေ့လာကြပါစို့။ ကျွန်ုပ်တို့၏ စိတ်ဝင်စားစရာကောင်းသော စကြာဝဠာမှ ထူးခြားသည့် ပုံရိပ်တစ်ခုကို ပညာရှင် နက္ခတ္တဗေဒပညာရှင် ရေးသားထားသော အကျဉ်းချုပ်ရှင်းလ={()}",
-   "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-   "published": "2026-12-14T05:05:00Z"
-  },
-  {
-   "id": "a-64de63d94641a3",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Josh Allen erupts in second half to key comeback Bills victory over Packers",
-   "title_my": "ပက်ကာစ်အသင်းကို ဒုတိယပိုင်းတွင် အနိုင်ယူခဲ့သည့် ပွဲ၌ ဘားလ်စ်အသင်းအတွက် ဂျော့ရှ်အလန် ခြေစွမ်းပြခဲ့",
-   "summary_my": "ဘားလ်စ်အသင်းသည် ဂရင်းဘေးမြို့၌ ရမှတ်သုံးဆယ်ကွာဟချက်ကို ဆက်တိုက်တို့ပါ့ချ်သွင်းယူကာ အနိုင်ရရှိခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love",
-   "published": "2026-12-14T05:01:24Z"
-  },
-  {
-   "id": "a-15b37a160d4dbd",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Record Heat in California’s Coastal Waters",
-   "title_my": "ကယ်လီဖိုးနီးယား ကမ်းရိုးတန်းရေပြင်တွင် အပူချိန်စံချိန်တင် မြင့်တက်",
-   "summary_my": "ရေပြင်အပူချိန် စံချိန်တင်မြင့်တက်လာခြင်းမှာ အယ်လ်နီညို ရာသီဥတု ဖြစ်ပေါ်လာခြင်းနှင့် ရေပြင်အပူလှိုင်း ကြာမြင့်စွာ တိုက်ခတ်ခြင်းတို့ကြောင့် ဖြစ်သည်။",
-   "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-   "published": "2026-12-14T05:01:00Z"
   }
  ]
 }
