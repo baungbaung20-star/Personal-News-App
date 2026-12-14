@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-14T22:01:54Z",
+ "updated": "2026-12-14T22:31:36Z",
  "articles": [
+  {
+   "id": "a-0e00fd1b16d2fd",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Crystal Lake’ Renewed for Season 2 at Peacock",
+   "title_my": "Peacock တွင် Crystal Lake ဇာတ်လမ်းတွဲ Season 2 ထပ်မံရိုက်ကူးမည်",
+   "summary_my": "Friday the 13th ရဲ့ ရှေ့ပြေးဇာတ်လမ်းတွဲ Crystal Lake ကို Peacock မှာ Season 2 ထပ်မံရိုက်ကူးဖို့ ဆုံးဖြတ်လိုက်ပြီဖြစ်ကြောင်း Variety က ဖော်ပြပါတယ်။",
+   "url": "https://variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352/",
+   "published": "2026-12-14T22:30:00Z"
+  },
+  {
+   "id": "a-87e0f6205dd60c",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Christopher Nolan Does Not Put His Political Views into Films Because a ‘Movie Is Not a Disguise for Political Discourse’",
+   "title_my": "ခရစ္စတိုဖာနိုလန်သည် ရုပ်ရှင်သည် နိုင်ငံရေးဆွေးနွေးရန် ဖုံးကွယ်မှုမဟုတ်ဟုဆိုကာ ၎င်း၏နိုင်ငံရေးအမြင်များကို ရုပ်ရှင်ထဲတွင် ထည့်သွင်းလေ့မရှိ",
+   "summary_my": "သူ့ရဲ့ကိုယ်ပိုင်နိုင်ငံရေးအမြင်တွေကို ရုပ်ရှင်ထဲမှာ ဘယ်တော့မှ ထည့်သွင်းမှာမဟုတ်ဘူးလို့ ခရစ္စတိုဖာနိုလန်က Rolling Stone ကို ပြောကြားခဲ့ပါတယ်။ ပရိသတ်တွေ သုံးသပ်နေကြတဲ့ နိုင်ငံရေးအမြင်တွေဟာ အဲဒီခေတ်ကာလရဲ့ အခြေအနေတွေကို ဖော်ပြနေတာပဲ ဖြစ်ပါတယ်။",
+   "url": "https://variety.com/2026/film/news/christopher-nolan-bans-politics-movies-1236973829/",
+   "published": "2026-12-14T22:12:07Z"
+  },
+  {
+   "id": "a-96c988c8f1eb61",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger",
+   "title_my": "ടTottenham ကို အနိုင်ရပြီး Premier League အဆင့် ၆ သို့ တက်လှမ်းလာသည့် Hull",
+   "summary_my": "Hull အသင်းသည် အိမ်ကွင်းတွင် ရှုံးပွဲမရှိသေးသည့် စံချိန်ကို ဆက်လက်ထိန်းသိမ်းထားနိုင်ခဲ့ပြီး Tottenham ကို အနိုင်ရကာ အဆင့် ၆ သို့ တက်လှမ်းလာခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/14/hull-tottenham-premier-league-match-report",
+   "published": "2026-12-14T22:08:00Z"
+  },
+  {
+   "id": "a-4fe1687f11b385",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Lions’ Clark suspended after punching opponent and returning to field following ejection",
+   "title_my": "ပြိုင်ဘက်ကို ထိုးကြိတ်ပြီးနောက် ပွဲထုတ်ပယ်ခံခဲ့ရသည့် Lions အသင်းမှ ကလပ် အဆိုင်းအငံ့ခံရ",
+   "summary_my": "ဒီထရွိုက် လိုင်းယွန်းစ်အသင်းမှ ချပ်ခ်ကလပ်သည် တန်ဆီနီနှင့်ပွဲစဉ်တွင် ထိုးကြိတ်ခဲ့မှုကြောင့် တစ်ပွဲပွဲပယ်ခံခဲ့ရပြီး လစာလည်း ဖြတ်တောက်ခံခဲ့ရသည်။ သူသည် မင်နီဆိုးတား ဗိုက်ကင်းစ်နှင့်ပွဲစဉ်အပြီး တနင်္လာနေ့တွင် အသင်းလူစာရင်းသို့ ပြန်လည်ပါဝင်လာနိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/14/lions-clark-suspended-after-punching-opponent-and-returning-to-field-following-ejection",
+   "published": "2026-12-14T22:02:49Z"
+  },
+  {
+   "id": "a-f245953f05841c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "UK electric vehicle sales target to be cut by government",
+   "title_my": "ယူကေ၏ လျှပ်စစ်ကားရောင်းချမှု ပစ်မှတ်ကို အစိုးရက လျှော့ချမည်",
+   "summary_my": "ဓာတ်ဆီ သို့မဟုတ် ဒီဇယ်သုံး ကားအသစ်အသင်းများကို ၂၀၃၀ ခုနှစ်တွင် ရပ်တန့်ရန် စီစဉ်ထားပြီး ၂၀၃၅ ခုနှစ်တွင် ကားအသစ်အားလုံးသည် ကာဗွန်ထုတ်လွှတ်မှု မရှိရမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
+   "published": "2026-12-14T22:02:39Z"
+  },
   {
    "id": "a-7b20c8fa65c988",
    "source": "The Verge",
@@ -20,6 +70,26 @@
    "summary_my": "အနုပညာလောကအတွက် ပံ့ပိုးကူညီမှုများကို အသိအမှတ်ပြုသည့်အနေဖြင့် Princess Grace Foundation-USA က John Travolta အား Prince Rainier III ဆုဖြင့် ဂုဏ်ပြုမည်ဖြစ်သည်။ သူ၏ ရုပ်ရှင်သက်တမ်းတစ်လျှောက် Pulp Fiction နှင့် Saturday Night Fever ကဲ့သို့သော နာမည်ကြီးဇာတ်ကားများတွင် ပါဝင်သရုပ်ဆောင်ခဲ့သည်။",
    "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-14-2026-1236973926/",
    "published": "2026-12-14T21:59:33Z"
+  },
+  {
+   "id": "a-0ceaf712544155",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "David Alston’s sister remembers him as a hero after deadly mosque shooting",
+   "title_my": "ဗလီပစ်ခတ်မှုတွင် သေဆုံးသွားသော ဒေးဗစ် အယ်လ်စတန်၏ အစ်မဖြစ်သူက သူ့အား သူရဲကောင်းတစ်ဦးအဖြစ် အမှတ်ရနေဆဲဖြစ်",
+   "summary_my": "သူဟာ ကျွန်မရဲ့ သူရဲကောင်းပါပဲ၊ ကျွန်မရဲ့ ညီငယ်လေးပါပဲလို့ မီဝေါကီဗလီ ပစ်ခတ်မှုမှာ သေဆုံးသွားခဲ့တဲ့ အသက် ၂၁ နှစ်အရွယ် ဒေးဗစ် အယ်လ်စတန်ရဲ့ အစ်မဖြစ်သူက ပြောပါတယ်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/david-alstons-sister-remembers-him-as-a-hero-after-deadly-mosque-shooting?traffic_source=rss",
+   "published": "2026-12-14T21:58:15Z"
+  },
+  {
+   "id": "a-390fd8b0184a6b",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA Invites Media to Boeing’s Starliner Launch",
+   "title_my": "ဘိုးရင်း Starliner အလွှတ်တင်မည့်ပွဲအတွက် မီဒီယာများကို NASA ဖိတ်ကြား",
+   "summary_my": "အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်းသို့ NASA ၏ Boeing Starliner-1 မစ်ရှင် လွှတ်တင်ခြင်းအတွက် မီဒီယာ အသိအမှတ်ပြုလက်မှတ် လျှောက်ထားမှုကို ဖွင့်လှစ်ပေးလိုက်ပြီ ဖြစ်ပါတယ်။ NASA နှင့် Boeing တို့သည် Starliner-1 ဟုခေါ်သော အင်ဂျင်နီယာဆိုင်ရာ မစ်ရှင်အတွက် ၂၀၂၇ ခုနှစ် ဇန်နဝါရီလအစောပိုင်းတွင် CST-100 Starliner အာကာသယာဉ်ကို လွှတ်တင်ရန် ပြင်ဆင်နေကြသည်။",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "published": "2026-12-14T21:57:22Z"
   },
   {
    "id": "a-26cb4de7790c66",
@@ -240,6 +310,16 @@
    "summary_my": "ဖင်လန်သမ္မတ Alexander Stubb သည် G20 အစည်းအဝေးတွင် မိန့်ခွန်းပြောကြားစဉ် လာမည့် 6 လအတွင်း ဖြစ်ပွားလာနိုင်သည့် AI ဘေးအန္တရာယ်နှင့်ပတ်သက်၍ သတိပေးပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
    "published": "2026-12-14T21:09:00Z"
+  },
+  {
+   "id": "a-edf9e34f3c8648",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "PSG rival Arsenal for Nusa - Tuesday's gossip",
+   "title_my": "နူဆာအတွက် အာဆင်နယ်နှင့် PSG တို့ ယှဉ်ပြိုင်နေကြ - အင်္ဂါနေ့ သတင်းများ",
+   "summary_my": "အာဆင်နယ်အသင်းသည် RB Leipzig မှ အန်တိုနီ နူဆာကို ခေါ်ယူရန် ပါရတိုက်စိန်ဂျာမန်အသင်းနှင့် ယှဉ်ပြိုင်ရမည်ဖြစ်ပြီး ဗစ်တာ အိုဆီဟန်ကလည်း မန်ချက်စတာယူနိုက်တက်သို့ ပြောင်းရွှေ့ရန် စိတ်ဝင်စားနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo",
+   "published": "2026-12-14T21:06:44Z"
   },
   {
    "id": "a-09766f7137aace",
@@ -2920,86 +3000,6 @@
    "summary_my": "အဆိုပါ အကြမ်းဖက်မှုများသည် 2027 ခုနှစ် ဇန်နဝါရီလတွင် ကျင်းပမည့် သမ္မတရွေးကောက်ပွဲအတွက် စိုးရိမ်မှုများကို မြင့်တက်စေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
    "published": "2026-12-14T06:38:01Z"
-  },
-  {
-   "id": "a-9b61cbc25b5c74",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Would you charge guests for a Christmas meal?",
-   "title_my": "ခရစ္စမတ်ညစာအတွက် ဧည့်သည်တွေဆီက ပိုက်ဆံကောက်သင့်ပါသလား",
-   "summary_my": "ခရစ္စမတ်မှာ သူငယ်ချင်းများနှင့် မိသားစုတွေကို ဧည့်ခံခြင်းက ကုန်ကျစရိတ်များနိုင်ပါတယ်။ ကျွန်ုပ်တို့သည် လန်ဒန်မြို့သားများကို ကုန်ကျစရိတ် မည်ကဲ့သို့ မျှဝေခံစားကြကြောင်း မေးမြန်းထားပါသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c52e8yze8477o",
-   "published": "2026-12-14T06:25:50Z"
-  },
-  {
-   "id": "a-9b2e32c950b5e5",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Christmas easier for families in need thanks to donations, charity says",
-   "title_my": "လှူဒါန်းမှုများကြောင့် လိုအပ်နေသော မိသားစုများအတွက် ခရစ္စမတ်ပိုမိုလွယ်ကူလာသည်ဟု ပရဟိတအဖွဲ့ဆို",
-   "summary_my": "လန်ကက်ရှိုင်းယားရှိ ပရဟိတအဖွဲ့တစ်ဖွဲ့က ကလေးများအတွက် ခရစ္စမတ်လှူဒါန်းမှု ၁၀,၀၀၀ ကျော် လက်ခံရရှိထားကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6p3exg2kqgzo",
-   "published": "2026-12-14T06:22:02Z"
-  },
-  {
-   "id": "a-1eeb6be99054fb",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Andy was given HIV from infected blood aged seven – now he's got weeks to live",
-   "title_my": "အသက် ၇ နှစ်အရွယ်တွင် ရောဂါပိုးပါဝင်သော သွေးသွင်းခံခဲ့ရသည့် အန်ဒီသည် ယခုအခါ ရက်သတ္တပတ်အနည်းငယ်သာ အသက်ရှင်တော့မည်",
-   "summary_my": "ထိုဂီတပညာရှင်နှင့် လှုပ်ရှားဆောင်ရွက်သူသည် အသက် ၇ နှစ်အရွယ် ကလေးဆေးရုံတွင် ရှိစဉ်က ရောဂါပိုးပါဝင်သော သွေးများကို သွင်းခံခဲ့ရခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm70277e48j9o",
-   "published": "2026-12-14T06:21:45Z"
-  },
-  {
-   "id": "a-25892b5edbc3a0",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Transfer rumors, news: Chelsea eye Como defender to strengthen back line",
-   "title_my": "ကစားသမားခေါ်ယူရေးသတင်းများ - ချယ်ဆီးအသင်း နောက်တန်းကိုအားဖြည့်ရန် ကိုမိုနောက်ခံလူကို စောင့်ကြည့်နေ",
-   "summary_my": "ချယ်ဆီးအသင်းသည် နောက်တန်းကို အားဖြည့်ရန် ကိုမိုအသင်းမှ ဂျာကိုဘို ရာမွန်ကို မျက်စိကျနေသည်။ Transfer Talk တွင် နောက်ဆုံးရသတင်းများကို ဖော်ပြထားပါသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens",
-   "published": "2026-12-14T06:15:33Z"
-  },
-  {
-   "id": "a-693794088f7ca3",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Michael Sheen's theatre company has 'no money' to carry on without extra help",
-   "title_my": "Michael Sheen ၏ ပြဇာတ်ကုမ္ပဏီသည် အပိုအကူအညီမပါဘဲ ဆက်လက်ရပ်တည်ရန် 'ငွေကြေးမရှိ' ဟုဆို",
-   "summary_my": "သရုပ်ဆောင် Michael Sheen က ၎င်းသည် ကုမ္ပဏီအတွက် \"ပုံမှန်ဘဝကို ခေတ္တရပ်ဆိုင်းထားခဲ့ဖူးသည်\" ဟု ပြောကြားခဲ့သော်လည်း လက်ရှိအခြေအနေအတိုင်း ဆက်လက်ရပ်တည်နိုင်တော့မည်မဟုတ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o",
-   "published": "2026-12-14T06:11:01Z"
-  },
-  {
-   "id": "a-ea1691b2f10800",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Customers pay thousands for garden rooms that were never built",
-   "title_my": "ဥယျာဉ်အတွင်း အခန်းဆောက်လုပ်ရန် ပိုက်ဆံပေးချေထားသော်လည်း ဆောက်လုပ်ပေးခြင်းမရှိသည့်အတွက် ဝယ်ယူသူများနစ်နာ",
-   "summary_my": "ဥယျာဉ်အတွင်း အခန်းများဆောက်လုပ်ရန် ငွေကြေးထောင်ပေါင်းများစွာ ပေးချေထားသော်လည်း ဆောက်လုပ်ပေးခြင်းမရှိကြောင်း လူ 15 ဦးက BBC ၏ စုံစမ်းစစ်ဆေးမှုတွင် ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c60mdpy3w939o",
-   "published": "2026-12-14T06:09:15Z"
-  },
-  {
-   "id": "a-8e8ed3ac4ff198",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "The 50 best UK films of 2026",
-   "title_my": "၂၀၂၆ ခုနှစ်အတွက် အကောင်းဆုံး ယူကေဇာတ်ကား ၅၀",
-   "summary_my": "ရင်ဖိုစရာ သရဲကားများ၊ စိတ်နှလုံးကြေကွဲဖွယ် ဒရာမာများနှင့် ဧရာမ ဘီလူးဇာတ်ကားများ - ကျွန်ုပ်တို့၏ ဝေဖန်ရေးသမားများက ယူကေတွင် မကြာသေးမီက ထွက်ရှိခဲ့သည့် အကောင်းဆုံး ရုပ်ရှင်များကို ရွေးချယ်ထားပါသည်။",
-   "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
-   "published": "2026-12-14T06:06:00Z"
-  },
-  {
-   "id": "a-e304cb1f73215b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
-   "title_my": "ဟန်နူကာ လူသတ်ပွဲ နှစ်ပတ်လည်နေ့တွင် ဆစ်ဒနီမြို့၏ ဘွန်ဒီကမ်းခြေ၌ ဂါရဝပြု",
-   "summary_my": "ဆစ်ဒနီမြို့၏ ဘွန်ဒီကမ်းခြေတွင် ရေကူးကယ်ဆယ်ရေးသမားများသည် ဟန်နူကာ လူသတ်ပွဲ တစ်နှစ်ပြည့် အထိမ်းအမှတ်အဖြစ် ခေတ္တရပ်တန့် ဂါရဝပြုခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss",
-   "published": "2026-12-14T06:04:00Z"
   }
  ]
 }
