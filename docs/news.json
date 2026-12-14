@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-14T05:01:55Z",
+ "updated": "2026-12-14T05:31:36Z",
  "articles": [
+  {
+   "id": "a-256272414ee05e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Death tolls rises after earthquake hits northwest China",
+   "title_my": "တရုတ်နိုင်ငံ အနောက်မြောက်ပိုင်းတွင် ငလျင်လှုပ်ခတ်မှုကြောင့် သေဆုံးသူအရေအတွက် မြင့်တက်လာ",
+   "summary_my": "တရုတ်နိုင်ငံ အနောက်မြောက်ပိုင်း ဂါ့န်ဆူပြည်နယ်တွင် ရစ်ချ်စကေး ၅.၈ အဆင့်ရှိ ငလျင်လှုပ်ခတ်ခဲ့ရာ လူ ၆၀ ကျော် သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
+   "published": "2026-12-14T05:17:33Z"
+  },
+  {
+   "id": "a-de2735d5bafec1",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Uncapped Owen fuelled by tough month with Wales",
+   "title_my": "ဝေလအသင်းနှင့် ခက်ခဲခဲ့ရသည့် တစ်လတာကာလကြောင့် ဇွဲထက်လာသူ အိုဝင်",
+   "summary_my": "ဝေလအသင်း၏ နိုင်ငံများချန်ပီယံရှစ် လူစာရင်းတွင် ပါဝင်ခဲ့ပြီးနောက် နဂါးအသင်းမှ ဗဟိုခံစစ်ကစားသမား အန်နရိုအိုဝင်က ပိုမိုအောင်မြင်လိုစိတ် ပြင်းပြနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9143dnnp00lo",
+   "published": "2026-12-14T05:17:06Z"
+  },
   {
    "id": "a-14b937b280ea72",
    "source": "BBC News",
@@ -2980,26 +3000,6 @@
    "summary_my": "ယခုအပတ် SNL အစီအစဉ်၏ အစပိုင်းတွင် သမ္မတထရမ့် မပါရှိဘဲ အိမ်ဖြူတော်တွင် ကျင်းပသည့် ရုံးခန်းပါတီအကြောင်းကို ဟာသလုပ်တင်ဆက်ခဲ့သည်။ ထရမ့် မရှိတော့သည့်အတွက် အစိုးရအဖွဲ့ဝင်များက ပျော်ရွှင်နေကြသည်။",
    "url": "https://variety.com/2026/tv/news/snl-cold-open-aziz-ansari-kash-patel-colin-jost-hegseth-1236973296/",
    "published": "2026-12-13T04:55:21Z"
-  },
-  {
-   "id": "a-d9124c20c65bec",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "South Africa probing teen’s flight to Hong Kong without documents check",
-   "title_my": "တရားဝင်စာရွက်စာတမ်း စစ်ဆေးမှုမရှိဘဲ ဟောင်ကောင်သို့ ပျံသန်းခဲ့သည့် ဆယ်ကျော်သက်တစ်ဦးကို တောင်အာဖရိက စုံစမ်းစစ်ဆေးနေ",
-   "summary_my": "ဂျိုဟန်နက်စဘတ်မြို့မှ ထွက်ခွာသည့် လေယာဉ်ခရီးစဉ်အတွက် အဆိုပါ အသက် ၁၆ နှစ်အရွယ် လူငယ်သည် Check-in နှင့် လေယာဉ်ပေါ်တက်ရောက်သည့် လုပ်ငန်းစဉ်များကို ကျော်လွန်သွားခဲ့ကြောင်း တာဝန်ရှိသူများက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
-   "published": "2026-12-13T04:37:08Z"
-  },
-  {
-   "id": "a-f0dee5f1a90ce9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Haiti evacuates thousands from city near capital as forces battle gangs",
-   "title_my": "လက်နက်ကိုင်ဂိုဏ်းများနှင့် တိုက်ပွဲများဖြစ်ပွားနေသည့်အတွက် ဟေတီနိုင်ငံတွင် မြို့တော်အနီးရှိ လူထောင်ပေါင်းများစွာကို ဘေးလွတ်ရာသို့ ရွှေ့ပြောင်းပေးနေ",
-   "summary_my": "အဆိုပါမြို့ကို ထိန်းချုပ်ထားသည့် လက်နက်ကိုင်ဂိုဏ်းများကို နှိမ်နင်းရန် အယ်လ်ဆာဗေးဒอร์ တပ်ဖွဲ့ဝင်များ ရောက်ရှိလာပြီး ရက်ပိုင်းအကြာတွင် လူအစုလိုက်အပြုံလိုက် ထွက်ခွာမှုများ စတင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
-   "published": "2026-12-13T04:18:59Z"
   }
  ]
 }
