@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-14T15:36:45Z",
+ "updated": "2026-12-14T16:04:59Z",
  "articles": [
+  {
+   "id": "a-32665b38ad1766",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
+   "title_my": "VAR စနစ်က အငြင်းပွားဖွယ်ရာတွေ ပိုများလာစေပေမဲ့ တန်ဖိုးရှိပါ့မလား",
+   "summary_my": "Man City နှင့် Chelsea ပွဲစဉ်အတွင်း ဖြစ်ပျက်ခဲ့သည့် အခြေအနေများအရ ကွင်းအတွင်း ကြည့်ရှုသူများထက် ရုပ်သံမှ ကြည့်ရှုသူများကို ပိုမိုဦးစားပေးနေသကဲ့သို့ ဖြစ်နေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/14/is-var-worth-the-cost-perhaps-not",
+   "published": "2026-12-14T15:34:20Z"
+  },
+  {
+   "id": "a-706d66852db4ad",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia agrees additional holiday pause in hostilities against Ukraine",
+   "title_my": "ယူကရိန်းကို တိုက်ခိုက်မှုများ ခေတ္တရပ်ဆိုင်းရန် ရုရှားသဘောတူ",
+   "summary_my": "အမေရိကန်၏ ထောက်ခံမှုဖြင့် အပစ်အခတ်ရပ်စဲရေးများ ဆက်လက်ရှိနေသော်လည်း ငြိမ်းချမ်းရေး ကြိုးပမ်းမှုများမှာမူ တုံ့ဆိုင်းနေဆဲဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+   "published": "2026-12-14T15:31:27Z"
+  },
   {
    "id": "a-82a6cea3bf2c6a",
    "source": "CNBC",
@@ -10,6 +30,16 @@
    "summary_my": "ကုမ္ပဏီအနေဖြင့် ကုန်ပစ္စည်းလက်ကျန်များကို လျှော့ချရန်နှင့် ကုန်ကျစရိတ်များကို လျှော့ချရန် ကြိုးပမ်းသည့်အနေဖြင့် မြောက်အမေရိက တပ်ဆင်ရေးစက်ရုံများကို ကာလအမျိုးမျိုး ပိတ်ထားရန် စီစဉ်နေသည်။",
    "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
    "published": "2026-12-14T15:30:36Z"
+  },
+  {
+   "id": "a-6225b507d5fe1e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
+   "title_my": "အရှေ့လန်ဒန်ရှိ ဗလီများကို အစ္စလာမ်မုန်းတီးရေး တိုက်ခိုက်မှုပြုလုပ်သည့် ယူကရိန်းနိုင်ငံသား ထောင်ဒဏ်ကျခံရ",
+   "summary_my": "ရုရှားဘာသာစကားပြောသူတစ်ဦးက Telegram မှတစ်ဆင့် မိမိကို စည်းရုံးခဲ့ပြီး နံရံဆေးရေးပန်းချီများ ရေးဆွဲရန် ငွေပေးခဲ့ကြောင်း Illia Bilyk က ရဲတပ်ဖွဲ့ကို ထွက်ဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c63egqxd358no",
+   "published": "2026-12-14T15:28:58Z"
   },
   {
    "id": "a-841bfb967b9d51",
@@ -80,6 +110,36 @@
    "summary_my": "အိုင်ယာလန် နောက်တန်းကစားသမား ဂျိမ်းစ် မက်နာဘနီက The Ireland Rugby Social ပေါ့တ်ကာစ်တွင် ပြောကြားရာ၌ Nations Championship ဆောင်းဦးရာသီ ပွဲစဉ်များတွင် ပါဝင်ခွင့်ရခဲ့ခြင်းက နိုင်ငံတကာ ရပ်ဘီပွဲများတွင် ပိုမိုပါဝင်လိုစိတ်ကို ပိုမိုပြင်းထรန်လာစေခဲ့သည်ဟု ဆိုသည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6z0kzg7n1lno",
    "published": "2026-12-14T15:07:36Z"
+  },
+  {
+   "id": "a-6498bf0fc9d224",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Avengers: Doomsday’ Criticisms Won’t Change ‘Secret Wars’ Story, Say Directors: ‘We Know Where the Controversy Will Lie. Those Are Premeditated’",
+   "title_my": "‘Avengers: Doomsday’ အပေါ် ဝေဖန်မှုများကြောင့် ‘Secret Wars’ ဇာတ်လမ်းကို ပြောင်းလဲမည်မဟုတ်ဟု ဒါရိုက်တာများဆို",
+   "summary_my": "ရုပ်ရှင်အပေါ် ဝေဖန်မှုများ ထွက်ပေါ်လာမည်ကို ကြိုတင်သိရှိထားပြီးဖြစ်သော်လည်း ဇာတ်လမ်းကို ပြောင်းလဲရန် အစီအစဉ်မရှိကြောင်း ဒါရိုက်တာ ညီအစ်ကိုနှစ်ဦးက ပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/avengers-doomsday-criticisms-wont-change-secret-wars-plot-1236973801/",
+   "published": "2026-12-14T15:06:05Z"
+  },
+  {
+   "id": "a-33165176ec357b",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Rangers and Hibs face sanctions over use of flares",
+   "title_my": "မီးရှူးမီးပန်းများ အသုံးပြုမှုကြောင့် Rangers နှင့် Hibs အသင်းများ အရေးယူခံရဖွယ်ရှိ",
+   "summary_my": "Hampden ၌ ကျင်းပမည့် Premier Sports Cup ဗိုလ်လုပွဲမတိုင်မီ မီးရှူးမီးပန်းများ မသုံးစွဲကြရန် အသင်းနှစ်သင်းစလုံး၏ ပရိသတ်များကို သတိပေးထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckeq48p5v379o",
+   "published": "2026-12-14T15:02:39Z"
+  },
+  {
+   "id": "a-f1d5b1396a9107",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Spring Awakening review – beloved musical reawakens for an underpowered revival",
+   "title_my": "Spring Awakening ပြဇာတ်ပြန်လည်တင်ဆက်မှုမှာ အားနည်းချက်များရှိနေ",
+   "summary_my": "Tony ဆုရရှိခဲ့သည့် ဤပြဇာတ်သည် နယူးယောက်မြို့တွင် နှစ်ပေါင်းများစွာကြာပြီးနောက် ပြန်လည်ရောက်ရှိလာသော်လည်း အားနည်းချက်များစွာ ရှိနေသည်။",
+   "url": "https://www.theguardian.com/stage/2026/dec/14/spring-awakening-review",
+   "published": "2026-12-14T15:00:54Z"
   },
   {
    "id": "a-0dd01246287cc2",
@@ -290,6 +350,16 @@
    "summary_my": "အယူခံဝင်မှု မအောင်မြင်ပါက တရားစွဲဆိုရန် ကစားသမားဟောင်း Alex Hales က စဉ်းစားနေသည်။ ဤအရေးယူပိတ်ပင်မှုသည် ECB ၏ ကစားသမားများဆိုင်ရာ မူဝါဒအပေါ် တရားဝင် စိန်ခေါ်မှုတစ်ခု ဖြစ်လာနိုင်သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/14/ecb-legal-challenge-taliban-backed-afghan-t20-league-cricket-alex-hales",
    "published": "2026-12-14T14:21:04Z"
+  },
+  {
+   "id": "a-b88d188f56eb20",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "US dictionary picks 'agency' as word of year, inspired by AI anxiety",
+   "title_my": "AI နည်းပညာကြောင့် စိုးရိမ်မှုများ မြင့်တက်လာချိန်တွင် 'agency' စကားလုံးကို တစ်နှစ်တာ၏ အကောင်းဆုံးစကားလုံးအဖြစ် အမေရိကန်အဘိဓာန် ရွေးချယ်",
+   "summary_my": "AI နည်းပညာများ အထွတ်အထိပ်သို့ ရောက်ရှိလာချိန်တွင် 'agency' ဆိုသည်မှာ လူသားများနှင့် စက်များ ပူးတွဲပိုင်ဆိုင်သည့် စွမ်းရည်တစ်ခု ဖြစ်လာကြောင်း အမေရိကန် ဘာသာဗေဒပညာရှင်များက ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmg4690qy51po",
+   "published": "2026-12-14T14:20:27Z"
   },
   {
    "id": "a-61bb4b3ae5bc81",
@@ -2930,76 +3000,6 @@
    "summary_my": "Christina Ricci က James Bond ဇာတ်ကားများ၏ အမျိုးသမီးမုန်းတီးရေးဝါဒကို မနှစ်သက်သော်လည်း Denis Villeneuve ရိုက်ကူးမည့် ရုပ်ရှင်သစ်တွင် 007 အဖြစ် သရုပ်ဆောင်မည့် Robert Pattinson အတွက်မူ ဝမ်းမြောက်ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531/",
    "published": "2026-12-13T18:49:17Z"
-  },
-  {
-   "id": "a-1583d5d5a06305",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Jackson’s hat-trick and Alysson double help Aston Villa hit Coventry for six",
-   "title_my": "Jackson ၏ ဟတ်ထริက်နှင့် Alysson ၏ ဂိုးနှစ်ဂိုးကြောင့် Aston Villa အသင်း Coventry ကို ခြောက်ဂိုးပြတ်ဖြင့် အနိုင်ယူ",
-   "summary_my": "နွေရာကလပ်စံချိန်တင်ပြောင်းရွှေ့ကြေးဖြင့် ရောက်ရှိလာသည့် Nicolas Jackson က ဟတ်ထရิกသွင်းယူခဲ့ပြီး လူစားဝင်ကစားသမား Alysson ကလည်း နှစ်ဂိုးသွင်းယူပေးခဲ့သည်။ ဤကဲ့သို့ အနိုင်ရရှိမှုသည် Paris Saint-Germain အသင်းနှင့် ရလဒ်ကောင်းရယူနိုင်ခဲ့သော အသင်းအတွက် အကောင်းဆုံး ရက်သတ္တပတ်တစ်ပတ်ကို ပိုမိုတောက်ပစေခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/13/coventry-aston-villa-premier-league-match-report",
-   "published": "2026-12-13T18:47:04Z"
-  },
-  {
-   "id": "a-a53e858f3d3411",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-   "title_my": "Megaspeed ကို ဖော်ထုတ်ရာတွင် ကူညီပေးခဲ့သည့် DC အဖွဲ့က ၎င်းသည် ရေခဲတောင်ထိပ်ဖျားမျှသာဖြစ်ဟု ဆို",
-   "summary_my": "လူ 60 ပါဝင်သည့် DC အဖွဲ့က Megaspeed ကို ဖော်ထုတ်ရာတွင် ကူညီပေးခဲ့ပြီး ချစ်ပ် မှောင်ခိုကူးမှု ပြဿနာမှာ လူများထင်ထားသည်ထက် ပိုမိုကြီးမားကြောင်း ၎င်းတို့က ဆိုသည်။",
-   "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-   "published": "2026-12-13T18:46:34Z"
-  },
-  {
-   "id": "a-af1ce729597acb",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-   "title_my": "ဂါဇာဒေသခံများ၏ ဒုက္ခရောက်မှုသည် လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ ကပ်ဘေးတစ်ခုဖြစ်ကြောင်း အစ္စရေးနိုင်ငံခြားရေးဝန်ကြီးသစ် ပြောကြား",
-   "summary_my": "ယဲရ် လက်ပစ်သည် သူ၏ ပထမဆုံး အဓိကမိန့်ခွန်းတွင် ပါလက်စတိုင်းလူမျိုးများ၏ ခံစားနေရမှုများသည် အစ္စရေး၏ လုံခြုံရေးအတွက် မည်သည့်အရာမှ အထောက်အကူမပြုကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro",
-   "published": "2026-12-13T18:45:13Z"
-  },
-  {
-   "id": "a-e62b2868703e58",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Chawinga voted BBC Women's Footballer of the Year",
-   "title_my": "BBC ၏ အမျိုးသမီးဘောလုံးသမားဆုကို Chawinga ရရှိ",
-   "summary_my": "Kansas City Current နှင့် မာလာဝီ တိုက်စစ်မှူး Temwa Chawinga သည် BBC World Service ၏ ၂၀၂၆ ခုနှစ် အမျိုးသမီးဘောလုံးသမားဆုကို ဆွတ်ခူးရရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo",
-   "published": "2026-12-13T18:35:22Z"
-  },
-  {
-   "id": "a-ffc79d82eebb7a",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Carse in contention for England Test recall in South Africa after Lions display",
-   "title_my": "Lions အသင်းအတွက် ကောင်းမွန်သည့်ခြေစွမ်းပြသခဲ့ပြီးနောက် တောင်အာဖရိကနှင့် ကစားမည့် အင်္ဂလန် Test အသင်းတွင် Carse ပြန်လည်ပါဝင်လာနိုင်ချေရှိ",
-   "summary_my": "တောင်အာဖရိက A အသင်းနှင့် သရေကျခဲ့သည့်ပွဲတွင် အမြန်ဘိုလာဆာ Carse တစ်ဦး ပြန်လည်ပါဝင်လာခဲ့သည်။ အသက် 31 နှစ်အရွယ်ရှိ Brydon Carse သည် Test အသင်းတွင် ပြန်လည်နေရာရရန် သေချာသလောက်ရှိနေသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/13/brydon-carse-england-test-recall-south-africa-lions-cricket",
-   "published": "2026-12-13T18:31:30Z"
-  },
-  {
-   "id": "a-68a1924a95a18e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Title feels like a formality for Arsenal side yet to hit top gear",
-   "title_my": "အကောင်းဆုံးပုံစံ မပြသေးသော်လည်း Premier League ချန်ပီယံဆုအတွက် အာဆင်နယ်အသင်းအတွက် ပုံမှန်ကိစ္စတစ်ခုလို ဖြစ်နေ",
-   "summary_my": "အာဆင်နယ်အသင်းသည် ယခုအချိန်အထိ အကောင်းဆုံးပုံစံကို အပြည့်အဝ မပြသနိုင်သေးသော်လည်း ၎င်းတို့၏ ပရီးမီးယားလိဂ် ချန်ပီယံကာကွယ်မှုမှာ အဘယ်ကြောင့် ပုံမှန်ဖြစ်စဉ်တစ်ခုကဲ့သို့ ခံစားနေရပါသနည်း။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go",
-   "published": "2026-12-13T18:24:49Z"
-  },
-  {
-   "id": "a-d661e70ac7b797",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Aid pours in for survivors of Serbia’s deadly factory blasts",
-   "title_my": "ဆားဘီးယားနိုင်ငံရှိ စက်ရုံပေါက်ကွဲမှုဒဏ်သင့်ခဲ့ရသူများအတွက် အလှူငွေများနှင့် အကူအညီများ စီးဝင်လျက်ရှိ",
-   "summary_my": "ဘယ်ဂရိတ်အနီးရှိ စက်ရုံပေါက်ကွဲမှုများ ဖြစ်ပွားခဲ့ပြီးနောက် အားကစားရုံတစ်ရုံသည် ဒေသခံများ၏ ကြီးမားသော ကူညီကယ်ဆယ်ရေးလုပ်ငန်းများ၏ အဓိကဗဟိုချက်ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
-   "published": "2026-12-13T18:21:32Z"
   }
  ]
 }
