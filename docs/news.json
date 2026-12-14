@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-14T18:32:06Z",
+ "updated": "2026-12-14T19:01:47Z",
  "articles": [
+  {
+   "id": "a-5af862705e013e",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Sundance Movie ‘Here For the Weekend’ Scores Backing From Non-Profit Simbelle Productions",
+   "title_my": "Sundance ရုပ်ရှင် ‘Here For the Weekend’ က Simbelle Productions မှ ရန်ပုံငွေထောက်ပံ့မှုကို ရရှိ",
+   "summary_my": "အမျိုးသမီးဦးဆောင်သော Simbelle Productions အဖွဲ့အစည်းသည် Sundance သို့ သွားရောက်မည့် 'Here For the Weekend' ရုပ်ရှင်ကို ငွေကြေးထောက်ပံ့ပေးနေသည်။ ဤဇာတ်ကားကို ဂျိန်းကေစီ မိုဒါနိုက ရိုက်ကူးထားပြီး Palm Springs တွင် ရိုက်ကူးထားသော အချစ်ဟာသ ရုပ်ရှင်ကားတစ်ကား ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/news/sundance-movie-here-for-the-weekend-simbelle-productions-1236974102/",
+   "published": "2026-12-14T19:00:00Z"
+  },
+  {
+   "id": "a-d8e8c8551aa7cf",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Boeing to cut more than 800 workers in Washington state",
+   "title_my": "ဝါရှင်တန်ပြည်နယ်ရှိ ဝန်ထမ်း ၈၀၀ ကျော်ကို လျှော့ချမည့် ဘိုးရင်း",
+   "summary_my": "ကုမ္ပဏီအနေဖြင့် ၎င်း၏ လုပ်ငန်းသုံးလေကြောင်းလိုင်း အလုပ်သမားများ၏ ၅ ရာခိုင်နှုန်းကို နိုဝင်ဘာလတွင် လျှော့ချရန် အစီအစဉ်ရှိကြောင်း ကြေညာပြီးနောက် ယခုကဲ့သို့ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+   "published": "2026-12-14T18:56:51Z"
+  },
+  {
+   "id": "a-0ac710b9d4be55",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+   "title_my": "အီရန်နှင့် ယီမင်တို့၏ ပဋိပက္ခကြောင့် ဖြစ်ပေါ်လာသော မတည်ငြိမ်မှုများကို OPEC အနေဖြင့် ကိုင်တွယ်ဖြေရှင်းနိုင်သည်ဟု အယ်လ်ဂိုင်းစ် ပြောကြား",
+   "summary_my": "၂၀၂၇ ခုနှစ်တွင် ရေနံဝယ်လိုအား ကျဆင်းသွားမည်ဟူသော ခန့်မှန်းချက်များကို အဖွဲ့အစည်းက ပယ်ချလိုက်ကြောင်း OPEC အကြီးအကဲက အယ်လ်ဂျာဇီးယားသို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
+   "published": "2026-12-14T18:51:56Z"
+  },
+  {
+   "id": "a-e652d099260c34",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Thirteen killed in Colombia’s Cauca region amid wave of attacks",
+   "title_my": "ကိုလံဘီယာနိုင်ငံ ကိုကာဒေသတွင် တိုက်ခိုက်မှုများ ဖြစ်ပွားရာမှ လူ ၁၃ ဦး သေဆုံး",
+   "summary_my": "သမ္မတ အာဘီလာဒို ဒီ လာ အက်စ်ပရီလာက ကိုကာပြည်နယ်တွင် နံနက်စောစောပိုင်းက သေနတ်ဖြင့် ပစ်ခတ်မှုများကို လုပ်ဆောင်ခဲ့သည်ဟု အမျိုးသားများပါရှိသော ထရပ်ကားနှစ်စီးကို စွပ်စွဲပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss",
+   "published": "2026-12-14T18:51:45Z"
+  },
+  {
+   "id": "a-2b89322e003f10",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "EU imposes new sanctions on Iran citing supermarket hacks",
+   "title_my": "စူပါမားကတ် ဟက်ခ်ခံရမှုများနှင့် ပတ်သက်၍ အီးယူက အီရန်အပေါ် ပိတ်ဆို့မှုအသစ်များ ချမှတ်",
+   "summary_my": "မီးလောင်မှုများနှင့် အစားအစာများ ဆုံးရှုံးပျက်စီးမှုကို ဖြစ်စေခဲ့သော တိုက်ခိုက်မှုများအတွက် ဘရပ်ဆဲလ်မြို့က IRGC ၏ 'ထိုးစစ်ဆင်ရေးဆိုင်ရာ ဆိုက်ဘာယူနစ်' ဖြစ်သော Shahid Kaveh ကို ပိတ်ဆို့အရေးယူခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
+   "published": "2026-12-14T18:44:48Z"
+  },
+  {
+   "id": "a-feb940bb503a21",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Walking Dead: Dead City’ Will Not Return for Season 4 at AMC, Negan Spinoff in the Works",
+   "title_my": "AMC တွင် ‘Walking Dead: Dead City’ ရုပ်ရှင်သည် ရာသီ 4 ဆက်လက် မရှိတော့ဘဲ Negan စပင်အော့ဖ်ကို ဆက်လက်လုပ်ဆောင်နေ",
+   "summary_my": "‘The Walking Dead: Dead City’ သည် ရာသီ ၃ ခုပြီးနောက် AMC တွင် တရားဝင် ပြီးဆုံးသွားပြီဖြစ်သည်။ Lauren Cohan နှင့် Jeffrey Dean Morgan တို့ပါဝင်သည့် 'The Walking Dead' စပင်အော့ဖ်ဇာတ်ကားသည် စတုတ္ထမြောက်ရာသီအတွက် ပြန်လည်ရောက်ရှိလာမည်မဟုတ်ကြောင်း Variety က အတည်ပြုထားသည်။",
+   "url": "https://variety.com/2026/tv/news/walking-dead-dead-city-canceled-amc-negan-spinoff-1236974110/",
+   "published": "2026-12-14T18:35:59Z"
+  },
+  {
+   "id": "a-a60ef3fdc456ed",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Charity renews calls for temporary concussion subs",
+   "title_my": "ဦးခေါင်းထိခိုက်မှုဆိုင်ရာ အစားထိုးကစားသမားစနစ်ကို ယာယီကျင့်သုံးရန် ပရဟိတအဖွဲ့က ထပ်မံတိုက်တွန်း",
+   "summary_my": "ဦးခေါင်းထိခိုက်မှုပရဟိတအဖွဲ့ Headway သည် ဘောလုံးပွဲများတွင် ယာယီဦးခေါင်းထိခိုက်မှု အစားထိုးကစားသမားများကို စတင်အသုံးပြုရန် ၎င်း၏တောင်းဆိုချက်ကို ထပ်မံအတည်ပြုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo",
+   "published": "2026-12-14T18:33:28Z"
+  },
+  {
+   "id": "a-6766033d8d6095",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Apple’s iOS 27.3 update expands Siri AI",
+   "title_my": "Apple ၏ iOS 27.3 အပ်ဒိတ်တွင် Siri AI ကို တိုးချဲ့ပါဝင်လာ",
+   "summary_my": "Apple သည် iPhone များရှိ Safari၊ Health နှင့် Apple TV အက်ပ်များအတွက် နောက်ထပ် အပ်ဒိတ်များနှင့်အတူ Siri AI ၏ စွမ်းဆောင်ရည်များကို တိုးချဲ့ပေးသည့် iOS 27.3 ကို ထုတ်ပြန်လိုက်သည်။",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "published": "2026-12-14T18:32:19Z"
+  },
+  {
+   "id": "a-3d1b8e1390de61",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Lam's personal touch and the draw of Bristol - how Barrett became a Bear",
+   "title_my": "Pat Lam ၏ ကိုယ်တိုင်ပါဝင်ဆောင်ရွက်မှုနှင့် Bristol ၏ ဆွဲဆောင်မှု - Barrett သည် Bear ကစားသမားတစ်ဦး မည်သို့ဖြစ်လာခဲ့သနည်း",
+   "summary_my": "Bristol Bears ၏ ရပ်ဘီညွှန်ကြားရေးမှူး Pat Lam က နာမည်ကျော် All Black ကစားသမား Beauden Barrett ကို မည်သို့ခေါ်ယူနိုင်ခဲ့ပြီး ၎င်းကို ကလပ်အသنڈသို့ မည်သည့်အရာက ဆွဲဆောင်နိုင်ခဲ့ကြောင်း ရှင်းပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn90wpl5jv3o",
+   "published": "2026-12-14T18:30:56Z"
+  },
   {
    "id": "a-e490b64a0bbab2",
    "source": "Variety",
@@ -10,6 +100,16 @@
    "summary_my": "CBS ၏ အသစ်ထွက်ရှိသော ဇာတ်လမ်းတွဲသည် ကြည့်ရှုသူဦးရေ အများဆုံးရရှိခဲ့သည်။ နိုဝင်ဘာ ၃၀ ရက်မှ ဒီဇင်ဘာ ၄ ရက်အထိ တစ်ပတ်အတွင်း ပျမ်းမျှကြည့်ရှုသူ ၁.၈၆၄ သန်း ရရှိခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/beyond-the-gates-best-ever-ratings-beats-general-hospital-1236972742/",
    "published": "2026-12-14T18:30:38Z"
+  },
+  {
+   "id": "a-26d445abaef0b8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Hull City v Tottenham: Premier League – live",
+   "title_my": "Hull City နှင့် Tottenham: Premier League တိုက်ရိုက်ပွဲစဉ်",
+   "summary_my": "GMT အချိန် ည 8 နာရီတွင် စတင်မည့် Premier League ပွဲစဉ်အချက်အလက်များကို တိုက်ရိုက်တင်ဆက်ပေးနေပါသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/14/hull-city-v-tottenham-premier-league-live-score-updates",
+   "published": "2026-12-14T18:30:01Z"
   },
   {
    "id": "a-62a7639e3f8ac2",
@@ -30,6 +130,16 @@
    "summary_my": "LGBTQ+ ရိုမန်းတစ်ဟာသဇာတ်ကားသစ် 'Go Love Go' ကို Starboard Entertainment မှ ဝယ်ယူလိုက်ပြီဖြစ်သည်။ Pride လနှင့် တိုက်ဆိုင်စေရန် ဇွန်လတွင် မြောက်အမေရိက ရုပ်ရှင်ရုံအချို့၌ စတင်ပြသမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/film/columns/lgbtq-rom-com-go-love-go-starboard-entertainment-pride-month-release-june-1236974050/",
    "published": "2026-12-14T18:21:06Z"
+  },
+  {
+   "id": "a-f14ff25c239083",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
+   "title_my": "The Lord of the Rings: The Hunt for Gollum ၏ ပထမဆုံး ရုပ်ရှင်ကြော်ငြာက ကျွန်ုပ်တို့ကို Middle-earth သို့ ပြန်လည်ခေါ်ဆောင်သွား",
+   "summary_my": "ပီတာဂျက်ဆင်၏ မူလဇာတ်လမ်းသုံးပိုင်း မတိုင်မီက ဖြစ်ရပ်များကို ရိုက်ကူးထားသည့် Andy Serkis ရိုက်ကူးမည့် စွန့်စားခန်းရုပ်ရှင်အတွက် Warner Bros က ပထမဆုံး Teaser ကို ထုတ်ပြန်လိုက်သည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
+   "published": "2026-12-14T18:18:35Z"
   },
   {
    "id": "a-be787ef52f61b7",
@@ -2890,116 +3000,6 @@
    "summary_my": "Crystal Palace ကို 2-1 ဖြင့် ရှုံးနိမ့်ခဲ့ပြီးနောက် Manchester United တွင် ဖြစ်ပျက်နေသည်များကို အံ့အားမသင့်ကြောင်းနှင့် တိုးတက်ကောင်းမွန်လာစေရန် ဆက်လက်လုပ်ဆောင်သွားမည်ဖြစ်ကြောင်း နည်းပြချုပ် Mauricio Pochettino က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo",
    "published": "2026-12-13T22:16:16Z"
-  },
-  {
-   "id": "a-af72f9870d1f5e",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "We’ve tried everything to get off our phones. These 15 things work (and make great gifts)",
-   "title_my": "ဖုန်းစွဲလမ်းမှုကို ဖယ်ရှားရန် ကျွန်ုပ်တို့ ကြိုးစားခဲ့ပြီး အမှန်တကယ် အလုပ်ဖြစ်သည့် နည်းလမ်း 15 ခု",
-   "summary_my": "စခရင်သုံးစွဲမှုကို လျှော့ချရန်အတွက် ရေဆေးဆေးရောင်စုံစာအုပ်များ၊ ပဟေဠိများနှင့် မက္ကဆီကိုချက်ပြုတ်နည်းစာအုပ်များကဲ့သို့သော အကောင်းဆုံးလက်ဆောင်ပစ္စည်းများကို အကြံပြုထားသည်။ ၂၀၂۶ ခုနှစ်သည် နောက်ဆုံးပေါ် iPhone အစား နည်းပညာနိမ့် ဖျော်ဖြေရေးပစ္စည်းများကို လက်ဆောင်ပေးရန် အသင့်တော်ဆုံးနှစ် ဖြစ်လာနိုင်ပါသည်။",
-   "url": "https://www.theguardian.com/thefilter-us/2026/nov/20/best-analog-holiday-gift-ideas",
-   "published": "2026-12-13T22:15:47Z"
-  },
-  {
-   "id": "a-9360e76b196cd8",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Don Toliver’s ‘Nitrous’ Becomes His Second No. 1 Album of 2026, as Christmas Music Takes Over Half the Top 10",
-   "title_my": "Don Toliver ၏ Nitrous အယ်လ်ဘမ်သည် 2026 ခုနှစ်၏ ဒုတိယမြောက် နံပါတ် 1 အယ်လ်ဘမ် ဖြစ်လာ",
-   "summary_my": "Don Toliver ၏ Nitrous အယ်လ်ဘမ်သည် Billboard 200 ဇယားတွင် နံပါတ် 1 နေရာဖြင့် စတင်ထွက်ရှိလာခဲ့ပြီး ဟစ်ပ်ဟොပ်စတားအတွက် ယခုနှစ်၏ ဒုတိယမြောက် ထိပ်တန်းအယ်လ်ဘမ် ဖြစ်လာခဲ့သည်။ Top 10 စာရင်း၏ ထက်ဝက်နီးပါးကို ခရစ္စမတ်တေးဂီတများက လွှမ်းမိုးထားသည်။",
-   "url": "https://variety.com/2026/music/news/don-toliver-nitrous-billboard-tops-chart-1236973587/",
-   "published": "2026-12-13T22:13:23Z"
-  },
-  {
-   "id": "a-09556e43cd4d90",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater",
-   "title_my": "The Book of Mormon ပြဇာတ်ရုံတွင် ကျန်းမာရေးအရေးပေါ်အခြေအနေကြောင့် ဝန်ထမ်းတစ်ဦး ကွယ်လွန်",
-   "summary_my": "The Book of Mormon ပြဇာတ်ရုံမှ ဝန်ထမ်း Scott Dixon သည် စနေနေ့ မွန်းလွဲပိုင်း ပြဇာတ်မပြမီ နှလုံးရပ်သွားကာ အသက် ၆၆ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။ သူသည် စင်မြင့်ပေါ်ရှိ ပစ္စည်းများကို တင်ဆွဲပေးရသည့် ဝန်ထမ်းတစ်ဦး ဖြစ်သည်။",
-   "url": "https://variety.com/2026/digital/news/book-of-mormon-crew-member-dies-1236973594/",
-   "published": "2026-12-13T22:12:00Z"
-  },
-  {
-   "id": "a-aa5a5bdcfd6885",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
-   "title_my": "ဘီဘီစီကို အခွန်ဆောင်သူအားလုံးက ရန်ပုံငွေထောက်ပံ့မည့် အစီအစဉ်မှာ ကြီးမားသည့် အကြံကောင်းမဟုတ်ကြောင်း အထွေထွေညွှန်ကြားရေးမှူး ပြောကြား",
-   "summary_my": "အစိုးရသည် တစ်နှစ်လျှင် 180 ပေါင်ရှိသော လိုင်စင်ကြေးကို ပြန်လည်ပြင်ဆင်နိုင်သည့် ရန်ပုံငွေစနစ်အသစ်ကို မိတ်ဆက်ရန် စီစဉ်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go",
-   "published": "2026-12-13T22:00:49Z"
-  },
-  {
-   "id": "a-2e979788323db4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Indonesia military helicopter crash kills six soldiers, injures another",
-   "title_my": "အင်ဒိုနီးရှား စစ်ဘက် ရဟတ်ယာဉ် ပျက်ကျမှုကြောင့် စစ်သား ခြောက်ဦး သေဆုံးပြီး တစ်ဦး ဒဏ်ရာရ",
-   "summary_my": "ယင်းရဟတ်ယာဉ်သည် လေ့ကျင့်ခန်းတစ်ခုကို ထောက်ပံ့ရန် စေလွှတ်ထားခြင်းဖြစ်ကြောင်း ప్రాഥമിക သတင်းအချက်အလက်များအရ သိရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss",
-   "published": "2026-12-13T22:00:35Z"
-  },
-  {
-   "id": "a-3dcd1ed4eb7abc",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Somalia relaunches its national airline after a 35-year hiatus",
-   "title_my": "ဆိုမာလီယာနိုင်ငံသည် ၃၅ နှစ်အတွင်း ပထမဆုံးအကြိမ်အဖြစ် အမျိုးသားလေကြောင်းလိုင်းကို ပြန်လည်စတင်",
-   "summary_my": "အမျိုးသားလေကြောင်းလိုင်း ပြန်လည်စတင်ခြင်းကို အထိမ်းအမှတ်ပြုရန် ဆိုမာလီယာ လေယာဉ်သုံးစင်းသည် မိုဂါဒိရှူး အပြည်ပြည်ဆိုင်ရာလေဆိပ်သို့ ဆိုက်ရောက်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss",
-   "published": "2026-12-13T21:59:16Z"
-  },
-  {
-   "id": "a-693794088f7ca3",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "We have no money to keep national theatre going, says Michael Sheen",
-   "title_my": "အမျိုးသားဇာတ်ရုံကို ဆက်လက်ရပ်တည်ရန် ငွေကြေးမရှိတော့ကြောင်း Michael Sheen ပြော",
-   "summary_my": "သရုပ်ဆောင် Michael Sheen က သူသည် ကုမ္ပဏီအတွက် သူ၏ဘဝကို ရပ်ဆိုင်းထားခဲ့ရသော်လည်း ဤအတိုင်း ဆက်လက်ရပ်တည်၍ မရတော့ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o",
-   "published": "2026-12-13T21:58:44Z"
-  },
-  {
-   "id": "a-89b05d3ff2da0b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
-   "title_my": "မေလဝါကီမြို့တွင် အသင်းတော် ပစ်ခတ်မှု၌ သေဆုံးသွားသော စေတနာ့ဝန်ထမ်း David Alston အတွက် ဝမ်းနည်းကြေကွဲ",
-   "summary_my": "David Alston သည် မေလဝါကီမြို့ အသင်းတော် တိုက်ခိုက်မှုတွင် ပစ်သတ်ခံခဲ့ရပြီး သူရဲကောင်းတစ်ဦးအဖြစ် အမှတ်ရနေကြဆဲ ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss",
-   "published": "2026-12-13T21:55:19Z"
-  },
-  {
-   "id": "a-6f9783a63bab94",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Follow live: Sullivan, Hall goals have USMNT in control",
-   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှုကို ကြည့်ရှုရန် - ဆူလဗန်နှင့် ဟောလ်တို့၏ ဂိုးများဖြင့် USMNT အသင်း ဦးဆောင်နေ",
-   "summary_my": "",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401930977/jamaica-united-states",
-   "published": "2026-12-13T21:53:20Z"
-  },
-  {
-   "id": "a-8f5741f38e6205",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Next year, Apple could launch smart glasses and so many iPhones",
-   "title_my": "လာမည့်နှစ်တွင် Apple သည် စမတ်မျက်မှန်များနှင့် iPhone အမြောက်အမြားကို မိတ်ဆက်ဖွယ်ရှိ",
-   "summary_my": "Apple သည် iPhone ၏ နှစ် ၂၀ ပြည့် နှစ်ပတ်လည်ကို ထုတ်ကုန်အသစ်များစွာဖြင့် အထိမ်းအမှတ်ပြုမည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-   "published": "2026-12-13T21:51:05Z"
-  },
-  {
-   "id": "a-37b549da83f43e",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Bundesliga",
-   "title_my": "ဘွန်ဒက်လီဂါ",
-   "summary_my": "ဘွန်ဒက်လီဂါ ပွဲစဉ် ၁၃ ၏ အထူးအသားပေး အချက်အလက်များကို ကြည့်ရှုပါ။",
-   "url": "https://www.bbc.co.uk/iplayer/episode/l005953j",
-   "published": "2026-12-13T21:50:21Z"
   }
  ]
 }
