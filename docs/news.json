@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-14T08:02:00Z",
+ "updated": "2026-12-14T08:31:43Z",
  "articles": [
+  {
+   "id": "a-73c4ef52b584ed",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "New Zealand superstar Barrett to join Bristol",
+   "title_my": "နယူးဇီလန် စူပါစတား ဘာရက်စ် သည် ဘရစ္စတိုသို့ ပြောင်းရွှေ့မည်",
+   "summary_my": "ဘရစ္စတို ဘာရ်စ်အသင်းက နယူးဇီလန် စူပါစတား ဘိုးဒန် ဘာရက်စ်ကို လာမည့်ရာသီ အင်္ဂလိပ်ပရီးမီးယား ရပ်ဘီလိဂ်သို့ ခေါ်ယူမည့် သဘောတူညီချက်ကို ကြေညာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o",
+   "published": "2026-12-14T08:12:56Z"
+  },
+  {
+   "id": "a-95a74c9410acaf",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "The life and death of a superteam: the Rams’ Super Bowl hopes are evaporating fast",
+   "title_my": "စူပါအသင်းတစ်သင်း၏ ဘဝနှင့် သေဆုံးခြင်း - Rams အသင်း၏ ဆူပါဘိုးလ် မျှော်လင့်ချက်များ လျင်မြန်စွာ ပျောက်ကွယ်နေ",
+   "summary_my": "ရှန် မက်ဗေး၏အသင်းသည် ရာသီအစတွင် ဆူပါဘိုးလ် ချန်ပီယံဆုအတွက် ရေပန်းစားဆုံး ဖြစ်ခဲ့သည်။ သို့သော် ဒဏ်ရာရရှိမှုများ၊ ခြေစွမ်းကျဆင်းမှုနှင့် လူအင်အား မလုံလောက်မှုတို့က ၎င်းတို့ကို ထိခိုက်စေခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/14/los-angeles-rams-nfl",
+   "published": "2026-12-14T08:00:29Z"
+  },
+  {
+   "id": "a-ad5eb348f05008",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Premier League: 10 talking points from the weekend’s action",
+   "title_my": "ပရီးမီးယားလိဂ် - ယခုသီတင်းပတ်၏ ထင်ရှားသည့် အကြောင်းအရာ ၁၀ ခု",
+   "summary_my": "ဘရူနို ဂီမာရက်စ် ပြန်လည်တုံ့ပြန်ခဲ့ပြီး အလက်ဇန္ဒား အီဆាក់ ခက်ခဲနေကာ မာ့ကတ် ရက်ရှ်ဖို့ဒ်သည် မန်ချက်စတာယူနိုက်တက်၏ ကယ်တင်ရှင် ဖြစ်လာနိုင်ပါသလား။ ဘာနီ ရိုနေး၏ သုံးသပ်ချက်များ ပါဝင်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
+   "published": "2026-12-14T08:00:28Z"
+  },
+  {
+   "id": "a-f8a603781278c8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’",
+   "title_my": "ချာလီ နီကိုလတ်စ် - 'ဂျော့ဂ်ျ ဂရေဟမ် အာဆင်နယ် မန်နေဂျာ ဖြစ်လာချိန်မှာ ကျွန်တော့်ရဲ့ ရက်တွေ ရေတွက်လို့ ကုန်နေပြီဆိုတာ သိခဲ့ပါတယ်'",
+   "summary_my": "စကော့တလန် စယ်တစ်အသင်း၏ တိုက်စစ်မှူးဟောင်းက လန်ဒန်သို့ ပြောင်းရွှေ့ခဲ့ရပုံနှင့် ဂျော့ဂ်ျ ဂရေဟမ်နှင့် ဆက်ဆံရေးအကြောင်း မေးခွန်းများကို ဖြေကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/14/charlie-nicholas-arsenal-celtic-aberdeen-interview",
+   "published": "2026-12-14T08:00:27Z"
+  },
+  {
+   "id": "a-2cfe5f1ea60bfe",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "The English coaches set to battle the Lionesses in Brazil",
+   "title_my": "ဘရာဇီးတွင် Lionesses အသင်းနှင့် ရင်ဆိုင်ရန် ရှိနေသည့် အင်္ဂလိပ် နည်းပြများ",
+   "summary_my": "Lionesses အသင်းသည် လာမည့်နွေရာသီတွင် ကျင်းပမည့် 2027 အမျိုးသမီး ကမ္ဘာ့ဖလားသို့ သွားရောက်သည့်အခါ ချန်ပီယံဆုအတွက် အနိုင်ယူရန် ကြိုးပမ်းမည့် အင်္ဂလိပ်အမျိုးသမီး နည်းပြ လေးဦး ရှိလာမည် ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko",
+   "published": "2026-12-14T08:00:26Z"
+  },
+  {
+   "id": "a-3678e6b52ef3e5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
+   "title_my": "ကမ္ဘာ့စစ်တုရင် ჩန်ပီယံ ဆင်ဒါရော့ကို ဥဇဘက်ကစ္စတန်တွင် စည်ကားသိုက်မြိုက်စွာ ကြိုဆို",
+   "summary_my": "ကမ္ဘာ့စစ်တုရင် ချန်ပီယံဆုကို ဆွတ်ခူးခဲ့ပြီးနောက် ဂျာဗိုခီယာ ဆင်ဒါရော့သည် တက်ရှ်ကန့်မြို့တွင် ကြီးကျယ်ခမ်းနားစွာ ကြိုဆိုမှုကို ခံခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
+   "published": "2026-12-14T07:58:46Z"
+  },
   {
    "id": "a-77632af26a07d7",
    "source": "Variety",
@@ -10,6 +70,16 @@
    "summary_my": "ဒီဇင်ဘာ ၁၁ ရက်မှ ၁၃ ရက်နေ့အထိ ရုန်းကန်ခဲ့ရသော တောင်ကိုရီးယား ရုံတင်ဇုန်တွင် Showbox ၏ ‘White Blast’ ဇာတ်ကားသည် ပထမနေရာကို ဆက်လက် ထိန်းသိမ်းနိုင်ခဲ့သည်။ KOBIS ၏ စာရင်းဇယားများအရ အဆိုပါ ပြည်တွင်း သည်းထိတ်ရင်ဖိုဇာတ်ကားသည် ရုပ်ရှင်ရုံ ၉၄၉ ရုံမှ ဝင်ငွေ ဒေါ်လာ ၈၅၆,၀၁၁ ရရှိခဲ့သည်။",
    "url": "https://variety.com/2026/film/box-office/korea-box-office-mystery-thriller-white-blast-crayon-shin-chan-1236973672/",
    "published": "2026-12-14T07:53:02Z"
+  },
+  {
+   "id": "a-ca49b755018378",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
+   "title_my": "ခြံဝင်းအတွင်း ကျောင်းသားများ သတ်ဖြတ်ခံရမှုက အိန္ဒိယမွတ်စလင်များအတွက် ဆိုးရွားသော နှစ်တစ်နှစ်ကို ထပ်မံပြသနေ",
+   "summary_my": "ဘီဟာပြည်နယ်တွင် ဆယ်ကျော်သက်နှစ်ဦး သေဆုံးမှုသည် မိုဒီ ဝန်ကြီးချုပ်ဖြစ်လာပြီးနောက် မွတ်စလင်ဆန့်ကျင်ရေး မုန်းတီးမှုနှင့် ဟောပြောမှုများ မြင့်တက်လာသည့်ကြားမှ ဖြစ်ပွားခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
+   "published": "2026-12-14T07:45:38Z"
   },
   {
    "id": "a-3e6791796aaa85",
@@ -2930,76 +3000,6 @@
    "summary_my": "ဩစတြေးလျ အသင်းခေါင်းဆောင် Pat Cummins နှင့် ဝိကက်စောင့် Alex Carey တို့သည် နယူးဇီလန်နှင့် ပွဲစဉ်တွင် ကြံ့ကြံ့ခံ ကစားခဲ့သဖြင့် အိမ်ရှင်အသင်းသည် ပါ့သ်မြို့၌ ကျင်းပသည့် ပထမအကြိမ် တက်စ်ပွဲစဉ်တွင် သရေရလဒ် ရရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o",
    "published": "2026-12-13T09:01:28Z"
-  },
-  {
-   "id": "a-62d4c0d2a952fc",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "‘I memorised every single Elton John song from the time I was 11’: Brandi Carlile’s honest playlist",
-   "title_my": "'ကျွန်မ 11 နှစ်သားအရွယ်ကတည်းက Elton John ရဲ့ သီချင်းတိုင်းကို အလွတ်ရခဲ့တယ်' - Brandi Carlile ရဲ့ ပွင့်လင်းသော သီချင်းစာရင်း",
-   "summary_my": "ကာရာအိုကေတွင် အစွမ်းကုန် သီဆိုလေ့ရှိသော အဆိုပါ ကန်းထရီးစတားသည် George Michael နှင့် သူငယ်ချင်း ဖြစ်ချင်ခဲ့သော်လည်း မည်သည့်သီချင်းကို မုန်းတီးသည်ဟု လွန်လွန်ကဲကဲ ငြင်းဆိုခဲ့သနည်း။ သူမ ငယ်စဉ်က ကန်းထရီးဂီတမှအပ အခြားဂီတများကို နားထောင်ခွင့် သိပ်မရခဲ့သော်လည်း မိသားစုဆန္ဒကို ဆန့်ကျင်ပြီး Mariah Carey ရဲ့ Hero သီချင်းကို စတင် သဘောကျခဲ့သည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/13/brandi-carlile-honest-playlist-elton-john-mariah-carey-george-michael",
-   "published": "2026-12-13T09:00:03Z"
-  },
-  {
-   "id": "a-d6b26cf57b8d4b",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Anthony Joshua finally beat Tyson Fury. What more does he have to prove?",
-   "title_my": "Anthony Joshua သည် Tyson Fury ကို အနိုင်ယူခဲ့ပြီ - သူ ထပ်မံသက်သေပြရန် လိုအပ်သေးသလား",
-   "summary_my": "နှစ်ပေါင်းများစွာ စောင့်ဆိုင်းခဲ့ရသည့် Tyson Fury နှင့် Joshua တို့၏ ပွဲစဉ်သည် ငြီးငွေ့ဖွယ်ကောင်းခဲ့ပြီး Joshua က ၁၂ ချီအပြီးတွင် အမှတ်ဖြင့် အနိုင်ရရှိခဲ့သည်။ ပရိသတ် ၇၄၀၇၅ ဦး တက်ရောက်ခဲ့သော်လည်း ပွဲစဉ်အများစုတွင် ပရိသတ်များက မကျေနပ်မှုများ ပြသခဲ့ကြသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/13/anthony-joshua-tyson-fury-lennox-lewis-retirement",
-   "published": "2026-12-13T09:00:03Z"
-  },
-  {
-   "id": "a-9bfdfc16ebf6ea",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Does the demise of TRNSMT mean the end of big music festivals in Scotland?",
-   "title_my": "TRNSMT ဖျော်ဖြေပွဲ ပျက်ပြားသွားခြင်းသည် စကော့တလန်နိုင်ငံရှိ ကြီးမားသော ဂီတပွဲတော်များ ပြီးဆုံးသွားခြင်းကို ဆိုလိုသလော",
-   "summary_my": "TRNSMT ပွဲတော်မှာ ဆက်လက်ရှိတော့မည်မဟုတ်ကြောင်းနှင့် အစားထိုးမည့်ပွဲလည်း မရှိတော့ကြောင်း DF Concerts က ယခုအပတ်တွင် အတည်ပြုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crx20vxdp5j5o",
-   "published": "2026-12-13T08:59:07Z"
-  },
-  {
-   "id": "a-601cbd74ede5e0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Have Hayes' once-intimidating USA lost their aura?",
-   "title_my": "Hayes လက်ထက် တစ်ချိန်က ကြောက်မက်ဖွယ် ကောင်းခဲ့သော အမေရိကန်အသင်းသည် ၎င်းတို့၏ ဩဇာအရှိန်အဝါ ပျောက်ဆုံးသွားပြီလား",
-   "summary_my": "အမေရိကန်အသင်းသည် အမျိုးသမီး ဘောလုံးလောက၏ ထိပ်သီးအသင်းဖြစ်ပြီး 4 ကြိမ်တိုင်တိုင် စံချိန်တင် အနိုင်ရရှိထားသူများအဖြစ် 2027 အမျိုးသမီး ကမ္ဘာ့ဖလားပြိုင်ပွဲသို့ တက်ရောက်မည် ဖြစ်သော်လည်း ၎င်းတို့၏ အရှိန်အဝါ ပျောက်ဆုံးသွားပြီလားဆိုသည်မှာ မေးခွန်းထုတ်စရာ ဖြစ်နေသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo",
-   "published": "2026-12-13T08:42:42Z"
-  },
-  {
-   "id": "a-c6f617d9975089",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "JK Rowling to skip Harry Potter premiere citing 'family stuff'",
-   "title_my": "JK Rowling က မိသားစုကိစ္စကြောင့် ဟယ်ရီပေါ်တာ ပွဲဦးထွက်ကို မတက်ရောက်မည်",
-   "summary_my": "နာမည်ကြီး စာအုပ်စီးရီးကို ဖန်တီးခဲ့သူ စာရေးဆရာမသည် မိသားစုကိစ္စရှိနေသဖြင့် Leicester Square တွင် ပြုလုပ်မည့် ပွဲဦးထွက် အနီရောင် ကော်ဇောပေါ်သို့ လျှောက်လှမ်းမည် မဟုတ်ပါ။",
-   "url": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro",
-   "published": "2026-12-13T08:38:41Z"
-  },
-  {
-   "id": "a-0f2c6b8c2244df",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
-   "title_my": "SNL အစီအစဉ်တွင် Slayyyter ၏ 'Brand New Chanel$' နှင့် 'Crank' သီချင်းဖျော်ဖြေမှုကို ကြည့်ရှုပါ",
-   "summary_my": "အဆိုတော်နှင့် သီချင်းရေးဆရာမသည် ယခုနှစ်တွင် ထွက်ရှိခဲ့သော ඇလ်ဘမ်နှစ်ချပ်မှ သီချင်းများဖြင့် SNL တွင် ပထမဆုံးအကြိမ် ဖျော်ဖြေခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/snl-watch-slayyyter-performs-brand-new-chanel-crank-1235675126/",
-   "published": "2026-12-13T08:38:20Z"
-  },
-  {
-   "id": "a-9b785661ea619e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US’s Vance tells CEOs that ‘era of globalism is over’",
-   "title_my": "အမေရိကန် ဒုသမ္မတ ဗန့်က ကမ္ဘာ့အမြင်ကျယ်ဝါဒ ခေတ်ကုန်သွားပြီဟု စီးပွားရေးလုပ်ငန်းရှင်များကို ပြောကြား",
-   "summary_my": "အမေရိကန် ဒုသမ္မတက စီးပွားရေးလုပ်ငန်းရှင်များအနေဖြင့် အကျိုးအမြတ်များကို အလုပ်သမားများနှင့် မျှဝေရန် တိုက်တွန်းခဲ့ပြီး စီးပွားရေးမညီမျှမှုက ဆိုရှယ်လစ်စနစ်ကို ဦးတည်သွားစေလိမ့်မည်ဟု သတိပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
-   "published": "2026-12-13T08:24:53Z"
   }
  ]
 }
