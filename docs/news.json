@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-14T03:02:01Z",
+ "updated": "2026-12-14T03:31:34Z",
  "articles": [
+  {
+   "id": "a-026f6a4f1e0ab1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Earthquake in northwest China kills at least 39",
+   "title_my": "တရုတ်နိုင်ငံအနောက်မြောက်ပိုင်းတွင် ငလျင်လှုပ်ခတ်မှုကြောင့် အနည်းဆုံး ၃၉ ဦး သေဆုံး",
+   "summary_my": "ဒေသစံတော်ချိန် နံနက် ၅ နာရီ ၁၃ မိနစ်တွင် ဂန်ဆူပြည်နယ်၌ ငလျင်လှုပ်ခတ်ခဲ့ရာ အိမ်များနှင့် အဆောက်အအုံအချို့ ပြိုကျပျက်စီးခဲ့ကြောင်း နိုင်ငံပိုင်မီဒီယာများက ဖော်ပြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+   "published": "2026-12-14T03:02:15Z"
+  },
+  {
+   "id": "a-1fc25bacb07808",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "New dawn for Italian football after under-17 World Cup win",
+   "title_my": "အသက် ၁၇ နှစ်အောက် ကမ္ဘာ့ဖလားပြိုင်ပွဲတွင် အနိုင်ရရှိပြီးနောက် အီတလီဘောလုံးလောကအတွက် မိုးသစ်လေသစ်ဆန်းလာ",
+   "summary_my": "အီတလီအသင်းသည် ဗိုလ်လုပွဲတွင် စပိန်အသင်းကို ၃ ဂိုး ၁ ဂိုးဖြင့် အနိုင်ယူကာ FIFA အသက် ၁၇ နှစ်အောက် ကမ္ဘာ့ဖလားကို ပထမဆုံးအကြိမ် ဆွတ်ခူးရရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss",
+   "published": "2026-12-14T02:52:21Z"
+  },
   {
    "id": "a-8eac1166678836",
    "source": "BBC News",
@@ -2980,26 +3000,6 @@
    "summary_my": "ကင်တပ်ကီ အသင်း၏ ဂတ်စ်ကစားသမား ဇೂម ဒီယာလိုသည် ပြိုင်ဘက်ပြင်း လူဗီးလ် အသင်းကို အနိုင်ရရှိစေရန် ပွဲချိန်အနိုင်ယူမည့် ဘတ်စကတ်ဘော ပစ်သွင်းမှုကို ပြုလုပ်ခဲ့သည်။",
    "url": "https://www.espn.com/mens-college-basketball/story/_/id/50765706/kentucky-diallo-hits-dream-shot-beat-rival-louisville",
    "published": "2026-12-13T02:11:10Z"
-  },
-  {
-   "id": "a-e1906d1eda5620",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Australia v New Zealand: first men’s Test, day five – live",
-   "title_my": "ဩစတြေးလျနှင့် နယူးဇီလန် Men Test ပထမပွဲစဉ် ပဉ္စမနေ့ တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "Optus స్టేడిယမ်တွင် ကျင်းပနေသည့် အဖွင့်ပွဲစဉ်မှ နောက်ဆုံးအခြေအနေများဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/13/australia-v-new-zealand-first-test-day-five-cricket-optus-stadium-perth-live-updates",
-   "published": "2026-12-13T02:06:47Z"
-  },
-  {
-   "id": "a-62983a69981752",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Nearly 1,000 Santas take over London streets for charity ride",
-   "title_my": "ပရဟိတစက်ဘီးစီးရန် လန်ဒန်မြို့လယ်တွင် ဆန်တာဝတ်စုံဝတ်ဆင်ထားသူ ၁၀၀၀ နီးပါး စုဝေး",
-   "summary_my": "ပွဲတော်ရာသီ ပရဟိတစက်ဘီးစီးရန်အတွက် ဆန်တာကလော့စ်ဝတ်စုံဝတ်ဆင်ထားသူ ၁၀၀၀ နီးပါးသည် ဗဟိုလန်ဒန်မြို့လမ်းမများပေါ်သို့ ထွက်လာခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss",
-   "published": "2026-12-13T01:44:50Z"
   }
  ]
 }
