@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-14T15:03:00Z",
+ "updated": "2026-12-14T15:36:45Z",
  "articles": [
+  {
+   "id": "a-82a6cea3bf2c6a",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+   "title_my": "စတော့အောက်တား ကုမ္ပဏီသည် ကုန်ပစ္စည်းလက်ကျန်နှင့် ကုန်ကျစရိတ်များကို လျှော့ချရန်အတွက် မြောက်အမေရိကရှိ စက်ရုံ 9 ရုံကို ရပ်နားရန် စီစဉ်နေ",
+   "summary_my": "ကုမ္ပဏီအနေဖြင့် ကုန်ပစ္စည်းလက်ကျန်များကို လျှော့ချရန်နှင့် ကုန်ကျစရိတ်များကို လျှော့ချရန် ကြိုးပမ်းသည့်အနေဖြင့် မြောက်အမေရိက တပ်ဆင်ရေးစက်ရုံများကို ကာလအမျိုးမျိုး ပိတ်ထားရန် စီစဉ်နေသည်။",
+   "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+   "published": "2026-12-14T15:30:36Z"
+  },
+  {
+   "id": "a-841bfb967b9d51",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+   "title_my": "AI လေ့ကျင့်ရန် စာအုပ်သန်းပေါင်းများစွာကို စကင်ဖတ်ရန် Meta က စီစဉ်ခဲ့ကြောင်း ထုတ်ဝေသူများ ပြောကြား",
+   "summary_my": "Politico ၏ သတင်းဖော်ပြချက်အရ Meta သည် AI မော်ဒယ်များကို လေ့ကျင့်ရာတွင် စာအုပ်မူပိုင်ခွင့်ပြဿနာများကို ရှောင်ရှားရန် ရည်ရွယ်၍ ရုပ်ပိုင်းဆိုင်ရာ စာအုပ်သန်းပေါင်းများစွာကို ဝယ်ယူကာ စက်မှုလုပ်ငန်းသုံး စကင်နာများဖြင့် စကင်ဖတ်ခဲ့သည်ဟု သိရသည်။",
+   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+   "published": "2026-12-14T15:27:04Z"
+  },
+  {
+   "id": "a-d043c39101460e",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Badinter,’ a Drama About the Lawyer Who Abolished France’s Death Penalty, to Open Unifrance’s Rendez-Vous in Paris",
+   "title_my": "ပြင်သစ်နိုင်ငံ၏ သေဒဏ်ကို ဖျက်သိမ်းခဲ့သည့် ရှေ့နေအကြောင်း ရိုက်ကူးထားသော \"Badinter\" ရုပ်ရှင်ဖြင့် Unifrance ၏ Paris ပွဲကို ဖွင့်လှစ်မည်",
+   "summary_my": "ပြင်သစ်နိုင်ငံတွင် သေဒဏ်ဖျက်သိမ်းရေး တိုက်ပွဲကို ရိုက်ကူးထားသည့် ပီယဲဂိုဒူး၏ သမိုင်းကြောင်းဒရာမာရုပ်ရှင် \"Badinter\" သည် ဇန်နဝါရီ 12 ရက်နေ့တွင် ပါရီမြို့၌ ကျင်းပမည့် 29 ကြိမ်မြောက် Unifrance Rendez-Vous ပွဲကို စတင်ဖွင့်လှစ်မည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/global/badinter-abolished-france-death-penalty-unifrance-rdv-1236973825/",
+   "published": "2026-12-14T15:23:51Z"
+  },
+  {
+   "id": "a-86c2ccc5dc3f2e",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Why Gen Z is choosing screen-free gifts this holiday season",
+   "title_my": "Gen Z မျိုးဆက်သစ်များသည် ယခုနှစ် ရုံးပိတ်ရက်ရာသီတွင် စခရင်မပါသော လက်ဆောင်များကို အဘယ်ကြောင့် ရွေးချယ်နေကြသနည်း",
+   "summary_my": "PwC ၏ အားလပ်ရက် ခန့်မှန်းချက် စစ်တမ်းအရ Gen Z စားသုံးသူများ၏ 80% နီးပါးသည် လွမ်းဆွတ်ဖွယ်ကောင်းပြီး စခရင်မပါသော လက်ဆောင်များကို သဘောကျကြကြောင်း ဖော်ပြထားသည်။",
+   "url": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+   "published": "2026-12-14T15:19:49Z"
+  },
+  {
+   "id": "a-64d6a9a27888d6",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "David Bowie Named United Nations’ Inaugural Global Limelight Award Honoree",
+   "title_my": "ဒေးဗစ်ဘိုဝီအား ကုလသမဂ္ဂ၏ ပထမဆုံးအကြိမ် ကမ္ဘာ့ဂုဏ်ပြုဆု ချီးမြှင့်",
+   "summary_my": "လွန်ခဲ့သော 11 နှစ်ခန့်က ကွယ်လွန်ခဲ့သည့် ဂန္ထဝင်ဂီတပညာရှင် ဒေးဗစ်ဘိုဝီသည် နယ်နိမိတ်များကို ကျော်လွန်ပြီး လူသားတို့၏ ဖော်ပြနိုင်စွမ်းကို ချဲ့ထွင်ပေးသော အနုပညာရှင်များကို ဂုဏ်ပြုသည့် Global Limelight ဆုကို ပထမဆုံးအကြိမ် လက်ခံရရှိသူအဖြစ် သတ်မှတ်ခံခဲ့ရသည်။",
+   "url": "https://variety.com/2026/music/news/david-bowie-united-nations-global-limelight-award-1236973848/",
+   "published": "2026-12-14T15:18:59Z"
+  },
+  {
+   "id": "a-2c5a068ae09e3c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Galliani elected president of crisis-hit Italian Football Federation",
+   "title_my": "အကျပ်အတေတွေ့နေသော အီတလီဘောလုံးအဖွဲ့ချုပ် ဥက္ကဋ္ဌအဖြစ် ဂါလီယာနီ ရွေးချယ်ခံရ",
+   "summary_my": "အသက် 82 နှစ်ရှိပြီဖြစ်သော AC Milan အသင်း၏ အမှုဆောင်ဟောင်းသည် အီတလီအသင်း ကမ္ဘာ့ဖလားပြိုင်ပွဲမှ ထွက်ခွာခဲ့ရမှုနှင့် တိုးပွားလာသော ကလပ်အသင်း၏ အကြွေးများကို ကိုင်တွယ်ဖြေရှင်းရတော့မည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
+   "published": "2026-12-14T15:18:32Z"
+  },
+  {
+   "id": "a-9e5e36469239b9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "School meals in Sudan become scarce, sparking fears about children’s health",
+   "title_my": "ဆူဒန်နိုင်ငံတွင် ကျောင်းမုန့်ဈေးနှုန်းများ ရှားပါးလာပြီး ကလေးများ၏ ကျန်းမာရေးအတွက် စိုးရိမ်မှုများ မြင့်တက်လာ",
+   "summary_my": "ဆူဒန်နိုင်ငံတွင် ဆင်းရဲမွဲတေမှု တိုးပွားလာသည်နှင့်အမျှ ကလေးငယ် သောင်းနှင့်ချီ အငတ်ဘေးနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
+   "published": "2026-12-14T15:15:27Z"
+  },
+  {
+   "id": "a-bebb1f6b77954f",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Ulster's McNabney keen for more Ireland involvement",
+   "title_my": "အယ်စတာအသင်းမှ မက်နာဘနီက အိုင်ယာလန်အသင်းတွင် ပိုမိုပါဝင်လို",
+   "summary_my": "အိုင်ယာလန် နောက်တန်းကစားသမား ဂျိမ်းစ် မက်နာဘနီက The Ireland Rugby Social ပေါ့တ်ကာစ်တွင် ပြောကြားရာ၌ Nations Championship ဆောင်းဦးရာသီ ပွဲစဉ်များတွင် ပါဝင်ခွင့်ရခဲ့ခြင်းက နိုင်ငံတကာ ရပ်ဘီပွဲများတွင် ပိုမိုပါဝင်လိုစိတ်ကို ပိုမိုပြင်းထรန်လာစေခဲ့သည်ဟု ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6z0kzg7n1lno",
+   "published": "2026-12-14T15:07:36Z"
+  },
   {
    "id": "a-0dd01246287cc2",
    "source": "Variety",
@@ -2920,86 +3000,6 @@
    "summary_my": "ဘယ်ဂရိတ်အနီးရှိ စက်ရုံပေါက်ကွဲမှုများ ဖြစ်ပွားခဲ့ပြီးနောက် အားကစားရုံတစ်ရုံသည် ဒေသခံများ၏ ကြီးမားသော ကူညီကယ်ဆယ်ရေးလုပ်ငန်းများ၏ အဓိကဗဟိုချက်ဖြစ်လာခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
    "published": "2026-12-13T18:21:32Z"
-  },
-  {
-   "id": "a-34a2c12a90d17e",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Can you name every Sports Personality of the Year winner?",
-   "title_my": "အားကစားထူးချွန်ဆုရှင်အားလုံးကို သင် အမည်ဖော်ပြနိုင်ပါသလား",
-   "summary_my": "ပထမအကြိမ် ဆုပေးပွဲကို 1954 ခုနှစ်တွင် ကျင်းပခဲ့ပြီး ဆုရရှိသူမည်မျှကို သင် အမည်ဖော်ပြနိုင်သနည်း။",
-   "url": "https://www.bbc.co.uk/sport/articles/cgjn65n2977o",
-   "published": "2026-12-13T18:18:19Z"
-  },
-  {
-   "id": "a-804ab07116ec54",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Le Tissier scores at both ends as Man Utd held by Brighton",
-   "title_my": "ဘရိုက်တန်နှင့် သရေကျချိန်တွင် မန်ယူအတွက် လီတစ်စီယာ နှစ်ဖက်စလုံး၌ ဂိုးသွင်းယူ",
-   "summary_my": "ဘရိုက်တန်နှင့် သရေကျခဲ့ခြင်းကြောင့် မန်ချက်စတာယူနိုက်တက်အသင်းသည် ဝီမင်ဆူပါလိဂ်တွင် အဆင့် 3 သို့ တက်လှမ်းရန် အခွင့်အရေး လက်လွတ်ခဲ့ရသည်။ အသင်းခေါင်းဆောင် မာယာလီတစ်စီယာက ပွဲချိန်အတွင်း ကိုယ့်ဂိုးကိုယ်ရော ပြိုင်ဘက်ဂိုးပါ သွင်းယူခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo",
-   "published": "2026-12-13T18:04:34Z"
-  },
-  {
-   "id": "a-b9bccfe7e5ef5f",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Palace hold defending champions Man City in entertaining draw",
-   "title_my": "ချန်ပီယံ မန်စီးတီးကို ခရစ်စတယ်ပဲလေ့စ်အသင်း အကြိတ်အနယ် ကစားကာ သရေဖမ်း",
-   "summary_my": "ခရစ်စတယ်ပဲလေ့စ်အသင်း၏ ခံစစ်ကောင်းမွန်မှုကြောင့် ချန်ပီယံ မန်စီးတီးအသင်းသည် ဝီမင်ဆူပါလိဂ်တွင် 3 ပွဲဆက်တိုက် အနိုင်မရရှိခဲ့ပေ။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cwnv4l3d146ro",
-   "published": "2026-12-13T18:03:08Z"
-  },
-  {
-   "id": "a-234c9955f4db1f",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "NFL week 14: Bengals v Chiefs, Lions v Titans, and more – live",
-   "title_my": "NFL သီတင်းပတ် 14: Bengals နှင့် Chiefs၊ Lions နှင့် Titans တို့အပြင် အခြားပွဲစဉ်များ - တိုက်ရိုက်",
-   "summary_my": "GMT အချိန် ညနေ 6 နာရီ စတင်မည့်ပွဲစဉ်များမှ NFL နောက်ဆုံးရသတင်းများ။ NFC တွင် Detroit Lions ၏ နောက်ခံလူ Jahmyr Gibbs ခြေကျင်းဝတ် ဒဏ်ရာကြောင့် Sione Vake က အစားထိုး ဝင်ရောက်ကစားမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/13/nfl-week-14-bengals-v-chiefs-lions-v-titans-and-more-live",
-   "published": "2026-12-13T17:54:00Z"
-  },
-  {
-   "id": "a-2fbc29855ebee6",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "BBC Sports Personality of the Year 2026 – live",
-   "title_my": "BBC ၏ 2026 ခုနှစ် နှစ်၏ အားကစားနှင့်ပတ်သက်၍ ထူးချွန်သူဆု - တိုက်ရိုက်",
-   "summary_my": "GMT အချိန် ညနေ 5:45 နာရီမှစတင်ကာ ဆုပေးပွဲ အခြေအနေများကို တင်ဆက်ပေးနေပါသည်။ တင်ဆက်သူသုံးဦးက ဆုအတွက် ဆန်ခါတင်စာရင်းဝင် ခြောက်ဦးကိိုတ်ဆက်ပေးခဲ့ပြီး မဲပေးမှုများ စတင်နေပြီဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/13/bbc-sports-personality-of-the-year-2026-live",
-   "published": "2026-12-13T17:53:14Z"
-  },
-  {
-   "id": "a-09c0367aa3cfaa",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Sarsfields beat McAllister-inspired Dunloy in All-Ireland final",
-   "title_my": "All-Ireland ဗိုလ်လုပွဲတွင် McAllister ဦးဆောင်သော Dunloy အသင်းကို Sarsfields အသင်း အနိုင်ရ",
-   "summary_my": "Croke Park တွင် ယှဉ်ပြိုင်ကစားခဲ့သည့် All-Ireland Club Senior Camogie Championship ဗိုလ်လုပွဲ၌ Antrim မှ Dunloy အသင်းကို 1-12 ဂိုးဖြင့် အနိုင်ရရှိကာ Sarsfields အသင်းက ၎င်းတို့၏ ပස්ကြိမ်မြောက် ချန်ပီယံဆုကို ဆွတ်ခူးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/c6eq48x0vdg8o",
-   "published": "2026-12-13T17:51:38Z"
-  },
-  {
-   "id": "a-2dd9e9a883d87d",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Crystal Palace v Manchester United: Premier League – live",
-   "title_my": "Crystal Palace နှင့် Manchester United: ပရီးမီးယားလိဂ် - တိုက်ရိုက်",
-   "summary_my": "Selhurst Park တွင် GMT အချိန် ည 7:30 နာရီ စတင်မည့်ပွဲစဉ်အတွက် တိုက်ရိုက်သတင်း အချက်အလက်များ။ အမှတ်ပေးဇယား၏ အောက်ဆုံးနေရာများတွင် ရှိနေကြသည့် အသင်းနှစ်သင်း ယှဉ်ပြိုင်ကစားမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/13/crystal-palace-v-manchester-united-premier-league-live",
-   "published": "2026-12-13T17:43:25Z"
-  },
-  {
-   "id": "a-bee7452dae9913",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Vote now for your Sports Personality 2026 and Team of the Year",
-   "title_my": "2026 ခုနှစ်အတွက် သင်အကြိုက်ဆုံး အားကစားနှင့်ပတ်သက်၍ ထူးချွန်သူနှင့် နှစ်၏အကောင်းဆုံးအသင်းကို ယခုပင် မဲပေးပါ",
-   "summary_my": "BBC ၏ နှစ်၏ အားကစားနှင့်ပတ်သက်၍ ထူးချွန်သူဆုနှင့် နှစ်၏အကောင်းဆုံးအသင်းဆုအတွက် ဆန်ခါတင်စာရင်းဝင် ခြောက်ဦးထဲမှ မဲပေးနိုင်ပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/cjn50l4e106xo",
-   "published": "2026-12-13T17:39:03Z"
   }
  ]
 }
