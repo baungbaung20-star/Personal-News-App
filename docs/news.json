@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-14T01:32:03Z",
+ "updated": "2026-12-14T02:02:06Z",
  "articles": [
+  {
+   "id": "a-2f5cc624fa2be3",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "16 dead in earthquake in north-west China - state media",
+   "title_my": "တရုတ်နိုင်ငံအနောက်မြောက်ပိုင်းတွင် ငလျင်လှုပ်ခတ်မှုကြောင့် ၁၆ ဦး သေဆုံးကြောင်း နိုင်ငံပိုင်မီဒီယာ ဖော်ပြ",
+   "summary_my": "တရုတ်နိုင်ငံ အနောက်မြောက်ပိုင်း ကန်စုပြည်နယ်တွင် ရစ်ချ်စကေး ၅.၈ အဆင့်ရှိ ငလျင်လှုပ်ခတ်ခဲ့ပြီးနောက် လူဒါဇင်နှင့်ချီ ထိခိုက်ဒဏ်ရာရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+   "published": "2026-12-14T02:00:49Z"
+  },
+  {
+   "id": "a-8d9297caf678b1",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "‘Could 2027 just please start’: Lindsey Vonn has surgery on cancerous cells under eyelid",
+   "title_my": "လင်ด์ဆေး ဗွန် သည် မျက်ခွံအောက်ရှိ ကင်ဆာဆဲလ်များအတွက် ခွဲစိတ်ကုသမှုခံယူ",
+   "summary_my": "အိုလံပစ် ဆုတံဆိပ်ရှင် ယာဉ်မောင်းဟောင်း လင်ด์ဆေး ဗွန် သည် သူမ၏ မျက်ခွံအောက်ပိုင်းရှိ ကင်ဆာဆဲလ်များကို ဖယ်ရှားရန် ခွဲစိတ်ကုသမှု ခံယူခဲ့ရကြောင်း ပြောကြားခဲ့သည်။ သူမက ၎င်းကင်ဆာဆဲလ်များကို အမြန်ဆုံး ဖယ်ရှားရန် လိုအပ်ကြောင်း ရှင်းပြခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/13/could-2027-just-please-start-lindsey-vonn-has-surgery-on-cancerous-cells-under-eyelid",
+   "published": "2026-12-14T01:55:50Z"
+  },
+  {
+   "id": "a-686124bf3ff92e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
+   "title_my": "ဆင်သေဆုံးမှုများက ကင်ညာ၏ တောရိုင်းတိရစ္ဆာန် ကျက်စားရာနေရာများ ကျဉ်းမြောင်းလာမှုအပေါ် စိုးရိမ်ပူပန်မှု မြင့်တက်စေ",
+   "summary_my": "လယ်ယာမြေများနှင့် လူနေရပ်ကွက်များ တိုးချဲ့လာခြင်းက အမ်ဘိုဆယ်လီ ဂေဟစနစ်တစ်ဝိုက်ရှိ တိရစ္ဆာန်များ ပြောင်းရွှေ့သွားလာရာ လမ်းကြောင်းများကို ခြိမ်းခြောက်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss",
+   "published": "2026-12-14T01:38:28Z"
+  },
+  {
+   "id": "a-a9be7a29079389",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Temperatures could touch 17C in unseasonably mild spell",
+   "title_my": "ရာသီဥတု ပုံမှန်မဟုတ်ဘဲ နွေးထွေးလာမှုကြောင့် အပူချိန် ၁၇ ဒီဂရီ စင်တီဂရိတ်အထိ ရောက်ရှိနိုင်",
+   "summary_my": "ယူနိုက်တက်ကင်းဒမ်းနိုင်ငံသို့ အပူပိုင်းဒေသမှ လေထုနွေးများ ဝင်ရောက်လာခြင်းကြောင့် ယခုသัปပတ်တွင် အပူချိန် ၁၇ ဒီဂရီ စင်တီဂရိတ်အထိ ရောက်ရှိလာနိုင်သည်ဟု ဆိုင်မွန် ကင်းက ရှင်းပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo",
+   "published": "2026-12-14T01:31:57Z"
+  },
+  {
+   "id": "a-b41fd5157eefc9",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Yola Helps Warren Haynes’ 2026 Christmas Jam Hit a New Peak",
+   "title_my": "ဝိုရန် ဟိန်း၏ ၂၀၂၆ ခရစ္စမတ်ဂျမ်ပွဲတော်ကို အမြင့်ဆုံးအဆင့်သို့ ရောက်ရှိစေရန် ယိုလာ ကူညီပေး",
+   "summary_my": "ဗြိတိသျှ ဆိုလ်းအဆိုတော် ယိုလာသည် နှစ်စဉ်ကျင်းပမြဲဖြစ်သော ပရဟိတ ဖျော်ဖြေပွဲတွင် ထင်ရှားကျော်ကြား လူကြိုက်များခဲ့ပြီး အဆိုပါပွဲတွင် Greta Van Fleet၊ Jesse Welles နှင့် Gov't Mule တို့လည်း ပါဝင်ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-features/2026-christmas-jam-recap-yola-1235675436/",
+   "published": "2026-12-14T01:31:38Z"
+  },
+  {
+   "id": "a-092d291d772071",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88",
+   "title_my": "ကနေဒါဝန်ကြီးချုပ်ဟောင်းနှင့် G20 ကို တည်ထောင်သူ Paul Martin အသက် ٨٨ နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "ခေတ်သစ် G20 ၏ ဗိသုကာတစ်ဦးဖြစ်သော ကနေဒါခေါင်းဆောင်ဟောင်းသည် ကနေဒါနိုင်ငံအား ဘဏ္ဍာရေး အကျပ်အတည်းမှ ဆွဲထုတ်နိုင်ခဲ့သူအဖြစ် အမှတ်ရနေကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+   "published": "2026-12-14T01:27:34Z"
+  },
   {
    "id": "a-21e89e438f1bd6",
    "source": "Variety",
@@ -2940,66 +3000,6 @@
    "summary_my": "အစ္စရေးဝန်ကြီးချုပ်သစ် ဂါဒီ အိုက်ဆန်ကော့၏ တာဝန်ထမ်းဆောင်သည့် ဒုတိယမြောက်ရက်အပြီးတွင် လူထောင်ပေါင်းများစွာ ဆန္ဒပြခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
    "published": "2026-12-13T00:28:53Z"
-  },
-  {
-   "id": "a-5ffff2b7f55c5d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
-   "title_my": "ဂျွန်ကလိစ်နှင့် အဲရစ်အိုင်เดယ်တို့၏ အငြင်းပွားမှုအပေါ် အပစ်အခတ်ရပ်စဲရေး ဖြစ်နိုင်ခြေမရှိဟု မိုက်ကယ်ပယ်လင် ပြော",
-   "summary_my": "ဟာသသရုပ်ဆောင်များသည် အောင်မြင်သော Monty Python အဖွဲ့တွင် ပါဝင်ခဲ့ကြသော်လည်း မကြာသေးမီနှစ်များအတွင်း သဘောထားကွဲလွဲမှုများ ရှိနေကြောင်း သတင်းများထွက်ပေါ်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo",
-   "published": "2026-12-13T00:28:39Z"
-  },
-  {
-   "id": "a-4029173bcdf8be",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
-   "title_my": "ပျောက်ဆုံးသွားသော MH370 လေယာဉ်ကို ရှာဖွေမှု ပြန်လည်စတင် - သို့သော် တွေ့ရှိပါက လျှို့ဝှက်ချက် ပြေလည်သွားမည်လား",
-   "summary_my": "မလေးရှားလေယာဉ်သည် 2014 ခုနှစ်ကတည်းက ပျောက်ဆုံးနေခဲ့သည်။ အကယ်၍သာ ယနေ့ခေတ်တွင် လေယာဉ်အပျက်အစီးများကို တွေ့ရှိခဲ့ပါက ထိုစဉ်က ဖြစ်ပျက်ခဲ့သည်များကို ကျွန်ုပ်တို့အား ပြောပြနိုင်မည်လော။",
-   "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
-   "published": "2026-12-13T00:27:57Z"
-  },
-  {
-   "id": "a-4804720929b35f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Hellums, Army beat Navy in rare offensive showcase",
-   "title_my": "တိုက်စစ်ကစားပုံ ကောင်းမွန်ခဲ့သည့်ပွဲတွင် Army အသင်းက Navy ကို အနိုင်ရ",
-   "summary_my": "စနေနေ့က ယှဉ်ပြိုင်ကစားခဲ့ပြီး Army က Navy ကို 27-24 ဖြင့် အနိုင်ရရှိခဲ့သည့်ပွဲတွင် QB Cale Hellums က TD ပတ်စ် နှစ်ခု ပေးပို့ခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50764776/army-beats-navy-teams-combine-5-tds-showcase",
-   "published": "2026-12-13T00:27:53Z"
-  },
-  {
-   "id": "a-47017d3ef23376",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Veteran F Harris set to make season debut Sunday for depleted Spurs",
-   "title_my": "ဝါရင့် F Harris သည် ကစားသမားရှားပါးနေသည့် Spurs အသင်းအတွက် တနင်္ဂနွေနေ့တွင် ရာသီပထမဆုံး ပွဲထွက်ကစားမည်",
-   "summary_my": "ဘယ်ဘက်နွားခြေသလုံးကြွက်သား ဒဏ်ရာကြောင့် ရာသီအစပိုင်း ပွဲများကို လွဲချော်ခဲ့ရပြီးနောက် Tobias Harris သည် တနင်္ဂနွေနေ့တွင် Clippers အသင်းနှင့် ကစားမည့်ပွဲ၌ Spurs အတွက် ပထမဆုံး ပွဲထွက်ကစားမည်ဟု မျှော်လင့်ရကြောင်း သတင်းရင်းမြစ်များက ဆိုသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
-   "published": "2026-12-13T00:27:53Z"
-  },
-  {
-   "id": "a-1b8cd9ff53f320",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Hey mom, look: Spartans' Scott scores career-high 20 with mom working as TV analyst",
-   "title_my": "အမေ ရေ ကြည့်ပါ၊ Spartans အသင်းမှ Scott သည် တီဗီသုံးသပ်သူအဖြစ် လုပ်ကိုင်နေသည့် မိခင်ရှေ့တွင် ကိုယ်ပိုင်အကောင်းဆုံး ရမှတ် ၂၀ ရရှိ",
-   "summary_my": "နံပါတ် 4 အသင်း Michigan State က Merrimack ကို အနိုင်ရရှိခဲ့သည့် စနေနေ့ပွဲစဉ်တွင် Big Ten Network အတွက် ကွင်းဘေး၌ အလုပ်လုပ်နေသော မိခင်ဖြစ်သူရှေ့တွင် ကစားခဲ့သည့် Jordan Scott သည် ကိုယ်ပိုင်အကောင်းဆုံး ရမှတ် ၂၀ ရရှိခဲ့သည်။",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50764450/michigan-state-scott-scores-20-mom-works-analyst",
-   "published": "2026-12-13T00:27:53Z"
-  },
-  {
-   "id": "a-26035a54e232e6",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Former Florida RB Rainey arrested on battery charges amid CTE concerns",
-   "title_my": "Florida အသင်း၏ တိုက်စစ်မှူးဟောင်း Rainey သည် CTE စိုးရိမ်မှုများကြားတွင် ရိုက်နှက်မှုစွဲချက်ဖြင့် ဖမ်းဆီးခံရ",
-   "summary_my": "NFL ပြေးပေါက်ကစားသမားဟောင်းနှင့် Florida အသင်း၏ ထူးချွန်ကစားသမားဟောင်း Chris Rainey သည် ဖြစ်နိုင်ချေရှိသော CTE ရောဂါလက္ခဏာများအတွက် စိုးရိမ်နေရချိန်တွင် ယခုသប္ပာယ်အတွင်း ရိုက်နှက်မှုစွဲချက် နှစ်ရပ်ဖြင့် ဖမ်းဆီးခံခဲ့ရသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50762663/former-florida-rb-chris-rainey-arrested-battery-charges",
-   "published": "2026-12-13T00:27:53Z"
   }
  ]
 }
