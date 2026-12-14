@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-14T07:31:45Z",
+ "updated": "2026-12-14T08:02:00Z",
  "articles": [
+  {
+   "id": "a-77632af26a07d7",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Korea Box Office: Mystery Thriller ‘White Blast’ Holds Off ‘Crayon Shin-chan’ for Fourth Straight Weekend Crown",
+   "title_my": "ကိုရီးယား ရုံတင်ဇုန်- လျို့ဝှက်ဆန်းကြယ် သည်းထိတ်ရင်ဖိုဇာတ်ကား ‘White Blast’ သည် ‘Crayon Shin-chan’ ကို ကျော်ဖြတ်ကာ စတုတ္ထပတ် ဆက်တိုက် ပထမနေရာ ရပ်တည်",
+   "summary_my": "ဒီဇင်ဘာ ၁၁ ရက်မှ ၁၃ ရက်နေ့အထိ ရုန်းကန်ခဲ့ရသော တောင်ကိုရီးယား ရုံတင်ဇုန်တွင် Showbox ၏ ‘White Blast’ ဇာတ်ကားသည် ပထမနေရာကို ဆက်လက် ထိန်းသိမ်းနိုင်ခဲ့သည်။ KOBIS ၏ စာရင်းဇယားများအရ အဆိုပါ ပြည်တွင်း သည်းထိတ်ရင်ဖိုဇာတ်ကားသည် ရုပ်ရှင်ရုံ ၉၄၉ ရုံမှ ဝင်ငွေ ဒေါ်လာ ၈၅၆,၀၁၁ ရရှိခဲ့သည်။",
+   "url": "https://variety.com/2026/film/box-office/korea-box-office-mystery-thriller-white-blast-crayon-shin-chan-1236973672/",
+   "published": "2026-12-14T07:53:02Z"
+  },
+  {
+   "id": "a-3e6791796aaa85",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Mussolini, Lazio & the legacy of fascism",
+   "title_my": "မူဆိုလိုနီ၊ ላဇီယိုနှင့် ဖက်ဆစ်စနစ်၏ အမွေအနှစ်",
+   "summary_my": "မူဆိုလိုနီ၏ အမွေအနှစ်များသည် အီတလီဘောလုံးလောကတွင် အဘယ်ကြောင့် ဆက်လက် ထင်ဟပ်နေဆဲဖြစ်ကြောင်း Game Theory က လေ့လာသုံးသပ်ထားသည်။",
+   "url": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
+   "published": "2026-12-14T07:33:45Z"
+  },
+  {
+   "id": "a-c8f4f34f309741",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Is the Trump administration abandoning Lebanon?",
+   "title_my": "ထမ့်ပ် အစိုးရအဖွဲ့သည် လေဗနွန်နိုင်ငံကို စွန့်လွှတ်တော့မည်လော။",
+   "summary_my": "အမေရိကန်၏ မူဝါဒ ဦးစားပေးများ ပြောင်းလဲလာမှုနှင့်အတူ ဝါရှင်တန်သည် ဘေရွတ်အတွက် အရေးကြီးသော အချိန်အခါတွင် လက်တွဲဖြုတ်ရန် ကြိုးပမ်းနေပုံရသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
+   "published": "2026-12-14T07:32:34Z"
+  },
+  {
+   "id": "a-253dcc3efb3d64",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Battles England must win to have any chance of beating SA",
+   "title_my": "တောင်အာဖရိကကို အနိုင်ယူရန် အင်္ဂလန်အသင်း မဖြစ်မနေ အနိုင်ယူရမည့် ပွဲစဉ်များ",
+   "summary_my": "တောင်အာဖရိကတွင် စမ်းသပ်ပွဲစီးရီးတစ်ခုကို ထပ်မံအနိုင်ရရှိရန် ခက်ခဲသောတာဝန်ကို ရင်ဆိုင်နေရသည့် အင်္ဂလန်အသင်းအနေဖြင့် ကျော်ဖြတ်ရမည့် အဓိကပွဲစဉ်များ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo",
+   "published": "2026-12-14T07:32:21Z"
+  },
   {
    "id": "a-05dbff5fdd3ded",
    "source": "BBC Sport",
@@ -2960,46 +3000,6 @@
    "summary_my": "အမေရိကန် ဒုသမ္မတက စီးပွားရေးလုပ်ငန်းရှင်များအနေဖြင့် အကျိုးအမြတ်များကို အလုပ်သမားများနှင့် မျှဝေရန် တိုက်တွန်းခဲ့ပြီး စီးပွားရေးမညီမျှမှုက ဆိုရှယ်လစ်စနစ်ကို ဦးတည်သွားစေလိမ့်မည်ဟု သတိပေးခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
    "published": "2026-12-13T08:24:53Z"
-  },
-  {
-   "id": "a-40b5b41131b92f",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Premier League, WSL, Scottish League Cup final buildup and more – matchday live",
-   "title_my": "ပရီးမီးယားလိဂ်၊ ဒဗလျူအက်စ်အယ်လ်၊ စကော့တလန်လိဂ်ဖလား ဗိုလ်လုပွဲအတွက် ပြင်ဆင်မှုများနှင့် ပွဲစဉ်တိုက်ရိုက်ထုတ်လွှင့်မှုများ",
-   "summary_my": "တနင်္ဂနွေနေ့က ပြုလုပ်မည့် ဘောလုံးပွဲစဉ်များအတွက် တိုက်ရိုက်ထုတ်လွှင့်မှုများ ပြင်ဆင်ထားသည်။ စနေနေ့ပွဲစဉ်များတွင် မန်ချက်سترစီးတီအသင်း နောက်ကျမှ ပြန်လည်ခြေစွမ်းပြနိုင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/13/premier-league-wsl-scottish-league-cup-final-buildup-and-more-football-matchday-live",
-   "published": "2026-12-13T08:13:19Z"
-  },
-  {
-   "id": "a-acf5e59b667886",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
-   "title_my": "ပူတင်သည် G20 အစည်းအဝေးသို့ ဗီဒီယိုဖြင့် တက်ရောက်မည်ဟု ထရမ့် ပြောကြားပြီး ဇယ်လန်စကီက ယူကရိန်းကို ဖိတ်ကြားမှုမရှိခြင်းအပေါ် ဝေဖန်",
-   "summary_my": "ရုရှားသမ္မတကို ကိုယ်တိုင်လာရောက်ရန် ထရမ့်က ဖိတ်ကြားခဲ့သော်လည်း ငြင်းပယ်ခဲ့ပြီး ယူကရိန်းခေါင်းဆောင်ကိုမူ ဖိတ်ကြားခဲ့ခြင်း မရှိပေ။",
-   "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
-   "published": "2026-12-13T08:07:36Z"
-  },
-  {
-   "id": "a-fe207e5cdc2489",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "2026: The year in pictures",
-   "title_my": "၂၀၂၆ ခုနှစ်၏ မှတ်တိုင်တင် ဓာတ်ပုံများ",
-   "summary_my": "ဂါဇာ၊ ယီမင်နှင့် အခြားနေရာများတွင် ဖြစ်ပွားခဲ့သော ပျက်စီးဆုံးရှုံးမှုများသည် ပဋိပက္ခများ ပိုမိုပြင်းထန်လာပြီး ကမ္ဘာတစ်ဝန်း မညီမျှမှုများကို ဆန့်ကျင်ဆန္ဒပြမှုများ ဖြစ်ပွားခဲ့သည့် နှစ်တစ်နှစ်ကို ကိုယ်စားပြုနေသည်။",
-   "url": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
-   "published": "2026-12-13T08:05:08Z"
-  },
-  {
-   "id": "a-2068706892c471",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘I used to see these managers on TV. Now I’m having beers with Lampard’: Sergej Jakirovic on his unlikely rise",
-   "title_my": "“အရင်က ဒီမန်နေဂျာတွေကို တီဗီမှာပဲ မြင်ခဲ့ရတယ်။ အခုတော့ လန်ပတ်နဲ့ ဘီယာအတူသောက်နေရပြီ” - ဆာဂေး ယာကီရိုဗစ်၏ မထင်မှတ်ဘဲ အောင်မြင်လာပုံ",
-   "summary_my": "ဘော့စနီးယားနှင့် ဟာဇီဂိုဗီးနား လက်ရွေးစင်ဟောင်းတစ်ဦးဖြစ်သူက ဟူးလ်စီးတီအသင်းကို ပရီးမီးယားလိဂ်အဆင့်သို့ မည်ကဲ့သို့ အောင်မြင်စွာ ပို့ဆောင်ပေးနိုင်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/13/sergej-jakirovic-rise-hull-city",
-   "published": "2026-12-13T08:00:03Z"
   }
  ]
 }
