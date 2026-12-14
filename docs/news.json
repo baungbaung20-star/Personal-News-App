@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-14T09:33:56Z",
+ "updated": "2026-12-14T10:02:57Z",
  "articles": [
+  {
+   "id": "a-5fbede0515a042",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Vasseur resigns as Ferrari team boss after difficult season",
+   "title_my": "ခက်ခဲသောရာသီအပြီးတွင် Ferrari အသင်းခေါင်းဆောင် Vasseur ရာထူးမှ နုတ်ထွက်",
+   "summary_my": "Frederic Vasseur သည် Ferrari အသင်း၏ အဓိကခေါင်းဆောင်ရာထူးမှ ချက်ချင်းသက်ရောက်မှုရှိစေရန် နုတ်ထွက်လိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o",
+   "published": "2026-12-14T09:56:08Z"
+  },
+  {
+   "id": "a-bbd04a14557fcd",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+   "title_my": "Instagram၊ Facebook နှင့် WhatsApp တို့ ပြတ်တောက်မှုဖြစ်ပွားပြီးနောက် Meta ပြန်လည်ဖြေရှင်း",
+   "summary_my": "Meta ပြောရေးဆိုခွင့်ရှိသူက ပြဿနာများကို တတ်နိုင်သမျှ အမြန်ဆုံးဖြေရှင်းပေးခဲ့ပြီး အသုံးပြုသူများကို တောင်းပန်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+   "published": "2026-12-14T09:52:15Z"
+  },
+  {
+   "id": "a-2d2ab7efcc3022",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "China, Japan and South Korea bring competing interests to G20",
+   "title_my": "G20 ထိပ်သီးအစည်းအဝေးတွင် တရုတ်၊ ဂျပန်နှင့် တောင်ကိုရီးယားတို့၏ အကျိုးစီးပွားများ ထိပ်တိုက်တွေ့",
+   "summary_my": "စုစုပေါင်း GDP အမေရိကန်ဒေါ်လာ ၂၈ ထရီလီယံကျော်ရှိသည့် အရှေ့အာရှနိုင်ငံများ တက်ရောက်မည့် အဆိုပါထိပ်သီးအစည်းအဝေးတွင် မည်သည့်အကြောင်းအရာများ ပါဝင်မည်နည်း။",
+   "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20?traffic_source=rss",
+   "published": "2026-12-14T09:41:33Z"
+  },
+  {
+   "id": "a-fb94408ad13bc7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Carse recalled and in contention for first Test",
+   "title_my": "Carse ကို အသင်းသို့ ပြန်လည်ခေါ်ယူပြီး ပထမဆုံး Test ပွဲစဉ်တွင် ပါဝင်နိုင်ဖွယ်ရှိ",
+   "summary_my": "Brydon Carse သည် Derby ညကလပ်အပြင်ဘက်တွင် ဖြစ်ပွားခဲ့သည့်ဖြစ်ရပ်နောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် အင်္ဂလန်အသင်းသို့ ပြန်လည်ခေါ်ယူခံရပြီး တောင်အာဖရိကနှင့် ယှဉ်ပြိုင်မည့် Test ပွဲစဉ်တွင် ပါဝင်ကစားရန် အလားအလာရှိနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo",
+   "published": "2026-12-14T09:32:22Z"
+  },
+  {
+   "id": "a-0eb24a2df30aac",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Ferrari team principal Fred Vasseur resigns after four years in role",
+   "title_my": "Ferrari အသင်းခေါင်းဆောင် Fred Vasseur ၄ နှစ်တာ တာဝန်ထမ်းဆောင်ပြီးနောက် နုတ်ထွက်",
+   "summary_my": "အသက် ၅၈ နှစ်အရွယ် ပြင်သစ်လူမျိုး Vasseur သည် ပုဂ္ဂိုလ်ရေးအကြောင်းပြချက်ဖြင့် Ferrari အသင်း၏ အဓိကခေါင်းဆောင်နှင့် အထွေထွေမန်နေဂျာရာထူးမှ နုတ်ထွက်လိုက်သည်။ ၎င်းသည် ၂၀၂၃ ခုနှစ်အစပိုင်းမှစ၍ တာဝန်ယူခဲ့ခြင်းဖြစ်ပြီး ယခုနှစ်ရာသီတွင် အသင်းသည် ဒုတိယနေရာရရှိခဲ့သော်လည်း ကားမောင်းသူများကြား ပဋိပက္ခများစွာနှင့် ရင်ဆိုင်ခဲ့ရသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+   "published": "2026-12-14T09:30:59Z"
+  },
+  {
+   "id": "a-5bdf6aa887fc64",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pro-Hezbollah protesters block roads near Lebanon’s central bank",
+   "title_my": "Hezbollah ထောက်ခံသူများ လက်ဘနွန်ဗဟိုဘဏ်အနီး လမ်းများကို ပိတ်ဆို့",
+   "summary_my": "အီရန်ကျောထောက်နောက်ခံပြုထားသည့် အဆိုပါအဖွဲ့သည် လက်နက်မှုကိစ္စနှင့်ပတ်သက်၍ အာဏာပိုင်များကို ဖိအားပေးရန်အတွက် နှစ်ပတ်နီးပါး ဆန္ဒပြပွဲများ ပြုလုပ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+   "published": "2026-12-14T09:20:39Z"
+  },
+  {
+   "id": "a-98f234e19a829b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Scores killed as earthquake strikes mountainous Chinese region",
+   "title_my": "တရုတ်နိုင်ငံ တောင်တန်းဒေသတွင် ငလျင်လှုပ်ခတ်မှုကြောင့် လူအများအပြား သေဆုံး",
+   "summary_my": "တရုတ်နိုင်ငံ အနောက်မြောက်ပိုင်း Gansu ပြည်နယ်တွင် ပြင်းအား ၅.၈ ရှိ ငလျင်လှုပ်ခတ်ခဲ့ပြီးနောက် ကယ်ဆယ်ရေးအဖွဲ့များသည် နှင်းကျနေသည့်ကြားမှ ရှာဖွေကယ်ဆယ်ရေးလုပ်ငန်းများ လုပ်ဆောင်နေသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo",
+   "published": "2026-12-14T09:19:52Z"
+  },
+  {
+   "id": "a-a03ac84dd5e32c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+   "title_my": "Aston Martin သည် အစ္စရေးနှင့် ဆက်နွှယ်နေသည့် အမေရိကန်ဒရုန်းထုတ်လုပ်သူ Ondas နှင့် F1 သဘောတူညီချက်ကို ရပ်စဲ",
+   "summary_my": "Ondas ကို ကြော်ငြာပေးရန် တောင်းဆိုခံရပြီးနောက် Aston Martin ဝန်ထမ်းအချို့သည် ကန့်ကွက်သည့်အနေဖြင့် အလုပ်မှ နုတ်ထွက်ခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
+   "published": "2026-12-14T09:07:40Z"
+  },
+  {
+   "id": "a-807a9faf64c46a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+   "title_my": "ကူဝိတ်နိုင်ငံက အီရန်၏ ဒရုန်းနှင့် ဒုံးကျည်ဖြင့် တိုက်ခိုက်မှုများကို ပြင်းထန်စွာ ရှုတ်ချ",
+   "summary_my": "ကူဝိတ်နိုင်ငံရှိ Ali al Salem လေတပ်စခန်းမှ အမေရိကန် ဆက်သွယ်ရေးထိန်းချုပ်ရေးစင်တာကို အီရန်၏ IRGC က ဒရုန်းနှင့် ဒုံးကျည်များဖြင့် ပစ်ခတ်တိုက်ခိုက်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+   "published": "2026-12-14T09:06:21Z"
+  },
+  {
+   "id": "a-7138daeb69b53b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Serbia bolsters security at military facilities following deadly blast",
+   "title_my": "ဆားဘီးယားနိုင်ငံက ပေါက်ကွဲမှုဖြစ်ပွားပြီးနောက် စစ်ဘက်ဆိုင်ရာ အဆောက်အအုံများတွင် လုံခြုံရေး တိုးမြှင့်",
+   "summary_my": "လက်နက်စက်ရုံတွင် ဖြစ်ပွားခဲ့သော ပေါက်ကွဲမှု၏ အကြောင်းရင်းကို တာဝန်ရှိသူများက စုံစမ်းစစ်ဆေးနေပြီး ဖျက်ဆီးမှုကြောင့် ဖြစ်နိုင်ခြေကိုလည်း မပယ်ချထားပေ။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
+   "published": "2026-12-14T09:02:28Z"
+  },
   {
    "id": "a-42247f339c34e8",
    "source": "Al Jazeera",
@@ -820,6 +920,16 @@
    "summary_my": "သြစတြေးလျနိုင်ငံသားများသည် အလံများကို တိုင်ဝက်လွှင့်ထူခဲ့ကြပြီး တစ်နိုင်ငံလုံး တစ်မိနစ်ငြိမ်သက်ကာ ဆစ်ဒနီ အော်ပရာဟောက်စ်တွင် အထိမ်းအမှတ် အခမ်းအနား ကျင်းပမည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
    "published": "2026-12-14T00:38:55Z"
+  },
+  {
+   "id": "a-74579564793f14",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "The Interview",
+   "title_my": "အင်တာဗျူး",
+   "summary_my": "ကုန်ကျစရိတ်များ မြင့်တက်လာမှုက နိုင်ငံတကာ ခရီးသွားလာရေးကို မည်သို့ ပြောင်းလဲစေသလဲဆိုသည့်အပေါ် Booking.com ၏ CEO Glenn Fogel နှင့် တွေ့ဆုံမေးမြန်းချက်။",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8kmb",
+   "published": "2026-12-14T00:30:00Z"
   },
   {
    "id": "a-1b749254b17dc6",
@@ -2890,116 +3000,6 @@
    "summary_my": "The Beast ဟု အപരနာမည်ပေးထားသော မတ် လက်ဘတ်မှာ အလွန်အမင်း ဖျားနာနေကြောင်း မာဆေးဆိုဒ်ရှိ Theatre Royal က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo",
    "published": "2026-12-13T11:21:12Z"
-  },
-  {
-   "id": "a-bc1c1a91ec0083",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "LIVE: Arsenal vs Bournemouth – Premier League",
-   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှု - အာဆင်နယ် နှင့် ဘોર્န်မောက် (ပရီးမီးယားလိဂ်)",
-   "summary_my": "အာဆင်နယ်အသင်းက ဘોર્န်မောက်အသင်းကို အိမ်ကွင်းတွင် လက်ခံယှဉ်ပြိုင်မည့် အင်္ဂလိပ်ပရီးမီးယားလိဂ် ဘောလုံးပွဲစဉ်အတွက် ပွဲကြိုသုံးသပ်ချက်များ၊ လူစာရင်းသတင်းများနှင့် တိုက်ရိုက်စာသားမှတ်ချက်များကို ဖော်ပြထားပါသည်။",
-   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/13/live-arsenal-vs-bournemouth-premier-league?traffic_source=rss",
-   "published": "2026-12-13T11:05:33Z"
-  },
-  {
-   "id": "a-d9e25e835bcaaa",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
-   "title_my": "အာရာချီ လစ်ဗျားနှင့် နိုင်ဂျာသို့ သွားရောက်လည်ပတ် - အီရန်နိုင်ငံက ထရီပိုလီနှင့် ဆာဟယ်ဒေသကို အဘယ်ကြောင့် ချဉ်းကပ်နေသနည်း",
-   "summary_my": "အနောက်နိုင်ငံများနှင့် ဝေးကွာသွားကြသည့် အာဖရိကနိုင်ငံများနှင့် ရင်းနှီးသောဆက်ဆံရေးနှင့် စျေးကွက်သစ်များကို တီဟီရန်က ရှာဖွေနေကြောင်း ကျွမ်းကျင်သူများက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
-   "published": "2026-12-13T10:53:09Z"
-  },
-  {
-   "id": "a-179a1f50a3b2ed",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
-   "title_my": "တရုတ်ရေနံချက်စက်ရုံက ရေနံဝယ်လိုအား အထွတ်အထိပ်သို့ ရောက်ရှိသွားပြီဟုဆို၊ ပင်လယ်ကွေ့နှင့် အခြားနိုင်ငံများအတွက် မည်သို့အဓိပ္ပာယ်သက်ရောက်သနည်း။",
-   "summary_my": "ပင်လယ်ကွေ့ဒေသမှသည် လက်တင်အမေရိកအထိ ရေနံထုတ်လုပ်သူများသည် တရုတ်၏ ဝယ်လိုအားကို ဆယ်စုနှစ် ၂ ခုကြာ မှီခိုအားထားခဲ့ကြသည်။ ယခုအခါ မည်သို့ဖြစ်လာမည်နည်း။",
-   "url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
-   "published": "2026-12-13T10:42:33Z"
-  },
-  {
-   "id": "a-0e1899bf55249d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira",
-   "title_my": "UFC 335 - ချားလ်စ် အိုလီဗီရာကို ၅၈ စက္ကန့်အတွင်း အလဲထိုးကာ ဒီယေဂို လိုပက်ဇ် BMF ခေါင်းစဉ်ကို ဆွတ်ခူး",
-   "summary_my": "ဖယ်သာဝိတ်တန်းမှ လိုက်ဝိတ်တန်းသို့ ပြောင်းလာခဲ့ပြီးနောက် လိုက်ဝိတ်တန်းတွင် မိမိအနေဖြင့် \"အခြေအနေကောင်းတွင်\" ရှိနေကြောင်း လိုပက်ဇ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss",
-   "published": "2026-12-13T10:39:11Z"
-  },
-  {
-   "id": "a-3e613d0f3f588a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Smoke rises from site of Serbia blast as cause remains unclear",
-   "title_my": "ဆားဘီးယား ပေါက်ကွဲမှုဖြစ်ပွားရာနေရာမှ မီးခိုးများထွက်ပေါ်နေမှုကို ကြည့်ရှု၊ အကြောင်းရင်းမှာမူ ရှင်းလင်းစွာ မသိရသေး",
-   "summary_my": "ယင်းပေါက်ကွဲမှုကြောင့် လူ ၁၃ ဦး သေဆုံးပြီး လူ ၁,၈၀၀ နီးပါး ဒဏ်ရာရရှိခဲ့ကာ ဒေသခံများကို နေအိမ်များသို့ ပြန်ခွင့် تרမပြုသေးပေ။",
-   "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o",
-   "published": "2026-12-13T10:38:08Z"
-  },
-  {
-   "id": "a-9a864c7871e89b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
-   "title_my": "သိမ်းပိုက်ခံ ဂျော်ဒန်မြစ်အနောက်ဘက်ကမ်းတွင် Google Maps က ပါလက်စတိုင်းများကို တံတိုင်းနှင့် စစ်ဆေးရေးဂိတ်များဆီသို့ လမ်းညွှန်ပြသနေ",
-   "summary_my": "Google Maps သည် ယာဉ်မောင်းများကို အစ္စရေးအခြေချစခန်းများဆီသို့ လမ်းညွှန်ပြသပေးသော်လည်း သိမ်းပိုက်ခံ အနောက်ဘက်ကမ်းတွင် ပါလက်စတိုင်းများ ရင်ဆိုင်နေရသော စစ်ဆေးရေးဂိတ်အများစုကိုမူ ဖော်ပြထားခြင်း မရှိပေ။",
-   "url": "https://www.aljazeera.com/news/2026/12/13/in-occupied-west-bank-google-maps-takes-palestinians-to-wall-checkpoints?traffic_source=rss",
-   "published": "2026-12-13T10:33:18Z"
-  },
-  {
-   "id": "a-a513e565002e28",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump sets a ‘back to basics’ approach for G20 summit",
-   "title_my": "ထမ့်ပ်သည် G20 ထိပ်သီးဆွေးနွေးပွဲအတွက် အခြေခံသို့ ပြန်သွားရန် ချဉ်းကပ်မှုကို ချမှတ်",
-   "summary_my": "ထမ့်ပ်၏ မူဝါဒများကြောင့် ကမ္ဘာကြီး ကွဲပြားနေခြင်းကြောင့် ယခုထိပ်သီးဆွေးနွေးပွဲသည် အကျိုးသက်ရောက်မှု ရှိမည်မဟုတ်ဟု ကျွမ်းကျင်သူအချို့က ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss",
-   "published": "2026-12-13T10:23:45Z"
-  },
-  {
-   "id": "a-114f64d3ae14d2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Escaped tiger captured after eight-day hunt in India",
-   "title_my": "အိန္ဒိယနိုင်ငံတွင် ၈ ရက်ကြာ ရှာဖွေပြီးနောက် လွတ်မြောက်သွားသော ကျားကို ဖမ်းမိ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss",
-   "published": "2026-12-13T10:15:02Z"
-  },
-  {
-   "id": "a-835eff6aa21670",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Smith falls short as classy Bivol defends world titles",
-   "title_my": "ဘီဗိုလ် ကမ္ဘာ့ချန်ပီယံဘွဲ့များကို ကာကွယ်နိုင်ခဲ့ပြီး စမစ် ရှုံးနိမ့်",
-   "summary_my": "ရုရှားနိုင်ငံတွင် ဒီမစ်ထရီ ဘီဗိုလ်ကို အမှတ်ဖြင့် ရှုံးနိမ့်ခဲ့ခြင်းကြောင့် ကလမ် စမစ်၏ တန်းနှစ်ခု ကမ္ဘာ့ချန်ပီယံ ဖြစ်လာမည့် မျှော်လင့်ချက်များ ပျက်ပြားသွားခဲ့ပြီး အိမ်ရှင်တိုက်ခိုက်ရေးသမားက ၎င်း၏ WBA၊ IBF နှင့် WBO လိုက်ပ်ဟဲဗီးဝိတ် ချန်ပီယံဘွဲ့များကို ထိန်းသိမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/videos/cqlyk8p8k3njo",
-   "published": "2026-12-13T10:00:05Z"
-  },
-  {
-   "id": "a-dbc7cb10702149",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "‘It takes its toll’: Michael Sheen on spearheading the Welsh National Theatre",
-   "title_my": "ဝေလအမျိုးသားဇာတ်ရုံကို ဦးဆောင်နေခြင်းအပေါ် Michael Sheen ၏ ပြောကြားချက်",
-   "summary_my": "ချစ်ခင်ရသော ဝေလသရုပ်ဆောင်တစ်ဦးသည် WNT ကို တည်ထောင်ပြီး ၎င်း၏ပြဇာတ်များတွင် ပါဝင်သရုပ်ဆောင်နေပုံကို မှတ်တမ်းရုပ်ရှင်အသစ်တစ်ခုတွင် ရိုက်ကူးထားသည်။",
-   "url": "https://www.theguardian.com/culture/2026/dec/13/michael-sheen-spearheading-welsh-national-theatre",
-   "published": "2026-12-13T10:00:03Z"
-  },
-  {
-   "id": "a-60873a965d1dce",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "What Kitty, Mary and Lydia did next … Which of Jane Austen’s minor characters deserves a main role?",
-   "title_my": "Jane Austen ၏ ဝတ္ထုများထဲမှ အဓိကဇာတ်ကောင်မဟုတ်သူများအကြောင်း",
-   "summary_my": "Jane Austen ၏ ဝတ္ထုများတွင် ကောင်းမွန်စွာ ဖန်တီးထားသော အရန်ဇာတ်ကောင်များစွာ ပါဝင်သည်။ ခရစ္စမတ်အထူးအစီအစဉ်ဖြင့် ပြန်လည်ရောက်ရှိလာမည့် ဇာတ်ကောင်များအနက် မည်သည့်အရန်ဇာတ်ကောင်များက အဓိကနေရာတွင် ပါဝင်သင့်သနည်း။",
-   "url": "https://www.theguardian.com/books/2026/dec/13/what-kitty-mary-and-lydia-did-next-which-of-jane-austens-minor-characters-deserves-a-main-role",
-   "published": "2026-12-13T10:00:02Z"
   }
  ]
 }
