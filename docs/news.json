@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-14T04:31:40Z",
+ "updated": "2026-12-14T05:01:55Z",
  "articles": [
+  {
+   "id": "a-14b937b280ea72",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Anthropic boss says 'we don't know how' AI models work",
+   "title_my": "AI မော်ဒယ်များ မည်သို့အလုပ်လုပ်သည်ကို 'ကျွန်ုပ်တို့ မသိပါ' ဟု Anthropic အကြီးအကဲ ပြောကြား",
+   "summary_my": "၎င်းသည် တံတားတစ်စင်းကို ဒီဇိုင်းဆွဲသည်ထက် အပင်တစ်ပင်ကို စိုက်ပျိုးရသည်နှင့် ပိုတူသည်ဟု Amodei က BBC ၏ အမေရိကန်သတင်း မိတ်ဖက် CBS သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+   "published": "2026-12-14T04:45:19Z"
+  },
   {
    "id": "a-85c57f75cf8971",
    "source": "ESPN",
@@ -2990,16 +3000,6 @@
    "summary_my": "အဆိုပါမြို့ကို ထိန်းချုပ်ထားသည့် လက်နက်ကိုင်ဂိုဏ်းများကို နှိမ်နင်းရန် အယ်လ်ဆာဗေးဒอร์ တပ်ဖွဲ့ဝင်များ ရောက်ရှိလာပြီး ရက်ပိုင်းအကြာတွင် လူအစုလိုက်အပြုံလိုက် ထွက်ခွာမှုများ စတင်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
    "published": "2026-12-13T04:18:59Z"
-  },
-  {
-   "id": "a-2281550235a624",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump says Milwaukee mosque shooting ‘terrible thing’",
-   "title_my": "Milawki ဗလီပစ်ခတ်မှုကို ကြောက်စရာကောင်းတဲ့ကိစ္စလို့ Trump ပြော",
-   "summary_my": "သေစေနိုင်တဲ့ တိုက်ခိုက်မှုကို ရှုတ်ချနေတဲ့ ဆန္ဒပြသူတွေရှေ့ကို အစွန်းရောက် နာမည်ကျော်တစ်ဦး မောင်းနှင်လာစဉ် Islamic Dawah Center အပြင်ဘက်မှာ ပဋိပက္ခ ဖြစ်ပွားခဲ့ပါတယ်။",
-   "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
-   "published": "2026-12-13T03:25:20Z"
   }
  ]
 }
