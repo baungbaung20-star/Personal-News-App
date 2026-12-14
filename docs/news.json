@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-14T10:02:57Z",
+ "updated": "2026-12-14T10:32:45Z",
  "articles": [
+  {
+   "id": "a-c8db1c89416dbc",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Itauma to fight Makhmudov in February in London",
+   "title_my": "ဖေဖော်ဝါရီလတွင် လန်ဒန်မြို့၌ အီတူမာနှင့် မက်ခ်မုဒ်ဒေါ့တို့ ထိုးသတ်မည်",
+   "summary_my": "ဗြိတိန် အလေးချိန်ပြင်း လက်ဝှေ့သမား မိုးဇက် အီတူမာသည် ဖေဖော်ဝါရီလတွင် လန်ဒန်မြို့၌ အာစလန်ဘက် မက်ခ်မုဒ်ဒေါ့နှင့် ယှဉ်ပြိုင်ထိုးသတ်မည်ဖြစ်ပြီး ယခင်ပွဲစဉ်က ရှုံးနိမ့်မှုအတွက် ပြန်လည်ရုန်းထွက်ရန် ကြိုးပမ်းမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cvlyjlzr9er4o",
+   "published": "2026-12-14T10:01:17Z"
+  },
+  {
+   "id": "a-6a1c9f2862d209",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "US sports league are pushing gambling addiction on the public and their own athletes | Howard Bryant",
+   "title_my": "အမေရိကန် အားကစားလိဂ်များသည် လူထုနှင့် ၎င်းတို့၏ အားကစားသမားများကို လောင်းကစားစွဲလမ်းမှုဆီသို့ တွန်းပို့နေသည်",
+   "summary_my": "NBA၊ MLB နှင့် NFL တို့သည် ဝင်ငွေအတွက် အားကစားလောင်းကစားကို လက်ခံခဲ့ကြပြီး နောက်ပိုင်းတွင် ဖြစ်ပေါ်လာသော အရှုပ်တော်ပုံများက ပရိသတ်များ ယုံကြည်ရမည့် နောက်ဆုံးရလဒ်ကို အန္တရာယ်ကျရောက်စေခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/14/us-sports-betting-leagues-gambling-integrity",
+   "published": "2026-12-14T10:00:30Z"
+  },
+  {
+   "id": "a-339b3636deea5f",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "‘The exact energy I put on to reset’: why Working Girl is my feelgood movie",
+   "title_my": "Working Girl ရုပ်ရှင်သည် ကျွန်ုပ်အတွက် အဘယ်ကြောင့် စိတ်ကြည်နူးစရာ ဖြစ်ရသနည်း",
+   "summary_my": "၈၀ ပြည့်လွန်နှစ်များက နယူးယောက်မြို့သို့ သာယာနာပျော်ဖွယ် ပြန်လည်ရောက်ရှိသွားစေသည့် ဤရုပ်ရှင်သည် စိတ်အေးချမ်းမှုပေးသည့် ကျွန်ုပ်တို့၏ ရွေးချယ်မှုဖြစ်သည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/14/working-girl-my-feelgood-movie",
+   "published": "2026-12-14T10:00:30Z"
+  },
   {
    "id": "a-5fbede0515a042",
    "source": "BBC News",
@@ -12,6 +42,26 @@
    "published": "2026-12-14T09:56:08Z"
   },
   {
+   "id": "a-1a1202e554d10f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UK accuses Russia of cyberattack on energy sector",
+   "title_my": "စွမ်းအင်ကဏ္ဍအပေါ် ဆိုက်ဘာတိုက်ခိုက်မှုအတွက် ရုရှားကို ဗြိတိန် စွပ်စွဲ",
+   "summary_my": "လန်ဒန်မြို့သည် တုံ့ပြန်သည့်အနေဖြင့် ဆိုက်ဘာစစ်ဆင်ရေးများကို လုပ်ဆောင်နေသော ရုရှားထောက်လှမ်းရေးဌာန၏ ယူနစ်တစ်ခုကို အရေးယူဒဏ်ခတ်လိုက်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+   "published": "2026-12-14T09:54:45Z"
+  },
+  {
+   "id": "a-e02feedbdc6825",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "China earthquake kills at least 61: Why Gansu region is so vulnerable",
+   "title_my": "တရုတ်နိုင်ငံ ငလျင်ကြောင့် အနည်းဆုံး ၆၁ ဦး သေဆုံးပြီး ဂန်ဆူဒေသ အဘယ်ကြောင့် ထိခိုက်လွယ်ရသနည်း",
+   "summary_my": "အေးခဲလှသော အပူချိန်အောက်တွင် လူဒါဇင်ပေါင်းများစွာမှာ အပျက်အစီးများကြား ပိတ်မိနေပြီး အိမ်ခြေထောင်ပေါင်းများစွာ ထိခိုက်ပျက်စီးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
+   "published": "2026-12-14T09:53:22Z"
+  },
+  {
    "id": "a-bbd04a14557fcd",
    "source": "BBC News",
    "category": "world",
@@ -20,6 +70,16 @@
    "summary_my": "Meta ပြောရေးဆိုခွင့်ရှိသူက ပြဿနာများကို တတ်နိုင်သမျှ အမြန်ဆုံးဖြေရှင်းပေးခဲ့ပြီး အသုံးပြုသူများကို တောင်းပန်ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
    "published": "2026-12-14T09:52:15Z"
+  },
+  {
+   "id": "a-b0a7b517d19046",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+   "title_my": "ဘွိုက်ကော့လုပ်မှုနှင့် အရေးယူဒဏ်ခတ်မှုများကို ရှောင်ရှားရန် အစ္စရေးလက်နက်ကုမ္ပဏီများ ပြည်ပစက်ရုံများကို တိုးချဲ့",
+   "summary_my": "ဂါဇာစစ်ပွဲ စတင်ခဲ့သည့်အချိန်မှစ၍ နိုင်ငံ ၁၈ နိုင်ငံတွင် နိုင်ငံခြားသဘောတူညီချက် ၅၄ ခုကို အယ်လ်ဂျာဇီးယားက ဖော်ပြခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
+   "published": "2026-12-14T09:46:51Z"
   },
   {
    "id": "a-2d2ab7efcc3022",
@@ -220,6 +280,26 @@
    "summary_my": "ဘီဟာပြည်နယ်တွင် ဆယ်ကျော်သက်နှစ်ဦး သေဆုံးမှုသည် မိုဒီ ဝန်ကြီးချုပ်ဖြစ်လာပြီးနောက် မွတ်စလင်ဆန့်ကျင်ရေး မုန်းတီးမှုနှင့် ဟောပြောမှုများ မြင့်တက်လာသည့်ကြားမှ ဖြစ်ပွားခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
    "published": "2026-12-14T07:45:38Z"
+  },
+  {
+   "id": "a-e426531abbb989",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "With Bills in 'eerily similar' spot to last week, Allen delivers to cap comeback",
+   "title_my": "ပြီးခဲ့သည့် အပတ်ကကဲ့သို့ အလားတူအခြေအနေတွင် ဘီလ်စ်အတွက် အလန်က အနိုင်ယူပေး",
+   "summary_my": "ဂျော့ရှ် အလန်သည် ဘောလုံးကို ၂၅၆ ကိုက်အထိ ပစ်လွှတ်ပေးခဲ့ပြီး တပ်ချ်ဒေါင်း ၄ ကြိမ် ရယူပေးခဲ့ကာ ပွဲချိန် ၂၁ စက္ကန့်အလိုတွင် ၁ ကိုက်ပြေးဆွဲကာ အနိုင်ဂိုးသွင်းယူပေးခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
+   "published": "2026-12-14T07:34:57Z"
+  },
+  {
+   "id": "a-29335d7499c988",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Packers' LaFleur regrets 59-yard FG try, says headset convo led to decision",
+   "title_my": "Packers နည်းပြ LaFleur 59 ကိုက်အကွာမှ Field Goal ကန်သွင်းရန် ဆုံးဖြတ်ခဲ့မိသည့်အပေါ် နောင်တရနေ",
+   "summary_my": "Headset မှတစ်ဆင့် ဆွေးနွေးမှုကြောင့် 59 ကိုက်အကွာမှ Field Goal ကန်သွင်းရန် ဆုံးဖြတ်ခဲ့မိခြင်းဖြစ်ပြီး ယင်းဆုံးဖြတ်ချက်က Bills အသင်းနှင့်ပွဲတွင် Packers အသင်း၏ အခြေအနေကို ပြောင်းလဲသွားစေခဲ့သည်ဟု Matt LaFleur က ပြောကြားခဲ့သည်။ ပြန်တွေးကြည့်လျှင် ဘောလုံးကိုသာ ကန်ထုတ်လိုက်သင့်သည်ဟု သူက ဆိုသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50777989/matt-lafleur-regrets-59-yard-field-goal-try-swung-momentum-away-packers-loss-bills",
+   "published": "2026-12-14T07:34:57Z"
   },
   {
    "id": "a-3e6791796aaa85",
@@ -2920,86 +3000,6 @@
    "summary_my": "NFL တွင် အပြေးအကောင်းဆုံး ကစားသမား Jahmyr Gibbs သည် ခြေကျင်းဝတ်ဒဏ်ရာကြောင့် တနင်္ဂနွေနေ့ Lions အသင်း၏ပွဲစဉ်တွင် ပါဝင်ရန် မသေချာကြောင်း သတင်းရင်းမြစ်များက NFL Network မှ Ian Rapoport နှင့် ESPN မှ Adam Schefter တို့ကို ပြောကြားခဲ့သည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say",
    "published": "2026-12-13T12:18:12Z"
-  },
-  {
-   "id": "a-ad5be514f40fdb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Nigerian presidential candidate survives assassination attempt, party says",
-   "title_my": "နိုင်ဂျီးရီးယား သမ္မတလောင်း လုပ်ကြံခံရမှုမှ လွတ်မြောက်ခဲ့ကြောင်း ပါတီပြော",
-   "summary_my": "သမ္မတဟောင်း Atiku Abubakar သည် ဇန်နဝါရီလ ရွေးကောက်ပွဲတွင် လက်ရှိသမ္မတ Bola Tinubu ကို ယှဉ်ပြိုင်ရန် စီစဉ်ထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss",
-   "published": "2026-12-13T12:12:04Z"
-  },
-  {
-   "id": "a-7a1aaebd3320a2",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-   "title_my": "El Niño များသည် ရောဂါဖြစ်ပွားမှုကို ဖြစ်ပေါ်စေနိုင်သည်။ စောင့်ကြည့်မှုဖြင့် ၎င်းကို ကြိုတင်ကာကွယ်နိုင်မည်လား",
-   "summary_my": "\"Super El Niño\" သည် စံချိန်များတင်နေချိန်တွင် ကြိုတင်သတိပေးသည့် မော်ဒယ်တစ်ခုက ရောဂါကို ဖော်ထုတ်ရန် ကူညီပေးနိုင်ပါသည်။",
-   "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-   "published": "2026-12-13T12:05:14Z"
-  },
-  {
-   "id": "a-4c6b87d8c0dcbb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "How AI deepfakes are being used against Arab women",
-   "title_my": "AI deepfake များကို အာရပ်အမျိုးသမီးများအပေါ် မည်ကဲ့သို့ အသုံးချနေကြသနည်း",
-   "summary_my": "deepfake များကို ၎င်းတို့အပေါ် အသုံးချသည့်အခါ အာရပ်အမျိုးသမီးများတွင် တရားဥပဒေအရ အကာအကွယ်အနည်းငယ်သာ ရှိသည်ဟု ဆိုကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss",
-   "published": "2026-12-13T12:04:01Z"
-  },
-  {
-   "id": "a-c8b17df48ffb06",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Browser tabs, old folders, stray icons: computer desktops have become art | Dave Schilling",
-   "title_my": "ဘရောက်ဆာ တက်ဘ်များ၊ ဖိုင်တွဲဟောင်းများ၊ ပုံမှန်မဟုတ်သော ပုံသင်္ကေတများ: ကွန်ပျူတာ ဒက်စ်တော့များသည် အနုပညာတစ်ခု ဖြစ်လာခဲ့သည် | Dave Schilling",
-   "summary_my": "Whitney ပြတိုက်မှ ပြပွဲတစ်ခုက အင်တာနက် အနုပညာ၏ သိုင်းဝိုင်းသမိုင်းကြောင်းကို လေ့လာပြသထားသည်။ ၎င်း၏ အစစ်မှန်ဆုံးပုံစံသည် သင့်လက်ပ်တော့ပ်ပေါ်တွင်ပင် ရှိနေပါသည်။",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/13/desktop-art-whitney-exhibit",
-   "published": "2026-12-13T12:00:03Z"
-  },
-  {
-   "id": "a-bf0e984289c47d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "India, Canada announce trade deal: How do they each gain?",
-   "title_my": "အိန္ဒိယနှင့် ကနေဒါ ကုန်သွယ်ရေးသဘောတူညီချက် ကြေညာ- ဘယ်လို အကျိုးအမြတ်တွေ ရရှိကြမလဲ",
-   "summary_my": "ဝန်ကြီးချုပ်များဖြစ်ကြသော နာရန်ဒ្រာ မိုဒီနှင့် မတ် ကာနေးတို့က လွတ်လပ်သော ကုန်သွယ်ရေး သဘောတူညီချက်ကို အပြီးသတ်ချုပ်ဆိုနိုင်ခဲ့ပြီးနောက် နှစ်နိုင်ငံဆက်ဆံရေးတွင် အရှိန်အဟုန်အသစ် ရရှိလာမှုကို ချီးကျူးခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
-   "published": "2026-12-13T11:34:20Z"
-  },
-  {
-   "id": "a-bd1ad6dd73767b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Republicans win last two House seats of midterms following Louisiana runoffs",
-   "title_my": "လުဝီစီယားနားပြည်နယ် ရွေးကောက်ပွဲခွဲအပြီး အောက်လွှတ်တော်နေရာနှစ်နေရာကို ရီပப்လිකန်တို့ အနိုင်ရ",
-   "summary_my": "နိုဝင်ဘာလက ကျင်းပခဲ့သော ကြားဖြတ်ရွေးကောက်ပွဲတွင် မည်သည့် ကိုယ်စားလှယ်မျှ အများစုဆန္ဒမဲ မရရှိခဲ့သောကြောင့် စနေနေ့တွင် မဲခွဲဆုံးဖြတ်ခဲ့ရခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
-   "published": "2026-12-13T11:33:40Z"
-  },
-  {
-   "id": "a-72af7fd53e832a",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Ocean Colour Scene pull out just hours before gig",
-   "title_my": "Ocean Colour Scene အဖွဲ့ ဖျော်ဖြေပွဲမစတင်မီ နာရီပိုင်းအလိုတွင် ဖျက်သိမ်း",
-   "summary_my": "ဂီတအဖွဲ့က ပရိသတ်များကို တောင်းပန်ခဲ့ပြီး ၂၀၂٧ ခုနှစ် အစောပိုင်းတွင် ဖျော်ဖြေပွဲကို ပြန်လည်ကျင်းပနိုင်ရန် မျှော်လင့်ထားကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy0z41x5v0o",
-   "published": "2026-12-13T11:29:59Z"
-  },
-  {
-   "id": "a-7951743e015fe0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The Chase star in hospital after falling ill before panto",
-   "title_my": "ဇာတ်စင်ပြဇာတ်မတင်မီ ဖျားနာခဲ့သည့် The Chase အစီအစဉ်မှ ကြယ်ပွင့် ဆေးရုံတက်ရ",
-   "summary_my": "The Beast ဟု အപരနာမည်ပေးထားသော မတ် လက်ဘတ်မှာ အလွန်အမင်း ဖျားနာနေကြောင်း မာဆေးဆိုဒ်ရှိ Theatre Royal က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo",
-   "published": "2026-12-13T11:21:12Z"
   }
  ]
 }
