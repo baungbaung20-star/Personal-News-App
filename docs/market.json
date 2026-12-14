@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:31:13Z",
+ "updated": "2026-12-14T17:01:30Z",
  "note": "ငွေလဲနှုန်းများသည် နိုင်ငံတကာ ရည်ညွှန်းနှုန်း (MMK အတွက် တရားဝင်နှုန်း) ဖြစ်ပြီး ပြည်တွင်း ဈေးကွက်ဈေးနှင့် ကွာနိုင်သည်။ ရွှေဈေးမှာ ကမ္ဘာ့ဈေး (USD) ဖြစ်ပြီး ပြည်တွင်းရွှေဈေး မဟုတ်ပါ။",
  "groups": [
   {
@@ -129,44 +129,44 @@
      "label": "ရွှေ (တစ်အောင်စ)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 3670.340088,
+     "value": 3663.23999,
      "decimals": 2,
      "day": "2026-12-14",
      "prev": 3739.959961,
-     "change_pct": -1.86
+     "change_pct": -2.05
     },
     {
      "id": "XAU-G",
      "label": "ရွှေ (တစ်ဂရမ်)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 118.00417398996372,
+     "value": 117.7759005385533,
      "decimals": 2,
      "day": "2026-12-14",
      "prev": 120.2425048829268,
-     "change_pct": -1.86
+     "change_pct": -2.05
     },
     {
      "id": "XAG",
      "label": "ငွေ (တစ်အောင်စ)",
      "symbol": "XAG",
      "unit": "USD",
-     "value": 42.207001,
+     "value": 41.966499,
      "decimals": 2,
      "day": "2026-12-14",
      "prev": 43.962502,
-     "change_pct": -3.99
+     "change_pct": -4.54
     },
     {
      "id": "HG",
      "label": "ကြေးနီ (တစ်ပေါင်)",
      "symbol": "HG",
      "unit": "USD",
-     "value": 5.344981,
+     "value": 5.33024,
      "decimals": 3,
      "day": "2026-12-14",
      "prev": 5.481142,
-     "change_pct": -2.48
+     "change_pct": -2.75
     }
    ]
   },
@@ -180,22 +180,22 @@
      "label": "Bitcoin",
      "symbol": "BTC",
      "unit": "USD",
-     "value": 46983.160156,
+     "value": 46857.378906,
      "decimals": 0,
      "day": "2026-12-14",
      "prev": 47697.730469,
-     "change_pct": -1.5
+     "change_pct": -1.76
     },
     {
      "id": "ETH",
      "label": "Ethereum",
      "symbol": "ETH",
      "unit": "USD",
-     "value": 1454.349976,
+     "value": 1448.469971,
      "decimals": 0,
      "day": "2026-12-14",
      "prev": 1472.300049,
-     "change_pct": -1.22
+     "change_pct": -1.62
     }
    ]
   }

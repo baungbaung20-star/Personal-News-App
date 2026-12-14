@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-14T16:32:01Z",
+ "updated": "2026-12-14T17:02:12Z",
  "articles": [
+  {
+   "id": "a-5194aaaa867e3d",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "title_my": "ဓာတ်ခွဲခန်းထုတ်စိန်များဖြင့် AI ချစ်ပ်များကို အအေးပေးရန် Kara က ရန်ပုံငွေ 8.2 သန်း ရရှိ",
+   "summary_my": "စိန်သည် ကမ္ဘာပေါ်တွင် အကောင်းဆုံး အပူကူးပြောင်းနိုင်သော ပစ္စည်းများထဲမှ တစ်ခုဖြစ်ကြောင်း ရူပဗေဒပညာရှင်များ သိရှိထားကြသည်။ Y Combinator စတင်တည်ထောင်ခါစ Kara ကုမ္ပဏီက ၎င်းကို ဒေတာစင်တာများတွင် အသုံးပြုနိုင်ကြောင်း သက်သေပြနေသည်။",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "published": "2026-12-14T17:00:00Z"
+  },
+  {
+   "id": "a-9c625edf745daf",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Google’s new Gemini agent takes on Muse and Instinct",
+   "title_my": "Google ၏ Gemini agent အသစ်သည် Muse နှင့် Instinct တို့နှင့် ယှဉ်ပြိုင်မည်",
+   "summary_my": "Google သည် Gemini agent အသစ်ကို အမေရိကန်၊ ကနေဒာ၊ ဩစတြေးလျနှင့် တောင်ကိုရီးယားတို့ရှိ အသုံးပြုသူများထံသို့ ပံ့ပိုးပေးနေပြီဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "published": "2026-12-14T17:00:00Z"
+  },
+  {
+   "id": "a-25057fd6321c8e",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Sundance 2027 Short Film Lineup: Sinister Stepdads, Horrors Hiding in Man-Made Lakes, Mysterious Garbage Bags and More",
+   "title_my": "2027 Sundance ရုပ်ရှင်ပွဲတော်၏ တိုတောင်းသောရုပ်ရှင်ကားများစာရင်း",
+   "summary_my": "Sundance ရုပ်ရှင်ပွဲတော်သည် နိုင်ငံပေါင်း 30 မှ ရုပ်ရှင်ကား 65 ကားပါဝင်သည့် 2027 တိုတောင်းသောရုပ်ရှင်ကားများစာရင်းကို ထုတ်ပြန်ခဲ့သည်။ အမေရိကန်ဇာတ်လမ်းကဏ္ဍတွင် ဇာတ်လမ်းနှင့် ဒါရိုက်တာ J Wang ၏ Blueberry အပါအဝင် ထင်ရှားသောဇာတ်ကားများ ပါဝင်သည်။",
+   "url": "https://variety.com/2026/film/news/sundance-2027-short-film-lineup-1236972880/",
+   "published": "2026-12-14T17:00:00Z"
+  },
+  {
+   "id": "a-a4419ff3cd8c69",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Vay is bringing its remotely driven cars to robotaxi country",
+   "title_my": "Vay သည် ၎င်း၏ အဝေးထိန်းစနစ်ဖြင့် မောင်းနှင်သော ကားများကို robotaxi နယ်မြေသို့ ပို့ဆောင်နေ",
+   "summary_my": "အဆိုပါ စတင်တည်ထောင်ခါစ ကုမ္ပဏီသည် ယာဉ်မောင်းမဲ့ ကားငှားရမ်းသည့် လုပ်ငန်းကို Las Vegas မှ Austin သို့ တိုးချဲ့ဆောင်ရွက်နေသည်။",
+   "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+   "published": "2026-12-14T16:42:43Z"
+  },
+  {
+   "id": "a-f752e73172866c",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "A fresh wave of AI-led hacks hit dozens of U.S. government websites",
+   "title_my": "AI ဖြင့် ဟက်ခ်လုပ်မှုအသစ်များကြောင့် အမေရိကန်အစိုးရ ဝက်ဘ်ဆိုက် ဒါဇင်နှင့်ချီ ထိခိုက်ပျက်စီး",
+   "summary_my": "Microsoft ဝက်ဘ်ဆာဗာများတွင် တွေ့ရှိရသည့် လုံခြုံရေး အားနည်းချက်အသစ်တစ်ခုကြောင့် ჰကာများသည် အစိုးရဝက်ဘ်ဆိုက်များကို လွယ်ကူစွာ ထိုးဖောက်ဝင်ရောက်နိုင်ခဲ့သည်။ သုတေသီများက ထိတွေ့နိုင်သည့် စနစ်ရာပေါင်းများစွာ ရှိနေသည်ဟု ဆိုသည်။",
+   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+   "published": "2026-12-14T16:38:52Z"
+  },
   {
    "id": "a-485598c870b842",
    "source": "BBC News",
@@ -110,6 +160,16 @@
    "summary_my": "ဒေတာစင်တာများမရှိသည့် AI နည်းပညာသည် ကျောက်မီးသွေးမရှိသည့် စက်မှုတော်လှန်ရေးနှင့် အလားတူကြောင်း ဝန်ကြီးချုပ်ဟောင်း Tony Blair က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo",
    "published": "2026-12-14T15:57:56Z"
+  },
+  {
+   "id": "a-1041e9ca46937e",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Football Daily | Newcastle ensure all Ipswich hope evaporates in short order",
+   "title_my": "ဖူဆ फुटबॉल ဒေး | Newcastle သည် Ipswich ၏ မျှော်လင့်ချက်များကို အဆုံးသတ်စေခဲ့",
+   "summary_my": "ယခုပင် စာရင်းပေးသွင်းလိုက်ပါ။ အင်္ဂါနေ့က ယှဉ်ပြိုင်ခဲ့သော ပွဲစဉ်တွင် Ipswich Town အသင်းသည် Newcastle United ကို ရှုံးနိမ့်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/14/football-daily-email-ipswich-newcastle",
+   "published": "2026-12-14T15:48:32Z"
   },
   {
    "id": "a-fe907b3c402aea",
@@ -2940,66 +3000,6 @@
    "summary_my": "ပရီးမီးယားလိဂ်ပွဲစဉ်တွင် ကိုဗန်ထရီအသင်းကို 6-0 ဖြင့် အနိုင်ရရှိခဲ့ပြီးနောက် အက်စတွန်ဗီလာ မန်နေဂျာ အူနိုင်း အမ်မရီက ၎င်းတို့၏ 'ဒေါသထွက်နေသော' ကစားသမားများကို ချီးကျူးခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/c9x2e310nmdvo",
    "published": "2026-12-13T19:42:34Z"
-  },
-  {
-   "id": "a-b96958ec486c2c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
-   "title_my": "Prva Iskraယမ်းစက်ရုံ ပေါက်ကွဲမှု - ဆားဘီးယား၏ လက်နက်ကုန်စည်စီးဆင်းမှုကို မည်သည့်အရာက တွန်းအားပေးနေသနည်း။",
-   "summary_my": "ဘယ်ဂရိတ်အနီးရှိ စက်ရုံတစ်ရုံတွင် ပေါက်ကွဲမှုဖြစ်ပွားရာ အနည်းဆုံး ၁၃ ဦး သေဆုံးခဲ့သည်။ ဆားဘီးယားနိုင်ငံ လက်နက်အများအပြား ထုတ်လုပ်ရသည့် အကြောင်းရင်းကို ဖော်ပြထားပါသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
-   "published": "2026-12-13T19:38:50Z"
-  },
-  {
-   "id": "a-739771dd1006c4",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Resilient Rangers end trophy famine - now they hope feast will follow",
-   "title_my": "ဇွဲမလျှော့သော ရိန်းဂျားစ်အသင်း ဆုဖလားခေါင်းပါးမှုကို အဆုံးသတ် - ယခုအခါ အောင်ပွဲများ ဆက်တိုက်ရရှိရန် မျှော်လင့်နေ",
-   "summary_my": "လွယ်ကူသည်တော့ မဟုတ်ခဲ့ပေ၊ သို့သော် ရိန်းဂျားစ်အသင်းသည် ၎င်းတို့၏ သုံးနှစ်ကြာ ဆုဖလားလက်မဲ့ဖြစ်မှုကို စိတ်ဓာတ်ခိုင်မာမှုပြသကာ အဆုံးသတ်နိုင်ခဲ့သည်ဟု တอม အင်္ဂလိပ်က ရေးသားထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo",
-   "published": "2026-12-13T19:35:00Z"
-  },
-  {
-   "id": "a-b260aca5f840d5",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Harry Kane named BBC Sports Personality of the Year 2026",
-   "title_my": "ဟယ်ရီကိန်းသည် 2026 ခုနှစ်အတွက် BBC ၏ အားကစားထူးချွန်ဆုရှင်အဖြစ် ရွေးချယ်ခံရ",
-   "summary_my": "အင်္ဂလန်လက်ရွေးစင်အသင်းခေါင်းဆောင်သည် ၎င်း၏ မှတ်တိုင်သစ်များစွာ စိုက်ထူနိုင်ခဲ့သော နှစ်တစ်နှစ်အတွက် ဤဆုကို ပထမဆုံးအကြိမ် ဆွတ်ခူးရရှိခဲ့ခြင်း ဖြစ်သည်။ ၎င်းသည် 2025-26 ရာသီအတွင်း သွင်းဂိုးများစွာ သွင်းယူနိုင်ခဲ့ပြီး အောက်တိုဘာလကလည်း Ballon d'Or ဆုကို ရရှိခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/13/harry-kane-named-bbc-sports-personality-of-the-year-2026-spoty",
-   "published": "2026-12-13T19:33:39Z"
-  },
-  {
-   "id": "a-602f3ea3b04b68",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Claude users’ biggest request is AI safety",
-   "title_my": "Claude သုံးစွဲသူများ၏ အကြီးမားဆုံး တောင်းဆိုချက်မှာ AI လုံခြုံရေး ဖြစ်သည်",
-   "summary_my": "Anthropic ကုမ္ပဏီက Claude နှင့် Claude Code သုံးစွဲသူ 490,074 ဦးကို AI က ၎င်းတို့၏ ဘဝအပေါ် မည်သို့ သက်ရောက်မှုရှိခဲ့ကြောင်းနှင့် ကုမ္ပဏီထံမှ ဘာတွေမျှော်လင့်သည်ကို မေးမြန်းခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "published": "2026-12-13T19:33:17Z"
-  },
-  {
-   "id": "a-e27d137a39beb1",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Scottish swimmer Archie Goodburn wins Helen Rollason award",
-   "title_my": "စကော့တလန် ရေကူးသမား Archie Goodburn သည် Helen Rollason ဆုကို ဆွတ်ခူးရရှိ",
-   "summary_my": "ဦးနှောက်ကင်ဆာ သုတေသနအတွက် ရန်ပုံငွေနှင့် အရင်းအမြစ်များ ပိုမိုရရှိရေး UK အစိုးရနှင့် ပူးပေါင်းဆောင်ရွက်ခဲ့မှုများကြောင့် စကော့တလန် ရေကူးသမား Archie Goodburn သည် BBC ၏ အားကစားထူးချွန်ဆုပေးပွဲ၌ ဤဆုကို ရရှိခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/videos/cr15e8q9w05qo",
-   "published": "2026-12-13T19:30:45Z"
-  },
-  {
-   "id": "a-b17c5a47b8a224",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
-   "title_my": "အစ္စရေးကို ပုံစံပြောင်းလဲခြင်း - 'အစွန်းမရောက်သော' အီဇန်ကော့ ဆိုသည့် ဒဏ္ဍာရီ",
-   "summary_my": "ရာထူး တက်လာတော့မည့် ဝန်ကြီးချုပ် Gadi Eisenkot ကို အစ္စရေး၏ ကယ်တင်ရှင်အဖြစ် ရှုမြင်နေကြသည်။",
-   "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss",
-   "published": "2026-12-13T19:30:00Z"
   }
  ]
 }
