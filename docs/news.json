@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-15T04:01:54Z",
+ "updated": "2026-12-15T04:31:46Z",
  "articles": [
+  {
+   "id": "a-9cfe54e076a7c6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "title_my": "ယူကရိန်းစစ်ပွဲအဆုံးသတ်ရေးအတွက် နှစ်ဦးနှစ်ဖက်ညှိနှိုင်းရန် လိုအပ်ကြောင်း ထရမ့်ပြောကြား",
+   "summary_my": "မိုင်ယာမီမြို့တွင် ကျင်းပသည့် G20 ထိပ်သီးအစည်းအဝေး၏ နောက်ဆုံးနေ့ဖြစ်ပြီး လာမည့်နှစ်အတွက် ဥက္ကဋ္ဌရာထူးကို ဗြိတိန်ထံ လွှဲပြောင်းပေးအပ်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+   "published": "2026-12-15T04:15:13Z"
+  },
+  {
+   "id": "a-49bc3a41fdfb5a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+   "title_my": "အမေဇုန်သစ်တော၏ အုပ်ထိန်းသူဟု တင်စားခံရသည့် ခေါင်းဆောင် Raoni Metuktire အသက် 94 နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "ဘရာဇီးနိုင်ငံ၏ ထင်ရှားသော တိုင်းရင်းသားခေါင်းဆောင်တစ်ဦးဖြစ်သူ Raoni သည် 1980 ခုနှစ်များအတွင်း Sting နှင့်အတူ ကမ္ဘာလှည့်ခရီးစဉ်သွားရောက်ခဲ့ပြီးနောက် အမေဇုန်သစ်တောကာကွယ်ရေးလုပ်ငန်းများကို ကမ္ဘာ့အလယ်သို့ ပို့ဆောင်ပေးခဲ့သူဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo",
+   "published": "2026-12-15T04:14:31Z"
+  },
+  {
+   "id": "a-899545aae33cd4",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Watch JC Chasez Sing ‘NSync’s 1998 Holiday Song on ‘The Voice’ Finale",
+   "title_my": "‘The Voice’ အစီအစဉ်၏ နောက်ဆုံးဗိုလ်လုပွဲတွင် JC Chasez က ‘NSync’ ၏ 1998 ခုနှစ် သီချင်းကို သီဆို",
+   "summary_my": "Chasez သည် ယခုနှစ် နောက်ဆုံးဗိုလ်လုပွဲဝင်များနှင့်အတူ \"Merry Christmas, Happy Holidays\" သီချင်းကို ဖျော်ဖြေတင်ဆက်ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/jc-chasez-nsync-the-voice-finale-performance-1235676066/",
+   "published": "2026-12-15T04:08:46Z"
+  },
+  {
+   "id": "a-4714de01aa19e0",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "US signs trade deals with Vietnam and India at G20",
+   "title_my": "G20 အစည်းအဝေးတွင် ဗီယက်နမ်နှင့် အိန္ဒိယတို့နှင့် ကုန်သွယ်ရေးသဘောတူညီချက်များ အမေရိကန် လက်မှတ်ရေးထိုး",
+   "summary_my": "အဆိုပါသဘောတူညီချက်များသည် အမေရိကန်၏ ပို့ကုန်ခွန်များကို လျှော့ချပေးမည်ဖြစ်ပြီး စိုက်ပျိုးရေး၊ ကာကွယ်ရေးနှင့် လေကြောင်းဆိုင်ရာ ကဏ္ဍများကို မြှင့်တင်ပေးလိမ့်မည်ဟု ထရမ့်က ပြောကြားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
+   "published": "2026-12-15T04:05:57Z"
+  },
+  {
+   "id": "a-672b9085e089dc",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
+   "title_my": "အစ္စရေးတပ်ဖွဲ့များက အနောက်ဘက်ကမ်းတွင် Al Jazeera သတင်းထောက်ကို ဖမ်းဆီး",
+   "summary_my": "သတင်းထောက် Laith Jaar ကို Tulkarem မြို့၏ အရှေ့မြောက်ဘက်ရှိ ၎င်း၏နေအိမ်တွင် ဖမ်းဆီးခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
+   "published": "2026-12-15T04:05:36Z"
+  },
+  {
+   "id": "a-979cc27191cbae",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Marvel Shares Heartfelt Patrick Stewart Tribute During ‘Avengers: Doomsday’ World Premiere: ‘We Got to Work With Our Hero’",
+   "title_my": "‘Avengers: Doomsday’ ရုပ်ရှင်ပွဲဦးထွက်တွင် Patrick Stewart ကို ဂုဏ်ပြု",
+   "summary_my": "Marvel Studios က အောက်တိုဘာ 28 ရက်တွင် ကွယ်လွန်သွားခဲ့သည့် Sir Patrick Stewart ကို ရုပ်ရှင်မပြသမီ ဂုဏ်ပြုခဲ့သည်။ အသက် 86 နှစ်အရွယ်ရှိ Stewart သည် Alzheimer နှင့် Lewy Body Dementia ရောဂါတို့ဖြင့် ကွယ်လွန်ခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1236974223/",
+   "published": "2026-12-15T04:04:04Z"
+  },
   {
    "id": "a-27f9116968703d",
    "source": "Al Jazeera",
@@ -370,6 +430,16 @@
    "summary_my": "ဤသည်မှာ အရေးပါသော တိုးတက်မှုတစ်ခုဖြစ်သော်လည်း ကျွန်ုပ်တို့၏ ရပ်တည်ချက်မှာ ပြောင်းလဲခြင်းမရှိဘဲ [Melly] မှာ အပြစ်ကင်းစင်ကြောင်း အဆိုပါ ရက်ပ်အဆိုတော်၏ ရှေ့နေများက ပြောကြားခဲ့သည်။",
    "url": "https://www.rollingstone.com/music/music-news/ynw-melly-prosecutors-death-penalty-double-murder-retrial-1235676088/",
    "published": "2026-12-15T00:28:14Z"
+  },
+  {
+   "id": "a-61fb466e33dbe5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Town's entire police force resigns after 70-year-old woman tasered in traffic stop",
+   "title_my": "ယာဉ်ထိန်းသိမ်းမှုအတွင်း အသက် 70 အရွယ် အမျိုးသမီးကို လျှပ်စစ်ရှော့ခ်တိုက်ပြီးနောက် မြို့တစ်မြို့လုံးရှိ ရဲတပ်ဖွဲ့ဝင်များ နုတ်ထွက်",
+   "summary_my": "အိုကလာဟိုးမားပြည်နယ်ရှိ မြို့ငယ်လေးတစ်မြို့တွင် သက်ကြီးရွယ်အိုအမျိုးသမီးတစ်ဦးကို ငရုတ်သီးမှုန့်ဖြန်းပြီး လျှပ်စစ်ရှော့ခ်တိုက်ခဲ့သည့်ဖြစ်ရပ်ကြောင့် ဝေဖန်မှုများ မြင့်တက်နေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o",
+   "published": "2026-12-15T00:25:06Z"
   },
   {
    "id": "a-efa2f40a4a59ed",
@@ -2930,76 +3000,6 @@
    "summary_my": "ဥရောပ ထိပ်သီးလိဂ် 5 ခုတွင် နောက်ဆုံး မရှုံးသေးသည့် အသင်းအဖြစ် Lazio က အနိုင်ရရှိခဲ့သည်။ Leicester City အသင်း Premier League ဖလား ရရှိခဲ့သည်မှာ 10 နှစ်ကြာခဲ့ပြီဖြစ်သော်လည်း ထိုအမှတ်တရများမှာ မပျောက်ပျက်သေးပေ။",
    "url": "https://www.theguardian.com/football/2026/dec/14/gattuso-lazio-rome-derby-rage-leicester-serie-a",
    "published": "2026-12-14T12:31:06Z"
-  },
-  {
-   "id": "a-883fee124b372d",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
-   "title_my": "Rob Reiner ၏သားဖြစ်သူ ဂျိတ်က ၎င်း၏မိဘများ သတ်ဖြတ်ခံရခြင်းမတိုင်မီ ညီဖြစ်သူ နစ်နှင့် စကားများရန်ဖြစ်ခြင်း မရှိခဲ့ဟု ဆို",
-   "summary_my": "မိဘများ သေဆုံးခြင်း တစ်နှစ်ပြည့် အထိမ်းအမှတ်အဖြစ် ဂျိတ်က ကနဦး သတင်းထွက်ပေါ်ခဲ့သလို ညီဖြစ်သူနှင့် စကားများရန်ဖြစ်ခဲ့ခြင်း မရှိကြောင်း NBC သတင်းဌာနသို့ ပြောကြားခဲ့သည်။ ၎င်းတို့၏ အငယ်ဆုံးသားဖြစ်သူ နစ်မှာ ၂၀27 ခုနှစ်တွင် လူသတ်မှုဖြင့် ရုံးထုတ်စစ်ဆေးခံရရန် ရှိနေသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
-   "published": "2026-12-14T12:25:52Z"
-  },
-  {
-   "id": "a-935e1d9bd3a65b",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "From ice cathedrals to alien-like flora: international landscape photographer of the year 2026",
-   "title_my": "ရေခဲဘုရားကျောင်းများမှသည် ဂြိုလ်သားကဲ့သို့ သစ်ပင်ပန်းမန်များအထိ - ၂၀26 ခုနှစ် နိုင်ငံတကာ ရှုခင်းဓာတ်ပုံဆုရှင်",
-   "summary_my": "နယ်သာလန်နိုင်ငံသား Max Terwindt သည် ၂၀26 ခုနှစ်အတွက် နိုင်ငံတကာ ရှုခင်းဓာတ်ပုံဆုရှင် ဆုကို ရရှိခဲ့ပြီး ဩစတြီးယားနိုင်ငံသူ Judith Mijderwijk က နှစ်၏ အကောင်းဆုံး ဓာတ်ပုံဆုကို ရရှိခဲ့သည်။ ရလဒ်အပြည့်အစုံကို နိုင်ငံတကာ ရှုခင်းဓာတ်ပုံဆု ဝက်ဘ်ဆိုက်တွင် ဝင်ရောက်ကြည့်ရှုနိုင်ပါသည်။",
-   "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/14/international-landscape-photographer-of-the-year-2026",
-   "published": "2026-12-14T12:24:31Z"
-  },
-  {
-   "id": "a-445b03659f3101",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Players attack referee at a Uganda match over a decision dispute",
-   "title_my": "ယူဂန္ဒာ ဘောလုံးပွဲစဉ်တစ်ခုတွင် ဆုံးဖြတ်ချက်အပေါ် အငြင်းပွားဖွယ်ရာကြောင့် ကစားသမားများက ဒိုင်လူကြီးကို တိုက်ခိုက်",
-   "summary_my": "ယူဂန္ဒာတွင် ကျင်းပသော ဘောလုံးပွဲစဉ်တစ်ခု၌ ဆုံးဖြတ်ချက်အပေါ် အငြင်းပွားပြီးနောက် ဒိုင်လူကြီးနှင့် ကစားသမားအကြား ရိုက်နှက်မှု ဖြစ်ပွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
-   "published": "2026-12-14T12:23:52Z"
-  },
-  {
-   "id": "a-6c79fc28ad0213",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "AI Girlfriend Horror ‘Love Experience’ From ‘New Group’ Director Shimotsu Yuta, Joins EFM Frontières Focus",
-   "title_my": "ဒါရိုက်တာ Shimotsu Yuta ၏ AI ရည်းစားအကြောင်း ရိုက်ကူးထားသည့် 'Love Experience' ရုပ်ရှင် EFM Frontières Focus တွင် ပါဝင်လာ",
-   "summary_my": "တိုကျိုမြို့မှ လူမှုဆက်ဆံရေးရှောင်ရှားသူ အမျိုးသားတစ်ဦးသည် အိမ်မှထွက်ခွာခွင့်မပေးဘဲ အကြမ်းဖက်မည့် AI ရည်းစားတစ်ဦးကို ဝယ်ယူခဲ့ကြောင်း ဂျပန်ဒါရိုက်တာ Shimotsu Yuta ၏ ရုပ်ရှင်သစ်တွင် ပါရှိသည်။ အဆိုပါ ပရောဂျက်သည် ဘာလင်မြို့ရှိ European Film Market (EFM) ၏ ၂၀27 ခုနှစ် ထုတ်ဝေမှုတွင် Frontieres Focus ၏ အစိတ်အပိုင်းတစ်ခု ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/markets-festivals/ai-girlfriend-horror-love-experience-efm-frontieres-focus-1236972394/",
-   "published": "2026-12-14T12:18:29Z"
-  },
-  {
-   "id": "a-709919a3f97399",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Netflix’s paywall World Cups in the US push soccer further into the realm of luxury | Leander Schaerlaeckens",
-   "title_my": "အမေရိကန်ပြည်ထောင်စုရှိ Netflix ၏ ငွေပေးချေရသည့် ကမ္ဘာ့ဖလားပွဲများက ဘောလုံးအားကစားကို ဇိမ်ခံပစ္စည်းနယ်ပယ်ထဲသို့ ပိုမိုတွန်းပို့နေ",
-   "summary_my": "အမေရိကန် ပရိသတ်များသည် အနည်းဆုံး ၂၀34 ခုနှစ်အထိ အမျိုးသားနှင့် အမျိုးသမီး ပြိုင်ပွဲများကို ကြည့်ရှုရန် ငွေပေးချေရမည်ဖြစ်သည်။ ဖီဖာသည် အားကစားနည်း ဖွံ့ဖြိုးတိုးတက်ရေးကို စိတ်ဝင်စားပုံမရတော့ပေ။",
-   "url": "https://www.theguardian.com/football/2026/dec/14/world-cup-broadcast-rights-us-netflix-fox",
-   "published": "2026-12-14T12:17:33Z"
-  },
-  {
-   "id": "a-077c7a372abd31",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Bondi remembrance and an earthquake in China: photos of the day – Monday",
-   "title_my": "ဘွန်ဒီ အထိမ်းအမှတ်နှင့် တရုတ်နိုင်ငံတွင် ငလျင်လှုပ်ခတ်မှု - တနင်္လာနေ့၏ ဓာတ်ပုံများ",
-   "summary_my": "ဂါဒီယန်း သတင်းစာ၏ ဓာတ်ပုံအယ်ဒီတာများက တစ်နေ့တာလုံး အချိန်နှင့်တစ်ပြေးညီ အပ်ဒိတ်လုပ်ထားသည့် ကမ္ဘာတစ်ဝန်းမှ ဓာတ်ပုံများကို ရွေးချယ်ဖော်ပြထားပါသည်။",
-   "url": "https://www.theguardian.com/news/gallery/2026/dec/14/bondi-remembrance-and-an-earthquake-in-china-photos-of-the-day-monday",
-   "published": "2026-12-14T12:16:21Z"
-  },
-  {
-   "id": "a-5f869c28f46c05",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Berlin-Bound ‘Husks’ Unveiled by ‘Harpoon’ Director Rob Grant and Producer Michael Peterson (EXCLUSIVE)",
-   "title_my": "ဘာလင်ပွဲသို့ သွားမည့် 'Husks' ရုပ်ရှင်ကို ဒါရိုက်တာ Rob Grant နှင့် ထုတ်လုပ်သူ Michael Petersonတို့က မိတ်ဆက်",
-   "summary_my": "ကနေဒါနိုင်ငံ၏ ထင်ရှားသော ဇာတ်လမ်းအမျိုးအစား ဒါရိုက်တာတစ်ဦးဖြစ်လာသည့် Rob Grant သည် ထုတ်လုပ်သူ Michael Peterson နှင့်အတူ 'Husks' ဟုခေါ်သည့် သိပ္ပံစိတ်ကူးယဉ် ဟာသရုပ်ရှင်သစ်အတွက် ပြန်လည်ပူးပေါင်းလိုက်ပြီ ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/rob-grant-michael-peterson-todd-brown-husks-efm-frontieres-1236973684/",
-   "published": "2026-12-14T12:04:19Z"
   }
  ]
 }
