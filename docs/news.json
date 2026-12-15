@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-15T21:32:01Z",
+ "updated": "2026-12-15T22:02:11Z",
  "articles": [
+  {
+   "id": "a-f430f2523789a3",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Swansea City stronger after Matos departure - Gorringe",
+   "title_my": "Matos ထွက်ခွာသွားပြီးနောက် Swansea City ပိုမိုအားကောင်းလာဟု Gorringe ပြောကြား",
+   "summary_my": "Matos ထွက်ခွာသွားပြီးနောက် Swansea City အသင်း ပိုမိုအားကောင်းလာကြောင်း Gorringe က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o",
+   "published": "2026-12-15T21:57:54Z"
+  },
+  {
+   "id": "a-07eee7db57c0fd",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Linfield and Reds reach BetMcLean Cup semi-finals",
+   "title_my": "Linfield နှင့် Reds တို့ BetMcLean Cup ဆီမီးဖိုင်နယ်သို့ တက်ရောက်",
+   "summary_my": "လက်ရှိချန်ပီယံ Linfield အသင်းသည် Ballymena United ကို 1-0 ဖြင့် အနိုင်ယူကာ BetMcLean Cup ဆီမီးဖိုင်နယ်သို့ တက်ရောက်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwkgmjd37nmxo",
+   "published": "2026-12-15T21:49:45Z"
+  },
+  {
+   "id": "a-940236a6ee9b6f",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Gemini’s computer use is now free on Mac",
+   "title_my": "Gemini ၏ ကွန်ပျူတာအသုံးပြုနိုင်သည့်စနစ်ကို Mac တွင် အခမဲ့အသုံးပြုနိုင်ပြီ",
+   "summary_my": "macOS Gemini app တွင် ကွန်ပျူတာအသုံးပြုနိုင်သည့်စနစ်ကို အခမဲ့ရရှိနိုင်ပြီဖြစ်၍ ပျင်းစရာကောင်းသော သို့မဟုတ် ထပ်ခါတလဲလဲလုပ်ရသည့် အလုပ်များကို Gemini ဖြင့် လုပ်ဆောင်နိုင်ပြီဟု Google က ပြောကြားသည်။ ၎င်းကို နောက်ခံဝင်းဒိုးတွင် အသုံးပြုနိုင်ပြီး chat မှတစ်ဆင့် တိုက်ရိုက်ကြည့်ရှုနိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "published": "2026-12-15T21:45:14Z"
+  },
+  {
+   "id": "a-9a44930583e208",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Who’s in control of the Strait of Hormuz?",
+   "title_my": "Hormuz ရေလက်ကြားကို မည်သူက ထိန်းချုပ်ထားသနည်း",
+   "summary_my": "အီရန်နှင့် အမေရိကန် နှစ်နိုင်ငံစလုံးက အဆိုပါ မဟာဗျူဟာမြောက် ရေလမ်းကြောင်းကို ၎င်းတို့က ထိန်းချုပ်ထားကြောင်း ပြောကြားထားသည်။",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+   "published": "2026-12-15T21:36:53Z"
+  },
+  {
+   "id": "a-73bb0f4ec4c8b5",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Galileo’ Musical to Close After Five Weeks on Broadway",
+   "title_my": "Broadway တွင် ၅ ပတ်ကြာပြသခဲ့သည့် 'Galileo' ဂီတပြဇာတ် ရပ်နားတော့မည်",
+   "summary_my": "နက္ခတ္တဗေဒပညာရှင်အကြောင်း ရိုက်ကူးထားသည့် Galileo ရော့ခ်ဂီတပြဇာတ်သည် Broadway တွင် မျှော်လင့်ထားသည်ထက် ပိုမိုတိုတောင်းသောအချိန်အတွင်း ပြသပြီးနောက် ရပ်နားတော့မည်ဖြစ်သည်။ Shubert Theater တွင် ပြသခဲ့သည့် အဆိုပါပြဇာတ်သည် ဇန်နဝါရီ 10 ရက်နေ့တွင် နောက်ဆုံးပြသမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/legit/news/broadways-galileo-musical-closing-five-weeks-1236975845/",
+   "published": "2026-12-15T21:34:48Z"
+  },
+  {
+   "id": "a-43f118581d7a13",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "title_my": "Nvidia သည် ၎င်း၏ ပထမဆုံး open weight ဆုံးဖြတ်ချက်ချသည့် မော်ဒယ်ဖြင့် Jev ကို စိန်ခေါ်",
+   "summary_my": "ကမ္ဘာတစ်ဝန်းက Nvidia CEO ၏ အခြေအနေကို စောင့်ကြည့်နေကြသော်လည်း ကုမ္ပဏီဝန်ထမ်းများကမူ ၎င်းတို့၏ ပထမဆုံး ဆုံးဖြတ်ချက်ချသည့် မော်ဒယ်အပါအဝင် ထုတ်ကုန်အသစ်များကို ဆက်လက်ထုတ်လုပ်နေဆဲဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "published": "2026-12-15T21:34:10Z"
+  },
+  {
+   "id": "a-41466da8dacc45",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+   "title_my": "ဆူဒန်စစ်ပွဲသည် အာဖရိကဦးချိုဒေသသို့ ကူးစက်နိုင်ပါသလား",
+   "summary_my": "ဆူဒန်နယ်စပ်တွင် RSF တပ်ဖွဲ့များ စုစည်းနေခြင်းကို အီသီယိုးပီးယားက ကူညီပေးနေသည်ဟု ဆူဒန်က စွပ်စွဲထားပြီး အီဂျစ်ကလည်း ၎င်းတို့၏ လုံခြုံရေးအတွက် စိုးရိမ်ကြောင်း သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
+   "published": "2026-12-15T21:24:55Z"
+  },
   {
    "id": "a-d20685a2464a6e",
    "source": "Rolling Stone",
@@ -102,6 +172,16 @@
    "published": "2026-12-15T21:15:00Z"
   },
   {
+   "id": "a-4c8e7aa07bec63",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The New York Times reaches AI licensing deal with Google",
+   "title_my": "The New York Times နှင့် Google တို့ AI အကြောင်းအရာဆိုင်ရာ လိုင်စင်သဘောတူညီချက် ရရှိ",
+   "summary_my": "The New York Times သည် Google နှင့် AI အကြောင်းအရာဆိုင်ရာ လိုင်စင်သဘောတူညီချက်ကို ရရှိခဲ့ကြောင်း အင်္ဂါနေ့က ကြေညာခဲ့သည်။ ဤသဘောတူညီချက်အရ Google သည် NYT ၏ ဆောင်းပါးများကို အသုံးပြု၍ ၎င်း၏ AI မော်ဒယ်များကို လေ့ကျင့်ပေးနိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "published": "2026-12-15T21:09:49Z"
+  },
+  {
    "id": "a-329900c1d27daa",
    "source": "Variety",
    "category": "entertainment",
@@ -119,6 +199,16 @@
    "title_my": "နည်းပညာဘဝ",
    "summary_my": "တေးဂီတထုတ်လွှင့်သည့် ပလက်ဖောင်းတစ်ခုက AI ဖြင့် အပြည့်အဝ ဖန်တီးထားသော အကြောင်းအရာများကို တားမြစ်နေသည်။",
    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
+   "published": "2026-12-15T21:00:00Z"
+  },
+  {
+   "id": "a-f8822b9794be45",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Tech Life",
+   "title_my": "နည်းပညာဘဝ",
+   "summary_my": "ဂီတထုတ်လွှင့်သည့် ပလက်ဖောင်းတစ်ခုသည် AI ဖြင့် အပြည့်အဝဖန်တီးထားသော အကြောင်းအရာများကို ပိတ်ပင်လိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0",
    "published": "2026-12-15T21:00:00Z"
   },
   {
@@ -2910,96 +3000,6 @@
    "summary_my": "၎င်းသည် သတင်းနောက်ဆုံးရ တင်ပြချက်တစ်ခုဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
    "published": "2026-12-15T08:20:16Z"
-  },
-  {
-   "id": "a-8a82384c9a2a35",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ex-England batter Trott appointed Bangladesh coach",
-   "title_my": "အင်္ဂလန် လက်ဟောင်းဘက်ရှင် ထရော့ကို ဘင်္ဂလားဒေ့ရှ် နည်းပြအဖြစ် ခန့်အပ်",
-   "summary_my": "ဘင်္ဂလားဒေ့ရှ်အသင်းသည် ၎င်း၏ အင်္ဂလန် Lions အသင်းမှ ၃ လအကြာတွင် ထွက်ခွာခဲ့သော အင်္ဂလန်ဘက်ရှင်ဟောင်း Jonathan Trott ကို ዋናနည်းပြအဖြစ် ခန့်အပ်လိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cwx2e8lkk5v2o",
-   "published": "2026-12-15T08:15:45Z"
-  },
-  {
-   "id": "a-ee5816eb9d9266",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘The Hunger Games: Sunrise on the Reaping’ Leads U.K., Ireland Box Office as ‘Avengers: Doomsday’ and ‘Dune: Part Three’ Loom",
-   "title_my": "Avengers: Doomsday နှင့် Dune: Part Three တို့ ရောက်ရှိလာတော့မည့်အချိန်တွင် The Hunger Games: Sunrise on the Reaping က ယူကေနှင့် အိုင်ယာလန် ရုံတင်ဝင်ငွေစာရင်းကို ဦးဆောင်နေ",
-   "summary_my": "Lionsgate UK ၏ dystopian ဇာတ်ကား prequel ဖြစ်သော The Hunger Games: Sunrise on the Reaping သည် ယူကေနှင့် အိုင်ယာလန် ရုံတင်ဝင်ငွေ စံချိန်ကို စတုတ္ထမြောက် ရက်သတ္တပတ်အထိ ဆက်လက်ထိန်းထားနိုင်ခဲ့ပြီး စုစုပေါင်းဝင်ငွေ ပေါင် ၂၈.၆ သန်းအထိ ရရှိစေရန် ပေါင် ၁.၅ သန်း ထပ်မံရရှိခဲ့သည်။",
-   "url": "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/",
-   "published": "2026-12-15T08:11:04Z"
-  },
-  {
-   "id": "a-b692e960d6283c",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Cacace 'one of the best we've had' - McCullough",
-   "title_my": "ကာကာချီသည် ကျွန်ုပ်တို့တွင်ရှိခဲ့ဖူးသမျှ အကောင်းဆုံးများထဲမှ တစ်ဦးဖြစ်ကြောင်း McCullough ပြောကြား",
-   "summary_my": "ဝိန်းမက်ကူလော့က WBA စူပါဖယ်သာဝိတ်တန်း ချန်ပီယံ Anthony Cacace သည် Nick Ball နှင့် ချန်ပီယံကာကွယ်ပွဲ မယှဉ်ပြိုင်မီ ကျွန်ုပ်တို့တွင်ရှိခဲ့ဖူးသမျှ အကောင်းဆုံးများထဲမှ တစ်ဦးဖြစ်သည်ဟု ခံစားရကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/c61k9xxjlvk4o",
-   "published": "2026-12-15T08:08:00Z"
-  },
-  {
-   "id": "a-24cc0d39098d79",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
-   "title_my": "ဘေရွတ်မြို့တွင် ဆန္ဒပြမှုများ ဖြစ်ပွားနေစဉ် အကျပ်အတည်းနှင့် ရင်ဆိုင်နေရသော ဟဇ်ဘိုလာ၏ ဒေသတွင်း အခန်းကဏ္ဍ မည်သို့ပြောင်းလဲနေသနည်း",
-   "summary_my": "လေ့လာသုံးသပ်သူများက ဟဇ်ဘိုလာသည် ယီမင်နှင့် ဆီးရီးယားတို့တွင် ဆက်လက်လှုပ်ရှားနေဆဲဖြစ်သော်လည်း ဖြစ်ပေါ်တိုးတက်မှုများနှင့်အတူ ၎င်း၏ ဒေသတွင်းဆက်ဆံရေးများ ပြောင်းလဲလာခဲ့သည်ဟု ဆိုကြသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
-   "published": "2026-12-15T08:00:12Z"
-  },
-  {
-   "id": "a-e7fb173432c6af",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "African Union says South Africa’s absence hurts G20 bloc",
-   "title_my": "တောင်အာဖရိက မပါဝင်ခြင်းက G20 အုပ်စုကို ထိခိုက်စေသည်ဟု အာဖရိကသမဂ္ဂ ပြောကြား",
-   "summary_my": "တည်ထောင်သူအဖွဲ့ဝင်တစ်ဦးဖြစ်သည့် တောင်အာဖရိကနိုင်ငံသည် G20 ထိပ်သီးအစည်းအဝေးမှ ဖယ်ထုတ်ခံခဲ့ရခြင်းအပေါ် အာဖရိကသမဂ္ဂက စိတ်ပျက်မိကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/african-union-says-south-africas-absence-hurts-g20-bloc?traffic_source=rss",
-   "published": "2026-12-15T07:58:30Z"
-  },
-  {
-   "id": "a-158640d8aea63d",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Dangerous AI incident could be weeks aways, warns PM",
-   "title_my": "အန္တရာယ်ရှိသော AI အဖြစ်ဆိုးကြီး တစ်ခုမှာ ရက်သတ္ตပတ်အနည်းငယ်သာ လိုတော့နိုင်သည်ဟု ဝန်ကြီးချုပ် သတိပေး",
-   "summary_my": "မိုင်ယာမီမြို့တွင် ကျင်းပသည့် G20 ထိပ်သီးဆွေးနွေးပွဲ၏ ဘေးပတ်လည်တွင် AI ထိပ်သီးများနှင့် တွေ့ဆုံအပြီးတွင် 앤ဒီ ဘန်းဟမ်က ယခုကဲ့သို့ ပြောကြားခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
-   "published": "2026-12-15T07:53:54Z"
-  },
-  {
-   "id": "a-c014678637e697",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "The Irishman thriving in Norway after leaving Liverpool",
-   "title_my": "လစ်ဗာပူးမှ ထွက်ခွာလာပြီးနောက် နော်ဝေတွင် အောင်မြင်မှုရနေသည့် အိုင်ယာလန်နိုင်ငံသား",
-   "summary_my": "Trent Kone-Doherty သည် လစ်ဗာပူးမှ ထွက်ခွာခဲ့ရခြင်း၊ နော်ဝေသို့ ပြောင်းရွှေ့ခဲ့ခြင်းနှင့် အိုင်ယာလန်နိုင်ငံလက်ရွေးစင်အသင်းအတွက် ကစားရန် ရည်မှန်းချက်များအကြောင်းကို BBC Sport သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o",
-   "published": "2026-12-15T07:51:12Z"
-  },
-  {
-   "id": "a-2a487dfa404848",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why the French left is being demonised",
-   "title_my": "ပြင်သစ်ဘယ်ဘက်အခြမ်း အဘယ်ကြောင့် အသရေဖျက်ခံနေရသနည်း",
-   "summary_my": "လူကြိုက်များမှု ကျဆင်းလာသည်နှင့်အမျှ ပြင်သစ်အစိုးရ၏ မဟာဗျူဟာမှာ ဘယ်ဘက်အခြမ်းကို တိုက်ခိုက်မှုများဖြင့် ပြည်သူများ၏အာရုံကို လွှဲပြောင်းရန်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/15/why-the-french-left-is-being-demonised?traffic_source=rss",
-   "published": "2026-12-15T07:49:11Z"
-  },
-  {
-   "id": "a-86d18265163e31",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Some of them I do not like', Trump on G20 leaders",
-   "title_my": "G20 ခေါင်းဆောင်အချို့ကို 'ကျွန်တော် မကြိုက်ဘူး' ဟု ထရမ့် ပြော",
-   "summary_my": "ဒေါ်နယ်ထရမ့်သည် တနင်္လာနေ့ညက ဖလော်ရီဒါပြည်နယ်၊ Palm Beach ရှိ Mar-a-Lago တွင် G20 ခေါင်းဆောင်များနှင့် ထင်ရှားသော စီးပွားရေးလုပ်ငန်းရှင်များ တက်ရောက်ခဲ့သည့် ဧည့်ခံပွဲတစ်ခုကို လက်ခံကျင်းပခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo",
-   "published": "2026-12-15T07:42:28Z"
   }
  ]
 }
