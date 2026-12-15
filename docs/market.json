@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:01:28Z",
+ "updated": "2026-12-15T14:31:13Z",
  "note": "ငွေလဲနှုန်းများသည် နိုင်ငံတကာ ရည်ညွှန်းနှုန်း (MMK အတွက် တရားဝင်နှုန်း) ဖြစ်ပြီး ပြည်တွင်း ဈေးကွက်ဈေးနှင့် ကွာနိုင်သည်။ ရွှေဈေးမှာ ကမ္ဘာ့ဈေး (USD) ဖြစ်ပြီး ပြည်တွင်းရွှေဈေး မဟုတ်ပါ။",
  "groups": [
   {
@@ -129,44 +129,44 @@
      "label": "ရွှေ (တစ်အောင်စ)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 3675.129883,
+     "value": 3684.100098,
      "decimals": 2,
      "day": "2026-12-15",
      "prev": 3659.72998,
-     "change_pct": 0.42
+     "change_pct": 0.67
     },
     {
      "id": "XAU-G",
      "label": "ရွှေ (တစ်ဂရမ်)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 118.15816947512441,
+     "value": 118.4465685842555,
      "decimals": 2,
      "day": "2026-12-15",
      "prev": 117.66305109658995,
-     "change_pct": 0.42
+     "change_pct": 0.67
     },
     {
      "id": "XAG",
      "label": "ငွေ (တစ်အောင်စ)",
      "symbol": "XAG",
      "unit": "USD",
-     "value": 42.393501,
+     "value": 42.518501,
      "decimals": 2,
      "day": "2026-12-15",
      "prev": 41.890499,
-     "change_pct": 1.2
+     "change_pct": 1.5
     },
     {
      "id": "HG",
      "label": "ကြေးနီ (တစ်ပေါင်)",
      "symbol": "HG",
      "unit": "USD",
-     "value": 5.240957,
+     "value": 5.249122,
      "decimals": 3,
      "day": "2026-12-15",
      "prev": 5.33092,
-     "change_pct": -1.69
+     "change_pct": -1.53
     }
    ]
   },
@@ -180,22 +180,22 @@
      "label": "Bitcoin",
      "symbol": "BTC",
      "unit": "USD",
-     "value": 45786.421875,
+     "value": 45167.371094,
      "decimals": 0,
      "day": "2026-12-15",
      "prev": 45577.480469,
-     "change_pct": 0.46
+     "change_pct": -0.9
     },
     {
      "id": "ETH",
      "label": "Ethereum",
      "symbol": "ETH",
      "unit": "USD",
-     "value": 1396.900024,
+     "value": 1388.920044,
      "decimals": 0,
      "day": "2026-12-15",
      "prev": 1381.660034,
-     "change_pct": 1.1
+     "change_pct": 0.53
     }
    ]
   }
