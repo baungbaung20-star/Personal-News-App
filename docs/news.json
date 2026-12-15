@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-15T08:02:02Z",
+ "updated": "2026-12-15T08:31:35Z",
  "articles": [
+  {
+   "id": "a-c40f5940832727",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Car finance compensation scheme abandoned after watchdog errors",
+   "title_my": "ကြီးကြပ်ရေးအဖွဲ့၏ အမှားများကြောင့် ကားငွေကြေးလျော်ကြေးပေးရေး အစီအစဉ်ကို စွန့်လွှတ်",
+   "summary_my": "ယာဉ်မောင်းများသည် ဗဟိုချုပ်ကိုင်မှုရှိသော အစီအစဉ်အစား လျော်ကြေးရရှိရန် ချေးငွေပေးသူ တစ်ဦးချင်းထံသို့ သွားရောက်ရမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
+   "published": "2026-12-15T08:29:32Z"
+  },
+  {
+   "id": "a-25bc040ec0bc42",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sudan’s army bombs RSF military headquarters in Nyala",
+   "title_my": "ဆူဒန်စစ်တပ်က နียလာရှိ RSF စစ်ဌာနချုပ်ကို ဗုံးကြဲတိုက်ခိုက်",
+   "summary_my": "၎င်းသည် သတင်းနောက်ဆုံးရ တင်ပြချက်တစ်ခုဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
+   "published": "2026-12-15T08:20:16Z"
+  },
+  {
+   "id": "a-8a82384c9a2a35",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ex-England batter Trott appointed Bangladesh coach",
+   "title_my": "အင်္ဂလန် လက်ဟောင်းဘက်ရှင် ထရော့ကို ဘင်္ဂလားဒေ့ရှ် နည်းပြအဖြစ် ခန့်အပ်",
+   "summary_my": "ဘင်္ဂလားဒေ့ရှ်အသင်းသည် ၎င်း၏ အင်္ဂလန် Lions အသင်းမှ ၃ လအကြာတွင် ထွက်ခွာခဲ့သော အင်္ဂလန်ဘက်ရှင်ဟောင်း Jonathan Trott ကို ዋናနည်းပြအဖြစ် ခန့်အပ်လိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cwx2e8lkk5v2o",
+   "published": "2026-12-15T08:15:45Z"
+  },
+  {
+   "id": "a-ee5816eb9d9266",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘The Hunger Games: Sunrise on the Reaping’ Leads U.K., Ireland Box Office as ‘Avengers: Doomsday’ and ‘Dune: Part Three’ Loom",
+   "title_my": "Avengers: Doomsday နှင့် Dune: Part Three တို့ ရောက်ရှိလာတော့မည့်အချိန်တွင် The Hunger Games: Sunrise on the Reaping က ယူကေနှင့် အိုင်ယာလန် ရုံတင်ဝင်ငွေစာရင်းကို ဦးဆောင်နေ",
+   "summary_my": "Lionsgate UK ၏ dystopian ဇာတ်ကား prequel ဖြစ်သော The Hunger Games: Sunrise on the Reaping သည် ယူကေနှင့် အိုင်ယာလန် ရုံတင်ဝင်ငွေ စံချိန်ကို စတုတ္ထမြောက် ရက်သတ္တပတ်အထိ ဆက်လက်ထိန်းထားနိုင်ခဲ့ပြီး စုစုပေါင်းဝင်ငွေ ပေါင် ၂၈.၆ သန်းအထိ ရရှိစေရန် ပေါင် ၁.၅ သန်း ထပ်မံရရှိခဲ့သည်။",
+   "url": "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/",
+   "published": "2026-12-15T08:11:04Z"
+  },
+  {
+   "id": "a-b692e960d6283c",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Cacace 'one of the best we've had' - McCullough",
+   "title_my": "ကာကာချီသည် ကျွန်ုပ်တို့တွင်ရှိခဲ့ဖူးသမျှ အကောင်းဆုံးများထဲမှ တစ်ဦးဖြစ်ကြောင်း McCullough ပြောကြား",
+   "summary_my": "ဝိန်းမက်ကူလော့က WBA စူပါဖယ်သာဝိတ်တန်း ချန်ပီယံ Anthony Cacace သည် Nick Ball နှင့် ချန်ပီယံကာကွယ်ပွဲ မယှဉ်ပြိုင်မီ ကျွန်ုပ်တို့တွင်ရှိခဲ့ဖူးသမျှ အကောင်းဆုံးများထဲမှ တစ်ဦးဖြစ်သည်ဟု ခံစားရကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/c61k9xxjlvk4o",
+   "published": "2026-12-15T08:08:00Z"
+  },
+  {
+   "id": "a-24cc0d39098d79",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
+   "title_my": "ဘေရွတ်မြို့တွင် ဆန္ဒပြမှုများ ဖြစ်ပွားနေစဉ် အကျပ်အတည်းနှင့် ရင်ဆိုင်နေရသော ဟဇ်ဘိုလာ၏ ဒေသတွင်း အခန်းကဏ္ဍ မည်သို့ပြောင်းလဲနေသနည်း",
+   "summary_my": "လေ့လာသုံးသပ်သူများက ဟဇ်ဘိုလာသည် ယီမင်နှင့် ဆီးရီးယားတို့တွင် ဆက်လက်လှုပ်ရှားနေဆဲဖြစ်သော်လည်း ဖြစ်ပေါ်တိုးတက်မှုများနှင့်အတူ ၎င်း၏ ဒေသတွင်းဆက်ဆံရေးများ ပြောင်းလဲလာခဲ့သည်ဟု ဆိုကြသည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
+   "published": "2026-12-15T08:00:12Z"
+  },
+  {
+   "id": "a-e7fb173432c6af",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "African Union says South Africa’s absence hurts G20 bloc",
+   "title_my": "တောင်အာဖရိက မပါဝင်ခြင်းက G20 အုပ်စုကို ထိခိုက်စေသည်ဟု အာဖရိကသမဂ္ဂ ပြောကြား",
+   "summary_my": "တည်ထောင်သူအဖွဲ့ဝင်တစ်ဦးဖြစ်သည့် တောင်အာဖရိကနိုင်ငံသည် G20 ထိပ်သီးအစည်းအဝေးမှ ဖယ်ထုတ်ခံခဲ့ရခြင်းအပေါ် အာဖရိကသမဂ္ဂက စိတ်ပျက်မိကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/african-union-says-south-africas-absence-hurts-g20-bloc?traffic_source=rss",
+   "published": "2026-12-15T07:58:30Z"
+  },
   {
    "id": "a-158640d8aea63d",
    "source": "BBC News",
@@ -10,6 +80,26 @@
    "summary_my": "မိုင်ယာမီမြို့တွင် ကျင်းပသည့် G20 ထိပ်သီးဆွေးနွေးပွဲ၏ ဘေးပတ်လည်တွင် AI ထိပ်သီးများနှင့် တွေ့ဆုံအပြီးတွင် 앤ဒီ ဘန်းဟမ်က ယခုကဲ့သို့ ပြောကြားခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
    "published": "2026-12-15T07:53:54Z"
+  },
+  {
+   "id": "a-c014678637e697",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "The Irishman thriving in Norway after leaving Liverpool",
+   "title_my": "လစ်ဗာပူးမှ ထွက်ခွာလာပြီးနောက် နော်ဝေတွင် အောင်မြင်မှုရနေသည့် အိုင်ယာလန်နိုင်ငံသား",
+   "summary_my": "Trent Kone-Doherty သည် လစ်ဗာပူးမှ ထွက်ခွာခဲ့ရခြင်း၊ နော်ဝေသို့ ပြောင်းရွှေ့ခဲ့ခြင်းနှင့် အိုင်ယာလန်နိုင်ငံလက်ရွေးစင်အသင်းအတွက် ကစားရန် ရည်မှန်းချက်များအကြောင်းကို BBC Sport သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o",
+   "published": "2026-12-15T07:51:12Z"
+  },
+  {
+   "id": "a-2a487dfa404848",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why the French left is being demonised",
+   "title_my": "ပြင်သစ်ဘယ်ဘက်အခြမ်း အဘယ်ကြောင့် အသရေဖျက်ခံနေရသနည်း",
+   "summary_my": "လူကြိုက်များမှု ကျဆင်းလာသည်နှင့်အမျှ ပြင်သစ်အစိုးရ၏ မဟာဗျူဟာမှာ ဘယ်ဘက်အခြမ်းကို တိုက်ခိုက်မှုများဖြင့် ပြည်သူများ၏အာရုံကို လွှဲပြောင်းရန်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/15/why-the-french-left-is-being-demonised?traffic_source=rss",
+   "published": "2026-12-15T07:49:11Z"
   },
   {
    "id": "a-86d18265163e31",
@@ -2910,96 +3000,6 @@
    "summary_my": "Trump ကြောင့် အိုင်ယာလန်သို့ ပြောင်းရွှေ့ခဲ့ကြောင်း ယခင်နှစ်က ကြေညာခဲ့သည့် Rosie O’Donnell သည် အမေရိကန်သို့ ပြန်လည်ရောက်ရှိလာပြီဖြစ်သည်။ သူသည် တနင်္လာနေ့က TikTok ဗီဒီယိုတစ်ခုတွင် မိမိပြန်ရောက်ပြီဖြစ်ပြီး ဆက်လက်နေထိုင်သွားမည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://variety.com/2026/tv/global/rosie-odonnell-moves-back-us-ireland-trump-1236973809/",
    "published": "2026-12-14T15:00:43Z"
-  },
-  {
-   "id": "a-764fda784ae292",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Stack Overflow’s boss insists it isn’t dying",
-   "title_my": "Stack Overflow သည် ပျက်သုဉ်းသွားခြင်းမရှိဟု ကုမ္ပဏီအကြီးအကဲ ပြောကြား",
-   "summary_my": "Stack Overflow ၏ CEO Prashanth Chandrasekar နှင့် တွေ့ဆုံမေးမြန်းမှုတွင် AI နည်းပညာကြောင့် ကုမ္ပဏီ၏ အခန်းကဏ္ဍနှင့် ပတ်သက်၍ အမြင်များ ပြောင်းလဲလာပုံကို ဆွေးနွေးခဲ့သည်။ လက်ရှိတွင် AI အေးဂျင့်များက ကုဒ်အမြောက်အမြားကို ရေးသားနေသော်လည်း Stack Overflow သည် ဆက်လက်ရပ်တည်နေဆဲဖြစ်သည်။",
-   "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-   "published": "2026-12-14T15:00:00Z"
-  },
-  {
-   "id": "a-030b996a39a104",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "First Love is the most charming synth I’ve played in a long time",
-   "title_my": "First Love သည် ကျွန်ုပ်ကြာရှည်စွာ ကစားဖူးသမျှထဲတွင် အဆွဲဆောင်နိုင်ဆုံးသော Synth ဖြစ်သည်",
-   "summary_my": "Reykjavik အခြေစိုက် Love Synthesizers မှ ထုတ်လုပ်သည့် ဤတူရိယာတွင် ကီးဘုတ်မပါရှိဘဲ ထိတွေ့မျက်နှာပြင်နှင့် ခလုတ်များသာ ပါဝင်သည်။ First Love ဟု အမည်ပေးထားသည့် ဤတူရိယာသည် အသုံးပြုရလွယ်ကူပြီး ဖော်ရွေသည့် ရွေးချယ်မှုတစ်ခုအဖြစ် ဖော်ပြထားသည်။",
-   "url": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on",
-   "published": "2026-12-14T15:00:00Z"
-  },
-  {
-   "id": "a-e2cd7b86f764de",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Bill Burr Sets Two Nights at New York’s Beacon Theatre (EXCLUSIVE)",
-   "title_my": "Bill Burr သည် နယူးယောက်မြို့ Beacon Theatre တွင် နှစ်ညဆက်တိုက် ဖျော်ဖြေမည်",
-   "summary_my": "ဟာသသရုပ်ဆောင် Bill Burr သည် ဖေဖော်ဝါရီ 25 နှင့် 26 ရက်နေ့များတွင် နယူးယောက်မြို့၌ ဖျော်ဖြေမည်ဟု ကြေညာခဲ့သည်။ ထို့အပြင် သူသည် မတ်လတွင် တိုရွန်တိုမြို့၌လည်း ဖျော်ဖြေပွဲနှစ်ခု ပြုလုပ်သွားမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/bill-burr-new-york-tickets-1236973121/",
-   "published": "2026-12-14T15:00:00Z"
-  },
-  {
-   "id": "a-1be0d5ba0116c5",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "WWE Founder Vince McMahon’s Sex-Trafficking Accuser Comes Forward in New Docuseries ‘Ringleader: Vince McMahon and the Dark World of Wrestling’ (EXCLUSIVE)",
-   "title_my": "WWE တည်ထောင်သူ Vince McMahon အပေါ် လိင်ပိုင်းဆိုင်ရာ လူကုန်ကူးမှုဖြင့် စွပ်စွဲသူအသစ် ပေါ်ထွက်လာ",
-   "summary_my": "Vince McMahon ၏ ဘဝအကြောင်းနှင့် နပန်းလောက၏ အမှောင်ဘက်ခြမ်းကို ဖော်ပြသည့် 'Ringleader: Vince McMahon and the Dark World of Wrestling' အမည်ရှိ မှတ်တမ်းရုပ်ရှင်စီးရီးအသစ်တွင် စွပ်စွဲချက်အသစ်များ ထွက်ပေါ်လာသည်။ McMahon သည် 1982 ခုနှစ်တွင် ဖခင်ဖြစ်သူထံမှ ကုမ္ပဏီကို ဝယ်ယူခဲ့ပြီး WrestleMania ကို စတင်ခဲ့သူဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/vince-mcmahon-wwe-ringleader-docuseries-sex-trafficking-id-hbo-1236972933/",
-   "published": "2026-12-14T15:00:00Z"
-  },
-  {
-   "id": "a-d024a481af4ecb",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-   "title_my": "ဆိုဗီယက် အာကာသအစီအစဉ် စတင်ခဲ့ရာနေရာသည် ယခုအခါ NASA ၏ လကမ္ဘာအစီအစဉ်တွင် ပါဝင်လာ",
-   "summary_my": "ကျွန်ုပ်တို့သည် NASA နှင့် လက်တွဲလုပ်ဆောင်ရန် မျှော်လင့်နေပါသည်။",
-   "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
-   "published": "2026-12-14T14:59:03Z"
-  },
-  {
-   "id": "a-258082e571f688",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?",
-   "title_my": "ပြင်သစ် Greens ပါတီ Mélenchon ကို ထောက်ခံ - 2027 သမ္မတရွေးကောက်ပွဲကို ပြောင်းလဲနိုင်မလား",
-   "summary_my": "Greens ပါတီ၏ Mélenchon ကို ထောက်ခံရန် ဆုံးဖြတ်ချက်သည် ရွေးကောက်ပွဲရလဒ်ကို ပြောင်းလဲစေမည့် အချက်မဟုတ်ကြောင်း လေ့လာသူများက သုံးသပ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss",
-   "published": "2026-12-14T14:50:52Z"
-  },
-  {
-   "id": "a-9cc9f502a4d09a",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Data to Discovery Challenge",
-   "title_my": "NASA ၏ Data to Discovery Challenge",
-   "summary_my": "NASA ၏ ဤစိန်ခေါ်မှုသည် သုတေသီများအား OSDR အချက်အလက်များကို အသုံးပြု၍ Artemis နှင့် အနာဂတ် လကမ္ဘာ၊ အင်္ဂါဂြိုဟ် ခရီးစဉ်များအတွက် အာကာသယာဉ်မှူးများ၏ ကျန်းမာရေးနှင့် စားနပ်ရိက္ခာစနစ်များကို ကာကွယ်ပေးနိုင်မည့် တွေ့ရှိချက်အသစ်များ ဖော်ထုတ်ရန် တိုက်တွန်းထားသည်။",
-   "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-   "published": "2026-12-14T14:44:48Z"
-  },
-  {
-   "id": "a-06cd6e7158b511",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "EU sanctions include Russian athlete bans",
-   "title_my": "ဥရောပသမဂ္ဂ၏ ပိတ်ဆို့မှုများတွင် ရုရှားအားကစားသမားများအား တားမြစ်ခြင်း ပါဝင်",
-   "summary_my": "ဥရောပသမဂ္ဂအဖွဲ့ဝင်နိုင်ငံများတွင် ရုရှားအားကစားသမားများအနေဖြင့် ၎င်းတို့နိုင်ငံ၏ အလံအောက်တွင် ယှဉ်ပြိုင်ခြင်းကို တားမြစ်သည့် ပိတ်ဆို့မှုအသစ်များကို ဥရောပသမဂ္ဂက သဘောတူညီခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/cmkgvw0qzjq4o",
-   "published": "2026-12-14T14:44:38Z"
-  },
-  {
-   "id": "a-5ef9678788a758",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "What's happening with BP's sell-off in the North Sea?",
-   "title_my": "မြောက်ပင်လယ်ရှိ BP ၏ ရောင်းချမှုနှင့် ပတ်သက်၍ ဘာတွေဖြစ်နေသလဲ",
-   "summary_my": "BP ကုမ္ပဏီသည် နှစ်ပေါင်း 60 ကြာ လုပ်ကိုင်ခဲ့သည့် မြောက်ပင်လယ်မှ ထွက်ခွာရန် ဒေါ်လာ 3.6 ဘီလီယံတန်ဖိုးရှိ သဘောတူညီချက်ကို လက်မှတ်ရေးထိုးခဲ့သည်။ ၎င်းသည် မည်သို့သော အကျိုးသက်ရောက်မှုများ ရှိလာနိုင်သနည်း။",
-   "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o",
-   "published": "2026-12-14T14:38:35Z"
   }
  ]
 }
