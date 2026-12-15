@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-15T03:02:03Z",
+ "updated": "2026-12-15T03:31:31Z",
  "articles": [
+  {
+   "id": "a-0ee676b501f9d5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "OpenAI launches AI interface for controlling computer by voice",
+   "title_my": "OpenAI က ကွန်ပျူ터를 အသံဖြင့် ထိန်းချုပ်နိုင်သည့် AI စနစ်သစ်ကို စတင်မိတ်ဆက်",
+   "summary_my": "ChatGPT ကို ဖန်တီးသူများက Skydive စနစ်သည် လက်ရှိကွန်ပျူ터 အသုံးပြုနိုင်စွမ်းများထက် ၁၀ ဆကျော် ပိုမိုမြန်ဆန်သည်ဟု ဆိုသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+   "published": "2026-12-15T02:58:24Z"
+  },
   {
    "id": "a-691c64e4c54911",
    "source": "Al Jazeera",
@@ -2742,6 +2752,16 @@
    "published": "2026-12-14T13:11:53Z"
   },
   {
+   "id": "a-b99f691e7fc959",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Pierrepoint: In the Balance review – her majesty’s executioner examines his conscience in new cantata",
+   "title_my": "Pierrepoint: In the Balance သုံးသပ်ချက် – တော်ဝင်မင်း၏ သတ်ဖြတ်ရေးသမားက ၎င်း၏သြတ္တပ္ပစိတ်ကို စစ်ဆေးနေ",
+   "summary_my": "လန်ဒန်မြို့ LSO St Luke’s တွင် ပြသခဲ့သော ဤဇာတ်ခုံတင် ကန္တာတာသည် ဗြိတိန်၏ နောက်ဆုံး တရားဝင် ကြိုးစင်တင် သတ်ဖြတ်သူများထဲမှ တစ်ဦးဖြစ်သည့် အယ်လ်ဘတ် ပီယာ့ပွိုင့်၏ ဘဝကို သရုပ်ဖော်ထားသည်။ ၎င်းသည် နာမည်ဆိုးဖြင့် ကျော်ကြားခဲ့ပြီး နာဇီဝါဒဖြန့်သူများနှင့် လူသတ်သမားများ အပါအဝင် လူပေါင်း ၄၀၀ ကျော်ကို သေဒဏ်ပေးခဲ့သူဖြစ်သည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/14/pierrepoint-in-the-balance-review-paul-honey-warren-wilson-cantata",
+   "published": "2026-12-14T13:11:40Z"
+  },
+  {
    "id": "a-71082eda913b1b",
    "source": "The Guardian",
    "category": "sport",
@@ -2980,26 +3000,6 @@
    "summary_my": "Ballon d'Or ဆုရရှိသူ Harry Kane က BBC Sports Personality of the Year ဆု ရရှိခဲ့ခြင်းသည် သူ၏ ကစားသမားဘဝ အကောင်းဆုံးနှစ်ကို ပိုမိုပြည့်စုံစေခဲ့သော်လည်း 2027 ခုနှစ်တွင် ပိုမိုကောင်းမွန်လာနိုင်ကြောင်း ယူဆထားသည်။ သူသည် အသင်းလိုက်ဆုဖလားများဖြစ်သော Champions League နှင့် Nations League တို့ကို ဆွတ်ခူးရန် ပစ်မှတ်ထားနေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/14/harry-kane-2027-ballon-dor-sports-peronality-of-the-year",
    "published": "2026-12-14T12:00:51Z"
-  },
-  {
-   "id": "a-a6b872f1c0e78c",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The best games of 2026",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး ဂိမ်းများ",
-   "summary_my": "2026 ခုနှစ် နိုဝင်ဘာလ 19 ရက်နေ့တွင် Grand Theft Auto VI ထွက်ရှိလာပြီးနောက် ဗီဒီယိုဂိမ်းလောကနှင့် ပေါ့ပ်ယဉ်ကျေးမှုနယ်ပယ်တို့ သိသိသာသာ ပြောင်းလဲသွားခဲ့သည်။ ထိုအချိန်မှစ၍ GTA အကြောင်း မပါဘဲ ဂိမ်းများအကြောင်း ပြောဆိုရန်မှာ မဖြစ်နိုင်သလောက် ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
-   "published": "2026-12-14T12:00:00Z"
-  },
-  {
-   "id": "a-6fae484ea93368",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lebanon judge summons former PM, dozens others over Beirut port blast",
-   "title_my": "ဘေရုတ်ဆိပ်ကမ်း ပေါက်ကွဲမှုနှင့် ပတ်သက်၍ လေဘနွန် တရားသူကြီးက ဝန်ကြီးချုပ်ဟောင်းနှင့် အခြားလူပေါင်းများစွာကို ဆင့်ခေါ်",
-   "summary_my": "တရားသူကြီး Tarek Bitar သည် ဝန်ကြီးချုပ်ဟောင်း Hassan Diab နှင့် အခြားသူများကို ဆင့်ခေါ်စာ ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
-   "published": "2026-12-14T11:58:35Z"
   }
  ]
 }
