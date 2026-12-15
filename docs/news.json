@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-15T15:03:56Z",
+ "updated": "2026-12-15T15:33:12Z",
  "articles": [
+  {
+   "id": "a-b59959e6542df7",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Dia browser is going all in on the split screen",
+   "title_my": "Dia ဘရောက်ဆာသည် split screen လုပ်ဆောင်ချက်ကို အဓိကထား လုပ်ဆောင်နေပြီဖြစ်သည်",
+   "summary_my": "The Browser Company မှ အဖွဲ့သည် လွန်ခဲ့သော နှစ်အနည်းငယ်အတွင်း Dia ဟုခေါ်သော AI အခြေပြု ဘရောက်ဆာကို တည်ဆောက်ခဲ့သည်။ သို့သော် CEO ဖြစ်သူ ဂျော့ရှ် မီလာက လူများသည် AI ကို စိတ်မဝင်စားကြဘဲ ပို၍ပင် မုန်းတီးနေကြသည်ဟု ဆိုသည်။",
+   "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+   "published": "2026-12-15T15:30:00Z"
+  },
+  {
+   "id": "a-d0ca6836a59458",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Katie Price pays tribute to mum Amy, 74, after her death",
+   "title_my": "ကေတီ ပရိုက်စ်သည် အသက် 74 နှစ်ရှိ မိခင်ဖြစ်သူ အေမီ ကွယ်လွန်သွားပြီးနောက် ဝမ်းနည်းကြောင်း ထုတ်ဖော်ပြောကြား",
+   "summary_my": "အေမီ ပရိုက်စ်သည် အဆုတ်ရောဂါဆိုးဖြင့် ခံစားနေရပြီးနောက် ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo",
+   "published": "2026-12-15T15:23:55Z"
+  },
+  {
+   "id": "a-5f11312497d5f4",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Lionel Messi becomes MLS’s first-ever three-time MVP, winning his third straight",
+   "title_my": "လီယွန်နယ် မက်ဆီသည် MLS ၏ ပထမဆုံးသော သုံးကြိမ်ဆက် တန်ဖိုးအရှိဆုံးကစားသမား (MVP) ဆုကို ရရှိခဲ့",
+   "summary_my": "မိုင်ယာမီအသင်း၏ အားရစရာမရှိသော ရလဒ်များရှိသော်လည်း မက်ဆီက ယခုဆုကို ဆွတ်ခူးနိုင်ခဲ့ခြင်းဖြစ်သည်။ သူသည် MLS သမိုင်းတစ်လျှောက် MVP ဆုကို အများဆုံးရရှိသူအဖြစ် မှတ်တမ်းတင်နိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/15/lionel-messi-mls-mvp",
+   "published": "2026-12-15T15:23:42Z"
+  },
+  {
+   "id": "a-df0c5eb4cdbdf8",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Mis-sold car finance scheme scrapped - what happens now?",
+   "title_my": "ကားငွေကြေးဆိုင်ရာ အလွဲသုံးစားလုပ်မှု အစီအစဉ်ကို ဖျက်သိမ်းလိုက်ပြီ – ယခု ဘာဆက်ဖြစ်မလဲ",
+   "summary_my": "ဗြိတိန်၏ ငွေကြေးစောင့်ကြည့်ရေးအဖွဲ့က လုပ်ငန်းစဉ်ကို ရိုးရှင်းစေရန် ရည်ရွယ်ထားသော အစီအစဉ်ကို ရုပ်သိມလserializerးလိုက်ပြီးနောက် ကားငွေကြေးဆိုင်ရာ နစ်နာကြေးတောင်းဆိုရာတွင် မောင်းနှင်သူများသည် ပိုမိုကြန့်ကြာမှုများနှင့် အခက်အခဲများနှင့် ရင်ဆိုင်ရဖွယ်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c94gn1206y08o",
+   "published": "2026-12-15T15:22:51Z"
+  },
+  {
+   "id": "a-22e3651ee8e5b3",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Keep it tight? There are more early goals than ever in this Premier League season | Andrew Beasley",
+   "title_my": "ပရီးမီးယားလိဂ်တွင် ယခုနှစ်ရာသီကဲ့သို့ ပွဲချိန်အစောပိုင်း ဂိုးသွင်းမှုများ တစ်ခါမှ မရှိခဲ့ပါ",
+   "summary_my": "အန္တရာယ်များသော ခံစစ်လိုင်းမြင့်တင်ကစားပုံများသည် အသင်းများအတွက် ထိခိုက်နစ်နာမှုများ ဖြစ်စေနေသည်။ ပရီးမီးယားလိဂ်ပွဲစဉ်များတွင် ပွဲချိန်ပထမ ၁၅ မိနစ်အတွင်း ဂိုးသွင်းယူမှုနှုန်းမှာ ယခင်ရာသီများထက် ပိုမိုများပြားလာနေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/15/keep-it-tight-there-are-more-early-goals-than-ever-in-this-premier-league-season",
+   "published": "2026-12-15T15:15:27Z"
+  },
+  {
+   "id": "a-809a3077f821aa",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Nvidia reportedly pauses AI chip shipments to China",
+   "title_my": "Nvidia သည် တရုတ်နိုင်ငံသို့ AI ချစ်ပ်များ တင်ပို့မှုကို ခေတ္တရပ်ဆိုင်းထားကြောင်း သတင်းထွက်ပေါ်",
+   "summary_my": "အမေရိကန်၏ လက်ရှိ ပို့ကုန်ကန့်သတ်ချက်ဥပဒေများအရ ရောင်းချခွင့်ရှိသော်လည်း Nvidia သည် တရုတ်နိုင်ငံသို့ AI ချစ်ပ်အချို့ တင်ပို့မှုကို ခေတ္တရပ်ဆိုင်းထားသည်။",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "published": "2026-12-15T15:11:14Z"
+  },
+  {
+   "id": "a-4498d3fab942c5",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "The New York Times Strikes AI Content Partnership with Google",
+   "title_my": "The New York Times သည် Google နှင့် AI အကြောင်းအရာဆိုင်ရာ မိတ်ဖက်သဘောတူညီချက် ရရှိခဲ့",
+   "summary_my": "The New York Times သည် Google နှင့် အကြောင်းအရာဆိုင်ရာ လိုင်စင်သဘောတူညီချက်တစ်ရပ်ကို အင်္ဂါနေ့က လက်မှတ်ရေးထိုးခဲ့ပြီး ၎င်း၏ သတင်းဆောင်းပါးများကို အဆိုပါ နည်းပညာကုမ္ပဏီကြီး၏ AI ပလပ်ဖောင်းများတွင် အသုံးပြုခွင့်ပေးလိုက်သည်။ ဤသဘောတူညီချက်သည် Times ၏ ဒုတိယမြောက် အကြောင်းအရာလိုင်စင်ရယူမှု ဖြစ်လာသည်။",
+   "url": "https://variety.com/2026/digital/news/new-york-times-strikes-ai-partnership-with-google-1236975099/",
+   "published": "2026-12-15T15:05:25Z"
+  },
+  {
+   "id": "a-3f22eec3d869cd",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
+   "title_my": "အီကီတစ်၏ လီဗာပူးအသင်းသို့ ပြန်လာမည့်အချိန် ကြန့်ကြာနေပြီး ဇန်နဝါရီလတွင် ကစားသမားသစ် ခေါ်ယူရန်မရှိဟု အီရာโอลာ ပြောကြား",
+   "summary_my": "တိုက်စစ်မှူး အီကီတစ်သည် ခြေထောက်ကြွက်သား ဒဏ်ရာကြောင့် ပြီးခဲ့သည့် ဧပြီလကတည်းက အနားယူနေရသည်။ လီဗာပူးအသင်းသည် ဇန်နဝါရီလ အပြောင်းအရွှေ့ကာလတွင် ရေတိုဖြေရှင်းချက်အနေဖြင့် ကစားသမားသစ် ခေါ်ယူရန် စဉ်းစားမည်မဟုတ်ပေ။",
+   "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
+   "published": "2026-12-15T15:03:39Z"
+  },
+  {
+   "id": "a-872fb9f54ce167",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gaza’s conjoined newborn twins need urgent evacuation",
+   "title_my": "ဂါဇာတွင် မွေးဖွားလာသည့် အမြွှာညီအစ်ကိုနှစ်ဦး အရေးပေါ် ဆေးကုသမှုခံယူရန် လိုအပ်နေ",
+   "summary_my": "ဂါဇာတွင် မွေးဖွားလာသည့် ခန္ဓာကိုယ်တွဲလျက်မွေးဖွားလာသော အမြွှာကလေးငယ်များသည် ထိုဒေသတွင် မလုပ်ဆောင်နိုင်သည့် ရှုပ်ထွေးသော ခွဲစိတ်မှုအတွက် အရေးပေါ် ပြောင်းရွှေ့ကုသရန် လိုအပ်နေသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss",
+   "published": "2026-12-15T15:02:43Z"
+  },
+  {
+   "id": "a-2d447ee80d640c",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+   "title_my": "Amazon သည် အားလပ်ရက်များမတိုင်မီ မိနစ် ၃၀ အတွင်း ပို့ဆောင်ပေးသည့် ဝန်ဆောင်မှုကို မြို့ပေါင်း ၃၀၀ ကျော်သို့ တိုးချဲ့",
+   "summary_my": "အဆိုပါ လက်လီရောင်းချသူသည် ယခုနှစ်ကုန်အထိ ဈေးကွက်အများစုတွင် Prime အဖွဲ့ဝင်များအတွက် ဒေါ်လာ ၂၅ ကျော်ဖိုး ဝယ်ယူပါက ပို့ဆောင်ခကို ကင်းလွတ်ခွင့်ပေးသွားမည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+   "published": "2026-12-15T15:02:42Z"
+  },
+  {
+   "id": "a-25fa2994a97a2e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "When does a hate crime become terrorism?",
+   "title_my": "မုန်းတီးမှုကြောင့်ကျူးလွန်သော ရာဇဝတ်မှုတစ်ခုသည် မည်သည့်အချိန်တွင် အကြမ်းဖက်မှုဖြစ်လာသနည်း။",
+   "summary_my": "Milwaukee တွင် လူသေဆုံးမှုဖြစ်ပွားခဲ့သည့် ပစ်ခတ်မှုအပြီးတွင် အမေရိကန်ပြည်ထောင်စုသည် မုန်းတီးမှုကြောင့်ကျူးလွန်သော ရာဇဝတ်မှုနှင့် အကြမ်းဖက်မှုကို မည်သို့ခွဲခြားသတ်မှတ်သနည်း၊ ၎င်းသည် အဘယ်ကြောင့် အရေးကြီးသနည်း။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/when-does-a-hate-crime-become-terrorism?traffic_source=rss",
+   "published": "2026-12-15T15:00:23Z"
+  },
+  {
+   "id": "a-2b49a281817864",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Stephen Fleming warns of player drain to franchises but ‘money can’t buy’ Test prestige",
+   "title_my": "ကစားသမားများ ပြည်ပလိဂ်များသို့ ပြောင်းရွှေ့သွားခြင်းနှင့်ပတ်သက်၍ Stephen Fleming သတိပေး",
+   "summary_my": "ကစားသမားများအနေဖြင့် ငွေကြေးထက် တက်စ်ခရစ်ကတ်၏ ဂုဏ်သိက္ခာကို ပိုမိုတန်ဖိုးထားသင့်ကြောင်း Stephen Fleming က ပြောကြားခဲ့သည်။ နိုင်ငံတကာအသင်းများသည် ၎င်းတို့၏ ထိပ်တန်းကစားသမားများကို ဆက်လက်ထိန်းသိမ်းထားရန် ပိုမိုခက်ခဲလာမည်ဟုလည်း ၎င်းက ခန့်မှန်းထားသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/15/stephen-fleming-england-test-head-coach-south-africa-pakistan-super-league-ipl-auction-cricket",
+   "published": "2026-12-15T15:00:15Z"
+  },
   {
    "id": "a-ba6089b289a3f6",
    "source": "Variety",
@@ -19,6 +139,26 @@
    "title_my": "Tinashe - ကျွန်မ အန္တရာယ်တစ်ခုကို ရင်ဆိုင်ခဲ့ပြီး အောင်မြင်မှုရခဲ့တယ်",
    "summary_my": "သူမသည် ပေါ့ပ်ဂီတလောက၏ ဆန်းသစ်တီထွင်သူတစ်ဦးအဖြစ် ကြာရှည်ရပ်တည်လာခဲ့သည်။ ယခုအခါ သူမ၏ နောက်ဆုံးထွက်အယ်လ်ဘမ် အောင်မြင်ပြီးနောက် သူမ၏ခရီးလမ်းကို ပြန်လည်သုံးသပ်ကာ ကိုယ်ပိုင်လမ်းကြောင်းအတိုင်း လျှောက်လှမ်းနိုင်ခဲ့ခြင်းကို ဂုဏ်ပြုနေသည်။",
    "url": "https://www.rollingstone.com/music/music-features/tinashe-popstar-melatonin-grammy-nominations-1235674188/",
+   "published": "2026-12-15T15:00:00Z"
+  },
+  {
+   "id": "a-59dc536baf58b1",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "The Best Horror Movies of 2026, Ranked: ‘Obsession,’ ‘Resident Evil,’ ‘Backrooms’ and More",
+   "title_my": "၂၀၂၆ ခုနှစ်၏ အကောင်းဆုံး ထိတ်လန့်ဖွယ်ရာ ရုပ်ရှင်များ",
+   "summary_my": "၂၀၂၆ ခုနှစ်သည် ဘတ်ဂျက်နည်းသော်လည်း အောင်မြင်ခဲ့သည့် ရုပ်ရှင်များမှသည် နောက်ဆက်တွဲရုပ်ရှင်များအထိ ထိတ်လန့်ဖွယ်ရာ ရုပ်ရှင်များအတွက် ထူးခြားသောနှစ်တစ်နှစ်ဖြစ်သည်။ ထိုနှစ်တွင် ကောင်းမွန်သော ထိတ်လန့်ဖွယ်ရာ ရုပ်ရှင်များစွာ ထွက်ရှိခဲ့သည်။",
+   "url": "https://variety.com/lists/best-horror-movies-2026-ranked/",
+   "published": "2026-12-15T15:00:00Z"
+  },
+  {
+   "id": "a-0b7b0a6820ec11",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Tinashe: Voices of the Year",
+   "title_my": "Tinashe: တစ်နှစ်တာ၏ ထူးခြားသောအသံရှင်",
+   "summary_my": "သူမသည် ပေါ့ပ်ဂီတလောက၏ ဆန်းသစ်တီထွင်သူတစ်ဦးအဖြစ် ကြာရှည်စွာ ရပ်တည်လာခဲ့သူဖြစ်သည်။ သူမ၏ နောက်ဆုံးထွက် အယ်လ်ဘမ် အောင်မြင်ပြီးနောက် သူမသည် မိမိ၏ လမ်းကြောင်းကို ပြန်လည်သုံးသပ်ပြီး ကိုယ်ပိုင်ပုံစံဖြင့် အောင်မြင်မှုကို ဂုဏ်ပြုနေသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/tinashe-voices-of-the-year-shell-1235676049/",
    "published": "2026-12-15T15:00:00Z"
   },
   {
@@ -62,6 +202,16 @@
    "published": "2026-12-15T14:48:37Z"
   },
   {
+   "id": "a-0135b576054360",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Israel and EU's top diplomats promise to repair strained relations",
+   "title_my": "အစ္စရေးနှင့် အီးယူတို့၏ ထိပ်တန်းသံတမန်များ ဆက်ဆံရေး ပြန်လည်ကောင်းမွန်စေရန် ကတိပြု",
+   "summary_my": "အီးယူ၏ နိုင်ငံခြားရေးမူဝါဒအကြီးအကဲနှင့် အစ္စရေးနိုင်ငံခြားရေးဝန်ကြီးတို့သည် ဂါဇာစစ်ပွဲနှင့် အနောက်ဘက်ကမ်းရှိ အခြေချနေထိုင်သူများ၏ အကြမ်းဖက်မှုများအကြောင်း ဆွေးနွေးခဲ့ကြပြီး ဆွေးနွေးပွဲမှာ အပြုသဘောဆောင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
+   "published": "2026-12-15T14:46:47Z"
+  },
+  {
    "id": "a-6b3acf1b1357bb",
    "source": "Ars Technica",
    "category": "tech",
@@ -70,6 +220,16 @@
    "summary_my": "ဗီရိုမတိုင်ခင်က ကမ္ဘာကြီးကို သီချင်းဖြင့် ဖန်တီးခဲ့သည့် ခြင်္သေ့တစ်ကောင်အကြောင်းကို ဖော်ပြထားသည်။",
    "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
    "published": "2026-12-15T14:32:10Z"
+  },
+  {
+   "id": "a-aef3835d7bf15a",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Glasgow coach Smith backed as Townsend's successor",
+   "title_my": "Glasgow နည်းပြ Smith ကို Townsend ၏ အရိုက်အရာဆက်ခံသူအဖြစ် ထောက်ခံ",
+   "summary_my": "Franco Smith သည် Gregor Townsend ၏ အရိုက်အရာကို ဆက်ခံပါက အလွန်ကောင်းမွန်စွာ လုပ်ဆောင်နိုင်လိမ့်မည်ဟု Glasgow လက်ထောက်နည်းပြ Nigel Carolan က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c5wy4r09z238o",
+   "published": "2026-12-15T14:30:58Z"
   },
   {
    "id": "a-4e523df86a6821",
@@ -2840,166 +3000,6 @@
    "summary_my": "မိုင်ယာမီမြို့တွင် ကျင်းပသည့် G20 ထိပ်သီးအစည်းအဝေး၌ ရုရှား-ယူကရိန်းစစ်ပွဲက အဓိကဆွေးနွေးစရာအကြောင်းအရာ ဖြစ်လာခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
    "published": "2026-12-14T21:05:35Z"
-  },
-  {
-   "id": "a-78da9df4826709",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
-   "title_my": "Lee Majors အား ဂုဏ်ပြုခြင်း - ကျွန်ုပ်တို့၏ Six Million Dollar Man ကို အမှတ်ရနေဆဲ",
-   "summary_my": "1970 ခုနှစ်များက ထွက်ရှိခဲ့သည့် ဤအက်ရှင်ဇာတ်လမ်းတွဲသည် ကမ္ဘာတစ်ဝန်းတွင် အောင်မြင်မှုရရှိခဲ့ပြီး သရုပ်ဆောင်အား ကြယ်ပွင့်တစ်ဦးအဖြစ် ရောက်ရှိစေခဲ့သည်။",
-   "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
-   "published": "2026-12-14T21:00:25Z"
-  },
-  {
-   "id": "a-0b7dcc8cbdcec8",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Star Trek’ Boss Alex Kurtzman to Exit CBS Studios Overall Deal at End of 2026",
-   "title_my": "‘Star Trek’ အကြီးအကဲ Alex Kurtzman သည် 2026 ခုနှစ်ကုန်တွင် CBS Studios နှင့် ချုပ်ဆိုထားသော ရေရှည်စာချုပ်မှ နှုတ်ထွက်မည်",
-   "summary_my": "Alex Kurtzman သည် CBS Studios တွင် ကာလရှည်ကြာ လုပ်ကိုင်ခဲ့သည့် သူ၏ ရာထူးနှင့် ရုပ်မြင်သံကြား “Star Trek” ဖရန်ချိုင်းစ် အကြီးအကဲ ရာထူးမှ ထွက်ခွာတော့မည်ဖြစ်ကြောင်း Variety က ဖော်ပြခဲ့သည်။ Kurtzman နှင့် သူ၏ Secret Hideout ထုတ်လုပ်ရေး ကုမ္ပဏီတို့ CBS Studios နှင့် ချုပ်ဆိုထားသော လက်ရှိ စာချုပ်မှာ 2026 ခုနှစ်ကုန်အထိ အကျုံးဝင်သည်။",
-   "url": "https://variety.com/2026/tv/news/star-trek-alex-kurtzman-exit-cbs-studios-deal-end-2026-1236974074/",
-   "published": "2026-12-14T21:00:00Z"
-  },
-  {
-   "id": "a-c4d2f9caaae4a5",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Tammy Golihew Exits as Amazon MGM Studios’ Head of Corporate and Series Communications",
-   "title_my": "Tammy Golihew သည် Amazon MGM Studios ၏ ကော်ပိုရိတ်နှင့် ဇာတ်လမ်းတွဲ ဆက်သွယ်ရေး အကြီးအကဲ ရာထူးမှ နှုတ်ထွက်",
-   "summary_my": "Tammy Golihew သည် Amazon MGM Studios ၏ ကမ္ဘာလုံးဆိုင်ရာ အကြောင်းအရာနှင့် ဆက်သွယ်ရေး အကြီးအကဲ ရာထူးမှ နှုတ်ထွက်သွားခဲ့ပြီ ဖြစ်သည်။ လွန်ခဲ့သည့် လအနည်းငယ်ကတည်းက ဆေးခွင့်ယူထားသူ Golihew ထွက်ခွာမည်ဆိုသည်ကို မျှော်လင့်ထားပြီး ဖြစ်ကာ ၎င်းကို Amazon ၏ ပြန်ကြားရေး အကြီးအကဲ Dan Berger က တနင်္လာနေ့တွင် အတည်ပြုခဲ့သည်။",
-   "url": "https://variety.com/2026/biz/news/tammy-golihew-amazon-mgm-studios-communications-exit-1236954394/",
-   "published": "2026-12-14T20:57:45Z"
-  },
-  {
-   "id": "a-9a7369decda75e",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "Wife of Killers’ guitarist jumps from window with baby to escape burglary",
-   "title_my": "The Killers တီးဝိုင်း ဂစ်တာသမား၏ဇနီးသည် အိမ်ခိုးဖောက်ဝင်မှုကိုရှောင်ရှားရန် ကလေးငယ်ကိုပွေ့ချီကာ ပြတင်းပေါက်မှခုန်ချခဲ့",
-   "summary_my": "လော့စ်အိန်ဂျလိစ်မြို့ရှိ ၎င်းတို့၏အိမ်သို့ သူခိုးများဝင်ရောက်လာစဉ် Emilie Keuning နှင့် ၎င်း၏ရင်သွေးငယ်တို့သည် ဒုတိယထပ်ပြတင်းပေါက်မှ ထွက်ပြေးခဲ့ကြသည်။ ၎င်းတို့၏နေအိမ်အတွင်းသို့ ပြီးခဲ့သည့်သောကြာနေ့ညပိုင်းက လူဝင်ရောက်ခိုးဆွတ်မှုဖြစ်ပွားခဲ့ကြောင်း ရဲတပ်ဖွဲ့ကအတည်ပြုခဲ့သည်။",
-   "url": "https://www.theguardian.com/us-news/2026/dec/14/emilie-keuning-killers-wife-jumps-window-baby-robbery",
-   "published": "2026-12-14T20:55:16Z"
-  },
-  {
-   "id": "a-e5a75c64fc5877",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The EPA is about to pull the plug on 30 years of environmental records",
-   "title_my": "EPA သည် နှစ် 30 ကြာ သဘာဝပတ်ဝန်းကျင်ဆိုင်ရာ မှတ်တမ်းများကို ပိတ်ပစ်တော့မည်",
-   "summary_my": "သဘာဝပတ်ဝန်းကျင် ကာကွယ်ရေး အေဂျင်စီ (EPA) သည် ၎င်း၏ ရှာဖွေနိုင်သော ဝဘ်အာခိုက်ဗ်ကို ဒီဇင်ဘာ 31 ရက်တွင် ပိတ်ပစ်ရန် ပြင်ဆင်နေသဖြင့် သမိုင်းဝင် မှတ်တမ်းပေါင်း သောင်းပေါင်းများစွာ ထိခိုက်နိုင်ကြောင်း သုတေသီများနှင့် ပြည်သူ့ကျန်းမာရေး လှုပ်ရှားသူများက ပြောသည်။ ၎င်းတို့သည် အာခိုက်ဗ်ကို ဆက်လက် ထိန်းသိမ်းထားနိုင်ရန် တောင်းဆိုနေကြသည်။",
-   "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
-   "published": "2026-12-14T20:48:44Z"
-  },
-  {
-   "id": "a-06eabea00d0f56",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Former politicians to be investigated over Beirut port explosion",
-   "title_my": "ဘေရုမြို့ ဆိပ်ကမ်း ပေါက်ကွဲမှုအတွက် နိုင်ငံရေးသမားဟောင်းများကို စုံစမ်းစစ်ဆေးမည်",
-   "summary_my": "လေ့ဘနွန် တရားသူကြီး Tarek Bitar သည် ဘေရုမြို့ ဆိပ်ကမ်း ပေါက်ကွဲမှုနှင့် ပတ်သက်၍ လူပေါင်း 30 ကို စစ်ဆေးမေးမြန်းရန် ဆင့်ခေါ်ထားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
-   "published": "2026-12-14T20:46:57Z"
-  },
-  {
-   "id": "a-7a5f218da22214",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Oscars Shortlist Predictions: ‘The Odyssey’ and ‘La Bola Negra’ Poised to Lead as Taylor Swift and Saoirse Ronan Vie for Spots",
-   "title_my": "အော်စကာ ဆန်ခါတင် ခန့်မှန်းချက်များ - Taylor Swift နှင့် Saoirse Ronan တို့ နေရာရရှိရန် ယှဉ်ပြိုင်နေစဉ် ‘The Odyssey’ နှင့် ‘La Bola Negra’ တို့ ဦးဆောင်နိုင်ခြေရှိ",
-   "summary_my": "ရုပ်ရှင်ထုတ်လုပ်ရေးများနှင့် ဆုပေးပွဲ ဗျူဟာမှူးများသည် ယခုရာသီ၏ ပထမဆုံး တိုးတက်မှု အစီရင်ခံစာကို ရရှိတော့မည် ဖြစ်သည်။ အကယ်ဒမီသည် ဒီဇင်ဘာ 15 ရက် အင်္ဂါနေ့တွင် ကဏ္ဍ 12 ခုအတွက် ဆန်ခါတင်စာရင်းများကို ထုတ်ပြန်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/awards/oscars-shortlist-predictions-2027-odyssey-la-bola-negra-1236974028/",
-   "published": "2026-12-14T20:43:10Z"
-  },
-  {
-   "id": "a-84ba1eb00f3040",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-   "title_my": "Perplexity သည် Nvidia ၏ ပါဝင်မှုနှင့်အတူ တန်ဖိုး ကန်ဒေါ်လာ 35 ဘီလီယံဖြင့် ရံပုံငွေ တိုးမြှင့်ရရှိ",
-   "summary_my": "Perplexity ၏ စီးပွားရေးလုပ်ငန်းသုံး AI သို့ ကူးပြောင်းမှုမှာ အောင်မြင်လျက်ရှိသည်။",
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "published": "2026-12-14T20:41:52Z"
-  },
-  {
-   "id": "a-8d8cdfec93916d",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘How to Train Your Dragon 2’ Moves Up 2027 Release Date, Emma Stone Rom-Com ‘The Catch’ Removed From Universal’s Schedule",
-   "title_my": "‘How to Train Your Dragon 2’ ရုပ်ရှင် 2027 ပြသမည့်ရက် စောလိုက်ပြီး Emma Stone ၏ ‘The Catch’ ကို Universal ပြသမည့်ဇယားမှ ပယ်ဖျက်",
-   "summary_my": "Universal ၏ \"How to Train Your Dragon 2\" ရုပ်ရှင်သည် မျှော်လင့်ထားသည်ထက် ပတ်ပိုင်းမျှ စော၍ ရုပ်ရှင်ရုံများတွင် ပြသမည်ဖြစ်သည်။ အဆိုပါ တိုက်ရိုက်ရိုက်ကူးသည့် နောက်ဆက်တွဲရုပ်ရှင်ကို 2027 ခုနှစ် ဇွန် 11 ရက်တွင် ပြသရန် သတ်မှတ်ခဲ့သော်လည်း ယခုအခါ မေ 21 ရက်တွင် စတင်ပြသမည်ဖြစ်ပြီး ပယ်ဖျက်လိုက်သည့် Emma Stone ၏ အချစ်ဟာသရုပ်ရှင် \"The Catch\" နေရာတွင် အစားထိုးပြသမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/box-office/how-to-train-your-dragon-2-new-release-date-emma-stone-the-catch-removed-1236974229/",
-   "published": "2026-12-14T20:19:00Z"
-  },
-  {
-   "id": "a-778951c0bfc394",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
-   "title_my": "ယီမင် မဟာမိတ်တပ်ဖွဲ့က တိဇ် ရှေ့တန်းတစ်လျှောက်ရှိ ဟူသီများကို အကြိမ်ပေါင်းများစွာ တိုက်ခိုက်",
-   "summary_my": "ဟူသီတို့ ဝိုင်းရံထားသော တိဇ်မြို့ ပတ်ဝန်းကျင်တွင် တိုက်ပွဲများ ဆက်လက် ပြင်းထန်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
-   "published": "2026-12-14T20:17:31Z"
-  },
-  {
-   "id": "a-91ce356abc309e",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "The looming shortage of astronaut transportation is no longer theoretical",
-   "title_my": "အာကာသယာဉ်မှူး သယ်ယူပို့ဆောင်ရေး အခက်အခဲ ခြိမ်းခြောက်မှုမှာ သီအိုရီတစ်ခု မဟုတ်တော့ပါ",
-   "summary_my": "Vast Space တစ်ခုတည်းသာ ISS သို့ သွားရောက်မည့် ၎င်း၏ မစ်ရှင်အတွက် သယ်ယူပို့ဆောင်ရေးကို သေချာစွာ စီစဉ်နိုင်ခဲ့သည်။",
-   "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
-   "published": "2026-12-14T20:12:41Z"
-  },
-  {
-   "id": "a-1ea4349595b7ff",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Indiana Fever fire Stephanie White as team overhaul after tumultuous season",
-   "title_my": "ရှုပ်ထွေးသော ရာသီတစ်ခုအပြီး အသင်းကို ပြန်လည်ပြင်ဆင်သည့်အနေဖြင့် Indiana Fever က နည်းပြ Stephanie White ကို ထုတ်ပယ်",
-   "summary_my": "ယခုနှစ် WNBA ပလေးအော့ဖ်တွင် နောက်တစ်ဆင့် မတက်နိုင်ခဲ့ပြီးနောက် Indiana Fever အသင်းသည် နည်းပြ Stephanie White ကို ထုတ်ပယ်လိုက်သည်။ အသင်းတာဝန်ရှိသူများက White အား New York Liberty အသင်းနှင့် နည်းပြနေရာအတွက် ဆွေးနွေးခွင့်ပြုခဲ့အပြီး 2 ပတ်အကြာ တနင်္လာနေ့တွင် အထွေထွေမန်နေဂျာသစ် Becky Bonner က ယင်းထုတ်ပြန်ချက်ကို ပြုလုပ်ခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/14/indiana-fever-fire-stephanie-white-after-tumultuous-season",
-   "published": "2026-12-14T20:03:40Z"
-  },
-  {
-   "id": "a-18128ab07b4d2d",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Sheryl Crow, Lyle Lovett, Chris Isaak to Make Opry Debuts at Special ‘ACL’ Crossover",
-   "title_my": "ထူးခြားသော ‘ACL’ ပူးပေါင်းပွဲတွင် Sheryl Crow၊ Lyle Lovett နှင့် Chris Isaak တို့ Opry ၌ ပထမဆုံးအကြိမ် ပါဝင်ဖျော်ဖြေမည်",
-   "summary_my": "Austin City Limits နှင့် Grand Ole Opry တို့၏ ပထမဆုံးအကြိမ် ပူးပေါင်းဆောင်ရွက်မှုကို 2027 ခုနှစ် ဖေဖော်ဝါရီ 25 ရက်တွင် ကျင်းပမည်ဖြစ်သည်။",
-   "url": "https://www.rollingstone.com/music/music-country/sheryl-crow-lyle-lovett-acl-on-tour-grand-ole-opry-1235675732/",
-   "published": "2026-12-14T20:01:52Z"
-  },
-  {
-   "id": "a-426ee388b72682",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "All you need to know about World Darts Championship",
-   "title_my": "ကမ္ဘာ့ဒါ့တ်စ် (Darts) ချန်ပီယံရှစ်ပြိုင်ပွဲအကြောင်း သိရှိထားသင့်သမျှ",
-   "summary_my": "လန်ဒန်မြို့ Alexandra Palace ၌ ကျင်းပမည့် 2027 ကမ္ဘာ့ဒါ့တ်စ် ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ အသေးစိတ်အချက်အလက်များ အားလုံးဖြစ်ပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o",
-   "published": "2026-12-14T20:01:22Z"
-  },
-  {
-   "id": "a-b50240d94044c1",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘High Potential’ Sets Judy Greer, Duff Goldman, Esai Morales and More as Season 3 Guest Stars",
-   "title_my": "‘High Potential’ ဇာတ်လမ်းတွဲ၏ Season 3 တွင် Judy Greer၊ Duff Goldman၊ Esai Morales နှင့် အခြားသရုပ်ဆောင်များ ဧည့်သည်သရုပ်ဆောင်အဖြစ် ပါဝင်မည်",
-   "summary_my": "“High Potential” ၏ Season 3 တွင် Judy Greer၊ Joshua Malina၊ Esai Morales၊ Dascha Polanco၊ Daniel Gillies၊ Duff Goldman၊ Sam Daly၊ Tone Bell၊ Beth Grant နှင့် Michael O’Neill တို့အပါအဝင် ဧည့်သည်သရုပ်ဆောင် 10 ဦး ပါဝင်လာမည်ဖြစ်သည်။ Kaitlin Olson သည် ထူးခြားသောဦးနှောက်ဥာဏ်ရည်ရှိသည့် မိခင်တစ်ဦးဖြစ်သူ Morgan Gillory အဖြစ် “High Potential” တွင် ပါဝင်သရုပ်ဆောင်ထားသည်။",
-   "url": "https://variety.com/2026/tv/news/high-potential-judy-greer-duff-goldman-esai-morales-1236974108/",
-   "published": "2026-12-14T20:00:00Z"
-  },
-  {
-   "id": "a-33685af506c530",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "AP Top 25 poll breakdown: What to know about each team after Week 6",
-   "title_my": "AP Top 25 အဆင့်သတ်မှတ်ချက် သုံးသပ်ချက် - သီတင်းပတ် 6 ပြီးနောက် အသင်းတစ်သင်းချင်းစီအကြောင်း သိထားသင့်သည်များ",
-   "summary_my": "သီတင်းပတ် 6 ပြီးနောက် AP Top 25 အဆင့်သတ်မှတ်ချက် မည်သို့ပြောင်းလဲသွားသနည်း။",
-   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50776046/ap-womens-top-25-poll-reaction-2026-27-week-6",
-   "published": "2026-12-14T19:54:48Z"
   }
  ]
 }
