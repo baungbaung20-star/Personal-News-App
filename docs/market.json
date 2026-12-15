@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:01:29Z",
+ "updated": "2026-12-15T18:31:14Z",
  "note": "ငွေလဲနှုန်းများသည် နိုင်ငံတကာ ရည်ညွှန်းနှုန်း (MMK အတွက် တရားဝင်နှုန်း) ဖြစ်ပြီး ပြည်တွင်း ဈေးကွက်ဈေးနှင့် ကွာနိုင်သည်။ ရွှေဈေးမှာ ကမ္ဘာ့ဈေး (USD) ဖြစ်ပြီး ပြည်တွင်းရွှေဈေး မဟုတ်ပါ။",
  "groups": [
   {
@@ -129,44 +129,44 @@
      "label": "ရွှေ (တစ်အောင်စ)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 3720.149902,
+     "value": 3721.040039,
      "decimals": 2,
      "day": "2026-12-15",
      "prev": 3659.72998,
-     "change_pct": 1.65
+     "change_pct": 1.68
     },
     {
      "id": "XAU-G",
      "label": "ရွှေ (တစ်ဂရမ်)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 119.60559669650823,
+     "value": 119.63421526560658,
      "decimals": 2,
      "day": "2026-12-15",
      "prev": 117.66305109658995,
-     "change_pct": 1.65
+     "change_pct": 1.68
     },
     {
      "id": "XAG",
      "label": "ငွေ (တစ်အောင်စ)",
      "symbol": "XAG",
      "unit": "USD",
-     "value": 43.232498,
+     "value": 43.150002,
      "decimals": 2,
      "day": "2026-12-15",
      "prev": 41.890499,
-     "change_pct": 3.2
+     "change_pct": 3.01
     },
     {
      "id": "HG",
      "label": "ကြေးနီ (တစ်ပေါင်)",
      "symbol": "HG",
      "unit": "USD",
-     "value": 5.288282,
+     "value": 5.297884,
      "decimals": 3,
      "day": "2026-12-15",
      "prev": 5.33092,
-     "change_pct": -0.8
+     "change_pct": -0.62
     }
    ]
   },
@@ -180,22 +180,22 @@
      "label": "Bitcoin",
      "symbol": "BTC",
      "unit": "USD",
-     "value": 44947.210938,
+     "value": 45422.328125,
      "decimals": 0,
      "day": "2026-12-15",
      "prev": 45577.480469,
-     "change_pct": -1.38
+     "change_pct": -0.34
     },
     {
      "id": "ETH",
      "label": "Ethereum",
      "symbol": "ETH",
      "unit": "USD",
-     "value": 1389.73999,
+     "value": 1406.709961,
      "decimals": 0,
      "day": "2026-12-15",
      "prev": 1381.660034,
-     "change_pct": 0.58
+     "change_pct": 1.81
     }
    ]
   }
