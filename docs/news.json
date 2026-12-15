@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-15T04:31:46Z",
+ "updated": "2026-12-15T05:02:13Z",
  "articles": [
+  {
+   "id": "a-7159484e69ef78",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+   "title_my": "ကိုလံဘီယာနိုင်ငံသည် ကျူးဘားနှင့် နီကာရာဂွာတို့နှင့် သံတမန်အဆက်အသွယ်ဖြတ်တောက်ပြီး သံတမန်များကို ထွက်ခွာရန် အမိန့်ပေး",
+   "summary_my": "ဒီလာ အက်စပရီလာသည် ၎င်း၏ သံတမန်များကို နှင်ထုတ်ခြင်းဖြင့် ကျူးဘားနှင့် နီကာရာဂွာတို့နှင့် အဆက်အသွယ်ဖြတ်မည့် ရွေးကောက်ပွဲကတိကဝတ်ကို ဖြည့်ဆည်းခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
+   "published": "2026-12-15T04:33:19Z"
+  },
+  {
+   "id": "a-172699a935a417",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "91-year-old Greek woman evicted from Athens home by Israeli owner",
+   "title_my": "အသက် 91 နှစ်ရှိ ဂရိအမျိုးသမီးတစ်ဦး အေသင်မြို့ရှိ နေအိမ်မှ အစ္စရေးပိုင်ရှင်ကြောင့် နှင်ထုတ်ခံရ",
+   "summary_my": "အေသင်မြို့ရှိ သူမ၏ နေအိမ်မှ အသက် 91 နှစ်အရွယ် အမျိုးသမီးတစ်ဦး နှင်ထုတ်ခံရခြင်းသည် ဂရိနိုင်ငံတွင် ဒေါသထွက်စရာဖြစ်စေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/91-year-old-greek-woman-evicted-from-athens-home-by-israeli-owner?traffic_source=rss",
+   "published": "2026-12-15T04:26:05Z"
+  },
   {
    "id": "a-9cfe54e076a7c6",
    "source": "BBC News",
@@ -1672,6 +1692,16 @@
    "published": "2026-12-14T18:17:42Z"
   },
   {
+   "id": "a-077c7a372abd31",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Bondi remembrance and cathedral choristers: photos of the day – Monday",
+   "title_my": "ဘွန်ဒီ အထိမ်းအမှတ်နှင့် ဘုရားကျောင်း သီဆိုသူများ၊ တနင်္လာနေ့အတွက် နေ့စဉ်ဓာတ်ပုံများ",
+   "summary_my": "ဂါဒီယန် သတင်းစာ၏ ဓာတ်ပုံအယ်ဒီတာများသည် တစ်နေ့တာလုံး အပ်ဒိတ်လုပ်ထားသော ကမ္ဘာတစ်ဝှမ်းမှ ဓာတ်ပုံများကို ရွေးချယ်ဖော်ပြထားသည်။",
+   "url": "https://www.theguardian.com/news/gallery/2026/dec/14/bondi-remembrance-and-an-earthquake-in-china-photos-of-the-day-monday",
+   "published": "2026-12-14T18:16:53Z"
+  },
+  {
    "id": "a-568ba423a4c2f3",
    "source": "The Verge",
    "category": "tech",
@@ -2970,36 +3000,6 @@
    "summary_my": "‘K3G’ သည် အိန္ဒိယ၏ အအောင်မြင်ဆုံး ရုပ်ရှင်များထဲမှ တစ်ကားဖြစ်ပြီး အားပေးသူပရိသတ် များစွာ ရှိနေဆဲဖြစ်သည်။ ဒါရိုက်တာ Karan Johar က အိန္ဒိယရုပ်ရှင်၏ ခေတ်တစ်ခေတ်နှင့် သားအဖဆက်ဆံရေး ဇာတ်လမ်းအကြောင်း ပြန်လည်သုံးသပ်ထားသည်။",
    "url": "https://www.theguardian.com/film/2026/dec/14/kabhi-khushi-kabhie-gham-at-25-karan-johar-bollywood-blockbuster-",
    "published": "2026-12-14T12:36:45Z"
-  },
-  {
-   "id": "a-a5e7c3e7d3caf0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-   "title_my": "ရုရှားသည် ဥရောပအပေါ် ဒွန်တွဲစစ်ပွဲ တိုးမြှင့်လုပ်ဆောင်လာနိုင်ကြောင်း ဗြိတိန် တပ်မတော်ကာကွယ်ရေးဦးစီးချုပ် သတိပေး",
-   "summary_my": "Sir Richard Knighton က ဗြိတိန်သည် ရုရှားထံမှ ခြိမ်းခြောက်မှုများ ပိုမိုကြုံတွေ့နေရသော်လည်း ပူတင်သည် Nato နှင့် စစ်ပွဲဖြစ်ပွားခြင်းကို ရှောင်ရှားလိုသည်မှာ အလွန်ရှင်းလင်းကြောင်း BBC သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo",
-   "published": "2026-12-14T12:36:25Z"
-  },
-  {
-   "id": "a-57787548e93868",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-   "title_my": "ဘီပီ (BP) သည် နှစ် ၆၀ အကြာတွင် မြောက်ပင်လယ်မှ ထွက်ခွာရန် ဒေါ်လာ ၃.၆ ဘီလီယံ သဘောတူညီချက် ရရှိ",
-   "summary_my": "ဤလုပ်ရပ်သည် ဗြိတိန်၏ စွမ်းအင် မဟာဗျူဟာနှင့် ၎င်း၏ ရေနံနှင့် သဘာဝဓာတ်ငွေ့ လုပ်ငန်း၏ အနာဂတ်နှင့် ပတ်သက်၍ ဆွေးနွေးမှုအသစ်များကို ဖြစ်ပေါ်စေဖွယ် ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
-   "published": "2026-12-14T12:31:22Z"
-  },
-  {
-   "id": "a-eea6a946f127b6",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Lazio survive Rome derby of rage to suggest they can do a Leicester",
-   "title_my": "Lazio အသင်း Rome ဒါဘီပွဲတွင် အနိုင်ရရှိပြီး Leicester ကဲ့သို့ အံ့အားသင့်ဖွယ် အောင်မြင်မှုမျိုး ရရှိနိုင်ကြောင်း ပြသ",
-   "summary_my": "ဥရောပ ထိပ်သီးလိဂ် 5 ခုတွင် နောက်ဆုံး မရှုံးသေးသည့် အသင်းအဖြစ် Lazio က အနိုင်ရရှိခဲ့သည်။ Leicester City အသင်း Premier League ဖလား ရရှိခဲ့သည်မှာ 10 နှစ်ကြာခဲ့ပြီဖြစ်သော်လည်း ထိုအမှတ်တရများမှာ မပျောက်ပျက်သေးပေ။",
-   "url": "https://www.theguardian.com/football/2026/dec/14/gattuso-lazio-rome-derby-rage-leicester-serie-a",
-   "published": "2026-12-14T12:31:06Z"
   }
  ]
 }
