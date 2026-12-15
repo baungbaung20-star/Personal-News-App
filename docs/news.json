@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-15T10:02:50Z",
+ "updated": "2026-12-15T10:35:05Z",
  "articles": [
+  {
+   "id": "a-38e43fe3871798",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Imane Khelif vs Elsa Hemat – boxing fight: Start time, venue, gender row",
+   "title_my": "Imane Khelif နှင့် Elsa Hemat တို့၏ လက်ဝှေ့ပွဲ- စတင်မည့်အချိန်၊ နေရာနှင့် ကျား/မ အငြင်းပွားမှု",
+   "summary_my": "အယ်လ်ဂျီးရီးယား၏ ပထမဆုံး အမျိုးသမီး လက်ဝှေ့ရွှေတံဆိပ်ဆုရှင်သည် အောင်မြင်သော ပရိုပွဲဦးထွက်ကို ပြုလုပ်ရန် ရည်ရွယ်ကာ ၂ နှစ်အကြာတွင် ကွင်းအတွင်းသို့ ပြန်လည်ရောက်ရှိလာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/15/imane-khelif-vs-elsa-hemat-boxing-fight-start-time-venue-gender-row?traffic_source=rss",
+   "published": "2026-12-15T10:16:19Z"
+  },
+  {
+   "id": "a-8a87f47688cea5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Pressley resigns as Dundee boss",
+   "title_my": "ဒန်ဒီအသင်းနည်းပြ Pressley ရာထူးမှနုတ်ထွက်",
+   "summary_my": "Steven Pressley သည် \"မတူညီသော အသံ၊ ဆန်းသစ်သောစွမ်းအင်နှင့် ရှုထောင့်သစ်တစ်ခု လိုအပ်သည်\" ဟုဆိုကာ ဒန်ဒီအသင်း၏ အဓိကနည်းပြရာထူးမှ ချက်ချင်းအကျုံးဝင်စွာ နုတ်ထွက်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no",
+   "published": "2026-12-15T10:14:09Z"
+  },
+  {
+   "id": "a-f287219adef1a0",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Line of Duty’ to End With Season 7",
+   "title_my": "‘Line of Duty’ ဇာတ်လမ်းတွဲသည် Season 7 ဖြင့် ပြီးဆုံးမည်",
+   "summary_my": "လူကြိုက်များသည့် 'Line of Duty' ဇာတ်လမ်းတွဲ၏ လာမည့် ၇ ရာသီမြောက်သည် နောက်ဆုံးရာသီ ဖြစ်လာမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/global/line-of-duty-end-season-7-1236974992/",
+   "published": "2026-12-15T10:12:24Z"
+  },
   {
    "id": "a-b70f438fb0194a",
    "source": "BBC News",
@@ -10,6 +40,46 @@
    "summary_my": "BBC မှ Rajini Vaidyanathan သည် အောင်မြင်ကျော်ကြားသော အချစ်နှင့် ဒရာမာဇာတ်ကားများစွာကို ဖန်တီးခဲ့သည့် ဒါရိုက်တာနှင့် ထုတ်လုပ်သူ Karan Johar နှင့် တွေ့ဆုံမေးမြန်းခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo",
    "published": "2026-12-15T10:00:20Z"
+  },
+  {
+   "id": "a-bb685d18211c6b",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Bah humbug! Why are there no great Christmas films any more?",
+   "title_my": "ခရစ္စမတ်ဇာတ်ကားကောင်းတွေ ဘာလို့ မရှိတော့တာလဲ",
+   "summary_my": "streaming ဝန်ဆောင်မှုများသည် ခရစ္စမတ်ဇာတ်ကားအသစ်များဖြင့် ပရိသတ်များကို ဆက်လက်ဖြည့်ဆည်းပေးနေသော်လည်း Elf နှင့် Home Alone ကဲ့သို့ ထပ်ခါထပ်ခါ ကြည့်ချင်စရာဇာတ်ကားကောင်းများကို ရှာဖွေရန် ခက်ခဲနေသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/15/no-great-christmas-movies",
+   "published": "2026-12-15T10:00:19Z"
+  },
+  {
+   "id": "a-6bf1fb680ec9ac",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "‘Not Wham! again!’ Did oldies kill the Christmas No 1?",
+   "title_my": "Wham! ထပ်ရောက်လာပြန်ပြီ၊ သီဟိုဠ်ဟောင်း တေးသီချင်းများက ခရစ္စမတ်နံပါတ် ၁ နေရာကို ဖျက်ဆီးပစ်လိုက်ပြီလား",
+   "summary_my": "ခရစ္စမတ်နံပါတ် ၁ နေရာသည် ဗြိတိန်နိုင်ငံ၏ ထူးခြားသော အစဉ်အလာတစ်ခု ဖြစ်ပြီး ယခုအခါ streaming ခေတ်ကြီးကိုပါ ဆက်လက်ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/15/not-wham-again-did-oldies-kill-the-christmas-no-1",
+   "published": "2026-12-15T10:00:19Z"
+  },
+  {
+   "id": "a-f0658d25ff53d8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Olsen, Stephen A … McVay? The candidates to replace Troy Aikman on Monday Night Football",
+   "title_my": "Olsen၊ Stephen A ... McVay? Monday Night Football တွင် Troy Aikman ၏နေရာကို ဆက်ခံမည့်သူများ",
+   "summary_my": "Joe Buck ၏ ရေရှည်လက်တွဲဖော်သည် ESPN မှ ထွက်ခွာတော့မည်ဖြစ်ပြီး သူ၏နေရာကို အစားထိုးရန် လူများစွာ စောင့်မျှော်နေကြသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/15/troy-aikman-replacements-espn-monday-night-football",
+   "published": "2026-12-15T10:00:18Z"
+  },
+  {
+   "id": "a-f43d6e3745f2e8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer’s wild west?",
+   "title_my": "ကလပ်အသင်းများကို ပိတ်သိမ်းခြင်းနှင့် ၂၅ သန်းတန် ချဲ့ထွင်ခများ- USL သည် ဘောလုံးလောက၏ တောရိုင်းနယ်မြေ ဖြစ်လာသလော",
+   "summary_my": "အမေရိကန်၏ အောက်တန်းလိဂ်များကို စီမံခန့်ခွဲနေသော အဖွဲ့အစည်းသည် ယခုရာသီအစတွင် ကလပ်အသင်း ၅ သင်း ဆုံးရှုံးခဲ့ရပြီး အတွင်းရေးဆိုင်ရာ စိုးရိမ်မှုများကို ဖြစ်ပေါ်စေခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/15/usl-club-folding-business-model-oakland-roots",
+   "published": "2026-12-15T10:00:17Z"
   },
   {
    "id": "a-7b5b0a0fca1b85",
@@ -40,6 +110,16 @@
    "summary_my": "Gansu ငလျင်ကြောင့် နေအိမ်များ ပျက်စီးသွားခဲ့ရသည့် လူပေါင်း ၇,၀၀၀ ကျော်ကို ပြောင်းရွှေ့ပေးခဲ့ရပြီး ၎င်းတို့မှာ ပြင်းထန်သော အအေးဒဏ်ကြားတွင် တဲများဖြင့် နေထိုင်နေကြရသည်။",
    "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss",
    "published": "2026-12-15T09:46:33Z"
+  },
+  {
+   "id": "a-e0afa45e31e22f",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Bradford expect 'world class' Man City opposition",
+   "title_my": "Man City သည် 'ကမ္ဘာ့အဆင့်မီ' ပြိုင်ဘက်ဖြစ်လာမည်ဟု Bradford မျှော်လင့်နေ",
+   "summary_my": "Bradford City အသင်းနည်းပြ Michael Duff က မန်ချက်စတီစီးတီးအသင်းသည် အင်္ဂါနေ့တွင် ကစားမည့် ကာရာဘူဖလား ကွာတားဖိုင်နယ်ပွဲစဉ်၌ မည်သည့်ကစားသမားများကို အသုံးပြုသည်ဖြစ်စေ မိမိတို့အသင်းအနေဖြင့် 'ကမ္ဘာ့အဆင့်မီ' ပြိုင်ဘက်ကို ရင်ဆိုင်ရမည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xz5475pdo",
+   "published": "2026-12-15T09:43:04Z"
   },
   {
    "id": "a-5ca75661861d2f",
@@ -2572,6 +2652,16 @@
    "published": "2026-12-14T17:20:58Z"
   },
   {
+   "id": "a-86c2ccc5dc3f2e",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Why Gen Z is choosing screen-free gifts this holiday season",
+   "title_my": "Gen Z မျoားသည် ယခု အားလပ်ရက်ရာသီတွင် စခရင်းမပါသော လက်ဆောင်များကို အဘယ်ကြောင့် ရွေးချယ်နေကြသနည်း",
+   "summary_my": "PwC ၏ အားလပ်ရက် သုံးသပ်ချက် စစ်တမ်းအရ Gen Z စားသုံးသူများ၏ 80% နီးပါးသည် လွမ်းဆွတ်ဖွယ်ရာနှင့် စခရင်းမပါသော လက်ဆောင်များကို သဘောကျကြသည်ဟု ဆိုသည်။",
+   "url": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+   "published": "2026-12-14T17:20:01Z"
+  },
+  {
    "id": "a-a7e23f987166f8",
    "source": "BBC News",
    "category": "world",
@@ -2910,96 +3000,6 @@
    "summary_my": "ယခုပင် စာရင်းပေးသွင်းလိုက်ပါ။ အင်္ဂါနေ့က ယှဉ်ပြိုင်ခဲ့သော ပွဲစဉ်တွင် Ipswich Town အသင်းသည် Newcastle United ကို ရှုံးနိမ့်ခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/14/football-daily-email-ipswich-newcastle",
    "published": "2026-12-14T15:48:32Z"
-  },
-  {
-   "id": "a-fe907b3c402aea",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Trade wars, real wars and the economics of the G20",
-   "title_my": "ကုန်သွယ်ရေးစစ်ပွဲများ၊ စစ်ပွဲများနှင့် G20 ၏ စီးပွားရေးဆိုင်ရာကိစ္စရပ်များ",
-   "summary_my": "ကုန်သွယ်ရေးစစ်ပွဲများမှသည် လက်တွေ့စစ်ပွဲများနှင့် AI ကြောင့်ဖြစ်ပေါ်လာနိုင်သည့် အန္တရာယ်များအထိ G20 ထိပ်သီးအစည်းအဝေးတွင် ဆွေးနွေးမည့် အဓိကအကြောင်းအရာများကို BBC မှ Faisal Islam က ရှင်းပြထားသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o",
-   "published": "2026-12-14T15:44:55Z"
-  },
-  {
-   "id": "a-9ba97dd48ac4fb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Several killed as five-storey building collapses in DR Congo",
-   "title_my": "ကွန်ဂိုဒီမိုကရက်တစ်သမ္မတနိုင်ငံတွင် ငါးထပ်အဆောက်အအုံပြိုကျမှုကြောင့် လူအများအပြားသေဆုံး",
-   "summary_my": "ကွန်ဂိုဒီမိုကရက်တစ်သမ္မတနိုင်ငံ အရှေ့ပိုင်း Bukavu မြို့တွင် ငါးထပ်အဆောက်အအုံတစ်ခု ပြိုကျမှုကြောင့် လူတစ်ဒါဇင်ကျော် သေဆုံးခဲ့ကြောင်း သတင်းရရှိသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
-   "published": "2026-12-14T15:42:48Z"
-  },
-  {
-   "id": "a-915bbf318b1cf4",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
-   "title_my": "ဇွန်ဘီဂြိုဟ်များတွင် အသက်ဇီဝရှိနိုင်သည်ဟု ယူဆရသော်လည်း အမှားအယွင်းဖြစ်နိုင်",
-   "summary_my": "ဂြိုဟ်ပြင်ပရှိ အသက်ဇီဝကို ရှာဖွေရန် လေထုအတွင်းရှိ ဓာတ်ငွေ့များကို လေ့လာသည့်နည်းလမ်းအပေါ် သုတေသနအသစ်တစ်ခုက သံသယဖြစ်ဖွယ် ထောက်ပြထားသည်။",
-   "url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-   "published": "2026-12-14T15:38:29Z"
-  },
-  {
-   "id": "a-4f310c06a3dd81",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Frankie Valli Hospitalized, Expected to Be Discharged Soon",
-   "title_my": "Frankie Valli ဆေးရုံတက်ရောက်ခဲ့ရပြီး မကြာမီ ဆင်းရမည်ဟု ခန့်မှန်း",
-   "summary_my": "ဒီဇင်ဘာ 10 ရက်နေ့က အကြောင်းရင်းမဖော်ပြထားသည့် ကျန်းမာရေးကိစ္စဖြင့် ဆေးရုံတက်ရောက်ခဲ့ရသော Valli သည် မကြာမီ အိမ်ပြန်နိုင်လိမ့်မည်ဟု ၎င်း၏ကိုယ်စားလှယ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-features/frankie-valli-hospitalized-december-2026-1235675544/",
-   "published": "2026-12-14T15:35:23Z"
-  },
-  {
-   "id": "a-32665b38ad1766",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
-   "title_my": "VAR စနစ်က အငြင်းပွားဖွယ်ရာတွေ ပိုများလာစေပေမဲ့ တန်ဖိုးရှိပါ့မလား",
-   "summary_my": "Man City နှင့် Chelsea ပွဲစဉ်အတွင်း ဖြစ်ပျက်ခဲ့သည့် အခြေအနေများအရ ကွင်းအတွင်း ကြည့်ရှုသူများထက် ရုပ်သံမှ ကြည့်ရှုသူများကို ပိုမိုဦးစားပေးနေသကဲ့သို့ ဖြစ်နေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/14/is-var-worth-the-cost-perhaps-not",
-   "published": "2026-12-14T15:34:20Z"
-  },
-  {
-   "id": "a-706d66852db4ad",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russia agrees additional holiday pause in hostilities against Ukraine",
-   "title_my": "ယူကရိန်းကို တိုက်ခိုက်မှုများ ခေတ္တရပ်ဆိုင်းရန် ရုရှားသဘောတူ",
-   "summary_my": "အမေရိကန်၏ ထောက်ခံမှုဖြင့် အပစ်အခတ်ရပ်စဲရေးများ ဆက်လက်ရှိနေသော်လည်း ငြိမ်းချမ်းရေး ကြိုးပမ်းမှုများမှာမူ တုံ့ဆိုင်းနေဆဲဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
-   "published": "2026-12-14T15:31:27Z"
-  },
-  {
-   "id": "a-82a6cea3bf2c6a",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Stellantis plans to idle nine North American plants to cut inventories, costs",
-   "title_my": "စတော့အောက်တား ကုမ္ပဏီသည် ကုန်ပစ္စည်းလက်ကျန်နှင့် ကုန်ကျစရိတ်များကို လျှော့ချရန်အတွက် မြောက်အမေရိကရှိ စက်ရုံ 9 ရုံကို ရပ်နားရန် စီစဉ်နေ",
-   "summary_my": "ကုမ္ပဏီအနေဖြင့် ကုန်ပစ္စည်းလက်ကျန်များကို လျှော့ချရန်နှင့် ကုန်ကျစရိတ်များကို လျှော့ချရန် ကြိုးပမ်းသည့်အနေဖြင့် မြောက်အမေရိက တပ်ဆင်ရေးစက်ရုံများကို ကာလအမျိုးမျိုး ပိတ်ထားရန် စီစဉ်နေသည်။",
-   "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-   "published": "2026-12-14T15:30:36Z"
-  },
-  {
-   "id": "a-6225b507d5fe1e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
-   "title_my": "အရှေ့လန်ဒန်ရှိ ဗလီများကို အစ္စလာမ်မုန်းတီးရေး တိုက်ခိုက်မှုပြုလုပ်သည့် ယူကရိန်းနိုင်ငံသား ထောင်ဒဏ်ကျခံရ",
-   "summary_my": "ရုရှားဘာသာစကားပြောသူတစ်ဦးက Telegram မှတစ်ဆင့် မိမိကို စည်းရုံးခဲ့ပြီး နံရံဆေးရေးပန်းချီများ ရေးဆွဲရန် ငွေပေးခဲ့ကြောင်း Illia Bilyk က ရဲတပ်ဖွဲ့ကို ထွက်ဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c63egqxd358no",
-   "published": "2026-12-14T15:28:58Z"
-  },
-  {
-   "id": "a-62baa16c052a26",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "No court action over Ann Widdecombe death comments",
-   "title_my": "Ann Widdecombe ၏ သေဆုံးမှုနှင့်ပတ်သက်၍ မှတ်ချက်ပေးမှုအတွက် တရားစွဲဆိုမှုမရှိ",
-   "summary_my": "Aberdeen တက္ကသိုလ်ဝန်ထမ်းတစ်ဦးသည် လွှတ်တော်အမတ်ဟောင်းတစ်ဦး၏ သေဆုံးမှုနှင့်ပတ်သက်၍ လူမှုကွန်ရက်တွင် မှတ်ချက်ပေးခဲ့မှုအတွက် စွဲချက်တင်ခံခဲ့ရခြင်းဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo",
-   "published": "2026-12-14T15:27:14Z"
   }
  ]
 }
