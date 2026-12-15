@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-15T12:02:02Z",
+ "updated": "2026-12-15T12:34:02Z",
  "articles": [
+  {
+   "id": "a-1a90f52b23642f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Clare Balding named as new Desert Island Discs presenter",
+   "title_my": "Desert Island Discs အစီအစဉ်၏ တင်ဆက်သူအသစ်အဖြစ် Clare Balding အမည်စာရင်းတင်သွင်းခံရ",
+   "summary_my": "ရာထူးမှ မကြာသေးမီက နုတ်ထွက်သွားခဲ့သည့် Lauren Laverne ၏နေရာတွင် အဆိုပါတင်ဆက်သူက နှစ်သစ်တွင် ဆက်လက်တာဝန်ယူမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmkg5kngejlwo",
+   "published": "2026-12-15T12:25:14Z"
+  },
+  {
+   "id": "a-81906828a5ee96",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Claude now lets you create widgets on iOS and Android",
+   "title_my": "Claude တွင် iOS နှင့် Android အတွက် ဝစ်ဂျက်များ ဖန်တီးနိုင်ပြီ",
+   "summary_my": "Claude သည် သင့်၏ iOS နှင့် Android စက်ပစ္စည်းများတွင် စိတ်ကြိုက်ဝစ်ဂျက်များကို ဖန်တီးနိုင်ပြီဖြစ်ပြီး app store သို့ တင်ပြစရာမလိုဘဲ အလုပ်လုပ်နိုင်သည့် မီနီအက်ပ်များဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "published": "2026-12-15T12:24:20Z"
+  },
+  {
+   "id": "a-a935910513e5c3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
+   "title_my": "မော်ရိုကိုနိုင်ငံ၏ အစ္စရေးနိုင်ငံဆိုင်ရာ ပထမဆုံးသံအမတ် Zineb Bentahila သည် မည်သူနည်း",
+   "summary_my": "အာဗြាហံစာချုပ် လက်မှတ်ရေးထိုးပြီး ခြောက်နှစ်အကြာတွင် ဆက်ဆံရေးပိုမိုခိုင်မာစေရန် မော်ရိုကိုက အစ္စရေးနိုင်ငံဆိုင်ရာ ပထမဆုံးသံအမတ်ကို ခန့်အပ်လိုက်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
+   "published": "2026-12-15T12:18:24Z"
+  },
+  {
+   "id": "a-edc3145f1c911e",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Tahlia McGrath takes 5-14 as Australia beat Sri Lanka by five wickets in first women’s ODI",
+   "title_my": "သြစတြေးလျက သီရိလင်္ကာကို ငါးဝಿಕೆတ်ဖြင့် အနိုင်ရသည့် ပထမဆုံး အမျိုးသမီး ODI ပွဲတွင် Tahlia McGrath က ၅-၁၄ ဖြင့် ပယ်ထုတ်",
+   "summary_my": "အစွမ်းပြအမျိုးသမီး ODI ပွဲစဉ်တွင် သြစတြေးလျအသင်းက သီရိလင်္ကာအသင်းကို အနိုင်ယူခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/15/sri-lanka-australia-first-odi-womens-one-day-international-match-report",
+   "published": "2026-12-15T12:16:04Z"
+  },
+  {
+   "id": "a-f4ebf5bb2b8123",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Tunisia’s court upholds life sentence for Rached Ghannouchi",
+   "title_my": "တူနီးရှားတရားရုံးက Rached Ghannouchi ၏ တစ်သက်တစ်ကျွန်း အမိန့်ကို အတည်ပြု",
+   "summary_my": "Ghannouchi ၏ ပြစ်ဒဏ်သည် တရားစီရင်ရေးတွင် ဝင်ရောက်စွက်ဖက်မှုကို ပြသနေပြီး လွတ်လပ်မှုနှင့် တရားမျှတမှုဆိုင်ရာ အခြေခံမူများကို ချိုးဖောက်နေကြောင်း ရှေ့နေက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi?traffic_source=rss",
+   "published": "2026-12-15T12:14:54Z"
+  },
+  {
+   "id": "a-424beffce41688",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "title_my": "မူပိုင်ခွင့်သက်တမ်းကုန်ဆုံးမှုကြောင့် ဒေါ်လာ ၅ ဘီလီယံ ဆုံးရှုံးနိုင်ခြေရှိကြောင်း Pfizer ၏ ၂၀၂၇ ခန့်မှန်းချက် ထွက်ပေါ်",
+   "summary_my": "သက်တမ်းကုန်ဆုံးတော့မည့် အချို့သော ပစ္စည်းဟောင်းများကြောင့် ကုမ္ပဏီ၏ လာမည့်နှစ် ဝင်ငွေတွင် ဒေါ်လာ ၅ ဘီလီယံ လျော့ကျသွားမည်ဖြစ်ကြောင်း ကုမ္ပဏီက အထူးဖော်ပြခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+   "published": "2026-12-15T12:13:43Z"
+  },
+  {
+   "id": "a-e3b5ad742a9c86",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Big-money Pakistan Super League offers have rocked foundations - Fleming",
+   "title_my": "ငွေကြေးအမြောက်အမြားပေးသည့် Pakistan Super League ၏ ကမ်းလှမ်းမှုများကြောင့် အခြေခံအုတ်မြစ်များ တုန်လှုပ်နေကြောင်း Fleming ပြော",
+   "summary_my": "Harry Brook အပါအဝင် ကစားသမားများအား Pakistan Super League (PSL) ၏ ငွေကြေးအမြောက်အမြားပေးသည့် ကမ်းလှမ်းမှုများကြောင့် အခြေခံအုတ်မြစ်များ တုန်လှုပ်ခဲ့ရကြောင်း အင်္ဂလန်တက်စ်ပြိုင်ပွဲ နည်းပြ Stephen Fleming က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o",
+   "published": "2026-12-15T12:06:46Z"
+  },
   {
    "id": "a-a1a6fcb79b988a",
    "source": "The Verge",
@@ -40,6 +110,16 @@
    "summary_my": "JK Dobbins, Bhyashul Tuten နှင့် Jakobi Meyersတို့၏တို့ချ်ဒေါင်းများကြောင့် Jacksonville Jaguars အသင်းက Pittsburgh Steelers အသင်းကို ၂၇-၉ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး AFC South ချန်ပီယံဆုနှင့် နီးစပ်လာခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/american-football/videos/cwdr18ymmpv6o",
    "published": "2026-12-15T11:58:30Z"
+  },
+  {
+   "id": "a-729afdf718e1ee",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Photographer tells stories of children’s realities in Gaza",
+   "title_my": "ဂါဇာရှိ ကလေးငယ်များ၏ လက်တွေ့ဘဝများကို ဓာတ်ပုံဆရာက ပြောပြ",
+   "summary_my": "ဂါဇာရှိ ဓာတ်ပုံဆရာတစ်ဦးသည် အိုးအိမ်စွန့်ခွာထွက်ပြေးနေရသော ပါလက်စတိုင်းကလေးငယ်များ၏ လက်တွေ့ဘဝများ၊ အზနာများနှင့် ဆန္ဒများကို မှတ်တမ်းတင်ထားသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss",
+   "published": "2026-12-15T11:58:16Z"
   },
   {
    "id": "a-39a9b602c638f3",
@@ -2920,86 +3000,6 @@
    "summary_my": "Temple Fury ၏ Pretend စာအုပ်ကို Lionsgate က ဝယ်ယူခဲ့သည်။ ပေါလ်ဖိတ်က ဒါရိုက်တာအဖြစ် ရိုက်ကူးမည်ဖြစ်ပြီး အင်ဒီနာဗာရက်တီက ပါဝင်သရုပ်ဆောင်မည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/film/news/inde-navarrette-pretend-lionsgate-paul-feig-1236974022/",
    "published": "2026-12-14T17:33:15Z"
-  },
-  {
-   "id": "a-b042628d336f14",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Patreon Touts $13 Billion Paid to Creators to Date, CEO Says Company Is Cash-Flow Positive and in Good Financial Shape After Recent Layoffs",
-   "title_my": "Patreon သည် ဖန်တီးရှင်များအား အမေရိကန်ဒေါ်လာ ၁၃ ဘီလီယံကျော် ပေးချေခဲ့ပြီး ငွေကြေးအခြေအနေကောင်းမွန်ကြောင်း စီအီးအို ပြောကြား",
-   "summary_my": "ဖန်တီးရှင် ၃၀၀,၀၀၀ ကျော်ကို လက်ခံပေးထားသည့် Patreon ပလပ်ဖောင်းသည် ၂၀၁૩ ခုနှစ်တွင် စတင်ခဲ့ချိန်မှစ၍ တေးသමားများနှင့် အခြားဖန်တီးရှင်များအား ဒေါ်လာ ၁၃ ဘီလီယံကျော် ပေးချေခဲ့ပြီးဖြစ်ကြောင်း ပြောကြားခဲ့သည်။ CEO ဖြစ်သူ Jack Conte က ၎င်း၏ ငွေကြေးဆိုင်ရာ အချက်အလက်အသစ်များကို Variety သို့ ပြောပြခဲ့သည်။",
-   "url": "https://variety.com/2026/digital/news/patreon-13-billion-paid-creators-jack-conte-1236972751/",
-   "published": "2026-12-14T17:30:00Z"
-  },
-  {
-   "id": "a-df622ab4ac8e41",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Vice Studios, AI Studio Wonder Team With Rapper Belly on Adult Animated Series ‘Best Budz’ (EXCLUSIVE)",
-   "title_my": "Vice Studios နှင့် AI စတူဒီယို Wonder တို့သည် ရက်ပ်ပါ Belly နှင့် ပူးပေါင်း၍ အရွယ်ရောက်ပြီးသူများအတွက် 'Best Budz' ကာတွန်းဇာတ်လမ်းတွဲကို ဖန်တီးမည်",
-   "summary_my": "Vice Studios နှင့် AI စတူဒီယို Wonder Studios တို့သည် အရွယ်ရောက်ပြီးသူများအတွက် ဟာသကာတွန်းဇာတ်လမ်းတွဲ 'Best Budz' ကို Ahmad “Belly” Balshe နှင့် ပူးပေါင်းဖန်တီးနေကြောင်း Variety က သတင်းရရှိခဲ့သည်။ ဤပရောဂျက်သည် Belly၊ တေးဂီတအရာရှိ Alan Zadeh နှင့် ကနေဒါနိုင်ငံ အထက်တန်းကျောင်းတွင် ဆုံတွေ့ခဲ့ကြသော သူငယ်ချင်းများ၏ အမှန်တကယ် မိတ်ဆွေဖွဲ့မှုကို အခြေခံထားသည်။",
-   "url": "https://variety.com/2026/tv/news/vice-studios-wonder-studios-belly-best-budz-1236973999/",
-   "published": "2026-12-14T17:30:00Z"
-  },
-  {
-   "id": "a-f175a402f6d18b",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Phoebe Bridgers Postpones Acoustic U.K. Shows: ‘I’ve Never Been Sicker in My Life’",
-   "title_my": "Phoebe Bridgers သည် ယူကေရှိ ဂီတဖျော်ဖြေပွဲများကို ရွှေ့ဆိုင်းခဲ့ပြီး \"ကျွန်မဘဝမှာ ဒီလောက်တောင် မနာဖူးပါဘူး\" ဟု ပြောကြား",
-   "summary_my": "အဆိုတော်နှင့် သီချင်းရေးဆရာမက သူမတွင် ဗိုင်းရပ်စ်ပိုး ကူးစက်ခံထားရကြောင်း ဖော်ပြခဲ့ပြီး အင်္ဂလန်နိုင်ငံ Circuit Kingston ရှိ ဖျော်ဖြေပွဲကို ရွှေ့ဆိုင်းခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-postpones-acoustic-uk-show-infection-1235675667/",
-   "published": "2026-12-14T17:26:40Z"
-  },
-  {
-   "id": "a-a32b4ca032f761",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Itauma understands boos at Joshua’s win over Fury: ‘People want to see someone hurt’",
-   "title_my": "Joshua က Fury ကို အနိုင်ရရှိမှုအပေါ် ပရိသတ်များ ဟစ်ကြွေးကန့်ကွက်မှုကို နားလည်ကြောင်း Itauma ပြောကြား",
-   "summary_my": "ဗြိတိန် ဟဲဗီးဝိတ် လက်ဝှေ့သမား Moses Itauma က ဂျူရီလူကြီးများနှင့် ပရိသတ်များ၏ တုံ့ပြန်မှုကို နားလည်ကြောင်း ပြောကြားခဲ့သည်။ ၎င်းက ပရိသတ်များသည် ငွေကြေးသုံးစွဲပြီး လက်ဝှေ့ပွဲကို လာကြည့်ကြသူများဖြစ်ကြောင်း ထည့်သွင်းပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/14/moses-itauma-understands-boos-anthony-joshua-tyson-fury-boxing",
-   "published": "2026-12-14T17:25:51Z"
-  },
-  {
-   "id": "a-f3459652d34dc9",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Arizona Songwriter Drew Cooper Is Proving Red Dirt Music Isn’t Defined by a Map",
-   "title_my": "အရီဇိုးနားမှ သီချင်းရေးဆရာ Drew Cooper က Red Dirt တေးဂီတကို မြေပုံတစ်ခုတည်းဖြင့် သတ်မှတ်၍မရကြောင်း သက်သေပြနေ",
-   "summary_my": "\"လက်ဆွဲနှုတ်ဆက်ခြင်းနှင့် မျက်လုံးချင်းဆုံခြင်းက ဒီအခင်းအကျင်းကို ထူးခြားစေပါတယ်\" ဟု Cooper က ပြောကြားခဲ့ပြီး ၎င်း၏ နောက်ဆုံးထွက် ඇလ်ဘမ်ကို မိတ်ဆက်ခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-features/drew-cooper-interview-sadder-songs-than-you-had-hoped-for-1235675558/",
-   "published": "2026-12-14T17:24:53Z"
-  },
-  {
-   "id": "a-9a2ed3fc66e006",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Thought regular cars were extinct? The Nissan Sentra says otherwise.",
-   "title_my": "သာမန်ကားများ ပျောက်ကွယ်သွားပြီဟု ထင်ပါသလား။ Nissan Sentra ကမူ ၎င်းတို့ ဆက်ရှိနေသေးကြောင်း ပြသနေသည်",
-   "summary_my": "ဒေါ်လာ ၃၀,၀၀၀ အောက် ဆီဒန်ကား အမျိုးအစားသည် ယခုတိုင် ရှိနေဆဲဖြစ်ပြီး ဤကားသည် အတော်လေးကို ကောင်းမွန်နေဆဲဖြစ်သည်။",
-   "url": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
-   "published": "2026-12-14T17:20:58Z"
-  },
-  {
-   "id": "a-86c2ccc5dc3f2e",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Why Gen Z is choosing screen-free gifts this holiday season",
-   "title_my": "Gen Z မျoားသည် ယခု အားလပ်ရက်ရာသီတွင် စခရင်းမပါသော လက်ဆောင်များကို အဘယ်ကြောင့် ရွေးချယ်နေကြသနည်း",
-   "summary_my": "PwC ၏ အားလပ်ရက် သုံးသပ်ချက် စစ်တမ်းအရ Gen Z စားသုံးသူများ၏ 80% နီးပါးသည် လွမ်းဆွတ်ဖွယ်ရာနှင့် စခရင်းမပါသော လက်ဆောင်များကို သဘောကျကြသည်ဟု ဆိုသည်။",
-   "url": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
-   "published": "2026-12-14T17:20:01Z"
-  },
-  {
-   "id": "a-a7e23f987166f8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Japanese choose 'storm' as nation's word of the year",
-   "title_my": "ဂျပန်နိုင်ငံသားများက 'မုန်တိုင်း' ကို တစ်နှစ်တာ၏ အကောင်းဆုံး စကားလုံးအဖြစ် ရွေးချယ်",
-   "summary_my": "မငြိမ်မသက်မှုများနှင့် ပြင်းထန်သော ရာသီဥတုဆိုးရွားမှုများရှိခဲ့သည့် တစ်နှစ်တာပြီးနောက် နိုင်ငံ၏ အခြေအနေကို အကောင်းဆုံး பிரதிဟับသည့်အတွက် \"Arashi\" ကို ရွေးချယ်ခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo",
-   "published": "2026-12-14T17:17:00Z"
   }
  ]
 }
