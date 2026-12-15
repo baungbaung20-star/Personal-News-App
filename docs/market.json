@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:31:11Z",
+ "updated": "2026-12-15T09:01:33Z",
  "note": "ငွေလဲနှုန်းများသည် နိုင်ငံတကာ ရည်ညွှန်းနှုန်း (MMK အတွက် တရားဝင်နှုန်း) ဖြစ်ပြီး ပြည်တွင်း ဈေးကွက်ဈေးနှင့် ကွာနိုင်သည်။ ရွှေဈေးမှာ ကမ္ဘာ့ဈေး (USD) ဖြစ်ပြီး ပြည်တွင်းရွှေဈေး မဟုတ်ပါ။",
  "groups": [
   {
@@ -129,44 +129,44 @@
      "label": "ရွှေ (တစ်အောင်စ)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 3704.649902,
+     "value": 3699.370117,
      "decimals": 2,
      "day": "2026-12-15",
      "prev": 3659.72998,
-     "change_pct": 1.23
+     "change_pct": 1.08
     },
     {
      "id": "XAU-G",
      "label": "ရွှေ (တစ်ဂရမ်)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 119.10726012469449,
+     "value": 118.93751109522265,
      "decimals": 2,
      "day": "2026-12-15",
      "prev": 117.66305109658995,
-     "change_pct": 1.23
+     "change_pct": 1.08
     },
     {
      "id": "XAG",
      "label": "ငွေ (တစ်အောင်စ)",
      "symbol": "XAG",
      "unit": "USD",
-     "value": 42.870499,
+     "value": 42.716499,
      "decimals": 2,
      "day": "2026-12-15",
      "prev": 41.890499,
-     "change_pct": 2.34
+     "change_pct": 1.97
     },
     {
      "id": "HG",
      "label": "ကြေးနီ (တစ်ပေါင်)",
      "symbol": "HG",
      "unit": "USD",
-     "value": 5.313608,
+     "value": 5.302722,
      "decimals": 3,
      "day": "2026-12-15",
      "prev": 5.33092,
-     "change_pct": -0.32
+     "change_pct": -0.53
     }
    ]
   },
@@ -180,22 +180,22 @@
      "label": "Bitcoin",
      "symbol": "BTC",
      "unit": "USD",
-     "value": 43946.210938,
+     "value": 44547.488281,
      "decimals": 0,
      "day": "2026-12-15",
      "prev": 45577.480469,
-     "change_pct": -3.58
+     "change_pct": -2.26
     },
     {
      "id": "ETH",
      "label": "Ethereum",
      "symbol": "ETH",
      "unit": "USD",
-     "value": 1356.119995,
+     "value": 1367.150024,
      "decimals": 0,
      "day": "2026-12-15",
      "prev": 1381.660034,
-     "change_pct": -1.85
+     "change_pct": -1.05
     }
    ]
   }
