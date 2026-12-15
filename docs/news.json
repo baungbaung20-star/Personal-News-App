@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-15T09:05:30Z",
+ "updated": "2026-12-15T09:31:46Z",
  "articles": [
+  {
+   "id": "a-38734f24e643a0",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Jaguars’ Trevor Lawrence placed in NFL concussion protocol after win over Steelers",
+   "title_my": "စတီလာကို အနိုင်ရပြီးနောက် ဂျာဂွါးစ်အသင်းမှ ထရီဗာ လောရန့်စ် ဦးနှောက်ထိခိုက်မှုဆိုင်ရာ စစ်ဆေးမှုခံယူ",
+   "summary_my": "ဂျက်ဆန်ဗီးလ် ဂျာဂွါးစ်အသင်း၏ ကွာတာဘက်ခ် ထရီဗာ လောရန့်စ်သည် ပစ်ဘတ်စတီလာကို 27-9 ဖြင့် အနိုင်ရရှိခဲ့သည့်ပွဲအပြီးတွင် NFL ၏ ဦးနှောက်ထိခိုက်မှု စစ်ဆေးရေးပရိုတိုကောလ်အတွင်းသို့ ရောက်ရှိသွားခဲ့သည်။ ပွဲပြီးနောက်တွင် ၎င်း၌ ဦးနှောက်ထိခိုက်မှု လက္ခဏာများပြသခဲ့ကြောင်း ကိုယ်တိုင်ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/15/jacksonville-jaguars-trevor-lawrence-nfl-concussion-protocol-pittsburgh-steelers",
+   "published": "2026-12-15T09:01:34Z"
+  },
   {
    "id": "a-d2d4532b7a0ae8",
    "source": "ESPN",
@@ -20,6 +30,16 @@
    "summary_my": "Walk on By နှင့် I Say a Little Prayer အပါအဝင် အောင်မြင်သော သီချင်းများ သီဆိုခဲ့သည့် အဆိုတော် ဒိုင်ယွန်ဝါဝစ်သည် ဆယ်စုနှစ် 6 ခုကျော် ကြာမြင့်ခဲ့သော ဖျော်ဖြေရေး ခရီးလမ်းကို အဆုံးသတ်ကာ ပရိသတ်များကို နှုတ်ဆက်လိုက်သည်။ ၎င်းသည် ဆိုရှယ်မီဒီယာတွင် နှုတ်ဆက်စကား ပို့စ်တင်ခဲ့သည်။",
    "url": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
    "published": "2026-12-15T08:40:55Z"
+  },
+  {
+   "id": "a-fa65baed7b4c0d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+   "title_my": "ဟော်မုဇ်ရေလက်ကြားတွင် ကာတာ LNG သယ်ယူသည့်သင်္ဘော တစ်စုံတစ်ရာ၏ တိုက်ခိုက်ခြင်းခံရ",
+   "summary_my": "တနင်္လာနေ့က ဖြစ်ပွားခဲ့သော အဆိုပါ တိုက်ခိုက်မှုတွင် သင်္ဘောသားတစ်ဦးတစ်ယောက်မျှ ထိခိုက်ဒဏ်ရာရရှိခြင်း မရှိကြောင်း Qatar Gas Transport Company (Nakilat) က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
+   "published": "2026-12-15T08:34:38Z"
   },
   {
    "id": "a-c40f5940832727",
@@ -2980,26 +3000,6 @@
    "summary_my": "အိုင်ယာလန် နောက်တန်းကစားသမား ဂျိမ်းစ် မက်နာဘနီက The Ireland Rugby Social ပေါ့တ်ကာစ်တွင် ပြောကြားရာ၌ Nations Championship ဆောင်းဦးရာသီ ပွဲစဉ်များတွင် ပါဝင်ခွင့်ရခဲ့ခြင်းက နိုင်ငံတကာ ရပ်ဘီပွဲများတွင် ပိုမိုပါဝင်လိုစိတ်ကို ပိုမိုပြင်းထรန်လာစေခဲ့သည်ဟု ဆိုသည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6z0kzg7n1lno",
    "published": "2026-12-14T15:07:36Z"
-  },
-  {
-   "id": "a-6498bf0fc9d224",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Avengers: Doomsday’ Criticisms Won’t Change ‘Secret Wars’ Story, Say Directors: ‘We Know Where the Controversy Will Lie. Those Are Premeditated’",
-   "title_my": "‘Avengers: Doomsday’ အပေါ် ဝေဖန်မှုများကြောင့် ‘Secret Wars’ ဇာတ်လမ်းကို ပြောင်းလဲမည်မဟုတ်ဟု ဒါရိုက်တာများဆို",
-   "summary_my": "ရုပ်ရှင်အပေါ် ဝေဖန်မှုများ ထွက်ပေါ်လာမည်ကို ကြိုတင်သိရှိထားပြီးဖြစ်သော်လည်း ဇာတ်လမ်းကို ပြောင်းလဲရန် အစီအစဉ်မရှိကြောင်း ဒါရိုက်တာ ညီအစ်ကိုနှစ်ဦးက ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/avengers-doomsday-criticisms-wont-change-secret-wars-plot-1236973801/",
-   "published": "2026-12-14T15:06:05Z"
-  },
-  {
-   "id": "a-33165176ec357b",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Rangers and Hibs face sanctions over use of flares",
-   "title_my": "မီးရှူးမီးပန်းများ အသုံးပြုမှုကြောင့် Rangers နှင့် Hibs အသင်းများ အရေးယူခံရဖွယ်ရှိ",
-   "summary_my": "Hampden ၌ ကျင်းပမည့် Premier Sports Cup ဗိုလ်လုပွဲမတိုင်မီ မီးရှူးမီးပန်းများ မသုံးစွဲကြရန် အသင်းနှစ်သင်းစလုံး၏ ပရိသတ်များကို သတိပေးထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckeq48p5v379o",
-   "published": "2026-12-14T15:02:39Z"
   }
  ]
 }
