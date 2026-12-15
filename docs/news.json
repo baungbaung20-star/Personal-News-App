@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-15T09:31:46Z",
+ "updated": "2026-12-15T10:02:50Z",
  "articles": [
+  {
+   "id": "a-b70f438fb0194a",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Karan Johar on ending 'Koffee', single parenting and AI",
+   "title_my": "Koffee အစီအစဉ်ကို ရပ်နားခြင်း၊ တစ်ကိုယ်တော် ကလေးပြုစုပျိုးထောင်ခြင်းနှင့် AI အကြောင်း Karan Johar ၏ ပြောကြားချက်",
+   "summary_my": "BBC မှ Rajini Vaidyanathan သည် အောင်မြင်ကျော်ကြားသော အချစ်နှင့် ဒရာမာဇာတ်ကားများစွာကို ဖန်တီးခဲ့သည့် ဒါရိုက်တာနှင့် ထုတ်လုပ်သူ Karan Johar နှင့် တွေ့ဆုံမေးမြန်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo",
+   "published": "2026-12-15T10:00:20Z"
+  },
+  {
+   "id": "a-7b5b0a0fca1b85",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Emily in Paris’ Says Au Revoir With a Tearful Lily Collins, a Glamorous Runway Show and Darren Star’s Hope to Make Another Series in the City",
+   "title_my": "Lily Collins ၏ မျက်ရည်စက်များ၊ ခမ်းနားသော ဖက်ရှင်ရှိုးပွဲနှင့် နောက်ထပ်စီးရီးတစ်ခု ရိုက်ကူးလိုသည့် Darren Star ၏ ဆန္ဒတို့ဖြင့် 'Emily in Paris' နှုတ်ဆက်",
+   "summary_my": "Netflix က 'Emily in Paris' ၏ ဆဋ္ဌမမြောက် နောက်ဆုံးရာသီကို ခမ်းနားသော ဖက်ရှင်ရှိုးပွဲဖြင့် ဂုဏ်ပြုခဲ့ပြီး Lily Collins နှင့် Ashley Park တို့သည် တနင်္လာနေ့ညနေပိုင်းက Paris ရှိ Grand Palais တွင် မျက်ရည်စက်လက်ဖြင့် တက်ရောက်ခဲ့ကြသည်။",
+   "url": "https://variety.com/2026/tv/global/emily-in-paris-says-au-revoir-tearful-lily-collins-darren-star-1236974963/",
+   "published": "2026-12-15T09:52:53Z"
+  },
+  {
+   "id": "a-8d8248986f6a73",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Photos: Rescue teams race to save trapped coal miners in West Bengal, India",
+   "title_my": "ဓာတ်ပုံများ - အိန္ဒိယနိုင်ငံ၊ West Bengal ရှိ ကျောက်မီးသွေးတွင်း၌ ပိတ်မိနေသူများကို ကယ်ဆယ်ရန် ကယ်ဆယ်ရေးအဖွဲ့များ အပြင်းအထန် ကြိုးပမ်း",
+   "summary_my": "Eastern Coalfields ကျောက်မီးသွေးတွင်း၌ ပိတ်မိနေသည့် အလုပ်သမား ၅၀ ကျော်ကို ကယ်ဆယ်ရာတွင် အဆိပ်ငွေ့များနှင့် တွင်းနက်လွန်းခြင်းတို့က အခက်အခဲဖြစ်စေလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india?traffic_source=rss",
+   "published": "2026-12-15T09:46:54Z"
+  },
+  {
+   "id": "a-c3c1759a133bf5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Photos: Deadly quake in China leaves thousands homeless in freezing cold",
+   "title_my": "ဓာတ်ပုံများ - တရုတ်နိုင်ငံတွင် လှုပ်ခတ်ခဲ့သည့် ငလျင်ကြောင့် လူပေါင်းထောင်ချီ အိုးမဲ့အိမ်မဲ့ဖြစ်ပြီး အအေးဒဏ်ကို ရင်ဆိုင်နေရ",
+   "summary_my": "Gansu ငလျင်ကြောင့် နေအိမ်များ ပျက်စီးသွားခဲ့ရသည့် လူပေါင်း ၇,၀၀၀ ကျော်ကို ပြောင်းရွှေ့ပေးခဲ့ရပြီး ၎င်းတို့မှာ ပြင်းထန်သော အအေးဒဏ်ကြားတွင် တဲများဖြင့် နေထိုင်နေကြရသည်။",
+   "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss",
+   "published": "2026-12-15T09:46:33Z"
+  },
+  {
+   "id": "a-5ca75661861d2f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
+   "title_my": "G20 ထိပ်သီးအစည်းအဝေး ပထမနေ့၏ အဓိကအချက်များ - ပျက်ကွက်မှုများအပေါ် ဝေဖန်ခြင်းနှင့် ယူကရိန်းအရေး အငြင်းပွားမှုများ",
+   "summary_my": "ရုရှား-ယူကရိန်းစစ်ပွဲသည် အဓိကဆွေးနွေးစရာ ဖြစ်ခဲ့သော်လည်း ဂါဇာကမ်းမြောင်ဒေသတွင် အစ္စရေးတို့ ကျူးလွန်နေသည့် စစ်ပွဲအကြောင်းကိုမူ ထည့်သွင်းပြောဆိုခြင်း မရှိသလောက်ပင် ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss",
+   "published": "2026-12-15T09:38:50Z"
+  },
+  {
+   "id": "a-dee4785b24b32c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Players claim £182m in lost earnings from LIV Golf",
+   "title_my": "LIV Golf တွင် ဆုံးရှုံးခဲ့ရသည့် ဝင်ငွေ ပေါင် ၁၈၂ သန်းအတွက် ကစားသမားများ တောင်းဆို",
+   "summary_my": "Bryson DeChambeau နှင့် Dustin Johnson အပါအဝင် ဂေါက်သီးသမားများနှင့် ကုမ္ပဏီအချို့သည် LIV Golf ၏ ဒေဝါလီခံမှု လုပ်ငန်းစဉ်များတွင် ပါဝင်သည့်အနေဖြင့် ဒေါ်လာ ၃၄၅ သန်း (ပေါင် ၂၆၉ သန်း) ခန့် ဆုံးရှုံးခဲ့ရကြောင်း တောင်းဆိုထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo",
+   "published": "2026-12-15T09:35:31Z"
+  },
+  {
+   "id": "a-6db4c6548a3819",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
+   "title_my": "Milwaukee ဗလီပစ်ခတ်မှုကို အကြမ်းဖက်တိုက်ခိုက်မှုဟု အဘယ်ကြောင့် မသတ်မှတ်သနည်း",
+   "summary_my": "နိုင်ငံရေးအရ လှုံ့ဆော်မှုများ ထင်ရှားနေသော်လည်း လူဖြူအစွန်းရောက်များ၏ အကြမ်းဖက်မှုများကို 'အကြမ်းဖက်ဝါဒ' ဟူသော တံဆိပ်ဖြင့် မသတ်မှတ်ကြပေ။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss",
+   "published": "2026-12-15T09:19:24Z"
+  },
+  {
+   "id": "a-3268d59124b2f5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Thousands displaced by earthquake in northwest China face extreme cold",
+   "title_my": "တရုတ်နိုင်ငံ အနောက်မြောက်ပိုင်းတွင် ငလျင်ကြောင့် အိုးမဲ့အိမ်မဲ့ဖြစ်သူ ထောင်ပေါင်းများစွာ ပြင်းထန်သော အအေးဒဏ်ကို ရင်ဆိုင်နေရ",
+   "summary_my": "Gansu တွင် တနင်္လာနေ့က လှုပ်ခတ်ခဲ့သည့် ငလျင်ကြောင့် အိုးမဲ့အိမ်မဲ့ဖြစ်ခဲ့ရသူများမှာ အပူချိန် အေးခဲသည့်အောက်သို့ ကျဆင်းသွားမှုကြောင့် ပိုမိုခက်ခဲကြပ်တည်းလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss",
+   "published": "2026-12-15T09:18:09Z"
+  },
   {
    "id": "a-38734f24e643a0",
    "source": "The Guardian",
@@ -2920,86 +3000,6 @@
    "summary_my": "Aberdeen တက္ကသိုလ်ဝန်ထမ်းတစ်ဦးသည် လွှတ်တော်အမတ်ဟောင်းတစ်ဦး၏ သေဆုံးမှုနှင့်ပတ်သက်၍ လူမှုကွန်ရက်တွင် မှတ်ချက်ပေးခဲ့မှုအတွက် စွဲချက်တင်ခံခဲ့ရခြင်းဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo",
    "published": "2026-12-14T15:27:14Z"
-  },
-  {
-   "id": "a-841bfb967b9d51",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-   "title_my": "AI လေ့ကျင့်ရန် စာအုပ်သန်းပေါင်းများစွာကို စကင်ဖတ်ရန် Meta က စီစဉ်ခဲ့ကြောင်း ထုတ်ဝေသူများ ပြောကြား",
-   "summary_my": "Politico ၏ သတင်းဖော်ပြချက်အရ Meta သည် AI မော်ဒယ်များကို လေ့ကျင့်ရာတွင် စာအုပ်မူပိုင်ခွင့်ပြဿနာများကို ရှောင်ရှားရန် ရည်ရွယ်၍ ရုပ်ပိုင်းဆိုင်ရာ စာအုပ်သန်းပေါင်းများစွာကို ဝယ်ယူကာ စက်မှုလုပ်ငန်းသုံး စကင်နာများဖြင့် စကင်ဖတ်ခဲ့သည်ဟု သိရသည်။",
-   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-   "published": "2026-12-14T15:27:04Z"
-  },
-  {
-   "id": "a-d043c39101460e",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Badinter,’ a Drama About the Lawyer Who Abolished France’s Death Penalty, to Open Unifrance’s Rendez-Vous in Paris",
-   "title_my": "ပြင်သစ်နိုင်ငံ၏ သေဒဏ်ကို ဖျက်သိမ်းခဲ့သည့် ရှေ့နေအကြောင်း ရိုက်ကူးထားသော \"Badinter\" ရုပ်ရှင်ဖြင့် Unifrance ၏ Paris ပွဲကို ဖွင့်လှစ်မည်",
-   "summary_my": "ပြင်သစ်နိုင်ငံတွင် သေဒဏ်ဖျက်သိမ်းရေး တိုက်ပွဲကို ရိုက်ကူးထားသည့် ပီယဲဂိုဒူး၏ သမိုင်းကြောင်းဒရာမာရုပ်ရှင် \"Badinter\" သည် ဇန်နဝါရီ 12 ရက်နေ့တွင် ပါရီမြို့၌ ကျင်းပမည့် 29 ကြိမ်မြောက် Unifrance Rendez-Vous ပွဲကို စတင်ဖွင့်လှစ်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/badinter-abolished-france-death-penalty-unifrance-rdv-1236973825/",
-   "published": "2026-12-14T15:23:51Z"
-  },
-  {
-   "id": "a-86c2ccc5dc3f2e",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Why Gen Z is choosing screen-free gifts this holiday season",
-   "title_my": "Gen Z မျိုးဆက်သစ်များသည် ယခုနှစ် ရုံးပိတ်ရက်ရာသီတွင် စခရင်မပါသော လက်ဆောင်များကို အဘယ်ကြောင့် ရွေးချယ်နေကြသနည်း",
-   "summary_my": "PwC ၏ အားလပ်ရက် ခန့်မှန်းချက် စစ်တမ်းအရ Gen Z စားသုံးသူများ၏ 80% နီးပါးသည် လွမ်းဆွတ်ဖွယ်ကောင်းပြီး စခရင်မပါသော လက်ဆောင်များကို သဘောကျကြကြောင်း ဖော်ပြထားသည်။",
-   "url": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
-   "published": "2026-12-14T15:19:49Z"
-  },
-  {
-   "id": "a-64d6a9a27888d6",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "David Bowie Named United Nations’ Inaugural Global Limelight Award Honoree",
-   "title_my": "ဒေးဗစ်ဘိုဝီအား ကုလသမဂ္ဂ၏ ပထမဆုံးအကြိမ် ကမ္ဘာ့ဂုဏ်ပြုဆု ချီးမြှင့်",
-   "summary_my": "လွန်ခဲ့သော 11 နှစ်ခန့်က ကွယ်လွန်ခဲ့သည့် ဂန္ထဝင်ဂီတပညာရှင် ဒေးဗစ်ဘိုဝီသည် နယ်နိမိတ်များကို ကျော်လွန်ပြီး လူသားတို့၏ ဖော်ပြနိုင်စွမ်းကို ချဲ့ထွင်ပေးသော အနုပညာရှင်များကို ဂုဏ်ပြုသည့် Global Limelight ဆုကို ပထမဆုံးအကြိမ် လက်ခံရရှိသူအဖြစ် သတ်မှတ်ခံခဲ့ရသည်။",
-   "url": "https://variety.com/2026/music/news/david-bowie-united-nations-global-limelight-award-1236973848/",
-   "published": "2026-12-14T15:18:59Z"
-  },
-  {
-   "id": "a-2c5a068ae09e3c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Galliani elected president of crisis-hit Italian Football Federation",
-   "title_my": "အကျပ်အတေတွေ့နေသော အီတလီဘောလုံးအဖွဲ့ချုပ် ဥက္ကဋ္ဌအဖြစ် ဂါလီယာနီ ရွေးချယ်ခံရ",
-   "summary_my": "အသက် 82 နှစ်ရှိပြီဖြစ်သော AC Milan အသင်း၏ အမှုဆောင်ဟောင်းသည် အီတလီအသင်း ကမ္ဘာ့ဖလားပြိုင်ပွဲမှ ထွက်ခွာခဲ့ရမှုနှင့် တိုးပွားလာသော ကလပ်အသင်း၏ အကြွေးများကို ကိုင်တွယ်ဖြေရှင်းရတော့မည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
-   "published": "2026-12-14T15:18:32Z"
-  },
-  {
-   "id": "a-9e5e36469239b9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "School meals in Sudan become scarce, sparking fears about children’s health",
-   "title_my": "ဆူဒန်နိုင်ငံတွင် ကျောင်းမုန့်ဈေးနှုန်းများ ရှားပါးလာပြီး ကလေးများ၏ ကျန်းမာရေးအတွက် စိုးရိမ်မှုများ မြင့်တက်လာ",
-   "summary_my": "ဆူဒန်နိုင်ငံတွင် ဆင်းရဲမွဲတေမှု တိုးပွားလာသည်နှင့်အမျှ ကလေးငယ် သောင်းနှင့်ချီ အငတ်ဘေးနှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
-   "published": "2026-12-14T15:15:27Z"
-  },
-  {
-   "id": "a-c95fa6eb370475",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Eamonn Holmes remembered as 'titan of broadcasting' at his funeral",
-   "title_my": "နာရေးအခမ်းအနားတွင် အီးမွန် ဟုန်းကို ရုပ်သံလွှင့်လောက၏ ထင်ရှားသူအဖြစ် ဂုဏ်ပြုအမှတ်ရ",
-   "summary_my": "ဘယ်လ်ဖတ်စ်မြို့တွင် မွေးဖွားခဲ့ပြီး အသက် 67 နှစ်ရှိပြီဖြစ်သော အဆိုပါ ရုပ်သံတင်ဆက်သူသည် လေဖြတ်ပြီး လအနည်းငယ်အကြာတွင် သီတင်းပတ်က ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo",
-   "published": "2026-12-14T15:08:00Z"
-  },
-  {
-   "id": "a-bebb1f6b77954f",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Ulster's McNabney keen for more Ireland involvement",
-   "title_my": "အယ်စတာအသင်းမှ မက်နာဘနီက အိုင်ယာလန်အသင်းတွင် ပိုမိုပါဝင်လို",
-   "summary_my": "အိုင်ယာလန် နောက်တန်းကစားသမား ဂျိမ်းစ် မက်နာဘနီက The Ireland Rugby Social ပေါ့တ်ကာစ်တွင် ပြောကြားရာ၌ Nations Championship ဆောင်းဦးရာသီ ပွဲစဉ်များတွင် ပါဝင်ခွင့်ရခဲ့ခြင်းက နိုင်ငံတကာ ရပ်ဘီပွဲများတွင် ပိုမိုပါဝင်လိုစိတ်ကို ပိုမိုပြင်းထรန်လာစေခဲ့သည်ဟု ဆိုသည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6z0kzg7n1lno",
-   "published": "2026-12-14T15:07:36Z"
   }
  ]
 }
