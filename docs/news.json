@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-15T17:07:47Z",
+ "updated": "2026-12-15T17:32:50Z",
  "articles": [
+  {
+   "id": "a-cc7a801355dc22",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+   "title_my": "BBC အသရေဖျက်မှု အမှုတွင် ထရမ့်က သစ္စာဆို၍ မေးခွန်းများ ဖြေဆိုရန် သဘောတူ",
+   "summary_my": "အင်္ဂါနေ့တွင် ရှေ့နေများ သဘောတူညီမှု ရရှိခဲ့ပြီးနောက် အမေရိကန် သမ္မတသည် ဇန်နဝါရီ 19 ရက်မှစ၍ ထွက်ဆိုချက် ပေးလိမ့်မည်ဟု မျှော်လင့်ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko",
+   "published": "2026-12-15T17:30:13Z"
+  },
+  {
+   "id": "a-b88dab409c10ad",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Tesla gets green light to sell its assisted driving software across the EU",
+   "title_my": "EU တစ်ဝန်းတွင် ၎င်း၏ ယာဉ်မောင်းအကူ ဆော့ဖ်ဝဲလ် ရောင်းချရန် Tesla မီးစိမ်းပြခံရ",
+   "summary_my": "အဖွဲ့ဝင် 27 နိုင်ငံပါဝင်သော ဥရောပသမဂ္ဂသည် Tesla ၏ အဆင့်မြင့် ယာဉ်မောင်းစနစ်ကို အတည်ပြုရန် မဲပေးခဲ့ပြီး၊ ယင်းသည် အီလွန် မာစခ်၏ ဒေါ်လာ 1 ထရီလီယံ လုပ်ခလစာ အထုပ်အပိုးအတွက် လိုအပ်သော ရည်မှန်းချက်တစ်ခုကို ရရှိစေရန် အထောက်အကူပြုနိုင်သည်။",
+   "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+   "published": "2026-12-15T17:25:56Z"
+  },
+  {
+   "id": "a-83c757830d77b0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "French MP decries inaction over babies dying from cold in Gaza",
+   "title_my": "ဂါဇာတွင် ကလေးငယ်များ အအေးလွန်၍ သေဆုံးနေမှုကို အရေးမယူခြင်းအပေါ် ပြင်သစ် လွှတ်တော်အမတ် ပြစ်တင်ရှုတ်ချ",
+   "summary_my": "မွေးကင်းစ ကလေးငယ် 2 ဦး အအေးလွန်ပြီး သေဆုံးခဲ့ရသဖြင့် ပြင်သစ် လွှတ်တော်အမတ် Marianne Maximi က ဂါဇာသို့ အကူအညီများ ချက်ချင်း ပေးပို့ခွင့်ပြုရန် တောင်းဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/french-mp-decries-inaction-over-babies-dying-from-cold-in-gaza?traffic_source=rss",
+   "published": "2026-12-15T17:17:38Z"
+  },
+  {
+   "id": "a-333a004ef3b336",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Digger’ Director Alejandro González Iñárritu on How His Climate Change Script Evolved Over a Decade: ‘Reality Was Chasing Us’",
+   "title_my": "'Digger' ရုပ်ရှင်ဒါရိုက်တာ Alejandro González Iñárritu က ၎င်း၏ ရာသီဥတုပြောင်းလဲမှု ဇာတ်ညွှန်း 10 နှစ်ကျော်အတွင်း မည်သို့ ပြောင်းလဲခဲ့သည်ကို ရှင်းပြ",
+   "summary_my": "ဒါရိုက်တာ Alejandro González Iñárritu သည် ၎င်း၏ နောက်ဆုံးထွက် \"Digger\" ရုပ်ရှင်ကို ပရိသတ်ထံ ယူဆောင်လာရန် 10 နှစ်ကျော် အချိန်ယူခဲ့ရသည်။ ဇာတ်ညွှန်းကိုလည်း ရေးသားခဲ့သူ Iñárritu က ပထမဆုံး ဇာတ်ညွှန်းသည် နောက်ဆုံးဗားရှင်းနှင့် အလွန်ကွဲပြားပြီး ယင်း၏ ပြောင်းလဲတိုးတက်မှုမှာ စိန်ခေါ်မှုတစ်ခု ဖြစ်ခဲ့ကြောင်း ရှင်းပြခဲ့သည်။",
+   "url": "https://variety.com/2026/artisans/features/alejandro-gonzalez-inarritu-digger-script-1236974621/",
+   "published": "2026-12-15T17:16:52Z"
+  },
+  {
+   "id": "a-342dfed74409c3",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Fan favourite Hood books place in second round",
+   "title_my": "ပရိသတ်အကြိုက် Hood ဒုတိယအဆင့်သို့ တက်လှမ်း",
+   "summary_my": "Justin Hood သည် ဆွီဒင်နိုင်ငံမှ Daniel Larsson ကို 3-1 ဖြင့် သက်တောင့်သက်သာ အနိုင်ရရှိကာ ၎င်း၏ ဒုတိယမြောက် PDC ကမ္ဘာ့ချန်ပီယံရှစ် ပြိုင်ပွဲကို စတင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o",
+   "published": "2026-12-15T17:14:45Z"
+  },
+  {
+   "id": "a-38908af875a957",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Toxic gas stalls rescue of 50 miners trapped in India coal mine",
+   "title_my": "အိန္ဒိယ ကျောက်မီးသွေးတွင်း၌ ပိတ်မိနေသော သတ္တုတွင်းလုပ်သား 50 ကို ကယ်ဆယ်ရေး အဆိပ်ငွေ့ကြောင့် ကြန့်ကြာ",
+   "summary_my": "အိန္ဒိယအရှေ့ပိုင်းတွင် မြေအောက်၌ ပိတ်မိနေသော သတ္တုတွင်းလုပ်သား 50 ထက်မနည်းထံ ရောက်ရှိရန် ကယ်ဆယ်ရေးသမားများ ကြိုးပမ်းနေရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
+   "published": "2026-12-15T17:10:22Z"
+  },
+  {
+   "id": "a-919728c71721a7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
+   "title_my": "တူရကီ၏ F-35 စစ်လေယာဉ်များ ဝယ်ယူမှုမှာ 'အဆင်သင့်ဖြစ်ပြီ' ဟု ထရမ့် ပြောကြား",
+   "summary_my": "တိုက်လေယာဉ်များကို 'လျင်မြန်စွာ လွှဲပြောင်းပေးအပ်မည်' ဟု အမေရိကန် သမ္မတ ထရမ့်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss",
+   "published": "2026-12-15T17:08:03Z"
+  },
+  {
+   "id": "a-78ea7fe20efa32",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+   "title_my": "နောက်ဆုံး ရေခဲခေတ်အတွင်း နီယန်ဒါသာလ်များသည် ဇီမန်းသားရေများ ပြုပြင်ရန် မြေနီရောင်ဆေးစုံကို အသုံးပြုခဲ့ကြ",
+   "summary_my": "နီယန်ဒါသာလ် အမဲလိုက်သမားများသည် ဇီမန်းများကို အသားအတွက်တင်မကဘဲ နွေးထွေးသော သားရေများ ရရှိရန်အတွက်ပါ လိုလားခဲ့ကြသည်။",
+   "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+   "published": "2026-12-15T17:03:32Z"
+  },
+  {
+   "id": "a-db85c42b2fab60",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "AfD premier plans office to organise 'remigration' from eastern German state",
+   "title_my": "ဂျာမနီအရှေ့ပိုင်းပြည်နယ်တွင် ရွှေ့ပြောင်းနေထိုင်သူများကို ပြန်လည်ပို့ဆောင်ရေးရုံးဖွင့်ရန် AfD ခေါင်းဆောင်စီစဉ်",
+   "summary_my": "Saxony-Anhalt ပြည်နယ်ခေါင်းဆောင်အဖြစ် ပထမဆုံးမိန့်ခွန်းပြောကြားရာတွင် Ulrich Siegmund က အငြင်းပွားဖွယ်ကောင်းသော ရွှေ့ပြောင်းနေထိုင်သူများဆိုင်ရာအစီအစဉ်အပါအဝင် မူဝါဒအသစ်များကို ကြေညာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go",
+   "published": "2026-12-15T17:02:38Z"
+  },
   {
    "id": "a-1a36c9b2eddd1b",
    "source": "BBC News",
@@ -42,6 +132,16 @@
    "published": "2026-12-15T17:00:00Z"
   },
   {
+   "id": "a-9712ee4b77a1d1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Why Liverpool and Iraola must restore Anfield fear factor",
+   "title_my": "Liverpool နှင့် Iraola တို့သည် Anfield ၏ အားသာချက်ကို အဘယ်ကြောင့် ပြန်လည်တည်ဆောက်ရမည်နည်း",
+   "summary_my": "Liverpool အသင်းသည် ယခုရာသီတွင် အိမ်ကွင်း၌ ရုန်းကန်နေရသော်လည်း ယခုတစ်ပတ်သည် Andoni Iraola ၏အသင်းအတွက် Anfield တွင် နှစ်ကုန်ပိုင်းကို အောင်မြင်စွာဖြတ်သန်းရန် အခွင့်အရေးတစ်ခုဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o",
+   "published": "2026-12-15T16:58:53Z"
+  },
+  {
    "id": "a-c191d62d2f1b67",
    "source": "Variety",
    "category": "entertainment",
@@ -60,6 +160,16 @@
    "summary_my": "Wales အသင်း၏ နောက်တန်းကစားသမား James Botham သည် ရာသီကုန်တွင် စာချုပ်သက်တမ်းကုန်ဆုံးမည်ဖြစ်ပြီး ၎င်းကို ဆက်လက်ထိန်းသိမ်းထားလိုကြောင်း Cardiff အသင်းက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq3dgj59m988o",
    "published": "2026-12-15T16:54:53Z"
+  },
+  {
+   "id": "a-9e97a2be805d93",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+   "title_my": "Haiti တွင် လူဂိုဏ်းများကို တိုက်ဖျက်စဉ် လူ 300 နီးပါးသေဆုံးမှုအပေါ် ကုလသမဂ္ဂလူ့အခွင့်အရေးအကြီးအကဲ ဝေဖန်",
+   "summary_my": "El Salvador တပ်ဖွဲ့ဝင်များပါဝင်သည့် လူဂိုဏ်းနှိမ်နင်းရေးတပ်ဖွဲ့များသည် နိုင်ငံတကာလူ့အခွင့်အရေးဥပဒေများကို လိုက်နာရန် ပျက်ကွက်နေနိုင်ကြောင်း ကုလသမဂ္ဂအရာရှိက ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
+   "published": "2026-12-15T16:54:51Z"
   },
   {
    "id": "a-1394ad4a2a92fe",
@@ -110,6 +220,16 @@
    "summary_my": "နှစ်စဉ်ထုတ်ဝေသည့် ဂီတစာအုပ်များစွာထဲမှ ဖတ်ရှုပြီးစီးခဲ့သည့် အကောင်းဆုံးစာအုပ်များကို ရွေးချယ်ဖော်ပြထားသည်။ ၎င်းတို့ထဲတွင် Alexander ရေးသားသည့် “Lazarus: The Second Coming of David Bowie” စာအုပ်လည်း ပါဝင်သည်။",
    "url": "https://variety.com/2026/music/news/best-music-books-2026-david-bowie-alice-cooper-john-coltrane-1236974884/",
    "published": "2026-12-15T16:44:33Z"
+  },
+  {
+   "id": "a-5b1159578fe277",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
+   "title_my": "ကနေဒါနှင့် ဘရာဇီးတို့ နှစ်နိုင်ငံကြား လွတ်လပ်သောကုန်သွယ်မှုသဘောတူညီချက်အတွက် စေ့စပ်ညှိနှိုင်းမှုစတင်ကြောင်း ကြေညာ",
+   "summary_my": "ဒေသတွင်းနိုင်ငံများသည် အမေရိကန်အပေါ် မှီခိုမှုကို လျှော့ချရန် ကြိုးပမ်းနေချိန်တွင် ကနေဒါ၊ မက္ကဆီကိုနှင့် ဘရာဇီးတို့သည် ပူးပေါင်းဆောင်ရွက်မှုမူဘောင်သစ်တစ်ခုကိုလည်း စတင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
+   "published": "2026-12-15T16:43:49Z"
   },
   {
    "id": "a-8a999df256b820",
@@ -2880,126 +3000,6 @@
    "summary_my": "Avengers ဒါရိုက်တာ Joe Russo သည် 2023 ခုနှစ်က ဆိုရှယ်မီဒီယာဗီဒီယိုတစ်ခုတွင် Martin Scorsese ကို လှောင်ပြောင်ခဲ့ပြီး ၎င်းမှာ မကောင်းသော နောက်ပြောင်မှုတစ်ခုဖြစ်ကြောင်း Vanity Fair သို့ ဝန်ခံခဲ့သည်။ Scorsese က 2019 ခုနှစ်တွင် Marvel ရုပ်ရှင်များကို ပျော်ပွဲစားကွင်းနှင့် နှိုင်းယှဉ်ကာ ပြင်းထန်စွာ ဝေဖန်ခဲ့ဖူးသည်။",
    "url": "https://variety.com/2026/film/news/avengers-director-joe-russo-martin-scorsese-marvel-movie-criticisms-1236974404/",
    "published": "2026-12-14T23:26:38Z"
-  },
-  {
-   "id": "a-8a10657b1ed309",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The Papers: 'Burnham challenges Putin' and 'New war plan'",
-   "title_my": "သတင်းစာများ - 'Putin ကို Burnham စိန်ခေါ်' နှင့် 'စစ်ရေးအစီအစဉ်သစ်'",
-   "summary_my": "G20 ထိပ်သီးဆွေးနွေးပွဲတွင် အကြိတ်အနယ်တွေ့ဆုံမှုများနှင့် UK က \"စစ်ရေးအစီအစဉ်သစ်များ ပြင်ဆင်နေမှု\" တို့သည် အင်္ဂါနေ့၏ ထိပ်တန်းသတင်းများ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6pv9egmx3n8o",
-   "published": "2026-12-14T23:23:56Z"
-  },
-  {
-   "id": "a-385bcb83160f96",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
-   "title_my": "Lleyton ၏ သားဖြစ်သူ Cruz Hewitt သည် Australian Open တွင် wild card ရရှိ",
-   "summary_my": "ကမ္ဘာ့ံအဆင့် ၁ ဟောင်း Lleyton Hewitt ၏ သား Cruz Hewitt သည် wild card လက်ခံရရှိပြီးနောက် Australian Open ၏ ပင်မပြိုင်ပွဲတွင် ပထမဆုံးအကြိမ် ပါဝင်ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/c6gqxdwg2v74o",
-   "published": "2026-12-14T23:21:40Z"
-  },
-  {
-   "id": "a-0dc7c7905e9e3f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Former winners Smith and Cross progress to second round",
-   "title_my": "ချန်ပီယံဟောင်းများဖြစ်ကြသော Smith နှင့် Cross တို့ ဒုတိယအဆင့်သို့ တက်လှမ်း",
-   "summary_my": "ချန်ပီယံဟောင်း Michael Smith နှင့် Rob Cross တို့သည် PDC ကမ္ဘာ့ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ ဒုတိယအဆင့်သို့ သက်တောင့်သက်သာဖြင့် တက်လှမ်းသွားကြသည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/c6lywe7e012po",
-   "published": "2026-12-14T23:16:29Z"
-  },
-  {
-   "id": "a-4caa86238b7d60",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Michael Smith delivers vintage darts display to set up PDC worlds clash with Anderson",
-   "title_my": "Michael Smith သည် Anderson နှင့် PDC ကမ္ဘာ့ချန်ပီယံရှစ်ပွဲစဉ်အတွက် အကောင်းဆုံး ဒတ်စ်ကစားဟန်ကို ပြသ",
-   "summary_my": "Bully Boy ဟု အမည်ရသည့် Michael Smith သည် Brody Klinge ကို 3-0 ဖြင့် အနိုင်ယူခဲ့သည်။ ၎င်းသည် Anderson နှင့် ဒုတိယအဆင့် ရင်ဆိုင်ရမည့်ပွဲစဉ်အတွက် အကောင်းဆုံး ပြင်ဆင်နိုင်ခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu",
-   "published": "2026-12-14T23:14:03Z"
-  },
-  {
-   "id": "a-2d11116426ae93",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-   "title_my": "Kodiak AI သည် အများပြည်သူသုံး အဝေးပြေးလမ်းမကြီးများတွင် စီးပွားဖြစ် လူမပါဘဲ ကုန်တင်ကား မောင်းနှင်သည့် လုပ်ငန်းကို စတင်",
-   "summary_my": "လူမပါဘဲ မောင်းနှင်နိုင်သော ကြီးမားသည့် ကုန်တင်ကားတစ်စီးသည် Texas ပြည်နယ်ရှိ အဝေးပြေးလမ်းမပေါ်တွင် Ikea အတွက် နေ့စဉ် ကုန်ပစ္စည်းများကို သယ်ဆောင်ပေးနေပြီဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-   "published": "2026-12-14T23:13:28Z"
-  },
-  {
-   "id": "a-fbff5e119f3c45",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
-   "title_my": "ထူးဆန်းပြီး ရှုပ်ထွေးနေသည့် Premier League - အရည်အသွေး ညံ့သွားခြင်းလား သို့မဟုတ် ယခင်ကထက် ပိုခက်ခဲလာခြင်းလား",
-   "summary_my": "အမှတ်စာရင်းကို ဦးဆောင်နေသည့် Arsenal ကို ဖယ်လိုက်လျှင် အင်္ဂလန်၏ ထိပ်တန်းလိဂ်ပြိုင်ပွဲသည် ယခုကဲ့သို့ မှန်းဆရခက်ခဲသည်မှာ အလွန်ရှားပါးလှသည်။ သို့သော် အဘယ်ကြောင့်နည်း။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o",
-   "published": "2026-12-14T23:10:23Z"
-  },
-  {
-   "id": "a-767c26a6d27d3c",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi",
-   "title_my": "Hull ကို ရှုံးနိမ့်ခဲ့ရသည့်ပွဲတွင် Spurs အသင်းကို အမှားကြီးနှစ်ခုက ဒုက္ခပေးခဲ့ကြောင်း De Zerbi ပြော",
-   "summary_my": "Tottenham မန်နေဂျာ Roberto De Zerbi က MKM স্টেடியမ်တွင် Hull အသင်းကို 2-0 ဖြင့် ရှုံးနိမ့်ခဲ့ရခြင်းမှာ \"အမှားကြီးနှစ်ခု\" ကြောင့် ဖြစ်သည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo",
-   "published": "2026-12-14T23:06:09Z"
-  },
-  {
-   "id": "a-06ad7fc1aa8c4d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Who has made Troy's Premier League team of the week?",
-   "title_my": "ပရီးမီးယားလိဂ် တစ်ပတ်တာအကောင်းဆုံးအသင်းတွင် မည်သူများပါဝင်သနည်း",
-   "summary_my": "ဒီရာသီ ပရီးမီးယားလိဂ် ပွဲစဉ်တိုင်းအပြီးတွင် ထရိုင်ဒီနီက တစ်ပတ်တာအကောင်းဆုံးအသင်းကို ရွေးချယ်ပေးသည်။ သူ့ရဲ့ရွေးချယ်မှုကို သင်လက်ခံပါသလား။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o",
-   "published": "2026-12-14T23:05:20Z"
-  },
-  {
-   "id": "a-71d16927b79eb7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cyprus operation breaks up 48-million-euro crypto scam with 2,600 victims",
-   "title_my": "ဆိုင်ပရပ်စ်တွင် ယူရို 48 သန်းဖိုးရှိသော ခရစ်တိုလိမ်လည်မှုကို နှိမ်နားခဲ့ရာ బాထိက 2,600 ဦးရှိ",
-   "summary_my": "ဥရောပတွင် ထိခိုက်နစ်နာသူ 2,600 ဦးကို ဖော်ထုတ်နိုင်ခဲ့ကြောင်း ပြင်သစ်ရှေ့နေများက ပြောကြားခဲ့သော်လည်း လက်ရှိအချိန်အထိ ဖမ်းဆီးရမိခြင်း မရှိသေးပေ။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss",
-   "published": "2026-12-14T23:01:09Z"
-  },
-  {
-   "id": "a-3220c9975c95f3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US Supreme Court declines to hear challenge to displaying Ten Commandments",
-   "title_my": "ပညတ်တော် ၁၀ ပါး ပြသမှုကို ကန့်ကွက်ချက်အား အမေရိကန်တရားရုံးချုပ်က ပယ်ချ",
-   "summary_my": "ကျောင်းများတွင် ဘာသာရေးစာအုပ်များ ပြသရန် ပြည်နယ်ဥပဒေများကို တရားရုံးချုပ်က ပယ်ချလိမ့်မည်ဟု လူ့အခွင့်အရေးအဖွဲ့များက မျှော်လင့်ခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/us-supreme-court-declines-to-hear-challenge-to-displaying-ten-commandments?traffic_source=rss",
-   "published": "2026-12-14T22:53:42Z"
-  },
-  {
-   "id": "a-a8ea3b0757747c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Frankie Valli Moved to ICU After Being Hospitalized for Four Days",
-   "title_my": "Frankie Valli သည် ၄ ရက်ကြာ ဆေးရုံတင်ထားရပြီးနောက် ICU သို့ ပြောင်းရွှေ့ခံရ",
-   "summary_my": "အသက် 92 နှစ်အရွယ် အဆိုတော် Frankie Valli သည် လော့စ်အိန်ဂျလိးစ်ရှိ Cedars-Sinai ဆေးရုံတွင် ၄ ရက်ကြာ ဆေးရုံတင်ထားရပြီးနောက် ICU သို့ ပြောင်းရွှေ့ခံခဲ့ရသည်။ သူသည် ဒီဇင်ဘာ 10 ရက်နေ့က ဆေးရုံတက်ရောက်ခဲ့ခြင်းဖြစ်ပြီး လက်ရှိတွင် ကျန်းမာရေးအခြေအနေ ပိုမိုကောင်းမွန်လာကြောင်း ကိုယ်စားလှယ်က ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/music/news/frankie-valli-moved-to-icu-after-hospitalized-four-days-1236974449/",
-   "published": "2026-12-14T22:52:13Z"
-  },
-  {
-   "id": "a-2816d2ff9c0b1e",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
-   "title_my": "ကလပ်အသင်း၏ စော်ကားမှုစွဲချက်များကို ကိုင်တွယ်ပုံကြောင့် စကော့တလန်အမျိုးသမီးဘောလုံးအဖွဲ့ချုပ်ကို UEFA သို့ တိုင်ကြား",
-   "summary_my": "အဆိုပါစွဲချက်များသည် Gartcairn Women FC မှ နည်းပြများ၏ လုပ်ရပ်များနှင့် သက်ဆိုင်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o",
-   "published": "2026-12-14T22:50:52Z"
   }
  ]
 }
