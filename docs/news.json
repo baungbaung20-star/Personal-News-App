@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-15T16:02:31Z",
+ "updated": "2026-12-15T16:33:25Z",
  "articles": [
+  {
+   "id": "a-b0ad23c9b977ad",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Former Liberty Media CEO’s F1-Style Horse Racing League Teams With Carbone Restaurant Owner for Inaugural Season (EXCLUSIVE)",
+   "title_my": "Liberty Media ၏ အကြီးအကဲဟောင်း ဖန်တီးသည့် F1 ပုံစံ မြင်းပြိုင်ပွဲလိဂ်သည် ပထမဆုံးရာသီအတွက် Carbone စားသောက်ဆိုင်ပိုင်ရှင်နှင့် ပူးပေါင်း",
+   "summary_my": "မကြာမီ စတင်မည့် ဖော်မြူလာဝမ်းပုံစံ Horse Racing League (HRL) သည် ၂၀၂၇ ခုနှစ် ပထမဆုံးရာသီအတွက် Major Food Group နှင့် ပူးပေါင်းလိုက်ပြီဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/news/horse-racing-league-carbone-major-food-group-1236975146/",
+   "published": "2026-12-15T16:30:42Z"
+  },
+  {
+   "id": "a-dd7b1108263f70",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+   "title_my": "Microsoft အမှုဆောင်ဟောင်း Joe Belfiore သည် AI အက်ပ်အသစ်တစ်ခုဖြင့် ပြန်လည်ရောက်ရှိလာ",
+   "summary_my": "Galileo ဟုခေါ်သော စမ်းသပ်ဆဲ အက်ပ်အသစ်သည် ပလက်ဖောင်းအမျိုးမျိုးတွင် ရှိနေသည့် ချတ်များကို စုစည်းပေးပြီး အချက်အလက် ဒေတာဘေ့စ်တစ်ခု ဖန်တီးပေးရန် ရည်ရွယ်သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+   "published": "2026-12-15T16:30:00Z"
+  },
+  {
+   "id": "a-57184ba27b3150",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Ursid meteor shower to light up night sky this week",
+   "title_my": "Ursid ကြယ်ပွင့်ကြွေမိုးမှုသည် ယခုအပတ်အတွင်း ညကောင်းကင်ယံကို လင်းလက်စေမည်",
+   "summary_my": "Ursid ကြယ်ပွင့်ကြွေမိုးမှုကို မည်သို့၊ မည်သည့်အချိန်နှင့် မည်သည့်နေရာတွင် အကောင်းဆုံး ကြည့်ရှုနိုင်မည်နည်း။",
+   "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro",
+   "published": "2026-12-15T16:26:57Z"
+  },
+  {
+   "id": "a-95969b9ee89a16",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+   "title_my": "Airbus သည် North Carolina ပြည်နယ်တွင် စက်ရုံကြီးကို တိုးချဲ့ပြီး အမေရိကန်ပြည်ထောင်စုအတွင်း လေယာဉ်ကိုယ်ထည် ထုတ်လုပ်မှုကို တိုးမြှင့်မည်",
+   "summary_my": "Airbus သည် North Carolina ရှိ ၎င်း၏စက်ရုံကို တိုးချဲ့နေပြီး A350 ფართကိုယ်ထည်လေယာဉ်များအတွက် ကိုယ်ထည်ထုတ်လုပ်မှုကို တိုးမြှင့်သွားမည်ဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+   "published": "2026-12-15T16:13:49Z"
+  },
+  {
+   "id": "a-f45903b7faf0cb",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+   "title_my": "Apple သည် ဆော့ဖ်ဝဲရေးသားသူများကို အုပ်စုလိုက် စာရင်းသွင်းမှုများ ပေးအပ်ခွင့်ပြုခြင်းဖြင့် App Store ၏ စီးပွားရေးပုံစံကို ချဲ့ထွင်",
+   "summary_my": "Apple ၏ Group Purchases အသစ်သည် လူတစ်ဦးချင်းစီထار ကျော်လွန်ကာ အသုံးပြုသူများထံသို့ ရောက်ရှိစေခြင်းဖြင့် App Store ၏ ဝင်ငွေတိုးတက်မှုကို အရှိန်မြှင့်တင်ပေးနိုင်မည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+   "published": "2026-12-15T16:07:47Z"
+  },
+  {
+   "id": "a-228d891e0b4ab1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Planes collide at JFK Airport, injuring three",
+   "title_my": "JFK လေဆိပ်တွင် လေယာဉ်နှစ်စင်း တိုက်မိရာ လူသုံးဦး ဒဏ်ရာရ",
+   "summary_my": "JFK အပြည်ပြည်ဆိုင်ရာလေဆိပ်တွင် လေယာဉ်နှစ်စင်း၏ အမြီးပိုင်းများ တိုက်မိခဲ့မှုကြောင့် အနည်းဆုံး လူသုံးဦး ဒဏ်ရာရရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+   "published": "2026-12-15T16:06:23Z"
+  },
+  {
+   "id": "a-ee0c297df332f2",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Public’s new trading platform is built around AI",
+   "title_my": "Public ၏ အရောင်းအဝယ်ပလက်ဖောင်းအသစ်သည် AI ကို အခြေခံထားသည်",
+   "summary_my": "ဒစ်ဂျစ်တယ်ဘွဲကာကုမ္ပဏီ Public သည် AI စွမ်းရည်များပါဝင်သည့် အရောင်းအဝယ်ပလက်ဖောင်းအသစ်အတွက် စာရင်းပေးသွင်းမှုကို စတင်နေပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+   "published": "2026-12-15T16:03:16Z"
+  },
+  {
+   "id": "a-cda60fabdbb801",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
+   "title_my": "ဂျေရုဆလင်နေ့စဉ်သတင်း - အစ္စရေးက သတင်းထောက်နှစ်ဦး အပါအဝင် ပါလက်စတိုင်း ၁၀၀ ကို ဖမ်းဆီး",
+   "summary_my": "အစ္စရေးအစိုးရသစ် တက်လာသော်လည်း သိမ်းပိုက်ခံ დასားယော်ဒန်မြစ်အနောက်ဘက်ကမ်းတွင် စည်းကမ်းမဲ့ ဖမ်းဆီးမှုများနှင့် အိမ်ခြေဖျက်ဆီးမှုများ ဆက်လက်ဖြစ်ပွားနေသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
+   "published": "2026-12-15T16:01:34Z"
+  },
   {
    "id": "a-9a4f01aac59c3a",
    "source": "Variety",
@@ -2920,86 +3000,6 @@
    "summary_my": "ကမ္ဘာ့ဖလားပြိုင်ပွဲ၏ အမေရိကန်ထုတ်လွှင့်ခွင့်ကို Netflix က ရရှိခဲ့ခြင်းသည် အားကစားမီဒီယာကဏ္ဍတွင် အပြောင်းအလဲများစွာ ဖြစ်ပေါ်နေကြောင်း ပြသနေသည့် သာဓကကောင်းတစ်ခုဖြစ်သည်ဟု MLS ကော်မရှင်နာ Don Garber က ပြောကြားခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
    "published": "2026-12-14T21:46:13Z"
-  },
-  {
-   "id": "a-7153cafbc1b409",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Cruz Hewitt handed Australian Open wildcard for ‘dream’ grand slam debut",
-   "title_my": "အစဥ်အလာကြီးမားသည့် Australian Open ပြိုင်ပွဲအတွက် Cruz Hewitt ကို ဝိုင်းဒ်ကတ် ပေးအပ်",
-   "summary_my": "ဒဏ္ဍာရီလာ Lleyton ၏သားဖြစ်သူ Cruz Hewitt သည် 2027 Australian Open ပြိုင်ပွဲတွင် ပထမဆုံးအကြိမ် ပါဝင်ယှဉ်ပြိုင်ခွင့်ရရှိသွားပြီဖြစ်သည်။ ၎င်းသည် အခြားသော ကစားသမားများနှင့်အတူ အဓိကပြိုင်ပွဲအတွက် ရွေးချယ်ခံခဲ့ရခြင်း ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/15/cruz-hewitt-australian-open-tennis-wildcard-grand-slam-debut",
-   "published": "2026-12-14T21:45:26Z"
-  },
-  {
-   "id": "a-f28e5f7f4250af",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Harry Brook’s request to pursue £3.9m Pakistan T20 league deal rejected by ECB",
-   "title_my": "ਪಾકિસ્તાਨ T20 ਲੀਗ သဘောတူညီချက်အတွက် Harry Brook ၏ တောင်းဆိုမှုကို ECB ပယ်ချ",
-   "summary_my": "Multan Sultans အသင်းနှင့် ဒေါ်လာ 5 သန်းကျော် တန်ဖိုးရှိသော စာချုပ်ချုပ်ဆိုရန် Harry Brook ၏ တောင်းဆိုမှုကို England and Wales Cricket Board က ပယ်ချခဲ့သည်။ အဆိုပါ ကမ်းလှမ်းချက်သည် ကောင်တီရာသီနှင့် တိုက်ဆိုင်နေသောကြောင့် ECB က ယခုကဲ့သို့ ဆုံးဖြတ်ခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
-   "published": "2026-12-14T21:45:01Z"
-  },
-  {
-   "id": "a-d885657d6c5cc7",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Stylish people are hard to shop for – the 21 best gifts guaranteed to please",
-   "title_my": "စတိုင်လ်ကျသူများအတွက် လက်ဆောင်ဝယ်ရန် ခက်ခဲချိန်တွင် အကောင်းဆုံးလက်ဆောင် 21 မျိုး",
-   "summary_my": "လှပသော အိမ်တွင်းအလှဆင်ပစ္စည်းများနှင့် အသုံးအဆောင်ပစ္စည်းများကို နှစ်သက်သူများအတွက် အကောင်းဆုံးလက်ဆောင်ရွေးချယ်စရာများကို ဖော်ပြထားပါသည်။ ခရစ္စမတ်နှင့် နှစ်သစ်ကူးရာသီများအတွက် လက်ဆောင်ရွေးချယ်ရခက်နေသူများအတွက် အထောက်အကူဖြစ်စေမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/thefilter-us/2026/dec/01/best-stylish-home-design-gift-ideas",
-   "published": "2026-12-14T21:42:58Z"
-  },
-  {
-   "id": "a-95fcbd870549f8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Diplomacy and Trump branding collide at G20 summit",
-   "title_my": "G20 ထိပ်သီးအစည်းအဝေးတွင် အတိတ်သံတမန်ရေးနှင့် Trump အမှတ်တံဆိပ်တို့ ထိပ်တိုက်ရင်ဆိုင်နေရ",
-   "summary_my": "နှစ်စဉ်ကျင်းပမြဲဖြစ်သော G20 ထိပ်သီးအစည်းအဝေးကို အမေရိကန်သမ္မတ၏ တောင်ဖလော်ရီဒါ ဂေါ့ဖ်រזורတ်ဖြစ်သော Trump National Doral Miami တွင် ကျင်းပလျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno",
-   "published": "2026-12-14T21:38:18Z"
-  },
-  {
-   "id": "a-23e05a0a597a8d",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "title_my": "အပြင်းထန်ဆုံး Windows လုံခြုံရေး အားနည်းချက်များထဲမှ တစ်ခုကို ဆက်လက် တိုက်ခိုက်ခံနေရ",
-   "summary_my": "NemesIIS ၏ နောက်ဆက်တွဲ သက်ရောက်မှုများသည် ဆက်လက် ရှိနေဆဲ ဖြစ်သည်။",
-   "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "published": "2026-12-14T21:38:06Z"
-  },
-  {
-   "id": "a-2a6db78d635524",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
-   "title_my": "ဘေရွတ်ဆိပ်ကမ်း ပေါက်ကွဲမှုအတွက် လက်ဘနွန်တရားသူကြီး အရေးယူဆောင်ရွက်၊ မည်သူတို့ တာဝန်ရှိနိုင်သနည်း",
-   "summary_my": "ဆိုးရွားလှသည့် ပေါက်ကွဲမှုကြီး ဖြစ်ပွားပြီးနောက် ၆ နှစ်အကြာတွင် ဖိအားများနှင့် ရင်ဆိုင်နေရသော တရားသူကြီးက အလွန်အမင်း အရေးကြီးသည့် ဤအမှုအတွက် ခေါ်စာများစွာ ထုတ်ပြန်ထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
-   "published": "2026-12-14T21:30:34Z"
-  },
-  {
-   "id": "a-c158a0967d8e1e",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)",
-   "title_my": "Idris Elba ရိုက်ကူးသည့် စိတ်ပိုင်းဆိုင်ရာ သည်းထိတ်ရင်ဖိုဇာတ်ကား Bola ကို Apple Original Films မှ ဖေဖော်ဝါရီလတွင် ရုံတင်ပြသမည်",
-   "summary_my": "Idris Elba ဒါရိုက်တာအဖြစ် ရိုက်ကူးထားသည့် စိတ်ပိုင်းဆိုင်ရာ သည်းထိတ်ရင်ဖိုဇာတ်ကား Bola ကို Apple Original Films မှတစ်ဆင့် လာမည့်နှစ် ဖေဖော်ဝါရီလတွင် ရုံတင်ပြသသွားမည်ဖြစ်သည်။ အဆိုပါဇာတ်ကားကို ဖေဖော်ဝါရီ 19 ရက်တွင် အမေရိကန်၌ ကန့်သတ်ရုံတင်ပြီးနောက် ဖေဖော်ဝါရီ 26 ရက်တွင် ဗြိတိန်နှင့် Apple TV တို့တွင် တစ်ကမ္ဘာလုံးအတိုင်းအတာဖြင့် စတင်ပြသမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/",
-   "published": "2026-12-14T21:30:00Z"
-  },
-  {
-   "id": "a-13c8f642c64c61",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Everything We Know About Gotye Versus Doechii",
-   "title_my": "Gotye နှင့် Doechii တို့၏ အငြင်းပွားမှုအကြောင်း သိသမျှ",
-   "summary_my": "ဩစတြေးလျဂီတပညာရှင်၏အဖွဲ့သည် အဆိုတော် Doechii ၏ 2025 ခုနှစ်တွင် ထွက်ရှိခဲ့သည့် Anxiety သီချင်းနှင့်ပတ်သက်၍ မူပိုင်ခွင့်ချိုးဖောက်မှုဖြင့် တရားစွဲဆိုထားသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/gotye-doechii-somebody-that-you-used-lawsuit-explained-1235675692/",
-   "published": "2026-12-14T21:29:46Z"
   }
  ]
 }
