@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-15T13:04:33Z",
+ "updated": "2026-12-15T13:31:34Z",
  "articles": [
+  {
+   "id": "a-3295b386587894",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+   "title_my": "ဘယ်ရာ၏ ဆက်ခံရေး ခန့်မှန်းချက်များကြားတွင် GM က ထုတ်ကုန်ဌာနချုပ် အန်ဒါဆင်နှင့် ဥက္ကဋ္ဌ ရွတ်စ်တို့ကို ရာထူးတိုးမြှင့်",
+   "summary_my": "General Motors က မတ်ခ်ရွတ်စ်၏နေရာတွင် သမ္မတအဖြစ် ဆက်ခံရန် စတာလင် အန်ဒါဆင်ကို အင်္ဂါနေ့က ခန့်အပ်လိုက်သည်။ ရွတ်စ်မှာ ဒုတိယဥက္ကဋ္ဌ ဖြစ်လာမည်ဖြစ်ပြီး နှစ်ဦးစလုံး၏ ရာထူးခန့်အပ်မှုများမှာ ဇန်နဝါရီ ၁၁ ရက်မှစတင် အကျုံးဝင်မည်ဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+   "published": "2026-12-15T13:30:01Z"
+  },
+  {
+   "id": "a-4cde3c77ce6479",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Russia and Ukraine set to hold biggest prisoner swap of the war",
+   "title_my": "ရုရှားနှင့် ယူကရိန်းတို့ စစ်ပွဲအတွင်း အကြီးဆုံး အကျဉ်းသား လဲလှယ်မှု ပြုလုပ်ရန် စီစဉ်နေ",
+   "summary_my": "ပြီးခဲ့သည့်လက အဘူဒါဘီတွင် သဘောတူညီခဲ့ကြသည့် လူပေါင်း ၃,၀၀၀ ကျော်ကို အင်္ဂါနေ့နှင့် ဗုဒ္ဓဟူးနေ့တို့တွင် လဲလှယ်သွားရန် စီစဉ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+   "published": "2026-12-15T13:18:32Z"
+  },
+  {
+   "id": "a-1e799fb0ce6ec9",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Can Cardiff hold onto chart-topping Moylan in January?",
+   "title_my": "ဇန်နဝါရီလတွင် ကာဒิဖ်က စာရင်းထိပ်ဆုံးရောက်နေသည့် မွိုင်းလန်ကို ဆက်လက် ထိန်းသိမ်းထားနိုင်မည်လော",
+   "summary_my": "ဩဂုတ်လက Lincoln City မှ Cardiff City သို့ ပြောင်းရွှေလာခဲ့သည့် ဂျက်မွိုင်းလန်သည် ဆောင်းရာသီ အပြောင်းအရွှေ့တွင် Premier League ကလပ်များ၏ ပစ်မှတ် ဖြစ်လာနိုင်ပါသလား။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cxlyl4z1yl5eo",
+   "published": "2026-12-15T13:11:14Z"
+  },
+  {
+   "id": "a-78f1549096af39",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Goya Awards Nominations: ‘La Bola Negra’ Equals All-Time Record With 20 Nods",
+   "title_my": "Goya ဆုအတွက် လျာထားမှုများ- ‘La Bola Negra’ ရုပ်ရှင်သည် ဆန်ခါတင် ၂၀ ဖြင့် စံချိန်တင်",
+   "summary_my": "ဂျာဗီယာကယ်ဗိုနှင့် ဂျာဗီယာ အမ်ဘ୍ରိုဆီတို့၏ အော်စကာဆန်ခါတင် ရုပ်ရှင်ဖြစ်သော \"La Bola Negra\" သည် စပိန်အကယ်ဒမီ Goya ဆုအတွက် ဆန်ခါတင် ၂၀ လျာထားခံရပြီး သိုင်းသမိုင်းတစ်လျှောက် ဆန်ခါတင်အများဆုံးရရှိခဲ့သည့် ဂျာဗီယာဘာဒမ်ပါဝင်သည့် \"The Good Boss\" နှင့် စံချိန်တူညီသွားခဲ့သည်။",
+   "url": "https://variety.com/2026/film/global/la-bola-negra-record-goya-award-nominations-1236975052/",
+   "published": "2026-12-15T13:04:18Z"
+  },
+  {
+   "id": "a-f8c77628c27099",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed",
+   "title_my": "‘Narnia: The Magician’s Nephew’ ရုပ်ရှင် τrailer - မယ်ရီစထရစ်၏ အက်စလန် အသံနှင့် ရုပ်ပုံအပြည့်အစုံကို ထፋ်ရှားပြသ",
+   "summary_my": "Netflix မှ ဂရီတာဂါဝစ်၏ \"Narnia: The Magician’s Nephew\" ရုပ်ရှင်အတွက် တရားဝင် τrailer ကို ထုတ်ပြလိုက်ပြီဖြစ်ရာ နာနီးယားသို့ ပြန်သွားရန် အချိန်တန်ပြီဖြစ်သည်။ ယခုထွက်ရှိလာသော တရားဝင် τrailer တွင် ပရိသတ်များသည် မယ်ရီစထရစ်၏ အက်စလန် အသံကြမ်းကြမ်းကို ကြားကြရမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/",
+   "published": "2026-12-15T13:01:41Z"
+  },
   {
    "id": "a-0147a54dd59161",
    "source": "Variety",
@@ -10,6 +60,16 @@
    "summary_my": "တနင်္လာနေ့ညနေပိုင်းက ဖလော်ရီဒါပြည်နယ်ရှိ အမေရိကန်သမ္မတ၏ Mar-a-Lago နေအိမ်တွင် ဒေါ်နယ်ထရမ့်နှင့် G20 ခေါင်းဆောင်များအတွက် ဖျော်ဖြေခဲ့မှုကြောင့် Andrea Bocelli သည် အီတလီနိုင်ငံတွင် ဝေဖန်မှုများနှင့် ရင်ဆိုင်နေရသည်။ ပြီးခဲ့သည့်တစ်ပတ်က ဂျွန်ဘေဇ့်က အဆိုပါ အီတလီတენོာအဆိုတော်၏ နိုင်ငံရေးအမြင်များကို ပြင်းပြင်းထန်ထန် ဝေဖန်ခဲ့ပြီးနောက် Bocelli နှင့် ထရမ့်တို့၏ ရင်းနှီးမှုအပေါ် စောင့်ကြည့်မှုများ ရှိလာခဲ့သည်။",
    "url": "https://variety.com/2026/music/global/andrea-bocelli-backlash-trump-mar-a-lago-performance-1236975011/",
    "published": "2026-12-15T13:01:16Z"
+  },
+  {
+   "id": "a-8b18df1eef7aab",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Thomas Frank bemoans ‘horrendous’ two-legged Carabao Cup semi-finals",
+   "title_my": "သောမတ်ဖရန့်က အကျပ်ရိုက်နေသည့် နှစ်ကျော့ကစားရမည့် Carabao Cup ဆီမီးဖိုင်နယ်များကို ဝေဖန်",
+   "summary_my": "Crystal Palace သည် ဗုဒ္ဓဟူးနေ့တွင် Sunderland နှင့် နောက်ဆုံးရှစ်သင်းအဆင့် ယှဉ်ပြိုင်ရမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland",
+   "published": "2026-12-15T13:00:51Z"
   },
   {
    "id": "a-f2e45fd0298cf8",
@@ -200,6 +260,16 @@
    "summary_my": "သက်တမ်းကုန်ဆုံးတော့မည့် အချို့သော ပစ္စည်းဟောင်းများကြောင့် ကုမ္ပဏီ၏ လာမည့်နှစ် ဝင်ငွေတွင် ဒေါ်လာ ၅ ဘီလီယံ လျော့ကျသွားမည်ဖြစ်ကြောင်း ကုမ္ပဏီက အထူးဖော်ပြခဲ့သည်။",
    "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
    "published": "2026-12-15T12:13:43Z"
+  },
+  {
+   "id": "a-b5d4ea55635aad",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+   "title_my": "မက်ဘန်းနီးက မျက်နှာဖုံးစွပ် အထိမ်းအမှတ် ပြုလုပ်မှုကြောင့် အဝါကတ်ပြစ်ဒဏ် အဘယ်ကြောင့် ရရှိခဲ့ပြီး ခရွတ်စ်က မရရှိခဲ့သနည်း",
+   "summary_my": "Hull City က Tottenham ကို အနိုင်ရရှိခဲ့စဉ်အတွင်း တိုက်စစ်မှူး အိုလီ မက်ဘန်းနီးသည် ဂျေမီအိုဟာရာ၏ မျက်နှာပုံစံ မျက်နှာဖုံးကို စွပ်ကာ အောင်ပွဲခံခဲ့ခြင်းကြောင့် အဝါကတ် ပြစ်ဒဏ်ပြသခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo",
+   "published": "2026-12-15T12:08:58Z"
   },
   {
    "id": "a-e3b5ad742a9c86",
@@ -2930,76 +3000,6 @@
    "summary_my": "Andy Cohen နှင့် Anderson Cooper တို့သည် CNN တွင် ၂၀၂၇ ခုနှစ် နှစ်သစ်ကူးကို ကြိုဆိုရန်အတွက် ပြန်လည်လာရောက်မည်ဖြစ်ပြီး ယင်းသည် ၎င်းတို့၏ ၁၀ ကြိမ်မြောက် တိုက်ရိုက်ထုတ်လွှင့်သည့် နှစ်သစ်ကူးအထူးအစီအစဉ် ဖြစ်လာမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/tv/news/andy-cohen-anderson-cooper-new-years-eve-cnn-special-1236974103/",
    "published": "2026-12-14T18:25:15Z"
-  },
-  {
-   "id": "a-9aea875d10289c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "LGBTQ+ Rom-Com ‘Go Love Go’ Sets Pride Month Release in June Following Starboard Entertainment Acquisition (EXCLUSIVE)",
-   "title_my": "LGBTQ+ ရိုမန်းတစ်ဟာသဇာတ်ကား 'Go Love Go' ကို Starboard Entertainment မှ ဝယ်ယူပြီးနောက် ဇွန်လ Pride လတွင် ရုံတင်မည်",
-   "summary_my": "LGBTQ+ ရိုမန်းတစ်ဟာသဇာတ်ကားသစ် 'Go Love Go' ကို Starboard Entertainment မှ ဝယ်ယူလိုက်ပြီဖြစ်သည်။ Pride လနှင့် တိုက်ဆိုင်စေရန် ဇွန်လတွင် မြောက်အမေရိက ရုပ်ရှင်ရုံအချို့၌ စတင်ပြသမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/columns/lgbtq-rom-com-go-love-go-starboard-entertainment-pride-month-release-june-1236974050/",
-   "published": "2026-12-14T18:21:06Z"
-  },
-  {
-   "id": "a-f14ff25c239083",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
-   "title_my": "The Lord of the Rings: The Hunt for Gollum ၏ ပထမဆုံး ရုပ်ရှင်ကြော်ငြာက ကျွန်ုပ်တို့ကို Middle-earth သို့ ပြန်လည်ခေါ်ဆောင်သွား",
-   "summary_my": "ပီတာဂျက်ဆင်၏ မူလဇာတ်လမ်းသုံးပိုင်း မတိုင်မီက ဖြစ်ရပ်များကို ရိုက်ကူးထားသည့် Andy Serkis ရိုက်ကူးမည့် စွန့်စားခန်းရုပ်ရှင်အတွက် Warner Bros က ပထမဆုံး Teaser ကို ထုတ်ပြန်လိုက်သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
-   "published": "2026-12-14T18:18:35Z"
-  },
-  {
-   "id": "a-be787ef52f61b7",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The sweat-resistant Beats 360 headphones are back to their best price",
-   "title_my": "ချွေးဒဏ်ခံနိုင်သော Beats 360 နားကြပ်များသည် ၎င်းတို့၏ အကောင်းဆုံးဈေးနှုန်းသို့ ပြန်လည်ရောက်ရှိလာ",
-   "summary_my": "Amazon၊ Best Buy နှင့် Walmart တို့တွင် Beats 360 နားကြပ်များကို သတ်မှတ်ဈေး အမေရိကန်ဒေါ်လာ ၂၄၉ ဖြင့် အနိမ့်ဆုံးဈေးနှုန်းသို့ ပြန်လည်ရောက်ရှိနေပြီဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
-   "published": "2026-12-14T18:17:55Z"
-  },
-  {
-   "id": "a-827379ded95611",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Disney+ will soon include TikTok videos from fans and creators",
-   "title_my": "Disney+ တွင် မကြာမီ ပရိသတ်များနှင့် ဖန်တီးရှင်များ၏ TikTok ဗီဒီယိုများကို ထည့်သွင်းမည်",
-   "summary_my": "ဤပူးပေါင်းဆောင်ရွက်မှုသည် Avengers: Doomsday နှင့် ပတ်သက်သော ပရိသတ်ဗီဒီယိုများဖြင့် စတင်မည်ဖြစ်ပြီး ဖန်တီးရှင်အချို့ကိုလည်း Disney ၏ Creator Ambassador Program သို့ ဖိတ်ကြားသွားမည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
-   "published": "2026-12-14T18:17:53Z"
-  },
-  {
-   "id": "a-64b884e7edda97",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-   "title_my": "ယူကရိန်းစစ်ပွဲသည် ကျူးကျော်မှုမဟုတ်ကြောင်း G20 သို့ ပူတင်ပြောကြားပြီး Burnham က သတ်ဖြတ်မှုများကို ချက်ချင်းရပ်တန့်ရန် တိုက်တွန်း",
-   "summary_my": "ဗီဒီယိုလင့်ခ်မှတစ်ဆင့် ကမ္ဘာ့ခေါင်းဆောင်များထံ ပြောကြားရာတွင် ပူတင်က ရုရှားအပေါ် အနောက်နိုင်ငံများ၏ ဒဏ်ခတ်ပိတ်ဆို့မှုများကိုလည်း ပြစ်တင်ဝေဖန်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
-   "published": "2026-12-14T18:17:42Z"
-  },
-  {
-   "id": "a-077c7a372abd31",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Bondi remembrance and cathedral choristers: photos of the day – Monday",
-   "title_my": "ဘွန်ဒီ အထိမ်းအမှတ်နှင့် ဘုရားကျောင်း သီဆိုသူများ၊ တနင်္လာနေ့အတွက် နေ့စဉ်ဓာတ်ပုံများ",
-   "summary_my": "ဂါဒီယန် သတင်းစာ၏ ဓာတ်ပုံအယ်ဒီတာများသည် တစ်နေ့တာလုံး အပ်ဒိတ်လုပ်ထားသော ကမ္ဘာတစ်ဝှမ်းမှ ဓာတ်ပုံများကို ရွေးချယ်ဖော်ပြထားသည်။",
-   "url": "https://www.theguardian.com/news/gallery/2026/dec/14/bondi-remembrance-and-an-earthquake-in-china-photos-of-the-day-monday",
-   "published": "2026-12-14T18:16:53Z"
-  },
-  {
-   "id": "a-568ba423a4c2f3",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Apple is delaying Siri Recap and Live Rewind",
-   "title_my": "Apple သည် Siri Recap နှင့် Live Rewind တို့ကို ဖြန့်ချိရန် ရက်ရွှေ့ဆိုင်းလိုက်",
-   "summary_my": "Apple သည် Apple Watch Series 12 နှင့် Ultra 4 တို့ကို အမြဲနားထောင်နေသည့် စက်ပစ္စည်းများအဖြစ် ပြောင်းလဲပေးမည့် အင်္ဂါရပ်နှစ်ခု၏ လူထုထံ ဖြန့်ချိမှုကို ရက်ရွှေ့ဆိုင်းလိုက်သည်။",
-   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-   "published": "2026-12-14T18:16:12Z"
   }
  ]
 }
