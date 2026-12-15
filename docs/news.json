@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-15T20:02:08Z",
+ "updated": "2026-12-15T20:32:04Z",
  "articles": [
+  {
+   "id": "a-360e417b30f187",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Queen Latifah Will Return to Host the 2027 American Music Awards",
+   "title_my": "Queen Latifah သည် 2027 American Music Awards ပွဲကို ထပ်မံဦးစီးတင်ဆက်မည်",
+   "summary_my": "အဆိုတော်နှင့် သရုပ်ဆောင်ဖြစ်သူ Queen Latifah သည် ယခုနှစ်ဆုပေးပွဲကို ဦးစီးတင်ဆက်ခဲ့ပြီး 1995 ခုနှစ်ကလည်း ပထမဆုံးအကြိမ်အဖြစ် တင်ဆက်ခဲ့ဖူးသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/queen-latifah-host-2027-american-music-awards-1235676615/",
+   "published": "2026-12-15T20:30:53Z"
+  },
+  {
+   "id": "a-c7fd1a6e1073cf",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Gambling Site Suspends ‘Avengers: Doomsday’ Prop Bets After Potential Plot Leaks",
+   "title_my": "ဇာတ်လမ်းအချက်အလက်များ ပေါက်ကြားမှုကြောင့် ‘Avengers: Doomsday’ ရုပ်ရှင်နှင့်ပတ်သက်သည့် လောင်းကစားများကို လောင်းကစားဝဘ်ဆိုက်တစ်ခုက ရပ်ဆိုင်း",
+   "summary_my": "Marvel ရုပ်ရှင် Avengers: Doomsday ၏ အဓိကဇာတ်လမ်းအချက်အလက်များ ပေါက်ကြားသွားသည်ဟု သံသယရှိရသည့်အတွက် လောင်းကစားဝဘ်ဆိုက်တစ်ခုက လောင်းကစားပြုလုပ်မှုအများစုကို ရပ်ဆိုင်းလိုက်ရကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/avengers-doomsday-betting-suspended-plot-leaks-1236975682/",
+   "published": "2026-12-15T20:30:50Z"
+  },
+  {
+   "id": "a-554b81af12284d",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Skylight’s latest smart calendars have returned to their best price of the year",
+   "title_my": "Skylight ၏ နောက်ဆုံးပေါ် စမတ်ပြက္ခဒိန်များ ယခုနှစ်အတွက် အသက်သာဆုံးဈေးနှုန်းသို့ ပြန်လည်ရောက်ရှိ",
+   "summary_my": "15 လက်မအရွယ် Skylight Calendar 2 မော်ဒယ်ကို Amazon၊ Walmart နှင့် Best Buy တို့တွင် ယခင်ကထက် အသက်သာဆုံးဈေးနှုန်းဖြစ်သည့် 269.99 ဒေါ်လာ (50 ဒေါ်လာလျှော့ဈေး) ဖြင့် ပြန်လည်ဝယ်ယူနိုင်ပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+   "published": "2026-12-15T20:30:00Z"
+  },
+  {
+   "id": "a-3f9645f30ddc70",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘The Pitt’ Star Shawn Hatosy Joins Elisabeth Moss in ‘The Break-In’ Limited Series at Peacock",
+   "title_my": "‘The Pitt’ သရုပ်ဆောင် Shawn Hatosy သည် Peacock ၏ ‘The Break-In’ ဇာတ်လမ်းတွဲတွင် Elisabeth Moss နှင့်အတူ ပါဝင်မည်",
+   "summary_my": "Shawn Hatosy သည် Peacock ၏ အသစ်ထွက်ရှိမည့် The Break-In ဇာတ်လမ်းတွဲတွင် Elisabeth Moss နှင့်အတူ ပါဝင်သရုပ်ဆောင်မည်ဖြစ်သည်။ ဤဇာတ်လမ်းတွဲသည် Katherine Faulkner ၏ ဝတ္ထုကို အခြေခံ၍ ရိုက်ကူးထားခြင်းဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/news/the-pitt-shawn-hatosy-elisabeth-moss-the-break-in-peacock-1236975603/",
+   "published": "2026-12-15T20:30:00Z"
+  },
+  {
+   "id": "a-5525b8f1937c56",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Will a cuter robot get physical AI into homes faster?",
+   "title_my": "ပိုမိုချစ်စရာကောင်းသည့် စက်ရုပ်များသည် Physical AI ကို လူနေအိမ်များသို့ ပိုမိုမြန်ဆန်စွာ ရောက်ရှိစေနိုင်မည်လား",
+   "summary_my": "Tuesday Labs သည် Terminator ကဲ့သို့ ကြောက်စရာကောင်းသည့်ပုံစံထက် ချစ်စရာကောင်းပြီး ရင်းနှီးမှုရှိသည့် စက်ရုပ်များသည် လူနေအိမ်များသို့ ပိုမိုမြန်ဆန်စွာ ရောက်ရှိလာနိုင်မည်ဟု ယုံကြည်နေသည်။",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "published": "2026-12-15T20:28:45Z"
+  },
+  {
+   "id": "a-f7c4e2104eec22",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Skydance Finds ’60 Minutes’ Ratings Declines Tied in Part to Audience’s View on CBS News Management",
+   "title_my": "‘60 Minutes’ အစီအစဉ်၏ ကြည့်ရှုသူနှုန်း ကျဆင်းမှုမှာ CBS News စီမံခန့်ခွဲမှုအပေါ် ပရိသတ်၏ အမြင်နှင့် သက်ဆိုင်နေ",
+   "summary_my": "Skydance ၏ သုတေသနပြုချက်အရ ပြီးခဲ့သည့်ရာသီက 60 Minutes အစီအစဉ်ကို ပုံမှန်ကြည့်ရှုသူ 9% ခန့်သည် လက်ရှိတွင် ကြည့်ရှုခြင်းမရှိတော့ဘဲ အကြောင်းရင်းများထဲတွင် စီမံခန့်ခွဲမှုအပေါ် အမြင်များလည်း ပါဝင်နေသည်။",
+   "url": "https://variety.com/2026/tv/news/60-minutes-ratings-declines-skydance-research-cbs-news-1236975716/",
+   "published": "2026-12-15T20:27:58Z"
+  },
+  {
+   "id": "a-4df8ff4aceb9b4",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "One of the Best Ways to Watch Live TV Is With DirecTV",
+   "title_my": "Live TV ကြည့်ရှုရန် အကောင်းဆုံးနည်းလမ်းများထဲမှ တစ်ခုမှာ DirecTV ဖြစ်သည်",
+   "summary_my": "ရိုးရာကေဘယ်လ်တီဗီဝန်ဆောင်မှုမလိုဘဲ မိမိနှစ်သက်ရာ ရုပ်ရှင်နှင့် တီဗီအစီအစဉ်များကို ကြည့်ရှုလိုပါက DirecTV သည် အကောင်းဆုံးရွေးချယ်မှုတစ်ခုဖြစ်သည်။ ပထမနှစ်လအတွက် တစ်လလျှင် 49.99 ဒေါ်လာမှစတင်၍ ဝန်ဆောင်မှုရယူနိုင်မည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/shopping/news/how-to-stream-live-tv-online-directv-1236975700/",
+   "published": "2026-12-15T20:17:10Z"
+  },
+  {
+   "id": "a-3523e429313d8e",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Johnny Depp Gets Four-Part Netflix Documentary Where ‘Nothing Was Off Limits’",
+   "title_my": "Johnny Depp ၏ ဘဝအကြောင်းကို ‘ဘာကိုမှ ဖုံးကွယ်မထားသည့်’ Netflix မှတ်တမ်းရုပ်ရှင်အဖြစ် ရိုက်ကူး",
+   "summary_my": "Amber Heard နှင့် တရားရင်ဆိုင်မှုအပြီးတွင် အများပြည်သူရှေ့မှောက်မှ ခေတ္တပျောက်ကွယ်နေခဲ့သည့် Johnny Depp သည် ယခုအခါ Netflix မှတ်တမ်းရုပ်ရှင်တွင် ပါဝင်လာမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/news/johnny-depp-netflix-documentary-1236975596/",
+   "published": "2026-12-15T20:16:12Z"
+  },
+  {
+   "id": "a-31057f7381b2c0",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Credit union closes as members' savings returned",
+   "title_my": "အဖွဲ့ဝင်များ၏ ငွေစုငွေများကို ပြန်လည်ပေးအပ်ပြီးနောက် Credit Union လုပ်ငန်းရပ်ဆိုင်း",
+   "summary_my": "Medway Credit Union လုပ်ငန်းရပ်ဆိုင်းသွားပြီးနောက် အဖွဲ့ဝင် 400 နီးပါးသည် ၎င်းတို့၏ငွေများကို ပြန်လည်ရရှိမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo",
+   "published": "2026-12-15T20:12:06Z"
+  },
+  {
+   "id": "a-57261d9501e896",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+   "title_my": "ပူတင်တက်ရောက်ပြီး ဇလန်းစကီးမပါဝင်သည့် G20 ထိပ်သီးအစည်းအဝေးတွင် ရုရှား၏ အထီးကျန်မှု အဆုံးသတ်တော့မည်လား",
+   "summary_my": "ဥရောပနိုင်ငံများ၏ ကန့်ကွက်မှုများရှိနေသော်လည်း G20 တွင် ပူတင်၏မိန့်ခွန်းပြောကြားမှုက ဝါရှင်တန်နှင့် မော်စကိုတို့အကြား ဆက်ဆံရေးပြန်လည်စတင်လာသည်ကို ပြသနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
+   "published": "2026-12-15T20:04:26Z"
+  },
   {
    "id": "a-255989a80dce30",
    "source": "Variety",
@@ -10,6 +110,16 @@
    "summary_my": "Variety သည် ယခုနှစ် CES ပွဲသို့ ပထမဆုံးအကြိမ်အဖြစ် EY က ပံ့ပိုးပေးသည့် Strictly Business: LIVE ပေါ့တ်ကတ်စတူဒီယိုဖြင့် ပြန်လည်ရောက်ရှိလာပြီး Skydance၊ Disney နှင့် NBCUniversal တို့မှ ထိပ်တန်းခေါင်းဆောင်များကို ဖိတ်ခေါ်သွားမည်ဖြစ်သည်။ ဇန်နဝါရီ ၆ ရက် ဗုဒ္ဓဟူးနေ့မှ ဇန်နဝါရီ ၇ ရက် ကြာသပတေးနေ့အထိ ကျင်းပမည့် ယင်းစတူဒီယိုတွင် မီဒီယာ၊ ဖျော်ဖြေရေးနှင့် နည်းပညာနယ်ပယ်များအကြောင်း ဆွေးနွေးမေးမြန်းခန်းများကို ထည့်သွင်းသွားမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/biz/news/strictly-business-live-podcast-studio-ces-1236975192/",
    "published": "2026-12-15T20:00:00Z"
+  },
+  {
+   "id": "a-694777b175fc50",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia and Ukraine free 1,000 prisoners of war",
+   "title_my": "ရုရှားနှင့် ယူကရိန်းတို့ စစ်သုံ့ပန်း 1,000 ကို ပြန်လွှတ်ပေး",
+   "summary_my": "အမေရိကန်နှင့် UAE တို့၏ ကြားဝင်စေ့စပ်ပေးမှုဖြင့် ရုရှားနှင့် ယူကရိန်းတို့သည် ဘီလာရုစ်နိုင်ငံတွင် စစ်သုံ့ပန်း 1,000 ကို ပြန်လွှတ်ပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+   "published": "2026-12-15T19:58:29Z"
   },
   {
    "id": "a-98c6b87180fc26",
@@ -2890,116 +3000,6 @@
    "summary_my": "Morissette သည် သူမအား စနစ်တကျကြံစည်ထားသည့် ငွေညှစ်မှုတစ်ခု၏ သားကောင်ဖြစ်ခဲ့ရသည်ဟု ဆိုကာ ထိုအမျိုးသမီးကို ယခင်က တရားစွဲဆိုခဲ့ဖူးသည်။",
    "url": "https://www.rollingstone.com/music/music-news/alanis-morissette-ex-staffer-denies-airport-drugs-hers-1235676159/",
    "published": "2026-12-15T06:27:38Z"
-  },
-  {
-   "id": "a-82498678470d11",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns to the MCU ‘With Ease’",
-   "title_my": "Avengers: Doomsday ၏ ပထမဆုံး တုံ့ပြန်မှုများ - Robert Downey Jr. MCU သို့ အလွယ်တကူ ပြန်လည်ရောက်ရှိလာမှုနှင့်အတူ Marvel က လွမ်းဆွတ်ဖွယ်ရာများနှင့် အქმედအသတ် လှုပ်ရှားမှုအပြည့်ပါသည့် ရုပ်ရှင်ကို တင်ဆက်လိုက်ပြီ",
-   "summary_my": "Avengers: Doomsday ရုပ်ရှင်ကို စတင်ပြသလိုက်ပြီဖြစ်ပြီး Marvel ၏ နောက်ဆုံးထွက် ဟိုလိဝုဒ်ဇာတ်ကားကြီးအပေါ် ပထမဆုံး တုံ့ပြန်မှုများက ၎င်းကို ဖျော်ဖြေမှုအပြည့်ရှိပြီး လှုပ်ရှားမှုအလွန်ကောင်းသော ရုပ်ရှင်တစ်ကားအဖြစ် ချီးကျူးနေကြသည်။",
-   "url": "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/",
-   "published": "2026-12-15T06:27:05Z"
-  },
-  {
-   "id": "a-1c647023225794",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Mamdani vows justice after not guilty plea in subway killing",
-   "title_my": "မြေအောက်ရထားတွင်း လူသတ်မှုအတွက် အပြစ်မရှိကြောင်း ထွက်ဆိုပြီးနောက် တရားမျှတမှုရရှိစေရန် ဆောင်ရွက်မည်ဟု Mamdani က ကတိပြု",
-   "summary_my": "နူးယောက်မြို့တော်ဝန် Zohran Mamdani က မြေအောက်ရထားပေါ်တွင် ရိုက်နှက်သတ်ဖြတ်ခံခဲ့ရသော တရုတ်ရွှေ့ပြောင်းအလုပ်သမားအတွက် တရားမျှတမှုရရှိအောင် ဆောင်ရွက်မည်ဟု ကတိပြုပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mamdani-vows-justice-after-not-guilty-plea-in-subway-killing?traffic_source=rss",
-   "published": "2026-12-15T06:25:39Z"
-  },
-  {
-   "id": "a-e22867667c2a22",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Jaguars place QB Lawrence in concussion protocol after win over Steelers",
-   "title_my": "စတီလာ့စ်အသင်းကို အနိုင်ရရှိပြီးနောက် ဂျာဂွားစ်အသင်းက QB လောရင့်စ်ကို ဦးနှောက်ထိခိုက်မှုဆိုင်ရာ စောင့်ကြည့်စစ်ဆေးမှု ပြုလုပ်",
-   "summary_my": "ဂျာဂွားစ်အသင်း၏ QB ထရီဗာ လောရင့်စ်သည် တနင်္လာနေ့ညက စတီလာ့စ်အသင်းကို အနိုင်ရခဲ့သည့်ပွဲတွင် ဦးနှောက်ထိခိုက်ဒဏ်ရာ ရရှိခဲ့ပြီးနောက် စောင့်ကြည့်စစ်ဆေးမှုခံယူရန် စာရင်းသွင်းခံခဲ့ရသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
-   "published": "2026-12-15T06:18:43Z"
-  },
-  {
-   "id": "a-6caac0bab00c23",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Ohio State working toward deal to make LSU's Baker new DC",
-   "title_my": "သတင်းရင်းမြစ်များ - အိုဟိုင်းယိုးစတိတ်အသင်းသည် LSU အသင်းမှ ဘေကာကို ခံစစ်ညွှန်ကြားရေးမှူးအသစ်အဖြစ် ခန့်အပ်ရန် သဘောတူညီချက်ရရှိရန် ကြိုးပမ်းနေ",
-   "summary_my": "အိုဟိုင်းယိုးစတိတ်အသင်းသည် LSU အသင်း၏ လက်ထောက်နည်းပြ ဘလေ့ခ် ဘေကာကို ၎င်းတို့၏နောက်ထပ် ခံစစ်ညွှန်ကြားရေးမှူးအဖြစ် ခန့်အပ်ရန် သုံးနှစ်စာချုပ်အတွက် လုပ်ဆောင်လျက်ရှိသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50786137/sourcesohio-state-working-deal-lsu-dc-baker",
-   "published": "2026-12-15T06:18:43Z"
-  },
-  {
-   "id": "a-74d6af259ce710",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Coward outduels Curry's 40 points with career-best 44 of his own in Grizz's win",
-   "title_my": "ဂရစ်ဇ်လီးစ်အသင်း အနိုင်ရသည့်ပွဲတွင် ကာဝပ်သည် စတီဖင် ကာရီ၏ 40 မှတ်ကို ကျော်ဖြတ်ကာ ၎င်း၏ ကစားသမားဘဝ အကောင်းဆုံး 44 မှတ် ရယူနိုင်ခဲ့",
-   "summary_my": "ဝါယာ့စ်အသင်း၏ ကြယ်ပွင့် စတီဖင် ကာရီသည် ၎င်း၏ ဘဝတစ်လျှောက် 79 ကြိမ်မြောက်အဖြစ် 40 မှတ် စုဆောင်းနိုင်ခဲ့သည့် ညတစ်ညတည်းမှာပင် ဒုတိယနှစ် ဂရစ်ဇ်လီးစ် ကစားသမား စီဒริက် ကာဝပ်က 135-129 မှတ်ဖြင့် အနိုင်ရရှိခဲ့သောပွဲ၌ 44 မှတ် ရယူကာ အသာစီးရယူနိုင်ခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50786859/grizzlies-cedric-coward-scores-career-high-44-points-win-warriors",
-   "published": "2026-12-15T06:18:43Z"
-  },
-  {
-   "id": "a-cdc05c067c3658",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-   "title_my": "ကိုလံဘီယာနိုင်ငံသည် ကျူးဘားနှင့် နီကာရာဂွာတို့နှင့် သံတမန်အဆက်အသွယ်များကို ဖြတ်တောက်လိုက်",
-   "summary_my": "ကိုလံဘီယာသမ္မတ Abelardo de la Espriella သည် ကျူးဘားနှင့် နီကာရာဂွာနိုင်ငံတို့နှင့် သံတမန်အဆက်အသွယ်များကို တရားဝင် ဖြတ်တောက်လိုက်ပြီဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua?traffic_source=rss",
-   "published": "2026-12-15T06:15:15Z"
-  },
-  {
-   "id": "a-fee1da62293de9",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "First area opens in nature reserve expansion project",
-   "title_my": "သဘာဝဘေးမဲ့တော တိုးချဲ့ရေးစီမံကိန်း၏ ပထမဆုံးဧရိယာကို စတင်ဖွင့်လှစ်",
-   "summary_my": "Paxton Pits သို့ လာရောက်လည်ပတ်သူများသည် နောက်ထပ် လမ်းလျှောက်လမ်းများ၊ ငှက်ကြည့်စင်များနှင့် ရှုခင်းကြည့်နေရာများကို ယခုအခါ စူးစမ်းလေ့လာနိုင်ပြီဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko",
-   "published": "2026-12-15T06:11:26Z"
-  },
-  {
-   "id": "a-cf7833ef198e42",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Beijing to Balmoral: Is Britain entering a new era with China?",
-   "title_my": "ဘေဂျင်းမှ ဗယ်လ်မိုရယ်လ်သို့ - ဗြိတိန်သည် တရုတ်နိုင်ငံနှင့် ခေတ်သစ်တစ်ခုထဲသို့ ဝင်ရောက်နေပြီလား",
-   "summary_my": "ဘားနမ်၏ Xi နှင့် ပထမဆုံးအကြိမ် တွေ့ဆုံမှုသည် ဗြိတိန်အနေဖြင့် ဘေဂျင်းနှင့် ပိုမိုခန့်မှန်းနိုင်သော ဆက်ဆံရေးအတွက် အသင့်ဖြစ်နေပြီဖြစ်ကြောင်း ပြသနေသည်ဟု BBC သတင်းထောက် Laura Bicker က ရေးသားထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cje396zeqydeo",
-   "published": "2026-12-15T06:10:48Z"
-  },
-  {
-   "id": "a-61beb4f4b836fb",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Best films of 2026 in the UK: No 4 – You Can See Everything",
-   "title_my": "ယူကေ၏ ၂၀၂၆ ခုနှစ် အကောင်းဆုံး ရုပ်ရှင်များ - အမှတ် ၄ - You Can See Everything",
-   "summary_my": "Elizabeth Holmes အကြောင်း ရိုက်ကူးထားသော Nathan Fielder ၏ မှတ်တမ်းတင် အောင်မြင်မှုဇာတ်ကားသည် ကျွန်ုပ်တို့ရှင်သန်နေထိုင်ရာ ခေတ်ကာလကို တင်စားဖော်ပြနေပြီး အမှန်တရား၏ သဘောသဘာဝကို မေးခွန်းထုတ်ထားသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/15/best-films-of-2026-in-the-uk-no-4-you-can-see-everything",
-   "published": "2026-12-15T06:00:13Z"
-  },
-  {
-   "id": "a-9e42b3699bc8c6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Legendary investor Warren Buffett’s will revealed",
-   "title_my": "ဒဏ္ဍာရီလာ ရင်းနှီးမြှုပ်နှံသူ Warren Buffett ၏ ဆန္ဒပြု وصية (သေတမ်းစာ) ကို ထုတ်ဖော်ပြသ",
-   "summary_my": "အမေရိကန် သူဌေးကြီးက ၎င်း၏ဇနီးနှင့် သားသမီးများကို ဒေါ်လာ သန်း ၁၆၀ ချန်ထားခဲ့ပြီး ပိုင်ဆိုင်မှုအများစုကို ပရဟိတလုပ်ငန်းများအတွက် လှူဒါန်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss",
-   "published": "2026-12-15T05:58:40Z"
-  },
-  {
-   "id": "a-81177c87d11f01",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "G20 summit opens with leaders divided on Ukraine war, international trade",
-   "title_my": "ယူကရိန်းစစ်ပွဲနှင့် နိုင်ငံတကာ ကုန်သွယ်ရေးတို့တွင် ခေါင်းဆောင်များ အမြင်ကွဲပြားလျက်ရှိစဉ် G20 ထိပ်သီးအစည်းအဝေး စတင်",
-   "summary_my": "G20 ခေါင်းဆောင်များ နှစ်ပတ်လည်ထိပ်သီးအစည်းအဝေးအတွက် စုဝေးကြစဉ် ကုန်သွယ်ရေး အငြင်းပွားမှုများ၊ ယူကရိန်းစစ်ပွဲနှင့် AI ဆိုင်ရာ စည်းမျဉ်းစည်းကမ်းများက ဆွေးနွေးမှုကို လွှမ်းမိုးနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss",
-   "published": "2026-12-15T05:57:44Z"
   }
  ]
 }
