@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-15T00:02:28Z",
+ "updated": "2026-12-15T00:31:29Z",
  "articles": [
+  {
+   "id": "a-33f1518fa461db",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "YNW Melly ‘Greatly Relieved’ as Prosecutors Drop Death Penalty Bid Ahead of Double-Murder Retrial",
+   "title_my": "လူသတ်မှု ပြန်လည်စစ်ဆေးခြင်းမပြုမီ အမှုသည်များက သေဒဏ်တောင်းဆိုမှုကို ရုပ်သိမ်းလိုက်သဖြင့် YNW Melly မှာ များစွာ စိတ်အေးသွားခဲ့",
+   "summary_my": "ဤသည်မှာ အရေးပါသော တိုးတက်မှုတစ်ခုဖြစ်သော်လည်း ကျွန်ုပ်တို့၏ ရပ်တည်ချက်မှာ ပြောင်းလဲခြင်းမရှိဘဲ [Melly] မှာ အပြစ်ကင်းစင်ကြောင်း အဆိုပါ ရက်ပ်အဆိုတော်၏ ရှေ့နေများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/ynw-melly-prosecutors-death-penalty-double-murder-retrial-1235676088/",
+   "published": "2026-12-15T00:28:14Z"
+  },
+  {
+   "id": "a-efa2f40a4a59ed",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Dionne Warwick Appears to Announce Retirement, Thanks Fans for the ‘Love, the Care, and the Attention’",
+   "title_my": "Dionne Warwick သည် အနားယူမည်ဖြစ်ကြောင်း အရိပ်အမြွက်ပြသခဲ့ပြီး ပရိသတ်များကို ချစ်ခင်မှု၊ စောင့်ရှောက်မှုနှင့် ဂရုစိုက်မှုတို့အတွက် ကျေးဇူးတင်ရှိကြောင်း ပြောကြား",
+   "summary_my": "ကျွန်ုပ်သည် သင့်အား မည်မျှချစ်ခင်ကြောင်းနှင့် သင်ပေးခဲ့သော ပျော်ရွှင်မှု၊ ကြင်နာမှုနှင့် ဂရုစိုက်မှုအားလုံးကို ပြန်လည်ပေးအပ်ခဲ့လိမ့်မည်ဟု မျှော်လင့်ကြောင်း အဆိုတော်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/dionne-warwick-announces-retirement-1235676077/",
+   "published": "2026-12-15T00:09:27Z"
+  },
+  {
+   "id": "a-6e60644c312b97",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Will the Nvidia scandal help rival chip makers?",
+   "title_my": "Nvidia ၏ အရှုပ်အတော်သည် ပြိုင်ဘက် ချစ်ပ်ထုတ်လုပ်သူများကို အထောက်အကူဖြစ်စေမည်လား",
+   "summary_my": "Nvidia ၏ စီအီးအိုမှာ အရှုပ်တော်ပုံတစ်ခုတွင် မိჩမိနေချိန်၌ ပြိုင်ဘက် ချစ်ပ်ထုတ်လုပ်သူများသည် ၎င်း၏ ဈေးကွက်ဝေစုကို လုယူနိုင်မည်လော။",
+   "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+   "published": "2026-12-15T00:03:13Z"
+  },
+  {
+   "id": "a-34169e4d2fc521",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း - အမေရိကန်၏ တိုက်ခိုက်မှုများအတွက် အသုံးပြုသည့် မည်သည့်နေရာကိုမဆို တိုက်ခိုက်မည်ဟု Rezaei ခြိမ်းခြောက်",
+   "summary_my": "လွန်ခဲ့သော တစ်ရက်အတွင်း ဟော်မုဇ်ရေလက်ကြားတွင် ရေနံတင်သင်္ဘော ၈ စင်းသည် ရေတပ်မိုင်းများကို ထိမှန်ခဲ့ကြောင်း အီရန်လက်နက်ကိုင်တပ်ဖွဲ့များက ပြောကြားပြီးနောက် ယခုကဲ့သို့ သတိပေးချက် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+   "published": "2026-12-15T00:00:00Z"
+  },
   {
    "id": "a-b13d8c1217fd8d",
    "source": "Rolling Stone",
@@ -400,6 +440,16 @@
    "summary_my": "လှပသော အိမ်တွင်းအလှဆင်ပစ္စည်းများနှင့် အသုံးအဆောင်ပစ္စည်းများကို နှစ်သက်သူများအတွက် အကောင်းဆုံးလက်ဆောင်ရွေးချယ်စရာများကို ဖော်ပြထားပါသည်။ ခရစ္စမတ်နှင့် နှစ်သစ်ကူးရာသီများအတွက် လက်ဆောင်ရွေးချယ်ရခက်နေသူများအတွက် အထောက်အကူဖြစ်စေမည်ဖြစ်သည်။",
    "url": "https://www.theguardian.com/thefilter-us/2026/dec/01/best-stylish-home-design-gift-ideas",
    "published": "2026-12-14T21:42:58Z"
+  },
+  {
+   "id": "a-95fcbd870549f8",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Diplomacy and Trump branding collide at G20 summit",
+   "title_my": "G20 ထိပ်သီးအစည်းအဝေးတွင် အတိတ်သံတမန်ရေးနှင့် Trump အမှတ်တံဆိပ်တို့ ထိပ်တိုက်ရင်ဆိုင်နေရ",
+   "summary_my": "နှစ်စဉ်ကျင်းပမြဲဖြစ်သော G20 ထိပ်သီးအစည်းအဝေးကို အမေရိကန်သမ္မတ၏ တောင်ဖလော်ရီဒါ ဂေါ့ဖ်រזורတ်ဖြစ်သော Trump National Doral Miami တွင် ကျင်းပလျက်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno",
+   "published": "2026-12-14T21:38:18Z"
   },
   {
    "id": "a-23e05a0a597a8d",
@@ -2950,56 +3000,6 @@
    "summary_my": "ကူဝိတ်နိုင်ငံရှိ Ali al Salem လေတပ်စခန်းမှ အမေရိကန် ဆက်သွယ်ရေးထိန်းချုပ်ရေးစင်တာကို အီရန်၏ IRGC က ဒရုန်းနှင့် ဒုံးကျည်များဖြင့် ပစ်ခတ်တိုက်ခိုက်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
    "published": "2026-12-14T09:06:21Z"
-  },
-  {
-   "id": "a-7138daeb69b53b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Serbia bolsters security at military facilities following deadly blast",
-   "title_my": "ဆားဘီးယားနိုင်ငံက ပေါက်ကွဲမှုဖြစ်ပွားပြီးနောက် စစ်ဘက်ဆိုင်ရာ အဆောက်အအုံများတွင် လုံခြုံရေး တိုးမြှင့်",
-   "summary_my": "လက်နက်စက်ရုံတွင် ဖြစ်ပွားခဲ့သော ပေါက်ကွဲမှု၏ အကြောင်းရင်းကို တာဝန်ရှိသူများက စုံစမ်းစစ်ဆေးနေပြီး ဖျက်ဆီးမှုကြောင့် ဖြစ်နိုင်ခြေကိုလည်း မပယ်ချထားပေ။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
-   "published": "2026-12-14T09:02:28Z"
-  },
-  {
-   "id": "a-42247f339c34e8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US Measles outbreak hits Amish community",
-   "title_my": "အမေရိကန်နိုင်ငံရှိ Amish လူ့အဖွဲ့အစည်းတွင် ဝက်သက်ရောဂါဖြစ်ပွား",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/us-measles-outbreak-hits-amish-community?traffic_source=rss",
-   "published": "2026-12-14T08:48:35Z"
-  },
-  {
-   "id": "a-fc1afaa038b616",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Can you guess how oil, gold and the dollar moved in 2026?",
-   "title_my": "2026 ခုနှစ်တွင် ရေနံ၊ ရွှေနှင့် ဒေါ်လာတို့ မည်သို့ ရွှေ့လျားခဲ့သည်ကို သင် ခန့်မှန်းနိုင်ပါသလား။",
-   "summary_my": "စီးပွားရေးပညာရှင်များက ရေနံဈေးချိုခြင်း၊ ငွေကြေးဖောင်းပွမှု ကျဆင်းခြင်းနှင့် အတိုးနှုန်းလျှော့ချခြင်းတို့ကို ခန့်မှန်းခဲ့ကြသော်လည်း အမေရိကန်-အစ္စရေးတို့၏ အီရန်နိုင်ငံအပေါ် စစ်ပွဲကမူ ဆန့်ကျင်ဘက် ရလဒ်များကို ဖြစ်ပေါ်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
-   "published": "2026-12-14T08:44:45Z"
-  },
-  {
-   "id": "a-b461b2b668b585",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man City appeal against financial breaches verdict under way",
-   "title_my": "ဘဏ္ဍာရေးစည်းမျဉ်း ချိုးဖောက်မှုအပေါ် Manchester City ၏ အယူခံဝင်မှုကို စတင်စစ်ဆေးနေ",
-   "summary_my": "ပရီးမီးယားလိဂ်၏ ဘဏ္ဍာရေးစည်းမျဉ်းများကို ချိုးဖောက်ခဲ့ကြောင်း လွတ်လပ်သော ကော်မရှင်၏ ဆုံးဖြတ်ချက်အပေါ် Manchester City ၏ အယူခံဝင်မှုကို ဗဟိုလန်ဒန်တွင် စတင်နေပြီဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo",
-   "published": "2026-12-14T08:44:40Z"
-  },
-  {
-   "id": "a-e2d1f4719a90fd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
-   "title_my": "ပါလက်စတိုင်း သင်္ချိုင်းများ တိုက်ခိုက်ခံရခြင်းကြောင့် သေဆုံးသူများပင်လျှင် လုံခြုံမှု မရှိတော့ပါ",
-   "summary_my": "သိမ်းပိုက်ထားသော West Bank ဒေသရှိ ပါလက်စတိုင်း သုသာန်များနှင့် သင်္ချိုင်းများကို နယ်ချဲ့အခြေချနေထိုင်သူများက တိုက်ခိုက်နေကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
-   "published": "2026-12-14T08:34:18Z"
   }
  ]
 }
