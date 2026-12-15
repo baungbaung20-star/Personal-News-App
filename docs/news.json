@@ -1,6 +1,136 @@
 {
- "updated": "2026-12-15T11:34:37Z",
+ "updated": "2026-12-15T12:02:02Z",
  "articles": [
+  {
+   "id": "a-a1a6fcb79b988a",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
+   "title_my": "Insta360 မှ အိတ်ဆောင်အရွယ်အစားရှိသော အရောင်ပါ E Ink ဓာတ်ပုံဘောင်ကို ထုတ်လုပ်လိုက်သည်",
+   "summary_my": "E Ink ၏ Spectra 6 မျက်နှာပြင်နည်းပညာသည် ယခင်က ဈေးကြီးသော တက်ဘလက်များနှင့် ဒစ်ဂျစ်တယ်ပိုစတာများတွင်သာ ပါရှိခဲ့ရာမှ ယခုအခါ ပိုမိုတွင်ကျယ်လာပြီဖြစ်သည်။ Insta360 ၏ Toast အသစ်သည် Aura ၏ ၁၀ လက်မအရွယ် ဒစ်ဂျစ်တယ်ဓာတ်ပုံဘောင်နှင့် ဆင်တူသည်။",
+   "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "id": "a-650a8d19d1a514",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "In 2026, AI entertainment was still too sloppy for its own good",
+   "title_my": "၂၀၂၆ ခုနှစ်တွင် AI ဖျော်ဖြေရေးလုပ်ငန်းများသည် ကိုယ်ပိုင်အားနည်းချက်များ ရှိနေဆဲဖြစ်သည်",
+   "summary_my": "မနှစ်က ဂျင်နရေทีฟ AI သည် ဟောလိဝုဒ်ကို မည်သို့ပြောင်းလဲနိုင်မည်ဆိုသည့်အပေါ် ဆွေးနွေးမှုများ များပြားခဲ့သည်။ သို့သော် ၂၀၂၆ ခုနှစ်တွင် စတူဒီယိုများနှင့် နည်းပညာကုမ္ပဏီအချို့က လက်ရှိ AI ၏ စွမ်းဆောင်ရည်များကို ပြသသည့် ရုပ်ရှင်များနှင့် ဇာတ်လမ်းတွဲများကို ထုတ်လုပ်ပြသခဲ့ကြသည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "id": "a-e87e02aded4583",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+   "title_my": "လျှပ်စစ်ဓာတ်အားပေးစက်ရုံအသစ်မလိုဘဲ အချက်အလက်ထုတ်လုပ်နိုင်စွမ်းကို နှစ်ဆတိုးနိုင်သည်ဟု Neuralwatt ဆို",
+   "summary_my": "Neuralwatt သည် လက်ရှိဒေတာစင်တာများအနေဖြင့် လျပ်စစ်ဓာတ်အား ထပ်မံမလိုဘဲ အချက်အလက်ထုတ်လုပ်မှု လုပ်ငန်းများကို နှစ်ဆတိုးလုပ်ဆောင်နိုင်စေမည့် ဆော့ဖ်ဝဲကို တည်ဆောက်ထားကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "published": "2026-12-15T12:00:00Z"
+  },
+  {
+   "id": "a-1dd623af0720c7",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Jaguars beat Steelers to take step closer to AFC South title",
+   "title_my": "AFC South ချန်ပီယံဆုနှင့် တစ်လှမ်းအလိုသို့ ရောက်ရှိလာသည့် Jaguars အသင်းက Steelers အသင်းကို အနိုင်ယူ",
+   "summary_my": "JK Dobbins, Bhyashul Tuten နှင့် Jakobi Meyersတို့၏တို့ချ်ဒေါင်းများကြောင့် Jacksonville Jaguars အသင်းက Pittsburgh Steelers အသင်းကို ၂၇-၉ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး AFC South ချန်ပီယံဆုနှင့် နီးစပ်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/american-football/videos/cwdr18ymmpv6o",
+   "published": "2026-12-15T11:58:30Z"
+  },
+  {
+   "id": "a-39a9b602c638f3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Is the EU able to survive Europe’s rising far-right tide?",
+   "title_my": "ဥရောပတွင် မြင့်တက်လာနေသော အစွန်းရောက်လက်ယာဝါဒီလှိုင်းကို EU ခံနိုင်ရည်ရှိပါ့မည်လား",
+   "summary_my": "အလယ်အလတ်လက်ယာဝါဒီ နိုင်ငံရေးပါတီများသည် အစွန်းရောက်လက်ယာဝါဒီပါတီများနှင့် ပူးပေါင်းဆောင်ရွက်လာကြရာ စိုးရိမ်စရာဖြစ်လာနေသည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/15/is-the-eu-able-to-survive-europes-rising-far-right-tide?traffic_source=rss",
+   "published": "2026-12-15T11:57:48Z"
+  },
+  {
+   "id": "a-04f4d6cf231fb2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man found guilty of murdering friend whose body was found in freezer",
+   "title_my": "ရေခဲသေတ္တာထဲတွင် အလောင်းတွေ့ရှိခဲ့ရသည့် သူငယ်ချင်းဖြစ်သူကို သတ်ဖြတ်မှုဖြင့် အမျိုးသားတစ်ဦး အပြစ်ရှိကြောင်း ထင်ရှား",
+   "summary_my": "သူငယ်ချင်းဖြစ်သူကို သတ်ဖြတ်ပြီး ရေခဲသေတ္တာထဲတွင် အလောင်းဖွက်ထားခဲ့သည့် အမျိုးသားတစ်ဦးကို အပြစ်ရှိကြောင်း ဆုံးဖြတ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5742ykn02vro",
+   "published": "2026-12-15T11:49:57Z"
+  },
+  {
+   "id": "a-2db910fce58ff6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump and Xi set to meet for fourth time this year: Is a deal any closer?",
+   "title_my": "ထရမ့်နှင့် ရှီကျင့်ဖျင်တို့ ယခုနှစ်အတွင်း စတုတ္ထအကြိမ်မြောက် တွေ့ဆုံမည် - သဘောတူညီချက် ရရှိနိုင်ခြေရှိပါသလား",
+   "summary_my": "ပုံမှန်တွေ့ဆုံမှုများက ကုန်သွယ်ရေးစစ်ပွဲကို ထိန်းသိမ်းထားနိုင်သော်လည်း နောက်ကွယ်မှ အငြင်းပွားမှုများမှာမူ ပြေလည်ရန် နီးစပ်ခြင်း မရှိသေးကြောင်း လေ့လာသူများက ပြောသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
+   "published": "2026-12-15T11:48:47Z"
+  },
+  {
+   "id": "a-ee6c8dac1aba96",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?",
+   "title_my": "အစ္စရေး၏ နိုင်ငံခြားရေးဒုတိယဝန်ကြီးအသစ် Devorah Sharifian Bachar ဆိုသည်မှာ မည်သူနည်း",
+   "summary_my": "အစ္စရေး၏ အီရန်နိုင်ငံဖွား နိုင်ငံခြားရေးဒုတိယဝန်ကြီးအသစ်က ပါရှားဘာသာ သတင်းမီဒီယာများမှတစ်ဆင့် အစ္စလာမ္မစ်သမ္မတနိုင်ငံစနစ်ကို အဆုံးသတ်ရန် တောင်းဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss",
+   "published": "2026-12-15T11:38:48Z"
+  },
+  {
+   "id": "a-67bffff85c3dc5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Aden: Between the Houthi threat and political disputes",
+   "title_my": "အေဒင်မြို့ - ဟူသီ ခြိမ်းခြောက်မှုနှင့် နိုင်ငံရေး အငြင်းပွားမှုများ ကြားတွင်",
+   "summary_my": "အေဒင်မြို့ရှိ ယီမင်အစိုးရ၏ အဓိကစိန်ခေါ်မှုမှာ ဟူသီတို့၏ နယ်မြေချဲ့ထွင်မှုမဟုတ်ဘဲ အချင်းချင်း ကွဲလွဲနေသော နိုင်ငံရေးစီမံကိန်းများ ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss",
+   "published": "2026-12-15T11:36:36Z"
+  },
+  {
+   "id": "a-c8aaeef51877a5",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Brazil’s Oscar Entry ‘Gugu’s World’ Sells to Several Territories (EXCLUSIVE)",
+   "title_my": "ဘရာဇီးနိုင်ငံ၏ အော်စကာဝင် 'Gugu's World' ရုပ်ရှင်ကို နိုင်ငံအများအပြားသို့ တင်သွင်းရောင်းချ",
+   "summary_my": "ဘာလင်အခြေစိုက် ကမ္ဘာ့ဖြန့်ချိရေးကုမ္ပဏီ M-Appeal သည် အလန် ဒီဘာတန်၏ Gugu's World ရုပ်ရှင်အတွက် နိုင်ငံတကာ ဖြန့်ချိရေး သဘောတူညီချက်များစွာကို ရယူခဲ့သည်။ အဆိုပါ ရုပ်ရှင်သည် အော်စကာဆုအတွက် ဘရာဇီးနိုင်ငံ ကိုယ်စားပြုအဖြစ် ဝင်ရောက်ယှဉ်ပြိုင်ထားခြင်း ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/global/brazil-oscar-entry-gugus-world-sales-1236975018/",
+   "published": "2026-12-15T11:31:19Z"
+  },
+  {
+   "id": "a-f75bb34ebc0ef4",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Fujifilm issues warning as vibe-coded firmware goes viral",
+   "title_my": "ပုံစံဆန်း ဖာမ်ဝဲလ်များ လူကြိုက်များလာမှုအပေါ် Fujifilm ကုမ္ပဏီက သတိပေးချက်ထုတ်ပြန်",
+   "summary_my": "AI ကုဒ်ရေးသားရေး ကိရိယာများ ပေါ်ပေါက်လာခြင်းကြောင့် စိတ်ကြိုက်ကင်မရာ ဖာမ်ဝဲလ်များ လူကြိုက်များလာသော်လည်း ဓာတ်ပုံဆရာများအနေဖြင့် ယင်းရေစီးကြောင်းအတိုင်း မလိုက်ကြရန် Fujifilm က တိုက်တွန်းထားသည်။ ၎င်းတို့၏ ဒစ်ဂျစ်တယ်ကင်မရာများတွင် တရားဝင်မဟုတ်သော ဆော့ဖ်ဝဲလ်များကို ထည့်သွင်းခြင်းက စက်ပစ္စည်းများကို ထိခိုက်ပျက်စီးစေနိုင်ကြောင်း တနင်္လာနေ့က ထုတ်ပြန်သည့် ကြေညာချက်တွင် ဖော်ပြထားသည်။",
+   "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+   "published": "2026-12-15T11:30:59Z"
+  },
+  {
+   "id": "a-f25168de666a89",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
+   "title_my": "ထရမ့်သည် သူ မကြိုက်သော ခေါင်းဆောင်အချို့နှင့်အတူ G20 ထိပ်သီးဆွေးနွေးပွဲကို လက်ခံကျင်းပ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss",
+   "published": "2026-12-15T11:23:59Z"
+  },
+  {
+   "id": "a-15a34b229e12a1",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Lancashire appoint Balderson & Livingstone as captains",
+   "title_my": "လန်ကเชียร์အသင်းက ဘော်လ်ဒါဆန်နှင့် လီဗင်းစတုန်းတို့ကို အသင်းခေါင်းဆောင်များအဖြစ် ခန့်အပ်",
+   "summary_my": "ဂျိမ်းစ် အန်ဒါဆန် ထွက်ခွာသွားပြီးနောက် လန်ကเชียร์အသင်းသည် အစွမ်းကုန်ကစားနိုင်သည့် ဘောလုံးသမား ဂျော့ခ်ျ ဘော်လ်ဒါဆန်ကို ကောင်တီချန်ပီယံရှစ်အတွက် အသင်းခေါင်းဆောင်အဖြစ် ခန့်အပ်လိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cr894z7el9vgo",
+   "published": "2026-12-15T11:21:37Z"
+  },
   {
    "id": "a-2ac2f6794437de",
    "source": "Variety",
@@ -30,6 +160,16 @@
    "summary_my": "လပေါင်းများစွာ ခက်ခဲသော ဆွေးနွေးမှုများ ပြုလုပ်ခဲ့ပြီးနောက် နယူးဒေလီနှင့် ဝါရှင်တန်တို့သည် ကြားဖြတ်ကုန်သွယ်ရေး သဘောတူညီချက်ကို ရရှိခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
    "published": "2026-12-15T11:15:33Z"
+  },
+  {
+   "id": "a-7e47ca38245c3e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Massive search operation for 50 miners after explosion in West Bengal",
+   "title_my": "ကြည့်ရှုရန် - အနောက်ဘင်္ဂလားပြည်နယ်တွင် ပေါက်ကွဲမှုဖြစ်ပွားပြီးနောက် မိုင်းလုပ်သား ၅၀ ကျော်ကို အကြီးစားရှာဖွေကယ်ဆယ်ရေးလုပ်ဆောင်နေ",
+   "summary_my": "အိန္ဒိယနိုင်ငံ အနောက်ဘင်္ဂလားပြည်နယ်ရှိ ကျောက်မီးသွေးမိုင်းတွင်းတစ်ခုအတွင်း တနင်္ဂာနေ့ညပိုင်းက ပေါက်ကွဲမှုဖြစ်ပွားခဲ့ပြီးနောက် အလုပ်သမားများ ပိတ်မိနေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko",
+   "published": "2026-12-15T11:15:07Z"
   },
   {
    "id": "a-144036530df2f8",
@@ -2860,146 +3000,6 @@
    "summary_my": "မငြိမ်မသက်မှုများနှင့် ပြင်းထန်သော ရာသီဥတုဆိုးရွားမှုများရှိခဲ့သည့် တစ်နှစ်တာပြီးနောက် နိုင်ငံ၏ အခြေအနေကို အကောင်းဆုံး பிரதிဟับသည့်အတွက် \"Arashi\" ကို ရွေးချယ်ခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo",
    "published": "2026-12-14T17:17:00Z"
-  },
-  {
-   "id": "a-15e855ac93e7eb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
-   "title_my": "G20 ထိပ်သီးဆွေးနွေးပွဲတွင် စစ်ပွဲများ ဖြေရှင်းခဲ့မှုစံချိန်ကို ထုတ်ဖော်ပြောကြားခဲ့သည့် ထရမ့်",
-   "summary_my": "အမေရိကန်သမ္မတ ဒေါ်နယ်ထရမ့်က ၎င်းသည် စစ်ပွဲ ၈ ခုကို ဖြေရှင်းခဲ့ပြီးဖြစ်ကြောင်း G20 ထိပ်သီးဆွေးနွေးပွဲတွင် ခေါင်းဆောင်များကို ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
-   "published": "2026-12-14T17:15:12Z"
-  },
-  {
-   "id": "a-7b946635b6801b",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "A deep dive into the Texas-sized chip on Texas Tech's shoulder",
-   "title_my": "Texas Tech တက္ကသိုလ်၏ ပြိုင်ဆိုင်မှုနောက်ကွယ်မှ အကြောင်းရင်းများကို လေ့လာခြင်း",
-   "summary_my": "Texas Tech နှင့် ၎င်း၏ ရက်ရောသော အလှူရှင်တို့သည် ကောလိပ်ဘောလုံးလောကသို့ ဝင်ရောက်လာကြစဉ်က အနောက်တက္ကသိုလ်၏ ရည်မှန်းချက်များကို အကောင်အထည်ဖော်နေခြင်း ဖြစ်သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50427039/texas-tech-puf-cody-campbell",
-   "published": "2026-12-14T17:15:04Z"
-  },
-  {
-   "id": "a-166c97983b5f38",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Barnwell: Is Jaxon Smith-Njigba having the best wide receiver season in NFL history?",
-   "title_my": "ဘန်းဝဲလ်- ဂျက်ဆင် စမစ်-နီဂျီဘာသည် NFL သမိုင်းတွင် အကောင်းဆုံး Wide Receiver ရာသီကို ပိုင်ဆိုင်နေပြီလား။",
-   "summary_my": "JSN သည် ပွဲ ၁၃ ပွဲတွင် ရာနှုန်းပြည့် ယှဉ်ပြိုင်ကာ ၁,၅၄၈ യാဒ်နှင့် TD ဖမ်းယူမှု ၁၄ ကြိမ် ရရှိထားသည်။ သမိုင်းတွင် ဤထက်ပိုကောင်းသော WR ရာသီ ရှိခဲ့ဖူးပါသလား။",
-   "url": "https://www.espn.com/nfl/story/_/id/50770766/jaxon-smith-njigba-best-wr-season-ever-receiving-record-week-14",
-   "published": "2026-12-14T17:14:54Z"
-  },
-  {
-   "id": "a-b3f576e87d6ee3",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-   "title_my": "မျောက်များသည် အယ်လဂိုရီသမ်ကဲ့သို့သော နည်းလမ်းများကို အသုံးပြု၍ knapsack ပြဿနာကို ဖြေရှင်းနိုင်",
-   "summary_my": "၎င်းတို့သည် အကောင်းဆုံးဖြစ်နိုင်ချေရှိသော ရလဒ်အတွက် အမြင့်ဆုံးကန့်သတ်ချက်ကို ဖော်ထုတ်နိုင်ကြောင်း သက်သေအထောက်အထားများက ပြသနေသည်။",
-   "url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-   "published": "2026-12-14T17:10:12Z"
-  },
-  {
-   "id": "a-1dba9da22ae16a",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Getafe’s bad boys have lost their bite – and José Bordalás is losing patience",
-   "title_my": "ဂီတာဖေးအသင်း၏ ရန်လိုသောကစားဟန် ပျောက်ဆုံးလာပြီး နည်းပြ ဟိုဆေး ဘော်ဒါလပ်စ် စိတ်ရှည်သည်းခံမှု ကုန်ဆုံးလာ",
-   "summary_my": "အသင်း၏ ထူးခြားသော ဝိသေသလက္ခဏာများ ပျက်ယွင်းလာပြီး စပိန်ဘောလောဘ့လောကကို တုန်လှုပ်စေခဲ့သော နည်းပြမှာ မိမိအသင်းကိုပင် အသိအမှတ်ပြုရန် ခက်ခဲနေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/14/jose-bordalas-getafe-crisis-relegation-la-liga",
-   "published": "2026-12-14T17:09:41Z"
-  },
-  {
-   "id": "a-cef2197dd9c533",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Lord of the Rings: Hunt for Gollum’ Trailer: Jamie Dornan Is Aragorn, Ian McKellen Back as Gandalf in First Look at Prequel",
-   "title_my": "'Lord of the Rings: Hunt for Gollum' ရုပ်ရှင် τrailer - ဂျေမီ ဒอร์နန်သည် Aragorn အဖြစ်၊ အင်မ် မက်ကဲလန်သည် Gandalf အဖြစ် ပြန်လည်ပါဝင်",
-   "summary_my": "Warner Bros. က 'The Lord of the Rings: The Hunt for Gollum' ရုပ်ရှင်အတွက် ပထမဆုံး τrailer ကို ထုတ်လွှင့်လိုက်ပြီဖြစ်ရာ အလယ်ကမ္ဘာသို့ ပြန်လည်ဝင်ရောက်ရန် ပြင်ဆင်လိုက်ပါ။",
-   "url": "https://variety.com/2026/film/news/lord-of-the-rings-hunt-for-gollum-trailer-jamie-dornan-aragorn-1236735912/",
-   "published": "2026-12-14T17:05:19Z"
-  },
-  {
-   "id": "a-2ced9eb892792e",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Lady Gaga Speaks Out on Joining ‘The Witcher 4’ as Bloodthirsty Villain and if She’ll Be Singing in the Game",
-   "title_my": "သွေးစုပ်ဆိုးသွမ်းသူ ဗီလိန်အဖြစ် 'The Witcher 4' တွင် ပါဝင်လာခြင်းနှင့် ဂိမ်းထဲတွင် သီချင်းဆိုမည်လားဆိုသည်について Lady Gaga ၏ ပြောကြားချက်",
-   "summary_my": "ဂိမ်းလုပ်ငန်း၏ အမျှော်လင့်ဆုံးခေါင်းစဉ်တစ်ခုဖြစ်လာမည့် 'The Witcher IV' တွင် ကျော်ကြားသော အဆိုတော် Lady Gaga က ဖန်တီးမှုအသစ်များဖြင့် ပါဝင်လာမည်ဟု CD Projekt Red က ထုတ်ဖော်ခဲ့သည်။",
-   "url": "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-villain-singing-1236973940/",
-   "published": "2026-12-14T17:01:56Z"
-  },
-  {
-   "id": "a-1bea0156f76422",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "The free Gemini Agent begins rolling out in Gemini app today",
-   "title_my": "အခမဲ့ Gemini Agent ကို ယနေ့မှစတင်၍ Gemini အက်ပ်တွင် စတင်ဖြန့်ချိနေပြီ",
-   "summary_my": "Gemini Agent သည် မိုဘိုင်း၊ ဝဘ်၊ macOS နှင့် Windows တို့တွင် ချိတ်ဆက်ထားသော တစ်ခုတည်းသော စကားပြောဆိုမှုစနစ်တစ်ခုအဖြစ် လုပ်ဆောင်သည်။",
-   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-   "published": "2026-12-14T17:00:04Z"
-  },
-  {
-   "id": "a-5194aaaa867e3d",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-   "title_my": "ဓာတ်ခွဲခန်းထုတ်စိန်များဖြင့် AI ချစ်ပ်များကို အအေးပေးရန် Kara က ရန်ပုံငွေ 8.2 သန်း ရရှိ",
-   "summary_my": "စိန်သည် ကမ္ဘာပေါ်တွင် အကောင်းဆုံး အပူကူးပြောင်းနိုင်သော ပစ္စည်းများထဲမှ တစ်ခုဖြစ်ကြောင်း ရူပဗေဒပညာရှင်များ သိရှိထားကြသည်။ Y Combinator စတင်တည်ထောင်ခါစ Kara ကုမ္ပဏီက ၎င်းကို ဒေတာစင်တာများတွင် အသုံးပြုနိုင်ကြောင်း သက်သေပြနေသည်။",
-   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "published": "2026-12-14T17:00:00Z"
-  },
-  {
-   "id": "a-9c625edf745daf",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Google’s new Gemini agent takes on Muse and Instinct",
-   "title_my": "Google ၏ Gemini agent အသစ်သည် Muse နှင့် Instinct တို့နှင့် ယှဉ်ပြိုင်မည်",
-   "summary_my": "Google သည် Gemini agent အသစ်ကို အမေရိကန်၊ ကနေဒာ၊ ဩစတြေးလျနှင့် တောင်ကိုရီးယားတို့ရှိ အသုံးပြုသူများထံသို့ ပံ့ပိုးပေးနေပြီဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-   "published": "2026-12-14T17:00:00Z"
-  },
-  {
-   "id": "a-25057fd6321c8e",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Sundance 2027 Short Film Lineup: Sinister Stepdads, Horrors Hiding in Man-Made Lakes, Mysterious Garbage Bags and More",
-   "title_my": "2027 Sundance ရုပ်ရှင်ပွဲတော်၏ တိုတောင်းသောရုပ်ရှင်ကားများစာရင်း",
-   "summary_my": "Sundance ရုပ်ရှင်ပွဲတော်သည် နိုင်ငံပေါင်း 30 မှ ရုပ်ရှင်ကား 65 ကားပါဝင်သည့် 2027 တိုတောင်းသောရုပ်ရှင်ကားများစာရင်းကို ထုတ်ပြန်ခဲ့သည်။ အမေရိကန်ဇာတ်လမ်းကဏ္ဍတွင် ဇာတ်လမ်းနှင့် ဒါရိုက်တာ J Wang ၏ Blueberry အပါအဝင် ထင်ရှားသောဇာတ်ကားများ ပါဝင်သည်။",
-   "url": "https://variety.com/2026/film/news/sundance-2027-short-film-lineup-1236972880/",
-   "published": "2026-12-14T17:00:00Z"
-  },
-  {
-   "id": "a-beb531d9ede50f",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Gemini AI is getting a Muse-like agentic makeover",
-   "title_my": "Gemini AI သည် Muse ကဲ့သို့ အေးဂျင့်ပုံစံသစ်သို့ ပြောင်းလဲလာနေ",
-   "summary_my": "Google သည် Gemini ကို Meta ၏ Muse ကဲ့သို့ AI အေးဂျင့်များနှင့် ပိုမိုဆင်တူလာစေရန် ကြီးမားသော ပြုပြင်မွမ်းမံမှုများ ပြုလုပ်နေသည်။",
-   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-   "published": "2026-12-14T17:00:00Z"
-  },
-  {
-   "id": "a-69547fbd9d0a6f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Overheard at the NHL board of governors meetings: Expansion, succession, playoff format, more",
-   "title_my": "NHL ဘုတ်အဖွဲ့ အစည်းအဝေးများတွင် ကြားသိရသည်များ- အသင်းတိုးချဲ့မှု၊ ဆက်ခံမှု၊ ပလေးအော့ဖ် ပုံစံနှင့် အခြားအရာများ",
-   "summary_my": "သင် သတင်းခေါင်းစဉ်များကို ဖတ်ပြီးပြီဖြစ်ရာ၊ ယခုအခါ နောက်ဆုံးပေါ် သတင်းကြီးများကို ပိုမိုနက်ရှိုင်းစွာ လေ့လာလိုက်ပါ။",
-   "url": "https://www.espn.com/nhl/story/_/id/50771655/nhl-2026-27-board-governors-expansion-playoffs-rules-gary-bettman-succession",
-   "published": "2026-12-14T16:51:51Z"
-  },
-  {
-   "id": "a-c74c71c49f3c2a",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NHL Tonight: Mammoth-Avalanche highlights Monday's five-game slate",
-   "title_my": "NHL ယနေ့ည၊ တနင်္လာနေ့ ပွဲစဉ် ၅ ပွဲတွင် Mammoth နှင့် Avalanche ပွဲစဉ်များ ပါဝင်",
-   "summary_my": "ပွဲစဉ်ကြိုသုံးသပ်ချက်များ၊ လောင်းကစားဆိုင်ရာ အချက်အလက်များ၊ ရုပ်သံလွှင့်မှုအချက်အလက်များနှင့် အဓိကပေါ်လွင်ချက်များကို ဤနေရာတွင် ရှာဖွေနိုင်ပါသည်။",
-   "url": "https://www.espn.com/nhl/story/_/id/50770616/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-   "published": "2026-12-14T16:51:51Z"
   }
  ]
 }
