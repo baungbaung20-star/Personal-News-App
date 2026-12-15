@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-15T20:32:04Z",
+ "updated": "2026-12-15T21:03:45Z",
  "articles": [
+  {
+   "id": "a-329900c1d27daa",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Wild Horse Nine’: Martin McDonagh and Mikkel Nielsen on Editing Film’s Climactic Ending",
+   "title_my": "‘Wild Horse Nine’ - ရုပ်ရှင်၏ အဆုံးသတ် အခန်းကဏ္ဍ တည်းဖြတ်မှုအကြောင်း မာတင် မက်ဒိုနာနှင့် မစ်ကယ် နีလ်ဆင်တို့ ပြောကြားချက်",
+   "summary_my": "မာတင် မက်ဒိုနာ၏ ရုပ်ရှင်သည် စိတ်လှုပ်ရှားဖွယ်ရာများနှင့် ဟာသများကို ပေါင်းစပ်ထားပြီး ဂျွန် မာကိုဗစ်နှင့် ဆမ် ရော့ဝဲလ်တို့ ပါဝင်သရုပ်ဆောင်ထားသည်။",
+   "url": "https://variety.com/2026/artisans/news/wild-horse-nine-martin-mcdonagh-mikkel-nielsen-editing-end-1236975426/",
+   "published": "2026-12-15T21:01:00Z"
+  },
+  {
+   "id": "a-c20abff948998a",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Sonesta International Hotels and Rolling Stone Bring Musicians on Musicians to San Juan with Álvaro Díaz and Melodie",
+   "title_my": "Sonesta International Hotels နှင့် Rolling Stone တို့က San Juan တွင် Álvaro Díaz နှင့် Melodie တို့နှင့်အတူ Musicians on Musicians အစီအစဉ်ကို ကျင်းပ",
+   "summary_my": "အဆိုပါပွဲသည် ပွာတိုရีကိုနိုင်ငံ San Juan ရှိ The Royal Sonesta San Juan တွင် တေးဂီတနှင့် စကားဝိုင်းတို့ဖြင့် အမှတ်တရ ပြီးဆုံးခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/sonesta-international-hotels-alvaro-diaz-melodie-1235667106/",
+   "published": "2026-12-15T20:54:34Z"
+  },
+  {
+   "id": "a-14dc9c22096096",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "A new kind of cyberattack is targeting coding agents",
+   "title_my": "ကုဒ်ရေးသားသည့် အေးဂျင့်များကို ပစ်မှတ်ထားသော ဆိုက်ဘာတိုက်ခိုက်မှုအသစ်တစ်ခု ပေါ်ပေါက်လာ",
+   "summary_my": "ယင်းဗိုင်းရပ်စ်သည် AI အေးဂျင့်တစ်ခုချင်းစီ စတင်သည့်အခါတိုင်း ဖတ်ရှုရသည့် ပစ်မှတ်ထားခံရသူများ၏ ပြင်ဆင်သတ်မှတ်မှုဖိုင်များကို ပြောင်းလဲခြင်းဖြင့် လုပ်ဆောင်သည်။",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "published": "2026-12-15T20:49:47Z"
+  },
+  {
+   "id": "a-ac6734751618a3",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "From Chanel’s Maxi Flap to Balenciaga’s Rodeo, Atorie Is Taking on Hollywood’s Favorite Designer Bags — for a Fraction of the Price",
+   "title_my": "Chanel ၏ Maxi Flap မှ Balenciaga ၏ Rodeo အထိ Atorie က ဟောလိဝုဒ်၏ နာမည်ကြီး ဒီဇိုင်နာ အိတ်များကို သက်သာသောဈေးနှုန်းဖြင့် တင်ဆက်",
+   "summary_my": "အမေရိကန်ဒေါ်လာ 7000 ကျော် ကျသင့်ပြီး ရှာဖွေရခက်ခဲသော ဤဖက်ရှင်အိတ်များကို Atorie အမည်ရှိ ဖက်ရှင်စတาร์တပ်ပ်က တင်ဆက်လာသည်။",
+   "url": "https://variety.com/2026/shopping/fashion/best-luxury-designer-bag-dupes-shop-online-1236975733/",
+   "published": "2026-12-15T20:47:45Z"
+  },
+  {
+   "id": "a-be919e3db85aee",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Prince William criticises football finance regulations",
+   "title_my": "မင်းသား ဝီလီယံက ဘောလုံးဘဏ္ဍာရေး စည်းမျဉ်းများကို ဝေဖန်",
+   "summary_my": "ဝေလမင်းသားက ဘောလုံးကလับအသင်းအားလုံးအတွက် ဘဏ္ဍာရေးစည်းမျဉ်းများသည် လက်ရှိအခြေအနေနှင့် မကိုက်ညီကြောင်း ဝေဖန်ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q50np066o",
+   "published": "2026-12-15T20:35:36Z"
+  },
   {
    "id": "a-360e417b30f187",
    "source": "Rolling Stone",
@@ -2950,56 +3000,6 @@
    "summary_my": "ဘောလီးဝုဒ်စူပါစတား ရှားရုခ်ခန်သည် သမီးဖြစ်သူ Suhana Khan နှင့်အတူ ပါဝင်သရုပ်ဆောင်ထားသည့် Siddharth Anand ၏ 'King' အက်ရှင် သည်းထိတ်ရင်ဖိုဇာတ်ကား၏ ပထမဆုံးနိဒါန်းကို ဒီဇင်ဘာ ၂၄ ရက်တွင် ကမ္ဘာတစ်ဝန်း ရုံတင်ပြသရန် ကိုးရက်အလို၌ ဖြန့်ချိလိုက်သည်။",
    "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/",
    "published": "2026-12-15T06:54:40Z"
-  },
-  {
-   "id": "a-f2ffbb0c47d2f0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Moise Kouame and Lleyton Hewitt’s son Cruz handed Australian Open wildcards",
-   "title_my": "မွိုက်စ် ကူအာမီနှင့် လေတန် ဟီဝစ်၏ သား ခရုဇ် တို့ အូစတြေးလျအိုးပွဲအတွက် ဝင်ခွင့်ရရှိ",
-   "summary_my": "တင်းနစ်ဂန္ထဝင် ဆেরេနာ ဝီလျံနှင့် သြစတြေးလျ ဝါရင့်ကစားသမား နစ် ကာရီယော့စ်တို့လည်း ကျန်ရှိနေသည့် ဝင်ခွင့်ငါးနေရာအနက်မှ နှစ်နေရာကို ရရှိဖွယ်ရှိသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/15/moise-kouame-and-lleyton-hewitts-son-cruz-handed-australian-open-wildcards?traffic_source=rss",
-   "published": "2026-12-15T06:36:33Z"
-  },
-  {
-   "id": "a-a1424c606c1a88",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Who am I? Plus today's other quizzes",
-   "title_my": "ကျွန်ုပ်သည် မည်သူနည်း။ နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
-   "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser တို့ဖြင့် သင်၏ အားကစားဗဟုသုတကို စမ်းသပ်ပါ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqn704rkepv3o",
-   "published": "2026-12-15T06:34:04Z"
-  },
-  {
-   "id": "a-42ed1e26e0f793",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The teen sprinter whose unusual style went viral",
-   "title_my": "ထူးဆန်းသည့် အပြေးဟန်ဖြင့် လူမှုကွန်ရက်တွင် ရေပန်းစားနေသည့် ဆယ်ကျော်သက် အပြေးသမား",
-   "summary_my": "ဆယ်ကျော်သက် Bronson Hearn-Smith ၏ ထူးဆန်းသော အပြေးဟန်သည် လူမှုကွန်ရက်တွင် ရေပန်းစားနေသလို ဆုတံဆိပ်များကိုလည်း ဆွတ်ခူးရရှိနေပြီး အားကစားလောကမှ ထင်ရှားသူအချို့၏ အာရုံစိုက်မှုကိုလည်း ရရှိနေသည်။",
-   "url": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo",
-   "published": "2026-12-15T06:32:28Z"
-  },
-  {
-   "id": "a-78f0003e43c74e",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Zero AD: The Birth of Christ review – more life in your child’s nativity play than in this New Testament origins story",
-   "title_my": "Zero AD: The Birth of Christ သုံးသပ်ချက် - ဤဓမ္မဟောင်းဇစ်မြစ်ဇာတ်လမ်းထက် သင့်ကလေး၏ ခရစ်တော်မွေးဖွားခန်း ပြဇာတ်တွင် ပို၍အသက်ဝင်မှု ရှိနေ",
-   "summary_my": "သမ္မာကျမ်းစာအခြေပြု ရုပ်ရှင်စတူဒီယိုမှ ဇာတ်လမ်းဖြစ်ပြီး Jim Caviezel နှင့် Ben Mendelsohn တို့ ပါဝင်သရုပ်ဆောင်ထားကာ ခရစ်တော်မွေးဖွားခြင်းနှင့် ဟေရုဒ်ဘုရင်၏ ကလေးသူငယ်များ သတ်ဖြတ်ခံရခြင်းကို ပုံဖော်ထားသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/15/zero-ad-the-birth-of-christ-review",
-   "published": "2026-12-15T06:30:13Z"
-  },
-  {
-   "id": "a-dff3e9e9371456",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Alanis Morissette Ex-Staffer Denies Airport Drugs Were Hers, Claims Singer ‘Thanked’ Her For Taking Fall",
-   "title_my": "Alanis Morissette ၏ လက်ထောက်ဟောင်းက လေဆိပ်တွင်တွေ့ရှိရသော မူးယစ်ဆေးဝါးများသည် သူမ၏ပစ္စည်းမဟုတ်ကြောင်း ငြင်းဆိုလိုက်ပြီး အဆိုတော်က အပြစ်ခံယူပေးခဲ့သည့်အတွက် ကျေးဇူးတင်ကြောင်း ပြောကြားခဲ့သည်ဟု ဆို",
-   "summary_my": "Morissette သည် သူမအား စနစ်တကျကြံစည်ထားသည့် ငွေညှစ်မှုတစ်ခု၏ သားကောင်ဖြစ်ခဲ့ရသည်ဟု ဆိုကာ ထိုအမျိုးသမီးကို ယခင်က တရားစွဲဆိုခဲ့ဖူးသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/alanis-morissette-ex-staffer-denies-airport-drugs-hers-1235676159/",
-   "published": "2026-12-15T06:27:38Z"
   }
  ]
 }
