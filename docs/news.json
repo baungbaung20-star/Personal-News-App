@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-15T16:33:25Z",
+ "updated": "2026-12-15T17:03:57Z",
  "articles": [
+  {
+   "id": "a-1a36c9b2eddd1b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Arson attack murders probably preventable, coroner rules",
+   "title_my": "မီးရှို့တိုက်ခိုက်မှုကြောင့် သေဆုံးရခြင်းမှာ ကြိုတင်ကာကွယ်နိုင်ခဲ့ဖွယ်ရှိကြောင်း စုံစမ်းစစ်ဆေးသူများ သတ်မှတ်",
+   "summary_my": "Salford မြို့ရှိ ၎င်းတို့၏နေအိမ်တွင် မီးလောင်မှုဖြစ်ပွားပြီးနောက် အသက် 37 နှစ်အရွယ် Michelle Pearson နှင့် ၎င်း၏ အငယ်ဆုံးကလေး 4 ဦး သေဆုံးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck5y1n42zv37o",
+   "published": "2026-12-15T17:00:20Z"
+  },
+  {
+   "id": "a-f7d0d42ebc1782",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "I tried Apple’s new indoor security camera",
+   "title_my": "Apple ၏ အိမ်တွင်းလုံခြုံရေးကင်မရာအသစ်ကို ကျွန်ုပ် စမ်းသပ်အသုံးပြုခဲ့",
+   "summary_my": "Apple ၏ Home Collection စမတ်အိမ်သုံးကိရိယာများကို 24 နာရီအတွင်း စမ်းသပ်အသုံးပြုခဲ့ရာတွင် ချိတ်ဆက်ရလွယ်ကူမှုကြောင့် စိတ်ကျေနပ်မိသည်။ NFC ချိတ်ဆက်မှုစနစ်အသစ်ကြောင့် ကင်မရာ၊ တံခါးသော့နှင့် အပူချိန်ထိန်းကိရိယာများကို ပါဝါမဖွင့်ဘဲ Apple နှင့် တိုက်ရိုက်ချိတ်ဆက်နိုင်ခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
+   "published": "2026-12-15T17:00:20Z"
+  },
+  {
+   "id": "a-7b666eb92b2513",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Wonka’s The Golden Ticket’ Renewed for Season 2 at Netflix",
+   "title_my": "Netflix က 'Wonka’s The Golden Ticket' အစီအစဉ်ကို ဒုတိယရာသီအဖြစ် သက်တမ်းတိုး",
+   "summary_my": "Netflix သည် ပြိုင်ပွဲဝင်အစီအစဉ်တစ်ခုဖြစ်သည့် “Wonka’s The Golden Ticket” ကို ဒုတိယရာသီအဖြစ် သက်တမ်းတိုးလိုက်သည်။ စက်တင်ဘာလတွင် စတင်ပြသခဲ့သည့် အဆိုပါအစီအစဉ်အတွက် ဒုတိယရာသီတွင် ပါဝင်မည့်သူများကို ယခုအခါ စတင်ရွေးချယ်နေပြီဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/news/wonkas-the-golden-ticket-renewed-season-2-netflix-1236975126/",
+   "published": "2026-12-15T17:00:00Z"
+  },
+  {
+   "id": "a-7e619f3a7e412f",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘UFOs Undisclosed: A Vice News Investigation’ to Tackle Debate Over Unidentified Aerial Phenomena in 6-Part Series (EXCLUSIVE)",
+   "title_my": "UFO များအကြောင်း စုံစမ်းဖော်ထုတ်မည့် 6 ပိုင်းပါ မှတ်တမ်းရုပ်ရှင်စီးရီးကို Vice News ထုတ်လွှင့်မည်",
+   "summary_my": "Vice Media သည် UFO များနှင့် မည်သူမည်ဝါဖြစ်မှန်းမသိရသော ဝေဟင်ဖြစ်စဉ်များ (UAP) အကြောင်းကို “UFOs Undisclosed: A Vice News Investigation” အမည်ရှိ 6 ပိုင်းပါ မှတ်တမ်းရုပ်ရှင်စီးရီးဖြင့် တင်ဆက်သွားမည်ဖြစ်သည်။ အဆိုပါအစီအစဉ်ကို 2027 ခုနှစ်၊ ဇန်နဝါရီလ 13 ရက်၊ အရှေ့ပိုင်းစံတော်ချိန် ည 9 နာရီတွင် Vice TV ၌ စတင်ပြသမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/news/ufos-undisclosed-vice-news-unidentified-aerial-phenomena-1236975132/",
+   "published": "2026-12-15T17:00:00Z"
+  },
+  {
+   "id": "a-c191d62d2f1b67",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "L.A. Lakers Accuse Charter of ‘Theft’ in Dispute Over Spectrum SportsNet TV Deal",
+   "title_my": "Spectrum SportsNet ရုပ်သံလွှင့်ခွင့်စာချုပ်အငြင်းပွားမှုတွင် L.A. Lakers က Charter ကို ခိုးယူမှုဖြင့် စွပ်စွဲ",
+   "summary_my": "Charter Communications ကုမ္ပဏီက Spectrum SportsNet ကို ပိတ်သိမ်းမည်ဖြစ်ပြီး Lakers ပွဲစဉ်များအတွက် လိုင်စင်ကြေးပေးချေမည်မဟုတ်ကြောင်း ပြောကြားခဲ့သော်လည်း ပွဲစဉ်များကို ဆက်လက်ထုတ်လွှင့်နေသည့်အတွက် Lakers အသင်းက ပြင်းပြင်းထန်ထန် တုံ့ပြန်လိုက်သည်။",
+   "url": "https://variety.com/2026/tv/news/lakers-charter-spectrum-sportsnet-theft-dispute-tv-deal-1236975177/",
+   "published": "2026-12-15T16:57:05Z"
+  },
+  {
+   "id": "a-0247a8c9d606da",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Cardiff hope to keep Wales flanker Botham",
+   "title_my": "Wales အသင်း၏ နောက်တန်းကစားသမား Botham ကို Cardiff အသင်း ဆက်လက်ထိန်းသိမ်းထားလို",
+   "summary_my": "Wales အသင်း၏ နောက်တန်းကစားသမား James Botham သည် ရာသီကုန်တွင် စာချုပ်သက်တမ်းကုန်ဆုံးမည်ဖြစ်ပြီး ၎င်းကို ဆက်လက်ထိန်းသိမ်းထားလိုကြောင်း Cardiff အသင်းက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq3dgj59m988o",
+   "published": "2026-12-15T16:54:53Z"
+  },
+  {
+   "id": "a-1394ad4a2a92fe",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+   "title_my": "ဗြိတိန်သံအမတ်၏ Trump နှင့်ပတ်သက်သော မှတ်စုပေါက်ကြားမှုအတွက် အစိုးရရုံးချုပ် စုံစမ်းစစ်ဆေး",
+   "summary_my": "ဝါရှင်တန်မြို့ရှိ ဗြိတိန်သံအမတ်က ဝန်ကြီးချုပ် Andy Burnham ထံ ပေးပို့ခဲ့သည့် မှတ်စုအသေးစိတ်ကို The Times သတင်းစာက ဖော်ပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo",
+   "published": "2026-12-15T16:53:00Z"
+  },
+  {
+   "id": "a-5c2ebdada5f8eb",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+   "title_my": "GM ၏ CEO ရာထူးဆက်ခံမည့် အစီအစဉ်များတွင် AI၊ ကိုယ်ပိုင်မောင်းနှင်စနစ်နှင့် စက်ရုပ်နည်းပညာများ ပါဝင်လာ",
+   "summary_my": "ကိုယ်ပိုင်မောင်းနှင်သည့် မော်တော်ယာဉ်လုပ်ငန်း၏ ရှေ့ဆောင်တစ်ဦးဖြစ်သူ Sterling Anderson ကို ဥက္ကဋ္ဌအဖြစ် ရာထူးတိုးမြှင့်လိုက်ပြီး ၎င်းသည် ဥက္ကဋ္ဌနှင့် CEO ဖြစ်သူ Mary Barra ထံ တိုက်ရိုက်အစီရင်ခံရမည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+   "published": "2026-12-15T16:50:53Z"
+  },
+  {
+   "id": "a-56355b5a8cc20f",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Europe votes to develop independent astronaut programme",
+   "title_my": "ဥရောပသမဂ္ဂသည် ကိုယ်ပိုင်အာကာသယာဉ်မှူးအစီအစဉ်ကို ဖော်ဆောင်ရန် မဲခွဲဆုံးဖြတ်",
+   "summary_my": "ဥရောပဝန်ကြီးများသည် Nasa နှင့် SpaceX တို့၏ အကူအညီမပါဘဲ ဒေသတွင်းအာကာသအစီအစဉ်ကို ဖော်ဆောင်ရန် မဲခွဲဆုံးဖြတ်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
+   "published": "2026-12-15T16:49:01Z"
+  },
+  {
+   "id": "a-a06404bd8c7539",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+   "title_my": "Wikimedia ၏ ဟာ့ဒ်ဝဲစရိတ် ၃ ဆတက်လာပြီး AI ဘော့တ်များကြောင့် ပိုမိုခက်ခဲလာ",
+   "summary_my": "Wikipedia ကို တည်ထောင်ထားသည့် Wikimedia Foundation က RAM နှင့် အခြားအစိတ်အပိုင်းများ ရှားပါးမှုကြောင့် ဟာ့ဒ်ဝဲစရိတ် ၃ ဆအထိ တက်လာကြောင်း ပြောကြားခဲ့သည်။ ယခုအခါ နှစ်စဉ် ဟာ့ဒ်ဝဲဝယ်ယူမှုစရိတ်မှာ ယခင်က ၄ သန်းမှ ၅ သန်းအထိ ရှိခဲ့ရာမှ ၁၃ သန်းအထိ မြင့်တက်လာသည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+   "published": "2026-12-15T16:46:04Z"
+  },
+  {
+   "id": "a-9f1c936408ccd2",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "The Best Music Books of 2026: David Bowie, Alice Cooper, John Coltrane and More",
+   "title_my": "၂၀၂၆ ခုနှစ်၏ အကောင်းဆုံး ဂီတစာအုပ်များ - David Bowie၊ Alice Cooper၊ John Coltrane နှင့် အခြားသူများ",
+   "summary_my": "နှစ်စဉ်ထုတ်ဝေသည့် ဂီတစာအုပ်များစွာထဲမှ ဖတ်ရှုပြီးစီးခဲ့သည့် အကောင်းဆုံးစာအုပ်များကို ရွေးချယ်ဖော်ပြထားသည်။ ၎င်းတို့ထဲတွင် Alexander ရေးသားသည့် “Lazarus: The Second Coming of David Bowie” စာအုပ်လည်း ပါဝင်သည်။",
+   "url": "https://variety.com/2026/music/news/best-music-books-2026-david-bowie-alice-cooper-john-coltrane-1236974884/",
+   "published": "2026-12-15T16:44:33Z"
+  },
   {
    "id": "a-b0ad23c9b977ad",
    "source": "Variety",
@@ -32,6 +142,16 @@
    "published": "2026-12-15T16:26:57Z"
   },
   {
+   "id": "a-9efcf7ec016d4c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia and Ukraine conduct largest prisoner swap of war",
+   "title_my": "ရုရှားနှင့် ယူကရိန်းတို့ စစ်ပွဲအတွင်း အကြီးမားဆုံး အကျဉ်းသားလဲလှယ်မှု ပြုလုပ်",
+   "summary_my": "နှစ်ဖက်စလုံးမှ အကျဉ်းသား ၅၀၀ စီကို လဲလှယ်ခဲ့ကြပြီး အမေရိကန်နှင့် အာရပ်စော်ဘွားများပြည်ထောင်စုတို့က ကြားဝင်ဆောင်ရွက်ပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+   "published": "2026-12-15T16:18:17Z"
+  },
+  {
    "id": "a-95969b9ee89a16",
    "source": "CNBC",
    "category": "business",
@@ -40,6 +160,16 @@
    "summary_my": "Airbus သည် North Carolina ရှိ ၎င်း၏စက်ရုံကို တိုးချဲ့နေပြီး A350 ფართကိုယ်ထည်လေယာဉ်များအတွက် ကိုယ်ထည်ထုတ်လုပ်မှုကို တိုးမြှင့်သွားမည်ဖြစ်သည်။",
    "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
    "published": "2026-12-15T16:13:49Z"
+  },
+  {
+   "id": "a-001d56974f42f0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
+   "title_my": "အစ္စရေးအစိုးရသစ်သည် မူဝါဒအပြောင်းအလဲလုပ်လိုကြောင်း Kallas ပြောကြားပြီးနောက် EU နှင့် အစ္စရေးတို့ ဆက်ဆံရေးပြန်လည်စတင်",
+   "summary_my": "အစ္စရေးနိုင်ငံခြားရေးဝန်ကြီးက Eisenkot အစိုးရသည် သိမ်းပိုက်ခံထားရသည့် West Bank နှင့် ပတ်သက်သော မူဝါဒများကို ပြောင်းလဲသွားမည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
+   "published": "2026-12-15T16:12:40Z"
   },
   {
    "id": "a-f45903b7faf0cb",
@@ -72,6 +202,16 @@
    "published": "2026-12-15T16:03:16Z"
   },
   {
+   "id": "a-7fe547ab5abce1",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Seth Meyers on the Mar-a-Lago G20: ‘Perfect encapsulation of everything that’s wrong with Trumpism’",
+   "title_my": "Mar-a-Lago G20 ထိပ်သီးအစည်းအဝေးနှင့် ပတ်သက်၍ Seth Meyers ၏ ဝေဖန်မှု",
+   "summary_my": "Trump က သူ၏ ဖလော်ရီဒါအပန်းဖြေစခန်းတွင် ကမ္ဘာ့ခေါင်းဆောင်များကို ဧည့်ခံခြင်းနှင့် ပတ်သက်၍ ညဘက်အစီအစဉ်တင်ဆက်သူများက ဝေဖန်ခဲ့ကြသည်။",
+   "url": "https://www.theguardian.com/culture/2026/dec/15/seth-meyers-trump-g20-mar-a-lago",
+   "published": "2026-12-15T16:03:06Z"
+  },
+  {
    "id": "a-cda60fabdbb801",
    "source": "Al Jazeera",
    "category": "world",
@@ -80,6 +220,16 @@
    "summary_my": "အစ္စရေးအစိုးရသစ် တက်လာသော်လည်း သိမ်းပိုက်ခံ დასားယော်ဒန်မြစ်အနောက်ဘက်ကမ်းတွင် စည်းကမ်းမဲ့ ဖမ်းဆီးမှုများနှင့် အိမ်ခြေဖျက်ဆီးမှုများ ဆက်လက်ဖြစ်ပွားနေသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
    "published": "2026-12-15T16:01:34Z"
+  },
+  {
+   "id": "a-83c0582926c946",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
+   "title_my": "အယ်လ်ဂျီးရီးယား အိုလံပစ်ချန်ပီယံ Imane Khelif အတွက် မြို့ဟောင်းတွင် တိုက်ပွဲသစ်",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss",
+   "published": "2026-12-15T16:00:07Z"
   },
   {
    "id": "a-9a4f01aac59c3a",
@@ -130,6 +280,16 @@
    "summary_my": "Devon နှင့် Cornwall ရှိ စီးပွားရေးလုပ်ငန်းအချို့က ဝယ်ယူသူများအနေဖြင့် အသုံးစရိတ်ကို ပိုမိုချွေတာလာကြကြောင်း ပြောကြားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqkgr59pvznjo",
    "published": "2026-12-15T15:59:28Z"
+  },
+  {
+   "id": "a-3de6c2db2c2be8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "More than 50 injured in explosion at concert in Colombia",
+   "title_my": "ကိုလံဘီယာနိုင်ငံရှိ ဂီတဖျော်ဖြေပွဲတစ်ခုတွင် ပေါက်ကွဲမှုဖြစ်ပွားပြီး လူ ၅၀ ကျော် ဒဏ်ရာရ",
+   "summary_my": "ယခုတိုက်ခိုက်မှုသည် လက်နက်ကိုင်အဖွဲ့များနှင့် ကိုလံဘီယာအစိုးရသစ်တို့အကြား တိုက်ပွဲများ ပြင်းထန်လာချိန်တွင် ဖြစ်ပွားခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+   "published": "2026-12-15T15:53:26Z"
   },
   {
    "id": "a-1a10d8747d0684",
@@ -2840,166 +3000,6 @@
    "summary_my": "ဟัลလ်အသင်းသည် တိုတက်ဟမ်အသင်းကို 2-0 ဖြင့် အနိုင်ရရှိခဲ့ပြီး ပရီးမီးယားလိဂ် အဆင့် 6 သို့ တက်လှမ်းလာခဲ့ကာ ရှုံးပွဲမရှိ စံချိန်ကို ၅ ပွဲဆက်တိုက် ဆက်လက်ထိန်းထားနိုင်ခဲ့သည်။ ဂိုးသမား Antonin Kinsky ၏ မိနစ် 10 ပွဲချိန် ကိုယ့်ဂိုးကိုယ်သွင်းယူမှုနှင့် Mohammed Kudus လက်ထိဘောကြောင့် Oli McBurnie ၏ ပယ်နယ်တီတို့ဖြင့် အနိုင်ရခဲ့ခြင်းဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo",
    "published": "2026-12-14T22:32:57Z"
-  },
-  {
-   "id": "a-6c99bd13759ff5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Qatar’s PM says country is committed to being an investor and mediator",
-   "title_my": "ရင်းနှီးမြှုပ်နှံသူနှင့် मध्यဝင်စေ့စပ်သူအဖြစ် ဆက်လက်လုပ်ဆောင်ရန် ကာတာဝန်ကြီးချုပ် ကတိပြု",
-   "summary_my": "G20 ထိပ်သီးအစည်းအဝေးတွင် ကာတာဝန်ကြီးချုပ်က နိုင်ငံတကာရင်းနှီးမြှုပ်နှံသူနှင့် मध्यဝင်စေ့စပ်သူတစ်ဦးအဖြစ် ရပ်တည်ရန် ကာတာနိုင်ငံ၏ ကတိကဝတ်ကို အတည်ပြုပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss",
-   "published": "2026-12-14T22:30:37Z"
-  },
-  {
-   "id": "a-0e00fd1b16d2fd",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Crystal Lake’ Renewed for Season 2 at Peacock",
-   "title_my": "Peacock တွင် Crystal Lake ဇာတ်လမ်းတွဲ Season 2 ထပ်မံရိုက်ကူးမည်",
-   "summary_my": "Friday the 13th ရဲ့ ရှေ့ပြေးဇာတ်လမ်းတွဲ Crystal Lake ကို Peacock မှာ Season 2 ထပ်မံရိုက်ကူးဖို့ ဆုံးဖြတ်လိုက်ပြီဖြစ်ကြောင်း Variety က ဖော်ပြပါတယ်။",
-   "url": "https://variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352/",
-   "published": "2026-12-14T22:30:00Z"
-  },
-  {
-   "id": "a-4626e2ead553fb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US lawmakers, advocates push for reforms to prevent military suicides",
-   "title_my": "စစ်တပ်အတွင်း မိမိကိုယ်ကို သတ်သေမှုများ ကာကွယ်ရန် အမေရိကန်လွှတ်တော်အမတ်များနှင့် တက်ကြွလှုပ်ရှားသူများ တိုက်တွန်း",
-   "summary_my": "အီရန်စစ်ပွဲ စတင်ကတည်းက အမေရိကန်ရေတပ်တွင် မိမိကိုယ်ကို သတ်သေရန် ကြိုးပမ်းမှု ၁၂၄ ကြိမ်ရှိခဲ့ကြောင်း ဝန်ခံခဲ့ပြီး စိတ်ကျန်းမာရေးစောင့်ရှောက်မှုနှင့် ပတ်သက်၍ မေးခွန်းထုတ်စရာများ ဖြစ်ပေါ်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss",
-   "published": "2026-12-14T22:21:49Z"
-  },
-  {
-   "id": "a-5af76aeccd3223",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What are the powers of Israel’s new October 7 commission?",
-   "title_my": "အစ္စရေး၏ အောက်တိုဘာ 7 ရက် စုံစမ်းစစ်ဆေးရေးကော်မရှင်သစ်၏ အာဏာများမှာ အဘယ်နည်း",
-   "summary_my": "ဝန်ကြီးချုပ် Gadi Eisenkot ၏ အစိုးရက ကြေညာခဲ့သော စုံစမ်းစစ်ဆေးမှုသည် ကျယ်ပြန့်သော နယ်ပယ်နှင့် နောက်ဆက်တွဲ အကျိုးဆက်များ ရှိလာမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss",
-   "published": "2026-12-14T22:16:24Z"
-  },
-  {
-   "id": "a-87e0f6205dd60c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Christopher Nolan Does Not Put His Political Views into Films Because a ‘Movie Is Not a Disguise for Political Discourse’",
-   "title_my": "ခရစ္စတိုဖာနိုလန်သည် ရုပ်ရှင်သည် နိုင်ငံရေးဆွေးနွေးရန် ဖုံးကွယ်မှုမဟုတ်ဟုဆိုကာ ၎င်း၏နိုင်ငံရေးအမြင်များကို ရုပ်ရှင်ထဲတွင် ထည့်သွင်းလေ့မရှိ",
-   "summary_my": "သူ့ရဲ့ကိုယ်ပိုင်နိုင်ငံရေးအမြင်တွေကို ရုပ်ရှင်ထဲမှာ ဘယ်တော့မှ ထည့်သွင်းမှာမဟုတ်ဘူးလို့ ခရစ္စတိုဖာနိုလန်က Rolling Stone ကို ပြောကြားခဲ့ပါတယ်။ ပရိသတ်တွေ သုံးသပ်နေကြတဲ့ နိုင်ငံရေးအမြင်တွေဟာ အဲဒီခေတ်ကာလရဲ့ အခြေအနေတွေကို ဖော်ပြနေတာပဲ ဖြစ်ပါတယ်။",
-   "url": "https://variety.com/2026/film/news/christopher-nolan-bans-politics-movies-1236973829/",
-   "published": "2026-12-14T22:12:07Z"
-  },
-  {
-   "id": "a-96c988c8f1eb61",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Hull accept Tottenham’s festive gifts to climb into top six after Kinsky clanger",
-   "title_my": "ടTottenham ကို အနိုင်ရပြီး Premier League အဆင့် ၆ သို့ တက်လှမ်းလာသည့် Hull",
-   "summary_my": "Hull အသင်းသည် အိမ်ကွင်းတွင် ရှုံးပွဲမရှိသေးသည့် စံချိန်ကို ဆက်လက်ထိန်းသိမ်းထားနိုင်ခဲ့ပြီး Tottenham ကို အနိုင်ရကာ အဆင့် ၆ သို့ တက်လှမ်းလာခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/14/hull-tottenham-premier-league-match-report",
-   "published": "2026-12-14T22:08:00Z"
-  },
-  {
-   "id": "a-4fe1687f11b385",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Lions’ Clark suspended after punching opponent and returning to field following ejection",
-   "title_my": "ပြိုင်ဘက်ကို ထိုးကြိတ်ပြီးနောက် ပွဲထုတ်ပယ်ခံခဲ့ရသည့် Lions အသင်းမှ ကလပ် အဆိုင်းအငံ့ခံရ",
-   "summary_my": "ဒီထရွိုက် လိုင်းယွန်းစ်အသင်းမှ ချပ်ခ်ကလပ်သည် တန်ဆီနီနှင့်ပွဲစဉ်တွင် ထိုးကြိတ်ခဲ့မှုကြောင့် တစ်ပွဲပွဲပယ်ခံခဲ့ရပြီး လစာလည်း ဖြတ်တောက်ခံခဲ့ရသည်။ သူသည် မင်နီဆိုးတား ဗိုက်ကင်းစ်နှင့်ပွဲစဉ်အပြီး တနင်္လာနေ့တွင် အသင်းလူစာရင်းသို့ ပြန်လည်ပါဝင်လာနိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/14/lions-clark-suspended-after-punching-opponent-and-returning-to-field-following-ejection",
-   "published": "2026-12-14T22:02:49Z"
-  },
-  {
-   "id": "a-f245953f05841c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "UK electric vehicle sales target to be cut by government",
-   "title_my": "ယူကေ၏ လျှပ်စစ်ကားရောင်းချမှု ပစ်မှတ်ကို အစိုးရက လျှော့ချမည်",
-   "summary_my": "ဓာတ်ဆီ သို့မဟုတ် ဒီဇယ်သုံး ကားအသစ်အသင်းများကို ၂၀၃၀ ခုနှစ်တွင် ရပ်တန့်ရန် စီစဉ်ထားပြီး ၂၀၃၅ ခုနှစ်တွင် ကားအသစ်အားလုံးသည် ကာဗွန်ထုတ်လွှတ်မှု မရှိရမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
-   "published": "2026-12-14T22:02:39Z"
-  },
-  {
-   "id": "a-f4db9ae03f1e9f",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'Brain team & the professor' - how Hull City are defying the odds",
-   "title_my": "'ဦးနှောက်အဖွဲ့နှင့် ပါမောက္ခ' - ဟားလ်စီးတီးအသင်း မည်သို့ အံ့အားသင့်ဖွယ် ရပ်တည်နေသနည်း",
-   "summary_my": "ဟားလ်စီးတီးအသင်းက တော့တင်ဟမ်ကို အနိုင်ယူပြီး အဆင့် 6 သို့ တက်လှမ်းလာပြီးနောက် ပရီးမီးယားလိဂ်သို့ တက်လှမ်းလာ sejak အသင်းက မည်သို့ ရပ်တည်နေသည်ကို BBC Sport က ဖော်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko",
-   "published": "2026-12-14T22:00:38Z"
-  },
-  {
-   "id": "a-7b20c8fa65c988",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Kodiak launches daily driverless freight runs in Texas",
-   "title_my": "တက္ကဆัสပြည်နယ်တွင် Kodiak သည် လူမပါဘဲ နေ့စဉ်ကုန်တင်ယာဉ်များကို စတင်ပြေးဆွဲ",
-   "summary_my": "Kodiak AI သည် ဒယ်လာနှင့် ဟူสตန်မြို့ကြားရှိ Ikea အတွက် လူမပါဘဲ ကုန်တင်ယာဉ်များကို အများပြည်သူသုံး အဝေးပြလမ်းမကြီးများပေါ်တွင် စတင်ပြေးဆွဲနေပြီဖြစ်သည်။ ဒီဇင်ဘာ 5 ရက်နေ့တွင် ပထမဆုံးအကြိမ်အဖြစ် စတင်ပြေးဆွဲခဲ့ပြီး နှစ်ပေါင်း 4 ကြာ စမ်းသပ်မှုများကို ဖြတ်သန်းခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-   "published": "2026-12-14T22:00:00Z"
-  },
-  {
-   "id": "a-08b6be0c3841e5",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "John Travolta to Be Honored by Princess Grace Foundation (EXCLUSIVE) – Film News in Brief",
-   "title_my": "John Travolta ကို Princess Grace Foundation မှ ဂုဏ်ပြုမည်",
-   "summary_my": "အနုပညာလောကအတွက် ပံ့ပိုးကူညီမှုများကို အသိအမှတ်ပြုသည့်အနေဖြင့် Princess Grace Foundation-USA က John Travolta အား Prince Rainier III ဆုဖြင့် ဂုဏ်ပြုမည်ဖြစ်သည်။ သူ၏ ရုပ်ရှင်သက်တမ်းတစ်လျှောက် Pulp Fiction နှင့် Saturday Night Fever ကဲ့သို့သော နာမည်ကြီးဇာတ်ကားများတွင် ပါဝင်သရုပ်ဆောင်ခဲ့သည်။",
-   "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-14-2026-1236973926/",
-   "published": "2026-12-14T21:59:33Z"
-  },
-  {
-   "id": "a-0ceaf712544155",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "David Alston’s sister remembers him as a hero after deadly mosque shooting",
-   "title_my": "ဗလီပစ်ခတ်မှုတွင် သေဆုံးသွားသော ဒေးဗစ် အယ်လ်စတန်၏ အစ်မဖြစ်သူက သူ့အား သူရဲကောင်းတစ်ဦးအဖြစ် အမှတ်ရနေဆဲဖြစ်",
-   "summary_my": "သူဟာ ကျွန်မရဲ့ သူရဲကောင်းပါပဲ၊ ကျွန်မရဲ့ ညီငယ်လေးပါပဲလို့ မီဝေါကီဗလီ ပစ်ခတ်မှုမှာ သေဆုံးသွားခဲ့တဲ့ အသက် ၂၁ နှစ်အရွယ် ဒေးဗစ် အယ်လ်စတန်ရဲ့ အစ်မဖြစ်သူက ပြောပါတယ်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/david-alstons-sister-remembers-him-as-a-hero-after-deadly-mosque-shooting?traffic_source=rss",
-   "published": "2026-12-14T21:58:15Z"
-  },
-  {
-   "id": "a-390fd8b0184a6b",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Invites Media to Boeing’s Starliner Launch",
-   "title_my": "ဘိုးရင်း Starliner အလွှတ်တင်မည့်ပွဲအတွက် မီဒီယာများကို NASA ဖိတ်ကြား",
-   "summary_my": "အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်းသို့ NASA ၏ Boeing Starliner-1 မစ်ရှင် လွှတ်တင်ခြင်းအတွက် မီဒီယာ အသိအမှတ်ပြုလက်မှတ် လျှောက်ထားမှုကို ဖွင့်လှစ်ပေးလိုက်ပြီ ဖြစ်ပါတယ်။ NASA နှင့် Boeing တို့သည် Starliner-1 ဟုခေါ်သော အင်ဂျင်နီယာဆိုင်ရာ မစ်ရှင်အတွက် ၂၀၂၇ ခုနှစ် ဇန်နဝါရီလအစောပိုင်းတွင် CST-100 Starliner အာကာသယာဉ်ကို လွှတ်တင်ရန် ပြင်ဆင်နေကြသည်။",
-   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-   "published": "2026-12-14T21:57:22Z"
-  },
-  {
-   "id": "a-26cb4de7790c66",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Noah Kahan, Olivia Rodrigo, Chappell Roan Give Support to Massachusetts Ticket Resale Cap Bill",
-   "title_my": "Noah Kahan, Olivia Rodrigo နှင့် Chappell Roan တို့က မက်ဆာချူးဆက် လက်မှတ်ပြန်လည်ရောင်းချခွင့် ကန့်သတ်ဥပဒေကို ထောက်ခံ",
-   "summary_my": "Billie Eilish, Mitski, Public Enemy နှင့် Tears for Fears အပါအဝင် အနုပညာရှင် 250 ကျော်သည် Great Divide Act ကို ထောက်ခံလက်မှတ်ရေးထိုးခဲ့ကြသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/noah-kahan-olivia-rodrigo-chappell-roan-great-divide-bill-1235675960/",
-   "published": "2026-12-14T21:54:43Z"
-  },
-  {
-   "id": "a-702d2868e612ac",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US and India announce trade deal at G20 summit",
-   "title_my": "G20 ထိပ်သီးဆွေးနွေးပွဲတွင် အမေရိကန်နှင့် အိန္ဒိယတို့ ကုန်သွယ်ရေးသဘောတူညီချက်ကို ကြေညာ",
-   "summary_my": "ဤသဘောတူညီချက်သည် လနဲ့ချီ၍ ပြင်ဆင်ခဲ့ခြင်းဖြစ်ပြီး လာမည့်ငါးနှစ်အတွင်း အိန္ဒိယနိုင်ငံက ဒေါ်လာ 500 ဘီလီယံတန်ဖိုးရှိ ကုန်ပစ္စည်းများကို ဝယ်ယူသွားမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
-   "published": "2026-12-14T21:47:25Z"
-  },
-  {
-   "id": "a-8db8fa4c16d310",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Don Garber says Netflix World Cup deal encapsulates ‘disruptive’ sports media environment",
-   "title_my": "Netflix ၏ ကမ္ဘာ့ဖလားသဘောတူညီချက်သည် အားကစားမီဒီယာဈေးကွက်ကို ပြောင်းလဲစေသည်ဟု Don Garber ပြောကြား",
-   "summary_my": "ကမ္ဘာ့ဖလားပြိုင်ပွဲ၏ အမေရိကန်ထုတ်လွှင့်ခွင့်ကို Netflix က ရရှိခဲ့ခြင်းသည် အားကစားမီဒီယာကဏ္ဍတွင် အပြောင်းအလဲများစွာ ဖြစ်ပေါ်နေကြောင်း ပြသနေသည့် သာဓကကောင်းတစ်ခုဖြစ်သည်ဟု MLS ကော်မရှင်နာ Don Garber က ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
-   "published": "2026-12-14T21:46:13Z"
   }
  ]
 }
