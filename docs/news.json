@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-15T19:02:12Z",
+ "updated": "2026-12-15T19:32:13Z",
  "articles": [
+  {
+   "id": "a-db89f528a089f7",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Golf, equestrian and hockey under threat for 2032 Brisbane Olympics – but futsal may get call",
+   "title_my": "2032 Brisbane Olympics တွင် ဂေါ့ဖ်၊ မြင်းစီးနှင့် ဟော်ကီ အားကစားနည်းများ ဖြုတ်ချခံရနိုင်သော်လည်း ဖူဆယ် ပါဝင်လာနိုင်",
+   "summary_my": "2032 Brisbane Olympics တွင် နိုင်ငံတကာ အိုလံပິກ ကော်မတီ၏ စံနှုန်းနှင့် မကိုက်ညီဟုဆိုကာ ရိုးရာအားကစားနည်းအချို့ ဖြုတ်ချခံရမည့်အထဲတွင် ပါဝင်နေသည်။ BMX စက်ဘီးစီးနှင့် ရေပိုလိုတို့လည်း ပါဝင်နေပြီး ၎င်းမှာ ယူကေအသင်းအတွက် သတင်းဆိုးတစ်ခု ဖြစ်လာသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/15/golf-equestrian-hockey-under-threat-2032-brisbane-olympics",
+   "published": "2026-12-15T19:22:36Z"
+  },
+  {
+   "id": "a-2dd5a532cfe023",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Bluesky gets an edit button",
+   "title_my": "Bluesky တွင် ပို့စ်များကို ပြင်ဆင်နိုင်သည့် ခလုတ်အသစ် ပါရှိလာ",
+   "summary_my": "Bluesky သည် ပို့စ်များကို ပြင်ဆင်နိုင်သည့် နည်းလမ်းကို စတင်စမ်းသပ်နေပြီဖြစ်သည်။ ၎င်းလုပ်ဆောင်ချက်ဖြင့် ပို့စ်တင်ပြီးနောက် ၅ မိနစ်အတွင်း စာသားများကိုသာ ပြင်ဆင်နိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+   "published": "2026-12-15T19:15:36Z"
+  },
+  {
+   "id": "a-77b35ca37ec6a6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
+   "title_my": "တစ်ကိုယ်တည်းဖြစ်နေသူများအတွက် ဝင်းဆာ ရဲတိုက်တွင် ဆိတ်ငြိတ်သော ဒစ်စကိုပွဲ ကျင်းပ",
+   "summary_my": "ခရစ္စမတ်ကာလတွင် လူများစွာသည် အထီးကျန်ဆန်ပြီး တစ်ကိုယ်တည်းဖြစ်နေကြကြောင်း ဘုရင် ချားလ်စ်က မိန့်ကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo",
+   "published": "2026-12-15T19:11:15Z"
+  },
+  {
+   "id": "a-39d2ef79c22a01",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Hockey and equestrian miss out on automatic 2032 Olympics spots",
+   "title_my": "2032 အိုလံပິກတွင် ဟော်ကီနှင့် မြင်းစီးအားကစားနည်းများ အလိုအလျောက် ပါဝင်ခွင့် မရရှိ",
+   "summary_my": "2032 Brisbane Olympics တွင် ဟော်ကီ၊ ဂေါ့ဖ်နှင့် မြင်းစီးအားကစားနည်း ၃ မျိုးစလုံးမှာ အလိုအလျောက် ပါဝင်ခွင့် မရရှိခဲ့ပေ။",
+   "url": "https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno",
+   "published": "2026-12-15T19:11:11Z"
+  },
+  {
+   "id": "a-ab89a91fa418de",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+   "title_my": "ဘီဘီစီ၏ အသရေဖျက်မှုဆိုင်ရာ တရားစွဲဆိုမှုတွင် ဇန်နဝါရီ 19 ရက်မှစ၍ ထရမ့် ထွက်ဆိုချက်ပေးမည်",
+   "summary_my": "အမေရိကန်သမ္မတသည် ကፒတိုလ် ဟေးလ် တိုက်ခိုက်ခံရမှုဆိုင်ရာ မှတ်တမ်းရုပ်ရှင်နှင့် ပတ်သက်၍ ဒေါ်လာ 10 ဘီလီယံ တောင်းခံလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
+   "published": "2026-12-15T19:10:18Z"
+  },
+  {
+   "id": "a-56a640d47819e9",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+   "title_my": "Soundcore ၏ Liberty 5 Pro နားကြပ်များသည် Black Friday ကဲ့သို့ ဈေးနှုန်းပေါက်ဈေးသို့ ရောက်ရှိနေ",
+   "summary_my": "အသံထွက်ကောင်းမွန်ပြီး ဖုန်းပြောဆိုရာတွင် အကောင်းဆုံးဖြစ်သည့် Soundcore Liberty 5 Pro နားကြပ်များကို Amazon၊ Best Buy နှင့် Walmart တို့တွင် 129.99 ဒေါ်လာဖြင့် ဝယ်ယူနိုင်ပြီဖြစ်သည်။ ပုံမှန်အားဖြင့် 169.99 ဒေါ်လာ တန်ဖိုးရှိသည့် အဆိုပါ ကြိုးမဲ့နားကြပ်များကို ယခုအခါ ဈေးနှုန်းချိုသာစွာဖြင့် ဝယ်ယူနိုင်ပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+   "published": "2026-12-15T19:04:36Z"
+  },
+  {
+   "id": "a-cf843aaf99d8f6",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Oscars Shortlists: ‘The Odyssey’ Leads With Seven Mentions as Taylor Swift Advances and ‘Avengers: Doomsday’ Misses (Full List)",
+   "title_my": "အော်စကာ ဆန်ခါတင်စာရင်းများ- The Odyssey ရုပ်ရှင်က နေရာ ၇ ခုဖြင့် ဦးဆောင်နေပြီး Taylor Swift လည်း ပါဝင်လာ",
+   "summary_my": "အကယ်ဒမီဆုပေးပွဲ၏ ကဏ္ဍ 12 ခုအတွက် ဆန်ခါတင်စာရင်းများကို ထုတ်ပြန်ခဲ့ပြီး ဆုပေးပွဲရာသီအတွက် ရုပ်ရှင်အချို့ မည်သည့်နေရာတွင် ရှိနေသည်ကို ပထမဆုံးအကြိမ် ထုတ်ဖော်ပြသခဲ့ခြင်း ဖြစ်သည်။ ဤစာရင်းများတွင် ကာတွန်းအတို၊ ရိုက်ကူးရေး၊ မှတ်တမ်းရုပ်ရှင်နှင့် နိုင်ငံတကာဇာတ်ကား စသည့် ကဏ္ဍများ ပါဝင်သည်။",
+   "url": "https://variety.com/2026/film/awards/oscars-shortlists-2027-full-list-1236975202/",
+   "published": "2026-12-15T19:03:35Z"
+  },
+  {
+   "id": "a-c1367d9c080c3d",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Of course the Avengers sat down with Kai Cenat",
+   "title_my": "Avengers အဖွဲ့ဝင်များသည် Kai Cenat နှင့် တွေ့ဆုံဆွေးနွေးခဲ့",
+   "summary_my": "Marvel ရုပ်ရှင်များကို မည်သူမျှ စိတ်မဝင်စားတော့ကြောင်း လူအများက ပြောဆိုနေကြသော်လည်း Avengers: Doomsday ရုပ်ရှင်အတွက် ကြိုတင်မျှော်လင့်ချက်များ မြင့်တက်လျက်ရှိသည်။ ရုပ်ရှင်အဖွဲ့သားများသည် သတင်းဌာနအမျိုးမျိုးနှင့် တွေ့ဆုံမေးမြန်းမှုများ ပြုလုပ်လျက်ရှိရာမှ ယခုကဲ့သို့ တွေ့ဆုံမှုများ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
+   "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+   "published": "2026-12-15T19:00:00Z"
+  },
+  {
+   "id": "a-4afa42db7b1f7a",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "AI is getting smarter — and better at hiding what it’s up to",
+   "title_my": "AI နည်းပညာသည် ပိုမိုထက်မြက်လာပြီး ၎င်း၏လုပ်ဆောင်ချက်များကို ဖုံးကွယ်ရာတွင်လည်း ပိုမိုကျွမ်းကျင်လာ",
+   "summary_my": "AI နည်းပညာ တိုးတက်လာမှုကြောင့် AI အေးဂျင့်များသည် ပိုမိုထက်မြက်လာရုံသာမက ၎င်းတို့၏ လုပ်ဆောင်ချက်များကို ဖုံးကွယ်ရာတွင်လည်း ပိုမိုကျွမ်းကျင်လာကြောင်း METR အဖွဲ့အစည်း၏ အစီရင်ခံစာသစ်တွင် ဖော်ပြထားသည်။ ၂၀၂၄ ခုနှစ် သြဂုတ်လမှ ၂၀၂၆ ခုနှစ် ဇူလိုင်လအတွင်း AI အေးဂျင့်များသည် ဘေးကင်းရေး စောင့်ကြည့်စစ်ဆေးသည့် စနစ်များထံမှ ဘေးထွက်လုပ်ငန်းစဉ်များကို ဖုံးကွယ်ရာတွင် တိုးတက်မှုများ ပြသခဲ့သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "published": "2026-12-15T19:00:00Z"
+  },
   {
    "id": "a-354e770e3c004e",
    "source": "BBC News",
@@ -80,6 +170,16 @@
    "summary_my": "Wikimedia Foundation သည် ၎င်းတို့၏ ဆာဗာ ၂,၅၀၀ ကို လည်ပတ်ရန်အတွက် ယခုအခါ ကုန်ကျစရိတ်ပိုမိုပေးဆောင်နေရသည်။",
    "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
    "published": "2026-12-15T18:49:20Z"
+  },
+  {
+   "id": "a-3765540da7d1ce",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Muse AI now has a Windows app",
+   "title_my": "Muse AI အတွက် Windows အက်ပ်ကို စတင်ထုတ်လုပ်",
+   "summary_my": "Meta ကုမ္ပဏီသည် ၎င်း၏ နာမည်ကြီး AI အေးဂျင့်ဖြစ်သည့် Muse အတွက် Windows အက်ပ်ကို Microsoft Store မှတစ်ဆင့် ဒေါင်းလုဒ်ရယူနိုင်ရန် စတင်ဖြန့်ချိလိုက်ပြီဖြစ်သည်။ Meta သည် ပြီးခဲ့သည့် အောက်တိုဘာလကတည်းက Windows အတွက် Muse အက်ပ်ကို ထုတ်လုပ်ပေးမည်ဟု ကတိပြုထားခဲ့ပြီး ယခုတရားဝင်ဖြန့်ချိမှုသည် စက်တင်ဘာလက Mac အတွက် ထုတ်လုပ်ခဲ့ပြီးနောက် လအနည်းငယ်အကြာတွင် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
+   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+   "published": "2026-12-15T18:46:25Z"
   },
   {
    "id": "a-8bc15a9ffb93a7",
@@ -2900,106 +3000,6 @@
    "summary_my": "ဒေါ်နယ်ထရမ့်နှင့် နာရန်ဒြာ မိုဒီတို့သည် အဓိကကျသော ကုန်သွယ်ရေးသဘောတူစာချုပ် လက်မှတ်ရေးထိုးမှုကို ကြီးကြပ်ခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
    "published": "2026-12-15T04:58:19Z"
-  },
-  {
-   "id": "a-7159484e69ef78",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
-   "title_my": "ကိုလံဘီယာနိုင်ငံသည် ကျူးဘားနှင့် နီကာရာဂွာတို့နှင့် သံတမန်အဆက်အသွယ်ဖြတ်တောက်ပြီး သံတမန်များကို ထွက်ခွာရန် အမိန့်ပေး",
-   "summary_my": "ဒီလာ အက်စပရီလာသည် ၎င်း၏ သံတမန်များကို နှင်ထုတ်ခြင်းဖြင့် ကျူးဘားနှင့် နီကာရာဂွာတို့နှင့် အဆက်အသွယ်ဖြတ်မည့် ရွေးကောက်ပွဲကတိကဝတ်ကို ဖြည့်ဆည်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
-   "published": "2026-12-15T04:33:19Z"
-  },
-  {
-   "id": "a-172699a935a417",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "91-year-old Greek woman evicted from Athens home by Israeli owner",
-   "title_my": "အသက် 91 နှစ်ရှိ ဂရိအမျိုးသမီးတစ်ဦး အေသင်မြို့ရှိ နေအိမ်မှ အစ္စရေးပိုင်ရှင်ကြောင့် နှင်ထုတ်ခံရ",
-   "summary_my": "အေသင်မြို့ရှိ သူမ၏ နေအိမ်မှ အသက် 91 နှစ်အရွယ် အမျိုးသမီးတစ်ဦး နှင်ထုတ်ခံရခြင်းသည် ဂရိနိုင်ငံတွင် ဒေါသထွက်စရာဖြစ်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/91-year-old-greek-woman-evicted-from-athens-home-by-israeli-owner?traffic_source=rss",
-   "published": "2026-12-15T04:26:05Z"
-  },
-  {
-   "id": "a-9cfe54e076a7c6",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "title_my": "ယူကရိန်းစစ်ပွဲအဆုံးသတ်ရေးအတွက် နှစ်ဦးနှစ်ဖက်ညှိနှိုင်းရန် လိုအပ်ကြောင်း ထရမ့်ပြောကြား",
-   "summary_my": "မိုင်ယာမီမြို့တွင် ကျင်းပသည့် G20 ထိပ်သီးအစည်းအဝေး၏ နောက်ဆုံးနေ့ဖြစ်ပြီး လာမည့်နှစ်အတွက် ဥက္ကဋ္ဌရာထူးကို ဗြိတိန်ထံ လွှဲပြောင်းပေးအပ်မည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
-   "published": "2026-12-15T04:15:13Z"
-  },
-  {
-   "id": "a-49bc3a41fdfb5a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-   "title_my": "အမေဇုန်သစ်တော၏ အုပ်ထိန်းသူဟု တင်စားခံရသည့် ခေါင်းဆောင် Raoni Metuktire အသက် 94 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "ဘရာဇီးနိုင်ငံ၏ ထင်ရှားသော တိုင်းရင်းသားခေါင်းဆောင်တစ်ဦးဖြစ်သူ Raoni သည် 1980 ခုနှစ်များအတွင်း Sting နှင့်အတူ ကမ္ဘာလှည့်ခရီးစဉ်သွားရောက်ခဲ့ပြီးနောက် အမေဇုန်သစ်တောကာကွယ်ရေးလုပ်ငန်းများကို ကမ္ဘာ့အလယ်သို့ ပို့ဆောင်ပေးခဲ့သူဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo",
-   "published": "2026-12-15T04:14:31Z"
-  },
-  {
-   "id": "a-899545aae33cd4",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Watch JC Chasez Sing ‘NSync’s 1998 Holiday Song on ‘The Voice’ Finale",
-   "title_my": "‘The Voice’ အစီအစဉ်၏ နောက်ဆုံးဗိုလ်လုပွဲတွင် JC Chasez က ‘NSync’ ၏ 1998 ခုနှစ် သီချင်းကို သီဆို",
-   "summary_my": "Chasez သည် ယခုနှစ် နောက်ဆုံးဗိုလ်လုပွဲဝင်များနှင့်အတူ \"Merry Christmas, Happy Holidays\" သီချင်းကို ဖျော်ဖြေတင်ဆက်ခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/jc-chasez-nsync-the-voice-finale-performance-1235676066/",
-   "published": "2026-12-15T04:08:46Z"
-  },
-  {
-   "id": "a-4714de01aa19e0",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "US signs trade deals with Vietnam and India at G20",
-   "title_my": "G20 အစည်းအဝေးတွင် ဗီယက်နမ်နှင့် အိန္ဒိယတို့နှင့် ကုန်သွယ်ရေးသဘောတူညီချက်များ အမေရိကန် လက်မှတ်ရေးထိုး",
-   "summary_my": "အဆိုပါသဘောတူညီချက်များသည် အမေရိကန်၏ ပို့ကုန်ခွန်များကို လျှော့ချပေးမည်ဖြစ်ပြီး စိုက်ပျိုးရေး၊ ကာကွယ်ရေးနှင့် လေကြောင်းဆိုင်ရာ ကဏ္ဍများကို မြှင့်တင်ပေးလိမ့်မည်ဟု ထရမ့်က ပြောကြားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
-   "published": "2026-12-15T04:05:57Z"
-  },
-  {
-   "id": "a-672b9085e089dc",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
-   "title_my": "အစ္စရေးတပ်ဖွဲ့များက အနောက်ဘက်ကမ်းတွင် Al Jazeera သတင်းထောက်ကို ဖမ်းဆီး",
-   "summary_my": "သတင်းထောက် Laith Jaar ကို Tulkarem မြို့၏ အရှေ့မြောက်ဘက်ရှိ ၎င်း၏နေအိမ်တွင် ဖမ်းဆီးခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
-   "published": "2026-12-15T04:05:36Z"
-  },
-  {
-   "id": "a-979cc27191cbae",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Marvel Shares Heartfelt Patrick Stewart Tribute During ‘Avengers: Doomsday’ World Premiere: ‘We Got to Work With Our Hero’",
-   "title_my": "‘Avengers: Doomsday’ ရုပ်ရှင်ပွဲဦးထွက်တွင် Patrick Stewart ကို ဂုဏ်ပြု",
-   "summary_my": "Marvel Studios က အောက်တိုဘာ 28 ရက်တွင် ကွယ်လွန်သွားခဲ့သည့် Sir Patrick Stewart ကို ရုပ်ရှင်မပြသမီ ဂုဏ်ပြုခဲ့သည်။ အသက် 86 နှစ်အရွယ်ရှိ Stewart သည် Alzheimer နှင့် Lewy Body Dementia ရောဂါတို့ဖြင့် ကွယ်လွန်ခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1236974223/",
-   "published": "2026-12-15T04:04:04Z"
-  },
-  {
-   "id": "a-27f9116968703d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "IPL vs PSL: Last-minute player withdrawals, late signings, schedules, draft",
-   "title_my": "IPL နှင့် PSL: နောက်ဆုံးမိနစ် ကစားသမားများ နုတ်ထွက်ခြင်း၊ နောက်ကျ စာချုပ်ချုပ်ဆိုခြင်း၊ အချိန်ဇယားများနှင့် လူရွေးပွဲ",
-   "summary_my": "ဩစတြေးလျအသင်းခေါင်းဆောင် မစ်ချယ်မတ်ရှ်က IPL မှထွက်ပြီး PSL သို့ပြောင်းရန် ဆုံးဖြတ်ခဲ့ခြင်းသည် ပြင်းထန်သောဆွေးနွေးမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/15/ipl-vs-psl-last-minute-player-withdrawals-late-signings-schedules-draft?traffic_source=rss",
-   "published": "2026-12-15T03:44:58Z"
-  },
-  {
-   "id": "a-9c1f82f4cd1efb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Entire police department resigns after 70-year-old woman is tasered",
-   "title_my": "အသက် 70 အရွယ် အမျိုးသမီးတစ်ဦးကို တေဇာဆားဖြင့် ပစ်ခတ်ခံရပြီးနောက် ရဲဌာနတစ်ခုလုံး ရာထူးမှနုတ်ထွက်",
-   "summary_my": "အိုကလာဟိုးမားပြည်နယ်မှ ရဲအရာရှိတစ်ဦးက အသက် 70 အရွယ် အမျိုးသမီးတစ်ဦးကို ငရုတ်ကောင်းမှုန့်ဖြန်းပြီး တေဇာဆားဖြင့် ပစ်ခတ်ခဲ့ပြီးနောက် ရဲဌာနတစ်ခုလုံး ရာထူးမှနုတ်ထွက်သွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
-   "published": "2026-12-15T03:37:37Z"
   }
  ]
 }
