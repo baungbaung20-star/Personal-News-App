@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-16T06:31:42Z",
+ "updated": "2026-12-16T07:02:17Z",
  "articles": [
+  {
+   "id": "a-da576ab3b4e78b",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+   "title_my": "Vanta ကုမ္ပဏီက ဝန်ထမ်း ၁၆ ရာခိုင်နှုန်းကို အလုပ်မှထုတ်ပယ်လိုက်ပြီး ကုမ္ပဏီ ကြီးထွားလာသည်နှင့်အမျှ ပိုမိုလေးလံလာကြောင်း CEO က ပြောကြား",
+   "summary_my": "ကုမ္ပဏီ၏ ဝန်ထမ်းအင်အား နှစ်ဆတိုးလာသော်လည်း မျှော်မှန်းထားသည့် ဝင်ငွေတိုးတက်မှုကို မတွေ့ရှိရကြောင်း Vanta က ပြောကြားခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+   "published": "2026-12-16T06:45:18Z"
+  },
+  {
+   "id": "a-7871b19c76e11c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The visually impaired 'climbing nerd' whose summit keeps getting higher",
+   "title_my": "အမြင်အာရုံချို့တဲ့နေသော်လည်း တောင်တက်အားကစားတွင် ဆက်လက်ထင်ရှားလာသူ",
+   "summary_my": "Abbie Robinson သည် သူမ၏ အားကစားတွင် အထွတ်အထိပ်သို့ ရောက်ရှိပြီဟု တွေးကာ လက်လျှော့ခဲ့ဖူးသည်။ ထို့နောက် ပါရာလမ်းပစ်တွင် တောင်တက်အားကစားကို ထည့်သွင်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o",
+   "published": "2026-12-16T06:44:15Z"
+  },
+  {
+   "id": "a-cf21c2c871abf7",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "title_my": "ကျွန်ုပ်သည် မည်သူနည်း နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
+   "summary_my": "ယနေ့၏ Who Am I, Five နှင့် Brainteaser တို့ဖြင့် သင့်ဗဟုသုတကို စမ်းသပ်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o",
+   "published": "2026-12-16T06:44:05Z"
+  },
+  {
+   "id": "a-b09b0609f7e9a2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+   "title_my": "အင်တာနက် တိုက်ခိုက်မှု လှိုင်းလုံးများကို အစိုးရက စုံစမ်းစစ်ဆေးနေပြီး ဝန်ကြီးချုပ်က AI လုံခြုံရေး အစီအမံများကို တိုက်တွန်း",
+   "summary_my": "ဝန်ကြီးချုပ် Anthony Albanese သည် လုံခြုံရေးဖောက်ဖျက်မှုများကို ဆွေးနွေးရန် လာမည့်အပတ်တွင် ပြည်နယ်နှင့် ဖက်ဒရယ်ခေါင်းဆောင်များ၏ အွန်လိုင်းအစည်းအဝေးကို ခေါ်ယူခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+   "published": "2026-12-16T06:40:21Z"
+  },
+  {
+   "id": "a-bb517c465ba123",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
+   "title_my": "အီရတ်နိုင်ငံ al-Awja မြို့သို့ ပြန်လည်ရောက်ရှိလာကြသည့် အိုးမဲ့အိမ်မဲ့ မိသားစုများ",
+   "summary_my": "စစ်ပွဲအလွန် အပျက်အစီးများကြားတွင် al-Awja ဒေသခံများသည် ၎င်းတို့၏ အိမ်များကို ပြန်လည်ဆောက်လုပ်ရန်၊ အမှတ်တရများကို ပြန်လည်ရယူရန်နှင့် မြို့ကို ပြန်လည်ထူထောင်ရန် မျှော်လင့်နေကြသည်။",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss",
+   "published": "2026-12-16T06:25:22Z"
+  },
   {
    "id": "a-6e82a0514e68ae",
    "source": "BBC News",
@@ -2950,56 +3000,6 @@
    "summary_my": "Spotify ၏ Premium Individual, Premium Duo သို့မဟုတ် Premium Family အစီအစဉ် သုံးစွဲသူများသည် တစ်လလျှင် စာအုပ်နားဆင်ချိန် ၁၅ နာရီ ရရှိကြသည်။ ယခုအခါ လစဉ် နောက်ထပ် နာရီ ၃၀ ထပ်တိုးပေးမည့် Audiobooks Plus အစီအစဉ်သစ်ကို Spotify က မိတ်ဆက်လိုက်သည်။",
    "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
    "published": "2026-12-15T14:18:38Z"
-  },
-  {
-   "id": "a-cb6a6205d860e5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "From Cold War to Star Wars: Is space the next battlefield?",
-   "title_my": "စစ်အေးခေတ်မှသည် စတားဝါစ်စ်အထိ - အာကာသသည် နောက်ထပ် စစ်မြေပြင် ဖြစ်လာနိုင်ပါသလား",
-   "summary_my": "အယ်လ်ဂျာဇီးယားမှ ဂျာနယ်လစ် အာမက် ဂိုနင်းက အာကာသပြိုင်ဆိုင်မှုနှင့် ကမ္ဘာ့အပြင်ဘက် အာကာသသည် စစ်မြေပြင်သစ် ဖြစ်လာမည့်အရေးကို လေ့လာသုံးသပ်ထားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/from-cold-war-to-star-wars-is-space-the-next-battlefield?traffic_source=rss",
-   "published": "2026-12-15T14:13:30Z"
-  },
-  {
-   "id": "a-1bce424fd6dde3",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Norwegian Hana wins 21st Antarctic Ice Marathon",
-   "title_my": "၂၁ ကြိမ်မြောက် အန္တာတိတ် ရေခဲပြင် မာရသွန်ပြိုင်ပွဲတွင် နော်ဝေနိုင်ငံသား ရူနီ ဟာနာ အနိုင်ရ",
-   "summary_my": "အပူချိန် အနီးစပ်ဆုံး -၁၇ ဒီဂရီဆဲလ်စီးရပ်စ်ရှိသော ၂၁ ကြိမ်မြောက် အန္တာတိတ် ရေခဲပြင် မာရသွန်ပြိုင်ပွဲတွင် နော်ဝေနိုင်ငံသား ရူနီ ဟာနာက ၃ နာရီ ၁၅ မိနစ် ၄၁ စက္ကန့်ဖြင့် အမျိုးသားဆုကို ရရှိသွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/athletics/videos/cm894zyzz5jvo",
-   "published": "2026-12-15T14:11:31Z"
-  },
-  {
-   "id": "a-f90918d3a3edb5",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-   "title_my": "ဝေလ၏ ကာဗွန်ထုတ်လွှတ်မှုကင်းစင်ရေး အစီအစဉ်သည် စိန်ခေါ်မှု၏ အတိုင်းအတာကို ပြသနေကြောင်း ပထမဝန်ကြီး ပြော",
-   "summary_my": "အရေးပေါ် ပူးပေါင်းဆောင်ရွက်မှုနှင့် ရန်ပုံငွေမပါဘဲ ဝေလအနေဖြင့် ကာဗွန်ထုတ်လွှတ်မှုကင်းစင်ရေးကို မလုပ်ဆောင်နိုင်ကြောင်း ပထမဝန်ကြီးက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo",
-   "published": "2026-12-15T14:10:23Z"
-  },
-  {
-   "id": "a-426ee388b72682",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "All you need to know about World Darts Championship",
-   "title_my": "ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှစ်ပြိုင်ပွဲအကြောင်း သိထားသင့်သည်များ",
-   "summary_my": "လန်ဒန်မြို့ Alexandra Palace တွင် ကျင်းပမည့် 2027 ခုနှစ် ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှစ်ပြိုင်ပွဲအတွက် အသေးစိတ်အချက်အလက်များဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o",
-   "published": "2026-12-15T14:09:55Z"
-  },
-  {
-   "id": "a-9f16fcf29bcee2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran hardliners upset after sidelined reformist Khatami calls for change",
-   "title_my": "ပြုပြင်ပြောင်းလဲရေးလိုလားသူ ခါတာမီ၏ တောင်းဆိုမှုကြောင့် အီရန်အစွန်းရောက်များ စိတ်ပျက်",
-   "summary_my": "ပြည်သူများမှာ ပင်ပန်းနွမ်းနယ်နေပြီဖြစ်သော်လည်း အစ္စလာမ္မစ်သမ္မတနိုင်ငံတော်သည် ဆက်လက်တည်ရှိနေရမည်ဟု သမ္မတဟောင်း မိုဟာမက် ခါတာမီက ယုံကြည်ထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change?traffic_source=rss",
-   "published": "2026-12-15T14:07:09Z"
   }
  ]
 }
