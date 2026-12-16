@@ -1,6 +1,176 @@
 {
- "updated": "2026-12-16T16:03:42Z",
+ "updated": "2026-12-16T16:34:01Z",
  "articles": [
+  {
+   "id": "a-10c070fac23cad",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘South Park’ Season 30 Sets 10 Episodes for 2027; Creators Drop ‘South America’ Title Change to ‘Help Skydance’s Push for $6 Billion in Post-Merger Savings’",
+   "title_my": "South Park ရာသီ 30 ကို 2027 ခုနှစ်တွင် အပိုင်း 10 ဖြင့် ထုတ်လွှင့်မည်ဖြစ်ပြီး ဖန်တီးရှင်များက South America အမည်ကို ပြန်လည်ပြောင်းလဲ",
+   "summary_my": "South Park စီးရီးဖန်တီးရှင်များဖြစ်သည့် Matt Stone နှင့် Trey Parker တို့က ရာသီ 29 တွင် အသုံးပြုခဲ့သည့် South America အမည်ကို စွန့်လွှတ်ပြီး ရာသီ 30 အတွက် မူလအမည်သို့ ပြန်လည်ပြောင်းလဲမည်ဟု ကြေညာခဲ့သည်။",
+   "url": "https://variety.com/2026/tv/news/south-park-season-30-2027-south-america-title-change-1236976657/",
+   "published": "2026-12-16T16:30:50Z"
+  },
+  {
+   "id": "a-1706736af8201b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
+   "title_my": "ဆီးရီးယားရှိ ကုလသမဂ္ဂစခန်းကို အစ္စရေးတို့ ပစ်ခတ်မှုကြောင့် ငြိမ်းချမ်းရေးတပ်ဖွဲ့ဝင်များ သေဆုံး၊ ဒဏ်ရာရ",
+   "summary_my": "အစ္စရေးစစ်တပ်က ငြိမ်းချမ်းရေးတပ်ဖွဲ့ဝင်များကို ပစ်ခတ်မိခြင်းမှာ မတော်တဆဖြစ်ကြောင်း ပြောကြားခဲ့ပြီး ကုလသမဂ္ဂက သေဆုံးမှုနှင့် ဒဏ်ရာရမှုများကို အတည်ပြုကာ စုံစမ်းစစ်ဆေးမှုများ ပြုလုပ်နေသည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+   "published": "2026-12-16T16:20:50Z"
+  },
+  {
+   "id": "a-cb86db1b37f8ef",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Can the government, and billions of dollars, make flying safer and more efficient?",
+   "title_my": "အစိုးရနှင့် ဒေါ်လာဘီလီယံပေါင်းများစွာဖြင့် လေကြောင်းခရီးစဉ်များကို ပိုမိုဘေးကင်းပြီး ထိရောက်မှုရှိအောင် လုပ်ဆောင်နိုင်မည်လား",
+   "summary_my": "အမေရိကန်သယ်ယူပို့ဆောင်ရေးဌာနက အမျိုးသားလေကြောင်းစနစ်ကို ပြန်လည်တည်ဆောက်ရန်နှင့် ပိုမိုမြန်ဆန်ပြီး ကြံ့ခိုင်မှုရှိစေရန်အတွက် ကွန်ဂရက်လွှတ်တော်ထံမှ ဒေါ်လာ 50.1 ဘီလီယံ တောင်းခံထားသည်။",
+   "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+   "published": "2026-12-16T16:20:01Z"
+  },
+  {
+   "id": "a-865995c9885b73",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Inside Dragons: Welsh rugby's great contradiction",
+   "title_my": "Dragons အသင်းအတွင်းပိုင်း - ဝေလနိုင်ငံ၏ ရပ်ဘီအားကစားဆိုင်ရာ ရှုပ်ထွေးမှုများ",
+   "summary_my": "Scrum V အဖွဲ့သည် Dragons အသင်း၏ လျှို့ဝှက်ချက်များကို ရှာဖွေဖော်ထုတ်ရန် ခရီးတစ်ခု စတင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr3eglljlvkdo",
+   "published": "2026-12-16T16:17:42Z"
+  },
+  {
+   "id": "a-9d4c579ec03233",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+   "title_my": "ဂျေရုဆလင်နေ့စဉ်သတင်း - ဂါဇာရှိ မိန်းကလေးကျောင်းအနီးတွင် အစ္စရေးတို့ တိုက်ခိုက်",
+   "summary_my": "အစ္စရေးတို့၏ တိုက်ခိုက်မှုတစ်ခုသည် ဂါဇာရှိ မိန်းကလေးကျောင်းအပြင်ဘက်ရှိ ပရဟိတမီးဖိုချောင်တစ်ခုကို ထိမှန်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+   "published": "2026-12-16T16:15:23Z"
+  },
+  {
+   "id": "a-aad7830d080d41",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "International coalition appeals to church leaders to act on Palestine",
+   "title_my": "နိုင်ငံတကာမဟာမိတ်အဖွဲ့က ပါလက်စတိုင်းအရေးတွင် ပါဝင်ဆောင်ရွက်ရန် ဘာသာရေးခေါင်းဆောင်များကို တိုက်တွန်း",
+   "summary_my": "ကက်သလစ်ဘုန်းတော်ကြီး 2,600 ကျော်ပါဝင်သည့် အဆိုပါမဟာမိတ်အဖွဲ့က အစ္စရေးအပေါ် လက်နက်တင်ပို့မှုပိတ်ပင်ရန် ထောက်ခံပေးဖို့ တောင်းဆိုထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
+   "published": "2026-12-16T16:14:11Z"
+  },
+  {
+   "id": "a-487ae5ac0bbf2a",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Landman’ Reveals Season 3 First-Look Photos, Oil Industry Drama to Return in Early 2027",
+   "title_my": "Landman ရာသီ 3 ၏ ပထမဆုံးပုံရိပ်များကို ထုတ်ဖော်ပြသပြီး 2027 အစောပိုင်းတွင် ပြန်လည်ပြသမည်",
+   "summary_my": "Paramount+ က Landman ရာသီ 3 အတွက် ပုံရိပ်အသစ်များကို ထုတ်ဖော်ပြသခဲ့ပြီး Billy Bob Thornton၊ Demi Moore အစရှိသည့် သရုပ်ဆောင်များ ပြန်လည်ပါဝင်လာမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/news/landman-season-3-first-look-2027-1236976626/",
+   "published": "2026-12-16T16:12:20Z"
+  },
+  {
+   "id": "a-8e157356fc8a72",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Galaxy discovery casts light on how stars form",
+   "title_my": "ကြယ်များ မည်သို့ဖြစ်ပေါ်လာသည်ကို ဖော်ပြပေးသည့် ဂလက်ဆီအသစ် ရှာဖွေတွေ့ရှိ",
+   "summary_my": "သုတေသီများက ဤရှာဖွေတွေ့ရှိမှုကြောင့် စကြဝဠာ၏ ပထမဆုံး ပေါက်ကွဲမှုများ၏ သက်သေအထောက်အထားများပါရှိသည့် ဓာတ်ငွေ့များကို လေ့လာနိုင်မည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko",
+   "published": "2026-12-16T16:10:04Z"
+  },
+  {
+   "id": "a-62242862be49f6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "What does the new BBC funding plan mean for you?",
+   "title_my": "BBC ၏ ရန်ပုံငွေအစီအစဉ်သစ်သည် သင့်အတွက် ဘာကိုဆိုလိုသနည်း။",
+   "summary_my": "BBC ၏ Royal Charter အသစ် စတင်မည့် 2028 ခုနှစ် အစပိုင်းတွင် အဆိုပြုထားသော အပြောင်းအလဲများ စတင်သက်ရောက်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o",
+   "published": "2026-12-16T16:00:47Z"
+  },
+  {
+   "id": "a-ea9c1cdec2ad44",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "NBCU Plans to Help Advertisers Travel With Content Going Viral",
+   "title_my": "NBCU သည် ကြော်ငြာရှင်များအတွက် ဗိုင်းရပ်စ်ဖြစ်နေသော အကြောင်းအရာများနှင့်အတူ ကြော်ငြာများပါဝင်နိုင်ရန် စီစဉ်နေ",
+   "summary_my": "NBCUniversal သည် ရုပ်သံအစီအစဉ်များတွင် ကြော်ငြာများထည့်သွင်းရောင်းချရာ၌ နှစ်ပေါင်းများစွာ အတွေ့အကြုံရှိခဲ့ပြီး ယခုအခါ ထိုကြော်ငြာများကို အခြားနေရာများသို့ပါ တိုးချဲ့ရန် ကြိုးပမ်းနေသည်။ ကုမ္ပဏီသည် စျေးကွက်ရှာဖွေသူများအနေဖြင့် NBCU ၏ လူကြိုက်များနေသော ဗီဒီယိုအကြောင်းအရာများနှင့်အတူ ကြော်ငြာများ ထည့်သွင်းနိုင်မည့် “viral moments” ဟုခေါ်သော စွမ်းဆောင်ချက်သစ်ကို စတင်လိုက်သည်။",
+   "url": "https://variety.com/2026/tv/news/nbcuniversal-advertisers-travel-content-going-viral-1236976255/",
+   "published": "2026-12-16T16:00:00Z"
+  },
+  {
+   "id": "a-2de2425d43fde1",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Myst’ Creator Rand Miller Retires From Cyan; Game Studio Sets Hannah Gamiel as New CEO, Eric A. Anderson as Chief Creative Officer (EXCLUSIVE)",
+   "title_my": "‘Myst’ ဖန်တီးသူ Rand Miller သည် Cyan မှ အနားယူမည်ဖြစ်ပြီး ဂိမ်းစတူဒီယိုက Hannah Gamiel ကို CEO အသစ်အဖြစ် ခန့်အပ်",
+   "summary_my": "ဆုရရှိထားသော ပဟေဠိစွန့်စားခန်းဂိမ်းများကို ဖန်တီးသည့် Cyan Worlds ဂိမ်းစတူဒီယို၏ ပူးတွဲဖန်တီးသူ Rand Miller သည် ကုမ္ပဏီသက်တမ်း 40 နှစ်ပြည့်ချိန်တွင် CEO ရာထူးမှ အနားယူတော့မည်ဖြစ်သည်။ Miller သည် 2027 ခုနှစ် ဇန်နဝါရီ 1 ရက်နေ့တွင် တရားဝင်အနားယူမည်ဖြစ်ပြီး Hannah Gamiel က CEO အဖြစ် ဆက်ခံမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/gaming/news/myst-creator-rand-miller-retires-cyan-worlds-new-ceo-1236975857/",
+   "published": "2026-12-16T16:00:00Z"
+  },
+  {
+   "id": "a-1fea7a4fa25b26",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "CNN, Apple Team Up to Put Bill Weir’s Arctic Documentary on Vision Pro Headsets (EXCLUSIVE)",
+   "title_my": "CNN နှင့် Apple တို့ ပူးပေါင်း၍ Bill Weir ၏ အာတိတ်ဒေသ မှတ်တမ်းရုပ်ရှင်ကို Vision Pro နားကြပ်များတွင် ပြသမည်",
+   "summary_my": "CNN ၏ ရာသီဥတုဆိုင်ရာ အဓိကသတင်းထောက် Bill Weir သည် ကမ္ဘာကြီးပူနွေးလာမှု၏ သက်ရောက်မှုများကို လေ့လာရန် ကမ္ဘာ့နေရာအနှံ့သို့ ခရီးသွားလေ့ရှိသည်။ သူ၏ နောက်ဆုံးစီမံကိန်းကို Apple ၏ Vision Pro နားကြပ်များတွင် ကြည့်ရှုနိုင်ရန် စီစဉ်ထားသည်။",
+   "url": "https://variety.com/2026/tv/news/cnn-apple-vision-pro-bill-weir-arctic-documentary-1236976011/",
+   "published": "2026-12-16T16:00:00Z"
+  },
+  {
+   "id": "a-ebb9974eac922e",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "David Corenswet on Becoming ‘Mr. Irrelevant,’ Navigating DC Drama and Why ‘Man of Tomorrow’ Is Better Than ‘Superman’",
+   "title_my": "‘Mr. Irrelevant’ ဇာတ်ကားအကြောင်း၊ DC ဇာတ်လမ်းများနှင့် ‘Man of Tomorrow’ သည် ‘Superman’ ထက် အဘယ်ကြောင့် ပိုကောင်းသနည်းဆိုသည့်အပေါ် David Corenswet ၏ ပြောကြားချက်",
+   "summary_my": "2025 ခုနှစ်တွင် Corenswet သည် ခရစ္စမတ်နေ့၌ ရုံတင်ပြသမည့် ‘Mr. Irrelevant’ ဇာတ်ကားတွင် New York Giants အသင်းမှ John Tuggle အဖြစ် သရုပ်ဆောင်ရန်အတွက် ခန္ဓာကိုယ်ကို ကြံ့ခိုင်အောင် ပြင်ဆင်ခဲ့ရသည်။ ဤဇာတ်ရုပ်အတွက် Juilliard တွင် လေ့ကျင့်သင်ကြားထားသော ၎င်းအနေဖြင့် ကြိုးပမ်းမှုများစွာ ပြုလုပ်ခဲ့ရသည်။",
+   "url": "https://variety.com/2026/film/features/david-corenswet-mr-irrelevant-superman-man-of-tomorrow-dc-drama-1236975787/",
+   "published": "2026-12-16T16:00:00Z"
+  },
+  {
+   "id": "a-248322cf421f92",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Give Me Some Sugah review – Taraji P Henson is irresistible in uplifting Netflix baking tale",
+   "title_my": "Give Me Some Sugah ရုပ်ရှင်သုံးသပ်ချက် - Netflix ၏ စိတ်ဓာတ်ခွန်အားပေးသည့် မုန့်ဖုတ်လုပ်ငန်းအကြောင်း ရုပ်ရှင်တွင် Taraji P Henson ၏ သရုပ်ဆောင်မှုမှာ အလွန်ကောင်းမွန်",
+   "summary_my": "Netflix ၏ ဤရုပ်ရှင်သည် ချီကာဂိုမြို့တွင် နှစ်ပေါင်း 20 နီးပါး တည်ရှိခဲ့သော မုန့်တိုက်တစ်ခု၏ အမှန်တကယ်ဖြစ်ရပ်မှန်ကို အခြေခံထားသည်။ Taraji P Henson သည် စာရင်းကိုင်တစ်ဦးမှ မုန့်တိုက်ပိုင်ရှင်ဖြစ်လာသည့် Lenore Lindsey အဖြစ် သရုပ်ဆောင်ထားသည်။",
+   "url": "https://www.theguardian.com/culture/2026/dec/16/give-me-some-sugah-netflix-movie-review",
+   "published": "2026-12-16T15:57:22Z"
+  },
+  {
+   "id": "a-1a9100c66d8dee",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US states seek moratorium on AI development without safeguards",
+   "title_my": "အမေရိကန်ပြည်နယ်များက လုံခြုံရေးစည်းမျဉ်းများမရှိဘဲ AI ဖွံ့ဖြိုးတိုးတက်မှုကို ရပ်ဆိုင်းထားရန် တောင်းဆို",
+   "summary_my": "ထိပ်တန်း AI ကုမ္ပဏီများကို တရားစွဲဆိုထားသည့် ပြည်နယ် 4 ခုက စည်းမျဉ်းများ ချမှတ်ပြီးသည်အထိ AI ဖွံ့ဖြိုးတိုးတက်မှုများကို ရပ်ဆိုင်းထားရန် တရားသူကြီးထံ တောင်းဆိုထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+   "published": "2026-12-16T15:55:41Z"
+  },
+  {
+   "id": "a-09e0afba4943c1",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Ramp’s valuation nearly doubles in six months with $3B raise",
+   "title_my": "Ramp သည် ဒေါ်လာ 3 ဘီလီယံ ရန်ပုံငွေရရှိပြီးနောက် ခြောက်လအတွင်း တန်ဖိုးနှစ်ဆနီးပါး တိုးတက်လာ",
+   "summary_my": "Ramp သည် ၎င်း၏ ငွေကြေးဆိုင်ရာ လုပ်ငန်းပလက်ဖောင်းနှင့် AI ကိရိယာများကို တိုးချဲ့ရန်အတွက် ဒေါ်လာ 78 ဘီလီယံတန်ဖိုးရှိသည့် ရန်ပုံငွေ ဒေါ်လာ 3 ဘီလီယံကို ယခုနှစ်အတွင်း တတိယအကြိမ်မြောက် ရှာဖွေနေသည်။",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "published": "2026-12-16T15:54:58Z"
+  },
+  {
+   "id": "a-c5be4c8aab2e40",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Dolly Parton to Receive Posthumous Award Honoring Military and Veteran Support",
+   "title_my": "စစ်မှုထမ်းဟောင်းများကို ကူညီထောက်ပံ့မှုအတွက် Dolly Parton အား ဂုဏ်ပြုဆုချီးမြှင့်မည်",
+   "summary_my": "Air National Guard မှ ဒုတိယဗိုလ်မှူးကြီးအဖြစ် တာဝန်ထမ်းဆောင်ခဲ့ဖူးသည့် Parton ၏ တူမဖြစ်သူက လာမည့်လတွင် ဝါရှင်တန်ဒီစီ၌ ကျင်းပမည့် အခမ်းအနားတွင် သူမကိုယ်စား ဆုကို လက်ခံရယူပေးမည်ဖြစ်သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/dolly-parton-posthumous-honor-military-veteran-support-1235676928/",
+   "published": "2026-12-16T15:54:54Z"
+  },
   {
    "id": "a-0250fa62dbdb43",
    "source": "Variety",
@@ -20,6 +190,16 @@
    "summary_my": "Dundee အသင်း၏ ယာယီနည်းပြ David Longwell က Steven Pressley ၏နေရာတွင် အစားထိုးမည့်သူကို ခန့်အပ်ရန် ရက်သတ္တပတ်များစွာ ကြာနိုင်ကြောင်းနှင့် နည်းပြသစ်ရှာဖွေရာတွင် မိမိကိုယ်တိုင် ပါဝင်သွားမည်ဖြစ်ကြောင်း အတည်ပြုပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o",
    "published": "2026-12-16T15:54:07Z"
+  },
+  {
+   "id": "a-175cc205056eeb",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Young Australian paceman Mahli Beardman bought for $750,000 in IPL auction",
+   "title_my": "ဩစတြေးလျလူငယ်အမြန်ဘောလာ Mahli Beardman ကို IPL လေလံပွဲတွင် ဒေါ်လာ 750,000 ဖြင့် ဝယ်ယူ",
+   "summary_my": "အသက် 21 နှစ်အရွယ်ရှိ ဩစတြေးလျလူငယ်ဘောလာ Mahli Beardman ကို Delhi Capitals အသင်းက ဒေါ်လာ 750,000 ဖြင့် ဝယ်ယူခဲ့သည်။ သူသည် လာမည့် မတ်လတွင် ကျင်းပမည့် IPL ပြိုင်ပွဲ၌ ပွဲဦးထွက်ကစားမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/16/young-australian-paceman-mahli-beardman-bought-for-750000-in-ipl-auction",
+   "published": "2026-12-16T15:51:09Z"
   },
   {
    "id": "a-4f826ba784b34e",
@@ -190,6 +370,16 @@
    "summary_my": "Million Dollar Nannies အစီအစဉ်ကို ထိုင်းနိုင်ငံ၊ ဖူးခက်တွင် ရိုက်ကူးမည့် ဒုတိယရာသီအတွက် သက်တမ်းတိုးလိုက်သည်။ ပထမရာသီကို 2025 ခုနှစ် ဇွန်လတွင် စတင်ပြသခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/tv-news-roundup-dec-14-2026-1236975383/",
    "published": "2026-12-16T15:23:59Z"
+  },
+  {
+   "id": "a-9cc3ca3b63a20c",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Prince William gets royal with it as Aston Villa’s financial woes test his patience",
+   "title_my": "Aston Villa ၏ ငွေကြေးဆိုင်ရာ အခက်အခဲများကြောင့် မင်းသား William စိတ်ရှုပ်ထွေးနေ",
+   "summary_my": "ဗြိတိန်တော်ဝင်မိသားစုဝင်များသည် နိုင်ငံရေးနှင့် စီးပွားရေးဆိုင်ရာ အငြင်းပွားမှုများတွင် ပါဝင်ပတ်သက်ခြင်းမရှိဘဲ ကြားနေရန် မျှော်လင့်ခံထားရသော်လည်း ယခင်ကတည်းက အငြင်းပွားဖွယ်ရာ ကိစ္စရပ်များတွင် ပါဝင်ပတ်သက်မှုများ ရှိခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/16/prince-william-aston-villa-football-daily-newsletter",
+   "published": "2026-12-16T15:19:21Z"
   },
   {
    "id": "a-0649c020686fd4",
@@ -2810,196 +3000,6 @@
    "summary_my": "Sony ရုပ်ရှင်ထုတ်လုပ်ရေး၏ အစီအစဉ်ဇယား အခက်အခဲများကြောင့် Paul King ရိုက်ကူးမည့် Fred Astaire ရုပ်ရှင်ရိုက်ကူးမှုကို 2027 ခုနှစ် ဆောင်းဦးရာသီသို့ ရွှေ့ဆိုင်းလိုက်ကြောင်း Variety မီဒီယာက အတည်ပြုခဲ့သည်။",
    "url": "https://variety.com/2026/film/news/tom-holland-fred-astaire-movie-delays-filming-sony-1236976014/",
    "published": "2026-12-15T22:27:47Z"
-  },
-  {
-   "id": "a-ccf0d22153c85d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
-   "title_my": "Erdogan ၏ Turkiye သည် F-35 တိုက်လေယာဉ်များကို နောက်ဆုံးတွင် ရရှိတော့မည်ဟု Trump ပြောကြား၊ G20 တွင် မည်သည့်အရာများ ပြောင်းလဲသွားသနည်း။",
-   "summary_my": "သူ၏ ပထမသက်တမ်း ဆုံးဖြတ်ချက်ကို ပြောင်းပြန်လှန်လိုက်ပြီး Ankara သည် F-35 နှင့် F-16 တိုက်လေယာဉ်များကို 'အမြန်ဆုံး' ရရှိမည်ဟု G20 တွင် Trump က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
-   "published": "2026-12-15T22:23:41Z"
-  },
-  {
-   "id": "a-ccd10e6c1c12db",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Survivor 51’: Jeff Probst on What the ‘Open Era’ Really Means, Lewis’ Coin Flip Controversy and Why ‘Women Are Voting Women Out’",
-   "title_my": "Survivor 51: Open Era ခေတ်သစ်၊ အငြင်းပွားဖွယ် အကြွေစေ့လှန်ခြင်းနှင့် အမျိုးသမီးများအကြောင်း Jeff Probst ၏ ပြောကြားချက်",
-   "summary_my": "Open Era ခေတ်သစ်၏ ပထမဆုံးအပိုင်းသည် ဗုဒ္ဓဟူးနေ့ညတွင် ပြီးဆုံးမည်ဖြစ်သည်။ Survivor 51 ဖိုင်နယ်တွင် နောက်ဆုံးကျန်ရှိသူ 5 ဦးက ဒေါ်လာ 1 သန်းဆုအတွက် နောက်ဆုံးအကြိမ် ယှဉ်ပြိုင်ကြမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/survivor-51-jeff-probst-finale-open-era-coin-flip-controversy-1236974654/",
-   "published": "2026-12-15T22:07:26Z"
-  },
-  {
-   "id": "a-c14593e0dd5f6b",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Oscar Predictions: The State of the Race After Shortlists in All 24 Categories",
-   "title_my": "အော်စကာဆု ခန့်မှန်းချက်များ: ကဏ္ဍ 24 ခုစလုံးအတွက် လူစာရင်းများ ထွက်ပေါ်လာပြီးနောက် ပြိုင်ပွဲအခြေအနေ",
-   "summary_my": "Variety အဖွဲ့၏ ဆုပေးပွဲဆိုင်ရာ ကဏ္ဍတွင် రాမည့် အော်စကာ၊ အမ်မီ၊ ဂရမ်မီနှင့် တိုနီဆုပေးပွဲများအတွက် တရားဝင် ခန့်မှန်းချက်များကို ဖော်ပြထားသည်။ ဤခန့်မှန်းချက်စာမျက်နှာများက လက်ရှိပြိုင်ပွဲ ရပ်တည်ချက်များကို ပြသနေသည်။",
-   "url": "https://variety.com/lists/2027-oscars-predictions/",
-   "published": "2026-12-15T22:05:00Z"
-  },
-  {
-   "id": "a-903165c11ce0ef",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US immigration agent who shot Alex Pretti charged with second-degree murder",
-   "title_my": "Alex Pretti ကို ပစ်ခတ်ခဲ့သော အမေရိကန် လူဝင်မှုကြီးကြပ်ရေး အေးဂျင့်အား ဒုတိယတန်း လူသတ်မှုဖြင့် တရားစွဲဆို",
-   "summary_my": "အသက် 44 နှစ်အရွယ် Jesus Ochoa သည် လူဝင်မှုကြီးကြပ်ရေး အေးဂျင့်များကို စောင့်ကြည့်နေသည့် သူနာပြု Alex Pretti ကို 8 ချက်တိတိ ပစ်ခတ်ခဲ့သည်ဟု စွပ်စွဲခံထားရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
-   "published": "2026-12-15T22:03:24Z"
-  },
-  {
-   "id": "a-8f3649124c456d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
-   "title_my": "ဟယ်ရီနှင့် မီဂန်တို့က Archie နှင့် Lilibet တို့ပါဝင်သည့် နေအိမ်မှ ခရစ္စမတ်ကတ်ပြားကို မျှဝေ",
-   "summary_my": "စုံတွဲ၏ မင်္ဂလာဆောင် ဓာတ်ပုံဆရာ Chris Allerton က ယူကေရှိ ၎င်းတို့၏ နေအိမ်သစ်တွင် ခရစ္စမတ် ဓာတ်ပုံကို ရိုက်ကူးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o",
-   "published": "2026-12-15T22:01:19Z"
-  },
-  {
-   "id": "a-4a69a7612ef628",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Residents return to wrecked homes after deadly Serbia factory blast",
-   "title_my": "ဆားဘီးယား စက်ရုံ ပေါက်ကွဲမှု အပါအဝင် လူသေဆုံးမှုများ ဖြစ်ပွားပြီးနောက် ဒေသခံများ ပျက်စီးသွားသော နေအိမ်များဆီသို့ ပြန်လည်ရောက်ရှိ",
-   "summary_my": "ဆားဘီးယားနိုင်ငံ Baric မြို့ရှိ စက်ရုံတစ်ရုံ ပေါက်ကွဲမှုကြောင့် လူ ၁၄ ဦးထက်မနည်း သေဆုံးခဲ့ပြီးနောက် ဒေသခံများ ပျက်စီးသွားသော နေအိမ်များဆီသို့ ပြန်လည်ရောက်ရှိလာကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
-   "published": "2026-12-15T22:00:42Z"
-  },
-  {
-   "id": "a-598232b93d4210",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Cherki runs show as Manchester City rout 10-man Bradford to reach semis",
-   "title_my": "Manchester City က Bradford အသင်းကို အနိုင်ယူပြီး ဆီမီးဖိုင်နယ်သို့ တက်ရောက်",
-   "summary_my": "Carabao Cup ပြိုင်ပွဲတွင် တတိယတန်းကလပ် Bradford အသင်းသည် Manchester City နှင့် ယှဉ်ပြိုင်ကစားခဲ့သော်လည်း ပထမပိုင်း မိနစ်ပိုင်းအတွင်းမှာပင် ဂိုးပေးခဲ့ရပြီး ရှုံးနိမ့်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
-   "published": "2026-12-15T22:00:26Z"
-  },
-  {
-   "id": "a-4db58f8df4e2bf",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
-   "title_my": "West Ham ပူးတွဲပိုင်ရှင် David Sullivan အမျိုးသမီး 12 ဦး၏ လိင်ပိုင်းဆိုင်ရာ မူမမှန်မှု စွပ်စွဲချက်အသစ်များနှင့် ရင်ဆိုင်နေရ",
-   "summary_my": "အဆိုပါ အမျိုးသမီးများက ဘီလီယံနာ စီးပွားရေးလုပ်ငန်းရှင်ကို လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားလုပ်မှုနှင့် အမြတ်ထုတ်မှုတို့ဖြင့် စွပ်စွဲထားသော်လည်း ၎င်းက ငြင်းဆိုထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo",
-   "published": "2026-12-15T22:00:03Z"
-  },
-  {
-   "id": "a-f430f2523789a3",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Swansea City stronger after Matos departure - Gorringe",
-   "title_my": "Matos ထွက်ခွာသွားပြီးနောက် Swansea City ပိုမိုအားကောင်းလာဟု Gorringe ပြောကြား",
-   "summary_my": "Matos ထွက်ခွာသွားပြီးနောက် Swansea City အသင်း ပိုမိုအားကောင်းလာကြောင်း Gorringe က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o",
-   "published": "2026-12-15T21:57:54Z"
-  },
-  {
-   "id": "a-07eee7db57c0fd",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Linfield and Reds reach BetMcLean Cup semi-finals",
-   "title_my": "Linfield နှင့် Reds တို့ BetMcLean Cup ဆီမီးဖိုင်နယ်သို့ တက်ရောက်",
-   "summary_my": "လက်ရှိချန်ပီယံ Linfield အသင်းသည် Ballymena United ကို 1-0 ဖြင့် အနိုင်ယူကာ BetMcLean Cup ဆီမီးဖိုင်နယ်သို့ တက်ရောက်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwkgmjd37nmxo",
-   "published": "2026-12-15T21:49:45Z"
-  },
-  {
-   "id": "a-0f5437af4e7038",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
-   "title_my": "မားဇ်- ယူကရိန်းငြိမ်းချမ်းရေးဆွေးနွေးပွဲများတွင် ရုရှားအပေါ် ဖိအားပေးမှု ဆက်လက်လုပ်ဆောင်မည်",
-   "summary_my": "ဂျာမနီဝန်ကြီးချုပ် ဖရီဒရစ် မားဇ်သည် မိုင်ယာမီမြို့တွင် ကျင်းပသည့် G20 ထိပ်သီးအစည်းအဝေး၌ ရုရှားသမ္မတ ဗလာဒီမာ ပူတင်ကို ပြင်းထန်စွာ ဝေဖန်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
-   "published": "2026-12-15T21:45:45Z"
-  },
-  {
-   "id": "a-940236a6ee9b6f",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Gemini’s computer use is now free on Mac",
-   "title_my": "Gemini ၏ ကွန်ပျူတာအသုံးပြုနိုင်သည့်စနစ်ကို Mac တွင် အခမဲ့အသုံးပြုနိုင်ပြီ",
-   "summary_my": "macOS Gemini app တွင် ကွန်ပျူတာအသုံးပြုနိုင်သည့်စနစ်ကို အခမဲ့ရရှိနိုင်ပြီဖြစ်၍ ပျင်းစရာကောင်းသော သို့မဟုတ် ထပ်ခါတလဲလဲလုပ်ရသည့် အလုပ်များကို Gemini ဖြင့် လုပ်ဆောင်နိုင်ပြီဟု Google က ပြောကြားသည်။ ၎င်းကို နောက်ခံဝင်းဒိုးတွင် အသုံးပြုနိုင်ပြီး chat မှတစ်ဆင့် တိုက်ရိုက်ကြည့်ရှုနိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "published": "2026-12-15T21:45:14Z"
-  },
-  {
-   "id": "a-9a44930583e208",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Who’s in control of the Strait of Hormuz?",
-   "title_my": "Hormuz ရေလက်ကြားကို မည်သူက ထိန်းချုပ်ထားသနည်း",
-   "summary_my": "အီရန်နှင့် အမေရိကန် နှစ်နိုင်ငံစလုံးက အဆိုပါ မဟာဗျူဟာမြောက် ရေလမ်းကြောင်းကို ၎င်းတို့က ထိန်းချုပ်ထားကြောင်း ပြောကြားထားသည်။",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
-   "published": "2026-12-15T21:36:53Z"
-  },
-  {
-   "id": "a-73bb0f4ec4c8b5",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Galileo’ Musical to Close After Five Weeks on Broadway",
-   "title_my": "Broadway တွင် ၅ ပတ်ကြာပြသခဲ့သည့် 'Galileo' ဂီတပြဇာတ် ရပ်နားတော့မည်",
-   "summary_my": "နက္ခတ္တဗေဒပညာရှင်အကြောင်း ရိုက်ကူးထားသည့် Galileo ရော့ခ်ဂီတပြဇာတ်သည် Broadway တွင် မျှော်လင့်ထားသည်ထက် ပိုမိုတိုတောင်းသောအချိန်အတွင်း ပြသပြီးနောက် ရပ်နားတော့မည်ဖြစ်သည်။ Shubert Theater တွင် ပြသခဲ့သည့် အဆိုပါပြဇာတ်သည် ဇန်နဝါရီ 10 ရက်နေ့တွင် နောက်ဆုံးပြသမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/legit/news/broadways-galileo-musical-closing-five-weeks-1236975845/",
-   "published": "2026-12-15T21:34:48Z"
-  },
-  {
-   "id": "a-43f118581d7a13",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "title_my": "Nvidia သည် ၎င်း၏ ပထမဆုံး open weight ဆုံးဖြတ်ချက်ချသည့် မော်ဒယ်ဖြင့် Jev ကို စိန်ခေါ်",
-   "summary_my": "ကမ္ဘာတစ်ဝန်းက Nvidia CEO ၏ အခြေအနေကို စောင့်ကြည့်နေကြသော်လည်း ကုမ္ပဏီဝန်ထမ်းများကမူ ၎င်းတို့၏ ပထမဆုံး ဆုံးဖြတ်ချက်ချသည့် မော်ဒယ်အပါအဝင် ထုတ်ကုန်အသစ်များကို ဆက်လက်ထုတ်လုပ်နေဆဲဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "published": "2026-12-15T21:34:10Z"
-  },
-  {
-   "id": "a-41466da8dacc45",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-   "title_my": "ဆူဒန်စစ်ပွဲသည် အာဖရိကဦးချိုဒေသသို့ ကူးစက်နိုင်ပါသလား",
-   "summary_my": "ဆူဒန်နယ်စပ်တွင် RSF တပ်ဖွဲ့များ စုစည်းနေခြင်းကို အီသီယိုးပီးယားက ကူညီပေးနေသည်ဟု ဆူဒန်က စွပ်စွဲထားပြီး အီဂျစ်ကလည်း ၎င်းတို့၏ လုံခြုံရေးအတွက် စိုးရိမ်ကြောင်း သတိပေးထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
-   "published": "2026-12-15T21:24:55Z"
-  },
-  {
-   "id": "a-d20685a2464a6e",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together",
-   "title_my": "ဘရစ်တနီစပီးယား၏ ကိုယ်ဝန်ဖျက်ချမှုသည် ၎င်းတို့နှစ်ဦး တိုင်ပင်ဆုံးဖြတ်ခဲ့ခြင်းဖြစ်ကြောင်း ဂျပ်စတင်တင်ဘာလိတ် ပြောကြား",
-   "summary_my": "Timberlake မှတ်တမ်းရုပ်ရှင်စီးရီးအသစ်ကြောင့် လွန်ခဲ့သောနှစ် 20 က ၎င်းတို့စုံတွဲ၏ ဆက်ဆံရေးသည် သတင်းများတွင် ပြန်လည်ပါလာခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-1235676394/",
-   "published": "2026-12-15T21:24:23Z"
-  },
-  {
-   "id": "a-bd4216669ea58a",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
-   "title_my": "ကုန်ကျစရိတ်များကို လျှော့ချနေစဉ် UnitedHealth က 2027 ခုနှစ်အတွက် ရောနှောပါဝင်နေသော ရှုမြင်သုံးသပ်ချက်ကို ထုတ်ပြန်",
-   "summary_my": "UnitedHealth သည် ဗုဒ္ဓဟူးနေ့တွင် ကျင်းပမည့် ရင်းနှီးမြှုပ်နှံသူများနေ့ မတိုင်မီ 2027 ခုနှစ်အတွက် မျှော်မှန်းချက်ကို ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-   "published": "2026-12-15T21:23:39Z"
-  },
-  {
-   "id": "a-5e4e136d70bb23",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NBA trade deadline: Every player eligible to be moved in 2026-27",
-   "title_my": "NBA ကစားသမားလဲလှယ်ခွင့် ကုန်ဆုံးရက် - 2026-27 တွင် လဲလှယ်ရန် အရည်အချင်းပြည့်မီသော ကစားသမားအားလုံး",
-   "summary_my": "NBA ကစားသမားလဲလှယ်သည့် ရာသီရောက်ရှိလာပြီဖြစ်ရာ လဲလှယ်၍ရနိုင်ပြီး လဲလှယ်၍မရနိုင်သော ကစားသမားအားလုံးကို ဖော်ပြထားပါသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams",
-   "published": "2026-12-15T21:21:21Z"
   }
  ]
 }
