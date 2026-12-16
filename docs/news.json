@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-15T23:31:40Z",
+ "updated": "2026-12-16T00:02:23Z",
  "articles": [
+  {
+   "id": "a-0f6e676c9536cc",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Cummins to miss second NZ Test through injury",
+   "title_my": "ဒဏ်ရာကြောင့် ဇယားသစ် နယူးဇီလန်နှင့် ဒုတိယမြောက် စမ်းသပ်ပွဲကို ကာမင်စ် လွဲချော်မည်",
+   "summary_my": "ဩစတြေးလျအသင်းခေါင်းဆောင် प्याတ် ကာမင်စ်သည် ပုခုံးဒဏ်ရာကြောင့် နယူးဇီလန်အသင်းနှင့် ကစားမည့် ဒုတိယမြောက် စမ်းသပ်ပွဲမှ အနားယူရမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo",
+   "published": "2026-12-15T23:54:33Z"
+  },
+  {
+   "id": "a-244b9197c2f15e",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "title_my": "ကြီးမားသော နည်းပညာရပ်တန့်မှုသည် AI ဖြင့် ဆောင်ရွက်သော ဆိုက်ဘာတိုက်ခိုက်မှုများကြောင့်ဖြစ်ကြောင်း Allstate ဝန်ခံ",
+   "summary_my": "အဆိုပါ အာမခံကုမ္ပဏီကြီးက ဖြစ်ရပ်၏ အတိုင်းအတာနှင့် သက်ရောက်မှုကို ဆက်လက်စုံစမ်းနေဆဲဖြစ်ကြောင်း ပြောကြားခဲ့သော်လည်း သိသာထင်ရှားသော ငွေကြေးဆိုင်ရာ ထိခိုက်မှုမျိုး ရှိလာမည်မဟုတ်ဟု အခိုင်အမာဆိုသည်။",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "published": "2026-12-15T23:48:41Z"
+  },
+  {
+   "id": "a-e3667b2c987dde",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Protesters target British company with links to Israeli arms firm",
+   "title_my": "အစ္စရေးလက်နက်ကုမ္ပဏီနှင့် ဆက်နွှယ်နေသော ဗြိတိသုလုကုမ္ပဏီကို ဆန္ဒပြသူများ ပစ်မှတ်ထား",
+   "summary_my": "TT Electronics ကုမ္ပဏီ၏ ရုံးခန်းကို ဆန္ဒပြသူများက ပြတင်းပေါက်များ ရိုက်ခွဲကာ ဆေးဖြန်းခဲ့ပြီး အဆိုပါကုမ္ပဏီသည် Elbit Systems နှင့် ဆက်နွှယ်မှုကို ဆန့်ကျင်ကြခြင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
+   "published": "2026-12-15T23:38:09Z"
+  },
+  {
+   "id": "a-7bb051d5bf714a",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "title_my": "OpenAI ၏ ဘေးကင်းရေး စစ်ဆေးသူများထဲမှ တစ်ခုဖြစ်သော Goodfire သည် တန်ဖိုး USD 2.1 ဘီလီယံဖြင့် USD 200M ရန်ပုံငွေ ရှာဖွေတွေ့ရှိ",
+   "summary_my": "2024 ခုနှစ်တွင် စတင်တည်ထောင်ခဲ့သော Goodfire သည် OpenAI ဖန်တီးထားသော အစွမ်းထက်သော မော်ဒယ်များကို ပိုမိုနားလည်ရန်နှင့် ထိန်းချုပ်ရန် ကူညီပေးရန် OpenAI က ငှားရမ်းခဲ့သည့် ကုမ္ပဏီအနည်းငယ်ထဲမှ တစ်ခုဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "published": "2026-12-15T23:35:00Z"
+  },
+  {
+   "id": "a-33bebbd34f6555",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "FDA approves unproven blood test for multiple cancers; experts wary",
+   "title_my": "ကင်ဆာအမျိုးမျိုးအတွက် သက်သေမပြနိုင်သေးသော သွေးစစ်ဆေးမှုကို FDA အတည်ပြု၊ ကျွမ်းကျင်သူများ သတိထားနေ",
+   "summary_my": "USD 800 တန်ဖိုးရှိသော အဆိုပါ စစ်ဆေးမှုသည် စိုးရိမ်ဖွယ်ရာ မှားယွင်းသော အပြုသဘောဆောင်မှုများနှင့် အန္တရာယ်ရှိသော မှားယွင်းသော အငြင်းပွားမှုများနှင့် ပတ်သက်၍ စိုးရိမ်မှုများ မြင့်တက်စေသည်။",
+   "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+   "published": "2026-12-15T23:33:33Z"
+  },
+  {
+   "id": "a-191f26a30fcda6",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
+   "title_my": "ကိုပါဒယ်ရေးပွဲစဉ်သို့ အသွားတွင် ရီးရဲလ်ဇာရာဂိုဇာပရိသတ်များ၏ တိုက်ခိုက်ခြင်းကို ခံရသော ဘာစီလိုနာ ဘတ်စ်ကား",
+   "summary_my": "ဘာစီလိုနာအသင်း၏ ဘတ်စ်ကားသည် ကိုပါဒယ်ရေးပွဲစဉ်သို့ သွားရောက်စဉ် ပရိသတ်များက ကျောက်ခဲများဖြင့် ပစ်ပေါက်ပြီး ပြတင်းပေါက်များကို ရိုက်ခွဲခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
+   "published": "2026-12-15T23:32:39Z"
+  },
+  {
+   "id": "a-f9042e025da83e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "EU seeks ban on AI use to discipline, fire employees",
+   "title_my": "ဝန်ထမ်းများကို အရေးယူရန်နှင့် အလုပ်ထုတ်ရန် AI အသုံးပြုမှုကို ပိတ်ပင်ရန် EU တောင်းဆို",
+   "summary_my": "ဥရောပသမဂ္ဂတစ်ဝန်းရှိ အလုပ်ခွင်များမှ ဝန်ထမ်းများ၏ အလုပ်နှင့် အဆက်အသွယ်ဖြတ်ခွင့်ကိုလည်း အဆိုပါအဖွဲ့က အဆိုပြုလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+   "published": "2026-12-15T23:29:56Z"
+  },
+  {
+   "id": "a-40444409dd5f64",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: 'Feathers fly at G20' and 'Plan to save the BBC'",
+   "title_my": "သတင်းစာများ - 'G20 တွင် ငြင်းခုံမှုများ ဖြစ်ပွား' နှင့် 'BBC ကို ကယ်တင်ရန် အစီအစဉ်'",
+   "summary_my": "G20 တင်းမာမှုများနှင့် BBC ရန်ပုံငွေ အစီအစဉ်များသည် ဗုဒ္ဓဟူးနေ့ သတင်းစာများ၏ ထိပ်တန်းသတင်းများ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmpdwg96043xo",
+   "published": "2026-12-15T23:26:41Z"
+  },
+  {
+   "id": "a-b419fb7c4f0331",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ukraine, AI, energy security dominate final day of G20 discussions",
+   "title_my": "ယူကရိန်း၊ AI နှင့် စွမ်းအင်လုံခြုံရေးတို့ G20 ဆွေးနွေးပွဲ၏ နောက်ဆုံးရက်တွင် အဓိကလွှမ်းမိုး",
+   "summary_my": "ကမ္ဘာ့ခေါင်းဆောင်များ၏ နှစ်ရက်တာအစည်းအဝေးသို့ တက်ရောက်ခွင့်မရခဲ့သော်လည်း ယူကရိန်းအရေးသည် G20 ထိပ်သီးဆွေးနွေးပွဲ၏ အဓိကအာရုံစိုက်ရာ ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+   "published": "2026-12-15T23:24:19Z"
+  },
   {
    "id": "a-40fc3e3b5668ea",
    "source": "Variety",
@@ -10,6 +100,16 @@
    "summary_my": "So.Gay သည် ၎င်း၏လမ်းပေါ်အင်တာဗิวအစီအစဉ် Gay Street ၏ Season 2 ကို စတင်လိုက်ပြီဖြစ်သည်။ ဤအစီအစဉ်ကို So.Gay ၏ အကြီးတန်းဘရန်းမန်နေဂျာ Ethan Dancyger က လက်ခံကျင်းပပေးပြီး LGBTQ+ ဖန်တီးရှင်အသစ်များကို အင်တာဗิวလုပ်ထားသည်။",
    "url": "https://variety.com/2026/digital/columns/so-gay-season-2-gay-street-1236976002/",
    "published": "2026-12-15T23:23:32Z"
+  },
+  {
+   "id": "a-c6fc2f88f6f69e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+   "title_my": "ဂါဇာ πολιορκမှု ရုပ်သိမ်းရန်နှင့် အခြေချနေထိုင်သူများ၏ အကြမ်းဖက်မှုကို ရပ်တန့်ရန် ပါလက်စတိုင်း ဒုသဟတ္တ တိုက်တွန်း",
+   "summary_my": "ပါလက်စတိုင်း ဒုသမ္မတ ဟူစိန် အယ်လ်-ရှိတ်က ဂါဇာသို့ အကူအညီများ ပေးပို့ခွင့်ပြုရန်နှင့် အခြေချနေထိုင်သူများ၏ အကြမ်းဖက်မှုကို ရပ်တန့်ရန် အစ္စရေးကို တိုက်တွန်းခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
+   "published": "2026-12-15T23:22:31Z"
   },
   {
    "id": "a-8108ab7f610322",
@@ -2900,106 +3000,6 @@
    "summary_my": "လပေါင်းများစွာ ခက်ခဲသော ဆွေးနွေးမှုများ ပြုလုပ်ခဲ့ပြီးနောက် နယူးဒေလီနှင့် ဝါရှင်တန်တို့သည် ကြားဖြတ်ကုန်သွယ်ရေး သဘောတူညီချက်ကို ရရှိခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
    "published": "2026-12-15T11:15:33Z"
-  },
-  {
-   "id": "a-7e47ca38245c3e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Massive search operation for 50 miners after explosion in West Bengal",
-   "title_my": "ကြည့်ရှုရန် - အနောက်ဘင်္ဂလားပြည်နယ်တွင် ပေါက်ကွဲမှုဖြစ်ပွားပြီးနောက် မိုင်းလုပ်သား ၅၀ ကျော်ကို အကြီးစားရှာဖွေကယ်ဆယ်ရေးလုပ်ဆောင်နေ",
-   "summary_my": "အိန္ဒိယနိုင်ငံ အနောက်ဘင်္ဂလားပြည်နယ်ရှိ ကျောက်မီးသွေးမိုင်းတွင်းတစ်ခုအတွင်း တနင်္ဂာနေ့ညပိုင်းက ပေါက်ကွဲမှုဖြစ်ပွားခဲ့ပြီးနောက် အလုပ်သမားများ ပိတ်မိနေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko",
-   "published": "2026-12-15T11:15:07Z"
-  },
-  {
-   "id": "a-144036530df2f8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "US star Dionne Warwick, 86, announces retirement from performing",
-   "title_my": "အမေရိကန် အဆိုတော် ဒီယွန် ဝါဝစ် အသက် 86 နှစ်တွင် ဂီတဖျော်ဖြေရေးမှ အနားယူကြောင်း ကြေညာ",
-   "summary_my": "စုစုပေါင်း 66 နှစ်နီးပါး ကြာမြင့်ခဲ့သည့် ဂီတခရီးလမ်းအပြီးတွင် သူမ၏ခြေထောက်များ \"အနည်းငယ် ပင်ပန်းလာပြီ\" ဟု ဆိုရှယ်မီဒီယာတွင် ရေးသားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo",
-   "published": "2026-12-15T11:08:09Z"
-  },
-  {
-   "id": "a-54446b7a07d13d",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Car finance compensation payments explained",
-   "title_my": "ကားငွေကြေးဆိုင်ရာ လျော်ကြေးပေးချေမှုများကို ရှင်းပြခြင်း",
-   "summary_my": "ချေးငွေပေးသူများနှင့် အရောင်းကိုယ်စားလှယ်များအကြား ကော်မရှင်သဘောတူညီချက်များကြောင့် သန်းနှင့်ချီသော လူများမှာ လျော်ကြေးရရှိရန် အခွင့်အရေးရှိနိုင်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo",
-   "published": "2026-12-15T11:07:11Z"
-  },
-  {
-   "id": "a-748dbd93819743",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-   "title_my": "ဂျွန်ဆင်၏ ဝေဖန်မှုနောက်ပိုင်း ယူကရိန်းအပေါ် ဗြိတိန်၏ သဘောထားမှာ ပြောင်းလဲခြင်းမရှိဟု ဘန်းဟမ် ပြောကြား",
-   "summary_my": "ဗြိတိန်သည် \"ရုရှားကို မဟာဗျူဟာမြောက် ရှုံးနိမ့်စေရန်\" မလိုလားကြောင်း ဘန်းဟမ်က ပြောကြားခဲ့မှုကို ဝန်ကြီးချုပ် ဘورစ် ဂျွန်ဆင်က ဝေဖန်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o",
-   "published": "2026-12-15T11:06:26Z"
-  },
-  {
-   "id": "a-25f26df0e9212d",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "David Squires on … a football journeyman serving up a Christmas classic",
-   "title_my": "ခရစ္စမတ်လက်ဆောင် ပေးအပ်မည့် ဘောလုံးသမားတစ်ဦးအကြောင်း ဒါဝစ် စကွဲယားစ် ရေးသား",
-   "summary_my": "ဒီနှစ်တွင် သင်တို့သည် လူကောင်းများဖြစ်ခဲ့ကြသဖြင့် ကျွန်ုပ်တို့၏ ကာတွန်းဆရာက ဟယ်ရီ မက်ကာဒီ၏ မကြာသေးမီက အဖြစ်အပျက်များကို တင်ဆက်ပေးလိုက်ပါသည်။",
-   "url": "https://www.theguardian.com/football/picture/2026/dec/15/david-squires-on-a-football-journeyman-serving-up-a-christmas-classic",
-   "published": "2026-12-15T11:06:11Z"
-  },
-  {
-   "id": "a-16e368122cb47b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
-   "title_my": "အစ္စရေး၏ အိုက်ဇန်ကော့အစိုးရသစ်ကို ဆန့်ကျင်ရန် ထောက်ခံသူများကို နက်တန်ယာဟု စည်းရုံး",
-   "summary_my": "ဝန်ကြီးချုပ်ဟောင်းသည် အစ္စရေးအစိုးရသစ်၏ နုနယ်သော အခြေအနေကို တိုက်ခိုက်ရန်အတွက် လမ်းပေါ်ဆန္ဒပြမှုများကို လက်နက်တစ်ခုအဖြစ် အသုံးပြုနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
-   "published": "2026-12-15T11:02:09Z"
-  },
-  {
-   "id": "a-f90918d3a3edb5",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Net zero plan will show 'scale of the challenge' for Wales, says first minister",
-   "title_my": "ကာဗွန်ထုတ်လွှတ်မှု သုညသို့ လျှော့ချရေး အစီအစဉ်သည် වේလ်းအတွက် ကြီးမားသည့် စိန်ခေါ်မှုကို ပြသမည်ဖြစ်ကြောင်း ဝန်ကြီးချုပ်က ပြောကြား",
-   "summary_my": "အရေးပေါ် ပူးပေါင်းဆောင်ရွက်မှုနှင့် ရန်ပုံငွေမပါဘဲ ကာဗွန်ထုတ်လွှတ်မှု သုညသို့ ရောက်ရှိရန် වේလ်းနိုင်ငံအနေဖြင့် မစွမ်းဆောင်နိုင်ဟု ဝန်ကြီးချုပ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo",
-   "published": "2026-12-15T11:02:07Z"
-  },
-  {
-   "id": "a-da69566c1fe627",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Nurses and midwives warned off snooping patient records",
-   "title_my": "လူနာမှတ်တမ်းများကို ခွင့်ပြုချက်မရှိဘဲ မကြည့်ရှုရန် သူနာပြုများနှင့် သားဖွားဆရာမများကို သတိပေး",
-   "summary_my": "လူနာမှတ်တမ်းများကို သင့်လျော်သော အကြောင်းပြချက်မရှိဘဲ ဝင်ရောက်ကြည့်ရှုခြင်းသည် ကျင့်ဝတ်စည်းကမ်းကို တရားဝင် ဖောက်ဖျက်ခြင်းဖြစ်ကြောင်း UK ၏ ကြီးကြပ်ရေးအဖွဲ့က အဓိက အပ်ဒိတ်လုပ်မှုတစ်ခုတွင် သတိပေးထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo",
-   "published": "2026-12-15T11:00:43Z"
-  },
-  {
-   "id": "a-a69554d7cc6bee",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "‘I wanted it to be timeless’: how All I Want for Christmas Is You became a holiday classic",
-   "title_my": "‘All I Want for Christmas Is You’ သီချင်း ဘယ်လိုမျိုး အချိန်မရွေး နားထောင်ကောင်းတဲ့ ခရစ္စမတ်သီချင်း ဖြစ်လာခဲ့သလဲ",
-   "summary_my": "၁၉၉၄ ခုနှစ်က စတင်ထွက်ရှိခဲ့တဲ့ Mariah Carey ရဲ့ ဒီသီချင်းဟာ အမေရိကန်မှာ နံပါတ် ၁ နေရာကို ၂၄ ပတ်မြောက်အဖြစ် ရောက်ရှိနေပါတယ်။ ဟယ်လိုဝင်းပွဲတော်အပြီး နောက်တစ်ရက်မှာပဲ စတိုးဆိုင်တွေမှာ ခရစ္စမတ်သီချင်းတွေ စတင်ဖွင့်လှစ်နေပြီ ဖြစ်ပါတယ်။",
-   "url": "https://www.theguardian.com/music/2026/dec/15/mariah-carey-all-i-want-for-christmas-is-you-holiday-classic",
-   "published": "2026-12-15T11:00:07Z"
-  },
-  {
-   "id": "a-9b92458bed889b",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
-   "title_my": "Shine Fusion သည် ၎င်း၏ ပုံမှန်းမဟုတ်သော ဖျူးရှင်းစွမ်းအင် လမ်းကြောင်းအတွက် ဒေါ်လာ သန်း 300 ကျော် ရန်ပုံငွေ ရရှိခဲ့",
-   "summary_my": "Shine Fusion သည် သရုပ်ပြဓာတ်အားပေးစက်ရုံကို တည်ဆောက်နေခြင်း မရှိသလို မကြာမီ တည်ဆောက်ရန်လည်း အစီအစဉ်မရှိပါ။ သို့သော် ရင်းနှီးမြှုပ်နှံသူများသည် ဖျူးရှင်းစွမ်းအင်ဆိုင်ရာ ၎င်း၏ ချဉ်းကပ်ပုံကို သဘောကျကြသည်။",
-   "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
-   "published": "2026-12-15T11:00:00Z"
   }
  ]
 }
