@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-16T11:34:13Z",
+ "updated": "2026-12-16T12:02:29Z",
  "articles": [
+  {
+   "id": "a-91d0dd82b0c343",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "AI shopping is glitchy, messy, and maybe great for business",
+   "title_my": "AI ဖြင့် ဈေးဝယ်ခြင်းသည် အမှားအယွင်းများပြီး ရှုပ်ထွေးသော်လည်း စီးပွားရေးအတွက် အလားအလာကောင်းနိုင်",
+   "summary_my": "1916 ခုနှစ် စက်တင်ဘာလတွင် Memphis မြို့၌ Piggly Wiggly စတိုးဆိုင် ပထမဆုံးဖွင့်လှစ်စဉ်က ဖောက်သည်များ ကိုယ်တိုင်ပစ္စည်းရွေးချယ်ဝယ်ယူသည့် စနစ်သစ်ကို စတင်မိတ်ဆက်ခဲ့သည်။",
+   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "published": "2026-12-16T12:00:00Z"
+  },
+  {
+   "id": "a-88bb78ab695275",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Detroit can’t hide from Chinese cars forever",
+   "title_my": "Detroit သည် တရုတ်ကားများကို အချိန်အကြာကြီး ရှောင်လွှဲ၍မရနိုင်",
+   "summary_my": "အမေရိကန်အောက်လွှတ်တော်သည် တရုတ်ကားများ တင်သွင်းရောင်းချမှုကို 2042 ခုနှစ်အထိ ပိတ်ပင်သည့် ဥပဒေကြမ်းကို အတည်ပြုခဲ့သည်။ အဆိုပါဥပဒေကြမ်းသည် အထက်လွှတ်တော်တွင် အငြင်းပွားမှုများနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
+   "published": "2026-12-16T12:00:00Z"
+  },
+  {
+   "id": "a-0be3f1fb0a3b22",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Fremantle Sells Jamie Oliver Shows Into Netherlands, Australia (EXCLUSIVE)",
+   "title_my": "Fremantle သည် Jamie Oliver ၏ အစီအစဉ်များကို နယ်သာလန်နှင့် သြစတြေးလျသို့ ရောင်းချ",
+   "summary_my": "Fremantle သည် Jamie Oliver Group နှင့် သဘောတူညီမှုအသစ်အရ နယ်သာလန်နှင့် သြစတြေးလျရှိ ရုပ်သံလွှင့်ဌာနများနှင့် အရောင်းစာချုပ်သစ်များ ချုပ်ဆိုခဲ့သည်။ နယ်သာလန်၏ Talpa ရုပ်သံလိုင်းသည် Jamie Oliver ၏ အစီအစဉ်များကို နှစ်ရှည်ထုတ်လွှင့်ခွင့် ရရှိထားသည်။",
+   "url": "https://variety.com/2026/tv/global/jamie-oliver-fremantle-sales-netherlands-australia-1236976419/",
+   "published": "2026-12-16T12:00:00Z"
+  },
+  {
+   "id": "a-d0ca6836a59458",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Katie Price pays tribute to mum Amy, 74, after her death",
+   "title_my": "Katie Price သည် ကွယ်လွန်သွားသည့် အသက် 74 နှစ်အရွယ် မိခင် Amy အတွက် ဝမ်းနည်းကြောင်း ဖော်ပြ",
+   "summary_my": "Amy Price သည် အဆုတ်ရောဂါဝေဒနာ ခံစားရပြီးနောက် ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo",
+   "published": "2026-12-16T11:57:15Z"
+  },
+  {
+   "id": "a-0e806da2f25994",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Is Christmas more expensive this year?",
+   "title_my": "ယခုနှစ် ခရစ္စမတ်သည် ပို၍ဈေးကြီးနေသလား",
+   "summary_my": "Canterbury ခရစ္စမတ်ဈေးမှ ရောင်းချသူတစ်ဦးက ကုန်ကျစရိတ်များ သိသိသာသာ မြင့်တက်လာကြောင်း ပြောကြားခဲ့သည်။ ဗြိတိန်နိုင်ငံ၏ ငွေကြေးဖောင်းပွမှုနှုန်းသည် နိုဝင်ဘာလအထိ တစ်နှစ်တာကာလအတွင်း 3.6% တွင် ရှိနေကြောင်း အမျိုးသားစာရင်းအင်းရုံးက ထုတ်ပြန်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo",
+   "published": "2026-12-16T11:50:47Z"
+  },
+  {
+   "id": "a-4031eedb6681f9",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Agonising wait' for families of miners trapped in India's West Bengal",
+   "title_my": "အိန္ဒိယနိုင်ငံ West Bengal တွင် ပိတ်မိနေသည့် သတ္တုတွင်းလုပ်သားများ၏ မိသားစုများအတွက် စိတ်မကောင်းစရာ စောင့်ဆိုင်းမှု",
+   "summary_my": "ကယ်ဆယ်ရေးသမားများက ပိတ်မိနေသည့် သတ္တုတွင်းလုပ်သားများထံ ရောက်ရှိရန် ကြိုးပမ်းနေစဉ် BBC ၏ တောင်အာရှသတင်းထောက် Azadeh Moshiri က သတင်းပေးပို့ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o",
+   "published": "2026-12-16T11:44:47Z"
+  },
+  {
+   "id": "a-f638ba99d8b1c2",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Giant cats in Seoul and parkour in Gaza: photos of the day – Wednesday",
+   "title_my": "ဆိုးလ်မြို့မှ ကြောင်ကြီးများနှင့် ဂါဇာမှ ပါကူး (Parkour) ကစားနည်း - ဗုဒ္ဓဟူးနေ့အတွက် ဓာတ်ပုံများ",
+   "summary_my": "The Guardian ၏ ဓာတ်ပုံအယ်ဒီတာများသည် တစ်နေ့တာအတွင်း ကမ္ဘာတစ်ဝန်းမှ ရိုက်ကူးထားသော ဓာတ်ပုံများကို ရွေးချယ်ဖော်ပြထားသည်။",
+   "url": "https://www.theguardian.com/news/gallery/2026/dec/16/giant-cats-in-seoul-and-parkour-in-gaza-photos-of-the-day-wednesday",
+   "published": "2026-12-16T11:37:50Z"
+  },
+  {
+   "id": "a-a1cefaaf315bf5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "How a welfare check by benefits officer uncovered woman's murder",
+   "title_my": "လူမှုဖူလုံရေးအရာရှိ၏ စစ်ဆေးမှုက အမျိုးသမီးတစ်ဦး၏ လူသတ်မှုအား မည်သို့ဖော်ထုတ်ခဲ့သနည်း",
+   "summary_my": "လူသတ်သမား George Gordon သည် Delia McInerney ၏ ပံ့ပိုးကူညီရေးဝန်ထမ်းအဖြစ် ဟန်ဆောင်ခဲ့ရာမှ ဖမ်းဆီးခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kejj4kkko",
+   "published": "2026-12-16T11:37:04Z"
+  },
+  {
+   "id": "a-b8e1746a99ed3b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+   "title_my": "ရုရှား-ယူကရိန်း အကျဉ်းသားလဲလှယ်ပွဲသို့ အမေရိကန်သံတမန်များဖြစ်ကြသည့် Kushner နှင့် Witkoff တို့ တက်ရောက်",
+   "summary_my": "ဗုဒ္ဓဟူးနေ့သည် လက်ရှိဖြစ်ပွားနေသော စစ်ပွဲအတွင်း အကြီးမားဆုံး အကျဉ်းသားလဲလှယ်မှု၏ ဒုတိယမြောက်နေ့ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+   "published": "2026-12-16T11:36:02Z"
+  },
+  {
+   "id": "a-171d46f52ee516",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+   "title_my": "မန်စီးတီးအသင်း၏ ဇန်နဝါရီလအတွင်း ကစားသမားသစ်ခေါ်ယူနိုင်ခြေအပေါ် ပရီးမီးယားလိဂ်ကလပ်များ စိတ်ပျက်",
+   "summary_my": "မန်စီးတီးအသင်းအနေဖြင့် ယခုဇန်နဝါရီလ ကစားသမားဈေးကွက်တွင် အရောင်းအဝယ်ပြုလုပ်နိုင်မည်ဖြစ်သည့်အတွက် အခြားပရီးမီးယားလိဂ်ကလပ်များက စိတ်ပျက်လျက်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po",
+   "published": "2026-12-16T11:31:58Z"
+  },
   {
    "id": "a-3545a6e5eddca8",
    "source": "Variety",
@@ -500,6 +600,16 @@
    "summary_my": "အမေရိကန်သမ္မတသည် တရုတ်သမ္မတ ရှီနှင့် တူရကီသမ္မတ အာဒိုဂန်တို့နှင့်အတူ G20 ဓာတ်ပုံတွင် အဓိကနေရာမှ ပါဝင်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
    "published": "2026-12-16T07:24:57Z"
+  },
+  {
+   "id": "a-1c8a701124821e",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Sergei Loznitsa: ‘Did Navalny believe dying in prison was his destiny?’",
+   "title_my": "Sergei Loznitsa - 'Navalny ဟာ ထောင်ထဲမှာ သေဆုံးရတာဟာ သူ့ရဲ့ကံကြမ္မာလို့ ယုံကြည်ခဲ့သလား'",
+   "summary_my": "Sergei Loznitsa ၏ နောက်ဆုံးရုပ်ရှင်ဖြစ်သည့် Two Prosecutors သည် ယခုနှစ်၏ အကောင်းဆုံးရုပ်ရှင်စာရင်းတွင် အဆင့် ၃ နေရာ၌ ရှိနေသည်။ ယူကရိန်းဒါရိုက်တာတစ်ဦးဖြစ်သူ Loznitsa က စတာလင်ဝါဒ၊ ပူတင်၏ ရုရှားနိုင်ငံနှင့် Navalny ၏ ပြည်ပမှ ပြန်လာမှုအကြောင်းတို့ကို ဆွေးနွေးထားသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/16/sergei-loznitsa-did-navalny-believe-dying-in-prison-was-his-destiny",
+   "published": "2026-12-16T07:19:32Z"
   },
   {
    "id": "a-29352665698672",
@@ -2890,116 +3000,6 @@
    "summary_my": "Wales အသင်း၏ နောက်တန်းကစားသမား James Botham သည် ရာသီကုန်တွင် စာချုပ်သက်တမ်းကုန်ဆုံးမည်ဖြစ်ပြီး ၎င်းကို ဆက်လက်ထိန်းသိမ်းထားလိုကြောင်း Cardiff အသင်းက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq3dgj59m988o",
    "published": "2026-12-15T16:54:53Z"
-  },
-  {
-   "id": "a-9e97a2be805d93",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
-   "title_my": "Haiti တွင် လူဂိုဏ်းများကို တိုက်ဖျက်စဉ် လူ 300 နီးပါးသေဆုံးမှုအပေါ် ကုလသမဂ္ဂလူ့အခွင့်အရေးအကြီးအကဲ ဝေဖန်",
-   "summary_my": "El Salvador တပ်ဖွဲ့ဝင်များပါဝင်သည့် လူဂိုဏ်းနှိမ်နင်းရေးတပ်ဖွဲ့များသည် နိုင်ငံတကာလူ့အခွင့်အရေးဥပဒေများကို လိုက်နာရန် ပျက်ကွက်နေနိုင်ကြောင်း ကုလသမဂ္ဂအရာရှိက ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss",
-   "published": "2026-12-15T16:54:51Z"
-  },
-  {
-   "id": "a-3295b386587894",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-   "title_my": "Barra ဆက်ခံရေး ခန့်မှန်းချက်များအကြား GM က ထုတ်ကုန်အရာရှိချုပ် Anderson နှင့် ဥက္ကဋ္ဌ Reuss တို့ကို ရာထူးတိုးမြှင့်",
-   "summary_my": "General Motors သည် အင်္ဂါနေ့က Sterling Anderson ကို Mark Reuss ၏နေရာတွင် ဥက္ကဋ္ဌအဖြစ် ဆက်ခံရန် ခန့်အပ်ခဲ့သည်။ Reuss သည် ဒုတိယဥက္ကဋ္ဌ ဖြစ်လာမည်ဖြစ်ပြီး ခန့်အပ်မှုနှစ်ခုစလုံးသည် ဇန်နဝါရီ 11 ရက်တွင် အသက်ဝင်မည်ဖြစ်သည်။",
-   "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-   "published": "2026-12-15T16:54:45Z"
-  },
-  {
-   "id": "a-1394ad4a2a92fe",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-   "title_my": "ဗြိတိန်သံအမတ်၏ Trump နှင့်ပတ်သက်သော မှတ်စုပေါက်ကြားမှုအတွက် အစိုးရရုံးချုပ် စုံစမ်းစစ်ဆေး",
-   "summary_my": "ဝါရှင်တန်မြို့ရှိ ဗြိတိန်သံအမတ်က ဝန်ကြီးချုပ် Andy Burnham ထံ ပေးပို့ခဲ့သည့် မှတ်စုအသေးစိတ်ကို The Times သတင်းစာက ဖော်ပြခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo",
-   "published": "2026-12-15T16:53:00Z"
-  },
-  {
-   "id": "a-5c2ebdada5f8eb",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-   "title_my": "GM ၏ CEO ရာထူးဆက်ခံမည့် အစီအစဉ်များတွင် AI၊ ကိုယ်ပိုင်မောင်းနှင်စနစ်နှင့် စက်ရုပ်နည်းပညာများ ပါဝင်လာ",
-   "summary_my": "ကိုယ်ပိုင်မောင်းနှင်သည့် မော်တော်ယာဉ်လုပ်ငန်း၏ ရှေ့ဆောင်တစ်ဦးဖြစ်သူ Sterling Anderson ကို ဥက္ကဋ္ဌအဖြစ် ရာထူးတိုးမြှင့်လိုက်ပြီး ၎င်းသည် ဥက္ကဋ္ဌနှင့် CEO ဖြစ်သူ Mary Barra ထံ တိုက်ရိုက်အစီရင်ခံရမည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
-   "published": "2026-12-15T16:50:53Z"
-  },
-  {
-   "id": "a-56355b5a8cc20f",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Europe votes to develop independent astronaut programme",
-   "title_my": "ဥရောပသမဂ္ဂသည် ကိုယ်ပိုင်အာကာသယာဉ်မှူးအစီအစဉ်ကို ဖော်ဆောင်ရန် မဲခွဲဆုံးဖြတ်",
-   "summary_my": "ဥရောပဝန်ကြီးများသည် Nasa နှင့် SpaceX တို့၏ အကူအညီမပါဘဲ ဒေသတွင်းအာကာသအစီအစဉ်ကို ဖော်ဆောင်ရန် မဲခွဲဆုံးဖြတ်ခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
-   "published": "2026-12-15T16:49:01Z"
-  },
-  {
-   "id": "a-c40f5940832727",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-   "title_my": "ကားငွေကြေးဆိုင်ရာ လျော်ကြေးအစီအစဉ်ကို ဖျက်သိศလိုက်ပြီးနောက် ယာဉ်မောင်းသန်းပေါင်းများစွာ ငွေပေးချေမှု နောက်ကျနိုင်ခြေရှိ",
-   "summary_my": "မှားယွင်းရောင်းချခဲ့သော သဘောတူညီချက်တစ်ခုလျှင် ပျမ်းမျှလျော်ကြေးငွေ ပေါင် ၈၂၉ ခန့် ရှိမည်ဟု ခန့်မှန်းထားပြီး တိုင်ကြားချက်ခန့်မှန်းခြေ ၁၉ သန်း ထိခိုက်ခံစားရမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-   "published": "2026-12-15T16:46:39Z"
-  },
-  {
-   "id": "a-a06404bd8c7539",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-   "title_my": "Wikimedia ၏ ဟာ့ဒ်ဝဲစရိတ် ၃ ဆတက်လာပြီး AI ဘော့တ်များကြောင့် ပိုမိုခက်ခဲလာ",
-   "summary_my": "Wikipedia ကို တည်ထောင်ထားသည့် Wikimedia Foundation က RAM နှင့် အခြားအစိတ်အပိုင်းများ ရှားပါးမှုကြောင့် ဟာ့ဒ်ဝဲစရိတ် ၃ ဆအထိ တက်လာကြောင်း ပြောကြားခဲ့သည်။ ယခုအခါ နှစ်စဉ် ဟာ့ဒ်ဝဲဝယ်ယူမှုစရိတ်မှာ ယခင်က ၄ သန်းမှ ၅ သန်းအထိ ရှိခဲ့ရာမှ ၁၃ သန်းအထိ မြင့်တက်လာသည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-   "published": "2026-12-15T16:46:04Z"
-  },
-  {
-   "id": "a-9f1c936408ccd2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "The Best Music Books of 2026: David Bowie, Alice Cooper, John Coltrane and More",
-   "title_my": "၂၀၂၆ ခုနှစ်၏ အကောင်းဆုံး ဂီတစာအုပ်များ - David Bowie၊ Alice Cooper၊ John Coltrane နှင့် အခြားသူများ",
-   "summary_my": "နှစ်စဉ်ထုတ်ဝေသည့် ဂီတစာအုပ်များစွာထဲမှ ဖတ်ရှုပြီးစီးခဲ့သည့် အကောင်းဆုံးစာအုပ်များကို ရွေးချယ်ဖော်ပြထားသည်။ ၎င်းတို့ထဲတွင် Alexander ရေးသားသည့် “Lazarus: The Second Coming of David Bowie” စာအုပ်လည်း ပါဝင်သည်။",
-   "url": "https://variety.com/2026/music/news/best-music-books-2026-david-bowie-alice-cooper-john-coltrane-1236974884/",
-   "published": "2026-12-15T16:44:33Z"
-  },
-  {
-   "id": "a-5b1159578fe277",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
-   "title_my": "ကနေဒါနှင့် ဘရာဇီးတို့ နှစ်နိုင်ငံကြား လွတ်လပ်သောကုန်သွယ်မှုသဘောတူညီချက်အတွက် စေ့စပ်ညှိနှိုင်းမှုစတင်ကြောင်း ကြေညာ",
-   "summary_my": "ဒေသတွင်းနိုင်ငံများသည် အမေရိကန်အပေါ် မှီခိုမှုကို လျှော့ချရန် ကြိုးပမ်းနေချိန်တွင် ကနေဒါ၊ မက္ကဆီကိုနှင့် ဘရာဇီးတို့သည် ပူးပေါင်းဆောင်ရွက်မှုမူဘောင်သစ်တစ်ခုကိုလည်း စတင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
-   "published": "2026-12-15T16:43:49Z"
-  },
-  {
-   "id": "a-8a999df256b820",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Stellantis cuts North American production amid vehicle backlog",
-   "title_my": "ယာဉ်လက်ကျန်များပြားလာမှုကြောင့် Stellantis ကုမ္ပဏီ မြောက်အမေရိကထုတ်လုပ်မှုကို လျှော့ချ",
-   "summary_my": "မရောင်းရသေးသော ကုန်ပစ္စည်းလက်ကျန်များ မြင့်တက်လာခြင်းကြောင့် မစ်ရှီဂန်၊ ଓဟိုင်းယိုး၊ မက္ကဆီကိုနှင့် ကနေဒါရှိ စက်ရုံများကို ထုတ်လုပ်မှုလျှော့ချခြင်းများ သက်ရောက်မည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/15/stellantis-cuts-north-american-production-amid-vehicle-backlog?traffic_source=rss",
-   "published": "2026-12-15T16:32:22Z"
-  },
-  {
-   "id": "a-7d170328690c9d",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Great Egret at NASA Kennedy",
-   "title_my": "NASA ၏ Kennedy အာကာသစခန်းရှိ Great Egret ငှက်",
-   "summary_my": "Merritt Island Wildlife Refuge တောရိုင်းတိရစ္ဆာန် ဘေးမဲ့တော၏ စိုစွတ်သောနယ်မြေများပေါ်တွင် 2026 ခုနှစ် နိုဝင်ဘာ 24 ရက်နေ့က ငှက်ကြီးတစ်ကောင် ပျံသန်းနေစဉ်။ ဤဘေးမဲ့တောသည် ဖလော်ရီဒါရှိ NASA ၏ Kennedy အာကာသစခန်းနှင့် နယ်နိမိတ်ချင်း ထိစပ်နေသည်။",
-   "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-   "published": "2026-12-15T16:32:13Z"
   }
  ]
 }
