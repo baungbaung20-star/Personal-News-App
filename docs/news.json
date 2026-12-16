@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-16T01:01:55Z",
+ "updated": "2026-12-16T01:31:34Z",
  "articles": [
+  {
+   "id": "a-4679f9d85164e2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Trump puts his stamp on G20 in summit showcasing divisions between US and allies",
+   "title_my": "အမေရိကန်နှင့် မဟာမိတ်များကြား ကွဲပြားချက်များကို ဖော်ပြနေသည့် G20 ထိပ်သီးဆွေးနွေးပွဲတွင် Trump က ၎င်း၏ သက်ရောက်မှုကို ပြသ",
+   "summary_my": "ကမ္ဘာ့စီးပွားရေးတိုးတက်မှုအစား မိုင်ယာမီမြို့တွင် ကျင်းပသည့် Trump ၏ G20 ထိပ်သီးဆွေးနွေးပွဲသည် ယူကရိန်းနိုင်ငံရှိ ရုရှား၏စစ်ပွဲနှင့်ပတ်သက်၍ ကွဲပြားမှုများကြောင့် အဓိက လွှမ်းမခြုံခဲ့ကြောင်း BBC ၏ မြောက်အမေရိကအယ်ဒီတာ Sarah Smith က ရေးသားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o",
+   "published": "2026-12-16T01:25:10Z"
+  },
+  {
+   "id": "a-1871d8ce95b3ad",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Imane Khelif wins first professional bout two years after Olympic gender eligibility row",
+   "title_my": "အိုလံပစ် ကျား/မ အရည်အချင်းစစ် အငြင်းပွားမှု ဖြစ်ပွားပြီး နှစ်နှစ်အကြာတွင် Imane Khelif ပထမဆုံး ပရော်ဖက်ရှင်နယ်ပွဲစဉ်၌ အနိုင်ရ",
+   "summary_my": "ပါရီမြို့တွင် ပြုလုပ်သော ပထမဆုံးပွဲစဉ်၌ အယ်လ်ဂျီးရီးယားနိုင်ငံသူ Imane Khelif က ပြင်သစ်နိုင်ငံသူ Elsa Hemat ကို TKO ဖြင့် အနိုင်ယူခဲ့သည်။ ယခုအခါ အငြင်းပွားမှုများ ကျော်လွန်သွားပြီဖြစ်ကာ အကောင်းမြင်သည်များကိုသာ ကြည့်ရှုနေကြောင်း သူမက ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/16/imane-khelif-elsa-hemat-professional-debut-paris",
+   "published": "2026-12-16T01:16:08Z"
+  },
   {
    "id": "a-ea8c565ef7dbc8",
    "source": "The Verge",
@@ -70,6 +90,26 @@
    "summary_my": "ရင်းနှီးမြှုပ်နှံသူများသည် စိုက်ပျိုးရေးနည်းပညာကဏ္ဍမှ ထွက်ခွာခဲ့ကြသည်မှာ နှစ်ပေါင်းများစွာ ကြာပြီဖြစ်သော်လည်း နွားများအတွက် ရင်းနှီးမြှုပ်နှံရန်မူ ယခုတိုင် ဝမ်းမြောက်ဝမ်းသာ ရှိနေကြဆဲဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
    "published": "2026-12-16T00:28:40Z"
+  },
+  {
+   "id": "a-51cc088e1f161b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+   "title_my": "ဘယ်လက်အကသည် နိုင်ရိုဘီမြို့၏ အကြီးဆုံး ရပ်ကွက်ဆိုးမှ ကလေးများအား ၎င်းတို့၏ အိပ်မက်များဆီသို့ ဦးတည်စေရန် ကူညီပေးနေ",
+   "summary_my": "ရာဇဝတ်မှု၊ ဆယ်ကျော်သက် ကိုယ်ဝန်ဆောင်မှုနှင့် ကလေးများအတွက် လုံခြုံသောနေရာ မရှိခြင်းတို့သည် Kibera ရပ်ကွက်ဆိုးရှိ မိသားစုများ ရင်ဆိုင်နေရသော စိန်ခေါ်မှုများထဲတွင် ပါဝင်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo",
+   "published": "2026-12-16T00:25:42Z"
+  },
+  {
+   "id": "a-b7c8b6245c2595",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+   "title_my": "အမေရိကန်ဒေါ်လာ သန်း 200 တန်ဖိုးရှိ ရွှေ့ပြောင်းနေထိုင်သူများ အာမခံလုပ်ငန်းကို တည်ထောင်ခဲ့ကြပြီး ယခုအခါ လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားလုပ်မှု စွပ်စွဲချက်များနှင့် ရင်ဆိုင်နေရ",
+   "summary_my": "အမေရိကန် လူဝင်မှုကြီးကြပ်ရေးလုပ်ငန်းကြီးတစ်ခု၏ ಮಾజీပိုင်ရှင်များအပေါ် လိင်ပိုင်းဆိုင်ရာ အကြမ်းဖက်မှု စွပ်စွဲချက်များနှင့်အတူ လူငယ်ငါးဦး ထွက်ပေါ်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo",
+   "published": "2026-12-16T00:23:55Z"
   },
   {
    "id": "a-f73fe744ccab5f",
@@ -2960,46 +3000,6 @@
    "summary_my": "Mike Leigh ၏ ဤရုပ်ရှင်သည် ခင်မင်ရင်းနှီးမှုနှင့် မိသားစုအကြောင်းကို နွေးထွေးစွာ ရိုက်ကူးထားပြီး သရုပ်ဆောင်မှုများမှာလည်း အလွန်ပင် လက်တွေ့ကျလှသည်။ ၎င်းသည် 2024 ခုနှစ်က ထွက်ရှိခဲ့သည့် Hard Truths ရုပ်ရှင်ပြီးနောက် ဒါရိုက်တာ၏ နောက်ဆုံးလက်ရာတစ်ခုဖြစ်သည်။",
    "url": "https://www.theguardian.com/film/2026/dec/15/best-movies-of-2026-in-the-us-no-4-tender-loving-care",
    "published": "2026-12-15T12:00:08Z"
-  },
-  {
-   "id": "a-a1a6fcb79b988a",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
-   "title_my": "Insta360 မှ အိတ်ဆောင်အရွယ်အစားရှိသော အရောင်ပါ E Ink ဓာတ်ပုံဘောင်ကို ထုတ်လုပ်လိုက်သည်",
-   "summary_my": "E Ink ၏ Spectra 6 မျက်နှာပြင်နည်းပညာသည် ယခင်က ဈေးကြီးသော တက်ဘလက်များနှင့် ဒစ်ဂျစ်တယ်ပိုစတာများတွင်သာ ပါရှိခဲ့ရာမှ ယခုအခါ ပိုမိုတွင်ကျယ်လာပြီဖြစ်သည်။ Insta360 ၏ Toast အသစ်သည် Aura ၏ ၁၀ လက်မအရွယ် ဒစ်ဂျစ်တယ်ဓာတ်ပုံဘောင်နှင့် ဆင်တူသည်။",
-   "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "id": "a-650a8d19d1a514",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "In 2026, AI entertainment was still too sloppy for its own good",
-   "title_my": "၂၀၂၆ ခုနှစ်တွင် AI ဖျော်ဖြေရေးလုပ်ငန်းများသည် ကိုယ်ပိုင်အားနည်းချက်များ ရှိနေဆဲဖြစ်သည်",
-   "summary_my": "မနှစ်က ဂျင်နရေทีฟ AI သည် ဟောလိဝုဒ်ကို မည်သို့ပြောင်းလဲနိုင်မည်ဆိုသည့်အပေါ် ဆွေးနွေးမှုများ များပြားခဲ့သည်။ သို့သော် ၂၀၂၆ ခုနှစ်တွင် စတူဒီယိုများနှင့် နည်းပညာကုမ္ပဏီအချို့က လက်ရှိ AI ၏ စွမ်းဆောင်ရည်များကို ပြသသည့် ရုပ်ရှင်များနှင့် ဇာတ်လမ်းတွဲများကို ထုတ်လုပ်ပြသခဲ့ကြသည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "id": "a-e87e02aded4583",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-   "title_my": "လျှပ်စစ်ဓာတ်အားပေးစက်ရုံအသစ်မလိုဘဲ အချက်အလက်ထုတ်လုပ်နိုင်စွမ်းကို နှစ်ဆတိုးနိုင်သည်ဟု Neuralwatt ဆို",
-   "summary_my": "Neuralwatt သည် လက်ရှိဒေတာစင်တာများအနေဖြင့် လျပ်စစ်ဓာတ်အား ထပ်မံမလိုဘဲ အချက်အလက်ထုတ်လုပ်မှု လုပ်ငန်းများကို နှစ်ဆတိုးလုပ်ဆောင်နိုင်စေမည့် ဆော့ဖ်ဝဲကို တည်ဆောက်ထားကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-   "published": "2026-12-15T12:00:00Z"
-  },
-  {
-   "id": "a-1dd623af0720c7",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Jaguars beat Steelers to take step closer to AFC South title",
-   "title_my": "AFC South ချန်ပီယံဆုနှင့် တစ်လှမ်းအလိုသို့ ရောက်ရှိလာသည့် Jaguars အသင်းက Steelers အသင်းကို အနိုင်ယူ",
-   "summary_my": "JK Dobbins, Bhyashul Tuten နှင့် Jakobi Meyersတို့၏တို့ချ်ဒေါင်းများကြောင့် Jacksonville Jaguars အသင်းက Pittsburgh Steelers အသင်းကို ၂၇-၉ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး AFC South ချန်ပီယံဆုနှင့် နီးစပ်လာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/american-football/videos/cwdr18ymmpv6o",
-   "published": "2026-12-15T11:58:30Z"
   }
  ]
 }
