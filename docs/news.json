@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-16T21:02:10Z",
+ "updated": "2026-12-16T21:31:49Z",
  "articles": [
+  {
+   "id": "a-c96385d46f76ff",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Brad Pitt and Angelina Jolie’s Daughter Shiloh Asks for Privacy in First Public Statement: ‘Fame Is Not Something I Want or Stand For’",
+   "title_my": "ဘရက်ပစ်နှင့် အင်ဂျလီနာဂျိုလီတို့၏သမီး ရှီလိုသည် ပထမဆုံးအကြိမ် ထုတ်ပြန်ချက်တွင် ကိုယ်ရေးကိုယ်တာလွတ်လပ်ခွင့်ကို တောင်းဆိုခဲ့ပြီး ကျော်ကြားမှုသည် မိမိလိုချင်သော သို့မဟုတ် ရပ်တည်လိုသော အရာမဟုတ်ကြောင်း ပြောကြား",
+   "summary_my": "အင်ဂျလီနာဂျိုလီနှင့် ဘရက်ပစ်တို့၏ အသက် 20 အရွယ် သသမီး ရှီလိုသည် မီဒီယာနှင့် လူထုကို ကိုယ်ရေးကိုယ်တာလွတ်လပ်ခွင့် ပေးရန် ပထမဆုံးအကြိမ် တောင်းဆိုခဲ့သည်။ သူမသည် အများပြည်သူရှေ့တွင် ရှိနေရန် မလိုလားကြောင်း ဗုဒ္ဓဟူးနေ့က အင်စတာဂရမ်ပို့စ်တွင် ရေးသားခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/brad-pitt-angelina-jolie-shiloh-public-statement-privacy-1236977149/",
+   "published": "2026-12-16T21:29:21Z"
+  },
+  {
+   "id": "a-cefe6658d20530",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "title_my": "ကလေးများနှင့် ကျောင်းများတွင် AI ကိရိယာများကို အတင်းအကျပ် အသုံးပြုခိုင်းသည်ဆိုကာ Google က စံချိန်တင် ဒေါ်လာ 1 ဘီလီယံ ပေးဆောင်မည်",
+   "summary_my": "ကျောင်းများသည် AI ကို ပိတ်ပင်ထားသော်လည်း ၎င်း၏ ရှာဖွေရေးအင်ဂျင်ကို အသုံးပြုခွင့်ပြုမည်ဟု နိုဝင်ဘာလက ကြေညာခဲ့မှုမှ ပြန်လည်ရုပ်သိမ်းလိုက်ကြောင်း Google က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+   "published": "2026-12-16T21:15:58Z"
+  },
+  {
+   "id": "a-12a18afebfb0d4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pentagon approves first conscientious objector discharge of the Iran war",
+   "title_my": "အီရန်စစ်ပွဲတွင် စစ်မှုထမ်းရန် ငြင်းဆန်သူအား ပထမဆုံးအကြိမ် စစ်တပ်မှထွက်ခွင့်ပြုရန် ပင်တဂွန် အတည်ပြု",
+   "summary_my": "အီရန်စစ်ပွဲ စတင်ချိန်မှစ၍ စစ်မှုထမ်း 200 ကျော်ကို အကြံဉာဏ်ပေးခဲ့ကြောင်း စစ်မှုထမ်းရေးဆိုင်ရာ စင်တာက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+   "published": "2026-12-16T21:04:10Z"
+  },
   {
    "id": "a-1f98b1755c0475",
    "source": "Variety",
@@ -10,6 +40,16 @@
    "summary_my": "လီချန်ဒေါင်း၏ “Possible Love” ရုပ်ရှင်တွင် ပါဝင်သရုပ်ဆောင်ထားသူ Jeon Do-yeon သည် Palm Springs နိုင်ငံတကာရုပ်ရှင်ဆုပေးပွဲတွင် Desert Palm Achievement ဆုကို လက်ခံရရှိမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/film/awards/jeon-do-yeon-desert-palm-actress-award-possible-love-1236976960/",
    "published": "2026-12-16T21:00:00Z"
+  },
+  {
+   "id": "a-477bd7c8778fe3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+   "title_my": "ထရမ့်ကို အသရေဖျက်မှု အမိန့်မှ ကာကွယ်ပေးရန် DOJ ၏ ကြိုးပမ်းမှုကို အမေရိကန် တရားရုံးချုပ်က စစ်ဆေးမည်",
+   "summary_my": "လိင်ပိုင်းဆိုင်ရာ စွပ်စွဲချက်များနှင့်ပတ်သက်ပြီး E Jean Carroll ၏ ဒေါ်လာ 83.3 သန်း အသရေဖျက်မှု ဆုံးဖြတ်ချက်ကို ဖျက်သိမ်းရန် DOJ ၏ တောင်းဆိုမှုကို ကြားနာရန် တရားရုံးချုပ်က သဘောတူညီခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+   "published": "2026-12-16T20:59:38Z"
   },
   {
    "id": "a-2c6b93fc48f523",
@@ -1100,6 +1140,16 @@
    "summary_my": "လန်ဒန်မြို့ရှိ Alexandra Palace တွင် ကျင်းပမည့် ၂၀၂၇ ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှစ်ပြိုင်ပွဲဆိုင်ရာ အချက်အလက်များဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o",
    "published": "2026-12-16T16:43:36Z"
+  },
+  {
+   "id": "a-748571ce594479",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Full Monty club to be demolished after arson attack",
+   "title_my": "မီးရှို့တိုက်ခိုက်ခံရပြီးနောက် Full Monty ကလပ်ကို ဖြိုဖျက်မည်",
+   "summary_my": "ကလပ်၏ မူလ ဆိုင်းဘုတ်ကို ဖယ်ရှားကာ ထိန်းသိမ်းရန် လုပ်ဆောင်သွားမည်ဖြစ်ကြောင်း ရှက်ဖီးမြို့တော် ကောင်စီက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kleejp7v8o",
+   "published": "2026-12-16T16:42:44Z"
   },
   {
    "id": "a-26623d4bcf6b33",
@@ -2950,56 +3000,6 @@
    "summary_my": "၁၉၇၃ ခုနှစ်ကတည်းက ကြာမြင့်ခဲ့သော ဆုငတ်မွတ်မှုကို အဆုံးသတ်ပြီး ခြောက်လပင် မပြည့်သေးမီမှာပင် နစ်ခ်စ်အသင်းသည် ဒဏ်ရာပြဿနာများ၊ ရှုံးပွဲဆက်မှုများနှင့် ကိုယ်တိုင်ဖန်တီးထားသော အငြင်းပွားမှုများနှင့် ရင်ဆိုင်နေရသည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/16/new-york-knicks-nba-title-defense-hangover-james-dolan-controversy",
    "published": "2026-12-16T09:00:33Z"
-  },
-  {
-   "id": "a-b73bb85277138f",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "This Is What Happens When Women Read by Julianna Glasse review – the evangelical who swapped the Bible for De Beauvoir",
-   "title_my": "Julianna Glasse ၏ \"This Is What Happens When Women Read\" စာအုပ်သုံးသပ်ချက် - သမ္မာကျမ်းစာအစား De Beauvoir ကို ရွေးချယ်ခဲ့သူ",
-   "summary_my": "ခရစ်ယာန် ပေါ့ပ်အဆိုတော် တစ်ဦးသည် စာအုပ်များမှတစ်ဆင့် လွတ်မြောက်မှုကို တွေ့ရှိခဲ့သော်လည်း သူမ၏ နိုးထမှု ခရီးစဉ်တွင် သဘောထားကွဲလွဲဖွယ် အချို့ ရှိနေသည်။ သူမ၏ ခင်ပွန်းဖြစ်သူ အမေရိကန် ဘေ့စ်ဘော စတား Ben Zobrist သည် အိမ်အတွင်း ဝှက်ထားသော Plato၊ De Beauvoir နှင့် Emerson တို့၏ စာအုပ်များကို တွေ့ရှိခဲ့သည်။",
-   "url": "https://www.theguardian.com/books/2026/dec/16/this-is-what-happens-when-women-read-by-julianna-glasse-review-the-evangelical-who-swapped-the-bible-for-de-beauvoir",
-   "published": "2026-12-16T09:00:33Z"
-  },
-  {
-   "id": "a-1bdeff9c0e9a7e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Mapping the growing threats facing mosques across the US",
-   "title_my": "အမေရိကန်တစ်ဝန်းရှိ ဗလီများ ရင်ဆိုင်နေရသော ကြီးထွားလာသည့် ခြိမ်းခြောက်မှုများကို ဖော်ထုတ်ခြင်း",
-   "summary_my": "တိုက်ခိုက်မှုများနှင့် ခြိမ်းခြောက်မှုများသည် ယခုနှစ်တွင် နှစ်ဆကျော် တိုးလာခဲ့ပြီး မကြာသေးမီက မီလ်ဝေါ်ကီမြို့တွင် သေနတ်သမားတစ်ဦးက စေတနာ့ဝန်ထမ်းတစ်ဦးကို ပစ်ခတ်သတ်ဖြတ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
-   "published": "2026-12-16T08:56:33Z"
-  },
-  {
-   "id": "a-506a4d43dfd534",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "No win in nine - can O'Neil save big-spending Ipswich?",
-   "title_my": "ပွဲ ၉ ပွဲဆက် နိုင်ပွဲမရသေးသည့် အစ်ဝှစ်ချ်ကို နည်းပြ ဂယ်ရီ အိုနီးလ် ကယ်တင်နိုင်မည်လော",
-   "summary_my": "အစ်ဝှစ်ချ်အသင်းသည် ပရီးမီးယားလိဂ်တွင် အဆင့် ၁၈ ၌ ရပ်တည်နေပြီး နောက်ဆုံးပွဲ ၉ ပွဲဆက်တိုက် နိုင်ပွဲပျောက်ဆုံးနေကာ နည်းပြ ဂယ်ရီ အိုနီးလ် အခြေအနေကို ပြောင်းလဲပေးနိုင်မည်လော။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro",
-   "published": "2026-12-16T08:23:02Z"
-  },
-  {
-   "id": "a-9082d576b94ff2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Some clarity over licence fee but questions remain for BBC and Burnham",
-   "title_my": "ဘီဘီစီ လိုင်စင်ကြေးနှင့်ပတ်သက်၍ ရှင်းလင်းမှုများ ရှိလာသော်လည်း မေးခွန်းထုတ်စရာများ ကျန်ရှိနေဆဲ",
-   "summary_my": "ဝန်ကြီးချုပ်က ဘီဘီစီအတွက် လက်ရှိလိုင်စင်ကြေးထက် ပေါင် ၃၀ လျော့နည်းသော ပေါင် ၁၅၀ ပါဝင်သည့် ရန်ပုံငွေအသစ် အစီအစဉ်ကို ကြေညာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo",
-   "published": "2026-12-16T08:18:35Z"
-  },
-  {
-   "id": "a-d2d4532b7a0ae8",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
-   "title_my": "ကစားသမားခေါ်ယူရေးသတင်းများ - အမေရိကန်လက်ရွေးစင် ဖရီမန်ကို ခေါ်ယူရန် မန်ယူနှင့် အာဆင်နယ်တို့ ယှဉ်ပြိုင်နေ",
-   "summary_my": "အာဆင်နယ်အသင်းသည် အမေရိကန်လက်ရွေးစင် ကစားသမား အလက်ဇ် ဖရီမန်ကို အထူးစောင့်ကြည့်နေသည်။ နေတိုးကစားသမား အပြောင်းအရွှေ့သတင်းများတွင် နောက်ဆုံးအခြေအနေများကို တင်ပြထားသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
-   "published": "2026-12-16T08:17:10Z"
   }
  ]
 }
