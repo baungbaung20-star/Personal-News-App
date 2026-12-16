@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:31:12Z",
+ "updated": "2026-12-16T16:01:24Z",
  "note": "ငွေလဲနှုန်းများသည် နိုင်ငံတကာ ရည်ညွှန်းနှုန်း (MMK အတွက် တရားဝင်နှုန်း) ဖြစ်ပြီး ပြည်တွင်း ဈေးကွက်ဈေးနှင့် ကွာနိုင်သည်။ ရွှေဈေးမှာ ကမ္ဘာ့ဈေး (USD) ဖြစ်ပြီး ပြည်တွင်းရွှေဈေး မဟုတ်ပါ။",
  "groups": [
   {
@@ -129,44 +129,44 @@
      "label": "ရွှေ (တစ်အောင်စ)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 3634.399902,
+     "value": 3624.050049,
      "decimals": 2,
      "day": "2026-12-16",
      "prev": 3696.379883,
-     "change_pct": -1.68
+     "change_pct": -1.96
     },
     {
      "id": "XAU-G",
      "label": "ရွှေ (တစ်ဂရမ်)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 116.84867017824837,
+     "value": 116.51591467742281,
      "decimals": 2,
      "day": "2026-12-16",
      "prev": 118.84137283970774,
-     "change_pct": -1.68
+     "change_pct": -1.96
     },
     {
      "id": "XAG",
      "label": "ငွေ (တစ်အောင်စ)",
      "symbol": "XAG",
      "unit": "USD",
-     "value": 41.872002,
+     "value": 41.4925,
      "decimals": 2,
      "day": "2026-12-16",
      "prev": 42.609501,
-     "change_pct": -1.73
+     "change_pct": -2.62
     },
     {
      "id": "HG",
      "label": "ကြေးနီ (တစ်ပေါင်)",
      "symbol": "HG",
      "unit": "USD",
-     "value": 5.268702,
+     "value": 5.263108,
      "decimals": 3,
      "day": "2026-12-16",
      "prev": 5.293952,
-     "change_pct": -0.48
+     "change_pct": -0.58
     }
    ]
   },
@@ -180,22 +180,22 @@
      "label": "Bitcoin",
      "symbol": "BTC",
      "unit": "USD",
-     "value": 43062.738281,
+     "value": 42836.371094,
      "decimals": 0,
      "day": "2026-12-16",
      "prev": 44351.980469,
-     "change_pct": -2.91
+     "change_pct": -3.42
     },
     {
      "id": "ETH",
      "label": "Ethereum",
      "symbol": "ETH",
      "unit": "USD",
-     "value": 1323.430054,
+     "value": 1311.430054,
      "decimals": 0,
      "day": "2026-12-16",
      "prev": 1384.410034,
-     "change_pct": -4.4
+     "change_pct": -5.27
     }
    ]
   }

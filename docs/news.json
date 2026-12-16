@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-16T15:32:04Z",
+ "updated": "2026-12-16T16:03:42Z",
  "articles": [
+  {
+   "id": "a-0250fa62dbdb43",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Result’",
+   "title_my": "‘Avengers: Doomsday’ ရုပ်ရှင်အပေါ် ဝေဖန်မှုများကြောင့် Wall Street လေ့လာသူများ စိုးရိမ်နေ",
+   "summary_my": "Marvel ၏ Avengers: Doomsday ရုပ်ရှင်သည် MCU ရုပ်ရှင် ၃၉ ကားတွင် Rotten Tomatoes အမှတ်အနည်းဆုံးရရှိခဲ့ပြီး Marvel အမှတ်တံဆိပ်ကို ထိခိုက်နိုင်ကြောင်း လေ့လာသူများက သတိပေးထားသည်။ အဆိုပါရုပ်ရှင်သည် ထုတ်လုပ်မှုစရိတ် ဒေါ်လာ ၄၀၀ သန်းခန့် ကုန်ကျခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/avengers-doomsday-bad-rotten-tomatoes-reviews-concerns-wall-street-analyst-1236976551/",
+   "published": "2026-12-16T15:54:42Z"
+  },
+  {
+   "id": "a-56a60dcc506d52",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Dundee won't rush finding Pressley's successor - Longwell",
+   "title_my": "Pressley ၏နေရာတွင် အစားထိုးမည့်သူကို Dundee အသင်း အလျင်စလို ရှာဖွေမည်မဟုတ်",
+   "summary_my": "Dundee အသင်း၏ ယာယီနည်းပြ David Longwell က Steven Pressley ၏နေရာတွင် အစားထိုးမည့်သူကို ခန့်အပ်ရန် ရက်သတ္တပတ်များစွာ ကြာနိုင်ကြောင်းနှင့် နည်းပြသစ်ရှာဖွေရာတွင် မိမိကိုယ်တိုင် ပါဝင်သွားမည်ဖြစ်ကြောင်း အတည်ပြုပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o",
+   "published": "2026-12-16T15:54:07Z"
+  },
+  {
+   "id": "a-4f826ba784b34e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Beyond politics: Viral moments from this year’s G20 summit",
+   "title_my": "နိုင်ငံရေးထက်ကျော်လွန်သည့် ယခုနှစ် G20 ထိပ်သီးအစည်းအဝေးမှ ထူးခြားဖြစ်စဉ်များ",
+   "summary_my": "ကမ္ဘာ့ခေါင်းဆောင်များ တွေ့ဆုံနှုတ်ဆက်ကြသည့် G20 ထိပ်သီးအစည်းအဝေးများတွင် လူမှုကွန်ရက်၌ ပျံ့နှံ့လေ့ရှိသည့် ထူးခြားဖြစ်စဉ်များ အမြဲရှိနေတတ်ပြီး ယခုနှစ်တွင်လည်း ချွင်းချက်မရှိ ဖြစ်ပေါ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
+   "published": "2026-12-16T15:47:14Z"
+  },
+  {
+   "id": "a-d333b865ecb565",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Forget a partridge in a pear tree – these free art shows have jailbirds, lovebirds and, well, dead birds",
+   "title_my": "အခမဲ့ပြသသည့် အနုပညာပြပွဲများတွင် ထူးခြားသည့် အကြောင်းအရာများ ပါဝင်",
+   "summary_my": "Edinburgh တွင် ငှက်များနှင့်ပတ်သက်သည့် အနုပညာပြပွဲများရှိသကဲ့သို့ လန်ဒန်တွင်လည်း သေဒဏ်ကျခံရသူနှင့် အချစ်ဇာတ်လမ်းကို အခြေခံသည့် ပြပွဲများရှိနေသည်။",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/16/free-art-shows-jordan-strafer-gareth-mcconnell-the-rupture-ida-applebroog",
+   "published": "2026-12-16T15:45:47Z"
+  },
+  {
+   "id": "a-abd11cb3bd40f8",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Photoshop and Lightroom will let you disable generative AI",
+   "title_my": "Photoshop နှင့် Lightroom တွင် generative AI ကို ပိတ်ထားနိုင်တော့မည်",
+   "summary_my": "Adobe သည် အသုံးပြုသူများ၏ တောင်းဆိုချက်အရ Creative Cloud အက်ပ်များရှိ generative AI လုပ်ဆောင်ချက်အားလုံးကို ပိတ်ထားနိုင်မည့် ဆက်တင်အသစ်ကို Photoshop နှင့် Lightroom တို့တွင် စတင်ထည့်သွင်းပေးလိုက်သည်။",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "published": "2026-12-16T15:45:27Z"
+  },
+  {
+   "id": "a-b2be17591430e0",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+   "title_my": "AI စွမ်းဆောင်ရည်ပါဝင်သည့် Amazon ၏ Echo Show 16 စတင်ရောင်းချ",
+   "summary_my": "ဒေါ်လာ ၄၉၉.၉၉ တန်ဖိုးရှိသည့် အဆိုပါ စမတ် display သည် ပြက္ခဒိန်နှင့် အလုပ်တာဝန်များကို AI နှင့် ပေါင်းစပ်ပေးထားပြီး စမတ်အိမ်သုံးပစ္စည်းများကို ထိန်းချုပ်နိုင်ကာ ဖျော်ဖြေရေးအစီအစဉ်များကိုလည်း ကြည့်ရှုနိုင်သည်။",
+   "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+   "published": "2026-12-16T15:43:42Z"
+  },
+  {
+   "id": "a-b42b4b187bd124",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+   "title_my": "ဆီးရီးယားတောင်ပိုင်းရှိ ကုလသမဂ္ဂစခန်းကို အစ္စရေးစစ်တပ် ‘မတော်တဆ’ ပစ်ခတ်မိ",
+   "summary_my": "ဆီးရီးယားနိုင်ငံရှိ ကုလသမဂ္ဂစခန်းတစ်ခုကို အမြောက်ဖြင့် ပစ်ခတ်မိခဲ့ခြင်းမှာ ‘မတော်တဆ’ ဖြစ်ကြောင်း အစ္စရေးစစ်တပ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
+   "published": "2026-12-16T15:42:52Z"
+  },
+  {
+   "id": "a-4d25dd910a1c4a",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Welsh cycling unhappy at Commonwealths omission",
+   "title_my": "Commonwealth အားကစားပြိုင်ပွဲတွင် စက်ဘီးစီးအားကစား ပါဝင်မှုမရှိသဖြင့် ဝေးလ်စ်အဖွဲ့ချုပ် မကျေနပ်",
+   "summary_my": "၂၀၃၀ Commonwealth အားကစားပြိုင်ပွဲတွင် စက်ဘီးစီးအားကစားကို ကနဦးထည့်သွင်းမထားခြင်းအတွက် ဝေးလ်စ်စက်ဘီးစီးအဖွဲ့ချုပ်က စိတ်ပျက်မိကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cycling/articles/c6y0xeewl2peo",
+   "published": "2026-12-16T15:42:36Z"
+  },
+  {
+   "id": "a-8baa346fd806cb",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
+   "title_my": "TNT သည် ဗြိတိန်တွင် Premier League နှင့် Prem Rugby ပြိုင်ပွဲများကို ဆက်လက်ထုတ်လွှင့်မည်ဖြစ်ပြီး Champions League ကို Paramount+ သို့ ပြောင်းရွှေ့ဖွယ်ရှိ",
+   "summary_my": "TNT Sports သည် ဗြိတိန်တွင် Premier League နှင့် Prem Rugby ပြိုင်ပွဲများကို ဆက်လက်ထုတ်လွှင့်သွားမည်ဖြစ်သည်။ သို့သော် ပရိသတ်များအနေဖြင့် Champions League ကို ကြည့်ရှုရန်အတွက် Paramount+ streaming ဝန်ဆောင်မှုတွင် စာရင်းသွင်းမှုအသစ် ပြုလုပ်ရဖွယ်ရှိသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
+   "published": "2026-12-16T15:36:32Z"
+  },
+  {
+   "id": "a-389fc7a5346d34",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "title_my": "ဒေါ်လာ 18 ဘီလီယံလျော်ကြေးပေးပြီးနောက် Meta သည် ဆယ်ကျော်သက်များအတွက် ဘေးကင်းရေးလုပ်ဆောင်ချက်အသစ်များ ထည့်သွင်း",
+   "summary_my": "Meta သည် လာမည့်နှစ်မှစတင်၍ Instagram နှင့် Facebook အသုံးပြုမှုအတွက် ဆယ်ကျော်သက်များကို တစ်နေ့လျှင် ၂ နာရီသာ အသုံးပြုခွင့်ကန့်သတ်သွားမည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "published": "2026-12-16T15:34:04Z"
+  },
   {
    "id": "a-75712ce103a225",
    "source": "Variety",
@@ -40,6 +140,36 @@
    "summary_my": "အကြမ်းဖက်တိုက်ခိုက်မှုများစွာကို စီစဉ်ခဲ့သည့် အသက် 22 နှစ်အရွယ် Ilyas Akhtar ကို Old Bailey တရားရုံးတွင် ထောင်ဒဏ်ချမှတ်လိုက်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o",
    "published": "2026-12-16T15:29:48Z"
+  },
+  {
+   "id": "a-966dd880a3e3b3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gaza families struggle to survive winter as rain floods displacement tents",
+   "title_my": "ဂါဇာတွင် မိုးသည်းထန်စွာရွာသွန်းပြီး ရွှေ့ပြောင်းနေထိုင်သူများ၏ တဲများရေနစ်မြုပ်မှုကြောင့် ဆောင်းရာသီတွင် အသက်ရှင်ရပ်တည်ရန် ရုန်းကန်နေရ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
+   "published": "2026-12-16T15:29:24Z"
+  },
+  {
+   "id": "a-2cb775bb3b837e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Batter McKinney ruled out of England tour",
+   "title_my": "ဘက်တာ McKinney အင်္ဂလန်အသင်း၏ ခရီးစဉ်မှ နုတ်ထွက်",
+   "summary_my": "အင်္ဂလန်ဘက်တာ Ben McKinney သည် လက်ချောင်းကျိုးသွားသည့်အတွက် တောင်အာဖရိကခရီးစဉ်တွင် ပါဝင်နိုင်တော့မည်မဟုတ်ဘဲ သူ၏နေရာတွင် Asa Tribe က အစားထိုးဝင်ရောက်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o",
+   "published": "2026-12-16T15:26:19Z"
+  },
+  {
+   "id": "a-b2058423ff088a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Khelif empowering a new generation of female boxers",
+   "title_my": "Khelif သည် အမျိုးသမီးလက်ဝှေ့သမားမျိုးဆက်သစ်များအတွက် စံပြဖြစ်လာ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
+   "published": "2026-12-16T15:25:20Z"
   },
   {
    "id": "a-50ec4f4d024fe4",
@@ -112,6 +242,26 @@
    "published": "2026-12-16T15:09:30Z"
   },
   {
+   "id": "a-0f6646168444b5",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Formula 2 champion Dunne moves to IndyCar for 2027",
+   "title_my": "Formula 2 ချန်ပီယံ Dunne သည် 2027 ခုနှစ်တွင် IndyCar သို့ ပြောင်းရွှေ့မည်",
+   "summary_my": "Formula 2 ချန်ပီယံ Alex Dunne သည် Dale Coyne Racing အသင်းနှင့် စာချုပ်ချုပ်ဆိုပြီးနောက် 2027 ခုနှစ်တွင် အမေရိကန်နိုင်ငံ၏ IndyCar ပြိုင်ပွဲသို့ ပြောင်းရွှေ့ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/motorsport/articles/cq9vwxgyvgrwo",
+   "published": "2026-12-16T15:08:21Z"
+  },
+  {
+   "id": "a-d445aea64f2c38",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Doechii blames record label for uncleared Gotye sample amid $10m lawsuit",
+   "title_my": "ဒေါ်လာ 10 သန်းတန် တရားစွဲဆိုမှုတွင် Gotye ၏ သီချင်းနမူနာကို ခွင့်ပြုချက်မယူဘဲ အသုံးပြုမှုအတွက် Doechii က တေးသံသွင်းကုမ္ပဏီကို အပြစ်တင်",
+   "summary_my": "Doechii ၏ Anxiety သီချင်းတွင် Gotye ၏ Somebody That I Used to Know သီချင်းကို ခွင့်ပြုချက်မယူဘဲ အသုံးပြုခဲ့ခြင်းအတွက် တေးသံသွင်းကုမ္ပဏီကသာ တာဝန်ရှိကြောင်း အဆိုတော်က ပြောကြားခဲ့သည်။ Gotye ကမူ အဆိုပါသီချင်းအတွက် တစ်ပြားတစ်ချပ်မျှ မရရှိခဲ့ကြောင်း တရားစွဲဆိုထားသည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
+   "published": "2026-12-16T15:06:23Z"
+  },
+  {
    "id": "a-fc8095f3b9b257",
    "source": "BBC Sport",
    "category": "sport",
@@ -140,6 +290,16 @@
    "summary_my": "Mikel Arteta ၏ Arsenal အသင်းသည် 2025-26 ရာသီအတွင်း ကစားသမား 102 ဦး ဒဏ်ရာရရှိခဲ့သော်လည်း ပရီးမီးယားလိဂ်ဖလားကို ရယူနိုင်ခဲ့သည်။ ၎င်းသည် ဒုတိယနေရာမှ Chelsea အသင်းထက် ဒဏ်ရာရမှု ပိုမိုများပြားခဲ့ခြင်းဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
    "published": "2026-12-16T15:00:42Z"
+  },
+  {
+   "id": "a-711e0adf2dfb58",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Is 2026 the year games awards finally got political?",
+   "title_my": "2026 ခုနှစ်သည် ဂိမ်းဆုပေးပွဲများတွင် နိုင်ငံရေးအရ ထင်ဟပ်မှုများ စတင်လာသည့်နှစ် ဖြစ်လာမလား",
+   "summary_my": "ဖန်တီးမှုလုပ်ငန်းနယ်ပယ်မှ ပုဂ္ဂိုလ်များသည် ဆုပေးပွဲများကို အသုံးပြု၍ နိုင်ငံရေးသဘောထားများကို ဖော်ပြလာကြသည်။ ဂိမ်းတီထွင်သူများအနေဖြင့်လည်း ၎င်းတို့၏အသံကို ကြားစေလိုခြင်းမှာ ထူးဆန်းသည့်ကိစ္စမဟုတ်ပေ။",
+   "url": "https://www.theguardian.com/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political",
+   "published": "2026-12-16T15:00:41Z"
   },
   {
    "id": "a-6ce1d5604e8041",
@@ -2840,166 +3000,6 @@
    "summary_my": "NBA ကစားသမားလဲလှယ်သည့် ရာသီရောက်ရှိလာပြီဖြစ်ရာ လဲလှယ်၍ရနိုင်ပြီး လဲလှယ်၍မရနိုင်သော ကစားသမားအားလုံးကို ဖော်ပြထားပါသည်။",
    "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams",
    "published": "2026-12-15T21:21:21Z"
-  },
-  {
-   "id": "a-b522e32c4f0890",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
-   "title_my": "တရားရုံးက အရည်အချင်းပြည့်မီမှုကို ပယ်ဖျက်လိုက်ပြီးနောက် Texas Tech ကვားတာဘက် ကာစတယ်လာနို့စ်၏ CFP အနေအထာ မသေချာတော့",
-   "summary_my": "ကင်တပ်ကီပြည်နယ် တရားရုံး၏ အမိန့်ချမှတ်မှုကြောင့် စနေနေ့တွင် မိုင်ယာမီ၌ ပြုလုပ်မည့် CFP အဖွင့်ပွဲစဉ်အတွက် Texas Tech ကვားတာဘက် Thomas Castellanos ဝင်ရောက်ယှဉ်ပြိုင်နိုင်ခြေ မသေချာတော့ပေ။",
-   "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
-   "published": "2026-12-15T21:17:21Z"
-  },
-  {
-   "id": "a-5035bf9c030f50",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Louisville's Trimble among hoops players deemed ineligible by new court ruling",
-   "title_my": "တရားရုံးအမိန့်အသစ်ကြောင့် အရည်အချင်းမပြည့်မီဟု သတ်မှတ်ခံရသည့် ဘတ်စကတ်ဘောကစားသမားများတွင် Louisville မှ Trimble ပါဝင်",
-   "summary_my": "ကင်တပ်ကီပြည်နယ် တရားရုံး၏ အမိန့်ချမှတ်မှုအပြီးတွင် ကောလိပ်အမျိုးသားဘတ်စကတ်ဘော ကစားသမား 20 နီးပါး အရည်အချင်းမပြည့်မီတော့ဘဲ ၎င်းတို့ထဲတွင် Louisville ၏ ကြယ်ပွင့်ဂတ် Seth Trimble လည်း ပါဝင်သည်။",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50791999/louisville-seth-trimble-players-declared-ineligible",
-   "published": "2026-12-15T21:17:21Z"
-  },
-  {
-   "id": "a-ae8b51b1792716",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Jokic is Nuggets' only untouchable in trade talks",
-   "title_my": "သတင်းရင်းမြစ်များ - ယိုကစ်သည်သာ Nuggets အသင်းအတွက် ကစားသမားလဲလှယ်ရာတွင် လုံးဝမရောင်းထုတ်မည့်သူဖြစ်",
-   "summary_my": "ဒန်ဗာအသင်းသည် လူစာရင်းကို တိုးတက်ကောင်းမွန်စေရန် နည်းလမ်းများရှာဖွေနေပြီး ဖေဖော်ဝါရီ 11 ရက် ကစားသမားလဲလှယ်ခွင့် ကုန်ဆုံးရက်မတိုင်မီ Nikola Jokic သည် Nuggets အသင်းအတွက် လုံးဝမရောင်းထုတ်မည့် တစ်ဦးတည်းသော ကစားသမားဖြစ်သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
-   "published": "2026-12-15T21:17:21Z"
-  },
-  {
-   "id": "a-d2ea768b0f9e4d",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: NBA fitness panel reviewing Lillard over possible new blood clot",
-   "title_my": "သတင်းရင်းမြစ်များ - လီလာ့ဒ်တွင် သွေးခဲအသစ် ဖြစ်နိုင်ခြေရှိမရှိ NBA ကြံ့ခိုင်ရေးကော်မတီက စစ်ဆေးနေ",
-   "summary_my": "Damian Lillard ၏ ညာဘက်နွားနောက်စွတ်တွင် သွေးခဲအသစ် ဖြစ်နိုင်ခြေရှိမရှိကို NBA ၏ ကစားရန်ကြံ့ခိုင်မှု ကော်မတီက ပြန်လည်စစ်ဆေးနေကြောင်း ESPN သတင်းရင်းမြစ်များက ဆိုသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot",
-   "published": "2026-12-15T21:17:21Z"
-  },
-  {
-   "id": "a-3145357b26c577",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Deion shreds Shedeur critics' predraft racial stereotypes after watching son win",
-   "title_my": "သားဖြစ်သူ၏ အနိုင်ရရှိမှုကို ကြည့်ရှုပြီးနောက် Shedeur ကို ဝေဖန်သူများ၏ လူမျိုးရေးဆိုင်ရာ စွဲလမ်းမှုများကို Deion ပြင်းထန်စွာ တုံ့ပြန်",
-   "summary_my": "သားဖြစ်သူ Shedeur Sanders ၏ Browns အသင်းနှင့်အတူ နောက်ဆုံးအနိုင်ရရှိခဲ့သည့် ပွဲစဉ်ကို ကြည့်ရှုပြီးနောက် မိမိမှာ \"မျက်ရည်ကျခဲ့ရသည်\" ဟု Deion Sanders က \"The Pivot Podcast\" တွင် ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win",
-   "published": "2026-12-15T21:17:21Z"
-  },
-  {
-   "id": "a-effe20a3464c5e",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Lakers say Charter Communications' plan to sever contract 'amounts to theft'",
-   "title_my": "Charter Communications ၏ စာချုပ်ဖျက်သိမ်းမည့် အစီအစဉ်သည် ခိုးယူမှုနှင့် ညီမျှသည်ဟု Lakers ဆို",
-   "summary_my": "ပွဲစဉ်များကို ထုတ်လွှင့်ခြင်းနှင့် ဝင်ငွေများ သိမ်းဆည်းခြင်းတို့ လုပ်ဆောင်ကာ ငွေပေးချေမှုများကို ရပ်ဆိုင်းမည့် အစီအစဉ်သည် ခိုးယူမှုနှင့် ညီမျှကြောင်း Lakers က Charter Communications သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract",
-   "published": "2026-12-15T21:17:21Z"
-  },
-  {
-   "id": "a-08b6be0c3841e5",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "John Travolta to Be Honored by Princess Grace Foundation (EXCLUSIVE) — Film News in Brief",
-   "title_my": "John Travolta ကို Princess Grace Foundation က ဂုဏ်ပြုမည်",
-   "summary_my": "အနုပညာလောကအတွက် ပံ့ပိုးကူညီမှုများကို အသိအမှတ်ပြုသည့်အနေဖြင့် John Travolta ကို Princess Grace Foundation-USA က Prince Rainier III ဆုဖြင့် ဂုဏ်ပြုမည်ဖြစ်သည်။ သူသည် ရုပ်ရှင်လောကတွင် ဆယ်စုနှစ် 5 ခုကျော် သက်တမ်းရှိပြီဖြစ်ပြီး နာမည်ကြီးဇာတ်ကားများစွာတွင် ပါဝင်သရုပ်ဆောင်ခဲ့သည်။",
-   "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-14-2026-1236973926/",
-   "published": "2026-12-15T21:15:00Z"
-  },
-  {
-   "id": "a-4c8e7aa07bec63",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The New York Times reaches AI licensing deal with Google",
-   "title_my": "The New York Times နှင့် Google တို့ AI အကြောင်းအရာဆိုင်ရာ လိုင်စင်သဘောတူညီချက် ရရှိ",
-   "summary_my": "The New York Times သည် Google နှင့် AI အကြောင်းအရာဆိုင်ရာ လိုင်စင်သဘောတူညီချက်ကို ရရှိခဲ့ကြောင်း အင်္ဂါနေ့က ကြေညာခဲ့သည်။ ဤသဘောတူညီချက်အရ Google သည် NYT ၏ ဆောင်းပါးများကို အသုံးပြု၍ ၎င်း၏ AI မော်ဒယ်များကို လေ့ကျင့်ပေးနိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "published": "2026-12-15T21:09:49Z"
-  },
-  {
-   "id": "a-329900c1d27daa",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Wild Horse Nine’: Martin McDonagh and Mikkel Nielsen on Editing Film’s Climactic Ending",
-   "title_my": "‘Wild Horse Nine’ - ရုပ်ရှင်၏ အဆုံးသတ် အခန်းကဏ္ဍ တည်းဖြတ်မှုအကြောင်း မာတင် မက်ဒိုနာနှင့် မစ်ကယ် နีလ်ဆင်တို့ ပြောကြားချက်",
-   "summary_my": "မာတင် မက်ဒိုနာ၏ ရုပ်ရှင်သည် စိတ်လှုပ်ရှားဖွယ်ရာများနှင့် ဟာသများကို ပေါင်းစပ်ထားပြီး ဂျွန် မာကိုဗစ်နှင့် ဆမ် ရော့ဝဲလ်တို့ ပါဝင်သရုပ်ဆောင်ထားသည်။",
-   "url": "https://variety.com/2026/artisans/news/wild-horse-nine-martin-mcdonagh-mikkel-nielsen-editing-end-1236975426/",
-   "published": "2026-12-15T21:01:00Z"
-  },
-  {
-   "id": "a-845ef86cc9add4",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Tech Life",
-   "title_my": "နည်းပညာဘဝ",
-   "summary_my": "တေးဂီတထုတ်လွှင့်သည့် ပလက်ဖောင်းတစ်ခုက AI ဖြင့် အပြည့်အဝ ဖန်တီးထားသော အကြောင်းအရာများကို တားမြစ်နေသည်။",
-   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
-   "published": "2026-12-15T21:00:00Z"
-  },
-  {
-   "id": "a-f8822b9794be45",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Tech Life",
-   "title_my": "နည်းပညာဘဝ",
-   "summary_my": "ဂီတထုတ်လွှင့်သည့် ပလက်ဖောင်းတစ်ခုသည် AI ဖြင့် အပြည့်အဝဖန်တီးထားသော အကြောင်းအရာများကို ပိတ်ပင်လိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0",
-   "published": "2026-12-15T21:00:00Z"
-  },
-  {
-   "id": "a-360ade214ae700",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Tech Life",
-   "title_my": "နည်းပညာဘဝ",
-   "summary_my": "တေးဂီတထုတ်လွှင့်သည့် ပလက်ဖောင်းတစ်ခုက AI ဖြင့် အပြည့်အဝဖန်တီးထားသော အကြောင်းအရာများကို ပိတ်ပင်နေသည်။",
-   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
-   "published": "2026-12-15T21:00:00Z"
-  },
-  {
-   "id": "a-b360c7ef9e8e17",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Trump administration claims lives would be put at risk without DC arch",
-   "title_my": "DC တွင် အထိမ်းအမှတ်မရှိပါက အသက်အန္တရာယ် ထိခိုက်နိုင်သည်ဟု ထရမ့်အစိုးရအဖွဲ့ ဆို",
-   "summary_my": "မြို့တော်ကို ကာကွယ်ရန်အတွက် အလွန်အရေးကြီးသည်ဟု ယူဆရသည့် အဆောက်အအုံ ဆောက်လုပ်မှုကို ဆက်လက်ခွင့်ပြုရန် ရှေ့နေများက တရားရုံးကို တောင်းဆိုခဲ့သည်။ ဝါရှင်တန်ဒီစီတွင် ယင်းအဆောက်အအုံ မရှိပါက လူတို့၏ အသက်အန္တရာယ် ထိခိုက်နိုင်သည်ဟု ထရမ့်အစိုးရအဖွဲ့က ဆိုသည်။",
-   "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-arch-dc-court-filing",
-   "published": "2026-12-15T20:54:57Z"
-  },
-  {
-   "id": "a-c20abff948998a",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Sonesta International Hotels and Rolling Stone Bring Musicians on Musicians to San Juan with Álvaro Díaz and Melodie",
-   "title_my": "Sonesta International Hotels နှင့် Rolling Stone တို့က San Juan တွင် Álvaro Díaz နှင့် Melodie တို့နှင့်အတူ Musicians on Musicians အစီအစဉ်ကို ကျင်းပ",
-   "summary_my": "အဆိုပါပွဲသည် ပွာတိုရีကိုနိုင်ငံ San Juan ရှိ The Royal Sonesta San Juan တွင် တေးဂီတနှင့် စကားဝိုင်းတို့ဖြင့် အမှတ်တရ ပြီးဆုံးခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/sonesta-international-hotels-alvaro-diaz-melodie-1235667106/",
-   "published": "2026-12-15T20:54:34Z"
-  },
-  {
-   "id": "a-f7531b4b168ac4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "CCTV footage of teen suspects on subway before fatal attack on Chinese immi",
-   "title_my": "တရုတ်လူမျိုး ရွှေ့ပြောင်းနေထိုင်သူ လူသတ်ခံရမှုမတိုင်မီ မြေအောက်ရထားပေါ်ရှိ ဆယ်ကျော်သက် သံသယရှိသူများ၏ CCTV ဗီဒီယိုဖိုင်",
-   "summary_my": "တရုတ်လူမျိုး ရွှေ့ပြောင်းချက်ပြုတ်ဆရာ Jie Cai Liang သတ်ဖြတ်မခံရမီအချိန်က ဖြစ်ရပ်များကို ထုတ်ပြန်လိုက်သည့် စောင့်ကြည့်ရေးဗီဒီယိုဖိုင်အသစ်တွင် တွေ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/cctv-footage-of-teen-suspects-on-subway-before-fatal-attack-on-chinese-immi?traffic_source=rss",
-   "published": "2026-12-15T20:53:54Z"
-  },
-  {
-   "id": "a-afd12a0b357550",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Diallo asks for Fifa electoral commission chair to step down amid neutrality worries",
-   "title_my": "ကြားနေရေး စိုးရိမ်မှုများကြောင့် Fifa ရွေးကောက်ပွဲ ကော်မရှင်ဥက္ကဋ္ဌ ရထာမှဆင်းပေးရန် Diallo တောင်းဆို",
-   "summary_my": "ကြားနေရေးနှင့် ပတ်သက်၍ စိုးရိမ်ပူပန်မှုများ ရှိနေသည့်အတွက် Fifa ရွေးကောက်ပွဲ ကော်မရှင်ဥက္ကဋ္ဌ Bruno Chiomento ရထာမှ နုတ်ထွက်ပေးရန် သမ္မတလောင်း Philippe Diallo က တောင်းဆိုလိုက်သည်။ Diallo သည် မတ်လတွင် ပြုလုပ်မည့် ရွေးကောက်ပွဲ၌ Gianni Infantino နှင့် Kozo Tashima တို့ကို ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/15/diallo-asks-for-fifa-electoral-commission-chair-to-step-down-amid-neutrality-worries",
-   "published": "2026-12-15T20:52:32Z"
   }
  ]
 }
