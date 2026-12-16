@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-16T13:31:57Z",
+ "updated": "2026-12-16T14:02:42Z",
  "articles": [
+  {
+   "id": "a-1589f7fe293488",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
+   "title_my": "American Airlines သည် နှစ်ပေါင်းများစွာအတွင်း ပထမဆုံးအကြိမ်အဖြစ် ခရီးသည်များအတွက် သတ်မှတ်ချက်များကို တိုးမြှင့်လိုက်သည်",
+   "summary_my": "American Airlines ၏ ခရီးသည်များသည် လာမည့်နှစ်တွင် အဆင့်မြင့်အဖွဲ့ဝင်ဖြစ်လာစေရန်အတွက် ယခင်ကထက် ပိုမိုသုံးစွဲရတော့မည်ဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
+   "published": "2026-12-16T14:00:01Z"
+  },
+  {
+   "id": "a-85f1d1ef73e614",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Cannes Grand Prix Winner Andrey Zvyagintsev Gets Complete Retrospective at New York’s Metrograph (EXCLUSIVE)",
+   "title_my": "Cannes ရုပ်ရှင်ပွဲတော်ဆုရှင် Andrey Zvyagintsev ၏ ရုပ်ရှင်လက်ရာများကို နယူးယောက်မြို့ Metrograph တွင် ပြသမည်",
+   "summary_my": "ရုရှားဒါရိုက်တာ Andrey Zvyagintsev ၏ ရုပ်ရှင်ဇာတ်ကား ၆ ကားကို ဇန်နဝါရီ ၈ ရက်မှ ၂၄ ရက်အထိ နယူးယောက်မြို့ Metrograph တွင် ပြသသွားမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/news/cannes-winner-andrey-zvyagintsev-metrograph-retrospective-1236976399/",
+   "published": "2026-12-16T14:00:00Z"
+  },
+  {
+   "id": "a-666fe0eecf400b",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Celine Dion Follow-Up Documentary to Premiere on Prime Video",
+   "title_my": "Celine Dion အကြောင်း ရိုက်ကူးထားသည့် မှတ်တမ်းရုပ်ရှင်သစ်ကို Prime Video တွင် ပြသမည်",
+   "summary_my": "Celine Dion ၏ ဘဝခရီးစဉ်နှင့် ပဲရစ်မြို့သို့ ပြန်လည်ရောက်ရှိလာပုံကို ရိုက်ကူးထားသည့် “Celine Dion: I Will Go On” မှတ်တမ်းရုပ်ရှင်ကို Prime Video တွင် ထုတ်လွှင့်ပြသမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/music/news/celine-dion-documentary-prime-video-1236976346/",
+   "published": "2026-12-16T14:00:00Z"
+  },
+  {
+   "id": "a-9ee8265ff5abe4",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Mick Jagger May Be Launching a Rare Solo Tour. We Have 13 Bits of Advice",
+   "title_my": "Mick Jagger သည် တစ်ကိုယ်တော် ဖျော်ဖြေပွဲခရီးစဉ် စတင်ရန် ပြင်ဆင်နေနိုင်",
+   "summary_my": "Rolling Stones အဖွဲ့၏ အဆိုတော် Mick Jagger သည် တစ်ကိုယ်တော် ဖျော်ဖြေပွဲများ ပြုလုပ်မည်ဆိုပါက ဂီတပညာရှင်အသစ်များနှင့် ပူးပေါင်းရန်နှင့် သီချင်းဟောင်းများကို ပြန်လည်ဖျော်ဖြေရန် အကြံပြုချက်များ ရှိနေသည်။",
+   "url": "https://www.rollingstone.com/music/music-features/mick-jagger-solo-tour-advice-1235676503/",
+   "published": "2026-12-16T14:00:00Z"
+  },
+  {
+   "id": "a-c52a9eba433be4",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Give Me Some Sugah’ Review: Taraji P. Henson’s Personality Powers a Netflix Confection of Faith, Family and Flour",
+   "title_my": "Taraji P. Henson ပါဝင်သည့် Netflix ၏ 'Give Me Some Sugah' ရုပ်ရှင်အပေါ် ဝေဖန်သုံးသပ်ချက်",
+   "summary_my": "ချီကာဂိုမြို့ရှိ နာမည်ကြီးမုန့်ဆိုင်တစ်ခုနှင့် ၎င်း၏တည်ထောင်သူအကြောင်းကို ရိုက်ကူးထားသည့် Tyler Perry ၏ Netflix ရုပ်ရှင်သစ်သည် မိသားစုနှင့် ယုံကြည်မှုအကြောင်းကို ပေါ့ပေါ့ပါးပါး တင်ဆက်ထားသည်။",
+   "url": "https://variety.com/2026/film/reviews/give-me-some-sugah-review-taraji-p-henson-1236976427/",
+   "published": "2026-12-16T13:56:16Z"
+  },
+  {
+   "id": "a-5415517e6c7cd4",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Mel Gibson’s ‘Resurrection of the Christ’ Already Building Buzz With Italian Exhibitors, Says RAI Cinema Chief as 2027 Lineup Unveiled",
+   "title_my": "Mel Gibson ၏ 'Resurrection of the Christ' ရုပ်ရှင်အပေါ် အီတလီရုပ်ရှင်ပြသသူများ စိတ်ဝင်စားမှုမြင့်တက်နေ",
+   "summary_my": "Mel Gibson ရိုက်ကူးသည့် အဆိုပါ ကျမ်းစာဇာတ်လမ်းရုပ်ရှင်ကို အီတလီနိုင်ငံရှိ ရုပ်ရှင်ရုံပိုင်ရှင်များက စိတ်ဝင်တစား စောင့်မျှော်နေကြကြောင်း RAI Cinema အကြီးအကဲက ပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/film/global/mel-gibson-resurrection-of-the-christ-buzz-rai-cinema-lineup-1236973783/",
+   "published": "2026-12-16T13:53:13Z"
+  },
+  {
+   "id": "a-23773b953a5f7a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Cult hero Munyua aiming high on Ally Pally return",
+   "title_my": "Ally Pally သို့ ပြန်လည်ရောက်ရှိလာသည့် ကင်ညာနိုင်ငံသား Munyua ၏ ရည်မှန်းချက်",
+   "summary_my": "ကင်ညာနိုင်ငံသား David Munyua သည် PDC ကမ္ဘာ့ချန်ပီယံပြိုင်ပွဲသို့ ဗုဒ္ဓဟူးနေ့တွင် ပြန်လည်ဝင်ရောက်ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/ckgdp8722pjo",
+   "published": "2026-12-16T13:40:12Z"
+  },
+  {
+   "id": "a-255ea578dc5411",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Meta launches changes for teens in US following $18bn settlement",
+   "title_my": "အမေရိကန်တွင် ဒေါ်လာ ၁၈ ဘီလီယံလျော်ကြေးပေးပြီးနောက် Meta သည် ဆယ်ကျော်သက်များအတွက် ပြောင်းလဲမှုများ ပြုလုပ်",
+   "summary_my": "ဆယ်ကျော်သက်များသည် ဖုန်းကြည့်ချိန်ကို လျှော့ချရန် သတိပေးချက်များ ရရှိမည်ဖြစ်ပြီး မိဘများအနေဖြင့် ၎င်းတို့၏ သတင်းစီးဆင်းမှုကို တစ်စိတ်တစ်ပိုင်း ထိန်းချုပ်နိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o",
+   "published": "2026-12-16T13:31:55Z"
+  },
+  {
+   "id": "a-4ffe440aa5cbd7",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+   "title_my": "Meta သည် ဆယ်ကျော်သက်များအတွက် တစ်နေ့လျှင် ၂ နာရီသာ အသုံးပြုခွင့်ကန့်သတ်မည်ဖြစ်ပြီး ညအချိန်နှင့် ကျောင်းချိန်များတွင်လည်း ကန့်သတ်သွားမည်",
+   "summary_my": "Meta နှင့် အမေရိကန်ပြည်နယ် ရှေ့နေချုပ်များအကြား သဘောတူညီချက်အရ Instagram နှင့် Facebook တို့တွင် ဆယ်ကျော်သက်များအတွက် ကန့်သတ်ချက်များ စတင်လာမည်ဖြစ်သည်။ လာမည့်နှစ်တွင် ပိုမိုကြီးမားသော ပြောင်းလဲမှုများ လုပ်ဆောင်သွားမည်ဖြစ်ပြီး ဗုဒ္ဓဟူးနေ့မှစ၍ ကလေးငယ်များ၏ အသုံးပြုမှုကို သိသာစွာ ကန့်သတ်သွားမည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+   "published": "2026-12-16T13:30:00Z"
+  },
   {
    "id": "a-428895965ee534",
    "source": "Rolling Stone",
@@ -10,6 +100,16 @@
    "summary_my": "Arkansas ပြည်နယ်မှ တေးရေးဆရာမတစ်ဦးသည် ထက်မြက်သောဉာဏ်ရည်နှင့် ရှေးခေတ်ဂီတပညာရှင်များကို လေးစားမှုဖြင့် 90 ခုနှစ်များက Country ဂီတလောကတွင် လိုအပ်နေသည့် အမျိုးသမီးအသံကို ဖြည့်ဆည်းပေးနေသည်။",
    "url": "https://www.rollingstone.com/music/music-features/mae-estes-interview-nashville-now-podcast-1235675720/",
    "published": "2026-12-16T13:29:11Z"
+  },
+  {
+   "id": "a-88a9966ffd54e0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man City will still qualify for Europe if they win EFL Cup",
+   "title_my": "Manchester City အသင်း EFL Cup ကို အနိုင်ရပါက ဥရောပပြိုင်ပွဲသို့ ဝင်ရောက်ခွင့်ရရှိမည်",
+   "summary_my": "Manchester City အသင်းသည် ဘဏ္ဍာရေးစည်းမျဉ်းများကို ချိုးဖောက်ကြောင်း တွေ့ရှိထားသော်လည်း EFL Cup ကို အနိုင်ရပါက ဥရောပပြိုင်ပွဲသို့ ဝင်ရောက်ယှဉ်ပြိုင်ခွင့် ရရှိမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo",
+   "published": "2026-12-16T13:25:47Z"
   },
   {
    "id": "a-5f454cd1810fc6",
@@ -40,6 +140,36 @@
    "summary_my": "ပြည်သူ့လုံခြုံရေးကို ခြိမ်းခြောက်နေသည့် အစွမ်းထက် AI မော်ဒယ်များ ဖွံ့ဖြိုးတိုးတက်မှုကို ရပ်တန့်ရန်အတွက် အမေရိကန်ပြည်နယ် 4 ခုက OpenAI၊ Google နှင့် Meta အပါအဝင် AI ကုမ္ပဏီကြီးများကို တရားစွဲဆိုလိုက်သည်။",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
    "published": "2026-12-16T13:13:06Z"
+  },
+  {
+   "id": "a-70e8d9bce35d6b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Tragic' deaths took place at NHS Grampian despite warnings, MSPs told",
+   "title_my": "NHS Grampian တွင် သတိပေးချက်များရှိသော်လည်း ဝမ်းနည်းဖွယ် သေဆုံးမှုများ ဖြစ်ပွားခဲ့ကြောင်း အစီရင်ခံ",
+   "summary_my": "Aberdeen Royal Infirmary ရှိ ဌာနတစ်ခုသည် စနစ်တကျ လည်ပတ်နိုင်ခြင်းမရှိကြောင်း လူသိများခဲ့သည်ဟု ခွဲစိတ်ဆရာဝန်ကြီးတစ်ဦးက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm62pyx06pg1o",
+   "published": "2026-12-16T13:11:31Z"
+  },
+  {
+   "id": "a-0329ed7aa15369",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+   "title_my": "အီရန်နယ်စပ်အနီးတွင် နိုင်ငံတော်နှင့် ဆက်နွှယ်နေသော မွတ်စလင်ခေါင်းဆောင်များ အသတ်ခံရမှု၏ နောက်ကွယ်တွင် အဘယ်အရာရှိသနည်း",
+   "summary_my": "ပြီးခဲ့သည့်လများအတွင်း အီရန်နိုင်ငံ၏ ပါကစ္စတန်နှင့် အီရတ်နယ်စပ် ပြည်နယ်များတွင် လက်နက်ကိုင်တိုက်ခိုက်မှု ဒါဇင်နှင့်ချီ ဖြစ်ပွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+   "published": "2026-12-16T13:09:47Z"
+  },
+  {
+   "id": "a-b1c23290e0d855",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s Hubble Catches an Exploding Star",
+   "title_my": "NASA ၏ Hubble မှ ကြယ်ပေါက်ကွဲမှုတစ်ခုကို ရိုက်ကူးနိုင်ခဲ့",
+   "summary_my": "ဤ Hubble ပုံရိပ်သည် စကြဝဠာ၏ တိုးချဲ့နှုန်း သို့မဟုတ် Hubble Constant ကို တိုင်းတာခြင်းဆိုင်ရာ သိပ္ပံနည်းကျ အမွေအနှစ်တစ်ခုအပေါ် အခြေခံထားခြင်းဖြစ်သည်။",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+   "published": "2026-12-16T13:06:22Z"
   },
   {
    "id": "a-977a6e19dc3ec1",
@@ -2870,136 +3000,6 @@
    "summary_my": "စမတ်လက်စွပ်အမှတ်တံဆိပ် RingConn သည် Warner Bros. Global Consumer Products နှင့် ပူးပေါင်းကာ 'The Lord of the Rings' ရုပ်ရှင်ဇာတ်ကားများကို အခြေခံထားသည့် RingConn The One Ring ကို စတင်မိတ်ဆက်လိုက်ပြီဖြစ်သည်။ အဆိုပါ မော်ဒယ်သစ်တွင် ရုပ်ရှင်မှ ပုံစံများကို Laser ဖြင့် ထွင်းထုထားသည်။",
    "url": "https://variety.com/2026/shopping/news/ringconn-lord-of-the-rings-one-ring-smart-tracker-buy-1236975345/",
    "published": "2026-12-15T18:22:58Z"
-  },
-  {
-   "id": "a-a1d7d843e3413e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Two officers suspended over attacks footage claims",
-   "title_my": "တိုက်ခိုက်မှု ဗီဒီယိုဖိုင် စွပ်စွဲချက်များနှင့် ပတ်သက်၍ ရဲအရာရှိ 2 ဦးကို တာဝန်မှရပ်စဲ",
-   "summary_my": "ပြည်သူ့ဝန်ထမ်းရာထူး အလွဲသုံးစားလုပ်မှုနှင့် အလွန်အမင်း စည်းကမ်းဖောက်ဖျမှုတို့အတွက် ရဲအရာရှိ 2 ဦးကို ရာဇဝတ်ကြောင်းအရ စုံစမ်းစစ်ဆေးလျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqy4j3yvry3mo",
-   "published": "2026-12-15T18:22:21Z"
-  },
-  {
-   "id": "a-5a2b14dc2aae6a",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-   "title_my": "Crew-13 Dragon အာကာသယာဉ် ပြောင်းရွှေ့မည့်အစီအစဉ်ကို NASA ထုတ်ပြန်",
-   "summary_my": "အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်းရှိ အာကာသယာဉ်မှူး ၄ ဦးသည် ဒီဇင်ဘာ ၂၁ ရက်၊ တနင်္လာနေ့တွင် ၎င်းတို့၏ Dragon အာကာသယာဉ်ကို အခြားဆိပ်ကမ်းတစ်ခုသို့ ပြောင်းရွှေ့ချိတ်ဆက်မည်ဖြစ်သည်။ အဆိုပါ ပြောင်းရွှေ့မှုကို နံနက် ၆ နာရီ (EST) မှစတင်၍ တိုက်ရိုက်ထုတ်လွှင့်ပြသသွားမည်ဖြစ်သည်။",
-   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-   "published": "2026-12-15T18:21:41Z"
-  },
-  {
-   "id": "a-17dd57f8cf33b2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "How 2026 Oscar Contenders From ‘Obsession’ to ‘The Invite’ Put Los Angeles Back to Work",
-   "title_my": "Obsession မှ The Invite အထိ 2026 Oscar ဇာတ်ကားများက Los Angeles ကို အလုပ်အကိုင်များ ပြန်လည်ယူဆောင်လာပုံ",
-   "summary_my": "2026 ခုနှစ်တွင် ရုံတင်ပြသခဲ့သော ရုပ်ရှင်အများစုသည် ကမ္ဘာ့ရုပ်ရှင်မြို့တော်တွင် ရိုက်ကူးရန်ဝံ့စွန့်ခဲ့ကြသည်။ ကပ်ရောဂါအပြီးတွင် L.A. ၏ ရုပ်ရှင်ထုတ်လုပ်ရေးလုပ်ငန်းများ အကျပ်အတည်းတွေ့နေရကြောင်း သတင်းခေါင်းစဉ်များသည် ရင်းနှီးပြီးသားဖြစ်လာခဲ့သည်။",
-   "url": "https://variety.com/2026/awards/focus/oscar-contenders-obsession-invite-los-angelesproduction-1236973047/",
-   "published": "2026-12-15T18:15:00Z"
-  },
-  {
-   "id": "a-797e8d8a06621d",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Google’s Lyria 4 lays out a song’s structure before generating it",
-   "title_my": "Google ၏ Lyria 4 က သီချင်းတစ်ပုဒ်ကို မဖန်တီးမီ ဖွဲ့စည်းပုံကို ဦးစွာရေးဆွဲ",
-   "summary_my": "Google ၏ နောက်ဆုံးပေါ် သီချင်းဖန်တီးရေး AI ဖြစ်သော Lyria 4 သည် သီချင်းမထုတ်လုပ်မီ နိဒါန်း၊ သီချင်းစာသားနှင့် တူရိယာများပါဝင်သည့် အစီအစဉ်ကို ဦးစွာရေးဆွဲမည်ဖြစ်သည်။ အဆိုပါ အပိုင်းများကို အချိန်အလိုက် သတ်မှတ်ထားသဖြင့် AI ကို သီးသန့် အပိုင်းများ သို့မဟုတ် တူရိယာများကို ပြင်ဆင်ခိုင်းနိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-   "published": "2026-12-15T18:12:17Z"
-  },
-  {
-   "id": "a-d9e2f9a48a8c6a",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Justin Timberlake Speaks Out for the First Time About Britney Spears’ Abortion: It ‘Was a Decision Between the Both of Us’",
-   "title_my": "Britney Spears ၏ ကိုယ်ဝန်ဖျက်ချမှုနှင့် ပတ်သက်၍ Justin Timberlake ပထမဆုံးအကြိမ် ဖွင့်ဟ - 'ဒါဟာ ငါတို့နှစ်ယောက်ကြားက ဆုံးဖြတ်ချက်ပါ'",
-   "summary_my": "Justin Timberlake သည် သူ၏ “Timberlake” မှတ်တမ်းရုပ်ရှင်စီးရီးကို မိတ်ဆက်ရင်း Britney Spears နှင့် သူ၏ ဆက်ဆံရေးအကြောင်း မေးခွန်းများကို ဖြေကြားခဲ့သည်။ ၁၉၉၉ ခုနှစ်မှ ၂၀၀၂ ခုနှစ်အထိ ကြာမြင့်ခဲ့သည့် ၎င်းတို့၏ ဆက်ဆံရေးသည် ထိုစဉ်က လူပြောများသည့် သတင်းခေါင်းကြီးပိုင်းများတွင် အမြဲပါဝင်ခဲ့သည်။",
-   "url": "https://variety.com/2026/music/news/justin-timberlake-britney-spears-abortion-mutual-decision-1236975267/",
-   "published": "2026-12-15T18:11:04Z"
-  },
-  {
-   "id": "a-cbcc1392c20cd7",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch",
-   "title_my": "'Avengers: Doomsday' က ဒေါ်လာသန်း 400 ကျော်ဖြင့် ရုံဝင်ငွေစံချိန်ကို ချိုးဖျက်နိုင်ဖွယ်ရှိပြီး 'Dune 3' ကလည်း ဒေါ်လာသန်း 90 ဖြင့် ထွက်ရှိလာမည်",
-   "summary_my": "ရုပ်ရှင်ရုံလုပ်ငန်းရှင်များသည် ရုံဝင်ငွေသမိုင်းတွင် အကြီးမားဆုံး အားလပ်ရက်ရာသီအတွက် ပြင်ဆင်နေကြသည်။ Disney နှင့် Marvel ၏ 'Avengers: Doomsday' နှင့် Warner Bros. ၏ 'Dune: Part Three' တို့ တစ်ပြိုင်နက် ထွက်ရှိမည့် 'DunesDay' ဖြင့် ဤအပတ်တွင် စတင်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-break-record-1236973802/",
-   "published": "2026-12-15T18:03:09Z"
-  },
-  {
-   "id": "a-3e77b6c4f98ba2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Donald Trump Scheduled to Be Deposed in $10 Billion BBC Defamation Lawsuit Over Jan. 6 Documentary",
-   "title_my": "ဇန်နဝါရီ 6 ရက် မှတ်တမ်းရုပ်ရှင်နှင့်ပတ်သက်ပြီး ဒေါ်လာ ၁၀ ဘီလီယံတန်ဖိုးရှိ BBC ၏ နာမည်ဖျက်မှုအမှုတွင် Donald Trump ကို စစ်ဆေးရန် စီစဉ်ထား",
-   "summary_my": "သမ္မတဟောင်း Donald Trump သည် 2020 ရွေးကောက်ပွဲတွင် ရှုံးနိမ့်ပြီးနောက် 2021 ခုနှစ် ဇန်နဝါရီ 6 ရက်နေ့တွင် အကြမ်းဖက်မှုများပြုလုပ်ရန် လူအုပ်ကို တိုက်တွန်းခဲ့သည်ဟု မမှန်မကန်ဖော်ပြထားသော မှတ်တမ်းရုပ်ရှင်ကို ထုတ်လွှင့်ခဲ့သည်ဟုဆိုကာ BBC ကို တရားစွဲဆိုထားသည့် ဒေါ်လာ ၁၀ ဘီလီယံတန်ဖိုးရှိ အမှုအတွက် ထွက်ဆိုချက်ပေးရန် သဘောတူညီခဲ့သည်။ အင်္ဂါနေ့က ချမှတ်ခဲ့သော တရားရုံးအမိန့်အရ သိရသည်။",
-   "url": "https://variety.com/2026/tv/news/donald-trump-deposition-bbc-lawsuit-jan-6-documentary-1236975287/",
-   "published": "2026-12-15T18:02:52Z"
-  },
-  {
-   "id": "a-e4ed10dc9ce77c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-   "title_my": "လူသားများအနေဖြင့် AI ကို မမီနိုင်တော့သည့် အချိန်ကာလ စတင်နေပြီဟု Anthropic ပြောကြား",
-   "summary_my": "AI နယ်ပယ်မှ ထင်ရှားသူများ ကြိုတင်ဟောကိန်းထုတ်ခဲ့ကြသည့် 'singularity' ခေါ် အထွတ်အထိပ်ကာလသည် လက်ရှိတွင် ဖြစ်ပေါ်နေပြီဖြစ်ကြောင်း ပူးတွဲတည်ထောင်သူ Jack Clark က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
-   "published": "2026-12-15T18:02:43Z"
-  },
-  {
-   "id": "a-f3e75b82da38d4",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "House of the Dragon actor to star in new 'gripping' 1970s crime drama",
-   "title_my": "'House of the Dragon' သရုပ်ဆောင်သည် 1970 ပြည့်လွန်နှစ်များ နောက်ခံ 'ဆွဲဆောင်မှုရှိသော' ရာဇဝတ်မှု ရုပ်သံဇာတ်လမ်းတွဲသစ်တွင် ပါဝင်သရုပ်ဆောင်မည်",
-   "summary_my": "Port Talbot တွင် ဇာတ်အိမ်တည်ထားသည့် BBC ရုပ်သံဇာတ်လမ်းတွဲသစ်သည် မိသားစု၊ လူ့အဖွဲ့အစည်းနှင့် ၎င်းတို့၏ လျှို့ဝှက်ချက်များအကြောင်း \"ဆွဲဆောင်မှုရှိသော\" ဇာတ်ကြောင်းကို ပြောပြထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqzr5d3zdl06o",
-   "published": "2026-12-15T18:00:45Z"
-  },
-  {
-   "id": "a-a7813bcbc11538",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Google announces Lyria 4 music AI with more \"creative control\"",
-   "title_my": "ပိုမိုကောင်းမွန်သော \"ဖန်တီးမှုဆိုင်ရာ ထိန်းချုပ်နိုင်စွမ်း\" ပါဝင်သည့် Lyria 4 ဂီတ AI ကို Google ကြေညာ",
-   "summary_my": "Lyria 4 သည် သင့်ဖန်တီးမှု ဖော်ထုတ်ပြသခြင်း၏ အစိတ်အပိုင်းတစ်ခု ဖြစ်လာနိုင်သည်ဟု DeepMind အဖွဲ့က ယုံကြည်သည်။",
-   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-   "published": "2026-12-15T18:00:31Z"
-  },
-  {
-   "id": "a-bdfea0cc65c9c2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Colman Domingo to Receive Creative Impact in Acting Award at Palm Springs International Film Festival",
-   "title_my": "ပိန်းစပရင်း အပြည်ပြည်ဆိုင်ရာ ရုပ်ရှင်ပွဲတော်တွင် Colman Domingo က Creative Impact in Acting ဆုကို လက်ခံရယူမည်",
-   "summary_my": "Variety သည် ၂၀၂၇ ခုနှစ် ပိန်းစပရင်း အပြည်ပြည်ဆိုင်ရာ ရုပ်ရှင်ပွဲတော်တွင် နှစ်ကြိမ်တိုင် အော်စကာဆန်ခါတင်နှင့် အမ်မီဆုရှင် Colman Domingo ကို ယင်းဆုဖြင့် ဂုဏ်ပြုမည်ဖြစ်သည်။ ဇန်နဝါရီ ၈ ရက်နေ့တွင် ကျင်းပမည့် အခမ်းအနား၌ အဆိုပါဆုကို ပေးအပ်ချီးမြှင့်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/biz/news/colman-domingo-honored-palm-springs-film-festival-1236974646/",
-   "published": "2026-12-15T18:00:00Z"
-  },
-  {
-   "id": "a-2a0441a1bb8d47",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘S.W.A.T. Exiles’ Renewed for Season 2 at Starz After Solid Premiere",
-   "title_my": "S.W.A.T. Exiles ဇာတ်လမ်းတွဲသည် အောင်မြင်ကောင်းမွန်သော ပွဲဦးထွက်ပြီးနောက် Starz တွင် ရာသီ ၂ ဆက်လက် ရိုက်ကူးရန် အတည်ပြုခဲ့",
-   "summary_my": "S.W.A.T. ဇာတ်လမ်းတွဲသည် ဆက်လက်ရှင်သန်နေဆဲဖြစ်သည်။ ပထမပိုင်းတွင် တိကျသော ရုပ်သံလိုင်းမရှိဘဲ စတင်ခဲ့သည့် S.W.A.T. Exiles စပင်းနော့ဇာတ်လမ်းတွဲကို ယခုအခါ Starz တွင် ဒုတိယရာသီအတွက် ဆက်လက်ပြသရန် အတည်ပြုလိုက်ပြီဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/swat-exiles-renewed-season-2-starz-1236974611/",
-   "published": "2026-12-15T18:00:00Z"
-  },
-  {
-   "id": "a-a4bc1aad98ad50",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Lost Records: Bloom & Rage’ TV Series in the Works at Warner Bros. From Lee Toland Krieger, Story Kitchen (EXCLUSIVE)",
-   "title_my": "Lost Records: Bloom & Rage ဗီဒီယိုဂိမ်းကို Warner Bros. တွင် ရုပ်သံဇာတ်လမ်းတွဲအဖြစ် ပြန်လည်ရိုက်ကူးမည်",
-   "summary_my": "Lost Records: Bloom & Rage ဗီဒီယိုဂိမ်းကို ရုပ်သံဇာတ်လမ်းတွဲအဖြစ် ပြန်လည်ဆန်းသစ်ရိုက်ကူးရန် အစောပိုင်း အဆင့်များတွင် ရှိနေပြီဖြစ်သည်။ ယင်းပရောဂျက်ကို Lee Toland Krieger ၏ 72nd Street Productions နှင့် Story Kitchen တို့က ပူးတွဲထုတ်လုပ်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/lost-records-bloom-rage-tv-series-lee-toland-krieger-wbtv-1236975166/",
-   "published": "2026-12-15T18:00:00Z"
   }
  ]
 }
