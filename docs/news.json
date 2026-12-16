@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-16T19:03:18Z",
+ "updated": "2026-12-16T19:31:49Z",
  "articles": [
+  {
+   "id": "a-3b7545d4d01d2c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+   "title_my": "Alex Pretti သေဆုံးမှုတွင် စွပ်စွဲခံထားရသည့် လူဝင်မှုကြီးကြပ်ရေးအရာရှိကို ဖမ်းဆီးရန် မင်နီဆိုတာပြည်နယ် ကြိုးပမ်း",
+   "summary_my": "အမေရိကန်နိုင်ငံသားတစ်ဦးကို သတ်ဖြတ်မှုဖြင့် လူသတ်မှုစွဲချက်တင်ခံထားရသည့် Jesus Ochoa ကို ဖမ်းဆီးရန် တစ်နိုင်ငံလုံးအတိုင်းအတာဖြင့် ဝရမ်းထုတ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
+   "published": "2026-12-16T19:26:16Z"
+  },
+  {
+   "id": "a-15c4b74230eb4b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "New York AG probes Nvidia board on CEO’s affair",
+   "title_my": "Nvidia စီအီးအို၏ အိမ်ထောင်ရေးဖောက်ပြန်မှုနှင့် ပတ်သက်၍ နယူးယောက်ရှေ့နေချုပ် စုံစမ်းစစ်ဆေး",
+   "summary_my": "Jensen Huang ၏ အိမ်ထောင်ရေးဖောက်ပြန်မှုများနှင့် ပတ်သက်၍ Nvidia ၏ ဒါရိုက်တာအဖွဲ့နှင့် ခေါင်းဆောင်များက မည်မျှသိရှိထားသည်ကို ရှေ့နေချုပ် Letitia James က စုံစမ်းစစ်ဆေးနေသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+   "published": "2026-12-16T19:24:52Z"
+  },
+  {
+   "id": "a-43914cbc320226",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "$1,300 VR Glasses, Ray-Ban Smart Glasses and AI-Powered Wearables: The Best Meta Tech Launching in 2027",
+   "title_my": "2027 ခုနှစ်တွင် ထွက်ရှိမည့် Meta ၏ အကောင်းဆုံးနည်းပညာများဖြစ်သည့် ဒေါ်လာ 1300 တန် VR မျက်မှန်၊ Ray-Ban စမတ်မျက်မှန်နှင့် AI ဝတ်ဆင်နိုင်သည့်ကိရိယာများ",
+   "summary_my": "Meta သည် ၎င်း၏ နှစ်ပတ်လည် Meta Connect ပွဲတွင် ဒေါ်လာ 1300 တန် VR မျက်မှန်အသစ်၊ Ray-Ban AI စမတ်မျက်မှန်မျိုးဆက်သစ်နှင့် AI နည်းပညာသုံး ဝတ်ဆင်နိုင်သည့်ကိရိယာများကို မိတ်ဆက်ပြသခဲ့သည်။",
+   "url": "https://variety.com/2026/shopping/news/meta-new-tech-products-2027-shop-online-1236976803/",
+   "published": "2026-12-16T19:16:11Z"
+  },
+  {
+   "id": "a-c819d0ec677506",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "title_my": "အေးဂျင့်လုံခြုံရေးကို အဓိကထားသည့် ဆိုက်ဘာလုံခြုံရေးလုပ်ငန်းသစ် Cyera ဒေါ်လာ 1 ဘီလီယံ ရန်ပုံငွေရရှိ",
+   "summary_my": "ကုမ္ပဏီများ၏ အေးဂျင့်လုပ်ဆောင်ချက်များကို စောင့်ကြည့်စစ်ဆေးရန် ကူညီပေးသည့် ဆော့ဖ်ဝဲပလက်ဖောင်းကို ရောင်းချနေသော Cyera သည် လက်ရှိတွင် တန်ဖိုး ဒေါ်လာ 20 ဘီလီယံအထိ ရှိလာပြီဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "published": "2026-12-16T19:13:34Z"
+  },
+  {
+   "id": "a-096c41feb06567",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Gersh Signs ‘Club Kid’ Breakout Saturn Risin9 (EXCLUSIVE)",
+   "title_my": "Gersh အေဂျင်စီက “Club Kid” ကြယ်ပွင့် Saturn Risin9 ကို စာချုပ်ချုပ်ဆို",
+   "summary_my": "Gersh အေဂျင်စီသည် ဂီတပညာရှင် Saturn Risin9 ကို စာချုပ်ချုပ်ဆိုလိုက်ပြီး သူမ၏ SR9 Productions မှတစ်ဆင့် ရုပ်သံနှင့် ရုပ်ရှင်စီမံကိန်းများကို ဖန်တီးသွားမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/news/gersh-signs-saturn-risin9-club-kid-1236976935/",
+   "published": "2026-12-16T19:09:30Z"
+  },
+  {
+   "id": "a-912a877b306ebe",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Dying to Love,’ Starring Vanessa Paradis, Sells to North America Ahead of Berlinale Premiere (EXCLUSIVE)",
+   "title_my": "Vanessa Paradis ပါဝင်သရုပ်ဆောင်ထားသည့် ‘Dying to Love’ ရုပ်ရှင်ကို Berlinale ပွဲမတိုင်မီ မြောက်အမေရိကသို့ ရောင်းချ",
+   "summary_my": "Yann Gonzalez ၏ တတိယမြောက်ရုပ်ရှင်ကားဖြစ်သည့် “Dying to Love” ကို Altered Innocence က မြောက်အမေရိကတွင် ပြသခွင့်ရရှိခဲ့ပြီး 2027 နွေရာသီတွင် ရုံတင်ပြသမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/global/dying-to-love-vanessa-paradis-north-america-berlinale-1236976899/",
+   "published": "2026-12-16T19:05:33Z"
+  },
   {
    "id": "a-611fb4bbe864c4",
    "source": "Al Jazeera",
@@ -2940,66 +3000,6 @@
    "summary_my": "စစ်ပွဲအလွန် အပျက်အစီးများကြားတွင် al-Awja ဒေသခံများသည် ၎င်းတို့၏ အိမ်များကို ပြန်လည်ဆောက်လုပ်ရန်၊ အမှတ်တရများကို ပြန်လည်ရယူရန်နှင့် မြို့ကို ပြန်လည်ထူထောင်ရန် မျှော်လင့်နေကြသည်။",
    "url": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss",
    "published": "2026-12-16T06:25:22Z"
-  },
-  {
-   "id": "a-6e82a0514e68ae",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Deepfake' among 100 new AI terms developed for BSL users",
-   "title_my": "ဗြိติ antigo လက်သင်္ကေတပြောင်းလဲမှုအတွက် AI ဝေါဟာရအသစ် ၁၀၁ တွင် Deepfake ပါဝင်လာ",
-   "summary_my": "ဗြိတိသျှလက်သင်္ကေတပြောင်းလဲမှုစနစ်တွင် ဉာဏ်ရည်တု (AI) ဝေါဟာရ ၁၀၁ ခုအတွက် အထူးလက်သင်္ကေတအသစ်များကို တီထွင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
-   "published": "2026-12-16T06:21:05Z"
-  },
-  {
-   "id": "a-18b9ae240ae927",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "'December is our harvest' - the traders gearing up for their busiest time of year",
-   "title_my": "ဒီဇင်ဘာလသည် ကျွန်ုပ်တို့၏ ရိတ်သိမ်းချိန် - အလုပ်အများဆုံးအချိန်အတွက် ပြင်ဆင်နေကြသော ကုန်သည်များ",
-   "summary_my": "အိမ်ထောင်စုစရိတ်များ မြင့်တက်လာခြင်းကြောင့် ကုန်ကျစရိတ်ကြီးမားမှုအပေါ် ဖိအားများပိုမိုဖြစ်စေရာ မြောက်အိုင်ယာလန်မှ ဈေးဝယ်သူများသည် ငွေကြေးသုံးစွဲမှုကို လျှော့ချနေကြပါသလော။",
-   "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o",
-   "published": "2026-12-16T06:20:24Z"
-  },
-  {
-   "id": "a-c9b6de01767f5c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
-   "title_my": "အယ်လ်ဂျီးရီးယား အိုလံပစ်လက်ဝှေ့ချန်ပီယံ Khelif ပထမဆုံး ပရော်ဖက်ရှင်နယ်ပွဲစဉ်တွင် အနိုင်ရ",
-   "summary_my": "အယ်လ်ဂျီးရီးယား အိုလံပစ်လက်ဝှေ့ချန်ပီယံ Imane Khelif သည် သူမ၏ ပထမဆုံး ပရော်ဖက်ရှင်နယ် လက်ဝှေ့ပွဲစဉ်တွင် အနိုင်ရရှိသွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
-   "published": "2026-12-16T06:16:31Z"
-  },
-  {
-   "id": "a-4e9ce4a36c0a5d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-   "title_my": "ဟစ်ဇ်ဘိုလာကို လက်နက်စွန့်လွှတ်ခိုင်းရန် အစိုးရ၏ကတိကဝတ်ကို မငြိမ်မသက်မှုများက စိန်ခေါ်နေ",
-   "summary_my": "ဒီပဋိပက္ခ၏ အဓိကအချက်မှာ နိုင်ငံကို ကာလရှည်ကြာ ကွဲပြားစေခဲ့သော ဟစ်ဇ်ဘိုလာ၏ လက်နက်တိုက်များနှင့် လက်နက်ကိုင်ပိုင်ခွင့် မည်သူ့တွင်ရှိသနည်းဟူသော မေးခွန်းပင်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
-   "published": "2026-12-16T06:09:13Z"
-  },
-  {
-   "id": "a-669dc9b037fd42",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Phoebe Bridgers Releases 57 Minutes of ‘Lost Demos’",
-   "title_my": "Phoebe Bridgers မှ 'ပျောက်ဆုံးနေသော ဒီမိုများ' ၅၇ မိနစ်စာကို ထုတ်ပြန်",
-   "summary_my": "အဆိုတော်သည် ယခင်က ဘာလင်ရှိ ပရိသတ်များကို USB စတစ်များမှတစ်ဆင့် အဆိုပါ အယ်လ်ဘမ်ကို မျှဝေခဲ့ဖူးသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-releases-lost-demos-album-1235676880/",
-   "published": "2026-12-16T06:08:32Z"
-  },
-  {
-   "id": "a-2d8cac192f6db3",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
-   "title_my": "ကြည့်ရှုရန် - 'မှားယွင်းသော သတင်းအချက်အလက်ခေတ်' တွင် BBC ၏ အရေးပါပုံကို Burnham ဆွေးနွေး",
-   "summary_my": "ဗြိတိန်ဝန်ကြီးချုပ်သည် BBC ကို ရန်ပုံငွေထောက်ပံ့ရန် အိမ်ထောင်စုများအတွက် \"သာမန်ကြေး\" တစ်ရပ်ကို မိတ်ဆက်ရန် အစိုးရ၏ အစီအစဉ်များကို ဆွေးနွေးရန် နိုင်ငံရေးအယ်ဒီတာ Chris Mason နှင့် တွေ့ဆုံခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo",
-   "published": "2026-12-16T06:05:32Z"
   }
  ]
 }
