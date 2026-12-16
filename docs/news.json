@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-16T22:02:41Z",
+ "updated": "2026-12-16T22:31:44Z",
  "articles": [
+  {
+   "id": "a-e794e836ec9f18",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Tesla kicks off regulatory push to bring robotaxi service to California",
+   "title_my": "ကယ်လီဖိုးနီးယားတွင် ရိုဘိုတက်စီ ဝန်ဆောင်မှုပေးရန် Tesla က စည်းကမ်းပိုင်းဆိုင်ရာ ကြိုးပမ်းမှု စတင်",
+   "summary_my": "ပြည်နယ်အတွင်း လုပ်ငန်းသုံး ရိုဘိုတက်စီ ဝန်ဆောင်မှု စတင်ရန် ရှည်လျားသော လုပ်ထုံးလုပ်နည်းများ၏ ဒုတိယအဆင့်ဖြစ်သည့် ယာဉ်မောင်းမပါဘဲ စမ်းသပ်မောင်းနှင်ခွင့်ကို Tesla က လျှောက်ထားခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+   "published": "2026-12-16T22:30:49Z"
+  },
+  {
+   "id": "a-975c0239ce5c89",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Um, Actually’ Canceled by Dropout After 11 Seasons",
+   "title_my": "ရာသီ ၁၁ ခုအပြီးတွင် Dropout က ‘Um, Actually’ အစီအစဉ်ကို ရပ်ဆိုင်းလိုက်",
+   "summary_my": "Variety ၏ အတည်ပြုချက်အရ Dropout သည် ၁၁ ရာသီအပြီးတွင် ‘Um, Actually’ အစီအစဉ်ကို ရပ်ဆိုင်းလိုက်ပြီဖြစ်သည်။ ဖန်တီးမှုအသစ်များကို ဦးစားပေးရန်အတွက် ယခုကဲ့သို့ ဆုံးဖြတ်ခဲ့ခြင်းဖြစ်ကြောင်း ကုမ္ပဏီပြောရေးဆိုခွင့်ရှိသူက ပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/digital/news/um-actually-canceled-dropout-1236977215/",
+   "published": "2026-12-16T22:02:54Z"
+  },
+  {
+   "id": "a-d7603e6dd683d2",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
+   "title_my": "Austria Vienna အသင်းကို အနိုင်ယူခဲ့သော်လည်း Manchester City က WCL Playoff ကစားရမည်",
+   "summary_my": "Women’s Champions League အုပ်စုအဆင့် နောက်ဆုံးပွဲစဉ်တွင် Austria Vienna ကို အနိုင်ရခဲ့သော်လည်း Bayern Munich နှင့် Chelsea တို့ အနိုင်ရရှိခဲ့မှုကြောင့် Manchester City သည် ထိပ်သီးလေးသင်းစာရင်းနှင့် တိုက်ရိုက်ဝင်ခွင့်ကို လက်လွှတ်ခဲ့ရပြီး Playoff သာ ကစားရမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
+   "published": "2026-12-16T22:02:35Z"
+  },
   {
    "id": "a-d475ccd61a368a",
    "source": "TechCrunch",
@@ -62,6 +92,26 @@
    "published": "2026-12-16T21:48:51Z"
   },
   {
+   "id": "a-9bbf9464092ceb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Google agrees to $1bn settlement over AI use in schools",
+   "title_my": "ကျောင်းများတွင် AI အသုံးပြုမှုနှင့် ပတ်သက်၍ ဒေါ်လာ ၁ ဘီလီယံဖြင့် အညှိအနှိုင်းရရန် Google သဘောတူ",
+   "summary_my": "ကလေးများ နည်းပညာအသစ်များနှင့် ပတ်သက်ဆက်နွှယ်မှုအပေါ် မိဘများ၏ ထိန်းချုပ်ပိုင်ခွင့်အတွက် ဤသဘောတူညီချက်သည် အောင်ပွဲတစ်ခုဖြစ်ကြောင်း အမေရိကန် စည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့က ချီးကျူးပြောဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+   "published": "2026-12-16T21:48:39Z"
+  },
+  {
+   "id": "a-006b0ee53159bd",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
+   "title_my": "Carabao Cup ဆီမီးဖိုင်နယ်သို့ တက်လှမ်းနိုင်ရန် Crystal Palace က Sunderland ကို အနိုင်ယူ",
+   "summary_my": "ဤပွဲစဉ်အနိုင်ရရှိမှုကြောင့် Crystal Palace သည် ၁၅ နှစ်အတွင်း ပထမဆုံးအကြိမ်အဖြစ် League Cup ပြိုင်ပွဲ၏ နောက်ဆုံးလေးသင်းစာရင်းသို့ ဝင်ရောက်နိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+   "published": "2026-12-16T21:41:46Z"
+  },
+  {
    "id": "a-997d59039a6d54",
    "source": "Variety",
    "category": "entertainment",
@@ -110,6 +160,16 @@
    "summary_my": "ကျောင်းများသည် AI ကို ပိတ်ပင်ထားသော်လည်း ၎င်း၏ ရှာဖွေရေးအင်ဂျင်ကို အသုံးပြုခွင့်ပြုမည်ဟု နိုဝင်ဘာလက ကြေညာခဲ့မှုမှ ပြန်လည်ရုပ်သိမ်းလိုက်ကြောင်း Google က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
    "published": "2026-12-16T21:15:58Z"
+  },
+  {
+   "id": "a-3eea6106caa96b",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+   "title_my": "နာဆာ၏ Roman အာကာသ တယ်လီစကုပ်သည် လာမည့်အပတ်တွင် ၎င်း၏ ပထမဆုံး ပုံရိပ်များကို ထုတ်ဖော်ပြသမည်",
+   "summary_my": "ကျယ်ပြန့်သော ရှုခင်းမြင်ကွင်းဖြင့် Roman ၏ ပုံရိပ်အသစ်များသည် စကြဝဠာ၏ အံ့မခန်း မြင်ကွင်းများကို ယခင်က မမြင်ဖူးသေးသော ပုံစံဖြင့် ဖော်ပြနေသည်။ ဤတယ်လီစကုပ်၏ ပထမဆုံး သိပ္ပံနည်းကျ ရုပ်ပုံများသည် မှောင်မိုက်စွမ်းအင်မှသည် ဝေးကွာသော ကမ္ဘာများအထိ လျှို့ဝှက်ချက်များကို ဖော်ထုတ်ပေးနိုင်စွမ်းကို ပြသနေသည်။",
+   "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+   "published": "2026-12-16T21:08:26Z"
   },
   {
    "id": "a-12a18afebfb0d4",
@@ -2940,66 +3000,6 @@
    "summary_my": "ကွင်းမရှိခြင်းကြောင့် USL အသင်းတစ်သင်း ပျက်သုဉ်းသွားခြင်းသည် ဝင်ငွေကိုသာ အဓိကထားသည့် အားကစားပုံစံ၏ ချို့ယွင်းချက်ကို ထင်ဟပ်နေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/16/demise-of-oakland-roots-speaks-to-us-soccers-lack-of-concern-for-community",
    "published": "2026-12-16T10:00:35Z"
-  },
-  {
-   "id": "a-81dcf267c780a0",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "The 50 best TV shows of 2026: No 4 – Small Prophets",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး ရုပ်သံအစီအစဉ် 50 - အမှတ် 4 – Small Prophets",
-   "summary_my": "ဗြိတိန် လူနေမှုဘဝ၏ ရိုးရှင်း ဆန်းကြယ်မှုကို ရယ်စရာကောင်းပြီး ဆွေးမြေ့ဖွယ် ရိုက်ကူးထားသည့် ဒီဇာတ်လမ်းတွဲသည် နှစ်ပေါင်းများစွာအတွင်း အကောင်းဆုံး ဟာသဇာတ်လမ်းတွဲ ဖြစ်သည်။ Small Prophets ဇာတ်လမ်းတွဲ၏ ညင်သာသော ပါရမီထက် 2026 ခုနှစ်၏ ပြင်းထန်မှုများကို ကုစားပေးနိုင်သည့် အရာ ရှိပါဦးမည်လော။",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/16/the-50-best-tv-shows-of-2026-no-4-small-prophets",
-   "published": "2026-12-16T10:00:34Z"
-  },
-  {
-   "id": "a-6664c1849e4131",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Rotterdam Film Festival Unveils Tiger, Big Screen and Tiger Short Competitions, as Well as Bright Future Strand",
-   "title_my": "ရိုတာဒမ် ရုပ်ရှင်ပွဲတော်သည် Tiger, Big Screen နှင့် Tiger Short ပြိုင်ပွဲဝင်ဇာတ်ကားများကို ထုတ်ဖော်ပြသ",
-   "summary_my": "ဇန်နဝါရီ ၂၈ ရက်မှ ဖေဖော်ဝါရီ ၇ ရက်အထိ ကျင်းပမည့် ၅၆ ကြိမ်မြောက် ရိုတာဒမ် နိုင်ငံတကာ ရုပ်ရှင်ပွဲတော်အတွက် ရွေးချယ်ထားသော ဇာတ်ကားစာရင်းများကို ပွဲတော်ဒါရိုက်တာ ဗန်ဂျာ ကာလူဂျာဆစ်က ထုတ်ဖော်ပြသခဲ့သည်။ Tiger ပြိုင်ပွဲတွင် ကမ္ဘာ့ပထမဆုံးပြသမှု ၁၂ ခု ပါဝင်ပြီး ထွက်ပေါ်လာဆဲ ဒါရိုက်တာသစ်များကို မိတ်ဆက်ပြသမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/rotterdam-film-festival-tiger-competition-2-1236975246/",
-   "published": "2026-12-16T10:00:00Z"
-  },
-  {
-   "id": "a-dca919f2ec3ecf",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "TV tonight: Mark Gatiss’s clever crime drama gets a Christmas special",
-   "title_my": "ယနေ့ည ရုပ်သံ - Mark Gatiss ၏ ဆန်းကြယ်သော ရာဇဝတ်ဇာတ်လမ်းတွဲ ခရစ္စမတ် အထူးပိုင်း ပြသမည်",
-   "summary_my": "လျှို့ဝှက်ဆန်းကြယ် သဲလွန်စများက စုံထောက်ကို နှင်းဖုံးနေသော လန်ဒန်မြို့အနှံ့ ရောက်ရှိစေသည်။ စစ်မှုထမ်းဟောင်း သူငယ်ချင်း သေဆုံးသွားသောအခါ စုံထောက် Gabriel သည် နှင်းဖုံးနေသော လန်ဒန်မြို့အနှံ့ ဆန်းကြယ်သော သဲလွန်စများကို ဖော်ထုတ်ဖြေရှင်းရမည် ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/16/tv-tonight-mark-gatisss-clever-drama-gets-a-christmas-special",
-   "published": "2026-12-16T09:55:03Z"
-  },
-  {
-   "id": "a-e73f21f14b3579",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Burnham warns AI-led cyber attacks could target bank accounts",
-   "title_my": "AI ဖြင့် ဆောင်ရွက်သည့် ဆိုက်ဘာတိုက်ခိုက်မှုများသည် ဘဏ်စာရင်းများကို ပစ်မှတ်ထားလာနိုင်ကြောင်း ဘားနမ် သတိပေး",
-   "summary_my": "ဗြိတိန်၏ G20 ဥက္ကဋ္ဌတာဝန်ယူမှုကို အသုံးပြု၍ AI ဘေးကင်းရေးဆိုင်ရာ ကမ္ဘာလုံးဆိုင်ရာ သဘောတူညီချက်ရရှိရန် ဝန်ကြီးချုပ်က စီစဉ်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo",
-   "published": "2026-12-16T09:51:25Z"
-  },
-  {
-   "id": "a-18a3c28a90b1be",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
-   "title_my": "စွမ်းအင်ကဏ္ဍအပေါ် ဆိုက်ဘာတိုက်ခိုက်မှုအတွက် ရုရှားကို ဗြိတိန် စွပ်စွဲ",
-   "summary_my": "ရုရှားလုပ်ဆောင်သည်ဟု စွပ်စွဲခံရသော ဆိုက်ဘာတိုက်ခိုက်မှုအပေါ် ပြတ်ပြတ်သားသား တုံ့ပြန်သွားမည်ဟု ဝန်ကြီးချုပ် အန်ဒီ ဘားနမ်က ကတိပြုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-   "published": "2026-12-16T09:48:44Z"
-  },
-  {
-   "id": "a-2a7e3e585288e0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Japan’s yen continues slide, nearing low that triggered intervention",
-   "title_my": "ဂျပန်ယန်းငွေ ဆက်လက်ကျဆင်းနေပြီး ဝင်ရောက်စွက်ဖက်မှုများ ဖြစ်ပေါ်စေခဲ့သည့် အနိမ့်ဆုံးမှတ်တိုင်သို့ နီးကပ်လာ",
-   "summary_my": "ငွေကြေးတန်ဖိုးသည် တစ်ဒေါ်လာလျှင် ယန်း ၁၆၂ အောက်သို့ ကျဆင်းသွားခဲ့ပြီး လွန်ခဲ့သော နှစ် ၄၀ အတွင်း အနိမ့်ဆုံးအဆင့်သို့ ရောက်ရှိကာ အမေရိကန်နှင့် ဂျပန်တို့ ပူးတွဲတုံ့ပြန်မှုများကို ဖြစ်ပေါ်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
-   "published": "2026-12-16T09:44:09Z"
   }
  ]
 }
