@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-16T22:31:44Z",
+ "updated": "2026-12-16T23:02:36Z",
  "articles": [
+  {
+   "id": "a-b236e1521652ae",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Cecil Holmes, Co-Founder of Casablanca Records, Dead at 89",
+   "title_my": "Casablanca Records ၏ ပူးတွဲတည်ထောင်သူ Cecil Holmes ကွယ်လွန်",
+   "summary_my": "Kiss၊ Cher နှင့် Donna Summer ကဲ့သို့သော အနုပညာရှင်များဖြင့် ယင်းတံဆိပ်သည် ၁၉၇၀ ပြည့်လွန်နှစ်များ၏ ခမ်းနားထည်ဝါသော တေးသံကို ဖော်ထုတ်ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/cecil-holmes-casablanca-records-dead-obituary-1235677614/",
+   "published": "2026-12-16T23:01:24Z"
+  },
+  {
+   "id": "a-dc2d4045c6985f",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Brandi Carlile Asks Fans to Trade Phones for Spontaneity at ‘Burn the Setlist’ Tour",
+   "title_my": "Brandi Carlile က 'Burn the Setlist' ခရီးစဉ်တွင် ဖုန်းများအစား သဘာဝကျမှုကို ဖလှယ်ကြရန် ပရိသတ်များကို တောင်းဆို",
+   "summary_my": "တောင်းဆိုမှုများဖြင့် ပြုလုပ်သော အဆိုပါဖျော်ဖြေပွဲတွင် ဇာတ်ဝင်တေးများ၊ တေးသီချင်းဟောင်းများနှင့် ဖျော်ဖြေသူနှင့် ပရိသတ်ကြား ယုံကြည်မှုများစွာ ပါဝင်ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-live-reviews/brandi-carlile-burn-the-setlist-tour-recap-1235677612/",
+   "published": "2026-12-16T22:55:47Z"
+  },
+  {
+   "id": "a-7fd4aa2062ac69",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Hearn considering offers for Matchroom Sport",
+   "title_my": "Matchroom Sport အတွက် ကမ်းလှမ်းချက်များကို Hearn စဉ်းစားနေ",
+   "summary_my": "မိသားစုစီးပွားရေးဖြစ်သော Matchroom Sport တွင် ရှယ်ယာဝယ်ယူရန် သို့မဟုတ် ကုမ္ပဏီကို အပြီးအပိုင်ရောင်းချရန် ကမ်းလှမ်းချက်များကို \"လေးနက်စွာ\" စဉ်းစားနေကြောင်း Eddie Hearn က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo",
+   "published": "2026-12-16T22:52:08Z"
+  },
+  {
+   "id": "a-0aa8cd23ea705d",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Banksy confirms new mural on wall of Newport vape shop is his work",
+   "title_my": "Newport ရှိ vape ဆိုင်နံရံပေါ်ရှိ ပုံသစ်သည် မိမိ၏လက်ရာဖြစ်ကြောင်း Banksy အတည်ပြု",
+   "summary_my": "မျက်နှာပြုံးကြီးပါရှိသော အဝါရောင်ပူဖောင်းတစ်လုံး လျှပ်စစ်တိုင်နှစ်တိုင်ပေါ်သို့ ပျက်ကျနေသည့် ပုံကို တွေ့ရသည်။ နိုဝင်ဘာလ ၂၀ ရက်နေ့တွင် စတင်တွေ့ရှိခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work",
+   "published": "2026-12-16T22:49:24Z"
+  },
+  {
+   "id": "a-d40dab66368cc5",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "David Byrne, Clairo, Trey Anastasio and More Light Up Jack Antonoff’s Annual Ally Coalition Concert",
+   "title_my": "David Byrne၊ Clairo၊ Trey Anastasio နှင့် အခြားသူများ Jack Antonoff ၏ နှစ်စဉ်ကျင်းပမြဲဖြစ်သော Ally Coalition ဖျော်ဖြေပွဲတွင် ပါဝင်ဖျော်ဖြေ",
+   "summary_my": "အမေရိကန်တစ်ဝန်းရှိ အမိုးအကာမဲ့ LGBTQ+ လူငယ်များကို ကူညီရန် Jack Antonoff ဖန်တီးခဲ့သော အဆိုပါပွဲတွင် ထင်ရှားသူများ ပါဝင်ခဲ့သည်။",
+   "url": "https://variety.com/2026/music/news/david-byrne-clairo-jack-antonoff-ally-coalition-concert-1236977234/",
+   "published": "2026-12-16T22:43:08Z"
+  },
+  {
+   "id": "a-ba6355a43ad82f",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+   "title_my": "Fintech VC Ribbit Capital သည် ရန်ပုံငွေအသစ် သုံးခုမှတစ်ဆင့် ဒေါ်လာ ၁.၅ ဘီလီယံ ရရှိရန် ရည်မှန်းနေ",
+   "summary_my": "Ribbit Capital တွင် ရန်ပုံငွေအသစ် သုံးခုရှိပြီး တစ်ခုစီအတွက် ဒေါ်လာ သန်း ၅၀၀ ရန်ပုံငွေရှာဖွေရန် ရည်မှန်းထားသည်။",
+   "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+   "published": "2026-12-16T22:40:04Z"
+  },
+  {
+   "id": "a-13d33dac64fe31",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US to end temporary legal status for Sudan despite humanitarian disaster",
+   "title_my": "လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ ကပ်ဘေးနှင့် ရင်ဆိုင်နေရသော်လည်း ဆူဒန်အတွက် ယာယီဥပဒေအခြေအနေကို အမေရိကန်က အဆုံးသတ်မည်",
+   "summary_my": "အစီအစဉ်၏ မူလရည်ရွယ်ချက်ကို ကိုးကား၍ ဆူဒန်အတွက် TPS ကို အဆုံးသတ်ခြင်းအား ပြည်တွင်းလုံခြုံရေးဝန်ကြီး Markwayne Mullin က ကာကွယ်ပြောဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+   "published": "2026-12-16T22:38:57Z"
+  },
+  {
+   "id": "a-62d4b83197d581",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+   "title_my": "ဟစ်ဇ်ဘိုလာ ဆန္ဒပြသူများ၏ ပိတ်ဆို့မှုကြောင့် ဘေရွတ်မြို့ လမ်းမများပေါ်တွင် အမှိုက်များ ပြည့်နှက်နေ",
+   "summary_my": "ဟစ်ဇ်ဘိုလာကို ထောက်ခံသူများက အမှိုက်ပုံသို့ သွားရာလမ်းများကို ပိတ်ဆို့ခဲ့ပြီးနောက် လေဘနွန်နိုင်ငံ၏ မြို့တော်တွင် အမှိုက်သိမ်းဆည်းရေးလုပ်ငန်းများ ရပ်တန့်သွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+   "published": "2026-12-16T22:32:00Z"
+  },
+  {
+   "id": "a-c8083396034ed0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+   "title_my": "ပါဝါကို ပြည်သူတွေ လက်ထဲကို ပြန်ထည့်ပေးဖို့ ဘားဟမ်က ၁၀ နှစ် စီမံကိန်းကို ထုတ်ဖော်ပြသမည်",
+   "summary_my": "ဒီမူကြမ်းဟာ ကျွန်ုပ်တို့ရဲ့ သက်တမ်းအတွင်း ဗြိတိန်နိုင်ငံကို အုပ်ချုပ်ပုံနဲ့ပတ်သက်ပြီး အကြီးမားဆုံး ပြောင်းလဲမှု ဖြစ်လာမယ်လို့ ဝန်ကြီးချုပ်က ပြောပါတယ်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o",
+   "published": "2026-12-16T22:31:12Z"
+  },
   {
    "id": "a-e794e836ec9f18",
    "source": "TechCrunch",
@@ -50,6 +140,16 @@
    "summary_my": "Michael McKean သည် Fox ၏ လာမည့်ဒရာမာဇာတ်လမ်းတွဲ 'Katie Greaves' တွင် ပါဝင်သရုပ်ဆောင်မည်ဖြစ်ကြောင်း Variety က ဖော်ပြခဲ့သည်။ ဤဇာတ်လမ်းတွဲကို 2027-2028 ရုပ်သံထုတ်လွှင့်သည့်ရာသီတွင် စတင်ပြသမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/tv/news/michael-mckean-edie-falco-fox-katie-greaves-1236977087/",
    "published": "2026-12-16T22:00:00Z"
+  },
+  {
+   "id": "a-5afc9a86bfa8c0",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+   "title_my": "ကာရာဘူဖလား ဆီမီးဖိုင်နယ်သို့ တက်ရောက်ရန် ဘอร์မောက်ကို အနိုင်ယူခဲ့သည့် ပွဲစဉ်တွင် မူညို့ဇ် နှစ်ဂိုးသွင်းယူ",
+   "summary_my": "လီဗာပူးအသင်းသည် လိဂ်ဖလား ဆီမီးဖိုင်နယ်သို့ ၂၁ ကြိမ်မြောက် တက်ရောက်နိုင်ရန်အတွက် အသင်း၏ စိတ်ပျက်စရာများကို ဤပွဲစဉ်တွင် ထုတ်ဖော်ပြသခဲ့သည်။ ဂိုးသွင်းစွမ်းရည် ပြန်လည်ရရှိလာသည့် လီဗာပူးအသင်းက တစ်ညတာအတွင်း ဂိုးများစွာ သွင်းယူခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+   "published": "2026-12-16T21:58:46Z"
   },
   {
    "id": "a-6f80116513b34a",
@@ -2900,106 +3000,6 @@
    "summary_my": "ထိပ်တန်း တက်စ် ခရစ်ကတ် အသင်းသည် 2000 ပြည့်နှစ်ကတည်းက အင်္ဂလန်ကို အိမ်ကွင်း စီးရီး အနိုင်မရရှိခဲ့သော်လည်း ယခုအခါ ထိုမှတ်တမ်းကို အဆုံးသတ်ရန် အသင့်ဖြစ်နေပုံရသည်။ တောင်အာဖရိကသည် အင်္ဂလန်ကို အိမ်ကွင်းတွင် နောက်ဆုံးအကြိမ် အနိုင်ရစဉ်က Ben Stokes မှာ 8 နှစ်သားမျှသာ ရှိသေးသည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/16/emba-bavuma-proteas-end-englands-dominance-in-south-africa-cricket",
    "published": "2026-12-16T10:29:14Z"
-  },
-  {
-   "id": "a-e73420b23d218f",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
-   "title_my": "West Ham ပူးတွဲပိုင်ရှင် David Sullivan သည် လိင်ပိုင်းဆိုင်ရာ မလျော်မကန်ပြုမူမှု စွပ်စွဲချက်အသစ်များနှင့် ရင်ဆိုင်နေရ",
-   "summary_my": "West Ham United ၏ ပူးတွဲပိုင်ရှင် David Sullivan ကို လိင်ပိုင်းဆိုင်ရာ စော်ကားမှု သို့မဟုတ် အနိုင်ကျင့်ပြုမူမှုများ ပြုလုပ်ခဲ့ကြောင်း နောက်ထပ် အမျိုးသမီး 12 ဦးက စွပ်စွဲထားသော်လည်း ၎င်းက ငြင်းဆိုထားသည်။ BBC News နှင့် Times တို့၏ စုံစမ်းစစ်ဆေးမှုအရ ထိုစီးပွားရေးသမားသည် လိင်ပိုင်းဆိုင်ရာ တိုက်ခိုက်မှုနှင့် ကိုင်တွယ်နှောင့်ယှက်မှု စွပ်စွဲချက်များအပြင် အမျိုးသမီးနှစ်ဦးနှင့် ကြိုတင်ညှိနှိုင်းခြင်းမရှိဘဲ မလိုလားအပ်သော လိင်ဆက်ဆံမှု ပြုလုပ်ခဲ့သည်ဟု စွပ်စွဲခံထားရသည်။",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/16/west-ham-co-owner-david-sullivan-sexual-misconduct-claims",
-   "published": "2026-12-16T10:28:35Z"
-  },
-  {
-   "id": "a-bf1d5d8b86f0b7",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Harry Potter’: HBO Urges Fans to Stay Away From London World Premiere",
-   "title_my": "Harry Potter ပရိတ်သတ်များကို လန်ဒန်တွင် ပြုလုပ်မည့် ကမ္ဘာ့ပထမဆုံးပြသပွဲသို့ လာရောက်ရန်မရှိကြရန် HBO တိုက်တွန်း",
-   "summary_my": "Harry Potter ပရိတ်သတ်များသည် ဟော့ဂဝပ်မှ သစ်လွင်သော သရုပ်ဆောင်များကို လန်ဒန်ပွဲတွင် တွေ့ဆုံနှုတ်ဆက်နိုင်မည်မဟုတ်ပေ။ HBO သည် ပုံမှန်ပြသနေကျ ပုံစံနှင့်မတူဘဲ လက်မှတ်မပါရှိသူများကို బుధနေ့ (ဗုဒ္ဓဟူးနေ့) တွင် လာရောက်ခြင်းမပြုရန် တိုက်တွန်းထားသည်။",
-   "url": "https://variety.com/2026/tv/global/harry-potter-fans-urged-to-stay-away-from-london-premiere-1236976393/",
-   "published": "2026-12-16T10:27:08Z"
-  },
-  {
-   "id": "a-c7d976411c436b",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "Eat my F sharp, punk! Welcome to the Cumbia Keyboardist World Cup, the craziest contest in global music",
-   "title_my": "Eat my F sharp, punk! ကမ္ဘာ့ဂီတလောက၏ ရူးသွပ်စရာအကောင်းဆုံး ပြိုင်ပွဲဖြစ်သော Cumbia ကီးဘုတ်တီးသူများ ကမ္ဘာ့ဖလားမှ ကြိုဆိုပါ၏",
-   "summary_my": "ယခုသီတင်းပတ်ကုန်တွင် Buenos Aires သည် Cumbia ဂီတပညာရှင်များ ယှဉ်ပြိုင်ကြသည့် မတူညီသော ကမ္ဘာ့ဖလားဗိုလ်လုပွဲကို လက်ခံကျင်းပမည်ဖြစ်သည်။ စနေနေ့တွင် Buenos Aires တောင်ပိုင်းရှိ ကားပြိုင်ကွင်းတစ်ခု၌ လူပေါင်း 15000 ခန့်ရှေ့မှောက်တွင် Cumbia ကီးဘုတ်သမားနှစ်ဦး ထိပ်တိုက်တွေ့ဆုံကြမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/16/argentina-keyboardist-world-cup-cumbia-mundial-de-los-tecladistas",
-   "published": "2026-12-16T10:25:50Z"
-  },
-  {
-   "id": "a-1700a8f139e859",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
-   "title_my": "Katie Razzall- BBC အတွက် ပေါင် 150 ကြေးအသစ်သည် စည်းရုံးရန် ခက်ခဲလိမ့်မည်",
-   "summary_my": "ပြင်ဆင်လိုက်သော TV လိုင်စင်ကြေးကို ပြည်သူများ လက်ခံလာစေရန် အစိုးရနှင့် BBC တို့ အဘယ်ကြောင့် ကြီးမားသော စိန်ခေါ်မှုကို ရင်ဆိုင်နေရသနည်း။",
-   "url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o",
-   "published": "2026-12-16T10:24:10Z"
-  },
-  {
-   "id": "a-37cdab51a303e9",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Gus Van Sant to Receive Berlinale’s Honorary Golden Bear",
-   "title_my": "Gus Van Sant သည် Berlinale ၏ ဂုဏ်ထူးဆောင် ရွှေဝက်ဝံဆုကို ရရှိမည်",
-   "summary_my": "ဘာလင်ရုပ်ရှင်ပွဲတော်က အမေရိကန် ရုပ်ရှင်ဖန်တီးသူ Gus Van Sant အား အနုပညာသက်တမ်းတစ်လျှောက် ထူးချွန်မှုအတွက် ဂုဏ်ထူးဆောင် ရွှေဝက်ဝံဆု ချီးမြှင့်မည်ဖြစ်သည်။ အဆိုပါဆုကို ဖေဖော်ဝါရီ 10 ရက်နေ့တွင် ကျင်းပမည့် ဖွင့်ပွဲအခမ်းအနား၌ ပေးအပ်ချီးမြှင့်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/gus-van-sant-berlinale-honorary-golden-bear-1236975696/",
-   "published": "2026-12-16T10:15:00Z"
-  },
-  {
-   "id": "a-f9dc272c2b374f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-   "title_my": "The Range၊ Wilko နှင့် Homebase တို့၏ ဖောက်သည် အချက်အလက်များ ဆိုက်ဘာတိုက်ခိုက်မှုကြောင့် ပေါက်ကြားခဲ့ကြောင်း သတိပေး",
-   "summary_my": "အဆိုပါ လက်လီဆိုင်ကြီးများ၏ မိခင်ကုမ္ပဏီက ခွင့်ပြုချက်မရှိသော ပြင်ပပုဂ္ဂိုလ်တစ်ဦးသည် ၎င်းတို့၏ စနစ်အတွင်းသို့ ဝင်ရောက်ခဲ့ကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
-   "published": "2026-12-16T10:05:00Z"
-  },
-  {
-   "id": "a-ab47309f435f52",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Tribal protesters demanding land and jobs storm India state parliament",
-   "title_my": "မြေယာနှင့် အလုပ်အကိုင်များကို တောင်းဆိုနေကြသော တိုင်းရင်းသား ဆန္ဒပြသူများ အိန္ဒိယပြည်နယ် လွှတ်တော်ကို ဝင်ရောက်စီးနင်း",
-   "summary_my": "နှစ်နာရီကြာ စီးနင်းမှုအတွင်း ဆန္ဒပြသူများနှင့် ရဲတပ်ဖွဲ့တို့အကြား အကြမ်းဖက်မှုများ ဖြစ်ပွားခဲ့ပြီး အတိုက်အခံအုပ်စုများ၏ ရှုတ်ချမှုကို ခံခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
-   "published": "2026-12-16T10:02:47Z"
-  },
-  {
-   "id": "a-6b3cba9fa342ff",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "How will the BBC licence fee change?",
-   "title_my": "BBC လိုင်စင်ကြေး မည်သို့ပြောင်းလဲမည်နည်း",
-   "summary_my": "စနစ်အသစ်အရ နှစ်စဉ်ကုန်ကျစရိတ် လျော့နည်းသွားမည်ဖြစ်သော်လည်း အိမ်ထောင်စုအားလုံးက ပေးဆောင်ရမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o",
-   "published": "2026-12-16T10:02:38Z"
-  },
-  {
-   "id": "a-278fd1edf73343",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
-   "title_my": "ဖခင်ဖြစ်သူ ရာထူးမှ ဖယ်ရှားခံရပြီးနောက် Igor Dodik သည် ဘော့စနီးယားနိုင်ငံ Republika Srpska ၏ ဝန်ကြီးချုပ် ဖြစ်လာ",
-   "summary_my": "Republika Srpska လွှတ်တော်က အထွေထွေရွေးကောက်ပွဲတွင် အနိုင်ရရှိခဲ့ကြောင်း ကြေညာပြီး နှစ်လအကြာတွင် Dodik ကို ဝန်ကြီးချုပ်အဖြစ် မဲခွဲရွေးချယ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
-   "published": "2026-12-16T10:01:50Z"
-  },
-  {
-   "id": "a-c653b3b06478c2",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Demise of Oakland Roots speaks to US soccer’s lack of concern for community",
-   "title_my": "Oakland Roots အသင်း ပျက်သုဉ်းခြင်းသည် အမေရိကန်ဘောလုံးလောက၏ လူထုအပေါ် ဂရုမစိုက်မှုကို ဖော်ပြနေ",
-   "summary_my": "ကွင်းမရှိခြင်းကြောင့် USL အသင်းတစ်သင်း ပျက်သုဉ်းသွားခြင်းသည် ဝင်ငွေကိုသာ အဓိကထားသည့် အားကစားပုံစံ၏ ချို့ယွင်းချက်ကို ထင်ဟပ်နေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/16/demise-of-oakland-roots-speaks-to-us-soccers-lack-of-concern-for-community",
-   "published": "2026-12-16T10:00:35Z"
   }
  ]
 }
