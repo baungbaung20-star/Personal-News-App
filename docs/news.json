@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-16T05:31:40Z",
+ "updated": "2026-12-16T06:02:05Z",
  "articles": [
+  {
+   "id": "a-2717d233c983fc",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Government to propose mandatory £150 fee on all households to fund BBC",
+   "title_my": "BBC ကို ရန်ပုံငွေထောက်ပံ့ရန် အိမ်ထောင်စုတိုင်းကို မဖြစ်မနေ ပေါင် 150 ကောက်ခံရန် အစိုးရက အဆိုပြုမည်",
+   "summary_my": "လိုင်စင်ကြေးကို ပေါင် 180 မှ လျှော့ချမည့် ဤပုံစံသစ်အောက်တွင် \"လူတိုင်း ပါဝင်ကူညီကြရန် တောင်းဆိုမည်\" ဟု ဝန်ကြီးချုပ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
+   "published": "2026-12-16T05:59:53Z"
+  },
+  {
+   "id": "a-b99fb1d7b3dfa7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "First Christmas on weight-loss jabs? Here's how to survive the food-filled season",
+   "title_my": "ကိုယ်အလေးချိန်ကျဆေးများ သောက်သုံးနေစဉ် ပထမဆုံးအကြိမ် ခရစ္စမတ်ပွဲတော်ကို ဖြတ်သန်းခြင်း - အစားအသောက်များဖြင့် ပြည့်နှက်နေသော ဤရာသီကို မည်သို့ ဖြတ်ကျော်မည်နည်း",
+   "summary_my": "အစားအသောက် စားချင်စိတ် မရှိတော့ခြင်းကြောင့် မိသားစုအပေါ်သာ အာရုံစိုက်လာကြသည်ဟု ဆိုကြသော်လည်း အစားအသောက် အလွန်အကျွံ မစားရသည့် ခရစ္စမတ်ပွဲတော်သည် ထူးဆန်းနေသည်ဟု အချို့က ဝန်ခံကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr5y1vn46476o",
+   "published": "2026-12-16T05:56:05Z"
+  },
+  {
+   "id": "a-107786b0f1e059",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "The key questions Lutnick could face over Nvidia scandal",
+   "title_my": "Nvidia အရှုပ်တော်ပုံနှင့် ပတ်သက်၍ Lutnick ရင်ဆိုင်ရမည့် အဓိက မေးခွန်းများ",
+   "summary_my": "ကုန်သွယ်ရေးဝန်ကြီး Howard Lutnick သည် សෙනેટ ဘဏ်လုပ်ငန်းကော်မတီရှေ့တွင် ထွက်ဆိုမည်ဖြစ်ပြီး ကုမ္ပဏီ၏ ချစ်ပ်ပြားများနှင့် တရုတ်နိုင်ငံတို့နှင့် ပတ်သက်၍ မေးခွန်းထုတ်ခံရဖွယ်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+   "published": "2026-12-16T05:55:59Z"
+  },
   {
    "id": "a-f7f07395a014ba",
    "source": "Variety",
@@ -12,6 +42,16 @@
    "published": "2026-12-16T05:28:17Z"
   },
   {
+   "id": "a-fe2715d25b81fa",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’",
+   "title_my": "'Avengers: Doomsday' သရုပ်ဆောင် Robert Downey Jr. က Timothée Chalamet ကို 'Dunesday' သတိပေးချက် ထုတ်ပြန် - 'မင်းရဲ့ ቀናትတွေ ရေတွက်ကုန်ပါပြီ'",
+   "summary_my": "အင်္ဂါနေ့ညပိုင်းက Jimmy Kimmel Live အစီအစဉ်သို့ ရုပ်ရှင်၏ လူဆိုးဇာတ်ကောင် Doctor Doom အဖြစ် သရုပ်ဆောင်ကာ Marvel Cinematic Universe ကို Tony Stark/Iron Man အဖြစ် စတင်ဖန်တီးပေးခဲ့သူ Robert Downey Jr. လာရောက်ခဲ့စဉ်က 'Avengers: Doomsday' အပတ်စဉ်ကို ဆက်လက် ပြသခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/avengers-doomsday-robert-downey-jr-dune-timothee-chalamet-1236976347/",
+   "published": "2026-12-16T05:28:17Z"
+  },
+  {
    "id": "a-46e1a2e345238c",
    "source": "Al Jazeera",
    "category": "world",
@@ -20,6 +60,16 @@
    "summary_my": "အဆိုပါ သဘောတူညီချက်အတွက် ဆွေးနွေးမှုများကို 2007 ခုနှစ်ကတည်းက စတင်ခဲ့သော်လည်း သဘောထားကွဲလွဲမှုများစွာ ရှိခဲ့ခြင်းကြောင့် ရပ်ဆိုင်းခဲ့ရပြီး ကြန့်ကြာခဲ့သည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
    "published": "2026-12-16T05:09:41Z"
+  },
+  {
+   "id": "a-2b9f5d9bacb4b0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+   "title_my": "Doomsday အတွက် Doomsday - ဝေဖန်ရေးသမားများ၏ Marvel ၏ Avengers ပြန်လည်ဆုံဆုံမှုကို ပြင်းထန်စွာ ဝေဖန်",
+   "summary_my": "Marvel ၏ multiverse crossover ဘလောက်ဘတ်စတား ရုပ်ရှင်သည် ဖรန်ချိုင်းစ်၏ အဆိုးဆုံး ရုပ်ရှင် ဟုတ်မဟုတ်ကို ဝေဖန်ရေးသမားများက မေးခွန်းထုတ်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o",
+   "published": "2026-12-16T04:54:22Z"
   },
   {
    "id": "a-202af87150010e",
@@ -40,6 +90,16 @@
    "summary_my": "သရုပ်ဆောင် ဂျေမီဒေါနန်သည် ၎င်း၏အရွယ်ရောက်ပြီးချိန်တစ်လျှောက်လုံး အဆိုပါပြဿနာနှင့် ရင်ဆိုင်ခဲ့ရသော်လည်း လက်ရှိတွင် အလုပ်အကိုင်အတွက် စိုးရိမ်စရာမရှိတော့ကြောင်း သိရသည်။",
    "url": "https://variety.com/2026/film/news/jamie-dornan-body-dysmorphia-losing-jobs-too-skinny-too-fat-1236976319/",
    "published": "2026-12-16T04:49:07Z"
+  },
+  {
+   "id": "a-1e5aa2858a3e02",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+   "title_my": "ဂိုဏ်းနှိမ်နင်းရေး လုပ်ငန်းစဉ်အတွင်း ဟေတီနိုင်ငံ၌ ဆယ်လ်ဗาดོរ စစ်သား သုံးဦး ကျဆုံး",
+   "summary_my": "Port-au-Prince ၏ အနောက်ဘက် Carrefour တွင် ပြုလုပ်နေဆဲဖြစ်သော နှိမ်နင်းရေး လုပ်ငန်းစဉ်အတွင်း သေဆုံးသူ မြင့်မားနေခြင်းအပေါ် ကုလသမဂ္ဂက စိုးရိမ်ကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+   "published": "2026-12-16T04:49:01Z"
   },
   {
    "id": "a-e8993d82154f67",
@@ -2092,6 +2152,16 @@
    "published": "2026-12-15T16:54:51Z"
   },
   {
+   "id": "a-3295b386587894",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+   "title_my": "Barra ဆက်ခံရေး ခန့်မှန်းချက်များအကြား GM က ထုတ်ကုန်အရာရှိချုပ် Anderson နှင့် ဥက္ကဋ္ဌ Reuss တို့ကို ရာထူးတိုးမြှင့်",
+   "summary_my": "General Motors သည် အင်္ဂါနေ့က Sterling Anderson ကို Mark Reuss ၏နေရာတွင် ဥက္ကဋ္ဌအဖြစ် ဆက်ခံရန် ခန့်အပ်ခဲ့သည်။ Reuss သည် ဒုတိယဥက္ကဋ္ဌ ဖြစ်လာမည်ဖြစ်ပြီး ခန့်အပ်မှုနှစ်ခုစလုံးသည် ဇန်နဝါရီ 11 ရက်တွင် အသက်ဝင်မည်ဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+   "published": "2026-12-15T16:54:45Z"
+  },
+  {
    "id": "a-1394ad4a2a92fe",
    "source": "BBC News",
    "category": "world",
@@ -2930,76 +3000,6 @@
    "summary_my": "ထရမ့်နှင့် ရှီတို့သည် ယခုနှစ်အတွင်း စတုတ္ထအကြိမ်မြောက်အဖြစ် အင်္ဂါနေ့တွင် ကုန်သွယ်ရေးဆိုင်ရာ ဆွေးနွေးမှုများနှင့် ညစာစားပွဲအတွက် တွေ့ဆုံကြမည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss",
    "published": "2026-12-15T13:57:49Z"
-  },
-  {
-   "id": "a-9b69fd8f09a82b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah protesters stage sit-in at Beirut courthouse",
-   "title_my": "ဘေရွတ်တရားရုံးတွင် ဟစ်ဇ်ဘိုလာဆန္ဒပြသူများ ထိုင်သပိတ်ပြုလုပ်",
-   "summary_my": "ပေါက်ကွဲမှုဖြစ်စဉ်နှင့် ဆက်စပ်၍ ဖမ်းဆီးထားသူများကို ပြန်လွှတ်ပေးရန် ဆန္ဒပြသူများက တောင်းဆိုနေပြီး စစ်တပ်ကလည်း လုံခြုံရေးကို တင်းကျပ်ထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse?traffic_source=rss",
-   "published": "2026-12-15T13:56:43Z"
-  },
-  {
-   "id": "a-1aadf15846646f",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Léa Drucker on Breaking Taboos, Sexuality After 50 and the Freedom of French Cinema: ‘Desire Is Very Much Alive’",
-   "title_my": "ရိုးရာအကန့်အသတ်များကို ကျော်လွန်ခြင်း၊ အသက် 50 နောက်ပိုင်း လိင်ပိုင်းဆိုင်ရာနှင့် ပြင်သစ်ရုပ်ရှင်၏ လွတ်လပ်ခွင့်တို့အကြောင်း Léa Drucker ပြောကြား",
-   "summary_my": "ဆန်းသစ်သော အမျိုးသမီး ဇာတ်ရုပ်များကို သရုပ်ဆောင်၍ ထင်ရှားလာသည့် Léa Drucker သည် Unifrance ၏ ပြင်သစ်ရုပ်ရှင်ဆုကို လက်ခံရရှိတော့မည်ဖြစ်သည်။ ဤဆုသည် Dominik Moll ၏ ဇာတ်ကားတွင် ရဲစုံထောက်အဖြစ် ပါဝင်ခဲ့မှုကြောင့် ဒုတိယမြောက် အကောင်းဆုံး အမျိုးသမီးသရုပ်ဆောင် César ဆုကို ရရှိခဲ့သည့် အဆိုပါ ပြင်သစ်မင်းသမီးအတွက် အောင်မြင်သော နှစ်တစ်နှစ်၏ အထွတ်အထိပ် ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/lea-drucker-french-cinema-award-unifrance-1236975020/",
-   "published": "2026-12-15T13:54:20Z"
-  },
-  {
-   "id": "a-faf26ee53c66bb",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us!",
-   "title_my": "ဘောလုံးသတင်း - Fifa Intercontinental Cup ဗိုလ်လုပွဲ နီးကပ်လာပြီ",
-   "summary_my": "Fifa Intercontinental Cup ပြိုင်ပွဲသည် သြဂုတ်လကတည်းက တိတ်တဆိတ် ကျင်းပနေခဲ့ခြင်းဖြစ်ပြီး အင်္ဂလန်ဘောလုံးပရိသတ်အများစုမှာ ဗိုလ်လုပွဲကို ဗုဒ္ဓဟူးနေ့တွင် ကစားမည်ဖြစ်ကြောင်းပင် မသိရှိကြပေ။ ဤပြိုင်ပွဲကို Club World Cup ပြိုင်ပွဲကြီးမားလာပြီးနောက် နှစ်စဉ်ကျင်းပသည့် အစားထိုးပြိုင်ပွဲအဖြစ် ရည်ရွယ်ဖန်တီးခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/15/fifa-intercontinental-cup-final-football-daily-newsletter",
-   "published": "2026-12-15T13:52:26Z"
-  },
-  {
-   "id": "a-a8c3a90df42f35",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UK battles Hamas in court over ‘terror group’ designation",
-   "title_my": "Hamas အဖွဲ့ကို 'အကြမ်းဖက်အဖွဲ့' အဖြစ် သတ်မှတ်ထားမှုနှင့် ပတ်သက်၍ ဗြိတိန်အစိုးရနှင့် တရားရုံးတွင် အငြင်းပွား",
-   "summary_my": "ဗြိတိန်နိုင်ငံတွင် Hamas အဖွဲ့ကို 'အကြမ်းဖက်အဖွဲ့' အဖြစ် သတ်မှတ်ထားခြင်းကို ပယ်ဖျက်ပေးရန် အဆိုပါအဖွဲ့၏ အယူခံဝင်မှုကို ဗြိတိန်ပြည်ထဲရေးဝန်ကြီးက ပယ်ချရန် ကြိုးပမ်းနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/uk-battles-hamas-in-court-over-terror-group-designation?traffic_source=rss",
-   "published": "2026-12-15T13:49:49Z"
-  },
-  {
-   "id": "a-900f64db5109f4",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-   "title_my": "ဝန်ဆောင်မှုညံ့ဖျင်းမှုကြောင့် ရေကုမ္ပဏီများ ကျသင့်ငွေ ပေါင် 209 သန်း လျှော့ချပေးရမည်ဟု Ofwat ပြော",
-   "summary_my": "လုပ်ငန်းခွင် ထိန်းကျောင်းသူ Ofwat ၏ အစီရင်ခံစာ ထွက်ပေါ်လာပြီးနောက် အင်္ဂလန်နှင့် ဝေးလ်တစ်ဝှမ်းရှိ လူသန်းပေါင်းများစွာသည် ရေဖိုးကျသင့်ငွေ နည်းပါးစွာ ပေးဆောင်ရတော့မည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo",
-   "published": "2026-12-15T13:46:54Z"
-  },
-  {
-   "id": "a-137db6bd94fe01",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "India opens rare-earth magnet facility: Why that matters",
-   "title_my": "အိန္ဒိယက ရှားပါးမြေဒြပ်စင် သံလိုက်စက်ရုံ ဖွင့်လှစ်- ယင်းက အဘယ်ကြောင့် အရေးပါသနည်း",
-   "summary_my": "အိန္ဒိယသည် လက်ရှိတွင် ရှားပါးမြေဒြပ်စင် အမြဲတမ်းသံလိုက်များ အားလုံးကို ပြင်ပမှ တင်သွင်းနေရပြီး 90 ရာခိုင်နှုန်းမှာ တရုတ်နိုင်ငံမှ လာခြင်းဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters?traffic_source=rss",
-   "published": "2026-12-15T13:46:22Z"
-  },
-  {
-   "id": "a-4c90369a02eb9d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "OPEC says it is working to guarantee stability for oil producers and buyers",
-   "title_my": "ရေနံထုတ်လုပ်သူများနှင့် ဝယ်ယူသူများအတွက် တည်ငြိမ်မှုကို အာမခံနိုင်ရန် လုပ်ဆောင်နေကြောင်း OPEC ပြောကြား",
-   "summary_my": "ရေနံထုတ်လုပ်ရေး အဖွဲ့အစည်း၏ အကြီးအကဲက မတည်ငြိမ်သော နှစ်တစ်နှစ်အပြီးတွင် ဈေးကွက်များကို တည်ငြိမ်အောင် ကူညီပေးနိုင်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss",
-   "published": "2026-12-15T13:35:13Z"
   }
  ]
 }
