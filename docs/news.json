@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-16T00:02:23Z",
+ "updated": "2026-12-16T00:31:49Z",
  "articles": [
+  {
+   "id": "a-b258456c244207",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+   "title_my": "အိန္ဒိယတည်ထောင်သူများအတွက် ရန်ပုံငွေဒေါ်လာ 335 သန်း ရှာဖွေခဲ့ကြသည့် Sequoia မှ ရင်းနှီးမြှုပ်နှံသူဟောင်း ၃ ဦး",
+   "summary_my": "အဆိုပါ ဗီချား ရင်းနှီးမြှုပ်နှံမှုလုပ်ငန်းသည် အိန္ဒိယ လုပ်ငန်းတည်ထောင်သူများကို ဒေါ်လာ ၅ သန်းမှ ဒေါ်လာ သန်း ၃၀ အထိ ပထမအဆင့် ထောက်ပံ့ရန် ရည်ရွယ်ထားသည်။",
+   "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+   "published": "2026-12-16T00:30:00Z"
+  },
+  {
+   "id": "a-4f464c6360f1c7",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+   "title_my": "ငွေရှာပေးမည့် နွားလား။ Halter ၏ စမတ်လည်ပတ်များကြောင့် ကုမ္ပဏီတန်ဖိုး ဒေါ်လာ 5.3 ဘီလီယံအထိ ရောက်ရှိ",
+   "summary_my": "ရင်းနှီးမြှုပ်နှံသူများသည် စိုက်ပျိုးရေးနည်းပညာကဏ္ဍမှ ထွက်ခွာခဲ့ကြသည်မှာ နှစ်ပေါင်းများစွာ ကြာပြီဖြစ်သော်လည်း နွားများအတွက် ရင်းနှီးမြှုပ်နှံရန်မူ ယခုတိုင် ဝမ်းမြောက်ဝမ်းသာ ရှိနေကြဆဲဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+   "published": "2026-12-16T00:28:40Z"
+  },
+  {
+   "id": "a-f73fe744ccab5f",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Tesco plans grocery deliveries by drone",
+   "title_my": "ဒရုန်းဖြင့် ကုန်စည်ပို့ဆောင်ရေးလုပ်ငန်းများ လုပ်ဆောင်ရန် Tesco စီစဉ်နေ",
+   "summary_my": "အဆိုပါ စမ်းသပ်မှုကို ခွင့်ပြုချက်ရရှိပါက ကုန်စည်ပို့ဆောင်ရေးတွင် ဒရုန်းများကို ကျယ်ကျယ်ပြန့်ပြန့် အသုံးပြုလာနိုင်ရေးအတွက် အရေးကြီးသော ခြေလှမ်းတစ်ရပ် ဖြစ်လာမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o",
+   "published": "2026-12-16T00:16:03Z"
+  },
+  {
+   "id": "a-41ac14bf10ee4a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Could regional rivalries widen Sudan’s war?",
+   "title_my": "ဒေသတွင်း အပြိုင်အဆိုင်မှုများက ဆူဒန်စစ်ပွဲကို ပိုမိုကျယ်ပြန့်လာစေနိုင်ပါသလား",
+   "summary_my": "ဆူဒန်နှင့် အီသီယိုးပီးယားနယ်စပ်တစ်လျှောက်ရှိ הצ စစ်ရေးတင်းမာမှုများသည် ကိုင်ရိုအစိုးရ၏ အနီရောင်မျဉ်းကို စမ်းသပ်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+   "published": "2026-12-16T00:11:02Z"
+  },
+  {
+   "id": "a-17dae566de35b8",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "US immigration agent charged with murder over Alex Pretti shooting",
+   "title_my": "Alex Pretti ပစ်သတ်ခံရမှုနှင့်ပတ်သက်၍ အမေရိကန် လူဝင်မှုကြီးကြပ်ရေး အေးဂျင့်အား လူသတ်မှုဖြင့် တရားစွဲဆို",
+   "summary_my": "နယ်စပ်စောင့်တပ် အေးဂျင့် Jesus Ochoa သည် တစ်နိုင်ငံလုံး ဆန္ဒပြမှုများ ဖြစ်ပွားစေခဲ့သည့် အမေရိကန်နိုင်ငံသား Pretti သေဆုံးမှုအတွက် လူသတ်မှု စွဲချက်နှစ်ခုဖြင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo",
+   "published": "2026-12-16T00:07:01Z"
+  },
+  {
+   "id": "a-1cb31bbef157df",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Apartment evictions spark violent clashes in Berlin",
+   "title_my": "ဘာလင်မြို့တွင် တိုက်ခန်းမှ ဖယ်ရှားမှုကြောင့် အကြမ်းဖက် ပဋိပက္ခများ ဖြစ်ပွား",
+   "summary_my": "တရားရုံး၏ အမိန့်အရ တိုက်ခန်းမှ ဖယ်ရှားမှုအပြီးတွင် ဘာလင်မြို့၌ ဆန္ဒပြသူ ရာပေါင်းများစွာနှင့် ဂျာမန်ရဲတပ်ဖွဲ့တို့ ထိပ်တိုက်ရင်ဆိုင် အကြမ်းဖက်မှုများ ဖြစ်ပွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
+   "published": "2026-12-16T00:02:33Z"
+  },
+  {
+   "id": "a-92d787f66c7865",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း - အမိန့်များ ထွက်ပေါ်လာပြီးနောက် အမေရိကန်၏ ပိတ်ဆို့မှုကို ဖျက်ဆီးရန် تہران ကြိုးပမ်းလာ",
+   "summary_my": "အီရန်နိုင်ငံ၏ လုံခြုံရေးအကြီးအကဲ Mohsen Rezaei က အမေရိကန်၏ ပိတ်ဆို့မှုကို ချေမှုန်းရန်နှင့် အလုပ်မဖြစ်အောင် လုပ်ဆောင်ရန် အစီအစဉ်များ လုပ်ဆောင်နေပြီဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+   "published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "a-b4d0e9d8f3677c",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Pat Cummins to miss Adelaide Test with Steve Smith to assume Australia captaincy",
+   "title_my": "အဒယ်လိတ် စမ်းသပ်ပွဲကို လွဲချော်မည့် Pat Cummins နှင့် သြစတြေးလျအသင်းခေါင်းဆောင်အဖြစ် တာဝန်ယူမည့် Steve Smith",
+   "summary_my": "ပတ်သ်မြို့တွင် ပြုလုပ်ခဲ့သော စီးရီးအဖွင့်ပွဲမှစတင်၍ ပခုံးတွင် ဒဏ်ရာအနည်းငယ် ရရှိခဲ့သောကြောင့် Cummins သည် နယူးဇီလန်နှင့် ဒုတိယမြောက်ပွဲစဉ်ကို လွဲချော်မည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/16/pat-cummins-miss-adelaide-test-steve-smith-australia-captain",
+   "published": "2026-12-15T23:57:42Z"
+  },
   {
    "id": "a-0f6e676c9536cc",
    "source": "BBC Sport",
@@ -2272,6 +2352,16 @@
    "published": "2026-12-15T14:11:31Z"
   },
   {
+   "id": "a-f90918d3a3edb5",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+   "title_my": "ဝေလ၏ ကာဗွန်ထုတ်လွှတ်မှုကင်းစင်ရေး အစီအစဉ်သည် စိန်ခေါ်မှု၏ အတိုင်းအတာကို ပြသနေကြောင်း ပထမဝန်ကြီး ပြော",
+   "summary_my": "အရေးပေါ် ပူးပေါင်းဆောင်ရွက်မှုနှင့် ရန်ပုံငွေမပါဘဲ ဝေလအနေဖြင့် ကာဗွန်ထုတ်လွှတ်မှုကင်းစင်ရေးကို မလုပ်ဆောင်နိုင်ကြောင်း ပထမဝန်ကြီးက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo",
+   "published": "2026-12-15T14:10:23Z"
+  },
+  {
    "id": "a-426ee388b72682",
    "source": "BBC Sport",
    "category": "sport",
@@ -2910,96 +3000,6 @@
    "summary_my": "ပုံမှန်တွေ့ဆုံမှုများက ကုန်သွယ်ရေးစစ်ပွဲကို ထိန်းသိမ်းထားနိုင်သော်လည်း နောက်ကွယ်မှ အငြင်းပွားမှုများမှာမူ ပြေလည်ရန် နီးစပ်ခြင်း မရှိသေးကြောင်း လေ့လာသူများက ပြောသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
    "published": "2026-12-15T11:48:47Z"
-  },
-  {
-   "id": "a-ee6c8dac1aba96",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?",
-   "title_my": "အစ္စရေး၏ နိုင်ငံခြားရေးဒုတိယဝန်ကြီးအသစ် Devorah Sharifian Bachar ဆိုသည်မှာ မည်သူနည်း",
-   "summary_my": "အစ္စရေး၏ အီရန်နိုင်ငံဖွား နိုင်ငံခြားရေးဒုတိယဝန်ကြီးအသစ်က ပါရှားဘာသာ သတင်းမီဒီယာများမှတစ်ဆင့် အစ္စလာမ္မစ်သမ္မတနိုင်ငံစနစ်ကို အဆုံးသတ်ရန် တောင်းဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss",
-   "published": "2026-12-15T11:38:48Z"
-  },
-  {
-   "id": "a-67bffff85c3dc5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Aden: Between the Houthi threat and political disputes",
-   "title_my": "အေဒင်မြို့ - ဟူသီ ခြိမ်းခြောက်မှုနှင့် နိုင်ငံရေး အငြင်းပွားမှုများ ကြားတွင်",
-   "summary_my": "အေဒင်မြို့ရှိ ယီမင်အစိုးရ၏ အဓိကစိန်ခေါ်မှုမှာ ဟူသီတို့၏ နယ်မြေချဲ့ထွင်မှုမဟုတ်ဘဲ အချင်းချင်း ကွဲလွဲနေသော နိုင်ငံရေးစီမံကိန်းများ ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss",
-   "published": "2026-12-15T11:36:36Z"
-  },
-  {
-   "id": "a-c8aaeef51877a5",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Brazil’s Oscar Entry ‘Gugu’s World’ Sells to Several Territories (EXCLUSIVE)",
-   "title_my": "ဘရာဇီးနိုင်ငံ၏ အော်စကာဝင် 'Gugu's World' ရုပ်ရှင်ကို နိုင်ငံအများအပြားသို့ တင်သွင်းရောင်းချ",
-   "summary_my": "ဘာလင်အခြေစိုက် ကမ္ဘာ့ဖြန့်ချိရေးကုမ္ပဏီ M-Appeal သည် အလန် ဒီဘာတန်၏ Gugu's World ရုပ်ရှင်အတွက် နိုင်ငံတကာ ဖြန့်ချိရေး သဘောတူညီချက်များစွာကို ရယူခဲ့သည်။ အဆိုပါ ရုပ်ရှင်သည် အော်စကာဆုအတွက် ဘရာဇီးနိုင်ငံ ကိုယ်စားပြုအဖြစ် ဝင်ရောက်ယှဉ်ပြိုင်ထားခြင်း ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/brazil-oscar-entry-gugus-world-sales-1236975018/",
-   "published": "2026-12-15T11:31:19Z"
-  },
-  {
-   "id": "a-f75bb34ebc0ef4",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Fujifilm issues warning as vibe-coded firmware goes viral",
-   "title_my": "ပုံစံဆန်း ဖာမ်ဝဲလ်များ လူကြိုက်များလာမှုအပေါ် Fujifilm ကုမ္ပဏီက သတိပေးချက်ထုတ်ပြန်",
-   "summary_my": "AI ကုဒ်ရေးသားရေး ကိရိယာများ ပေါ်ပေါက်လာခြင်းကြောင့် စိတ်ကြိုက်ကင်မရာ ဖာမ်ဝဲလ်များ လူကြိုက်များလာသော်လည်း ဓာတ်ပုံဆရာများအနေဖြင့် ယင်းရေစီးကြောင်းအတိုင်း မလိုက်ကြရန် Fujifilm က တိုက်တွန်းထားသည်။ ၎င်းတို့၏ ဒစ်ဂျစ်တယ်ကင်မရာများတွင် တရားဝင်မဟုတ်သော ဆော့ဖ်ဝဲလ်များကို ထည့်သွင်းခြင်းက စက်ပစ္စည်းများကို ထိခိုက်ပျက်စီးစေနိုင်ကြောင်း တနင်္လာနေ့က ထုတ်ပြန်သည့် ကြေညာချက်တွင် ဖော်ပြထားသည်။",
-   "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-   "published": "2026-12-15T11:30:59Z"
-  },
-  {
-   "id": "a-f25168de666a89",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
-   "title_my": "ထရမ့်သည် သူ မကြိုက်သော ခေါင်းဆောင်အချို့နှင့်အတူ G20 ထိပ်သီးဆွေးနွေးပွဲကို လက်ခံကျင်းပ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss",
-   "published": "2026-12-15T11:23:59Z"
-  },
-  {
-   "id": "a-15a34b229e12a1",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Lancashire appoint Balderson & Livingstone as captains",
-   "title_my": "လန်ကเชียร์အသင်းက ဘော်လ်ဒါဆန်နှင့် လီဗင်းစတုန်းတို့ကို အသင်းခေါင်းဆောင်များအဖြစ် ခန့်အပ်",
-   "summary_my": "ဂျိမ်းစ် အန်ဒါဆန် ထွက်ခွာသွားပြီးနောက် လန်ကเชียร์အသင်းသည် အစွမ်းကုန်ကစားနိုင်သည့် ဘောလုံးသမား ဂျော့ခ်ျ ဘော်လ်ဒါဆန်ကို ကောင်တီချန်ပီယံရှစ်အတွက် အသင်းခေါင်းဆောင်အဖြစ် ခန့်အပ်လိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cr894z7el9vgo",
-   "published": "2026-12-15T11:21:37Z"
-  },
-  {
-   "id": "a-2ac2f6794437de",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Karan Johar Plots Directing Return With an ‘Intense Love Story’: ‘Everything Else Is a Side Hobby’",
-   "title_my": "ဒါရိုက်တာလောကသို့ \"ပြင်းထန်သော အချစ်ဇာတ်လမ်း\" ဖြင့် ပြန်လည်ဝင်ရောက်ရန် ကာရန် ဂျိုဟာ ကြံစည်နေ",
-   "summary_my": "အိန္ဒိယဒါရိုက်တာနှင့် ထਤ်တန်းလူကိုယ်တော် ကာရန် ဂျိုဟာသည် ယခုနှစ်တွင် ၅၄ နှစ်ပြည့်ခဲ့ပြီး ရုပ်ရှင်လောကသို့ ပြန်လည်ဝင်ရောက်ရန် စီစဉ်နေသည်။ သူသည် Dharma Productions ကို ဦးဆောင်နေပြီး ရုပ်သံအစီအစဉ်များကိုလည်း လက်ခံတင်ဆက်လျက်ရှိသည်။",
-   "url": "https://variety.com/2026/film/news/karan-johar-directing-return-love-story-1236974970/",
-   "published": "2026-12-15T11:20:38Z"
-  },
-  {
-   "id": "a-482deb0d5e9351",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "South Africa's poet laureate Wally Serote dies aged 82",
-   "title_my": "တောင်အာဖရိက၏ အမျိုးသားကဗျာဆရာကြီး ဝယ်လီ ဆီရိုတီ အသက် 82 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "အသက် 82 နှစ်ရှိပြီဖြစ်သော ဆီရိုတီသည် သူ၏လက်ရာများအတွက် ပြည်တွင်းနှင့် နိုင်ငံတကာဆုများစွာကို ရရှိခဲ့ပြီး လူမျိုးရေးခွဲခြားမှုကိုလည်း ဆန့်ကျင်လှုပ်ရှားခဲ့သူဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo",
-   "published": "2026-12-15T11:19:06Z"
-  },
-  {
-   "id": "a-0aa0ebe7558b7c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "India to buy $500bn of US goods under trade deal: How did they get here?",
-   "title_my": "ကုန်သွယ်ရေးသဘောတူညီချက်အရ အမေရိကန်ဒေါ်လာ ဘီလီယံ 500 ဖိုး ကုန်ပစ္စည်းများကို အိန္ဒိယဝယ်ယူမည်",
-   "summary_my": "လပေါင်းများစွာ ခက်ခဲသော ဆွေးနွေးမှုများ ပြုလုပ်ခဲ့ပြီးနောက် နယူးဒေလီနှင့် ဝါရှင်တန်တို့သည် ကြားဖြတ်ကုန်သွယ်ရေး သဘောတူညီချက်ကို ရရှိခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
-   "published": "2026-12-15T11:15:33Z"
   }
  ]
 }
