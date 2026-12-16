@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-16T01:31:34Z",
+ "updated": "2026-12-16T02:02:29Z",
  "articles": [
+  {
+   "id": "a-36942628f1706e",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
+   "title_my": "ကျော်ကြားသော တိုင်းရင်းသားအနုပညာရှင်၊ ရိုးရာကုသသူနှင့် တက်ကြွလှုပ်ရှားသူ ကွန်မန်နာရာ (ဘက်တီ) မက်ဖလာ သည် အသက် 82 နှစ်အရွယ်တွင် ကွယ်လွန်",
+   "summary_my": "မက်ဖလာသည် ကလေးဘဝက မာရာလင်ဂာဒေသတွင် ဗြိတိသုတို့၏ နူကလီးယားစမ်းသပ်မှုကြောင့် နေရပ်စွန့်ခွာခဲ့ရသူဖြစ်သည်။ သူမသည် အသက် 70 ကျော်အရွယ်တွင် တိုင်းပြည်ကို ကုသပျောက်ကင်းစေရန် ရည်စူး၍ ထင်ရှားသော တစ်ဖက်သတ်အနုပညာလက်ရာများကို စတင်ရေးဆွဲခဲ့သည်။",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
+   "published": "2026-12-16T01:36:31Z"
+  },
+  {
+   "id": "a-c2a0a1da410ccc",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+   "title_my": "ထရမ့်သည် G20 အစည်းအဝေးတွင် ဇယ်လန်းစကီးကို ဝေဖန်ပြီး တရုတ်နိုင်ငံ၏ AI အကြောင်း ပြောကြား",
+   "summary_my": "အမေရိကန်သမ္မတ ဒေါ်နယ်ထရမ့်သည် ရုရှားနှင့် ငြိမ်းချမ်းရေးကြိုးပမ်းမှုများကို ယူကရိန်းက ကြန့်ကြာစေသည်ဟု စွပ်စွဲလျက် G20 ထိပ်သီးအစည်းအဝေးကို အဆုံးသတ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
+   "published": "2026-12-16T01:35:40Z"
+  },
+  {
+   "id": "a-67e85ce995213c",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "McCarthy defends Metcalf's 'passion' after WR's sideline spat with Rudolph",
+   "title_my": "ဝမ်းဆက်နှင့် ဘေးမျဉ်းတွင် ပြဿနာတက်ခဲ့ပြီးနောက် မက်ဖလာ က မက်ကာသီ၏ 'စိတ်အားထက်သန်မှု' ကို ခုခံပြောဆို",
+   "summary_my": "စတိလර් နည်းပြ မိုက်မက်ကာသီ သည် ඩီကေမက်ဖလာ နှင့် မေဆန်ရူဒေါ့ဖ် တို့အကြား ဖြစ်ပွားခဲ့သော ပဋိပက္ခများကို လျှော့ချပြောဆိုခဲ့ပြီး လက်ခံသူသည် ယှဉ်ပြိုင်နေခြင်းသာဖြစ်သည်ဟု ဆိုသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
+   "published": "2026-12-16T01:33:31Z"
+  },
+  {
+   "id": "a-fe481d0d1f4945",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Texans claim former Patriots DL Barmore off waivers",
+   "title_my": "တက္ကဆန်စ်အသင်းသည် ကိုယ်စားလှယ်ဟောင်း ပါထရီယော့စ် ခံစစ်ကစားသမား ဘာမိုး ကို ခေါ်ယူ",
+   "summary_my": "တနင်္လာနေ့က ပါထရီယော့စ်အသင်းမှ ထွက်ခွာခဲ့ရသော ခံစစ်ကစားသမား ခရစ်စတန် ဘာမိုး ကို တက္ကဆန်စ်အသင်းက ခေါ်ယူလိုက်သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50792168/texans-claim-former-patriots-dl-christian-barmore-waivers",
+   "published": "2026-12-16T01:33:31Z"
+  },
   {
    "id": "a-4679f9d85164e2",
    "source": "BBC News",
@@ -2960,46 +3000,6 @@
    "summary_my": "Ghannouchi ၏ ပြစ်ဒဏ်သည် တရားစီရင်ရေးတွင် ဝင်ရောက်စွက်ဖက်မှုကို ပြသနေပြီး လွတ်လပ်မှုနှင့် တရားမျှတမှုဆိုင်ရာ အခြေခံမူများကို ချိုးဖောက်နေကြောင်း ရှေ့နေက ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi?traffic_source=rss",
    "published": "2026-12-15T12:14:54Z"
-  },
-  {
-   "id": "a-424beffce41688",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "title_my": "မူပိုင်ခွင့်သက်တမ်းကုန်ဆုံးမှုကြောင့် ဒေါ်လာ ၅ ဘီလီယံ ဆုံးရှုံးနိုင်ခြေရှိကြောင်း Pfizer ၏ ၂၀၂၇ ခန့်မှန်းချက် ထွက်ပေါ်",
-   "summary_my": "သက်တမ်းကုန်ဆုံးတော့မည့် အချို့သော ပစ္စည်းဟောင်းများကြောင့် ကုမ္ပဏီ၏ လာမည့်နှစ် ဝင်ငွေတွင် ဒေါ်လာ ၅ ဘီလီယံ လျော့ကျသွားမည်ဖြစ်ကြောင်း ကုမ္ပဏီက အထူးဖော်ပြခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "published": "2026-12-15T12:13:43Z"
-  },
-  {
-   "id": "a-b5d4ea55635aad",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
-   "title_my": "မက်ဘန်းနီးက မျက်နှာဖုံးစွပ် အထိမ်းအမှတ် ပြုလုပ်မှုကြောင့် အဝါကတ်ပြစ်ဒဏ် အဘယ်ကြောင့် ရရှိခဲ့ပြီး ခရွတ်စ်က မရရှိခဲ့သနည်း",
-   "summary_my": "Hull City က Tottenham ကို အနိုင်ရရှိခဲ့စဉ်အတွင်း တိုက်စစ်မှူး အိုလီ မက်ဘန်းနီးသည် ဂျေမီအိုဟာရာ၏ မျက်နှာပုံစံ မျက်နှာဖုံးကို စွပ်ကာ အောင်ပွဲခံခဲ့ခြင်းကြောင့် အဝါကတ် ပြစ်ဒဏ်ပြသခံခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo",
-   "published": "2026-12-15T12:08:58Z"
-  },
-  {
-   "id": "a-e3b5ad742a9c86",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Big-money Pakistan Super League offers have rocked foundations - Fleming",
-   "title_my": "ငွေကြေးအမြောက်အမြားပေးသည့် Pakistan Super League ၏ ကမ်းလှမ်းမှုများကြောင့် အခြေခံအုတ်မြစ်များ တုန်လှုပ်နေကြောင်း Fleming ပြော",
-   "summary_my": "Harry Brook အပါအဝင် ကစားသမားများအား Pakistan Super League (PSL) ၏ ငွေကြေးအမြောက်အမြားပေးသည့် ကမ်းလှမ်းမှုများကြောင့် အခြေခံအုတ်မြစ်များ တုန်လှုပ်ခဲ့ရကြောင်း အင်္ဂလန်တက်စ်ပြိုင်ပွဲ နည်းပြ Stephen Fleming က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o",
-   "published": "2026-12-15T12:06:46Z"
-  },
-  {
-   "id": "a-1e8215da9659d3",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Best movies of 2026 in the US: No 4 – Tender Loving Care",
-   "title_my": "2026 ခုနှစ် အမေရိကန်နိုင်ငံ၏ အကောင်းဆုံးရုပ်ရှင်များ - အမှတ်စဉ် 4 - Tender Loving Care",
-   "summary_my": "Mike Leigh ၏ ဤရုပ်ရှင်သည် ခင်မင်ရင်းနှီးမှုနှင့် မိသားစုအကြောင်းကို နွေးထွေးစွာ ရိုက်ကူးထားပြီး သရုပ်ဆောင်မှုများမှာလည်း အလွန်ပင် လက်တွေ့ကျလှသည်။ ၎င်းသည် 2024 ခုနှစ်က ထွက်ရှိခဲ့သည့် Hard Truths ရုပ်ရှင်ပြီးနောက် ဒါရိုက်တာ၏ နောက်ဆုံးလက်ရာတစ်ခုဖြစ်သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/15/best-movies-of-2026-in-the-us-no-4-tender-loving-care",
-   "published": "2026-12-15T12:00:08Z"
   }
  ]
 }
