@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-16T19:31:49Z",
+ "updated": "2026-12-16T20:01:59Z",
  "articles": [
+  {
+   "id": "a-97685013c54ce2",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+   "title_my": "LG TV firmware က သုံးသပ်ချက်ဆိုဒ်များအတွက်သာ စွမ်းဆောင်ရည်ကို ချိန်ညှိထားကြောင်း ဖော်ပြနေ",
+   "summary_my": "၎င်းတို့၏ TV firmware တွင် \"RTINGS\" သုံးသပ်ချက်ဆိုဒ်ကို အဘယ်ကြောင့် ဖော်ပြထားရသနည်းဟူသည်ကို LG က ရှင်းပြခဲ့သည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+   "published": "2026-12-16T19:46:55Z"
+  },
+  {
+   "id": "a-12d99dd3e4629b",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Avengers: Doomsday is the quintessential Marvel disappointment",
+   "title_my": "Avengers: Doomsday သည် Marvel ၏ စိတ်ပျက်စရာအကောင်းဆုံးလက်ရာတစ်ခုဖြစ်လာ",
+   "summary_my": "ခေတ်သစ်စူပါဟီးရိုး ရုပ်ပြစာအုပ်များ၏ စိတ်အနှောင့်အယှက်ဖြစ်စရာ အကောင်းဆုံးအချက်တစ်ချက်မှာ ထပ်တလဲလဲ ပုံစံခွက်များထဲတွင်သာ ရပ်တန့်နေတတ်ခြင်းပင်ဖြစ်သည်။ ဇာတ်ကောင်များသည် အရေးပါသောနည်းလမ်းများဖြင့် ပြောင်းလဲမှုရှားပါးပြီး တူညီသော တိုက်ပွဲပုံစံများကိုသာ အကြိမ်ကြိမ် ပြန်လည်ရင်ဆိုင်ရလေ့ရှိသည်။",
+   "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+   "published": "2026-12-16T19:45:40Z"
+  },
+  {
+   "id": "a-ca5cff4522c422",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Digital Creator Madison Humphrey Signs With WME",
+   "title_my": "ဒစ်ဂျစ်တယ် ဖန်တီးရှင် Madison Humphrey သည် WME နှင့် စာချုပ်ချုပ်ဆို",
+   "summary_my": "သရုပ်ဆောင်၊ ဟာသပညာရှင်နှင့် အကြောင်းအရာဖန်တီးရှင် Madison Humphrey သည် ရုပ်ရှင်နှင့် ရုပ်မြင်သံကြားအတွက် ကိုယ်စားပြုဆောင်ရွက်ရန် WME နှင့် စာချုပ်ချုပ်ဆိုခဲ့သည်။ သူမသည် TikTok တွင် 5 သန်းကျော်နှင့် Instagram တွင် 1.6 သန်း အပါအဝင် ဆိုရှယ်မီဒီယာပေါ်တွင် နောက်လိုက် 6.6 သန်းကျော်ကို ပိုင်ဆိုင်ထားသည်။",
+   "url": "https://variety.com/2026/digital/news/madison-humphrey-wme-1236977022/",
+   "published": "2026-12-16T19:43:41Z"
+  },
+  {
+   "id": "a-02ad13e3cc6dd7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+   "title_my": "'ကျွန်ုပ်တို့ ကောင်းမွန်စွာ စကားပြောဆိုခဲ့ကြသည်': ဒန်နီရယ် ရက်ဒ్ಕ್လစ်ဖ်နှင့် တွေ့ဆုံမှုအကြောင်း ပြောပြသည့် ဟယ်ရီ ပေါ်တား အသစ်",
+   "summary_my": "ဟယ်ရီ ပေါ်တား ဇာတ်လမ်းတွဲအသစ်၏ ပထမပိုင်းနှင့် ဒုတိယပိုင်းတို့ကို ခရစ္စမတ်နေ့တွင် ဖြန့်ချိမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no",
+   "published": "2026-12-16T19:41:08Z"
+  },
+  {
+   "id": "a-3095870561ea33",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "How to Stream ESPN on Sling: Watch College Football Playoffs and More for $24.99 a Month",
+   "title_my": "Sling တွင် ESPN ကို ကြည့်ရှုနည်း: ကောလိပ်ဘောလုံးပွဲစဉ်များနှင့် အခြားအရာများကို တစ်လလျှင် $24.99 ဖြင့် ကြည့်ရှုပါ",
+   "summary_my": "အားကစားပြိုင်ပွဲများ စတင်စည်ကားလာချိန်တွင် Sling သည် ကြည့်ရှုသူများအတွက် အကြီးမားဆုံးပွဲစဉ်များကို ဝင်ရောက်ကြည့်ရှုနိုင်မည့် သက်သာသောနည်းလမ်းကို ပቅဖော်ပေးနေသည်။ ESPN ၏ မကြာသေးမီက ဈေးနှုန်းတိုးမြှင့်မှုအပြီးတွင် ဤထုပ်ပိုးမှုအသစ်သည် ကေဘယ်ကြိုးမပါဘဲ တိုက်ရိုက်အားကစားပွဲများကို အွန်လိုင်းမှ ကြည့်ရှုရန် အကောင်းဆုံးနည်းလမ်းဖြစ်သည်။",
+   "url": "https://variety.com/2026/shopping/news/how-to-stream-espn-on-sling-tv-sign-up-online-1236864662/",
+   "published": "2026-12-16T19:33:38Z"
+  },
   {
    "id": "a-3b7545d4d01d2c",
    "source": "BBC News",
@@ -2022,6 +2072,16 @@
    "published": "2026-12-16T13:00:00Z"
   },
   {
+   "id": "a-18b9ae240ae927",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "'It's the year of the squishy' – the traders hoping for a boost before Christmas",
+   "title_my": "'ဒါဟာ squishy အရုပ်တွေရဲ့နှစ်ပါပဲ' - ခရစ္စမတ်မတိုင်မီ အရောင်းအဝယ်ကောင်းမွန်လာဖို့ မျှော်လင့်နေကြတဲ့ ကုန်သည်များ",
+   "summary_my": "အိမ်ထောင်စုစရိတ်များ မြင့်တက်လာခြင်းကြောင့် လူနေမှုစရိတ်အပေါ် ဖိအားများ ပိုမိုသက်ရောက်လာသဖြင့် မြောက်အိုင်ယာလန်ရှိ စားသုံးသူများသည် အသုံးစရိတ်ကို လျှော့ချနေကြပါသလော။",
+   "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o",
+   "published": "2026-12-16T12:59:23Z"
+  },
+  {
    "id": "a-fc3f88d548306d",
    "source": "BBC News",
    "category": "world",
@@ -2940,66 +3000,6 @@
    "summary_my": "ကုန်းမြင့်များပေါ်ရှိ ကျွဲနွားတင်းကပ် 10 ခုကြား မိုင် 6 ရှည်လျားသော လမ်းကြောင်းသည် ပတ်ဝန်းကျင် ရှုခင်းကို အခြေခံထားသော အနုပညာလက်ရာများကို ပြသထားသည်။ ကျောက်တုံးများနှင့် ပြုလုပ်ထားသော ထိုင်ခုံများနှင့် ပြတင်းပေါက်များမှတစ်ဆင့် ရှုခင်းအလှများကို ခံစားနိုင်သည်။",
    "url": "https://www.theguardian.com/travel/2026/dec/16/a-lovely-hike-with-world-class-art-thrown-in-discovering-andy-goldsworthys-genius-in-north-yorkshire",
    "published": "2026-12-16T07:00:31Z"
-  },
-  {
-   "id": "a-9e4d30e5e76c34",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "India coal mine blast death toll rises to 18",
-   "title_my": "အိန္ဒိယ ကျောက်မီးသွေးတွင်း ပေါက်ကွဲမှုကြောင့် သေဆုံးသူ ၁၈ ဦးသို့ တိုးလာ",
-   "summary_my": "အဆိပ်ငွေ့များ၊ အပူချိန်နှင့် အပျက်အစီးများကြောင့် ကယ်ဆယ်ရေးလုပ်ငန်းများ နှေးကွေးခဲ့ရပြီး အသက်ရှင်ကျန်ရစ်သူများအတွက် မျှော်လင့်ချက်များ နည်းပါးလာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-   "published": "2026-12-16T06:55:11Z"
-  },
-  {
-   "id": "a-da576ab3b4e78b",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-   "title_my": "Vanta ကုမ္ပဏီက ဝန်ထမ်း ၁၆ ရာခိုင်နှုန်းကို အလုပ်မှထုတ်ပယ်လိုက်ပြီး ကုမ္ပဏီ ကြီးထွားလာသည်နှင့်အမျှ ပိုမိုလေးလံလာကြောင်း CEO က ပြောကြား",
-   "summary_my": "ကုမ္ပဏီ၏ ဝန်ထမ်းအင်အား နှစ်ဆတိုးလာသော်လည်း မျှော်မှန်းထားသည့် ဝင်ငွေတိုးတက်မှုကို မတွေ့ရှိရကြောင်း Vanta က ပြောကြားခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-   "published": "2026-12-16T06:45:18Z"
-  },
-  {
-   "id": "a-7871b19c76e11c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The visually impaired 'climbing nerd' whose summit keeps getting higher",
-   "title_my": "အမြင်အာရုံချို့တဲ့နေသော်လည်း တောင်တက်အားကစားတွင် ဆက်လက်ထင်ရှားလာသူ",
-   "summary_my": "Abbie Robinson သည် သူမ၏ အားကစားတွင် အထွတ်အထိပ်သို့ ရောက်ရှိပြီဟု တွေးကာ လက်လျှော့ခဲ့ဖူးသည်။ ထို့နောက် ပါရာလမ်းပစ်တွင် တောင်တက်အားကစားကို ထည့်သွင်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o",
-   "published": "2026-12-16T06:44:15Z"
-  },
-  {
-   "id": "a-cf21c2c871abf7",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Who am I? Plus today's other quizzes",
-   "title_my": "ကျွန်ုပ်သည် မည်သူနည်း နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
-   "summary_my": "ယနေ့၏ Who Am I, Five နှင့် Brainteaser တို့ဖြင့် သင့်ဗဟုသုတကို စမ်းသပ်ပါ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o",
-   "published": "2026-12-16T06:44:05Z"
-  },
-  {
-   "id": "a-b09b0609f7e9a2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-   "title_my": "အင်တာနက် တိုက်ခိုက်မှု လှိုင်းလုံးများကို အစိုးရက စုံစမ်းစစ်ဆေးနေပြီး ဝန်ကြီးချုပ်က AI လုံခြုံရေး အစီအမံများကို တိုက်တွန်း",
-   "summary_my": "ဝန်ကြီးချုပ် Anthony Albanese သည် လုံခြုံရေးဖောက်ဖျက်မှုများကို ဆွေးနွေးရန် လာမည့်အပတ်တွင် ပြည်နယ်နှင့် ဖက်ဒရယ်ခေါင်းဆောင်များ၏ အွန်လိုင်းအစည်းအဝေးကို ခေါ်ယူခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-   "published": "2026-12-16T06:40:21Z"
-  },
-  {
-   "id": "a-bb517c465ba123",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
-   "title_my": "အီရတ်နိုင်ငံ al-Awja မြို့သို့ ပြန်လည်ရောက်ရှိလာကြသည့် အိုးမဲ့အိမ်မဲ့ မိသားစုများ",
-   "summary_my": "စစ်ပွဲအလွန် အပျက်အစီးများကြားတွင် al-Awja ဒေသခံများသည် ၎င်းတို့၏ အိမ်များကို ပြန်လည်ဆောက်လုပ်ရန်၊ အမှတ်တရများကို ပြန်လည်ရယူရန်နှင့် မြို့ကို ပြန်လည်ထူထောင်ရန် မျှော်လင့်နေကြသည်။",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss",
-   "published": "2026-12-16T06:25:22Z"
   }
  ]
 }
