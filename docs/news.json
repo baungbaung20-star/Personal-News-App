@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-16T18:33:36Z",
+ "updated": "2026-12-16T18:59:06Z",
  "articles": [
+  {
+   "id": "a-5955826445c228",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "title_my": "ထမ့်ပ်ကို ဘဏ်ဝန်ဆောင်မှုမှ ပိတ်ပင်ခဲ့ခြင်းအတွက် JPMorgan Chase နှင့် Capital One ကို Pirro ဝေဖန်သော်လည်း ဥပဒေချိုးဖောက်ခြင်း မရှိဟု ဆို",
+   "summary_my": "အမေရိကန် ရှေ့နေချုပ် Jeanine Pirro က JPMorgan Chase နှင့် Capital One တို့သည် နိုင်ငံရေးနှင့် ဘာသာရေးယုံကြည်ချက်များကြောင့် ထမ့်ပ်နှင့် အခြားဖောက်သည်များကို ဘဏ်ဝန်ဆောင်မှုမှ ဖယ်ရှားခဲ့သည်ဟု စွပ်စွဲခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "published": "2026-12-16T18:52:01Z"
+  },
+  {
+   "id": "a-29f276b729dc1f",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+   "title_my": "ပူတင်၏စစ်ပွဲအတွက် နိုင်ငံခြားသားများကို စုဆောင်းရန် ရုရှားက Anthropic၊ OpenAI နှင့် Meta ကိရိယာများကို အသုံးပြုခဲ့",
+   "summary_my": "ရုရှားမှ လူစုဆောင်းသူများသည် ၎င်းတို့၏ AI နှင့် ဆိုရှယ်မီဒီယာကိရိယာများကို အသုံးပြုနေကြောင်း အမေရိကန် နည်းပညာကုမ္ပဏီများက တွေ့ရှိခဲ့သည်။",
+   "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+   "published": "2026-12-16T18:47:34Z"
+  },
+  {
+   "id": "a-44aed512a885b4",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
+   "title_my": "Liverpool နှင့် Bournemouth: Carabao Cup ကွာတားဖိုင်နယ်ပွဲစဉ် - တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "Gmt အချိန် ည 8 နာရီတွင် စတင်မည့် Carabao Cup အချက်အလက်များ။ Live ရမှတ်များနှင့် နောက်ဆုံးရသတင်းများကို ဆက်လက်ဖတ်ရှုပါ။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
+   "published": "2026-12-16T18:46:48Z"
+  },
+  {
+   "id": "a-e6b10f376b497d",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Google to Pay Record $1 Billion to Settle Federal Case Over Violating Child Privacy Rule with AI Chatbot",
+   "title_my": "ကလေးသူငယ် ကိုယ်ရေးကိုယ်တာဥပဒေ ချိုးဖောက်မှု ဖက်ဒရယ်အမှုအတွက် စံချိန်တင် ဒေါ်လာ 1 ဘီလီယံ ပေးဆောင်ရန် Google အား အမိန့်ချ",
+   "summary_my": "မိဘများ၏ ခွင့်ပြုချက်မပါဘဲ ကလေးငယ်များထံသို့ Gemini AI chatbot ကို အတင်းအကျပ် အသုံးပြုစေခဲ့သည်ဟူသော ဖက်ဒရယ်ကုန်သွယ်ရေးကော်မရှင်၏ အမှုကို ရှင်းလင်းရန် Google သည် ဒေါ်လာ 1 ဘီလီယံ ပေးချေရမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/digital/news/google-to-pay-1-billion-ftc-child-privacy-ai-gemini-1236976882/",
+   "published": "2026-12-16T18:46:14Z"
+  },
+  {
+   "id": "a-cf8a5d280ac3f3",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Nashville Artists Urge Governor to Commute Death Sentences After Botched Execution Attempts",
+   "title_my": "အဆင်မပြေခဲ့သော ကွပ်မျက်ရန်ကြိုးပမ်းမှုများအပြီး သေဒဏ်များကို ထောင်ဒဏ်သို့ ပြောင်းလဲပေးရန် နက်ရှ်ဗီးလ် အနုပညာရှင်များ တောင်းဆို",
+   "summary_my": "Sheryl Crow၊ Allison Russell၊ Brittany Howard၊ Jason Isbell နှင့် Margo Price အစရှိသူတို့သည် Tony Carruthers နှင့် Christa Pike တို့၏ ပြစ်ဒဏ်များကို တစ်သက်တစ်ကျွန်း ထောင်ဒဏ်သို့ ပြောင်းလဲပေးရန် တောင်းဆိုထားကြသူများတွင် ပါဝင်သည်။",
+   "url": "https://www.rollingstone.com/music/music-country/sheryl-crow-jason-isbell-governor-commute-death-sentences-1235677175/",
+   "published": "2026-12-16T18:42:26Z"
+  },
+  {
+   "id": "a-e93e695a4517f8",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Xbox’s Halo Studios Boss Pierre Hintze to Exit, Bungie Vet CJ Cowan Joins New ‘Halo’ Game Studio Methodical as Narrative Lead (EXCLUSIVE)",
+   "title_my": "Xbox ၏ Halo Studios အကြီးအကဲ Pierre Hintze နုတ်ထွက်မည်ဖြစ်ပြီး Bungie မှ CJ Cowan သည် Halo ဂိမ်းစတူဒီယိုသစ် Methodical သို့ ဇာတ်လမ်းပိုင်း ဒါရိုက်တာအဖြစ် ဝင်ရောက်",
+   "summary_my": "လက်ရှိ Halo ဂိမ်းများကို ဆက်လက်လုပ်ဆောင်နေစဉ် Xbox ပိုင် စတူဒီယိုမှ အကြီးအကဲ Pierre Hintze နုတ်ထွက်သွားမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/",
+   "published": "2026-12-16T18:35:00Z"
+  },
+  {
+   "id": "a-0ceb67d8c8c945",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "The Best Songs of 2026",
+   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံးသီချင်းများ",
+   "summary_my": "2026 ခုနှစ်တွင် ဂီတသည် ကျွန်ုပ်တို့၏ ဝေဒနာများကို ကုစားပေးခဲ့ပြီး ၎င်းနှင့်ကိုက်ညီသည့် သီချင်း 70 ကို စုစည်းတင်ပြထားပါသည်။",
+   "url": "https://variety.com/lists/best-songs-of-2026/",
+   "published": "2026-12-16T18:34:11Z"
+  },
+  {
+   "id": "a-8eeb45506d4657",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "I tested several cases for the Switch 2 and these are the best",
+   "title_my": "ကျွန်ုပ် စမ်းသပ်ခဲ့သော Switch 2 အိတ်များအနက် အကောင်းဆုံးများ",
+   "summary_my": "သင်၏ Switch 2 ကို အကာအကွယ်အိတ်ထဲ ထည့်ထားရခြင်းသည် စိတ်မကောင်းစရာ ဖြစ်နိုင်သော်လည်း ၎င်းသည် စိတ်အေးချမ်းမှုကို ပေးစွမ်းနိုင်ပါသည်။ ဤဆောင်းပါးတွင် အိတ်အမျိုးမျိုးကို စမ်းသပ်ဖော်ပြထားပါသည်။",
+   "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+   "published": "2026-12-16T18:31:40Z"
+  },
+  {
+   "id": "a-7b96f502d10510",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+   "title_my": "ကုန်ကျစရိတ်များ မြင့်တက်လာချိန်တွင် Burnham ၏ 10 နှစ်စီမံကိန်းသည် AI ကို အဓိကအာရုံစိုက်မည်ကို ဗြိတိန်ပြည်သူများ စိုးရိမ်နေကြ",
+   "summary_my": "ဝန်ကြီးချုပ်သည် သူ၏ 'ဗြိတိန်အတွက် စီမံကိန်း' ကို ကြာသပတေးနေ့တွင် ထုတ်ဖော်ပြသမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+   "published": "2026-12-16T18:31:27Z"
+  },
+  {
+   "id": "a-736d7c9f239f81",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Inter v Arsenal, Leuven v Chelsea and more: Women’s Champions League – live",
+   "title_my": "အင်တာမီလန် နှင့် အာဆင်နယ်၊ Leuven နှင့် ချဲလ်ဆီး အပါအဝင် အခြားပွဲစဉ်များ- အမျိုးသမီး ချန်ပီယံလိဂ် – တိုက်ရိုက်",
+   "summary_my": "လိဂ်အဆင့် ပြီးဆုံးချိန်တွင် GMT ည 8 နာရီ ပွဲစဉ်များမှ နောက်ဆုံးရသတင်းများ ဖြစ်သည်။ လိဂ်အဆင့် ဇယားတွင် အသင်းတစ်သင်းချင်းစီ၏ လက်ရှိရပ်တည်မှုများနှင့်အတူ ပွဲစဉ် 9 ပွဲလုံးကို ဖော်ပြပေးထားပါသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+   "published": "2026-12-16T18:30:51Z"
+  },
+  {
+   "id": "a-e36fae9cf0ce02",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+   "title_my": "ဂွမ်တာနာမိုပင်လယ်ကွေ့တွင် တပ်အင်အားတိုးမြှင့်နေသည့် သတင်းများကို ငြင်းဆိုရန် ပန်တာဂွန် ငြင်းဆန်း",
+   "summary_my": "ထရန့် အစိုးရသည် 'လေ့ကျင့်ရေးလေ့ကျင့်ခန်းများ' အတွက် ကျူးဘားသို့ အမေရိကန် စစ်သည်အမြောက်အမြား ထပ်မံစေလွှတ်မည့် အရေးကို စဉ်းစားသုံးသပ်လျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+   "published": "2026-12-16T18:30:20Z"
+  },
   {
    "id": "a-ea7daf6e72e11b",
    "source": "The Verge",
@@ -42,6 +152,16 @@
    "published": "2026-12-16T18:29:11Z"
   },
   {
+   "id": "a-fda9d3393f0913",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Welsh teams 'not a serious option' to join Prem",
+   "title_my": "ဝေလအသင်းများ ပရီးမီးယားလိဂ်သို့ ဝင်ရောက်ယှဉ်ပြိုင်ရေးမှာ 'ဖြစ်နိုင်ခြေရှိသော ရွေးချယ်မှု မဟုတ်'",
+   "summary_my": "ဝေလအသင်းများ အင်္ဂလိပ်ပရီးမီးယားလိဂ်သို့ ဝင်ရောက်ယှဉ်ပြိုင်ခြင်းသည် \"ဖြစ်နိုင်ခြေရှိသော ရွေးချယ်မှု မဟုတ်ပါ\" ဟု ထိပ်တန်းလိဂ်၏ အမှုဆောင်အရာရှိချုပ် Simon Massie-Taylor က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo",
+   "published": "2026-12-16T18:28:51Z"
+  },
+  {
    "id": "a-3517e31fd7f5bf",
    "source": "Al Jazeera",
    "category": "world",
@@ -80,6 +200,96 @@
    "summary_my": "“The Odyssey”၊ “Michael” နှင့် “I Play Rocky” တို့၏ သရုပ်ဆောင်ရွေးချယ်ရေး ဒါရိုက်တာများသည် 2027 Artios Awards ဆန်ခါတင်စာရင်းကို ဦးဆောင်နေသူများထဲတွင် ပါဝင်သည်။ အခမ်းအနားများကို ဖေဖော်ဝါရီ 18 ရက်တွင် လော့စ်အိန်ဂျလိစ်၊ နယူးယောက်နှင့် လန်ဒန်တို့၌ ကျင်းပသွားမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/artisans/awards/artios-awards-film-nominees-2027-full-list-1236976818/",
    "published": "2026-12-16T18:20:42Z"
+  },
+  {
+   "id": "a-05e941e160b20d",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "New BBC licence fee plan for every household set out by Nandy",
+   "title_my": "အိမ်ထောင်စုတိုင်းအတွက် BBC လိုင်စင်ကြေး စီမံကိန်းအသစ်ကို Nandy ချမှတ်အတည်ပြု",
+   "summary_my": "BBC ညွှန်ကြားရေးမှူးချုပ် Matt Brittin က ယခုထုတ်ပြန်ချက်သည် \"ရှင်းလင်းပြတ်သားမှု\" ကို ဆောင်ကြဉ်းပေးကြောင်းနှင့် အိမ်ထောင်စုအားလုံးသို့ ပေးချေမှု တိုးချဲ့မည့် လုပ်ဆောင်ချက်ကို ကြိုဆိုကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
+   "published": "2026-12-16T18:20:26Z"
+  },
+  {
+   "id": "a-e4f794a39e8769",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
+   "title_my": "သတင်းရင်းမြစ်များ- အရည်အချင်းမပြည့်မီသော QB Castellanos ဝင်ရောက်ကစားပါက Texas Tech အသင်း CFP ပွဲစဉ် ရှုံးနိမ့်ကြောင်း သတ်မှတ်ခံရနိုင်",
+   "summary_my": "NCAA က အရည်အချင်းမပြည့်မီဟု သတ်မှတ်ထားသည့် QB Thomas Castellanos ကို Red Raiders အသင်းက စနေနေ့တွင် မိုင်ယာမီ၌ ကစားမည့် ပွဲစဉ်၌ သုံးစွဲပါက Texas Tech အသင်း ပထမအဆင့်ပွဲစဉ်တွင် ရှုံးနိမ့်ကြောင်း သတ်မှတ်ရန် College Football Playoff ခေါင်းဆောင်များက အလေးအနက် စဉ်းစားနေကြသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50800050/sources-texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
+   "published": "2026-12-16T18:19:52Z"
+  },
+  {
+   "id": "a-590a75fa52fb97",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Bucs say Irving excused for 'personal reasons' amid RB's cryptic IG posts",
+   "title_my": "RB ၏ နားလည်ရခက်သော IG ပို့စ်များထွက်ပေါ်နေချိန်တွင် Irving အား 'ကိုယ်ရေးကိုယ်တာ အကြောင်းပြချက်များ' ကြောင့် ခွင့်ပြုခဲ့ကြောင်း Bucs ပြောကြား",
+   "summary_my": "Buccaneers အသင်း၏ running back ကစားသမား Bucky Irving အား ဗုဒ္ဓဟူးနေ့ အသင်းလှုပ်ရှားမှုများမှ \"ကိုယ်ရေးကိုယ်တာ အကြောင်းပြချက်များကြောင့်\" ခွင့်ပြုထားကြောင်း နည်းပြ Todd Bowles က ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
+   "published": "2026-12-16T18:19:52Z"
+  },
+  {
+   "id": "a-9f210f373bbc76",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Texas Tech board chair Campbell on QB Castellanos: 'Going to play either way'",
+   "title_my": "QB Castellanos နှင့်ပတ်သက်၍ Texas Tech ဘုတ်အဖွဲ့ဥက္ကဋ္ဌ Campbell ပြောကြား- 'ဘယ်လိုပဲဖြစ်ဖြစ် ဝင်ကစားမည်'",
+   "summary_my": "Texas Tech ဘုတ်အဖွဲ့ဥက္ကဋ္ဌ သန်းကြွယ်သူဌေး Cody Campbell က ကွာတာဘက် Thomas Castellanos သည် စနေနေ့ မိုင်ယာမီ၌ ကစားမည့် CFP ပွဲစဉ်တွင် ဝင်ရောက်ကစားမည်ဟု ယုံကြည်ကြောင်း ဗုဒ္ဓဟူးနေ့က ESPN ၏ \"Get Up\" အစီအစဉ်တွင် ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50799604/texas-tech-board-chair-says-castellanos-going-play",
+   "published": "2026-12-16T18:19:52Z"
+  },
+  {
+   "id": "a-25a33575dc1983",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Heisman runner-up Dampier re-signs with Utah for '27 season",
+   "title_my": "Heisman ဒုတိယဆုရှင် Dampier သည် Utah အသင်းနှင့် 2027 ရာသီအတွက် စာချုပ်သစ်ချုပ်ဆို",
+   "summary_my": "Heisman Trophy မဲပေးမှုတွင် ဒုတိယနေရာရရှိခဲ့သည့် Utah အသင်း၏ ကွာတားဘက် Devon Dampier သည် ၎င်း၏ နောက်ဆုံးကစားခွင့်ရမည့် 2027 ခုနှစ်အတွက် Utes အသင်းနှင့် စာချုပ်သစ်ချုပ်ဆိုလိုက်သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50800449/heisman-finalist-devon-dampier-re-signs-utah-2027",
+   "published": "2026-12-16T18:19:52Z"
+  },
+  {
+   "id": "a-f9cca852deedf8",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Cowboys' Jones on if coach's deal a factor when mulling change: 'Not at all'",
+   "title_my": "နည်းပြ၏စာချုပ်သက်တမ်းသည် အပြောင်းအလဲပြုလုပ်ရာတွင် အကြောင်းရင်းဖြစ်မဖြစ် Cowboys ပိုင်ရှင် Jones ဖြေကြား",
+   "summary_my": "နည်းပြတစ်ဦး၏ စာချုပ်သက်တမ်းကျန်ရှိနေခြင်းသည် အပြောင်းအလဲပြုလုပ်ရန် ဆုံးဖြတ်ချက်အပေါ် သက်ရောက်မှုရှိမရှိ Dallas ရှိ 105.3 The Fan က မေးမြန်းရာတွင် Jerry Jones က လုံးဝမသက်ဆိုင်ကြောင်း ဖြေကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50799818/cowboys-jerry-jones-eying-final-four-games-progress",
+   "published": "2026-12-16T18:19:52Z"
+  },
+  {
+   "id": "a-95078dd17b7379",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Mizzou assistant Crowe to miss game after reportedly cursing fans in chat spat",
+   "title_my": "လူမှုကွန်ရက်တွင် ပရိသတ်များကို ဆဲဆိုခဲ့သည့် Mizzou လက်ထောက်နည်းပြ Crowe ပွဲစဉ်လွဲချော်မည်",
+   "summary_my": "Missouri အသင်း၏ လက်ထောက်နည်းပြ Jason Crowe Sr. သည် လူမှုကွန်ရက်အဖွဲ့တစ်ခုတွင် ပရိသတ်များကို ဆဲဆိုခဲ့သည်ဟု သတင်းများထွက်ပေါ်ပြီးနောက် Indiana နှင့်ပွဲစဉ်တွင် တာဝန်ယူမည်မဟုတ်ပေ။",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50799947/missouri-assistant-jason-crowe-miss-game-chat-spat",
+   "published": "2026-12-16T18:19:52Z"
+  },
+  {
+   "id": "a-0101a74501d1b0",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sources: Ex-Giants HC Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
+   "title_my": "Giants နည်းပြဟောင်း Judge သည် Ole Miss မှထွက်ခွာပြီး LSU ၏ တိုက်စစ်မှူးချုပ်အဖြစ် Kiffin နှင့် ပြန်လည်ပူးပေါင်းမည်",
+   "summary_my": "Giants အသင်း၏ နည်းပြချုပ်ဟောင်း Joe Judge သည် လာမည့်ရာသီတွင် LSU အသင်း၏ တိုက်စစ်မှူးချုပ် (OC) အဖြစ် Lane Kiffin နှင့် ပြန်လည်ပူးပေါင်းရန် Ole Miss မှ ထွက်ခွာတော့မည်ဖြစ်ကြောင်း သတင်းရင်းမြစ်များက ESPN သို့ ပြောကြားသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu",
+   "published": "2026-12-16T18:19:52Z"
+  },
+  {
+   "id": "a-a2101433edc10a",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "VCU band director uses CPR to resuscitate building staffer before game",
+   "title_my": "VCU တီးဝိုင်းခေါင်းဆောင်သည် ပွဲမစမီ အဆောက်အအုံဝန်ထမ်းတစ်ဦးကို CPR ဖြင့် အသက်ကယ်တင်",
+   "summary_my": "VCU တီးဝိုင်းခေါင်းဆောင်တစ်ဦးသည် ကြာသပတေးနေ့ညက Central Connecticut ကို အနိုင်ရရှိခဲ့သည့်ပွဲမတိုင်မီ အဆောက်အအုံဝန်ထမ်းတစ်ဦးကို CPR ပြုလုပ်၍ အသက်ကယ်တင်ပေးခဲ့သည်။",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50800273/vcu-band-director-uses-cpr-resuscitate-building-staffer",
+   "published": "2026-12-16T18:19:52Z"
   },
   {
    "id": "a-73abde60867e78",
@@ -150,6 +360,16 @@
    "summary_my": "Fox Corp. ၏ ယူနစ်များသည် ဖန်တီးရှင်စီးပွားရေးစနစ်အတွင်း ဆန်းသစ်သောနည်းလမ်းများကို ဖန်တီးခဲ့ကြပြီး ကုန်အမှတ်တံဆိပ်များကို ဇာတ်လမ်းများတွင် တွဲဖက်သရုပ်ဆောင်များအဖြစ် ပါဝင်စေမည့် ရှိုးများကို ဖန်တီးရန် ပူးပေါင်းခဲ့ကြသည်။",
    "url": "https://variety.com/2026/tv/news/fox-creator-studios-food-theorists-josh-richards-1236973958/",
    "published": "2026-12-16T18:00:00Z"
+  },
+  {
+   "id": "a-ebf1f8c3e52b70",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+   "title_my": "Afcon ဗိုလ်လုပွဲမှ ဆီနီဂေါအသင်း နုတ်ထွက်ရခြင်းမှာ မတရားမှုနှင့် လုံခြုံရေးကြောင့်ဟု Thiaw ပြောကြား",
+   "summary_my": "ဆီနီဂေါအသင်းနည်းပြဟောင်း Pape Thiaw က Afcon 2025 ဗိုလ်လုပွဲတွင် မိမိအသင်းကို ကွင်းအတွင်းမှ ခေါ်ထုတ်ခဲ့ရခြင်းမှာ မတရားမှုခံစားရခြင်းနှင့် ကစားသမားများ၏ လုံခြုံရေးအတွက် စိုးရိမ်ရခြင်းကြောင့်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko",
+   "published": "2026-12-16T17:57:44Z"
   },
   {
    "id": "a-436aa59f40604c",
@@ -440,6 +660,16 @@
    "summary_my": "Cox Automotive ၏ ခန့်မှန်းချက်အရ 2027 ခုနှစ်တွင် အမေရိကန်၌ မော်တော်ယာဉ်အသစ် အရောင်းပမာဏသည် 16.2 သန်းအထိ ရှိလာမည်ဖြစ်ပြီး 2026 ခုနှစ်က ခန့်မှန်းထားသည့် 16.08 သန်းထက် အနည်းငယ်သာ တိုးတက်လာမည်ဖြစ်သည်။",
    "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
    "published": "2026-12-16T16:59:29Z"
+  },
+  {
+   "id": "a-5a2ac478eb0bcc",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Two arrested in fraud investigation at Evri",
+   "title_my": "Evri တွင် လိမ်လည်မှုဖြင့် စုံစမ်းစစ်ဆေးနေစဉ် လူနှစ်ဦး ဖမ်းဆီးခံရ",
+   "summary_my": "အဆိုပါဖမ်းဆီးမှုများသည် Evri ကုမ္ပဏီက ပါဆယ်ထုပ်များ အမျိုးအစားခွဲခြားပုံကို လိမ်လည်ပြုပြင်ခြင်းဖြင့် ပို့ဆောင်ရေးဝန်ထမ်းများကို လိမ်လည်လှည့်ဖြားခဲ့သည်ဆိုသည့် စွပ်စွဲချက်များကြောင့် ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo",
+   "published": "2026-12-16T16:53:13Z"
   },
   {
    "id": "a-2ebf4e5b55e0b0",
@@ -2770,236 +3000,6 @@
    "summary_my": "လိုင်စင်ကြေးကို ပေါင် 180 မှ လျှော့ချမည့် ဤပုံစံသစ်အောက်တွင် \"လူတိုင်း ပါဝင်ကူညီကြရန် တောင်းဆိုမည်\" ဟု ဝန်ကြီးချုပ်က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
    "published": "2026-12-16T05:59:53Z"
-  },
-  {
-   "id": "a-b99fb1d7b3dfa7",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "First Christmas on weight-loss jabs? Here's how to survive the food-filled season",
-   "title_my": "ကိုယ်အလေးချိန်ကျဆေးများ သောက်သုံးနေစဉ် ပထမဆုံးအကြိမ် ခရစ္စမတ်ပွဲတော်ကို ဖြတ်သန်းခြင်း - အစားအသောက်များဖြင့် ပြည့်နှက်နေသော ဤရာသီကို မည်သို့ ဖြတ်ကျော်မည်နည်း",
-   "summary_my": "အစားအသောက် စားချင်စိတ် မရှိတော့ခြင်းကြောင့် မိသားစုအပေါ်သာ အာရုံစိုက်လာကြသည်ဟု ဆိုကြသော်လည်း အစားအသောက် အလွန်အကျွံ မစားရသည့် ခရစ္စမတ်ပွဲတော်သည် ထူးဆန်းနေသည်ဟု အချို့က ဝန်ခံကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr5y1vn46476o",
-   "published": "2026-12-16T05:56:05Z"
-  },
-  {
-   "id": "a-107786b0f1e059",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "The key questions Lutnick could face over Nvidia scandal",
-   "title_my": "Nvidia အရှုပ်တော်ပုံနှင့် ပတ်သက်၍ Lutnick ရင်ဆိုင်ရမည့် အဓိက မေးခွန်းများ",
-   "summary_my": "ကုန်သွယ်ရေးဝန်ကြီး Howard Lutnick သည် សෙනેટ ဘဏ်လုပ်ငန်းကော်မတီရှေ့တွင် ထွက်ဆိုမည်ဖြစ်ပြီး ကုမ္ပဏီ၏ ချစ်ပ်ပြားများနှင့် တရုတ်နိုင်ငံတို့နှင့် ပတ်သက်၍ မေးခွန်းထုတ်ခံရဖွယ်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
-   "published": "2026-12-16T05:55:59Z"
-  },
-  {
-   "id": "a-d08e0212117069",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Death toll from India’s mine blast rises to at least 18",
-   "title_my": "အိန္ဒိယနိုင်ငံရှိ မိုင်းတွင်းပေါက်ကွဲမှုကြောင့် သေဆုံးသူ အနည်းဆုံး ၁၈ ဦးအထိ မြင့်တက်လာ",
-   "summary_my": "ပေါက်ကွဲမှုကြောင့် သေဆုံးသူ ၁၈ ဦးရှိလာသည့် အိန္ဒိယနိုင်ငံရှိ မိုင်းတွင်းတစ်ခုမှ ကယ်ဆယ်ရေးသမားများသည် နောက်ထပ် ရုပ်အလောင်း ၇ လောင်းကို ထပ်မံဆယ်ထုတ်နိုင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
-   "published": "2026-12-16T05:52:18Z"
-  },
-  {
-   "id": "a-f7f07395a014ba",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’",
-   "title_my": "‘Avengers: Doomsday’ ဇာတ်ကား၏ သရုပ်ဆောင် Robert Downey Jr. က Timothée Chalamet ကို ‘Dunesday’ သတိပေးချက်ထုတ်ပြန်",
-   "summary_my": "‘Avengers: Doomsday’ ရုပ်ရှင်သرهုပ်ဆောင် Robert Downey Jr. သည် ‘Jimmy Kimmel Live’ အစီအစဉ်သို့ တနင်္လာနေ့ညတွင် လာရောက်ခဲ့သည်။ ၎င်းသည် ရုပ်ရှင်၏ လူဆိုးဇာတ်ကောင် Doctor Doom အဖြစ် ပါဝင်သရုပ်ဆောင်ထားသူဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/avengers-doomsday-robert-downey-jr-dunesday-warning-timothee-chalamet-1236976347/",
-   "published": "2026-12-16T05:28:17Z"
-  },
-  {
-   "id": "a-fe2715d25b81fa",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’",
-   "title_my": "'Avengers: Doomsday' သရုပ်ဆောင် Robert Downey Jr. က Timothée Chalamet ကို 'Dunesday' သတိပေးချက် ထုတ်ပြန် - 'မင်းရဲ့ ቀናትတွေ ရေတွက်ကုန်ပါပြီ'",
-   "summary_my": "အင်္ဂါနေ့ညပိုင်းက Jimmy Kimmel Live အစီအစဉ်သို့ ရုပ်ရှင်၏ လူဆိုးဇာတ်ကောင် Doctor Doom အဖြစ် သရုပ်ဆောင်ကာ Marvel Cinematic Universe ကို Tony Stark/Iron Man အဖြစ် စတင်ဖန်တီးပေးခဲ့သူ Robert Downey Jr. လာရောက်ခဲ့စဉ်က 'Avengers: Doomsday' အပတ်စဉ်ကို ဆက်လက် ပြသခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/avengers-doomsday-robert-downey-jr-dune-timothee-chalamet-1236976347/",
-   "published": "2026-12-16T05:28:17Z"
-  },
-  {
-   "id": "a-46e1a2e345238c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
-   "title_my": "ဘရပ်ဆែលမြို့သို့ ရောက်ရှိနေသည့် မိုဒီ: EU နှင့် အိန္ဒိယတို့ ကုန်သွယ်ရေးသဘောတူစာချုပ် လက်မှတ်ရေးထိုးရန် ရှိစဉ် ဆွေးနွေးမည့်အချက်များ",
-   "summary_my": "အဆိုပါ သဘောတူညီချက်အတွက် ဆွေးနွေးမှုများကို 2007 ခုနှစ်ကတည်းက စတင်ခဲ့သော်လည်း သဘောထားကွဲလွဲမှုများစွာ ရှိခဲ့ခြင်းကြောင့် ရပ်ဆိုင်းခဲ့ရပြီး ကြန့်ကြာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
-   "published": "2026-12-16T05:09:41Z"
-  },
-  {
-   "id": "a-1280a99062ae4b",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-   "title_my": "APODး ၂၀၂၆ ဒီဇင်ဘာ ၁၆ - LBN 777း The Baby Eagle Nebula",
-   "summary_my": "စကြဝဠာကို ရှာဖွေပါ၊ ပညာရှင် နက္ခတ္တဗေဒပညာရှင်တစ်ဦး ရေးသားထားသော အတိုချုပ် ရှင်းလင်းချက်နှင့်အတူ စိတ်ဝင်စားဖွယ် စကြဝဠာပုံရိပ်များကို နေ့စဉ် ဖော်ပြပေးနေပါသည်။",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-   "published": "2026-12-16T05:05:00Z"
-  },
-  {
-   "id": "a-b380fd94a44693",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Aqua Satellite Eyes Punjab Fires",
-   "title_my": "Aqua ဂြိုဟ်တုက ပန်ဂျပ်ပြည်နယ်ရှိ တောမီးလောင်ကျွမ်းမှုများကို စောင့်ကြည့်",
-   "summary_my": "သက်တမ်းရင့် ဂြိုဟ်တု၏ ပတ်လမ်းပြောင်းလဲမှုကြောင့် အိန္ဒိယနိုင်ငံမြောက်ပိုင်းရှိ နေ့လယ်ခင်းနှောင်းပိုင်း သီးနှံမီးရှို့မှုများကို ထူးထူးခြားခြား မြင်တွေ့ခဲ့ရသည်။",
-   "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-   "published": "2026-12-16T05:01:00Z"
-  },
-  {
-   "id": "a-2b9f5d9bacb4b0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
-   "title_my": "Doomsday အတွက် Doomsday - ဝေဖန်ရေးသမားများ၏ Marvel ၏ Avengers ပြန်လည်ဆုံဆုံမှုကို ပြင်းထန်စွာ ဝေဖန်",
-   "summary_my": "Marvel ၏ multiverse crossover ဘလောက်ဘတ်စတား ရုပ်ရှင်သည် ဖรန်ချိုင်းစ်၏ အဆိုးဆုံး ရုပ်ရှင် ဟုတ်မဟုတ်ကို ဝေဖန်ရေးသမားများက မေးခွန်းထုတ်ခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o",
-   "published": "2026-12-16T04:54:22Z"
-  },
-  {
-   "id": "a-202af87150010e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
-   "title_my": "ကိုလံဘီယာ ရေတပ်က ရေငုပ်သင်္ဘောငယ်အတွင်း ဖုံးကွယ်ထားသော ကိုကင်း ၃.၄ တန်ကို သိမ်းဆည်းရမိ",
-   "summary_my": "အမေရိကန် တပ်ဖွဲ့များ၏ အကူအညီဖြင့် ကိုလံဘီယာ ရေတပ်သည် ပစိဖိတ်သမုဒ္ဒရာအတွင်းရှိ ရေငုပ်သင်္ဘောငယ်တစ်ခုအတွင်း ဖုံးကွယ်ထားသော ကိုကင်း ၃.၄ တန်ကို သိမ်းဆည်းရမိခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
-   "published": "2026-12-16T04:54:05Z"
-  },
-  {
-   "id": "a-1f538b96a58fa1",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Jamie Dornan Says Body Dysmorphia Has ‘Plagued Me’ for ‘My Whole Adult Life,’ But Now Realizes ‘It Doesn’t Matter’: ‘I’m Not Losing Out on Jobs for Being Too Skinny’ or ‘Too Fat’",
-   "title_my": "ဂျေမီဒေါနန်က ၎င်း၏အရွယ်ရောက်ပြီးချိန်တစ်လျှောက်လုံး ကိုယ်ခန္ဓာပုံသဏ္ဌာန်ဆိုင်ရာ စိုးရိမ်ပူပန်မှု (Body Dysmorphia) ကြောင့် အခက်တွေ့ခဲ့ရကြောင်း ဝန်ခံ",
-   "summary_my": "သရုပ်ဆောင် ဂျေမီဒေါနန်သည် ၎င်း၏အရွယ်ရောက်ပြီးချိန်တစ်လျှောက်လုံး အဆိုပါပြဿနာနှင့် ရင်ဆိုင်ခဲ့ရသော်လည်း လက်ရှိတွင် အလုပ်အကိုင်အတွက် စိုးရိမ်စရာမရှိတော့ကြောင်း သိရသည်။",
-   "url": "https://variety.com/2026/film/news/jamie-dornan-body-dysmorphia-losing-jobs-too-skinny-too-fat-1236976319/",
-   "published": "2026-12-16T04:49:07Z"
-  },
-  {
-   "id": "a-1e5aa2858a3e02",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-   "title_my": "ဂိုဏ်းနှိမ်နင်းရေး လုပ်ငန်းစဉ်အတွင်း ဟေတီနိုင်ငံ၌ ဆယ်လ်ဗาดོរ စစ်သား သုံးဦး ကျဆုံး",
-   "summary_my": "Port-au-Prince ၏ အနောက်ဘက် Carrefour တွင် ပြုလုပ်နေဆဲဖြစ်သော နှိမ်နင်းရေး လုပ်ငန်းစဉ်အတွင်း သေဆုံးသူ မြင့်မားနေခြင်းအပေါ် ကုလသမဂ္ဂက စိုးရိမ်ကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-   "published": "2026-12-16T04:49:01Z"
-  },
-  {
-   "id": "a-e8993d82154f67",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
-   "title_my": "စာရာဘာရယ်လီစ်သည် ၎င်း၏ဖျော်ဖြေပွဲခရီးစဥ်မှ အမေရိကန်ဒေါ်လာ ၁ သ millón ကို စိတ်ကျန်းမာရေးအဖွဲ့အစည်းများသို့ လှူဒါန်း",
-   "summary_my": "အဆိုတော်၏ Good Grief ဖျော်ဖြေပွဲခရီးစဥ်သည် လူငယ်များအတွက် အရင်းအမြစ်များ ပံ့ပိုးပေးနိုင်ရန် အမျိုးသားစိတ်ကျန်းမာရေးမဟာမိတ်အဖွဲ့နှင့် ပူးပေါင်းဆောင်ရွက်ခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/sara-bareilles-donates-1-million-tour-mental-health-orgs-1235676865/",
-   "published": "2026-12-16T04:46:33Z"
-  },
-  {
-   "id": "a-a207a829f5a8ad",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
-   "title_my": "နယူးဇီလန်နိုင်ငံ၏ 2010 ခုနှစ် မိုင်းတွင်းဘေးအန္တရာယ်နှင့် ပတ်သက်၍ လူသတ်မှု စွဲချက် ၂၉ ခုဖြင့် တရားစွဲဆိုခံထားရသူ",
-   "summary_my": "ရဲတပ်ဖွဲ့သည် အင်္ဂါနေ့က ပြည်ပတွင် ဖမ်းဆီးခံခဲ့ရသော အမည်မဖော်လိုသည့် သံသယရှိသူကို လွှဲပြောင်းပေးရန် တောင်းဆိုနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
-   "published": "2026-12-16T04:44:00Z"
-  },
-  {
-   "id": "a-5260f22b385301",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-   "title_my": "ရုရှား၏ ယူကရိန်းစစ်ပွဲအတွက် စုဆောင်းရေးလှုပ်ရှားမှုကို ဖြိုခွင်းခဲ့ကြောင်း နည်းပညာကုမ္ပဏီများ ပြောကြား",
-   "summary_my": "ရုရှားစစ်တပ်အတွက် နိုင်ငံခြားသားများကို စုဆောင်းရာတွင် အဆိုပါကွန်ရက်က ၎င်းတို့၏ ဝန်ဆောင်မှုများကို အသုံးပြုခဲ့ကြောင်း Anthropic၊ OpenAI နှင့် Meta တို့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-   "published": "2026-12-16T04:21:37Z"
-  },
-  {
-   "id": "a-0a21c7ca9324f1",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Wetzel: Texas Tech, Thomas Castellanos and the biggest eligibility battle of them all",
-   "title_my": "ဝက်ဇယ် - တက္ကဆပ်တက်၊ သောမတ်စ် ကက်စတီလာနို့စ် နှင့် အကြီးမားဆုံး အရည်အချင်းစစ်ပွဲ",
-   "summary_my": "ပလေးအော့ဖ်ပွဲစဥ်များ နီးကပ်လာချိန်တွင် ကျင်းပမည့် ဤကွာတားဘက်အရည်အချင်းစစ်ပွဲသည် ဤရှုပ်ထွေးသောရာသီအတွက် အသင့်တော်ဆုံး အဆုံးသတ်တစ်ခု ဖြစ်လာမည်ဖြစ်သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50794693/texas-tech-thomas-castellanos-ineligible-playoff",
-   "published": "2026-12-16T04:11:32Z"
-  },
-  {
-   "id": "a-df9e93881e5436",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Blazers' Lillard says he doesn't have blood clot",
-   "title_my": "ဘလေဇာ့စ်အသင်းမှ လီလာ့ဒ်တွင် သွေးခဲသည့်ရောဂါ မရှိဟုဆို",
-   "summary_my": "ဒါမီယန် လီလာ့ဒ်ကို NBA က သွေးခဲနိုင်ခြေရှိမရှိ စစ်ဆေးနေကြောင်း သတင်းထွက်ပေါ်လာပြီးနောက် ဘလေဇာ့စ်အသင်းမှ ဂတ်စ်က ၎င်းတွင် သွေးခဲခြင်းမရှိဘဲ ကစားရန်အသင့်ရှိနေကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
-   "published": "2026-12-16T04:09:29Z"
-  },
-  {
-   "id": "a-26a413cfa1cbe7",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Autopsy: William Jewell RB Barnett died of 'probable cardiac arrhythmia'",
-   "title_my": "ခွဲစိပ်စစ်ဆေးချက် - ဝီလျံဂျူးလ်အသင်း၏ နောက်ခံလူ ဘားနက်သည် နှလုံးခုန်နှုန်းမမှန်ခြင်းကြောင့် ကွယ်လွန်ခဲ့",
-   "summary_my": "ဝီလျံဂျူးလ်ဘောလုံးသမား မီကာဂျို ဘားနက်သည် သြဂုတ်လအတွင်း ယှဉ်ပြိုင်ကစားစဥ် ဘေးစည်းတွင် ပြိုလဲကျသွားပြီးနောက် သေဆုံးမှုမှာ အပူချိန်နှင့် ရေဓာတ်ခန်းခြောက်မှုကြောင့် မဟုတ်ဘဲ နှလုံးခုန်နှုန်းမမှန်ခြင်းကြောင့်ဖြစ်ကြောင်း ရဲဌာနက ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50794089/autopsy-finds-william-jewell-football-player-micahjo-barnett-died-probable-cardiac-arrhythmia",
-   "published": "2026-12-16T04:09:29Z"
-  },
-  {
-   "id": "a-b97f183241a9dd",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-   "title_my": "AI မဝေဖန်ဘဲ ဆုံးဖြတ်ချက်ချသည်ဟု Temper Trap အဖွဲ့ ဝေဖန်၊ ဝန်ကြီးချုပ် အယ်လ်ဘနိစ် ခွင့်ပြုချက်မရှိဘဲ ဟစ်စောင်ကို အသုံးပြုခဲ့ကြောင်း ဆို",
-   "summary_my": "ဩစတြေးလျ ရော့ခ်တီးဝိုင်း Temper Trap က ဝန်ကြီးချုပ် အန်သနီ အယ်လ်ဘနိစ်သည် ၎င်းတို့၏ သီချင်းကို ခွင့်ပြုချက်မရှိဘဲ အသုံးပြုခဲ့ကြောင်း ဝေဖန်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
-   "published": "2026-12-16T03:54:28Z"
-  },
-  {
-   "id": "a-73b612eb85b464",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
-   "title_my": "မာဒူရို စီးနင်းတိုက်ခိုက်မှုအပေါ် Polymarket လောင်းကြေးနှင့် ပတ်သက်၍ စွဲချက်တင်ခံရသော အမေရိကန်စစ်သား ငြင်းဆို",
-   "summary_my": "ဗင်နီဇွဲလားခေါင်းဆောင်ကို ပြန်ပေးဆွဲရာတွင် ပါဝင်သူ သံသယရှိသူသည် ဒေါ်လာ 400,000 ရရှိရန် အတွင်းသိသတင်းကို အသုံးပြုခဲ့သည်ဟု စွပ်စွဲခံထားရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
-   "published": "2026-12-16T03:48:34Z"
-  },
-  {
-   "id": "a-077ed28a04caec",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "IPL vs PSL live: Player auctions, withdrawals, signings, salaries, teams",
-   "title_my": "IPL နှင့် PSL တိုက်ရိုက်ထုတ်လွှင့်မှု - ကစားသမားလေလံပွဲများ၊ နုတ်ထွက်မှုများ၊ စာချုပ်ချုပ်ဆိုမှုများ၊ လစာများနှင့် အသင်းများ",
-   "summary_my": "2027 IPL ကစားသမားလေလံပွဲ၊ PSL ကစားသမား ကြေညာချက်များ၊ နုတ်ထွက်မှုများ၊ လစာများနှင့် အသင်းများဆိုင်ရာ တိုက်ရိုက်သတင်းအချက်အလက်များ။",
-   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/ipl-vs-psl-live-player-auctions-withdrawals-signings-salaries-teams?traffic_source=rss",
-   "published": "2026-12-16T03:45:00Z"
-  },
-  {
-   "id": "a-bdbf3bef212298",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-   "title_my": "WhatsApp မှ Instinct ကို ဖြုတ်ချပြီးနောက် မီတာက Muse ကို အိန္ဒိယသို့ ယူဆောင်လာ",
-   "summary_my": "Muse အက်ပ်ကို အိန္ဒိယနိုင်ငံတွင် စတင်ထုတ်လုပ်ချိန်၌ iOS တွင်သာ အသုံးပြုနိုင်မည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-   "published": "2026-12-16T03:42:00Z"
-  },
-  {
-   "id": "a-36538ff0ca47f2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
-   "title_my": "အယ်လ်ဂျီးရီးယား၏ အိုလံပစ်ချန်ပီယံ Imane Khelif ပထမဆုံး ပရော်ဖက်ရှင်နယ် လက်ဝှေ့ပွဲတွင် အနိုင်ရ",
-   "summary_my": "Imane Khelif သည် ပါရီမြို့၌ ကစားခဲ့သော ခြောက်ချီမြောက်နှင့် နောက်ဆုံး ၂ မိနစ်အပြည့်အဝတွင် Elsa Hemat ကို နည်းပညာအမှတ်ဖြင့် အနိုင်ရရှိခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
-   "published": "2026-12-16T03:24:06Z"
   }
  ]
 }
