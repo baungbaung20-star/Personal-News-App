@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-16T04:31:53Z",
+ "updated": "2026-12-16T05:02:15Z",
  "articles": [
+  {
+   "id": "a-1f538b96a58fa1",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Jamie Dornan Says Body Dysmorphia Has ‘Plagued Me’ for ‘My Whole Adult Life,’ But Now Realizes ‘It Doesn’t Matter’: ‘I’m Not Losing Out on Jobs for Being Too Skinny’ or ‘Too Fat’",
+   "title_my": "ဂျေမီဒေါနန်က ၎င်း၏အရွယ်ရောက်ပြီးချိန်တစ်လျှောက်လုံး ကိုယ်ခန္ဓာပုံသဏ္ဌာန်ဆိုင်ရာ စိုးရိမ်ပူပန်မှု (Body Dysmorphia) ကြောင့် အခက်တွေ့ခဲ့ရကြောင်း ဝန်ခံ",
+   "summary_my": "သရုပ်ဆောင် ဂျေမီဒေါနန်သည် ၎င်း၏အရွယ်ရောက်ပြီးချိန်တစ်လျှောက်လုံး အဆိုပါပြဿနာနှင့် ရင်ဆိုင်ခဲ့ရသော်လည်း လက်ရှိတွင် အလုပ်အကိုင်အတွက် စိုးရိမ်စရာမရှိတော့ကြောင်း သိရသည်။",
+   "url": "https://variety.com/2026/film/news/jamie-dornan-body-dysmorphia-losing-jobs-too-skinny-too-fat-1236976319/",
+   "published": "2026-12-16T04:49:07Z"
+  },
+  {
+   "id": "a-e8993d82154f67",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
+   "title_my": "စာရာဘာရယ်လီစ်သည် ၎င်း၏ဖျော်ဖြေပွဲခရီးစဥ်မှ အမေရိကန်ဒေါ်လာ ၁ သ millón ကို စိတ်ကျန်းမာရေးအဖွဲ့အစည်းများသို့ လှူဒါန်း",
+   "summary_my": "အဆိုတော်၏ Good Grief ဖျော်ဖြေပွဲခရီးစဥ်သည် လူငယ်များအတွက် အရင်းအမြစ်များ ပံ့ပိုးပေးနိုင်ရန် အမျိုးသားစိတ်ကျန်းမာရေးမဟာမိတ်အဖွဲ့နှင့် ပူးပေါင်းဆောင်ရွက်ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/sara-bareilles-donates-1-million-tour-mental-health-orgs-1235676865/",
+   "published": "2026-12-16T04:46:33Z"
+  },
   {
    "id": "a-5260f22b385301",
    "source": "Al Jazeera",
@@ -10,6 +30,36 @@
    "summary_my": "ရုရှားစစ်တပ်အတွက် နိုင်ငံခြားသားများကို စုဆောင်းရာတွင် အဆိုပါကွန်ရက်က ၎င်းတို့၏ ဝန်ဆောင်မှုများကို အသုံးပြုခဲ့ကြောင်း Anthropic၊ OpenAI နှင့် Meta တို့က ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
    "published": "2026-12-16T04:21:37Z"
+  },
+  {
+   "id": "a-0a21c7ca9324f1",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Wetzel: Texas Tech, Thomas Castellanos and the biggest eligibility battle of them all",
+   "title_my": "ဝက်ဇယ် - တက္ကဆပ်တက်၊ သောမတ်စ် ကက်စတီလာနို့စ် နှင့် အကြီးမားဆုံး အရည်အချင်းစစ်ပွဲ",
+   "summary_my": "ပလေးအော့ဖ်ပွဲစဥ်များ နီးကပ်လာချိန်တွင် ကျင်းပမည့် ဤကွာတားဘက်အရည်အချင်းစစ်ပွဲသည် ဤရှုပ်ထွေးသောရာသီအတွက် အသင့်တော်ဆုံး အဆုံးသတ်တစ်ခု ဖြစ်လာမည်ဖြစ်သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50794693/texas-tech-thomas-castellanos-ineligible-playoff",
+   "published": "2026-12-16T04:11:32Z"
+  },
+  {
+   "id": "a-df9e93881e5436",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Blazers' Lillard says he doesn't have blood clot",
+   "title_my": "ဘလေဇာ့စ်အသင်းမှ လီလာ့ဒ်တွင် သွေးခဲသည့်ရောဂါ မရှိဟုဆို",
+   "summary_my": "ဒါမီယန် လီလာ့ဒ်ကို NBA က သွေးခဲနိုင်ခြေရှိမရှိ စစ်ဆေးနေကြောင်း သတင်းထွက်ပေါ်လာပြီးနောက် ဘလေဇာ့စ်အသင်းမှ ဂတ်စ်က ၎င်းတွင် သွေးခဲခြင်းမရှိဘဲ ကစားရန်အသင့်ရှိနေကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
+   "published": "2026-12-16T04:09:29Z"
+  },
+  {
+   "id": "a-26a413cfa1cbe7",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Autopsy: William Jewell RB Barnett died of 'probable cardiac arrhythmia'",
+   "title_my": "ခွဲစိပ်စစ်ဆေးချက် - ဝီလျံဂျူးလ်အသင်း၏ နောက်ခံလူ ဘားနက်သည် နှလုံးခုန်နှုန်းမမှန်ခြင်းကြောင့် ကွယ်လွန်ခဲ့",
+   "summary_my": "ဝီလျံဂျူးလ်ဘောလုံးသမား မီကာဂျို ဘားနက်သည် သြဂုတ်လအတွင်း ယှဉ်ပြိုင်ကစားစဥ် ဘေးစည်းတွင် ပြိုလဲကျသွားပြီးနောက် သေဆုံးမှုမှာ အပူချိန်နှင့် ရေဓာတ်ခန်းခြောက်မှုကြောင့် မဟုတ်ဘဲ နှလုံးခုန်နှုန်းမမှန်ခြင်းကြောင့်ဖြစ်ကြောင်း ရဲဌာနက ထုတ်ပြန်ခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50794089/autopsy-finds-william-jewell-football-player-micahjo-barnett-died-probable-cardiac-arrhythmia",
+   "published": "2026-12-16T04:09:29Z"
   },
   {
    "id": "a-73b612eb85b464",
@@ -2950,56 +3000,6 @@
    "summary_my": "Christian Horner သည် အသင်းအကြီးအကဲ ရာထူးအတွက် ဖြစ်နိုင်ခြေရှိသော ပစ်မှတ်တစ်ခုဖြစ်သော်လည်း ထိုရာထူးကို ရရှိသူမဆို ခက်ခဲသော တာဝန်တစ်ခုကို ရင်ဆိုင်ရမည်ဖြစ်သည်။ Fred Vasseur သည် 4 နှစ်ကြာ တာဝန်ယူပြီးနောက် အသင်းအကြီးအကဲအဖြစ်မှ နှုတ်ထွက်ကြောင်း တနင်္လာနေ့တွင် Ferrari က ကြေညာခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/15/ferrari-need-new-direction-fred-vasseur-exit-lewis-hamilton-charles-leclerc-formula-one-f1",
    "published": "2026-12-15T13:20:51Z"
-  },
-  {
-   "id": "a-db5b66e0226d33",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Fury-Joshua watched by 21m - fewer than Paul-Joshua fight",
-   "title_my": "Fury-Joshua ထိုးသတ်ပွဲကို ကြည့်ရှုသူ 21m ရှိ - Paul-Joshua ပွဲထက် နည်းပါး",
-   "summary_my": "Netflix ၏ ဖော်ပြချက်အရ Tyson Fury ကို အနိုင်ရရှိခဲ့သည့် Anthony Joshua ၏ ပွဲစဉ်သည် ကမ္ဘာတစ်ဝှမ်းတွင် ကြည့်ရှုသူ 21m နီးပါးနှင့် ယူကေတွင် ကြည့်ရှုသူ 7.6m ရရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o",
-   "published": "2026-12-15T13:19:41Z"
-  },
-  {
-   "id": "a-4cde3c77ce6479",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Russia and Ukraine set to hold biggest prisoner swap of the war",
-   "title_my": "ရုရှားနှင့် ယူကရိန်းတို့ စစ်ပွဲအတွင်း အကြီးဆုံး အကျဉ်းသား လဲလှယ်မှု ပြုလုပ်ရန် စီစဉ်နေ",
-   "summary_my": "ပြီးခဲ့သည့်လက အဘူဒါဘီတွင် သဘောတူညီခဲ့ကြသည့် လူပေါင်း ၃,၀၀၀ ကျော်ကို အင်္ဂါနေ့နှင့် ဗုဒ္ဓဟူးနေ့တို့တွင် လဲလှယ်သွားရန် စီစဉ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-   "published": "2026-12-15T13:18:32Z"
-  },
-  {
-   "id": "a-1e799fb0ce6ec9",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Can Cardiff hold onto chart-topping Moylan in January?",
-   "title_my": "ဇန်နဝါရီလတွင် ကာဒิဖ်က စာရင်းထိပ်ဆုံးရောက်နေသည့် မွိုင်းလန်ကို ဆက်လက် ထိန်းသိမ်းထားနိုင်မည်လော",
-   "summary_my": "ဩဂုတ်လက Lincoln City မှ Cardiff City သို့ ပြောင်းရွှေလာခဲ့သည့် ဂျက်မွိုင်းလန်သည် ဆောင်းရာသီ အပြောင်းအရွှေ့တွင် Premier League ကလပ်များ၏ ပစ်မှတ် ဖြစ်လာနိုင်ပါသလား။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cxlyl4z1yl5eo",
-   "published": "2026-12-15T13:11:14Z"
-  },
-  {
-   "id": "a-eca2a7404f41df",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Women’s World Cup ticket sales cross one-million mark in second window",
-   "title_my": "အမျိုးသမီး ကမ္ဘာ့ဖလား လက်မှတ်ရောင်းချရမှု ဒုတိယအဆင့်တွင် 1 သန်းကျော်လွန်",
-   "summary_my": "Maracana အားကစားကွင်းတွင် ကျင်းပမည့် ဘရာဇီးနှင့် နယူးဇီလန်တို့၏ ပြိုင်ပွဲဖွင့်ပွဲစဉ်အပြင် ဗိုလ်လုပွဲ လက်မှတ်များလည်း အားလုံး ရောင်းကုန်သွားပြီဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/15/womens-world-cup-ticket-sales-cross-one-million-mark-in-second-window?traffic_source=rss",
-   "published": "2026-12-15T13:08:28Z"
-  },
-  {
-   "id": "a-78f1549096af39",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Goya Awards Nominations: ‘La Bola Negra’ Equals All-Time Record With 20 Nods",
-   "title_my": "Goya ဆုအတွက် လျာထားမှုများ- ‘La Bola Negra’ ရုပ်ရှင်သည် ဆန်ခါတင် ၂၀ ဖြင့် စံချိန်တင်",
-   "summary_my": "ဂျာဗီယာကယ်ဗိုနှင့် ဂျာဗီယာ အမ်ဘ୍ରိုဆီတို့၏ အော်စကာဆန်ခါတင် ရုပ်ရှင်ဖြစ်သော \"La Bola Negra\" သည် စပိန်အကယ်ဒမီ Goya ဆုအတွက် ဆန်ခါတင် ၂၀ လျာထားခံရပြီး သိုင်းသမိုင်းတစ်လျှောက် ဆန်ခါတင်အများဆုံးရရှိခဲ့သည့် ဂျာဗီယာဘာဒမ်ပါဝင်သည့် \"The Good Boss\" နှင့် စံချိန်တူညီသွားခဲ့သည်။",
-   "url": "https://variety.com/2026/film/global/la-bola-negra-record-goya-award-nominations-1236975052/",
-   "published": "2026-12-15T13:04:18Z"
   }
  ]
 }
