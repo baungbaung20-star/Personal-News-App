@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T18:59:06Z",
+ "updated": "2026-12-16T19:03:18Z",
  "articles": [
+  {
+   "id": "a-611fb4bbe864c4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+   "title_my": "ဂါဇာတွင် အစ္စရေး၏ ကန့်သတ်ချက်များကြောင့် ခွဲထုတ်ရန် စောင့်ဆိုင်းနေသည့် အမွှာခန္ဓာကိုယ်ဆက် ကလေးငယ်များ သေဆုံး",
+   "summary_my": "အစ္စရေး၏ ကန့်သတ်ချက်များကြောင့် နိုင်ငံရပ်ခြားသို့ ခွဲစိတ်ကုသရန် သယ်ဆောင်မှု နှောင့်နှေးခဲ့ရပြီးနောက် ဂါဇာရှိ ပါလက်စတိုင်း အမွှာခန္ဓာကိုယ်ဆက် ကလေးငယ်များ သေဆုံးသွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+   "published": "2026-12-16T18:53:17Z"
+  },
   {
    "id": "a-5955826445c228",
    "source": "CNBC",
@@ -30,6 +40,16 @@
    "summary_my": "Gmt အချိန် ည 8 နာရီတွင် စတင်မည့် Carabao Cup အချက်အလက်များ။ Live ရမှတ်များနှင့် နောက်ဆုံးရသတင်းများကို ဆက်လက်ဖတ်ရှုပါ။",
    "url": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
    "published": "2026-12-16T18:46:48Z"
+  },
+  {
+   "id": "a-9b68b840747f02",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+   "title_my": "ဗီတိုအာဏာသုံးမည်လား၊ လက်မှတ်ထိုးမည်လား သို့မဟုတ် တိတ်ဆိတ်နေမည်လား၊ ထမ့်ပ်သည် အက်ပ်စတင်း ဥပဒေအသစ်နှင့်ပတ်သက်၍ နောက်ဆုံးသတ်မှတ်ရက်နှင့် ရင်ဆိုင်နေရ",
+   "summary_my": "အက်ပ်စတင်းနှင့် ပတ်သက်သည့် စာရွက်စာတမ်းများကို ပိုမိုထုတ်ပြန်ရန် တွန်းအားပေးနိုင်သည့် ဥပဒေကြမ်းတစ်ခုသည် ထမ့်ပ်က မည်သည့်အစပြုမှုမှ မလုပ်ပါက အလိုအလျောက် ဥပဒေဖြစ်လာမည် ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+   "published": "2026-12-16T18:46:44Z"
   },
   {
    "id": "a-e6b10f376b497d",
@@ -1552,6 +1572,16 @@
    "published": "2026-12-16T14:30:39Z"
   },
   {
+   "id": "a-107786b0f1e059",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "title_my": "အမေရိကန် ကူးသန်းရောင်းဝယ်ရေးဝန်ကြီး Lutnick သည် Nvidia အရှုပ်တော်ပုံနှင့်ပတ်သက်၍ ရင်ဆိုင်ရမည့် အဓိက မေးခွန်းများ",
+   "summary_my": "Howard Lutnick သည် စီးပွားရေးဆိုင်ရာ ဆီးနိတ်ကော်မတီရှေ့တွင် ထွက်ဆိုချက်ပေးမည်ဖြစ်ပြီး Nvidia ၏ ချစ်ပ်များနှင့် တရုတ်နိုင်ငံတို့နှင့် ပတ်သက်၍ ဖိအားပေးခံရရန် ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo",
+   "published": "2026-12-16T14:30:12Z"
+  },
+  {
    "id": "a-78d167d89e3595",
    "source": "Al Jazeera",
    "category": "world",
@@ -2970,36 +3000,6 @@
    "summary_my": "ဗြိတိန်ဝန်ကြီးချုပ်သည် BBC ကို ရန်ပုံငွေထောက်ပံ့ရန် အိမ်ထောင်စုများအတွက် \"သာမန်ကြေး\" တစ်ရပ်ကို မိတ်ဆက်ရန် အစိုးရ၏ အစီအစဉ်များကို ဆွေးနွေးရန် နိုင်ငံရေးအယ်ဒီတာ Chris Mason နှင့် တွေ့ဆုံခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo",
    "published": "2026-12-16T06:05:32Z"
-  },
-  {
-   "id": "a-ccad6132348578",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Former tennis chief banned for 18 years for match-fixing",
-   "title_my": "ပွဲလိမ်လည်မှုကြောင့် တင်းနစ်အကြီးအကဲဟောင်းကို ၁၈ နှစ် ပိတ်ပင်",
-   "summary_my": "ခရိုအေးရှားတင်းနစ်အကြီးအကဲဟောင်းတစ်ဦးသည် wildcard များခွဲဝေပေးခြင်းနှင့် ပြိုင်ပွဲအချိန်ဇယားများကို စီစဉ်ပေးခြင်းဖြင့် ရာဇဝတ်မှုကွန်ရက်ကို ပွဲလိမ်လည်ရန် ကူညီပေးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o",
-   "published": "2026-12-16T06:02:35Z"
-  },
-  {
-   "id": "a-dfe362bbfe9591",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Best films of 2026 in the UK: No 3 – Two Prosecutors",
-   "title_my": "ယူကေနိုင်ငံ၏ ၂၀၂૬ ခုနှစ် အကောင်းဆုံး ရုပ်ရှင်များ - အမှတ် ၃ - Two Prosecutors",
-   "summary_my": "ယူကရိန်း ဒါရိုက်တာ၏ စတာလင်ခေတ် ဒရာမာဇာတ်ကားတွင် လေသံနှင့် စိတ်နေသဘောထားတို့သည် အမြဲလိုလို ဆန့်ကျင်ဘက်ဖြစ်နေပြီး တစ်ခါတစ်ရံတွင် တစ်ပြိုင်နက်တည်း ကြေကွဲဖွယ်ကောင်းပြီး ရယ်စရာကောင်းလှသည့် ရုပ်ရှင်ကားတစ်ကား ဖြစ်လာစေသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/16/best-films-of-2026-in-the-uk-no-3-two-prosecutors",
-   "published": "2026-12-16T06:00:31Z"
-  },
-  {
-   "id": "a-2717d233c983fc",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Government to propose mandatory £150 fee on all households to fund BBC",
-   "title_my": "BBC ကို ရန်ပုံငွေထောက်ပံ့ရန် အိမ်ထောင်စုတိုင်းကို မဖြစ်မနေ ပေါင် 150 ကောက်ခံရန် အစိုးရက အဆိုပြုမည်",
-   "summary_my": "လိုင်စင်ကြေးကို ပေါင် 180 မှ လျှော့ချမည့် ဤပုံစံသစ်အောက်တွင် \"လူတိုင်း ပါဝင်ကူညီကြရန် တောင်းဆိုမည်\" ဟု ဝန်ကြီးချုပ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o",
-   "published": "2026-12-16T05:59:53Z"
   }
  ]
 }
