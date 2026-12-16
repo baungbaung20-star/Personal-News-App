@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T04:03:37Z",
+ "updated": "2026-12-16T04:31:53Z",
  "articles": [
+  {
+   "id": "a-5260f22b385301",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+   "title_my": "ရုရှား၏ ယူကရိန်းစစ်ပွဲအတွက် စုဆောင်းရေးလှုပ်ရှားမှုကို ဖြိုခွင်းခဲ့ကြောင်း နည်းပညာကုမ္ပဏီများ ပြောကြား",
+   "summary_my": "ရုရှားစစ်တပ်အတွက် နိုင်ငံခြားသားများကို စုဆောင်းရာတွင် အဆိုပါကွန်ရက်က ၎င်းတို့၏ ဝန်ဆောင်မှုများကို အသုံးပြုခဲ့ကြောင်း Anthropic၊ OpenAI နှင့် Meta တို့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+   "published": "2026-12-16T04:21:37Z"
+  },
   {
    "id": "a-73b612eb85b464",
    "source": "Al Jazeera",
@@ -2990,16 +3000,6 @@
    "summary_my": "ဂျာဗီယာကယ်ဗိုနှင့် ဂျာဗီယာ အမ်ဘ୍ରိုဆီတို့၏ အော်စကာဆန်ခါတင် ရုပ်ရှင်ဖြစ်သော \"La Bola Negra\" သည် စပိန်အကယ်ဒမီ Goya ဆုအတွက် ဆန်ခါတင် ၂၀ လျာထားခံရပြီး သိုင်းသမိုင်းတစ်လျှောက် ဆန်ခါတင်အများဆုံးရရှိခဲ့သည့် ဂျာဗီယာဘာဒမ်ပါဝင်သည့် \"The Good Boss\" နှင့် စံချိန်တူညီသွားခဲ့သည်။",
    "url": "https://variety.com/2026/film/global/la-bola-negra-record-goya-award-nominations-1236975052/",
    "published": "2026-12-15T13:04:18Z"
-  },
-  {
-   "id": "a-1a90f52b23642f",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Clare Balding named as new Desert Island Discs presenter",
-   "title_my": "Desert Island Discs အစီအစဉ် တင်ဆက်သူအသစ်အဖြစ် ကလဲ ဘောလ်ဒင် အမည်စာရင်း တင်သွင်းခံရ",
-   "summary_my": "အစီအစဉ် တင်ဆက်သူသည် မကြာသေးမီက ရထိုက်မှ နုတ်ထွက်ခဲ့သော လိုရန် လာဗာန်း၏နေရာတွင် နှစ်သစ်၌ ဆက်ခံမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmkg5kngejlwo",
-   "published": "2026-12-15T13:04:13Z"
   }
  ]
 }
