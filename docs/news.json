@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-16T06:02:05Z",
+ "updated": "2026-12-16T06:31:42Z",
  "articles": [
+  {
+   "id": "a-6e82a0514e68ae",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Deepfake' among 100 new AI terms developed for BSL users",
+   "title_my": "ဗြိติ antigo လက်သင်္ကေတပြောင်းလဲမှုအတွက် AI ဝေါဟာရအသစ် ၁၀၁ တွင် Deepfake ပါဝင်လာ",
+   "summary_my": "ဗြိတိသျှလက်သင်္ကေတပြောင်းလဲမှုစနစ်တွင် ဉာဏ်ရည်တု (AI) ဝေါဟာရ ၁၀၁ ခုအတွက် အထူးလက်သင်္ကေတအသစ်များကို တီထွင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo",
+   "published": "2026-12-16T06:21:05Z"
+  },
+  {
+   "id": "a-18b9ae240ae927",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "'December is our harvest' - the traders gearing up for their busiest time of year",
+   "title_my": "ဒီဇင်ဘာလသည် ကျွန်ုပ်တို့၏ ရိတ်သိမ်းချိန် - အလုပ်အများဆုံးအချိန်အတွက် ပြင်ဆင်နေကြသော ကုန်သည်များ",
+   "summary_my": "အိမ်ထောင်စုစရိတ်များ မြင့်တက်လာခြင်းကြောင့် ကုန်ကျစရိတ်ကြီးမားမှုအပေါ် ဖိအားများပိုမိုဖြစ်စေရာ မြောက်အိုင်ယာလန်မှ ဈေးဝယ်သူများသည် ငွေကြေးသုံးစွဲမှုကို လျှော့ချနေကြပါသလော။",
+   "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o",
+   "published": "2026-12-16T06:20:24Z"
+  },
+  {
+   "id": "a-c9b6de01767f5c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
+   "title_my": "အယ်လ်ဂျီးရီးယား အိုလံပစ်လက်ဝှေ့ချန်ပီယံ Khelif ပထမဆုံး ပရော်ဖက်ရှင်နယ်ပွဲစဉ်တွင် အနိုင်ရ",
+   "summary_my": "အယ်လ်ဂျီးရီးယား အိုလံပစ်လက်ဝှေ့ချန်ပီယံ Imane Khelif သည် သူမ၏ ပထမဆုံး ပရော်ဖက်ရှင်နယ် လက်ဝှေ့ပွဲစဉ်တွင် အနိုင်ရရှိသွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
+   "published": "2026-12-16T06:16:31Z"
+  },
+  {
+   "id": "a-4e9ce4a36c0a5d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+   "title_my": "ဟစ်ဇ်ဘိုလာကို လက်နက်စွန့်လွှတ်ခိုင်းရန် အစိုးရ၏ကတိကဝတ်ကို မငြိမ်မသက်မှုများက စိန်ခေါ်နေ",
+   "summary_my": "ဒီပဋိပက္ခ၏ အဓိကအချက်မှာ နိုင်ငံကို ကာလရှည်ကြာ ကွဲပြားစေခဲ့သော ဟစ်ဇ်ဘိုလာ၏ လက်နက်တိုက်များနှင့် လက်နက်ကိုင်ပိုင်ခွင့် မည်သူ့တွင်ရှိသနည်းဟူသော မေးခွန်းပင်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
+   "published": "2026-12-16T06:09:13Z"
+  },
+  {
+   "id": "a-669dc9b037fd42",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Phoebe Bridgers Releases 57 Minutes of ‘Lost Demos’",
+   "title_my": "Phoebe Bridgers မှ 'ပျောက်ဆုံးနေသော ဒီမိုများ' ၅၇ မိနစ်စာကို ထုတ်ပြန်",
+   "summary_my": "အဆိုတော်သည် ယခင်က ဘာလင်ရှိ ပရိသတ်များကို USB စတစ်များမှတစ်ဆင့် အဆိုပါ အယ်လ်ဘမ်ကို မျှဝေခဲ့ဖူးသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-releases-lost-demos-album-1235676880/",
+   "published": "2026-12-16T06:08:32Z"
+  },
+  {
+   "id": "a-2d8cac192f6db3",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
+   "title_my": "ကြည့်ရှုရန် - 'မှားယွင်းသော သတင်းအချက်အလက်ခေတ်' တွင် BBC ၏ အရေးပါပုံကို Burnham ဆွေးနွေး",
+   "summary_my": "ဗြိတိန်ဝန်ကြီးချုပ်သည် BBC ကို ရန်ပုံငွေထောက်ပံ့ရန် အိမ်ထောင်စုများအတွက် \"သာမန်ကြေး\" တစ်ရပ်ကို မိတ်ဆက်ရန် အစိုးရ၏ အစီအစဉ်များကို ဆွေးနွေးရန် နိုင်ငံရေးအယ်ဒီတာ Chris Mason နှင့် တွေ့ဆုံခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo",
+   "published": "2026-12-16T06:05:32Z"
+  },
+  {
+   "id": "a-ccad6132348578",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Former tennis chief banned for 18 years for match-fixing",
+   "title_my": "ပွဲလိမ်လည်မှုကြောင့် တင်းနစ်အကြီးအကဲဟောင်းကို ၁၈ နှစ် ပိတ်ပင်",
+   "summary_my": "ခရိုအေးရှားတင်းနစ်အကြီးအကဲဟောင်းတစ်ဦးသည် wildcard များခွဲဝေပေးခြင်းနှင့် ပြိုင်ပွဲအချိန်ဇယားများကို စီစဉ်ပေးခြင်းဖြင့် ရာဇဝတ်မှုကွန်ရက်ကို ပွဲလိမ်လည်ရန် ကူညီပေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o",
+   "published": "2026-12-16T06:02:35Z"
+  },
+  {
+   "id": "a-dfe362bbfe9591",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Best films of 2026 in the UK: No 3 – Two Prosecutors",
+   "title_my": "ယူကေနိုင်ငံ၏ ၂၀၂૬ ခုနှစ် အကောင်းဆုံး ရုပ်ရှင်များ - အမှတ် ၃ - Two Prosecutors",
+   "summary_my": "ယူကရိန်း ဒါရိုက်တာ၏ စတာလင်ခေတ် ဒရာမာဇာတ်ကားတွင် လေသံနှင့် စိတ်နေသဘောထားတို့သည် အမြဲလိုလို ဆန့်ကျင်ဘက်ဖြစ်နေပြီး တစ်ခါတစ်ရံတွင် တစ်ပြိုင်နက်တည်း ကြေကွဲဖွယ်ကောင်းပြီး ရယ်စရာကောင်းလှသည့် ရုပ်ရှင်ကားတစ်ကား ဖြစ်လာစေသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/16/best-films-of-2026-in-the-uk-no-3-two-prosecutors",
+   "published": "2026-12-16T06:00:31Z"
+  },
   {
    "id": "a-2717d233c983fc",
    "source": "BBC News",
@@ -32,6 +112,16 @@
    "published": "2026-12-16T05:55:59Z"
   },
   {
+   "id": "a-d08e0212117069",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Death toll from India’s mine blast rises to at least 18",
+   "title_my": "အိန္ဒိယနိုင်ငံရှိ မိုင်းတွင်းပေါက်ကွဲမှုကြောင့် သေဆုံးသူ အနည်းဆုံး ၁၈ ဦးအထိ မြင့်တက်လာ",
+   "summary_my": "ပေါက်ကွဲမှုကြောင့် သေဆုံးသူ ၁၈ ဦးရှိလာသည့် အိန္ဒိယနိုင်ငံရှိ မိုင်းတွင်းတစ်ခုမှ ကယ်ဆယ်ရေးသမားများသည် နောက်ထပ် ရုပ်အလောင်း ၇ လောင်းကို ထပ်မံဆယ်ထုတ်နိုင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+   "published": "2026-12-16T05:52:18Z"
+  },
+  {
    "id": "a-f7f07395a014ba",
    "source": "Variety",
    "category": "entertainment",
@@ -60,6 +150,26 @@
    "summary_my": "အဆိုပါ သဘောတူညီချက်အတွက် ဆွေးနွေးမှုများကို 2007 ခုနှစ်ကတည်းက စတင်ခဲ့သော်လည်း သဘောထားကွဲလွဲမှုများစွာ ရှိခဲ့ခြင်းကြောင့် ရပ်ဆိုင်းခဲ့ရပြီး ကြန့်ကြာခဲ့သည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
    "published": "2026-12-16T05:09:41Z"
+  },
+  {
+   "id": "a-1280a99062ae4b",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+   "title_my": "APODး ၂၀၂၆ ဒီဇင်ဘာ ၁၆ - LBN 777း The Baby Eagle Nebula",
+   "summary_my": "စကြဝဠာကို ရှာဖွေပါ၊ ပညာရှင် နက္ခတ္တဗေဒပညာရှင်တစ်ဦး ရေးသားထားသော အတိုချုပ် ရှင်းလင်းချက်နှင့်အတူ စိတ်ဝင်စားဖွယ် စကြဝဠာပုံရိပ်များကို နေ့စဉ် ဖော်ပြပေးနေပါသည်။",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+   "published": "2026-12-16T05:05:00Z"
+  },
+  {
+   "id": "a-b380fd94a44693",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Aqua Satellite Eyes Punjab Fires",
+   "title_my": "Aqua ဂြိုဟ်တုက ပန်ဂျပ်ပြည်နယ်ရှိ တောမီးလောင်ကျွမ်းမှုများကို စောင့်ကြည့်",
+   "summary_my": "သက်တမ်းရင့် ဂြိုဟ်တု၏ ပတ်လမ်းပြောင်းလဲမှုကြောင့် အိန္ဒိယနိုင်ငံမြောက်ပိုင်းရှိ နေ့လယ်ခင်းနှောင်းပိုင်း သီးနှံမီးရှို့မှုများကို ထူးထူးခြားခြား မြင်တွေ့ခဲ့ရသည်။",
+   "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+   "published": "2026-12-16T05:01:00Z"
   },
   {
    "id": "a-2b9f5d9bacb4b0",
@@ -2890,116 +3000,6 @@
    "summary_my": "ပြည်သူများမှာ ပင်ပန်းနွမ်းနယ်နေပြီဖြစ်သော်လည်း အစ္စလာမ္မစ်သမ္မတနိုင်ငံတော်သည် ဆက်လက်တည်ရှိနေရမည်ဟု သမ္မတဟောင်း မိုဟာမက် ခါတာမီက ယုံကြည်ထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change?traffic_source=rss",
    "published": "2026-12-15T14:07:09Z"
-  },
-  {
-   "id": "a-ba80bc69486be5",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Tesla's self-driving system approved for whole of EU",
-   "title_my": "Tesla ၏ ကိုယ်တိုင်မောင်းနှင်သည့်စနစ်ကို EU တစ်ဝန်းလုံးတွင် အသုံးပြုရန် ခွင့်ပြုချက်ရရှိ",
-   "summary_my": "ဤခွင့်ပြုချက်သည် ဗြိတိန်တွင် အဆိုပါနည်းပညာကို စတင်အသုံးပြုနိုင်ရန်အတွက် အပြုသဘောဆောင်သော ခြေလှမ်းတစ်ခုဖြစ်ကြောင်း Tesla က ပြောကြားသော်လည်း လှုပ်ရှားသူများကမူ ဘေးကင်းလုံခြုံရေးနှင့်ပတ်သက်၍ စိုးရိမ်မှုများရှိနေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
-   "published": "2026-12-15T14:06:38Z"
-  },
-  {
-   "id": "a-5150705fbbf129",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "The 50 best albums of 2026",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး တေးအယ်လ်ဘမ် 50",
-   "summary_my": "Robyn ၏ တစ်ကိုယ်တော် IVF နှင့် ပတ်သက်သည့် တေးသီချင်းများအကြောင်း ဖော်ပြထားသည်။ ယခုနှစ်အတွက် သင်အကြိုက်ဆုံး တေးအယ်လ်ဘမ်များကို လူမှုကွန်ရက်တွင် မျှဝေပေးပါ။",
-   "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
-   "published": "2026-12-15T14:01:06Z"
-  },
-  {
-   "id": "a-dfb7946be9ceb1",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "The 50 best albums of 2026: No 4 – Robyn: Sexistential",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး တေးအယ်လ်ဘမ် 50 - အမှတ် 4 - Robyn: Sexistential",
-   "summary_my": "2018 ခုနှစ်က Honey အယ်လ်ဘမ်အပြီးတွင် Robyn သည် တစ်ကိုယ်တော်မိခင်ဘဝအကြောင်းကို ပေါ့ပေါ့ပါးပါးနှင့် စိတ်ဝင်စားဖွယ် ဖော်ပြထားသည့် တေးအယ်လ်ဘမ်ဖြင့် ပြန်လည်ရောက်ရှိလာခဲ့သည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential",
-   "published": "2026-12-15T14:00:02Z"
-  },
-  {
-   "id": "a-f95f531be0ebb6",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-   "title_my": "အခမဲ့ AI ကိရိယာများအတွက် ကြော်ငြာများက စရိတ်ကျခံနိုင်မည်ဟု ယုံကြည်ကာ Freebuff က ဒေါ်လာ 15 သန်း ရရှိခဲ့",
-   "summary_my": "Y Combinator ၏ ထောက်ပံ့မှုရရှိထားသည့် ထို စတက်အပ် ကုမ္ပဏီက ၎င်းတွင် အသုံးပြုသူ 1 သန်းရှိပြီး နှစ်စဉ် ဝင်ငွေနှုန်းထားမှာ ဒေါ်လာ 7.5 သန်း ရှိကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-   "published": "2026-12-15T14:00:00Z"
-  },
-  {
-   "id": "a-4fb6b6c1746f45",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Ebony Power 100 Gala to Air on Lionsgate’s Ebony TV Streaming Channel as the Storied Black-Owned Media Brand Rebuilds Original Content",
-   "title_my": "လူမည်းပိုင် မီဒီယာအမှတ်တံဆိပ်က မူရင်းအစီအစဉ်များကို ပြန်လည်တည်ဆောက်နေချိန် Ebony Power 100 Gala ပွဲကို Lionsgate ၏ Ebony TV တွင် ထုတ်လွှင့်မည်",
-   "summary_my": "2026 Ebony Power 100 Gala ပွဲသည် Lionsgate နှင့် ပူးပေါင်း၍ 2023 ခုနှစ်တွင် စတင်ခဲ့သည့် Ebony TV စထရီးမင်းချန်နယ်၌ အထူးအစီအစဉ်အဖြစ် လာမည့်လတွင် ရုပ်မြင်သံကြားသို့ ပြန်လည်ရောက်ရှိလာမည်ဖြစ်သည်။ နှစ်နာရီစာ အထူးအစီအစဉ်အတွက် သဘောတူညီချက်သည် သက်တမ်း 80 ကျော်ရှိပြီဖြစ်သော လူမည်းပိုင် မီဒီယာအုပ်စု၏ ပိုင်ရှင်သစ်များအတွက် မှတ်တိုင်တစ်ခုဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/ebony-power-100-gala-eden-bridgeman-ebony-tv-lionsgate-1236974887/",
-   "published": "2026-12-15T14:00:00Z"
-  },
-  {
-   "id": "a-316d742e806ad6",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Julianne Moore and Andrew Scott Cry Together as They Unpack Their Oscar-Bound Roles in ‘The Debut’ and ‘Elsinore’: ‘This Story Touches People’",
-   "title_my": "'The Debut' နှင့် 'Elsinore' ဇာတ်ကားများမှ အော့စကာဆုဆန်ခါတင် ဇာတ်ရုပ်များအကြောင်း ဆွေးနွေးစဉ် Julianne Moore နှင့် Andrew Scott တို့ မျက်ရည်ကျခဲ့ကြ",
-   "summary_my": "ဤအင်တာဗျူးသည် Variety နှင့် CNN တို့၏ Actors on Actors အစီအစဉ်၏ အစိတ်အပိုင်းတစ်ခုဖြစ်သည်။ Julianne Moore နှင့် Andrew Scott တို့သည် 2006 ခုနှစ် Broadway တွင် အတူတကွ သရုပ်ဆောင်ခဲ့ကြစဉ်ကတည်းက သူငယ်ချင်းများ ဖြစ်ခဲ့ကြသည်။",
-   "url": "https://variety.com/2026/film/features/julianne-moore-andrew-scott-cry-the-debut-elsinore-1236966537/",
-   "published": "2026-12-15T14:00:00Z"
-  },
-  {
-   "id": "a-c1ef854bafb9dd",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘On the Job’ Star Joel Torre Boards Canada-Philippines Zombie Comedy ‘Curse of Undead’ (EXCLUSIVE)",
-   "title_my": "'On the Job' ဇာတ်ကား၏ သရုပ်ဆောင် Joel Torre သည် ကနေဒါ-ဖိလစ်ပိုင် ဇွန်ဘီ ဟာသဇာတ်ကား 'Curse of Undead' တွင် ပါဝင်လာ",
-   "summary_my": "\"On the Job\" နှင့် \"Oro, Plata, Mata\" တို့ဖြင့် လူသိများသော ဖိလစ်ပိုင် ဝါရင့်သရုပ်ဆောင် Joel Torre သည် ဒါရိုက်တာ Quentin Lee ၏ ကနေဒါ-ဖိလစ်ပိုင် သရဲဟာသဇာတ်ကား \"Curse of Undead\" တွင် ပါဝင်လာခဲ့သည်။ ဖိလစ်ပိုင် သရုပ်ဆောင်နှင့် ထုတ်လုပ်သူ Richard Juan နှင့် ဗြိတိသျှ ကနေဒါ သရုပ်ဆောင် Mark James တို့သည်လည်း ပင်တိုင်သရုပ်ဆောင်များအဖြစ် ပါဝင်လာကြသည်။",
-   "url": "https://variety.com/2026/film/news/joel-torre-canada-philippines-zombie-comedy-curse-undead-1236974952/",
-   "published": "2026-12-15T14:00:00Z"
-  },
-  {
-   "id": "a-bb046a2ed2a19e",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Cover Songs and a New ‘Tangled Up in Blue’: 10 Best Moments From Bob Dylan’s 2026 Tour",
-   "title_my": "ပြန်လည်သီဆိုထားသည့် သီချင်းများနှင့် 'Tangled Up in Blue' သီချင်းသစ်- Bob Dylan ၏ 2026 ခရီးစဉ်မှ အကောင်းဆုံး အခိုက်အတန့် 10 ခု",
-   "summary_my": "၎င်းသည် Randy Newman နှင့် Eddie Cochran တို့၏ သီချင်းများကို ပြန်လည်သီဆိုခဲ့ပြီး The Basement Tapes ၊ Love and Theft နှင့် Time Out of Mind တို့မှ သီချင်းများကို ရွေးချယ်ဖျော်ဖြေခဲ့ကာ 1975 ခုနှစ် ဂန္ထဝင်သီချင်းတစ်ပုဒ်၏ အပိုဒ်သစ်ကိုလည်း မိတ်ဆက်ခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-features/bob-dylan-2026-tour-best-moments-1235675670/",
-   "published": "2026-12-15T14:00:00Z"
-  },
-  {
-   "id": "a-32a5b37e4cc7b8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
-   "title_my": "ဘရာဇီးတိုင်းရင်းသားခေါင်းဆောင်နှင့် အမေဇုန်သစ်တောစောင့်ရှောက်သူ ကွယ်လွန်",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss",
-   "published": "2026-12-15T13:59:00Z"
-  },
-  {
-   "id": "a-57fe1e43fb301a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Patient had three brain surgeries after terminal cancer misdiagnosis",
-   "title_my": "ကင်ဆာရောဂါဟု မှားယွင်းစစ်ဆေးမိသဖြင့် လူနာတစ်ဦး ဦးနှောက်ခွဲစိတ်မှု 3 ကြိမ်ခံယူခဲ့ရ",
-   "summary_my": "နောက်ပိုင်းတွင် အခြားဆရာဝန်တစ်ဦးက Sine Stirling ၏ ဦးခေါင်းအတွင်းရှိ အကျိတ်မှာ ကင်ဆာမဟုတ်ကြောင်းနှင့် သူမသေဆုံးတော့မည်မဟုတ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm792p1x25qdo",
-   "published": "2026-12-15T13:58:34Z"
-  },
-  {
-   "id": "a-eeff57b1140152",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "G20 summit live: Trump–Xi talks among Day 2 highlights",
-   "title_my": "G20 ထိပ်သီးအစည်းအဝေး တိုက်ရိုက်ထုတ်လွှင့်မှု - ဒုတိယနေ့တွင် ထရမ့်နှင့် ရှီတို့၏ ဆွေးနွေးမှုများ ပါဝင်",
-   "summary_my": "ထရမ့်နှင့် ရှီတို့သည် ယခုနှစ်အတွင်း စတုတ္ထအကြိမ်မြောက်အဖြစ် အင်္ဂါနေ့တွင် ကုန်သွယ်ရေးဆိုင်ရာ ဆွေးနွေးမှုများနှင့် ညစာစားပွဲအတွက် တွေ့ဆုံကြမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss",
-   "published": "2026-12-15T13:57:49Z"
   }
  ]
 }
