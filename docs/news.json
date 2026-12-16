@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-16T07:31:51Z",
+ "updated": "2026-12-16T08:02:12Z",
  "articles": [
+  {
+   "id": "a-a9efe0a8f46562",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Cacace and his 'dream team' a match made in heaven",
+   "title_my": "ကာကာချီနှင့် ၎င်း၏ 'အိမ်မက်အသင်း' တို့ အံဝင်ခွင်ကျ ဖြစ်နေသည်",
+   "summary_my": "အန်သိုနီ ကာကာချီသည် စနေနေ့တွင် ဘဲလ်ဖတ်မြို့ရှိ The O2 ၌ နစ်ခ်ဘောလ်အား WBA စူပါဖယ်သာဝိတ် တိုက်ပွဲဝင်ခါနီးတွင် နည်းပြအဖွဲ့အား ချီးကျူးစကားဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cm62p10z2021o",
+   "published": "2026-12-16T07:51:25Z"
+  },
+  {
+   "id": "a-c0d7775c006a93",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Australian retail giant Woolworths says hacked websites will be down until next year",
+   "title_my": "ဩစတြေးလျ လက်လီလုပ်ငန်းကြီး Woolworths ၏ ဟက်ခံရသည့် ဝဘ်ဆိုက်များ လာမည့်နှစ်အထိ ပိတ်ထားမည်ဟု ဆို",
+   "summary_my": "လွန်ခဲ့သည့် ሳምንታትအတွင်း ဩစတြေးလျ အဖွဲ့အစည်း ဒါဇင်ပေါင်းများစွာ ဆိုက်ဘာလုံခြုံရေး ဖြစ်ရပ်များနှင့် ရင်ဆိုင်ခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo",
+   "published": "2026-12-16T07:42:40Z"
+  },
+  {
+   "id": "a-4a9dcd4874695d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "AI is opening a new frontier of exploitation in the Global South",
+   "title_my": "AI သည် ကမ္ဘာ့တောင်ခြမ်းတွင် ခေါင်းပုံဖြတ်မှု အသစ်တစ်ရပ်ကို ဖန်တီးနေသည်",
+   "summary_my": "နည်းပညာကုမ္ပဏီများသည် လုပ်သားခပေါਸသာမက မျိုးဆက်ပေါင်းများစွာ စုဆောင်းထားသည့် ကျွမ်းကျင်မှုနှင့် အသိပညာများကိုပါ ထုတ်ယူနေကြသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
+   "published": "2026-12-16T07:32:30Z"
+  },
+  {
+   "id": "a-52f9d43c8229fc",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'I suffered a lot' - Khelif wins on boxing return",
+   "title_my": "ခီလစ် ဖျက်မြင်းပွဲသို့ ပြန်လာပြီးနောက် အောင်ပွဲခံ",
+   "summary_my": "အီမန် ခီလစ်သည် 2024 ခုနှစ် အိုလံပစ်ရွှေတံဆိပ်ဆွတ်ခူးပြီးနောက် ပထမဆုံး ပရော်ဖက်ഷണယ်ပွဲတွင် အနိုင်ရရှိခဲ့ပြီးနောက် အကောင်းမြင်မှုကိုသာ ကြည့်နေသည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro",
+   "published": "2026-12-16T07:29:09Z"
+  },
+  {
+   "id": "a-6e7b46d0fd2572",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Nuggets' Jokic, Blazers' Morant ejected after late-game scuffle",
+   "title_my": "နဂက်စ်မှ ဂျိုကစ်နှင့် ဘလေဇာ့စ်မှ မိုရန့်တို့ ပွဲပြီးခါနီး ရန်ပွဲကြောင့် ထုတ်ပယ်ခံရ",
+   "summary_my": "အင်္ဂါနေ့ညက ပို့တ်လန်းအသင်း၏ ခုံတန်းဘက်အထိ ပျံ့နှံ့သွားခဲ့သော ပွဲပြီးခါနီး ရန်ပွဲတစ်ခုကြောင့် နဂက်စ်စင်တာ နီကိုလာဂျိုကစ်နှင့် ထရိန်ဘလေဇာ့စ်ဂတ်ဒ် ဂျာမိုရန့်တို့ နှစ်ဦးစလုံး ထုတ်ပယ်ခံခဲ့ရသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle",
+   "published": "2026-12-16T07:29:07Z"
+  },
+  {
+   "id": "a-5ae6b84b79a237",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "⚡ Who's catching 'em all? A look at the Pokémon craze that's taking over the NFL",
+   "title_my": "NFL ကို လွှမ်းမိုးနေသည့် ပိုကီမွန် စိတ်အားထက်သန်မှုကို လေ့လာခြင်း",
+   "summary_my": "NFL ကစားသမားတစ်ဒါဇင်က ၎င်းတို့၏ ဝါသနာကို စိတ်အားထက်သန်မှုအဖြစ်သို့ မည်သို့ပြောင်းလဲခဲ့ကြကြောင်း မျှဝေခဲ့ကြသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu",
+   "published": "2026-12-16T07:29:07Z"
+  },
+  {
+   "id": "a-fcbb0943c16fdf",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "From Man Utd exit to a 'good moment' - what Amorim did next",
+   "title_my": "မန်ယူမှ ထွက်ခွာပြီးနောက် အာမိုရင် ဘာတွေဆက်လုပ်ခဲ့သလဲ",
+   "summary_my": "မန်ချက်စတာယူไนတက်မှ ထုတ်ပယ်ခံရပြီး တစ်နှစ်နီးပါးအကြာတွင် AC မီလန်၏ ကံကြမ္မာကို ပြန်လည်ဖော်ဆောင်ရန် ရူဘင်အာမိုရင် ရင်ဆိုင်နေရသော စိန်ခေါ်မှုကို BBC Sport က ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo",
+   "published": "2026-12-16T07:28:27Z"
+  },
+  {
+   "id": "a-b1003c40922867",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
+   "title_my": "ထမ့်၏ G20 ဓာတ်ပုံရိုက်ကူးမှုတွင် ယူကေမှ ဘန်းဟမ်အား နောက်သို့ပို့လိုက်ခြင်းအပေါ် ဝေဖန်မှုများ ထွက်ပေါ်",
+   "summary_my": "အမေရိကန်သမ္မတသည် တရုတ်သမ္မတ ရှီနှင့် တူရကီသမ္မတ အာဒိုဂန်တို့နှင့်အတူ G20 ဓာတ်ပုံတွင် အဓိကနေရာမှ ပါဝင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
+   "published": "2026-12-16T07:24:57Z"
+  },
+  {
+   "id": "a-29352665698672",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Single-digit temperatures to return as wind and rain sweep across UK",
+   "title_my": "UK တစ်ဝန်း လေပြင်းတိုက်ခတ်ပြီး မိုးရွာသွန်းမည်ဖြစ်၍ အပူချိန်များ တစ်လုံးကိန်းသို့ ပြန်လည်ကျဆင်းမည်",
+   "summary_my": "UK ၏ အချို့နေရာများတွင် ပူနွေးသောလေထုကြောင့် အပူချိန် 15C အထိ မြင့်တက်ခဲ့သော်လည်း လေပြင်းတိုက်ခတ်မှုနှင့် မိုးရွာသွန်းမှုတို့နှင့်အတူ အနည်းငယ်အေးမြသော ရာသီဥတု ရောက်ရှိလာတော့မည် ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/cm5y1nxvxdzno",
+   "published": "2026-12-16T07:18:59Z"
+  },
   {
    "id": "a-b170c12aaeaaf1",
    "source": "Variety",
@@ -30,6 +120,26 @@
    "summary_my": "အရှေ့အလယ်ပိုင်း ပဋိပက္ခသည် ယခုနှစ်အတွင်း ရေနံဈေးနှုန်းများကို မြင့်တက်စေခဲ့ပြီး ကုန်စေးနှုန်းများ မြင့်မားလာမှုကို အထောက်အကူဖြစ်စေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
    "published": "2026-12-16T07:11:53Z"
+  },
+  {
+   "id": "a-e7a8c79a707a3d",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Shadow play: haunting images from a sleep laboratory – in pictures",
+   "title_my": "အရိပ်များ၏ ကစားပွဲ - အိပ်စက်ခြင်းဆိုင်ရာ ဓာတ်ခွဲခန်းမှ ကြက်သီးထစရာ ပုံရိပ်များ",
+   "summary_my": "အိပ်စက်ခြင်းဆိုင်ရာ သုတေသနပြုလုပ်ပြီးနောက် အမေရိကန် ဓာတ်ပုံဆရာမ Susan kae Grant သည် သူမ၏ ထူးဆန်းပြီး စိတ်ကူးယဉ်ဆန်သော အိပ်မက်များကို ရင်သပ်ရှုမောဖွယ် အဖြူအမည်း ပုံရိပ်များအဖြစ် ဖန်တီးပြောင်းလဲခဲ့သည်။",
+   "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/16/susan-kae-grant-haunting-images-from-sleep-laboratory-dreams-in-pictures",
+   "published": "2026-12-16T07:00:31Z"
+  },
+  {
+   "id": "a-9f0e53c393df48",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "‘A lovely hike with world-class art thrown in’: discovering Andy Goldsworthy’s genius in North Yorkshire",
+   "title_my": "မြောက်ယော့ရှိုင်းယားရှိ Andy Goldsworthy ၏ လက်ရာများကို ရှာဖွေတွေ့ရှိခြင်း",
+   "summary_my": "ကုန်းမြင့်များပေါ်ရှိ ကျွဲနွားတင်းကပ် 10 ခုကြား မိုင် 6 ရှည်လျားသော လမ်းကြောင်းသည် ပတ်ဝန်းကျင် ရှုခင်းကို အခြေခံထားသော အနုပညာလက်ရာများကို ပြသထားသည်။ ကျောက်တုံးများနှင့် ပြုလုပ်ထားသော ထိုင်ခုံများနှင့် ပြတင်းပေါက်များမှတစ်ဆင့် ရှုခင်းအလှများကို ခံစားနိုင်သည်။",
+   "url": "https://www.theguardian.com/travel/2026/dec/16/a-lovely-hike-with-world-class-art-thrown-in-discovering-andy-goldsworthys-genius-in-north-yorkshire",
+   "published": "2026-12-16T07:00:31Z"
   },
   {
    "id": "a-9e4d30e5e76c34",
@@ -2890,116 +3000,6 @@
    "summary_my": "သူမသည် ပေါ့ပ်ဂီတလောက၏ ဆန်းသစ်တီထွင်သူတစ်ဦးအဖြစ် ကြာရှည်ရပ်တည်လာခဲ့သည်။ ယခုအခါ သူမ၏ နောက်ဆုံးထွက်အယ်လ်ဘမ် အောင်မြင်ပြီးနောက် သူမ၏ခရီးလမ်းကို ပြန်လည်သုံးသပ်ကာ ကိုယ်ပိုင်လမ်းကြောင်းအတိုင်း လျှောက်လှမ်းနိုင်ခဲ့ခြင်းကို ဂုဏ်ပြုနေသည်။",
    "url": "https://www.rollingstone.com/music/music-features/tinashe-popstar-melatonin-grammy-nominations-1235674188/",
    "published": "2026-12-15T15:00:00Z"
-  },
-  {
-   "id": "a-59dc536baf58b1",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "The Best Horror Movies of 2026, Ranked: ‘Obsession,’ ‘Resident Evil,’ ‘Backrooms’ and More",
-   "title_my": "၂၀၂၆ ခုနှစ်၏ အကောင်းဆုံး ထိတ်လန့်ဖွယ်ရာ ရုပ်ရှင်များ",
-   "summary_my": "၂၀၂၆ ခုနှစ်သည် ဘတ်ဂျက်နည်းသော်လည်း အောင်မြင်ခဲ့သည့် ရုပ်ရှင်များမှသည် နောက်ဆက်တွဲရုပ်ရှင်များအထိ ထိတ်လန့်ဖွယ်ရာ ရုပ်ရှင်များအတွက် ထူးခြားသောနှစ်တစ်နှစ်ဖြစ်သည်။ ထိုနှစ်တွင် ကောင်းမွန်သော ထိတ်လန့်ဖွယ်ရာ ရုပ်ရှင်များစွာ ထွက်ရှိခဲ့သည်။",
-   "url": "https://variety.com/lists/best-horror-movies-2026-ranked/",
-   "published": "2026-12-15T15:00:00Z"
-  },
-  {
-   "id": "a-0b7b0a6820ec11",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Tinashe: Voices of the Year",
-   "title_my": "Tinashe: တစ်နှစ်တာ၏ ထူးခြားသောအသံရှင်",
-   "summary_my": "သူမသည် ပေါ့ပ်ဂီတလောက၏ ဆန်းသစ်တီထွင်သူတစ်ဦးအဖြစ် ကြာရှည်စွာ ရပ်တည်လာခဲ့သူဖြစ်သည်။ သူမ၏ နောက်ဆုံးထွက် အယ်လ်ဘမ် အောင်မြင်ပြီးနောက် သူမသည် မိမိ၏ လမ်းကြောင်းကို ပြန်လည်သုံးသပ်ပြီး ကိုယ်ပိုင်ပုံစံဖြင့် အောင်မြင်မှုကို ဂုဏ်ပြုနေသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/tinashe-voices-of-the-year-shell-1235676049/",
-   "published": "2026-12-15T15:00:00Z"
-  },
-  {
-   "id": "a-84666f57b54549",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Tesla gets the green light for FSD rollout in Europe",
-   "title_my": "ဥရောပတွင် FSD စနစ်အသုံးပြုရန် Tesla ခွင့်ပြုချက်ရရှိ",
-   "summary_my": "Tesla ၏ ယာဉ်မောင်းအကူစနစ်သည် ဥရောပသမဂ္ဂ၏ ထောက်ခံချက်ကို ရရှိခဲ့ပြီး ဥရောပတစ်ဝန်းလုံးတွင် အသုံးပြုနိုင်ရန် အဓိကအတားအဆီးတစ်ခုကို ကျော်ဖြတ်နိုင်ခဲ့သည်။ EU နိုင်ငံများက အဆိုပါနည်းပညာကို အတည်ပြုပေးလိုက်ပြီးနောက် Tesla က ဆော့ဖ်ဝဲလ်အဆင်သင့်ဖြစ်နေပြီဖြစ်ကြောင်းနှင့် တရားဝင်လုပ်ငန်းစဉ်များပြီးဆုံးပါက စတင်အသုံးပြုနိုင်မည်ဖြစ်ကြောင်း ကြေညာခဲ့သည်။",
-   "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
-   "published": "2026-12-15T14:57:35Z"
-  },
-  {
-   "id": "a-d09b3346da399b",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
-   "title_my": "ဂြိုဟ်တုများစွာရှိသော်လည်း ဒုံးပျံနည်းပါးနေခြင်း - လွှတ်တင်မှုအကျပ်အတည်းကို ဖြေရှင်းရန် အကြံပြုချက် ၆ ခု",
-   "summary_my": "ဂြိုဟ်တုများ အလွန်အကျွံများပြားနေသော်လည်း SpaceX နေရာတွင် အစားထိုးလုပ်ဆောင်ပေးနိုင်မည့်သူ မရှိသေးပေ။",
-   "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
-   "published": "2026-12-15T14:55:42Z"
-  },
-  {
-   "id": "a-5afab52ddb0400",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-   "title_my": "NASA သည် နေအဖွဲ့အစည်း၏ အစွန်းပိုင်းတွင် တည်ဆောက်ပုံအသစ်များကို ရှာဖွေတွေ့ရှိ",
-   "summary_my": "NASA ၏ IMAP အာကာသယာဉ်သည် နေအဖွဲ့အစည်းကို အန္တရာယ်ရှိသော ရောင်ခြည်များမှ ကာကွယ်ပေးသည့် heliosphere ၏ ပုံသဏ္ဍာန်အသစ်များကို ရှာဖွေတွေ့ရှိခဲ့သည်။",
-   "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-   "published": "2026-12-15T14:49:30Z"
-  },
-  {
-   "id": "a-76fffc82e039b7",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Rod Stewart to Headline Songs of Freedom Benefit Concert for Ukraine",
-   "title_my": "ယူကရိန်းအတွက် ကျင်းပမည့် Songs of Freedom ပရဟိတဖျော်ဖြေပွဲတွင် Rod Stewart ဦးဆောင်ဖျော်ဖြေမည်",
-   "summary_my": "လာမည့်နှစ်တွင် အင်္ဂလန်နိုင်ငံ မန်ချက်စတာမြို့၌ ကျင်းပမည့် အဆိုပါဖျော်ဖြေပွဲတွင် The Darkness အဖွဲ့လည်း ပါဝင်ဖျော်ဖြေမည်ဖြစ်သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/rod-stewart-the-darkness-ukraine-benefit-songs-of-freedom-1235676252/",
-   "published": "2026-12-15T14:49:23Z"
-  },
-  {
-   "id": "a-8f0f663d09f768",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Is Man City appeal the beginning of the end or just the end of the beginning?",
-   "title_my": "Man City ၏ အယူခံဝင်မှုသည် အဆုံးသတ်၏အစလား သို့မဟုတ် အစ၏အဆုံးသတ်လား",
-   "summary_my": "၎င်းသည် အဆုံးသတ်မရှိဟုထင်ရသည့် ဇာတ်လမ်းတစ်ပုဒ်ဖြစ်နေသည်။ သို့သော် Man City အသင်းအပေါ် မည်သို့ဖြစ်လာမည်ကို ကျွန်ုပ်တို့ မည်သည့်အချိန်တွင် အဖြေရရှိမည်နည်း။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo",
-   "published": "2026-12-15T14:48:37Z"
-  },
-  {
-   "id": "a-0135b576054360",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Israel and EU's top diplomats promise to repair strained relations",
-   "title_my": "အစ္စရေးနှင့် အီးယူတို့၏ ထိပ်တန်းသံတမန်များ ဆက်ဆံရေး ပြန်လည်ကောင်းမွန်စေရန် ကတိပြု",
-   "summary_my": "အီးယူ၏ နိုင်ငံခြားရေးမူဝါဒအကြီးအကဲနှင့် အစ္စရေးနိုင်ငံခြားရေးဝန်ကြီးတို့သည် ဂါဇာစစ်ပွဲနှင့် အနောက်ဘက်ကမ်းရှိ အခြေချနေထိုင်သူများ၏ အကြမ်းဖက်မှုများအကြောင်း ဆွေးနွေးခဲ့ကြပြီး ဆွေးနွေးပွဲမှာ အပြုသဘောဆောင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
-   "published": "2026-12-15T14:46:47Z"
-  },
-  {
-   "id": "a-6b3acf1b1357bb",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "A majestic Aslan is front and center in new Magician's Nephew trailer",
-   "title_my": "Magician's Nephew ရုပ်ရှင်နမူနာတွင် ခြင်္သေ့မင်း Aslan ကို အဓိကထားပြသ",
-   "summary_my": "ဗီရိုမတိုင်ခင်က ကမ္ဘာကြီးကို သီချင်းဖြင့် ဖန်တီးခဲ့သည့် ခြင်္သေ့တစ်ကောင်အကြောင်းကို ဖော်ပြထားသည်။",
-   "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-   "published": "2026-12-15T14:32:10Z"
-  },
-  {
-   "id": "a-aef3835d7bf15a",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Glasgow coach Smith backed as Townsend's successor",
-   "title_my": "Glasgow နည်းပြ Smith ကို Townsend ၏ အရိုက်အရာဆက်ခံသူအဖြစ် ထောက်ခံ",
-   "summary_my": "Franco Smith သည် Gregor Townsend ၏ အရိုက်အရာကို ဆက်ခံပါက အလွန်ကောင်းမွန်စွာ လုပ်ဆောင်နိုင်လိမ့်မည်ဟု Glasgow လက်ထောက်နည်းပြ Nigel Carolan က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c5wy4r09z238o",
-   "published": "2026-12-15T14:30:58Z"
-  },
-  {
-   "id": "a-4e523df86a6821",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Keke Palmer to Host SAG-AFTRA’s Actor Awards as She Takes the Stage on Feb. 28",
-   "title_my": "ကီကီပါလ်မာသည် ဖေဖော်ဝါရီ ၂၈ ရက်တွင် ကျင်းပမည့် SAG-AFTRA ၏ Actor Awards ကို လက်ခံကျင်းပမည်",
-   "summary_my": "ကီကီပါလ်မာသည် ၃၃ ကြိမ်မြောက် နှစ်ပတ်လည် Actor Awards ကို လက်ခံကျင်းပရန် သဘောတူညီခဲ့ပြီး ဤဆုပေးပွဲကို တတိယမြောက် လက်ခံကျင်းပသူ ဖြစ်လာမည်ဖြစ်သည်။ ဤဆုပေးပွဲကို ၂၀၂၇ ခုနှစ် ဖေဖော်ဝါရီ ၂၈ ရက် စနေနေ့တွင် Netflix မှ တိုက်ရိုက်ထုတ်လွှင့်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/keke-palmer-host-sag-aftra-actor-awards-feb-28-1236974961/",
-   "published": "2026-12-15T14:30:00Z"
   }
  ]
 }
