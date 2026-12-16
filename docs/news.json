@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T08:04:54Z",
+ "updated": "2026-12-16T08:32:02Z",
  "articles": [
+  {
+   "id": "a-d2d4532b7a0ae8",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
+   "title_my": "ကစားသမားခေါ်ယူရေးသတင်းများ - အမေရိကန်လက်ရွေးစင် ဖရီမန်ကို ခေါ်ယူရန် မန်ယူနှင့် အာဆင်နယ်တို့ ယှဉ်ပြိုင်နေ",
+   "summary_my": "အာဆင်နယ်အသင်းသည် အမေရိကန်လက်ရွေးစင် ကစားသမား အလက်ဇ် ဖရီမန်ကို အထူးစောင့်ကြည့်နေသည်။ နေတိုးကစားသမား အပြောင်းအရွှေ့သတင်းများတွင် နောက်ဆုံးအခြေအနေများကို တင်ပြထားသည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
+   "published": "2026-12-16T08:17:10Z"
+  },
   {
    "id": "a-c5ff2c457b682d",
    "source": "Al Jazeera",
@@ -12,6 +22,36 @@
    "published": "2026-12-16T08:01:55Z"
   },
   {
+   "id": "a-a47e8a8153fe51",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Do Liverpool have a big enough squad to compete on all fronts?",
+   "title_my": "လီဗာပူးလ်အသင်းတွင် ပြိုင်ပွဲအားလုံးကို ယှဉ်ပြိုင်ရန် လုံလောက်သော ကစားသမားအင်အား ရှိပါသလား။",
+   "summary_my": "အန်တိုနီ အီရာโลาသည် ပရီးမီးယားလိဂ်၊ ဥရောပနှင့် ပြည်တွင်းဖလားပွဲများတွင် ယှဉ်ပြိုင်ရန် ကစားသမားအင်အား အနည်းငယ်ကိုသာ အဓိကထား အသုံးပြုနေသည်။ စနေနေ့က အန်ဖီးလ်ကွင်းတွင် လီဗာပူးလ်နှင့် လိဒ်စ်တို့ ဂိုးမရှိသရေကျခဲ့ပြီးနောက် အသင်း၏ ရလဒ်ပိုင်းမှာ ရပ်တန့်နေခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-squad-andoni-iraola-premier-league-europe-cups-opta",
+   "published": "2026-12-16T08:00:32Z"
+  },
+  {
+   "id": "a-649e97980d141f",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’",
+   "title_my": "မန်ချက်စတာယူနိုက်တက်အသင်းမှ အီဗာ အိုလစ်၏ ပြောကြားချက် - လူများကို အစွဲနှင့် ကြိုတင်အကဲဖြတ်ပြီး အခွင့်အရေးမပေးသူများကို ကျွန်မ ရွံသည်",
+   "summary_my": "ယဉ်ကျေးမှုလောကတွင် မိမိကိုယ်ကို သက်သေပြရခြင်းနှင့် ခက်ခဲသော အစပြုချိန်များကို ကျော်ဖြတ်ခဲ့ရခြင်းအကြောင်းကို အဓိကနည်းပြက ပြောကြားခဲ့သည်။ သူမသည် လက်ရှိတွင် ကွင်းတွင်းရလဒ်ကောင်းများဖြင့် ထင်ရှားလာနေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/16/manchester-united-eva-olid-coach-wsl",
+   "published": "2026-12-16T08:00:32Z"
+  },
+  {
+   "id": "a-caf8cc9ade4bd2",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
+   "title_my": "သွင်းဂိုးများအရ ခရစ္စမတ်ပွဲစဉ်များအတွင်း အဂ္ဂါဆန်ဆန် အနည်းဆုံးဂိုးသာ သွင်းခဲ့ရသည့် အချိန်ကာလက မည်သည့်အချိန်လဲ။",
+   "summary_my": "ဇင် ဟာဆန်က အင်္ဂလိပ်ထိပ်တန်းလိဂ်တွင် သွင်းဂိုးအနည်းဆုံးဖြင့် ခရစ္စမတ်ပွဲစဉ်များ ရှိခဲ့ဖူးခြင်းအကြောင်းကို မေးမြန်းထားသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/16/goals-scored-most-scrooge-like-run-of-festive-fixtures-christmas-knowledge",
+   "published": "2026-12-16T08:00:32Z"
+  },
+  {
    "id": "a-564b4038b7b2d8",
    "source": "Al Jazeera",
    "category": "world",
@@ -20,6 +60,16 @@
    "summary_my": "မိဖုရားကြီး ဆิရိကစ်၏ ရုပ်အလောင်းကို ဂန်းပလေ့စ်တော်နှင့် တော်ဝင်ဘုရားကျောင်း ၂ ကျောင်းတို့တွင် သူမ၏ခင်ပွန်းနှင့် တူညီသော နောက်ဆုံးအနားယူရာနေရာများ၌ ထားရှိမည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
    "published": "2026-12-16T07:54:11Z"
+  },
+  {
+   "id": "a-dc52195d6e86d3",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "How Man Utd youngsters can help first-team situation",
+   "title_my": "မန်ယူလူငယ်များအနေဖြင့် ပထမအသင်း၏ အခြေအနေကို မည်သို့ အထောက်အကူပြုနိုင်မည်နည်း",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက် အသက် ၂၁ နှစ်အောက် အသင်းနည်းပြ အဒမ် လောရנסက အသင်းမှ လူငယ်များသည် ပထမအသင်းတွင် ပါဝင်ကစားရန် အზင်သင့်ဖြစ်နေပြီဖြစ်ကြောင်း သက်သေပြစေလိုသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o",
+   "published": "2026-12-16T07:52:48Z"
   },
   {
    "id": "a-743a0c96eadd0a",
@@ -2950,56 +3000,6 @@
    "summary_my": "အစ္စရေးနိုင်ငံခြားရေးဝန်ကြီးက လက်ရှိအစိုးရသည် အခြေချနေထိုင်သူများ၏ အကြမ်းဖက်မှုကို တားဆီးရန် လုံလောက်စွာ မလုပ်ဆောင်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-fm-tells-eu-settler-violence-should-be-stopped?traffic_source=rss",
    "published": "2026-12-15T15:06:34Z"
-  },
-  {
-   "id": "a-a737a0f260b4ad",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Billionaire Warren Buffett leaves millions for longtime employees",
-   "title_my": "ဘီလျံနာ Warren Buffett က နှစ်ရှည် ဝန်ထမ်းများအတွက် ဒေါ်လာ သန်းပေါင်းများစွာ ပေးအပ်ခဲ့",
-   "summary_my": "သမိုင်းဝင် ပရဟိတဒါနရှင်၏ ဇနီးဖြစ်သူသည် ဒေါ်လာ 100m ရရှိမည်ဖြစ်ပြီး ၎င်း၏ ရင်သွေး 3 ဦးစလုံးသည် ၎င်း၏ ခန့်မှန်းခြေ ကြွယ်ဝမှု၏ 1% အောက်နည်းသော ဒေါ်လာ 20m စီ အသီးသီး အမွေရရှိမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
-   "published": "2026-12-15T15:06:25Z"
-  },
-  {
-   "id": "a-4498d3fab942c5",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "The New York Times Strikes AI Content Partnership with Google",
-   "title_my": "The New York Times သည် Google နှင့် AI အကြောင်းအရာဆိုင်ရာ မိတ်ဖက်သဘောတူညီချက် ရရှိခဲ့",
-   "summary_my": "The New York Times သည် Google နှင့် အကြောင်းအရာဆိုင်ရာ လိုင်စင်သဘောတူညီချက်တစ်ရပ်ကို အင်္ဂါနေ့က လက်မှတ်ရေးထိုးခဲ့ပြီး ၎င်း၏ သတင်းဆောင်းပါးများကို အဆိုပါ နည်းပညာကုမ္ပဏီကြီး၏ AI ပလပ်ဖောင်းများတွင် အသုံးပြုခွင့်ပေးလိုက်သည်။ ဤသဘောတူညီချက်သည် Times ၏ ဒုတိယမြောက် အကြောင်းအရာလိုင်စင်ရယူမှု ဖြစ်လာသည်။",
-   "url": "https://variety.com/2026/digital/news/new-york-times-strikes-ai-partnership-with-google-1236975099/",
-   "published": "2026-12-15T15:05:25Z"
-  },
-  {
-   "id": "a-3f22eec3d869cd",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
-   "title_my": "အီကီတစ်၏ လီဗာပူးအသင်းသို့ ပြန်လာမည့်အချိန် ကြန့်ကြာနေပြီး ဇန်နဝါရီလတွင် ကစားသမားသစ် ခေါ်ယူရန်မရှိဟု အီရာโอลာ ပြောကြား",
-   "summary_my": "တိုက်စစ်မှူး အီကီတစ်သည် ခြေထောက်ကြွက်သား ဒဏ်ရာကြောင့် ပြီးခဲ့သည့် ဧပြီလကတည်းက အနားယူနေရသည်။ လီဗာပူးအသင်းသည် ဇန်နဝါရီလ အပြောင်းအရွှေ့ကာလတွင် ရေတိုဖြေရှင်းချက်အနေဖြင့် ကစားသမားသစ် ခေါ်ယူရန် စဉ်းစားမည်မဟုတ်ပေ။",
-   "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
-   "published": "2026-12-15T15:03:39Z"
-  },
-  {
-   "id": "a-872fb9f54ce167",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Gaza’s conjoined newborn twins need urgent evacuation",
-   "title_my": "ဂါဇာတွင် မွေးဖွားလာသည့် အမြွှာညီအစ်ကိုနှစ်ဦး အရေးပေါ် ဆေးကုသမှုခံယူရန် လိုအပ်နေ",
-   "summary_my": "ဂါဇာတွင် မွေးဖွားလာသည့် ခန္ဓာကိုယ်တွဲလျက်မွေးဖွားလာသော အမြွှာကလေးငယ်များသည် ထိုဒေသတွင် မလုပ်ဆောင်နိုင်သည့် ရှုပ်ထွေးသော ခွဲစိတ်မှုအတွက် အရေးပေါ် ပြောင်းရွှေ့ကုသရန် လိုအပ်နေသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss",
-   "published": "2026-12-15T15:02:43Z"
-  },
-  {
-   "id": "a-2d447ee80d640c",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
-   "title_my": "Amazon သည် အားလပ်ရက်များမတိုင်မီ မိနစ် ၃၀ အတွင်း ပို့ဆောင်ပေးသည့် ဝန်ဆောင်မှုကို မြို့ပေါင်း ၃၀၀ ကျော်သို့ တိုးချဲ့",
-   "summary_my": "အဆိုပါ လက်လီရောင်းချသူသည် ယခုနှစ်ကုန်အထိ ဈေးကွက်အများစုတွင် Prime အဖွဲ့ဝင်များအတွက် ဒေါ်လာ ၂၅ ကျော်ဖိုး ဝယ်ယူပါက ပို့ဆောင်ခကို ကင်းလွတ်ခွင့်ပေးသွားမည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
-   "published": "2026-12-15T15:02:42Z"
   }
  ]
 }
