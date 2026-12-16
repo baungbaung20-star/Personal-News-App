@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-16T00:31:49Z",
+ "updated": "2026-12-16T01:01:55Z",
  "articles": [
+  {
+   "id": "a-ea8c565ef7dbc8",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Sky blue is the future of LG’s RGB LED TVs",
+   "title_my": "LG ၏ RGB LED TV များအတွက် ကောင်းကင်ပြာရောင်သည် အနာဂတ်ဖြစ်လာမည်",
+   "summary_my": "LG သည် CES 2027 တွင် ၎င်း၏ RGB LED TV များ၏ နောက်တစ်ဆင့်တက်လှမ်းမှုကို ပြသမည်ဖြစ်ပြီး ၎င်းမှာ ကောင်းကင်ပြာရောင် ဖြစ်သည်။ 116 လက်မအရွယ် Quad Color Micro RGB AI MRGB99 TV တွင် နောက်ခံမီးအတွက် cyan အလင်းရင်းမြစ် ပါဝင်မည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+   "published": "2026-12-16T01:00:00Z"
+  },
+  {
+   "id": "a-53f28d5bcbda8b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
+   "title_my": "အိမ်အတွက် တိုက်ပွဲဝင်ခြင်း: ပါလက်စတိုင်း တက်ကြွလှုပ်ရှားသူ Mohsen Mahdawi အမေရိကန်တရားရုံးသို့ ပြန်လည်ရောက်ရှိ",
+   "summary_my": "ኮလံဘಿಯಾ တက္ကសိုလ် ကျောင်းသား Mahdawi သည် Trump အစိုးရလက်ထက်တွင် ပြည်နှင်ဒဏ်ပေးခြင်းကို ခုခံတွန်းလှန်နေစဉ် အမေရိကန် ဒုတိယတရားရုံးချုပ်တွင် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
+   "published": "2026-12-16T00:55:37Z"
+  },
+  {
+   "id": "a-fc8a91e2567e36",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Timothy Busfield Faces Renewed Charges in Child Sex Abuse Case",
+   "title_my": "Timothy Busfield တွင် ကလေးသူငယ် လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားမှု အမှုဖြင့် ထပ်မံစွဲချက်တင်ခံရ",
+   "summary_my": "နယူးမက္ซิโก တရားလိုရှေ့နေများသည် တရားသူကြီးက အမှုကို ပယ်ချခဲ့ပြီး နှစ်လအကြာတွင် Timothy Busfield အပေါ် ကလေးသူငယ် လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားမှု အမှုကို ပြန်လည်စွဲဆိုခဲ့သည်။ Busfield တွင် အသက်မပြည့်သေးသူနှင့် လိင်ပိုင်းဆိုင်ရာ ထိတွေ့မှုလေးကြိမ်အပါအဝင် စွဲချက်ငါးခုဖြင့် တရားစွဲဆိုခံထားရသည်။",
+   "url": "https://variety.com/2026/tv/news/timothy-busfield-sex-abuse-case-refiled-1236976160/",
+   "published": "2026-12-16T00:44:08Z"
+  },
+  {
+   "id": "a-b9afa9cfcba1d5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Former Spanish interior minister sentenced to 12 years in corruption case",
+   "title_my": "စပိန် ပြည်ထဲရေးဝန်ကြီးဟောင်း အကျင့်ပျรုစားမှုအမှုဖြင့် ထောင်ဒဏ် ၁၂ နှစ် ချမှတ်ခံရ",
+   "summary_my": "Jorge Fernandez Diaz နှင့် ၎င်း၏ ဒုတိယဝန်ကြီးတို့သည် இரုချက်များကို ပေါက်ကြားစေမှု၊ ဖုံးကွယ်မှုနှင့် ပြည်သူ့ရန်ပုံငွေများကို အလွဲသုံးစားလုပ်မှုတို့ဖြင့် အပြစ်ရှိကြောင်း ဆုံးဖြတ်ခံခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
+   "published": "2026-12-16T00:32:03Z"
+  },
+  {
+   "id": "a-54cc80fcf1b607",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+   "title_my": "သက်ရောက်မှု ဖန်တီးခြင်း: Johnson မှ 2026 ဆောင်းဦးရာသီ Intern များနှင့် နည်းပြများကို အသိအမှတ်ပြု",
+   "summary_my": "NASA ၏ STEM Engagement ရုံးမှတစ်ဆင့် Intern များသည် အေဂျင်စီ၏ ပရောဂျက်များတွင် ပါဝင်ကူညီကြပြီး နည်းပညာဆိုင်ရာ ကျွမ်းကျင်မှုများကို သင်ယူကြသည်။ JSC Intern Impact Award နှင့် Inspiring Mentor Award တို့က ထူးချွန်သော Intern များနှင့် နည်းပြများကို အသိအမှတ်ပြုသည်။",
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+   "published": "2026-12-16T00:30:35Z"
+  },
   {
    "id": "a-b258456c244207",
    "source": "TechCrunch",
@@ -2950,56 +3000,6 @@
    "summary_my": "JK Dobbins, Bhyashul Tuten နှင့် Jakobi Meyersတို့၏တို့ချ်ဒေါင်းများကြောင့် Jacksonville Jaguars အသင်းက Pittsburgh Steelers အသင်းကို ၂၇-၉ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး AFC South ချန်ပီယံဆုနှင့် နီးစပ်လာခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/american-football/videos/cwdr18ymmpv6o",
    "published": "2026-12-15T11:58:30Z"
-  },
-  {
-   "id": "a-729afdf718e1ee",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Photographer tells stories of children’s realities in Gaza",
-   "title_my": "ဂါဇာရှိ ကလေးငယ်များ၏ လက်တွေ့ဘဝများကို ဓာတ်ပုံဆရာက ပြောပြ",
-   "summary_my": "ဂါဇာရှိ ဓာတ်ပုံဆရာတစ်ဦးသည် အိုးအိမ်စွန့်ခွာထွက်ပြေးနေရသော ပါလက်စတိုင်းကလေးငယ်များ၏ လက်တွေ့ဘဝများ၊ အზနာများနှင့် ဆန္ဒများကို မှတ်တမ်းတင်ထားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss",
-   "published": "2026-12-15T11:58:16Z"
-  },
-  {
-   "id": "a-39a9b602c638f3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Is the EU able to survive Europe’s rising far-right tide?",
-   "title_my": "ဥရောပတွင် မြင့်တက်လာနေသော အစွန်းရောက်လက်ယာဝါဒီလှိုင်းကို EU ခံနိုင်ရည်ရှိပါ့မည်လား",
-   "summary_my": "အလယ်အလတ်လက်ယာဝါဒီ နိုင်ငံရေးပါတီများသည် အစွန်းရောက်လက်ယာဝါဒီပါတီများနှင့် ပူးပေါင်းဆောင်ရွက်လာကြရာ စိုးရိမ်စရာဖြစ်လာနေသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/15/is-the-eu-able-to-survive-europes-rising-far-right-tide?traffic_source=rss",
-   "published": "2026-12-15T11:57:48Z"
-  },
-  {
-   "id": "a-9b6c8d17bbe8d5",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "The revamped Women’s Players’ Cup is about to enter the knockout stage – have the changes worked?",
-   "title_my": "ပုံစံသစ်ပြောင်းထားသော Women's Players’ Cup သည် ရှုံးထွက်အဆင့်သို့ ရောက်ရှိတော့မည် - ပြုပြင်ပြောင်းလဲမှုများ အောင်မြင်ပါသလား",
-   "summary_my": "ပုံစံအသစ်ဖြင့် ကျင်းပနေသည့် Subway Players’ Cup ၏ လိဂ်အဆင့်နောက်ဆုံးပွဲများကို ဗုဒ္ဓဟူးနေ့တွင် ယှဉ်ပြိုင်ကစားမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/15/womens-players-cup-knockout-stage-have-the-changes-worked",
-   "published": "2026-12-15T11:51:54Z"
-  },
-  {
-   "id": "a-04f4d6cf231fb2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man found guilty of murdering friend whose body was found in freezer",
-   "title_my": "ရေခဲသေတ္တာထဲတွင် အလောင်းတွေ့ရှိခဲ့ရသည့် သူငယ်ချင်းဖြစ်သူကို သတ်ဖြတ်မှုဖြင့် အမျိုးသားတစ်ဦး အပြစ်ရှိကြောင်း ထင်ရှား",
-   "summary_my": "သူငယ်ချင်းဖြစ်သူကို သတ်ဖြတ်ပြီး ရေခဲသေတ္တာထဲတွင် အလောင်းဖွက်ထားခဲ့သည့် အမျိုးသားတစ်ဦးကို အပြစ်ရှိကြောင်း ဆုံးဖြတ်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5742ykn02vro",
-   "published": "2026-12-15T11:49:57Z"
-  },
-  {
-   "id": "a-2db910fce58ff6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump and Xi set to meet for fourth time this year: Is a deal any closer?",
-   "title_my": "ထရမ့်နှင့် ရှီကျင့်ဖျင်တို့ ယခုနှစ်အတွင်း စတုတ္ထအကြိမ်မြောက် တွေ့ဆုံမည် - သဘောတူညီချက် ရရှိနိုင်ခြေရှိပါသလား",
-   "summary_my": "ပုံမှန်တွေ့ဆုံမှုများက ကုန်သွယ်ရေးစစ်ပွဲကို ထိန်းသိမ်းထားနိုင်သော်လည်း နောက်ကွယ်မှ အငြင်းပွားမှုများမှာမူ ပြေလည်ရန် နီးစပ်ခြင်း မရှိသေးကြောင်း လေ့လာသူများက ပြောသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
-   "published": "2026-12-15T11:48:47Z"
   }
  ]
 }
