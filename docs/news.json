@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-17T06:32:19Z",
+ "updated": "2026-12-17T06:57:00Z",
  "articles": [
+  {
+   "id": "a-8e6e151e05840a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Nigeria hit by nationwide blackout after power grid collapse",
+   "title_my": "လျှပ်စစ်ဓာတ်အားလိုင်း ပြိုကျမှုကြောင့် နိုင်ဂျီးရီးယားတစ်နိုင်ငံလုံး မီးပြတ်တောက်",
+   "summary_my": "နိုင်ဂျီးရီးယားဓာတ်အားလိုင်း ပြိုကျမှုသည် နိုင်ငံ၏ လျှပ်စစ်ကဏ္ဍတွင် ကြာရှည်စွာ ဖြစ်ပွားနေသော စိန်ခေါ်မှုများကို ပေါ်လွင်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
+   "published": "2026-12-17T06:54:24Z"
+  },
+  {
+   "id": "a-0a28bbe769d246",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pre-schooler tempts fate with 100 kilogram pet python",
+   "title_my": "ကီလိုဂရမ် ၁၀၀ ရှိသော အိမ်မွေးစပါးကြီးနှင့် ရင်ဆိုင်ခဲ့သည့် မူကြိုအရွယ် ကလေးငယ်",
+   "summary_my": "အဘိုဟု အမည်ပေးထားသည့် ခြောက်မီတာရှည်သော စပါးကြီးသည် အင်ဒိုနီးရှားရှိ ရွာတစ်ရွာတွင် လူစိတ်ဝင်စားစရာ ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss",
+   "published": "2026-12-17T06:43:21Z"
+  },
+  {
+   "id": "a-80a71732e6e677",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Asian stock markets climb amid renewed faith in AI boom",
+   "title_my": "AI လုပ်ငန်း တိုးတက်မှုအပေါ် ယုံကြည်မှု ပြန်လည်ဝင်လာခြင်းကြောင့် အာရှစတော့ဈေးကွက်များ မြင့်တက်",
+   "summary_my": "ဝေါလ်စตรีတ်၏ အမြတ်ငွေများကို အာရှဈေးကွက်များက လိုက်ပါလာခြင်းကြောင့် ထိုင်ဝမ်က ဦးဆောင်နေသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
+   "published": "2026-12-17T06:40:48Z"
+  },
+  {
+   "id": "a-e0eda039b34811",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Justin Trudeau Opens Up About Katy Perry and Dating Later in Life: ‘It’s Liberating and Validating’",
+   "title_my": "ကေတီပယ်ရီနှင့် အချစ်ရေးအကြောင်း ဖွင့်ဟပြောကြားလိုက်သော ဂျပ်စတင် ထရူဒို",
+   "summary_my": "ကနေဒါဝန်ကြီးချုပ်ဟောင်းက သူနှင့် ပော့ပ်စတားတို့သည် သူမ၏ Lifetimes Tour တွင် မတွေ့ဆုံမီ ရက်ပေါင်းများစွာ စာတိုပေးပို့ခဲ့ကြသည်ဟု ဆိုသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/justin-trudeau-katy-perry-dating-1235677915/",
+   "published": "2026-12-17T06:39:24Z"
+  },
+  {
+   "id": "a-460b6b44427278",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Adivi Sesh’s Agent Gopi Look in Spy Sequel ‘G2’ Unveiled by Emraan Hashmi, Wamiqa Gabbi",
+   "title_my": "စပိုင်ဇာတ်ကား G2 ပါ Adivi Sesh ၏ ပုံစံသစ်ကို ထုတ်ဖော်ပြသ",
+   "summary_my": "ဘောလီဝုဒ်စတား အမ်ရန် ဟာရှမီနှင့် သရုပ်ဆောင် ဝါမီကာ ဂါဘီတို့သည် Adivi Sesh ၏ မွေးနေ့အထိမ်းအမှတ်အဖြစ် ၎င်း၏ ပုံစံသစ် ပိုစတာကို ထုတ်ဖော်ပြသခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/adivi-sesh-g2-spy-poster-emraan-hashmi-wamiqa-gabbi-1236977674/",
+   "published": "2026-12-17T06:39:07Z"
+  },
+  {
+   "id": "a-63cc469653506a",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "'Life saver' soft play centres close as costs rise",
+   "title_my": "ကုန်ကျစရိတ်များ မြင့်တက်လာခြင်းကြောင့် ကလေးကစားကွင်းများ ပိတ်သိမ်း",
+   "summary_my": "Taunton နှင့် Cheddar ရှိ စင်တာနှစ်ခုသည် ကျသင့်ငွေ အလွန်မြင့်မားနေကြောင်း ၎င်းတို့၏ ပိုင်ရှင်များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmn0d6pd279po",
+   "published": "2026-12-17T06:31:34Z"
+  },
+  {
+   "id": "a-fd1468e9a3febd",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "title_my": "ကျွန်ုပ်သည် မည်သူနည်း နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
+   "summary_my": "ယနေ့၏ အမေးအဖြေများနှင့် ဦးနှောက်စမ်းသပ်မှုများဖြင့် သင်၏ အသိပညာကို စမ်းသပ်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo",
+   "published": "2026-12-17T06:28:04Z"
+  },
+  {
+   "id": "a-270909b39f2f81",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Tunisia is in revolt again, but this time it is different",
+   "title_my": "တူနီးရှားတွင် အစိုးရကို ဆန့်ကျင်မှုများ እንደገናဖြစ်ပွားသော်လည်း ယခုတစ်ကြိမ်တွင်မူ ကွာခြားချက်ရှိ",
+   "summary_my": "တော်လှန်ရေးအပြီး ၁၆ နှစ်အကြာတွင် တူနီးရှားနိုင်ငံသားများသည် မတရားမှုများကို ဆက်လက်ရင်ဆိုင်နေရသော်လည်း နိုင်ငံရေးသမားများကို ယုံကြည်မှု မရှိတော့ပေ။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
+   "published": "2026-12-17T06:25:33Z"
+  },
+  {
+   "id": "a-38a24f3c70be73",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+   "title_my": "ခริสต์มาสပါတီကို ရွှေ့ခဲ့ရတဲ့ ဖ্লিಟ್ဝုဒ်အသင်း အီဗာတန်ကို အနိုင်ယူဖို့ ပစ်မှတ်ထားနေ",
+   "summary_my": "ဖ্লিಟ್ဝုဒ်အသင်းသည် ကာရာဘောင်ဖလား ကွာတားဖိုင်နယ်သို့ တစ်ကြိမ်မျှ ရောက်ဖူးခြင်း မရှိသေးပါ။",
+   "url": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o",
+   "published": "2026-12-17T06:24:11Z"
+  },
   {
    "id": "a-f28139b4b50c26",
    "source": "BBC Business",
@@ -10,6 +100,16 @@
    "summary_my": "အိန္ဒိယနှင့် ဥရောပသမဂ္ဂတို့သည် စျေးကွက်များကို ဖွင့်လှစ်ပေးပြီး ဆက်ဆံရေးအသစ်ဖော်ဆောင်မည့် သမိုင်းဝင်ကုန်သွယ်ရေးသဘောတူညီချက်ကို လက်မှတ်ရေးထိုးခဲ့ကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
    "published": "2026-12-17T06:22:05Z"
+  },
+  {
+   "id": "a-463a0800db57c5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "I've always been called slow & now I know why - Joyce",
+   "title_my": "ငါ့ကို အမြဲတမ်း နှေးကွေးတယ်လို့ ခေါ်ကြပြီး အခု အဲဒါ ဘာကြောင့်လဲဆိုတာ ငါသိပြီ - ဂျွိုင်းစ်",
+   "summary_my": "ဂျိုးဂျွိုင်းစ်က အာရုံကြော မူမမှန်မှု ရောဂါရှာဖွေတွေ့ရှိချက်က ခက်ခဲတဲ့ဘဝကို နှစ် ၄၀ ကြာ ဖြတ်သန်းလာခဲ့ရပြီးနောက် သူ၏ အမြင်များကို ဘယ်လိုပြောင်းလဲစေခဲ့ကြောင်း ဖော်ပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno",
+   "published": "2026-12-17T06:20:18Z"
   },
   {
    "id": "a-26c588d4c9cd9d",
@@ -2900,106 +3000,6 @@
    "summary_my": "Million Dollar Nannies အစီအစဉ်ကို ထိုင်းနိုင်ငံ၊ ဖူးခက်တွင် ရိုက်ကူးမည့် ဒုတိယရာသီအတွက် သက်တမ်းတိုးလိုက်သည်။ ပထမရာသီကို 2025 ခုနှစ် ဇွန်လတွင် စတင်ပြသခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/tv-news-roundup-dec-14-2026-1236975383/",
    "published": "2026-12-16T15:23:59Z"
-  },
-  {
-   "id": "a-9cc3ca3b63a20c",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Prince William gets royal with it as Aston Villa’s financial woes test his patience",
-   "title_my": "Aston Villa ၏ ငွေကြေးဆိုင်ရာ အခက်အခဲများကြောင့် မင်းသား William စိတ်ရှုပ်ထွေးနေ",
-   "summary_my": "ဗြိတိန်တော်ဝင်မိသားစုဝင်များသည် နိုင်ငံရေးနှင့် စီးပွားရေးဆိုင်ရာ အငြင်းပွားမှုများတွင် ပါဝင်ပတ်သက်ခြင်းမရှိဘဲ ကြားနေရန် မျှော်လင့်ခံထားရသော်လည်း ယခင်ကတည်းက အငြင်းပွားဖွယ်ရာ ကိစ္စရပ်များတွင် ပါဝင်ပတ်သက်မှုများ ရှိခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/16/prince-william-aston-villa-football-daily-newsletter",
-   "published": "2026-12-16T15:19:21Z"
-  },
-  {
-   "id": "a-0649c020686fd4",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Lincoln Lawyer’ Sets Fifth and Final Season Release Date at Netflix",
-   "title_my": "Lincoln Lawyer ၏ နောက်ဆုံးရာသီဖြစ်သည့် ပဉ္စမမြောက်ရာသီကို Netflix တွင် ပြသမည်",
-   "summary_my": "Lincoln Lawyer ဇာတ်လမ်းတွဲ၏ နောက်ဆုံးရာသီဖြစ်သည့် ပဉ္စမမြောက်ရာသီကို 2027 ခုနှစ် ဖေဖော်ဝါရီလ 11 ရက်နေ့တွင် စတင်ပြသမည်ဖြစ်သည်။ အပိုင်း 10 ပိုင်းပါဝင်မည့် ဤရာသီကို Michael Connelly ၏ Resurrection Walk စာအုပ်ကို အခြေခံ၍ ရိုက်ကူးထားသည်။",
-   "url": "https://variety.com/2026/tv/news/lincoln-lawyer-final-season-5-release-date-netflix-1236976547/",
-   "published": "2026-12-16T15:15:42Z"
-  },
-  {
-   "id": "a-af71ec68c4a26b",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Orange Collective has a new playbook for AI-native venture capital",
-   "title_my": "Orange Collective မှ AI နည်းပညာအခြေပြု ရင်းနှီးမြှုပ်နှံမှုအတွက် ရန်ပုံငွေသစ် ရှာဖွေ",
-   "summary_my": "အဆိုပါကုမ္ပဏီသည် AI နည်းပညာကို အသုံးပြု၍ သုတေသနပြုခြင်းနှင့် စောစီးစွာ ရင်းနှီးမြှုပ်နှံခြင်းများအတွက် ဒေါ်လာ 56 သန်းရှိသည့် ရန်ပုံငွေသစ်ကို ရရှိထားသည်။",
-   "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-   "published": "2026-12-16T15:15:05Z"
-  },
-  {
-   "id": "a-e6308341fbcad1",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Dunesday’ Frenzy: ‘Avengers: Doomsday’ and ‘Dune 3’ Have Fans Flying Cross Country for Double Features as Fear of Spoilers Drives Demand",
-   "title_my": "‘Dunesday’ အဖျားခတ်မှု - Avengers: Doomsday နှင့် Dune 3 ရုပ်ရှင်နှစ်ကားကို တစ်ပြိုင်နက်ကြည့်ရှုရန် ပရိသတ်များ ခရီးဝေးသွားရောက်",
-   "summary_my": "ဇာတ်လမ်းအကြောင်းအရာ ပေါက်ကြားမည်ကို စိုးရိမ်သဖြင့် နယူးယောက်မြို့သား အသက် 25 နှစ်အရွယ် Josh Sanchez သည် နံနက် 6 နာရီတွင် Dune: Part Three ရုပ်ရှင်ကို ကြည့်ရှုရန် စီစဉ်ထားသည်။ ထိုရုပ်ရှင်ပြီးနောက် နောက်ထပ်ရုပ်ရှင်တစ်ခုကို ဆက်လက်ကြည့်ရှုရန် သူခရီးဆက်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/box-office/dunesday-fans-theaters-avengers-doomsday-dune-3-1236974476/",
-   "published": "2026-12-16T15:15:00Z"
-  },
-  {
-   "id": "a-04eaf1bdfd0b15",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-   "title_my": "ချစ်ပ်ပြားကိစ္စတွင် ပူးပေါင်းဆောင်ရွက်ရန် ဒေါ်နယ်ထရမ့်နှင့် ရှီကျင့်ဖျင် သဘောတူညီခဲ့ကြောင်း တရုတ်နိုင်ငံ ပြောကြား",
-   "summary_my": "Nvidia အရှုပ်တော်ပုံနှင့် ပတ်သက်၍ စိုးရိမ်မှုများရှိနေသော်လည်း အမေရိကန်သမ္မတက ဆီမီးကွန်ဒတ်တာများ ပိုမိုတင်ပို့ရန် ကမ်းလှမ်းခဲ့သည်။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-   "published": "2026-12-16T15:14:56Z"
-  },
-  {
-   "id": "a-a16eaa8ece8bda",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-   "title_my": "The Legend of Zelda: Ocarina of Time remake ဂိမ်းကို 10 ရာခိုင်နှုန်း လျှော့စျေးပေး",
-   "summary_my": "Nintendo ၏ ဤဂိမ်းသည် အားလပ်ရက်ကာလအတွင်း လူကြိုက်အများဆုံး လက်ဆောင်တစ်ခုဖြစ်လာနိုင်ပြီး Amazon တွင် Costco ၏ အဖွဲ့ဝင်စျေးနှုန်းအတိုင်း လျှော့စျေးရရှိနေသည်။",
-   "url": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
-   "published": "2026-12-16T15:09:30Z"
-  },
-  {
-   "id": "a-0f6646168444b5",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Formula 2 champion Dunne moves to IndyCar for 2027",
-   "title_my": "Formula 2 ချန်ပီယံ Dunne သည် 2027 ခုနှစ်တွင် IndyCar သို့ ပြောင်းရွှေ့မည်",
-   "summary_my": "Formula 2 ချန်ပီယံ Alex Dunne သည် Dale Coyne Racing အသင်းနှင့် စာချုပ်ချုပ်ဆိုပြီးနောက် 2027 ခုနှစ်တွင် အမေရိကန်နိုင်ငံ၏ IndyCar ပြိုင်ပွဲသို့ ပြောင်းရွှေ့ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/motorsport/articles/cq9vwxgyvgrwo",
-   "published": "2026-12-16T15:08:21Z"
-  },
-  {
-   "id": "a-d445aea64f2c38",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Doechii blames record label for uncleared Gotye sample amid $10m lawsuit",
-   "title_my": "ဒေါ်လာ 10 သန်းတန် တရားစွဲဆိုမှုတွင် Gotye ၏ သီချင်းနမူနာကို ခွင့်ပြုချက်မယူဘဲ အသုံးပြုမှုအတွက် Doechii က တေးသံသွင်းကုမ္ပဏီကို အပြစ်တင်",
-   "summary_my": "Doechii ၏ Anxiety သီချင်းတွင် Gotye ၏ Somebody That I Used to Know သီချင်းကို ခွင့်ပြုချက်မယူဘဲ အသုံးပြုခဲ့ခြင်းအတွက် တေးသံသွင်းကုမ္ပဏီကသာ တာဝန်ရှိကြောင်း အဆိုတော်က ပြောကြားခဲ့သည်။ Gotye ကမူ အဆိုပါသီချင်းအတွက် တစ်ပြားတစ်ချပ်မျှ မရရှိခဲ့ကြောင်း တရားစွဲဆိုထားသည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
-   "published": "2026-12-16T15:06:23Z"
-  },
-  {
-   "id": "a-fc8095f3b9b257",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Five sports added to Ahmedabad Commonwealth Games",
-   "title_my": "အာမက်ဒါဘတ် Commonwealth အားကစားပြိုင်ပွဲတွင် အားကစားနည်း 5 ခု ထပ်တိုး",
-   "summary_my": "မြားပစ်၊ ကြက်တောင်၊ သေနတ်ပစ်၊ စကွက်ရှ်နှင့် နပန်းအားကစားနည်းများကို 2030 Commonwealth ပြိုင်ပွဲတွင် ထည့်သွင်းရန် အတည်ပြုလိုက်ပြီး ပြိုင်ပွဲဝင်အားကစားနည်း အပြည့်အစုံကို လာမည့်နှစ်တွင် ကြေညာမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/cwrkgy517xj4o",
-   "published": "2026-12-16T15:05:52Z"
-  },
-  {
-   "id": "a-4297eb1b6dadf5",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "The lion, the witch and the Woodbine: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
-   "title_my": "Meryl Streep ၏ Aslan အသံသည် အဘယ်ကြောင့် ထူးဆန်းနေရသနည်း",
-   "summary_my": "Greta Gerwig ၏ The Magician’s Nephew ရုပ်ရှင်တွင် Meryl Streep က Aslan အဖြစ် ပါဝင်သရုပ်ဆောင်ထားသော်လည်း ရုပ်ရှင်နမူနာထွက်လာချိန်တွင် ပရိသတ်များကြား ဝေဖန်မှုများရှိနေသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
-   "published": "2026-12-16T15:05:22Z"
   }
  ]
 }
