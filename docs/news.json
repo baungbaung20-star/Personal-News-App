@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:09:59Z",
+ "updated": "2026-12-17T14:36:58Z",
  "articles": [
   {
    "id": "a-304534d9a215fb",
@@ -42,6 +42,16 @@
    "published": "2026-12-17T14:00:00Z"
   },
   {
+   "id": "a-ced7ace1ba4820",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "GTA VI has made me obsessed with virtual photography",
+   "title_my": "GTA VI ကြောင့် ကျွန်ုပ် ဗာကျူးဝယ် ဓာတ်ပုံရိုက်ခြင်းကို စွဲလမ်းသွားခဲ့သည်",
+   "summary_my": "Grand Theft Auto VI သည် ကစားသမားများ အသစ်အသစ်သော အရာများကို ဆက်လက်ဖော်ထုတ်နေသည့် လက်ရှိခေတ်ရေစီးကြောင်း၏ သဲပြင်အောက်မှ ပေါ်ထွက်လာသော ကျောက်တိုင်ကြီးတစ်ခုနှင့် တူပါသည်။ လူတိုင်းသည် မတူညီသော ဂိမ်းတစ်ခုစီကို ကစားနေကြသည်ဟု ရေပန်းစားသော ပြောဆိုမှုတစ်ခု ရှိပြီး အချို့မှာ ငှက်ကြည့်သူများ၊ အချို့မှာ ဓားပြတိုက်မှု စီစဉ်သူများ သို့မဟုတ် John Wick လို ကျွမ်းကျင်သော လူသတ်သမားများ ဖြစ်ကြသည်။",
+   "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
+   "published": "2026-12-17T14:00:00Z"
+  },
+  {
    "id": "a-ad1c3c418fe4c3",
    "source": "BBC News",
    "category": "world",
@@ -50,6 +60,16 @@
    "summary_my": "သူသည် ယူကေနိုင်ငံ၏ ထိပ်တန်းဂီတပွဲ စီစဉ်သူတစ်ဦးဖြစ်ပြီး The Rolling Stones နှင့် Led Zeppelin တို့နှင့်လည်း လက်တွဲလုပ်ကိုင်ခဲ့ဖူးသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o",
    "published": "2026-12-17T13:59:53Z"
+  },
+  {
+   "id": "a-6670dfcf8af074",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
+   "title_my": "Live Aid နှင့် အဓိကပွဲကြီး ရာပေါင်းများစွာ၏ နောက်ကွယ်မှ ဂီတပွဲစီစဉ်သူ Harvey Goldsmith အသက် 80 အရွယ်တွင် ကွယ်လွန်",
+   "summary_my": "Live Aid ကဲ့သို့သော ပွဲကြီးများကို စီစဉ်ခဲ့သူ ဗြိတိန် ဂီတပွဲစီစဉ်သူ Harvey Goldsmith သည် ခဏတာ မကျန်းမမာဖြစ်ပြီးနောက် အသက် 80 အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။ ထုတ်ပြန်ချက်တစ်ခုတွင် ဤသတင်းသည် သူ၏ မိသားစုနှင့် သူငယ်ချင်းများအတွက် အလွန်တုန်လှုပ်ဖွယ်ရာ ဖြစ်ကြောင်းနှင့် အနာဂတ်ဂီတလောကကို ပုံဖော်ရာတွင် ကူညီခဲ့သည့် ခေတ်တစ်ခေတ်၏ နောက်ဆုံး လူကြီးမင်းတစ်ဦးအဖြစ် ဂုဏ်ပြုဖော်ပြထားသည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
+   "published": "2026-12-17T13:58:14Z"
   },
   {
    "id": "a-7619a5c6999f0f",
@@ -120,6 +140,16 @@
    "summary_my": "လွန်ခဲ့သည့် လအနည်းငယ်အတွင်း Citibank, Bank of America နှင့် JPMorgan Chase အပါအဝင် ငွေကြေးအؤسအဖွဲ့အစည်းများသည် သုံးစွဲသူများအား သတိပေးချက်များ ထုတ်ပြန်ခဲ့ကြသည်။ သုံးစွဲသူများအနေဖြင့် AI အေးဂျင့်များကို မိမိတို့၏ အကောင့်များကို ဝင်ရောက်ခွင့်ပြုပါက အဖွဲ့အစည်းများဘက်မှ တာဝန်ယူမည်မဟုတ်ကြောင်း ပြောကြားထားသည်။",
    "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
    "published": "2026-12-17T13:30:00Z"
+  },
+  {
+   "id": "a-5fa76d9749eedb",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+   "title_my": "အခြေချနေထိုင်သူများအတွက် အိမ်ခြေ 3,000 ဆောက်လုပ်မည့် အစီအစဉ်ကို ရှေ့ဆက်သည့် အစ္စရေး အစိုးရသစ် ပြစ်တင်ရှုတ်ချခံရ",
+   "summary_my": "အစိုးရသည် အခြေချနေထိုင်မှုများကို ခိုင်မာအောင် လုပ်ဆောင်ရန် သန္နိဋ္ဌာန်ချထားသည်ဟု ပြောကြားခဲ့သည့် အစ္စရေး ကာကွယ်ရေးဝန်ကြီးသစ်ကို ပါလက်စတိုင်းများနှင့် အစ္စရေး ငြိမ်းချမ်းရေးအဖွဲ့များက ဝေဖန်ပြစ်တင်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o",
+   "published": "2026-12-17T13:27:38Z"
   },
   {
    "id": "a-a1a60620268e8a",
@@ -320,6 +350,26 @@
    "summary_my": "အမျိုးသားလုံခြုံရေးအတွက်နှင့် တရုတ်နိုင်ငံ၏ တရားမျှတမှုမရှိသော စီးပွားရေးလုပ်ကိုင်မှုများမှ အမေရိကန်ဈေးကွက်ကို ကာကွယ်ရန် ဤပိတ်ပင်တားဆီးမှု လိုအပ်ကြောင်း ဥပဒေပြုအမတ်များနှင့် မော်တော်ကားလုပ်ငန်း အမှုဆောင်များက ပြောကြားခဲ့သည်။",
    "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
    "published": "2026-12-17T12:49:07Z"
+  },
+  {
+   "id": "a-2a6834f187d7fa",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Ten years of VAR in football: which decisions angered or delighted you?",
+   "title_my": "ဘောလုံးလောကတွင် VAR 10 နှစ်ပြည့် - မည်သည့် ဆုံးဖြတ်ချက်များက သင့်ကို ဒေါသထွက်စေ သို့မဟုတ် ဝမ်းမြောက်စေခဲ့သနည်း",
+   "summary_my": "ဗီဒီယို နည်းပညာဖြစ်သော VAR ကို 2016 ခုနှစ်တွင် စတင် အသုံးပြုခဲ့ပြီး ဘောလုံးပရိသတ်များ ပထမဆုံး အကြိမ် ကြုံတွေ့ခဲ့ရသည်။ လွန်ခဲ့သည့် ဆယ်စုနှစ်အတွင်း ဤနည်းပညာကို ဖီဖာပြိုင်ပွဲများတွင် စတင်အသုံးပြုခဲ့ပြီး ဆုံးဖြတ်ချက်များစွာကို ပြောင်းလဲပေးနိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/17/ten-years-var-football-decisions-video-technology",
+   "published": "2026-12-17T12:45:44Z"
+  },
+  {
+   "id": "a-51d03985e7e21c",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "CPS releases new guidance on gangs and drill music to prevent racial bias in trials",
+   "title_my": "တရားခွင်များတွင် လူမျိုးရေး ဘက်လိုက်မှုများကို ကာကွယ်ရန် CPS က ဂိုဏ်းများနှင့် drill ဂီတဆိုင်ရာ လမ်းညွှန်ချက်သစ် ထုတ်ပြန်",
+   "summary_my": "လူမည်းလူငယ်များသည် အစွဲအလမ်းနှင့် စတီရီယိုရိုက် စွပ်စွဲမှုများကြောင့် မတရားခံရမည်ကို စိုးရိမ်သဖြင့် ရာဇဝတ်မှုဆိုင်ရာ တရားလိုရှေ့နေများက ဂိုဏ်းများနှင့် drill ဂီတကို ကိုင်တွယ်ဖြေရှင်းပုံ ပြောင်းလဲမှုများကို ကြေညာခဲ့သည်။ ကြာသပတေးနေ့ ထုတ်ပြန်ချက်တွင် drill ဂီတနှင့် ဂိုဏ်းများ သတ်မှတ်ပုံဆိုင်ရာ လမ်းညွှန်ချက်သစ် နှစ်ခုသည် ဖြစ်နိုင်ခြေရှိသော ဘက်လိုက်မှုများကို ဖြေရှင်းပေးမည်ဟု ဆိုသည်။",
+   "url": "https://www.theguardian.com/law/2026/dec/17/cps-new-guidance-gangs-drill-music-prevent-racial-bias",
+   "published": "2026-12-17T12:42:08Z"
   },
   {
    "id": "a-1aa3391dce0eb0",
@@ -2382,6 +2432,16 @@
    "published": "2026-12-16T23:52:44Z"
   },
   {
+   "id": "a-5955826445c228",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "title_my": "Pirro က Trump ၏ ဘဏ်အကောင့် ပိတ်ပစ်မှုအတွက် JPMorgan Chase နှင့် Capital One တို့ကို ပြစ်တင်ဝေဖန်သော်လည်း ဥပဒေချိုးဖောက်ခြင်းမရှိဟု ဆို",
+   "summary_my": "အမေရိကန် ရှေ့နေ Jeanine Pirro က JPMorgan Chase နှင့် Capital One တို့အား နိုင်ငံရေးနှင့် ဘာသာရေး ယုံကြည်ချက်များကြောင့် Trump နှင့် အခြား ဝယ်ယူသူများ၏ ဘဏ်ဝန်ဆောင်မှုများကို ပိတ်ပင်ခဲ့သည်ဟု စွပ်စွဲခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "published": "2026-12-16T23:48:39Z"
+  },
+  {
    "id": "a-bf28da01278bcf",
    "source": "The Guardian",
    "category": "sport",
@@ -2940,66 +3000,6 @@
    "summary_my": "မကြာသေးမီက မိတ်ဆက်ခဲ့သော Amazon ၏ Alexa Photo Frame ၏ အသုံးဝင်ဆုံး အင်္ဂါရပ်တစ်ခုကို Amazon Photos မိုဘိုင်းအက်ပ်သို့ ထည့်သွင်းတော့မည် ဖြစ်သည်။ ထောင်ပေါင်းများစွာသော ဓာတ်ပုံများကို ကိုယ်တိုင် ရှာဖွေနေစရာ မလိုဘဲ သီးသန့် ဓာတ်ပုံများကို ရှာဖွေပေးရန် စမတ်လက်ထောက် Alexa အား ခိုင်းစေနိုင်မည် ဖြစ်သည်။",
    "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
    "published": "2026-12-16T20:06:29Z"
-  },
-  {
-   "id": "a-645bc4b778b429",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-   "title_my": "ဂါဇာနှင့် ဝက်စ်ဘန့်ခ်အရေး အစ္စရေးသမ္မတနှင့် ဖုန်းဆက်သွယ်ရာတွင် ပုပ်ရဟန်းမင်းကြီး လီယို စိုးရိမ်ကြောင်း ပြောကြား",
-   "summary_my": "ပုပ်ရဟန်းမင်းကြီးသည် သမ္မတ Herzog အား သံတမန်ရေးရာ တွေ့ဆုံဆွေးနွေးမှုများ ပြန်လည်စတင်ရန်နှင့် 'တရားမျှတပြီး ရေရှည်တည်တံ့သော ငြိမ်းချမ်းရေး' ရရှိရန် ကြိုးပမ်းဆောင်ရွက်သွားရန် တိုက်တွန်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
-   "published": "2026-12-16T20:04:59Z"
-  },
-  {
-   "id": "a-99d7cadab43a45",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘I’m Still Here’ Star Selton Mello to Direct ‘El Tiempo de las Cosas,’ Starring Alongside ‘Puan’ Co-Director Maria Alché (EXCLUSIVE)",
-   "title_my": "'I'm Still Here' ဇာတ်ကားမှ မင်းသား Selton Mello က 'El Tiempo de las Cosas' ဇာတ်ကားကို ဒါရိုက်တာအဖြစ် ရိုက်ကူးမည်ဖြစ်ပြီး 'Puan' တွဲဖက်ဒါရိုက်တာ Maria Alché နှင့်အတူ ပါဝင်သရုပ်ဆောင်မည်",
-   "summary_my": "Walter Salles ၏ အော်စကာဆုရ \"I'm Still Here\" ဇာတ်ကားတွင် ပါဝင်ခဲ့သူ ဘရာဇီး နာမည်ကျော် မင်းသား Selton Mello သည် ၎င်း၏ 4 ကားမြောက် ရုပ်ရှင်ဇာတ်ကားကြီး \"El Tiempo de las Cosas\" ကို ဒါရိုက်တာအဖြစ် ရိုက်ကူးတော့မည်ဖြစ်သည်။ ဤဇာတ်ကားကို ဗျူနိုအေးရိစ်မြို့၌ လုံးဝရိုက်ကူးမည်ဖြစ်ပြီး အာဂျင်တီးနား သရုပ်ဆောင်နှင့် ဒါရိုက်တာ Maria Alché နှင့်အတူ ပါဝင်သရုပ်ဆောင်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/im-still-here-selton-mello-tiempo-de-las-cosas-maria-alche-1236976573/",
-   "published": "2026-12-16T20:02:13Z"
-  },
-  {
-   "id": "a-182884e33d60b0",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Intercontinental Cup masks real game played by football’s powerbrokers in Doha | Nick Ames",
-   "title_my": "Intercontinental Cup သည် ဒိုဟာရှိ ဘောလုံးလောက၏ ဩဇာတိက္ကမကြီးသူများ ကစားနေသော အမှန်တကယ် ဂိမ်းကို ဖုံးကွယ်ထား | Nick Ames",
-   "summary_my": "Paris Saint-Germain သည် Mamelodi Sundowns ကို 2-0 ဖြင့် အနိုင်ရရှိခဲ့ပြီး ဘောလုံးလောက၏ အတိတ်နှင့် အနာဂတ်ကို လှစ်ဟပြသခဲ့သည့် သီတင်းပတ်ကို အဆုံးသတ်ခဲ့သည်။ ဒိုဟာမြို့စွန်ရှိ စင်မြင့်တစ်ခုပေါ်တွင် Gianni Infantino က ရွှေရောင်ဖုံးဆုဖလားကို ပေးအပ်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/16/intercontinental-cup-football-powerbrokers-doha-paris-saint-germain-psg-mamelodi-sundowns",
-   "published": "2026-12-16T20:00:11Z"
-  },
-  {
-   "id": "a-510d12afe1d242",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
-   "title_my": "ဂါဇာတွင် Hind Rajab အသတ်ခံရမှုအကြောင်း ရိုက်ကူးထားသည့် ရုပ်ရှင် အော်စကာဆု ဆန်ခါတင်စာရင်းတွင် ပါဝင်",
-   "summary_my": "Al Jazeera က ပူးတွဲထုတ်လုပ်ထားသည့် Close Your Eyes Hind ဇာတ်ကားသည် အကောင်းဆုံး ဇာတ်လမ်းတို ဆုအတွက် ယှဉ်ပြိုင်မည့် ရုပ်ရှင် 15 ကားအနက် တစ်ကားအဖြစ် ပါဝင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
-   "published": "2026-12-16T19:53:55Z"
-  },
-  {
-   "id": "a-97685013c54ce2",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-   "title_my": "LG TV firmware က သုံးသပ်ချက်ဆိုဒ်များအတွက်သာ စွမ်းဆောင်ရည်ကို ချိန်ညှိထားကြောင်း ဖော်ပြနေ",
-   "summary_my": "၎င်းတို့၏ TV firmware တွင် \"RTINGS\" သုံးသပ်ချက်ဆိုဒ်ကို အဘယ်ကြောင့် ဖော်ပြထားရသနည်းဟူသည်ကို LG က ရှင်းပြခဲ့သည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-   "published": "2026-12-16T19:46:55Z"
-  },
-  {
-   "id": "a-12d99dd3e4629b",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Avengers: Doomsday is the quintessential Marvel disappointment",
-   "title_my": "Avengers: Doomsday သည် Marvel ၏ စိတ်ပျက်စရာအကောင်းဆုံးလက်ရာတစ်ခုဖြစ်လာ",
-   "summary_my": "ခေတ်သစ်စူပါဟီးရိုး ရုပ်ပြစာအုပ်များ၏ စိတ်အနှောင့်အယှက်ဖြစ်စရာ အကောင်းဆုံးအချက်တစ်ချက်မှာ ထပ်တလဲလဲ ပုံစံခွက်များထဲတွင်သာ ရပ်တန့်နေတတ်ခြင်းပင်ဖြစ်သည်။ ဇာတ်ကောင်များသည် အရေးပါသောနည်းလမ်းများဖြင့် ပြောင်းလဲမှုရှားပါးပြီး တူညီသော တိုက်ပွဲပုံစံများကိုသာ အကြိမ်ကြိမ် ပြန်လည်ရင်ဆိုင်ရလေ့ရှိသည်။",
-   "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-   "published": "2026-12-16T19:45:40Z"
   }
  ]
 }
