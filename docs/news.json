@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-17T03:32:13Z",
+ "updated": "2026-12-17T04:01:55Z",
  "articles": [
+  {
+   "id": "a-0b67cd8fd441e2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "India and EU sign trade deal covering 2 billion people",
+   "title_my": "အိန္ဒิยวငျ ဥရောပသမဂ္ဂတို့ လူဦးရေ ၂ ဘီလီယံကို လွှမ်းခြုံသည့် ကုန်သွယ်ရေး သဘောတူညီချက် လက်မှတ်ရေးထိုး",
+   "summary_my": "အိန္ဒိယနိုင်ငံနှင့် ဥရောပသမဂ္ဂတို့သည် လူဦးရေ ၂ ဘီလီယံပါဝင်သည့် ဈေးကွက်ကို လွှမ်းခြုံနိုင်မည့် သမိုင်းဝင် လွတ်လပ်သော ကုန်သွယ်ရေး သဘောတူညီချက်ကို လက်မှတ်ရေးထိုးလိုက်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+   "published": "2026-12-17T03:35:09Z"
+  },
+  {
+   "id": "a-9fd9c982169fb7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "BBC to be funded by all UK households under reduced TV licence fee",
+   "title_my": "ဘီဘီစီကို လျှော့ချထားသည့် ရုပ်မြင်သံကြားလိုင်စင်ကြေးဖြင့် ဗြိတိန်အိမ်ထောင်စုအားလုံးက ရန်ပုံငွေထောက်ပံ့မည်",
+   "summary_my": "အမျိုးသား မီဒီယာလိုင်စင်ကြေးသည် ၁၅၀ ပေါင် (၁၉၂ ဒေါ်လာ) ကျသင့်မည်ဖြစ်ပြီး ယခင်ရှိပြီးသား ရုပ်မြင်သံကြားလိုင်စင်ကြေး ၁၈၀ ပေါင် (၂၃၀ ဒေါ်လာ) ကို အစားထိုးမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
+   "published": "2026-12-17T03:20:44Z"
+  },
   {
    "id": "a-b7862217bd52fb",
    "source": "BBC News",
@@ -2979,26 +2999,6 @@
    "title_my": "Mick Jagger သည် တစ်ကိုယ်တော် ဖျော်ဖြေပွဲခရီးစဉ် စတင်ရန် ပြင်ဆင်နေနိုင်",
    "summary_my": "Rolling Stones အဖွဲ့၏ အဆိုတော် Mick Jagger သည် တစ်ကိုယ်တော် ဖျော်ဖြေပွဲများ ပြုလုပ်မည်ဆိုပါက ဂီတပညာရှင်အသစ်များနှင့် ပူးပေါင်းရန်နှင့် သီချင်းဟောင်းများကို ပြန်လည်ဖျော်ဖြေရန် အကြံပြုချက်များ ရှိနေသည်။",
    "url": "https://www.rollingstone.com/music/music-features/mick-jagger-solo-tour-advice-1235676503/",
-   "published": "2026-12-16T14:00:00Z"
-  },
-  {
-   "id": "a-6ebf9fa8259e5d",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Avride’s delivery robots are taking over Jersey City — your town could be next",
-   "title_my": "Avride ၏ ပစ္စည်းပို့ဆောင်ရေး ရိုဘော့များ Jersey City တွင် စတင်အသုံးပြု - သင့်မြို့သို့လည်း ရောက်ရှိလာနိုင်",
-   "summary_my": "ရုရှားနည်းပညာကုမ္ပဏီ Yandex မှ ဆင်းသက်လာသည့် Austin အခြေစိုက် Avride ကုမ္ပဏီသည် ၎င်းတို့၏ ပစ္စည်းပို့ဆောင်ရေး ရိုဘော့များကို Jersey City တစ်မြို့လုံးတွင် စတင်အသုံးပြုနေပြီဖြစ်သည်။ ဤသည်မှာ အမေရိကန်တွင် ပထမဆုံးအကြိမ် မြို့လုံးကျွတ် အသုံးပြုခြင်းဖြစ်သည်။",
-   "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
-   "published": "2026-12-16T14:00:00Z"
-  },
-  {
-   "id": "a-29613040017f1e",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Playdate is getting a $30 price cut",
-   "title_my": "Playdate ဂိမ်းစက် ဈေးနှုန်း ၃၀ ဒေါ်လာ လျှော့ချ",
-   "summary_my": "Panic ကုမ္ပဏီသည် ၎င်းတို့၏ ထူးခြားသော အဝါရောင်လက်ကိုင်ဂိမ်းစက် Playdate ၏ ဈေးနှုန်းကို ၂၂၉ ဒေါ်လာမှ ၁၉၉ ဒေါ်လာသို့ လျှော့ချလိုက်ကြောင်း ကြေညာခဲ့သည်။ လပေါင်းများစွာ ပြတ်လပ်နေခဲ့သည့် အဆိုပါဂိမ်းစက်ကို ယခုအခါ ပြန်လည်ဝယ်ယူနိုင်ပြီဖြစ်သည်။",
-   "url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
    "published": "2026-12-16T14:00:00Z"
   }
  ]
