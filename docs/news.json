@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-17T11:31:54Z",
+ "updated": "2026-12-17T12:02:08Z",
  "articles": [
+  {
+   "id": "a-133f9732abc0d3",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+   "title_my": "လေဆိပ်ဂိတ်များသည် ယခင်ကထက် ပိုမိုလှပလာသော်လည်း နှောင့်နှေးကြန့်ကြာမှုများနှင့် နေရာကျပ်တည်းမှုများ ဆက်လက်ဖြစ်ပေါ်နေဆဲ",
+   "summary_my": "လေဆိပ်များတွင် ငွေကြေးဘီလီယံပေါင်းများစွာ အကုန်အကျခံ ပြင်ဆင်မှုများ ပြုလုပ်နေကြသော်လည်း လေကြောင်းခရီးသွားလာမှုများတွင် နှောင့်နှေးကြန့်ကြာခြင်း၊ လူစည်ကားခြင်းနှင့် နေရာကျပ်တည်းခြင်းတို့ ဆက်လက်ဖြစ်ပေါ်နေဆဲ ဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+   "published": "2026-12-17T12:00:01Z"
+  },
+  {
+   "id": "a-1c99de99dcf44a",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Tesla spent 2026 quietly quitting the car business",
+   "title_my": "Tesla သည် ၂၀၂၆ ခုနှစ်တွင် မော်တော်ကားလုပ်ငန်းမှ တိတ်တဆိတ် ရပ်နားခဲ့",
+   "summary_my": "အဲလွန်မတ်စ်သည်  টেক্সားပြည်နယ် အော်စတင်မြို့တွင် ပြုလုပ်သော နှစ်ပတ်လည် ရှယ်ယာရှင်များ အစည်းအဝေးသို့ တက်ရောက်လာစဉ် ၎င်း၏ နောက်ဆုံးပေါ် မော်ဒယ်သစ်များကို ပြသခဲ့သည်။",
+   "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
+   "id": "a-81aa2f2a2a3592",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘The Odyssey’ and ‘The Invite’ Lead London Critics’ Circle Film Awards Nominations",
+   "title_my": "လန်ဒန် ဝေဖန်ရေးသမားများအသင်း ရုပ်ရှင်ဆုအတွက် The Odyssey နှင့် The Invite တို့ ဦးဆောင်နေ",
+   "summary_my": "The Odyssey ရုပ်ရှင်သည် ၄၇ ကြိမ်မြောက် လန်ဒန် ဝေဖန်ရေးသမားများအသင်း ရုပ်ရှင်ဆုအတွက် ဦးဆောင်လျက်ရှိသည်။ ၎င်းတွင် တစ်နှစ်တာအကောင်းဆုံး ရုပ်ရှင်နှင့် ဒါရိုက်တာဆု အပါအဝင် ဆု ၁၄ ခု လျာထားခံရမှုများ ပါဝင်သည်။",
+   "url": "https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/",
+   "published": "2026-12-17T12:00:00Z"
+  },
+  {
+   "id": "a-24944fc205b4b7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Killer who kept woman's body in freezer jailed for at least 35 years",
+   "title_my": "အမျိုးသမီးတစ်ဦး၏ အလောင်းကို ရေခဲသေတ္တာထဲတွင် ထည့်ထားခဲ့သည့် လူသတ်သမားကို အနည်းဆုံး ထောင်ဒဏ် ၃၅ နှစ် ချမှတ်",
+   "summary_my": "ဂျော့ဂေါ်ဒွန်သည် ဒယ်လီယာမက်အင်နားနီး ပေါ်တူဂီနိုင်ငံသို့ ပြောင်းရွှေ့အခြေချရန် ရက်ပိုင်းအလိုတွင် သတ်ဖြတ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po",
+   "published": "2026-12-17T11:58:05Z"
+  },
+  {
+   "id": "a-0e7f48bc9c4f9f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ferrari want 'confident humility' from new team boss",
+   "title_my": "အသစ်ခန့်မည့် အသင်းအကြီးအကဲထံမှ ယုံကြည်မှုရှိသော နှိမ့်ချမှုကို Ferrari လိုလားနေ",
+   "summary_my": "Ferrari ၏ အမှုဆောင်အရာရှိချုပ် Benedetto Vigna က နောက်လာမည့် အသင်းအကြီးအကဲတွင် ရှိသင့်သည့် အရည်အချင်းများကို ထုတ်ဖော်ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo",
+   "published": "2026-12-17T11:55:07Z"
+  },
+  {
+   "id": "a-9cbd4e38622883",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Why it matters that 2026 will become UK's warmest year on record",
+   "title_my": "၂၀၂၆ ခုနှစ်သည် ယူကေနိုင်ငံ၏ စံချိန်တင် အပူဆုံးနှစ် ဖြစ်လာခြင်းက အဘယ်ကြောင့် အရေးပါသနည်း",
+   "summary_my": "ယခုနှစ်သည် ယူကေနိုင်ငံအတွက် စံချိန်တင် အပူဆုံးနှစ် ဖြစ်လာမည်ဖြစ်သော်လည်း ယင်းသည် အဘယ်ကြောင့် အရေးပါပြီး နောင်လာမည့်နှစ်အတွက် ဘာကို ဆိုလိုသနည်း။",
+   "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo",
+   "published": "2026-12-17T11:41:37Z"
+  },
+  {
+   "id": "a-45e278bff310fa",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Google is limiting Search results for users who aren’t signed in",
+   "title_my": "အကောင့်မဝင်ထားသော အသုံးပြုသူများအတွက် Google က ရှာဖွေမှုရလဒ်များကို ကန့်သတ်နေ",
+   "summary_my": "Google အကောင့်ဖြင့် အကောင့်မဝင်ထားသူများအတွက် ရှာဖွေမှုအသုံးပြုခွင့်ကို Google က ကန့်သတ်လိုက်ပြီ ဖြစ်သည်။ အသုံးပြုသူများသည် နောက်ထပ်ရလဒ်များကို ကြည့်ရှုရန် အကောင့်ဝင်ရန် တောင်းဆိုခံရမည် ဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+   "published": "2026-12-17T11:26:21Z"
+  },
+  {
+   "id": "a-a1d6a202cb3519",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+   "title_my": "ဖိလစ်ပိုင် ဒုသဟတ္တမ အာရ်ဒူတာ ရာထူးမှ ဖယ်ရှားခံရပြီး နိုင်ငံရေးလုပ်ကိုင်ခွင့် ပိတ်ပင်ခံရ",
+   "summary_my": "အထက်လွှတ်တော်၏ စွပ်စွဲပြစ်တင်မှု တရားရုံးက အသက် ၄၈ နှစ်အရွယ် ရှိသူကို ရှင်းမပြနိုင်သော ကြွယ်ဝချမ်းသာမှုဖြင့် အပြစ်ရှိကြောင်း ဆုံးဖြတ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+   "published": "2026-12-17T11:20:14Z"
+  },
   {
    "id": "a-1e24535a12c391",
    "source": "BBC News",
@@ -219,6 +299,16 @@
    "title_my": "ဆီယက်တဲလ်မြို့သားများ SuperSonics အသင်း ပြန်လည်ပေါ်ပေါက်လာမည့်အရေး မျှော်လင့်ချက်ထားနိုင်ပြီ",
    "summary_my": "NBA အသင်းသစ်များ တိုးချဲ့မည့် သတင်းများကြောင့် ဆီယက်တဲလ်မြို့တွင် SuperSonics အသင်း ပြန်လည်ရှိလာရန် ခြေတစ်လှမ်း နီးကပ်လာခဲ့သည်။ NBA ကြယ်ပွင့်ဟောင်း Xavier McDaniel က ဤသတင်းသည် ကြာမြင့်စွာ စောင့်မျှော်ခဲ့ရသည့် သတင်းကောင်းတစ်ခုဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/17/seattle-supersonics-nba-expansion-return-xavier-mcdaniel",
+   "published": "2026-12-17T10:00:10Z"
+  },
+  {
+   "id": "a-d6fd7888e12ff5",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Gossip, drama and 5,000 costumes: how The Gilded Age became the frothiest pleasure on TV",
+   "title_my": "ကောလာဟလများ၊ ဒရာမာများနှင့် ဝတ်စုံ 5000: The Gilded Age ဇာတ်လမ်းတွဲသည် တီဗီတွင် အပျော်ရဆုံး အစီအစဉ်တစ်ခု ဖြစ်လာပုံ",
+   "summary_my": "ဇာတ်လမ်းတွဲ၏ စတုတ္ထမြောက် ရာသီကုန်ဆုံးသွားပြီဖြစ်သဖြင့် ကျွန်ုပ်သည် အပတ်စဉ်ကြည့်ရှုရမည့် အစီအစဉ်ကို စတင်လွမ်းဆွတ်နေပြီဖြစ်သည်။ ၁၉ ရာစုနှောင်းပိုင်း နယူးယောက်မြို့၏ အထက်တန်းလွှာ လူ့အဖွဲ့အစည်းကို ပုံဖော်ထားသည့် ဤခေတ်ကာလဒရာမာသည် ဝေဖန်ရေးသမားများအကြား သဘောထားကွဲလွဲမှုများ ဖြစ်စေခဲ့သည်။",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/17/gilded-age-seasom-four-tv-pleasure",
    "published": "2026-12-17T10:00:10Z"
   },
   {
@@ -629,6 +719,16 @@
    "title_my": "အမေရိကန်ပြည်နယ်တိုင်းကို ခြေလျင်လျှောက်ခဲ့သူ၏ မှတ်တမ်းဓာတ်ပုံများ",
    "summary_my": "မတ်ပဝါနာ၏ စာအုပ်သစ် Good Morning, America (Volume V) သည် မြို့ကြီးများ၊ ကျေးလက်ဆင်းရဲနွမ်းပါးမှုများနှင့် ထူးဆန်းသော ကုန်တင်ကားသမားများကို တွေ့ကြုံရသည့် ခရီးသွားမှတ်တမ်းကို ပြီးမြောက်စေခဲ့သည်။",
    "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/17/the-man-who-took-a-walk-through-every-american-state-in-pictures",
+   "published": "2026-12-17T07:00:06Z"
+  },
+  {
+   "id": "a-1bbdd8224a52b1",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Music Sets You Free by Ryuichi Sakamoto review – a synth pop pioneer’s testament",
+   "title_my": "Ryuichi Sakamoto ၏ Music Sets You Free သုံးသပ်ချက် - ဆင်သတ္ထေ့ ပေါ့ပ်ရှေ့ဆောင်တစ်ဦး၏ သက်သေခံချက်",
+   "summary_my": "သူ့ကို Mariah Carey က သီချင်းနမူနာယူခဲ့ပြီး REM ကိုလည်း စိတ်ကူးဉာဏ်ပေးခဲ့သော်လည်း ဤ ανέ memoir စာအုပ်ထွက်လာသည်အထိ အဆိုပါ တေးသံရှင်သည် မိမိ၏ ကိုယ်ရေးကိုယ်တာဘဝကို လျှို့ဝှက်စွာ နေထိုင်ခဲ့သည်။ ဂျပန်နိုင်ငံ၏ နာမည်ကျော် တေးရေးဆရာ Ryuichi Sakamoto သည် Merry Christmas, Mr Lawrence ရုပ်ရှင်အတွက် တေးသွားဖြင့် လူသိများသည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/17/music-sets-you-free-by-ryuichi-sakamoto-review-a-synth-pop-pioneers-testament",
    "published": "2026-12-17T07:00:06Z"
   },
   {
@@ -2802,6 +2902,16 @@
    "published": "2026-12-16T17:57:44Z"
   },
   {
+   "id": "a-801df1e09ccd23",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+   "title_my": "ယူနိုက်တက်လေကြောင်းလိုင်းက အမြတ်အစွန်းများသော သစ္စာရှိအစီအစဉ်ကို စီမံခန့်ခွဲရန် အမေရိကန်လေကြောင်းလိုင်းဟောင်း အမှုဆောင် Raja ကို ခန့်အပ်",
+   "summary_my": "ယူနိုက်တက်လေကြောင်းလိုင်းသည် ၂၀၂၄ ခုနှစ်တွင် အမေရိကန်လေကြောင်းလိုင်းမှ ထွက်ခွာခဲ့ရသော Vasu Raja ကို ၎င်း၏ သစ္စာရှိအစီအစဉ်ကို စီမံခန့်ခွဲရန် ခန့်အပ်လိုက်သည်။",
+   "url": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+   "published": "2026-12-16T17:57:28Z"
+  },
+  {
    "id": "a-436aa59f40604c",
    "source": "Al Jazeera",
    "category": "world",
@@ -2890,116 +3000,6 @@
    "summary_my": "အကျိုးအမြတ်မယူသော 1497 အဖွဲ့အစည်းသည် ၎င်း၏ ရုပ်မြင်သံကြားနှင့် ရုပ်ရှင်ဆိုင်ရာ လုပ်ငန်းများထက် ကျယ်ပြန့်လာစေရန် လုပ်ဆောင်နေသည်။ ၎င်းတို့သည် Lilly Singh ၏ Unicorn Island နှင့် Culture House တို့နှင့် ပူးပေါင်း၍ 1497 အလုပ်အမှုဆောင် ဖယ်လိုရှပ်အပြင် အခြားအစီအစဉ်များကိုပါ စတင်နေပြီဖြစ်သည်။",
    "url": "https://variety.com/2026/biz/news/south-asian-nonprofit-1497-launches-executive-fellowship-1236976757/",
    "published": "2026-12-16T17:30:00Z"
-  },
-  {
-   "id": "a-996c5552ab1083",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-   "title_my": "ခရစ္စမတ်မီ ရောက်ရှိလာမည့် ကျွန်ုပ်တို့ ကြိုက်နှစ်သက်သော လျှော့စျေးပေးထားသည့် လက်ဆောင်များ",
-   "summary_my": "ခရစ္စမတ်နီးလာပြီး Black Friday ပြီးဆုံးသွားသော်လည်း အားလပ်ရက် လက်ဆောင်များအတွက် လျှော့စျေးရယူရန် အခွင့်အရေး လက်လွတ်သွားပြီဟု မထင်မှတ်သင့်ပါ။ ကံကောင်းထောက်မစွာပင် ကျွန်ုပ်တို့ နှစ်သက်သည့် လက်ဆောင်များစွာသည် ယခုအခါတွင် ကြီးမားသော လျှော့စျေးများကို ရရှိနေသည်။",
-   "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-   "published": "2026-12-16T17:26:06Z"
-  },
-  {
-   "id": "a-dea06d568b9380",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Arsenal agree deal to appoint Cushing as manager",
-   "title_my": "အာဆင်နယ်အသင်းသည် ကူရှင်းအား မန်နေဂျာအဖြစ် ခန့်အပ်ရန် သဘောတူညီချက်ရရှိ",
-   "summary_my": "အာဆင်နယ်အသင်းသည် Denver Summit ၏ နည်းပြချုပ် နစ်ခ် ကူရှင်းအား ၎င်းတို့၏ မန်နေဂျာအသစ်အဖြစ် ခန့်အပ်ရန် သဘောတူညီခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
-   "published": "2026-12-16T17:22:44Z"
-  },
-  {
-   "id": "a-c55bd909197e92",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-   "title_my": "Fervo Energy သည် Google အတွက် ဂျီသိုလ်မစ် လျှပ်စစ်ဓာတ်အားပေးစက်ရုံကို တိုးချဲ့ရန် DOE ချေးငွေ ဒေါ်လာ 4.8 ဘီလီယံ ရရှိ",
-   "summary_my": "ဂျီသိုလ်မစ် စတင်တည်ထောင်သည့် Fervo Energy သည် Google အတွက် တည်ဆောက်နေသော ကြီးမားသော ဓာတ်အားပေးစက်ရုံကို အပြီးသတ်ရန် ဒေါ်လာ 4.3 ဘီလီယံ ချေးငွေ ရရှိမည်ဖြစ်သည်။ ၎င်းသည် နောက်ဆုံးတွင် 1 GW စွမ်းဆောင်ရည်အထိ ကြီးထွားလာနိုင်သည်။",
-   "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
-   "published": "2026-12-16T17:17:57Z"
-  },
-  {
-   "id": "a-51abc7cb1abfd1",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
-   "title_my": "အာဆင်နယ် အမျိုးသမီးအသင်းသည် နစ်ခ်ကူရှင်ကို Denver Summit မှ ခေါင်းဆောင်ပိုင်း နည်းပြအဖြစ် ခန့်အပ်ရန် သဘောတူညီ",
-   "summary_my": "ဆောင်းရာသီ အနားယူချိန်အပြီးတွင် ကူရှင်သည် တာဝန်ယူရန် အသင့်ဖြစ်နေပြီဖြစ်သည်။ အာဆင်နယ်အသင်းသည် နစ်ခ်ကူရှင်အား ၎င်းတို့၏ მთავةနည်းပြဖြစ်လာစေရန် Denver Summit နှင့် သဘောတူညီချက် ရယူခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
-   "published": "2026-12-16T17:17:47Z"
-  },
-  {
-   "id": "a-af8e32aec1286d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Former MP guilty of sexually assaulting staff member",
-   "title_my": "လွှတ်တော်အမတ်ဟောင်းတစ်ဦး ဝန်ထမ်းတစ်ဦးကို လိင်ပိုင်းဆိုင်ရာ စော်ကားမှုဖြင့် အပြစ်ရှိကြောင်း ထင်ရှား",
-   "summary_my": "အသက် 42 နှစ်အရွယ် Conor McGinn သည် 2022 ခုနှစ်က လန်ဒန်မြို့ Soho ရှိ Arts Theatre Club တွင် အမျိုးသမီးတစ်ဦးကို နမ်းရှုံ့ခဲ့ပြီး စော်ကားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o",
-   "published": "2026-12-16T17:16:29Z"
-  },
-  {
-   "id": "a-b38618fb824381",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Some football clubs have looked to profit from associated charities, report claims",
-   "title_my": "ဘောလုံးကလပ်အသင်းအချို့သည် ဆက်စပ်ပရဟိတအဖွဲ့များမှ အမြတ်အစွန်းရယူရန် ကြိုးပမ်းခဲ့ကြသည်ဟု အစီရင်ခံစာက ဖော်ပြ",
-   "summary_my": "ပရဟိတအဖွဲ့များအပေါ် ကောက်ခံငွေများနှင့် ပွင့်လင်းမြင်သာမှုတို့နှင့် ပတ်သက်၍ စိုးရိမ်ပူပန်မှုများ ရှိနေသည်။ လွတ်လပ်သော ဘောလုံးထိန်းညှိသူ ပါဝင်လာစေရန် တောင်းဆိုမှုများလည်း ရှိနေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims",
-   "published": "2026-12-16T17:15:43Z"
-  },
-  {
-   "id": "a-6edffc87003e29",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "The Rock & Roll Reincarnation of Nine Perfect Lives",
-   "title_my": "Nine Perfect Lives ၏ ရော့ခ်အင်န်ဘို ရုပ်ရှင်နှင့် တူသော ပြန်လည်မွေးဖွားလာမှု",
-   "summary_my": "၎င်းတို့၏ ယခင် တီးဝိုင်း ပျက်ပြားသွားပြီးနောက် Helena Straight နှင့် Stella Wave တို့သည် အပိုင်းအစများကို စုစည်းကာ စိတ်လှုပ်ရှားဖွယ် တီထွင်ဖန်တီးမှုအသစ်တစ်ခုကို ပြုလုပ်ခဲ့ကြသည်။",
-   "url": "https://www.rollingstone.com/music/music-features/nine-perfect-lives-new-music-interview-1235672598/",
-   "published": "2026-12-16T17:11:36Z"
-  },
-  {
-   "id": "a-2d099846302140",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
-   "title_my": "ပိုချက်တီနို၏ မြင်းပြိုင်ပွဲ လုပ်ငန်းသည် မန်ချက်စတာယူနိုက်တက်၏ ရော့ခ်အော့ဖ်ဂျီဘရော်တာ အတိတ်ဆိုးများကို ပြန်လည်ဖော်ထုတ်",
-   "summary_my": "အိုးထက်ဖอร์ด၏ အဓိကနည်းပြသည် မြင်းပြိုင်ပွဲ တစ်စိတ်တစ်ပိုင်း ပိုင်ရှင် ဖြစ်လာခဲ့သည်။ အာဂျင်တီးနားလူမျိုး နည်းပြသည် မြင်းပြိုင်ပွဲနှင့် လုပ်ငန်းများကို ဦးဆောင်ရန် သဘောတူညီခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans",
-   "published": "2026-12-16T17:11:03Z"
-  },
-  {
-   "id": "a-02e1609d2d55d4",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Miranda Cosgrove to Star Opposite Charlie and Martin Sheen in ‘Happy Jack’ at AMC",
-   "title_my": "AMC ၏ Happy Jack ဇာတ်လမ်းတွဲတွင် Charlie Sheen နှင့် Martin Sheen တို့နှင့်အတူ Miranda Cosgrove ပါဝင်မည်",
-   "summary_my": "AMC ၏ ဟာသဇာတ်လမ်းတွဲသစ် Happy Jack တွင် Miranda Cosgrove သည် Charlie Sheen ၏သမီးငယ် Kate Chambers အဖြစ် ပါဝင်သရုပ်ဆောင်မည်ဖြစ်သည်။ Kate သည် သူမ၏ဖခင်ပိုင်ဆိုင်သော Hard Seltzer ကုမ္ပဏီကို ဦးစီးလုပ်ကိုင်နေသူဖြစ်ပြီး အလွန်အလုပ်ကြိုးစားသူတစ်ဦးဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/miranda-cosgrove-charlie-martin-sheen-amc-happy-jack-1236976701/",
-   "published": "2026-12-16T17:09:00Z"
-  },
-  {
-   "id": "a-21e8d4feebf0ca",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "From Taylor Swift to Emily Blunt, This Canadian Outerwear Brand Has Become a Celebrity Staple",
-   "title_my": "Taylor Swift မှသည် Emily Blunt အထိ နာမည်ကြီးများကြား ရေပန်းစားလာသည့် ကနေဒါအဝတ်အစားအမှတ်တံဆိပ်",
-   "summary_my": "ကနေဒါဇိမ်ခံအဝတ်အစားအမှတ်တံဆိပ် Sentaler သည် Taylor Swift အပါအဝင် နာမည်ကြီးအနုပညာရှင်များ ဝတ်ဆင်မှုကြောင့် လူသိများလာခဲ့သည်။ Taylor Swift သည် သူမ၏ 37 နှစ်မြောက် မွေးနေ့ပွဲသို့ တက်ရောက်စဉ်က အဆိုပါအမှတ်တံဆိပ်ကို ဝတ်ဆင်ခဲ့သည်။",
-   "url": "https://variety.com/2026/shopping/news/taylor-swift-white-coat-birthday-shop-online-1236976649/",
-   "published": "2026-12-16T17:07:52Z"
-  },
-  {
-   "id": "a-a613c3e2474842",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Shock exit for Rock but Doets survives double trouble",
-   "title_my": "World Darts Championship တွင် Rock အံ့အားသင့်ဖွယ် ထွက်ခွာခဲ့ရပြီး Doets အနိုင်ရရှိ",
-   "summary_my": "Josh Rock သည် World Darts Championship ပထမအဆင့်တွင် အံ့အားသင့်ဖွယ် ရှုံးနိမ့်ထွက်ခွာခဲ့ရပြီး Kevin Doets မှာမူ အခက်အခဲများကြားမှ နောက်တစ်ဆင့်သို့ တက်လှမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo",
-   "published": "2026-12-16T17:06:55Z"
   }
  ]
 }
