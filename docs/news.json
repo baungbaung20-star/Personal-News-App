@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T01:33:15Z",
+ "updated": "2026-12-17T02:01:40Z",
  "articles": [
+  {
+   "id": "a-fafcac350167fe",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Security Council fails to break deadlock over next UN secretary-general",
+   "title_my": "နောက်လာမည့် ကုလသမဂ္ဂ အထွေထွေအတွင်းရေးမှူးချုပ် ရွေးချယ်ရေးတွင် လုံခြုံရေးကောင်စီ သဘောတူညီမှုမရရှိ",
+   "summary_my": "ဗုဒ္ဓဟူးနေ့က ပြုလုပ်ခဲ့သော စမ်းသပ်မဲခွဲမှုသည် လုံခြုံရေးကောင်စီ၏ အမြဲတမ်းအဖွဲ့ဝင် ၅ နိုင်ငံကြား ကွဲပြားမှုများကို ထင်ဟပ်စေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+   "published": "2026-12-17T01:48:50Z"
+  },
   {
    "id": "a-fee296bf719f51",
    "source": "TechCrunch",
@@ -10,6 +20,16 @@
    "summary_my": "Apple ၏ စတိုးဆိုင် ၂၆၉ ဆိုင်အနက် ၃ ဆိုင်သာလျှင် Vision Pro ကို ဆက်လက်သိုလှောင်ထားကြသည်။",
    "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
    "published": "2026-12-17T01:25:21Z"
+  },
+  {
+   "id": "a-427dd5a052d2b9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
+   "title_my": "အာဂျင်တီးနားနိုင်ငံသည် ၂၀၂၇ ခုနှစ် ပဏာమရွေးကောက်ပွဲများကို ဆိုင်းငံ့လိုက်ပြီး မီလေ၏ ပြန်လည်ရွေးချယ်ခံရမည့် အလားအလာကို မြှင့်တင်ပေးလိုက်",
+   "summary_my": "ဤကဲ့သို့ ဆိုင်းငံ့ခြင်းက အောက်တိုဘာလ အထွေထွေရွေးကောက်ပွဲမတိုင်မီ ဖြစ်လာနိုင်သည့် ဝေဖန်မှုများမှ မီလေကို ကာကွယ်ပေးနိုင်မည်ဖြစ်ကြောင်း ဝေဖန်သူများက ပြောသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
+   "published": "2026-12-17T01:24:52Z"
   },
   {
    "id": "a-e5070266b58fd4",
@@ -2980,26 +3000,6 @@
    "summary_my": "Arkansas ပြည်နယ်မှ တေးရေးဆရာမတစ်ဦးသည် ထက်မြက်သောဉာဏ်ရည်နှင့် ရှေးခေတ်ဂီတပညာရှင်များကို လေးစားမှုဖြင့် 90 ခုနှစ်များက Country ဂီတလောကတွင် လိုအပ်နေသည့် အမျိုးသမီးအသံကို ဖြည့်ဆည်းပေးနေသည်။",
    "url": "https://www.rollingstone.com/music/music-features/mae-estes-interview-nashville-now-podcast-1235675720/",
    "published": "2026-12-16T13:29:11Z"
-  },
-  {
-   "id": "a-88a9966ffd54e0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man City will still qualify for Europe if they win EFL Cup",
-   "title_my": "Manchester City အသင်း EFL Cup ကို အနိုင်ရပါက ဥရောပပြိုင်ပွဲသို့ ဝင်ရောက်ခွင့်ရရှိမည်",
-   "summary_my": "Manchester City အသင်းသည် ဘဏ္ဍာရေးစည်းမျဉ်းများကို ချိုးဖောက်ကြောင်း တွေ့ရှိထားသော်လည်း EFL Cup ကို အနိုင်ရပါက ဥရောပပြိုင်ပွဲသို့ ဝင်ရောက်ယှဉ်ပြိုင်ခွင့် ရရှိမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo",
-   "published": "2026-12-16T13:25:47Z"
-  },
-  {
-   "id": "a-5f454cd1810fc6",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Travelodge criticised for axing bookings for rough sleepers",
-   "title_my": "အိမ်ရာမဲ့သူများအတွက် ကြိုတင်မှာယူမှုများကို ပယ်ဖျက်သည့်အတွက် Travelodge ဝေဖန်ခံနေရ",
-   "summary_my": "လမ်းပေါ်မှခေါ်ဆောင်လာသော အိမ်ရာမဲ့သူများသည် ရှုပ်ထွေးသည့်လိုအပ်ချက်များရှိတတ်သဖြင့် ၎င်းတို့၏ဟိုတယ်များသည် ထိုသူများနေထိုင်ရန် မသင့်လျော်ကြောင်း ဘတ်ဂျက်ဟိုတယ်လုပ်ငန်းစုက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c91436106dleo",
-   "published": "2026-12-16T13:25:40Z"
   }
  ]
 }
