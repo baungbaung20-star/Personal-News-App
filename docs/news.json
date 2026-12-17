@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-17T19:02:39Z",
+ "updated": "2026-12-17T19:31:55Z",
  "articles": [
+  {
+   "id": "a-4dbfecb42e1600",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Small pipes could be a big business—if Autofac can automate it",
+   "title_my": "Autofac သာ အလိုအလျောက်လုပ်ဆောင်နိုင်ပါက ပိုက်ငယ်လေးများသည် လုပ်ငန်းကြီးတစ်ခု ဖြစ်လာနိုင်သည်",
+   "summary_my": "စက်မှုဆိုင်ရာ ဟတ်ဝဲပစ္စည်းများတွင် အရင်းအနှီးမြှုပ်နှံမှုများသည် အထက်မှအောက်သို့ ချဉ်းကပ်လေ့ရှိသည်။ ယခုအခါ အရည် သို့မဟုတ် ဓာတ်ငွေ့သယ်ယူသည့် ပိုက်လိုင်းများကဲ့သို့သော လက်တွေ့လုပ်ဆောင်ရမည့် လုပ်ငန်းစဉ်များတွင် အခွင့်အလမ်းသစ်များ ပေါ်ထွက်လာနေသည်။",
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "published": "2026-12-17T19:30:32Z"
+  },
+  {
+   "id": "a-4bfaa27c2a52f5",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Variety Announces Additional Programming for 2027 Entertainment Summit at CES",
+   "title_my": "CES ပွဲတော်၏ 2027 အဖျော်ဖြေရေးထိပ်သီးဆွေးနွေးပွဲအတွက် အစီအစဉ်အသစ်များကို Variety ကြေညာ",
+   "summary_my": "လာမည့် Jan 7 ရက်နေ့တွင် Las Vegas ရှိ Aria တွင် ကျင်းပမည့် CES အဖျော်ဖြေရေးထိပ်သီးဆွေးနွေးပွဲအတွက် အစီအစဉ်အသစ်များကို Variety က ကြေညာခဲ့သည်။ ဟာသပညာရှင်နှင့် သရုပ်ဆောင် Jim Gaffigan က အဓိကပါဝင်ဆွေးနွေးမည် ဖြစ်သည်။",
+   "url": "https://variety.com/2026/biz/news/additional-programming-2027-entertainment-summit-at-ces-2-1236978165/",
+   "published": "2026-12-17T19:30:00Z"
+  },
+  {
+   "id": "a-e223a2c59c34ad",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Lutnick faces calls to quit as he rejects blame for Nvidia chips going to China in fiery hearing",
+   "title_my": "Nvidia ချစ်ပ်များ တရုတ်နိုင်ငံသို့ ရောက်ရှိမှုအပေါ် တာဝန်မကင်းကြောင်း ငြင်းဆိုခဲ့သည့် Lutnick မှာ ရာထူးမှနုတ်ထွက်ရန် တောင်းဆိုမှုများနှင့် ရင်ဆိုင်နေရ",
+   "summary_my": "ကော်မတီ၏ ကြားနာပွဲအတွင်း Lutnick မှာ စိတ်လှုပ်ရှားနေပုံပေါ်ပြီး ဆီးနိတ်အမတ်များအနေဖြင့် အတုအယောင်သတင်းများကို ကိုးကားပြောဆိုနေကြောင်း စွပ်စွဲခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "published": "2026-12-17T19:29:17Z"
+  },
+  {
+   "id": "a-5c07ec19c37a25",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+   "title_my": "Spurs အသင်းမှ Udogie ကို သေနတ်ဖြင့် ခြိမ်းခြောက်ခဲ့သည်ဟု စွပ်စွဲခံရပြီးနောက် အမျိုးသား ၂ ဦး အရေးယူခံရ",
+   "summary_my": "Tottenham နောက်ခံလူ Destiny Udogie အတုအယောင်သေနတ်ဖြင့် ခြိမ်းခြောက်ခံရပြီးနောက် ရဲတပ်ဖွဲ့၏ အရေးယူမှုကို ခံရသည့် အမျိုးသားနှစ်ဦးတွင် ဘောလုံးပွဲကိုယ်စားလှယ်တစ်ဦးလည်း ပါဝင်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo",
+   "published": "2026-12-17T19:24:16Z"
+  },
+  {
+   "id": "a-9c2d17937a1b82",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "This ‘Narnia’ Jewelry Collection Turns the Film’s Famed Wardrobe Portal Into a Wearable Heirloom",
+   "title_my": "နာမည်ကျော် Narnia ရုပ်ရှင်ဇာတ်ဝင်ဝတ်စုံ တံခါးပေါက်ကို အဖိုးတန်လက်ဝတ်ရတနာအဖြစ် ဖန်တီး",
+   "summary_my": "Greta Gerwig ၏ Narnia ရုပ်ရှင်ကို အခြေခံထားသော ပထမဆုံး လက်ဝတ်ရတနာဒီဇိုင်း ထွက်ပေါ်လာပြီဖြစ်သည်။ Brooklyn အခြေစိုက် Catbird လက်ဝတ်ရတနာအမှတ်တံဆိပ်သည် Netflix နှင့် ပူးပေါင်းကာ Narnia ဇာတ်လမ်းအပေါ် အခြေခံထားသည့် စုစည်းမှုကို ထုတ်လုပ်လိုက်ခြင်း ဖြစ်သည်။",
+   "url": "https://variety.com/2026/shopping/news/narnia-catbird-jewelry-collection-shop-online-1236978195/",
+   "published": "2026-12-17T19:20:36Z"
+  },
+  {
+   "id": "a-edd733c077dc43",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Jimmy Kimmel’s New Deal Won’t Keep Late Night From Facing Twilight Years",
+   "title_my": "Jimmy Kimmel ၏ စာချုပ်အသစ်က ညပိုင်းအစီအစဉ်များကို ခေတ်ဆိုးမှ ကယ်တင်နိုင်မည်မဟုတ်",
+   "summary_my": "ABC တွင် ညပိုင်းအစီအစဉ်များကို ဆက်လက်လုပ်ကိုင်ရန် Jimmy Kimmel ပြန်လည်ရောက်ရှိလာခြင်းမှာ လူများထင်သလောက် လွယ်ကူရိုးရှင်းသော ကိစ္စမဟုတ်ပေ။ 2027-2028 ရာသီကုန်အထိ Jimmy Kimmel Live အစီအစဉ်ကို ဆက်လက်လုပ်ဆောင်နိုင်ရန်အတွက် အစီအစဉ်၏ ဘတ်ဂျက်နှင့် သူ၏လစာကို လျှော့ချရန် အစီအစဉ်တင်ပြသူက သဘောတူခဲ့သည်။",
+   "url": "https://variety.com/2026/tv/news/jimmy-kimmel-late-night-deal-twilight-years-1236978071/",
+   "published": "2026-12-17T19:20:12Z"
+  },
+  {
+   "id": "a-d2aa08076f3d82",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "LG announces \"AI sidekick\" software for its 2027 monitors",
+   "title_my": "LG က 2027 မော်နီတာများအတွက် AI sidekick ဆော့ဖ်ဝဲကို ကြေညာ",
+   "summary_my": "AIbyME စနစ်ဖြင့် မော်နီတာအသစ်များသည် ချတ်ဘော့အတွက် သီးသန့်နေရာတစ်ခု ရရှိနိုင်မည်ဖြစ်သည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+   "published": "2026-12-17T19:18:22Z"
+  },
+  {
+   "id": "a-c067a0b3906f5c",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
+   "title_my": "အီရတ်စစ်ပွဲတွင် ဗြိတိန်၏ပါဝင်မှုကို ထောက်ခံကြောင်း Tony Blair ထံသို့ Keith Richards ပေးပို့ခဲ့သော လျှို့ဝှက်ချက်ဖြုတ်ထားသည့် စာကို ကြည့်ရှုပါ",
+   "summary_my": "တိုကျိုမြို့တွင် ကျင်းပသည့် ဖျော်ဖြေပွဲပြီးနောက် နာရီပိုင်းအကြာတွင် Rolling Stones ဂစ်တာသမားက 2003 ခုနှစ်က ဗြိတိန်ဝန်ကြီးချုပ်ဟောင်းထံသို့ စာရေးသားပေးပို့ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/keith-richards-letter-tony-blair-uk-role-iraq-war-1235678318/",
+   "published": "2026-12-17T19:18:18Z"
+  },
+  {
+   "id": "a-f00687d0dd1e79",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US House votes to approve Chinese car ban, sends to Trump",
+   "title_my": "တရုတ်နိုင်ငံလုပ် ကားများကို တားမြစ်ရန် အမေရိကန်အောက်လွှတ်တော် မဲခွဲဆုံးဖြတ်ပြီး Trump ထံ ပေးပို့",
+   "summary_my": "အဆိုပါ ဥပဒေကြမ်းအရ အမေရိကန်နိုင်ငံသည် အမျိုးသားလုံခြုံရေးအကြောင်းပြချက်ဖြင့် တရုတ်ကားများ တားမြစ်မှုကို အကန့်အသတ်မရှိ သက်တမ်းတိုးခွင့်ပြုထားသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+   "published": "2026-12-17T19:16:08Z"
+  },
+  {
+   "id": "a-3a71274c8b858f",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The latest MacBook Air is now as cheap as it was on Black Friday",
+   "title_my": "နောက်ဆုံးထွက် MacBook Air သည် Black Friday ကဲ့သို့ပင် ဈေးပေါလာပြီ",
+   "summary_my": "Apple ၏ MacBook Neo ကို USD 629 ဖြင့် ဝယ်ယူနိုင်သော်လည်း ဓာတ်ပုံ သို့မဟုတ် ဗီဒီယို တည်းဖြတ်ခြင်းအတွက် ပါဝါပိုမိုလိုအပ်ပါက MacBook Air တွင် ရင်းနှီးမြှုပ်နှံရန် အကောင်းဆုံးအချိန်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+   "published": "2026-12-17T19:15:00Z"
+  },
+  {
+   "id": "a-1f059d70127c3b",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Being Heumann’ Casting Directors Bernard Telsey and Adam Caldwell on Building an Authentic Ensemble of Disabled Actors",
+   "title_my": "မသန်စွမ်းသရုပ်ဆောင်များကို စုစည်းရာတွင် ပါဝင်သည့် Casting Director များဖြစ်ကြသော Bernard Telsey နှင့် Adam Caldwell တို့အကြောင်း",
+   "summary_my": "Siân Heder က သူမ၏ နောက်ဆုံးရိုက်ကူးမည့် ပရောဂျက်အတွက် ချဉ်းကပ်လာသောအခါ ၎င်းတို့သည် ချက်ချင်းပင် လက်ခံခဲ့ကြသည်။ မသန်စွမ်းအခွင့်အရေး တက်ကြွလှုပ်ရှားသူ Judy Heumann ၏ ဖြစ်ရပ်မှန်ကို အခြေခံထားသည့် အဆိုပါဇာတ်ကားသည် ၁၉၇၇ ခုနှစ် ဆန်ဖရန်စစ္စကိုမြို့တွင် ဖြစ်ပွားခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://variety.com/2026/artisans/awards/being-heumann-casting-disabled-actors-2-1236977881/",
+   "published": "2026-12-17T19:15:00Z"
+  },
   {
    "id": "a-b097f8584ac878",
    "source": "TechCrunch",
@@ -20,6 +130,16 @@
    "summary_my": "Beverly Hills, 90210 နှင့် Matlock အစရှိသည့် ရုပ်ရှင်နှင့် ရုပ်သံဇာတ်လမ်းတွဲများစွာတွင် ပါဝင်ခဲ့သူ Michael Durrell သည် Cedars-Sinai ဆေးရုံတွင် အဆုတ်ရောင်ရောဂါဖြင့် ကွယ်လွန်သွားခဲ့ကြောင်း မိသားစု ပြောရေးဆိုခွင့်ရှိသူက TMZ သို့ ပြောကြားခဲ့သည်။",
    "url": "https://variety.com/2026/tv/obituaries-people-news/michael-durrell-dead-beverly-hills-90210-matlock-1236978143/",
    "published": "2026-12-17T18:57:33Z"
+  },
+  {
+   "id": "a-cc4e0d104f8670",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Olympic gold medallist Dixon dies aged 91",
+   "title_my": "အိုလံပစ်ရွှေတံဆိပ်ဆုရှင် Dixon သည် အသက် 91 နှစ်အရွယ်တွင် ကွယ်လွန်",
+   "summary_my": "Lord Glentoran ဟု လူသိများသည့် ဆောင်းရာသီ အိုလံပစ်ရွှေတံဆိပ်ဆုရှင် Robin Dixon သည် အသက် 91 နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo",
+   "published": "2026-12-17T18:56:31Z"
   },
   {
    "id": "a-314173d4f39dbf",
@@ -2880,126 +3000,6 @@
    "summary_my": "ပုံစံကောင်းများ ပြန်လည်ပြသလာပြီးနောက် ချယ်ဆီးအသင်း၏ ကိုးလ်ပါမာသည် စိတ်ပျက်စရာကောင်းသော ရာသီကို ကယ်တင်နိုင်မည်လောဟု ဘောလုံးပင်မစာရေးဆရာ ဖီးလ်မက်နယ်တီက မေးခွန်းထုတ်ထားသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no",
    "published": "2026-12-17T07:13:29Z"
-  },
-  {
-   "id": "a-b48bdcfe0ee66a",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "2026 will be UK's hottest year on record",
-   "title_my": "၂၀၂၆ ခုနှစ်သည် ယူကေနိုင်ငံ၏ စံချိန်တင် အပူချိန်အမြင့်ဆုံးနှစ် ဖြစ်လာမည်",
-   "summary_my": "လာမည့်နှစ်များတွင် ပိုမိုပူပြင်းသည့် နွေရာသီများ၊ ပိုမိုမကြာခဏ ဖြစ်ပွားသည့် အပူလှိုင်းများနှင့် စံချိန်တင် အပူချိန်များကို မျှော်လင့်ရမည်ဖြစ်ကြောင်း မိုးလေဝသရုံးက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo",
-   "published": "2026-12-17T07:12:25Z"
-  },
-  {
-   "id": "a-47e92d33c8550a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Smith out of first Test with illness, Tribe debuts",
-   "title_my": "ဖျားနာမှုကြောင့် ပထမဆုံး တက်စ်ပွဲမှ စမစ် လွဲချော်ခဲ့ပြီး ထရိုက် ပွဲဦးထွက်ကစားမည်",
-   "summary_my": "အင်္ဂလန်နှင့် တောင်အဖ්‍රီကာတို့၏ ပထမဆုံး တက်စ်ပွဲနေ့နံနက်တွင် ဂျေမီစမစ်မှာ ရုတ်တရက် မပါဝင်နိုင်တော့ဘဲ ဂလက်မော်ဂန်မှ အာဆာ ထရိုက်ကို ပွဲဦးထွက်ကစားခွင့် ပေးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro",
-   "published": "2026-12-17T07:11:59Z"
-  },
-  {
-   "id": "a-a6890fe44a3ac1",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "What we know about Andy Burnham's 10-year plan",
-   "title_my": "အန်ဒီဘิร์နမ်၏ ၁၀ နှစ်တာ စီမံကိန်းအကြောင်း သိရှိရသမျှ",
-   "summary_my": "အန်ဒီဘิร์နမ်က သူ၏ ၁၀ နှစ်တာ စီမံကိန်းကို ထုတ်ဖော်ပြသလိုက်ပြီး ယနေ့တွင် ထပ်မံကြေညာချက်များ ထွက်ပေါ်လာရန် မျှော်လင့်ရသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o",
-   "published": "2026-12-17T07:10:05Z"
-  },
-  {
-   "id": "a-b717fda9743ac9",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "The man who took a walk through every American state – in pictures",
-   "title_my": "အမေရိကန်ပြည်နယ်တိုင်းကို ခြေလျင်လျှောက်ခဲ့သူ၏ မှတ်တမ်းဓာတ်ပုံများ",
-   "summary_my": "မတ်ပဝါနာ၏ စာအုပ်သစ် Good Morning, America (Volume V) သည် မြို့ကြီးများ၊ ကျေးလက်ဆင်းရဲနွမ်းပါးမှုများနှင့် ထူးဆန်းသော ကုန်တင်ကားသမားများကို တွေ့ကြုံရသည့် ခရီးသွားမှတ်တမ်းကို ပြီးမြောက်စေခဲ့သည်။",
-   "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/17/the-man-who-took-a-walk-through-every-american-state-in-pictures",
-   "published": "2026-12-17T07:00:06Z"
-  },
-  {
-   "id": "a-1bbdd8224a52b1",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Music Sets You Free by Ryuichi Sakamoto review – a synth pop pioneer’s testament",
-   "title_my": "Ryuichi Sakamoto ၏ Music Sets You Free သုံးသပ်ချက် - ဆင်သတ္ထေ့ ပေါ့ပ်ရှေ့ဆောင်တစ်ဦး၏ သက်သေခံချက်",
-   "summary_my": "သူ့ကို Mariah Carey က သီချင်းနမူနာယူခဲ့ပြီး REM ကိုလည်း စိတ်ကူးဉာဏ်ပေးခဲ့သော်လည်း ဤ ανέ memoir စာအုပ်ထွက်လာသည်အထိ အဆိုပါ တေးသံရှင်သည် မိမိ၏ ကိုယ်ရေးကိုယ်တာဘဝကို လျှို့ဝှက်စွာ နေထိုင်ခဲ့သည်။ ဂျပန်နိုင်ငံ၏ နာမည်ကျော် တေးရေးဆရာ Ryuichi Sakamoto သည် Merry Christmas, Mr Lawrence ရုပ်ရှင်အတွက် တေးသွားဖြင့် လူသိများသည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/17/music-sets-you-free-by-ryuichi-sakamoto-review-a-synth-pop-pioneers-testament",
-   "published": "2026-12-17T07:00:06Z"
-  },
-  {
-   "id": "a-92161a0a0dd7c0",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Shinkai Makoto Reveals ‘Suzume’ Follow-Up Is Titled ‘Window Between Us,’ Sets 2027 Japan Release",
-   "title_my": "ဒါရိုက်တာ Shinkai Makoto ၏ Suzume ဇာတ်ကားနောက်ဆက်တွဲကို Window Between Us ဟု အမည်ပေးထားပြီး ၂၀၂၇ ခုနှစ်တွင် ဂျပန်နိုင်ငံ၌ ရုံတင်မည်",
-   "summary_my": "နာမည်ကြီး ဒါရိုက်တာ Shinkai Makoto ၏ အသစ်ထွက်ရှိမည့် ကာတွန်းဇာတ်ကားကို Window Between Us ဟု အမည်ပေးထားပြီး ၂၀၂၇ ခုနှစ်တွင် ရုံတင်ပြသမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
-   "published": "2026-12-17T06:59:20Z"
-  },
-  {
-   "id": "a-b0c2beacada19a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Massive fire engulfs Texas petrochemical plant",
-   "title_my": "တက္ကဆီပြည်နယ်ရှိ ရေနံဓာတုစက်ရုံတွင် အကြီးစား မီးလောင်မှုဖြစ်ပွား",
-   "summary_my": "တက္ကဆီပြည်နယ် ချန်နယ်ဗျူးမြို့ရှိ ရေနံဓာတုစက်ရုံတစ်ရုံတွင် မီးလောင်ကျွမ်းမှု ဖြစ်ပွားပြီးနောက် ထူထဲမည်းမှောင်သော အခိုးအငွေ့များ ထွက်ပေါ်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss",
-   "published": "2026-12-17T06:56:22Z"
-  },
-  {
-   "id": "a-8e6e151e05840a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Nigeria hit by nationwide blackout after power grid collapse",
-   "title_my": "လျှပ်စစ်ဓာတ်အားလိုင်း ပြိုကျမှုကြောင့် နိုင်ဂျီးရီးယားတစ်နိုင်ငံလုံး မီးပြတ်တောက်",
-   "summary_my": "နိုင်ဂျီးရီးယားဓာတ်အားလိုင်း ပြိုကျမှုသည် နိုင်ငံ၏ လျှပ်စစ်ကဏ္ဍတွင် ကြာရှည်စွာ ဖြစ်ပွားနေသော စိန်ခေါ်မှုများကို ပေါ်လွင်စေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
-   "published": "2026-12-17T06:54:24Z"
-  },
-  {
-   "id": "a-70801e0973c4a2",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "‘Four people in a room was not an easy sell’: Olivia Wilde on The Invite, the Guardian’s No 2 film of 2026",
-   "title_my": "အခန်းတစ်ခန်းထဲ လူလေးဦးဖြင့် ရိုက်ကူးခြင်းမှာ ရောင်းချရန် မလွယ်ကူခဲ့ပါ - The Invite ရုပ်ရှင်အကြောင်း အိုလီဗီယာဝိုင်းဒ် ပြောကြား",
-   "summary_my": "ညစာစားပွဲ ဟာသဇာတ်ကား၏ ဒါရိုက်တာနှင့်သရုပ်ဆောင်က ပရိသတ်တို့၏ စွန့်စားလိုစိတ်၊ စတီဗင်စပီးဘတ်၏ Jaws ရုပ်ရှင်မှ စိတ်ကူးရယူမှုနှင့် ဂိုးလ်ဒန်းဂလိုဘ် ဆန်ခါတင်စာရင်း ၇ ခု ပါဝင်လာမှုတို့အကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/17/four-people-in-a-room-was-not-an-easy-sell-olivia-wilde-on-the-invite-the-guardians-no-2-film-of-2026",
-   "published": "2026-12-17T06:50:16Z"
-  },
-  {
-   "id": "a-31a5449a43e4b2",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "South Africa v England: first men’s cricket Test, day one – live",
-   "title_my": "တောင်အာဖရိကနှင့် အင်္ဂလန် ပထမဆုံး အမျိုးသား ခရစ်ကက် တက်စ်ပွဲစဉ် ပထမရက် တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "ဂျိုဟန်နက်စဘတ်မြို့တွင် ဂျီအမ်တီ စံတော်ချိန် မနက် 8 နာရီမှ စတင်သည့် ပွဲစဉ်အခြေအနေများကို တင်ဆက်ပေးနေပါသည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
-   "published": "2026-12-17T06:45:06Z"
-  },
-  {
-   "id": "a-0a28bbe769d246",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Pre-schooler tempts fate with 100 kilogram pet python",
-   "title_my": "ကီလိုဂရမ် ၁၀၀ ရှိသော အိမ်မွေးစပါးကြီးနှင့် ရင်ဆိုင်ခဲ့သည့် မူကြိုအရွယ် ကလေးငယ်",
-   "summary_my": "အဘိုဟု အမည်ပေးထားသည့် ခြောက်မီတာရှည်သော စပါးကြီးသည် အင်ဒိုနီးရှားရှိ ရွာတစ်ရွာတွင် လူစိတ်ဝင်စားစရာ ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss",
-   "published": "2026-12-17T06:43:21Z"
-  },
-  {
-   "id": "a-80a71732e6e677",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Asian stock markets climb amid renewed faith in AI boom",
-   "title_my": "AI လုပ်ငန်း တိုးတက်မှုအပေါ် ယုံကြည်မှု ပြန်လည်ဝင်လာခြင်းကြောင့် အာရှစတော့ဈေးကွက်များ မြင့်တက်",
-   "summary_my": "ဝေါလ်စตรีတ်၏ အမြတ်ငွေများကို အာရှဈေးကွက်များက လိုက်ပါလာခြင်းကြောင့် ထိုင်ဝမ်က ဦးဆောင်နေသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom?traffic_source=rss",
-   "published": "2026-12-17T06:40:48Z"
   }
  ]
 }
