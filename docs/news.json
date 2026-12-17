@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-17T13:06:56Z",
+ "updated": "2026-12-17T13:36:16Z",
  "articles": [
+  {
+   "id": "a-beea060f09140f",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "title_my": "AI အေးဂျင့်က သင့်ငွေကို အသုံးပြုရာတွင် မည်သူက တာဝန်ရှိသနည်း ဆိုသည်မှာ မသေချာပါ",
+   "summary_my": "လွန်ခဲ့သည့် လအနည်းငယ်အတွင်း Citibank, Bank of America နှင့် JPMorgan Chase အပါအဝင် ငွေကြေးအؤسအဖွဲ့အစည်းများသည် သုံးစွဲသူများအား သတိပေးချက်များ ထုတ်ပြန်ခဲ့ကြသည်။ သုံးစွဲသူများအနေဖြင့် AI အေးဂျင့်များကို မိမိတို့၏ အကောင့်များကို ဝင်ရောက်ခွင့်ပြုပါက အဖွဲ့အစည်းများဘက်မှ တာဝန်ယူမည်မဟုတ်ကြောင်း ပြောကြားထားသည်။",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "published": "2026-12-17T13:30:00Z"
+  },
+  {
+   "id": "a-3291bd54cd9e94",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
+   "title_my": "သုံးသပ်ချက် - ဘန်းဟမ်၏ အစီအစဉ်သည် ကိုယ်ပိုင်ဝါဒဖြန့်ကြေညာချက်တစ်ခုကဲ့သို့ ခံစားရစေသည်",
+   "summary_my": "အဆိုပါအစီအစဉ်တွင် အထက်လွှတ်တော်ကို ဖျက်သိမ်းရန် ဆွဲဆောင်မှုရှိသော ကတိကဝတ်တစ်ခု ပါဝင်သော်လည်း Westminster မှ အာဏာများကို မည်သို့လွှဲပြောင်းပေးမည်ဟူသော အသေးစိတ်အချက်အလက်မှာ နည်းပါးနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo",
+   "published": "2026-12-17T13:23:16Z"
+  },
+  {
+   "id": "a-08ab695f0087cf",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Smith poised to join Hearn's expanding rugby stable",
+   "title_my": "ဟန်း၏ တိုးချဲ့လာသော ရပ်ဘီအဖွဲ့တွင် စမစ် ပါဝင်လာရန် ရှိနေ",
+   "summary_my": "အင်္ဂလန် fly-half ကစားသမား Fin Smith သည် Eddie Hearn ၏ တိုးပွားလာသော ရပ်ဘီစာရင်းတွင် ပါဝင်ရန် စီစဉ်နေသည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo",
+   "published": "2026-12-17T13:17:33Z"
+  },
+  {
+   "id": "a-9339b1419a6061",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "BBC presses PM following Plan for Britain announcement",
+   "title_my": "ဗြိတိန်၏ အစီအစဉ် ကြေညာပြီးနောက် ဝန်ကြီးချုပ်ကို BBC က ဆက်လက် မေးမြန်း",
+   "summary_my": "ဝန်ကြီးချုပ်က ၎င်း၏အစိုးရအနေဖြင့် 10 နှစ်အတွင်း အကောင်အထည်ဖော်ရန် ရည်မှန်းထားသည့် အစီအစဉ်များစွာကို ကြေညာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cm20vv157qxeo",
+   "published": "2026-12-17T13:16:22Z"
+  },
+  {
+   "id": "a-e202e17a8657ef",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
+   "title_my": "Robert Pattinson သည် ရော့ခ်စတား James Bond တစ်ဦး ဖြစ်လာမည်ဟု ဒါရိုက်တာ Denis Villeneuve က ဆို",
+   "summary_my": "ဒါရိုက်တာ Denis Villeneuve က Pattinson သည် James Bond ဇာတ်ရုပ်အတွက် သင့်လျော်ပြီး ၎င်းတွင် အတွင်းစိတ်အမှောင်ထုနှင့် ဟာသဉာဏ်တို့ ရှိနေမည်ဟု ပြောကြားခဲ့သည်။ သူသည် ဤကိစ္စကို BBC Radio 4 တွင် ထုတ်လွှင့်သည့် အစီအစဉ်တစ်ခု၌ ပြောဆိုခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+   "published": "2026-12-17T13:08:11Z"
+  },
+  {
+   "id": "a-d98d2ebe0f069f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
+   "title_my": "ဌာနေတိုင်းရင်းသားခေါင်းဆောင် Chief Raoni ကို အမေဇုန်သစ်တောတွင် မြှုပ်နှံသင်္ဂြိုဟ်",
+   "summary_my": "ဘရာဇီး ဌာနေတိုင်းရင်းသားခေါင်းဆောင် Chief Raoni ကို အမေဇုန်မိုးသစ်တောရှိ ၎င်း၏ ဘိုးဘွားဘီဘင်ရွာတွင် မြှုပ်နှံသင်္ဂြိုဟ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
+   "published": "2026-12-17T13:07:40Z"
+  },
+  {
+   "id": "a-08f2e8ddc01e43",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+   "title_my": "အကျင့်ဖြစ်စေသော ဒီဇိုင်းကြောင့် TikTok ကို EU က ဒေါ်လာ ၁.၆ ဘီလီယံဖြင့် စံချိန်တင် ဒဏ်ငွေရိုက်",
+   "summary_my": "TikTok သည် အသုံးပြုသူများအပေါ် စွဲလမ်းစေသော ဒီဇိုင်း၏ အန္တရာယ်ရှိသော သက်ရောက်မှုများကို လျစ်လျူရှုခဲ့ခြင်းကြောင့် ဥရောပသမဂ္ဂ၏ အွန်လိုင်းကာကွယ်ရေး ဥပဒေများအရ ယူရို 1.91 ဘီလီယံ (ခန့်မှန်းခြေ ဒေါ်လာ 1.6 ဘီလီယံ) ဒဏ်ငွေ ရိုက်ခံခဲ့ရသည်။ ဥရောပကော်မရှင်က TikTok ၏ အင်္ဂါရပ်များသည် အလွန်အမင်း စွဲလမ်းသုံးစွဲမှုကို ဖြစ်စေကြောင်း တွေ့ရှိခဲ့သည်ဟု ဆိုသည်။",
+   "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+   "published": "2026-12-17T13:07:21Z"
+  },
+  {
+   "id": "a-122fb9dadefa23",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "England's World Cup group stage TV picks revealed",
+   "title_my": "အင်္ဂလန်အသင်း၏ ကမ္ဘာ့ဖလား အုပ်စုအဆင့် ရုပ်သံထုတ်လွှင့်မည့်ပွဲစဉ်များကို ထုတ်ဖော်ပြသ",
+   "summary_my": "ဘရာဇิลနိုင်ငံတွင် ကျင်းပမည့် နွေရာသီ အမျိုးသမီး ကမ္ဘာ့ဖလားပြိုင်ပွဲတွင် အင်္ဂလန်အသင်း၏ နောက်ဆုံးအုပ်စုပွဲစဉ် ၂ ပွဲကို BBC က ထုတ်လွှင့်ပြသမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o",
+   "published": "2026-12-17T13:00:10Z"
+  },
+  {
+   "id": "a-c599312145e4e7",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Science Corp. is making a \"living\" brain implant",
+   "title_my": "Science Corp. ကုမ္ပဏီက \"အသက်ရှင်သော\" ဦးနှောက်ထည့်သွင်းကိရိယာကို တီထွင်နေ",
+   "summary_my": "ပါကင်ဆန်ရောဂါကို ကုသရန်အတွက် အသက်ရှင်နေသော ဦးနှောက်ဆဲလ်များနှင့် အီလက်ထရောနစ် အစိတ်အပိုင်းများပါဝင်သည့် ကိရိယာကို ကုမ္ပဏီက လုပ်ဆောင်နေသည်။",
+   "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+   "published": "2026-12-17T13:00:01Z"
+  },
   {
    "id": "a-81dcdeb12f4e2c",
    "source": "The Verge",
@@ -10,6 +100,36 @@
    "summary_my": "အောက်တိုဘာလတွင် ဟက်ကာတစ်ဦးက Govee ၏ လုံခြုံရေး အားနည်းချက်ကို တွေ့ရှိခဲ့သည်။ ၎င်းသည် နာမည်ကြီး စမတ်မီးလုံးထုတ်လုပ်သူများ၏ လုံခြုံရေးဆိုင်ရာ ပြဿနာတစ်ရပ် ဖြစ်လာခဲ့သည်။",
    "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
    "published": "2026-12-17T13:00:00Z"
+  },
+  {
+   "id": "a-51666645e63b36",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "A Model Predator",
+   "title_my": "ပုံစံတကျ လူသတ်ကောင်",
+   "summary_my": "ဂျက်ဖ្រី အပ်စတင်း၏ မော်ဒယ်လ်လုပ်ငန်းနှင့် ဆက်နွှယ်မှုများနှင့် လူကုန်ကူးမှုကွန်ရက်တွင် ယင်း၏ပါဝင်ပတ်သက်မှုကို Fault Lines က စုံစမ်းစစ်ဆေးထားသည်။",
+   "url": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
+   "published": "2026-12-17T13:00:00Z"
+  },
+  {
+   "id": "a-2ed60d49219b3e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Teacher fined for taping children's mouths in Swedish preschool class",
+   "title_my": "ဆွီဒင်မူကြိုကျောင်းတွင် ကလေးများ၏ပါးစပ်ကို တိပ်ဖြင့်ကပ်ခဲ့သော ဆရာမ ဒဏ်ငွေရိုက်ခံရ",
+   "summary_my": "ယင်းဆရာမသည် ကလေး ၂ ဦး၏ နဖူးတွင် ကပ်ခွာစက္ကူများ ကပ်ခဲ့သည်ကိုလည်း တွေ့ရှိခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o",
+   "published": "2026-12-17T12:55:51Z"
+  },
+  {
+   "id": "a-d3e30b57a1d028",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Elvis has left the cemetery in zany body-snatching caper The King’s Ransom",
+   "title_my": "The King’s Ransom ရုပ်ရှင်တွင် အဲလ်ဗစ်သည် သင်္ချိုင်းမှ ထွက်ခွာသွားပြီ",
+   "summary_my": "အဲလ်ဗစ် ප්‍රက်စလေ၏ ရုပ်အလောင်းကို ခိုးယူရန် ဖြစ်ရပ်မှန် ကြံစည်မှုကို အခြေခံထားသော ဟာသဒရာမာဇာတ်ကား ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/stage/2026/dec/17/elvis-presley-the-kings-ransom-donmar-warehouse-london",
+   "published": "2026-12-17T12:55:39Z"
   },
   {
    "id": "a-f36032b97bd701",
@@ -82,6 +202,16 @@
    "published": "2026-12-17T12:30:24Z"
   },
   {
+   "id": "a-775bc936009def",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘Streets on fire’: Political violence grips Israel for another night",
+   "title_my": "လမ်းမများပေါ်တွင် မီးဟုန်ဟုန်တောက်နေပြီး အစ္စရေးနိုင်ငံတွင် နိုင်ငံရေးအကြမ်းဖက်မှုများ နောက်ထပ်တစ်ည ထပ်မံဖြစ်ပွား",
+   "summary_my": "အစ္စရေး၏ လူမျိုးရေးမူဝါဒသမိုင်းကြောင်းက လူ့အဘောင်အတွင်း လက်ရှိဆန္ဒပြမှုများနှင့် တင်းမာမှုများကို ဖြစ်စေသည်ဟု ဝေဖန်သူများက ဆိုသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
+   "published": "2026-12-17T12:27:16Z"
+  },
+  {
    "id": "a-f0062fbd7562e5",
    "source": "BBC News",
    "category": "world",
@@ -90,6 +220,16 @@
    "summary_my": "ဝန်ကြီးချုပ်၏ အစီအစဉ်တွင် အိမ်ရာ၊ သယ်ယူပို့ဆောင်ရေးနှင့် ရေပေးဝေရေးဆိုင်ရာ ကြေညာချက်များပါဝင်ပြီး UK အတွက် ရှင်းလင်းသော မျှော်မှန်းချက်ကို ဖန်တီးပေးမည်ဟု ဆိုထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o",
    "published": "2026-12-17T12:26:07Z"
+  },
+  {
+   "id": "a-86240e258e123a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+   "title_my": "ဒီမိုကရက်တစ် ကွန်ဂိုသမ္မတ ချီဆက်ကေဒီနှင့် ဆက်စပ်နေသော ပိုင်ဆိုင်မှုများကို ဘယ်လ်ဂျီယံရဲတပ်ဖွဲ့က အဘယ်ကြောင့် ဝင်ရောက်စီးနင်းခဲ့သနည်း",
+   "summary_my": "သတ္တုတွင်း ဝင်ငွေများနှင့် အရင်းအမြစ်များကို အလွဲသုံးစားလုပ်သည်ဟု စွပ်စွဲကာ NGO အဖွဲ့များက ብရပ်ဆែលမြို့တွင် တိုင်ကြားချက် တင်သွင်းထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
+   "published": "2026-12-17T12:25:37Z"
   },
   {
    "id": "a-5435c6126479b6",
@@ -110,6 +250,16 @@
    "summary_my": "နောက်ထပ် ချန်ပီယံအသစ်တစ်ဦးကို ထပ်မံတွေ့ရမည်လား။ Olivia Babcock က အကုန်လုံးကို အနိုင်ယူသွားမည်လား။ ယခုနှစ် ဆီမီးဖိုင်နယ်နှင့် ဖိုင်နယ်ပွဲစဉ်များကို သုံးသပ်တင်ပြထားသည်။",
    "url": "https://www.espn.com/college-sports/story/_/id/50798899/womens-volleyball-semis-championship-questions-2026",
    "published": "2026-12-17T12:23:45Z"
+  },
+  {
+   "id": "a-838492e9adf2a7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
+   "title_my": "ကျွန်ုပ်၏မောင်၊ စတာစီနှင့် ကျွန်ုပ် - သစ္စာဖောက်မှုနှင့် စောင့်ကြည့်ထောက်လှမ်းမှုဆိုင်ရာ မိသားစုပုံပြင်တစ်ပုဒ်",
+   "summary_my": "အေးစက်စက်စစ်ပွဲကို ရှင်သန်ခဲ့သူတစ်ဦးသည် မိမိ၏မောင် အဘယ်ကြောင့် သတင်းပေးဖြစ်လာသည်ကို ဖော်ထုတ်ရန် အရှေ့ဂျာမနီ စတာစီ အရာရှိဟောင်းများနှင့် ရင်ဆိုင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
+   "published": "2026-12-17T12:23:30Z"
   },
   {
    "id": "a-dc639fe3eb8307",
@@ -200,6 +350,16 @@
    "summary_my": "ပွဲကြိုသုံးသပ်ချက်များ၊ လောင်းကစားဆိုင်ရာ အချက်အလက်များ၊ ရုပ်သံလွှင့်မှု အချက်အလက်များ၊ စာရင်းအင်းများနှင့် ပွဲစဉ်အနှစ်ချုပ်များကို ဤနေရာတွင် ရှာဖွေနိုင်ပါသည်။",
    "url": "https://www.espn.com/nhl/story/_/id/50800552/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
    "published": "2026-12-17T12:12:06Z"
+  },
+  {
+   "id": "a-d4c9f2ee7863a4",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
+   "title_my": "ဦးနှောက်ခွဲစိတ်မှုမှ WSL သို့ ပြန်လည်ရောက်ရှိလာခြင်း - Spurs အတွက် Lenna Gunning-Williams ၏ လျင်မြန်သော ပြန်လာမှု",
+   "summary_my": "အင်္ဂလန် အသက် 23 နှစ်အောက် ရှေ့တန်းတိုက်စစ်မှူးသည် ခွဲစိတ်မှုအပြီး နောက်ဆက်တွဲအခြေအနေများနှင့် ဘောလုံးကွင်းအတွင်းသို့ ပြန်လည်ဝင်ရောက်ရေး ခရီးစဉ်အကြောင်း ပွင့်ပွင့်လင်းလင်း ပြောကြားခဲ့သည်။ ယခုနှစ်အတွင်း ဦးနှောက်ခွဲစိတ်မှုမှ ပြန်လည်သက်သာလာချိန်တွင် သူမအကြောင်း သူမ ဘာသိရှိခဲ့ရသလဲဟု မေးမြန်းရာ၌ Lenna Gunning-Williams က ခေါင်းမာသူ ဖြစ်သည်ဟု သုံးနှုန်းခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts",
+   "published": "2026-12-17T12:10:37Z"
   },
   {
    "id": "a-f9bde772213f6f",
@@ -340,6 +500,26 @@
    "summary_my": "ယခုနှစ်သည် ယူကေနိုင်ငံအတွက် စံချိန်တင် အပူဆုံးနှစ် ဖြစ်လာမည်ဖြစ်သော်လည်း ယင်းသည် အဘယ်ကြောင့် အရေးပါပြီး နောင်လာမည့်နှစ်အတွက် ဘာကို ဆိုလိုသနည်း။",
    "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo",
    "published": "2026-12-17T11:41:37Z"
+  },
+  {
+   "id": "a-d7e69997da740f",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Wilderness Festival axed for 2027 but vows to return",
+   "title_my": "2027 ခုနှစ် Wilderness ပွဲတော်ကို ဖျက်သိမ်းခဲ့သော်လည်း ပြန်လည်ကျင်းပမည်ဟု ကတိပြု",
+   "summary_my": "ဆိုရှယ်မီဒီယာပေါ်ရှိ ပို့စ်တစ်ခုတွင် Wilderness ပွဲတော် စီစဉ်သူများက နှစ်စဉ်ကျင်းပမြဲဖြစ်သော အဆိုပါပွဲတော်ကို 2028 ခုနှစ်တွင် ပြန်လည်ကျင်းပမည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw62py16dd4do",
+   "published": "2026-12-17T11:34:43Z"
+  },
+  {
+   "id": "a-45fdf60bbcbf1f",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "The Football Daily Christmas Awards 2026",
+   "title_my": "2026 ခုနှစ် Football Daily ခရစ္စမတ် ဆုပေးပွဲ",
+   "summary_my": "သင်ချစ်ရသူအား Football Daily အခမဲ့ ရယူနိုင်ခွင့် အထူးလက်ဆောင် ပေးလိုက်ပါ။ ပဉ္စမအကြိမ်မြောက် Football Daily ခရစ္စမတ် ဆုပေးပွဲမှ ကြိုဆိုပါတယ်။",
+   "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026",
+   "published": "2026-12-17T11:30:40Z"
   },
   {
    "id": "a-45e278bff310fa",
@@ -570,6 +750,16 @@
    "summary_my": "မန်စီးတီးအသင်းသည် လိဂ်အဆင့် နောက်ဆုံးပွဲစဉ်တွင် အော်စထရီးယား ဗီယင်နာကို ၃-၀ ဖြင့် အနိုင်ရခဲ့သော်လည်း အခြားပွဲစဉ်များ၏ ရလဒ်များကြောင့် ချန်ပီယံလိဂ် ကွာတားဖိုင်နယ်သို့ တိုက်ရိုက်တက်ရောက်နိုင်ခြင်း မရှိတော့ဘဲ နောက်ဆုံး ၈ သင်းအဆင့်သို့ တက်ရောက်ရန်အတွက် ပလေးအော့ဖ်ပွဲစဉ်များ ကစားရတော့မည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o",
    "published": "2026-12-17T10:02:11Z"
+  },
+  {
+   "id": "a-756eac5d451856",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "The 50 best TV shows of 2026",
+   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး ရုပ်သံအစီအစဉ် 50",
+   "summary_my": "နှစ်ပေါင်းများစွာအတွင်း အကောင်းဆုံး ဟာသဇာတ်လမ်းတွဲ၊ ဆွဲဆောင်မှုရှိသော ဒရာမာဇာတ်လမ်း၏ ပြန်လည်ရောက်ရှိလာမှုနှင့် အမျိုးအစားပေါင်းစပ်ဖန်တီးမှုများ အပါအဝင် ယခုနှစ်၏ အကောင်းဆုံး ရုပ်သံအစီအစဉ်များကို နေ့စဉ် ရေတွက်ဖော်ပြပေးလိုက်ပါသည်။ 2026 ခုနှစ်၏ သင်အကြိုက်ဆုံး ရုပ်သံအစီအစဉ်များကို မျှဝေပေးပါ။",
+   "url": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026",
+   "published": "2026-12-17T10:00:37Z"
   },
   {
    "id": "a-05430f3711cc33",
@@ -2810,196 +3000,6 @@
    "summary_my": "ရုရှားမှ လူစုဆောင်းသူများသည် ၎င်းတို့၏ AI နှင့် ဆိုရှယ်မီဒီယာကိရိယာများကို အသုံးပြုနေကြောင်း အမေရိကန် နည်းပညာကုမ္ပဏီများက တွေ့ရှိခဲ့သည်။",
    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
    "published": "2026-12-16T18:47:34Z"
-  },
-  {
-   "id": "a-44aed512a885b4",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
-   "title_my": "Liverpool နှင့် Bournemouth: Carabao Cup ကွာတားဖိုင်နယ်ပွဲစဉ် - တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "Gmt အချိန် ည 8 နာရီတွင် စတင်မည့် Carabao Cup အချက်အလက်များ။ Live ရမှတ်များနှင့် နောက်ဆုံးရသတင်းများကို ဆက်လက်ဖတ်ရှုပါ။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
-   "published": "2026-12-16T18:46:48Z"
-  },
-  {
-   "id": "a-9b68b840747f02",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
-   "title_my": "ဗီတိုအာဏာသုံးမည်လား၊ လက်မှတ်ထိုးမည်လား သို့မဟုတ် တိတ်ဆိတ်နေမည်လား၊ ထမ့်ပ်သည် အက်ပ်စတင်း ဥပဒေအသစ်နှင့်ပတ်သက်၍ နောက်ဆုံးသတ်မှတ်ရက်နှင့် ရင်ဆိုင်နေရ",
-   "summary_my": "အက်ပ်စတင်းနှင့် ပတ်သက်သည့် စာရွက်စာတမ်းများကို ပိုမိုထုတ်ပြန်ရန် တွန်းအားပေးနိုင်သည့် ဥပဒေကြမ်းတစ်ခုသည် ထမ့်ပ်က မည်သည့်အစပြုမှုမှ မလုပ်ပါက အလိုအလျောက် ဥပဒေဖြစ်လာမည် ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
-   "published": "2026-12-16T18:46:44Z"
-  },
-  {
-   "id": "a-e6b10f376b497d",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Google to Pay Record $1 Billion to Settle Federal Case Over Violating Child Privacy Rule with AI Chatbot",
-   "title_my": "ကလေးသူငယ် ကိုယ်ရေးကိုယ်တာဥပဒေ ချိုးဖောက်မှု ဖက်ဒရယ်အမှုအတွက် စံချိန်တင် ဒေါ်လာ 1 ဘီလီယံ ပေးဆောင်ရန် Google အား အမိန့်ချ",
-   "summary_my": "မိဘများ၏ ခွင့်ပြုချက်မပါဘဲ ကလေးငယ်များထံသို့ Gemini AI chatbot ကို အတင်းအကျပ် အသုံးပြုစေခဲ့သည်ဟူသော ဖက်ဒရယ်ကုန်သွယ်ရေးကော်မရှင်၏ အမှုကို ရှင်းလင်းရန် Google သည် ဒေါ်လာ 1 ဘီလီယံ ပေးချေရမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/digital/news/google-to-pay-1-billion-ftc-child-privacy-ai-gemini-1236976882/",
-   "published": "2026-12-16T18:46:14Z"
-  },
-  {
-   "id": "a-cf8a5d280ac3f3",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Nashville Artists Urge Governor to Commute Death Sentences After Botched Execution Attempts",
-   "title_my": "အဆင်မပြေခဲ့သော ကွပ်မျက်ရန်ကြိုးပမ်းမှုများအပြီး သေဒဏ်များကို ထောင်ဒဏ်သို့ ပြောင်းလဲပေးရန် နက်ရှ်ဗီးလ် အနုပညာရှင်များ တောင်းဆို",
-   "summary_my": "Sheryl Crow၊ Allison Russell၊ Brittany Howard၊ Jason Isbell နှင့် Margo Price အစရှိသူတို့သည် Tony Carruthers နှင့် Christa Pike တို့၏ ပြစ်ဒဏ်များကို တစ်သက်တစ်ကျွန်း ထောင်ဒဏ်သို့ ပြောင်းလဲပေးရန် တောင်းဆိုထားကြသူများတွင် ပါဝင်သည်။",
-   "url": "https://www.rollingstone.com/music/music-country/sheryl-crow-jason-isbell-governor-commute-death-sentences-1235677175/",
-   "published": "2026-12-16T18:42:26Z"
-  },
-  {
-   "id": "a-cb86db1b37f8ef",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Can the government, and billions of dollars, make flying safer and more efficient?",
-   "title_my": "အစိုးရနှင့် ဒေါ်လာဘီလီယံပေါင်းများစွာက လေကြောင်းခရီးသွားလာမှုကို ပိုမိုဘေးကင်းပြီး ထိရောက်မှုရှိအောင် လုပ်ဆောင်ပေးနိုင်မည်လား",
-   "summary_my": "ပို့ဆောင်ရေးဝန်ကြီးဌာနသည် အမျိုးသား လေကြောင်းပိုင်နက် စနစ်ကို ပြန်လည်တည်ဆောက်ရန်နှင့် ပိုမိုမြန်ဆန်၍ ကြံ့ခိုင်မှုရှိစေရန် ကွန်ဂရက်ထံမှ ဒေါ်လာ 50.1 ဘီလီယံ တောင်းခံထားသည်။",
-   "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-   "published": "2026-12-16T18:35:10Z"
-  },
-  {
-   "id": "a-e93e695a4517f8",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Xbox’s Halo Studios Boss Pierre Hintze to Exit, Bungie Vet CJ Cowan Joins New ‘Halo’ Game Studio Methodical as Narrative Lead (EXCLUSIVE)",
-   "title_my": "Xbox ၏ Halo Studios အကြီးအကဲ Pierre Hintze နုတ်ထွက်မည်ဖြစ်ပြီး Bungie မှ CJ Cowan သည် Halo ဂိမ်းစတူဒီယိုသစ် Methodical သို့ ဇာတ်လမ်းပိုင်း ဒါရိုက်တာအဖြစ် ဝင်ရောက်",
-   "summary_my": "လက်ရှိ Halo ဂိမ်းများကို ဆက်လက်လုပ်ဆောင်နေစဉ် Xbox ပိုင် စတူဒီယိုမှ အကြီးအကဲ Pierre Hintze နုတ်ထွက်သွားမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/",
-   "published": "2026-12-16T18:35:00Z"
-  },
-  {
-   "id": "a-0ceb67d8c8c945",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "The Best Songs of 2026",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံးသီချင်းများ",
-   "summary_my": "2026 ခုနှစ်တွင် ဂီတသည် ကျွန်ုပ်တို့၏ ဝေဒနာများကို ကုစားပေးခဲ့ပြီး ၎င်းနှင့်ကိုက်ညီသည့် သီချင်း 70 ကို စုစည်းတင်ပြထားပါသည်။",
-   "url": "https://variety.com/lists/best-songs-of-2026/",
-   "published": "2026-12-16T18:34:11Z"
-  },
-  {
-   "id": "a-8eeb45506d4657",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "I tested several cases for the Switch 2 and these are the best",
-   "title_my": "ကျွန်ုပ် စမ်းသပ်ခဲ့သော Switch 2 အိတ်များအနက် အကောင်းဆုံးများ",
-   "summary_my": "သင်၏ Switch 2 ကို အကာအကွယ်အိတ်ထဲ ထည့်ထားရခြင်းသည် စိတ်မကောင်းစရာ ဖြစ်နိုင်သော်လည်း ၎င်းသည် စိတ်အေးချမ်းမှုကို ပေးစွမ်းနိုင်ပါသည်။ ဤဆောင်းပါးတွင် အိတ်အမျိုးမျိုးကို စမ်းသပ်ဖော်ပြထားပါသည်။",
-   "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-   "published": "2026-12-16T18:31:40Z"
-  },
-  {
-   "id": "a-7b96f502d10510",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
-   "title_my": "ကုန်ကျစရိတ်များ မြင့်တက်လာချိန်တွင် Burnham ၏ 10 နှစ်စီမံကိန်းသည် AI ကို အဓိကအာရုံစိုက်မည်ကို ဗြိတိန်ပြည်သူများ စိုးရိမ်နေကြ",
-   "summary_my": "ဝန်ကြီးချုပ်သည် သူ၏ 'ဗြိတိန်အတွက် စီမံကိန်း' ကို ကြာသပတေးနေ့တွင် ထုတ်ဖော်ပြသမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
-   "published": "2026-12-16T18:31:27Z"
-  },
-  {
-   "id": "a-736d7c9f239f81",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Inter v Arsenal, Leuven v Chelsea and more: Women’s Champions League – live",
-   "title_my": "အင်တာမီလန် နှင့် အာဆင်နယ်၊ Leuven နှင့် ချဲလ်ဆီး အပါအဝင် အခြားပွဲစဉ်များ- အမျိုးသမီး ချန်ပီယံလိဂ် – တိုက်ရိုက်",
-   "summary_my": "လိဂ်အဆင့် ပြီးဆုံးချိန်တွင် GMT ည 8 နာရီ ပွဲစဉ်များမှ နောက်ဆုံးရသတင်းများ ဖြစ်သည်။ လိဂ်အဆင့် ဇယားတွင် အသင်းတစ်သင်းချင်းစီ၏ လက်ရှိရပ်တည်မှုများနှင့်အတူ ပွဲစဉ် 9 ပွဲလုံးကို ဖော်ပြပေးထားပါသည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
-   "published": "2026-12-16T18:30:51Z"
-  },
-  {
-   "id": "a-e36fae9cf0ce02",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
-   "title_my": "ဂွမ်တာနာမိုပင်လယ်ကွေ့တွင် တပ်အင်အားတိုးမြှင့်နေသည့် သတင်းများကို ငြင်းဆိုရန် ပန်တာဂွန် ငြင်းဆန်း",
-   "summary_my": "ထရန့် အစိုးရသည် 'လေ့ကျင့်ရေးလေ့ကျင့်ခန်းများ' အတွက် ကျူးဘားသို့ အမေရိကန် စစ်သည်အမြောက်အမြား ထပ်မံစေလွှတ်မည့် အရေးကို စဉ်းစားသုံးသပ်လျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
-   "published": "2026-12-16T18:30:20Z"
-  },
-  {
-   "id": "a-ea7daf6e72e11b",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "You can talk to Muse on Meta’s AI smart glasses now",
-   "title_my": "Meta ရဲ့ AI စမတ်မျက်မှန်တွေမှာ Muse နဲ့ စကားပြောနိုင်ပြီ",
-   "summary_my": "Meta သည် အမေရိကန်တွင် ၎င်း၏ AI စမတ်မျက်မှန်များ၌ Muse ကို beta အင်္ဂါရပ်တစ်ခုအဖြစ် စတင်မိတ်ဆက်ပေးနေပြီး အသုံးပြုသူများအနေဖြင့် မိမိတို့၏ Muse အမည်ဖြင့် မျက်မှန်များကို နှိုးနိုင်မည်ဖြစ်သည်။ စျေးဝယ်စဉ် တွေ့ရှိသည့်အရာများအတွက် လျှော့စျေး သတိပေးချက်များ သတ်မှတ်ခြင်းကဲ့သို့သော ကိစ္စများအတွက် ကိုက်ညီသည့် မျက်မှန်များတွင် ယင်းကို အသုံးပြုနိုင်သည်ဟု Meta က ပြောကြားခဲ့သည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "published": "2026-12-16T18:30:00Z"
-  },
-  {
-   "id": "a-5aac8517f746b7",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Why the Lucas Museum Leaned Into Rarities Like ‘Star Wars Detours’ Along with Experimental Films and Docs to Program Its Two Movie Theaters",
-   "title_my": "Lucas ပြတိုက်သည် ၎င်း၏ ရုပ်ရှင်ရုံ 2 ရုံအတွက် ‘Star Wars Detours’ ကဲ့သို့သော ရှားပါးရာများနှင့် စမ်းသပ်ရုပ်ရှင်များကို အဘယ်ကြောင့် အသုံးပြုခဲ့သနည်း",
-   "summary_my": "George Lucas နှင့် ရုပ်ရှင်များသည် ခွဲခြား၍မရသလောက်ပင် ဖြစ်သည်။ သို့သော် လော့စ်အိန်ဂျလိစ်ရှိ ၎င်း၏ Lucas Museum of Narrative Art သည် ပန်းချီ၊ ပန်းပုများနှင့် စက်ဝိုင်းပုံဆွဲချက်များအပြင် တန်ဖိုးဖြတ်မရသော Star Wars ပစ္စည်းများနှင့် ယာဉ်များကို ပြသထားပြီး ပိုမိုကြီးမားသော ဇာတ်လမ်းတစ်ပုဒ်ကို ပြောပြထားသည်။",
-   "url": "https://variety.com/2026/film/features/lucas-museum-star-wars-detours-film-program-theaters-1236975776/",
-   "published": "2026-12-16T18:30:00Z"
-  },
-  {
-   "id": "a-a5a4012436124a",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Dropout’s ‘Dimension 20’ Sets ‘Heroless’ Season: Mainly First-Timer Cast, Trailer and Release Date Revealed (EXCLUSIVE)",
-   "title_my": "Dropout ရဲ့ ‘Dimension 20’ က ‘Heroless’ ရာသီကို သတ်မှတ်လိုက်ပြီဖြစ်ပြီး ပါဝင်သူအများစုမှာ ပထမဆုံးအကြိမ် ပါဝင်သူများဖြစ်ကာ နမူနာဗီဒီယိုနှင့် ထုတ်လွှင့်မည့်ရက်ကို ထုတ်ဖော်ပြသခဲ့",
-   "summary_my": "Dropout ၏ ရေပန်းစားသော Dungeons & Dragons တိုက်ရိုက်ကစားသည့် တီဗီစီးရီး \"Dimension 20\" သည် ယင်း၏ နောက်ထပ်ရာသီ ဖြစ်သော \"Heroless\" အတွက် ပါဝင်သူများ၊ နမူနာဗီဒီယိုနှင့် ထုတ်လွှင့်မည့်ရက်စွဲကို ထုတ်ဖော်ပြသခဲ့သည်။ အပိုင်း 6 ပိုင်းပါဝင်သည့် အပိုင်းသစ်များကို ဇန်နဝါရီ 13 ရက်တွင် ဟာသစထရီးမင်းဝန်ဆောင်မှု၌ စတင်ပြသမည်ဖြစ်ပြီး တနင်္လာနေ့တိုင်း အပတ်စဉ် ထုတ်လွှင့်သွားမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/dimension-20-heroless-cast-release-date-trailer-1236975330/",
-   "published": "2026-12-16T18:30:00Z"
-  },
-  {
-   "id": "a-fee23f8f5f9bf6",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Joan Baez Says Trump Administration Is ‘Way More Ferocious’ Than Anything She’s Seen Before",
-   "title_my": "Trump အစိုးရအဖွဲ့သည် သူမ ယခင်က မြင်တွေ့ခဲ့ဖူးသမျှထက် ‘ရက်စက်ကြမ်းကြုတ်လွန်းသည်’ ဟု Joan Baez ပြောကြား",
-   "summary_my": "ဖို့ခ်တေးသံရှင်နှင့် တက်ကြွလှုပ်ရှားသူသည် 1960 နှင့် 1970 ပြည့်လွန်နှစ်များမှစ၍ အခြေအနေများ မည်သို့ပြောင်းလဲသွားခဲ့သည်နှင့် အခြေအနေကို ပြောင်းလဲရန် ကြိုးပမ်းနေချိန်တွင် အချို့သောအရာများကို ကယ်တင်ရန် အရေးကြီးကြောင်း ပြန်လည်သုံးသပ်ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/joan-baez-fighting-trump-activism-lessons-1235677218/",
-   "published": "2026-12-16T18:29:11Z"
-  },
-  {
-   "id": "a-fda9d3393f0913",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Welsh teams 'not a serious option' to join Prem",
-   "title_my": "ဝေလအသင်းများ ပရီးမီးယားလိဂ်သို့ ဝင်ရောက်ယှဉ်ပြိုင်ရေးမှာ 'ဖြစ်နိုင်ခြေရှိသော ရွေးချယ်မှု မဟုတ်'",
-   "summary_my": "ဝေလအသင်းများ အင်္ဂလိပ်ပရီးမီးယားလိဂ်သို့ ဝင်ရောက်ယှဉ်ပြိုင်ခြင်းသည် \"ဖြစ်နိုင်ခြေရှိသော ရွေးချယ်မှု မဟုတ်ပါ\" ဟု ထိပ်တန်းလိဂ်၏ အမှုဆောင်အရာရှိချုပ် Simon Massie-Taylor က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo",
-   "published": "2026-12-16T18:28:51Z"
-  },
-  {
-   "id": "a-3517e31fd7f5bf",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
-   "title_my": "PSG အသင်းသည် ကာတာတွင် Mamelodi Sundowns ကို အနိုင်ရရှိပြီး FIFA Intercontinental Cup ကို ဆက်လက်ထိန်းသိမ်းထား",
-   "summary_my": "တောင်အာဖရိကမှ Mamelodi Sundowns ကို 2-0 ဖြင့် အနိုင်ရရှိခဲ့သည့် Paris Saint-Germain အသင်းအတွက် Ferran Torres နှင့် Quinten Ndjantou တို့က ဂိုးများ သွင်းယူခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
-   "published": "2026-12-16T18:23:42Z"
-  },
-  {
-   "id": "a-281c29c89b902a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
-   "title_my": "အစ္စရေး၏ ပစ်ခတ်မှုကြောင့် ငြိမ်းချမ်းရေးထိန်းသိမ်းသူ 2 ဦး သေဆုံးခဲ့မှုအတွက် ကုလသမဂ္ဂ အထွေထွေအတွင်းရေးမှူးချုပ် Guterres ဝမ်းနည်းကြောင်း ဖော်ပြ",
-   "summary_my": "ကုလသမဂ္ဂ အထွေထွေအတွင်းရေးမှူးချုပ် Antonio Guterres က နီပေါ ငြိမ်းချမ်းရေးထိန်းသိမ်းသူ 2 ဦး သေဆုံးခဲ့မှုအပေါ် နက်နက်ရှိုင်းရှိုင်း ဝမ်းနည်းမိကြောင်း ဖော်ပြခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
-   "published": "2026-12-16T18:22:32Z"
-  },
-  {
-   "id": "a-2d5e1291902f1c",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Google scraps plan to force schools to allow AI summaries to use search",
-   "title_my": "ကျောင်းများတွင် ရှာဖွေမှုပြုလုပ်ရာ၌ AI အကျဉ်းချုပ်များကို ခွင့်ပြုရန် ဖိအားပေးမည့် အစီအစဉ်ကို Google ဖျက်သိမ်း",
-   "summary_my": "Google သည် ဖက်ဒရယ်ကုန်သွယ်ရေးကော်မရှင် (FTC) နှင့် သဘောတူညီချက်ရရှိခဲ့ပြီးနောက် ကျောင်းသုံးထုတ်ကုန်များတွင် AI အကျဉ်းချုပ်များနှင့် အခြားအင်္ဂါရပ်များကို ထည့်သွင်းရမည်ဆိုသည့် မူဝါဒကို ပြန်လည်ပြင်ဆင်ခဲ့သည်။ ဗုဒ္ဓဟူးနေ့တွင် Google ဒုတိယဥက္ကဋ္ဌ Chris Phillips က ကျောင်းအုပ်ချုပ်သူများအနေဖြင့် AI အကျဉ်းချုပ်များ မပါဝင်သော Search ဗားရှင်းကို မကြာမီ ရွေးချယ်နိုင်တော့မည်ဟု ရေးသားခဲ့သည်။",
-   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "published": "2026-12-16T18:20:59Z"
   }
  ]
 }
