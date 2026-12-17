@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-17T04:31:27Z",
+ "updated": "2026-12-17T05:01:46Z",
  "articles": [
+  {
+   "id": "a-1602d01abd2f81",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "How Higgsfield built a fast-growing business around AI video",
+   "title_my": "AI ဗီဒီယို ဝန်ဆောင်မှုဖြင့် လျင်မြန်စွာ ကြီးထွားလာသော လုပ်ငန်းတစ်ခုကို Higgsfield တည်ထောင်ခဲ့ပုံ",
+   "summary_my": "AI ဗီဒီယို စတားတပ် လုပ်ငန်း၏ လျင်မြန်သော ကြီးထွားမှုကို အဓိက အထောက်အကူပြုနေသည့် အရာများနှင့် ပြိုင်ဘက်များကို မည်သို့ ကျော်ဖြတ်ရန် ရည်မှန်းထားကြောင်း Higgsfield ၏ ပူးတွဲတည်ထောင်သူက ရှင်းပြခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "published": "2026-12-17T04:53:24Z"
+  },
+  {
+   "id": "a-e5c4f0aa5bf66d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
+   "title_my": "ChatGPT ၏ အခမဲ့ ရွေးချယ်စရာဖြစ်သော တောင်ကိုရီးယား၏ AI for All ဆိုသည်မှာ အဘယ်နည်း",
+   "summary_my": "တောင်ကိုရီးယားနိုင်ငံသည် နိုင်ငံသားအားလုံးအတွက် ဖုန်းခေါ်ဆိုခြင်း၊ ရထားလက်မှတ် ဘွတ်ကင်လုပ်ခြင်းစသည့် လုပ်ဆောင်ချက်များကို လုပ်ဆောင်ပေးနိုင်သော အခမဲ့ AI agent များကို ပံ့ပိုးပေးနေပြီဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
+   "published": "2026-12-17T04:29:46Z"
+  },
   {
    "id": "a-8fbe08a1b22e50",
    "source": "Variety",
@@ -2980,26 +3000,6 @@
    "summary_my": "ဤသည်မှာ နောက်ဆုံးရသတင်းဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
    "published": "2026-12-16T14:16:44Z"
-  },
-  {
-   "id": "a-ebe212fc922316",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Microbudgets, documentaries and YouTubers: how 2026 rewrote box office rules",
-   "title_my": "ဘတ်ဂျက်နည်းနည်း၊ မှတ်တမ်းရုပ်ရှင်များနှင့် YouTuber များ - ၂၀၂၆ ခုနှစ်တွင် ရုပ်ရှင်ရုံဝင်ငွေ စံချိန်တင်ပုံစံသစ်များ",
-   "summary_my": "The Odyssey နှင့် Spider-Man တို့က ဇယားထိပ်ဆုံးတွင် ရှိနေသော်လည်း ဟောလိဝုဒ်၏ ပြန်လည်ဦးမော့လာသည့်နှစ်တွင် စံချိန်တင်အောင်မြင်မှုများစွာ ရှိခဲ့သည်။ ရုပ်ရှင်လောကသည် ကပ်ရောဂါအလွန်ကာလတွင် ငွေကြေးအမြောက်အမြားသုံးစွဲပြီး နောက်ဆက်တွဲရုပ်ရှင်များဖြင့် အောင်မြင်ရန် ကြိုးပမ်းခဲ့သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/16/biggest-movies-box-office-hits",
-   "published": "2026-12-16T14:13:04Z"
-  },
-  {
-   "id": "a-ea62f5f769859c",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "England’s fast-rising Sonny Baker signed up by Delhi Capitals in IPL auction",
-   "title_my": "အင်္ဂလန်၏ လူငယ်ဘောလုံးသမား Sonny Baker ကို IPL လေလံပွဲတွင် Delhi Capitals အသင်း ခေါ်ယူ",
-   "summary_my": "အင်္ဂလန်၏ အသက် ၂၃ နှစ်အရွယ် ဘောလုံးသမား Sonny Baker ကို Delhi Capitals အသင်းက အိန္ဒိယပရီးမီးယားလိဂ် (IPL) အတွက် အိန္ဒိယရူပီး ၂၄ ကုဋေ (ပေါင် ၂ သန်းကျော်) ဖြင့် ခေါ်ယူခဲ့သည်။ ၎င်းသည် အင်္ဂလန်အသင်းအတွက် အကျိုးရှိစေမည့် အခွင့်အရေးတစ်ခုဖြစ်ပြီး Baker အတွက်လည်း ဘဝကို ပြောင်းလဲစေနိုင်သည့် အခွင့်အလမ်းတစ်ခု ဖြစ်လာသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/16/england-sonny-baker-signed-delhi-capitals-ipl-auction-cricket",
-   "published": "2026-12-16T14:12:48Z"
   }
  ]
 }
