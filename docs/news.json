@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-17T12:31:53Z",
+ "updated": "2026-12-17T13:06:56Z",
  "articles": [
+  {
+   "id": "a-81dcdeb12f4e2c",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Your Govee smart Christmas lights could have given a hacker your home address",
+   "title_my": "Govee စမတ်ခရစ္စမတ်မီးများက ဟက်ကာတစ်ဦးအား သင့်အိမ်လိပ်စာကို ပေးအပ်ခဲ့နိုင်သည်",
+   "summary_my": "အောက်တိုဘာလတွင် ဟက်ကာတစ်ဦးက Govee ၏ လုံခြုံရေး အားနည်းချက်ကို တွေ့ရှိခဲ့သည်။ ၎င်းသည် နာမည်ကြီး စမတ်မီးလုံးထုတ်လုပ်သူများ၏ လုံခြုံရေးဆိုင်ရာ ပြဿနာတစ်ရပ် ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+   "published": "2026-12-17T13:00:00Z"
+  },
+  {
+   "id": "a-f36032b97bd701",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+   "title_my": "ဟောလီးဝုဒ်၏ အစောပိုင်း ရုံတင်ပြသမည့် ရုပ်ရှင်ပွဲဦးထွက်တွင် Disney နှင့် Warner Bros တို့ ပြိုင်ဆိုင်မည်",
+   "summary_my": "Disney နှင့် Marvel မှ \"Avengers: Doomsday\" ရုပ်ရှင်နှင့် Warner Bros မှ \"Dune: Part Three\" ရုပ်ရှင်တို့သည် သောကြာနေ့တွင် ရုပ်ရှင်ရုံများ၌ တစ်ပြိုင်တည်း ရုံတင်ပြသမည် ဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+   "published": "2026-12-17T12:55:01Z"
+  },
+  {
+   "id": "a-ba24a4b59d31e0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
+   "title_my": "ဆီနီဂေါ၏ AFCON ချန်ပီယံဆု ဆုံးဖြတ်ချက်အပေါ် မော်ရိုကို၏ အယူခံဝင်မှုကို CAS က ပယ်ချလိုက်သည်",
+   "summary_my": "ဆီနီဂေါ၏ ၂၀၂၅ AFCON ချန်ပီယံဆု ပြန်လည်ရရှိရေး အငြင်းပွားမှုတွင် CAS ကြားဝင်ဖျန်ဖြေသူ၏ ဘက်လိုက်မှုကင်းစင်မှုကို မော်ရိုကိုက စိန်ခေါ်ရန် ကြိုးပမ်းမှု မအောင်မြင်ခဲ့ပေ။",
+   "url": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
+   "published": "2026-12-17T12:52:44Z"
+  },
+  {
+   "id": "a-7796faca1cad6e",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "House passes bill to ban Chinese vehicles in the U.S. until at least 2042",
+   "title_my": "အမေရိကန်ပြည်ထောင်စုတွင် တရုတ်မော်တော်ယာဉ်များကို အနည်းဆုံး 2042 ခုနှစ်အထိ ပိတ်ပင်မည့် ဥပဒေကြမ်းကို အိမ်ဖြူတော်က အတည်ပြု",
+   "summary_my": "အမျိုးသားလုံခြုံရေးအတွက်နှင့် တရုတ်နိုင်ငံ၏ တရားမျှတမှုမရှိသော စီးပွားရေးလုပ်ကိုင်မှုများမှ အမေရိကန်ဈေးကွက်ကို ကာကွယ်ရန် ဤပိတ်ပင်တားဆီးမှု လိုအပ်ကြောင်း ဥပဒေပြုအမတ်များနှင့် မော်တော်ကားလုပ်ငန်း အမှုဆောင်များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+   "published": "2026-12-17T12:49:07Z"
+  },
+  {
+   "id": "a-1aa3391dce0eb0",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Germany’s Far Right AfD Takes First Step Toward Dismantling Public Broadcasting System",
+   "title_my": "ဂျာမနီနိုင်ငံ၏ ακροδεξιά AfD ပါတီသည် ပြည်သူ့ ရုပ်သံထုတ်လွှင့်ရေးစနစ်ကို ဖျက်သိမ်းရန် ပထမဆုံး အခြေလှမ်း စတင်",
+   "summary_my": "ဂျာမနီနိုင်ငံ၏ လက်ယာစွန်း AfD နိုင်ငံရေးပါတီသည် နိုင်ငံ၏ ပြည်သူ့ ရုပ်သံထုတ်လွှင့်ရေးစနစ်ကို ဖျက်သိမ်းရန်အတွက် ၎င်းတို့၏ ပထမဆုံး အခြေလှမ်းကို စတင်လိုက်ပြီ ဖြစ်သည်။ ပြီးခဲ့သည့်အပတ်က ဆာဇိုနီ-အန်ဟယ်လ်ပြည်နယ်တွင် AfD ပါတီက အစိုးရအာဏာကို ရယူခဲ့ပြီး၊ ယင်းမှာ နာဇီခေတ်နောက်ပိုင်း လက်ယာစွန်းပါတီတစ်ခုက ပြည်နယ် ၁၆ ခုအနက် တစ်ခုတွင် ပထမဆုံးအကြိမ်အဖြစ် အာဏာရရှိခြင်း ဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/global/germany-afd-public-broadcasters-1236977837/",
+   "published": "2026-12-17T12:38:57Z"
+  },
+  {
+   "id": "a-c4a1d21246b917",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "England's esports team crowned champions of Europe",
+   "title_my": "အင်္ဂလန်နိုင်ငံ၏ အီးစပေါ့ အသင်းသည် ဥရောပချန်ပီယံဆုကို ဆွတ်ခူးရရှိ",
+   "summary_my": "ဂိမ်းလောကတွင် နာမည်အကြီးဆုံး ကစားသမားတစ်ဦးဖြစ်သည့် ဒိုနဗန် \"Tekkz\" ဟန့်အတွက် ခြောက်နှစ်အတွင်း ပထမဆုံးအကြိမ် တစ်ဦးချင်း ချန်ပီယံဆု ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo",
+   "published": "2026-12-17T12:38:36Z"
+  },
+  {
+   "id": "a-d18a9baa6930c4",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Delight at first peat bog beaver release",
+   "title_my": "အင်းဆက် ပိုက်ဆန်ကုန်းမြေတွင် ဖျံများ ပထမဆုံးအကြိမ် လွှတ်ပေးမှုအပေါ် ဝမ်းမြောက်ဝမ်းသာ ဖြစ်နေကြ",
+   "summary_my": "Craddocks Moss သည် ဖျံများကို ပထမဆုံးအကြိမ် လွှတ်ပေးခဲ့သည့် အင်္ဂလန်နိုင်ငံရှိ ပထမဆုံး မြေနိမ့်ပိုင်း ရွှံ့စိမ့်မြေ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cx7v22r4g0mdo",
+   "published": "2026-12-17T12:38:11Z"
+  },
+  {
+   "id": "a-c2d875edef7f61",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+   "title_my": "ယူကရိန်းတွင် ရုရှားတို့၏ တိုက်ခိုက်မှုကြောင့် လူ ၈ ဦး သေဆုံးပြီး ဥရောပသမဂ္ဂက ဒဏ်ခတ်ပိတ်ဆို့မှုအသစ်များဖြင့် တုံ့ပြန်",
+   "summary_my": "ရုရှားတပ်ဖွဲ့များသည် Kharkiv နှင့် Zaporizhia ဒေသများကို ပစ်မှတ်ထား တိုက်ခိုက်ခဲ့ရာ ကလေးငယ် တစ်ဦး သေဆုံးပြီး အခြားသူ နှစ်ဦး ဒဏ်ရာရရှိခဲ့ကြောင်း အာဏာပိုင်များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+   "published": "2026-12-17T12:30:24Z"
+  },
   {
    "id": "a-f0062fbd7562e5",
    "source": "BBC News",
@@ -2920,86 +3000,6 @@
    "summary_my": "Google သည် ဖက်ဒရယ်ကုန်သွယ်ရေးကော်မရှင် (FTC) နှင့် သဘောတူညီချက်ရရှိခဲ့ပြီးနောက် ကျောင်းသုံးထုတ်ကုန်များတွင် AI အကျဉ်းချုပ်များနှင့် အခြားအင်္ဂါရပ်များကို ထည့်သွင်းရမည်ဆိုသည့် မူဝါဒကို ပြန်လည်ပြင်ဆင်ခဲ့သည်။ ဗုဒ္ဓဟူးနေ့တွင် Google ဒုတိယဥက္ကဋ္ဌ Chris Phillips က ကျောင်းအုပ်ချုပ်သူများအနေဖြင့် AI အကျဉ်းချုပ်များ မပါဝင်သော Search ဗားရှင်းကို မကြာမီ ရွေးချယ်နိုင်တော့မည်ဟု ရေးသားခဲ့သည်။",
    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
    "published": "2026-12-16T18:20:59Z"
-  },
-  {
-   "id": "a-d314581d38e406",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘The Odyssey,’ ‘Michael’ and ‘I Play Rocky’ Among Artios Awards Film Nominees",
-   "title_my": "‘The Odyssey’၊ ‘Michael’ နှင့် ‘I Play Rocky’ တို့သည် Artios Awards ဆန်ခါတင်စာရင်းတွင် ပါဝင်",
-   "summary_my": "“The Odyssey”၊ “Michael” နှင့် “I Play Rocky” တို့၏ သရုပ်ဆောင်ရွေးချယ်ရေး ဒါရိုက်တာများသည် 2027 Artios Awards ဆန်ခါတင်စာရင်းကို ဦးဆောင်နေသူများထဲတွင် ပါဝင်သည်။ အခမ်းအနားများကို ဖေဖော်ဝါရီ 18 ရက်တွင် လော့စ်အိန်ဂျလိစ်၊ နယူးယောက်နှင့် လန်ဒန်တို့၌ ကျင်းပသွားမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/artisans/awards/artios-awards-film-nominees-2027-full-list-1236976818/",
-   "published": "2026-12-16T18:20:42Z"
-  },
-  {
-   "id": "a-05e941e160b20d",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "New BBC licence fee plan for every household set out by Nandy",
-   "title_my": "အိမ်ထောင်စုတိုင်းအတွက် BBC လိုင်စင်ကြေး စီမံကိန်းအသစ်ကို Nandy ချမှတ်အတည်ပြု",
-   "summary_my": "BBC ညွှန်ကြားရေးမှူးချုပ် Matt Brittin က ယခုထုတ်ပြန်ချက်သည် \"ရှင်းလင်းပြတ်သားမှု\" ကို ဆောင်ကြဉ်းပေးကြောင်းနှင့် အိမ်ထောင်စုအားလုံးသို့ ပေးချေမှု တိုးချဲ့မည့် လုပ်ဆောင်ချက်ကို ကြိုဆိုကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
-   "published": "2026-12-16T18:20:26Z"
-  },
-  {
-   "id": "a-e4f794a39e8769",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
-   "title_my": "သတင်းရင်းမြစ်များ- အရည်အချင်းမပြည့်မီသော QB Castellanos ဝင်ရောက်ကစားပါက Texas Tech အသင်း CFP ပွဲစဉ် ရှုံးနိမ့်ကြောင်း သတ်မှတ်ခံရနိုင်",
-   "summary_my": "NCAA က အရည်အချင်းမပြည့်မီဟု သတ်မှတ်ထားသည့် QB Thomas Castellanos ကို Red Raiders အသင်းက စနေနေ့တွင် မိုင်ယာမီ၌ ကစားမည့် ပွဲစဉ်၌ သုံးစွဲပါက Texas Tech အသင်း ပထမအဆင့်ပွဲစဉ်တွင် ရှုံးနိမ့်ကြောင်း သတ်မှတ်ရန် College Football Playoff ခေါင်းဆောင်များက အလေးအနက် စဉ်းစားနေကြသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50800050/sources-texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
-   "published": "2026-12-16T18:19:52Z"
-  },
-  {
-   "id": "a-590a75fa52fb97",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Bucs say Irving excused for 'personal reasons' amid RB's cryptic IG posts",
-   "title_my": "RB ၏ နားလည်ရခက်သော IG ပို့စ်များထွက်ပေါ်နေချိန်တွင် Irving အား 'ကိုယ်ရေးကိုယ်တာ အကြောင်းပြချက်များ' ကြောင့် ခွင့်ပြုခဲ့ကြောင်း Bucs ပြောကြား",
-   "summary_my": "Buccaneers အသင်း၏ running back ကစားသမား Bucky Irving အား ဗုဒ္ဓဟူးနေ့ အသင်းလှုပ်ရှားမှုများမှ \"ကိုယ်ရေးကိုယ်တာ အကြောင်းပြချက်များကြောင့်\" ခွင့်ပြုထားကြောင်း နည်းပြ Todd Bowles က ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
-   "published": "2026-12-16T18:19:52Z"
-  },
-  {
-   "id": "a-9f210f373bbc76",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Texas Tech board chair Campbell on QB Castellanos: 'Going to play either way'",
-   "title_my": "QB Castellanos နှင့်ပတ်သက်၍ Texas Tech ဘုတ်အဖွဲ့ဥက္ကဋ္ဌ Campbell ပြောကြား- 'ဘယ်လိုပဲဖြစ်ဖြစ် ဝင်ကစားမည်'",
-   "summary_my": "Texas Tech ဘုတ်အဖွဲ့ဥက္ကဋ္ဌ သန်းကြွယ်သူဌေး Cody Campbell က ကွာတာဘက် Thomas Castellanos သည် စနေနေ့ မိုင်ယာမီ၌ ကစားမည့် CFP ပွဲစဉ်တွင် ဝင်ရောက်ကစားမည်ဟု ယုံကြည်ကြောင်း ဗုဒ္ဓဟူးနေ့က ESPN ၏ \"Get Up\" အစီအစဉ်တွင် ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50799604/texas-tech-board-chair-says-castellanos-going-play",
-   "published": "2026-12-16T18:19:52Z"
-  },
-  {
-   "id": "a-25a33575dc1983",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Heisman runner-up Dampier re-signs with Utah for '27 season",
-   "title_my": "Heisman ဒုတိယဆုရှင် Dampier သည် Utah အသင်းနှင့် 2027 ရာသီအတွက် စာချုပ်သစ်ချုပ်ဆို",
-   "summary_my": "Heisman Trophy မဲပေးမှုတွင် ဒုတိယနေရာရရှိခဲ့သည့် Utah အသင်း၏ ကွာတားဘက် Devon Dampier သည် ၎င်း၏ နောက်ဆုံးကစားခွင့်ရမည့် 2027 ခုနှစ်အတွက် Utes အသင်းနှင့် စာချုပ်သစ်ချုပ်ဆိုလိုက်သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50800449/heisman-finalist-devon-dampier-re-signs-utah-2027",
-   "published": "2026-12-16T18:19:52Z"
-  },
-  {
-   "id": "a-f9cca852deedf8",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Cowboys' Jones on if coach's deal a factor when mulling change: 'Not at all'",
-   "title_my": "နည်းပြ၏စာချုပ်သက်တမ်းသည် အပြောင်းအလဲပြုလုပ်ရာတွင် အကြောင်းရင်းဖြစ်မဖြစ် Cowboys ပိုင်ရှင် Jones ဖြေကြား",
-   "summary_my": "နည်းပြတစ်ဦး၏ စာချုပ်သက်တမ်းကျန်ရှိနေခြင်းသည် အပြောင်းအလဲပြုလုပ်ရန် ဆုံးဖြတ်ချက်အပေါ် သက်ရောက်မှုရှိမရှိ Dallas ရှိ 105.3 The Fan က မေးမြန်းရာတွင် Jerry Jones က လုံးဝမသက်ဆိုင်ကြောင်း ဖြေကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50799818/cowboys-jerry-jones-eying-final-four-games-progress",
-   "published": "2026-12-16T18:19:52Z"
-  },
-  {
-   "id": "a-95078dd17b7379",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Mizzou assistant Crowe to miss game after reportedly cursing fans in chat spat",
-   "title_my": "လူမှုကွန်ရက်တွင် ပရိသတ်များကို ဆဲဆိုခဲ့သည့် Mizzou လက်ထောက်နည်းပြ Crowe ပွဲစဉ်လွဲချော်မည်",
-   "summary_my": "Missouri အသင်း၏ လက်ထောက်နည်းပြ Jason Crowe Sr. သည် လူမှုကွန်ရက်အဖွဲ့တစ်ခုတွင် ပရိသတ်များကို ဆဲဆိုခဲ့သည်ဟု သတင်းများထွက်ပေါ်ပြီးနောက် Indiana နှင့်ပွဲစဉ်တွင် တာဝန်ယူမည်မဟုတ်ပေ။",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50799947/missouri-assistant-jason-crowe-miss-game-chat-spat",
-   "published": "2026-12-16T18:19:52Z"
   }
  ]
 }
