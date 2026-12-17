@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:01:17Z",
+ "updated": "2026-12-17T01:31:11Z",
  "note": "ငွေလဲနှုန်းများသည် နိုင်ငံတကာ ရည်ညွှန်းနှုန်း (MMK အတွက် တရားဝင်နှုန်း) ဖြစ်ပြီး ပြည်တွင်း ဈေးကွက်ဈေးနှင့် ကွာနိုင်သည်။ ရွှေဈေးမှာ ကမ္ဘာ့ဈေး (USD) ဖြစ်ပြီး ပြည်တွင်းရွှေဈေး မဟုတ်ပါ။",
  "groups": [
   {
@@ -129,44 +129,44 @@
      "label": "ရွှေ (တစ်အောင်စ)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 3657.889893,
+     "value": 3664.379883,
      "decimals": 2,
      "day": "2026-12-17",
      "prev": 3671.530029,
-     "change_pct": -0.37
+     "change_pct": -0.19
     },
     {
      "id": "XAU-G",
      "label": "ရွှေ (တစ်ဂရမ်)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 117.60389092578872,
+     "value": 117.81254894951165,
      "decimals": 2,
      "day": "2026-12-17",
      "prev": 118.04243148148635,
-     "change_pct": -0.37
+     "change_pct": -0.19
     },
     {
      "id": "XAG",
      "label": "ငွေ (တစ်အောင်စ)",
      "symbol": "XAG",
      "unit": "USD",
-     "value": 42.4795,
+     "value": 42.575001,
      "decimals": 2,
      "day": "2026-12-17",
      "prev": 42.718498,
-     "change_pct": -0.56
+     "change_pct": -0.34
     },
     {
      "id": "HG",
      "label": "ကြေးနီ (တစ်ပေါင်)",
      "symbol": "HG",
      "unit": "USD",
-     "value": 5.294632,
+     "value": 5.30945,
      "decimals": 3,
      "day": "2026-12-17",
      "prev": 5.280134,
-     "change_pct": 0.27
+     "change_pct": 0.56
     }
    ]
   },
@@ -180,22 +180,22 @@
      "label": "Bitcoin",
      "symbol": "BTC",
      "unit": "USD",
-     "value": 44322.769531,
+     "value": 44658.179688,
      "decimals": 0,
      "day": "2026-12-17",
      "prev": 43974.761719,
-     "change_pct": 0.79
+     "change_pct": 1.55
     },
     {
      "id": "ETH",
      "label": "Ethereum",
      "symbol": "ETH",
      "unit": "USD",
-     "value": 1368.76001,
+     "value": 1381.170044,
      "decimals": 0,
      "day": "2026-12-17",
      "prev": 1356.300049,
-     "change_pct": 0.92
+     "change_pct": 1.83
     }
    ]
   }
