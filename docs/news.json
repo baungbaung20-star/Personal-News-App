@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-17T08:31:52Z",
+ "updated": "2026-12-17T09:01:56Z",
  "articles": [
+  {
+   "id": "a-e01deeea2d5100",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Big-money signings are sustainable, says PSL boss",
+   "title_my": "ကြီးမားသော ငွေကြေးသုံးစွဲမှုများမှာ ရေရှည်တည်တံ့နိုင်သည်ဟု PSL ဥက္ကဋ္ဌ ပြောကြား",
+   "summary_my": "ပါကစ္စတန် စူပါလိဂ်၏ အမှုဆောင်အရာရှိချုပ်က ၎င်းတို့၏ ကြီးမားသော ငွေကြေးသုံးစွဲမှုများသည် ရေရှည်တည်တံ့နိုင်ပြီး ကမ္ဘာ့အကြီးဆုံးလိဂ်ဖြစ်လာစေရန် အစီအစဉ်၏ တစ်စိတ်တစ်ပိုင်းဖြစ်ကြောင်း BBC Sport သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo",
+   "published": "2026-12-17T08:47:00Z"
+  },
+  {
+   "id": "a-82b6af126bd59c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The evolution of Arsenal - what is the next step for Arteta?",
+   "title_my": "အာဆင်နယ်အသင်း၏ တိုးတက်ပြောင်းလဲမှု - အာတီတာအတွက် နောက်ထပ်ခြေလှမ်းက အဘယ်နည်း",
+   "summary_my": "အာဆင်နယ်အသင်းသည် ပရီးမียร์လိဂ်တွင် ခြောက်မှတ်အသာဖြင့် ဦးဆောင်နေသော်လည်း မီကယ် အာတီတာ၏ နည်းစနစ်ပိုင်း တိုးတက်ပြောင်းလဲမှုတွင် နောက်ထပ်အဆင့်မှာ အဘယ်နည်း။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no",
+   "published": "2026-12-17T08:43:19Z"
+  },
+  {
+   "id": "a-e36e1dc619212c",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
+   "title_my": "ခေတ်ရေစီးကြောင်း လက္ခဏာများ - AI ကိရိယာများသည် ပါဆယ်ယူရန် စားသောက်ဆိုင် ပိုစတာများကို မည်ကဲ့သို့ ထူးဆန်းသော အနေအထားသို့ ရောက်စေသနည်း",
+   "summary_my": "ရဲရင့်သော စုတ်ချက်ဖောင့်များနှင့် ဘာဂါများ၏ လက်တွေ့ဆန်လွန်းသော ပုံရိပ်များသည် မဖြစ်နိုင်သည်များကို ကတိပေးသည့် AI အလှတရားတစ်ခုက စျေးကွက်ကို လွှမ်းမိုးထားသည်။ ကျွန်ုပ်တို့ ဤအခြေအနေသို့ မည်သို့ရောက်ရှိလာကြသနည်း။",
+   "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+   "published": "2026-12-17T08:36:01Z"
+  },
+  {
+   "id": "a-fea521a5f72e2f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US House rejects $1.15 trillion defence bill for third time",
+   "title_my": "အမေရိကန် အောက်လွှတ်တော်က ဒေါ်လာ 1.15 ထရီလီယံ တန်ဖိုးရှိ ကာကွယ်ရေး ရန်ပုံငွေ ဘေလ်ကို တတိယအကြိမ် ပယ်ချ",
+   "summary_my": "အမေရိကန်-အီရန် စစ်ပွဲ ရန်ပုံငွေကြေးဆိုင်ရာ အငြင်းပွားမှုသည် 65 နှစ်အတွင်း ပထမဆုံးအကြိမ်အဖြစ် ဤဘေလ် အတည်မပြုနိုင်ခြင်းကို တားဆီးပိတ်ပင်သွားဖွယ် ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+   "published": "2026-12-17T08:28:33Z"
+  },
   {
    "id": "a-6d5b0606318b5c",
    "source": "Rolling Stone",
@@ -2960,46 +3000,6 @@
    "summary_my": "BBC ၏ Royal Charter အသစ် စတင်မည့် 2028 ခုနှစ် အစပိုင်းတွင် အဆိုပြုထားသော အပြောင်းအလဲများ စတင်သက်ရောက်မည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o",
    "published": "2026-12-16T16:00:47Z"
-  },
-  {
-   "id": "a-ea9c1cdec2ad44",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "NBCU Plans to Help Advertisers Travel With Content Going Viral",
-   "title_my": "NBCU သည် ကြော်ငြာရှင်များအတွက် ဗိုင်းရပ်စ်ဖြစ်နေသော အကြောင်းအရာများနှင့်အတူ ကြော်ငြာများပါဝင်နိုင်ရန် စီစဉ်နေ",
-   "summary_my": "NBCUniversal သည် ရုပ်သံအစီအစဉ်များတွင် ကြော်ငြာများထည့်သွင်းရောင်းချရာ၌ နှစ်ပေါင်းများစွာ အတွေ့အကြုံရှိခဲ့ပြီး ယခုအခါ ထိုကြော်ငြာများကို အခြားနေရာများသို့ပါ တိုးချဲ့ရန် ကြိုးပမ်းနေသည်။ ကုမ္ပဏီသည် စျေးကွက်ရှာဖွေသူများအနေဖြင့် NBCU ၏ လူကြိုက်များနေသော ဗီဒီယိုအကြောင်းအရာများနှင့်အတူ ကြော်ငြာများ ထည့်သွင်းနိုင်မည့် “viral moments” ဟုခေါ်သော စွမ်းဆောင်ချက်သစ်ကို စတင်လိုက်သည်။",
-   "url": "https://variety.com/2026/tv/news/nbcuniversal-advertisers-travel-content-going-viral-1236976255/",
-   "published": "2026-12-16T16:00:00Z"
-  },
-  {
-   "id": "a-2de2425d43fde1",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Myst’ Creator Rand Miller Retires From Cyan; Game Studio Sets Hannah Gamiel as New CEO, Eric A. Anderson as Chief Creative Officer (EXCLUSIVE)",
-   "title_my": "‘Myst’ ဖန်တီးသူ Rand Miller သည် Cyan မှ အနားယူမည်ဖြစ်ပြီး ဂိမ်းစတူဒီယိုက Hannah Gamiel ကို CEO အသစ်အဖြစ် ခန့်အပ်",
-   "summary_my": "ဆုရရှိထားသော ပဟေဠိစွန့်စားခန်းဂိမ်းများကို ဖန်တီးသည့် Cyan Worlds ဂိမ်းစတူဒီယို၏ ပူးတွဲဖန်တီးသူ Rand Miller သည် ကုမ္ပဏီသက်တမ်း 40 နှစ်ပြည့်ချိန်တွင် CEO ရာထူးမှ အနားယူတော့မည်ဖြစ်သည်။ Miller သည် 2027 ခုနှစ် ဇန်နဝါရီ 1 ရက်နေ့တွင် တရားဝင်အနားယူမည်ဖြစ်ပြီး Hannah Gamiel က CEO အဖြစ် ဆက်ခံမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/gaming/news/myst-creator-rand-miller-retires-cyan-worlds-new-ceo-1236975857/",
-   "published": "2026-12-16T16:00:00Z"
-  },
-  {
-   "id": "a-1fea7a4fa25b26",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "CNN, Apple Team Up to Put Bill Weir’s Arctic Documentary on Vision Pro Headsets (EXCLUSIVE)",
-   "title_my": "CNN နှင့် Apple တို့ ပူးပေါင်း၍ Bill Weir ၏ အာတိတ်ဒေသ မှတ်တမ်းရုပ်ရှင်ကို Vision Pro နားကြပ်များတွင် ပြသမည်",
-   "summary_my": "CNN ၏ ရာသီဥတုဆိုင်ရာ အဓိကသတင်းထောက် Bill Weir သည် ကမ္ဘာကြီးပူနွေးလာမှု၏ သက်ရောက်မှုများကို လေ့လာရန် ကမ္ဘာ့နေရာအနှံ့သို့ ခရီးသွားလေ့ရှိသည်။ သူ၏ နောက်ဆုံးစီမံကိန်းကို Apple ၏ Vision Pro နားကြပ်များတွင် ကြည့်ရှုနိုင်ရန် စီစဉ်ထားသည်။",
-   "url": "https://variety.com/2026/tv/news/cnn-apple-vision-pro-bill-weir-arctic-documentary-1236976011/",
-   "published": "2026-12-16T16:00:00Z"
-  },
-  {
-   "id": "a-ebb9974eac922e",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "David Corenswet on Becoming ‘Mr. Irrelevant,’ Navigating DC Drama and Why ‘Man of Tomorrow’ Is Better Than ‘Superman’",
-   "title_my": "‘Mr. Irrelevant’ ဇာတ်ကားအကြောင်း၊ DC ဇာတ်လမ်းများနှင့် ‘Man of Tomorrow’ သည် ‘Superman’ ထက် အဘယ်ကြောင့် ပိုကောင်းသနည်းဆိုသည့်အပေါ် David Corenswet ၏ ပြောကြားချက်",
-   "summary_my": "2025 ခုနှစ်တွင် Corenswet သည် ခရစ္စမတ်နေ့၌ ရုံတင်ပြသမည့် ‘Mr. Irrelevant’ ဇာတ်ကားတွင် New York Giants အသင်းမှ John Tuggle အဖြစ် သရုပ်ဆောင်ရန်အတွက် ခန္ဓာကိုယ်ကို ကြံ့ခိုင်အောင် ပြင်ဆင်ခဲ့ရသည်။ ဤဇာတ်ရုပ်အတွက် Juilliard တွင် လေ့ကျင့်သင်ကြားထားသော ၎င်းအနေဖြင့် ကြိုးပမ်းမှုများစွာ ပြုလုပ်ခဲ့ရသည်။",
-   "url": "https://variety.com/2026/film/features/david-corenswet-mr-irrelevant-superman-man-of-tomorrow-dc-drama-1236975787/",
-   "published": "2026-12-16T16:00:00Z"
   }
  ]
 }
