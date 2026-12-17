@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-17T21:02:49Z",
+ "updated": "2026-12-17T21:32:01Z",
  "articles": [
+  {
+   "id": "a-ef68c3cb1cccb1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+   "title_my": "အမေရိကန်တွင် ပြည်နှင်ဒဏ်ပေးမှုများ မြင့်တက်နေချိန် လူဦးရေ သန်းခေါင်စာရင်းအရ ၇၂ နှစ်အတွင်း ရွှေ့ပြောင်းနေထိုင်မှုနှုန်း အနိမ့်ဆုံးဖြစ်",
+   "summary_my": "ရွှေ့ပြောင်းနေထိုင်မှုနှုန်း သိသိသာသာ ကျဆင်းလာခြင်းနှင့်အတူ အမေရိကန် လုပ်သားအင်အားနှင့် လူမျိုးစုံလင်မှုအပေါ် ရေရှည်အကျပ်အတည်းများ ဖြစ်လာနိုင်ကြောင်း လေ့လာသူများ သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+   "published": "2026-12-17T21:18:33Z"
+  },
+  {
+   "id": "a-67c99b99041dff",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Gold House Reaches $10 Million Deployment Goal",
+   "title_my": "Gold House အဖွဲ့အစည်းက ရန်ပုံငွေ ဒေါ်လာ ၁၀ သန်း ရည်မှန်းချက် ပြည့်မြောက်",
+   "summary_my": "အာရှ-ပစိဖິກ ယဉ်ကျေးမှုအဖွဲ့အစည်းဖြစ်သော Gold House သည် ဖျော်ဖြေရေးလုပ်ငန်းများအတွင်း ထောက်ပံ့ကြေးများ၊ ရင်းနှီးမြှုပ်နှံမှုများနှင့် လုပ်ငန်းအခွင့်အလမ်းများမှတစ်ဆင့် ရန်ပုံငွေ ဒေါ်လာ ၁၀ သန်းကျော် ရရှိခဲ့သည်။ ၂၀၂၁ ခုနှစ်တွင် တည်ထောင်ခဲ့သော ဤအဖွဲ့သည် ဖန်တီးမှုလုပ်ငန်းများရှိ အနုပညာရှင်များကို ပံ့ပိုးကူညီရန် ရည်ရွယ်သည်။",
+   "url": "https://variety.com/2026/biz/news/gold-house-10-million-deployment-goal-1236978117/",
+   "published": "2026-12-17T21:15:00Z"
+  },
+  {
+   "id": "a-e60a7d02b54f08",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Michael Stipe Previews New Song ‘I’m the Charge,’ Launches Website",
+   "title_my": "မိုက်ကယ် စတိပ် (Michael Stipe) သည် သီချင်းသစ် ‘I’m the Charge’ ကို မိတ်ဆက်ပြီး ဝဘ်ဆိုက် အသစ်စတင်",
+   "summary_my": "R.E.M. အဆိုတော်ဟောင်းက သူ၏ တစ်ကိုယ်တော် တေးစီးရီးအတွက် ဆက်လက်လုပ်ဆောင်နေဆဲဖြစ်ကြောင်း ပြောကြားခဲ့ပြီး နှစ်သစ်ကူးအကြိုနေ့တွင် ထွက်ရှိမည့် တစ်ကိုယ်တော်သီချင်းကို ဖျက်သိမ်းခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/michael-stipe-new-song-im-the-charge-solo-album-1235678498/",
+   "published": "2026-12-17T21:11:49Z"
+  },
+  {
+   "id": "a-18bda689f314d3",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "James Taylor on Massachusetts Home Burned Down in Fire: ‘A Total Loss’",
+   "title_my": "ဂျိမ်းစ် တေလာ (James Taylor) ၏ မက်ဆาချူးဆက်ပြည်နယ်ရှိ နေအိမ် မီးလောင်ပျက်စီးခဲ့မှုအပေါ် ‘လုံးဝ ဆုံးရှုံးသွားပြီ’ ဟု ဆို",
+   "summary_my": "မည်သူမျှ ထိခိုက်ဒဏ်ရာ မရရှိခဲ့သည့်အတွက် အလွန်ပင် ကျေးဇူးတင်ရှိကြောင်း အဆိုတော်-သီချင်းရေးဆရာက ကြာသပတေးနေ့တွင် ရေးသားခဲ့သည်။ ဤကဲ့သို့ ဆုံးရှုံးရခြင်းသည် ဆုံးရှုံးမှုတစ်ရပ်ဖြစ်သကဲ့သို့ ဆုလာဘ်နှင့် ကောင်းချီးမင်္ဂလာတစ်ပါးလည်း ဖြစ်သည်ဟု ဆိုသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/james-taylor-massachusetts-home-burned-down-fire-total-loss-1235678460/",
+   "published": "2026-12-17T21:07:39Z"
+  },
+  {
+   "id": "a-6b561a800bd7ed",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+   "title_my": "VW ၏ လုပ်ငန်းခွဲ Scout Motors သည် အမေရိကန်ဈေးကွက်အတွက် Audi အမျိုးအစား လမ်းကြမ်းမောင်းကားကို တည်ဆောက်မည်",
+   "summary_my": "ကြာသပတေးနေ့က ပြုလုပ်ခဲ့သော ကြေညာချက်သည် Scout Motors အတွက် စာချုပ်ဖြင့် ထုတ်လုပ်သူအဖြစ် အခန်းကဏ္ဍသစ်တစ်ခုကို စတင်လိုက်ခြင်း ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+   "published": "2026-12-17T21:03:48Z"
+  },
   {
    "id": "a-fcc1744d1a8473",
    "source": "The Verge",
@@ -19,6 +69,16 @@
    "title_my": "‘Elsbeth’ ဇာတ်လမ်းတွဲတွင် Ben Platt၊ Cynthia Nixon နှင့် Joel McHale တို့ ဧည့်သည်သရုပ်ဆောင်များအဖြစ် ပါဝင်မည်",
    "summary_my": "‘Elsbeth’ ဇာတ်လမ်းတွဲသည် ရာသီ 4 အတွက် သံသယရှိသူအချို့ကို ထပ်မံဖြည့်စွက်လိုက်ပြီဖြစ်သည်။ Ben Platt၊ Cynthia Nixon နှင့် Joel McHale တို့သည် CBS မှုခင်းဇာတ်လမ်းတွဲတွင် ဧည့်သည်သရုပ်ဆောင်များအဖြစ် ပါဝင်လာကြသည်။",
    "url": "https://variety.com/2026/tv/news/elsbeth-ben-platt-cynthia-nixon-joel-mchale-season-4-1236978089/",
+   "published": "2026-12-17T21:00:00Z"
+  },
+  {
+   "id": "a-845ef86cc9add4",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "BBC Inside Science",
+   "title_my": "ဘီဘီစီ အင်ဆိုက် ဆိုင်းသိန်း (BBC Inside Science)",
+   "summary_my": "သိပ္ပံပညာက ပထမဦးစွာ ရယ်မောစေပြီးနောက်တွင် တွေးတောစေသည့် Ig Nobel ဆုပေးပွဲ၏ backstage နောက်ကွယ်မှ အကြောင်းအရာများ။",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
    "published": "2026-12-17T21:00:00Z"
   },
   {
@@ -150,6 +210,26 @@
    "summary_my": "Dwayne Johnson၊ Jack Black၊ Kevin Hart နှင့် Karen Gillan တို့ ပါဝင်သရုပ်ဆောင်ထားသည့် ပထမဆုံး Jumanji ရုပ်ရှင်နှစ်ကားသည် ရုံဝင်ငွေ အမေရိကန်ဒေါ်လာ ၁.၈ ဘီလီယံနီးပါး ရရှိခဲ့သော်လည်း တတိယမြောက်ရုပ်ရှင်ဖြစ်သော ‘Open World’ သည် ဤဖရန်ချိုင်းစ်၏ နောက်ဆုံးလက်ရာဖြစ်ကြောင်း သရုပ်ဆောင်များနှင့် ဖန်တီးသူများက အခိုင်အမာ ပြောကြားခဲ့သည်။",
    "url": "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/",
    "published": "2026-12-17T20:47:02Z"
+  },
+  {
+   "id": "a-ecc2693decd4b5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US deputy ambassador to UN departs, leaving looming leadership gap",
+   "title_my": "ကုလသမဂ္ဂဆိုင်ရာ အမေရိကန် သံအမတ်အရန် ရထူးမှ ထွက်ခွာသွားသဖြင့် ခေါင်းဆောင်မှုနေရာလွတ် ဖြစ်ပေါ်လာ",
+   "summary_my": "မိုက် ဝေါ့ဇ် (Mike Waltz) သည် အိမ်ဖြူတော် သတင်းပြန်ကြားရေး တာဝန်ခံ ဖြစ်လာတော့မည်ဖြစ်ပြီး ဘရုစ် (Bruce) ၏ ထွက်ခွာမှုကြောင့် ကုလသမဂ္ဂတွင် အမေရိကန်၏ ခေါင်းဆောင်မှု လစ်ဟာမှုများ ဖြစ်ပေါ်လာစေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+   "published": "2026-12-17T20:44:18Z"
+  },
+  {
+   "id": "a-f2af1bbb1067f3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+   "title_my": "ငြိမ်းချမ်းရေးထိန်းသိမ်းသူများ သတ်ဖြတ်ခံရပြီးနောက် ဆီးရီးယားမှ အစ္စရေးတပ်များ ဆုတ်ခွာရန် ကုလသမဂ္ဂ ကိုယ်စားလှယ်များ တောင်းဆို",
+   "summary_my": "အစ္စရေးတပ်ဖွဲ့ဝင်များ ဆီးရီးယားတောင်ပိုင်းမှ ထွက်ခွာရန် တောင်းဆိုမှုများ ရှိနေစဉ် ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီက UNDOF ၏ တာဝန်သက်တမ်းကို တိုးမြှင့်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+   "published": "2026-12-17T20:39:15Z"
   },
   {
    "id": "a-06fbf8a79359f8",
@@ -2920,86 +3000,6 @@
    "summary_my": "အာဆာ ထရိုက် သည် ၂၀0၅ ခုနှစ်က ဆိုင်မွန် ဂျုံးစ် နောက်ပိုင်း အင်္ဂလန် ဓားထိုးဘော (Test) ဦးထုပ်ကို ဆွတ်ခူးနိုင်သည့် ပထမဆုံး ဂလာမော်ဂန် ကစားသမား ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo",
    "published": "2026-12-17T10:50:41Z"
-  },
-  {
-   "id": "a-40ddd1620bdbf0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-   "title_my": "သမ္မတ ချီဆက်ကေဒီ၏ မိသားစုအပေါ် ဘယ်လ်ဂျီယံ၏ စုံစမ်းစစ်ဆေးမှုနှင့် ပတ်သက်၍ ဒီမိုကရက်တစ် ကွန်ဂိုသမ္မတနိုင်ငံ (DR Congo) တုံ့ပြန်",
-   "summary_my": "ကင်ရှာစာမြို့သည် စုံစမ်းစစ်ဆေးမှု သတင်းဖော်ပြချက်နှင့် ပတ်သက်၍ ပြင်သစ် ရုပ်သံလွှင့်ဌာန TV5Monde ကိုလည်း ၇၈ ရက်ကြာ ရပ်ဆိုင်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
-   "published": "2026-12-17T10:49:08Z"
-  },
-  {
-   "id": "a-9169b5175a2bad",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "McIlroy goes close to hole-in-one with putter",
-   "title_my": "မက်ကီရွိုင် ဖက်တာတုတ်ဖြင့် ဟိုးအင်းဝမ်း ရလုနီးပါး ဖြစ်ခဲ့",
-   "summary_my": "ဖလော်ရီဒါပြည်နယ်၊ ဂျူပီတာတွင် ကျင်းပသည့် Optum Golf Channel Games တွင် ရိုရီ မက်ကီရွိုင်သည် ကိုက် 150 အကွာမှ ဖက်တာတုတ်ဖြင့် အံ့အားသင့်ဖွယ် ရိုက်ချက်ဖြင့် ဟိုးအင်းဝမ်း ရလုနီးပါး ဖြစ်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o",
-   "published": "2026-12-17T10:44:15Z"
-  },
-  {
-   "id": "a-475d5299d731f3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
-   "title_my": "အိန္ဒိယက ဒေသဆိုင်ရာ လွှတ်တော်သို့ ရွေးကောက်ခံမဟုတ်သော အဖွဲ့ဝင် 5 ဦးကို ခန့်အပ်လိုက်သဖြင့် ကက်ရှ်မီးယားတွင် ဒေါသထွက်မှုများ ဖြစ်ပေါ်",
-   "summary_my": "အငြင်းပွားဖွယ် ဒေသရှိ မူစလင် ဥပဒေပြုအမတ်များ၏ ဥပဒေပြုခွင့် အာဏာများကို လျှော့ချရန် နယူးဒေလီ၏ ကြိုးပမ်းမှုအဖြစ် ဝေဖန်သူများက ထိုလုပ်ရပ်ကို ပြစ်တင်ရှုတ်ချခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
-   "published": "2026-12-17T10:41:29Z"
-  },
-  {
-   "id": "a-df494f04aacbd1",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
-   "title_my": "မန်ချက်စတာယူနိုက်တက်က အယ်လ်နာဆာအသင်း၏ ပေါင် 45 သန်းတန် ဗဟိုနောက်ခံလူ မိုဟာမက် ဆီမာကန်ကို ပစ်မှတ်ထားနေ",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက်သည် ခံစစ်ပိုင်းကို အားဖြည့်ရန်အတွက် အယ်လ်နာဆာအသင်း၏ မိုဟာမက် ဆီမာကန်ကို ခေါ်ယူရန် ပစ်မှတ်ထားလျက်ရှိသည်။ သို့သော် လာမည့်လတွင် ဂျーン-ဖိလစ် မာတေးတားကို ရောင်းချရန် ခရစ္စတယ်ပဲလေ့စ်အား စည်းရုံးရန် ယူနိုက်တက်၏ ကြိုးပမ်းမှုမှာ အဆင်မပြေဖြစ်ဖွယ် ရှိနေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
-   "published": "2026-12-17T10:25:31Z"
-  },
-  {
-   "id": "a-6113993ed0de50",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Denis Villeneuve Says Robert Pattinson Will Be a ‘Rock Star James Bond’",
-   "title_my": "Robert Pattinson သည် 'Rock Star James Bond' ဖြစ်လာလိမ့်မည်ဟု Denis Villeneuve ပြောကြား",
-   "summary_my": "နောက်ထပ် 007 ရုပ်ရှင်၏ ဒါရိုက်တာ Denis Villeneuve က Robert Pattinson သည် အလွန်ဆွဲဆောင်မှုရှိပြီး အတွင်းစိတ်တွင် အမှောင်ထုနှင့် မရေရာမှုများရှိသည့် James Bond တစ်ဦး ဖြစ်လာလိမ့်မည်ဟု BBC သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/",
-   "published": "2026-12-17T10:24:49Z"
-  },
-  {
-   "id": "a-f41a38dcce1619",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-   "title_my": "ဂါဇာမှ ၈ နှစ်အရွယ် မိန်းကလေးတစ်ဦး ဘိုင်အိုနစ်လက်တု ရရှိခဲ့သော်လည်း အစ္စရေးက ဘက်ထရီကို သိမ်းဆည်းသွား",
-   "summary_my": "၈ နှစ်အရွယ် Sidra သည် ဂျော်ဒန်နိုင်ငံတွင် ကုသမှုခံယူရန် ၈ လကြာ စောင့်ဆိုင်းခဲ့ရသော်လည်း ဘက်ထရီ သို့မဟုတ် အားသွင်းစက်မပါဘဲ ပြန်လာခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
-   "published": "2026-12-17T10:22:54Z"
-  },
-  {
-   "id": "a-aea780f9d8a261",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Filipino senator casts decisive vote in Sara Duterte impeachment",
-   "title_my": "ဖိလစ်ပိုင် အထက်လွှတ်တော်အမတ် Sara Duterte ကို စွပ်စွဲပြစ်တင်ရာတွင် အဆုံးအဖြတ်ပေးသည့် မဲပေး",
-   "summary_my": "ဤပြစ်ဒဏ်ကြောင့် သူမသည် ၂၀၂၈ ခုနှစ် သမ္မတရွေးကောက်ပွဲတွင် ထိပ်တန်းကိုယ်စားလှယ်လောင်းအဖြစ် သတ်မှတ်ခံထားရသော်လည်း ဝင်ရောက်ယှဉ်ပြိုင်ခွင့် ပိတ်ပင်ခံရမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
-   "published": "2026-12-17T10:20:52Z"
-  },
-  {
-   "id": "a-249115aabf48ee",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-   "title_my": "ယီမင်တပ်ဖွဲ့များနှင့် ဟူသီများ Taiz တွင် တိုက်ပွဲဖြစ်ပွားပြီး ဆော်ဒီအာရေဗီးယားအပေါ် ဒုံးကျည်များ ပစ်ချခံရ",
-   "summary_my": "Taiz အနီးတွင် ပြင်းထန်လာသော အကြမ်းဖက်မှုများကြောင့် အရပ်သားများ၊ အထူးသဖြင့် ကလေးငယ်များမှာ အထိခိုက်ဆုံးဖြစ်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
-   "published": "2026-12-17T10:20:38Z"
   }
  ]
 }
