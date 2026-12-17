@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-17T02:31:33Z",
+ "updated": "2026-12-17T03:01:58Z",
  "articles": [
+  {
+   "id": "a-b7862217bd52fb",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+   "title_my": "Microsoft နှင့် Amazon တို့သည် ထွက်ပေါ်လာနေသော ဆိုက်ဘာတိုက်ခိုက်မှုများကို နည်းပညာအကြီးအကဲများ သတိပေးလိုက်ချိန်တွင် Trump ၏ AI သဘောတူညီချက်တွင် ပါဝင်လာ",
+   "summary_my": "Microsoft အကြီးအကဲ Brad Smith က နည်းပညာလုပ်ငန်းများသည် ဆိုက်ဘာတိုက်ခိုက်မှုများနှင့် ရင်ဆိုင်နေရကြောင်း BBC သို့ ပြောကြားခဲ့ပြီးနောက် ယခုကဲ့သို့ ပေါ်ပေါက်လာခြင်းဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
+   "published": "2026-12-17T02:58:08Z"
+  },
+  {
+   "id": "a-366d682c428db3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "France’s top court rejects Marine Le Pen’s graft case challenge",
+   "title_my": "ပြင်သစ်နိုင်ငံ၏ အမြင့်ဆုံးတရားရုံးက Marine Le Pen ၏ အဂတိလိုက်စားမှုဆိုင်ရာ အယူခံကို ပယ်ချ",
+   "summary_my": "သမ္မတလောင်းက သူမအနေဖြင့် ခြေထောက်တွင် သံကြိုးခတ်ထားသကဲ့သို့ အခြေအနေမျိုးဖြင့်ပင် မဲဆွယ်စည်းရုံးသွားရန် ဆန္ဒရှိကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+   "published": "2026-12-17T02:30:51Z"
+  },
   {
    "id": "a-75b323b6c9ed32",
    "source": "Variety",
@@ -20,6 +40,36 @@
    "summary_my": "Avengers: Doomsday ရုပ်ရှင်နှင့်ပတ်သက်၍ ဝေဖန်မှုများ ထွက်ပေါ်လာပြီးနောက် ပရိသတ်များအနေဖြင့် ကိုယ်ပိုင်အမြင်များ ဖန်တီးကြရန် ဒါရိုက်တာ Joe Russo က တိုက်တွန်းခဲ့သည်။ ဤဇာတ်ကားသည် လုံခြုံစိတ်ချရသော ဖန်တီးမှုမျိုး မဟုတ်ကြောင်း ၎င်းက ဆိုသည်။",
    "url": "https://variety.com/2026/film/news/avengers-doomsday-director-not-safe-made-for-fans-1236977556/",
    "published": "2026-12-17T02:22:58Z"
+  },
+  {
+   "id": "a-bfdf70d4c1a8ac",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Far-right Tommy Robinson avoids jail for harassing journalists",
+   "title_my": "အစွန်းရောက် Tommy Robinson သည် သတင်းထောက်များကို စိတ်အနှောင့်အယှက်ပေးမှုဖြင့် ထောင်ဒဏ်မှ လွတ်မြောက်",
+   "summary_my": "ဗြိတိန် အစ္စလာမ်ဆန့်ကျင်ရေး တက်ကြွလှုပ်ရှားသူ Tommy Robinson သည် သတင်းထောက် ၂ ဦးကို စိတ်အနှောင့်အယှက်ပေးမှုဖြင့် အပြစ်ရှိကြောင်း တွေ့ရှိရပြီးနောက် ထောင်ဒဏ်မှ လွတ်မြောက်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
+   "published": "2026-12-17T02:20:35Z"
+  },
+  {
+   "id": "a-25bff824c0e7ed",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Former Bachelor Australia star pleads guilty to strangling wife",
+   "title_my": "သြစတြေးလျ၏ Bachelor အစီအစဉ်ဟောင်း စတားတစ်ဦး ဇနီးဖြစ်သူကို လည်ပင်းညှစ်ခဲ့ကြောင်း ဝန်ခံ",
+   "summary_my": "၂၀၁၅ ခုနှစ်က အဆိုပါ ရီးရဲလ်ရှိုးပွဲတွင် နာမည်ကျော်ကြားလာခဲ့သူ Sam Wood ကို အောက်တိုဘာလတွင် အိမ်တွင်းင်္အကြမ်းဖက်မှု စွဲချက်နှစ်ခုဖြင့် တရားစွဲဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o",
+   "published": "2026-12-17T02:00:49Z"
+  },
+  {
+   "id": "a-20332f047893b0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Two catchy songs, one familiar tune and a $10m dispute",
+   "title_my": "ဆွဲဆောင်မှုရှိသော သီချင်းနှစ်ပုဒ်၊ ရင်းနှီးပြီးသား တေးသွားတစ်ပုဒ်နှင့် ဒေါ်လာ ၁၀ သန်း တန်ဖိုးရှိ အငြင်းပွားမှု",
+   "summary_my": "BBC မှ Shaimaa Khalil က Gotye ၏ Somebody That I Used to Know သီချင်းကို အသုံးပြုမှုနှင့် ပတ်သက်၍ Gotye နှင့် Doechiiတို့အကြား ဖြစ်ပွားနေသော တရားစွဲဆိုမှု အခြေအနေများကို တင်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no",
+   "published": "2026-12-17T01:51:07Z"
   },
   {
    "id": "a-fafcac350167fe",
@@ -2950,56 +3000,6 @@
    "summary_my": "ချီကာဂိုမြို့ရှိ နာမည်ကြီးမုန့်ဆိုင်တစ်ခုနှင့် ၎င်း၏တည်ထောင်သူအကြောင်းကို ရိုက်ကူးထားသည့် Tyler Perry ၏ Netflix ရုပ်ရှင်သစ်သည် မိသားစုနှင့် ယုံကြည်မှုအကြောင်းကို ပေါ့ပေါ့ပါးပါး တင်ဆက်ထားသည်။",
    "url": "https://variety.com/2026/film/reviews/give-me-some-sugah-review-taraji-p-henson-1236976427/",
    "published": "2026-12-16T13:56:16Z"
-  },
-  {
-   "id": "a-5415517e6c7cd4",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Mel Gibson’s ‘Resurrection of the Christ’ Already Building Buzz With Italian Exhibitors, Says RAI Cinema Chief as 2027 Lineup Unveiled",
-   "title_my": "Mel Gibson ၏ 'Resurrection of the Christ' ရုပ်ရှင်အပေါ် အီတလီရုပ်ရှင်ပြသသူများ စိတ်ဝင်စားမှုမြင့်တက်နေ",
-   "summary_my": "Mel Gibson ရိုက်ကူးသည့် အဆိုပါ ကျမ်းစာဇာတ်လမ်းရုပ်ရှင်ကို အီတလီနိုင်ငံရှိ ရုပ်ရှင်ရုံပိုင်ရှင်များက စိတ်ဝင်တစား စောင့်မျှော်နေကြကြောင်း RAI Cinema အကြီးအကဲက ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/film/global/mel-gibson-resurrection-of-the-christ-buzz-rai-cinema-lineup-1236973783/",
-   "published": "2026-12-16T13:53:13Z"
-  },
-  {
-   "id": "a-bd4216669ea58a",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-   "title_my": "UnitedHealth သည် PBM ကို သီးခြားယူနစ်အဖြစ် ပြန်လည်ဖွဲ့စည်းပြီး 2027 ခုနှစ်အတွက် ရောထွေးနေသော ခန့်မှန်းချက်များကို ထုတ်ပြန်",
-   "summary_my": "",
-   "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-   "published": "2026-12-16T13:52:39Z"
-  },
-  {
-   "id": "a-3059fa7fe594a4",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "McIlroy to co-design course to host 2031 Ryder Cup",
-   "title_my": "2031 Ryder Cup ကျင်းပမည့် ဂေါက်ကွင်းကို McIlroy ပူးတွဲဒီဇိုင်းဆွဲမည်",
-   "summary_my": "Rory McIlroy သည် 2031 Ryder Cup ကျင်းပမည့် Camiral ဂေါက်ကွင်းကို ဗိသုကာပညာရှင် Gil Hanse နှင့် ၎င်း၏လုပ်ဖော်ကိုင်ဖက် Jim Wagner တို့နှင့်အတူ ပူးတွဲဒီဇိုင်းဆွဲပေးသွားမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/golf/articles/c699ezdydz7jo",
-   "published": "2026-12-16T13:46:17Z"
-  },
-  {
-   "id": "a-23773b953a5f7a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Cult hero Munyua aiming high on Ally Pally return",
-   "title_my": "Ally Pally သို့ ပြန်လည်ရောက်ရှိလာသည့် ကင်ညာနိုင်ငံသား Munyua ၏ ရည်မှန်းချက်",
-   "summary_my": "ကင်ညာနိုင်ငံသား David Munyua သည် PDC ကမ္ဘာ့ချန်ပီယံပြိုင်ပွဲသို့ ဗုဒ္ဓဟူးနေ့တွင် ပြန်လည်ဝင်ရောက်ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/ckgdp8722pjo",
-   "published": "2026-12-16T13:40:12Z"
-  },
-  {
-   "id": "a-255ea578dc5411",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Meta launches changes for teens in US following $18bn settlement",
-   "title_my": "အမေရိကန်တွင် ဒေါ်လာ ၁၈ ဘီလီယံလျော်ကြေးပေးပြီးနောက် Meta သည် ဆယ်ကျော်သက်များအတွက် ပြောင်းလဲမှုများ ပြုလုပ်",
-   "summary_my": "ဆယ်ကျော်သက်များသည် ဖုန်းကြည့်ချိန်ကို လျှော့ချရန် သတိပေးချက်များ ရရှိမည်ဖြစ်ပြီး မိဘများအနေဖြင့် ၎င်းတို့၏ သတင်းစီးဆင်းမှုကို တစ်စိတ်တစ်ပိုင်း ထိန်းချုပ်နိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o",
-   "published": "2026-12-16T13:31:55Z"
   }
  ]
 }
