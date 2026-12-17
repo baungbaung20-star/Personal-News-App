@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-17T00:02:02Z",
+ "updated": "2026-12-17T00:31:27Z",
  "articles": [
+  {
+   "id": "a-426aac3cab10d7",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Film Independent Will ‘Not Be Programming’ Screenings at LACMA’s New Steve Tisch Theater Amid Epstein Connection",
+   "title_my": "Epstein နှင့် ဆက်စပ်မှုကြောင့် LACMA ၏ Steve Tisch ရုပ်ရှင်ရုံတွင် ပြသရန် စီစဉ်ထားမှုများကို Film Independent ဖျက်သိမ်း",
+   "summary_my": "လာစ်အိန်ဂျလိစ် အနုပညာပြတိုက်ရှိ Steve Tisch ရုပ်ရှင်ရုံတွင် ယခင်က စီစဉ်ထားသည့်အတိုင်း အစီအစဉ်များ ပြုလုပ်မည်မဟုတ်ကြောင်း Film Independent က အတည်ပြုခဲ့သည်။ Tisch နှင့် Jeffrey Epstein တို့၏ ဆက်နွှယ်မှုအသေးစိတ် ထွက်ပေါ်လာပြီးနောက် ယခုကဲ့သို့ အစီအစဉ်ပြောင်းလဲလာခြင်း ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/news/film-independent-lacma-steve-tisch-theater-epstein-1236977322/",
+   "published": "2026-12-17T00:24:43Z"
+  },
+  {
+   "id": "a-5d5f694a882697",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "title_my": "AI သုတေသီဟောင်းများက OpenAI နှင့် Anthropic တို့သည် ယှဉ်ပြိုင်နိုင်စွမ်းရှိစေရန် လုံခြုံရေးစံနှုန်းများကို လျှော့ချခဲ့ကြသည်ဟု စွပ်စွဲ",
+   "summary_my": "စီးပွားရေးဖိအားများ၊ ဝန်ထမ်းများ၏ ဘဏ္ဍာရေးဆိုင်ရာ မက်လုံးများနှင့် ပြင်းထန်သော ယှဉ်ပြိုင်မှုတို့က ကုမ္ပဏီများ၏ AI လုံခြုံရေး ကျင့်စဉ်များကို ကိုယ်တိုင်ထိန်းကျောင်းနိုင်စွမ်းအပေါ် သက်ရောက်မှုရှိမရှိဆိုသည်ကို OpenAI နှင့် Anthropic ၏ သုတေသီဟောင်းများက ကျမ်းကျိန်လွှာများဖြင့် မေးခွန်းထုတ်လာကြသည်။",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "published": "2026-12-17T00:21:58Z"
+  },
+  {
+   "id": "a-1cf45a4cd8bb52",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Why Arsenal & Man City enter play-offs without fear",
+   "title_my": "အာဆင်နယ်နှင့် မန်စီးတီးတို့ ပလေးအော့ဖ်အဆင့်သို့ မည်သည့်အတွက်ကြောင့် စိုးရိမ်မှုမရှိဘဲ ဝင်ရောက်လာကြသနည်း",
+   "summary_my": "အမျိုးသမီး ချန်ပီယံလိဂ်တွင် မန်ချက်စတာစီးတီးနှင့် အာဆင်နယ်တို့အနေဖြင့် ပိုမိုကောင်းမွန်သော ရလဒ်များကို မျှော်လင့်ထားခဲ့ကြသော်လည်း ရှုံးထွက်ပလေးအော့ဖ်အဆင့်တွင် ဆက်လက်တက်လှမ်းနိုင်မည်ဟု ယုံကြည်ချက်အပြည့်ဖြင့် ဝင်ရောက်ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo",
+   "published": "2026-12-17T00:20:59Z"
+  },
+  {
+   "id": "a-020f255fa0ed70",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "title_my": "ကျွန်မ၏ တစ်နှစ်လျှင် 83 ပေါင် पेန်ရှင် ခန့်မှန်းချက်က တုန်လှုပ်စရာဖြစ်ခဲ့ပြီး ငွေစုရန် ဘယ်တော့မှ နောက်မကျပါ",
+   "summary_my": "ဘဝနောက်ပိုင်းကာလများတွင် पेန်ရှင်အတွက် ငွေကြေးစတင်စုဆောင်းနေကြ သို့မဟုတ် တိုးမြှင့်စုဆောင်းနေကြသည့် အမျိုးသမီးများ၏ အတွေ့အကြုံများကို BBC က ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
+   "published": "2026-12-17T00:10:30Z"
+  },
+  {
+   "id": "a-f7abb1d037a511",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Another miserable night in Gaza",
+   "title_my": "ဂါဇာတွင် ထပ်မံကြုံတွေ့ရသည့် ဆိုးရွားလှသော ညတစ်ည",
+   "summary_my": "မိုးကြိုးပစ်ခြင်း၊ လျှပ်စီးလက်ခြင်းနှင့် မိုးသည်းထန်စွာ ရွာသွန်းခြင်းတို့က ဂါဇာတစ်ဝန်းသို့ ဝင်ရောက်လာခဲ့ရာ ဆိုးရွားလှသော ဆောင်းရာသီညကို ပိုမိုဆိုးရွားစေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+   "published": "2026-12-17T00:07:52Z"
+  },
+  {
+   "id": "a-a641ac9f1faa94",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Interest rate vote on knife-edge ahead of decision",
+   "title_my": "အတိုးနှုန်း ဆုံးဖြတ်ချက် မချမီ အကြိတ်အနယ် ရှိနေ",
+   "summary_my": "ကြာသပတေးနေ့တွင် အတိုးနှုန်းကို 4 ရာခိုင်နှုန်းမှ 4.25 ရာခိုင်နှုန်းသို့ တိုးမြှင့်မည်ဟု လေ့လာသုံးသပ်သူအများစုက မျှော်လင့်ထားကြသော်လည်း အသေအချာတော့ မရှိသေးပေ။",
+   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+   "published": "2026-12-17T00:07:29Z"
+  },
   {
    "id": "a-906dff7de49bcf",
    "source": "Variety",
@@ -10,6 +70,46 @@
    "summary_my": "Creative Artists Agency သည် Elevate သင်တန်းသား ၂၉ ဦးကို ကိုယ်စားလှယ် သို့မဟုတ် အမှုဆောင်ရာထူးများသို့ ရာထူးတိုးမြှင့်ပေးခဲ့သည်။ CAA Elevate သည် အေဂျင်စီ၏ မျိုးဆက်သစ် လေ့ကျင့်ရေးနှင့် လက်တွေ့ဖွံ့ဖြိုးတိုးတက်ရေး သင်ရိုးညွှန်းတမ်း ဖြစ်သည်။",
    "url": "https://variety.com/2026/film/news/caa-agent-executive-promotions-1236977332/",
    "published": "2026-12-17T00:00:36Z"
+  },
+  {
+   "id": "a-c7567ca667566c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်ထုတ်လွှင့်မှု - ဆော်ဒီဓာတ်အားပေးစက်ရုံအပေါ် ဟူသီတို့၏ တိုက်ခိုက်မှုကြောင့် လျှပ်စစ်မီးပြတ်တောက်မှု အနည်းငယ်ဖြစ်ပေါ်",
+   "summary_my": "တောင်ပိုင်း ဆော်ဒီအာရေဗျရှိ ဓာတ်အားပေးစက်ရုံတစ်ရုံအပေါ် ဟူသီတို့၏ တိုက်ခိုက်မှုကြောင့် လူထိခိုက်သေဆုံးမှု မရှိဘဲ လျှပ်စစ်မီးပြတ်တောက်မှု အနည်းငယ် ဖြစ်ပွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+   "published": "2026-12-17T00:00:00Z"
+  },
+  {
+   "id": "a-d84130de5c02da",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Philippine Senate set to vote on impeaching Vice President Sara Duterte",
+   "title_my": "ဒုတိယသမ္မတ ဆာရာ ဒူတာတေးကို ရာထူးမှ ဖယ်ရှားရေးအတွက် ဖိလစ်ပိုင် ဆီးနိတ်လွှတ်တော်က မဲခွဲဆုံးဖြတ်ရန် ပြင်ဆင်နေ",
+   "summary_my": "ဆာရာ ဒူတာတေးသည် ရှင်းပြ၍မရသော ကြွယ်ဝချမ်းသာမှုများကို စုဆောင်းထားသည်ဟု စွပ်စွဲခံထားရပြီး ပြစ်ဒဏ်ထင်ရှားပါက သူမ၏ သမ္မတဖြစ်လာမည့် မျှော်လင့်ချက်များ ဆုံးရှုံးသွားနိုင်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+   "published": "2026-12-16T23:58:38Z"
+  },
+  {
+   "id": "a-1a060f2aa0171f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Oil tanker sunk, four crew missing after attack off Djibouti",
+   "title_my": "ဂျီဘူတီကမ်းလွန်တွင် ရေနံတင်သင်္ဘော တိုက်ခိုက်ခံရပြီး နစ်မြုပ်ကာ သင်္ဘောသား ၄ ဦး ပျောက်ဆုံးနေ",
+   "summary_my": "ဗြိတိန်ရေကြောင်းဆိုင်ရာအေဂျင်စီက ထိခိုက်သေဆုံးသူအများအပြားရှိကြောင်း သတင်းထုတ်ပြန်ခဲ့သော်လည်း အဓိကရေလမ်းကြောင်းတွင် ဖြစ်ပွားခဲ့သော ယခုတိုက်ခိုက်မှုကို မည်သူလုပ်ဆောင်ခဲ့သည်ကို ဖော်ပြထားခြင်းမရှိပေ။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+   "published": "2026-12-16T23:57:32Z"
+  },
+  {
+   "id": "a-f0cb69510d4bd5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+   "title_my": "လူငယ်ကစားသမားများက အန်ဖီးလ်သို့ ရင်ခုန်စိတ်လှုပ်ရှားစရာများကို ပြန်လည်သယ်ဆောင်လာချိန်တွင် ထူးချွန်သည့် နီယိုနီ စွမ်းဆောင်ပြ",
+   "summary_my": "လစ်ဗာပူးအသင်းကို EFL ဖလားဆီမီးဖိုင်နယ်သို့ ပို့ဆောင်ပေးနိုင်သည့် ထူးကဲသော တစ်ကိုယ်တော်ဂိုးကို သွင်းယူခဲ့ပြီး လူငယ်ဆယ်ကျော်သက်ကစားသမား ဋေး နီယိုနီ၏ အောင်မြင်မှုရလာမည့်ရာသီ ဆက်လက်ရှင်သန်နေဆဲဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo",
+   "published": "2026-12-16T23:56:54Z"
   },
   {
    "id": "a-ef8cf483ec2f17",
@@ -30,6 +130,16 @@
    "summary_my": "ဆီးနိတ်လွှတ်တော်သည် တရုတ်နိုင်ငံနှင့် အခြားနိုင်ငံခြားရန်သူများနှင့် ချိတ်ဆက်ထားသော မော်တော်ယာဉ်များနှင့် နည်းပညာများကို ကန့်သတ်သည့် ဥပဒေကြမ်းတစ်ရပ်ကို အတည်ပြုခဲ့သည်။",
    "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
    "published": "2026-12-16T23:54:43Z"
+  },
+  {
+   "id": "a-6032a1f5196031",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+   "title_my": "မိုင်းတွင်းများမှ ပြန်ပေးဆွဲခံရသော တရုတ်ဓားစာခံ ၁၈ ဦးကို မာလီလက်နက်ကိုင်တပ်ဖွဲ့များ ကယ်တင်",
+   "summary_my": "နိုင်ငံအတွင်းရှိ မိုင်းတွင်းများတွင် လုပ်ကိုင်နေကြသော တရုတ်နိုင်ငံသားများသည် တရားမဝင်အုပ်စုများ၏ ပစ်မှတ်ထားခြင်းကို ခံခဲ့ရကြောင်း ဘာမာကိုက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+   "published": "2026-12-16T23:52:44Z"
   },
   {
    "id": "a-bf28da01278bcf",
@@ -90,6 +200,16 @@
    "summary_my": "ဘီဘီစီ၏ ရန်ပုံငွေအစီအစဉ် အသေးစိတ်အချက်အလက်များသည် ကြာသပတေးနေ့ သတင်းစာများ၏ ಮುખဖုံးများကို လွှမ်းမိုးထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6n833l3735go",
    "published": "2026-12-16T23:23:52Z"
+  },
+  {
+   "id": "a-a0926a337270f0",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+   "title_my": "ပါဆီဗားရန့်စ် အခြေအနေ- သိပ္ပံပညာရှင် ၃၀ ဦး၊ မြေပုံ ၂ ခုနှင့် မီးတောင်ဝ အနားသတ် ၁ ခု",
+   "summary_my": "ပားဒျူးတက္ကသိုလ်မှ ပါရဂူဘွဲ့သင်တန်းသား မာဂရက်ဒီဟန်က ၂၀၂၆ ဒီဇင်ဘာ ၇ ရက်တွင် ရေးသားခဲ့သည်။ ၂၀၂၄ ခုနှစ် ነိုဝင်ဘာလတွင် နာဆာ၏ Mars 2020 Perseverance ရိုဗာယာဉ်သည် Jezero မီးတောင်ဝ အနားသတ်ကို စတင်ဖြတ်သန်းခဲ့သည်။",
+   "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+   "published": "2026-12-16T23:03:19Z"
   },
   {
    "id": "a-b236e1521652ae",
@@ -720,6 +840,16 @@
    "summary_my": "Gersh အေဂျင်စီသည် ဂီတပညာရှင် Saturn Risin9 ကို စာချုပ်ချုပ်ဆိုလိုက်ပြီး သူမ၏ SR9 Productions မှတစ်ဆင့် ရုပ်သံနှင့် ရုပ်ရှင်စီမံကိန်းများကို ဖန်တီးသွားမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/film/news/gersh-signs-saturn-risin9-club-kid-1236976935/",
    "published": "2026-12-16T19:09:30Z"
+  },
+  {
+   "id": "a-171d46f52ee516",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+   "title_my": "မန်စီးတီး၏ ဇန်နဝါရီ အပြောင်းအရွှေ့ဖြစ်နိုင်ချေအပေါ် ကလပ်အသင်းများ မကျေမနပ်ဖြစ်",
+   "summary_my": "မန်ချက်စတာစီးတီးအသင်းအနေဖြင့် ယခုဇန်နဝါရီ အပြောင်းအရွှေ့ကာလတွင် ကစားသမားခေါ်ယူမှုများ လုပ်ဆောင်နိုင်မည်ဖြစ်သည့်အတွက် အခြား ပရီးမီးယားလိဂ်ကလပ်အသင်းများက မကျေမနပ်ဖြစ်နေကြကြောင်း ထုတ်ဖော်ပြောဆိုကြသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po",
+   "published": "2026-12-16T19:05:54Z"
   },
   {
    "id": "a-912a877b306ebe",
@@ -2870,136 +3000,6 @@
    "summary_my": "Airbnb ကို ရင်ဆိုင်နေသည့် ကန်းဆပ်စ်မြို့မှ အမျိုးသားတစ်ဦးသည် AI အသုံးပြုမှုကြောင့် အရေးယူဆောင်ရွက်မှုများနှင့် ရင်ဆိုင်နေရသည်။",
    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
    "published": "2026-12-16T12:15:53Z"
-  },
-  {
-   "id": "a-e75a1b7d803bc5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Tunisia’s revolution: 16 years on, promises remain unfulfilled",
-   "title_my": "တူးနီးရှား တော်လှန်ရေး - 16 နှစ် ကြာသည့်တိုင် ကတိကဝတ်များ မပြည့်ဝသေး",
-   "summary_my": "ဆီဒီ ဘူးဇိဒ် မြို့မှ စတင်ခဲ့သော အာရပ်နွေဦးသည် ဒေသတစ်ခုလုံးကို ပြောင်းလဲစေခဲ့သည်။ သို့သော် တူးနီးရှား ပြည်သူ အများအပြားအတွက် နေ့စဉ် ဘဝသည် ခက်ခဲ ရုန်းကန်နေရဆဲ ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/tunisias-revolution-16-years-on-promises-remain-unfulfilled?traffic_source=rss",
-   "published": "2026-12-16T12:10:26Z"
-  },
-  {
-   "id": "a-95e65a2584e175",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Everton to stage gigs at Hill Dickinson Stadium",
-   "title_my": "Everton အသင်း၏ Hill Dickinson အားကစားကွင်းတွင် ဂီတဖျော်ဖြေပွဲများ ကျင်းပမည်",
-   "summary_my": "Everton FC အသင်းသည် အားကစားကွင်းအတွင်း ဖျော်ဖြေပွဲများနှင့် နွေရာသီဂီတပွဲများ ကျင်းပရန် စီစဉ်ထားကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo",
-   "published": "2026-12-16T12:08:37Z"
-  },
-  {
-   "id": "a-04afbaace9bf00",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "The 50 best movies of 2026 in the US",
-   "title_my": "2026 ခုနှစ်အတွင်း အမေရိကန်၌ အကောင်းဆုံး ရုပ်ရှင်ကား 50",
-   "summary_my": "ပကတိအမှန်တရားကို အဓိပ္ပာယ်ပြန်ဖွင့်သည့် မှတ်တမ်းတင်ရုပ်ရှင်များမှသည် ဟာသရုပ်ရှင်များအထိ 2026 ခုနှစ်တွင် ထွက်ရှိခဲ့သော ထူးခြားသည့် ရုပ်ရှင်များကို ကျွန်ုပ်တို့၏ ဝေဖန်ရေးဆရာများက ရွေးချယ်ထားသည်။",
-   "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-movies-of-2026-in-the-us",
-   "published": "2026-12-16T12:06:01Z"
-  },
-  {
-   "id": "a-882fb855b491eb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Indigenous protesters storm Indian state parliament",
-   "title_my": "အိန္ဒိယတွင် တိုင်းရင်းသား ဆန္ဒပြသူများ ပြည်နယ် လွှတ်တော်ကို ဝင်ရောက် စီးနင်း",
-   "summary_my": "အိန္ဒိယနိုင်ငံရှိ ဆာတစ်ဂါး ပြည်နယ် လွှတ်တော်ကို တိုင်းရင်းသား ဆန္ဒပြသူများ ဝင်ရောက် စီးနင်းခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
-   "published": "2026-12-16T12:05:50Z"
-  },
-  {
-   "id": "a-72f1a527869502",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Best movies of 2026 in the US: No 3 – The Invite",
-   "title_my": "2026 ခုနှစ်အတွင်း အမေရိကန်၌ အကောင်းဆုံး ရုပ်ရှင်များ - အဆင့် 3 – The Invite",
-   "summary_my": "ဒါရိုက်တာ Olivia Wilde သည် Seth Rogen၊ Penélope Cruz နှင့် Edward Norton တို့နှင့်အတူ ရယ်မောဖွယ်ကောင်းပြီး စိတ်လှုပ်ရှားဖွယ် ဇာတ်လမ်းတစ်ပုဒ်ကို ဖန်တီးထားသည်။ ယခုနှစ်သည် Imax ရုပ်ရှင်များ သာလွန်ခဲ့ရုံသာမက နေရာတစ်ခုတည်းတွင် ရိုက်ကူးထားသည့် ပြဇာတ်ဆန်ဆန် ရုပ်ရှင်များ ထိရောက်ခဲ့သည့် နှစ်လည်းဖြစ်သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/16/best-movies-of-2026-in-the-us-no-3-the-invite",
-   "published": "2026-12-16T12:00:38Z"
-  },
-  {
-   "id": "a-91d0dd82b0c343",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "AI shopping is glitchy, messy, and maybe great for business",
-   "title_my": "AI ဖြင့် ဈေးဝယ်ခြင်းသည် အမှားအယွင်းများပြီး ရှုပ်ထွေးသော်လည်း စီးပွားရေးအတွက် အလားအလာကောင်းနိုင်",
-   "summary_my": "1916 ခုနှစ် စက်တင်ဘာလတွင် Memphis မြို့၌ Piggly Wiggly စတိုးဆိုင် ပထမဆုံးဖွင့်လှစ်စဉ်က ဖောက်သည်များ ကိုယ်တိုင်ပစ္စည်းရွေးချယ်ဝယ်ယူသည့် စနစ်သစ်ကို စတင်မိတ်ဆက်ခဲ့သည်။",
-   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-   "published": "2026-12-16T12:00:00Z"
-  },
-  {
-   "id": "a-88bb78ab695275",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Detroit can’t hide from Chinese cars forever",
-   "title_my": "Detroit သည် တရုတ်ကားများကို အချိန်အကြာကြီး ရှောင်လွှဲ၍မရနိုင်",
-   "summary_my": "အမေရိကန်အောက်လွှတ်တော်သည် တရုတ်ကားများ တင်သွင်းရောင်းချမှုကို 2042 ခုနှစ်အထိ ပိတ်ပင်သည့် ဥပဒေကြမ်းကို အတည်ပြုခဲ့သည်။ အဆိုပါဥပဒေကြမ်းသည် အထက်လွှတ်တော်တွင် အငြင်းပွားမှုများနှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
-   "published": "2026-12-16T12:00:00Z"
-  },
-  {
-   "id": "a-0be3f1fb0a3b22",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Fremantle Sells Jamie Oliver Shows Into Netherlands, Australia (EXCLUSIVE)",
-   "title_my": "Fremantle သည် Jamie Oliver ၏ အစီအစဉ်များကို နယ်သာလန်နှင့် သြစတြေးလျသို့ ရောင်းချ",
-   "summary_my": "Fremantle သည် Jamie Oliver Group နှင့် သဘောတူညီမှုအသစ်အရ နယ်သာလန်နှင့် သြစတြေးလျရှိ ရုပ်သံလွှင့်ဌာနများနှင့် အရောင်းစာချုပ်သစ်များ ချုပ်ဆိုခဲ့သည်။ နယ်သာလန်၏ Talpa ရုပ်သံလိုင်းသည် Jamie Oliver ၏ အစီအစဉ်များကို နှစ်ရှည်ထုတ်လွှင့်ခွင့် ရရှိထားသည်။",
-   "url": "https://variety.com/2026/tv/global/jamie-oliver-fremantle-sales-netherlands-australia-1236976419/",
-   "published": "2026-12-16T12:00:00Z"
-  },
-  {
-   "id": "a-d0ca6836a59458",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Katie Price pays tribute to mum Amy, 74, after her death",
-   "title_my": "Katie Price သည် ကွယ်လွန်သွားသည့် အသက် 74 နှစ်အရွယ် မိခင် Amy အတွက် ဝမ်းနည်းကြောင်း ဖော်ပြ",
-   "summary_my": "Amy Price သည် အဆုတ်ရောဂါဝေဒနာ ခံစားရပြီးနောက် ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo",
-   "published": "2026-12-16T11:57:15Z"
-  },
-  {
-   "id": "a-4b18a6ae22bd8d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Landlords who fail to fix properties face fast-track repossession",
-   "title_my": "အိမ်ခြံမြေများကို ပြုပြင်ရန် ပျက်ကွက်သည့် အိမ်ရှင်များ၏ ပိုင်ဆိုင်မှုများ အမြန်ဆုံးသိမ်းဆည်းခံရနိုင်ခြေရှိ",
-   "summary_my": "ကြာသပတေးနေ့တွင် ထုတ်ပြန်မည့် Andy Burnham ၏ 10 နှစ်တာ စီမံကိန်းတွင် အမြန်လုပ်ငန်းစဉ်ဆိုင်ရာ မဖြစ်မနေ ဝယ်ယူမှုအမိန့်များ ပါဝင်မည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo",
-   "published": "2026-12-16T11:53:50Z"
-  },
-  {
-   "id": "a-0e806da2f25994",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Is Christmas more expensive this year?",
-   "title_my": "ယခုနှစ် ခရစ္စမတ်သည် ပို၍ဈေးကြီးနေသလား",
-   "summary_my": "Canterbury ခရစ္စမတ်ဈေးမှ ရောင်းချသူတစ်ဦးက ကုန်ကျစရိတ်များ သိသိသာသာ မြင့်တက်လာကြောင်း ပြောကြားခဲ့သည်။ ဗြိတိန်နိုင်ငံ၏ ငွေကြေးဖောင်းပွမှုနှုန်းသည် နိုဝင်ဘာလအထိ တစ်နှစ်တာကာလအတွင်း 3.6% တွင် ရှိနေကြောင်း အမျိုးသားစာရင်းအင်းရုံးက ထုတ်ပြန်ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo",
-   "published": "2026-12-16T11:50:47Z"
-  },
-  {
-   "id": "a-4031eedb6681f9",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Agonising wait' for families of miners trapped in India's West Bengal",
-   "title_my": "အိန္ဒိယနိုင်ငံ West Bengal တွင် ပိတ်မိနေသည့် သတ္တုတွင်းလုပ်သားများ၏ မိသားစုများအတွက် စိတ်မကောင်းစရာ စောင့်ဆိုင်းမှု",
-   "summary_my": "ကယ်ဆယ်ရေးသမားများက ပိတ်မိနေသည့် သတ္တုတွင်းလုပ်သားများထံ ရောက်ရှိရန် ကြိုးပမ်းနေစဉ် BBC ၏ တောင်အာရှသတင်းထောက် Azadeh Moshiri က သတင်းပေးပို့ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o",
-   "published": "2026-12-16T11:44:47Z"
-  },
-  {
-   "id": "a-f638ba99d8b1c2",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Giant cats in Seoul and parkour in Gaza: photos of the day – Wednesday",
-   "title_my": "ဆိုးလ်မြို့မှ ကြောင်ကြီးများနှင့် ဂါဇာမှ ပါကူး (Parkour) ကစားနည်း - ဗုဒ္ဓဟူးနေ့အတွက် ဓာတ်ပုံများ",
-   "summary_my": "The Guardian ၏ ဓာတ်ပုံအယ်ဒီတာများသည် တစ်နေ့တာအတွင်း ကမ္ဘာတစ်ဝန်းမှ ရိုက်ကူးထားသော ဓာတ်ပုံများကို ရွေးချယ်ဖော်ပြထားသည်။",
-   "url": "https://www.theguardian.com/news/gallery/2026/dec/16/giant-cats-in-seoul-and-parkour-in-gaza-photos-of-the-day-wednesday",
-   "published": "2026-12-16T11:37:50Z"
   }
  ]
 }
