@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:01:58Z",
+ "updated": "2026-12-17T03:32:13Z",
  "articles": [
   {
    "id": "a-b7862217bd52fb",
@@ -10,6 +10,26 @@
    "summary_my": "Microsoft အကြီးအကဲ Brad Smith က နည်းပညာလုပ်ငန်းများသည် ဆိုက်ဘာတိုက်ခိုက်မှုများနှင့် ရင်ဆိုင်နေရကြောင်း BBC သို့ ပြောကြားခဲ့ပြီးနောက် ယခုကဲ့သို့ ပေါ်ပေါက်လာခြင်းဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
    "published": "2026-12-17T02:58:08Z"
+  },
+  {
+   "id": "a-ea8605098811b6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Venezuelan shot by ICE sentenced to time served, faces deportation",
+   "title_my": "ICE ၏ပစ်ခတ်မှုကိုခံခဲ့ရသော ဗင်နီဇွဲလားနိုင်ငံသားကို ကျခံပြီးသားပြစ်ဒဏ်ဖြင့် အမိန့်ချမှတ်ခဲ့ပြီး ပြည်နှင်ဒဏ်ပေးရန် ရင်ဆိုင်နေရ",
+   "summary_my": "ပို့ဆောင်ရေးယာဉ်မောင်းဖြစ်သူသည် အမေရိကန် လူဝင်မှုကြီးကြပ်ရေးထိန်းသိမ်းရေးသို့ မကြာမီ ပြောင်းရွှေ့ခံရဖွယ်ရှိကြောင်း လူဝင်မှုကြီးကြပ်ရေးရှေ့နေက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
+   "published": "2026-12-17T02:50:50Z"
+  },
+  {
+   "id": "a-44f4b176470874",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample",
+   "title_my": "Somebody That I Used to Know သီချင်းနမူနာကို သုံးစွဲမှုနှင့်ပတ်သက်သော တရားစွဲဆိုမှုတွင် ရက်ပါအဆိုတော် Doechii က စံချိန်တင်တွေစပ်ရေးအဖွဲ့ကို အပြစ်တင်",
+   "summary_my": "သူမ၏ လူကြိုက်များသော Anxiety သီချင်းတွင် Gotye ၏သီချင်းကို သုံးစွဲခဲ့မှုအတွက် ငွေပေးချေရန် ပျက်ကွက်ခဲ့ခြင်းအပေါ် Doechii နှင့် သူမ၏တွေစပ်ရေးအဖွဲ့တို့က Capitol Records ကို အပြစ်တင်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo",
+   "published": "2026-12-17T02:36:51Z"
   },
   {
    "id": "a-366d682c428db3",
@@ -2980,26 +3000,6 @@
    "summary_my": "Panic ကုမ္ပဏီသည် ၎င်းတို့၏ ထူးခြားသော အဝါရောင်လက်ကိုင်ဂိမ်းစက် Playdate ၏ ဈေးနှုန်းကို ၂၂၉ ဒေါ်လာမှ ၁၉၉ ဒေါ်လာသို့ လျှော့ချလိုက်ကြောင်း ကြေညာခဲ့သည်။ လပေါင်းများစွာ ပြတ်လပ်နေခဲ့သည့် အဆိုပါဂိမ်းစက်ကို ယခုအခါ ပြန်လည်ဝယ်ယူနိုင်ပြီဖြစ်သည်။",
    "url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
    "published": "2026-12-16T14:00:00Z"
-  },
-  {
-   "id": "a-df2fb08c2cf308",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "title_my": "Photoshop နှင့် Lightroom အသုံးပြုသူများ Generative AI ကို ပိတ်ထားနိုင်တော့မည်",
-   "summary_my": "Adobe ၏ ဆက်တင်အသစ်သည် Generative Fill ကဲ့သို့သော လုပ်ဆောင်ချက်များကို ပိတ်ထားနိုင်မည်ဖြစ်သည်။ ဤလုပ်ဆောင်ချက်သည် AI တည်းဖြတ်ရေးကိရိယာများနှင့် ပတ်သက်၍ ဓာတ်ပုံဆရာများ၏ ဝေဖန်မှုများနှင့် ၎င်းတို့၏ ရုပ်ပုံများ၏ စစ်မှန်မှုအပေါ် စိုးရိမ်မှုများကြောင့် ဖြစ်ပေါ်လာခြင်းဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "published": "2026-12-16T14:00:00Z"
-  },
-  {
-   "id": "a-c52a9eba433be4",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Give Me Some Sugah’ Review: Taraji P. Henson’s Personality Powers a Netflix Confection of Faith, Family and Flour",
-   "title_my": "Taraji P. Henson ပါဝင်သည့် Netflix ၏ 'Give Me Some Sugah' ရုပ်ရှင်အပေါ် ဝေဖန်သုံးသပ်ချက်",
-   "summary_my": "ချီကာဂိုမြို့ရှိ နာမည်ကြီးမုန့်ဆိုင်တစ်ခုနှင့် ၎င်း၏တည်ထောင်သူအကြောင်းကို ရိုက်ကူးထားသည့် Tyler Perry ၏ Netflix ရုပ်ရှင်သစ်သည် မိသားစုနှင့် ယုံကြည်မှုအကြောင်းကို ပေါ့ပေါ့ပါးပါး တင်ဆက်ထားသည်။",
-   "url": "https://variety.com/2026/film/reviews/give-me-some-sugah-review-taraji-p-henson-1236976427/",
-   "published": "2026-12-16T13:56:16Z"
   }
  ]
 }
