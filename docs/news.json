@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-17T14:36:58Z",
+ "updated": "2026-12-17T15:06:41Z",
  "articles": [
+  {
+   "id": "a-0fefa541990cf9",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "title_my": "AI ကြောင့် လာမည့် နှစ် ၂ နှစ်အတွင်း လျှို့ဝှက်စာပို့ခြင်းစနစ်များ ပျောက်ကွယ်သွားနိုင်ကြောင်း Signal ဥက္ကဋ္ဌ Meredith Whittaker သတိပေး",
+   "summary_my": "ယနေ့တွင် အခမဲ့စာပို့အက်ပ် Signal ကို စီမံခန့်ခွဲနေသည့် Signal Foundation ဥက္ကဋ္ဌ Meredith Whittaker နှင့် ဆွေးနွေးထားပါသည်။ သူမသည် AI Now Institute ၏ සමတည်ထောင်သူနှင့် အဓိကအကြံပေးပုဂ္ဂိုလ်လည်း ဖြစ်သည်။",
+   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "published": "2026-12-17T15:00:00Z"
+  },
+  {
+   "id": "a-e8db62dccb8154",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Crux raises $100M Series C to help finance energy for the AI buildout",
+   "title_my": "AI တည်ဆောက်ရေးအတွက် စွမ်းအင်ဘဏ္ဍာရေးထောက်ပံ့ပေးသည့် Crux သည် Series C ရန်ပုံငွေ ဒေါ်လာ ၁၀၁ သန်း ရရှိ",
+   "summary_my": "လျှပ်စစ်မီးလိုအပ်ချက်မှာ ယခင်ကထက် စံချိန်တင် မြင့်တက်လာနေပြီး ၎င်းက စွမ်းအင်ဘဏ္ဍာရေးပလက်ဖောင်း Crux ကို ဒေါ်လာ ၁၀၁ သန်း ရရှိစေရန် အထောက်အကူဖြစ်စေခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+   "published": "2026-12-17T15:00:00Z"
+  },
+  {
+   "id": "a-a6387befc9df8d",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Julia Wolf Talks Obsession, Fandom, and Staying Independent: ‘I Was Rejected by Everyone. Now I’ll Never Go Back’",
+   "title_my": "တေးသံရှင် Julia Wolf က စွဲလမ်းမှု၊ ပရိသတ်များနှင့် လွတ်လပ်သော ရပ်တည်မှုအကြောင်း ပြောကြား",
+   "summary_my": "Julia Wolf သည် သူမ၏ အောင်မြင်မှုအတွက် ဆန္ဒပြုမှုနှင့် ပရိသတ်များကို ကျေးဇူးတင်ရှိကြောင်း ပြောကြားခဲ့သည်။ သူမသည် အောက်တိုဘာလက ਨew York မြို့တွင် ပွဲကြည့်ပရိသတ် အပြည့်အကျပ်ဖြင့် ဖျော်ဖြေပွဲ ၂ ခုကို ပြုလုပ်ခဲ့သည်။",
+   "url": "https://variety.com/2026/music/news/julia-wolf-obsession-independent-1236977628/",
+   "published": "2026-12-17T15:00:00Z"
+  },
+  {
+   "id": "a-c417e94ab3d553",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Beabadoobee: ‘I Didn’t Have to Play Some Silly Game’",
+   "title_my": "Beabadoobee - ကျမအနေနဲ့ ဘယ်လို ရယ်စရာဂိမ်းမျိုးကိုမှ ကစားစရာ မလိုခဲ့ပါဘူး",
+   "summary_my": "သူမသည် ၂၁ ရာစု ရော့ခ်စတားတစ်ဦးအနေဖြင့် ကိုယ်ပိုင်လမ်းကြောင်းကို ဖန်တီးနိုင်ခဲ့ပြီး ယခုနှစ်သည် သူမအတွက် အအောင်မြင်ဆုံးနှစ် ဖြစ်လာခဲ့သည်။ သူမသည် သီချင်းရေးစပ်ခြင်း၊ ဖိလစ်ပိုင် အမြစ်များနှင့် ချစ်လှစွာသော ကြောင်များအကြောင်းကို ပွင့်ပွင့်လင်းလင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-features/beabadoobee-pylon-tour-cats-next-album-1235674333/",
+   "published": "2026-12-17T15:00:00Z"
+  },
+  {
+   "id": "a-bc5e14e13c7647",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "GTA VI had the biggest game launch in US history",
+   "title_my": "GTA VI သည် အမေရိကန်သမိုင်းတွင် အကြီးမားဆုံး ဂိမ်းထွက်ရှိမှု မှတ်တိုင်ကို စိုက်ထူနိုင်ခဲ့",
+   "summary_my": "Grand Theft Auto VI ဂိမ်းသည် ရောင်းအားပိုင်းအရ အမေရိကန်သမိုင်းတွင် အကြီးမားဆုံး ဗီဒီယိုဂိမ်း ထွက်ရှိမှုဖြစ်လာကြောင်း Circana လေ့လာရေးအဖွဲ့၏ အချက်အလက်များအရ သိရသည်။",
+   "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+   "published": "2026-12-17T14:54:28Z"
+  },
+  {
+   "id": "a-b46a87fc910864",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Pass the square loo roll! How Shigeru Ban fixed the planet – with cardboard tube schools, shelters, cathedrals and more",
+   "title_my": "ဗိသုကာပညာရှင် Shigeru Ban က စက္ကူပြွန်များဖြင့် ကျောင်းများ၊ အမိုးအကာများနှင့် ဘုရားကျောင်းများကို မည်သို့ တည်ဆောက်ခဲ့သနည်း",
+   "summary_my": "သူ၏ ထင်ရှားသော အဆောက်အအုံတစ်ခုတွင် ပြပွဲတစ်ခု စတင်ဖွင့်လှစ်ချိန်၌ ထමနာမည်ကြီး ဗိသုကာပညာရှင်က စက္ကူ၏ အကန့်အသတ်မရှိ ဖြစ်နိုင်ခြေများကို ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/17/shigeru-ban-cardboard-tube-pompidou-metz-schools-shelters",
+   "published": "2026-12-17T14:43:03Z"
+  },
+  {
+   "id": "a-0ce3a2b942003c",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Spotify now lets users upload and stream their own audio across devices",
+   "title_my": "Spotify တွင် အသုံးပြုသူများ ကိုယ်ပိုင်အသံဖိုင်များကို တင်ვიနှင့် စက်ပစ္စည်းအသီးသီးတွင် နားဆင်နိုင်ပြီ",
+   "summary_my": "ဤအပ်ဒိတ်အသစ်ဖြင့် Spotify သည် ယခင်ကတည်းက ကိုယ်ပိုင်ဂိမ်းစာကြည့်တိုက်များကို တင်ვიနားဆင်ခွင့်ပြုထားသော YouTube Music နှင့် Apple Music တို့၏ နောက်သို့ လိုက်မီလာခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+   "published": "2026-12-17T14:39:21Z"
+  },
+  {
+   "id": "a-9c40143c4ce33c",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Baloucoune returns in strong Ulster XV for Ospreys",
+   "title_my": "Ospreys နှင့်ပွဲအတွက် Ulster အသင်းတွင် Baloucoune ပြန်လည်ပါဝင်လာ",
+   "summary_my": "အိုင်ယာလန်အသင်းအတွက် နိုဝင်ဘာလက ခြေစွမ်းပြခဲ့သည့် Robert Baloucoune သည် သောကြာနေ့တွင် ယှဉ်ပြိုင်မည့် United Rugby Championship ပွဲစဉ်အတွက် Ulster အသင်း၏ ပွဲထွက်စာရင်းတွင် ပြန်လည်ပါဝင်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqy7rrpkdrr8o",
+   "published": "2026-12-17T14:32:22Z"
+  },
   {
    "id": "a-304534d9a215fb",
    "source": "Rolling Stone",
@@ -20,6 +100,26 @@
    "summary_my": "ဆန္ဒပြပွဲများ၊ ပွဲတော်များ၊ တရားရုံးဆိုင်ရာ မြင်ကွင်းများနှင့် သမုဒ္ဒရာတို့ ပါဝင်သည်။",
    "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/17/australias-best-news-agency-photography-for-2026-in-pictures-ntwnfb",
    "published": "2026-12-17T14:00:42Z"
+  },
+  {
+   "id": "a-817c2bb1e2abf0",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "The 50 best albums of 2026: No 2 – Olivia Rodrigo: You Seem Pretty Sad for a Girl So in Love",
+   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး အယ်လ်ဘမ် 50: အဆင့် 2 – Olivia Rodrigo: You Seem Pretty Sad for a Girl So in Love",
+   "summary_my": "မိမိကိုယ်ကို ကောင်းစွာသိမြင်သော အနုပညာရှင်တစ်ဦး၏ ဤသီချင်းများသည် စတင်စွဲလန်းချိန်မှ နောက်ဆုံးနောင်တရချိန်အထိ အချစ်ဇာတ်လမ်းကို ဖော်ကျူးထားပြီး နားဆင်သူများကို ခံစားချက်တိုင်း၏ လတ်ဆတ်မှုထဲသို့ စိမ့်ဝင်စေသည်။ Olivia Rodrigo ၏ တတိယမြောက် အယ်လ်ဘမ် မထွက်မီ ရေးသားနေသည့် အချစ်ရေး ပြီးဆုံးသွားသဖြင့် အမေရိကန် ပေါ့ပ်စတားသည် သီချင်းများကို ပယ်ဖျက်ကာ အသစ်ပြန်စခဲ့သည်ဟု သတင်းများ ထွက်ပေါ်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/17/the-50-best-albums-of-2026-no-2-olivia-rodrigo-you-seem-pretty-sad-for-a-girl-so-in-love",
+   "published": "2026-12-17T14:00:40Z"
+  },
+  {
+   "id": "a-3d71975176b074",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "LIVE: Congress to vote as Trump pledges repeated vetoes of Epstein bills",
+   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှု - Trump က Epstein ဥပဒေကြမ်းများကို ထပ်မံဗီတိုအာဏာသုံးမည်ဟု ကတိပြုထားစဉ် ကွန်ဂရက်က မဲခွဲဆုံးဖြတ်မည်",
+   "summary_my": "အငြင်းပွားဖွယ်ရာများ ဖြစ်ပေါ်နေချိန်တွင် Trump က Epstein မှတ်တမ်းဆိုင်ရာ ဥပဒေကြမ်းသည် ရည်ရွယ်ထားသလို ပြည်သူ့ပွင့်လင်းမြင်သာမှုကို မြှင့်တင်ပေးနိုင်မည် မဟုတ်ဟုဆိုကာ ကန့်ကွက်ထားသည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+   "published": "2026-12-17T14:00:16Z"
   },
   {
    "id": "a-65d589a5d7b24f",
@@ -99,6 +199,16 @@
    "title_my": "ဒေသန္ตรခေါင်းဆောင် Raoni အကြောင်း မှတ်တမ်းတင်ဇာတ်ကားကို Leonardo DiCaprio ဇာတ်ကြောင်းပြောမည်ဖြစ်ပြီး Angelina Jolie က အဓိကထုတ်လုပ်သူအဖြစ် ပါဝင်မည်",
    "summary_my": "ဒေသန္ตรခေါင်းဆောင် Raoni Metukire အကြောင်း မှတ်တမ်းတင်ဇာတ်ကားကို Leonardo DiCaprio က ဇာတ်ကြောင်းပြောမည်ဖြစ်သည်။ ဘရာဇီးနိုင်ငံကလည်း Raoni အတွက် အမျိုးသားရေး ဝမ်းနည်းခြင်းအထိမ်းအမှတ် သုံးရက် သတ်မှတ်ခဲ့သည်။",
    "url": "https://variety.com/2026/film/news/leonardo-dicaprio-doc-chief-raoni-angelina-jolie-1236977704/",
+   "published": "2026-12-17T13:38:42Z"
+  },
+  {
+   "id": "a-278414d924abee",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Leonardo DiCaprio Narrating Doc About Chief Raoni With Angelina Jolie on Board as Executive Producer",
+   "title_my": "Angelina Jolie က အမှုဆောင်ထုတ်လုပ်သူအဖြစ် ပါဝင်ပြီး ခေါင်းဆောင် Raoni အကြောင်း မှတ်တမ်းရုပ်ရှင်ကို Leonardo DiCaprio အသံနောက်ခံ စကားပြောမည်",
+   "summary_my": "Leonardo DiCaprio သည် Mato Grosso ရှိ Peixoto de Azevedo တွင် ဒီဇင်ဘာ 14 ရက်က အသက် 94 နှစ်ခန့်၌ ကွယ်လွန်သွားခဲ့သည့် Kayapó တိုင်းရင်းသားခေါင်းဆောင်နှင့် အမေဇုန် ထိန်းသိမ်းရေး လှုပ်ရှားသူ Raoni Metukire အကြောင်း မှတ်တမ်းရုပ်ရှင်တွင် အသံနောက်ခံ စကားပြောနေသည်။ ဘရာဇီးနိုင်ငံသည် Raoni အတွက် အမျိုးသားဝမ်းနည်းခြင်း အထိမ်းအမှတ် သုံးရက် သတ်မှတ်ကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://variety.com/2026/film/global/leonardo-dicaprio-doc-chief-raoni-angelina-jolie-1236977704/",
    "published": "2026-12-17T13:38:42Z"
   },
   {
@@ -2890,116 +3000,6 @@
    "summary_my": "ဒီမိုကရက်တစ်ပါတီသည် ရီပப்လිකန်နှင့် နာမည်တူ ကိုယ်စားလှယ်လောင်းကို ခေါ်ယူခဲ့သည်ဟု ဝေဖန်သူများက စွပ်စွဲထားသော်လည်း ဥပဒေချိုးဖောက်ကြောင်း အထောက်အထား မရှိဟု တာဝန်ရှိသူများက ပြောသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
    "published": "2026-12-16T20:35:55Z"
-  },
-  {
-   "id": "a-89a4af3b052dfb",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Police drop assault investigation into MP",
-   "title_my": "လွှတ်တော်အမတ်အပေါ် တိုက်ခိုက်မှု စုံစမ်းစစ်ဆေးမှုကို ရဲတပ်ဖွဲ့ ရုပ်သိမ်း",
-   "summary_my": "ရဲတပ်ဖွဲ့က နောက်ထပ် အရေးယူဆောင်ရွက်မှု မရှိတော့သဖြင့် Cameron Thomas သည် Lib Dems သို့ ပြန်လည်ဝင်ရောက်လာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cx8dvzv938yvo",
-   "published": "2026-12-16T20:35:21Z"
-  },
-  {
-   "id": "a-3743f355c6787a",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "This compact 45W power bank with two built-in cables is down to $30",
-   "title_my": "ကြိုးနှစ်ချောင်း ပါဝင်သည့် 45W ကျစ်လစ်သော ပါဝါဘဏ်ကို ဒေါ်လာ 30 ဖြင့် ဝယ်ယူနိုင်ပြီ",
-   "summary_my": "အားလပ်ရက်များတွင် ပေါ့ပါးစွာ ခရီးသွားလိုသည်ဖြစ်စေ၊ နေ့စဉ် သယ်ဆောင်သည့် ပစ္စည်းများကို လျှော့ချလိုသည်ဖြစ်စေ ကြိုးပါဝင်သည့် ပါဝါဘဏ်သည် အလွန် အသုံးဝင်သော ပစ္စည်းတစ်ခု ဖြစ်သည်။ ဒီဇင်ဘာ 31 ရက်အထိ Amazon တွင် ပရိုမိုးရှင်းကုဒ် K9D6WWD ကို အသုံးပြုပါက Baseus PicoGo AR11 အနက်ရောင်ကို ဒေါ်လာ 50 သက်သာခွင့်ဖြင့် 29.29 ဒေါ်လာဖြင့် ဝယ်ယူနိုင်မည် ဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-   "published": "2026-12-16T20:30:00Z"
-  },
-  {
-   "id": "a-e473371e7fc0b6",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Jimmy Kimmel Renewed on ABC Through 2028, But Summer Hosts Cut",
-   "title_my": "Jimmy Kimmel ကို ABC က 2028 အထိ သက်တမ်းတိုးသော်လည်း နွေရာသီ အစီအစဉ်မှူးများ ဖျက်သိမ်းခံရ",
-   "summary_my": "Jimmy Kimmel သည် ABC ရုပ်သံလိုင်းတွင် အနည်းဆုံး နောက်ထပ် တစ်ရာသီ ထပ်မံပါဝင်မည်ဖြစ်ပြီး Disney ပိုင် ရုပ်သံလိုင်းသည် \"Jimmy Kimmel Live\" အစီအစဉ်ကို 2027-2028 ရာသီ ကုန်ဆုံးသည်အထိ ဆက်လက်ထုတ်လွှင့်သွားမည်ဖြစ်သည်။ သို့သော် ကုန်ကျစရိတ်အချို့ကို လျှော့ချသွားမည် ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/jimmy-kimmel-renewed-disney-abc-2028-summer-hosts-1236977112/",
-   "published": "2026-12-16T20:28:29Z"
-  },
-  {
-   "id": "a-4f380010ed5e0b",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Universal Television Alternative Studio President Toby Gorman Departs After Seven Years",
-   "title_my": "Universal Television Alternative Studio ဥက္ကဋ္ဌ Toby Gorman ခုနစ်နှစ်ကြာပြီးနောက် နှုတ်ထွက်",
-   "summary_my": "Toby Gorman သည် Universal Television Alternative Studio ၏ အကြီးအကဲအဖြစ် ခုနစ်နှစ်ကျော် တာဝန်ထမ်းဆောင်ခဲ့ပြီးနောက် နှုတ်ထွက်သွားပြီဖြစ်ကြောင်း Variety က အတည်ပြုခဲ့သည်။ ၎င်း၏ ရာထူးနေရာတွင် မည်သူဖြင့် အစားထိုးမည် သို့မဟုတ် လာမည့်နှစ် အစောပိုင်း ထွက်ခွာပြီးနောက် မည်သူက ဦးစီးမည်ဆိုသည်ကို မသိရသေးပေ။",
-   "url": "https://variety.com/2026/tv/news/universal-tv-alternative-studio-president-toby-gorman-leaves-1236977105/",
-   "published": "2026-12-16T20:27:26Z"
-  },
-  {
-   "id": "a-93224d27409f81",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
-   "title_my": "လူမျိုးရေး အဓိကရုဏ်းဖြစ်မည်ကို စိုးရိမ်မှုကြောင့် ကလေးသူငယ် အလွဲသုံးစားမှု ကာကွယ်ရေး ပျက်ကွက်ခဲ့ကြောင်း စုံစမ်းစစ်ဆေးရေးသို့ အထောက်တော်ဟောင်း ပြောကြား",
-   "summary_my": "အာဏာပိုင်များသည် အဆိုပါပြဿနာမှ ထွက်ပြေးခဲ့ကြသည်ဟု ရဲအရာရှိဟောင်းနှင့် သတင်းပေး Maggie Oliver က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm782p85ew04o",
-   "published": "2026-12-16T20:24:22Z"
-  },
-  {
-   "id": "a-2e2ebef569ba6d",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Is Standing on the Corner the Best Band in New York?",
-   "title_my": "Standing on the Corner သည် နယူးယောက်၏ အကောင်းဆုံး တီးဝိုင်း ဟုတ်ပါသလား။",
-   "summary_my": "Gio Escobar က ထိုသို့ ယူဆထားသည်။ Cherry Lane Theatre တွင် ငါးညတိုင်တိုင် ဖျော်ဖြေပွဲ မတိုင်မီ တီးဝိုင်းခေါင်းဆောင်က ၎င်း၏ ကိုယ်ပိုင်ဂီတကို တရားမဝင် ကူးယူခြင်းနှင့် ရော့ခ်အင်ရိုး ဂီတ ပြန်လည်ခေတ်စားလာမှု၏ နိုင်ငံရေးအကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-features/standing-on-the-corner-gio-escobar-interview-1235676902/",
-   "published": "2026-12-16T20:22:59Z"
-  },
-  {
-   "id": "a-cf4b89f6c141c7",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
-   "title_my": "ဤမီနီ ကင်မရာကြောင့် အိမ်သုံး ဗီဒီယို ရိုက်ကူးမှုများ ပြန်လည် ရေပန်းစားလာ",
-   "summary_my": "Camp Snap ၏ နောက်ဆုံးထွက် CS-8 Mini ကင်မရာသည် ရှေးဟောင်းစတိုင် အိမ်သုံးဗီဒီယို ရိုက်ကူးမှုများကို ပြန်လည် ဆွဲဆောင်မှုရှိစေခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
-   "published": "2026-12-16T20:22:00Z"
-  },
-  {
-   "id": "a-db265855994373",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-   "title_my": "Apple Vision Pro ကို Apple စတိုးဆိုင် အများစုတွင် ဝယ်ယူရန် မရှိတော့ကြောင်း သတင်းထွက်ပေါ်",
-   "summary_my": "အမေရိကန်ရှိ Apple စတိုးဆိုင် အများစုတွင် Vision Pro ဝယ်ယူရရှိနိုင်ခြင်း မရှိတော့ကြောင်း Bloomberg က ဖော်ပြခဲ့ပြီး၊ Apple သည် လုပ်ငန်းများကို လျှော့ချကာ smart glasses ဘက်သို့ အာရုံစိုက်လာနိုင်သည်ဟု ညွှန်ပြနေသည်။ Apple သည် ဒေါ်လာ 3,499 တန် နားကြပ်၏ ဈေးသက်သာသော အမျိုးအစားကို ထုတ်လုပ်ရန် စီစဉ်နေသည်ဟု သတင်းထွက်ခဲ့သော်လည်း မကြာမီ ထွက်ရှိလာဖွယ် မရှိပေ။",
-   "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-   "published": "2026-12-16T20:21:56Z"
-  },
-  {
-   "id": "a-7073558b3323d1",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
-   "title_my": "ယူကရိန်းသမ္မတ ဇလန်းစကီး၏ ကိုယ်တိုင်ရေးအတ္ထုပ္ပတ္တိ ရုပ်ရှင်တွင် သရုပ်ဆောင် Sebastian Stan ပါဝင်မည်",
-   "summary_my": "သရုပ်ဆောင် Sebastian Stan သည် ယူကရိန်းသမ္မတ ဗိုလိုဒီမာ ဇလန်းစကီးအဖြစ် ပါဝင်သရုပ်ဆောင်ရန် ဒါရိုက်တာ Craig Gillespie နှင့် ထပ်မံလက်တွဲမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
-   "published": "2026-12-16T20:21:28Z"
-  },
-  {
-   "id": "a-75a52138830eb4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-   "title_my": "ဆီးရီးယားရှိ ကုလသမဂ္ဂ ငြိမ်းချမ်းရေးထိန်းသိမ်းသူ လေးဦး အစ္စရေး၏ တိုက်ခိုက်မှုကြောင့် သေဆုံးမှု- သိရှိထားသည့် အချက်များ",
-   "summary_my": "ယင်း သေစေလောက်သော တိုက်ခိုက်မှုသည် UNDOF ၏ လုပ်ပိုင်ခွင့် အာဏာဆိုင်ရာ ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီ မဲခွဲပွဲ မတိုင်မီ ဖြစ်ပွားခဲ့ခြင်းဖြစ်ပြီး အစ္စရေးအစိုးရအတွက် စိန်ခေါ်မှုတစ်ခု ဖြစ်လာသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-   "published": "2026-12-16T20:08:52Z"
-  },
-  {
-   "id": "a-5341db90a6b102",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Alexa is coming to the Amazon Photos app",
-   "title_my": "Alexa ကို Amazon Photos အက်ပ်တွင် အသုံးပြုနိုင်တော့မည်",
-   "summary_my": "မကြာသေးမီက မိတ်ဆက်ခဲ့သော Amazon ၏ Alexa Photo Frame ၏ အသုံးဝင်ဆုံး အင်္ဂါရပ်တစ်ခုကို Amazon Photos မိုဘိုင်းအက်ပ်သို့ ထည့်သွင်းတော့မည် ဖြစ်သည်။ ထောင်ပေါင်းများစွာသော ဓာတ်ပုံများကို ကိုယ်တိုင် ရှာဖွေနေစရာ မလိုဘဲ သီးသန့် ဓာတ်ပုံများကို ရှာဖွေပေးရန် စမတ်လက်ထောက် Alexa အား ခိုင်းစေနိုင်မည် ဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-   "published": "2026-12-16T20:06:29Z"
   }
  ]
 }
