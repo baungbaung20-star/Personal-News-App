@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-18T03:03:41Z",
+ "updated": "2026-12-18T03:31:50Z",
  "articles": [
+  {
+   "id": "a-bca0a46e28a1a2",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
+   "title_my": "Avengers: Doomsday ရုပ်ရှင်၏ သရုပ်ဆောင်များနှင့် Secret Wars အတွက် အသက်ရှင်မည့်သူများ",
+   "summary_my": "ဤဆောင်းပါးတွင် ရုံတင်ပြသနေသော Avengers: Doomsday ရုပ်ရှင်နှင့် ပတ်သက်သည့် အဓိကဇာတ်ကွက် ပေါက်ကြားမှုများ ပါဝင်သည်။",
+   "url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
+   "published": "2026-12-18T03:30:00Z"
+  },
+  {
+   "id": "a-3f1575f3f9363c",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Blast to Host Largest Esports Event in North American History in Las Vegas in 2028",
+   "title_my": "Blast ကုမ္ပဏီက ၂၀၂၈ ခုနှစ်တွင် လာစ်ဗီးဂတ်စ်၌ မြောက်အမေရိကသမိုင်းတစ်လျှောက် အကြီးဆုံး အီးစပို့စ်ပွဲကို လက်ခံကျင်းပမည်",
+   "summary_my": "ကမ္ဘာ့ပြိုင်ဆိုင်မှုဖျော်ဖြေရေးကုမ္ပဏီ Blast သည် နိုဝင်ဘာ ၁၇ ရက်မှ ဒီဇင်ဘာ ၃ ရက်အထိ လာစ်ဗီးဂတ်စ် မေဂျာပြိုင်ပွဲကို ကျင်းပမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/digital/news/blast-esports-event-las-vegas-2028-1236976074/",
+   "published": "2026-12-18T03:30:00Z"
+  },
+  {
+   "id": "a-8444b6121ce435",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "title_my": "Anthropic ကုမ္ပဏီက ဇီဝဗေဒဆိုင်ရာ အေအိုင် (AI) တွေ့ရှိချက် ရာပေါင်းများစွာကို ထုတ်ဖော်ပြသ",
+   "summary_my": "ယင်းနည်းပညာကုမ္ပဏီကြီးသည် ၎င်း၏တွေ့ရှိချက်များကို စုံစမ်းစစ်ဆေးရန် သိပ္ပံပညာရှင်များအား ဒေါ်လာ သန်း ၁၀၀ အထိ ထောက်ပံ့ကြေးပေးအပ်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+   "published": "2026-12-18T03:17:44Z"
+  },
+  {
+   "id": "a-7350172db60f4d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Luigi Mangione faces up to life in prison at Friday sentencing",
+   "title_my": "လুইဂျီ မန်ဂျီယိုနီသည် သောက်ကြာနေ့ ပြစ်ဒဏ်ချမှတ်မှုတွင် ထောင်ဒဏ်တစ်သက်တစ်ကျွန်းအထိ ရင်ဆိုင်ရဖွယ်ရှိ",
+   "summary_my": "ဤပြစ်ဒဏ်ချမှတ်မှုသည် အမေရိကန်သတင်းခေါင်းစဉ်များတွင် နှစ်ပေါင်းများစွာ လွှမ်းမိုးခဲ့သော တရားဥပဒေရေးရာဇာတ်လမ်းတစ်ပုဒ်ကို အဆုံးသတ်စေမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
+   "published": "2026-12-18T03:13:59Z"
+  },
   {
    "id": "a-ac6b60987cf030",
    "source": "Rolling Stone",
@@ -50,6 +90,16 @@
    "summary_my": "ပြီးခဲ့သည့် ဒီဇင်ဘာလက ဂျူးလူမျိုး ပွဲတော်တစ်ခုတွင် သေနတ်သမား နှစ်ဦးက လူ ၁၅ ဦးကို ပစ်ခတ်သတ်ဖြတ်ခဲ့ပြီးနောက် ဤစုံစမ်းစစ်ဆေးရေးအဖွဲ့ကို ဖွဲ့စည်းခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
    "published": "2026-12-18T02:05:21Z"
+  },
+  {
+   "id": "a-30acaaf7b4d7f8",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "title_my": "ငြိမ်းချမ်းရေးဘုတ်အဖွဲ့နှင့် ကိုင်ရိုမြို့တို့ အግብနိုင်ငံ၌ காஸာ ရဲတပ်ဖွဲ့သစ်ကို လေ့ကျင့်သင်တန်းပေးရန် သဘောတူစာချုပ်ချုပ်ဆို",
+   "summary_my": "ஹამಾஸ்ထံမှ အုပ်ချုပ်မှုကို လွှဲပြောင်းပေးသည့် အစီအစဉ်အရ အရပ်သားတပ်ဖွဲ့သစ်သည် காஸာကို အုပ်ချုပ်ရာတွင် အထောက်အကူဖြစ်စေမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+   "published": "2026-12-18T02:02:10Z"
   },
   {
    "id": "a-51ece29d8d93b4",
@@ -2950,56 +3000,6 @@
    "summary_my": "",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
    "published": "2026-12-17T14:31:47Z"
-  },
-  {
-   "id": "a-837108cf9ff089",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "title_my": "Megaspeed ကြန့်ကြာမှုနှင့်ပတ်သက်၍ Lutnick ထွက်ဆို၊ အထက်လွှတ်တော်အမတ်များက မည်သူက ဘာကိုသိရှိပြီး ဘယ်အချိန်က သိရှိခဲ့သနည်းဟု မေးမြန်း",
-   "summary_my": "ကုန်သွယ်ရေးဝန်ကြီး Howard Lutnick သည် Nvidia အရှုပ်တော်ပုံနှင့်ပတ်သက်၍ အထက်လွှတ်တော်ဘဏ်လုပ်ငန်းကော်မတီရှေ့မှောက်တွင် ထွက်ဆိုခဲ့သည်။ အေဂျင်စီ 4 ခုက အရေးယူရန် တိုက်တွန်းထားသော်လည်း Megaspeed ကို အမည်ပျက်စာရင်းသွင်းရန် ကုန်သွယ်ရေးဌာနက အဘယ်ကြောင့် ကြန့်ကြာခဲ့သနည်းဟု အမတ်များက မေးမြန်းခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "published": "2026-12-17T14:30:22Z"
-  },
-  {
-   "id": "a-92f448c477cdf2",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-   "title_my": "JPMorgan ၏ ချမ်းသာကြွယ်ဝသူများအတွက် ဘဏ်လုပ်ငန်းရှင်များ AI အေးဂျင့်အဖွဲ့ငယ်ကို ရရှိမည်",
-   "summary_my": "JPMorgan သည် ၎င်း၏ ချမ်းသာကြွယ်ဝမှုဆိုင်ရာ အကြံပေးပုဂ္ဂိုလ် 11,000 နီးပါးကို ထိပ်တန်းဘဏ်လုပ်ငန်းရှင်များ၏ လုပ်ဆောင်ချက်များကို အတုယူနိုင်ရန် ဒီဇိုင်းထုတ်ထားသည့် AI အေးဂျင့် 25 ခုကျော်ကို ပေးအပ်သွားမည်ဖြစ်သည်။",
-   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "published": "2026-12-17T14:30:01Z"
-  },
-  {
-   "id": "a-b4e04df47a724c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UK’s Burnham announces plan to replace House of Lords with elected senate",
-   "title_my": "ဗြိတိန်ဝန်ကြီးချုပ် Burnham က House of Lords ကို ရွေးကောက်တင်မြှောက်ထားသော အထက်လွှတ်တော်ဖြင့် အစားထိုးရန် အစီအစဉ်ကြေညာ",
-   "summary_my": "ဝန်ကြီးချုပ် Andy Burnham သည် လန်ဒန်မှ ဒေသများနှင့် လူမှုအသိုင်းအဝိုင်းများသို့ အာဏာလွှဲပြောင်းပေးမည့် 10 နှစ်တာ အမျိုးသားစီမံကိန်းကို ထုတ်ဖော်ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
-   "published": "2026-12-17T14:26:48Z"
-  },
-  {
-   "id": "a-3c7591ec343b2f",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "TikTok Hit With Record $2.2 Billion EU Fine Over Addictive Features, Vows to Appeal",
-   "title_my": "TikTok ကို စွဲလမ်းစေသည့် အင်္ဂါရပ်များကြောင့် EU က ဒေါ်လာ 2.2 ဘီလီယံဖြင့် စံချိန်တင် ဒဏ်ရိုက်၊ အယူခံဝင်မည်ဟု ကြေညာ",
-   "summary_my": "ဥရောပကော်မရှင်သည် TikTok ကို ယူရို 1.91 ဘီလီယံ (ဒေါ်လာ 2.2 ဘီလီယံ) ဖြင့် စံချိန်တင် ဒဏ်ရိုက်ခဲ့ပြီး infinite scrolling အပါအဝင် အဓိကအင်္ဂါရပ်အချို့ကို ဖျက်သိမ်းရန် အမိန့်ပေးခဲ့သည်။ ဤဒဏ်ငွေသည် အွန်လိုင်းပလက်ဖောင်းကြီးများကို ထိန်းကျောင်းသည့် EU ၏ Digital Services Act (DSA) အရ ချမှတ်ခဲ့သည့် အကြီးမားဆုံး ဒဏ်ငွေဖြစ်သည်။",
-   "url": "https://variety.com/2026/digital/global/tiktok-record-2-2-billion-eu-fine-addictive-features-1236977859/",
-   "published": "2026-12-17T14:23:46Z"
-  },
-  {
-   "id": "a-b1984eb78a45df",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Rangers' Neil out for two months after operation",
-   "title_my": "Rangers အသင်း၏ Neil ခွဲစိတ်ကုသမှုခံယူပြီးနောက် နှစ်လခန့် အနားယူရမည်",
-   "summary_my": "Rangers အသင်း၏ ဒု-ခေါင်းဆောင် Dan Neil သည် အရိုးကျိုးခြင်းအတွက် ခွဲစိတ်ကုသမှုခံယူပြီးနောက် ရှစ်ပတ်ခန့် အနားယူရမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o",
-   "published": "2026-12-17T14:20:42Z"
   }
  ]
 }
