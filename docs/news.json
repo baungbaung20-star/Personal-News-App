@@ -1,6 +1,176 @@
 {
- "updated": "2026-12-18T17:02:44Z",
+ "updated": "2026-12-18T17:32:31Z",
  "articles": [
+  {
+   "id": "a-4ff150d2c19575",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Afghan men jailed for train sex attack on girl, 14",
+   "title_my": "အသက် ၁၄ နှစ်အရွယ် မိန်းကလေးငယ်ကို မီးရထားပေါ်တွင် လိင်ပိုင်းဆိုင်ရာ တိုက်ခိုက်ခဲ့သော အာဖဂန်အမျိုးသားနှစ်ဦး ထောင်ဒဏ်ချမှတ်ခံရ",
+   "summary_my": "မီးရထားပေါ်တွင် မိန်းကလေးငယ်တစ်ဦးကို လိင်ပိုင်းဆိုင်ရာ တိုက်ခိုက်ခဲ့သည့် အာဖဂန်အမျိုးသားနှစ်ဦး ထောင်ဒဏ်ချမှတ်ခံခဲ့ရပြီး နိုင်ငံမှ ပြည်နှင်ဒဏ်ပေးခံရရန် ရှိနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo",
+   "published": "2026-12-18T17:30:33Z"
+  },
+  {
+   "id": "a-f4bc39d56eb7b2",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
+   "title_my": "ဒလိုင်းလားမား အငြင်းပွားမှုကြောင့် တရုတ်နိုင်ငံတွင် \"Dune: Part Three\" ရုပ်ရှင်၏ ကြိုတင်ပြသမှုများကို ဖျက်သိမ်း",
+   "summary_my": "တရုတ်ပြည်မကြီးတွင် ဒီဇင်ဘာ ၁၉ ရက်နှင့် ၂၀ ရက်တို့၌ ပြုလုပ်ရန် စီစဉ်ထားသည့် \"Dune: Part Three\" ရုပ်ရှင်၏ ကြိုတင်ပြသမှုများကို ရှင်းလင်းချက်မရှိဘဲ ဖျက်သိမ်းလိုက်သည်။",
+   "url": "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
+   "published": "2026-12-18T17:30:18Z"
+  },
+  {
+   "id": "a-4cd6b402ed5f3d",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Twenty Years Later, the Corner Boys of ‘The Wire’ Return Home",
+   "title_my": "နှစ် ၂၀ ကြာပြီးနောက် \"The Wire\" ဇာတ်လမ်းတွဲမှ လူငယ်သရုပ်ဆောင်များ ပြန်လည်ဆုံစည်း",
+   "summary_my": "\"The Wire\" ဇာတ်လမ်းတွဲ စာမျက်နှာ ၄ တွင် ပါဝင်ခဲ့ကြသည့် ဆယ်ကျော်သက်သရုပ်ဆောင်ဟောင်းများ အတူတကွ ပြန်လည်ဆုံတွေ့ခဲ့ကြပြီဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/features/the-wire-reunion-corner-boys-interview-1236974060/",
+   "published": "2026-12-18T17:30:00Z"
+  },
+  {
+   "id": "a-23b0bd2727f48d",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "CAA Nabs Sales Rights ‘Los Santos,’ From Michel Franco’s Teorema and ‘His Three Daughters’ Producers (EXCLUSIVE)",
+   "title_my": "မစ်ရှယ် ဖရန်ကို၏ လက်ရာဖြစ်သော \"Los Santos\" ရုပ်ရှင်၏ နိုင်ငံတကာ ဖြန့်ချိခွင့်ကို CAA ရရှိ",
+   "summary_my": "မက္ကဆီကိုနိုင်ငံမှ နာမည်ကျော် ဒါရိုက်တာ မစ်ရှယ် ဖရန်ကို၏ ကုမ္ပဏီနှင့် အမေရိကန်ထုတ်လုပ်သူများ ပူးပေါင်းဖန်တီးထားသည့် \"Los Santos\" ရုပ်ရှင်၏ ဖြန့်ချိခွင့်ကို CAA က ရယူလိုက်သည်။",
+   "url": "https://variety.com/2026/film/global/caa-sales-teorema-his-three-daughters-producers-diaz-jacobs-1236976044/",
+   "published": "2026-12-18T17:24:24Z"
+  },
+  {
+   "id": "a-e54c613aa544f1",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Credit card skimmer attacks on e-commerce sites are back in a big way",
+   "title_my": "အီလက်ထရွန်နစ် စီးပွားရေး ဝက်ဘ်ဆိုက်များအပေါ် ခရက်ဒစ်ကတ် အချက်အလက် ခိုးယူမှုများ တစ်ကျော့ပြန် ပိုမိုများပြားလာ",
+   "summary_my": "လွန်ခဲ့သည့် ሳምንታትအတွင်း ဝက်ဘ်ဆိုက်ပေါင်း ၁၀၀ ကျော် ထိခိုက်ခံခဲ့ရကြောင်း အစီရင်ခံစာများက ဖော်ပြထားသည်။",
+   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+   "published": "2026-12-18T17:23:52Z"
+  },
+  {
+   "id": "a-0caa7190d1a29c",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Power Rankings: A lucky or unlucky player for all 32 teams",
+   "title_my": "အသင်း ၃၂ သင်းစလုံးအတွက် ကံကောင်းခြင်း သို့မဟုတ် ကံဆိုးခြင်းနှင့် ကြုံတွေ့ရမည့် ကစားသမားများ",
+   "summary_my": "မည်သည့်ကစားသမားများ၏ စွမ်းဆောင်ရည် ပြန်တက်လာမည် သို့မဟုတ် ကျဆင်းသွားမည်နည်း။ ကလပ်အသင်း တစ်သင်းစီအတွက် တစ်ဦးစီကို ဖော်ပြထားသည်။",
+   "url": "https://www.espn.com/nhl/story/_/id/50810555/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections",
+   "published": "2026-12-18T17:22:40Z"
+  },
+  {
+   "id": "a-09a864c235c3c1",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Five logical trades that we'd love to see: Karlsson, Michkov, O'Reilly on the move",
+   "title_my": "ဖြစ်သင့်သည်ဟု ယူဆရသော ကစားသမားလဲလှယ်မှု ၅ ခု",
+   "summary_my": "ဤရာသီတွင် ကစားသမား အပြောင်းအရွှေ့ကြီးများ ရှိနှင့်ပြီးဖြစ်သည်။ ယခုအခါ ဖြစ်လာရန် သင့်တော်သည့် အခြားသော အပြောင်းအရွှေ့အချို့ကို ဖော်ပြထားသည်။",
+   "url": "https://www.espn.com/nhl/story/_/id/50813295/nhl-2026-27-trades-top-players-prospects-karlsson-michkov-oreilly-binnington",
+   "published": "2026-12-18T17:22:40Z"
+  },
+  {
+   "id": "a-f227ca042c82f6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Glasgow Carnival evacuated after people injured on ride",
+   "title_my": "ဖျော်ဖြေရေးစီးနင်းမှုတစ်ခုတွင် ထိခိုက်ဒဏ်ရာရသူများရှိခဲ့ပြီးနောက် Glasgow Carnival ကို လူများလွတ်ထုတ်",
+   "summary_my": "အရေးပေါ်ကယ်ဆယ်ရေးအဖွဲ့များ ဝင်ရောက်နိုင်ရန် စကော့တလန် အခမ်းအနားကျင်းပရေး ကန်ပတ်စ်မှ လူများကို ထွက်ခွာခိုင်းခဲ့ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo",
+   "published": "2026-12-18T17:20:24Z"
+  },
+  {
+   "id": "a-60542e0baf9fad",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "NFL veterans who could unexpectedly change teams this offseason: 10 surprise cut, trade candidates",
+   "title_my": "NFL ရာသီအကြိုကာလတွင် အသင်းပြောင်းရွှေ့ဖွယ်ရှိသည့် ဝါရင့်ကစားသမား ၁၀ ဦး",
+   "summary_my": "DK Metcalf သည် Pittsburgh တွင် ဆက်ရှိနေဦးမည်လော။ 49ers အသင်းအနေဖြင့် Nick Bosa နှင့်ပတ်သက်၍ လစာကန့်သတ်ချက်ဆိုင်ရာ ဆုံးဖြတ်ချက်များ ချမှတ်ရတော့မည်လော။",
+   "url": "https://www.espn.com/nfl/story/_/id/50809766/2027-offseason-surprise-cuts-trades-cap-move-graziano",
+   "published": "2026-12-18T17:17:52Z"
+  },
+  {
+   "id": "a-f27851de00c30e",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Bucs rule Irving out, say RB's 'safety and well-being' are top priority",
+   "title_my": "Bucky Irving ၏ ကျန်းမာရေးနှင့် လုံခြုံရေးကို ဦးစားပေးရန် Bucs အသင်းဆုံးဖြတ်",
+   "summary_my": "Tampa Bay အသင်း၏ Running back ကစားသမား Bucky Irving သည် တနင်္ဂနွေနေ့တွင် Saints အသင်းနှင့် ယှဉ်ပြိုင်မည့်ပွဲစဉ်တွင် ပါဝင်မည်မဟုတ်ကြောင်း Bucs အသင်းက အတည်ပြုပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being",
+   "published": "2026-12-18T17:16:11Z"
+  },
+  {
+   "id": "a-5aea847e24a2fe",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Leanne’ Canceled After Two Seasons at Netflix, Series Eyes Move to CBS",
+   "title_my": "Netflix တွင် နှစ်ရာသီပြသပြီးနောက် 'Leanne' ဇာတ်လမ်းတွဲ ရပ်ဆိုင်းခံရပြီး CBS သို့ ပြောင်းရွှေ့ရန် စီစဉ်နေ",
+   "summary_my": "ဟာသသရုပ်ဆောင် Leanne Morgan ပါဝင်သရုပ်ဆောင်ထားသည့် 'Leanne' ဇာတ်လမ်းတွဲကို Netflix က ရပ်ဆိုင်းလိုက်ပြီဖြစ်သည်။ ထုတ်လုပ်သူ Warner Bros. Television သည် အဆိုပါဇာတ်လမ်းတွဲကို CBS သို့ ပြောင်းရွှေ့ပြသရန် စီစဉ်နေသည်။",
+   "url": "https://variety.com/2026/tv/news/leanne-canceled-netflix-move-to-cbs-1236978872/",
+   "published": "2026-12-18T17:12:54Z"
+  },
+  {
+   "id": "a-799dbc95f0cb4e",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Can France Crack the ‘Saturday Night Live’ Formula? Inside Canal+’s Big Bet on America’s Most Iconic Comedy Show",
+   "title_my": "ပြင်သစ်တို့၏ 'Saturday Night Live' ပုံစံသစ်နှင့် Canal+ ၏ မျှော်လင့်ချက်",
+   "summary_my": "Canal+ မှ ထုတ်လုပ်သည့် 'Saturday Night Live' ပြင်သစ်ဗားရှင်းအတွက် ပြင်သစ်အဖွဲ့သားများသည် နယူးယောက်ရှိ NBC ရုံးချုပ်တွင် ဇာတ်ညွှန်းဖတ်ရှုမှုများ ပြုလုပ်လျက်ရှိသည်။",
+   "url": "https://variety.com/2026/tv/global/can-france-crack-the-saturday-night-live-formula-canal-1236978852/",
+   "published": "2026-12-18T17:11:27Z"
+  },
+  {
+   "id": "a-721a690e87ab88",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Space Station Festivities",
+   "title_my": "အာကာသစခန်းအတွင်းမှ ပွဲတော်ဆင်နွှဲမှု",
+   "summary_my": "NASA အာကာသယာဉ်မှူးများဖြစ်ကြသည့် Jessica Watkins၊ Luke Delaney၊ Anil Menon နှင့် ကနေဒါအာကာသအေဂျင်စီမှ Joshua Kutryk တို့သည် ၂၀၂၆ ခုနှစ် ဒီဇင်ဘာ ၁၄ ရက်တွင် အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်း၌ ပွဲတော်ပုံတူရိုက်ကူးခဲ့ကြသည်။",
+   "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+   "published": "2026-12-18T17:10:13Z"
+  },
+  {
+   "id": "a-97ed4ba79b9bea",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Belgian forgery investigators seize thousands of artworks",
+   "title_my": "ဘယ်လ်ဂျီယံတွင် အတုအပ ပန်းချီကားထောင်ပေါင်းများစွာ သိမ်းဆည်းရမိ",
+   "summary_my": "စုံစမ်းစစ်ဆေးမှုများသည် Pablo Picasso၊ Claude Monet နှင့် Salvador Dali တို့၏ လက်ရာအတုများကို အဓိကထား လုပ်ဆောင်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+   "published": "2026-12-18T17:04:16Z"
+  },
+  {
+   "id": "a-5c0b14703c2855",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+   "title_my": "လုံခြုံရေးဆိုင်ရာ စိုးရိမ်မှုကြောင့် ကျန်းမာရေးစောင့်ရှောက်မှုဆော့ဖ်ဝဲ AdvancedMD ကို ပိတ်ထား",
+   "summary_my": "ယခုအခါ ဒုတိယမြောက်နေ့သို့ ရောက်ရှိနေပြီဖြစ်သည့် ဆော့ဖ်ဝဲပြတ်တောက်မှုကြောင့် လူနာမှတ်တမ်းများ၊ ဆေးညွှန်းများ၊ တယ်လီကျန်းမာရေးနှင့် ငွေပေးချေမှုစနစ်များ ထိခိုက်လျက်ရှိသည်။",
+   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+   "published": "2026-12-18T17:04:15Z"
+  },
+  {
+   "id": "a-f8fe1b1b427d42",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Nyoni’s rapid Liverpool rise puts pressure on Szoboszlai and Gravenberch",
+   "title_my": "Liverpool အသင်းတွင် Nyoni ၏ တိုးတက်မှုကြောင့် Szoboszlai နှင့် Gravenberch တို့ ဖိအားများရှိလာ",
+   "summary_my": "အသက် ၁၉ နှစ်အရွယ် ကွင်းလယ်ကစားသမား Nyoni သည် Carabao Cup တွင် အကောင်းဆုံးဂိုးသွင်းယူနိုင်ခဲ့ပြီး အသင်းအတွက် အရေးပါသူဖြစ်လာသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
+   "published": "2026-12-18T17:03:00Z"
+  },
+  {
+   "id": "a-b6063c410b9cb5",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Ipswich boss O'Neil feels supported despite uncertainty over future",
+   "title_my": "အနာဂတ်နှင့်ပတ်သက်၍ မရေမရာဖြစ်နေသော်လည်း ပံ့ပိုးမှုရရှိထားသည်ဟု Ipswich နည်းပြ O'Neil ဆို",
+   "summary_my": "Ipswich Town အသင်း၏ နည်းပြ Gary O'Neil က အသင်းတွင် သူ၏အနာဂတ်နှင့်ပတ်သက်၍ ခန့်မှန်းချက်များ မြင့်တက်နေသော်လည်း မိမိအနေဖြင့် ပံ့ပိုးမှုရရှိထားသည်ဟု ခံစားရကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko",
+   "published": "2026-12-18T17:02:26Z"
+  },
   {
    "id": "a-ac0cd2faf344e2",
    "source": "BBC News",
@@ -10,6 +180,36 @@
    "summary_my": "El Niño ကြောင့် မိုးသည်းထန်စွာရွာသွန်းမှုက မြေပြိုမှုကို ဖြစ်ပေါ်စေခဲ့ပြီး အိမ်များကို ရွှံ့နွံနှင့် ကျောက်တုံးများဖြင့် ဖုံးလွှမ်းသွားစေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
    "published": "2026-12-18T17:01:26Z"
+  },
+  {
+   "id": "a-4d8bcf20ed7b28",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Anthropic wants to solve biology. It needs scientists’ help.",
+   "title_my": "ဇီဝဗေဒဆိုင်ရာ ပြဿနာများကို ဖြေရှင်းရန် သိပ္ပံပညာရှင်များ၏ အကူအညီကို Anthropic လိုအပ်နေ",
+   "summary_my": "Claude AI မှ ထုတ်ပေးသော ဇီဝဗေဒဆိုင်ရာ ခန့်မှန်းချက်များကို လေ့လာရန်အတွက် အစီအစဉ်သစ်တစ်ခုက ဒေါ်လာ သန်း 100 အထိ ပံ့ပိုးပေးမည်ဖြစ်သည်။",
+   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "published": "2026-12-18T17:00:22Z"
+  },
+  {
+   "id": "a-894f0f650e81bf",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Edible \"battery noodles\" used to power implants",
+   "title_my": "ခန္ဓာကိုယ်တွင်းရှိ ကိရိယာများကို စွမ်းအင်ပေးနိုင်သည့် စားသုံးနိုင်သော ဘက်ထရီခေါက်ဆွဲများ",
+   "summary_my": "ဇီဝဗေဒအရ ပြိုကွဲပျက်စီးနိုင်သော ဘက်ထရီခေါက်ဆွဲများသည် အစာခြေလမ်းကြောင်းအတွင်းရှိ ကိရိယာများနှင့် ချိတ်ဆက်အလုပ်လုပ်နိုင်သည်။",
+   "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+   "published": "2026-12-18T17:00:17Z"
+  },
+  {
+   "id": "a-652987675f8831",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
+   "title_my": "Arsenal အမျိုးသမီးအသင်း နည်းပြချုပ်အဖြစ် ခန့်အပ်ခံရပြီးနောက် ဆုဖလားများရယူရန် Nick Cushing ပစ်မှတ်ထား",
+   "summary_my": "အသက် 42 နှစ်အရွယ် Nick Cushing သည် 2029 ခုနှစ်အထိ သက်တမ်းရှိသည့် စာချုပ်ဖြင့် Arsenal အသင်းကို တာဝန်ယူမည်ဖြစ်ပြီး ဆုဖလားများရရှိရန် ရည်မှန်းထားသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
+   "published": "2026-12-18T17:00:12Z"
   },
   {
    "id": "a-dea06d568b9380",
@@ -29,6 +229,16 @@
    "title_my": "Ryan Gosling ၏ ထူးချွန်မှု၊ ဟာသ၏ ဝမ်းနည်းဖွယ်ရာနှင့် Narnia အတွက် ကြီးမားသော အိပ်မက်များအကြောင်း Greta Gerwig နှင့် Lord & Miller တို့၏ ဆွေးနွေးချက်",
    "summary_my": "ဟောလိဝုဒ်တွင် ဒါရိုက်တာတစ်ဦးကို ကြယ်ပွင့်ဟု ခေါ်ဆိုခြင်းသည် အလွန်လွယ်ကူနေသော်လည်း Greta Gerwig နှင့် ဆွေးနွေးမှုများက ရုပ်ရှင်လောက၏ အမြင်များကို ထင်ဟပ်စေသည်။",
    "url": "https://variety.com/2026/film/features/greta-gerwig-lord-miller-ryan-gosling-narnia-1236978310/",
+   "published": "2026-12-18T17:00:00Z"
+  },
+  {
+   "id": "a-8d225e30d81169",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Shootout in Glenville: Uncovered",
+   "title_my": "Glenville တွင် ဖြစ်ပွားခဲ့သည့် ပစ်ခတ်မှုအကြောင်း ဖော်ထုတ်ခြင်း",
+   "summary_my": "အမေရိကန်နိုင်ငံ၊ Cleveland မှ ကျောင်းသားများသည် 1968 ခုနှစ်က ဖြစ်ပွားခဲ့သည့် သေဆုံးမှုများရှိသော ပစ်ခတ်မှုတစ်ခုကို စုံစမ်းဖော်ထုတ်ခဲ့ပြီး လူမျိုးရေးခွဲခြားမှုနှင့် မတရားမှုများကို ထုတ်ဖော်ကာ တက်ကြွလှုပ်ရှားသူများ ဖြစ်လာခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
    "published": "2026-12-18T17:00:00Z"
   },
   {
@@ -210,6 +420,16 @@
    "summary_my": "26 နှစ်ကြာခဲ့သော်လည်း James Marsden သည် \"Avengers: Doomsday\" ရုပ်ရှင်တွင် Cyclops ဇာတ်ကောင်၏ မည်မျှမိုက်ကြောင်း နောက်ဆုံးတွင် ပြသနိုင်တော့မည်ဖြစ်သည်။ Marsden သည် Fox ၏ 2000 ပြည့်နှစ် မူရင်းရုပ်ရှင်တွင် လေဆာပစ်နိုင်သော X-Men ခေါင်းဆောင်အဖြစ် စတင်ပါဝင်ခဲ့သော်လည်း 2006 ခုနှစ်ထွက် \"X-Men: The Last Stand\" ရုပ်ရှင်အလယ်တွင် သေဆုံးသွားခဲ့ရသည်။",
    "url": "https://variety.com/2026/film/news/james-marsden-avengers-doomsday-cyclops-x-men-1236978808/",
    "published": "2026-12-18T16:26:08Z"
+  },
+  {
+   "id": "a-c913e4bdc46644",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "How one AI tool is supercharging hacking",
+   "title_my": "AI ကိရိယာတစ်ခုက ဟက်ကာလုပ်ငန်းကို မည်သို့ အရှိန်မြှင့်ပေးနေသနည်း",
+   "summary_my": "ပြီးခဲ့သည့် နှစ်လအတွင်း ဟက်ကာလုပ်ငန်းများ အဆမတန် များပြားလာခဲ့ပြီး ဝန်ဆောင်မှုလုပ်ငန်းများနှင့် နာမည်ကြီး အမှတ်တံဆိပ်များကိုပါ ထိခိုက်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "published": "2026-12-18T16:25:48Z"
   },
   {
    "id": "a-bc3ac6b0bb0733",
@@ -2780,226 +3000,6 @@
    "summary_my": "Apple TV+ မှ ထုတ်လွှင့်သည့် Timberlake မှတ်တမ်းရုပ်ရှင်၏ နောက်ဆုံးထွက်အပိုင်းတွင် အဆိုတော်က သူအသက် 3 နှစ်အရွယ်က အလွဲသုံးစားလုပ်ခံခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.rollingstone.com/music/music-news/justin-timberlake-child-abuse-victim-allegations-1235676772/",
    "published": "2026-12-18T02:00:00Z"
-  },
-  {
-   "id": "a-ebace33c1d41bf",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Justin Timberlake Felt Britney Spears’ Abortion Story Was ‘Weaponized Against’ Him",
-   "title_my": "ဘရစ်တနီ စပီးယား၏ ကိုယ်ဝန်ဖျက်ချခဲ့ရသည့် အကြောင်းအရာကို မိမိအား တိုက်ခိုက်သည့်လက်နက်သဖွယ် အသုံးချခဲ့သည်ဟု ဂျပ်စတင် တင်ဘာလိတ် ခံစားခဲ့ရ",
-   "summary_my": "Apple TV+ မှ ထုတ်လွှင့်သည့် Timberlake မှတ်တမ်းရုပ်ရှင်၏ နောက်ဆုံးပိုင်းတွင် အဆိုတော်က ၎င်းတို့နှစ်ဦး မည်သည့်အခါမှ မပြောကြရန် သဘောတူထားခဲ့ကြသည့်ိ အကြောင်းအရာဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-memoir-hurt-him-1235676764/",
-   "published": "2026-12-18T02:00:00Z"
-  },
-  {
-   "id": "a-9c152c380245da",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
-   "title_my": "ရိုဘတ် ပက်တင်းဆန်နှင့် မတ် ရိဗ်တို့ New Line အတွက် 'The Hidden' ရုပ်ရှင်အသစ်ကို ပူးတွဲထုတ်လုပ်မည်",
-   "summary_my": "The Batman ရုပ်ရှင်၏ သရုပ်ဆောင်နှင့် ဒါရိုက်တာတို့ဖြစ်ကြသော ရိုဘတ် ပက်တင်းဆန်နှင့် မတ် ရိဗ်တို့သည် 1987 ခုနှစ်က ထွက်ရှိခဲ့သော သိပ္ပံစိတ်ကူးယဉ် သည်းထိတ်ရင်ဖိုဇာတ်ကား The Hidden ကို New Line အတွက် ပြန်လည်ရိုက်ကူးရန် ထပ်မံပူးပေါင်းကြမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/",
-   "published": "2026-12-18T01:59:44Z"
-  },
-  {
-   "id": "a-4a6ec8b76002df",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "A different kind of catch: Inside Travis Hunter's aquatic collection",
-   "title_my": "ဖမ်းဆီးမှုပုံစံတစ်မျိုး - ထရီဗစ် ဟန်တာ၏ ရေနေသတ္တဝါစုဆောင်းမှုအကြောင်း",
-   "summary_my": "Jaguars အသင်း၏ CB/WR ကစားသမားသည် သူ၏အိမ်ရှိ ပြင်ပရေကန်များနှင့် အိမ်တွင်းကန်များတွင် ငါးကြင်း၊ ငါးခူနှင့် အခြားရေနေသတ္တဝါများကို မွေးမြူထားသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50812014/travis-hunter-jacksonville-jaguars-fish",
-   "published": "2026-12-18T01:59:04Z"
-  },
-  {
-   "id": "a-99e033e549cfef",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Christmas came early: Natalia Bryant surprises USC men's and women's hoops with Kobes",
-   "title_my": "ခရစ္စမတ် စောစောရောက်လာစဉ် - နာတာလီ ဘရိုင်းယက်က USC အမျိုးသားနှင့် အမျိုးသမီး ဘတ်စကက်ဘောအသင်းကို Kobe ဖိနပ်များဖြင့် အံ့အားသင့်စေခဲ့",
-   "summary_my": "2025 ခုနှစ်တွင် USC မှ ဘွဲ့ရရှိခဲ့သော ဘရိုင်းယက်သည် Coals ဟု အမည်ပေးထားသည့် Nike Kobe 6 Protro Black နှင့် Venom Green ဖိနပ်အသစ်များကို ပေးအပ်ခဲ့သည်။",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50812599/natalia-bryant-usc-mens-womens-basketball-shoes",
-   "published": "2026-12-18T01:59:04Z"
-  },
-  {
-   "id": "a-45ecb4481f7906",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NBA expansion is coming to Las Vegas and Seattle: Everything we know right now",
-   "title_my": "Las Vegas နှင့် Seattle မြို့များသို့ NBA အသင်းသစ်များ တိုးချဲ့ဖွဲ့စည်းတော့မည် - ကျွန်ုပ်တို့ သိရှိထားသမျှ",
-   "summary_my": "NBA သည် Las Vegas နှင့် Seattle အတွက် အသင်းပိုင်ရှင်အုပ်စုများကို ခွင့်ပြုပေးရန် မျှော်လင့်ထားသည်။ ဤအချက်သည် လိဂ်နှင့် သက်ဆိုင်ရာမြို့များအတွက် မည်သို့အဓိပ္ပာယ်သက်ရောက်သည်ကို ဖော်ပြထားပါသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50801947/expansion-las-vegas-seattle-ownership-updates",
-   "published": "2026-12-18T01:54:14Z"
-  },
-  {
-   "id": "a-5be404db4d43d5",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NBA Power Rankings: Who is the most impactful bench player on all 30 teams?",
-   "title_my": "NBA အသင်းအဆင့်သတ်မှတ်ချက် - အသင်း 30 စလုံးတွင် အထိရောက်ဆုံး လူစားလဲကစားသမားက မည်သူနည်း",
-   "summary_my": "အသင်း၏အင်အားသည် အဓိကကျသောရာသီတွင် စာရင်းသွင်းကစားသမားတိုင်း၏ အရေးအပါဆုံး အရန်ကစားသမားများကို ကျွန်ုပ်တို့၏ NBA ကျွမ်းကျင်သူများက ရွေးချယ်ဖော်ပြထားပါသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players",
-   "published": "2026-12-18T01:54:14Z"
-  },
-  {
-   "id": "a-95b736e2348e12",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Bah! Humbug! Rating 2026's ugliest Christmas sweaters from top soccer teams",
-   "title_my": "ထိပ်တန်းဘောလုံးအသင်းများ၏ 2026 ခုနှစ် ဆိုးရွားလှသော ခရစ္စမတ်ဆွယ်တာအင်္ကျီများကို သုံးသပ်ခြင်း",
-   "summary_my": "၎င်းသည် တစ်နှစ်တာ၏ အလှပဆုံးအချိန်ဖြစ်ပါသည်။ ဘောလုံးကလပ်အသင်းများက ပရိသတ်များ အားလပ်ရက်တွင် ဝတ်ဆင်ရန် ဖန်တီးထားသော စတိုင်ကျပြီး ထူးဆန်းသည့် ဆွယ်တာအင်္ကျီများကို ကျွန်ုပ်တို့ လေ့လာကြည့်ရှုထားပါသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-   "published": "2026-12-18T01:54:14Z"
-  },
-  {
-   "id": "a-fd83130d6ceb44",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Picking MVPs for every bowl game: Fresno State rolls in San Juan Bowl",
-   "title_my": "ပွဲစဉ်တိုင်းအတွက် MVP များကို ရွေးချယ်ခြင်း - San Juan Bowl တွင် Fresno State အသင်း အနိုင်ရရှိ",
-   "summary_my": "ကျွန်ုပ်တို့၏ ကောလိပ်ဘောလုံးကျွမ်းကျင်သူများသည် ပလေယာ့ဖ်မဟုတ်သော bowl ပွဲစဉ် 37 ခုလုံးမှ MVP များကို ရွေးချယ်သွားမည်ဖြစ်ပါသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
-   "published": "2026-12-18T01:52:35Z"
-  },
-  {
-   "id": "a-a369217c020a7a",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Five streamers who may be worthy of a permanent roster spot",
-   "title_my": "အမြဲတမ်း ကစားသမားစာရင်းတွင် ပါဝင်ရန် ထိုက်တန်နိုင်သည့် streamer ကစားသမား 5 ဦး",
-   "summary_my": "Jim McCormick သည် ဖန်တီးမှုဘောလုံးအသင်းတွင် streamer တံဆိပ်ကို ဖယ်ရှားရန် ထိုက်တန်သော ကစားသမားများကို လေ့လာသုံးသပ်ထားပါသည်။",
-   "url": "https://www.espn.com/fantasy/basketball/story/_/id/50802613/fantasy-basketball-streamers-worth-keeping",
-   "published": "2026-12-18T01:52:08Z"
-  },
-  {
-   "id": "a-128a55d6eaa453",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Wysh List: Will the Minnesota Wild keep Quinn Hughes?",
-   "title_my": "Wysh List - Minnesota Wild အသင်းသည် Quinn Hughes ကို ဆက်လက်ထိန်းသိမ်းထားမည်လော",
-   "summary_my": "ဗန်ကူးဗားမှ ထူးချွန်သော ခံစစ်ကစားသမားကို လဲလှယ်ခဲ့ပြီးနောက် တစ်နှစ်ခန့်အကြာတွင် 2026-27 နောက်ပိုင်း သူ၏ အနာဂတ်အသင်းမှာ မသေချာသေးပါ။",
-   "url": "https://www.espn.com/nhl/story/_/id/50803676/nhl-2026-27-quinn-hughes-minnesota-wild-trade-rumors-contract-future",
-   "published": "2026-12-18T01:33:30Z"
-  },
-  {
-   "id": "a-1fd9096066a561",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-   "title_my": "Thinking Machines သည် ပထမဆုံးပြသပြီးနောက် ခုနစ်လအကြာတွင် ၎င်း၏ real-time AI မော်ဒယ်ကို အကန့်အသတ်ဖြင့် စတင်မိတ်ဆက်",
-   "summary_my": "ခက်ခဲသောနှစ်တစ်နှစ်နောက်ပိုင်းတွင် Murati ၏ Thinking Machines သည် ၎င်းတို့ပြောထားသည့် real-time AI မော်ဒယ်ဖြင့် သေးငယ်သော်လည်း အောင်မြင်မှုတစ်ခုကို ရရှိခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "published": "2026-12-18T01:32:25Z"
-  },
-  {
-   "id": "a-df33833e7f1caa",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Avengers: Doomsday’ Ending Explained: [SPOILER] Returns and What That Credits Scene Means for ‘Secret Wars’",
-   "title_my": "‘Avengers: Doomsday’ ဇာတ်သိမ်းပိုင်း ရှင်းလင်းချက် - [SPOILER] ပြန်လာခြင်းနှင့် ၎င်း၏ ခရက်ဒစ်မြင်ကွင်းက ‘Secret Wars’ အတွက် မည်သို့အဓိပ္ပာယ်ရှိသနည်း",
-   "summary_my": "သတိပေးချက် - ဤဆောင်းပါးတွင် ရုံတင်ပြသနေပြီဖြစ်သော “Avengers: Doomsday” ဇာတ်ကားအတွက် အဓိကဇာတ်ကွက် ဖော်ပြချက်များ ပါဝင်သည်။ “Avengers: Doomsday” ဇာတ်သိမ်းပိုင်းသည် ပရိသတ်စိတ်ဝင်စားမှုကို ရရှိစေရန် ရည်ရွယ်ထားသည်။",
-   "url": "https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained/",
-   "published": "2026-12-18T01:30:00Z"
-  },
-  {
-   "id": "a-18a695fb61bdd4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Canada suggests Iran link to Toronto shootings, offers few details",
-   "title_my": "ကနေဒါနိုင်ငံက တိုရန်တိုမြို့ ပစ်ခတ်မှုများနှင့် အီရန်နိုင်ငံတို့ အဆက်အသွယ်ရှိကြောင်း အရိပ်အမြွက်ပြောကြားပြီး အသေးစိတ်အချက်အလက်အနည်းငယ်သာ ထုတ်ပြန်",
-   "summary_my": "ထောက်လှမ်းရေးအကြီးအကဲက အဆိုပါတိုက်ခိုက်မှုများသည် အီရန်နိုင်ငံ၏ လုပ်ကြံဖန်တီးမှု လက္ခဏာများပါရှိသည်ဟု ဆိုသော်လည်း တီဟန်းကို တိုက်ရိုက်အပြစ်တင်ခြင်းမှ ရှောင်ကြဉ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
-   "published": "2026-12-18T01:28:51Z"
-  },
-  {
-   "id": "a-d4b26e8c532b8f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Follow live: Chargers look to spoil 49ers' pursuit of first-round bye on TNF",
-   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှုကို ကြည့်ရှုရန်: Chargers အသင်းသည် 49ers ၏ ပထမအဆင့် အနားယူခွင့်ရရှိရေး ကြိုးပမ်းမှုကို ဟန့်တားရန် ကြိုးပမ်းနေ",
-   "summary_my": "",
-   "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert",
-   "published": "2026-12-18T01:26:05Z"
-  },
-  {
-   "id": "a-efef23f7a29407",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
-   "title_my": "ဗင်နီဇွဲလားသမ္မတ မာဒူရိုသည် နိုင်ငံအလိုက် ကိုယ်ခံခွင့်ကို အကြောင်းပြကာ အမေရိကန်၏ စွဲချက်များကို ပယ်ချပေးရန် တောင်းဆို",
-   "summary_my": "မူးယစ်ဆေးဝါးမှောင်ခိုမှုနှင့် ညှဉ်းပန်းနှိပ်စက်မှု စွဲချက်များ ရင်ဆိုင်နေရသော မာဒူရိုနှင့် ၎င်း၏ဇနီးတို့၏ ကိုယ်ခံခွင့်အပေါ် တရားသူကြီးက အမိန့်ချမှတ်ရန် ရှိသေးသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
-   "published": "2026-12-18T01:20:38Z"
-  },
-  {
-   "id": "a-0a0a74ead508f7",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Matt Damon Jokes He’s a Better Actor Than Ben Affleck Because His ‘The Rip’ Character Scored Higher With Netflix Data Team",
-   "title_my": "မတ်ဒေးမွန်သည် ဘန်အက်ဖလက်ထက် ပိုမိုကောင်းမွန်သော သရုပ်ဆောင်တစ်ဦးဖြစ်ကြောင်း ဟာသလုပ်ပြောဆို",
-   "summary_my": "မတ်ဒေးမွန်နှင့် ဘန်အက်ဖလက်တို့အနက် မည်သူက ပိုမိုကောင်းမွန်သော သရုပ်ဆောင်ဖြစ်သနည်း။ မတ်ဒေးမွန်၏ အဆိုအရ ၎င်းက ပိုမိုကောင်းမွန်သည်ဟု ဆိုသည်။",
-   "url": "https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/",
-   "published": "2026-12-18T01:19:09Z"
-  },
-  {
-   "id": "a-7496165dde4f4f",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-   "title_my": "အိန္ဒိယ၏ နက်ရှိုင်းသော နည်းပညာ ရည်မှန်းချက်များနှင့် ရင်းနှီးမြှုပ်နှံသူများ၏ စွန့်စားလိုစိတ် ကွာဟမှုများ",
-   "summary_my": "၂၀၂၆ ခုနှစ်တွင် ပထမဆုံး ရင်းနှီးမြှုပ်နှံမှု ရရှိခဲ့ကြသော အိန္ဒိယ နက်ရှိုင်းသော နည်းပညာ စတင်တည်ထောင်သည့် ကုမ္ပဏီများ ၅၃ ရာခိုင်နှုန်း ကျဆင်းသွားခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-   "published": "2026-12-18T01:02:00Z"
-  },
-  {
-   "id": "a-32ba06920a51fb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Republicans defy Trump and override veto to release Epstein files",
-   "title_my": "သမ္မတ ထရမ့်၏ ဗီတိုအာဏာသုံးမှုကို ဆန့်ကျင်ပြီး အက်ပ်စတိုင်း၏ ဖိုင်များကို ထုတ်ပြန်ရန် ရီပတ်ဘလစ်ကန်များ မဲခွဲဆုံးဖြတ်",
-   "summary_my": "ရီပတ်ဘလစ်ကန် ဥပဒေပြုအမတ်များသည် အက်ပ်စတိုင်း၏ ဖိုင်များကို ပိုမိုထုတ်ပြန်ရန် တွန်းအားပေးသည့် ဥပဒေကို ထရမ့်၏ ဗီတိုအာဏာသုံးမှုကို ကျော်လွှားရန် ဒီမိုကရက်များနှင့် ပူးပေါင်းခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-   "published": "2026-12-18T01:01:40Z"
-  },
-  {
-   "id": "a-b89b2319665a61",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Drag Race Philippines All Stars’ Edition to Premiere on WOW Presents Plus in 2027 (EXCLUSIVE)",
-   "title_my": "“Drag Race Philippines All Stars” စီးရီးကို 2027 ခုနှစ်တွင် WOW Presents Plus တွင် ထုတ်လွှင့်မည်",
-   "summary_my": "Mabuhay! “Drag Race Philippines” သည် ပထမဆုံး All Stars ဗားရှင်းကို ထုတ်လွှင့်မည်ဖြစ်သည်။ ဤစီးရီးကို 2027 ခုနှစ်တွင် WOW Presents Plus တွင် ပထမဆုံးပြသမည်ဖြစ်ပြီး ယခင်ပြိုင်ပွဲဝင် မယ်တော်များ ပြန်လည်ပါဝင်လာမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/artisans/news/drag-race-philippines-all-stars-edition-2027-1236978356/",
-   "published": "2026-12-18T01:00:00Z"
-  },
-  {
-   "id": "a-7f95e589f990ed",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The Papers: 'End of the peer show' and 'The King Lords it over PM'",
-   "title_my": "သတင်းစာများ - 'End of the peer show' နှင့် 'The King Lords it over PM'",
-   "summary_my": "သောကြာနေ့ထုတ် သတင်းစာအများစုသည် လော့ဒ်များအိမ်တော်ကို အစားထိုးရန် အစိုးရ၏ အဆိုပြုချက်အပေါ် ဘုရင်၏ တုံ့ပြန်မှုကို အဓိကထား ဖော်ပြထားကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq9vww0y23lwo",
-   "published": "2026-12-18T00:59:19Z"
-  },
-  {
-   "id": "a-c214967c789f4d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-   "title_my": "Avengers ရုပ်ရှင်များသည် ဗြိတိန်ရုပ်ရှင်လုပ်ငန်းတွင် အလုပ်အကိုင်အခွင့်အလမ်းများ ပိုမိုဖန်တီးပေးနိုင်မည်လော",
-   "summary_my": "ယခုနှစ် ဘလောက်ဘတ်စတာ ရုပ်ရှင်ထုတ်လုပ်ရေးများသည် လူငယ်များအတွက် ရုပ်ရှင်အလုပ်အကိုင် ပိုမိုရရှိလာစေမည်ဟု မျှော်လင့်လျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o",
-   "published": "2026-12-18T00:42:47Z"
-  },
-  {
-   "id": "a-2d1ccffd443053",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Have yourself a whimsical Christmas with these cheap and cheerful decor tips",
-   "title_my": "စျေးသက်သာပြီး လှပသော အလှဆင်နည်းလမ်းများဖြင့် စိတ်ကူးယဉ်ဆန်ဆန် ခရစ္စမတ်ကို ဖန်တီးပါ",
-   "summary_my": "စိတ်ကူးယဉ်ဆန်သော ခရစ္စမတ်အလှဆင်ခြင်းသည် 2026 ခုနှစ်၏ အကြီးမားဆုံး ခေတ်စားနေသည့် ပွဲတော်အလှဆင်မှု ట్రెଣ୍ਡများထဲမှ တစ်ခုဖြစ်ပြီး ၎င်းကို မည်သို့ဖန်တီးရမည်ကို ဖော်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cjdx1py4dx2go",
-   "published": "2026-12-18T00:40:00Z"
   }
  ]
 }
