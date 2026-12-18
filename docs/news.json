@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-18T19:31:57Z",
+ "updated": "2026-12-18T19:46:41Z",
  "articles": [
+  {
+   "id": "a-bd91b46a2a118e",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "This green-glowing necklace is made from bioluminescent wood",
+   "title_my": "ဇီဝစွမ်းအင်ဖြင့် အလင်းရောင်ပေးနိုင်သော သစ်သားဖြင့် ပြုလုပ်ထားသည့် အစိမ်းရောင်လည်ဆွဲ",
+   "summary_my": "မှိုများသည် ပုပ်ပွနေသောသစ်သားများကို စားသုံးပြီး အစိမ်းရောင်အလင်းရောင် ထွက်ပေါ်လာစေသည့် ဓာတုဗေဒတုံ့ပြန်မှုများကို ဖြစ်ပေါ်စေသည်။",
+   "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+   "published": "2026-12-18T19:40:03Z"
+  },
+  {
+   "id": "a-2a4147283373c6",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Scarlett Johansson on Why Singing for Netflix’s ‘Ray Gunn’ Was ‘Daunting’ — Even Though It’s an Animated Movie",
+   "title_my": "ကာတွန်းဇာတ်ကားဖြစ်သော်လည်း Netflix ၏ Ray Gunn အတွက် သီဆိုရခြင်းမှာ အဘယ်ကြောင့် စိန်ခေါ်မှုကြီးဖြစ်ရသနည်းဟု စကာလက်ဂျိုဟန်ဆန် ပြောကြား",
+   "summary_my": "ဘရက်ဒ်ဘတ်၏ Ray Gunn ဇာတ်ကားတွင် စုံထောက် ရေမွန်နှင့် အသက်အန္တရာယ်ပါ ခြိမ်းခြောက်ခံနေရသော ပေါ့ပ်စတား ဗီးနပ်စ်နိုဗာတို့၏ အကြောင်းကို ရိုက်ကူးထားသည်။ ရေမွန်သည် မာခါဆန်၏ သေနတ်ဆိုင်တွင် ရက်ဗ်အမည်ရှိ အမျိုးသမီးတစ်ဦးနှင့် တွေ့ဆုံခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/ray-gunn-scarlett-johansson-singing-1236979007/",
+   "published": "2026-12-18T19:33:31Z"
+  },
   {
    "id": "a-ff226f55783bd1",
    "source": "TechCrunch",
@@ -2980,26 +3000,6 @@
    "summary_my": "နိုင်ငံတကာ ရွှေ့ပြောင်းနေထိုင်သူများနေ့တွင် ဖွံ့ဖြိုးတိုးတက်ရေးအတွက် ရွှေ့ပြောင်းနေထိုင်သူများ၏ ပံ့ပိုးကူညီမှုများကို ကျွန်ုပ်တို့ အသိအမှတ်ပြုရမည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development?traffic_source=rss",
    "published": "2026-12-18T06:04:55Z"
-  },
-  {
-   "id": "a-42e8bb3d23c415",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Drivers risking lives for online views at illegal street races and car meets, police warn",
-   "title_my": "အွန်လိုင်းတွင် ကြည့်ရှုမှုများရရှိရန် တရားမဝင် လမ်းပေါ်ကားမောင်းပြိုင်ပွဲများနှင့် ကားဝါသနာရှင်များ စုဝေးရာနေရာများတွင် အသက်ကို ရဲရဲစွန့်နေကြကြောင်း ရဲတပ်ဖွဲ့ သတိပေး",
-   "summary_my": "လူတို့ အလွန်အမင်း အန္တရာယ်ကြီးမားစွာ လုပ်ဆောင်ကြသည့် ကားစုဝေးပွဲများသည် အသက်ဆုံးရှုံးသည်အထိ ဆိုးရွားသော အကျိုးဆက်များ ဖြစ်ပေါ်စေနိုင်သည်။ ၎င်းတို့ကို ရပ်တန့်ရမည်ဖြစ်ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm8e08nerdz7o",
-   "published": "2026-12-18T06:04:01Z"
-  },
-  {
-   "id": "a-8c14cf57ba61d4",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-   "title_my": "ဗြိတိန်၏ ပထမဆုံး ပလတ်စတစ် ရေစိုတစ်ရှူး ပိတ်ပင်မှုကို ဝေးလ်စ်တွင် စတင်သော်လည်း အရေးယူဆောင်ရွက်မှု အကန့်အသတ်ရှိနေ",
-   "summary_my": "ဗြိတိန်နိုင်ငံ၏ ကျန်ရှိသော ဒေသများက 2027 ခုနှစ်တွင် ပိတ်ပင်မှုများ မစတင်မီအထိ အရေးယူဆောင်ရွက်မှုများမှာ အကန့်အသတ်ရှိမည်ဖြစ်ကြောင်း ဝေးလ်စ် ဝန်ကြီးများက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po",
-   "published": "2026-12-18T06:03:26Z"
   }
  ]
 }
