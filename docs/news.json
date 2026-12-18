@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-18T23:25:58Z",
+ "updated": "2026-12-18T23:31:32Z",
  "articles": [
+  {
+   "id": "a-40461f6e91f9d2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Drones hit three ships off Romania, leaving one captain missing",
+   "title_my": "ရိုမေးနီးယားကမ်းလွန်တွင် သင်္ဘော ၃ စင်း ဒရုန်းဖြင့် တိုက်ခိုက်ခံရပြီး သင်္ဘောအုပ်တစ်ဦး ပျောက်ဆုံးနေ",
+   "summary_my": "ယူကရိန်းနယ်စပ်အနီးရှိ ရိုမေးနီးယားနိုင်ငံ ဆူလီနာဆိပ်ကမ်းအနီးတွင် တိုက်ခိုက်မှုများ နှစ်ကြိမ် ဖြစ်ပွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+   "published": "2026-12-18T23:24:58Z"
+  },
+  {
+   "id": "a-6a4469b64a5fb1",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Chemists turn carbon dioxide from the air into recyclable plastic",
+   "title_my": "လေထုထဲမှ ကာဗွန်ဒိုင်အောက်ဆိုက်ကို ပြန်လည်အသုံးပြုနိုင်သည့် ပလတ်စติกအဖြစ်သို့ ဓာတုဗေဒပညာရှင်များ ပြောင်းလဲ",
+   "summary_my": "ပြန်လည်အသုံးပြုသည့်အခါ ကာဗွန်ဒိုင်အောက်ဆိုက်ကို သတ္တုဓာတ်တစ်ခုအတွင်းသို့ စုပ်ယူသိမ်းဆည်းသည်။",
+   "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+   "published": "2026-12-18T23:23:02Z"
+  },
   {
    "id": "a-ad3cfad87fc2ff",
    "source": "NASA",
@@ -2980,26 +3000,6 @@
    "summary_my": "Ferrari အဖွဲ့သည် လမ်းကြောင်းအင်ဂျင်နီယာဌာန အကြီးအကဲ Matteo Togninalli ကို ၎င်း၏ရာထူးမှ ထုတ်ပယ်လိုက်သည်။",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo",
    "published": "2026-12-18T10:23:24Z"
-  },
-  {
-   "id": "a-a804e0ceabd7ed",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
-   "title_my": "Demi အတွက် အနိုင်ယူချင်ခဲ့တာပါ - Tenerife အသင်း၏ အောင်ပွဲကို De Miguel အား ရည်စူး",
-   "summary_my": "Tenerife အသင်းသည် Andorra အသင်းကို ပယ်နယ်တီဖြင့် အနိုင်ရရှိခဲ့သည့်ပွဲကို ကွယ်လွန်သူ အသင်းဖော် Jesus de Miguel အား ရည်စူးဂုဏ်ပြုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o",
-   "published": "2026-12-18T10:22:59Z"
-  },
-  {
-   "id": "a-82c8193e4bdcfe",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery",
-   "title_my": "မျက်စိခွဲစိတ်ကုသမှု ခံယူပြီးနောက် မိမိ၏မျက်လုံးအသစ်ကို ရည်းစားဖြစ်သူက ရွေးချယ်ပေးခဲ့ကြောင်း BBC သတင်းထောက် ပြောကြား",
-   "summary_my": "BBC သတင်းထောက်တစ်ဦးသည် ပြင်းထန်သော နာကျင်မှုများကြောင့် ဤလအစောပိုင်းက ရှားပါးသည့် မျက်လုံးနှစ်ဖက်လုံး ခွဲစိတ်ကုသမှု ခံယူခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo",
-   "published": "2026-12-18T10:22:03Z"
   }
  ]
 }
