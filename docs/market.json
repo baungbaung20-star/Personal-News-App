@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:01:20Z",
+ "updated": "2026-12-18T01:31:09Z",
  "note": "ငွေလဲနှုန်းများသည် နိုင်ငံတကာ ရည်ညွှန်းနှုန်း (MMK အတွက် တရားဝင်နှုန်း) ဖြစ်ပြီး ပြည်တွင်း ဈေးကွက်ဈေးနှင့် ကွာနိုင်သည်။ ရွှေဈေးမှာ ကမ္ဘာ့ဈေး (USD) ဖြစ်ပြီး ပြည်တွင်းရွှေဈေး မဟုတ်ပါ။",
  "groups": [
   {
@@ -129,44 +129,44 @@
      "label": "ရွှေ (တစ်အောင်စ)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 3699.409912,
+     "value": 3706.97998,
      "decimals": 2,
      "day": "2026-12-18",
      "prev": 3690.27002,
-     "change_pct": 0.25
+     "change_pct": 0.45
     },
     {
      "id": "XAU-G",
      "label": "ရွှေ (တစ်ဂရမ်)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 118.93879053418235,
+     "value": 119.18217387195763,
      "decimals": 2,
      "day": "2026-12-18",
      "prev": 118.64493618282572,
-     "change_pct": 0.25
+     "change_pct": 0.45
     },
     {
      "id": "XAG",
      "label": "ငွေ (တစ်အောင်စ)",
      "symbol": "XAG",
      "unit": "USD",
-     "value": 43.398998,
+     "value": 43.233002,
      "decimals": 2,
      "day": "2026-12-18",
      "prev": 43.301498,
-     "change_pct": 0.23
+     "change_pct": -0.16
     },
     {
      "id": "HG",
      "label": "ကြေးနီ (တစ်ပေါင်)",
      "symbol": "HG",
      "unit": "USD",
-     "value": 5.361991,
+     "value": 5.357833,
      "decimals": 3,
      "day": "2026-12-18",
      "prev": 5.343407,
-     "change_pct": 0.35
+     "change_pct": 0.27
     }
    ]
   },
@@ -180,22 +180,22 @@
      "label": "Bitcoin",
      "symbol": "BTC",
      "unit": "USD",
-     "value": 45125.960938,
+     "value": 45322.339844,
      "decimals": 0,
      "day": "2026-12-18",
      "prev": 45174.75,
-     "change_pct": -0.11
+     "change_pct": 0.33
     },
     {
      "id": "ETH",
      "label": "Ethereum",
      "symbol": "ETH",
      "unit": "USD",
-     "value": 1449.130005,
+     "value": 1449.819946,
      "decimals": 0,
      "day": "2026-12-18",
      "prev": 1451.410034,
-     "change_pct": -0.16
+     "change_pct": -0.11
     }
    ]
   }
