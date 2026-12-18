@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-18T06:02:03Z",
+ "updated": "2026-12-18T06:31:33Z",
  "articles": [
+  {
+   "id": "a-2ce9cc386b5fc3",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Consensual' path to reforming House of Lords exists, PM tells BBC",
+   "title_my": "အထက်လွှတ်တော်ကို ပြုပြင်ပြောင်းလဲရန် 'သဘောတူညီချက်ရနိုင်သော' လမ်းကြောင်းရှိကြောင်း ဝန်ကြီးချုပ်က BBC သို့ ပြောကြား",
+   "summary_my": "သူ၏ ကျယ်ပြန့်သော ၁၀ နှစ်တာ စီမံချက်နှင့် ပတ်သက်၍ အငြင်းပွားနေချိန်တွင် အထက်လွှတ်တော်ကို မပြောင်းလဲဘဲ နိုင်ငံကို မည်သို့မျှ \"ပြုပြင်ပြောင်းလဲ၍\" မရနိုင်ကြောင်း Andy Burnham က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9p8334mr34mo",
+   "published": "2026-12-18T06:23:33Z"
+  },
+  {
+   "id": "a-e2ee978ad07ea4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Everton crush Fleetwood Town’s League Cup dream to reach semifinals",
+   "title_my": "ဖလီးဝုဒ်တောင်းအသင်း၏ လိဂ်ဖလားအိပ်မက်ကို ချေမှုقကာ ဆီမီးဖိုင်နယ်သို့ တက်လှမ်းနိုင်ခဲ့သည့် ኤဗာတန်",
+   "summary_my": "ဆယ်စုနှစ် 3 ခုကျော်ကြာ ဝေးကွာနေသော ဆုဖလားကို ပြန်လည်ရယူရန် ကြိုးပမ်းနေသည့် အဗာတန်သည် နောက်ဆုံးလေးသင်းအဆင့်တွင် မန်စီးတီးနှင့် ရင်ဆိုင်ရမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss",
+   "published": "2026-12-18T06:21:35Z"
+  },
+  {
+   "id": "a-5cd3f9d0f94638",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Heath's restoration to 'cut fire and flood risk'",
+   "title_my": "မီးနှင့် ရေဘေးအန္တရာယ် လျှော့ချရန် ဟီးသ်နယ်မြေကို ပြန်လည်ပြုပြင်မည်",
+   "summary_my": "ယင်းလုပ်ငန်းများသည် သဘာဝရှုခင်းအတွင်း ရေကိုသိုလှောင်ရန်၊ ကာဗွန်ကို စုပ်ယူရန်နှင့် သစ်ပင်ပန်းမန်များနှင့် ဇီဝမျိုးစုံမျိုးကွဲများကို တိုးပွားစေရန် ရည်ရွယ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cjx2rr0dr4qpo",
+   "published": "2026-12-18T06:15:31Z"
+  },
+  {
+   "id": "a-6d43fc69bd3673",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Volunteers claim secrecy is slowing nurdle clean up",
+   "title_my": "ပလတ်စတစ်အမှုန်အမွှားများ περισဆည်းရာတွင် လျှို့ဝှက်လုပ်ကိုင်နေမှုက သန့်စင်ရေးလုပ်ငန်းများကို နှေးကွေးစေသည်ဟု စေတနာ့ဝန်ထမ်းများ ပြော",
+   "summary_my": "ဆုံးဖြတ်ချက်များကို မည်သို့ချမှတ်နေသည် သို့မဟုတ် မည်သို့ကူညီနိုင်သည်ကို အသိပေးခြင်းမရှိကြောင်း ပလတ်စတစ်အမှုန်အမွှား သန့်စင်ရေး စေတနာ့ဝန်ထမ်းများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqdj18kpj8rmo",
+   "published": "2026-12-18T06:10:03Z"
+  },
+  {
+   "id": "a-6df92eed6ff74b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
+   "title_my": "၂၀၃၀ နှင့် ၂၀၃၄ ကမ္ဘာ့ဖလားပြိုင်ပွဲများအတွက် အမေရိကန်ပြည်ထောင်စု၏ ရုပ်သံလွှင့်ခွင့်ကို Netflix ရရှိကြောင်း FIFA အတည်ပြု",
+   "summary_my": "ရုပ်သံလွှင့်ဌာန Fox နှင့် အပြိုင်အဆိုင် လေလေလံဆွဲပြီးနောက် အမျိုးသားကမ္ဘာ့ဖလားပြိုင်ပွဲ နောက်လာမည့် နှစ်ကြိမ်အတွက် အမေရိကန်နိုင်ငံတွင်း ထုတ်လွှင့်ခွင့်ကို Netflix က ရရှိသွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
+   "published": "2026-12-18T06:07:13Z"
+  },
+  {
+   "id": "a-f9e0c34d376002",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "JD Vance is wrong about the NHS",
+   "title_my": "NHS နှင့် ပတ်သက်၍ JD Vance မှားယွင်းနေသည်",
+   "summary_my": "ဗြိတိန်နိုင်ငံ၏ အခက်အခဲကြုံနေရသော ကျန်းမာရေးစောင့်ရှောက်မှု စနစ်တွင် အမေရိကန်အတွက် သင်ခန်းစာယူစရာများစွာ ရှိနေဆဲဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/18/jd-vance-is-wrong-about-the-nhs?traffic_source=rss",
+   "published": "2026-12-18T06:05:51Z"
+  },
+  {
+   "id": "a-c71dee1a5ffc78",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Beyond the journey: Why migrants matter for MENA’s development",
+   "title_my": "ခရီးစဉ်ထက် ကျော်လွန်၍ MENA ဒေသ ဖွံ့ဖြိုးတိုးတက်ရေးအတွက် ရွှေ့ပြောင်းနေထိုင်သူများ အဘယ်ကြောင့် အရေးပါသနည်း",
+   "summary_my": "နိုင်ငံတကာ ရွှေ့ပြောင်းနေထိုင်သူများနေ့တွင် ဖွံ့ဖြိုးတိုးတက်ရေးအတွက် ရွှေ့ပြောင်းနေထိုင်သူများ၏ ပံ့ပိုးကူညီမှုများကို ကျွန်ုပ်တို့ အသိအမှတ်ပြုရမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development?traffic_source=rss",
+   "published": "2026-12-18T06:04:55Z"
+  },
+  {
+   "id": "a-42e8bb3d23c415",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Drivers risking lives for online views at illegal street races and car meets, police warn",
+   "title_my": "အွန်လိုင်းတွင် ကြည့်ရှုမှုများရရှိရန် တရားမဝင် လမ်းပေါ်ကားမောင်းပြိုင်ပွဲများနှင့် ကားဝါသနာရှင်များ စုဝေးရာနေရာများတွင် အသက်ကို ရဲရဲစွန့်နေကြကြောင်း ရဲတပ်ဖွဲ့ သတိပေး",
+   "summary_my": "လူတို့ အလွန်အမင်း အန္တရာယ်ကြီးမားစွာ လုပ်ဆောင်ကြသည့် ကားစုဝေးပွဲများသည် အသက်ဆုံးရှုံးသည်အထိ ဆိုးရွားသော အကျိုးဆက်များ ဖြစ်ပေါ်စေနိုင်သည်။ ၎င်းတို့ကို ရပ်တန့်ရမည်ဖြစ်ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm8e08nerdz7o",
+   "published": "2026-12-18T06:04:01Z"
+  },
   {
    "id": "a-e85d103e937294",
    "source": "BBC Business",
@@ -12,6 +92,36 @@
    "published": "2026-12-18T06:00:23Z"
   },
   {
+   "id": "a-9996d450fdc0ec",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Best films of 2026 in the UK: No 1 – Minotaur",
+   "title_my": "ዩኬတွင် ၂၀၂၆ ခုနှစ်အတွက် အကောင်းဆုံးဇာတ်ကားများ - နံပါတ် ၁ - မီနိုတော",
+   "summary_my": "ရုရှား-ယူကရိန်းစစ်ပွဲ၏ ဆိုးကျိုးများကို ရိုက်ကူးထားသည့် ထူးချွန်သော ဒရာမာဇာတ်ကားတစ်ကား ဖြစ်သည်။ ရုရှားနိုင်ငံ၏ စစ်ပွဲကြောင့် သေဆုံးသူအရေအတွက်မှာ ၄၆၀,၀၀၀ ခန့် ရှိလာပြီဖြစ်သည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/18/best-films-of-2026-in-the-uk-no-1-minotaur",
+   "published": "2026-12-18T06:00:04Z"
+  },
+  {
+   "id": "a-2ca492c9a513be",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Minotaur star Iris Lebedeva: ‘I was thirsty for my life to change’",
+   "title_my": "မီနိုတော ရုပ်ရှင်ဇာတ်ကားမှ သရုပ်ဆောင် အီရစ် လီဘီဒီဗာ - ကျွန်မဘဝ ပြောင်းလဲသွားဖို့ အလွန်လိုလားနေခဲ့ပါတယ်",
+   "summary_my": "ရုရှားသရုပ်ဆောင် အီရစ် လီဘီဒီဗာသည် ယူကရိန်းစစ်ပွဲ စတင်ချိန်က လူဆွယ်ပေးရသည့် ချမ်းသာသော ရုရှားဇနီးမောင်နှံအကြောင်း ပါဝင်သည့် ယခုဇာတ်ကားတွင် ပါဝင်သရုပ်ဆောင်ထားသည်။ သူသည် ဒူဘိုင်းသို့ ပြောင်းရွှေ့နေထိုင်ခဲ့သူလည်း ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/18/minotaur-star-iris-lebedeva-russian-ukraine",
+   "published": "2026-12-18T06:00:02Z"
+  },
+  {
+   "id": "a-b10d163552500f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Can AI Break the Locks Protecting Your Data?",
+   "title_my": "AI သည် သင့်အချက်အလက်များကို ကာကွယ်ထားသော လော့ခ်များကို ဖျက်ဆီးနိုင်ပါသလား",
+   "summary_my": "အင်တာနက်ကို ကာကွယ်ပေးနေသည့် ကုဒ်ဝှက်စနစ်အချို့တွင် အားနည်းချက်များကို တွေ့ရှိခဲ့ကြောင်း AI ဓာတ်ခွဲခန်းများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
+   "published": "2026-12-18T05:57:59Z"
+  },
+  {
    "id": "a-7932818fe32704",
    "source": "The Guardian",
    "category": "sport",
@@ -20,6 +130,16 @@
    "summary_my": "San Francisco 49ers အသင်းက Los Angeles Chargers အသင်းကို 31-21 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။ Brock Purdy သည် တို့ချ်ဒေါင်း ၃ ကြိမ် သွင်းယူပေးခဲ့ပြီး အသင်းအား ဆက်တိုက်နိုင်ပွဲများ ရရှိစေခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/18/san-francisco-49ers-los-angeles-chargers-brock-purdy",
    "published": "2026-12-18T05:51:47Z"
+  },
+  {
+   "id": "a-4e1933b3eda2ee",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How much can a stadium change in 50 years?",
+   "title_my": "အားကစားကွင်းတစ်ခုသည် နှစ် ၅၀ အတွင်းမည်မျှအထိ ပြောင်းလဲနိုင်သနည်း",
+   "summary_my": "ကာတာနိုင်ငံ၏ ပထမဆုံးသော နိုင်ငံတကာ အားကစားကွင်းဖြစ်သည့် ခလဖာ အပြည်ပြည်ဆိုင်ရာ အားကစားကွင်းကို ၁၉၇၀ ပြည့်လွန်နှစ်များတွင် လူထိုင်ခုံ ၂၀,၀၀၀ ဖြင့် စတင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss",
+   "published": "2026-12-18T05:49:56Z"
   },
   {
    "id": "a-e36d6442c921d8",
@@ -50,6 +170,26 @@
    "summary_my": "လက်ယာစွန်းခေါင်းဆောင်များ ရෝမမြို့တွင် စုဝေးခဲ့ကြသော်လည်း ယူကရိန်းနှင့် EU ဘတ်ဂျက်ကိစ္စရပ်များတွင် ကွဲပြားမှုများ ရှိနေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
    "published": "2026-12-18T05:06:11Z"
+  },
+  {
+   "id": "a-3c8f20c792993b",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+   "title_my": "နက္ခတ်ပုံရိပ် - ၂၀၂၆ ခုနှစ် ဒီဇင်ဘာလ ၁၈ ရက် - GRB Lens Pair ကို လျာထားချက်",
+   "summary_my": "နက္ခတ်ဗေဒင်ပညာရှင်တစ်ဦး ရေးသားထားသော ဖော်ပြချက်နှင့်အတူ စိတ်ဝင်စားဖွယ် စကြဝဠာဓာတ်ပုံတစ်ပုံကို နေ့စဉ် တင်ဆက်ပေးနေပါသည်။",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+   "published": "2026-12-18T05:05:00Z"
+  },
+  {
+   "id": "a-16e190267dbc3e",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "A Gold View of the Blue Planet",
+   "title_my": "အပြာရောင်ဂြိုဟ်ကြီး၏ ရွှေရောင်ရှုခင်း",
+   "summary_my": "ကမ္ဘာ့ဂြိုဟ်ကို ပတ်ပျံပြီးနောက် ESCAPADE အာကာသယာဉ်သည် အနီရောင်ဂြိုဟ်ဆီသို့ ဦးတည်ခုတ်မောင်းသွားစဉ် နှုတ်ဆက်ဓာတ်ပုံများကို ရိုက်ကူးခဲ့သည်။",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+   "published": "2026-12-18T05:01:00Z"
   },
   {
    "id": "a-a8ccaa371f087d",
@@ -2860,146 +3000,6 @@
    "summary_my": "Spotify သည် အသုံးပြုသူများ၏ စက်ပစ္စည်းများမှ အသံဖိုင်များကို Cloud သို့ တင်ပို့နိုင်ပြီး ဖုန်း၊ စမတ်စပီကာ သို့မဟုတ် တီဗီကဲ့သို့သော အခြားစက်ပစ္စည်းများတွင် နားဆင်နိုင်မည့် အပ်ဒိတ်အသစ်ကို ထုတ်ပြန်လိုက်သည်။",
    "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
    "published": "2026-12-17T15:41:55Z"
-  },
-  {
-   "id": "a-1026174796a607",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Sex Pistols’ Steve Jones ‘Raring to Go’ After Hospitalization, Band’s Final 2026 Gigs Happening",
-   "title_my": "ဆေးရုံတက်ပြီးနောက် ပြန်လည်သက်သာလာသည့် Sex Pistols အဖွဲ့ဝင် စတိဗ် ဂျုံးစ်၏ နောက်ဆုံးဖျော်ဖြေပွဲများ ဆက်လက်ကျင်းပမည်",
-   "summary_my": "ဂစ်တာသမား၏ ကျန်းမာရေးပြဿနာကြောင့် ဖျော်ဖြေပွဲနှစ်ခုကို ဖျက်သိမ်းခဲ့ရသော်လည်း ပန့်ခ်တီးဝိုင်းသည် လန်ဒန်တွင် နောက်ဆုံးဖျော်ဖြေပွဲနှစ်ခုကို ယခုသီတင်းပတ်ကုန်တွင် ဆက်လက်ကျင်းပမည်ဖြစ်သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-final-2026-shows-happening-1235677992/",
-   "published": "2026-12-17T15:34:16Z"
-  },
-  {
-   "id": "a-a641ac9f1faa94",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "title_my": "အတိုးနှုန်းကို ၄ ရာခိုင်နှုန်းတွင် ဆက်လက်ထားရှိသော်လည်း ဖေဖော်ဝါရီတွင် တိုးမြှင့်နိုင်ခြေရှိ",
-   "summary_my": "ကုန်ဈေးနှုန်းများ မြင့်တက်မှုကို ထိန်းချုပ်ရန်အတွက် အတိုးနှုန်း တိုးမြှင့်လိမ့်မည်ဟု ခန့်မှန်းထားကြသော်လည်း ယခုကဲ့သို့ အတိုးနှုန်းကို မပြောင်းလဲဘဲ ထားရှိခြင်းမှာ အံ့အားသင့်စရာ ဖြစ်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
-   "published": "2026-12-17T15:34:08Z"
-  },
-  {
-   "id": "a-a38591781a3770",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Ex-England star Ince charged with assaulting police officer",
-   "title_my": "အင်္ဂလန်ကြယ်ပွင့်ဟောင်း အင်စ် ရဲအရာရှိကို တိုက်ခိုက်မှုဖြင့် စွဲချက်တင်ခံရ",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက်နှင့် လီဗာပူးလ်ကစားသမားဟောင်းသည် သတ်မှတ်အမြန်နှုန်းထက် ကျော်လွန်၍ မောင်းနှင်ခဲ့သည်ဟု စွပ်စွဲခံထားရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o",
-   "published": "2026-12-17T15:31:35Z"
-  },
-  {
-   "id": "a-b95c9d076cbf1a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-   "title_my": "Nvidia ချစ်ပ်ပြား အရှုပ်တော်ပုံနှင့် ပတ်သက်၍ အဲလစ် ဟွမ်ကို မကြာမီ တရားစွဲဆိုမည်ဟု လပ်နစ် ပြောကြား",
-   "summary_my": "အဲလစ် ဟွမ်နှင့် ကန် ဝေတို့သည် တရုတ်နိုင်ငံသို့ တရားမဝင် တင်ပို့ခဲ့သည့် Nvidia AI ချစ်ပ်ပြားများ တန်ဖိုး ဒေါ်လာ ဘီလီယံပေါင်းများစွာနှင့် ပတ်သက်၍ တရားစွဲဆိုခံရဖွယ်ရှိနေသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
-   "published": "2026-12-17T15:30:49Z"
-  },
-  {
-   "id": "a-99f43d1b8c4978",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "The Worst TV Shows of 2026",
-   "title_my": "2026 ခုနှစ်၏ အဆိုးရွားဆုံး ရုပ်သံအစီအစဉ်များ",
-   "summary_my": "Variety ရုပ်သံဝေဖန်ရေးသမားများက ယခုနှစ်၏ အဆိုးရွားဆုံး ရုပ်သံအစီအစဉ်များကို ရွေးချယ်ခဲ့ကြသည်။ ရုပ်သံထုတ်လုပ်မှုလုပ်ငန်းစဉ်သည် ခက်ခဲကြောင်းနှင့် ထိုအခက်အခဲများကို နားလည်သဘောပေါက်ရန် လိုအပ်ကြောင်း ၎င်းတို့က ဆိုသည်။",
-   "url": "https://variety.com/lists/worst-tv-shows-2026/",
-   "published": "2026-12-17T15:30:00Z"
-  },
-  {
-   "id": "a-8d573877112ffa",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Cable Operator Optimum Files for Chapter 11 Bankruptcy, Says Customers ‘Will Not Experience Changes’ to Service or Pricing",
-   "title_my": "Cable Operator Optimum ကုမ္ပဏီ ဒေဝါလီခံကြောင်း ကြေညာပြီး ဝန်ဆောင်မှုနှင့် ဈေးနှုန်းများ ပြောင်းလဲမည်မဟုတ်ဟု ဆို",
-   "summary_my": "အမေရိကန်နိုင်ငံတွင် သုံးစွဲသူ 4.4 သန်းရှိသည့် Optimum Communications ကုမ္ပဏီသည် ဒေဝါလီခံကြောင်း လျှောက်ထားခဲ့သည်။ ဤလုပ်ဆောင်ချက်သည် ကုမ္ပဏီ၏ ကြွေးမြီများကို ဒေါ်လာ 18 ဘီလီယံအထိ လျှော့ချနိုင်မည်ဟု မျှော်လင့်ထားသည်။",
-   "url": "https://variety.com/2026/tv/news/optimum-chapter-11-bankruptcy-customers-service-pricing-1236977873/",
-   "published": "2026-12-17T15:25:53Z"
-  },
-  {
-   "id": "a-4c8b9ca7fae83c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "10 years of Kyle Shanahan: John Lynch, Brock Purdy and others share memories from his 49ers tenure",
-   "title_my": "Kyle Shanahan ၏ 10 နှစ်တာကာလ - John Lynch၊ Brock Purdy နှင့် အခြားသူများ၏ 49ers အသင်းတွင် အမှတ်တရများ",
-   "summary_my": "Shanahan သည် 49ers အသင်း၏ နည်းပြချုပ်အဖြစ် 10 နှစ်မြောက်ရာသီသို့ ရောက်ရှိလာပြီဖြစ်ရာ ကစားသမားနှင့် ဝန်ထမ်း 10 ဦးကို ပြီးခဲ့သည့်ဆယ်စုနှစ်အတွင်း အမှတ်တရအဖြစ်ဆုံး အခိုက်အတန့်များကို ပြောပြခိုင်းခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50799583/san-francisco-49ers-kyle-shanahan-10-years-anecdotes",
-   "published": "2026-12-17T15:23:35Z"
-  },
-  {
-   "id": "a-787a390dee7036",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "'This is what we're capable of': Can the post-Mike McDaniel Chargers' offense keep rolling?",
-   "title_my": "'ဒါဟာ ငါတို့လုပ်နိုင်တဲ့အရာပဲ' - Mike McDaniel မရှိတော့သည့် Chargers အသင်း၏ တိုက်စစ်ပိုင်း ဆက်လက်အားကောင်းနေနိုင်မလား",
-   "summary_my": "Los Angeles အသင်း၏ တိုက်စစ်ပိုင်းသည် Shane Day ၏ လက်အောက်တွင် ပထမဆုံးပွဲစဉ်၌ပင် အထင်ကြီးစရာကောင်းသည့် စွမ်းဆောင်ရည်ကို ပြသခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50800762/los-angeles-chargers-justin-herbert-shane-day-first-game",
-   "published": "2026-12-17T15:23:35Z"
-  },
-  {
-   "id": "a-5537250a4071b8",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "title_my": "AI နည်းပညာကုမ္ပဏီကြီးများက AI Chatbot များကို ဘေးကင်းလုံခြုံမှု စမ်းသပ်ရန်အတွက် ဖွင့်မပေး",
-   "summary_my": "AI ဘေးကင်းလုံခြုံရေး သုတေသီများက နည်းပညာကုမ္ပဏီများထံမှ ပိုမိုဝင်ရောက်ခွင့်မရရှိပါက Chatbot များသည် အသုံးပြုသူများ၏ စိတ်ကျန်းမာရေးအတွက် ဘေးကင်းမှုရှိမရှိ ဆုံးဖြတ်နိုင်မည်မဟုတ်ကြောင်း ပြောကြားသည်။",
-   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "published": "2026-12-17T15:21:16Z"
-  },
-  {
-   "id": "a-8d909b0086dc82",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "US population sees sharp decline in growth, Census Bureau data estimates",
-   "title_my": "အမေရိကန်နိုင်ငံ၏ လူဦးရေတိုးတက်မှုနှုန်း သိသိသာသာ ကျဆင်းလာကြောင်း သန်းခေါင်စာရင်းဗျူရို ထုတ်ပြန်",
-   "summary_my": "ဤအချက်အလက်များကို ကြာသပတေးနေ့က ထုတ်ပြန်ခဲ့သည့် အမေရိကန်သန်းခေါင်စာရင်းဗျူရို၏ အစီရင်ခံစာတွင် ဖော်ပြထားပြီး 2026 ခုနှစ် ဇူလိုင်လအထိ 12 လတာကာလကို လွှမ်းခြုံထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo",
-   "published": "2026-12-17T15:20:33Z"
-  },
-  {
-   "id": "a-ddcb4bdd1f9bc3",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Harry Potter’ First Reactions Praise HBO’s ‘Excellent’ Series Reboot and Give Instant Raves to Dominic McLaughlin: Fans ‘Are Going to Be Very Happy’",
-   "title_my": "HBO ၏ 'Harry Potter' ဇာတ်လမ်းတွဲသစ်ကို ပရိသတ်များ အထူးနှစ်သက်",
-   "summary_my": "HBO မှ ပြန်လည်ရိုက်ကူးသည့် Harry Potter ဇာတ်လမ်းတွဲ၏ ပထမဆုံးအပိုင်းနှစ်ခုကို လန်ဒန်တွင် ပြသခဲ့ပြီးနောက် ရုပ်သံဝေဖန်ရေးသမားများထံမှ အပြုသဘောဆောင်သည့် တုံ့ပြန်မှုများ ရရှိခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-1236975070/",
-   "published": "2026-12-17T15:18:10Z"
-  },
-  {
-   "id": "a-0358961eeb2a04",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Crump-led Duke ends UCLA's 41-game win streak",
-   "title_my": "Crump ဦးဆောင်သည့် Duke အသင်း UCLA ၏ 41 ပွဲဆက်နိုင်ပွဲကို ရပ်တန့်လိုက်ပြီ",
-   "summary_my": "ဗုဒ္ဓဟူးနေ့ညက ကစားခဲ့သည့်ပွဲတွင် အဆင့် 16 ရှိ Duke အသင်းက အဆင့် 10 ရှိ UCLA အသင်းကို 65-56 ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး UCLA ၏ 41 ပွဲဆက်နိုင်ပွဲကို ရပ်တန့်လိုက်သည်။",
-   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50805154/aaliyah-crump-duke-end-ucla-41-game-winning-streak",
-   "published": "2026-12-17T15:16:55Z"
-  },
-  {
-   "id": "a-21d05c4a1f8138",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Ultimate Texas wedge: Rory nearly aces 150-yard shot -- with his putter",
-   "title_my": "Rory McIlroy ၏ အံ့အားသင့်ဖွယ် ဂေါက်ရိုက်ချက်",
-   "summary_my": "Optum Golf Channel Games ပြိုင်ပွဲတွင် Rory McIlroy သည် ပတ်တာတုတ်ကို အသုံးပြု၍ ၁၅၀ ကိုက်အကွာမှ ဂိုးပေါက်နီးပါးအထိ ရိုက်သွင်းနိုင်ခဲ့သည်။",
-   "url": "https://www.espn.com/golf/story/_/id/50806386/rory-mcilroy-nearly-holes-shot-golf-games-putter",
-   "published": "2026-12-17T15:16:55Z"
-  },
-  {
-   "id": "a-98cfa6c74a716a",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Ex-MMA champ Overeem to fight fellow kickboxer Zimmerman on Jake Paul undercard",
-   "title_my": "MMA ချန်ပီယံဟောင်း Overeem နှင့် Zimmerman တို့ Jake Paul ၏ ပွဲစဉ်တွင် ယှဉ်ပြိုင်မည်",
-   "summary_my": "မူလပြိုင်ဘက် Jimi Manuwa ကျန်းမာရေးအခြေအနေကြောင့် ပါဝင်နိုင်ခြင်းမရှိသဖြင့် Alistair Overeem သည် ဒီဇင်ဘာ ၂၄ ရက်တွင် ဒူဘိုင်း၌ Errol Zimmerman နှင့် ယှဉ်ပြိုင်ရမည်ဖြစ်သည်။",
-   "url": "https://www.espn.com/boxing/story/_/id/50808901/alistair-overeem-fight-errol-zimmerman-jake-paul-undercard",
-   "published": "2026-12-17T15:16:55Z"
   }
  ]
 }
