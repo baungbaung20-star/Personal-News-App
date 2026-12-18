@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-18T02:03:56Z",
+ "updated": "2026-12-18T02:31:33Z",
  "articles": [
+  {
+   "id": "a-20635b0e48df28",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Crypto thefts soar past $9bn to new high, researchers say",
+   "title_my": "ခရစ်ပတို ငွေကြေး ခိုးယူမှုများ အမေရိကန်ဒေါ်လာ ၉ ဘီလီယံ ကျော်အထိ စံချိန်တင် မြင့်တက်လာကြောင်း သုတေသီများ ပြောကြား",
+   "summary_my": "ငွေပမာဏ အများစုမှာ Binance ငွေလဲလှယ်ရေးစင်တာမှ အမေရိကန်ဒေါ်လာ ၆ ဒသမ ၃ ဘီလီယံ ခိုးယူခံရမှုနှင့် သက်ဆိုင်နေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o",
+   "published": "2026-12-18T02:13:28Z"
+  },
+  {
+   "id": "a-055b7bf3dca6ea",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "title_my": "ဘွန်ဒီ တိုက်ခိုက်မှုကို အကြမ်းဖက်မှု တိုက်ဖျက်ရေး အရင်းအမြစ် ပိုမိုသုံးစွဲခြင်းဖြင့် မတားဆီးနိုင်ခဲ့ကြောင်း စုံစမ်းစစ်ဆေးရေးတွင် ဖော်ပြ",
+   "summary_my": "ပြီးခဲ့သည့် ဒီဇင်ဘာလက ဂျူးလူမျိုး ပွဲတော်တစ်ခုတွင် သေနတ်သမား နှစ်ဦးက လူ ၁၅ ဦးကို ပစ်ခတ်သတ်ဖြတ်ခဲ့ပြီးနောက် ဤစုံစမ်းစစ်ဆေးရေးအဖွဲ့ကို ဖွဲ့စည်းခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
+   "published": "2026-12-18T02:05:21Z"
+  },
+  {
+   "id": "a-51ece29d8d93b4",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "title_my": "Meta ၏ ဧရာမ AI ဒေတာစင်တာက ကွန်ဂရက်လွှတ်တော်၏ ခွင့်ပြုမိန့်ဥပဒေသစ်ကို စမ်းသပ်မှုတစ်ခု ဖြစ်စေနေ",
+   "summary_my": "లూއီဇီယာနာ ပြည်နယ်ရှိ ဒေတာစင်တာအတွက် လျှပ်စစ်မီးရရှိရန် Entergy ကုမ္ပဏီက သဘာဝဓာတ်ငွေ့သုံး ဓာတ်အားပေးစက်ရုံ ၇ ရုံ တည်ဆောက်လိုနေသည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "published": "2026-12-18T02:01:55Z"
+  },
+  {
+   "id": "a-3f736ff2a1f241",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Argentinian court eases house arrest conditions for ex-President Kirchner",
+   "title_my": "အာဂျင်တီးနား တရားရုံးက သမ္မတဟောင်း Kirchner ၏ အိမ်အကျယ်ချုပ် စည်းကမ်းချက်များကို ဖြေလျှော့ပေး",
+   "summary_my": "ယခု ဆုံးဖြတ်ချက်အရ သူမ၏ ခြေထောက်တွင် တပ်ဆင်ထားရသည့် စက်ပစ္စည်းကို ဖြုတ်ပေးခဲ့ပြီး ဧည့်သည်တွေ့ဆုံခွင့် ကန့်သတ်ချက်များကိုလည်း ပယ်ဖျက်ပေးခဲ့သော်လည်း အကျင့်ပျက်ခြစားမှုအတွက် ချမှတ်ထားသည့် ထောင်ဒဏ် ၆ နှစ်ကိုမူ ဆက်လက် တည်ရှိစေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
+   "published": "2026-12-18T02:01:52Z"
+  },
+  {
+   "id": "a-0ba2b60064f907",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
+   "title_my": "Justin Timberlake - ငယ်စဉ်က မူကြိုကျောင်းဆရာတစ်ဦး၏ အလွဲသုံးစားလုပ်မှုကို ခံခဲ့ရကြောင်း ပြောကြား",
+   "summary_my": "ပေါ့ပ်တေးသံရှင်နှင့် သရုပ်ဆောင် Justin Timberlake က Apple TV မှ မှတ်တမ်းရုပ်ရှင်တွင် ယင်းကဲ့သို့ ပြောကြားခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
+   "published": "2026-12-18T02:00:54Z"
+  },
   {
    "id": "a-dcb6ec5ab816b0",
    "source": "Variety",
@@ -2842,6 +2892,16 @@
    "published": "2026-12-17T14:36:42Z"
   },
   {
+   "id": "a-ad1c3c418fe4c3",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Live Aid promoter Harvey Goldsmith dies aged 80",
+   "title_my": "Live Aid ပွဲစီစဉ်သူ Harvey Goldsmith အသက် 80 အရွယ်တွင် ကွယ်လွန်",
+   "summary_my": "သူသည် ယူကေနိုင်ငံ၏ ထိပ်တန်း ဖျော်ဖြေပွဲ စီစဉ်သူတစ်ဦးဖြစ်ပြီး Rolling Stones နှင့် Led Zeppelin စသည့် အဖွဲ့များနှင့်လည်း လက်တွဲ လုပ်ကိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o",
+   "published": "2026-12-17T14:33:15Z"
+  },
+  {
    "id": "a-9c40143c4ce33c",
    "source": "BBC Sport",
    "category": "sport",
@@ -2940,66 +3000,6 @@
    "summary_my": "ယူကေနှင့် အိုင်ယာလန်တွင် ဆိုင်ခွဲပေါင်း ၆၀၀ ခန့်ရှိသော အဆိုပါ လျှော့ဈေးလက်လီအရောင်းဆိုင်အတွက် သီတင်းပတ်ပေါင်းများစွာ မသေချာမရေရာမှုများ ဖြစ်ပေါ်ပြီးနောက် ယခုသဘောတူညီချက် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
    "published": "2026-12-17T14:04:59Z"
-  },
-  {
-   "id": "a-2ee5b77e099423",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "title_my": "TikTok အား ယူရို ၁.၉ ဘီလီယံ ဒဏ်ငွေရိုက်ပြီး စွဲလမ်းစေသည့် အင်္ဂါရပ်များကို ရပ်တန့်ရန် ညွှန်ကြား",
-   "summary_my": "ယင်းဆုံးဖြတ်ချက်ကို ပြင်းပြင်းထန်ထန် ကန့်ကွက်ပြီး အယူခံဝင်သွားမည်ဟု လူမှုကွန်ရက်ပလက်ဖောင်းက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
-   "published": "2026-12-17T14:03:48Z"
-  },
-  {
-   "id": "a-304534d9a215fb",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "The 55 Best Indie-Rock Albums of 2026",
-   "title_my": "2026 ခုနှစ်အတွက် အကောင်းဆုံး Indie-Rock အယ်လ်ဘမ် 55 ခု",
-   "summary_my": "ဂစ်တာသံစုံတီးခတ်သူများ၊ ပန့်ခ်ရော့ခ်ဂီတပညာရှင်များနှင့် သီချင်းဆိုသားစပ်သူများ ပါဝင်သည်။",
-   "url": "https://www.rollingstone.com/music/music-lists/best-indie-rock-albums-of-2026-1235674738/",
-   "published": "2026-12-17T14:03:27Z"
-  },
-  {
-   "id": "a-7172d2ff951cf9",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Australia’s best news agency photography for 2026 – in pictures",
-   "title_my": "2026 ခုနှစ်အတွက် သြစတြေးလျ၏ အကောင်းဆုံး သတင်းဌာနဓာတ်ပုံများ",
-   "summary_my": "ဆန္ဒပြပွဲများ၊ ပွဲတော်များ၊ တရားရုံးဆိုင်ရာ မြင်ကွင်းများနှင့် သမုဒ္ဒရာတို့ ပါဝင်သည်။",
-   "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/17/australias-best-news-agency-photography-for-2026-in-pictures-ntwnfb",
-   "published": "2026-12-17T14:00:42Z"
-  },
-  {
-   "id": "a-817c2bb1e2abf0",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "The 50 best albums of 2026: No 2 – Olivia Rodrigo: You Seem Pretty Sad for a Girl So in Love",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး အယ်လ်ဘမ် 50: အဆင့် 2 – Olivia Rodrigo: You Seem Pretty Sad for a Girl So in Love",
-   "summary_my": "မိမိကိုယ်ကို ကောင်းစွာသိမြင်သော အနုပညာရှင်တစ်ဦး၏ ဤသီချင်းများသည် စတင်စွဲလန်းချိန်မှ နောက်ဆုံးနောင်တရချိန်အထိ အချစ်ဇာတ်လမ်းကို ဖော်ကျူးထားပြီး နားဆင်သူများကို ခံစားချက်တိုင်း၏ လတ်ဆတ်မှုထဲသို့ စိမ့်ဝင်စေသည်။ Olivia Rodrigo ၏ တတိယမြောက် အယ်လ်ဘမ် မထွက်မီ ရေးသားနေသည့် အချစ်ရေး ပြီးဆုံးသွားသဖြင့် အမေရိကန် ပေါ့ပ်စတားသည် သီချင်းများကို ပယ်ဖျက်ကာ အသစ်ပြန်စခဲ့သည်ဟု သတင်းများ ထွက်ပေါ်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/17/the-50-best-albums-of-2026-no-2-olivia-rodrigo-you-seem-pretty-sad-for-a-girl-so-in-love",
-   "published": "2026-12-17T14:00:40Z"
-  },
-  {
-   "id": "a-3d71975176b074",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "LIVE: Congress to vote as Trump pledges repeated vetoes of Epstein bills",
-   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှု - Trump က Epstein ဥပဒေကြမ်းများကို ထပ်မံဗီတိုအာဏာသုံးမည်ဟု ကတိပြုထားစဉ် ကွန်ဂရက်က မဲခွဲဆုံးဖြတ်မည်",
-   "summary_my": "အငြင်းပွားဖွယ်ရာများ ဖြစ်ပေါ်နေချိန်တွင် Trump က Epstein မှတ်တမ်းဆိုင်ရာ ဥပဒေကြမ်းသည် ရည်ရွယ်ထားသလို ပြည်သူ့ပွင့်လင်းမြင်သာမှုကို မြှင့်တင်ပေးနိုင်မည် မဟုတ်ဟုဆိုကာ ကန့်ကွက်ထားသည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
-   "published": "2026-12-17T14:00:16Z"
-  },
-  {
-   "id": "a-65d589a5d7b24f",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Don Johnson and Alice Krige Join Supernatural Family Drama ‘Kindred Spirits’ (EXCLUSIVE)",
-   "title_my": "သဘာဝလွန် မိသားစုဒရာမာ Kindred Spirits ဇာတ်ကားတွင် Don Johnson နှင့် Alice Krige တို့ ပါဝင်မည်",
-   "summary_my": "ဝါရင့်သရုပ်ဆောင် Don Johnson နှင့် Alice Krige တို့သည် သဘာဝလွန် မိသားစုဒရာမာဇာတ်ကားသစ်တွင် နောက်ဆုံးပါဝင်လာကြသည့် သရုပ်ဆောင်များ ဖြစ်လာကြသည်။ ယခုအခါ ယူကေနိုင်ငံတွင် ရိုက်ကူးနေသော အဆိုပါ ස්වාလွတ်လပ်သော ရုပ်ရှင်ကို အော်စကာဆုရှင် Hilary Swank က ထုတ်လုပ်နေသည်။",
-   "url": "https://variety.com/2026/film/global/don-johnson-alice-krige-supernatural-drama-kindred-spirits-1236977790/",
-   "published": "2026-12-17T14:00:00Z"
   }
  ]
 }
