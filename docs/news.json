@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-18T08:10:26Z",
+ "updated": "2026-12-18T08:31:39Z",
  "articles": [
+  {
+   "id": "a-5c629a005ca744",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Grand Theft Auto VI release boosts UK retail sales",
+   "title_my": "Grand Theft Auto VI ထွက်ရှိလာမှုက UK လက်လီအရောင်းမြှင့်တင်ပေး",
+   "summary_my": "Black Friday လျှော့ဈေးများကလည်း ဝယ်လိုအားကို မြှင့်တင်ပေးခဲ့ပြီး နိုဝင်ဘာလအတွင်း ရောင်းအားပမာဏမှာ ယခင်လထက် 0.3% တိုးလာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
+   "published": "2026-12-18T08:29:59Z"
+  },
+  {
+   "id": "a-cc870397c2ed51",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Has the PM upset the Palace with his plan for the Lords?",
+   "title_my": "ဝန်ကြီးချုပ်၏ အထက်လွှတ်တော်ဆိုင်ရာ အစီအစဉ်ကြောင့် ဘုရင့်နန်းတော် စိတ်ဆိုးခဲ့သလော",
+   "summary_my": "ဝန်ကြီးချုပ်က သူ၏ကြေညာချက်အပြီးတွင် Buckingham Palace မှ ထုတ်ပြန်ခဲ့သော ဖော်ပြချက်သည် \"အလွန်သင့်လျော်သည်\" ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o",
+   "published": "2026-12-18T08:27:02Z"
+  },
+  {
+   "id": "a-16a115cc7e3e80",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "World Arabic Language Day: The push to promote Modern Standard Arabic",
+   "title_my": "ကမ္ဘာ့အာရဗီဘာသာစကားနေ့- ခေတ်သตรีစံအာရဗီဘာသာစကားကို မြှင့်တင်ရန် ကြိုးပမ်းမှု",
+   "summary_my": "ယခုနှစ်တွင် လူဦးရေ သန်း 500 ပြောဆိုကြသော ဤဘာသာစကား၏ 'ကြွယ်ဝသော ဘာသာစကားနှင့် ယဉ်ကျေးမှု အမွေအနှစ်' ကို ဂုဏ်ပြုလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
+   "published": "2026-12-18T08:11:17Z"
+  },
+  {
+   "id": "a-a00752e3c520d0",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Has Ulster's season turned the corner?",
+   "title_my": "Ulster အသင်း၏ ရာသီဥတု အခြေအနေ ပြောင်းလဲလာပြီလော",
+   "summary_my": "ယခုရာသီတွင် ပထမဆုံးအကြိမ်အဖြစ် ဆက်တိုက်နိုင်ပွဲများ ရရှိခဲ့ပြီးနောက် Ulster အသင်းအနေဖြင့် အလုပ်များသော ပွဲသိမ်းရာသီကာလတစ်လျှောက်တွင် အရှိန်အဟုန်ကို ဆက်ထိန်းထားနိုင်မည်လော။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr9300k780zlo",
+   "published": "2026-12-18T08:09:05Z"
+  },
+  {
+   "id": "a-8aa683f14604d7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "title_my": "ယူကရိန်းက ခရီးမီးယားသို့ သွယ်တံတားကို တိုက်ခိုက်ခဲ့ကြောင်း မော်စကိုခန့် အရာရှိပြော",
+   "summary_my": "ပျက်စီးမှုအတိုင်းအတာကို အတိအကျ မသိရသေးသော်လည်း ရုရှားတို့ခန့်အပ်ထားသော ခရီးမီးယား အကြီးအကဲကမူ ယာဉ်ကြောများ ရပ်ဆိုင်းထားပြီး အရေးပေါ်ဝန်ဆောင်မှုများ ရောက်ရှိနေကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+   "published": "2026-12-18T08:07:32Z"
+  },
+  {
+   "id": "a-97949f39009a5f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Brazil striker Endrick wants to leave Real Madrid",
+   "title_my": "ဘရာဇီးတိုက်စစ်မှူး Endrick သည် Real Madrid မှ ထွက်ခွာလို",
+   "summary_my": "ယခုရာသီတွင် Real Madrid အတွက် ပွဲထွက်ခွင့် နှစ်ပွဲသာ ရရှိထားသည့် တိုက်စစ်မှူး Endrick က \"ကျွန်တော် နောက်တစ်ကြိမ် ကစားနိုင်ဖို့အတွက် ဇန်နဝါရီလ ဒါမှမဟုတ် ဒီဇင်ဘာလနှောင်းပိုင်းမှာ ထွက်သွားချင်ပါတယ်\" ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o",
+   "published": "2026-12-18T08:02:40Z"
+  },
+  {
+   "id": "a-16e6f196d68359",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+   "title_my": "Nick Cushing သည် ရင်ခုန်စရာ မရှိသော်လည်း Arsenal အတွက် စိတ်ချရသော ရွေးချယ်မှုဖြစ် | Tom Garry",
+   "summary_my": "လာမည့်နည်းပြသစ်သည် လမ်းကြောင်း သို့မဟုတ် ပုံစံကို ကြီးကြီးမားမား ပြောင်းလဲပေးမည် မဟုတ်သော်လည်း WSL တွင် အောင်မြင်မှုများစွာ ရရှိထားသူဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
+   "published": "2026-12-18T08:00:04Z"
+  },
+  {
+   "id": "a-155243248b1684",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Week in wildlife: a toothy jaguar, angelic starlings and a monkey acrobat",
+   "title_my": "တစ်ပတ်တာ တောရိုင်းတိရစ္ဆာန်များ- သွားများထင်ရှားသော ဂျာဂွန်၊ ကြယ်ပွင့်ငှက်များနှင့် မျောက်ကပြား",
+   "summary_my": "ကမ္ဘာတစ်ဝန်းမှ ယခုတစ်ပတ်အတွက် အကောင်းဆုံး တောရိုင်းတိရစ္ဆာန် ဓာတ်ပုံများ ဆက်လက်ဖတ်ရှုပါ။",
+   "url": "https://www.theguardian.com/environment/gallery/2026/dec/18/week-in-wildlife-a-toothy-jaguar-angelic-starlings-and-a-monkey-acrobat",
+   "published": "2026-12-18T08:00:03Z"
+  },
+  {
+   "id": "a-8edbf11eace1de",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
+   "title_my": "ဘောလုံးဆိုတာ ဘယ်တော့မှ တသမတ်တည်း မရှိပါဘူး - ဟက်ကင်မ် လမ်းဘေ့စ်ဘောလုံး၊ တောင်ပံကစားပုံနှင့် ဘရန်ဖို့ဒ်အသင်းအကြောင်း ဂျေဒွန် አንထိုနီ ပြောကြား",
+   "summary_my": "အာဆင်နယ် လူငယ်အသင်းမှ ထွက်ခွာခဲ့ရပြီးနောက် အက်ဥတုနှင့် ပရီးမီးယားလိဂ်အကြား ရုန်းကန်ခဲ့ရသည့် အသက် 27 နှစ်အရွယ် တောင်ပံကစားသမား ဂျေဒွန် አንထိုနီ၏ ဖန်တီးနိုင်စွမ်းမှ ဘရန်ဖို့ဒ်အသင်း အကျိုးအမြတ် ရရှိနေသည်။ ၎င်းသည် ရုပ်ပိုင်းဆိုင်ရာအရ အလွန်သေးငယ်ခဲ့သော်လည်း နည်းစနစ်ပိုင်းဖြင့် အမြဲတမ်း ကျော်ဖြတ်နိုင်ခဲ့သူဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford",
+   "published": "2026-12-18T08:00:02Z"
+  },
+  {
+   "id": "a-008b8552e2c051",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Hastings international chess tournament assembles strong field as it celebrates 100th edition",
+   "title_my": "ဟက်စတင်းစ် နိုင်ငံတကာ စစ်တုရင်ပြိုင်ပွဲ၏ ရာပြည့်အထိမ်းအမှတ်ပွဲတွင် ထိပ်တန်းကစားသမားများ စုဝေးရောက်ရှိ",
+   "summary_my": "အရှေ့ဆတ်ဆက် ရေကူးကမ်းခြေမြို့လေးတွင် ကာပဘလန်ကာမှသည် ကာပိုဗ့်အထိ ကမ္ဘာ့ချန်ပီယံ 9 ဦးအထိ လက်ခံကျင်းပခဲ့ဖူးသည်။ နိုင်ငံတကာ စစ်တုရင်ပြိုင်ပွဲကြီးများ၏ ဘိုးဘေးဖြစ်သော ဟက်စတင်းစ်ပြိုင်ပွဲ၏ ရာပြည့်အထိမ်းအမှတ်ကို ဒီဇင်ဘာ 28 ရက် တနင်္လာနေ့တွင် စတင်ကျင်းပမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/18/hastings-international-chess-tournament-strong-field-100th-edition",
+   "published": "2026-12-18T08:00:02Z"
+  },
   {
    "id": "a-3cc25eb2fff867",
    "source": "Al Jazeera",
@@ -610,6 +710,16 @@
    "summary_my": "ရွှံ့နှင့် ကျောက်တုံးများ မြေပြိုကျမှုကြောင့် အရေးပေါ် ကယ်ဆယ်ရေးအဖွဲ့များနှင့် စေတနာ့ဝန်ထမ်းများက အပြိုအပျက်များကြားတွင် ရှာဖွေမှုများ ပြုလုပ်နေကြသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
    "published": "2026-12-18T02:33:21Z"
+  },
+  {
+   "id": "a-a117356dbbab77",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "Woman accused of shooting at Rihanna’s home sought advice from ChatGPT, court records show",
+   "title_my": "ရီဟားနား၏ အိမ်ကို သေနတ်ဖြင့် ပစ်ခတ်ခဲ့သည်ဟု စွပ်စွဲခံထားရသူသည် ChatGPT ကို အကြံဉာဏ်တောင်းခံခဲ့ကြောင်း တရားရုံးမှတ်တမ်းများက ဖော်ပြ",
+   "summary_my": "တရားရုံးက စစ်ဆေးရန် စိတ်ကျန်းမာရေးနှင့် ပြည့်စုံသည်ဟု သတ်မှတ်ထားသော အီဗာနာ အော်တီဇ့်သည် ရီဟားနားကို စာတန်က ဦးဆောင်နေသည်ဟု ယုံကြည်နေသူဖြစ်သည်။ ၎င်းသည် လော့စ်အိန်ဂျလိစ်မြို့ရှိ ရီဟားနား၏အိမ်ကို မတ်လက သေနတ်ဖြင့် ပစ်ခတ်ရန်အတွက် သေနတ်ပစ်ခတ်မှုတွင် အသက်ရှင်ရပ်တည်နိုင်မည့်နည်းလမ်းများကို ChatGPT ထံမှ ကြိုတင် မေးမြန်းခဲ့သည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/17/rihanna-asap-rocky-home-shooting-chatgpt",
+   "published": "2026-12-18T02:19:12Z"
   },
   {
    "id": "a-20635b0e48df28",
@@ -1842,6 +1952,16 @@
    "published": "2026-12-17T20:00:00Z"
   },
   {
+   "id": "a-f21be80d1aebcb",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+   "title_my": "အမေရိကန်ပြည်ထောင်စုအတွင်း တရုတ်မော်တော်ယာဉ်များကို တားမြစ်သည့် ဥပဒေကြမ်းကို ကွန်ဂရက်လွှတ်တော် အတည်ပြုပြီး ထရမ့်ထံသို့ ပေးပို့",
+   "summary_my": "Connected Vehicle Security Act of 2026 ဟု လူသိများသော ဤနှစ်ပါတီစုံ ဥပဒေကြမ်းသည် နိုင်ငံ၏ မော်တော်ယာဉ်စက်မှုလုပ်ငန်းအတွက် အရေးပါသော ကာကွယ်ရေးဆိုင်ရာ အဆင့်တစ်ရပ် ဖြစ်လာသည်။",
+   "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "published": "2026-12-17T19:58:18Z"
+  },
+  {
    "id": "a-e42eb1132ae72c",
    "source": "Variety",
    "category": "entertainment",
@@ -2880,126 +3000,6 @@
    "summary_my": "အဆိုပါအက်ပ်သည် စာဖတ်သူများအား အီလက်ထရောနစ်စာအုပ်များ၊ အသံထွက်စာအုပ်များနှင့် ရုပ်ပိုင်းဆိုင်ရာစာအုပ်များကို စနစ်တကျ မှတ်သားနိုင်စေပြီး စာဖတ်ခြင်းဆိုင်ရာ အချက်အလက်များနှင့် AI ကိရိယာများကိုပါ ပံ့ပိုးပေးသည်။",
    "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
    "published": "2026-12-17T16:57:03Z"
-  },
-  {
-   "id": "a-6647ef55655b9c",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Updates Exploration Architecture to Align with Space Policy",
-   "title_my": "NASA သည် အာကာသမူဝါဒနှင့်အညီ စူးစမ်းလေ့လာရေးပုံစံသစ်ကို အပ်ဒိတ်လုပ်",
-   "summary_my": "NASA သည် လူသားများ၏ အာကာသစူးစမ်းလေ့လာရေးလုပ်ငန်းစဉ်များကို အမျိုးသားအာကာသမူဝါဒ၏ ဦးစားပေးလုပ်ငန်းများနှင့်အညီ ပြင်ဆင်သတ်မှတ်သည့် စာရွက်စာတမ်းများကို ထုတ်ပြန်ခဲ့သည်။ ဤလုပ်ဆောင်ချက်သည် လမျက်နှာပြင်ပေါ်တွင် လူသားများ ရေရှည်နေထိုင်နိုင်ရေးနှင့် အင်္ဂါဂြိုဟ်သို့ ပထမဆုံးအကြိမ် လူလိုက်ပါမည့် ခရီးစဉ်အတွက် အခြေခံအုတ်မြစ်ချရန် ရည်ရွယ်သည်။",
-   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-   "published": "2026-12-17T16:52:46Z"
-  },
-  {
-   "id": "a-70d3da0da36ada",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-   "title_my": "ဗင်နီဇွဲလားအရာရှိ ၂ ဦးကို ရာဇဝတ်မှုကျူးလွန်သည်ဟု စွပ်စွဲကာ ICC ဖမ်းဝရမ်းထုတ်",
-   "summary_my": "အဆိုပါအရာရှိများသည် သမ္မတဟောင်း Nicolas Maduro ၏ နိုင်ငံရေးပြိုင်ဘက်များကို ညှဉ်းပန်းနှိပ်စက်ခြင်းနှင့် လိင်ပိုင်းဆိုင်ရာ အကြမ်းဖက်မှုများ ကျူးလွန်သည်ဟု စွပ်စွဲခံထားရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-   "published": "2026-12-17T16:51:48Z"
-  },
-  {
-   "id": "a-679925a0c295c4",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-   "title_my": "အမေရိကန်ဒေါ်လာ သန်း 200 တန်ဖိုးရှိ Nvidia ချစ်ပ်ပြားများ ခိုးယူသူများကို ကယ်လီဖိုးနီးယားရဲတပ်ဖွဲ့ ဖမ်းဆီး",
-   "summary_my": "Nvidia ကုမ္ပဏီအနေဖြင့် ချစ်ပ်ပြားများကို ပြန်လည်ရရှိခဲ့သော်လည်း အဆိုပါ မှောင်ခိုမှုနှင့်ပတ်သက်၍ အမေရိကန်အာဏာပိုင်များက အသေးစိတ် စုံစမ်းစစ်ဆေးမှုများ ပြုလုပ်လျက်ရှိသည်။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-   "published": "2026-12-17T16:51:38Z"
-  },
-  {
-   "id": "a-f4682d590ba58b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
-   "title_my": "နိုင်ဂျီးရီးယားတွင် ၂၄ နာရီအတွင်း လျှပ်စစ်ဓာတ်အားလိုင်း ၂ ကြိမ်ပြတ်တောက်ပြီး တစ်နိုင်ငံလုံး မီးပျက်",
-   "summary_my": "သက်တမ်းရင့် အခြေခံအဆောက်အအုံများနှင့် ရင်းနှီးမြှုပ်နှံမှု အားနည်းခြင်းတို့ကြောင့် နိုင်ဂျီးရီးယား၏ လျှပ်စစ်ဓာတ်အားစနစ်တွင် မီးပျက်မှုများ မကြာခဏ ဖြစ်ပွားနေကြောင်း ကျွမ်းကျင်သူများက ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
-   "published": "2026-12-17T16:50:34Z"
-  },
-  {
-   "id": "a-6bd896abf0c4cd",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "How MI5 stopped an Iran 'assassination' plot in London",
-   "title_my": "လန်ဒန်တွင် အီရန်၏ လုပ်ကြံသတ်ဖြတ်မှု အစီအစဉ်ကို MI5 မည်သို့ တားဆီးခဲ့သနည်း",
-   "summary_my": "အသက် ၄၁ နှစ်အရွယ် Mostafa Sepahvand နှင့် အသက် ၄၆ နှစ်အရွယ် Farhad Javadi Manesh တို့သည် ဗြိတိန်နိုင်ငံအတွင်း အီရန်၏ အစ္စလာမ်မစ်တော်လှန်ရေးအစောင့်တပ်ဖွဲ့ကို ကူညီပေးခဲ့မှုဖြင့် ပြစ်ဒဏ်ချမှတ်ခံခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o",
-   "published": "2026-12-17T16:47:42Z"
-  },
-  {
-   "id": "a-571fbe56950c81",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Paul Ince charged with assaulting a police officer and motoring offences",
-   "title_my": "အင်္ဂလန်အသင်းခေါင်းဆောင်ဟောင်း Paul Ince ရဲအရာရှိကို တိုက်ခိုက်မှုနှင့် ယာဉ်စည်းကမ်းဖောက်ဖျက်မှုများဖြင့် တရားစွဲဆို",
-   "summary_my": "အသက် ၅၉ နှစ်အရွယ် Paul Ince ကို ဗုဒ္ဓဟူးနေ့အစောပိုင်းက ရဲတပ်ဖွဲ့က ဖမ်းဆီးခဲ့ပြီးနောက် ဖေဖော်ဝါရီ ၁၅ ရက်တွင် တရားရုံးသို့ လာရောက်ရန် အာမခံဖြင့် ပြန်လွှတ်ပေးခဲ့သည်။ ၎င်းကို ရဲအရာရှိအား တိုက်ခိုက်မှု၊ ယာဉ်ရပ်တန့်ရန် ငြင်းဆန်မှုနှင့် အရှိန်နှုန်းကျော်လွန်မောင်းနှင်မှုတို့ဖြင့် စွဲချက်တင်ထားသည်။",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
-   "published": "2026-12-17T16:47:36Z"
-  },
-  {
-   "id": "a-caea8ba69d7c69",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Landslide in Peru’s Andean region kills at least 13",
-   "title_my": "ပီရူးနိုင်ငံ အန်ဒီးစ်ဒေသတွင် မြေပြိုမှုကြောင့် အနည်းဆုံး ၁၃ ဦး သေဆုံး",
-   "summary_my": "El Nino ရာသီဥတုဖြစ်စဉ်ကြောင့် ဖြစ်ပေါ်လာသည့် မိုးသည်းထန်စွာရွာသွန်းမှုက ပီရူးနိုင်ငံတွင် မြေပြိုမှုများကို ဖြစ်ပေါ်စေခဲ့ပြီး လူ ၄ ဦး ပျောက်ဆုံးကာ ၁၉၄ ဦး နေရပ်စွန့်ခွာခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
-   "published": "2026-12-17T16:43:08Z"
-  },
-  {
-   "id": "a-9299ace97d276a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-   "title_my": "Jerusalem Daily: ဂါဇာရှိ နယ်လှည့်ဆေးရုံသို့ ရေကြီးရေလျှံမှုများ ရောက်ရှိ",
-   "summary_my": "မိုးသည်းထန်စွာရွာသွန်းမှုကြောင့် ဂါဇာရှိ နယ်လှည့်ဆေးရုံတစ်ခုတွင် ရေကြီးခဲ့ပြီး လူနာကုတင်များ ရေမြုပ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
-   "published": "2026-12-17T16:42:17Z"
-  },
-  {
-   "id": "a-be369eb2d4e4a1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "First ever climate loss and damage funds handed to five countries",
-   "title_my": "ရာသီဥတုပြောင်းလဲမှုဆိုင်ရာ ဆုံးရှုံးနစ်နာမှု ရန်ပုံငွေများကို နိုင်ငံ 5 နိုင်ငံသို့ ပထမဆုံးအကြိမ်အဖြစ် ပေးအပ်",
-   "summary_my": "ကုလသမဂ္ဂ ရန်ပုံငွေအဖွဲ့က နိုင်ငံပေါင်း 119 နိုင်ငံထဲမှ Armenia၊ Ivory Coast၊ Jamaica၊ Somalia နှင့် Vanuatu တို့ကို ရွေးချယ်ခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
-   "published": "2026-12-17T16:38:34Z"
-  },
-  {
-   "id": "a-76c879caa8eb99",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-   "title_my": "Fitbit Air နှင့် Fitbit Edge နှစ်မျိုးလုံးကို ပထမဆုံးအကြိမ်အဖြစ် လျှော့စျေးဖြင့် ရောင်းချနေ",
-   "summary_my": "နှစ်သစ်တွင် ကျန်းမာရေးတိုးတက်မှုကို စောင့်ကြည့်လိုသူများအတွက် Fitbit Air ကို 89.99 ဒေါ်လာနှင့် Fitbit Edge ကို 149.99 ဒေါ်လာဖြင့် ပထမဆုံးအကြိမ် လျှော့စျေးဖြင့် ရောင်းချနေသည်။ မျက်နှာပြင်မပါသော Air ကို Amazon၊ Best Buy သို့မဟုတ် Google တို့တွင် 10 ဒေါ်လာ လျှော့စျေးဖြင့် ရရှိနိုင်ပါသည်။",
-   "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-   "published": "2026-12-17T16:32:31Z"
-  },
-  {
-   "id": "a-d764cb1952dca0",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-   "title_my": "တရုတ်မော်တော်ယာဉ် ရောင်းချမှုများကို 2042 ခုနှစ်အထိ ပိတ်ပင်ရန် အမေရိကန် လွှတ်တော်အမတ်များ မဲခွဲဆုံးဖြတ်",
-   "summary_my": "တရုတ်ကားများကို အခွန်နှုန်းထား မြင့်မားမှုကြောင့် အမေရိကန်တွင် ထိရောက်စွာ ပိတ်ပင်ထားပြီးဖြစ်သောကြောင့် ယခုလုပ်ဆောင်ချက်မှာ အထိမ်းအမှတ်သဘောသာ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko",
-   "published": "2026-12-17T16:30:26Z"
-  },
-  {
-   "id": "a-4237b9f9b509d7",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Sky High: Why David Ellison’s Dogged Pursuit of Warner Bros. Discovery Will Endure as Hollywood’s Deal of the Decade",
-   "title_my": "မိုးထိမြင့်မားခြင်း- David Ellison ၏ Warner Bros. Discovery ကို ဇွဲထက်သန်စွာ ကြိုးပမ်းရယူမှုသည် ဟောလိဝုဒ်၏ ဆယ်စုနှစ်အတွင်း အကောင်းဆုံး သဘောတူညီချက်အဖြစ် အဘယ်ကြောင့် တည်ရှိနေမည်နည်း",
-   "summary_my": "ကုမ္ပဏီက Warner Bros. Discovery ကို ဝယ်ယူမှု ပြီးစီးခဲ့ပြီးနောက် ပထမဆုံး သုံးလပတ် ဝင်ငွေများကို ထုတ်ပြန်ခဲ့သည့် 11 လပိုင်း 9 ရက်နေ့တွင် Skydance ၏ ပူးတွဲ CEO Ynon Kreiz က \"ဒါဟာ ဖွံ့ဖြိုးတိုးတက်မှု သမိုင်းကြောင်းတစ်ခုပါ\" ဟု Wall Street သို့ ယုံကြည်ချက်ရှိရှိ ပြောကြားခဲ့သည်။ သစ်လွင်စွာ ဖန်တီးလိုက်သည့် ထိုမီဒီယာ ဘီလူးကြီးသည် ခေတ်သစ် M&A ၏ အံ့မခန်း အောင်မြင်မှုတစ်ခု ဖြစ်သည်။",
-   "url": "https://variety.com/2026/biz/news/david-ellison-warner-bros-skydance-variety-dealmakers-2026-1236977411/",
-   "published": "2026-12-17T16:30:00Z"
   }
  ]
 }
