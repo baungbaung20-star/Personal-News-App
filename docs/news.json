@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-18T03:31:50Z",
+ "updated": "2026-12-18T04:01:46Z",
  "articles": [
+  {
+   "id": "a-e947a187dbedac",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cuba strengthens defences as US military pressure mounts",
+   "title_my": "အမေရိကန် စစ်ရေးဖိအားများ မြင့်တက်လာချိန်တွင် ကျူးဘားနိုင်ငံက ခုခံကာကွယ်ရေးကို တိုးမြှင့်",
+   "summary_my": "ကျူးဘားဥပဒေပြုအမတ်များက အမေရိကန်၏ စစ်ရေးဝင်ရောက်စွက်ဖက်မှုကို သတိပေးခဲ့ကြပြီး ဖြစ်နိုင်ချေရှိသော လေကြောင်းတိုက်ခိုက်မှုများအတွက် အစီအစဉ်များကို အသစ်ပြင်ဆင်ခဲ့ကြောင်း ဟာဗားနားက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+   "published": "2026-12-18T03:46:28Z"
+  },
+  {
+   "id": "a-2e193223c3cc52",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weaponized Against Me’",
+   "title_my": "ဘရစ်တနီစပียร์စ်က သူမ၏ ကိုယ်ဝန်ဖျက်ချခဲ့မှုအကြောင်း ရေးသားခဲ့ခြင်းကြောင့် ဂျပ်စတင်တင်ဘာလိတ် ထိခိုက်ခံစားခဲ့ရ",
+   "summary_my": "Apple TV တွင် ထုတ်လွှင့်ပြသနေသော တင်ဘာလိတ် မှတ်တမ်းရုပ်ရှင်စီးရီး တတိယပိုင်းတွင် ဤအကြောင်းအရာများ ပါဝင်သည်။ ဘရစ်တနီစပียร์စ်က သူမ၏ ၂၀၂၃ ခုနှစ် စာအုပ်တွင် ကိုယ်ဝန်ဖျက်ချခဲ့မှုအကြောင်း ရေးသားခဲ့သည်ကို သိရသောအခါ ဂျပ်စတင်တင်ဘာလိတ် အံ့အားသင့်သွားခဲ့သည်။",
+   "url": "https://variety.com/2026/music/news/justin-timberlake-hurt-britney-spears-abortion-memoir-1236976371/",
+   "published": "2026-12-18T03:45:00Z"
+  },
+  {
+   "id": "a-da283c3cb85711",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Romania says it foiled multiple Russian-linked sabotage attempts",
+   "title_my": "ရုရှားနှင့်ချိတ်ဆက်နေသော ဖျက်ဆီးရေးလုပ်ရပ် ကြိုးပမ်းမှုအချို့ကို ဟန့်တားနိုင်ခဲ့ကြောင်း ရိုမေးနီးယား ပြောကြား",
+   "summary_my": "အဓိက NATO လေတပ်စခန်း၊ ဒရုန်းနှင့် ပေါက်ကွဲပစ္စည်း ထုတ်လုပ်သူများ၊ စွမ်းအင်နေရာများ အပါအဝင် ပစ်မှတ်များ ပါဝင်ကြောင်း ကာကွယ်ရေးဝန်ကြီးဌာနက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+   "published": "2026-12-18T03:39:16Z"
+  },
   {
    "id": "a-bca0a46e28a1a2",
    "source": "Variety",
@@ -40,6 +70,16 @@
    "summary_my": "ဤပြစ်ဒဏ်ချမှတ်မှုသည် အမေရိကန်သတင်းခေါင်းစဉ်များတွင် နှစ်ပေါင်းများစွာ လွှမ်းမိုးခဲ့သော တရားဥပဒေရေးရာဇာတ်လမ်းတစ်ပုဒ်ကို အဆုံးသတ်စေမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
    "published": "2026-12-18T03:13:59Z"
+  },
+  {
+   "id": "a-70b91d7aa5f1a9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+   "title_my": "ဇင်ဘာဘဝနိုင်ငံ၏ စိန်လုပ်ငန်း ပုံမှန်မဟုတ်တော့မှုကြောင့် အလုပ်သမားများ လစာမရရှိဘဲ မိသားစုများ အခက်တွေ့နေ",
+   "summary_my": "လစာမရရှိခြင်းနှင့် အလုပ်အကိုင် ဆုံးရှုံးရခြင်းတို့က ဇင်ဘာဘဝနိုင်ငံ၏ စိန်လုပ်ငန်း အကျပ်အတည်းကြောင့် လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ ထိခိုက်မှုကို ပေါ်လွင်စေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss",
+   "published": "2026-12-18T03:11:46Z"
   },
   {
    "id": "a-ac6b60987cf030",
@@ -2960,46 +3000,6 @@
    "summary_my": "ဤအပ်ဒိတ်အသစ်ဖြင့် Spotify သည် ယခင်ကတည်းက ကိုယ်ပိုင်ဂိမ်းစာကြည့်တိုက်များကို တင်ვიနားဆင်ခွင့်ပြုထားသော YouTube Music နှင့် Apple Music တို့၏ နောက်သို့ လိုက်မီလာခဲ့သည်။",
    "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
    "published": "2026-12-17T14:39:21Z"
-  },
-  {
-   "id": "a-e85311ba99b3b0",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "World Darts Championship schedule and results",
-   "title_my": "ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ အချိန်ဇယားနှင့် ရလဒ်များ",
-   "summary_my": "Alexandra Palace တွင် ကျင်းပသည့် 2027 ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ ပြိုင်ပွဲဝင်အစီအစဉ်အပြည့်အစုံနှင့် ရလဒ်များဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o",
-   "published": "2026-12-17T14:36:42Z"
-  },
-  {
-   "id": "a-ad1c3c418fe4c3",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Live Aid promoter Harvey Goldsmith dies aged 80",
-   "title_my": "Live Aid ပွဲစီစဉ်သူ Harvey Goldsmith အသက် 80 အရွယ်တွင် ကွယ်လွန်",
-   "summary_my": "သူသည် ယူကေနိုင်ငံ၏ ထိပ်တန်း ဖျော်ဖြေပွဲ စီစဉ်သူတစ်ဦးဖြစ်ပြီး Rolling Stones နှင့် Led Zeppelin စသည့် အဖွဲ့များနှင့်လည်း လက်တွဲ လုပ်ကိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o",
-   "published": "2026-12-17T14:33:15Z"
-  },
-  {
-   "id": "a-9c40143c4ce33c",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Baloucoune returns in strong Ulster XV for Ospreys",
-   "title_my": "Ospreys နှင့်ပွဲအတွက် Ulster အသင်းတွင် Baloucoune ပြန်လည်ပါဝင်လာ",
-   "summary_my": "အိုင်ယာလန်အသင်းအတွက် နိုဝင်ဘာလက ခြေစွမ်းပြခဲ့သည့် Robert Baloucoune သည် သောကြာနေ့တွင် ယှဉ်ပြိုင်မည့် United Rugby Championship ပွဲစဉ်အတွက် Ulster အသင်း၏ ပွဲထွက်စာရင်းတွင် ပြန်လည်ပါဝင်လာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqy7rrpkdrr8o",
-   "published": "2026-12-17T14:32:22Z"
-  },
-  {
-   "id": "a-47f70c73ae0a3b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Kataib Hezbollah fighters leave central Iraq after order",
-   "title_my": "Kataib Hezbollah တိုက်ခိုက်ရေးသမားများ အမိန့်အရ အီရတ်အလယ်ပိုင်းမှ ထွက်ခွာ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
-   "published": "2026-12-17T14:31:47Z"
   }
  ]
 }
