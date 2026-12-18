@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-18T02:31:33Z",
+ "updated": "2026-12-18T03:03:41Z",
  "articles": [
+  {
+   "id": "a-ac6b60987cf030",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Lizzo Sued by Big Freedia for Allegedly Using Her Music and Voice Without Permission",
+   "title_my": "Lizzo သည် ၎င်း၏ သီချင်းနှင့် အသံကို ခွင့်ပြုချက်မရှိဘဲ အသုံးပြုခဲ့သည်ဟု Big Freedia က တရားစွဲဆို",
+   "summary_my": "Freedia ၏ ၂၀၀၃ ခုနှစ်က သီချင်းတစ်ပုဒ်မှ စာသားများနှင့် အဆိုတော်၏ အသံတို့ကို ခွင့်ပြုချက်မရှိဘဲ အသုံးပြုခဲ့သည်ဟု Lizzo ကို စွပ်စွဲထားသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/lizzo-sued-big-freedia-gin-in-my-system-1235678854/",
+   "published": "2026-12-18T02:43:55Z"
+  },
+  {
+   "id": "a-320adb5a8ffa87",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
+   "title_my": "နူးယောက်မြို့၏ လူငယ်တရားဥပဒေများသည် Jacky Liang ၏ အမှုအပေါ် မည်သို့သက်ရောက်မှုရှိသနည်း",
+   "summary_my": "နူးယောက်မြို့၏ လူငယ်တရားဥပဒေများနှင့် ၎င်းတို့က သံသယရှိသူ ၃ ဦး၏ အမှုများကို မည်သို့ပုံဖော်သည်ဆိုသည်ကို ဤနေရာတွင် သိရှိနိုင်ပါသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
+   "published": "2026-12-18T02:37:58Z"
+  },
+  {
+   "id": "a-576dd8f94429d2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Rescue teams search for survivors after deadly landslide in Peru",
+   "title_my": "ပီရူးနိုင်ငံတွင် မြေပြိုမှုကြောင့် လူသေဆုံးမှုများဖြစ်ပွားပြီးနောက် ကယ်ဆယ်ရေးအဖွဲ့များက အသက်ရှင်ကျန်ရစ်သူများကို ရှာဖွေနေ",
+   "summary_my": "ရွှံ့နှင့် ကျောက်တုံးများ မြေပြိုကျမှုကြောင့် အရေးပေါ် ကယ်ဆယ်ရေးအဖွဲ့များနှင့် စေတနာ့ဝန်ထမ်းများက အပြိုအပျက်များကြားတွင် ရှာဖွေမှုများ ပြုလုပ်နေကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
+   "published": "2026-12-18T02:33:21Z"
+  },
   {
    "id": "a-20635b0e48df28",
    "source": "BBC News",
@@ -2970,36 +3000,6 @@
    "summary_my": "Rangers အသင်း၏ ဒု-ခေါင်းဆောင် Dan Neil သည် အရိုးကျိုးခြင်းအတွက် ခွဲစိတ်ကုသမှုခံယူပြီးနောက် ရှစ်ပတ်ခန့် အနားယူရမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o",
    "published": "2026-12-17T14:20:42Z"
-  },
-  {
-   "id": "a-a09a04fc5e9b42",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
-   "title_my": "မျက်နှာသစ်၊ မူဝါဒဟောင်း - အစ္စရေးတို့ အနောက်ဘက်ကမ်းတွင် အိမ်ရာယူနစ် ၃၀၀၀ ဆောက်လုပ်ရန် ခွင့်ပြု",
-   "summary_my": "ဝန်ကြီးချုပ်သစ် အိုင်เซင်ကော့တ်က အခြေချနေထိုင်သူများ၏ အကြမ်းဖက်မှုများကို ထိန်းချုပ်မည်ဟု ကတိပြုထားသော်လည်း ၎င်း၏အစိုးရက တရားမဝင် အခြေချနေထိုင်ရာနေရာများကို တိုးချဲ့နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
-   "published": "2026-12-17T14:13:23Z"
-  },
-  {
-   "id": "a-5d5df38fbeec67",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-   "title_my": "Microsoft ၏ ပိုမိုမြန်ဆန်ပြီး ပေါ့ပါးသည့် Rust-based Xbox PC app ကို စမ်းသပ်အသုံးပြုခြင်း",
-   "summary_my": "Microsoft ၏ Rust-based Xbox app သည် စမ်းသပ်မှုများအရ စတင်အလုပ်လုပ်သည့်အချိန်ကို ၈၀ ရာခိုင်နှုန်းနီးပါး လျှော့ချပေးနိုင်ကြောင်း တွေ့ရှိရသည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-   "published": "2026-12-17T14:10:45Z"
-  },
-  {
-   "id": "a-7accc93d5140cd",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "title_my": "အလုပ်အကိုင် ၁၀,၀၀၀ ကျော်ကို ကယ်တင်နိုင်မည့် နောက်ဆုံးမိနစ်သဘောတူညီချက်ဖြင့် Poundland ကို ကယ်တင်လိုက်ပြီ",
-   "summary_my": "ယူကေနှင့် အိုင်ယာလန်တွင် ဆိုင်ခွဲပေါင်း ၆၀၀ ခန့်ရှိသော အဆိုပါ လျှော့ဈေးလက်လီအရောင်းဆိုင်အတွက် သီတင်းပတ်ပေါင်းများစွာ မသေချာမရေရာမှုများ ဖြစ်ပေါ်ပြီးနောက် ယခုသဘောတူညီချက် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo",
-   "published": "2026-12-17T14:04:59Z"
   }
  ]
 }
