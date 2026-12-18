@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-18T11:02:19Z",
+ "updated": "2026-12-18T11:34:17Z",
  "articles": [
+  {
+   "id": "a-64b01c38ce2a6c",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Volunteer 'goat checkers' wanted in city park",
+   "title_my": "မြို့ပြပန်းခြံတစ်ခုတွင် 'ဆိတ်စောင့်ကြည့်သူ' စေတနာ့ဝန်ထမ်းများ လိုအပ်နေ",
+   "summary_my": "ပန်းခြံ၏ သဘာဝပတ်ဝန်းကျင်ကို ထိန်းသိမ်းရန် လွှတ်ပေးထားသည့် ဆိတ် 10 ကောင်ကို အဆိုပါ စေတနာ့ဝန်ထမ်းများက စောင့်ကြည့်ရမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cje399959w01o",
+   "published": "2026-12-18T11:27:07Z"
+  },
+  {
+   "id": "a-57184ba27b3150",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Ursid meteor shower to light up the night sky this week",
+   "title_my": "Ursid ဥက္ကာပျံမိုးသည် ယခုသီတင်းပတ်အတွင်း ညကောင်းကင်ယံကို လင်းလက်စေမည်",
+   "summary_my": "Ursid ဥက္ကာပျံမိုးကို မည်သို့၊ မည်သည့်အချိန်နှင့် မည်သည့်နေရာတွင် အကောင်းဆုံး ကြည့်ရှုနိုင်မည်နည်း။",
+   "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro",
+   "published": "2026-12-18T11:23:49Z"
+  },
+  {
+   "id": "a-b6f5202244adf8",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Purdy powers 49ers past Chargers for seventh straight win",
+   "title_my": "Purdy ၏ လက်စွမ်းကြောင့် 49ers အသင်း Chargers ကို အနိုင်ရရှိပြီး 7 ပွဲဆက်တိုက် အနိုင်ရရှိမှု ရရှိ",
+   "summary_my": "Brock Purdy ၏ တိုက်စစ်ဆင်မှု 3 ကြိမ်ကြောင့် San Francisco 49ers အသင်းသည် Los Angeles Chargers အသင်းကို 31-21 ဖြင့် အနိုင်ရရှိခဲ့ပြီး 7 ပွဲဆက်တိုက် အနိုင်ရရှိမှုကို ရယူနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o",
+   "published": "2026-12-18T11:21:04Z"
+  },
+  {
+   "id": "a-dbe23461dc8348",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Photos: Qatar marks National Day with patriotic pride and public events",
+   "title_my": "ဓာတ်ပုံများ- ကာတာနိုင်ငံက အမျိုးသားနေ့ကို မျိုးချစ်စိတ်ဓာတ်နှင့် လူထုအခမ်းအနားများဖြင့် ကျင်းပ",
+   "summary_my": "ကာတာနိုင်ငံ ပေါင်းစည်းရေးနေ့ အထိမ်းအမှတ်အဖြစ် စည်ကားသိုက်မြိုက်သော စစ်ရေးပြပွဲနှင့် ပွဲလမ်းသဘင်များအတွက် လူထောင်ပေါင်းများစွာသည် ဒိုဟာ၏ Corniche သို့ စုဝေးရောက်ရှိခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
+   "published": "2026-12-18T11:19:03Z"
+  },
+  {
+   "id": "a-5c64a9d09eff39",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Kanye West settles lawsuit over house music sample on Donda 2",
+   "title_my": "Donda 2 အယ်လ်ဘမ်ပါ တေးဂီတနမူနာ သုံးစွဲမှုနှင့် ပတ်သက်၍ တရားစွဲဆိုမှုကို Kanye West ကျေအေးလိုက်ပြီ",
+   "summary_my": "ယခုအခါ Ye ဟု သိကြသည့် ရက်ပါသည် 1980 ပြည့်လွန်နှစ်များက ဟောက်စ်တေးဂီတ သီချင်းတစ်ပုဒ်ကို ခွင့်ပြုချက်မရှိဘဲ အသုံးပြုခဲ့သည်ဟု စွပ်စွဲခံခဲ့ရခြင်းဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo",
+   "published": "2026-12-18T11:17:04Z"
+  },
+  {
+   "id": "a-b1dc3069e2ee52",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "1-month-old baby dies from extreme cold in Gaza",
+   "title_my": "ဂါဇာတွင် အသက် 1 လအရွယ် ကလေးငယ်တစ်ဦး ပြင်းထန်သော အေးစက်မှုကြောင့် သေဆုံး",
+   "summary_my": "အထူးကြပ်မတ်ကုသဆောင်တွင် 6 ရက်ကြာ တက်ရောက်ခဲ့ရပြီးနောက် အသက် 33 ရက်အရွယ် Rajaa Abu Hatab သည် ဂါဇာ၌ ပြင်းထန်သော အေးစက်မှုကြောင့် ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+   "published": "2026-12-18T11:14:11Z"
+  },
+  {
+   "id": "a-deb8648d9dbb5f",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Foundation’ Star Cassian Bilton Sets Directorial Debut ‘The Missing Piece,’ Starring Honor Swinton Byrne and Mila Jankovic (EXCLUSIVE)",
+   "title_my": "'Foundation' ဇာတ်လမ်းတွဲ သရုပ်ဆောင် Cassian Bilton က Honor Swinton Byrne နှင့် Mila Jankovic တို့ ပါဝင်သည့် 'The Missing Piece' ဇာတ်ကားဖြင့် ဒါရိုက်တာအဖြစ် ပထမဆုံး စတင်ရိုက်ကူးမည် (သီးသန့်)",
+   "summary_my": "Apple TV ၏ သိပ္ပံပညာပေး ဇာတ်လမ်းတွဲ \"Foundation\" တွင် Brother Dawn အဖြစ် သရုပ်ဆောင်၍ လူသိများသော Cassian Bilton သည် Honor Swinton Byrne နှင့် Mila Jankovic တို့ ပါဝင်ထားသည့် ၎င်း၏ ဒါရိုက်တာအဖြစ် ပထမဆုံး ရိုက်ကူးသော \"The Missing Piece\" ဇာတ်ကားကို မိတ်ဆက်လိုက်သည်။ ထိုဇာတ်ကားကို Bilton ကိုယ်တိုင် ဇာတ်ညွှန်းရေးသား၊ ဒါရိုက်တာလုပ်ကာ ထုတ်လုပ်ထားခြင်းဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/global/cassian-bilton-directorial-debut-the-missing-piece-1236978693/",
+   "published": "2026-12-18T11:03:43Z"
+  },
+  {
+   "id": "a-4c134558d5b26f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Jade's Law to strip killers' parental rights from behind bars",
+   "title_my": "ထောင်ကျနေသော လူသတ်သမားများ၏ မိဘအုပ်ထိန်းခွင့် အခွင့်အရေးကို ရုပ်သိမ်းမည့် Jade's Law ဥပဒေ",
+   "summary_my": "Jade's Law ကို သူမ၏ ခင်ပွန်းဟောင်း Russell Marsh ၏ သတ်ဖြတ်ခြင်းခံခဲ့ရသူ Jade Ward ၏ မိသားစုက တောင်းဆိုလှုပ်ရှားခဲ့ကြခြင်းဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c39w991q1ezxo",
+   "published": "2026-12-18T11:00:29Z"
+  },
   {
    "id": "a-e73b163d7b0316",
    "source": "Variety",
@@ -2920,86 +3000,6 @@
    "summary_my": "Claude သည် အခြားသူတစ်ဦးနှင့် ပြောဆိုဆွေးနွေးမှုကိုလည်း တိုက်ရိုက် ဘာသာပြန်ဆိုပေးနိုင်ပြီ ဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
    "published": "2026-12-17T18:00:08Z"
-  },
-  {
-   "id": "a-ccc6562cd02574",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Gilded Age’ Star Carrie Coon Joins ‘The Corrections’ Series at Netflix",
-   "title_my": "Netflix ၏ The Corrections ဇာတ်လမ်းတွဲတွင် Gilded Age ဇာတ်ကားမှ မင်းသမီး Carrie Coon ပါဝင်မည်",
-   "summary_my": "Jonathan Franzen ၏ ဝတ္ထုကို Netflix က အသစ်ပြန်လည်ရိုက်ကူးသည့် အကန့်အသတ်ရှိ ဇာတ်လမ်းတွဲတွင် Carrie Coon က ပါဝင်သရုပ်ဆောင်မည်ဖြစ်ကြောင်း Variety က ဖော်ပြခဲ့သည်။ Coon သည် Meryl Streep နှင့် Kevin Kline အစရှိသော သရုပ်ဆောင်များနှင့်အတူ ပါဝင်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/gilded-age-carrie-coon-the-corrections-series-netflix-1236977894/",
-   "published": "2026-12-17T18:00:00Z"
-  },
-  {
-   "id": "a-b338d759332a84",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Rockford Files’ Reboot Adds Sean Taylor, Eric Roberts, Dan Lauria, Carmen Salta in Guest Roles (EXCLUSIVE)",
-   "title_my": "Rockford Files ဇာတ်လမ်းတွဲအသစ်တွင် Sean Taylor၊ Eric Roberts၊ Dan Lauria နှင့် Carmen Saltaတို့ ဧည့်သည်သရုပ်ဆောင်များအဖြစ် ပါဝင်မည်",
-   "summary_my": "NBC ၏ Rockford Files ဇာတ်လမ်းတွဲအသစ်တွင် ဧည့်သည်သရုပ်ဆောင် 4 ဦး ပါဝင်လာမည်ဖြစ်ကြောင်း Variety က သီးသန့်ဖော်ပြခဲ့သည်။ Sean Taylor၊ Eric Roberts၊ Dan Lauria နှင့် Carmen Salta တို့သည် အဆိုပါ မျှော်လင့်စောင့်စားနေကြသော ဇာတ်လမ်းတွဲသစ်တွင် ပါဝင်ကြမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/rockford-files-reboot-guest-stars-eric-roberts-dan-lauria-1236977941/",
-   "published": "2026-12-17T18:00:00Z"
-  },
-  {
-   "id": "a-41a7bce92b7ee5",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Bankruptcy Court Approves Sale of Character.ai’s Chatbot Business for Almost $25 Million in Cash",
-   "title_my": "Character.ai ၏ ချတ်ဘော့လုပ်ငန်းကို ငွေသား အမေရိကန်ဒေါ်လာ 25 သန်းနီးပါးဖြင့် ရောင်းချမှုကို ဒေဝါလီခံခုံရုံး အတည်ပြု",
-   "summary_my": "AI ခေတ်၏ ထင်ရှားသည့် ကုမ္ပဏီတစ်ခုဖြစ်ခဲ့ပြီး အရှုပ်တော်ပုံများစွာနှင့် ရင်ဆိုင်ခဲ့ရသည့် Character.ai ၏ ချတ်ဘော့လုပ်ငန်းကို ငွေသား အမေရိကန်ဒေါ်လာ 25 သန်းနီးပါးဖြင့် ရောင်းချမှုကို အမေရိကန် ဒေဝါလီခံခုံရုံး တရားသူကြီးက အတည်ပြုပေးလိုက်သည်။ အမေရိကန် ဒေဝါလီခံခုံရုံး တရားသူကြီး Brendan Shannon က ဗုဒ္ဓဟူးနေ့တွင် အဆိုပါ ရောင်းချမှုကို အတည်ပြုပေးခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://variety.com/2026/digital/news/bankruptcy-court-approves-sale-character-ai-business-1236977949/",
-   "published": "2026-12-17T17:59:39Z"
-  },
-  {
-   "id": "a-1c140b42597064",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
-   "title_my": "Gazelle ၏ Ultimate C380+: ယူရိုဘီးနှင့် Class 3 တို့ ပေါင်းစပ်ထားခြင်း",
-   "summary_my": "ပုံမှန်ခရီးသွားစက်ဘက်တစ်စီးတွင် အားအင်ပိုမိုထည့်သွင်းရန် တန်ဖိုးရှိပါသလော။",
-   "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
-   "published": "2026-12-17T17:57:09Z"
-  },
-  {
-   "id": "a-d5d74993d3ab55",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Ovechkin, in final season, asked NHL to leave him off All-Star ballot",
-   "title_my": "နောက်ဆုံးရာသီတွင် ရှိနေသော Ovechkin က All-Star မဲစာရင်းမှ သူ၏နာမည်ကို ထုတ်ပေးရန် NHL ကို တောင်းဆိုခဲ့ကြောင်း သတင်းရင်းမြစ်များဆို",
-   "summary_my": "Capitals အသင်းခေါင်းဆောင် Alex Ovechkin သည် 2027 All-Star မဲစာရင်းမှ သူ၏နာမည်ကို ထုတ်ပေးရန် NHL ကို တောင်းဆိုခဲ့ကြောင်း သတင်းရင်းမြစ်များက ESPN သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nhl/story/_/id/50809771/sources-alex-ovechkin-asked-left-nhl-all-star-ballot",
-   "published": "2026-12-17T17:54:20Z"
-  },
-  {
-   "id": "a-53d5eaa6060500",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Nuggets' Jokic, Blazers' Morant fined $25K each for late-game scuffle",
-   "title_my": "ပွဲသိမ်းပိုင်း အချင်းများမှုကြောင့် Nuggets အသင်းမှ Jokic နှင့် Blazers အသင်းမှ Morant တို့ကို တစ်ဦးလျှင် 25,000 ဒေါ်လာစီ ဒဏ်ငွေရိုက်",
-   "summary_my": "အင်္ဂါနေ့ညက ပွဲသိမ်းပိုင်းတွင် ဖြစ်ပွားခဲ့သော အချင်းများမှု၌ ပါဝင်ပတ်သက်မှုကြောင့် Nuggets အသင်း၏ စင်တာကစားသမား Nikola Jokic နှင့် Trail Blazers အသင်း၏ ဂတ်စ်ကစားသမား Ja Morant တို့ကို NBA က တစ်ဦးလျှင် 25,000 ဒေါ်လာစီ ဒဏ်ငွေရိုက်ခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50809853/nuggets-nikol-jokic-blazers-ja-morant-fined-25k-each",
-   "published": "2026-12-17T17:54:20Z"
-  },
-  {
-   "id": "a-9caf0deb2f112a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: What's next for Trump after the House overrides his Epstein veto?",
-   "title_my": "ကြည့်ရှုရန်- အောက်လွှတ်တော်က Trump ၏ Epstein ဗီတိုအာဏာကို ပယ်ချပြီးနောက် ၎င်း၏နောက်ဆက်တွဲအခြေအနေများ",
-   "summary_my": "အမေရိကန်အောက်လွှတ်တော်သည် Epstein ဖိုင်များကို ပိုမိုထုတ်ပြန်ရေး ဥပဒေကြမ်းအပေါ် သမ္မတ Donald Trump ၏ ဗီတိုအာဏာကို ပယ်ချရန် 415 မဲဖြင့် 5 မဲဖြင့် မဲခွဲဆုံးဖြတ်ခဲ့သည်။ BBC ၏ မြောက်အမေရိကအယ်ဒီတာ Sarah Smith က ရှင်းပြထားသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo",
-   "published": "2026-12-17T17:48:48Z"
-  },
-  {
-   "id": "a-42546e938eb08a",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Watch Phoebe Bridgers Reimagine ‘Lost Weekend’ Tracks in Ethereal ‘Live at Electric Lady’ Set",
-   "title_my": "တေးသံရှင် Phoebe Bridgers ၏ Live at Electric Lady တေးစီးရီးပါ Lost Weekend သီချင်းအသစ်များကို နားဆင်နိုင်",
-   "summary_my": "Caroline Shaw၊ Christian Lee Hutson နှင့် Brooklyn Youth Chorus တို့နှင့်အတူ ပူးပေါင်းထားပြီး သူမကိုယ်တိုင် တေးသီချင်းများ ဖန်တီးဆိုစပ်သူတစ်ဦးဖြစ်ကာ ဂရမ်မီဆုအတွက် လျာထားခြင်းခံရသော တေးစီးရီးမှ သီချင်း 3 ပုဒ်ကို ပြန်လည်ဆန်းသစ် သီဆိုထားခြင်း ဖြစ်သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-electric-lady-1235678126/",
-   "published": "2026-12-17T17:47:21Z"
   }
  ]
 }
