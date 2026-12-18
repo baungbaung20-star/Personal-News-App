@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-18T20:31:53Z",
+ "updated": "2026-12-18T21:02:30Z",
  "articles": [
+  {
+   "id": "a-89e6da27de6d7e",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "State Department takes systems offline amid cybersecurity investigation",
+   "title_my": "ไซเบอร์สอกสวนမှုများကြားတွင် နိုင်ငံခြားရေးဝန်ကြီးဌာနသည် ၎င်း၏စနစ်များကို အော့ဖ်လိုင်းသို့ ပြောင်းလဲခဲ့",
+   "summary_my": "Windows ၏ အရေးကြီးသော အားနည်းချက်တစ်ခုကို တက်ကြွစွာ အသုံးချနေချိန်တွင် ယခုကဲ့သို့ ပိတ်သိမ်းခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+   "published": "2026-12-18T20:48:59Z"
+  },
+  {
+   "id": "a-d62a01499d2c9a",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "title_my": "Anthropic သည် AI ဖွံ့ဖြိုးတိုးတက်မှုကို နှေးကွေးစေလိုသော်လည်း Wall Street ကမူ အရှိန်မြှင့်ရန် ရင်းနှီးမြှုပ်နှံနေ",
+   "summary_my": "AI ကုမ္ပဏီများ၊ ဘေးကင်းလုံခြုံရေး သုတေသီများနှင့် ဥပဒေပြုဆရာများက ပိုမိုအားကောင်းလာသော AI မော်ဒယ်များ ဖွံ့ဖြိုးတိုးတက်မှုကို ကန့်သတ်ရန် တိုက်တွန်းနေကြသော်လည်း Wall Street က Anthropic အတွက် ဒေါ်လာဘီလီယံနှင့်ချီသော ဝင်ငွေများကို ခန့်မှန်းထားသည်။",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "published": "2026-12-18T20:48:26Z"
+  },
+  {
+   "id": "a-71d3ce61a7b170",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+   "title_my": "ဥရောပဘောလုံးပွဲစဉ် - Frosinone ကို ဂိုးပြတ်အနိုင်ယူပြီးနောက် Lazio အသင်း Serie A ထိပ်ဆုံးနေရာကို ပိုမိုခိုင်မာစေ",
+   "summary_my": "ဦးဆောင်သူ Lazio အသင်းသည် ၆ ဂိုး ၂ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီးနောက် ၁၆ ပွဲဆက်တိုက် ရှုံးပွဲမရှိသေးပေ။ Frosinone ကွင်းတွင် ရရှိခဲ့သော ဤအနိုင်ပွဲကြောင့် ဂျန်နရို ဂက်တူဆို၏ အသင်းသည် ဆောင်းရာသီ အနားယူချိန်မတိုင်မီ ရမှတ် ၄၂ မှတ်ဖြင့် ထိပ်ဆုံးနေရာကို ဆက်လက်ထိန်းထားနိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+   "published": "2026-12-18T20:30:34Z"
+  },
   {
    "id": "a-49192e3bcbb29d",
    "source": "NASA",
@@ -30,6 +60,36 @@
    "summary_my": "Los Angeles တွင် ထင်းရှူးသားဖြင့် လက်မှုပညာဖြင့် ပြုလုပ်ထားပြီး အစိမ်းရောင် ကတ္တီပါသားဖြင့် စီခြယ်ထားသော Bee Keeper Collector's Box ထဲတွင် Vinyl တေးသံသွင်းများ ပါဝင်လာပြီး အချို့မှာ လက်မှတ်ရေးထိုးထားကာ ယခင်က ထုတ်လုပ်ဖူးခြင်းမရှိသော တေးသံသွင်းများ ဖြစ်သည်။",
    "url": "https://www.rollingstone.com/music/music-news/beyonce-empty-wood-boxes-contain-exclusive-vinyl-1235679475/",
    "published": "2026-12-18T20:12:34Z"
+  },
+  {
+   "id": "a-53eb25bd735d19",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How tricky will it be to scrap the House of Lords?",
+   "title_my": "House of Lords ကို ဖျက်သိမ်းရန် မည်မျှခက်ခဲမည်နည်း",
+   "summary_my": "ဗြိတိန်ဝန်ကြီးချုပ် အန်ဒီ ဘန်းဟမ်၏ အံ့သြဖွယ်ကြေညာချက်ကြောင့် နိုင်ငံရေးကိစ္စများနှင့် ပတ်သက်၍ ဘုရင်စနစ်ဘက်မှ ရှားရှားပါးပါး တုံ့ပြန်မှုများ ထွက်ပေါ်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
+   "published": "2026-12-18T20:08:53Z"
+  },
+  {
+   "id": "a-d7f7008ab8ea64",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+   "title_my": "အိုင်ဇန်ကော့ - အစ္စရေးစစ်တပ်များသည် ဂါဇာတွင် ဆက်လက်ရှိနေမည်ဖြစ်ပြီး ဟားမတ်စ်ကို 'ဖြိုခွဲမည်' ဟု ကတိပြု",
+   "summary_my": "အစ္စရေးဝန်ကြီးချုပ် ဂါဒီ အိုင်ဇန်ကော့က အစ္စရေးစစ်တပ်များသည် ဂါဇာတွင် ဆက်လက်ရှိနေမည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+   "published": "2026-12-18T20:06:49Z"
+  },
+  {
+   "id": "a-8a0dc16ff61cb7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+   "title_my": "ငြိမ်းချမ်းရေးထိန်းသိမ်းမှုတပ်ဖွဲ့များ အဆင့်လိုက် ရုပ်သိမ်းရေး ကုလသမဂ္ဂ ဆုံးဖြတ်ချက်ကို လေဘနွန် သတိကြီးစွာဖြင့် ကြိုဆို",
+   "summary_my": "ဤသဘောတူညီချက်သည် လုံခြုံရေးကွက်လပ် ဖြစ်ပေါ်ခြင်းကို ရှောင်ရှားရန် အထောက်အကူဖြစ်စေမည်ဟု ဝန်ကြီးချုပ်က ပြောကြားခဲ့သော်လည်း အစ္စရေးဘက်မှ အပစ်အခတ်ရပ်စဲရေး သဘောတူညီချက် အမြဲတမ်းမရှိခြင်းအတွက် ဝမ်းနည်းကြောင်း ဖော်ပြခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+   "published": "2026-12-18T20:06:01Z"
   },
   {
    "id": "a-d8cc7dae72a35b",
@@ -2940,66 +3000,6 @@
    "summary_my": "NFC ၏ နံပါတ် ၁ နေရာကို ပစ်မှတ်ထားနေသည့် 49ers အသင်းသည် ကြာသပတေးနေ့ညက Chargers အသင်းကို အနိုင်ရရှိခဲ့သည့်ပွဲတွင် လက်ခံကစားသမားများဖြစ်သော Mike Evans (အာခီလစ်ကြော) နှင့် Deebo Samuel တို့ ဒဏ်ရာရရှိကာ ထွက်ခွာသွားခဲ့သည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
    "published": "2026-12-18T06:53:23Z"
-  },
-  {
-   "id": "a-d3531299be6242",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win",
-   "title_my": "Sixers အသင်း အနိုင်ရရှိပြီးနောက် အမ်ဘိဗ်က ၃၀ မှတ်ဖြင့် တောက်ပခဲ့ပြီး \"ကျွန်တော် အသင်းပြောင်းရွှေ့ရတော့မှာ မဟုတ်ပါဘူး\" ဟု ပြောကြား",
-   "summary_my": "Sixers အသင်း၏ ကြယ်ပွင့်ကစားသမား Joel Embiid သည် အသင်းပြောင်းရွှေ့ရဖွယ်ရှိသည်ဟူသော သတင်းများကို ပယ်ချခဲ့ပြီး ကြာသပတေးနေ့က Mavericks အသင်းကို ၁၁၁-၁၀၈ ဖြင့် အနိုင်ရရှိခဲ့သည့်ပွဲတွင် ၃၀ မှတ် ရယူပေးခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
-   "published": "2026-12-18T06:53:23Z"
-  },
-  {
-   "id": "a-d7e8d1ce5697ca",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Nuggets' Adelman feels sting of Gordon trade: 'Going to miss coaching him'",
-   "title_my": "နာဂတ်စ်အသင်းမှ အာเดลမန်သည် ဂေါ်ဒွန် အသင်းပြောင်းရွှေ့သွားခြင်းအတွက် စိတ်မကောင်းဖြစ်နေပြီး \"သူ့ကိုနည်းပြရတာကို လွမ်းနေမှာပါ\" ဟုဆို",
-   "summary_my": "ဒန်ဗာအသင်း ပထမဆုံးနှင့် တစ်ခုတည်းသော NBA ချန်ပီယံဆု ရရှိရန် စွမ်းဆောင်ပေးခဲ့သည့် အာရွန် ဂေါ်ဒွန် ಬುଧဟူးနေ့ညက LA ကလစ်ပါစ်သို့ အသင်းပြောင်းရွှေ့သွားပြီး တစ်ရက်အကြာတွင် နာဂတ်စ်နည်းပြ David Adelman မှာ အနည်းငယ် တုန်လှုပ်နေဆဲဖြစ်သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
-   "published": "2026-12-18T06:53:23Z"
-  },
-  {
-   "id": "a-15be3b6463dd57",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Babcock leads Pitt to 1st NCAA women's volleyball title match",
-   "title_my": "ဘက်ဘ်ကော့ခ်က ပစ်ဘတ်ခ်အသင်းကို ပထမဆုံးအကြိမ်အဖြစ် NCAA အမျိုးသမီး ဗော်လီဘော ချန်ပီယံရှစ် ဗိုလ်လုပွဲသို့ ပို့ဆောင်",
-   "summary_my": "အိုလီဗီယာ ဘက်ဘ်ကော့ခ်သည် ရာသီအကောင်းဆုံး သွင်းဂိုး (ပွိုင့်) ၂၉ မှတ် ရယူပေးခဲ့ကာ ပစ်ဘတ်ခ်အသင်းကို ဝစ်စကွန်ဆင်အသင်းအား ၃-၁ ဖြင့် အနိုင်ယူစေပြီး အသင်းသမိုင်းတွင် ပထမဆုံးအကြိမ်အဖြစ် NCAA ပြိုင်ပွဲ၏ ဗိုလ်လုပွဲသို့ တက်ရောက်နိုင်ရန် ကူညီပေးခဲ့သည်။",
-   "url": "https://www.espn.com/college-sports/story/_/id/50815556/pittsburgh-beats-wisconsin-first-ncaa-volleyball-women-tournament-final",
-   "published": "2026-12-18T06:53:23Z"
-  },
-  {
-   "id": "a-3e790168f278db",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "South Africa v England: first men’s cricket Test, day two – live",
-   "title_my": "တောင်အာဖရိกနှင့် အင်္ဂလန် ပထမဆုံး အမျိုးသား ခရစ်ကတ် တက်စ်ပွဲ ဒုတိယမြောက်နေ့ တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "ဂျိုဟန်နက်စဘတ်မြို့တွင် စတင်ခဲ့သော ပထမနေ့ ပွဲစဉ်များအပြီးတွင် အသင်းနှစ်သင်း၏ အခြေအနေမှာ အကြိတ်အနယ် ရှိနေသည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
-   "published": "2026-12-18T06:45:02Z"
-  },
-  {
-   "id": "a-131a5e9c103697",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Death toll from India coal mine explosion rises to 42",
-   "title_my": "အိန္ဒိယ ကျောက်မီးသွေးတွင်း ပေါက်ကွဲမှုကြောင့် သေဆုံးသူ 42 ဦးအထိ မြင့်တက်လာ",
-   "summary_my": "မိုင်းတွင်းအချို့တွင် ကာဗွန်မိုနောက်ဆိုက် ပမာဏသည် ခွင့်ပြုထားသည့် အဆ 40 ကျော်လွန်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
-   "published": "2026-12-18T06:40:21Z"
-  },
-  {
-   "id": "a-0dcea5662d9a14",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Former Kosovo PM released after supporters violently confront police",
-   "title_my": "ကိုဆိုဗို ဝန်ကြီးချုပ်ဟောင်းသည် ထောက်ခံသူများက ရဲတပ်ဖွဲ့နှင့် အကြမ်းဖက် ထိပ်တိုက်ရင်ဆိုင်မှုများ ဖြစ်ပွားပြီးနောက် ပြန်လည် လွတ်မြောက်လာ",
-   "summary_my": "ကိုဆိုဗို ဝန်ကြီးချုပ်ဟောင်း Ramush Haradinaj သည် အာဏာရပါတီ လွှတ်တော်အမတ်တစ်ဦးကို ပါးရိုက်ခဲ့ပြီးနောက် ပြန်လည် လွတ်မြောက်လာခြင်း ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss",
-   "published": "2026-12-18T06:38:02Z"
   }
  ]
 }
