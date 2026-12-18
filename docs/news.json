@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-18T12:31:56Z",
+ "updated": "2026-12-18T13:05:57Z",
  "articles": [
+  {
+   "id": "a-2d01740fb775e6",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "title_my": "Anthropic က Claude ၏ ဇီဝဗေဒဆိုင်ရာ 'တွေ့ရှိချက်' ထောင်ပေါင်းများစွာကို သိပ္ပံပညာရှင်များ စမ်းသပ်ပေးရန် အလိုရှိနေ",
+   "summary_my": "Anthropic ၏ Claude AI အေးဂျင့်များသည် ဇီဝဗေဒဆိုင်ရာ ဖြစ်နိုင်ခြေရှိသော တွေ့ရှိချက် \"သောင်းပေါင်းများစွာ\" ကို ထုတ်ဖော်နိုင်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။ ယခုအခါ ကုမ္ပဏီသည် Claude ၏ မှန်းဆချက်များကို လက်တွေ့ကမ္ဘာတွင် စမ်းသပ်ရာ၌ ကူညီပေးရန် လူသား သိပ္ပံပညာရှင်များကို လိုအပ်နေပြီး ယင်းသို့ ပြုလုပ်ရန် ထောက်ပံ့ကြေး အမေရိကန်ဒေါ်လာ သန်း 100 အထိ ကမ်းလှမ်းထားသည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "published": "2026-12-18T13:00:03Z"
+  },
+  {
+   "id": "a-e5a3228c525358",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Top 50 USMNT players, ranked by club performance: Which Americans end 2026 in form?",
+   "title_my": "ကလပ်စွမ်းဆောင်ရည်အရ အဆင့်သတ်မှတ်ထားသည့် အကောင်းဆုံး USMNT ကစားသမား 50 ဦး- 2026 ခုနှစ်ကုန်တွင် မည်သည့် အမေရိကန်ကစားသမားများ ခြေစွမ်းပြနေသနည်း။",
+   "summary_my": "2026 ခုနှစ် ကုန်ဆုံးတော့မည်ဖြစ်ရာ အကောင်းဆုံး USMNT ကစားသမား 50 ဦးမှာ မည်သူများနည်း။ ကျွန်ုပ်တို့၏ အဆင့်သတ်မှတ်ချက်တွင် နံပါတ် 1 နေရာရရှိသူက သင့်ကို အံ့အားသင့်စေနိုင်ပါသည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50805080/ranked-top-50-usmnt-players-club-form-2026-performance-index",
+   "published": "2026-12-18T12:55:01Z"
+  },
+  {
+   "id": "a-d11cbb64fb9a16",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Our guide to remaining NFL Week 15 games: Matchup previews, predictions, picks and nuggets",
+   "title_my": "ကျန်ရှိသော NFL သီတင်းပတ် 15 ပွဲစဉ်များအတွက် ကျွန်ုပ်တို့၏ လမ်းညွှန်- ပွဲကြိုသုံးသပ်ချက်များ၊ ခန့်မှန်းချက်များနှင့် ရွေးချယ်မှုများ",
+   "summary_my": "Lions-Vikings၊ Browns-Giants၊ Bears-Bills၊ Cowboys-Rams နှင့် အခြားပွဲစဉ်များအတွက် ပြင်ဆင်ထားပါ။ ဒီသီတင်းပတ်ကုန်တွင် ကစားမည့် ပွဲစဉ် 15 ပွဲအတွက် ရွေးချယ်မှုများ၊ ခန့်မှန်းချက်များနှင့် အခြားအချက်အလက်များကို ဖော်ပြပေးထားပါသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
+   "published": "2026-12-18T12:50:39Z"
+  },
+  {
+   "id": "a-7d2e65c9080ab2",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Is Browns vs. Giants the biggest game at MetLife Stadium in a decade?",
+   "title_my": "Browns နှင့် Giants ပွဲစဉ်သည် တစ်ဆယ်စုနှစ်တစ်ခုအတွင်း MetLife ကွင်း၌ အကြီးမားဆုံး ပွဲစဉ်ဖြစ်လာမည်လား။",
+   "summary_my": "တနင်္ဂနွေနေ့၏ သီတင်းပတ် 15 ပွဲစဉ်သည် New York အတွက် ပလေးအော့ဖ်ပွဲစဉ်ကဲ့သို့ အရေးပါနေသဖြင့် MetLife ကွင်း၌ ကျင်းပခဲ့သည့် အကြီးမားဆုံး ပွဲစဉ်များကို ပြန်လည်ကြည့်ရှုလိုက်ရအောင်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade",
+   "published": "2026-12-18T12:50:39Z"
+  },
+  {
+   "id": "a-1c76b449de5c92",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Bobby Marks' NBA trade preview, version 1.1: Next steps for Denver, LA and every team",
+   "title_my": "Bobby Marks ၏ NBA အပြောင်းအရွှေ့ သုံးသပ်ချက် ဗားရှင်း 1.1- Denver၊ LA နှင့် အသင်းတိုင်းအတွက် နောက်ထပ် ခြေလှမ်းများ",
+   "summary_my": "NBA အပြောင်းအရွှေ့ ရာသီမှ ကြိုဆိုပါသည်။ ယင်းကို ဆင်နွှဲသည့်အနေဖြင့် အသင်း 30 စလုံးအတွက် အဓိက ဦးစားပေးများ၊ ပစ်မှတ်များ၊ ဒရပ်ဖ် ပိုင်ဆိုင်မှုများနှင့် ESPN Trade Lab အဆိုပြုချက်များကို လေ့လာသုံးသပ်ထားပါသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+   "published": "2026-12-18T12:50:13Z"
+  },
+  {
+   "id": "a-3cdb690b954e08",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Trade intel: Execs on Nuggets-Clippers deal, Cavs' options",
+   "title_my": "အပြောင်းအရွှေ့ သတင်းအချက်အလက်- Nuggets-Clippers သဘောတူညီချက်နှင့် Cavs ၏ ရွေးချယ်စရာများအပေါ် အမှုဆောင်များ၏ အမြင်",
+   "summary_my": "Brian Windhorst နှင့် Tim MacMahon တို့သည် Aaron Gordon ၏ အပြောင်းအရွှေ့ နောက်ဆက်တွဲနှင့် နောက်ဆုံးရက်မတိုင်မီ Cleveland ၏ ရွေးချယ်စရာများနှင့် ပတ်သက်၍ လိဂ်တစ်ခုလုံး၏ အမြင်များကို စုံစမ်းလေ့လာထားသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+   "published": "2026-12-18T12:50:13Z"
+  },
+  {
+   "id": "a-9ff9e3510d4147",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Justin Timberlake tells documentary he was abused as a toddler",
+   "title_my": "Justin Timberlake က ၎င်းသည် ကလေးငယ်ဘဝက အနိုင်ကျင့်စော်ကားခံခဲ့ရကြောင်း မှတ်တမ်းရုပ်ရှင်တွင် ပြောကြား",
+   "summary_my": "ပေါ့ပ်စတားနှင့် သရုပ်ဆောင်အကြောင်း ရိုက်ကူးထားသည့် တီဗီစီးရီးတွင် ထိုသို့ အနိုင်ကျင့်စော်ကားခံရမှုသည် ဘက်ပတစ် မူကြိုထိန်းကျောင်းရေးစင်တာတစ်ခု၌ ဖြစ်ပွားခဲ့ခြင်းဖြစ်ကြောင်း ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o",
+   "published": "2026-12-18T12:49:23Z"
+  },
+  {
+   "id": "a-a06d4e8977a610",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "German states back commission to assess possible AfD ban",
+   "title_my": "AfD ပါတီကို ပိတ်ပင်နိုင်ခြေ သုံးသပ်ရန် ကော်မရှင်ဖွဲ့စည်းရေး ဂျာမနီပြည်နယ်များ ထောက်ခံ",
+   "summary_my": "ဂျာမနီနိုင်ငံ၏ ပြည်နယ် 16 ခုအနက် 12 ခုသည် ဖွဲ့စည်းပုံအခြေခံဥပဒေအရ AfD ပါတီကို ပိတ်ပင်ရန် ဖြစ်နိုင်ခြေ ရှိမရှိ စိစစ်စစ်ဆေးသည့် အရေးယူဆောင်ရွက်မှုကို ထောက်ခံခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+   "published": "2026-12-18T12:44:35Z"
+  },
+  {
+   "id": "a-f9c4c0ada6b7b0",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "State of the AL Central: Is Cleveland still the class of a close division?",
+   "title_my": "AL Central ၏ အခြေအနေ- ပြိုင်ဆိုင်မှုပြင်းထန်သော အုပ်စုတွင် ကလိဗ်လန်းသည် ထိပ်တန်းအဖြစ် ရှိနေဆဲလား။",
+   "summary_my": "အသင်း 5 သင်းစလုံး အနိုင်ရရန် ကြိုးပမ်းနေသည့် အုပ်စုတစ်စုအကြောင်းကို ကျွန်ုပ်တို့ လေ့လာထားပြီး ယင်းသည် အမြဲတမ်း ဤသို့ မဟုတ်ခဲ့ပါ။",
+   "url": "https://www.espn.com/mlb/story/_/id/50809736/al-central-guardians-tigers-royals-twins-white-sox",
+   "published": "2026-12-18T12:41:50Z"
+  },
+  {
+   "id": "a-8ac33e07d09937",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "MLB lockout updates: Latest on where CBA negotiations stand",
+   "title_my": "MLB လော့ခ်ဒေါင်း နောက်ဆုံးရသတင်းများ- CBA ညှိနှိုင်းမှုများ အခြေအနေ",
+   "summary_my": "နှစ်ဖက်စလုံး ဆွေးနွေးနေကြပြီလား။ ၎င်းတို့ မည်သည့်အချိန်တွင် ထပ်မံတွေ့ဆုံကြမည်နည်း။ ဘေ့စ်ဘော လုပ်အားခ အငြင်းပွားမှုအတောအတွင်း သင်သိထားသင့်သည့် အချက်များမှာ အောက်ပါအတိုင်း ဖြစ်သည်။",
+   "url": "https://www.espn.com/mlb/story/_/id/50800395/mlb-lockout-updates-cba-negotiations-stand",
+   "published": "2026-12-18T12:41:50Z"
+  },
+  {
+   "id": "a-f1bb10df135b69",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘You Can See Everything’s’ Elizabeth Holmes Files Motion to Vacate Conviction: ‘I Believe to This Day Our Inventions Worked’",
+   "title_my": "'You Can See Everything' ရုပ်သံမှတ်တမ်းတင်ဇာတ်လမ်းမှ Elizabeth Holmes ၏ ပြစ်ဒဏ်ကို ပယ်ဖျက်ပေးရန် လျှောက်ထား- 'ကျွန်မတို့ရဲ့ တီထွင်မှုတွေ အလုပ်လုပ်ခဲ့တယ်လို့ ဒီနေ့အထိ ယုံကြည်တယ်'",
+   "summary_my": "\"You Can See Everything\" ရုပ်သံမှတ်တမ်းတင်ဇာတ်လမ်း၏ ပင်တိုင်သရုပ်ဆောင် Elizabeth Holmes သည် ၎င်း၏ လိမ်လည်မှု ပြစ်ဒဏ်ကို ပယ်ဖျက်ပေးရန် လျှောက်ထားခဲ့သည်။ သူမ၏ ဇီဝနည်းပညာကုမ္ပဏီ Theranos သည် လိမ်လည်မှုအဖြစ် ပေါ်ပေါက်ခဲ့ပြီးနောက် 2022 ခုနှစ်တွင် Holmes သည် လိမ်လည်မှု 8 မှုဖြင့် ပြစ်ဒဏ်ချမှတ်ခံခဲ့ရသည်။",
+   "url": "https://variety.com/2026/politics/global/elizabeth-holmes-files-motion-vacate-conviction-1236978720/",
+   "published": "2026-12-18T12:39:54Z"
+  },
+  {
+   "id": "a-5c279173a7a102",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Eight people die as floods hit Tanzanian capital",
+   "title_my": "တန်ဇန်းနီးယား မြို့တော်တွင် ရေကြီးမှုကြောင့် လူ 8 ဦး သေဆုံး",
+   "summary_my": "မိုးလေဝသ အေဂျင်စီများက ရှေ့လာမည့်ရက်များတွင် နိုင်ငံအတွင်း မိုးထပ်မံရွာသွန်းနိုင်ကြောင်း သတိပေးထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo",
+   "published": "2026-12-18T12:34:50Z"
+  },
+  {
+   "id": "a-06b33772171a59",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
+   "title_my": "မန်ယူကို တန်းဆင်းအန္တရာယ်မှ ကယ်တင်ရန် ဇန်နဝါရီတွင် အပြည့်အဝ ဖြည့်ဆည်းပေးနိုင်မည့်သူကို ပိုချက်တီနို ရှာဖွေနေ",
+   "summary_my": "တနင်္ဂနွေနေ့တွင် အာဆင်နယ်ထံ သွားရောက်ယှဉ်ပြိုင်ရမည်ဖြစ်ရာ မန်ယူအသင်းသည် ဇယားအောက်ဆုံးသို့ ရောက်ရှိသွားနိုင်သည့် လက်တွေ့ကျသော အခြေအနေနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
+   "published": "2026-12-18T12:31:23Z"
+  },
+  {
+   "id": "a-d6bd0d573357fd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+   "title_my": "ပူတင်က စစ်ပွဲကို ကာကွယ်ပြောဆိုခဲ့ပြီး ရက်ပိုင်းအကြာတွင် ယူကရိန်းက ၎င်း၏ တန်ဖိုးထားသော ခရိုင်းမီးယား တံတားကို တိုက်ခိုက်",
+   "summary_my": "ထိုအတောအတွင်း ရုရှားတပ်ဖွဲ့များသည် နယ်မြေသိမ်းပိုက်နိုင်ခြင်း မရှိဘဲ ရှေ့တန်းစခန်းများကို ဆုံးရှုံးနေရပုံရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+   "published": "2026-12-18T12:30:46Z"
+  },
+  {
+   "id": "a-126059f652b9d5",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Players will be happy to join Man City - Maresca",
+   "title_my": "ကစားသမားများသည် မန်စီးတီးသို့ ပူးပေါင်းရန် ဝမ်းမြောက်ကြလိမ့်မည် - မာရက်စကာ",
+   "summary_my": "မန်ချက်စတာစီးတီးသည် ဇန်နဝါရီတွင် ကစားသမားသစ် ခေါ်ယူရန် အစီအစဉ်မရှိသော်လည်း စည်းမျဉ်းချိုးဖောက်မှုကြောင့် အရေးယူခံရနိုင်ခြေ ရှိသော်လည်း ကစားသမားများသည် ပူးပေါင်းရန် \"အလွန်ဝမ်းမြောက်\" ကြလိမ့်မည်ဟု နည်းပြ အင်းဇို မာရက်စကာက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo",
+   "published": "2026-12-18T12:29:26Z"
+  },
   {
    "id": "a-e2ef6912a0fd33",
    "source": "BBC News",
@@ -150,6 +300,16 @@
    "summary_my": "United နှင့် Delta အပါအဝင် လေကြောင်းလိုင်းများသည် အနာဂတ်တွင် တည်ငြိမ်သော အမြတ်အစွန်းရရှိရန်အတွက် ပရီမီယံခရီးသွားဝန်ဆောင်မှုသည် အဓိကသော့ချက်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
    "published": "2026-12-18T12:00:01Z"
+  },
+  {
+   "id": "a-110e45f446f7c9",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "In 2026, we asked what TVs were really doing with our data",
+   "title_my": "2026 ခုနှစ်တွင် တီဗီများက ကျွန်ုပ်တို့၏ အချက်အလက်များကို အမှန်တကယ် မည်သို့အသုံးပြုနေသနည်းဟု ကျွန်ုပ်တို့ မေးခွန်းထုတ်ခဲ့ကြ",
+   "summary_my": "လွန်ခဲ့သည့် လအနည်းငယ်အတွင်း တီဗီ သီးသန့်လုံခြုံရေးနှင့် ပတ်သက်၍ ဆယ်စုနှစ်တစ်ခုအတွင်း အကြီးမားဆုံး ဆွေးနွေးမှုများ ရှိခဲ့သည်။ ယင်းသည် 2017 ခုနှစ်တွင် Vizio က တီဗီကြည့်ရှုမှုကို စကြည့်နေသည်ဆိုသည့် စွပ်စွဲချက်များကို အပြေအလည်ဖြေရှင်းခဲ့ပြီးနောက်ပိုင်း အကြီးမားဆုံး ဆွေးနွေးမှု ဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+   "published": "2026-12-18T12:00:00Z"
   },
   {
    "id": "a-d64e10c4dac977",
@@ -2840,166 +3000,6 @@
    "summary_my": "စက်မှုဆိုင်ရာ ဟတ်ဝဲပစ္စည်းများတွင် အရင်းအနှီးမြှုပ်နှံမှုများသည် အထက်မှအောက်သို့ ချဉ်းကပ်လေ့ရှိသည်။ ယခုအခါ အရည် သို့မဟုတ် ဓာတ်ငွေ့သယ်ယူသည့် ပိုက်လိုင်းများကဲ့သို့သော လက်တွေ့လုပ်ဆောင်ရမည့် လုပ်ငန်းစဉ်များတွင် အခွင့်အလမ်းသစ်များ ပေါ်ထွက်လာနေသည်။",
    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
    "published": "2026-12-17T19:30:32Z"
-  },
-  {
-   "id": "a-4bfaa27c2a52f5",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Variety Announces Additional Programming for 2027 Entertainment Summit at CES",
-   "title_my": "CES ပွဲတော်၏ 2027 အဖျော်ဖြေရေးထိပ်သီးဆွေးနွေးပွဲအတွက် အစီအစဉ်အသစ်များကို Variety ကြေညာ",
-   "summary_my": "လာမည့် Jan 7 ရက်နေ့တွင် Las Vegas ရှိ Aria တွင် ကျင်းပမည့် CES အဖျော်ဖြေရေးထိပ်သီးဆွေးနွေးပွဲအတွက် အစီအစဉ်အသစ်များကို Variety က ကြေညာခဲ့သည်။ ဟာသပညာရှင်နှင့် သရုပ်ဆောင် Jim Gaffigan က အဓိကပါဝင်ဆွေးနွေးမည် ဖြစ်သည်။",
-   "url": "https://variety.com/2026/biz/news/additional-programming-2027-entertainment-summit-at-ces-2-1236978165/",
-   "published": "2026-12-17T19:30:00Z"
-  },
-  {
-   "id": "a-e223a2c59c34ad",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Lutnick faces calls to quit as he rejects blame for Nvidia chips going to China in fiery hearing",
-   "title_my": "Nvidia ချစ်ပ်များ တရုတ်နိုင်ငံသို့ ရောက်ရှိမှုအပေါ် တာဝန်မကင်းကြောင်း ငြင်းဆိုခဲ့သည့် Lutnick မှာ ရာထူးမှနုတ်ထွက်ရန် တောင်းဆိုမှုများနှင့် ရင်ဆိုင်နေရ",
-   "summary_my": "ကော်မတီ၏ ကြားနာပွဲအတွင်း Lutnick မှာ စိတ်လှုပ်ရှားနေပုံပေါ်ပြီး ဆီးနိတ်အမတ်များအနေဖြင့် အတုအယောင်သတင်းများကို ကိုးကားပြောဆိုနေကြောင်း စွပ်စွဲခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-   "published": "2026-12-17T19:29:17Z"
-  },
-  {
-   "id": "a-c4665724ec048b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
-   "title_my": "ဗြိတိန်မြင်းစီးအားကစားသမားများ Brisbane 2032 ဆုံးဖြတ်ချက်ကြောင့် အံ့အားသင့်ခဲ့ရ",
-   "summary_my": "ဗြိတိန်မြင်းစီးအားကစားသမားများက Brisbane 2032 အိုလံပစ်ပြိုင်ပွဲတွင် အလိုအလျောက် နေရာဝင်ခွင့် မရရှိတော့သည့်အတွက် စိုးရိမ်ပူပန်နေကြကြောင်း BBC Sport သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno",
-   "published": "2026-12-17T19:25:59Z"
-  },
-  {
-   "id": "a-5c07ec19c37a25",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Two men charged as Spurs' Udogie allegedly threatened with gun",
-   "title_my": "Spurs အသင်းမှ Udogie ကို သေနတ်ဖြင့် ခြိမ်းခြောက်ခဲ့သည်ဟု စွပ်စွဲခံရပြီးနောက် အမျိုးသား ၂ ဦး အရေးယူခံရ",
-   "summary_my": "Tottenham နောက်ခံလူ Destiny Udogie အတုအယောင်သေနတ်ဖြင့် ခြိမ်းခြောက်ခံရပြီးနောက် ရဲတပ်ဖွဲ့၏ အရေးယူမှုကို ခံရသည့် အမျိုးသားနှစ်ဦးတွင် ဘောလုံးပွဲကိုယ်စားလှယ်တစ်ဦးလည်း ပါဝင်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo",
-   "published": "2026-12-17T19:24:16Z"
-  },
-  {
-   "id": "a-cac19b11040807",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli settlers attempt to burn down mosque in occupied West Bank",
-   "title_my": "သိမ်းပိုက်ခံ დასავლەتကမ်းဒေသတွင် ഇស្រាអែល နယ်ချဲ့သမားများက ဗလီတစ်ခုကို မီးရှို့ရန် ကြိုးပမ်း",
-   "summary_my": "အစ္စရေးနယ်ချဲ့သမားများသည် Tulkarem ပြည်နယ်ရှိ Kour ရွာရှိ ဗလီတစ်လုံးကို ဝင်ရောက်တိုက်ခိုက်ခဲ့ပြီး အနီးရှိ ထရပ်ကားတစ်စီးကို မီးရှို့ဖျက်ဆီးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
-   "published": "2026-12-17T19:22:09Z"
-  },
-  {
-   "id": "a-9c2d17937a1b82",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "This ‘Narnia’ Jewelry Collection Turns the Film’s Famed Wardrobe Portal Into a Wearable Heirloom",
-   "title_my": "နာမည်ကျော် Narnia ရုပ်ရှင်ဇာတ်ဝင်ဝတ်စုံ တံခါးပေါက်ကို အဖိုးတန်လက်ဝတ်ရတနာအဖြစ် ဖန်တီး",
-   "summary_my": "Greta Gerwig ၏ Narnia ရုပ်ရှင်ကို အခြေခံထားသော ပထမဆုံး လက်ဝတ်ရတနာဒီဇိုင်း ထွက်ပေါ်လာပြီဖြစ်သည်။ Brooklyn အခြေစိုက် Catbird လက်ဝတ်ရတနာအမှတ်တံဆိပ်သည် Netflix နှင့် ပူးပေါင်းကာ Narnia ဇာတ်လမ်းအပေါ် အခြေခံထားသည့် စုစည်းမှုကို ထုတ်လုပ်လိုက်ခြင်း ဖြစ်သည်။",
-   "url": "https://variety.com/2026/shopping/news/narnia-catbird-jewelry-collection-shop-online-1236978195/",
-   "published": "2026-12-17T19:20:36Z"
-  },
-  {
-   "id": "a-edd733c077dc43",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Jimmy Kimmel’s New Deal Won’t Keep Late Night From Facing Twilight Years",
-   "title_my": "Jimmy Kimmel ၏ စာချုပ်အသစ်က ညပိုင်းအစီအစဉ်များကို ခေတ်ဆိုးမှ ကယ်တင်နိုင်မည်မဟုတ်",
-   "summary_my": "ABC တွင် ညပိုင်းအစီအစဉ်များကို ဆက်လက်လုပ်ကိုင်ရန် Jimmy Kimmel ပြန်လည်ရောက်ရှိလာခြင်းမှာ လူများထင်သလောက် လွယ်ကူရိုးရှင်းသော ကိစ္စမဟုတ်ပေ။ 2027-2028 ရာသီကုန်အထိ Jimmy Kimmel Live အစီအစဉ်ကို ဆက်လက်လုပ်ဆောင်နိုင်ရန်အတွက် အစီအစဉ်၏ ဘတ်ဂျက်နှင့် သူ၏လစာကို လျှော့ချရန် အစီအစဉ်တင်ပြသူက သဘောတူခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/jimmy-kimmel-late-night-deal-twilight-years-1236978071/",
-   "published": "2026-12-17T19:20:12Z"
-  },
-  {
-   "id": "a-d2aa08076f3d82",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "LG announces \"AI sidekick\" software for its 2027 monitors",
-   "title_my": "LG က 2027 မော်နီတာများအတွက် AI sidekick ဆော့ဖ်ဝဲကို ကြေညာ",
-   "summary_my": "AIbyME စနစ်ဖြင့် မော်နီတာအသစ်များသည် ချတ်ဘော့အတွက် သီးသန့်နေရာတစ်ခု ရရှိနိုင်မည်ဖြစ်သည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-   "published": "2026-12-17T19:18:22Z"
-  },
-  {
-   "id": "a-c067a0b3906f5c",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
-   "title_my": "အီရတ်စစ်ပွဲတွင် ဗြိတိန်၏ပါဝင်မှုကို ထောက်ခံကြောင်း Tony Blair ထံသို့ Keith Richards ပေးပို့ခဲ့သော လျှို့ဝှက်ချက်ဖြုတ်ထားသည့် စာကို ကြည့်ရှုပါ",
-   "summary_my": "တိုကျိုမြို့တွင် ကျင်းပသည့် ဖျော်ဖြေပွဲပြီးနောက် နာရီပိုင်းအကြာတွင် Rolling Stones ဂစ်တာသမားက 2003 ခုနှစ်က ဗြိတိန်ဝန်ကြီးချုပ်ဟောင်းထံသို့ စာရေးသားပေးပို့ခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/keith-richards-letter-tony-blair-uk-role-iraq-war-1235678318/",
-   "published": "2026-12-17T19:18:18Z"
-  },
-  {
-   "id": "a-f00687d0dd1e79",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US House votes to approve Chinese car ban, sends to Trump",
-   "title_my": "တရုတ်နိုင်ငံလုပ် ကားများကို တားမြစ်ရန် အမေရိကန်အောက်လွှတ်တော် မဲခွဲဆုံးဖြတ်ပြီး Trump ထံ ပေးပို့",
-   "summary_my": "အဆိုပါ ဥပဒေကြမ်းအရ အမေရိကန်နိုင်ငံသည် အမျိုးသားလုံခြုံရေးအကြောင်းပြချက်ဖြင့် တရုတ်ကားများ တားမြစ်မှုကို အကန့်အသတ်မရှိ သက်တမ်းတိုးခွင့်ပြုထားသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
-   "published": "2026-12-17T19:16:08Z"
-  },
-  {
-   "id": "a-3a71274c8b858f",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The latest MacBook Air is now as cheap as it was on Black Friday",
-   "title_my": "နောက်ဆုံးထွက် MacBook Air သည် Black Friday ကဲ့သို့ပင် ဈေးပေါလာပြီ",
-   "summary_my": "Apple ၏ MacBook Neo ကို USD 629 ဖြင့် ဝယ်ယူနိုင်သော်လည်း ဓာတ်ပုံ သို့မဟုတ် ဗီဒီယို တည်းဖြတ်ခြင်းအတွက် ပါဝါပိုမိုလိုအပ်ပါက MacBook Air တွင် ရင်းနှီးမြှုပ်နှံရန် အကောင်းဆုံးအချိန်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-   "published": "2026-12-17T19:15:00Z"
-  },
-  {
-   "id": "a-1f059d70127c3b",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Being Heumann’ Casting Directors Bernard Telsey and Adam Caldwell on Building an Authentic Ensemble of Disabled Actors",
-   "title_my": "မသန်စွမ်းသရုပ်ဆောင်များကို စုစည်းရာတွင် ပါဝင်သည့် Casting Director များဖြစ်ကြသော Bernard Telsey နှင့် Adam Caldwell တို့အကြောင်း",
-   "summary_my": "Siân Heder က သူမ၏ နောက်ဆုံးရိုက်ကူးမည့် ပရောဂျက်အတွက် ချဉ်းကပ်လာသောအခါ ၎င်းတို့သည် ချက်ချင်းပင် လက်ခံခဲ့ကြသည်။ မသန်စွမ်းအခွင့်အရေး တက်ကြွလှုပ်ရှားသူ Judy Heumann ၏ ဖြစ်ရပ်မှန်ကို အခြေခံထားသည့် အဆိုပါဇာတ်ကားသည် ၁၉၇၇ ခုနှစ် ဆန်ဖရန်စစ္စကိုမြို့တွင် ဖြစ်ပွားခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://variety.com/2026/artisans/awards/being-heumann-casting-disabled-actors-2-1236977881/",
-   "published": "2026-12-17T19:15:00Z"
-  },
-  {
-   "id": "a-f36032b97bd701",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
-   "title_my": "ဟောလီးဝုဒ်၏ မျှော်လင့်စောင့်စားနေကြသော ရုံတင်ပြသသည့် ရက်သတ္တပတ်တွင် Disney နှင့် Warner Bros. တို့ ပြိုင်ဆိုင်",
-   "summary_my": "Disney နှင့် Marvel မှ “Avengers: Doomsday” နှင့် Warner Bros. မှ “Dune: Part Three” တို့သည် သောကြာနေ့တွင် ရုံတင်ပြသမည်ဖြစ်သည်။",
-   "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
-   "published": "2026-12-17T19:03:51Z"
-  },
-  {
-   "id": "a-b097f8584ac878",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Google Finance lands on iPhone with a dedicated iOS app",
-   "title_my": "Google Finance ကို iPhone အတွက် သီးသန့် iOS app တစ်ခုအဖြစ် ထုတ်လုပ်လိုက်ပြီ",
-   "summary_my": "ဤ app သည် အသုံးပြုသူများအား ရင်းနှီးမြှုပ်နှံမှုများကို ခြေရာခံခြင်း၊ ပိုင်ဆိုင်မှုအစုအဝေးများကို ဖန်တီးခြင်းနှင့် ဘဏ္ဍာရေးဆိုင်ရာ မေးခွန်းများ မေးမြန်းခြင်းတို့ ပြုလုပ်နိုင်စေသည်။",
-   "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-   "published": "2026-12-17T19:01:29Z"
-  },
-  {
-   "id": "a-41711ec161754f",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Michael Durrell, ‘Beverly Hills, 90210’ and ‘Matlock’ Actor, Dies at 87",
-   "title_my": "Beverly Hills, 90210 နှင့် Matlock ဇာတ်ကားများတွင် ပါဝင်ခဲ့သည့် သရုပ်ဆောင် Michael Durrell အသက် 87 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "Beverly Hills, 90210 နှင့် Matlock အစရှိသည့် ရုပ်ရှင်နှင့် ရုပ်သံဇာတ်လမ်းတွဲများစွာတွင် ပါဝင်ခဲ့သူ Michael Durrell သည် Cedars-Sinai ဆေးရုံတွင် အဆုတ်ရောင်ရောဂါဖြင့် ကွယ်လွန်သွားခဲ့ကြောင်း မိသားစု ပြောရေးဆိုခွင့်ရှိသူက TMZ သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/obituaries-people-news/michael-durrell-dead-beverly-hills-90210-matlock-1236978143/",
-   "published": "2026-12-17T18:57:33Z"
-  },
-  {
-   "id": "a-54f460a251cfad",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "How the ECB plans to protect county cricket",
-   "title_my": "ကောင်တီ ခရစ်ကက်ကို ကာကွယ်ရန် ECB က မည်သို့ စီစဉ်ထားသနည်း",
-   "summary_my": "ECB သည် ကောင်တီခရစ်ကက်၏ ရေရှည်ကျန်းမာရေးကို ကာကွယ်ရန် ရည်ရွယ်သည့် ငွေကြေးဆိုင်ရာ မူဘောင်အသစ်တစ်ခုကို မိတ်ဆက်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o",
-   "published": "2026-12-17T18:56:35Z"
   }
  ]
 }
