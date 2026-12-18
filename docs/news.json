@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-18T04:31:34Z",
+ "updated": "2026-12-18T05:02:16Z",
  "articles": [
+  {
+   "id": "a-d9ccac72d2d0c2",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "49ers ride hot start to a win over Chargers, inch closer to NFC No. 1 seed",
+   "title_my": "49ers အသင်းသည် Chargers အသင်းကို အနိုင်ယူပြီး NFC နံပါတ် ၁ နေရာသို့ တစ်လှမ်းချင်း ချဉ်းကပ်လာ",
+   "summary_my": "ကြာသပတေးနေ့က Chargers အသင်းနှင့်ပွဲတွင် San Francisco အသင်းသည် ၎င်းတို့၏ တိုက်စစ်ပိုင်းကို ဆက်လက်ထိန်းသိမ်းနိုင်ခဲ့ပြီး သွင်းဂိုးများဆက်တိုက်ရယူကာ သီတင်းပတ်ဆက်တိုက် ၇ ကြိမ်မြောက် အနိုင်ပွဲကို ရယူခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf",
+   "published": "2026-12-18T04:46:08Z"
+  },
+  {
+   "id": "a-c68ffe624b3c9a",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "CFB Player Rank: The top 50 players in the 2026-27 playoff",
+   "title_my": "ကောလိပ်ဘောလုံးပွဲ ကစားသမား အဆင့်သတ်မှတ်ချက် - 2026-27 ရသေ့ပွဲစဉ်များအတွက် ထိပ်တန်းကစားသမား ၅၀",
+   "summary_my": "Heisman Trophy ဆုရှင် Jeremiah Smith မပါဝင်တော့သော်လည်း ပွဲစဉ်များတွင် စတားကစားသမားများ မပါဝင်ဟု မဆိုလိုပါ။ ESPN ၏ ကျွမ်းကျင်သူများအဖွဲ့က အကောင်းဆုံးကစားသမားများကို ရွေးချယ်ပေးထားသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50746106/2026-college-football-playoff-top-50-player-rank",
+   "published": "2026-12-18T04:42:04Z"
+  },
+  {
+   "id": "a-f1286ecf920eaa",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "'Only Malachi Toney': Inside Miami's star receiver's startlingly quick recovery",
+   "title_my": "'Malachi Toney တစ်ဦးတည်းသာ' - Miami ၏ စတားလူငယ်ကစားသမား အံ့သြဖွယ်ကောင်းလောက်အောင် လျင်မြန်စွာ ပြန်လည်သက်သာလာမှုအကြောင်း",
+   "summary_my": "Toney သည် ခြေကျင်းဝတ် ဒဏ်ရာရရှိခဲ့စဉ်က ဆရာဝန်များက ပြန်လည်ကောင်းမွန်လာရန် တစ်လကျော် ကြာမြင့်မည်ဟု ခန့်မှန်းခဲ့ကြသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50798923/malachi-toney-miami-cfp",
+   "published": "2026-12-18T04:42:04Z"
+  },
+  {
+   "id": "a-615a880d988e8c",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Michigan's Dickert backs revised bill, hopes he's last coach to bolt in-season",
+   "title_my": "Michigan မှ Dickert သည် ပြင်ဆင်ထားသည့် ဥပဒေကြမ်းကို ထောက်ခံပြီး ရာသီအတွင်း အသင်းပြောင်းရွှေ့သည့် နောက်ဆုံးနည်းပြ ဖြစ်လာမည်ဟု မျှော်လင့်",
+   "summary_my": "Jake Dickert က နည်းပြများ၏ စာချုပ်ဖျက်သိမ်းကြေးအပေါ် ကန့်သတ်ချက်အသစ်များ ချမှတ်ပေးမည့် ပြင်ဆင်ထားသော ကောလိပ် အားကစားဥပဒေကြမ်းကို ထောက်ခံအားပေးနေကြောင်း ပြောကြားခဲ့ပြီး ၎င်းသည် ရာသီအတွင်း ထွက်ခွာသည့် နောက်ဆုံး ကောလိပ်ဘောလုံးနည်းပြ ဖြစ်လာမည်ဟု မျှော်လင့်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50813136/michigan-jake-dickert-hopes-last-coach-bolt-season",
+   "published": "2026-12-18T04:41:44Z"
+  },
+  {
+   "id": "a-8f60e581b2b7ba",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Louisville sweeps PSU, will face Pittsburgh in NCAA women's volleyball championship match",
+   "title_my": "PSU အသင်းကို အနိုင်ယူခဲ့သည့် Louisville အသင်းသည် NCAA အမျိုးသမီး ဗော်လီဘော ချန်ပီယံရှစ် ဗိုလ်လုပွဲတွင် Pittsburgh အသင်းနှင့် ရင်ဆိုင်ရမည်",
+   "summary_my": "စန်အန်တိုနီယိုရှိ Alamodome တွင် ကျင်းပသည့် NCAA အမျိုးသမီး ဗော်လီဘောပြိုင်ပွဲ ဆီမီးဖိုင်နယ် ကြာသပတေးနေ့ပွဲစဉ်တွင် Chloe Chicoine က ၁၆ မှတ်နှင့် 10 digs ဖြင့် ဦးဆောင်ကာ Louisville အသင်းက Penn State အသင်းကို အနိုင်ယူခဲ့သည်။",
+   "url": "https://www.espn.com/college-sports/story/_/id/50814336/louisville-sweeps-penn-state-reaches-3rd-ncaa-women-volleyball-final",
+   "published": "2026-12-18T04:41:44Z"
+  },
+  {
+   "id": "a-9fcbb957ba83cc",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "ASU skipped safety procedures in hockey player Mayich's collapse, review says",
+   "title_my": "ဟော်ကီကစားသမား Mayich လဲကျသွားမှုတွင် ASU အသင်းသည် လုံခြုံရေး လုပ်ထုံးလုပ်နည်းများကို လိုက်နာရန် ပျက်ကွက်ခဲ့ကြောင်း သုံးသပ်ချက်တွင် ဖော်ပြ",
+   "summary_my": "လွတ်လပ်သော စစ်ဆေးသုံးသပ်ချက်တစ်ခုအရ ဟော်ကီကစားသမား Matthew Mayich လဲကျခဲ့ရခြင်းမှာ Arizona State အသင်းအနေဖြင့် ကျောင်း၏ မူဝါဒများကို လိုက်နာရန် ပျက်ကွက်ခဲ့ခြင်းကြောင့် ဖြစ်ကြောင်း တွေ့ရှိခဲ့ရသည်။",
+   "url": "https://www.espn.com/college-sports/story/_/id/50813748/reviewarizona-st-skipped-safety-calls-matthew-mayich",
+   "published": "2026-12-18T04:41:44Z"
+  },
   {
    "id": "a-0ab5dc82577892",
    "source": "Al Jazeera",
@@ -2940,66 +3000,6 @@
    "summary_my": "TikTok ၏ စွဲလမ်းစေသော လုပ်ဆောင်ချက်များကြောင့် ဥရောပကော်မရှင်က ယူရို ၁.၉ ဘီလီယံ (ဒေါ်လာ ၂.၁ ဘီလီယံ) စံချိန်တင် ဒဏ်ငွေရိုက်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
    "published": "2026-12-17T14:57:21Z"
-  },
-  {
-   "id": "a-1c4bff79e232a4",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Edwards in Norwich frame as Canaries assess options",
-   "title_my": "Norwich City နည်းပြသစ်အဖြစ် Edwards ကို ထည့်သွင်းစဉ်းစားနေ",
-   "summary_my": "နည်းပြ Philippe Clement ကင်ဆာရောဂါ ခံစားနေရသည့်အတွက် Norwich City အသင်းသည် နည်းပြဟောင်း Rob Edwards ကို ယာယီနည်းပြအဖြစ် ခန့်အပ်ရန် စဉ်းစားနေသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo",
-   "published": "2026-12-17T14:54:53Z"
-  },
-  {
-   "id": "a-bc5e14e13c7647",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "GTA VI had the biggest game launch in US history",
-   "title_my": "GTA VI သည် အမေရိကန်သမိုင်းတွင် အကြီးမားဆုံး ဂိမ်းထွက်ရှိမှု မှတ်တိုင်ကို စိုက်ထူနိုင်ခဲ့",
-   "summary_my": "Grand Theft Auto VI ဂိမ်းသည် ရောင်းအားပိုင်းအရ အမေရိကန်သမိုင်းတွင် အကြီးမားဆုံး ဗီဒီယိုဂိမ်း ထွက်ရှိမှုဖြစ်လာကြောင်း Circana လေ့လာရေးအဖွဲ့၏ အချက်အလက်များအရ သိရသည်။",
-   "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
-   "published": "2026-12-17T14:54:28Z"
-  },
-  {
-   "id": "a-b1dfe19ad6c375",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Key measures in Burnham's 10-year plan",
-   "title_my": "Burnham ၏ ၁၀ နှစ်တာ စီမံကိန်းပါ အဓိကအချက်များ",
-   "summary_my": "BBC ၏ နိုင်ငံရေးသတင်းထောက်ချုပ် Henry Zeffman က ၁၀ နှစ်တာ စီမံကိန်း၏ အဓိကအချက်အချို့ကို ရှင်းပြထားသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo",
-   "published": "2026-12-17T14:49:02Z"
-  },
-  {
-   "id": "a-803c706f1c0244",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US Air Force officer first to be discharged for opposing Iran war",
-   "title_my": "အီရန်စစ်ပွဲကို ကန့်ကွက်သည့်အတွက် အမေရိကန်လေတပ်အရာရှိကို တပ်မှထုတ်ပယ်",
-   "summary_my": "အီရန်စစ်ပွဲကို ကန့်ကွက်သည့်အတွက် ဂုဏ်သိက္ခာရှိစွာဖြင့် တပ်မှထုတ်ပယ်ခံရသည့် ပထမဆုံးသော အမေရိကန်စစ်မှုထမ်းမှာ လေတပ်အရာရှိတစ်ဦး ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
-   "published": "2026-12-17T14:47:50Z"
-  },
-  {
-   "id": "a-22fe15761ea8a1",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
-   "title_my": "Chipotle က ကပ်မကပ်သော ဂရစ်အဖုံးများကို ဖယ်ရှားခြင်းသည် အခြားစားသောက်ဆိုင်ခွဲများအတွက် ခက်ခဲနိုင်",
-   "summary_my": "Chipotle သည် ကပ်မကပ်သော ဂရစ်အဖုံးများကို ဖယ်ရှားနေသော်လည်း အခြားအသုံးပြုနေသည့် စားသောက်ဆိုင်ခွဲများကလည်း လိုက်ပါလုပ်ဆောင်မည်ဟု အာမခံချက်မရှိပါ။",
-   "url": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
-   "published": "2026-12-17T14:46:22Z"
-  },
-  {
-   "id": "a-d37e9ca4ee9aa6",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Former Bake Off contestant accused of having indecent child images",
-   "title_my": "Bake Off ပြိုင်ပွဲဝင်ဟောင်း ကလေးသူငယ်ညစ်ညမ်းရုပ်ပုံများ ပိုင်ဆိုင်မှုဖြင့် စွပ်စွဲခံရ",
-   "summary_my": "အသက် ၃၉ နှစ်အရွယ် ဂျွန် မင်ချာသည် ကလေးသူငယ်ညစ်ညမ်းရုပ်ပုံများ ဖန်တီးမှုဖြင့် တရားရုံးတွင် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c61wrr8z77reo",
-   "published": "2026-12-17T14:44:58Z"
   }
  ]
 }
