@@ -1,6 +1,166 @@
 {
- "updated": "2026-12-18T13:35:09Z",
+ "updated": "2026-12-18T14:03:32Z",
  "articles": [
+  {
+   "id": "a-172f78a57eee36",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "007 will return - James Bond game sequel revealed to be in the works",
+   "title_my": "007 ပြန်လာမည် - James Bond ဂိမ်းနောက်ဆက်တွဲ ဖန်တီးနေကြောင်း ထုတ်ဖော်ပြောကြား",
+   "summary_my": "စတူဒီယိုဥက္ကဋ္ဌ Hakan Abrak က ဤဂိမ်းသည် \"နည်းလမ်းများစွာ\" ဖြင့် First Light ၏ ဆက်လက်လုပ်ဆောင်မှုတစ်ခု ဖြစ်လိမ့်မည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
+   "published": "2026-12-18T14:00:56Z"
+  },
+  {
+   "id": "a-00bd488d5b1584",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘The Odyssey,’ ‘Michael’ and ‘The Devil Wears Prada 2’ Land Costume Designers Guild Nominations",
+   "title_my": "‘The Odyssey’၊ ‘Michael’ နှင့် ‘The Devil Wears Prada 2’ တို့ ဝတ်စုံဒီဇိုင်နာများအသင်း ဆုဆန်ခါတင်စာရင်းတွင် ပါဝင်လာ",
+   "summary_my": "ဝတ်စုံဒီဇိုင်နာများအသင်းသည် 29 ကြိမ်မြောက် ဝတ်စုံဒီဇိုင်နာများအသင်း ဆုပေးပွဲအတွက် ဆန်ခါတင်စာရင်းများကို ကြေညာခဲ့သည်။ “The Odyssey”၊ “Michael”၊ “The Devil Wears Prada 2” နှင့် “La Bola Negra” ဇာတ်ကားတို့ ဆန်ခါတင်စာရင်းဝင်ခဲ့ပြီး Ellen Mirojnick က “The Odyssey” တွင် ပါဝင်ဆောင်ရွက်မှုအတွက် 11 ကြိမ်မြောက် ဆန်ခါတင်ဆု ရရှိခဲ့သည်။",
+   "url": "https://variety.com/2026/artisans/awards/costume-designers-guild-nominations-full-list-2027-1236978572/",
+   "published": "2026-12-18T14:00:00Z"
+  },
+  {
+   "id": "a-5947b6f627b42f",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Randy Newman on His New Song About Taylor Swift: ‘I Wanted to See This Phenomenon Up Close’",
+   "title_my": "Taylor Swift အကြောင်း သီချင်းသစ်နှင့် ပတ်သက်၍ Randy Newman ပြောကြား - 'ဒီဖြစ်စဉ်ကို အနီးကပ် တွေ့မြင်ချင်ခဲ့တာပါ'",
+   "summary_my": "ဝါရင့် တေးရေးဆရာသည် \"Take Me Back (My Night of Glory)\" သီချင်း၏ စတူဒီယိုဗားရှင်းကို မိတ်ဆက်ခဲ့ပြီး Swift နှင့် အတူရှိခဲ့ရခြင်းမှာ \"သူ့ဘဝအတွက် ထူးခြားသော အတွေ့အကြုံတစ်ခု\" ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-features/randy-newman-taylor-swift-song-take-me-back-1235678055/",
+   "published": "2026-12-18T13:59:10Z"
+  },
+  {
+   "id": "a-615279979ac02c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Cult' priest who abused congregation members jailed",
+   "title_my": "အသင်းတော်ဝင်များကို အနိုင်ကျင့်စော်ကားခဲ့သည့် 'ဂိုဏ်းခွဲ' ဓမ္မဆရာ ထောင်ဒဏ်ချမှတ်ခံရ",
+   "summary_my": "Chris Brain သည် သူ၏ အသင်းတော်မှ အမျိုးသမီး 11 ဦးကို မုဒိမ်းကျင့်မှုနှင့် မဖွယ်မရာ အဓမ္မပြုကျင့်မှုတို့ဖြင့် ပြစ်ဒဏ်ချမှတ်ခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cx4gnn7re64go",
+   "published": "2026-12-18T13:55:05Z"
+  },
+  {
+   "id": "a-889ef6d1b9079a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+   "title_my": "ဂါဇာတွင် ကလေးငယ်တစ်ဦး သေဆုံးမှုက အခြေခံလိုအပ်သော ပစ္စည်းများအပေါ် အစ္စရေး၏ ကန့်သတ်ချက်များကို ပေါ်လွင်စေ",
+   "summary_my": "အသက် 1 လအရွယ် Rajaa Abu Hatab သည် ယခုဆောင်းရာသီအတွင်း ဂါဇာတွင် ပြင်းထန်သော အေးစက်မှုကြောင့် သေဆုံးခဲ့ရသည့် 3 ဦးမြောက် ပါလက်စတိုင်း ကလေးငယ် ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+   "published": "2026-12-18T13:54:52Z"
+  },
+  {
+   "id": "a-03ef7c31ae7c5d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+   "title_my": "ဆီးရီးယားရှိ ငြိမ်းချမ်းရေးထိန်းသိမ်းသူများအပေါ် အစ္စရေး၏ တိုက်ခိုက်မှု - စုံစမ်းစစ်ဆေးမှုများအရ လက်ရှိတွေ့ရှိချက်များ",
+   "summary_my": "ဆီးရီးယားသည် အစ္စရေး၏ ကျူးကျော်ဝင်ရောက်မှု ရာပေါင်းများစွာကို ထောက်ပြပြီး တိုက်ခိုက်မှုမှာ 'မှားယွင်းမှု' ဖြစ်သည်ဟူသော ပြောကြားချက်များကို ငြင်းဆန်ပယ်ချခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+   "published": "2026-12-18T13:45:57Z"
+  },
+  {
+   "id": "a-736963399d96cc",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+   "title_my": "Uber Eats နှင့် ပူးပေါင်းဆောင်ရွက်မှုနှင့် Olive Garden ပြန်လည်ကောင်းမွန်လာမှုတို့ကြောင့် Darden Restaurants စတော့ရှယ်ယာများ မြင့်တက်လာ",
+   "summary_my": "Darden Restaurants သည် ဒုတိယဘဏ္ဍာရေး သုံးလပတ်အတွက် ဆိုင်ခွဲဟောင်းများ၏ ရောင်းအား 3% တိုးတက်ခဲ့ကြောင်း အစီရင်ခံခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+   "published": "2026-12-18T13:41:33Z"
+  },
+  {
+   "id": "a-8760d7e9a12634",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why Iran is demanding compensation from five Arab countries over Iran war",
+   "title_my": "အီရန်စစ်ပွဲနှင့် ပတ်သက်၍ အာရပ် 5 နိုင်ငံထံမှ အီရန်က အဘယ်ကြောင့် လျှော်ကြေးတောင်းဆိုနေသနည်း",
+   "summary_my": "တီဟီရန်သည် ၎င်း၏ ဆိပ်ကမ်းများကို အမေရိကန်၏ ရေတပ်ပိတ်ဆို့မှုကို ကူညီပေးသည့် မည်သည့်နိုင်ငံမဆို အရေးယူဆောင်ရွက်မည်ဟု သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+   "published": "2026-12-18T13:38:16Z"
+  },
+  {
+   "id": "a-ead7c1ed54f93c",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
+   "title_my": "Avengers နှင့် Dune ရုပ်ရှင်သစ်များအပေါ် ပရိသတ်များ၏ တုံ့ပြန်မှု - 'အမှတ်အနည်းဆုံးပေးဖို့ Letterboxd အကောင့်ဖွင့်လိုက်တယ်'",
+   "summary_my": "တစ်ညတာအတွင်း ရုပ်ရှင်ရုံရှိ ဖန်သားပြင်အားလုံးနီးပါးတွင် Avengers: Doomsday သို့မဟုတ် Dune: Part Three ဟူသည့် ရုပ်ရှင်နှစ်ကားကိုသာ ပြသခဲ့သည်။ အမေရိကန်နိုင်ငံ၏ ဝင်ငွေအကောင်းဆုံး ရုပ်ရှင်ရုံများထဲမှ တစ်ခုဖြစ်သည့် Times Square ရှိ AMC Empire ရုပ်ရှင်ရုံတွင် ပုံမှန်အားဖြင့် ရုပ်ရှင်ကားပေါင်း ၄၀ ခန့်ကို ပြသလေ့ရှိသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
+   "published": "2026-12-18T13:36:46Z"
+  },
+  {
+   "id": "a-a925c36db8e2f2",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Free activities for families over Christmas",
+   "title_my": "ခရစ္စမတ်ကာလအတွင်း မိသားစုများအတွက် အခမဲ့လှုပ်ရှားမှုများ",
+   "summary_my": "Hull မြို့တစ်ဝန်းတွင် မိသားစုများအတွက် အခမဲ့ သို့မဟုတ် ကုန်ကျစရိတ်သက်သာသည့် လှုပ်ရှားမှုပေါင်း ၁၀၀ နီးပါးကို စီစဉ်ပေးထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o",
+   "published": "2026-12-18T13:30:41Z"
+  },
+  {
+   "id": "a-a8237bf76dbbad",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli forces fire stun grenades at Al Jazeera crew",
+   "title_my": "အစ္စရေးတပ်ဖွဲ့များ Al Jazeera သတင်းအဖွဲ့ကို အသံဗုံးများဖြင့် ပစ်ခတ်",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
+   "published": "2026-12-18T13:27:16Z"
+  },
+  {
+   "id": "a-133f9732abc0d3",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+   "title_my": "လေဆိပ်များ ပိုမိုလှပလာသော်လည်း လေကြောင်းခရီးစဉ်များတွင် ကြန့်ကြာမှုနှင့် လူကျပ်မှုများ ဆက်လက်ဖြစ်ပေါ်နေ",
+   "summary_my": "အမေရိကန်တစ်ဝန်းရှိ လေဆိပ်များကို ဒေါ်လာဘီလီယံပေါင်းများစွာ အကုန်အကျခံ၍ ပြုပြင်မွမ်းမံနေသော်လည်း လေကြောင်းခရီးစဉ်များတွင် ကြန့်ကြာမှု၊ လူကျပ်မှုနှင့် ပိတ်ဆို့မှုများ ဆက်လက်ဖြစ်ပေါ်နေဆဲဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+   "published": "2026-12-18T13:22:57Z"
+  },
+  {
+   "id": "a-a8b82ea5ef75ff",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Julian Maynard Smith obituary",
+   "title_my": "Julian Maynard Smith ၏ ဝမ်းနည်းကြောင်းသတင်း",
+   "summary_my": "Station House Opera ကို ပူးတွဲတည်ထောင်သူ Julian Maynard Smith သည် အသက် ၇၆ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။ သူသည် စွမ်းဆောင်ရည်အနုပညာနှင့် ပြဇာတ်ကို ပေါင်းစပ်ထားသည့် ထူးခြားသော ဖျော်ဖြေတင်ဆက်မှုများဖြင့် ပြဇာတ်လောကကို တိုးချဲ့ခဲ့သူဖြစ်သည်။",
+   "url": "https://www.theguardian.com/stage/2026/dec/18/julian-maynard-smith-obituary",
+   "published": "2026-12-18T13:22:27Z"
+  },
+  {
+   "id": "a-3ab5adf2437dcd",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Woman struggles to raise cash to keep elderly warm",
+   "title_my": "သက်ကြီးရွယ်အိုများ နွေးထွေးစေရန် ငွေကြေးရှာဖွေရာတွင် အခက်အခဲဖြစ်နေသည့် အမျိုးသမီး",
+   "summary_my": "Samantha Taylor က သူမရရှိသည့် ရန်ပုံငွေများ လျော့နည်းသွားသော်လည်း ယခုဆောင်းရာသီတွင် အခက်အခဲဖြစ်နေသူ ပိုမိုများပြားလာကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo",
+   "published": "2026-12-18T13:17:13Z"
+  },
+  {
+   "id": "a-7f97c3b2c60534",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+   "title_my": "Premier League သတင်း - United အသင်း ငွေအမြောက်အမြားသုံးစွဲရန် မလိုဟု Pochettino ငြင်းဆိုပြီး Rashford ကို ထောက်ခံ",
+   "summary_my": "Manchester United အသင်း၏ နည်းပြချုပ်က Marcus Rashford ကို 'စည်းကမ်းနှင့် စည်းမျဉ်းများ' အကြောင်း ဆွေးနွေးရန် ခေါ်ယူခဲ့ကြောင်းလည်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+   "published": "2026-12-18T13:14:59Z"
+  },
+  {
+   "id": "a-f22455c7c8c59e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Why has the King got involved in Burnham's Lords plan?",
+   "title_my": "Burnham ၏ Lords အစီအစဉ်တွင် ဘုရင်မင်းမြတ် အဘယ်ကြောင့် ပါဝင်ပတ်သက်နေရသနည်း",
+   "summary_my": "ကြာသပတေးနေ့က ကြေညာခဲ့သည့် ဝန်ကြီးချုပ်၏ ၁၀ နှစ်တာ အစီအစဉ်ကြောင့် Buckingham နန်းတော်မှ ရှားရှားပါးပါး တုံ့ပြန်မှုတစ်ခု ထွက်ပေါ်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cjlyddyg22rxo",
+   "published": "2026-12-18T13:00:09Z"
+  },
   {
    "id": "a-2d01740fb775e6",
    "source": "The Verge",
@@ -10,6 +170,26 @@
    "summary_my": "Anthropic ၏ Claude AI အေးဂျင့်များသည် ဇီဝဗေဒဆိုင်ရာ ဖြစ်နိုင်ခြေရှိသော တွေ့ရှိချက် \"သောင်းပေါင်းများစွာ\" ကို ထုတ်ဖော်နိုင်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။ ယခုအခါ ကုမ္ပဏီသည် Claude ၏ မှန်းဆချက်များကို လက်တွေ့ကမ္ဘာတွင် စမ်းသပ်ရာ၌ ကူညီပေးရန် လူသား သိပ္ပံပညာရှင်များကို လိုအပ်နေပြီး ယင်းသို့ ပြုလုပ်ရန် ထောက်ပံ့ကြေး အမေရိကန်ဒေါ်လာ သန်း 100 အထိ ကမ်းလှမ်းထားသည်။",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
    "published": "2026-12-18T13:00:03Z"
+  },
+  {
+   "id": "a-50a90c2d0cd6c4",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+   "title_my": "NASA ၏ Webb တယ်လီစကုပ်မှ စကြဝဠာ၏ ပထမဆုံးကြယ်များကို အသေးစိတ်ဖော်ပြ",
+   "summary_my": "NASA ၏ James Webb အာကာသ တယ်လီစကုပ်သည် ဟိုက်ဒရိုဂျင်နှင့် ဟီလီယမ်ထက် ပိုမိုလေးလံသော ဒြပ်စင်များမပါဝင်သည့် စကြဝဠာ၏ အစောဆုံးကြယ်များကို ပထမဆုံးအကြိမ်အဖြစ် မြင်တွေ့နိုင်ဖွယ်ရှိသည်။ သုတေသီများသည် ဤ Population III ကြယ်များနှင့်ပတ်သက်သည့် တိုက်ရိုက်အထောက်အထားများကို ကြာမြင့်စွာကတည်းက စောင့်မျှော်နေခဲ့ကြခြင်းဖြစ်သည်။",
+   "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+   "published": "2026-12-18T13:00:00Z"
+  },
+  {
+   "id": "a-1a85f800fd147d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Arsenal to face PSG in Champions League play-off",
+   "title_my": "အာဆင်နယ်အသင်း ချန်ပီယံလိဂ်ခြေစစ်ပွဲတွင် PSG နှင့် ရင်ဆိုင်ရမည်",
+   "summary_my": "အာဆင်နယ်အသင်းသည် အမျိုးသမီးချန်ပီယံလိဂ် ပြိုင်ပွဲ၏ နောက်တစ်ဆင့်တက်ရောက်ရေး ခြေစစ်ပွဲတွင် ပါရီစိန်ဂျာမိန်းအသင်းနှင့် ရင်ဆိုင်ရမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo",
+   "published": "2026-12-18T12:57:18Z"
   },
   {
    "id": "a-e5a3228c525358",
@@ -150,6 +330,16 @@
    "summary_my": "မန်ချက်စတာစီးတီးသည် ဇန်နဝါရီတွင် ကစားသမားသစ် ခေါ်ယူရန် အစီအစဉ်မရှိသော်လည်း စည်းမျဉ်းချိုးဖောက်မှုကြောင့် အရေးယူခံရနိုင်ခြေ ရှိသော်လည်း ကစားသမားများသည် ပူးပေါင်းရန် \"အလွန်ဝမ်းမြောက်\" ကြလိမ့်မည်ဟု နည်းပြ အင်းဇို မာရက်စကာက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo",
    "published": "2026-12-18T12:29:26Z"
+  },
+  {
+   "id": "a-c266f0c64950dc",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
+   "title_my": "BBC ၏ ဗီဒီယိုဖိုင်တွင် ပါဝင်ခဲ့သည့် ကျောင်းသူလေး ယခုအခါ OBE ဘွဲ့ရ ရှေ့နေကြီးဖြစ်လာ",
+   "summary_my": "Polly Weitzman သည် ၁၉၇၁ ခုနှစ်က ဗီဒီယိုဖိုင်တစ်ခုတွင် ပါဝင်ခဲ့ပြီး ကျားမတန်းတူညီမျှမှုနှင့်ပတ်သက်၍ သူမနှင့် Vivienne Cole တို့၏ အဖြေများကြောင့် ယခုအခါ လူမှုကွန်ရက်တွင် ပျံ့နှံ့လျက်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo",
+   "published": "2026-12-18T12:28:24Z"
   },
   {
    "id": "a-e2ef6912a0fd33",
@@ -312,6 +502,16 @@
    "published": "2026-12-18T12:00:00Z"
   },
   {
+   "id": "a-6691b520a264ec",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+   "title_my": "Tesla ၏ ကိုယ်တိုင်မောင်းနှင်နိုင်သည့် နည်းပညာကို Rivian ကျော်တက်နိုင်မလား",
+   "summary_my": "ကယ်လီဖိုးနီးယားပြည်နယ် Palo Alto တွင် ပြုလုပ်ခဲ့သည့် Rivian ၏ AI နှင့် ကိုယ်တိုင်မောင်းနှင်မှုဆိုင်ရာ ပွဲ၌ ကုမ္ပဏီက ၎င်းတို့၏ အနာဂတ်စွမ်းဆောင်ရည်များနှင့်ပတ်သက်၍ ရဲရင့်သော ခန့်မှန်းချက်များကို ထုတ်ဖော်ပြောကြားခဲ့သည်။ Rivian သည် ဤနယ်ပယ်တွင် အတွေ့အကြုံသစ်ဖြစ်သော်လည်း Tesla ကို လိုက်မီနိုင်မလားဆိုသည်မှာ စိတ်ဝင်စားစရာဖြစ်နေသည်။",
+   "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+   "published": "2026-12-18T12:00:00Z"
+  },
+  {
    "id": "a-d64e10c4dac977",
    "source": "BBC News",
    "category": "world",
@@ -320,6 +520,16 @@
    "summary_my": "သေဆုံးသူများထဲတွင် အမျိုးသမီး 8 ဦးနှင့် ကလေး 6 ဦး ပါဝင်သည်။ လူ 32 ဦးကို ကယ်ဆယ်နိုင်ခဲ့သော်လည်း အချို့မှာ ပျောက်ဆုံးနေဆဲဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
    "published": "2026-12-18T11:57:00Z"
+  },
+  {
+   "id": "a-c6b4a138bbca7c",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "TP-Link changed its name to Arqorem in the US",
+   "title_my": "TP-Link သည် အမေရိကန်တွင် ၎င်း၏အမည်ကို Arqorem ဟု ပြောင်းလဲ",
+   "summary_my": "TP-Link Systems သည် အမေရိကန်၏ နိုင်ငံခြားထုတ် router များအပေါ် ပိတ်ပင်မှုများကြားတွင် တရုတ်နိုင်ငံနှင့် ဆက်နွှယ်မှုကို ခွဲထုတ်ရန်အတွက် ကုမ္ပဏီအမည်ကို Arqorem ဟု ပြောင်းလဲခဲ့သည်။ အဆိုပါအမည်ပြောင်းလဲမှုသည် အမေရိကန်တွင် သုတေသနနှင့် ဖွံ့ဖြိုးတိုးတက်မှုအတွက် ဒေါ်လာ ၁ ဘီလီယံ ရင်းနှီးမြှုပ်နှံရန် ကတိကဝတ်ကို ထပ်လောင်းအတည်ပြုခြင်းဖြစ်ကြောင်း ကုမ္ပဏီက ဆိုသည်။",
+   "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+   "published": "2026-12-18T11:55:56Z"
   },
   {
    "id": "a-e879af390bdf34",
@@ -2092,6 +2302,16 @@
    "published": "2026-12-17T23:26:21Z"
   },
   {
+   "id": "a-e223a2c59c34ad",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "title_my": "Nvidia ချစ်ပ်များ မှောင်ခိုတင်သွင်းမှုအတွက် တာဝန်မယူဘဲ ငြင်းဆိုသည့် Lutnick အား ရာထူးမှ နုတ်ထွက်ရန် တောင်းဆို",
+   "summary_my": "အမေရိကန် ကုန်သွယ်ရေးဝန်ကြီးက အထက်လွှတ်တော်အမတ်များ၏ စွပ်စွဲချက်များသည် သတင်းတုများဖြစ်ကြောင်း ပြောကြားခဲ့ပြီး ရီပတ်ဘလစ်ကန်အမတ်တစ်ဦးကမူ ၎င်းအား နိုင်ငံကို ထိခိုက်စေနေကြောင်း ဝေဖန်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
+   "published": "2026-12-17T23:22:33Z"
+  },
+  {
    "id": "a-018d9d5b23ebfe",
    "source": "BBC Sport",
    "category": "sport",
@@ -2320,6 +2540,16 @@
    "summary_my": "ဥပဒေပြုအမတ်များက ၎င်း၏ ဗီတိုအာဏာသုံးမှုကို ကျော်လွန်ကာ ဥပဒေကြမ်းကို အတည်ပြုခဲ့ပြီးနောက် သမ္မတ ဒေါ်နယ်ထရမ့်က ကွန်ဂရက်လွှတ်တော်ကို ဝေဖန်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
    "published": "2026-12-17T22:16:29Z"
+  },
+  {
+   "id": "a-29bde826c37b6a",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+   "title_my": "Nike ၏ အရောင်းနှင့် ဝင်ငွေပမာဏ ခန့်မှန်းချက်ထက် လျော့နည်း",
+   "summary_my": "Nike ကုမ္ပဏီ၏ ဒုတိယသုံးလပတ် ဝင်ငွေနှင့် အရောင်းပမာဏ လျော့ကျသွားခြင်းမှာ CEO Elliott Hill ၏ ဦးဆောင်မှုဖြင့် ကုမ္ပဏီကို ပြန်လည်ပြုပြင်ပြောင်းလဲနေချိန်တွင် ဖြစ်ပေါ်လာခြင်းဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+   "published": "2026-12-17T22:15:31Z"
   },
   {
    "id": "a-c1032a97d9c428",
@@ -2770,236 +3000,6 @@
    "summary_my": "အမေရိကန်စစ်ဘက်ဆိုင်ရာဝန်ထမ်းများကို ပင်လယ်ကွေ့တစ်ဝန်းရှိ အခြေစိုက်စခန်းများမှ ဟိုတယ်များသို့ မည်ကဲ့သို့ ပြောင်းရွှေ့ခဲ့သည်ကို Amnesty International ၏ အစီရင်ခံစာတွင် လေ့လာထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
    "published": "2026-12-17T20:27:04Z"
-  },
-  {
-   "id": "a-3b187a91a622e6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "India and the EU sign landmark free trade agreement",
-   "title_my": "အိန္ဒိယနှင့် အီးယူတို့ သမိုင်းဝင် လွတ်လပ်သော ကုန်သွယ်ရေး သဘောတူစာချုပ်ကို လက်မှတ်ရေးထိုး",
-   "summary_my": "ယင်းသဘောတူညီချက်သည် နောက်ဆုံးတွင် ဘီလီယံနှင့်ချီသော တန်ဖိုးရှိ ကုန်စည်များကို သက်ရောက်မှုရှိလာမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-   "published": "2026-12-17T20:26:51Z"
-  },
-  {
-   "id": "a-329db64e1fedcc",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Congress overrides Trump’s Epstein files veto: What happens next?",
-   "title_my": "ထရမ့်၏ အပ်စတိန်း ဖိုင်များ ဗီတိုအာဏာသုံးမှုကို ကွန်ဂရက်လွှတ်တော်က ပယ်ချ - ရှေ့ဆက်ဘာဖြစ်မလဲ",
-   "summary_my": "အိမ်ဖြူတော်၏ အာဏာကို ရှားရှားပါးပါး ထိန်းကျောင်းမှုအနေဖြင့် အမေရိကန် ဆီးနိတ်နှင့် အောက်လွှတ်တော်တို့က ထရမ့်၏ ဗီတိုအာဏာသုံးမှုကို ပယ်ချရန် မဲခွဲဆုံးဖြတ်ခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-   "published": "2026-12-17T20:26:51Z"
-  },
-  {
-   "id": "a-308d45c6ef8d34",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
-   "title_my": "Dune 3: ဟောလီးဝုဒ်က အစ္စလာမ်ယဉ်ကျေးမှုကို လက်ခံသော်လည်း ၎င်း၏အမြစ်များကို အဘယ်ကြောင့် ဖျောက်ဖျက်နေသနည်း",
-   "summary_my": "Dune သည် အစ္စလာမ်သမိုင်းနှင့် အရှေ့အလယ်ပိုင်း ယဉ်ကျေးမှုကို အဓိက အခြေခံထားသည်။ သို့သော် ဤသိပ္ပံစိတ်ကူးယဉ် ရုပ်ရှင်ဇာတ်ကားသည် ကိုလိုနီစနစ်ကို စိန်ခေါ်နိုင်ပါသလား။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
-   "published": "2026-12-17T20:22:32Z"
-  },
-  {
-   "id": "a-b12835d6726af3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
-   "title_my": "နစ်ဗစ်ဒီယာ အရှုပ်တော်ပုံနှင့် ပတ်သက်၍ လက်နစ်ခ် မေးခွန်းထုတ်ခံရ",
-   "summary_my": "နာရီပေါင်းများစွာကြာမြင့်ခဲ့သော အဆိုပါကြားနာပွဲသည် ဥပဒေပြုအမတ်များနှင့် အမေရိကန် စီးပွားရေးဝန်ကြီးတို့ကြား အပြန်အလှန် အငြင်းပွားစရာများ ဖြစ်ပွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-   "published": "2026-12-17T20:21:47Z"
-  },
-  {
-   "id": "a-de2a2c1dd04ecf",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iranian FM visits western Africa to build trade and security relations",
-   "title_my": "ကုန်သွယ်ရေးနှင့် လုံခြုံရေးဆက်ဆံရေး တည်ဆောက်ရန် အီရန်နိုင်ငံခြားရေးဝန်ကြီး အနောက်အာဖရိကသို့ သွားရောက်",
-   "summary_my": "ဆာဟယ်ဒေသတွင်း နိုင်ငံများသည် အနောက်အင်အားကြီးနိုင်ငံများနှင့် ၎င်းတို့၏ မဟာမိတ်ပြုမှုကို ပြောင်းလဲနေကြသည်။",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
-   "published": "2026-12-17T20:20:31Z"
-  },
-  {
-   "id": "a-d7a5e668e1990d",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Léa Seydoux Cast in ‘Heatwave’ Limited Series at Hulu",
-   "title_my": "Hulu ၏ Heatwave ရုပ်သံစီးရီးတွင် Léa Seydoux ပါဝင်သရုပ်ဆောင်မည်",
-   "summary_my": "Léa Seydoux သည် Hulu ၏လာမည့် Heatwave ရုပ်သံစီးရီးတွင် ပါဝင်သရုပ်ဆောင်မည်ဖြစ်သည်။ ဤဇာတ်လမ်းတွဲသည် အီဘီဇာတွင် ဖြစ်ပွားပြီး အလယ်အလတ်အရွယ် စုံတွဲနှစ်တွဲ၏ ရှုပ်ထွေးသော ပဋိပက္ခများကို ပုံဖော်ထားသည်။",
-   "url": "https://variety.com/2026/tv/news/lea-seydoux-heatwave-hulu-1236978305/",
-   "published": "2026-12-17T20:20:24Z"
-  },
-  {
-   "id": "a-19dfaf9d1d58a0",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-   "title_my": "Hoto ၏ လျှပ်စစ် PixelDrive ဝပ်စကรူးအလှည့်အဆို့သည် ၎င်း၏ အနိမ့်ဆုံးစျေးနှုန်းသို့ ရောက်ရှိနေ",
-   "summary_my": "ဒီဇင်ဘာ 24 ရက်နေ့အထိ Hoto ၏ အားသွင်းကိရိယာများကို 40 ရာခိုင်နှုန်းအထိ လျှော့စျေးပေးထားသည်။ ယင်းတွင် Amazon နှင့် Hoto ၏ အွန်လိုင်းစတိုးတို့တွင် ဒေါ်လာ 59.99 ဖြင့် ရရှိနိုင်သော PixelDrive Cordless Screwdriver လည်း ပါဝင်သည်။",
-   "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-   "published": "2026-12-17T20:15:00Z"
-  },
-  {
-   "id": "a-fdf7e8671a8983",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-   "title_my": "အန်တိုနီနူဆာကို ဇန်နဝါရီလတွင် ခေါ်ယူရန် အာဆင်နယ်၏ ကြိုးပမ်းမှုကို RB Leipzig ပိတ်ပင်ရန် အဆင်သင့်ဖြစ်နေ",
-   "summary_my": "RB Leipzig ၏ တောင်ပံကစားသမား အန်တိုနီနူဆာကို ခေါ်ယူရန် ကြိုးပမ်းရာတွင် အာဆင်နယ်အတွက် ကြီးမားသော အတားအဆီးတစ်ခုနှင့် ရင်ဆိုင်နေရသည်။ ဂျာမန်ကလပ်အသင်းက နော်ဝေလက်ရွေးစင်ကစားသမားအား ဇန်နဝါရီလအပြောင်းအရွှေ့ကာလတွင် လက်လွှတ်မည်မဟုတ်ကြောင်း ရှင်းလင်းပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
-   "published": "2026-12-17T20:14:44Z"
-  },
-  {
-   "id": "a-0bf6ee9b0f2622",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
-   "title_my": "‘သေးပြီး ဝတယ်’ ဟုဆိုကာ ကွင်းဝန်ထမ်းကို ကိုယ်ခန္ဓာနှင့်ပတ်သက်၍ စော်ကားသည်ဟု ရိုနယ်ဒို အပြစ်တင်ခံရ",
-   "summary_my": "ဆော်ဒီအာရေဗျနိုင်ငံရှိ ကွင်းဝန်ထမ်းတစ်ဦးအား လှောင်ပြောင်ပုံရသည့် ဗီဒီယိုတစ်ခု ပျံ့နှံ့သွားပြီးနောက် ခရစ္စတီယာနို ရိုနယ်ဒိုသည် ဝေဖန်မှုများနှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
-   "published": "2026-12-17T20:11:10Z"
-  },
-  {
-   "id": "a-c372c22a07c7aa",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Harry Potter’s Signature Round Glasses Are Recreated in New Ray-ban Collection",
-   "title_my": "ဟယ်ရီပေါ်ကျာ၏ နာမည်ကျော် အဝိုင်းပုံမျက်မှန်များကို Ray-Ban ၏ ပုံစံသစ်ဖြင့် ထုတ်လုပ်",
-   "summary_my": "Ray-Ban သည် J.K. Rowling ၏ နာမည်ကျော် ဖယ်တန်စီဝတ္ထုကို HBO က ရိုက်ကူးထားသည့် ရုပ်ရှင်ပြသရန်အတွက် ဟယ်ရီပေါ်ကျာ စတိုင်မျက်မှန်အသစ်များကို ထုတ်လုပ်လိုက်သည်။",
-   "url": "https://variety.com/2026/shopping/news/harry-potter-ray-ban-collection-shop-online-1236978216/",
-   "published": "2026-12-17T20:00:00Z"
-  },
-  {
-   "id": "a-f21be80d1aebcb",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-   "title_my": "အမေရိကန်ပြည်ထောင်စုအတွင်း တရုတ်မော်တော်ယာဉ်များကို တားမြစ်သည့် ဥပဒေကြမ်းကို ကွန်ဂရက်လွှတ်တော် အတည်ပြုပြီး ထရမ့်ထံသို့ ပေးပို့",
-   "summary_my": "Connected Vehicle Security Act of 2026 ဟု လူသိများသော ဤနှစ်ပါတီစုံ ဥပဒေကြမ်းသည် နိုင်ငံ၏ မော်တော်ယာဉ်စက်မှုလုပ်ငန်းအတွက် အရေးပါသော ကာကွယ်ရေးဆိုင်ရာ အဆင့်တစ်ရပ် ဖြစ်လာသည်။",
-   "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-   "published": "2026-12-17T19:58:18Z"
-  },
-  {
-   "id": "a-e42eb1132ae72c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Mary Steenburgen to Lead ‘Hilda! (In Lights!)’ Comedy Pilot at CBS",
-   "title_my": "Mary Steenburgen သည် CBS ၏ Hilda! (In Lights!) ဟာသဇာတ်လမ်းတွဲတွင် အဓိကပါဝင်မည်",
-   "summary_my": "Mary Steenburgen သည် CBS ရုပ်သံ၏ Hilda! (In Lights!) ဟာသဇာတ်လမ်းတွဲတွင် အဓိကဇာတ်ကောင်အဖြစ် ပါဝင်မည်ဖြစ်ကြောင်း Variety က အတည်ပြုခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/mary-steenburgen-hilda-in-lights-comedy-pilot-cbs-1236978276/",
-   "published": "2026-12-17T19:58:00Z"
-  },
-  {
-   "id": "a-45a15a9841b6fd",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Plans to abolish the House of Lords prompts Palace statement",
-   "title_my": "ဗြိတိသုဋ္ဌာန်လွှတ်တော် (House of Lords) ဖျက်သိမ်းရန် အစီအစဉ်များနှင့်ပတ်သက်၍ နန်းတော်မှ ထုတ်ပြန်ချက်ထုတ်ပြန်",
-   "summary_my": "ဝန်ကြီးချုပ်သည် လွှတ်တော်ဖျက်သိမ်းရေးအစီအစဉ်များကို ယခုသัป္ပာတ်အစောပိုင်းက ဘာကင်ဟမ်နန်းတော်သို့ တင်ပြခဲ့ကြောင်း BBC က နားလည်ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c6rrggn0g2kwo",
-   "published": "2026-12-17T19:56:50Z"
-  },
-  {
-   "id": "a-25955f3191810e",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "title_my": "တရုတ်နိုင်ငံသို့ တရားမဝင်တင်သွင်းသော ချစ်ပ်များနှင့် GPU များကို ပိတ်ဆို့နိုင်ရန် နည်းပညာသုံးရန် Lutnick တောင်းဆို",
-   "summary_my": "ပိတ်ပင်ထားသောနေရာများသို့ ရောက်ရှိသွားပါက အလုပ်မလုပ်တော့စေရန် တင်ပို့မှုကန့်သတ်ထားသော ချစ်ပ်များတွင် ဆော့ဖ်ဝဲထည့်သွင်းရန် ချစ်ပ်ထုတ်လုပ်သူများကို Lutnick က တောင်းဆိုလိုသည်။",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "published": "2026-12-17T19:55:41Z"
-  },
-  {
-   "id": "a-767cb21ea4e4d3",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day",
-   "title_my": "ရုံတင်ပြသသည့် ပထမရက်တွင်ပင် Avengers: Doomsday ရုပ်ရှင်သည် နိုင်ငံတကာတွင် ဝင်ငွေ ဒေါ်လာ 100 သန်းကျော် ရရှိ",
-   "summary_my": "Disney နှင့် Marvel ရုပ်ရှင်ထုတ်လုပ်ရေး၏ Avengers: Doomsday ရုပ်ရှင်သည် ဗုဒ္ဓဟူးနေ့တွင် နိုင်ငံတကာဈေးကွက် 28 ခုမှ ဝင်ငွေ ဒေါ်လာ 101.3 သန်း အထိ ရရှိခဲ့သည်။",
-   "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/",
-   "published": "2026-12-17T19:51:29Z"
-  },
-  {
-   "id": "a-edbdef6c795485",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Apple and Micron announce $8.5 billion deal for American-made memory",
-   "title_my": "အမေရိကန်ထုတ် မမ်မိုရီများအတွက် ဒေါ်လာ 8.5 ဘီလီယံတန်ဖိုးရှိ စာချုပ်ကို Apple နှင့် Micron ကြေညာ",
-   "summary_my": "Apple ၏ ကိုယ်ပိုင်မိုဒမ်များအတွက် မမ်မိုရီထုတ်လုပ်မှုကို 2028 ခုနှစ်တွင် စတင်ရန် မျှော်လင့်ထားသည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-   "published": "2026-12-17T19:51:27Z"
-  },
-  {
-   "id": "a-7553a9ad8ca777",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran attacks most tankers in single day since start of war",
-   "title_my": "စစ်ပွဲစတင် sejak နောက်ပိုင်း တစ်ရက်အတွင်း အီရန်က ရေနံတင်သင်္ဘော အများဆုံး တိုက်ခိုက်",
-   "summary_my": "ပင်လယ်ကွေ့အတွင်း တိုက်ခိုက်ခံရသည့် ရေနံတင်သင်္ဘော ရှစ်စင်းအနက် ခြောက်စင်းမှာ ရမ်းချိုင့်ဆီများကို တင်ဆောင်လာကြခြင်း ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-   "published": "2026-12-17T19:44:09Z"
-  },
-  {
-   "id": "a-ec54a73db33436",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Hulu Announces ‘Paradise’ Premiere Date for Third and Final Season",
-   "title_my": "Paradise ဇာတ်လမ်းတွဲ တတိယနှင့် နောက်ဆုံးရာသီ ထွက်ရှိမည့်ရက်ကို Hulu ကြေညာ",
-   "summary_my": "Hulu ၏ Paradise ဒရာမာဇာတ်လမ်းတွဲ တတိယနှင့် နောက်ဆုံးရာသီကို 2027 ခုနှစ် ဧပြီလ 26 ရက်နေ့တွင် စတင်ပြသမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/hulu-paradise-premiere-date-third-final-season-1236978232/",
-   "published": "2026-12-17T19:43:56Z"
-  },
-  {
-   "id": "a-93d99e55790838",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Stevie Wonder’s Fight to Establish Martin Luther King Jr. Day to Be New Documentary",
-   "title_my": "Martin Luther King Jr. နေ့ဖြစ်မြောက်ရေး Stevie Wonder ၏ ကြိုးပမ်းမှုကို ရိုက်ကူးမည့် မှတ်တမ်းရုပ်ရှင်အသစ်",
-   "summary_my": "ဤဇာတ်ကားတွင် မိုတောင်း ဂီတပညာရှင်က 1980 ခုနှစ် သီချင်းကို လူ့အခွင့်အရေး သီချင်းတစ်ပုဒ်အဖြစ် မည်သို့ပြောင်းလဲခဲ့ကြောင်းကို မှတ်တမ်းတင်ထားသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/stevie-wonder-martin-luther-king-jr-day-documentary-1235678396/",
-   "published": "2026-12-17T19:42:35Z"
-  },
-  {
-   "id": "a-5e01427fff24c1",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
-   "title_my": "MLS Cup ဖလားကို ဆွတ်ခူးလိုသည့် အိပ်မက်နှင့် USMNT မှ ချန်လှပ်ခံရခြင်းအပေါ် Matt Turner ၏ ပြောကြားချက်",
-   "summary_my": "New England Revolution အသင်း၏ ဂိုးသမား Matt Turner သည် ၎င်း၏အမည်ဂုဏ်သတင်း ထင်ရှားခဲ့ရာ ကလပ်အသင်းသို့ ပြန်လည်ရောက်ရှိလာခဲ့ပြီး နိုင်ငံတကာကစားသမားဘဝ မသေချာသေးသော်လည်း ယခင်ကထက် ပိုမိုကောင်းမွန်စွာ ကစားလျက်ရှိသည်။ သူ၏အသင်းသည် သောကြာနေ့တွင် Whitecaps အသင်းနှင့် ရင်ဆိုင်ကစားရမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
-   "published": "2026-12-17T19:41:44Z"
-  },
-  {
-   "id": "a-74618b0433273c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
-   "title_my": "လုံခြုံရေးကောင်စီ၏ အကျပ်အတည်း: ကုလသမဂ္ဂသည် ၎င်း၏နောက်ထပ်ခေါင်းဆောင်ကို အဘယ်ကြောင့် မခန့်အပ်နိုင်ခဲ့သနည်း",
-   "summary_my": "ကုလသမဂ္ဂလုံခြုံရေးကောင်စီသည် ခေါင်းဆောင်သစ်နှင့်ပတ်သက်၍ သဘောတူညီချက်မရရှိခဲ့ဘဲ အဖွဲ့ဝင်များကြား နက်ရှိုင်းသော နိုင်ငံရေးကွဲပြားမှုများကို ပေါ်လွင်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
-   "published": "2026-12-17T19:37:13Z"
-  },
-  {
-   "id": "a-1e945f364f9a40",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "How debutant Tribe seized the day in the Bullring",
-   "title_my": "ပွဲဦးထွက်ကစားသမား Tribe က Johannesburg ပွဲစဉ်တွင် အခွင့်အရေးကို မည်သို့ ရယူခဲ့ပုံ",
-   "summary_my": "အချိန် ၂၄ နာရီအတွင်းမှာပင် Asa Tribe သည် အင်္ဂလန်လူစာရင်းမှ လွတ်ကင်းနေရာမှ Test ပွဲဦးထွက်တွင် ဂိုးငါးဆယ်သွင်းယူနိုင်ခဲ့သည်။ ၎င်းက Johannesburg ပွဲစဉ်တွင် အခွင့်အရေးကို မည်သို့ဆုပ်ကိုင်ခဲ့ပုံကို တင်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo",
-   "published": "2026-12-17T19:32:40Z"
-  },
-  {
-   "id": "a-4dbfecb42e1600",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Small pipes could be a big business—if Autofac can automate it",
-   "title_my": "Autofac သာ အလိုအလျောက်လုပ်ဆောင်နိုင်ပါက ပိုက်ငယ်လေးများသည် လုပ်ငန်းကြီးတစ်ခု ဖြစ်လာနိုင်သည်",
-   "summary_my": "စက်မှုဆိုင်ရာ ဟတ်ဝဲပစ္စည်းများတွင် အရင်းအနှီးမြှုပ်နှံမှုများသည် အထက်မှအောက်သို့ ချဉ်းကပ်လေ့ရှိသည်။ ယခုအခါ အရည် သို့မဟုတ် ဓာတ်ငွေ့သယ်ယူသည့် ပိုက်လိုင်းများကဲ့သို့သော လက်တွေ့လုပ်ဆောင်ရမည့် လုပ်ငန်းစဉ်များတွင် အခွင့်အလမ်းသစ်များ ပေါ်ထွက်လာနေသည်။",
-   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "published": "2026-12-17T19:30:32Z"
   }
  ]
 }
