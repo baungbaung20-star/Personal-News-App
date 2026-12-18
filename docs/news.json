@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-17T23:31:26Z",
+ "updated": "2026-12-18T00:01:59Z",
  "articles": [
+  {
+   "id": "a-378c5fc4fee370",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+   "title_my": "အမေဇုံ၏ တတိယပါတီ ပို့ဆောင်မှုများကို ကန့်သတ်မည့် ပို့ဆောင်ရေးကာကွယ်မှုဥပဒေကို နူးယုက်မြို့ အတည်ပြု",
+   "summary_my": "နူးယုက်မြို့တော်ကောင်စီသည် ကြာသပတေးနေ့က Delivery Protection Act ကို အတည်ပြုခဲ့ပြီး ၎င်းသည် အမေဇုံနှင့် အခြားကုမ္ပဏီများ၏ နောက်ဆုံးမိုင် ပို့ဆောင်မှုများကို ထိန်းညှိသည့် အမေရိကန်ပြည်ထောင်စု၏ ပထမဆုံးမြို့ဖြစ်လာကြောင်း နူးယုက်တိုင်းမ်စ်က ဖော်ပြခဲ့သည်။ အမေဇုံက ဤဥပဒေကြမ်းကို ရက်သတ္တပတ်ပေါင်းများစွာ ကန့်ကွက်ခဲ့ပြီး ပို့ဆောင်ရေးတံဆိပ်များ၊ ဝဘ်ဆိုက် ဘန်နာများနှင့် ဖိအားပေး အသိပေးချက်များဖြင့် ၎င်းကို ဆန့်ကျင်ခဲ့သည်။",
+   "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+   "published": "2026-12-17T23:52:44Z"
+  },
+  {
+   "id": "a-dbb1e2b77e431d",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Watch Elton John Bring Out Lola Young for Surprise ‘Don’t Go Breaking My Heart’ Duet in London",
+   "title_my": "လန်ဒန်မြို့တွင် အယ်လ်တန်ဂျွန်က လိုလာယောင်းနှင့်အတူ 'Don’t Go Breaking My Heart' သီချင်းကို အံ့အားသင့်ဖွယ် သီဆိုခဲ့မှုကို ကြည့်ရှုပါ",
+   "summary_my": "Spotify Billion Club ဖျော်ဖြေပွဲအတွင်း ရော့ကတ်မန်းက လိုလာယောင်းကို စင်ပေါ်သို့ ခေါ်ယူခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/elton-john-lola-young-perform-dont-go-breaking-my-heart-1235678715/",
+   "published": "2026-12-17T23:47:11Z"
+  },
+  {
+   "id": "a-a5d9aa8017addb",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Is ‘Digger’ Back From the Dead? Five Oscar Shortlists Have Tom Cruise’s Box Office Bomb in the Best Picture Conversation",
+   "title_my": "Digger ရုပ်ရှင် ပြန်လည်ရှင်သန်လာပြီလား၊ အော်စကာ ဆန်ခါတင်စာရင်း ၅ ခုတွင် ပါဝင်လာ",
+   "summary_my": "အဆိုပါရုပ်ရှင်အတွက် ဝေဖန်ချက်များသည် ရုပ်ရှင်မထွက်ရှိမီကတည်းက ထွက်ပေါ်ခဲ့သည်။ အော်စကာဆန်ခါတင်စာရင်းများတွင် ရုပ်ရှင်သည် ကဏ္ဍ ၅ ခု၌ ပါဝင်လာခဲ့သည်။",
+   "url": "https://variety.com/2026/film/awards/digger-oscars-best-picture-tom-cruise-inarritu-shortlists-1236978442/",
+   "published": "2026-12-17T23:46:58Z"
+  },
+  {
+   "id": "a-177c9fad346d45",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Dune 3’ Cast Guide: All the New and Returning Characters on Arrakis",
+   "title_my": "Dune 3 ဇာတ်ကောင်လမ်းညွှန် - Arrakis ဂြိုဟ်ပေါ်ရှိ အသစ်နှင့် အဟောင်း ဇာတ်ကောင်များ",
+   "summary_my": "Arrakis ဂြိုဟ်သို့ နောက်ဆုံးအကြိမ်အဖြစ် သွားရောက်ရန် အချိန်တန်ပြီ ဖြစ်သည်။ ဒီနစ်ဗီလနုဗ်၏ Dune: Part Three ရုပ်ရှင်သည် ရုံတင်ပြသနေပြီဖြစ်သည်။",
+   "url": "https://variety.com/lists/dune-3-cast-part-three/",
+   "published": "2026-12-17T23:45:00Z"
+  },
   {
    "id": "a-740ffeaad9b8e7",
    "source": "Variety",
@@ -10,6 +50,16 @@
    "summary_my": "သတိပေးချက်။ ဤဆောင်းပါးတွင် ယခုပြသနေသည့် ‘Avengers: Doomsday’ ဇာတ်ကားနှင့်ပတ်သက်သော အဓိကဇာတ်ကွက် ဖော်ပြချက်များ ပါဝင်သည်။",
    "url": "https://variety.com/lists/avengers-doomsday-cameos-wolverine-tobey-maguire/",
    "published": "2026-12-17T23:30:00Z"
+  },
+  {
+   "id": "a-2ff195514452ab",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+   "title_my": "ကနေဒါဝန်ကြီးချုပ် မတ်ကာနေးက AI ဆိုက်ဘာတိုက်ခိုက်မှုများကို ကြိုတင်ပြင်ဆင်ထားရန် တိုက်တွန်း",
+   "summary_my": "စင်ပေါ်တွင် ပြုလုပ်သော အင်တာဗျူးတစ်ခု၌ ကနေဒါခေါင်းဆောင်က မြို့ပြစင်တာများနှင့် အခြားနေရာများ ပိတ်သွားနိုင်ခြေရှိကြောင်း သတိပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+   "published": "2026-12-17T23:28:08Z"
   },
   {
    "id": "a-c34c42a035f19b",
@@ -2950,56 +3000,6 @@
    "summary_my": "ဂျာမနီနိုင်ငံ၏ လက်ယာစွန်း AfD နိုင်ငံရေးပါတီသည် နိုင်ငံ၏ ပြည်သူ့ ရုပ်သံထုတ်လွှင့်ရေးစနစ်ကို ဖျက်သိမ်းရန်အတွက် ၎င်းတို့၏ ပထမဆုံး အခြေလှမ်းကို စတင်လိုက်ပြီ ဖြစ်သည်။ ပြီးခဲ့သည့်အပတ်က ဆာဇိုနီ-အန်ဟယ်လ်ပြည်နယ်တွင် AfD ပါတီက အစိုးရအာဏာကို ရယူခဲ့ပြီး၊ ယင်းမှာ နာဇီခေတ်နောက်ပိုင်း လက်ယာစွန်းပါတီတစ်ခုက ပြည်နယ် ၁၆ ခုအနက် တစ်ခုတွင် ပထမဆုံးအကြိမ်အဖြစ် အာဏာရရှိခြင်း ဖြစ်သည်။",
    "url": "https://variety.com/2026/tv/global/germany-afd-public-broadcasters-1236977837/",
    "published": "2026-12-17T12:38:57Z"
-  },
-  {
-   "id": "a-c4a1d21246b917",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "England's esports team crowned champions of Europe",
-   "title_my": "အင်္ဂလန်နိုင်ငံ၏ အီးစပေါ့ အသင်းသည် ဥရောပချန်ပီယံဆုကို ဆွတ်ခူးရရှိ",
-   "summary_my": "ဂိမ်းလောကတွင် နာမည်အကြီးဆုံး ကစားသမားတစ်ဦးဖြစ်သည့် ဒိုနဗန် \"Tekkz\" ဟန့်အတွက် ခြောက်နှစ်အတွင်း ပထမဆုံးအကြိမ် တစ်ဦးချင်း ချန်ပီယံဆု ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo",
-   "published": "2026-12-17T12:38:36Z"
-  },
-  {
-   "id": "a-d18a9baa6930c4",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Delight at first peat bog beaver release",
-   "title_my": "အင်းဆက် ပိုက်ဆန်ကုန်းမြေတွင် ဖျံများ ပထမဆုံးအကြိမ် လွှတ်ပေးမှုအပေါ် ဝမ်းမြောက်ဝမ်းသာ ဖြစ်နေကြ",
-   "summary_my": "Craddocks Moss သည် ဖျံများကို ပထမဆုံးအကြိမ် လွှတ်ပေးခဲ့သည့် အင်္ဂလန်နိုင်ငံရှိ ပထမဆုံး မြေနိမ့်ပိုင်း ရွှံ့စိမ့်မြေ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cx7v22r4g0mdo",
-   "published": "2026-12-17T12:38:11Z"
-  },
-  {
-   "id": "a-c2d875edef7f61",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-   "title_my": "ယူကရိန်းတွင် ရုရှားတို့၏ တိုက်ခိုက်မှုကြောင့် လူ ၈ ဦး သေဆုံးပြီး ဥရောပသမဂ္ဂက ဒဏ်ခတ်ပိတ်ဆို့မှုအသစ်များဖြင့် တုံ့ပြန်",
-   "summary_my": "ရုရှားတပ်ဖွဲ့များသည် Kharkiv နှင့် Zaporizhia ဒေသများကို ပစ်မှတ်ထား တိုက်ခိုက်ခဲ့ရာ ကလေးငယ် တစ်ဦး သေဆုံးပြီး အခြားသူ နှစ်ဦး ဒဏ်ရာရရှိခဲ့ကြောင်း အာဏာပိုင်များက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-   "published": "2026-12-17T12:30:24Z"
-  },
-  {
-   "id": "a-775bc936009def",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘Streets on fire’: Political violence grips Israel for another night",
-   "title_my": "လမ်းမများပေါ်တွင် မီးဟုန်ဟုန်တောက်နေပြီး အစ္စရေးနိုင်ငံတွင် နိုင်ငံရေးအကြမ်းဖက်မှုများ နောက်ထပ်တစ်ည ထပ်မံဖြစ်ပွား",
-   "summary_my": "အစ္စရေး၏ လူမျိုးရေးမူဝါဒသမိုင်းကြောင်းက လူ့အဘောင်အတွင်း လက်ရှိဆန္ဒပြမှုများနှင့် တင်းမာမှုများကို ဖြစ်စေသည်ဟု ဝေဖန်သူများက ဆိုသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-   "published": "2026-12-17T12:27:16Z"
-  },
-  {
-   "id": "a-f0062fbd7562e5",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "At a glance: What's in Andy Burnham's 10-year plan?",
-   "title_my": "တစ်ချက်ကြည့်ရန် - Andy Burnham ၏ ၁၀ နှစ်တာ အစီအစဉ်တွင် မည်သည့်အရာများ ပါဝင်သနည်း",
-   "summary_my": "ဝန်ကြီးချုပ်၏ အစီအစဉ်တွင် အိမ်ရာ၊ သယ်ယူပို့ဆောင်ရေးနှင့် ရေပေးဝေရေးဆိုင်ရာ ကြေညာချက်များပါဝင်ပြီး UK အတွက် ရှင်းလင်းသော မျှော်မှန်းချက်ကို ဖန်တီးပေးမည်ဟု ဆိုထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o",
-   "published": "2026-12-17T12:26:07Z"
   }
  ]
 }
