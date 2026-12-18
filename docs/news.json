@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-18T22:32:01Z",
+ "updated": "2026-12-18T23:02:25Z",
  "articles": [
+  {
+   "id": "a-3dbb114480dd95",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+   "title_my": "ဘရွတ်ကလင်း မြေအောက်ရထားဘူတာ တိုက်ခိုက်ခံရမှုတွင် သေဆုံးသူ “Jacky” ကို ဝမ်းနည်းဂုဏ်ပြု",
+   "summary_my": "မြေအောက်ရထားပေါ်တွင် တိုက်ခိုက်ခံရမှုကြောင့် သေဆုံးသွားခဲ့သော တရုတ်လူမျိုး စားဖိုမှူး \"Jacky\" Liang Jie Cai ကို ဂုဏ်ပြုရန် ဘရွတ်ကလင်းရှိ နာရေးအိမ်တွင် လူအများ စုဝေးခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+   "published": "2026-12-18T22:59:22Z"
+  },
+  {
+   "id": "a-c4eafe5620a7d3",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "title_my": "ဒေတာ TB 50 ကျော် ဆုံးရှုံးခဲ့ရပြီးနောက် အရေးကြီးသော သင်ခန်းစာများ ရရှိခဲ့ကြောင်း PBS ဘူတာရုံပြော",
+   "summary_my": "Nine PBS သည် ၎င်း၏ ကလောက်စ်ဆာဗာ ဝန်ဆောင်မှုပေးသူနှင့် အဆက်အသွယ်ပြတ်တောက်သွားပြီးနောက် ဒေတာများကို ရယူသုံးစွဲနိုင်ခြင်း မရှိခဲ့ပေ။",
+   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "published": "2026-12-18T22:55:08Z"
+  },
+  {
+   "id": "a-a98c673fd58640",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Grooming gangs made victims 'dig their own graves', inquiry told",
+   "title_my": "သားကောင်များကို 'ကိုယ်တိုင်ကျင်းတူးခိုင်း' ခဲ့ကြောင်း လူစုလူဝေးဖြင့် လိင်ပိုင်းဆိုင်ရာ အမြတ်ထုတ်သူများအကြောင်း စုံစမ်းစစ်ဆေးရေးတွင် ထွက်ဆို",
+   "summary_my": "රိုသာဟမ်မြို့ရှိ ကလေးသူငယ် လိင်ပိုင်းဆိုင်ရာ အမြတ်ထုတ်ခံရမှုကို ဖော်ထုတ်ကူညီပေးခဲ့သူ Jayne Senior က အမျိုးသားစုံစမ်းစစ်ဆေးရေးအဖွဲ့ထံ သက်သေထွက်ဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o",
+   "published": "2026-12-18T22:46:45Z"
+  },
+  {
+   "id": "a-06e7d3c2ef452c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+   "title_my": "ကျူးဘားနိုင်ငံ၏ ဂျီဒီပီ ကျဆင်းပြီး အမေရိကန်က ပိတ်ဆို့မှုအသစ်များ ချမှတ် - သိရှိရသမျှ",
+   "summary_my": "အမေရိကန်သည် ကျူးဘားနိုင်ငံ၏ ငွေကြေးဝန်ဆောင်မှု၊ ကုန်ထုတ်လုပ်မှုနှင့် စွမ်းအင်ကဏ္ဍများကို ပစ်မှတ်ထားကာ ပိတ်ဆို့မှုအသစ်များ ပြုလုပ်မည်ဟု ကြေညာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+   "published": "2026-12-18T22:43:57Z"
+  },
+  {
+   "id": "a-dc112db3445e34",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "title_my": "ကျန်းမာရေးစောင့်ရှောက်မှု လုပ်ငန်းစု CEO ကို သတ်ဖြတ်မှုဖြင့် Luigi Mangione ကို ထောင်ဒဏ် 35 နှစ်ကျော် ချမှတ်",
+   "summary_my": "ဘရိုင်ယန် သွန်မ်ဆင်၏ မိသားစုက ၎င်းတို့၏ ဝမ်းနည်းကြေကွဲမှုကို တရားရုံးတွင် ထုတ်ဖော်ပြောဆိုခဲ့ပြီး မန်ဂီယိုနီကလည်း လုပ်ကြံသတ်ဖြတ်မှုအတွက် အသေးစိတ် တောင်းပန်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+   "published": "2026-12-18T22:41:40Z"
+  },
+  {
+   "id": "a-d2f963af8d6bf8",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "title_my": "Reverse acquihires ခေါ် ဝန်ထမ်းနှင့် နည်းပညာ ဝယ်ယူမှုများကို လုပ်ငန်းပြိုင်ဆိုင်မှုဆိုင်ရာ စိစစ်မှုပြုလုပ်ရန် FTC နှင့် DOJ ပြော",
+   "summary_my": "ကုမ္ပဏီတစ်ခုက အခြားကုမ္ပဏီတစ်ခု၏ ဝန်ထမ်းနှင့် နည်းပညာကို ပူးတွဲဝယ်ယူသည့် သဘောတူညီချက်များသည် နည်းပညာကုမ္ပဏီကြီးများအတွက် သာမန်ကိစ္စတစ်ခု ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "published": "2026-12-18T22:37:33Z"
+  },
   {
    "id": "a-45481d8b15ab71",
    "source": "TechCrunch",
@@ -160,6 +220,16 @@
    "summary_my": "ဘွန်ဒက်လီဂါပြိုင်ပွဲတွင် Bayern Munich အသင်းက Werder Bremen ကို အိမ်ကွင်း၌ အနိုင်ယူကာ 2026 ခုနှစ်ကို အောင်မြင်စွာ အဆုံးသတ်ခဲ့သည့် ပွဲစဉ်အကျဉ်းချုပ်ကို ကြည့်ရှုပါ။",
    "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o",
    "published": "2026-12-18T21:46:09Z"
+  },
+  {
+   "id": "a-8aa683f14604d7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "title_my": "ခရိုင်းမီးယားသို့ သွယ်တန်းထားသော ရုရှားတံတားကို အယူကရိန်း တိုက်ခိုက်ခဲ့ကြောင်း ရုရှားပြော",
+   "summary_my": "ရုရှားသယ်ယူပို့ဆောင်ရေး ဝန်ကြီးဌာန၏ အဆိုအရ ရထားဝန်ဆောင်မှုများကို ယာယီရပ်ဆိုင်းထားသော်လည်း ထိခိုက်ပျက်စီးမှု ပမာဏကိုမူ အတိအကျ မသိရသေးပေ။",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+   "published": "2026-12-18T21:45:15Z"
   },
   {
    "id": "a-afd63938b7e626",
@@ -340,6 +410,16 @@
    "summary_my": "ဦးဆောင်သူ Lazio အသင်းသည် ၆ ဂိုး ၂ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီးနောက် ၁၆ ပွဲဆက်တိုက် ရှုံးပွဲမရှိသေးပေ။ Frosinone ကွင်းတွင် ရရှိခဲ့သော ဤအနိုင်ပွဲကြောင့် ဂျန်နရို ဂက်တူဆို၏ အသင်းသည် ဆောင်းရာသီ အနားယူချိန်မတိုင်မီ ရမှတ် ၄၂ မှတ်ဖြင့် ထိပ်ဆုံးနေရာကို ဆက်လက်ထိန်းထားနိုင်ခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
    "published": "2026-12-18T20:30:34Z"
+  },
+  {
+   "id": "a-085f03d9c529f4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+   "title_my": "သူမ၏ အိမ်တွင် သေနတ်ပစ်ခတ်မှု ဖြစ်ပွားစဉ် 'ဝိညာဉ်လွင့်ထွက်သွားသလို' ခံစားခဲ့ရကြောင်း Rihanna ပြော",
+   "summary_my": "ဘီဗာလီဟေးလ်ရှိ သူမ၏ အိမ်ခြံဝင်းအတွင်း ကျည်ဆံများ ကျရောက်လာစဉ် မြေပြင်ပေါ်သို့ လဲကျကာ တွားသွားခဲ့ရပုံကို အဆိုတော်က တရားရုံးထွက်ဆိုချက်အသစ်တွင် ပြန်ပြောင်းပြောပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
+   "published": "2026-12-18T20:23:54Z"
   },
   {
    "id": "a-49192e3bcbb29d",
@@ -2752,6 +2832,16 @@
    "published": "2026-12-18T10:32:27Z"
   },
   {
+   "id": "a-5c629a005ca744",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Huge demand for Grand Theft Auto VI drives up shop sales",
+   "title_my": "Grand Theft Auto VI အား အလွန်အမင်း ဝယ်လိုအားမြင့်တက်မှုကြောင့် ဆိုင်အရောင်းမြှင့်တင်ပေး",
+   "summary_my": "Black Friday လျှော့ဈေးများသည်လည်း ဝယ်လိုအားကို မြှင့်တင်ပေးခဲ့ပြီး နိုဝင်ဘာလတွင် အရောင်းပမာဏသည် ယခင်လထက် 0.3% မြင့်တက်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
+   "published": "2026-12-18T10:28:56Z"
+  },
+  {
    "id": "a-514db742f062d1",
    "source": "BBC News",
    "category": "world",
@@ -2910,96 +3000,6 @@
    "summary_my": "RB Leipzig က တောင်ပံကစားသမား Antonio Nusa ကို ဇန်နဝါရီလတွင် ထွက်ခွာခွင့်ပြုရန် ဆန္ဒမရှိသောကြောင့် အာဆင်နယ်သည် အခြားပစ်မှတ်များသို့ လှည့်လိုက်ပြီဖြစ်သည်။ Transfer Talk တွင် နောက်ဆုံးရသတင်းများကို ဖော်ပြထားသည်။",
    "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
    "published": "2026-12-18T09:30:05Z"
-  },
-  {
-   "id": "a-55f9060285aeee",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Premier League news, Women’s Champions League draw and more: football – live",
-   "title_my": "ပရီးမီးယားလိဂ် သတင်းများ၊ အမျိုးသမီး ချန်ပီယံလိဂ် မဲခွဲပွဲနှင့် အခြား အားကစားသတင်းများ - တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "စနေ၊ တနင်္ဂနွေ ပွဲစဉ်များအတွက် သတင်းများနှင့် ကြိုတင်သုံးသပ်ချက်များကို တင်ဆက်ထားသည်။ အာဆင်နယ်အသင်းအပေါ် မကျေနပ်ချက် မရှိဘဲ ဘรန့်ဖို့ဒ် အသင်းသို့ ရောက်ရှိလာသူ အန်ထိုနီ၏ အကြောင်းကိုလည်း ဖော်ပြထားသည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
-   "published": "2026-12-18T09:19:59Z"
-  },
-  {
-   "id": "a-d9863dba197958",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
-   "title_my": "ဘာစီလိုနာအသင်းတွင် ရုန်းကန်ရမှုများ၊ အိပ်ဆေးများနှင့် လီဗာပူးသို့ ပြောင်းရွှေ့မှုအကြောင်း ဖွင့်ဟပြောကြားခဲ့သည့် အာရာဟူဂျို",
-   "summary_my": "ရိုနယ် အာရာဟူဂျို၏ မိဘများသည် သူ့ကို ကန်ကြောက်မှုများမှ ကာကွယ်ရန် ခြေချင်းဝတ်များကို အဝတ်စများဖြင့် ပတ်ပေးခဲ့ရပြီး ယခုအခါ သူသည် လီဗာပူးအသင်းတွင် အားပေးခံရသူ တစ်ဦးဖြစ်လာနေပြီ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko",
-   "published": "2026-12-18T09:15:33Z"
-  },
-  {
-   "id": "a-51c0248313526e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel arrests 11 as right-wing pro-Netanyahu protests turn violent",
-   "title_my": "နေတန်ယာဟုကို ထောက်ခံသည့် လက်ယာစွန်း ဆန္ဒပြပွဲများ အကြမ်းဖက်မှုဖြစ်ပွားပြီးနောက် လူ ၁၁ ဦးကို இஸ்ราเอล (အစ္စရေး) ရဲတပ်ဖွဲ့ ဖမ်းဆီး",
-   "summary_my": "နေတန်ယာဟုကို ထောက်ခံပြီး အစိုးရကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲများကို သတင်းယူစဉ် သတင်းထောက်များ တိုက်ခိုက်ခံခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
-   "published": "2026-12-18T09:12:12Z"
-  },
-  {
-   "id": "a-c2b8b00135b0dc",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Arthur boys look to follow dad's footsteps to boxing summit",
-   "title_my": "ဖခင်ဖြစ်သူ၏ လက်ဝှေ့လောက ထိပ်တန်းနေရာသို့ လိုက်နာလျှောက်လှမ်းရန် ကြိုးပမ်းနေကြသော အာသာ၏ သားများ",
-   "summary_my": "အလက်ဇန်းဒါး အာသာ၏ သားများသည် ကမ္ဘာ့လက်ဝှေ့ ချန်ပီယံများ ဖြစ်လာခြင်းဖြင့် ဖခင်ဖြစ်သူ၏ လမ်းစဉ်ကို လိုက်နာလျှောက်လှမ်းရန် ကြိုးပမ်းနေကြသည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n9007zy2gjo",
-   "published": "2026-12-18T09:11:20Z"
-  },
-  {
-   "id": "a-486f79615838cd",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
-   "title_my": "MLS တွင် တန်ဖိုးထားခံရပြီး ပန်းတိုင်အမြင့်ကို ဦးတည်နေခြင်းအပေါ် ဂျက် ဟယ်ရီဆန် ပြောကြား",
-   "summary_my": "ပုံစံကောင်းရနေသော တောင်ပံကစားသမား ဂျက် ဟယ်ရီဆန်သည် New England Revolution အသင်း ၂၀၁၄ ခုနှစ်နောက်ပိုင်း ပထမဆုံးအကြိမ် MLS ဖိုင်နယ်သို့ တက်ရောက်နိုင်ရေးတွင် အဓိကကျသူ ဖြစ်လာခဲ့သည်။ နွေရာသီက ဝင်ရောက်လာပြီးနောက် ၎င်းသည် အသင်းကို အောင်မြင်မှုများ ရရှိစေရန် မျှော်လင့်ထားသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds",
-   "published": "2026-12-18T09:00:03Z"
-  },
-  {
-   "id": "a-84a7b03d6573ba",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘What the heck is soda?’ Two generations of basketball stars on coming to America",
-   "title_my": "ဆိုဒါဆိုတာ ဘာလဲကွ။ အမေရိကန်သို့ ရောက်ရှိလာကြသည့် ဘတ်စကက်ဘော ကြယ်ပွင့် နှစ်ဦး",
-   "summary_my": "ဆယ်စုနှစ် ၄ ခု ကွာခြားသော်လည်း Rik Smits နှင့် Dominique Malonga တို့သည် ဘတ်စကက်ဘော ကစားရန် အတ္တလန္တိတ်သမုဒ္ဒရာကို ဖြတ်ကျော်လာခဲ့ကြသည်။ ၎င်းတို့နှစ်ဦးစလုံးသည် အမေရိကန်ပြည်ထောင်စု၏ ဘဝအကြောင်း လေ့လာစရာများစွာ ရှိခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/18/rik-smits-dominique-malonga-international-basketball-nba-wnba",
-   "published": "2026-12-18T09:00:03Z"
-  },
-  {
-   "id": "a-783df4b9a7b4fc",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Global Box Office to Slip to $34.9 Billion in 2027 as China Rebounds, Gower Street Predicts",
-   "title_my": "တရုတ်နိုင်ငံ ပြန်လည်နာလථාလာမှုနှင့်အတူ ၂၀၂၇ ခုနှစ်တွင် ကမ္ဘာ့ရုပ်ရှင်လက်မှတ် ဝင်ငွေ အမေရိကန်ဒေါ်လာ ၃၄.၉ ဘီလီယံသို့ ကျဆင်းမည်ဟု Gower Street ခန့်မှန်း",
-   "summary_my": "Gower Street Analytics ၏ ရှေ့ပြေးခန့်မှန်းချက်အရ ၂၀၂၇ ခုနှစ်တွင် ကမ္ဘာတစ်ဝန်း ရုပ်ရှင်လက်မှတ် ဝင်ငွေ အမေရိကန်ဒေါ်လာ ၃၄.၉ ဘီလီယံ ရှိလာမည်ဖြစ်သည်။ ၎င်းသည် ၂၀၂၆ ခုနှစ်အတွက် လက်ရှိခန့်မှန်းချက်ထက် ၂ ရာခိုင်နှုန်းအောက် လျော့နည်းခြင်းဖြစ်သော်လည်း ၂၀၁၉ ခုနှစ်နောက်ပိုင်း နှစ်များထက် ပိုမိုများပြားနေဦးမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/box-office/global-box-office-slip-34-billion-2027-gower-street-1236978109/",
-   "published": "2026-12-18T09:00:00Z"
-  },
-  {
-   "id": "a-30c64bd9c43b54",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
-   "title_my": "ရာထူးမှ ဖယ်ရှားခံရသည့် ဖိလစ်ပိုင် ဒုသမ္မတ ဆာရာ ဒူတာတေးက စွပ်စွဲပြစ်တင်မှုကို အံ့သြစရာ မရှိဟု ဆို",
-   "summary_my": "ဖိလစ်ပိုင် ဒုသမ္မတဟောင်း ဆာရာ ဒူတာတေးက သူမအား စွပ်စွဲပြစ်တင်မှုသည် အံ့သြစရာ မရှိကြောင်းနှင့် အထက်လွှတ်တော် အမတ်များကို လobby မလုပ်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
-   "published": "2026-12-18T08:59:27Z"
-  },
-  {
-   "id": "a-f67ff557f41b18",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Japan hikes interest rates to highest level since 1995",
-   "title_my": "ဂျပန်နိုင်ငံသည် ၁၉၉၅ ခုနှစ်နောက်ပိုင်း အမြင့်ဆုံးနှုန်းထားသို့ အတိုးနှုန်းများကို မြှင့်တင်",
-   "summary_my": "AI ရေချိန်မြင့်တက်လာမှုနှင့် စွမ်းအင်စရိတ်ကြီးမားလာမှုတို့ကြောင့် ဂျပန်ဗဟိုဘဏ်က အဓိကအတိုးနှုန်းကို ၁.၅ ရာခိုင်နှုန်းသို့ တိုးမြှင့်လိုက်သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-   "published": "2026-12-18T08:44:43Z"
   }
  ]
 }
