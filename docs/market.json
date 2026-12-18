@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:01:28Z",
+ "updated": "2026-12-18T19:31:21Z",
  "note": "ငွေလဲနှုန်းများသည် နိုင်ငံတကာ ရည်ညွှန်းနှုန်း (MMK အတွက် တရားဝင်နှုန်း) ဖြစ်ပြီး ပြည်တွင်း ဈေးကွက်ဈေးနှင့် ကွာနိုင်သည်။ ရွှေဈေးမှာ ကမ္ဘာ့ဈေး (USD) ဖြစ်ပြီး ပြည်တွင်းရွှေဈေး မဟုတ်ပါ။",
  "groups": [
   {
@@ -129,44 +129,44 @@
      "label": "ရွှေ (တစ်အောင်စ)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 3655.939941,
+     "value": 3651.850098,
      "decimals": 2,
      "day": "2026-12-18",
      "prev": 3690.27002,
-     "change_pct": -0.93
+     "change_pct": -1.04
     },
     {
      "id": "XAU-G",
      "label": "ရွှေ (တစ်ဂရမ်)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 117.54119851321573,
+     "value": 117.40970700741725,
      "decimals": 2,
      "day": "2026-12-18",
      "prev": 118.64493618282572,
-     "change_pct": -0.93
+     "change_pct": -1.04
     },
     {
      "id": "XAG",
      "label": "ငွေ (တစ်အောင်စ)",
      "symbol": "XAG",
      "unit": "USD",
-     "value": 42.868,
+     "value": 42.759499,
      "decimals": 2,
      "day": "2026-12-18",
      "prev": 43.301498,
-     "change_pct": -1.0
+     "change_pct": -1.25
     },
     {
      "id": "HG",
      "label": "ကြေးနီ (တစ်ပေါင်)",
      "symbol": "HG",
      "unit": "USD",
-     "value": 5.372499,
+     "value": 5.362879,
      "decimals": 3,
      "day": "2026-12-18",
      "prev": 5.343407,
-     "change_pct": 0.54
+     "change_pct": 0.36
     }
    ]
   },
@@ -180,22 +180,22 @@
      "label": "Bitcoin",
      "symbol": "BTC",
      "unit": "USD",
-     "value": 45720.960938,
+     "value": 45731.261719,
      "decimals": 0,
      "day": "2026-12-18",
      "prev": 45174.75,
-     "change_pct": 1.21
+     "change_pct": 1.23
     },
     {
      "id": "ETH",
      "label": "Ethereum",
      "symbol": "ETH",
      "unit": "USD",
-     "value": 1499.130005,
+     "value": 1497.449951,
      "decimals": 0,
      "day": "2026-12-18",
      "prev": 1451.410034,
-     "change_pct": 3.29
+     "change_pct": 3.17
     }
    ]
   }
