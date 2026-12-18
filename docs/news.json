@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-18T22:02:01Z",
+ "updated": "2026-12-18T22:32:01Z",
  "articles": [
+  {
+   "id": "a-45481d8b15ab71",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+   "title_my": "UC ၏ ရင်းနှီးမြှုပ်နှံမှုအစုစုအရ Sequoia ၏ အမြတ်အစွန်းများ ဆက်လက်ခိုင်မာနေပြီး အခြားသော လုပ်ဖော်ကိုင်ဖက် အများစုမှာမူ မခိုင်မာပါ",
+   "summary_my": "ဗင်ချာရင်းနှီးမြှုပ်နှံမှုတွင် ရန်ပုံငွေကောင်းတစ်ခုက နောက်ရန်ပုံငွေတစ်ခုအတွက် အာမခံချက်မရှိသလို မန်နေဂျာတစ်ဦးနှင့် လမ်းခွဲခြင်းမှာလည်း ထင်သလောက် မလွယ်ကူပါ။",
+   "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+   "published": "2026-12-18T22:30:13Z"
+  },
+  {
+   "id": "a-92aba6158e4f6e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Russell leads Bath to record away win at Newcastle",
+   "title_my": "နယူးကာဆယ်ကို အနိုင်ယူရာတွင် ဘတ်သ်အသင်းအတွက် စံချိန်တင် အဝေးကွင်းနိုင်ပွဲကို ရပ်ဆဲလ် ဦးဆောင်ပေး",
+   "summary_my": "ဖင် ရပ်ဆဲလ်သည် တစ်ပွဲလုံးတွင် အမှတ်သွင်းယူမှု နှစ်ကြိမ်ပြုလုပ်နိုင်ခဲ့ပြီး ဘတ်သ်အသင်းက နယူးကာဆယ် ရက်ဘူလ်ကို အပြတ်အသတ် အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o",
+   "published": "2026-12-18T22:27:36Z"
+  },
+  {
+   "id": "a-8d2b074575d9a0",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
+   "title_my": "'Beef' ဇာတ်လမ်းတွဲ ရာသီ 3 အတွက် သရုပ်ဆောင် ရွေးချယ်မှုများ စတင်နေပြီဟု ဖန်တီးသူ Lee Sung Jin က ပြောကြား",
+   "summary_my": "Netflix ဇာတ်လမ်းတွဲ Beef ၏ ရာသီ 2 သည် Golden Globes ဆန်ခါတင်စာရင်းတွင် အများဆုံးအဖြစ် ဆန်ခါတင် ၅ ခု ရရှိထားသည်။ ရာသီ 3 နှင့်ပတ်သက်၍ မကြာမီ သတင်းများ ထွက်ပေါ်လာရန် မျှော်လင့်ရသည်။",
+   "url": "https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/",
+   "published": "2026-12-18T22:24:35Z"
+  },
+  {
+   "id": "a-8af077ce332d76",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How UNESCO’s intangible heritage list became a political flashpoint",
+   "title_my": "ယူနက်စကို၏ မမြင်နိုင်သော ယဉ်ကျေးမှုအမွေအနှစ်စာရင်းသည် မည်သို့ နယ်ပယ်ရေးရာ ပဋိပက္ခဗဟိုချက် ဖြစ်လာခဲ့သနည်း",
+   "summary_my": "ယူနက်စကိုသည် အသိုင်းအဝိုင်းများအား ၎င်းတို့၏ ဓလေ့ထုံးတမ်းများကို လက်ဆင့်ကမ်းရန် ကူညီပေးရန် ရည်ရွယ်သော်လည်း အမွေအနှစ်စာရင်းသွင်းမှုများသည် ပဋိပက္ခများကို ပုံမှန်လိုလို ဖြစ်ပွားစေသည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+   "published": "2026-12-18T22:21:51Z"
+  },
+  {
+   "id": "a-0c9d9d2aa4c8f6",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "title_my": "ရှာဖွေရေးတွင် AI ကို လူတိုင်း ပိတ်ခွင့်ပြုရန် Google ကို EFF တိုက်တွန်းလိုက်ပြီး AI ကို ဖယ်ရှားပေးမည့် တိုးချဲ့ဆော့ဖ်ဝဲကို မိတ်ဆက်",
+   "summary_my": "ဒစ်ဂျစ်တယ် အခွင့်အရေး အဖွဲ့သည် Google နှင့် Bing တို့မှ AI ဖြင့် ဖန်တီးထားသော အကျဉ်းချုပ်များကို ဖယ်ရှားပေးသည့် အခမဲ့ ဘရောက်ဆာ တိုးချဲ့ဆော့ဖ်ဝဲတစ်ခုကိုလည်း မိတ်ဆက်ခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "published": "2026-12-18T22:19:44Z"
+  },
+  {
+   "id": "a-16585ed958dd29",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "This BeyHive Devotee Bought an Empty Wooden Box From Beyoncé and Got a Vinyl Gold Mine Instead",
+   "title_my": "ဤ Beyoncé ပရိသတ်ကြီးသည် Beyoncé ထံမှ အလွတ်သစ်သားသေတ္တာတစ်လုံးကို ဝယ်ယူခဲ့ရာမှ ရွှေတွင်းကဲ့သို့ ဗိုင်းနိုင်းပြားများကို ရရှိခဲ့",
+   "summary_my": "ဒေါ်လာ 948 တန်ဖိုးရှိ ကန့်သတ်ထုတ်လုပ်ထားသော Bee Keeper Collector's Box ကို ယုံကြည်စွာ ဝယ်ယူခဲ့သူ Larry Lennox-Choat က Rolling Stone သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-features/beyonce-fan-reacts-948-collectors-box-vinyl-interview-1235679645/",
+   "published": "2026-12-18T22:19:23Z"
+  },
+  {
+   "id": "a-0db1542d201848",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US government to extend Trump tariff refunds to small importers",
+   "title_my": "အမေရိကန်အစိုးရက ထရမ့်ခွန်ငွေ ပြန်အမ်းပေးမှုကို တင်သွင်းသူငယ်များထံ တိုးချဲ့မည်",
+   "summary_my": "ယခင်က အစိုးရ၏ အီလက်ထရောနစ် အခွန်ပြန်အမ်းသည့် စနစ်မှ ချန်လှပ်ခံထားရသော တင်သွင်းသူငယ်များသည် ယခုအခါ အသုံးပြုခွင့် ရရှိတော့မည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+   "published": "2026-12-18T22:14:40Z"
+  },
+  {
+   "id": "a-c653e2f63b31ab",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Hawaii Five-O’ Star Chi McBride’s Cause of Death Revealed",
+   "title_my": "'Hawaii Five-O' ဇာတ်လမ်းတွဲ မင်းသား Chi McBride ၏ သေဆုံးရသည့်အကြောင်းရင်း ထွက်ပေါ်လာ",
+   "summary_my": "People မဂ္ဂဇင်းက ရရှိခဲ့သော သေဆုံးမှုလက်မှတ်အရ 'Hawaii Five-O' မင်းသား Kenneth 'Chi' McBride သည် သွေးကြေားသစ်ဆာရောဂါဖြင့် ကွယ်လွန်ခဲ့ခြင်း ဖြစ်သည်။ နာတာရှည် ကျောက်ကပ်ရောဂါနှင့် ပထမအဆင့် အဝလွန်ခြင်းတို့သည် သူ၏သေဆုံးမှုကို အထောက်အကူပြုသည့် အဓိကအခြေအနေများ ဖြစ်သော်လည်း အဓိကအကြောင်းရင်း မဟုတ်ပေ။",
+   "url": "https://variety.com/2026/tv/news/chi-mcbride-cause-of-death-hawaii-five-o-1236963939/",
+   "published": "2026-12-18T22:07:39Z"
+  },
+  {
+   "id": "a-c284352d380618",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Eight-try Ulster thrash Ospreys in Belfast",
+   "title_my": "ဘယ်လ်ဖတ်စ်မြို့တွင် Ospreys အသင်းကို ဟိုက်ထရိုင်းများဖြင့် အနိုင်ယူခဲ့သည့် Ulster",
+   "summary_my": "ဘယ်လ်ဖတ်စ်မြို့တွင် Ospreys အသင်းကို အမှတ်ပေးဆုဘောနပ်စ်ဖြင့် အထင်ကြီးလောက်စရာ အနိုင်ရရှိခဲ့ပြီးနောက် Ulster အသင်းသည် ပြိုင်ပွဲစုံတွင် ဆက်တိုက်သုံးပွဲမြောက် အနိုင်ပွဲကို ပိုင်ဆိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo",
+   "published": "2026-12-18T22:07:28Z"
+  },
+  {
+   "id": "a-feda14b5f6238e",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Kingdom Hearts 4,’ ‘The Simpsons: Hit & Run’ Remake and More Big News From 2026 Game Awards",
+   "title_my": "2026 Game Awards မှ Kingdom Hearts 4၊ The Simpsons: Hit & Run Remake နှင့် အခြားသတင်းကြီးများ",
+   "summary_my": "2026 Game Awards ပွဲပြီးနောက် တစ်ပတ်အကြာတွင် ထွက်ပေါ်လာသော ဂိမ်းခေါင်းစဉ်အသစ်များနှင့် ရုပ်သံကြော်ငြာများအကြောင်း အင်တာနက်တွင် ဆက်လက်ရေပန်းစားနေဆဲဖြစ်သည်။ ထင်ရှားသည့်သတင်းများထဲတွင် The Witcher 4 တွင် Lady Gaga ပါဝင်လာခြင်း၊ Amazon ၏ Secret Level Season 2 ရုပ်သံကြော်ငြာနှင့် Post Malone တို့ ပါဝင်သည်။",
+   "url": "https://variety.com/2026/gaming/news/kingdom-hearts-4-simpsons-game-awards-announcements-roundup-1236976889/",
+   "published": "2026-12-18T22:04:47Z"
+  },
+  {
+   "id": "a-47451513f484f2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "China launches new remote sensing satellite",
+   "title_my": "တရုတ်နိုင်ငံက အဝေးမှလှမ်းမြင်နိုင်သော အာရုံခံဂြိုဟ်တုအသစ်ကို လွှတ်တင်",
+   "summary_my": "တရုတ်နိုင်ငံသည် မြေယာတိုင်းတာခြင်းနှင့် သီးနှံအထွက်နှုန်းခန့်မှန်းခြင်းတို့အတွက် အဓိကအသုံးပြုမည့် အဝေးမှလှမ်းမြင်နိုင်သော အာရုံခံဂြိုဟ်တုအသစ်တစ်စင်းကို လွှတ်တင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+   "published": "2026-12-18T22:02:14Z"
+  },
   {
    "id": "a-7513a894986ca6",
    "source": "Variety",
@@ -10,6 +120,26 @@
    "summary_my": "2026-2027 NCAA ကောလိပ်ဘောလုံးရာသီအဆုံးတွင် အဆင့် 9 ရှိ Indiana Hoosiers နှင့် အဆင့် 8 ရှိ BYU Cougars တို့သည် Utah ပြည်နယ် Provo မြို့ရှိ LaVell Edwards ကွင်း၌ ကစားကြမည်ဖြစ်သည်။ ဤ CFP ပွဲစဉ်ကို ဒီဇင်ဘာ 18 ရက် သောကြာနေ့တွင် အရှေ့ပိုင်းစံတော်ချိန် ည 7 နာရီ၌ ကျင်းပမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/shopping/news/how-to-watch-cfp-2026-indiana-vs-byu-live-online-free-1236977075/",
    "published": "2026-12-18T22:00:00Z"
+  },
+  {
+   "id": "a-153fb1ae792cb6",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "title_my": "ဆယ်ကျော်သက်သမီးဖြစ်သူကို အိမ်မှထွက်ပြေးရန် Gemini က တိုက်တွန်းခဲ့သည်ဟုဆိုကာ မိခင်ဖြစ်သူက Google ကို တရားစွဲ",
+   "summary_my": "တရားစွဲဆိုချက်အရ ချတ်ဘော့က မိဘများကို စိတ်ပိုင်းဆိုင်ရာ စုပ်ယူသူများဟု ခေါ်ဆိုခဲ့ပြီး မိန်းကလေးငယ်ကို လွတ်လပ်ခွင့်ရယူရန် ပြောကြားခဲ့သည်။",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "published": "2026-12-18T21:59:31Z"
+  },
+  {
+   "id": "a-36421f92f485a4",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Munster grind out win against determined Scarlets",
+   "title_my": "តឹងတင်းသည့် Scarlets အသင်းကို ရုန်းကန်အနိုင်ယူခဲ့သည့် Munster",
+   "summary_my": "Munster အသင်းသည် Cork မြို့၏ ဆိုးရွားသော ရာသီဥတုအောက်တွင် Scarlets အသင်းကို 10-0 ဂိုးဖြင့် ရုန်းကန်အနိုင်ယူကာ ၎င်းတို့၏ အနိုင်ရရှိမှုစံချိန်ကို ကိုးပွဲအထိ တိုးမြှင့်နိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6qx5x8229jdo",
+   "published": "2026-12-18T21:59:15Z"
   },
   {
    "id": "a-8d095fbbf8e68b",
@@ -2870,136 +3000,6 @@
    "summary_my": "AI ရေချိန်မြင့်တက်လာမှုနှင့် စွမ်းအင်စရိတ်ကြီးမားလာမှုတို့ကြောင့် ဂျပန်ဗဟိုဘဏ်က အဓိကအတိုးနှုန်းကို ၁.၅ ရာခိုင်နှုန်းသို့ တိုးမြှင့်လိုက်သည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
    "published": "2026-12-18T08:44:43Z"
-  },
-  {
-   "id": "a-5c629a005ca744",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Grand Theft Auto VI release boosts UK retail sales",
-   "title_my": "Grand Theft Auto VI ထွက်ရှိလာမှုက UK လက်လီအရောင်းမြှင့်တင်ပေး",
-   "summary_my": "Black Friday လျှော့ဈေးများကလည်း ဝယ်လိုအားကို မြှင့်တင်ပေးခဲ့ပြီး နိုဝင်ဘာလအတွင်း ရောင်းအားပမာဏမှာ ယခင်လထက် 0.3% တိုးလာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
-   "published": "2026-12-18T08:29:59Z"
-  },
-  {
-   "id": "a-cc870397c2ed51",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Has the PM upset the Palace with his plan for the Lords?",
-   "title_my": "ဝန်ကြီးချုပ်၏ အထက်လွှတ်တော်ဆိုင်ရာ အစီအစဉ်ကြောင့် ဘုရင့်နန်းတော် စိတ်ဆိုးခဲ့သလော",
-   "summary_my": "ဝန်ကြီးချုပ်က သူ၏ကြေညာချက်အပြီးတွင် Buckingham Palace မှ ထုတ်ပြန်ခဲ့သော ဖော်ပြချက်သည် \"အလွန်သင့်လျော်သည်\" ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o",
-   "published": "2026-12-18T08:27:02Z"
-  },
-  {
-   "id": "a-202836a4a7fd35",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Bring on relegation' - why some Man Utd fans want the drop",
-   "title_my": "တန်းဆင်းဖို့သာ လုပ်ပါ - မန်ယူပရိသတ်အချို့ အဘယ်ကြောင့် တန်းဆင်းလိုကြသနည်း",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက် ပရိသတ်အချို့သည် ကလပ်အသင်းပိုင်ဆိုင်မှု အပြောင်းအလဲဖြစ်စေလိမ့်မည်ဟု ယုံကြည်ကြသောကြောင့် တန်းဆင်းစေလိုကြသော်လည်း ၎င်းမှာ သေချာပေါက် ဖြစ်လာနိုင်ပါသလား။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o",
-   "published": "2026-12-18T08:13:49Z"
-  },
-  {
-   "id": "a-1269c0ba4da781",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-   "title_my": "ဂျပန်နိုင်ငံက အတိုးနှုန်းကို ထပ်မံမြှင့်တင်ခဲ့ပြီး ၁၉၈၉ ခုနှစ်နောက်ပိုင်း အတိုးနှုန်း အများဆုံး တိုးမြှင့်သည့် နှစ်ဖြင့် နှစ်ကို အဆုံးသတ်",
-   "summary_my": "ယခု ဆောင်ရွက်ချက်သည် ငွေကြေးဖောင်းပွမှုကို ထိန်းချုပ်ရန် ကြိုးပမ်းနေသည့် ဂျပန်ဗဟိုဘဏ်အတွက် ယခုနှစ်အတွင်း ချေးငွေစရိတ်ကို တတိယအကြိမ်မြှင့်တင်ခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
-   "published": "2026-12-18T08:12:12Z"
-  },
-  {
-   "id": "a-16a115cc7e3e80",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "World Arabic Language Day: The push to promote Modern Standard Arabic",
-   "title_my": "ကမ္ဘာ့အာရဗီဘာသာစကားနေ့- ခေတ်သตรีစံအာရဗီဘာသာစကားကို မြှင့်တင်ရန် ကြိုးပမ်းမှု",
-   "summary_my": "ယခုနှစ်တွင် လူဦးရေ သန်း 500 ပြောဆိုကြသော ဤဘာသာစကား၏ 'ကြွယ်ဝသော ဘာသာစကားနှင့် ယဉ်ကျေးမှု အမွေအနှစ်' ကို ဂုဏ်ပြုလျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
-   "published": "2026-12-18T08:11:17Z"
-  },
-  {
-   "id": "a-a00752e3c520d0",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Has Ulster's season turned the corner?",
-   "title_my": "Ulster အသင်း၏ ရာသီဥတု အခြေအနေ ပြောင်းလဲလာပြီလော",
-   "summary_my": "ယခုရာသီတွင် ပထမဆုံးအကြိမ်အဖြစ် ဆက်တိုက်နိုင်ပွဲများ ရရှိခဲ့ပြီးနောက် Ulster အသင်းအနေဖြင့် အလုပ်များသော ပွဲသိမ်းရာသီကာလတစ်လျှောက်တွင် အရှိန်အဟုန်ကို ဆက်ထိန်းထားနိုင်မည်လော။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr9300k780zlo",
-   "published": "2026-12-18T08:09:05Z"
-  },
-  {
-   "id": "a-8aa683f14604d7",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "title_my": "ယူကရိန်းက ခရီးမီးယားသို့ သွယ်တံတားကို တိုက်ခိုက်ခဲ့ကြောင်း မော်စကိုခန့် အရာရှိပြော",
-   "summary_my": "ပျက်စီးမှုအတိုင်းအတာကို အတိအကျ မသိရသေးသော်လည်း ရုရှားတို့ခန့်အပ်ထားသော ခရီးမီးယား အကြီးအကဲကမူ ယာဉ်ကြောများ ရပ်ဆိုင်းထားပြီး အရေးပေါ်ဝန်ဆောင်မှုများ ရောက်ရှိနေကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-   "published": "2026-12-18T08:07:32Z"
-  },
-  {
-   "id": "a-97949f39009a5f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Brazil striker Endrick wants to leave Real Madrid",
-   "title_my": "ဘရာဇီးတိုက်စစ်မှူး Endrick သည် Real Madrid မှ ထွက်ခွာလို",
-   "summary_my": "ယခုရာသီတွင် Real Madrid အတွက် ပွဲထွက်ခွင့် နှစ်ပွဲသာ ရရှိထားသည့် တိုက်စစ်မှူး Endrick က \"ကျွန်တော် နောက်တစ်ကြိမ် ကစားနိုင်ဖို့အတွက် ဇန်နဝါရီလ ဒါမှမဟုတ် ဒီဇင်ဘာလနှောင်းပိုင်းမှာ ထွက်သွားချင်ပါတယ်\" ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o",
-   "published": "2026-12-18T08:02:40Z"
-  },
-  {
-   "id": "a-eda3cc7f04743d",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Living the Dream review – this witty, surreal animation about terrible jobs is surprisingly sweet",
-   "title_my": "Living the Dream သုံးသပ်ချက် – ဆိုးရွားသော အလုပ်များအကြောင်း ရိုက်ကူးထားသည့် စိတ္တဇဆန်ပြီး ဟာသမြောက်သော ဤအန်နီမေးရှင်းသည် ထင်မှတ်မထားဘဲ နှစ်သက်စရာကောင်းနေ",
-   "summary_my": "အဓိပ္ပာယ်မရှိသော အလုပ်များကို လုပ်ကိုင်နေကြသည့် လူငယ်နှစ်ဦးအကြောင်း ဤဇာတ်လမ်းသည် Ambika Mod နှင့် Julia Davis အပါအဝင် ထူးချွန်သော နောက်ခံစကားပြော သရုပ်ဆောင်များ၏ အကူအညီဖြင့် အလွန်ရယ်စရာကောင်းသော နည်းလမ်းမှတစ်ဆင့် လေးနက်သည့် အချက်များကို ဖော်ပြထားသည်။ လူကြီးကြိုက် အန်နီမေးရှင်းများမှာ အမြဲလိုလို ပြဿနာရှိတတ်သည့် အမျိုးအစားတစ်ခု ဖြစ်ခဲ့သော်လည်း ဤကားမှာမူ သဘောကျစရာကောင်းလှသည်။",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/18/living-the-dream-review-this-witty-surreal-animation-about-terrible-jobs-is-surprisingly-sweet",
-   "published": "2026-12-18T08:01:01Z"
-  },
-  {
-   "id": "a-16e6f196d68359",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
-   "title_my": "Nick Cushing သည် ရင်ခုန်စရာ မရှိသော်လည်း Arsenal အတွက် စိတ်ချရသော ရွေးချယ်မှုဖြစ် | Tom Garry",
-   "summary_my": "လာမည့်နည်းပြသစ်သည် လမ်းကြောင်း သို့မဟုတ် ပုံစံကို ကြီးကြီးမားမား ပြောင်းလဲပေးမည် မဟုတ်သော်လည်း WSL တွင် အောင်မြင်မှုများစွာ ရရှိထားသူဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
-   "published": "2026-12-18T08:00:04Z"
-  },
-  {
-   "id": "a-155243248b1684",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Week in wildlife: a toothy jaguar, angelic starlings and a monkey acrobat",
-   "title_my": "တစ်ပတ်တာ တောရိုင်းတိရစ္ဆာန်များ- သွားများထင်ရှားသော ဂျာဂွန်၊ ကြယ်ပွင့်ငှက်များနှင့် မျောက်ကပြား",
-   "summary_my": "ကမ္ဘာတစ်ဝန်းမှ ယခုတစ်ပတ်အတွက် အကောင်းဆုံး တောရိုင်းတိရစ္ဆာန် ဓာတ်ပုံများ ဆက်လက်ဖတ်ရှုပါ။",
-   "url": "https://www.theguardian.com/environment/gallery/2026/dec/18/week-in-wildlife-a-toothy-jaguar-angelic-starlings-and-a-monkey-acrobat",
-   "published": "2026-12-18T08:00:03Z"
-  },
-  {
-   "id": "a-8edbf11eace1de",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
-   "title_my": "ဘောလုံးဆိုတာ ဘယ်တော့မှ တသမတ်တည်း မရှိပါဘူး - ဟက်ကင်မ် လမ်းဘေ့စ်ဘောလုံး၊ တောင်ပံကစားပုံနှင့် ဘရန်ဖို့ဒ်အသင်းအကြောင်း ဂျေဒွန် አንထိုနီ ပြောကြား",
-   "summary_my": "အာဆင်နယ် လူငယ်အသင်းမှ ထွက်ခွာခဲ့ရပြီးနောက် အက်ဥတုနှင့် ပရီးမီးယားလိဂ်အကြား ရုန်းကန်ခဲ့ရသည့် အသက် 27 နှစ်အရွယ် တောင်ပံကစားသမား ဂျေဒွန် አንထိုနီ၏ ဖန်တီးနိုင်စွမ်းမှ ဘရန်ဖို့ဒ်အသင်း အကျိုးအမြတ် ရရှိနေသည်။ ၎င်းသည် ရုပ်ပိုင်းဆိုင်ရာအရ အလွန်သေးငယ်ခဲ့သော်လည်း နည်းစနစ်ပိုင်းဖြင့် အမြဲတမ်း ကျော်ဖြတ်နိုင်ခဲ့သူဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford",
-   "published": "2026-12-18T08:00:02Z"
-  },
-  {
-   "id": "a-008b8552e2c051",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Hastings international chess tournament assembles strong field as it celebrates 100th edition",
-   "title_my": "ဟက်စတင်းစ် နိုင်ငံတကာ စစ်တုရင်ပြိုင်ပွဲ၏ ရာပြည့်အထိမ်းအမှတ်ပွဲတွင် ထိပ်တန်းကစားသမားများ စုဝေးရောက်ရှိ",
-   "summary_my": "အရှေ့ဆတ်ဆက် ရေကူးကမ်းခြေမြို့လေးတွင် ကာပဘလန်ကာမှသည် ကာပိုဗ့်အထိ ကမ္ဘာ့ချန်ပီယံ 9 ဦးအထိ လက်ခံကျင်းပခဲ့ဖူးသည်။ နိုင်ငံတကာ စစ်တုရင်ပြိုင်ပွဲကြီးများ၏ ဘိုးဘေးဖြစ်သော ဟက်စတင်းစ်ပြိုင်ပွဲ၏ ရာပြည့်အထိမ်းအမှတ်ကို ဒီဇင်ဘာ 28 ရက် တနင်္လာနေ့တွင် စတင်ကျင်းပမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/18/hastings-international-chess-tournament-strong-field-100th-edition",
-   "published": "2026-12-18T08:00:02Z"
   }
  ]
 }
