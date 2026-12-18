@@ -1,6 +1,206 @@
 {
- "updated": "2026-12-18T12:06:43Z",
+ "updated": "2026-12-18T12:31:56Z",
  "articles": [
+  {
+   "id": "a-e2ef6912a0fd33",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "title_my": "Ofcom ၏ အွန်လိုင်းဘေးကင်းရေးဥပဒေအရ ချမှတ်သည့် ဒဏ်ငွေများကို Meta က အယူခံဝင်ရာတွင် ရှုံးနိမ့်",
+   "summary_my": "ကုမ္ပဏီများ၏ ကမ္ဘာလုံးဆိုင်ရာ ဝင်ငွေအပေါ် အခြေခံ၍ ဒဏ်ငွေရိုက်နိုင်သည့် ကြီးကြပ်ရေးအဖွဲ့၏ လုပ်ပိုင်ခွင့်သည် မမျှတကြောင်း Meta က ပြောကြားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
+   "published": "2026-12-18T12:26:05Z"
+  },
+  {
+   "id": "a-b3942bf524c750",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "title_my": "ဆောက်လုပ်ရေးကုမ္ပဏီများ၏ ဂိုဏ်းချုပ်တစ်ခုသည် ကျောင်းများနှင့် ဆေးရုံများအတွက် ဈေးနှုန်းပိုမိုတောင်းခံခဲ့ကြောင်း ကြီးကြပ်ရေးအဖွဲ့ ပြောကြား",
+   "summary_my": "ဆောက်လုပ်ရေးလုပ်ငန်းနယ်ပယ်ရှိ တရားမဝင်ဂိုဏ်းချုပ်တစ်ခုသည် အများပြည်သူဆိုင်ရာ စီမံကိန်းများအတွက် တင်ဒါခေါ်ယူမှုများကို လိမ်လည်ပြုလုပ်ခဲ့ကြောင်း ယှဉ်ပြိုင်မှုနှင့် စျေးကွက်အာဏာပိုင်အဖွဲ့က တွေ့ရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
+   "published": "2026-12-18T12:20:42Z"
+  },
+  {
+   "id": "a-a0376d60080fe3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+   "title_my": "ဂါဇာတွင် အစ္စရေး၏ ပိတ်ဆို့မှုများကြား တစ်လအရွယ် မိန်းကလေးငယ်တစ်ဦး အအေးမိ၍ သေဆုံး",
+   "summary_my": "ယခုဆောင်းရာသီတွင် ဂါဇာ၌ အလွန်အမင်းအေးခဲမှုကြောင့် သေဆုံးသည့် တတိယမြောက်ကလေးငယ်မှာ Raja Abu Hatab ဖြစ်ပြီး သေဆုံးသူဦးရေ ပိုမိုတိုးလာနိုင်ကြောင်း တာဝန်ရှိသူများက သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+   "published": "2026-12-18T12:17:57Z"
+  },
+  {
+   "id": "a-c99d6fff728795",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in ‘The Popinjay Cavalier’ Rehearsal Footage (EXCLUSIVE)",
+   "title_my": "Quentin Tarantino နှင့် Sacha Baron Cohen တို့၏ ‘The Popinjay Cavalier’ ပြဇာတ် လေ့ကျင့်မှုပုံရိပ်များ ထွက်ပေါ်လာ",
+   "summary_my": "Quentin Tarantino သည် ၎င်း၏ လာမည့် West End ပြဇာတ်အတွက် နောက်ကွယ်မှ လေ့ကျင့်မှုပုံရိပ်များကို ပထမဆုံးအကြိမ် ထုတ်ဖော်ပြသခဲ့သည်။ Sacha Baron Cohen ပါဝင်သရုပ်ဆောင်မည့် အဆိုပါပြဇာတ်ကို လာမည့်နွေဦးတွင် လန်ဒန်၌ စတင်ပြသမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/theater/global/quentin-tarantino-sacha-baron-cohen-popinjay-cavalier-1236978702/",
+   "published": "2026-12-18T12:13:56Z"
+  },
+  {
+   "id": "a-c74b5d574fc07d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+   "title_my": "ငြိမ်းချမ်းရေးထိန်းသိမ်းသူများ ထွက်ခွာရေးဆိုင်ရာ စည်းကမ်းချက်များကို ကုလသမဂ္ဂ မဲခွဲဆုံးဖြတ်မည်ဖြစ်ပြီး လက်ဘနွန်အတွက် အဓိပ္ပာယ်မှာ အဘယ်နည်း",
+   "summary_my": "အစ္စရေးသိမ်းပိုက်ထားသည့် တောင်ပိုင်းလက်ဘနွန်တွင် ရန်လိုမှုများကို စောင့်ကြည့်ရန်နှင့် အကူအညီများ ပေးအပ်မှုကို ပံ့ပိုးရန်အတွက် UNIFIL တပ်ဖွဲ့များ ဆက်လက်ရှိနေစေရန် ဘေရွတ်မြို့က လိုလားနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
+   "published": "2026-12-18T12:07:17Z"
+  },
+  {
+   "id": "a-eee88a98d070e8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
+   "title_my": "လွတ်မြောက်လာသည့် အကျဉ်းသားတစ်ဦး 'ပြည်တွင်းစစ်' နှင့် 'မုန်းတီးမှု' တို့ကို အကြောင်းပြကာ အစ္စရေးမှ ထွက်ခွာ",
+   "summary_my": "Rom Braslavski သည် ပါလက်စတိုင်းအကျဉ်းသားများကို 'ကြိုးပေးသတ်' လိုကြောင်း ယခင်က ပြောကြားခဲ့ဖူးသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
+   "published": "2026-12-18T12:06:21Z"
+  },
+  {
+   "id": "a-fc6a4d9258e9fe",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Dragons aim to end Cardiff's decade of dominance",
+   "title_my": "Cardiff ၏ ဆယ်စုနှစ်တစ်ခုကြာ လွှမ်းမိုးမှုကို အဆုံးသတ်ရန် Dragons ကြိုးပမ်း",
+   "summary_my": "ဝေလနယ်၏ ပရော်ဖက်ရှင်နယ် ရက်ဘီပြိုင်ပွဲတွင် Cardiff အသင်းက Dragons အသင်းကို အိမ်ကွင်း၌ လက်ခံယှဉ်ပြိုင်ရမည်ဖြစ်ပြီး ယင်းပြိုင်ဆိုင်မှုမှာ တစ်ဖက်စောင်းနင်းဖြစ်နေသည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3n8n790o",
+   "published": "2026-12-18T12:02:25Z"
+  },
+  {
+   "id": "a-901b5620e6ba33",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Guterres admits UN failed to protect people in Gaza, Ukraine",
+   "title_my": "ဂါဇာနှင့် ယူကရိန်းရှိ ပြည်သူများကို ကာကွယ်ရန် ပျက်ကွက်ခဲ့ကြောင်း Guterres ဝန်ခံ",
+   "summary_my": "ကုလသမဂ္ဂအတွင်းရေးမှူးချုပ် Antonio Guterres က ကုလသမဂ္ဂအနေဖြင့် ကာကွယ်ပေးနိုင်ခြင်းမရှိခဲ့သည့် ပြည်သူများ၏ ဆင်းရဲဒုက္ခများကို မိမိကိုယ်တိုင် ခံစားရမည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
+   "published": "2026-12-18T12:01:00Z"
+  },
+  {
+   "id": "a-f89ad09043996a",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "The Guardian’s best illustrations of 2026",
+   "title_my": "2026 ခုနှစ်အတွက် The Guardian ၏ အကောင်းဆုံး သရုပ်ဖော်ပုံများ",
+   "summary_my": "မြင်းစီးနေသည့် Pete Hegseth မှသည် ချိစ်မုန့်ဖြင့် ပြုလုပ်ထားသော ကမ္ဘာ့ဖလားဆုဖလားအထိ The Guardian ၏ အယ်ဒီတာအဖွဲ့မှ နှစ်သက်သဘောကျသည့် အကောင်းဆုံးလက်ရာများကို ဖော်ပြထားသည်။",
+   "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/18/the-guardian-best-illustration-2026",
+   "published": "2026-12-18T12:00:09Z"
+  },
+  {
+   "id": "a-e1366dfb25c617",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "The gift that changed me: I got the perfect guitar at 15 – and have never looked back",
+   "title_my": "ကျွန်ုပ်၏ဘဝကို ပြောင်းလဲစေခဲ့သည့် လက်ဆောင် - အသက် 15 နှစ်တွင် ရရှိခဲ့သော အကောင်းဆုံး ဂစ်တာ",
+   "summary_my": "ကျွန်ုပ်သည် တီးဝိုင်းတစ်ခုတွင် ပါဝင်ခဲ့ပြီး Paul Weller ၏ ဂစ်တာပုံစံတူကို လက်ဆောင်ရရှိခဲ့ချိန်တွင် သီချင်းများစွာကို ဖန်တီးနိုင်ခဲ့သည်။ လျှပ်စစ်ဂစ်တာရောင်းသည့်ဆိုင်များသို့ ရောက်ရှိတိုင်း ယနေ့တိုင် စိတ်ကျေနပ်မှုနှင့် ပျော်ရွှင်မှုတို့ကို ခံစားရဆဲဖြစ်သည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/18/the-gift-that-changed-me-i-got-the-perfect-guitar-at-15-and-have-never-looked-back",
+   "published": "2026-12-18T12:00:07Z"
+  },
+  {
+   "id": "a-de47c7508d24c1",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Best movies of 2026 in the US: No 1 – Minotaur",
+   "title_my": "2026 ခုနှစ် အမေရိကန်၏ အကောင်းဆုံးရုပ်ရှင် - အမှတ် 1 Minotaur",
+   "summary_my": "ဒါရိုက်တာ Andrey Zvyagintsev သည် ရုရှားစစ်ပွဲ၏ ရက်စက်ကြမ်းကြုတ်မှုများကြောင့် ထိခိုက်ခံစားနေရသည့် ရုရှားစုံတွဲတစ်တွဲအကြောင်းကို ပုံဖော်ထားသည့် ဒရာမာဇာတ်ကားဖြင့် ပရိသတ်ကို ဖမ်းစားထားသည်။ ရုရှား-ယူကရိန်းစစ်ပွဲသည် ငါးနှစ်မြောက်သို့ ရောက်ရှိလာပြီး ရုရှားစစ်သား 460,000 ခန့် သေဆုံးခဲ့ရသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/18/best-movies-of-2026-in-the-us-no-1-minotaur",
+   "published": "2026-12-18T12:00:07Z"
+  },
+  {
+   "id": "a-0d45fef046153f",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Byzantine wonders, the passion of Nan Goldin and midwinter monsters – the week in art",
+   "title_my": "ဘိုင်ဇန်တိုင်း၏ အံ့ဖွယ်များ၊ Nan Goldin ၏ စိတ်အားထက်သန်မှုနှင့် ဆောင်းရာသီ၏ နတ်ဆိုးများ - အနုပညာသတင်းပတ်",
+   "summary_my": "V&A ပြတိုက်၏ ပြပွဲသစ်တွင် ကွန်စတန်တီနိုပယ်မြို့၏ မှော်ဆန်မှုများ၊ အမေရိကန်ဓာတ်ပုံဆရာ၏ ဘဝအကြောင်းနှင့် Glenn Brown ၏ ပန်းချီလက်ရာများကို ကြည့်ရှုနိုင်သည်။ ဤပြပွဲကို လန်ဒန်မြို့ရှိ V&A South Kensington တွင် မေ 9 ရက်အထိ ပြသသွားမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/18/the-week-in-art",
+   "published": "2026-12-18T12:00:06Z"
+  },
+  {
+   "id": "a-96320a4530ebf2",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "‘I’ll have my head up a turkey, pretending I’m not on TV!’ Janet McTeer on magic, monsters and coping with Harry Potter nerves",
+   "title_my": "‘တီဗီမှာ မဟုတ်သလိုမျိုး ကြက်ဆင်ခေါင်းထဲ ခေါင်းထည့်ထားရမှာပါ!’ - Harry Potter ဇာတ်ရုပ်အကြောင်း Janet McTeer ၏ ရင်ဖွင့်စကား",
+   "summary_my": "Minerva McGonagall အဖြစ် သရုပ်ဆောင်မည့် Janet McTeer သည် အသက် 65 နှစ်တွင် ဤနာမည်ကြီးဇာတ်လမ်းတွဲ၌ ပါဝင်ရခြင်းအပေါ် စိုးရိမ်မှုများနှင့် စိတ်လှုပ်ရှားမှုများကို ပြောပြထားသည်။ Hogwarts ကျောင်း၏ ဒုကျောင်းအုပ်ကြီးနေရာအတွက် အပြိုင်အဆိုင် ရွေးချယ်မှုများ ပြုလုပ်ခဲ့ရသည်။",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/18/janet-mcteer-harry-potter-tv-series-interview",
+   "published": "2026-12-18T12:00:06Z"
+  },
+  {
+   "id": "a-41ba6ab6a94e8e",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+   "title_my": "ဒုံးပျံသတင်း - ဥရောပ၏ ပြန်လည်အသုံးပြုရေး အစီအစဉ်များ အဆင်မပြေဖြစ်နေပြီး လွှတ်တင်ရေး အကျပ်အတည်းကို ဖြေရှင်းနိုင်မလား",
+   "summary_my": "လူထုကို အန္တရာယ်မဖြစ်စေဘဲ ထိုလုပ်ငန်းစဉ်ကို လုပ်ဆောင်နိုင်မည့် နေရာတစ်ခု ရှိနိုင်ပါ့မလား။",
+   "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+   "published": "2026-12-18T12:00:01Z"
+  },
+  {
+   "id": "a-8b008582caef9d",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Airlines bet on the rich like never before to fuel profits for years to come",
+   "title_my": "လေကြောင်းလိုင်းများသည် အနာဂတ်အမြတ်အစွန်းအတွက် ချမ်းသာသူများကို ပစ်မှတ်ထားလာ",
+   "summary_my": "United နှင့် Delta အပါအဝင် လေကြောင်းလိုင်းများသည် အနာဂတ်တွင် တည်ငြိမ်သော အမြတ်အစွန်းရရှိရန်အတွက် ပရီမီယံခရီးသွားဝန်ဆောင်မှုသည် အဓိကသော့ချက်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+   "published": "2026-12-18T12:00:01Z"
+  },
+  {
+   "id": "a-d64e10c4dac977",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+   "title_my": "အီတလီကျွန်းအနီးတွင် ရွှေ့ပြောင်းနေထိုင်သူများ လိုက်ပါလာသည့် လှေကျောက်ဆောင်နှင့် တိုက်မိပြီး အနည်းဆုံး 14 ဦး သေဆုံး",
+   "summary_my": "သေဆုံးသူများထဲတွင် အမျိုးသမီး 8 ဦးနှင့် ကလေး 6 ဦး ပါဝင်သည်။ လူ 32 ဦးကို ကယ်ဆယ်နိုင်ခဲ့သော်လည်း အချို့မှာ ပျောက်ဆုံးနေဆဲဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
+   "published": "2026-12-18T11:57:00Z"
+  },
+  {
+   "id": "a-e879af390bdf34",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Pochettino happy with Rashford talks over nightclub appearance",
+   "title_my": "ညကလပ်သို့ သွားရောက်မှုနှင့်ပတ်သက်၍ ရက်ရှ်ဖို့ဒ်နှင့် ဆွေးနွေးမှုအပေါ် ပိုချက်တီနို ကျေနပ်",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်း၏ နည်းပြချုပ် မော်ရီစီယို ပိုချက်တီနိုက တိုက်စစ်မှူး မားကပ်စ် ရက်ရှ်ဖို့ဒ်နှင့် ကောင်းမွန်စွာ ဆွေးနွေးပြောဆိုခဲ့ကြောင်း ပြောကြားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo",
+   "published": "2026-12-18T11:52:33Z"
+  },
+  {
+   "id": "a-ca8fb4b0c10237",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Taxi driver accused of spying for Iran to face trial",
+   "title_my": "အီရန်အတွက် သူလျှိုလုပ်သည်ဟု စွပ်စွဲခံထားရသည့် တက္ကစီယာဉ်မောင်း တရားရင်ဆိုင်ရမည်",
+   "summary_my": "ရာစတီနီဖတ်သည် အီရန်နိုင်ငံဖွားဖြစ်သော်လည်း ၂၀၁၈ ခုနှစ်တွင် ဗြိတိန်နိုင်ငံသားအဖြစ် ခံယူထားသူဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm9d77zz319xo",
+   "published": "2026-12-18T11:41:44Z"
+  },
+  {
+   "id": "a-edf3e4e39bd7f7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
+   "title_my": "ထရမ့်မှသည် ရေဂင်၊ နစ်ဆင်မှသည် ရုစဗဲ့အထိ - အမေရိကန်သမ္မတ၏ ဗီတိုအာဏာကို ကျော်လွှားခဲ့သည့် သမိုင်းကြောင်း",
+   "summary_my": "အမေရိကန်သမ္မတ၏ ဗီတိုအာဏာကို ကွန်ဂရက်လွှတ်တော်က ၁၁၂ ကြိမ်သာ ကျော်လွှားနိုင်ခဲ့ပြီး ယင်းဖြစ်စဉ်များသည် လွှတ်တော်အတွင်း ပြင်းထန်သော နိုင်ငံရေးပဋိပက္ခများကြားတွင် ဖြစ်ပွားလေ့ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
+   "published": "2026-12-18T11:35:05Z"
+  },
+  {
+   "id": "a-45d2eb5da96fff",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
+   "title_my": "အီရတ်ဝန်ကြီးချုပ် ကာတိုက်ဟစ်ဇ်ဘိုလာတို့၏ အမာခံနယ်မြေဟောင်း ဂျာ့ဖ်အယ်လ်ဆာခါသို့ သွားရောက်မည်",
+   "summary_my": "ဝန်ကြီးချုပ် အလီအယ်လ်ဇိုင်ဒီသည် အီရတ်အစိုးရ၏ အုပ်ချုပ်မှုကို ခိုင်မာစေရန်အတွက် ကာတိုက်ဟစ်ဇ်ဘိုလာအဖွဲ့ကို နှိမ်နင်းလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+   "published": "2026-12-18T11:31:50Z"
+  },
   {
    "id": "a-64b01c38ce2a6c",
    "source": "BBC News",
@@ -2800,206 +3000,6 @@
    "summary_my": "ECB သည် ကောင်တီခရစ်ကက်၏ ရေရှည်ကျန်းမာရေးကို ကာကွယ်ရန် ရည်ရွယ်သည့် ငွေကြေးဆိုင်ရာ မူဘောင်အသစ်တစ်ခုကို မိတ်ဆက်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o",
    "published": "2026-12-17T18:56:35Z"
-  },
-  {
-   "id": "a-cc4e0d104f8670",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Olympic gold medallist Dixon dies aged 91",
-   "title_my": "အိုလံပစ်ရွှေတံဆိပ်ဆုရှင် Dixon သည် အသက် 91 နှစ်အရွယ်တွင် ကွယ်လွန်",
-   "summary_my": "Lord Glentoran ဟု လူသိများသည့် ဆောင်းရာသီ အိုလံပစ်ရွှေတံဆိပ်ဆုရှင် Robin Dixon သည် အသက် 91 နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo",
-   "published": "2026-12-17T18:56:31Z"
-  },
-  {
-   "id": "a-314173d4f39dbf",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "title_my": "GPT-6.3 Astra ကို စောင့်ကြည့်ထောက်လှမ်းရေးစက်အဖြစ် ပြောင်းလဲအသုံးပြုနေမှုများ အင်တာနက်တွင် ပျံ့နှံ့နေ",
-   "summary_my": "PIN နံပါတ်များကို ခန့်မှန်းခြင်းမှစ၍ လျှို့ဝှက်ထားလိုသော အချက်အလက်များကို ဖော်ထုတ်နိုင်စွမ်းရှိသည်ဟု ဆိုကြသည့် ဗွီဒီယိုအတိုအထွာများ အင်တာနက်ပေါ်တွင် ကျယ်ပြန့်စွာ ထွက်ပေါ်လာခဲ့သည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "published": "2026-12-17T18:53:08Z"
-  },
-  {
-   "id": "a-1636c7955febd4",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-   "title_my": "GM နှင့် Ford တို့ အမေရိကန်ဈေးကွက်ဝေစု လျော့ကျလာပြီး 2027 ခုနှစ်တွင် မော်တော်ယာဉ်အရောင်းအဝယ် တိုးတက်မှု နှေးကွေးမည်ဟု Cox ခန့်မှန်း",
-   "summary_my": "Cox Automotive ၏ ခန့်မှန်းချက်အရ 2027 ခုနှစ်တွင် အမေရိကန်နိုင်ငံ၌ ကားသစ်အစီးရေ 16.2 သံဃန် ရောင်းချရမည်ဖြစ်ပြီး 2026 ခုနှစ်မှ ခန့်မှန်းခြေ 16.08 သန်းထက် အနည်းငယ် တိုးလာမည်ဖြစ်သည်။",
-   "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-   "published": "2026-12-17T18:51:58Z"
-  },
-  {
-   "id": "a-c4c40b42b4ab6e",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Fleetwood Town v Everton: Carabao Cup quarter-final – live",
-   "title_my": "Fleetwood Town နှင့် Everton တို့၏ Carabao Cup ကွာတားဖိုင်နယ် ပွဲစဉ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "Carabao Cup ပွဲစဉ်များကို ဂရီနိစ်စံတော်ချိန် ည 8 နာရီမှစတင်ကာ တိုက်ရိုက်ထုတ်လွှင့်မည်ဖြစ်သည်။ Fleetwood အသင်းသည် League Two ပလေးအော့ဖ်အကျဉ်းအကြပ်မှ လွတ်ကွာရန် ကြိုးပမ်းနေပြီး Everton နှင့် ကွာတားဖိုင်နယ် ကစားရမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
-   "published": "2026-12-17T18:51:17Z"
-  },
-  {
-   "id": "a-8473271341ef11",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Panathinaikos v Brighton, Ajax v Getafe: Conference League: league phase finale – live",
-   "title_my": "Panathinaikos နှင့် Brighton၊ Ajax နှင့် Getafe Conference League အဆင့်ပွဲစဉ်များ တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "ဂရီနိစ်စံတော်ချိန် ည 8 နာရီတွင် စတင်မည့် ပွဲစဉ်ပေါင်း 18 ခု၏ နောက်ဆုံးအခြေအနေများကို တိုက်ရိုက်တင်ဆက်ပေးသွားမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
-   "published": "2026-12-17T18:49:34Z"
-  },
-  {
-   "id": "a-ab6db63006c63d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Will PM's 10-year plan build more council homes in England?",
-   "title_my": "ဝန်ကြီးချုပ်၏ ၁၀ နှစ်စီမံကိန်းဖြင့် အင်္ဂလန်တွင် လူမှုအိမ်ရာများ ပိုမိုဆောက်လုပ်နိုင်မည်လား",
-   "summary_my": "ဝန်ကြီးချုပ် Andy Burnham သည် လာမည့် ဆယ်စုနှစ်အတွင်း လူမှုရေးနှင့် တတ်နိုင်သော အိမ်ရာကဏ္ဍတွင် ပေါင် ၆၀ ဘီလီယံ ရင်းနှီးမြှုပ်နှံမည့် အစီအစဉ်အပါအဝင် ၁၀ နှစ်တာ စီမံကိန်းကို ထုတ်ဖော်ပြသခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo",
-   "published": "2026-12-17T18:48:11Z"
-  },
-  {
-   "id": "a-31d6cf96526329",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "TikTok fined $2 billion—largest yet under strict EU tech law",
-   "title_my": "တင်းကျပ်သော EU နည်းပညာဥပဒေအရ TikTok ကို ဒေါ်လာ ၂ ဘီလီယံ ဒဏ်ရိုက်",
-   "summary_my": "TikTok သည် ဒစ်ဂျစ်တယ်ဝန်ဆောင်မှုများအက်ဥပဒေ (DSA) ၏ ဆုံးဖြတ်ချက်ကို အယူခံဝင်ရန် စီစဉ်နေသည်။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-   "published": "2026-12-17T18:46:25Z"
-  },
-  {
-   "id": "a-57ace132bd4d14",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
-   "title_my": "ပြည်နှင်ဒဏ်ပေးမည့်အစီအစဉ်သည် ရဝမ်ဒါအစီအစဉ်နှင့် လုံးဝကွာခြားသည်ဟု Mahmood ပြော",
-   "summary_my": "မူလနိုင်ငံသို့ ပြန်လည်မပို့နိုင်သော ပြည်ပနိုင်ငံသား ပြစ်မှုကျူးလွန်သူများကို ဖယ်ရှားရန် အစိုးရက ရည်ရွယ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo",
-   "published": "2026-12-17T18:43:37Z"
-  },
-  {
-   "id": "a-b25508c93ebf58",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Burnham promises to scrap Lords in policy-packed 10-year plan",
-   "title_my": "မူဝါဒပြည့်ဝသော ၁၀ နှစ်တာအစီအစဉ်တွင် နိုင်ငံတော်အထက်လွှတ်တော်ကို ဖျက်သိມှ်မည်ဟု Burnham ကတိပြု",
-   "summary_my": "အထက်လွှတ်တော်ကို ရွေးကောက်တင်မြှောက်ထားသော ဆီးနိတ်လွှတ်တော်ဖြင့် အစားထိုးရန် အစီအစဉ်များနှင့်ပတ်သက်၍ နန်းတော်မှ ထုတ်ဖော်ပြောဆိုထားသည့် စိုးရိမ်ပူပန်မှုများကို ဖြေရှင်းနိုင်မည်ဟု ဝန်ကြီးချုပ်က ယုံကြည်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
-   "published": "2026-12-17T18:41:42Z"
-  },
-  {
-   "id": "a-06673bc2110d17",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-   "title_my": "အဓိက အချက်များ: စီးပွားရေးဝန်ကြီး Howard Lutnick သည် Nvidia ချစ်ပ်ပြားများနှင့် ပတ်သက်၍ ဆီးနိတ်လွှတ်တော်တွင် မေးမြန်းစစ်ဆေးခံရ",
-   "summary_my": "အမေရိကန် စီးပွားရေးဝန်ကြီး Howard Lutnick သည် တရုတ်နိုင်ငံသို့ Nvidia ၏ AI ချစ်ပ်ပြားများ λαθρεμπόριο လုပ်ဆောင်မှုကို မတားဆီးနိုင်ခဲ့ဟူသော စွပ်စွဲချက်များအပေါ် ဆီးနိတ်လွှတ်တော်ကြားနာပွဲ၌ ခုခံပြောဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo",
-   "published": "2026-12-17T18:36:14Z"
-  },
-  {
-   "id": "a-87732631c4d760",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Christmas joy for Poundland workers after jobs are saved",
-   "title_my": "Poundland ဝန်ထမ်းများအတွက် အလုပ်အကိုင်များ လွတ်မြောက်သွားပြီးနောက် ခရစ္စမတ် ပျော်ရွှင်မှုများ ရရှိ",
-   "summary_my": "Paisley ရှိ Poundland ဝန်ထမ်းအချို့သည် လက်လီဆိုင် ကယ်တင်ခံခဲ့ရကြောင်း သိရပြီးနောက် ၎င်းတို့၏ တုံ့ပြန်မှုများကို ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo",
-   "published": "2026-12-17T18:35:47Z"
-  },
-  {
-   "id": "a-7117016f151cc8",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Police called after masked man invades Bayern Munich’s training ground",
-   "title_my": "မျက်နှာဖုံးစွပ်ထားသူတစ်ဦး Bayern Munich ၏ လေ့ကျင့်ရေးကွင်းသို့ ဝင်ရောက်လာပြီးနောက် ရဲတပ်ဖွဲ့ကို ခေါ်ယူခဲ့ရ",
-   "summary_my": "ကြယ်သီးမဲ့ဖိနပ်မပါဘဲ Joshua Kimmich နှင့် စကားပြောရန် တောင်းဆိုခဲ့သည်။ သတင်းများအရ ၎င်းတွင် မီးရှို့စရာပစ္စည်း ပါရှိသည်ဟု ဆိုသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
-   "published": "2026-12-17T18:33:56Z"
-  },
-  {
-   "id": "a-8d29b91c61b2bf",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Comedian Rhod Gilbert paid off my overdraft, says BBC's Elis James",
-   "title_my": "ဟာသပညာရှင် Rhod Gilbert က ကျွန်ုပ်၏ ဘဏ်ငွေပိုထုတ်မှုကို ပေးချေခဲ့သည်ဟု BBC မှ Elis James ပြောကြား",
-   "summary_my": "အသက် 58 နှစ်အရွယ် ဟာသပညာရှင်က ကာဒิဖ်မြို့တွင် ကင်ဆာရောဂါ အောင်မြင်စွာ ကုသပြီးနောက် ဘဝကို ပိုမိုတန်ဖိုးထားလာကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c8e3969k2r59o",
-   "published": "2026-12-17T18:31:52Z"
-  },
-  {
-   "id": "a-76c0668f7fa6f6",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Mistral takes aim at China’s open AI dominance with two new models",
-   "title_my": "Mistral သည် မော်ဒယ်အသစ်နှစ်ခုဖြင့် တရုတ်နိုင်ငံ၏ Open AI ကြီးစိုးမှုကို ယှဉ်ပြိုင်ရန် ရည်မှန်းလာ",
-   "summary_my": "ፈረင်သး AI ကုမ္ပဏီသစ် Mistral သည် စွမ်းဆောင်ရည်နှင့် ထိရောက်မှုတို့တွင် တရုတ်ပြိုင်ဘက်များနှင့် ရင်ဘောင်တန်းနိုင်သော Open-weight မော်ဒယ်နှစ်ခုကို ထုတ်ပြန်ခဲ့ပြီး AI နယ်ပယ်တွင် ဦးဆောင်ရန် ရည်မှန်းထားသည်။",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "published": "2026-12-17T18:29:37Z"
-  },
-  {
-   "id": "a-799db1da924913",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
-   "title_my": "‘ငတို့တွေ ဘဝကို လိုချင်တယ်’: အုန်နီယားဆန္ဒပြပွဲ နှစ်ပတ်လည်နေ့တွင် တူနီးရှားနိုင်ငံသားများ Saied ကို ဆန့်ကျင်ဆန္ဒပြ",
-   "summary_my": "ဆန္ဒပြသူများသည် နိုင်ငံရေးအရ ဖိနှိပ်မှုများ၊ ကုန်ဈေးနှုန်းမြင့်တက်မှုများနှင့် ပြည်သူ့ဝန်ဆောင်မှုများ ယိုယွင်းလာမှုကို ကန့်ကွက်ရှုတ်ချခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
-   "published": "2026-12-17T18:28:15Z"
-  },
-  {
-   "id": "a-ac493f681ee84e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-   "title_my": "သုံးသပ်ချက်: Epstein အငြင်းပွားမှုများ ပြန်လည်ပေါ်ပေါက်လာခြင်းကြောင့် Trump သည် ရီပப்လිකန်တို့၏ ဒေါသကို ထပ်မံရင်ဆိုင်နေရ",
-   "summary_my": "သမ္မတအနေဖြင့် Epstein ဖိုင်များနှင့် ပတ်သက်၍ ပြီးဆုံးစေလိုသော်လည်း ၎င်းဖိုင်များက သမ္မတကို မလွတ်သေးကြောင်း BBC မှ Anthony Zurcher က ရေးသားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
-   "published": "2026-12-17T18:26:09Z"
-  },
-  {
-   "id": "a-8d4dad54da45ce",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Matthew McConaughey Returns to Romantic Comedies as Star of Netflix’s ‘Affairs of State’",
-   "title_my": "Netflix ၏ 'Affairs of State' ရုပ်ရှင်တွင် အချစ်ဟာသဇာတ်ကားများဖြင့် မက်သယူး මැကော်နာဟေး ပြန်လည်ပါဝင်လာ",
-   "summary_my": "မက်သယူး මැကော်နာဟေးနှင့် ရိုဇာမွန်ပိုက်တို့သည် Netflix ၏ လာမည့် အချစ်ဟာသဇာတ်ကားတွင် အမေရိကန်သမ္မတနှင့် ဗြိတိန်ဝန်ကြီးချုပ်တို့အဖြစ် အပြည်ပြည်ဆိုင်ရာ အချစ်ဇာတ်လမ်းကို ပုံဖော်သွားမည်ဖြစ်ကြောင်း Variety က အတည်ပြုခဲ့သည်။ ဇာတ်ကားကို Emma Holly Jones က ဒါရိုက်တာအဖြစ် ရိုက်ကူးမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/matthew-mcconaughey-netflix-romcom-affairs-of-state-1236977522/",
-   "published": "2026-12-17T18:24:54Z"
-  },
-  {
-   "id": "a-c4450813a99a80",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "NBCUniversal and National Wildlife Federation Partner to Create Green Spaces for Students as Part of NBC100 Celebration",
-   "title_my": "NBCUniversal နှင့် National Wildlife Federation တို့ ပူးပေါင်း၍ ကျောင်းသားများအတွက် စိမ်းလန်းသောနေရာများ ဖန်တီးမည်",
-   "summary_my": "NBCUniversal နှင့် National Wildlife Federation တို့သည် ကွန်ရက်၏ နှစ် ၁၀၀ ပြည့် အထိမ်းအမှတ်အဖြစ် ကျောင်းသားများအတွက် ရေရှည်တည်တံ့သော စိမ်းလန်းသည့်နေရာများကို ဖန်တီးရန် ပူးပေါင်းဆောင်ရွက်နေကြသည်။ ဤကြိုးပမ်းမှုသည် ကျောင်းများအား ပြင်ပနေရာများကို သစ်ပင်ပန်းမန်များပေါက်ရောက်ရာ နေရာများအဖြစ် ပြောင်းလဲနိုင်ရန် ကူညီပေးမည့် NWF ၏ အစီအစဉ်အပေါ် အခြေခံထားသည်။",
-   "url": "https://variety.com/2026/tv/news/nbcuniversal-national-wildlife-federation-green-spaces-1236978121/",
-   "published": "2026-12-17T18:21:02Z"
-  },
-  {
-   "id": "a-3f8ce03a83ae76",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Qatar grant aims to ease Gaza’s fuel crisis",
-   "title_my": "ကာတာ၏ ထောက်ပံ့ကြေးက ဂါဇာ၏ လောင်စာဆီ အကျပ်အတည်းကို သက်သာစေရန် ရည်ရွယ်",
-   "summary_my": "ဒိုဟာမြို့သည် ဆေးဝါးကုသမှုကို ထိခိုက်စေသည့် ပြင်းထန်သော စွမ်းအင်ရှားပါးမှုနှင့် ရင်ဆိုင်နေရသော ဂါဇာအတွက် လောင်စာဆီ ၂ ဒသမ ၇ သန်း လီတာကို ထောက်ပံ့ပေးမည် ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-   "published": "2026-12-17T18:17:15Z"
-  },
-  {
-   "id": "a-ef2d924fe31952",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "F1 dream 'not finished' for IndyCar recruit Dunne",
-   "title_my": "IndyCar သို့ ဝင်ရောက်မည့် Dunne အတွက် F1 အိပ်မက် 'မပြီးဆုံးသေး'",
-   "summary_my": "ဖော်မြူလာ ၂ ချန်ပီယံ Alex Dunne က ဖော်မြူလာ ၁ တွင် ဝင်ပြိုင်မည့် သူ၏ ရည်မှန်းချက်မှာ \"မပြီးဆုံးသေးကြောင်း\" ပြောကြားခဲ့ပြီး ၎င်း၏ အတည်ပြုထားသော IndyCar အချိန်ဇယားနှင့်အတူ လုပ်ငန်းခွဲနှစ်ခုကို လုပ်ကိုင်ရန် စဉ်းစားနေသည်။",
-   "url": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o",
-   "published": "2026-12-17T18:14:55Z"
   }
  ]
 }
