@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-18T09:02:40Z",
+ "updated": "2026-12-18T09:33:54Z",
  "articles": [
+  {
+   "id": "a-c493d7410ff091",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "US politicians pressure PM on details of a potential united Ireland vote",
+   "title_my": "ပြည်ထောင်စု အိုင်ယာလန် မဲခွဲမှု ဖြစ်လာနိုင်ခြေ အသေးစိတ်အချက်အလက်များနှင့် ပတ်သက်၍ အမေရိကန် နိုင်ငံရေးသမားများက ဗြိတိန်ဝန်ကြီးချုပ်ကို ဖိအားပေး",
+   "summary_my": "နယ်စပ်ဒေသ မဲဆويتမှု ပြဿနာသည် ဆက်လက်တည်ရှိနေမည်ဖြစ်ကြောင်း ကွန်ဂရက်အမတ်များက ပြောကြားသော်လည်း UK ကမူ ယင်းတောင်းဆိုမှုများကို ပယ်ချခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqm2554vnlgzo",
+   "published": "2026-12-18T09:30:47Z"
+  },
+  {
+   "id": "a-55f9060285aeee",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Premier League news, Women’s Champions League draw and more: football – live",
+   "title_my": "ပရီးမီးယားလိဂ် သတင်းများ၊ အမျိုးသမီး ချန်ပီယံလိဂ် မဲခွဲပွဲနှင့် အခြား အားကစားသတင်းများ - တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "စနေ၊ တနင်္ဂနွေ ပွဲစဉ်များအတွက် သတင်းများနှင့် ကြိုတင်သုံးသပ်ချက်များကို တင်ဆက်ထားသည်။ အာဆင်နယ်အသင်းအပေါ် မကျေနပ်ချက် မရှိဘဲ ဘรန့်ဖို့ဒ် အသင်းသို့ ရောက်ရှိလာသူ အန်ထိုနီ၏ အကြောင်းကိုလည်း ဖော်ပြထားသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+   "published": "2026-12-18T09:19:59Z"
+  },
+  {
+   "id": "a-51c0248313526e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel arrests 11 as right-wing pro-Netanyahu protests turn violent",
+   "title_my": "နေတန်ယာဟုကို ထောက်ခံသည့် လက်ယာစွန်း ဆန္ဒပြပွဲများ အကြမ်းဖက်မှုဖြစ်ပွားပြီးနောက် လူ ၁၁ ဦးကို இஸ்ราเอล (အစ္စရေး) ရဲတပ်ဖွဲ့ ဖမ်းဆီး",
+   "summary_my": "နေတန်ယာဟုကို ထောက်ခံပြီး အစိုးရကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲများကို သတင်းယူစဉ် သတင်းထောက်များ တိုက်ခိုက်ခံခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+   "published": "2026-12-18T09:12:12Z"
+  },
+  {
+   "id": "a-486f79615838cd",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
+   "title_my": "MLS တွင် တန်ဖိုးထားခံရပြီး ပန်းတိုင်အမြင့်ကို ဦးတည်နေခြင်းအပေါ် ဂျက် ဟယ်ရီဆန် ပြောကြား",
+   "summary_my": "ပုံစံကောင်းရနေသော တောင်ပံကစားသမား ဂျက် ဟယ်ရီဆန်သည် New England Revolution အသင်း ၂၀၁၄ ခုနှစ်နောက်ပိုင်း ပထမဆုံးအကြိမ် MLS ဖိုင်နယ်သို့ တက်ရောက်နိုင်ရေးတွင် အဓိကကျသူ ဖြစ်လာခဲ့သည်။ နွေရာသီက ဝင်ရောက်လာပြီးနောက် ၎င်းသည် အသင်းကို အောင်မြင်မှုများ ရရှိစေရန် မျှော်လင့်ထားသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds",
+   "published": "2026-12-18T09:00:03Z"
+  },
+  {
+   "id": "a-84a7b03d6573ba",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "‘What the heck is soda?’ Two generations of basketball stars on coming to America",
+   "title_my": "ဆိုဒါဆိုတာ ဘာလဲကွ။ အမေရိကန်သို့ ရောက်ရှိလာကြသည့် ဘတ်စကက်ဘော ကြယ်ပွင့် နှစ်ဦး",
+   "summary_my": "ဆယ်စုနှစ် ၄ ခု ကွာခြားသော်လည်း Rik Smits နှင့် Dominique Malonga တို့သည် ဘတ်စကက်ဘော ကစားရန် အတ္တလန္တိတ်သမုဒ္ဒရာကို ဖြတ်ကျော်လာခဲ့ကြသည်။ ၎င်းတို့နှစ်ဦးစလုံးသည် အမေရိကန်ပြည်ထောင်စု၏ ဘဝအကြောင်း လေ့လာစရာများစွာ ရှိခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/18/rik-smits-dominique-malonga-international-basketball-nba-wnba",
+   "published": "2026-12-18T09:00:03Z"
+  },
   {
    "id": "a-783df4b9a7b4fc",
    "source": "Variety",
@@ -10,6 +60,16 @@
    "summary_my": "Gower Street Analytics ၏ ရှေ့ပြေးခန့်မှန်းချက်အရ ၂၀၂၇ ခုနှစ်တွင် ကမ္ဘာတစ်ဝန်း ရုပ်ရှင်လက်မှတ် ဝင်ငွေ အမေရိကန်ဒေါ်လာ ၃၄.၉ ဘီလီယံ ရှိလာမည်ဖြစ်သည်။ ၎င်းသည် ၂၀၂၆ ခုနှစ်အတွက် လက်ရှိခန့်မှန်းချက်ထက် ၂ ရာခိုင်နှုန်းအောက် လျော့နည်းခြင်းဖြစ်သော်လည်း ၂၀၁၉ ခုနှစ်နောက်ပိုင်း နှစ်များထက် ပိုမိုများပြားနေဦးမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/film/box-office/global-box-office-slip-34-billion-2027-gower-street-1236978109/",
    "published": "2026-12-18T09:00:00Z"
+  },
+  {
+   "id": "a-30c64bd9c43b54",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+   "title_my": "ရာထူးမှ ဖယ်ရှားခံရသည့် ဖိလစ်ပိုင် ဒုသမ္မတ ဆာရာ ဒူတာတေးက စွပ်စွဲပြစ်တင်မှုကို အံ့သြစရာ မရှိဟု ဆို",
+   "summary_my": "ဖိလစ်ပိုင် ဒုသမ္မတဟောင်း ဆာရာ ဒူတာတေးက သူမအား စွပ်စွဲပြစ်တင်မှုသည် အံ့သြစရာ မရှိကြောင်းနှင့် အထက်လွှတ်တော် အမတ်များကို လobby မလုပ်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+   "published": "2026-12-18T08:59:27Z"
   },
   {
    "id": "a-f67ff557f41b18",
@@ -1292,6 +1352,16 @@
    "published": "2026-12-17T23:26:21Z"
   },
   {
+   "id": "a-018d9d5b23ebfe",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Third seed Price knocked out of World Championship",
+   "title_my": "ကမ္ဘာ့ချန်ပီယံရှစ်မှ ထွက်ခွာရသည့် အဆင့် ၃ ရှိ ပရိုက်စ်",
+   "summary_my": "ဂျာဝင်း ပရိုက်စ်သည် PDC ကမ္ဘာ့ချန်ပီယံရှစ်တွင် သြစတြေးလျမှ เรย์มอนด์ สมีธ (Raymond Smith) ကို ယှဉ်ပြိုင်ရာ၌ ပုံမှန်ခြေစွမ်း မပြနိုင်သဖြင့် ပထမအဆင့်မှ ထွက်ခွာခဲ့ရပြီး ပြိုင်ပွဲ၏ အကြီးမားဆုံး အံ့သြဖွယ် ရလဒ်ဆိုးနှင့် ရင်ဆိုင်ခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o",
+   "published": "2026-12-17T23:16:12Z"
+  },
+  {
    "id": "a-69d93d92a5b6c5",
    "source": "The Guardian",
    "category": "sport",
@@ -1759,6 +1829,16 @@
    "title_my": "ဘီဘီစီ အင်ဆိုက် ဆိုင်းသိန်း (BBC Inside Science)",
    "summary_my": "သိပ္ပံပညာက ပထမဦးစွာ ရယ်မောစေပြီးနောက်တွင် တွေးတောစေသည့် Ig Nobel ဆုပေးပွဲ၏ backstage နောက်ကွယ်မှ အကြောင်းအရာများ။",
    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
+   "published": "2026-12-17T21:00:00Z"
+  },
+  {
+   "id": "a-d5b92102d01d5f",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "BBC Inside Science",
+   "title_my": "ဘီဘီစီ အင်ဆိုက် ဆိုင်းရင့်စ်",
+   "summary_my": "အဓိပ္ပာယ်မဲ့ သိပ္ပံဆု (Ig Nobel Prizes) ပေးပွဲ၏ နောက်ကွယ်မှ ပထမဦးစွာ ရယ်မောစေပြီး နောက်တွင် စဉ်းစားတွေးခေါ်စေမည့် အကြောင်းအရာများ။",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
    "published": "2026-12-17T21:00:00Z"
   },
   {
@@ -2920,86 +3000,6 @@
    "summary_my": "Stellantis က မတည်ငွေရင်းတိုးမြှင့်မည့် ကောလာဟလများကို \"ခိုင်မာစွာငြင်းဆိုသည်\" ဟု ပြောကြားခဲ့ပြီး \"မတည်ငွေရင်းတိုးမြှင့်ရန် စဉ်းစားနေခြင်းမရှိ\" ဟု ဆိုသည်။",
    "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
    "published": "2026-12-17T17:08:07Z"
-  },
-  {
-   "id": "a-fb095e7777a609",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Caution: That typeface could be hazardous to your driving",
-   "title_my": "သတိပြုရန် - အဆိုပါ စာလုံးပုံစံသည် ယာဉ်မောင်းနှင်ရာတွင် အန္တရာယ်ဖြစ်စေနိုင်သည်",
-   "summary_my": "ISO15008 စာလုံးပုံစံတစ်ခုသည် အခြားပုံစံတစ်ခုနှင့် နှိုင်းယှဉ်ပါက အမှားအယွင်းများကို 18 ရာခိုင်နှုန်းအထိ တိုးမြင့်စေခဲ့သည်။",
-   "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-   "published": "2026-12-17T17:03:13Z"
-  },
-  {
-   "id": "a-e50e3bdbd7a655",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Mia McCarthy, Photographer and Influencer Known as ‘miajajah,’ Signs With UTA and DBA",
-   "title_my": "miajajah ဟု လူသိများသည့် ဓာတ်ပုံဆရာနှင့် Influencer Mia McCarthy ကို UTA နှင့် DBA တို့က စာချုပ်ချုပ်ဆို",
-   "summary_my": "United Talent Agency နှင့် UTA ၏ Digital Brand Architects တို့သည် miajajah ဟု လူသိများသည့် Mia McCarthy ကို ၎င်းတို့၏ ကိုယ်စားလှယ်အဖြစ် စာချုပ်ချုပ်ဆိုလိုက်သည်။ ဆန်ဖရန်စစ္စကိုအခြေစိုက် ဓာတ်ပုံဆရာတစ်ဦးဖြစ်သူ McCarthy သည် Instagram တစ်ခုတည်းတွင်ပင် သုံးလအတွင်း နောက်လိုက် ၁ သန်းကျော် ရရှိထားပြီး ၎င်း၏ အကြောင်းအရာများသည် ကြည့်ရှုသူ ၁၀၀ သန်းကျော် ရရှိထားသည်။",
-   "url": "https://variety.com/2026/digital/news/mia-mccarthy-miajajah-uta-dba-1236976774/",
-   "published": "2026-12-17T17:01:00Z"
-  },
-  {
-   "id": "a-670b6d3855fdd0",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
-   "title_my": "ဘောလုံးအားကစားအတွက် အန္တရာယ်အားလုံးကို ရင်ဆိုင်ခဲ့သူ - Brad Friedel ၏ Shrewsbury သို့ ရောက်ရှိလာပုံ",
-   "summary_my": "အမေရိကန်လက်ရွေးစင် ဂိုးသမားဟောင်း Brad Friedel သည် ၎င်း၏ ကစားသမားဘဝအတွေ့အကြုံများ၊ Spurs အသင်းအတွင်းမှ နိုင်ငံရေးနှင့် Shrewsbury အသင်း၏ အားကစားဒါရိုက်တာအဖြစ် တာဝန်ယူမှုအကြောင်း ပြောပြထားသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview",
-   "published": "2026-12-17T17:00:43Z"
-  },
-  {
-   "id": "a-3bfa61b32197f3",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "The Game Awards Hit Record 205 Million Global Livestreams",
-   "title_my": "The Game Awards ပွဲစဉ်ကို ကမ္ဘာတစ်ဝန်း တိုက်ရိုက်ထုတ်လွှင့်မှု စံချိန်တင် ၂၀၅ သန်းအထိ ရှိလာ",
-   "summary_my": "၂၀၂၆ ခုနှစ်အတွက် ကျင်းပသည့် The Game Awards ပွဲစဉ်ကို Disney+ နှင့် Amazon Prime Video တို့မှ ကြည့်ရှုသူများကို မထည့်သွင်းဘဲ ကမ္ဘာတစ်ဝန်း တိုက်ရိုက်ထုတ်လွှင့်မှု စံချိန်တင် ၂၀၅ သန်းအထိ ရှိခဲ့သည်။ ဒီဇင်ဘာ ၁၀ ရက်က ကျင်းပခဲ့သည့် အဆိုပါပွဲစဉ်၏ တိုက်ရိုက်ထုတ်လွှင့်မှုသည် ယခင်နှစ်ထက် ၂၀ ရာခိုင်နှုန်း တိုးတက်လာခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/game-awards-viewership-205-million-livesterams-1236977961/",
-   "published": "2026-12-17T17:00:09Z"
-  },
-  {
-   "id": "a-bf1d22588e66b2",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-   "title_my": "Pool သည် အက်ပ်များအတွက် ကင်မရာဓာတ်ပုံများကို ပိုမိုစမတ်ကျကျ အသုံးပြုနိုင်မည့် ‘Sign in with Photos’ စနစ်ကို မိတ်ဆက်",
-   "summary_my": "အဆိုပါ Startup ကုမ္ပဏီ၏ Developer ကိရိယာအသစ်သည် အသုံးပြုသူများ၏ ဓာတ်ပုံစာကြည့်တိုက်တစ်ခုလုံးကို ဖွင့်ပေးစရာမလိုဘဲ သက်ဆိုင်ရာ ဓာတ်ပုံများနှင့် Screenshot များကိုသာ အက်ပ်များနှင့် မျှဝေနိုင်စေမည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-   "published": "2026-12-17T17:00:00Z"
-  },
-  {
-   "id": "a-fbd471c91c4963",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-   "title_my": "Pocket သည် စက်ပစ္စည်း ၆ သိန်း ရောင်းချခဲ့ရပြီး လုပ်ငန်းခွင် အလိုအလျောက်စနစ်အတွက် Agent တစ်ခုကို စတင်ရန် ပြင်ဆင်နေ",
-   "summary_my": "Pocket ၏ နှစ်စဉ်ဝင်ငွေမှာ ယခုနှစ်အစောပိုင်းက ၁၀၀ သန်းမှ ၂၀၀ သန်းအထိ တိုးတက်လာခဲ့ပြီး ဆော့ဖ်ဝဲပိုင်းဆိုင်ရာ ဝင်ငွေမှာ ၃၀ ရာခိုင်နှုန်းမှ ၄၀ ရာခိုင်နှုန်းအထိ ရှိသည်။",
-   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "published": "2026-12-17T17:00:00Z"
-  },
-  {
-   "id": "a-f0b458c12ecb6c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Denis Villeneuve and Lance Oppenheim on ‘Dune 3,’ Elizabeth Holmes and How Nathan Fielder Would Make a ‘Terrifying Bond Villain’ for Robert Pattinson",
-   "title_my": "Denis Villeneuve နှင့် Lance Oppenheim တို့၏ ‘Dune 3’၊ Elizabeth Holmes နှင့် Nathan Fielder တို့အကြောင်း ဆွေးနွေးချက်",
-   "summary_my": "‘Dune: Part Three’ ဒါရိုက်တာ Denis Villeneuve နှင့် Elizabeth Holmes မှတ်တမ်းရုပ်ရှင်ကို ဖန်တီးသူ Lance Oppenheim တို့သည် မတူညီသော အနုပညာရှင်များဟု ထင်ရသော်လည်း ၎င်းတို့ကြားတွင် ဆင်တူမှုများစွာ ရှိနေသည်။",
-   "url": "https://variety.com/2026/film/features/denis-villeneuve-lance-oppenheim-dune-3-nathan-fielder-bond-robert-pattinson-1236976218/",
-   "published": "2026-12-17T17:00:00Z"
-  },
-  {
-   "id": "a-b54d122e20be16",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Magnite in Pact to Sell Programmatic Access to NBCUniversal Live Ad Inventory",
-   "title_my": "NBCUniversal ၏ တိုက်ရိုက်ကြော်ငြာနေရာများကို ရောင်းချရန် Magnite နှင့် သဘောတူညီချက်ရရှိ",
-   "summary_my": "Magnite သည် NBCUniversal နှင့် ပူးပေါင်းဆောင်ရွက်မှုကို တိုးချဲ့လိုက်ပြီး တိုက်ရိုက်ဖျော်ဖြေရေး၊ သတင်းနှင့် အားကစားအစီအစဉ်များအတွက် ကြော်ငြာနေရာများကို ရောင်းချပေးသွားမည်ဖြစ်သည်။ ဤပူးပေါင်းဆောင်ရွက်မှုတွင် NBC၊ Peacock အပါအဝင် NBCUniversal ၏ တိုက်ရိုက်ထုတ်လွှင့်မှုများအားလုံး ပါဝင်သည်။",
-   "url": "https://variety.com/2026/tv/news/magnite-nbcuniversal-agreement-live-ad-inventory-1236976239/",
-   "published": "2026-12-17T17:00:00Z"
   }
  ]
 }
