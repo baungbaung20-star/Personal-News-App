@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-18T15:05:14Z",
+ "updated": "2026-12-18T15:32:06Z",
  "articles": [
+  {
+   "id": "a-08c7eda79307ab",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Thousands of artworks seized as experts say pieces in Picasso show were fake",
+   "title_my": "Picasso ပြပွဲတွင် အတုအယောင်များ ပါဝင်နေကြောင်း ကျွမ်းကျင်သူများ အတည်ပြုပြီးနောက် အနုပညာလက်ရာ ထောင်ပေါင်းများစွာ သိမ်းဆည်းခံရ",
+   "summary_my": "ပြင်သစ်နိုင်ငံရှိ Picasso ပြပွဲအပါအဝင် နိုင်ငံတကာပြပွဲများတွင် အတုအယောင်များ ရောင်းချသည့် ကွန်ရက်ကို စုံစမ်းစစ်ဆေးနေစဉ်အတွင်း အနုပညာလက်ရာ ထောင်ပေါင်းများစွာကို သိမ်းဆည်းခဲ့သည်။ စစ်ဆေးမှုများအရ ပြပွဲတွင်ပြသထားသည့် လက်ရာအများစုမှာ အတုများဖြစ်ကြောင်း ကျွမ်းကျင်သူများက သုံးသပ်ထားသည်။",
+   "url": "https://www.theguardian.com/world/2026/dec/18/thousands-of-artworks-seized-as-experts-say-pieces-in-picasso-show-were-fake",
+   "published": "2026-12-18T15:28:37Z"
+  },
+  {
+   "id": "a-e8d94a1bce534e",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "The 20 Best Metal Albums of 2026",
+   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး Metal တေးအယ်လ်ဘမ် 20",
+   "summary_my": "Neurosis၊ Evanescence၊ Tony Iommi၊ Sunn O))) နှင့် အခြားအနုပညာရှင် 16 ဦးတို့သည် ယခုနှစ်အတွက် အကောင်းဆုံးနှင့် အလေးဆုံးသော တေးအယ်လ်ဘမ်များကို ထုတ်ဝေခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-lists/best-metal-albums-2026-1235671029/",
+   "published": "2026-12-18T15:26:52Z"
+  },
+  {
+   "id": "a-b3819f96cda29c",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "ECB cannot legally block Pakistan Super League moves after Harry Brook affair, says players’ body",
+   "title_my": "Harry Brook အမှုအပြီးတွင် Pakistan Super League သို့ ကစားသမားများ သွားရောက်ခြင်းကို ECB အနေဖြင့် တရားဝင် ပိတ်ပင်ခွင့်မရှိဟု ကစားသမားများအသင်း ဆို",
+   "summary_my": "Harry Brook ကို Pakistan Super League တွင် ကစားခွင့်မပေးသည့် England and Wales Cricket Board (ECB) ၏ ဆုံးဖြတ်ချက်ကို World Cricketers’ Association က ဝေဖန်လိုက်သည်။ အသင်းအနေဖြင့် ပြည်ပလိဂ်များတွင် ကစားလိုသည့် ကစားသမားများအတွက် တရားဝင် အကူအညီပေးသွားမည်ဟု ဆိုသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/18/players-body-ecb-pakistan-super-league-harry-brook-affair-cricket",
+   "published": "2026-12-18T15:24:52Z"
+  },
+  {
+   "id": "a-630e495de36128",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+   "title_my": "အင်္ဂါဂြိုဟ်ပေါ်တွင် ပျံသန်းလေ့လာမည့် MAGGIE စီမံကိန်း",
+   "summary_my": "MAGGIE သည် နေရောင်ခြည်စွမ်းအင်သုံး လျှပ်စစ်လေယာဉ်တစ်စင်းဖြစ်ပြီး အင်္ဂါဂြိုဟ်ပေါ်ရှိ မည်သည့်နေရာတွင်မဆို ဆင်းသက်ကာ သိပ္ပံနည်းကျ လေ့လာမှုများ ပြုလုပ်နိုင်ရန် ရည်ရွယ်သည်။",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+   "published": "2026-12-18T15:23:15Z"
+  },
+  {
+   "id": "a-153c48c226953f",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "LEAP: Legged Exploration Across the Plume",
+   "title_my": "LEAP: စနေဂြိုဟ်၏ လကမ္ဘာ Enceladus ကို လေ့လာမည့် စက်ရုပ်စီမံကိန်း",
+   "summary_my": "ဤစီမံကိန်းသည် စနေဂြိုဟ်၏ ရေခဲလကမ္ဘာ Enceladus မျက်နှာပြင်ကို စူးစမ်းလေ့လာရန်အတွက် ခုန်ပေါက်နိုင်ပြီး လှိမ့်သွားနိုင်သည့် စက်ရုပ်ငယ်များကို တီထွင်ရန် ရည်ရွယ်သည်။",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+   "published": "2026-12-18T15:22:51Z"
+  },
+  {
+   "id": "a-8c0fade8e93584",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+   "title_my": "အာကာသခရီးစဉ်များတွင် တိရစ္ဆာန်များ၏ ဆောင်းခိုခြင်းကို လေ့လာမည့် STASH စီမံကိန်း",
+   "summary_my": "ဤစီမံကိန်းသည် အာကာသခရီးစဉ်များတွင် တိရစ္ဆာန်များ၏ ဆောင်းခိုခြင်းကို အသုံးချရန်နှင့် အာကာသအတွင်း ခန္ဓာဗေဒဆိုင်ရာ အချက်အလက်များကို အချိန်နှင့်တစ်ပြေးညီ မှတ်တမ်းတင်နိုင်ရန် ရည်ရွယ်သည်။",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+   "published": "2026-12-18T15:22:33Z"
+  },
+  {
+   "id": "a-36f06751314bd3",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+   "title_my": "အင်္ဂါဂြိုဟ်၏ ရေခဲပြင်မှ သက်ရှိလက္ခဏာများကို ရှာဖွေမည့် Agnostic Life Finder (ALF)",
+   "summary_my": "ALF သည် အင်္ဂါဂြိုဟ်၏ ရေခဲပြင်တွင် မသိရှိရသေးသော သက်ရှိပုံစံများကို ရှာဖွေနိုင်ရန်နှင့် ရှာဖွေတွေ့ရှိနိုင်စွမ်းကို မြှင့်တင်ပေးရန် ရည်ရွယ်သည့် နည်းပညာသစ်တစ်ခုဖြစ်သည်။",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+   "published": "2026-12-18T15:22:12Z"
+  },
+  {
+   "id": "a-bbcde4987de786",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+   "title_my": "ကမ္ဘာနှင့်တူသော ဂြိုဟ်များကို လေ့လာမည့် Hybrid Observatory (HOEE) စီမံကိန်း",
+   "summary_my": "HOEE စီမံကိန်းသည် အာကာသအတွင်းရှိ ကြယ်များကို ဖုံးအုပ်ပေးသည့် ကိရိယာနှင့် ကမ္ဘာမြေပေါ်ရှိ အကြီးဆုံး တယ်လီစကုပ်များကို ပေါင်းစပ်၍ ကမ္ဘာနှင့်တူသော ဂြိုဟ်များကို လေ့လာရန် ရည်ရွယ်သည်။",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+   "published": "2026-12-18T15:21:17Z"
+  },
+  {
+   "id": "a-0b77da38c14391",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+   "title_my": "ThinkPlatform: အာကာသအတွင်း တည်ဆောက်ရေး၊ ပြန်လည်အသုံးပြုရေးနှင့် ထောက်ပံ့ပို့ဆောင်ရေးအတွက် ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရ အာကာသအဆောက်အအုံပုံစံ",
+   "summary_my": "ThinkOrbital ကုမ္ပဏီသည် အာကာသအတွင်း ဧရာမအာကာသယာဉ်များနှင့် အခြေခံအဆောက်အအုံများ တည်ဆောက်ရန်အတွက် ThinkPlatform အာကာသဆိပ်ကမ်းစီမံကိန်းကို အဆိုပြုထားသည်။ ပထမအဆင့်လေ့လာမှုအရ အာကာသအတွင်း ဂဟေဆော်တည်ဆောက်ခြင်းသည် ပုံမှန်လွှတ်တင်ရေးယာဉ်များ၏ ကန့်သတ်ချက်ထက် ကျော်လွန်သော မစ်ရှင်များအတွက် ပိုမိုထိရောက်ကြောင်း တွေ့ရှိရသည်။",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+   "published": "2026-12-18T15:20:37Z"
+  },
+  {
+   "id": "a-f3e8ae0176d268",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "The 50 best albums of 2026 – Laura Snapes, Ben Beaumont-Thomas and Alexis Petridis answer your questions – live",
+   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး တေးအယ်လ်ဘမ် 50 - Laura Snapes၊ Ben Beaumont-Thomas နှင့် Alexis Petridis တို့၏ တိုက်ရိုက်မေးဖြေခန်း",
+   "summary_my": "ကျွန်ုပ်တို့၏ ကျွမ်းကျင်သူများသည် အယ်လ်ဘမ်စာရင်းပြုစုပုံနှင့် ပတ်သက်၍ ပရိသတ်များ၏ မေးခွန်းများကို တိုက်ရိုက်ဖြေကြားပေးနေပါသည်။ လက်ရှိပေါ့ပ်၊ R&B နှင့် ဟစ်ဟော့ပ်တေးဂီတလောက၏ အခြေအနေများနှင့် ပတ်သက်၍လည်း ဆွေးနွေးထားသည်။",
+   "url": "https://www.theguardian.com/music/live/2026/dec/17/the-50-best-albums-of-2026-laura-snapes-ben-beaumont-thomas-and-alexis-petridis-answer-your-questions",
+   "published": "2026-12-18T15:14:17Z"
+  },
+  {
+   "id": "a-4cc1dfc10a617a",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Fully fuelled Crocker 'on it' for Cooper test",
+   "title_my": "Cooper နှင့် ယှဉ်ပြိုင်ရန် အသင့်ဖြစ်နေပြီဖြစ်သည့် Lewis Crocker",
+   "summary_my": "IBF ဝယ်လ်တာဝိတ်တန်း ချန်ပီယံကာကွယ်ပွဲတွင် ရှုံးနိမ့်ခဲ့ရသော်လည်း Lewis Crocker သည် စနေနေ့တွင် Owen Cooper နှင့် ယှဉ်ပြိုင်ရမည့်ပွဲအတွက် အကောင်းဆုံးပြင်ဆင်ထားကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/ckx288degnqzo",
+   "published": "2026-12-18T15:13:13Z"
+  },
+  {
+   "id": "a-0db3bfb8c113a7",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Sex Pistols Cancel London Concerts Following Steve Jones’ Hospitalization",
+   "title_my": "Steve Jones ဆေးရုံတက်ရသဖြင့် Sex Pistols ၏ လန်ဒန်ဖျော်ဖြေပွဲများ ဖျက်သိမ်း",
+   "summary_my": "ဂစ်တာသမား၏ ဆရာဝန်က သူ့ကို 7 ရက်မှ 10 ရက်အထိ အနားယူရန် ညွှန်ကြားထားသဖြင့် ဖျော်ဖြေပွဲတွင် ပါဝင်နိုင်မည်မဟုတ်ပေ။",
+   "url": "https://www.rollingstone.com/music/music-news/sex-pistols-cancel-london-concerts-steve-jones-recovery-1235679051/",
+   "published": "2026-12-18T15:05:15Z"
+  },
   {
    "id": "a-fc03314e101f65",
    "source": "Variety",
@@ -22,6 +142,36 @@
    "published": "2026-12-18T14:59:09Z"
   },
   {
+   "id": "a-7395ebeae718b5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Shipwreck off Italy’s Lampedusa kills at least 15 migrants",
+   "title_my": "အီတလီနိုင်ငံ Lampedusa ကျွန်းအနီး သင်္ဘောနစ်မြုပ်မှုကြောင့် ရွှေ့ပြောင်းနေထိုင်သူ အနည်းဆုံး 15 ဦး သေဆုံး",
+   "summary_my": "လူ 49 ဦးလိုက်ပါလာသည့် လှေငယ်တစ်စင်းသည် လစ်ဗျားနိုင်ငံမှ ထွက်ခွာလာစဉ် အီတလီကျွန်းအနီးရှိ ကျောက်ဆောင်များနှင့် တိုက်မိခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+   "published": "2026-12-18T14:55:45Z"
+  },
+  {
+   "id": "a-5da65c0566e9b2",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Rays of hope and happy Wanderers - EFL weekend focus",
+   "title_my": "EFL ဘောလုံးပွဲစဉ်များ၏ အဓိကအချက်များ",
+   "summary_my": "Philippe Clement ကို Norwich အသင်းက ထောက်ခံအားပေးမှုအပါအဝင် EFL ဘောလုံးပွဲစဉ်များတွင် စောင့်ကြည့်ရမည့် အဓိကအချက် 5 ချက်ကို ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo",
+   "published": "2026-12-18T14:51:08Z"
+  },
+  {
+   "id": "a-55fd060f583a1b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Marseille ordered to play European games in empty stadium over fan violence",
+   "title_my": "ပရိသတ်များ အကြမ်းဖက်မှုကြောင့် Marseille အသင်းကို ဥရောပပြိုင်ပွဲများတွင် ပရိသတ်မပါဘဲ ကစားရန် အမိန့်ထုတ်",
+   "summary_my": "ပြင်သစ်ကလပ်အသင်းကို ဥရောပပြိုင်ပွဲတစ်ခုမှ ပိတ်ပင်ခဲ့ပြီး နှစ်နှစ်တာ စမ်းသပ်ကာလအတွင်း အရေးယူမှုများ ပြုလုပ်သွားမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
+   "published": "2026-12-18T14:49:06Z"
+  },
+  {
    "id": "a-66770f492e72b3",
    "source": "The Guardian",
    "category": "sport",
@@ -40,6 +190,26 @@
    "summary_my": "ရွေးကောက်တင်မြှောက်ထားသော လွှတ်တော်အမတ်များပါဝင်သည့် လွှတ်တော်သည် နိုင်ငံတစ်ဝန်းလုံးကို ပိုမိုကိုယ်စားပြုနိုင်မည်ဟု ဝန်ကြီးချုပ်က BBC သို့ ပြောကြားခဲ့သော်လည်း အတိုက်အခံပါတီကမူ ၎င်းအစီအစဉ်မှာ အာရုံလွှဲခြင်းသာဖြစ်သည်ဟု ဆိုသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo",
    "published": "2026-12-18T14:47:37Z"
+  },
+  {
+   "id": "a-b59af561baf401",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Al Jazeera tracks growth of Israeli weapons factories overseas",
+   "title_my": "ပြည်ပနိုင်ငံများရှိ အစ္စရေးလက်နက်စက်ရုံများ တိုးချဲ့လာမှုကို Al Jazeera စောင့်ကြည့်",
+   "summary_my": "ပြည်ပနိုင်ငံများရှိ အစ္စရေးလက်နက်စက်ရုံများ တိုးချဲ့လာမှုကို Al Jazeera က စောင့်ကြည့်ဖော်ပြထားသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
+   "published": "2026-12-18T14:46:22Z"
+  },
+  {
+   "id": "a-41db23507fa6fd",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "US man who faced nine execution dates told by judge he can walk free from court",
+   "title_my": "ကွပ်မျက်မည့်ရက် ၉ ကြိမ်အထိ ရင်ဆိုင်ခဲ့ရသည့် အမေရိကန်နိုင်ငံသားကို တရားသူကြီးက လွှတ်ပေးရန် အမိန့်ချ",
+   "summary_my": "Richard Glossip သည် ၁၉၉၇ ခုနှစ်တွင် လူသတ်မှုဖြင့် ပြစ်ဒဏ်စီရင်ခံခဲ့ရပြီး သူ၏အပြစ်ကင်းစင်ကြောင်း သက်သေပြရန် ကြိုးပမ်းမှုမှာ နာမည်ကျော်များ၏ ထောက်ခံမှုကို ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
+   "published": "2026-12-18T14:43:54Z"
   },
   {
    "id": "a-828f2d5c18f0b0",
@@ -122,6 +292,16 @@
    "published": "2026-12-18T14:18:28Z"
   },
   {
+   "id": "a-2eb47d57bc8db3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Liverpool vs Tottenham Hotspur: Premier League – Predictions, teams, form",
+   "title_my": "Liverpool နှင့် Tottenham Hotspur တို့၏ ပရီးမီးယားလိဂ်ပွဲစဉ် - ခန့်မှန်းချက်များ၊ အသင်းလူစာရင်းနှင့် လက်ရှိခြေစွမ်း",
+   "summary_my": "လိဂ်ဖလား ဆီမီးဖိုင်နယ်သို့ တက်ရောက်နိုင်ခဲ့သည့် အမှတ်ပေးဇယား အဆင့် ၄ နေရာမှ Liverpool အသင်းသည် အဆင့် ၁၂ နေရာမှ Spurs အသင်းကို အိမ်ကွင်းတွင် လက်ခံကစားမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/18/liverpool-vs-tottenham-hotspur-premier-league-predictions-teams-form?traffic_source=rss",
+   "published": "2026-12-18T14:16:22Z"
+  },
+  {
    "id": "a-7a6447dcfb9f41",
    "source": "BBC Sport",
    "category": "sport",
@@ -150,6 +330,16 @@
    "summary_my": "Tinashe သည် ပေါ့ပ်စတားဘဝအကြောင်း သီဆိုထားသည့် သူမ၏ အဋ္ဌမမြောက်အယ်လ်ဘမ်ဖြင့် ပင်မရေစီးကြောင်းတွင် အောင်မြင်မှုရရှိခဲ့သည်။ အဆိုပါအယ်လ်ဘမ်သည် သူမမျှော်လင့်ထားသည်ထက် ပိုမိုအောင်မြင်ခဲ့ပြီး အီလက်ထရောနစ်နှင့် R&B ဂီတပုံစံများ ရောနှောထားသည်။",
    "url": "https://www.theguardian.com/music/2026/dec/18/tinashe-popstar-guardian-no1-album-of-the-year-interview",
    "published": "2026-12-18T14:00:12Z"
+  },
+  {
+   "id": "a-fdc91593f39254",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+   "title_my": "007 First Light ဂိမ်း၏ နောက်ဆက်တွဲဇာတ်လမ်းကို ဖန်တီးနေပြီဖြစ်",
+   "summary_my": "GoldenEye ဂိမ်းနောက်ပိုင်း အကောင်းဆုံး Bond ဂိမ်းအဖြစ် သတ်မှတ်ခံထားရပြီး မိတ္တူ ၅ သန်းကျော် ရောင်းချခဲ့ရသည့် 007 First Light ဂိမ်း၏ နောက်ဆက်တွဲကို IO Interactive စတူဒီယိုက ဆက်လက်ဖန်တီးနေသည်။",
+   "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+   "published": "2026-12-18T14:00:10Z"
   },
   {
    "id": "a-7060c89bbde8aa",
@@ -2810,196 +3000,6 @@
    "summary_my": "ပူလစ်ဇာဆုရှင် စာရေးဆရာမ ဂျွန်ပါ လာဟီရီ၏ ၂၀၀၈ ခုနှစ်က ထွက်ရှိခဲ့သော ဝတ္ထုတိုစုစည်းမှုကို ဇာတ်လမ်းတွဲအဖြစ် ပြန်လည်ဆန်းသစ်ရာတွင် ဇာတ်ညွှန်းရေးဆရာမ မာဒူရီ ရှီကာက စိန်ခေါ်မှုတစ်ရပ်နှင့် ရင်ဆိုင်ခဲ့ရသည်။",
    "url": "https://variety.com/2026/tv/news/unaccustomed-earth-jhumpa-lahiri-stories-netflix-1236975039/",
    "published": "2026-12-17T22:00:00Z"
-  },
-  {
-   "id": "a-c60cb86b3d771f",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Netflix Announces FIFA Men’s World Cup Deal; 2030 and 2034 Tournaments to Stream on All Subscriber Tiers in U.S.",
-   "title_my": "အမေရိကန်ပြည်ထောင်စုတွင် ၂၀၃၀ နှင့် ၂၀၃၄ ဖီဖာ ကမ္ဘာ့ဖလားပြိုင်ပွဲများကို Netflix တွင် ထုတ်လွှင့်မည်",
-   "summary_my": "အမေရိကန်ပြည်ထောင်စုအတွက် ၂၀၃၀ နှင့် ၂၀၃၄ အမျိုးသား ဖီဖာကမ္ဘာ့ဖလားပြိုင်ပွဲများ၏ ထုတ်လွှင့်ခွင့်ကို Netflix က အဓိက သဘောတူညီချက်ရရှိခဲ့ကြောင်း အတည်ပြုကြေညာခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/netflix-announces-fifa-men-world-cup-deal-2030-2034-1236978381/",
-   "published": "2026-12-17T22:00:00Z"
-  },
-  {
-   "id": "a-f36435546dde9b",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Australia’s $1.7 Billion Drama Production Spend Is Second-Highest on Record as International Shoots Climb",
-   "title_my": "အစိုးရ၏ ရုပ်ရှင်နှင့် ဇာတ်လမ်းတွဲထုတ်လုပ်မှုစရိတ် အမေရိကန်ဒေါ်လာ 1.7 ဘီလီယံဖြင့် သતિહાસတစ်လျှောက် ဒုတိယမြောက် အများဆုံးဖြစ်လာ",
-   "summary_my": "ဖက်ဒရယ် ရုပ်ရှင်အေဂျင်စီ Screen Australia ၏ နှစ်ပတ်လည်အစီရင်ခံစာအရ ဩစတြေးလျနိုင်ငံတွင် ၂၀၂၅-၂၆ ဘဏ္ဍာနှစ်အတွင်း ဇာတ်လမ်းတွဲထုတ်လုပ်မှုစရိတ်မှာ ဒေါ်လာ ၁.၇၃ ဘီလီယံ ရှိခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/australia-1-7-billion-drama-spend-second-highest-record-1236977963/",
-   "published": "2026-12-17T22:00:00Z"
-  },
-  {
-   "id": "a-7448967dae0cba",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
-   "title_my": "ဖလိဘုဒ်အသင်း၏ Carabao Cup ပြိုင်ပွဲခရီးကို အဆုံးသတ်ပေးခဲ့သော အီဗာတန်အသင်း",
-   "summary_my": "အီဗာတန်အသင်းသည် လိဂ်တူးကလပ် ဖလိဘုဒ်ကို အနိုင်ယူကာ Carabao Cup ဆီမီးဖိုင်နယ်သို့ အလွယ်တကူ တက်လှမ်းနိုင်ခဲ့သည်။ ပရီးမီးယားလိဂ်ကလပ်၏ ကျွမ်းကျင်ပိုင်နိုင်မှုကြောင့် နောက်ဆုံးအဆင့်တွင် အာဆင်နယ်ကို အနိုင်ယူခဲ့သည့် ဖလိဘုဒ်၏ စွမ်းဆောင်မှုမျိုး ထပ်မံပေါ်ပေါက်လာခြင်း မရှိတော့ပေ။",
-   "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
-   "published": "2026-12-17T21:57:43Z"
-  },
-  {
-   "id": "a-cdc41b42f54c7b",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Congress found a guy they’re madder at than Jensen Huang",
-   "title_my": "ကွန်ဂရက်လွှတ်တော်က Jensen Huang ထက် ပို၍ ဒေါသထွက်စရာကောင်းသူတစ်ဦးကို တွေ့ရှိခဲ့",
-   "summary_my": "ကုန်သွယ်ရေးဝန်ကြီး ဟောင်းဝပ် လပ်နစ်သည် တရုတ်နိုင်ငံသို့ Nvidia ချစ်ပ်များ တရားမဝင်တင်သွင်းမှုနှင့် ပတ်သက်၍ အမတ်များ၏ မေးခွန်းထုတ်မှုကို ရင်ဆိုင်ခဲ့ရသည်။",
-   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-   "published": "2026-12-17T21:56:23Z"
-  },
-  {
-   "id": "a-dc30265060b829",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "title_my": "အမေရိကန်ကွန်ဂရက်က ထရမ့်၏ ဗီတိုအာဏာသုံးမှုကို ပယ်ချလိုက်ပြီးနောက် Epstein ဖိုင်များဆိုင်ရာ ဥပဒေမူကြမ်း အတည်ဖြစ်လာ",
-   "summary_my": "ထရမ့်က ၎င်း၏ ဗီတိုအာဏာကို အသုံးပြုပြီးနောက် နာရီပိုင်းအကြာတွင် ယခုကဲ့သို့ ကွန်ဂရက်လွှတ်တော်က ရှားရှားပါးပါး ပြန်လည်ပယ်ချခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-   "published": "2026-12-17T21:51:52Z"
-  },
-  {
-   "id": "a-a5ed7d39683ff9",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-   "title_my": "နူးယောက်မြို့ မြေအောက်ရထားတွင်း တိုက်ခိုက်မှုဖြင့် ဖမ်းဆီးခံထားရသည့် အသက် ၁၅ နှစ်အရွယ် မိန်းကလေးကို ပြန်လွှတ်ပေးရန် တရားသူကြီး အမိန့်ပေး",
-   "summary_my": "အဆိုပါ အသက် ၁၅ နှစ်အရွယ် မိန်းကလေးသည် နူးယောက်မြို့ မြေအောက်ရထားပေါ်တွင် စားဖိုမှူး ဂျက်ကီ လီယန် အသတ်ခံရမှုနှင့် ပတ်သက်၍ စွဲချက်တင်ခံထားရသော ဆယ်ကျော်သက် ၃ ဦးထဲမှ တစ်ဦးဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o",
-   "published": "2026-12-17T21:51:51Z"
-  },
-  {
-   "id": "a-e9f54a5dd115d7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Newsweek sues OpenAI, alleging copyright violations in training its models",
-   "title_my": "၎င်း၏ မော်ဒယ်များကို လေ့ကျင့်သင်ကြားရာတွင် မူပိုင်ခွင့် ချိုးဖောက်သည်ဟုဆိုကာ OpenAI ကို Newsweek တရားစွဲဆို",
-   "summary_my": "Newsweek က မူပိုင်ခွင့် တရားစွဲဆိုမှုများတွင် ပါဝင်လာခြင်းကြောင့် OpenAI သည် တရားရေးဆိုင်ရာ စိန်ခေါ်မှုများနှင့် ပိုမို ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
-   "published": "2026-12-17T21:46:18Z"
-  },
-  {
-   "id": "a-b5db69034a8de9",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-   "title_my": "OpenAI သည် စမတ်စပီကာ စီမံကိန်းကို ရွှေ့ဆိုင်းလိုက်ကြောင်း သတင်းထွက်ပေါ်",
-   "summary_my": "OpenAI သည် ယခုနှစ်အတွင်း အဆိုပါ ကိရိယာအသစ်ကို လူသိရှင်ကြား ထုတ်ဖော်ပြသရန် စီစဉ်ထားမှုကို ဖျက်သိမ်းခဲ့သည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-   "published": "2026-12-17T21:45:45Z"
-  },
-  {
-   "id": "a-9981d90312e63a",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Man Utd target defender Simakan - Friday's gossip",
-   "title_my": "မန်ယူအသင်း ခံစစ်ကစားသမား Simakan ကို ပစ်မှတ်ထားနေ - သောကြာနေ့ သတင်းများ",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်းသည် ခံစစ်ကစားသမား Mohamed Simakan ကို ပစ်မှတ်ထားနေသော်လည်း Jean-Philippe Mateta ကို လက်လွှတ်ရဖွယ်ရှိသည်။ ဂျူဗင်တပ်စ်အသင်းကလည်း Mateta ကို စိတ်ဝင်စားနေပြီး Mateo Kovacic မှာ AC Milan ၏ စောင့်ကြည့်ခြင်းကို ခံနေရသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o",
-   "published": "2026-12-17T21:24:52Z"
-  },
-  {
-   "id": "a-ef68c3cb1cccb1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US Census shows lowest migration rate in 72 years amid deportation blitz",
-   "title_my": "အမေရိကန်တွင် ပြည်နှင်ဒဏ်ပေးမှုများ မြင့်တက်နေချိန် လူဦးရေ သန်းခေါင်စာရင်းအရ ၇၂ နှစ်အတွင်း ရွှေ့ပြောင်းနေထိုင်မှုနှုန်း အနိမ့်ဆုံးဖြစ်",
-   "summary_my": "ရွှေ့ပြောင်းနေထိုင်မှုနှုန်း သိသိသာသာ ကျဆင်းလာခြင်းနှင့်အတူ အမေရိကန် လုပ်သားအင်အားနှင့် လူမျိုးစုံလင်မှုအပေါ် ရေရှည်အကျပ်အတည်းများ ဖြစ်လာနိုင်ကြောင်း လေ့လာသူများ သတိပေးထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
-   "published": "2026-12-17T21:18:33Z"
-  },
-  {
-   "id": "a-67c99b99041dff",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Gold House Reaches $10 Million Deployment Goal",
-   "title_my": "Gold House အဖွဲ့အစည်းက ရန်ပုံငွေ ဒေါ်လာ ၁၀ သန်း ရည်မှန်းချက် ပြည့်မြောက်",
-   "summary_my": "အာရှ-ပစိဖິກ ယဉ်ကျေးမှုအဖွဲ့အစည်းဖြစ်သော Gold House သည် ဖျော်ဖြေရေးလုပ်ငန်းများအတွင်း ထောက်ပံ့ကြေးများ၊ ရင်းနှီးမြှုပ်နှံမှုများနှင့် လုပ်ငန်းအခွင့်အလမ်းများမှတစ်ဆင့် ရန်ပုံငွေ ဒေါ်လာ ၁၀ သန်းကျော် ရရှိခဲ့သည်။ ၂၀၂၁ ခုနှစ်တွင် တည်ထောင်ခဲ့သော ဤအဖွဲ့သည် ဖန်တီးမှုလုပ်ငန်းများရှိ အနုပညာရှင်များကို ပံ့ပိုးကူညီရန် ရည်ရွယ်သည်။",
-   "url": "https://variety.com/2026/biz/news/gold-house-10-million-deployment-goal-1236978117/",
-   "published": "2026-12-17T21:15:00Z"
-  },
-  {
-   "id": "a-5a920970822df0",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-   "title_my": "အရင်းအနှီးတိုးမြှင့်မည့် အစီအစဉ်ကို Stellantis ကုမ္ပဏီက ငြင်းဆိုလိုက်ပြီးနောက် ရှယ်ယာဈေးနှုန်း ပြန်တက်လာ",
-   "summary_my": "Stellantis ကုမ္ပဏီက အရင်းအနှီးတိုးမြှင့်မည်ဆိုသည့် ကောလာဟလများကို ပြတ်ပြတ်သားသား ငြင်းဆိုလိုက်ပြီး ထိုကဲ့သို့ လုပ်ဆောင်ရန် စဉ်းစားထားခြင်းမရှိကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
-   "published": "2026-12-17T21:13:23Z"
-  },
-  {
-   "id": "a-e60a7d02b54f08",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Michael Stipe Previews New Song ‘I’m the Charge,’ Launches Website",
-   "title_my": "မိုက်ကယ် စတိပ် (Michael Stipe) သည် သီချင်းသစ် ‘I’m the Charge’ ကို မိတ်ဆက်ပြီး ဝဘ်ဆိုက် အသစ်စတင်",
-   "summary_my": "R.E.M. အဆိုတော်ဟောင်းက သူ၏ တစ်ကိုယ်တော် တေးစီးရီးအတွက် ဆက်လက်လုပ်ဆောင်နေဆဲဖြစ်ကြောင်း ပြောကြားခဲ့ပြီး နှစ်သစ်ကူးအကြိုနေ့တွင် ထွက်ရှိမည့် တစ်ကိုယ်တော်သီချင်းကို ဖျက်သိမ်းခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/michael-stipe-new-song-im-the-charge-solo-album-1235678498/",
-   "published": "2026-12-17T21:11:49Z"
-  },
-  {
-   "id": "a-18bda689f314d3",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "James Taylor on Massachusetts Home Burned Down in Fire: ‘A Total Loss’",
-   "title_my": "ဂျိမ်းစ် တေလာ (James Taylor) ၏ မက်ဆาချူးဆက်ပြည်နယ်ရှိ နေအိမ် မီးလောင်ပျက်စီးခဲ့မှုအပေါ် ‘လုံးဝ ဆုံးရှုံးသွားပြီ’ ဟု ဆို",
-   "summary_my": "မည်သူမျှ ထိခိုက်ဒဏ်ရာ မရရှိခဲ့သည့်အတွက် အလွန်ပင် ကျေးဇူးတင်ရှိကြောင်း အဆိုတော်-သီချင်းရေးဆရာက ကြာသပတေးနေ့တွင် ရေးသားခဲ့သည်။ ဤကဲ့သို့ ဆုံးရှုံးရခြင်းသည် ဆုံးရှုံးမှုတစ်ရပ်ဖြစ်သကဲ့သို့ ဆုလာဘ်နှင့် ကောင်းချီးမင်္ဂလာတစ်ပါးလည်း ဖြစ်သည်ဟု ဆိုသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/james-taylor-massachusetts-home-burned-down-fire-total-loss-1235678460/",
-   "published": "2026-12-17T21:07:39Z"
-  },
-  {
-   "id": "a-6b561a800bd7ed",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-   "title_my": "VW ၏ လုပ်ငန်းခွဲ Scout Motors သည် အမေရိကန်ဈေးကွက်အတွက် Audi အမျိုးအစား လမ်းကြမ်းမောင်းကားကို တည်ဆောက်မည်",
-   "summary_my": "ကြာသပတေးနေ့က ပြုလုပ်ခဲ့သော ကြေညာချက်သည် Scout Motors အတွက် စာချုပ်ဖြင့် ထုတ်လုပ်သူအဖြစ် အခန်းကဏ္ဍသစ်တစ်ခုကို စတင်လိုက်ခြင်း ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-   "published": "2026-12-17T21:03:48Z"
-  },
-  {
-   "id": "a-fcc1744d1a8473",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "I’ve tested many Switch 2 controllers, and these are the best",
-   "title_my": "ကျွန်ုပ် စမ်းသပ်ခဲ့သည့် Switch 2 ကွန်ထရိုလာများထဲမှ အကောင်းဆုံးများ",
-   "summary_my": "သင်သည် Nintendo Switch 2 အတွက် အပိုကွန်ထရိုလာတစ်ခု ဝယ်ယူလိုပါက ငွေကြေးအမြောက်အမြား သုံးစွဲရနိုင်သော်လည်း တန်ဖိုးရှိသော ရလဒ်များကို ရရှိမည်ဖြစ်သည်။ Nintendo ၏ ဒေါ်လာ 89 တန် Pro Controller ကဲ့သို့သော ပစ္စည်းများကို ဝယ်ယူခြင်းဖြင့် 3.5mm နားကြပ်ပေါက်ပါရှိသည့် တစ်ခုတည်းသော ကြိုးမဲ့ကွန်ထရိုလာကို ရရှိမည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-   "published": "2026-12-17T21:00:00Z"
-  },
-  {
-   "id": "a-b103f815138989",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Elsbeth’ Casts Ben Platt, Cynthia Nixon and Joel McHale as Season 4 Guest Stars (EXCLUSIVE)",
-   "title_my": "‘Elsbeth’ ဇာတ်လမ်းတွဲတွင် Ben Platt၊ Cynthia Nixon နှင့် Joel McHale တို့ ဧည့်သည်သရုပ်ဆောင်များအဖြစ် ပါဝင်မည်",
-   "summary_my": "‘Elsbeth’ ဇာတ်လမ်းတွဲသည် ရာသီ 4 အတွက် သံသယရှိသူအချို့ကို ထပ်မံဖြည့်စွက်လိုက်ပြီဖြစ်သည်။ Ben Platt၊ Cynthia Nixon နှင့် Joel McHale တို့သည် CBS မှုခင်းဇာတ်လမ်းတွဲတွင် ဧည့်သည်သရုပ်ဆောင်များအဖြစ် ပါဝင်လာကြသည်။",
-   "url": "https://variety.com/2026/tv/news/elsbeth-ben-platt-cynthia-nixon-joel-mchale-season-4-1236978089/",
-   "published": "2026-12-17T21:00:00Z"
-  },
-  {
-   "id": "a-845ef86cc9add4",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "BBC Inside Science",
-   "title_my": "ဘီဘီစီ အင်ဆိုက် ဆိုင်းသိန်း (BBC Inside Science)",
-   "summary_my": "သိပ္ပံပညာက ပထမဦးစွာ ရယ်မောစေပြီးနောက်တွင် တွေးတောစေသည့် Ig Nobel ဆုပေးပွဲ၏ backstage နောက်ကွယ်မှ အကြောင်းအရာများ။",
-   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
-   "published": "2026-12-17T21:00:00Z"
-  },
-  {
-   "id": "a-d5b92102d01d5f",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "BBC Inside Science",
-   "title_my": "ဘီဘီစီ အင်ဆိုက် ဆိုင်းရင့်စ်",
-   "summary_my": "အဓိပ္ပာယ်မဲ့ သိပ္ပံဆု (Ig Nobel Prizes) ပေးပွဲ၏ နောက်ကွယ်မှ ပထမဦးစွာ ရယ်မောစေပြီး နောက်တွင် စဉ်းစားတွေးခေါ်စေမည့် အကြောင်းအရာများ။",
-   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
-   "published": "2026-12-17T21:00:00Z"
   }
  ]
 }
