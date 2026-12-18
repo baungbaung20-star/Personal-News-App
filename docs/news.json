@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-18T05:31:55Z",
+ "updated": "2026-12-18T06:02:03Z",
  "articles": [
+  {
+   "id": "a-e85d103e937294",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "'Judge me on the cost of living' says PM",
+   "title_my": "ငါ့ကို လူနေမှုစရိတ်နဲ့ပဲ ဆုံးဖြတ်ပါလို့ ဝန်ကြီးချုပ် ပြော",
+   "summary_my": "လူနေမှုစရိတ် လျှော့ချနိုင်ရေးအတွက် ဘတ်စ်ကားခ အမိုးအသတ်သတ်မှတ်ခြင်းနှင့် ဓာတ်ငွေ့ဘေလ်များမှ ကောက်ခံမှုများ ဖယ်ရှားခြင်းစသည့် မူဝါဒများကို ဝန်ကြီးချုပ်က ထောက်ပြပြောဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo",
+   "published": "2026-12-18T06:00:23Z"
+  },
+  {
+   "id": "a-7932818fe32704",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Brock Purdy and 49ers overpower Chargers in seventh straight win",
+   "title_my": "ဆက်တိုက်နိုင်ပွဲ ၇ ပွဲမြောက်အဖြစ် Chargers အသင်းကို Brock Purdy နှင့် 49ers အသင်း အနိုင်ယူ",
+   "summary_my": "San Francisco 49ers အသင်းက Los Angeles Chargers အသင်းကို 31-21 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။ Brock Purdy သည် တို့ချ်ဒေါင်း ၃ ကြိမ် သွင်းယူပေးခဲ့ပြီး အသင်းအား ဆက်တိုက်နိုင်ပွဲများ ရရှိစေခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/18/san-francisco-49ers-los-angeles-chargers-brock-purdy",
+   "published": "2026-12-18T05:51:47Z"
+  },
+  {
+   "id": "a-e36d6442c921d8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
+   "title_my": "တန်ဇန်းနီးယားနိုင်ငံ ဒါအက်စ်ဆလာမ်မြို့တွင် ပြင်းထန်သော ရေကြီးမှုကြောင့် လူရာပေါင်းများစွာ အိုးအိမ်မဲ့ဖြစ်",
+   "summary_my": "မိုးသည်းထန်စွာ ရွာသွန်းမှုကြောင့် တန်ဇန်းနီးယားနိုင်ငံ၏ အကြီးဆုံးမြို့ဖြစ်သော ဒါအက်စ်ဆလာမ်တွင် လူသေဆုံးမှုများ ရှိခဲ့ပြီး လူရာပေါင်းများစွာ အိုးအိမ်မဲ့ ဖြစ်ခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
+   "published": "2026-12-18T05:37:03Z"
+  },
+  {
+   "id": "a-7b0907794fd2ae",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Madonna Releases ‘School’ Remix With a Little Help From Kaytranada",
+   "title_my": "Kaytranada ၏ အကူအညီဖြင့် မက်ဒေါနားက School ရီမิกစ် သီချင်းသစ် ထွက်ရှိ",
+   "summary_my": "Confessions II စင်เกิลသီချင်းကို နောင်လာမည့် လက်ရာများအတွက် မြည်းစမ်းကြည့်စရာ အနေဖြင့် မိတ်ဆက်ပေးခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/madonna-school-remix-kaytranada-1235678996/",
+   "published": "2026-12-18T05:31:52Z"
+  },
   {
    "id": "a-77ff1b60b1d636",
    "source": "Al Jazeera",
@@ -2960,46 +3000,6 @@
    "summary_my": "မူလပြိုင်ဘက် Jimi Manuwa ကျန်းမာရေးအခြေအနေကြောင့် ပါဝင်နိုင်ခြင်းမရှိသဖြင့် Alistair Overeem သည် ဒီဇင်ဘာ ၂၄ ရက်တွင် ဒူဘိုင်း၌ Errol Zimmerman နှင့် ယှဉ်ပြိုင်ရမည်ဖြစ်သည်။",
    "url": "https://www.espn.com/boxing/story/_/id/50808901/alistair-overeem-fight-errol-zimmerman-jake-paul-undercard",
    "published": "2026-12-17T15:16:55Z"
-  },
-  {
-   "id": "a-68b2281ef8dc94",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
-   "title_my": "TikTok ကို EU မှ ဒေါ်လာ ၂ ဘီလီယံ ဒဏ်ငွေရိုက်",
-   "summary_my": "အဆုံးမရှိ လှိမ့်ကြည့်နိုင်သည့်စနစ်နှင့် ဗီဒီယိုအလိုအလျောက် ပွင့်သည့်စနစ်တို့သည် သုံးစွဲသူများကို စွဲလမ်းစေပြီး အလွန်အကျွံသုံးစွဲစေသည်ဟုဆိုကာ EU က ဒဏ်ငွေရိုက်ခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-   "published": "2026-12-17T15:14:50Z"
-  },
-  {
-   "id": "a-0fefa541990cf9",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "title_my": "AI ကြောင့် လာမည့် နှစ် ၂ နှစ်အတွင်း လျှို့ဝှက်စာပို့ခြင်းစနစ်များ ပျောက်ကွယ်သွားနိုင်ကြောင်း Signal ဥက္ကဋ္ဌ Meredith Whittaker သတိပေး",
-   "summary_my": "ယနေ့တွင် အခမဲ့စာပို့အက်ပ် Signal ကို စီမံခန့်ခွဲနေသည့် Signal Foundation ဥက္ကဋ္ဌ Meredith Whittaker နှင့် ဆွေးနွေးထားပါသည်။ သူမသည် AI Now Institute ၏ සමတည်ထောင်သူနှင့် အဓိကအကြံပေးပုဂ္ဂိုလ်လည်း ဖြစ်သည်။",
-   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "published": "2026-12-17T15:00:00Z"
-  },
-  {
-   "id": "a-e8db62dccb8154",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Crux raises $100M Series C to help finance energy for the AI buildout",
-   "title_my": "AI တည်ဆောက်ရေးအတွက် စွမ်းအင်ဘဏ္ဍာရေးထောက်ပံ့ပေးသည့် Crux သည် Series C ရန်ပုံငွေ ဒေါ်လာ ၁၀၁ သန်း ရရှိ",
-   "summary_my": "လျှပ်စစ်မီးလိုအပ်ချက်မှာ ယခင်ကထက် စံချိန်တင် မြင့်တက်လာနေပြီး ၎င်းက စွမ်းအင်ဘဏ္ဍာရေးပလက်ဖောင်း Crux ကို ဒေါ်လာ ၁၀၁ သန်း ရရှိစေရန် အထောက်အကူဖြစ်စေခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
-   "published": "2026-12-17T15:00:00Z"
-  },
-  {
-   "id": "a-a6387befc9df8d",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Julia Wolf Talks Obsession, Fandom, and Staying Independent: ‘I Was Rejected by Everyone. Now I’ll Never Go Back’",
-   "title_my": "တေးသံရှင် Julia Wolf က စွဲလမ်းမှု၊ ပရိသတ်များနှင့် လွတ်လပ်သော ရပ်တည်မှုအကြောင်း ပြောကြား",
-   "summary_my": "Julia Wolf သည် သူမ၏ အောင်မြင်မှုအတွက် ဆန္ဒပြုမှုနှင့် ပရိသတ်များကို ကျေးဇူးတင်ရှိကြောင်း ပြောကြားခဲ့သည်။ သူမသည် အောက်တိုဘာလက ਨew York မြို့တွင် ပွဲကြည့်ပရိသတ် အပြည့်အကျပ်ဖြင့် ဖျော်ဖြေပွဲ ၂ ခုကို ပြုလုပ်ခဲ့သည်။",
-   "url": "https://variety.com/2026/music/news/julia-wolf-obsession-independent-1236977628/",
-   "published": "2026-12-17T15:00:00Z"
   }
  ]
 }
