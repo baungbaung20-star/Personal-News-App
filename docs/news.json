@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-19T17:01:57Z",
+ "updated": "2026-12-19T17:31:34Z",
  "articles": [
+  {
+   "id": "a-b0ef875cf3d2b5",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "The best gadgets to make traveling easier this holiday season",
+   "title_my": "ယခု ရပ်နားရက် ခရီးသွားရာသီအတွက် ခရီးသွားလာမှုကို ပိုမိုလွယ်ကူစေမည့် အကောင်းဆုံး ပစ္စည်းကိရိယာများ",
+   "summary_my": "ခရီးသွားလာခြင်းသည် အထူးသဖြင့် ခရီးဝေးပျံသန်းမှုများ သို့မဟုတ် ကားဖြင့်ခရီးထွက်ရာတွင် စိတ်ဖိစီးမှုနှင့် ပင်ပန်းနွမ်းနယ်မှုကို ဖြစ်စေနိုင်သည်။ သို့သော် သင့်လျော်သော ပစ္စည်းကိရိယာများနှင့် အသုံးအဆောင်များ ရှိခြင်းက မည်သည့်ခရီးစဉ်ကိုမဆို ပိုမိုသက်တောင့်သက်သာနှင့် အဆင်ပြေစေနိုင်ပါသည်။",
+   "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+   "published": "2026-12-19T17:23:18Z"
+  },
+  {
+   "id": "a-82eec8b8e6621f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+   "title_my": "ဟူသီတို့က ဆော်ဒီဓာတ်အားပေးစက်ရုံများကို ပစ်မှတ်ထားတိုက်ခိုက်စဉ် ဆော်ဒီဦးဆောင်သော တပ်ဖွဲ့များက ဆာနာမြို့ကို လေကြောင်းဖြင့် တိုက်ခိုက်",
+   "summary_my": "ဟူသီမီဒီယာများ၏ ဖော်ပြချက်အရ ဆော်ဒီဦးဆောင်သည့် လေကြောင်းတိုက်ခိုက်မှုများသည် ယီမင်နိုင်ငံ၏ မြို့တော် ဆာနာရှိ ဓာတ်ငွေ့စက်ရုံများအပါအဝင် နေရာများကို ထ أصابة လုပ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+   "published": "2026-12-19T17:19:35Z"
+  },
+  {
+   "id": "a-b221510cc482db",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Cardiff continue derby dominance against Dragons",
+   "title_my": "ဒရက်ဂွန်အသင်းကို ဆက်လက်၍ အသာစီးရယူနိုင်ခဲ့သော ကာဒิဖ်အသင်း",
+   "summary_my": "ကာဒิဖ်အသင်းသည် ဝေလနိုင်ငံသားပြိုင်ဘက် ဒရက်ဂွန်အသင်းကို သမိုင်းတစ်လျှောက် ၂၂ ကြိမ်မြောက် ဆက်တိုက်အနိုင်ရရှိမှုဖြင့် အသာစီးရမှုကို ဆက်လက်ထိန်းသိမ်းနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c65y1y383lnro",
+   "published": "2026-12-19T17:13:29Z"
+  },
+  {
+   "id": "a-2df687e9581034",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Ford guides Sale to shock win at leaders Leicester",
+   "title_my": "လိစ့်တာအသင်းကို အံ့အားသင့်ဖွယ် အနိုင်ရရှိအောင် စွမ်းဆောင်ပေးခဲ့သော ဖို့ဒ်",
+   "summary_my": "ဂျော့ဖ်ဖို့ဒ်က ၁၆ မှတ် ရယူပေးခဲ့ပြီး ဆေးလ်အသင်းသည် ဇယားထိပ်ဆုံးရှိ လိစ့်တာအသင်းကို ၃၁ မှတ် ၂၄ မှတ်ဖြင့် အံ့အားသင့်ဖွယ် အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o",
+   "published": "2026-12-19T17:13:03Z"
+  },
   {
    "id": "a-8b2e48b736305b",
    "source": "Variety",
@@ -10,6 +50,16 @@
    "summary_my": "အသက် ၂၇ နှစ်အရွယ် 'Obsession' ရုပ်ရှင်ထုတ်လုပ်သူ ကာရီ ဘာကာ၏ အောင်မြင်မှုကို နားလည်နိုင်သူ နည်းပါးသော်လည်း ၁၉၉၀ ပြည့်လွန်နှစ်များအစောပိုင်းက Saturday Night Live တွင် နာမည်ကြီးလာခဲ့သူ ခရစ် ရော့ကမူ နားလည်ပေးနိုင်ပါသည်။",
    "url": "https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/",
    "published": "2026-12-19T17:00:00Z"
+  },
+  {
+   "id": "a-24c2dc897e7809",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund",
+   "title_my": "ဥရောပဘောလုံးပွဲစဉ် - လီဗာကူဆင်အသင်းကို အမှတ်ပေးဇယားထိပ်ဆုံးသို့ ရောက်ရှိစေပြီး ဒေါ့မွန်အသင်းကို ဖိအားပေးနိုင်ခဲ့သည့် အဖွန်ဆို မိုရဲရာ၏ သွင်းဂိုးနှစ်ဂိုး",
+   "summary_my": "ဘိုရုရှားဒေါ့မွန်အသင်းသည် နောက်ပိုင်းတွင် လိုက်ပ်ဆစ်နှင့်ပွဲ၌ နှစ်မှတ်ဖြတ် ဦးဆောင်မှုကို ပြန်လည်ရယူနိုင်ခြေရှိသည်။ အဖွန်ဆို မိုရဲရာ၏ သွင်းဂိုးနှစ်ဂိုးက အိုင်ဒရာ့ဖ် ဖရန့်ဖတ်ကို ၄ ဂိုး ၁ ဂိုးဖြင့် အနိုင်ရရှိစေကာ ဘေယာ လီဗာကူဆင်ကို បွန်ဒစ်စလီ ဇယားထိပ်ဆုံးသို့ တက်လှမ်းစေရန် ကူညီပေးခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+   "published": "2026-12-19T16:57:03Z"
   },
   {
    "id": "a-444e931fb532d1",
@@ -2950,56 +3000,6 @@
    "summary_my": "Canal+ မှ ထုတ်လုပ်သည့် 'Saturday Night Live' ပြင်သစ်ဗားရှင်းအတွက် ပြင်သစ်အဖွဲ့သားများသည် နယူးယောက်ရှိ NBC ရုံးချုပ်တွင် ဇာတ်ညွှန်းဖတ်ရှုမှုများ ပြုလုပ်လျက်ရှိသည်။",
    "url": "https://variety.com/2026/tv/global/can-france-crack-the-saturday-night-live-formula-canal-1236978852/",
    "published": "2026-12-18T17:11:27Z"
-  },
-  {
-   "id": "a-721a690e87ab88",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Space Station Festivities",
-   "title_my": "အာကာသစခန်းအတွင်းမှ ပွဲတော်ဆင်နွှဲမှု",
-   "summary_my": "NASA အာကာသယာဉ်မှူးများဖြစ်ကြသည့် Jessica Watkins၊ Luke Delaney၊ Anil Menon နှင့် ကနေဒါအာကာသအေဂျင်စီမှ Joshua Kutryk တို့သည် ၂၀၂၆ ခုနှစ် ဒီဇင်ဘာ ၁၄ ရက်တွင် အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်း၌ ပွဲတော်ပုံတူရိုက်ကူးခဲ့ကြသည်။",
-   "url": "https://www.nasa.gov/image-article/space-station-festivities/",
-   "published": "2026-12-18T17:10:13Z"
-  },
-  {
-   "id": "a-97ed4ba79b9bea",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Belgian forgery investigators seize thousands of artworks",
-   "title_my": "ဘယ်လ်ဂျီယံတွင် အတုအပ ပန်းချီကားထောင်ပေါင်းများစွာ သိမ်းဆည်းရမိ",
-   "summary_my": "စုံစမ်းစစ်ဆေးမှုများသည် Pablo Picasso၊ Claude Monet နှင့် Salvador Dali တို့၏ လက်ရာအတုများကို အဓိကထား လုပ်ဆောင်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-   "published": "2026-12-18T17:04:16Z"
-  },
-  {
-   "id": "a-5c0b14703c2855",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-   "title_my": "လုံခြုံရေးဆိုင်ရာ စိုးရိမ်မှုကြောင့် ကျန်းမာရေးစောင့်ရှောက်မှုဆော့ဖ်ဝဲ AdvancedMD ကို ပိတ်ထား",
-   "summary_my": "ယခုအခါ ဒုတိယမြောက်နေ့သို့ ရောက်ရှိနေပြီဖြစ်သည့် ဆော့ဖ်ဝဲပြတ်တောက်မှုကြောင့် လူနာမှတ်တမ်းများ၊ ဆေးညွှန်းများ၊ တယ်လီကျန်းမာရေးနှင့် ငွေပေးချေမှုစနစ်များ ထိခိုက်လျက်ရှိသည်။",
-   "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-   "published": "2026-12-18T17:04:15Z"
-  },
-  {
-   "id": "a-f8fe1b1b427d42",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Nyoni’s rapid Liverpool rise puts pressure on Szoboszlai and Gravenberch",
-   "title_my": "Liverpool အသင်းတွင် Nyoni ၏ တိုးတက်မှုကြောင့် Szoboszlai နှင့် Gravenberch တို့ ဖိအားများရှိလာ",
-   "summary_my": "အသက် ၁၉ နှစ်အရွယ် ကွင်းလယ်ကစားသမား Nyoni သည် Carabao Cup တွင် အကောင်းဆုံးဂိုးသွင်းယူနိုင်ခဲ့ပြီး အသင်းအတွက် အရေးပါသူဖြစ်လာသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
-   "published": "2026-12-18T17:03:00Z"
-  },
-  {
-   "id": "a-b6063c410b9cb5",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Ipswich boss O'Neil feels supported despite uncertainty over future",
-   "title_my": "အနာဂတ်နှင့်ပတ်သက်၍ မရေမရာဖြစ်နေသော်လည်း ပံ့ပိုးမှုရရှိထားသည်ဟု Ipswich နည်းပြ O'Neil ဆို",
-   "summary_my": "Ipswich Town အသင်း၏ နည်းပြ Gary O'Neil က အသင်းတွင် သူ၏အနာဂတ်နှင့်ပတ်သက်၍ ခန့်မှန်းချက်များ မြင့်တက်နေသော်လည်း မိမိအနေဖြင့် ပံ့ပိုးမှုရရှိထားသည်ဟု ခံစားရကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko",
-   "published": "2026-12-18T17:02:26Z"
   }
  ]
 }
