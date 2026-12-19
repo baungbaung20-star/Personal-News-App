@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-19T13:05:12Z",
+ "updated": "2026-12-19T13:33:32Z",
  "articles": [
+  {
+   "id": "a-95fe06e667409c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+   "title_my": "၁၇ နှစ်ကြာ လုပ်ကိုင်ခဲ့ပြီးနောက် BBC Breakfast မှ နာဂ မွန်ချက်တီ၏ စိတ်လှုပ်ရှားဖွယ် နှုတ်ဆက်မှု",
+   "summary_my": "အစီအစဉ် တင်ဆက်သူသည် သူမ၏ နောက်ဆုံးထုတ်လွှင့်မှုတွင် တွဲဖက်တင်ဆက်သူ ချာလီ စတိတ်အား ဂုဏ်ပြုစကားဆိုစဉ် မျက်ရည်ကို မနည်းထိန်းချုပ်ခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko",
+   "published": "2026-12-19T13:17:05Z"
+  },
+  {
+   "id": "a-4eea6b67de16d0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Sydney to host William's environmental Earthshot Prize in 2027",
+   "title_my": "ស៊ីဒနីမြို့တွင် ၂၀၂၇ ခုနှစ်အတွက် ဝီလီယံ၏ သဘာဝပတ်ဝန်းကျင်ဆိုင်ရာ Earthshot ဆုပေးပွဲကို လက်ခံကျင်းပမည်",
+   "summary_my": "ယင်းဒေသသည် ကျွန်ုပ်တို့၏ကမ္ဘာဂြိုဟ် ရင်ဆိုင်နေရသော စိန်ခေါ်မှုများစွာ၏ ရှေ့တန်းစစ်မျက်နှာပြင်တွင် ရှိနေကြောင်း වේልးမင်းသားက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+   "published": "2026-12-19T13:01:23Z"
+  },
   {
    "id": "a-628588c4c4ef88",
    "source": "The Verge",
@@ -10,6 +30,26 @@
    "summary_my": "မင်္ဂလာပါ မိတ်ဆွေတို့။ ယခုတစ်ပတ်တွင် AI ကွန်ပျူတာများနှင့် အခြားသော စိတ်ဝင်စားစရာ အကြောင်းအရာများကို ဖတ်ရှုခဲ့ရပါသည်။",
    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
    "published": "2026-12-19T13:00:00Z"
+  },
+  {
+   "id": "a-89be39e38c5662",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Glasgow carnival ride horror 'was like a car crash'",
+   "title_my": "ဂလက်စကို ပျော်ပွဲစား ကာတွန်းစီးရီး စက်ဘီးမಘာဒဏ်ရာမှာ 'ကားတိုက်မှုနှင့် တူသည်'",
+   "summary_my": "ဂလက်စကိုမြို့ရှိ Irn-Bru Carnival တွင် မတော်တဆမှုတစ်ခု ဖြစ်ပွားခဲ့ပြီးနောက် အသက်အန္တရာယ် စိုးရိမ်ရသည့် ဒဏ်ရာများဖြင့် အသက် ၄၄ နှစ်အရွယ် အမျိုးသမီးတစ်ဦး ဆေးရုံတွင် ဆက်လက် ကုသမှုခံယူနေဆဲဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo",
+   "published": "2026-12-19T12:59:24Z"
+  },
+  {
+   "id": "a-d649494d1d5d3c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
+   "title_my": "ယန်ဆင်၏ IPL မှ ထွက်ခွာမှုက ပန်ဂျပ်ကင်းကို 'အခက်တွေ့စေခဲ့သည်' ဟု နည်းပြ ပွန်တင် ပြောကြား",
+   "summary_my": "တောင်အာဖရိကနိုင်ငံသား ယန်ဆင်သည် ပန်ဂျပ်အသင်းက ဆက်လက်ထိန်းသိမ်းထားသော်လည်း ပြီးခဲ့သည့်လနှောင်းပိုင်းတွင် IPL မှ ထွက်ခွာရန် ဆုံးဖြတ်ခဲ့ကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+   "published": "2026-12-19T12:58:43Z"
   },
   {
    "id": "a-0a1d7c21adfec1",
@@ -2960,46 +3000,6 @@
    "summary_my": "Mikel Arteta သည် Mauricio Pochettino အနေဖြင့် မန်ချက်စတာယူနိုက်တက်ကို တန်းဆင်းဇုန်မှ ကယ်တင်နိုင်လိမ့်မည်ဟု ယုံကြည်နေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
    "published": "2026-12-18T15:51:22Z"
-  },
-  {
-   "id": "a-52b56ac6b737bf",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Avengers: Doomsday has shown that Hollywood has learned nothing in 2026",
-   "title_my": "Avengers: Doomsday ရုပ်ရှင်က ဟောလိဝုဒ်သည် 2026 ခုနှစ်တွင် ဘာမျှမသင်ယူခဲ့ကြောင်း ပြသနေ",
-   "summary_my": "Marvel ၏ နောက်ဆုံးထွက်ရုပ်ရှင်ကို နားလည်သဘောပေါက်ရန် Marvel လေ့လာမှုဆိုင်ရာ ဘွဲ့တစ်ခု လိုအပ်နေသော်လည်း Project Hail Mary နှင့် Star Wars: Starfighter တို့ကမူ မျှော်လင့်ချက်ရောင်ခြည်များ ဖြစ်နေသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/18/avengers-doomsday-hollywood-marvel",
-   "published": "2026-12-18T15:50:11Z"
-  },
-  {
-   "id": "a-38d7c6aa14f101",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "How Neurosis Made the Year’s Heaviest Album and Reclaimed Their Legacy",
-   "title_my": "Neurosis အဖွဲ့သည် ယခုနှစ်၏ အလေးဆုံးတေးအယ်လ်ဘမ်ကို မည်သို့ဖန်တီးပြီး ၎င်းတို့၏ အမွေအနှစ်ကို ပြန်လည်ရယူခဲ့သနည်း",
-   "summary_my": "Steve Von Till နှင့် Aaron Turner တို့သည် အဖွဲ့ပြိုကွဲလုနီးပါးအခြေအနေမှ ကျော်ဖြတ်ကာ ကိုယ်ရေးကိုယ်တာအခက်အခဲများကို ရင်ဆိုင်ရင်း An Undying Love for a Burning World အယ်လ်ဘမ်ကို ဖန်တီးခဲ့ပုံအကြောင်း ပြောပြထားသည်။",
-   "url": "https://www.rollingstone.com/music/music-features/neurosis-an-undying-love-for-a-burning-world-album-of-year-1235670148/",
-   "published": "2026-12-18T15:49:18Z"
-  },
-  {
-   "id": "a-3834b940c305e9",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Sir Ranulph Fiennes' wife has power of attorney suspended by judge",
-   "title_my": "Sir Ranulph Fiennes ၏ ဇနီးသည်အား ပေးအပ်ထားသည့် အခွင့်အာဏာကို တရားသူကြီးက ရပ်ဆိုင်းလိုက်",
-   "summary_my": "အသက် 82 နှစ်အရွယ် ဗြိတိသျှစူးစမ်းလေ့လာသူ၏ ကျန်းမာရေးနှင့် ပတ်သက်၍ ဆွေမျိုးများက စိုးရိမ်မှုများရှိနေခြင်းကြောင့် ယခုကဲ့သို့ ဆုံးဖြတ်ခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo",
-   "published": "2026-12-18T15:48:17Z"
-  },
-  {
-   "id": "a-fd387428c24e5f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Superb England take charge of first Test in SA",
-   "title_my": "တောင်အာဖရိကနှင့် ပထမဆုံးပွဲစဉ်တွင် အင်္ဂလန်အသင်း အသာစီးရနေ",
-   "summary_my": "အင်္ဂလန်အသင်း၏ ဘိုးလင်းပစ်သွင်းမှု အလွန်ကောင်းမွန်ခြင်းကြောင့် တောင်အာဖရိကနှင့် ကစားသည့် ပထမဆုံး တက်စ်ပွဲစဉ်တွင် ဧည့်သည်အသင်းက အပြည့်အဝ ထိန်းချုပ်ထားနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o",
-   "published": "2026-12-18T15:48:04Z"
   }
  ]
 }
