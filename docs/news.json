@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-19T17:31:34Z",
+ "updated": "2026-12-19T18:04:31Z",
  "articles": [
+  {
+   "id": "a-996c5552ab1083",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+   "title_my": "ခရစ္စမတ်မတိုင်မီ ယခုဝယ်ယူနိုင်သည့် လျှော့ဈေးပေးထားသော လက်ဆောင်ပစ္စည်းများ",
+   "summary_my": "ခရစ္စမတ်နီးကပ်လာပြီဖြစ်သော်လည်း လက်ဆောင်ပစ္စည်းများအတွက် လျှော့ဈေးဖြင့် ဝယ်ယူရန် အချိန်မနှောင်းသေးပါ။ ယခုအခါ လူကြိုက်များသော လက်ဆောင်ပစ္စည်းများစွာကို ဈေးနှုန်းချိုသာစွာဖြင့် ဝယ်ယူနိုင်နေပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+   "published": "2026-12-19T18:00:00Z"
+  },
+  {
+   "id": "a-ff3b62ea322d0d",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+   "title_my": "Xteink X4 Classic သည် သေးငယ်ပြီး ကောင်းမွန်သော စာဖတ်ကိရိယာဖြစ်သော်လည်း အာရုံထွေပြားမှုကင်းစင်သည်တော့ မဟုတ်ပါ",
+   "summary_my": "ယခုရောင်းချနေသည့် 59 ဒေါ်လာဈေးနှုန်းအတွက် X4 Classic သည် တန်ဖိုးရှိသော်လည်း ၎င်း၏ app store ကို သတိထားပါ။",
+   "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+   "published": "2026-12-19T18:00:00Z"
+  },
+  {
+   "id": "a-ce8c5172297bc6",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
+   "title_my": "Avengers: Doomsday ရုပ်ရှင်သည် CinemaScore တွင် B အဆင့်ရရှိခဲ့ပြီး The Marvels နှင့် Ant-Man and the Wasp: Quantumania တို့နှင့် တူညီနေ",
+   "summary_my": "Avengers: Doomsday သည် CinemaScore တွင် B အဆင့်ရရှိခဲ့ပြီး Marvel ရုပ်ရှင်များထဲတွင် အနိမ့်ဆုံးအဆင့် သတ်မှတ်ခံရမှု၌ The Marvels, Eternals နှင့် Ant-Man and the Wasp: Quantumania တို့နှင့် တူညီနေသည်။ ယခုကဲ့သို့ A အဆင့်မရရှိခြင်းသည် Avengers ရုပ်ရှင်ကားများအတွက် ပထမဆုံးအကြိမ် ဖြစ်လာသည်။",
+   "url": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/",
+   "published": "2026-12-19T17:47:39Z"
+  },
+  {
+   "id": "a-c52f267603aa8d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Jaissle's improving Newcastle are Premier League's best away team",
+   "title_my": "တိုးတက်လာသည့် ဂျေစယ်လ်၏ Newcastle အသင်းသည် ပရီးမီးယားလိဂ်၏ အကောင်းဆုံး အဝေးကွင်းအသင်း ဖြစ်လာ",
+   "summary_my": "Newcastle ပရိသတ်များသည် St James' Park တွင် Sunderland အသင်းကို ရှုံးနိမ့်ခဲ့ရသဖြင့် နာကျင်စရာအတွေ့အကြုံကြုံခဲ့ရသော်လည်း အဝေးကွင်းလိုက်ပါအားပေးသည့် ပရိသတ်များမှာမူ ပျော်ရွှင်စရာများစွာနှင့် ကြုံတွေ့နေရသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo",
+   "published": "2026-12-19T17:35:14Z"
+  },
+  {
+   "id": "a-5dfb8524401c98",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
+   "title_my": "Fulham ကို အနိုင်ယူပြီး အိမ်ကွင်း ရှုံးပွဲမရှိ ރံ္ဂကို ဆက်ထိန်းလိုက်သည့် Leeds အသင်း",
+   "summary_my": "Leeds အသင်းသည် Fulham အသင်းကို အနိုင်ရရှိခဲ့ပြီးနောက် ပရီးမီးယားလိဂ်အိမ်ကွင်းပွဲစဉ် ၁၂ ပွဲဆက်တိုက် ရှုံးပွဲမရှိ റെကုဒ်ကို ဆက်လက်ထိန်းသိမ်းနိုင်ခဲ့ကာ ဥရောပဝင်ခွင့်ကို မျှော်လင့်နေသည်။ Dominic Calvert-Lewin ပင်နယ်တီလွဲချော်ခဲ့သော်လည်း အသင်းအတွက် အနိုင်ဂိုးကို သွင်းယူပေးနိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
+   "published": "2026-12-19T17:34:56Z"
+  },
   {
    "id": "a-b0ef875cf3d2b5",
    "source": "TechCrunch",
@@ -12,6 +62,26 @@
    "published": "2026-12-19T17:23:18Z"
   },
   {
+   "id": "a-b117f0a8e69f5e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gas station explosion injures several and destroys cars in Nigeria",
+   "title_my": "နိုင်ဂျီးရီးယားနိုင်ငံတွင် ဓာတ်ဆီဆိုင်ပေါက်ကွဲမှုကြောင့် လူအများအပြား ထိခိုက်ဒဏ်ရာရပြီး ကားများပျက်စီး",
+   "summary_my": "စနေနေ့က လာဂို့စ်မြို့ရှိ NIPCO ဓာတ်ဆီဆိုင်တွင် ပေါက်ကွဲမှုနှင့် မီးလောင်မှုဖြစ်ပွားခဲ့ရာ လူ ၃ ဦး ဒဏ်ရာရရှိခဲ့ပြီး ယာဉ်များလည်း ပျက်စီးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+   "published": "2026-12-19T17:22:24Z"
+  },
+  {
+   "id": "a-a37bd512ee04e0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gaza family mourns mother and daughter killed in Israeli strike",
+   "title_my": "ဂါဇာတွင် အစ္စရေး၏ လေကြောင်းတိုက်ခိုက်မှုကြောင့် သေဆုံးသွားသော မိခင်နှင့် သမီးဖြစ်သူအတွက် ဆွေမျိုးများ ဝမ်းနည်းကြေကွဲ",
+   "summary_my": "ဂါဇာရှိ ၎င်းတို့၏နေအိမ်ကို အစ္စရေးက တိုက်ခိုက်ခဲ့မှုကြောင့် အသက် ၁၅ နှစ်အရွယ် ပါလက်စတိုင်း မိန်းကလေးတစ်ဦးနှင့် မိခင်ဖြစ်သူတို့ သေဆုံးသွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+   "published": "2026-12-19T17:20:20Z"
+  },
+  {
    "id": "a-82eec8b8e6621f",
    "source": "Al Jazeera",
    "category": "world",
@@ -20,6 +90,16 @@
    "summary_my": "ဟူသီမီဒီယာများ၏ ဖော်ပြချက်အရ ဆော်ဒီဦးဆောင်သည့် လေကြောင်းတိုက်ခိုက်မှုများသည် ယီမင်နိုင်ငံ၏ မြို့တော် ဆာနာရှိ ဓာတ်ငွေ့စက်ရုံများအပါအဝင် နေရာများကို ထ أصابة လုပ်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
    "published": "2026-12-19T17:19:35Z"
+  },
+  {
+   "id": "a-48f8a40a52d603",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Sakamoto grabs late point for Coventry to extend Bournemouth’s poor run",
+   "title_my": "Bournemouth ၏ ရလဒ်ဆိုးများကို ဆက်လက်ဖြစ်ပေါ်စေခဲ့သည့် ဆာကာမိုတို၏ နောက်ကျချေပဂိုး",
+   "summary_my": "Bournemouth အသင်း၏ အတက်အကျကြမ်းသော ရလဒ်များ ဆက်လက်ဖြစ်ပေါ်နေပြီး ယခုအခါ နိုင်ပွဲပျောက်ဆုံးနေသည့် ပွဲစဉ် ၆ ပွဲအထိ ရှိလာခဲ့ပြီဖြစ်သည်။ Sakamoto ၏ နောက်ကျချေပဂိုးကြောင့် Coventry အသင်းက တစ်မှတ် ရယူနိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
+   "published": "2026-12-19T17:14:13Z"
   },
   {
    "id": "a-b221510cc482db",
@@ -40,6 +120,16 @@
    "summary_my": "ဂျော့ဖ်ဖို့ဒ်က ၁၆ မှတ် ရယူပေးခဲ့ပြီး ဆေးလ်အသင်းသည် ဇယားထိပ်ဆုံးရှိ လိစ့်တာအသင်းကို ၃၁ မှတ် ၂၄ မှတ်ဖြင့် အံ့အားသင့်ဖွယ် အနိုင်ရရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o",
    "published": "2026-12-19T17:13:03Z"
+  },
+  {
+   "id": "a-5c655d217ccccf",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Haaland double earns Manchester City win over Hull despite late Donnarumma howler",
+   "title_my": "ဟာလန်း၏ သွင်းဂולနှစ်ဂולကြောင့် မန်ချက်စတာစီးတီး အသင်း ဟားလ်ကို အနိုင်ရ",
+   "summary_my": "မန်ချက်စတာစီးတီးအသင်းသည် အာဆင်နယ်အသင်းကို ၃ မှတ်အကွာဖြင့် ဖိအားပေးနိုင်ခဲ့ပြီး ဟားလ်ကို ထိုက်တန်စွာ အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
+   "published": "2026-12-19T17:07:16Z"
   },
   {
    "id": "a-8b2e48b736305b",
@@ -2910,96 +3000,6 @@
    "summary_my": "မက္ကဆီကိုနိုင်ငံမှ နာမည်ကျော် ဒါရိုက်တာ မစ်ရှယ် ဖရန်ကို၏ ကုမ္ပဏီနှင့် အမေရိကန်ထုတ်လုပ်သူများ ပူးပေါင်းဖန်တီးထားသည့် \"Los Santos\" ရုပ်ရှင်၏ ဖြန့်ချိခွင့်ကို CAA က ရယူလိုက်သည်။",
    "url": "https://variety.com/2026/film/global/caa-sales-teorema-his-three-daughters-producers-diaz-jacobs-1236976044/",
    "published": "2026-12-18T17:24:24Z"
-  },
-  {
-   "id": "a-e54c613aa544f1",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Credit card skimmer attacks on e-commerce sites are back in a big way",
-   "title_my": "အီလက်ထရွန်နစ် စီးပွားရေး ဝက်ဘ်ဆိုက်များအပေါ် ခရက်ဒစ်ကတ် အချက်အလက် ခိုးယူမှုများ တစ်ကျော့ပြန် ပိုမိုများပြားလာ",
-   "summary_my": "လွန်ခဲ့သည့် ሳምንታትအတွင်း ဝက်ဘ်ဆိုက်ပေါင်း ၁၀၀ ကျော် ထိခိုက်ခံခဲ့ရကြောင်း အစီရင်ခံစာများက ဖော်ပြထားသည်။",
-   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-   "published": "2026-12-18T17:23:52Z"
-  },
-  {
-   "id": "a-0caa7190d1a29c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Power Rankings: A lucky or unlucky player for all 32 teams",
-   "title_my": "အသင်း ၃၂ သင်းစလုံးအတွက် ကံကောင်းခြင်း သို့မဟုတ် ကံဆိုးခြင်းနှင့် ကြုံတွေ့ရမည့် ကစားသမားများ",
-   "summary_my": "မည်သည့်ကစားသမားများ၏ စွမ်းဆောင်ရည် ပြန်တက်လာမည် သို့မဟုတ် ကျဆင်းသွားမည်နည်း။ ကလပ်အသင်း တစ်သင်းစီအတွက် တစ်ဦးစီကို ဖော်ပြထားသည်။",
-   "url": "https://www.espn.com/nhl/story/_/id/50810555/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections",
-   "published": "2026-12-18T17:22:40Z"
-  },
-  {
-   "id": "a-09a864c235c3c1",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Five logical trades that we'd love to see: Karlsson, Michkov, O'Reilly on the move",
-   "title_my": "ဖြစ်သင့်သည်ဟု ယူဆရသော ကစားသမားလဲလှယ်မှု ၅ ခု",
-   "summary_my": "ဤရာသီတွင် ကစားသမား အပြောင်းအရွှေ့ကြီးများ ရှိနှင့်ပြီးဖြစ်သည်။ ယခုအခါ ဖြစ်လာရန် သင့်တော်သည့် အခြားသော အပြောင်းအရွှေ့အချို့ကို ဖော်ပြထားသည်။",
-   "url": "https://www.espn.com/nhl/story/_/id/50813295/nhl-2026-27-trades-top-players-prospects-karlsson-michkov-oreilly-binnington",
-   "published": "2026-12-18T17:22:40Z"
-  },
-  {
-   "id": "a-f227ca042c82f6",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Glasgow Carnival evacuated after people injured on ride",
-   "title_my": "ဖျော်ဖြေရေးစီးနင်းမှုတစ်ခုတွင် ထိခိုက်ဒဏ်ရာရသူများရှိခဲ့ပြီးနောက် Glasgow Carnival ကို လူများလွတ်ထုတ်",
-   "summary_my": "အရေးပေါ်ကယ်ဆယ်ရေးအဖွဲ့များ ဝင်ရောက်နိုင်ရန် စကော့တလန် အခမ်းအနားကျင်းပရေး ကန်ပတ်စ်မှ လူများကို ထွက်ခွာခိုင်းခဲ့ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo",
-   "published": "2026-12-18T17:20:24Z"
-  },
-  {
-   "id": "a-1a866a153f44b1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-   "title_my": "နီယိုနီ - လီဗာပူးအတွက် ငွေကြေးအမြောက်အမြား သက်သာစေခဲ့သည့် ဆယ်ကျော်သက်ကွင်းလယ်လူ",
-   "summary_my": "လီဗာပူးအသင်း၏ ဆယ်ကျော်သက်ကွင်းလယ်လူ ထရေးနီယိုနီက ယခုရာသီတွင် မိမိမျှော်လင့်ထားသည်ထက် ပိုမိုကောင်းမွန်စွာ ကစားနိုင်ခဲ့ပုံ၊ အကောင်းဆုံးဂိုးသွင်းယူနိုင်ခဲ့ပုံနှင့် နည်းပြ အန်ဒိုနီ အီရာအိုလာလက်အောက်တွင် လုပ်ကိုင်နေရပုံတို့ကို ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
-   "published": "2026-12-18T17:19:03Z"
-  },
-  {
-   "id": "a-60542e0baf9fad",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NFL veterans who could unexpectedly change teams this offseason: 10 surprise cut, trade candidates",
-   "title_my": "NFL ရာသီအကြိုကာလတွင် အသင်းပြောင်းရွှေ့ဖွယ်ရှိသည့် ဝါရင့်ကစားသမား ၁၀ ဦး",
-   "summary_my": "DK Metcalf သည် Pittsburgh တွင် ဆက်ရှိနေဦးမည်လော။ 49ers အသင်းအနေဖြင့် Nick Bosa နှင့်ပတ်သက်၍ လစာကန့်သတ်ချက်ဆိုင်ရာ ဆုံးဖြတ်ချက်များ ချမှတ်ရတော့မည်လော။",
-   "url": "https://www.espn.com/nfl/story/_/id/50809766/2027-offseason-surprise-cuts-trades-cap-move-graziano",
-   "published": "2026-12-18T17:17:52Z"
-  },
-  {
-   "id": "a-f27851de00c30e",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Bucs rule Irving out, say RB's 'safety and well-being' are top priority",
-   "title_my": "Bucky Irving ၏ ကျန်းမာရေးနှင့် လုံခြုံရေးကို ဦးစားပေးရန် Bucs အသင်းဆုံးဖြတ်",
-   "summary_my": "Tampa Bay အသင်း၏ Running back ကစားသမား Bucky Irving သည် တနင်္ဂနွေနေ့တွင် Saints အသင်းနှင့် ယှဉ်ပြိုင်မည့်ပွဲစဉ်တွင် ပါဝင်မည်မဟုတ်ကြောင်း Bucs အသင်းက အတည်ပြုပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being",
-   "published": "2026-12-18T17:16:11Z"
-  },
-  {
-   "id": "a-5aea847e24a2fe",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Leanne’ Canceled After Two Seasons at Netflix, Series Eyes Move to CBS",
-   "title_my": "Netflix တွင် နှစ်ရာသီပြသပြီးနောက် 'Leanne' ဇာတ်လမ်းတွဲ ရပ်ဆိုင်းခံရပြီး CBS သို့ ပြောင်းရွှေ့ရန် စီစဉ်နေ",
-   "summary_my": "ဟာသသရုပ်ဆောင် Leanne Morgan ပါဝင်သရုပ်ဆောင်ထားသည့် 'Leanne' ဇာတ်လမ်းတွဲကို Netflix က ရပ်ဆိုင်းလိုက်ပြီဖြစ်သည်။ ထုတ်လုပ်သူ Warner Bros. Television သည် အဆိုပါဇာတ်လမ်းတွဲကို CBS သို့ ပြောင်းရွှေ့ပြသရန် စီစဉ်နေသည်။",
-   "url": "https://variety.com/2026/tv/news/leanne-canceled-netflix-move-to-cbs-1236978872/",
-   "published": "2026-12-18T17:12:54Z"
-  },
-  {
-   "id": "a-799dbc95f0cb4e",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Can France Crack the ‘Saturday Night Live’ Formula? Inside Canal+’s Big Bet on America’s Most Iconic Comedy Show",
-   "title_my": "ပြင်သစ်တို့၏ 'Saturday Night Live' ပုံစံသစ်နှင့် Canal+ ၏ မျှော်လင့်ချက်",
-   "summary_my": "Canal+ မှ ထုတ်လုပ်သည့် 'Saturday Night Live' ပြင်သစ်ဗားရှင်းအတွက် ပြင်သစ်အဖွဲ့သားများသည် နယူးယောက်ရှိ NBC ရုံးချုပ်တွင် ဇာတ်ညွှန်းဖတ်ရှုမှုများ ပြုလုပ်လျက်ရှိသည်။",
-   "url": "https://variety.com/2026/tv/global/can-france-crack-the-saturday-night-live-formula-canal-1236978852/",
-   "published": "2026-12-18T17:11:27Z"
   }
  ]
 }
