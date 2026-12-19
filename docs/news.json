@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-19T11:01:47Z",
+ "updated": "2026-12-19T11:31:49Z",
  "articles": [
+  {
+   "id": "a-820ba9ecc402f4",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Designs sought for new public art trail",
+   "title_my": "ပြည်သူ့အနုပညာလမ်းကြောင်းအသစ်အတွက် ဒီဇိုင်းများ ဖိတ်ခေါ်",
+   "summary_my": "ဂျာစီတိရစ္ဆာန်ဥယျာဉ်၏ ပြည်သူ့အနုပညာလမ်းကြောင်းအသစ်အတွက် ဒီဇိုင်းများကို တင်သွင်းရန် အနုပညာရှင်များကို ဖိတ်ခေါ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro",
+   "published": "2026-12-19T11:22:34Z"
+  },
+  {
+   "id": "a-95f4249cd08eb9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+   "title_my": "လက်ဘနွန်တွင် UNIFIL ၏ ၄၈ နှစ်တာ: ကုလသမဂ္ဂ၏ အသေအပျောက်အများဆုံး မစ်ရှင်တစ်ခု၏ သမိုင်းကြောင်း",
+   "summary_my": "UNIFIL သည် ၄၈ နှစ်အကြာတွင် လက်ဘနွန်မှ ဆုတ်ခွာရန် စီစဉ်နေသည်။ အယ်လ်ဂျာဇီးယားက ၎င်း၏တပ်ဖွဲ့ဝင်များအပေါ် အသေအပျောက် အများဆုံး တိုက်ခိုက်မှုအချို့ကို ပြန်လည်ဖော်ပြထားသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+   "published": "2026-12-19T11:20:58Z"
+  },
+  {
+   "id": "a-0a04a12aec9573",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+   "title_my": "အီရတ်က Kataib Hezbollah လက်နက်များကို သိမ်းဆည်း: အဖွဲ့များကို လက်နက်စွန့်လွှတ်စေရန် တွန်းအားပေးမှု",
+   "summary_my": "ဝန်ကြီးချုပ် အလီ အယ်လ်ဇာအီဒီက အီရန်လိုလားသော အဖွဲ့နှင့် ချိတ်ဆက်နေသည့် PMF တပ်မဟာ သုံးခုကို ဖျက်သိမ်းလိုက်သည်။ အဘယ်ကြောင့် ယခုအချိန်တွင် လုပ်ဆောင်ရသနည်း။",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+   "published": "2026-12-19T11:17:13Z"
+  },
+  {
+   "id": "a-ef9c316ab4fd4b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+   "title_my": "သိမ်းပိုက်ခံ အနောက်ဘက်ကမ်းဒေသရှိ အစ္စရေး၏ 'စစ်ဆင်ရေး' ပမာဏမည်မျှရှိသနည်း",
+   "summary_my": "အစ္စရေးသည် လုံခြုံရေးဆိုင်ရာ ခြိမ်းခြောက်မှုများကို အကြောင်းပြကာ သိမ်းပိုက်ခံ အနောက်ဘက်ကမ်းဒေသတစ်ခွင်တွင် အဓိက စစ်ဆင်ရေးကြီးတစ်ခုကို စတင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
+   "published": "2026-12-19T11:08:04Z"
+  },
+  {
+   "id": "a-6941716178fd2e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Proposed $7bn US weapons deal for Israel: What we know",
+   "title_my": "အစ္စရေးအတွက် အဆိုပြုထားသည့် ဒေါ်လာ ၇ ဘီလီယံတန်ဖိုးရှိ အမေရိကန်လက်နက်ရောင်းချမှု: ကျွန်ုပ်တို့ သိရှိထားသမျှ",
+   "summary_my": "ထရမ့်က အစ္စရေးဝန်ကြီးချုပ်သစ်ကို လက်ခံတွေ့ဆုံရန် ရက်ပိုင်းအလိုတွင် ဝါရှင်တန်ဒီစီက အဆိုပါ ရောင်းချမှုကို ဆက်လက်လုပ်ဆောင်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
+   "published": "2026-12-19T11:03:33Z"
+  },
+  {
+   "id": "a-a8d09abefdf6db",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "‘I was like a moth to a flame when I saw this green neon sign’: Anthony Ginns’ best phone picture",
+   "title_my": "'ဒီအစိမ်းရောင် နီယွန်မီးဘုတ်ကို မြင်လိုက်ရချိန်မှာ ပိုးစုန်းကြူး မီးပုံထဲ တိုးဝင်သွားသလို ခံစားခဲ့ရတယ်': အန်ထိုနီ ဂင်းစ်၏ အကောင်းဆုံး ဖုန်းဓာတ်ပုံ",
+   "summary_my": "ဩစတြေးလျနိုင်ငံ ဆီဘက်စတိုပိုဆင်ခြေဖုံးရှိ ထူထဲသောမြူခိုးများသည် ဒီစတိုပီးယားဆန်သော အရသာရှိသည့် ဓာတ်ပုံဆရာအတွက် အလွန်ဆွဲဆောင်မှုရှိနေခဲ့သည်။",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/anthony-ginns-best-phone-picture-fog-sebastopol-australia",
+   "published": "2026-12-19T11:00:35Z"
+  },
+  {
+   "id": "a-513064e0a652b7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "India’s food safety crisis: A growing threat to public health",
+   "title_my": "အိန္ဒိယ၏ စားသောက်ကုန်ဘေးကင်းလုံခြုံရေး အကျပ်အတည်း: ပြည်သူ့ကျန်းမာရေးအတွက် ကြီးထွားလာနေသော ခြိမ်းခြောက်မှု",
+   "summary_my": "အဆိပ်သင့် ဓာတုပစ္စည်းများမှစ၍ တစ်ကိုယ်ရေသန့်ရှင်းမှု မရှိသော မီးဖိုချောင်များအထိ 101 East က အိန္ဒိယ၏ စားသောက်ကုန်ဘေးကင်းလုံခြုံရေး အကျပ်အတည်းကို စုံစမ်းစစ်ဆေးထားသည်။",
+   "url": "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss",
+   "published": "2026-12-19T11:00:00Z"
+  },
   {
    "id": "a-b9ede1a9941214",
    "source": "Al Jazeera",
@@ -50,6 +120,16 @@
    "summary_my": "အီကွေဒော်နိုင်ငံ အနောက်ပိုင်း ဆန်ဗီဆင်တေးနှင့် မန်တာမြို့များတွင် ဖြစ်ပွားနေသော ပြင်းထန်သည့် ရေကြီးမှုများသည် အယ်လ်နီညို မုန်တိုင်းများနှင့် သက်ဆိုင်နေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
    "published": "2026-12-19T10:17:20Z"
+  },
+  {
+   "id": "a-a99254d80fa368",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Transfer rumors, news: Arsenal, Man United eye Watkins after striker's row with teammate",
+   "title_my": "ကစားသမားအပြောင်းအရွှေ့ ကောလာဟလများနှင့် သတင်းများ: အာဆင်နယ်နှင့် မန်ယူတို့က အသဖော်နှင့် အငြင်းပွားခဲ့သည့် တိုက်စစ်မှူး ဝက်ကင်ကို ပစ်မှတ်ထားနေ",
+   "summary_my": "အယ်လ်ဟီလာ တိုက်စစ်မှူး အိုလီ ဝက်ကင်ကို အာဆင်နယ်၊ မန်ချက်စတာယူနိုက်တက်နှင့် တော့တင်ဟမ်ဟော့စပါးတို့က စဉ်းစားနေကြသည်။ အပြောင်းအရွှေ့ဆိုင်ရာ ပြောဆိုချက်များတွင် နောက်ဆုံးအခြေအနေများ ပါရှိသည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins",
+   "published": "2026-12-19T10:06:16Z"
   },
   {
    "id": "a-11afcb4126aea3",
@@ -2092,6 +2172,16 @@
    "published": "2026-12-18T17:50:23Z"
   },
   {
+   "id": "a-f3e8ae0176d268",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "‘My favourite didn’t make the list!’ Our music experts on the Guardian’s 50 best albums of 2026 – as it happened",
+   "title_my": "‘ကျွန်ုပ်ကြိုက်တဲ့အရာက စာရင်းထဲမှာ မပါဘူး!’ Guardian ၏ ၂၀၂၆ ခုနှစ်အတွက် အကောင်းဆုံး အယ်လ်ဘမ် ၅၀ အကြောင်း ကျွန်ုပ်တို့၏ တေးဂီတကျွမ်းကျင်သူများနှင့် တိုက်ရိုက်ဆွေးနွေးမှု",
+   "summary_my": "စာရင်းကို မည်သို့ဖန်တီးသည်မှစ၍ တေးဂီတကို ချစ်မြတ်နိုးသူများအတွက် မည်သည့်အရာ ဝယ်ယူသင့်သည်အထိ Laura Snapes၊ Ben Beaumont-Thomas နှင့် Alexis Petridis တို့က သင့်မေးခွန်းများကို ဖြေကြားပေးခဲ့သည်။",
+   "url": "https://www.theguardian.com/music/live/2026/dec/17/the-50-best-albums-of-2026-laura-snapes-ben-beaumont-thomas-and-alexis-petridis-answer-your-questions",
+   "published": "2026-12-18T17:45:51Z"
+  },
+  {
    "id": "a-e38a815c5bdde1",
    "source": "Ars Technica",
    "category": "tech",
@@ -2910,96 +3000,6 @@
    "summary_my": "အခြားရွက်သင်္ဘောပုံစံများ၏ အင်ဂျင်နီယာဆိုင်ရာ ကန့်သတ်ချက်များကို ကျော်လွှားနိုင်သည့် Diffractive ribbon sail သဘောတရားကို တိုးတက်အောင် လုပ်ဆောင်နေပြီး ၎င်းကို အသုံးချနိုင်ရန်အတွက် ဟာ့ဒ်ဝဲပိုင်းဆိုင်ရာ တိုးတက်မှုများကိုလည်း ရရှိထားသည်။ ပထမအဆင့်တွင် အဓိကကျသော မေးခွန်းများကို ဖြေရှင်းပြီးနောက် ယခုအခါ နောက်ထပ်အဆင့်များအတွက် ဆက်လက်လုပ်ဆောင်နေသည်။",
    "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
    "published": "2026-12-18T15:26:35Z"
-  },
-  {
-   "id": "a-b3819f96cda29c",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "ECB cannot legally block Pakistan Super League moves after Harry Brook affair, says players’ body",
-   "title_my": "Harry Brook အမှုအပြီးတွင် Pakistan Super League သို့ ကစားသမားများ သွားရောက်ခြင်းကို ECB အနေဖြင့် တရားဝင် ပိတ်ပင်ခွင့်မရှိဟု ကစားသမားများအသင်း ဆို",
-   "summary_my": "Harry Brook ကို Pakistan Super League တွင် ကစားခွင့်မပေးသည့် England and Wales Cricket Board (ECB) ၏ ဆုံးဖြတ်ချက်ကို World Cricketers’ Association က ဝေဖန်လိုက်သည်။ အသင်းအနေဖြင့် ပြည်ပလိဂ်များတွင် ကစားလိုသည့် ကစားသမားများအတွက် တရားဝင် အကူအညီပေးသွားမည်ဟု ဆိုသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/18/players-body-ecb-pakistan-super-league-harry-brook-affair-cricket",
-   "published": "2026-12-18T15:24:52Z"
-  },
-  {
-   "id": "a-630e495de36128",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-   "title_my": "အင်္ဂါဂြိုဟ်ပေါ်တွင် ပျံသန်းလေ့လာမည့် MAGGIE စီမံကိန်း",
-   "summary_my": "MAGGIE သည် နေရောင်ခြည်စွမ်းအင်သုံး လျှပ်စစ်လေယာဉ်တစ်စင်းဖြစ်ပြီး အင်္ဂါဂြိုဟ်ပေါ်ရှိ မည်သည့်နေရာတွင်မဆို ဆင်းသက်ကာ သိပ္ပံနည်းကျ လေ့လာမှုများ ပြုလုပ်နိုင်ရန် ရည်ရွယ်သည်။",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-   "published": "2026-12-18T15:23:15Z"
-  },
-  {
-   "id": "a-153c48c226953f",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "LEAP: Legged Exploration Across the Plume",
-   "title_my": "LEAP: စနေဂြိုဟ်၏ လကမ္ဘာ Enceladus ကို လေ့လာမည့် စက်ရုပ်စီမံကိန်း",
-   "summary_my": "ဤစီမံကိန်းသည် စနေဂြိုဟ်၏ ရေခဲလကမ္ဘာ Enceladus မျက်နှာပြင်ကို စူးစမ်းလေ့လာရန်အတွက် ခုန်ပေါက်နိုင်ပြီး လှိမ့်သွားနိုင်သည့် စက်ရုပ်ငယ်များကို တီထွင်ရန် ရည်ရွယ်သည်။",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
-   "published": "2026-12-18T15:22:51Z"
-  },
-  {
-   "id": "a-8c0fade8e93584",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
-   "title_my": "အာကာသခရီးစဉ်များတွင် တိရစ္ဆာန်များ၏ ဆောင်းခိုခြင်းကို လေ့လာမည့် STASH စီမံကိန်း",
-   "summary_my": "ဤစီမံကိန်းသည် အာကာသခရီးစဉ်များတွင် တိရစ္ဆာန်များ၏ ဆောင်းခိုခြင်းကို အသုံးချရန်နှင့် အာကာသအတွင်း ခန္ဓာဗေဒဆိုင်ရာ အချက်အလက်များကို အချိန်နှင့်တစ်ပြေးညီ မှတ်တမ်းတင်နိုင်ရန် ရည်ရွယ်သည်။",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
-   "published": "2026-12-18T15:22:33Z"
-  },
-  {
-   "id": "a-36f06751314bd3",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
-   "title_my": "အင်္ဂါဂြိုဟ်၏ ရေခဲပြင်မှ သက်ရှိလက္ခဏာများကို ရှာဖွေမည့် Agnostic Life Finder (ALF)",
-   "summary_my": "ALF သည် အင်္ဂါဂြိုဟ်၏ ရေခဲပြင်တွင် မသိရှိရသေးသော သက်ရှိပုံစံများကို ရှာဖွေနိုင်ရန်နှင့် ရှာဖွေတွေ့ရှိနိုင်စွမ်းကို မြှင့်တင်ပေးရန် ရည်ရွယ်သည့် နည်းပညာသစ်တစ်ခုဖြစ်သည်။",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
-   "published": "2026-12-18T15:22:12Z"
-  },
-  {
-   "id": "a-230d34613649db",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Amazon’s latest streaming sticks are over 50 percent off right now",
-   "title_my": "Amazon ၏ နောက်ဆုံးပေါ် စထရိမ်းမင်းစက်များကို ယခုအခါ ဈေးနှုန်း 50 ရာခိုင်နှုန်းကျော် လျှော့ချရောင်းချနေ",
-   "summary_my": "အားလပ်ရက်အတွင်း သင်နှစ်သက်သည့် ရုပ်သံဇာတ်လမ်းများကို ကြည့်ရှုလိုပါက Amazon ၏ midrange စထရိမ်းမင်းစက်များကို 30 ဒေါ်လာအောက်ဖြင့် ဝယ်ယူနိုင်ပြီဖြစ်သည်။ ဒီဇင်ဘာ 18 ရက်အထိ Woot တွင် Fire TV Stick 4K Plus ကို JINGLEBELLS ပရိုမိုကုဒ်ဖြင့် 27.99 ဒေါ်လာဖြင့် ဝယ်ယူနိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-   "published": "2026-12-18T15:21:38Z"
-  },
-  {
-   "id": "a-8b008582caef9d",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "title_my": "လာမည့်နှစ်များအတွက် အမြတ်အစွန်းရရှိရန် ချမ်းသာသူများကို ပိုမိုပစ်မှတ်ထားလာကြသည့် လေကြောင်းလိုင်းများ",
-   "summary_my": "United နှင့် Delta အပါအဝင် လေကြောင်းလိုင်းများသည် အဆင့်မြင့် ခရီးသွားလာမှုက နောင်တွင် တည်ငြိမ်သော အမြတ်အစွန်းများ ရရှိစေမည့် အဓိက သော့ချက်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "published": "2026-12-18T15:21:21Z"
-  },
-  {
-   "id": "a-bbcde4987de786",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
-   "title_my": "ကမ္ဘာနှင့်တူသော ဂြိုဟ်များကို လေ့လာမည့် Hybrid Observatory (HOEE) စီမံကိန်း",
-   "summary_my": "HOEE စီမံကိန်းသည် အာကာသအတွင်းရှိ ကြယ်များကို ဖုံးအုပ်ပေးသည့် ကိရိယာနှင့် ကမ္ဘာမြေပေါ်ရှိ အကြီးဆုံး တယ်လီစကုပ်များကို ပေါင်းစပ်၍ ကမ္ဘာနှင့်တူသော ဂြိုဟ်များကို လေ့လာရန် ရည်ရွယ်သည်။",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
-   "published": "2026-12-18T15:21:17Z"
-  },
-  {
-   "id": "a-e2ef6912a0fd33",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-   "title_my": "Meta သည် Ofcom ၏ အွန်လိုင်းဘေးကင်းလုံခြုံရေးဥပဒေ ဒဏ်ငွေများအပေါ် တရားဥပဒေအရ အယူခံဝင်မှု ရှုံးနိမ့်",
-   "summary_my": "စည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့အနေဖြင့် ကုမ္ပဏီများ၏ ကမ္ဘာလုံးဆိုင်ရာ ဝင်ငွေအပေါ်မူတည်၍ ဒဏ်ငွေရိုက်နိုင်စွမ်းမှာ \"အလွန်အကျွံ ဖြစ်နေသည်\" ဟု Meta က ဆိုသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
-   "published": "2026-12-18T15:20:54Z"
   }
  ]
 }
