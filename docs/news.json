@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-19T01:31:35Z",
+ "updated": "2026-12-19T02:02:06Z",
  "articles": [
+  {
+   "id": "a-79a83412aa9663",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+   "title_my": "Tulum ၏ ဖိနပ်မပါဘဲ သက်တောင့်သက်သာရှိသော ခရီးသွားလုပ်ငန်း ဘာကြောင့် ကျဆင်းသွားသနည်း",
+   "summary_my": "ኮဗစ်ကာလအတွင်း မက္ခဆကိုနိုင်ငံ၏ အနားယူရာနေရာသို့ လူငယ်များ အလုံးအရင်းဖြင့် သွားရောက်ခဲ့ကြသော်လည်း လာရောက်သူ နည်းပါးလာခြင်းက Tulum အား ၎င်း၏ မူလအစသို့ ပြန်လည်ရောက်ရှိစေရန် ကူညီပေးနိုင်ကြောင်း ဒေသခံများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo",
+   "published": "2026-12-19T01:58:10Z"
+  },
+  {
+   "id": "a-d77ca1e705173f",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
+   "title_my": "Halo ရုပ်ရှင်နှင့် Warcraft ቲဗီရှိုးတို့ ဖန်တီးရန် Xbox နှင့် ပူးပေါင်းမှုကို Skydance တိုးချဲ့",
+   "summary_my": "လူကြိုက်များလှသည့် Halo sci-fi သေနတ်ပစ်ဂိမ်းကို အခြေခံသည့် ရုပ်ရှင်တစ်ကားနှင့် Warcraft ဖယ်စတန်ဂိမ်းစီးရီးကို အခြေခံသည့် ရုပ်တီဗီစီးရီးတို့ ဖန်တီးရန် Xbox နှင့် ပူးပေါင်းမှုကို တိုးချဲ့လိုက်ကြောင်း Skydance စတူဒီယိုက သောကြာနေ့နှောင်းပိုင်းတွင် ထုတ်ဖော်ပြောကြားခဲ့သည်။ Warcraft စီးရီးသည် real-time strategy ဂိမ်းနှင့် MMO RPG တို့မှ ရယူသွားမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
+   "published": "2026-12-19T01:51:27Z"
+  },
+  {
+   "id": "a-fba5dbfa7d4ec9",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Niall Horan Cancels Shows in Denver, Houston, Phoenix, and Hartford",
+   "title_my": "Denver၊ Houston၊ Phoenix နှင့် Hartford တို့တွင် ပြုလုပ်မည့် ပွဲများကို Niall Horan ဖျက်သိမ်း",
+   "summary_my": "Dinner Party ခရီးစဉ်မှ ဧပြီနှင့် မေလ ဖျော်ဖြေပွဲများကို ပယ်ဖျက်ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/niall-horan-cancels-shows-denver-houston-phoenix-hartford-1235680055/",
+   "published": "2026-12-19T01:51:04Z"
+  },
+  {
+   "id": "a-5603b503fc6475",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Check on your mates' - the parents calling for change after their son died on a night out",
+   "title_my": "သားဖြစ်သူ သေဆုံးသွားပြီးနောက် အပြောင်းအလဲဖြစ်စေရန် တောင်းဆိုနေကြသည့် မိဘများ",
+   "summary_my": "အပြင်ထွက်သည့်ညတစ်ညတွင် သေဆုံးသွားခဲ့သည့် James Corlett ၏ မိဘများသည် လူငယ်အချင်းချင်း စောင့်ရှောက်ကြရန် တောင်းဆိုနေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm702pred2k3o",
+   "published": "2026-12-19T01:46:42Z"
+  },
+  {
+   "id": "a-bbe722127bb195",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
+   "title_my": "သတင်းစာများ - Museum state နှင့် In the bleak Mid-Windsor",
+   "summary_my": "အစိုးရ၏ House of Lords အစီအစဉ်နှင့် ဘုរင့်မိသားစုဝင်များသည် စနေနေ့သတင်းစာများတွင် ထင်ရှားစွာ ပါရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo",
+   "published": "2026-12-19T01:28:59Z"
+  },
   {
    "id": "a-6cd3e038e7080a",
    "source": "The Guardian",
@@ -12,6 +62,16 @@
    "published": "2026-12-19T01:21:00Z"
   },
   {
+   "id": "a-00ff88b27345ab",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+   "title_my": "ကျွန်ုပ်သည် ကလေးလုပ်သားဘဝက အသုံးပြုခဲ့သော ကိရိယာများဖြင့် ထူးဆန်းပြီး ဆူးပုံစံ ဝတ်စုံများကို ဖန်တီးသည်",
+   "summary_my": "Abbas Mandegar သည် ကလေးဘဝ ဆင်းရဲမွဲတေမှုမှ လွတ်မြောက်လာပြီးနောက် ယခုနှစ် Paris Fashion Week တွင် သူ့၏လက်ရာများကို ပြသခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo",
+   "published": "2026-12-19T01:13:58Z"
+  },
+  {
    "id": "a-6471771f0208fb",
    "source": "TechCrunch",
    "category": "tech",
@@ -20,6 +80,16 @@
    "summary_my": "ဧရာမဝံပုလွေဇာတ်လမ်းမှာ တစစီပြိုကွဲလာနေပြီဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
    "published": "2026-12-19T01:10:18Z"
+  },
+  {
+   "id": "a-a9db241942a496",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "You love your partner, but who wins the fight over where to spend Christmas?",
+   "title_my": "သင်သည် အိမ်ထဖက်ကို ချစ်သော်လည်း ခရစ္စမတ်ကို ဘယ်မှာကုန်ဆုံးရမည့်အပေါ် အငြင်းပွားမှုတွင် မည်သူ အနိုင်ရသနည်း",
+   "summary_my": "မိသားစုများနှင့် အလှည့်ကျ နေထိုင်ခြင်းမှသည် သီးခြားစီ သွားရောက်ခြင်းအထိ ၎င်းတို့မည်ကဲ့သို့ ကုန်ဆုံးနေကြသည်ကို စုံတွဲများက ကျွန်ုပ်တို့အား ပြောပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo",
+   "published": "2026-12-19T01:09:04Z"
   },
   {
    "id": "a-2fed64932d4638",
@@ -142,6 +212,16 @@
    "published": "2026-12-19T00:19:48Z"
   },
   {
+   "id": "a-9e005033d2ec7b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+   "title_my": "ခံစားချက်ပါသည့် ထွက်ဆိုချက်နှင့် တောင်းပန်မှု - Luigi Mangione ၏ ပြစ်ဒဏ်ချမှတ်မှု အကျဉ်းချုပ်",
+   "summary_my": "Luigi Mangione သည် ၂၀၂၄ ခုနှစ်က နယူးယောက်တွင် ကျန်းမာရေးစောင့်ရှောက်မှု အကြီးအကဲ Brian Thompson ကို သတ်ဖြတ်ခဲ့ကြောင်း ဝန်ခံခဲ့ပြီးနောက် ထောင်ဒဏ် ၃၅ နှစ်ကျော် ချမှတ်ခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
+   "published": "2026-12-19T00:16:22Z"
+  },
+  {
    "id": "a-1adbfa204e53ed",
    "source": "The Guardian",
    "category": "sport",
@@ -159,6 +239,16 @@
    "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း- အမေရိကန်သည် သူပုန်များကို လက်နက်တပ်ဆင်ပေးနေကြောင်း တီဟီရန်စွပ်စွဲပြီး လက်နက်များကို သိမ်းဆည်းရမိ",
    "summary_my": "တစ်လအတွင်း တရားမဝင် မှောင်ခိုသွင်းလာသော လက်နက် ၅၀၀ နီးပါးကို သိမ်းဆည်းရမိခဲ့ပြီး အမေရိကန်က သူပုန်များကို ဆက်လက်လက်နက်တပ်ဆင်ပေးနေကြောင်း အီရန်က ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+   "published": "2026-12-19T00:00:00Z"
+  },
+  {
+   "id": "a-b69eece83512f0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The best albums and songs of 2026",
+   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး တေးစီးရီးများနှင့် သီချင်းများ",
+   "summary_my": "Olivia Rodrigo မှ Madonna အထိ အနုပညာရှင်များ ပါဝင်သော အကောင်းဆုံး စာရင်းတစ်ခုကို ဖန်တီးရန် နှစ်ကုန်စာရင်း 40 ကျော်ကို စုစည်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d",
    "published": "2026-12-19T00:00:00Z"
   },
   {
@@ -2910,96 +3000,6 @@
    "summary_my": "လူထုကို အန္တရာယ်မဖြစ်စေဘဲ ထိုလုပ်ငန်းစဉ်ကို လုပ်ဆောင်နိုင်မည့် နေရာတစ်ခု ရှိနိုင်ပါ့မလား။",
    "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
    "published": "2026-12-18T12:00:01Z"
-  },
-  {
-   "id": "a-8b008582caef9d",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "title_my": "လေကြောင်းလိုင်းများသည် အနာဂတ်အမြတ်အစွန်းအတွက် ချမ်းသာသူများကို ပစ်မှတ်ထားလာ",
-   "summary_my": "United နှင့် Delta အပါအဝင် လေကြောင်းလိုင်းများသည် အနာဂတ်တွင် တည်ငြိမ်သော အမြတ်အစွန်းရရှိရန်အတွက် ပရီမီယံခရီးသွားဝန်ဆောင်မှုသည် အဓိကသော့ချက်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "published": "2026-12-18T12:00:01Z"
-  },
-  {
-   "id": "a-110e45f446f7c9",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "In 2026, we asked what TVs were really doing with our data",
-   "title_my": "2026 ခုနှစ်တွင် တီဗီများက ကျွန်ုပ်တို့၏ အချက်အလက်များကို အမှန်တကယ် မည်သို့အသုံးပြုနေသနည်းဟု ကျွန်ုပ်တို့ မေးခွန်းထုတ်ခဲ့ကြ",
-   "summary_my": "လွန်ခဲ့သည့် လအနည်းငယ်အတွင်း တီဗီ သီးသန့်လုံခြုံရေးနှင့် ပတ်သက်၍ ဆယ်စုနှစ်တစ်ခုအတွင်း အကြီးမားဆုံး ဆွေးနွေးမှုများ ရှိခဲ့သည်။ ယင်းသည် 2017 ခုနှစ်တွင် Vizio က တီဗီကြည့်ရှုမှုကို စကြည့်နေသည်ဆိုသည့် စွပ်စွဲချက်များကို အပြေအလည်ဖြေရှင်းခဲ့ပြီးနောက်ပိုင်း အကြီးမားဆုံး ဆွေးနွေးမှု ဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-   "published": "2026-12-18T12:00:00Z"
-  },
-  {
-   "id": "a-6691b520a264ec",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-   "title_my": "Tesla ၏ ကိုယ်တိုင်မောင်းနှင်နိုင်သည့် နည်းပညာကို Rivian ကျော်တက်နိုင်မလား",
-   "summary_my": "ကယ်လီဖိုးနီးယားပြည်နယ် Palo Alto တွင် ပြုလုပ်ခဲ့သည့် Rivian ၏ AI နှင့် ကိုယ်တိုင်မောင်းနှင်မှုဆိုင်ရာ ပွဲ၌ ကုမ္ပဏီက ၎င်းတို့၏ အနာဂတ်စွမ်းဆောင်ရည်များနှင့်ပတ်သက်၍ ရဲရင့်သော ခန့်မှန်းချက်များကို ထုတ်ဖော်ပြောကြားခဲ့သည်။ Rivian သည် ဤနယ်ပယ်တွင် အတွေ့အကြုံသစ်ဖြစ်သော်လည်း Tesla ကို လိုက်မီနိုင်မလားဆိုသည်မှာ စိတ်ဝင်စားစရာဖြစ်နေသည်။",
-   "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-   "published": "2026-12-18T12:00:00Z"
-  },
-  {
-   "id": "a-d64e10c4dac977",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-   "title_my": "အီတလီကျွန်းအနီးတွင် ရွှေ့ပြောင်းနေထိုင်သူများ လိုက်ပါလာသည့် လှေကျောက်ဆောင်နှင့် တိုက်မိပြီး အနည်းဆုံး 14 ဦး သေဆုံး",
-   "summary_my": "သေဆုံးသူများထဲတွင် အမျိုးသမီး 8 ဦးနှင့် ကလေး 6 ဦး ပါဝင်သည်။ လူ 32 ဦးကို ကယ်ဆယ်နိုင်ခဲ့သော်လည်း အချို့မှာ ပျောက်ဆုံးနေဆဲဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
-   "published": "2026-12-18T11:57:00Z"
-  },
-  {
-   "id": "a-c6b4a138bbca7c",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "TP-Link changed its name to Arqorem in the US",
-   "title_my": "TP-Link သည် အမေရိကန်တွင် ၎င်း၏အမည်ကို Arqorem ဟု ပြောင်းလဲ",
-   "summary_my": "TP-Link Systems သည် အမေရိကန်၏ နိုင်ငံခြားထုတ် router များအပေါ် ပိတ်ပင်မှုများကြားတွင် တရုတ်နိုင်ငံနှင့် ဆက်နွှယ်မှုကို ခွဲထုတ်ရန်အတွက် ကုမ္ပဏီအမည်ကို Arqorem ဟု ပြောင်းလဲခဲ့သည်။ အဆိုပါအမည်ပြောင်းလဲမှုသည် အမေရိကန်တွင် သုတေသနနှင့် ဖွံ့ဖြိုးတိုးတက်မှုအတွက် ဒေါ်လာ ၁ ဘီလီယံ ရင်းနှီးမြှုပ်နှံရန် ကတိကဝတ်ကို ထပ်လောင်းအတည်ပြုခြင်းဖြစ်ကြောင်း ကုမ္ပဏီက ဆိုသည်။",
-   "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-   "published": "2026-12-18T11:55:56Z"
-  },
-  {
-   "id": "a-e879af390bdf34",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Pochettino happy with Rashford talks over nightclub appearance",
-   "title_my": "ညကလပ်သို့ သွားရောက်မှုနှင့်ပတ်သက်၍ ရက်ရှ်ဖို့ဒ်နှင့် ဆွေးနွေးမှုအပေါ် ပိုချက်တီနို ကျေနပ်",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်း၏ နည်းပြချုပ် မော်ရီစီယို ပိုချက်တီနိုက တိုက်စစ်မှူး မားကပ်စ် ရက်ရှ်ဖို့ဒ်နှင့် ကောင်းမွန်စွာ ဆွေးနွေးပြောဆိုခဲ့ကြောင်း ပြောကြားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo",
-   "published": "2026-12-18T11:52:33Z"
-  },
-  {
-   "id": "a-ca8fb4b0c10237",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Taxi driver accused of spying for Iran to face trial",
-   "title_my": "အီရန်အတွက် သူလျှိုလုပ်သည်ဟု စွပ်စွဲခံထားရသည့် တက္ကစီယာဉ်မောင်း တရားရင်ဆိုင်ရမည်",
-   "summary_my": "ရာစတီနီဖတ်သည် အီရန်နိုင်ငံဖွားဖြစ်သော်လည်း ၂၀၁၈ ခုနှစ်တွင် ဗြိတိန်နိုင်ငံသားအဖြစ် ခံယူထားသူဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm9d77zz319xo",
-   "published": "2026-12-18T11:41:44Z"
-  },
-  {
-   "id": "a-edf3e4e39bd7f7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
-   "title_my": "ထရမ့်မှသည် ရေဂင်၊ နစ်ဆင်မှသည် ရုစဗဲ့အထိ - အမေရိကန်သမ္မတ၏ ဗီတိုအာဏာကို ကျော်လွှားခဲ့သည့် သမိုင်းကြောင်း",
-   "summary_my": "အမေရိကန်သမ္မတ၏ ဗီတိုအာဏာကို ကွန်ဂရက်လွှတ်တော်က ၁၁၂ ကြိမ်သာ ကျော်လွှားနိုင်ခဲ့ပြီး ယင်းဖြစ်စဉ်များသည် လွှတ်တော်အတွင်း ပြင်းထန်သော နိုင်ငံရေးပဋိပက္ခများကြားတွင် ဖြစ်ပွားလေ့ရှိသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
-   "published": "2026-12-18T11:35:05Z"
-  },
-  {
-   "id": "a-45d2eb5da96fff",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
-   "title_my": "အီရတ်ဝန်ကြီးချုပ် ကာတိုက်ဟစ်ဇ်ဘိုလာတို့၏ အမာခံနယ်မြေဟောင်း ဂျာ့ဖ်အယ်လ်ဆာခါသို့ သွားရောက်မည်",
-   "summary_my": "ဝန်ကြီးချုပ် အလီအယ်လ်ဇိုင်ဒီသည် အီရတ်အစိုးရ၏ အုပ်ချုပ်မှုကို ခိုင်မာစေရန်အတွက် ကာတိုက်ဟစ်ဇ်ဘိုလာအဖွဲ့ကို နှိမ်နင်းလျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
-   "published": "2026-12-18T11:31:50Z"
   }
  ]
 }
