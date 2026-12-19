@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-19T09:07:29Z",
+ "updated": "2026-12-19T09:36:06Z",
  "articles": [
+  {
+   "id": "a-8b8480485e6223",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump threatens to pull US troops from South Korea over trade deficit",
+   "title_my": "ကုန်သွယ်ရေးလိုငွေပြမှုကြောင့် တောင်ကိုရီးယားမှ အမေရိကန်တပ်ဖွဲ့များကို ရုပ်သိမ်းမည်ဟု ထရန့် ခြိမ်းခြောက်",
+   "summary_my": "ကုန်သွယ်ရေးနှင့် စစ်ရေးစရိတ်များအတွက် နှစ်နိုင်ငံ သဘောတူညီချက်မရရှိပါက တပ်ဖွဲ့များကို ရုပ်သိမ်းသွားမည်ဟု အမေရိကန်သမ္မတက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+   "published": "2026-12-19T08:55:02Z"
+  },
+  {
+   "id": "a-eba9c2f4563645",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+   "title_my": "‘ကျွန်ုပ်တို့ တရားမျှတမှု ရရှိရန် လိုအပ်သည်’ - ဆီးရီးယားတွင် အစ္စရေး၏ တိုက်ခိုက်မှုကြောင့် သေဆုံးခဲ့ရသည့် နီပေါစစ်သည်များအတွက် မိသားစုများ ဝမ်းနည်းပူဆွေးနေကြ",
+   "summary_my": "ဆီးရီးယားတောင်ပိုင်းရှိ ကုလသမဂ္ဂ စခန်းတစ်ခုကို အစ္စရေး၏ တိုက်ခိုက်မှုကြောင့် သေဆုံးခဲ့ရသည့် နီပေါ ငြိမ်းချမ်းရေးထိန်းသိမ်းမှုတပ်ဖွဲ့ဝင် 4 ဦး၏ ဆွေမျိုးများက တာဝန်ယူမှု တာဝန်ခံမှုရှိရန် တောင်းဆိုနေကြသည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+   "published": "2026-12-19T08:53:59Z"
+  },
   {
    "id": "a-e82c99535daea9",
    "source": "Variety",
@@ -2980,26 +3000,6 @@
    "summary_my": "ရွေးကောက်တင်မြှောက်ထားသော လွှတ်တော်အမတ်များပါဝင်သည့် လွှတ်တော်သည် နိုင်ငံတစ်ဝန်းလုံးကို ပိုမိုကိုယ်စားပြုနိုင်မည်ဟု ဝန်ကြီးချုပ်က BBC သို့ ပြောကြားခဲ့သော်လည်း အတိုက်အခံပါတီကမူ ၎င်းအစီအစဉ်မှာ အာရုံလွှဲခြင်းသာဖြစ်သည်ဟု ဆိုသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo",
    "published": "2026-12-18T14:47:37Z"
-  },
-  {
-   "id": "a-b59af561baf401",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Al Jazeera tracks growth of Israeli weapons factories overseas",
-   "title_my": "ပြည်ပနိုင်ငံများရှိ အစ္စရေးလက်နက်စက်ရုံများ တိုးချဲ့လာမှုကို Al Jazeera စောင့်ကြည့်",
-   "summary_my": "ပြည်ပနိုင်ငံများရှိ အစ္စရေးလက်နက်စက်ရုံများ တိုးချဲ့လာမှုကို Al Jazeera က စောင့်ကြည့်ဖော်ပြထားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
-   "published": "2026-12-18T14:46:22Z"
-  },
-  {
-   "id": "a-41db23507fa6fd",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "US man who faced nine execution dates told by judge he can walk free from court",
-   "title_my": "ကွပ်မျက်မည့်ရက် ၉ ကြိမ်အထိ ရင်ဆိုင်ခဲ့ရသည့် အမေရိကန်နိုင်ငံသားကို တရားသူကြီးက လွှတ်ပေးရန် အမိန့်ချ",
-   "summary_my": "Richard Glossip သည် ၁၉၉၇ ခုနှစ်တွင် လူသတ်မှုဖြင့် ပြစ်ဒဏ်စီရင်ခံခဲ့ရပြီး သူ၏အပြစ်ကင်းစင်ကြောင်း သက်သေပြရန် ကြိုးပမ်းမှုမှာ နာမည်ကျော်များ၏ ထောက်ခံမှုကို ရရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
-   "published": "2026-12-18T14:43:54Z"
   }
  ]
 }
