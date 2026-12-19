@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-19T03:31:41Z",
+ "updated": "2026-12-19T04:01:45Z",
  "articles": [
+  {
+   "id": "a-7664cb162c5bc0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UN to appoint caretaker leader after failing to pick new secretary-general",
+   "title_my": "ခုသိုလ်ကလပ် အထွေထွေအတွင်းရေးမှူးအသစ် ရွေးချယ်ရန် ပျက်ကွက်ပြီးနောက် ယာယီခေါင်းဆောင် ခန့်အပ်ရန် ကုလသမဂ္ဂ စီစဉ်",
+   "summary_my": "ဒီဇင်ဘာ 31 ရက်နေ့တွင် အန်တိုနီယို ဂူတာရက်စ်၏ သက်တမ်း ကုန်ဆုံးတော့မည်ဖြစ်ရာ ကက်သရင်း ပိုလာ့ဒ်ကို ကုလသမဂ္ဂ၏ ယာယီအကြီးအကဲအဖြစ် တင်မြှောက်ထားကြောင်း သံတမန်များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+   "published": "2026-12-19T03:28:14Z"
+  },
+  {
+   "id": "a-5e09d106f59b01",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+   "title_my": "Tilt-Wing Test Rig Test 1 (TWTR1) ၏ စွမ်းဆောင်ရည် အချက်အလက်များ",
+   "summary_my": "Advanced Air Mobility စျေးကွက်ကို ရည်ရွယ်သည့် လေယာဉ်အသစ်အုပ်စုကို တီထွင်ရာတွင် စိန်ခေါ်မှုများစွာ ရှိနေသည်။",
+   "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+   "published": "2026-12-19T03:21:02Z"
+  },
   {
    "id": "a-e8563c870f1679",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "Swindon Town အသင်း၏ နည်းပြချုပ် Andy Woodman က BBC Radio Wiltshire သို့ ပြောကြားရာတွင် အသင်း၏ လေ့ကျင့်ရေးကွင်းမှာ စံချိန်စံညွှန်းနှင့် မကိုက်ညီကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o",
    "published": "2026-12-18T12:21:48Z"
-  },
-  {
-   "id": "a-b3942bf524c750",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-   "title_my": "ဆောက်လုပ်ရေးကုမ္ပဏီများ၏ ဂိုဏ်းချုပ်တစ်ခုသည် ကျောင်းများနှင့် ဆေးရုံများအတွက် ဈေးနှုန်းပိုမိုတောင်းခံခဲ့ကြောင်း ကြီးကြပ်ရေးအဖွဲ့ ပြောကြား",
-   "summary_my": "ဆောက်လုပ်ရေးလုပ်ငန်းနယ်ပယ်ရှိ တရားမဝင်ဂိုဏ်းချုပ်တစ်ခုသည် အများပြည်သူဆိုင်ရာ စီမံကိန်းများအတွက် တင်ဒါခေါ်ယူမှုများကို လိမ်လည်ပြုလုပ်ခဲ့ကြောင်း ယှဉ်ပြိုင်မှုနှင့် စျေးကွက်အာဏာပိုင်အဖွဲ့က တွေ့ရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
-   "published": "2026-12-18T12:20:42Z"
-  },
-  {
-   "id": "a-a0376d60080fe3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-   "title_my": "ဂါဇာတွင် အစ္စရေး၏ ပိတ်ဆို့မှုများကြား တစ်လအရွယ် မိန်းကလေးငယ်တစ်ဦး အအေးမိ၍ သေဆုံး",
-   "summary_my": "ယခုဆောင်းရာသီတွင် ဂါဇာ၌ အလွန်အမင်းအေးခဲမှုကြောင့် သေဆုံးသည့် တတိယမြောက်ကလေးငယ်မှာ Raja Abu Hatab ဖြစ်ပြီး သေဆုံးသူဦးရေ ပိုမိုတိုးလာနိုင်ကြောင်း တာဝန်ရှိသူများက သတိပေးထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
-   "published": "2026-12-18T12:17:57Z"
   }
  ]
 }
