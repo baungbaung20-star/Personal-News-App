@@ -285,7 +285,7 @@ public class NotifyPlugin extends GodotPlugin {
 	// ------------------------------------------------------------------ ပုံပြုလုပ်ခြင်း (Cloudflare) / ပုံသိမ်း / မျှဝေ
 
 	private static boolean allowedSecret(String name) {
-		return "cf_token".equals(name);
+		return "cf_token".equals(name) || "pl_token".equals(name) || "together_token".equals(name) || "hf_token".equals(name);
 	}
 
 	@UsedByGodot
@@ -366,6 +366,121 @@ public class NotifyPlugin extends GodotPlugin {
 			return true;
 		} catch (Exception e) {
 			lastHttpError = "net " + e.getClass().getSimpleName() + ": " + String.valueOf(e.getMessage()).replace(token, "***");
+			return false;
+		} finally {
+			if (conn != null) {
+				conn.disconnect();
+			}
+		}
+	}
+
+	/**
+	 * အခမဲ့ အရန် ပုံထုတ်ဆက်သွယ်ရေးများ: provider = "pollinations" | "together" | "huggingface"။
+	 * Token (ရှိလျှင်) ကို Keystore ထဲမှ ဒီအတွင်းမှာပဲ ဖတ်သည်။ ပျက်လျှင် false + getLastHttpError()
+	 * ("http 429: ..." စသည်)။ ပုံကို outPath သို့ ရေးသည်။
+	 */
+	@UsedByGodot
+	public boolean freeImage(String provider, String prompt, String outPath) {
+		Activity a = getActivity();
+		if (a == null || provider == null) {
+			lastHttpError = "bad provider";
+			return false;
+		}
+		String secretName = "pollinations".equals(provider) ? "pl_token" : ("together".equals(provider) ? "together_token" : "hf_token");
+		String token = SecureStore.load(a, secretName);
+		if (token == null) {
+			token = "";
+		}
+		if (!"pollinations".equals(provider) && token.isEmpty()) {
+			lastHttpError = "nokey";
+			return false;
+		}
+		HttpURLConnection conn = null;
+		try {
+			byte[] payload = null;
+			String urlStr;
+			if ("pollinations".equals(provider)) {
+				urlStr = "https://image.pollinations.ai/prompt/" + java.net.URLEncoder.encode(prompt, "UTF-8").replace("+", "%20")
+						+ "?model=flux&width=1024&height=1024&nologo=true&seed=" + (System.currentTimeMillis() % 1000000);
+			} else if ("together".equals(provider)) {
+				urlStr = "https://api.together.xyz/v1/images/generations";
+				org.json.JSONObject b = new org.json.JSONObject();
+				b.put("model", "black-forest-labs/FLUX.1-schnell-Free");
+				b.put("prompt", prompt);
+				b.put("width", 1024);
+				b.put("height", 1024);
+				b.put("steps", 4);
+				b.put("n", 1);
+				b.put("response_format", "b64_json");
+				payload = b.toString().getBytes(StandardCharsets.UTF_8);
+			} else {
+				urlStr = "https://router.huggingface.co/hf-inference/models/black-forest-labs/FLUX.1-schnell";
+				org.json.JSONObject b = new org.json.JSONObject();
+				b.put("inputs", prompt);
+				payload = b.toString().getBytes(StandardCharsets.UTF_8);
+			}
+			conn = (HttpURLConnection) new URL(urlStr).openConnection();
+			conn.setConnectTimeout(15000);
+			conn.setReadTimeout(150000);
+			conn.setRequestProperty("User-Agent", "Mozilla/5.0 (Linux; Android 13) N4M2");
+			if (!token.isEmpty()) {
+				conn.setRequestProperty("Authorization", "Bearer " + token);
+			}
+			if (payload != null) {
+				conn.setRequestMethod("POST");
+				conn.setDoOutput(true);
+				conn.setRequestProperty("Content-Type", "application/json");
+				OutputStream os = conn.getOutputStream();
+				os.write(payload);
+				os.close();
+			}
+			int code = conn.getResponseCode();
+			if (code != 200) {
+				String detail = "";
+				try {
+					InputStream es = conn.getErrorStream();
+					if (es != null) {
+						detail = readAll(es, 600);
+					}
+				} catch (Exception ignored) {
+				}
+				lastHttpError = "http " + code + ": " + (token.isEmpty() ? detail : detail.replace(token, "***"));
+				return false;
+			}
+			byte[] bytes;
+			if ("together".equals(provider)) {
+				org.json.JSONObject root = new org.json.JSONObject(readAll(conn.getInputStream(), 14_000_000));
+				bytes = android.util.Base64.decode(root.getJSONArray("data").getJSONObject(0).getString("b64_json"), android.util.Base64.DEFAULT);
+			} else {
+				String ct = String.valueOf(conn.getContentType());
+				if (!ct.startsWith("image/")) {
+					lastHttpError = "notimage " + ct;
+					return false;
+				}
+				InputStream in = conn.getInputStream();
+				ByteArrayOutputStream bos = new ByteArrayOutputStream();
+				byte[] buf = new byte[65536];
+				int n;
+				while ((n = in.read(buf)) > 0) {
+					bos.write(buf, 0, n);
+					if (bos.size() > 12_000_000) {
+						break;
+					}
+				}
+				bytes = bos.toByteArray();
+			}
+			if (bytes.length < 2000) {
+				lastHttpError = "tiny image";
+				return false;
+			}
+			FileOutputStream fos = new FileOutputStream(outPath);
+			fos.write(bytes);
+			fos.close();
+			lastHttpError = "";
+			return true;
+		} catch (Exception e) {
+			String m = String.valueOf(e.getMessage());
+			lastHttpError = "net " + e.getClass().getSimpleName() + ": " + (token.isEmpty() ? m : m.replace(token, "***"));
 			return false;
 		} finally {
 			if (conn != null) {

@@ -6,6 +6,7 @@ const Notifier := preload("res://scripts/notifier.gd")
 const Settings := preload("res://scripts/settings.gd")
 const Tap := preload("res://scripts/tap.gd")
 const Composer := preload("res://scripts/template_composer.gd")
+const Providers := preload("res://scripts/image_providers.gd")
 
 signal closed
 
@@ -25,6 +26,7 @@ var _again_btn := Button.new()
 var _save_btn := Button.new()
 var _share_btn := Button.new()
 var _saved_uri := ""
+var _used_note := ""
 var _saved_for_image: Image
 
 
@@ -109,7 +111,7 @@ func _ready() -> void:
 	if _can_generate():
 		generate()
 	else:
-		_status.text = "ဆက်တင်တွင် Cloudflare Account ID နှင့် API Token ထည့်ပါ။ (အရောင်နောက်ခံဖြင့် စာတန်းထိုးထားသော ပုံကိုတော့ အောက်တွင် ကြည့်၊ သိမ်းနိုင်သည်)"
+		_status.text = "ဆက်တင်တွင် Cloudflare Account ID နှင့် API Token (သို့မဟုတ် အရန် provider) ထည့်ပါ။ (အရောင်နောက်ခံဖြင့် စာတန်းထိုးထားသော ပုံကိုတော့ အောက်တွင် ကြည့်၊ သိမ်းနိုင်သည်)"
 		await _compose()
 
 
@@ -119,7 +121,7 @@ func close() -> void:
 
 
 func _can_generate() -> bool:
-	return _plugin != null and _plugin.hasSecret("cf_token") and not Settings.get_cf_account().is_empty()
+	return Providers.any_available(_plugin)
 
 
 func _set_busy(b: bool) -> void:
@@ -144,32 +146,54 @@ func generate() -> void:
 	_set_busy(true)
 	_status.text = "AI ပုံ ထုတ်နေသည်… (စက္ကန့် ၁၀–၃၀ ကြာနိုင်သည်)"
 	var plugin := _plugin
-	var account := Settings.get_cf_account()
 	var prompt := Composer.make_prompt(article)
-	var seed := randi() % 2000000000 + 1  # Cloudflare သို့ မပို့ (schema မခွင့်ပြု)၊ prompt ကွဲပြားစေရန်သာ သုံး
-	prompt += " Variation %d." % (seed % 1000)
+	prompt += " Variation %d." % (randi() % 1000)
 	var path := ProjectSettings.globalize_path(BG_PATH)
 	var thread := Thread.new()
 	thread.start(func() -> void:
-		var ok: bool = plugin.cloudflareImage(account, prompt, seed, path)
-		var err := str(plugin.getLastHttpError())
-		_generated.call_deferred(thread, ok, err)
+		var r := Providers.generate(plugin, prompt, path)
+		_generated.call_deferred(thread, r)
 	)
 
 
-func _generated(thread: Thread, ok: bool, err: String) -> void:
+func _generated(thread: Thread, r: Dictionary) -> void:
 	thread.wait_to_finish()
-	if not ok:
+	if not r["ok"]:
 		_set_busy(false)
-		_status.text = _error_text(err)
+		_status.text = _error_text(str(r["err"])) + _tried_text(r["tried"])
 		return
-	var img := Image.load_from_file(ProjectSettings.globalize_path(BG_PATH))
+	var img := _load_any(ProjectSettings.globalize_path(BG_PATH))
 	if img == null or img.is_empty():
 		_set_busy(false)
 		_status.text = "ထုတ်လာသော ပုံကို ဖတ်မရပါ။ ထပ်ကြိုးစားပါ။"
 		return
 	_bg = ImageTexture.create_from_image(img)
+	_used_note = "" if r["used"] == "cloudflare" else " (%s ဖြင့် ထုတ်သည်)" % Providers.NAMES[r["used"]]
 	await _compose()
+
+
+## JPEG / PNG / WebP ဘယ်ဟာပဲ ဖြစ်ဖြစ် ဖတ်သည် (provider တစ်ခုချင်း format မတူနိုင်)။
+func _load_any(path: String) -> Image:
+	var bytes := FileAccess.get_file_as_bytes(path)
+	if bytes.is_empty():
+		return null
+	var img := Image.new()
+	if img.load_jpg_from_buffer(bytes) == OK:
+		return img
+	if img.load_png_from_buffer(bytes) == OK:
+		return img
+	if img.load_webp_from_buffer(bytes) == OK:
+		return img
+	return null
+
+
+func _tried_text(tried: Array) -> String:
+	if tried.is_empty():
+		return ""
+	var parts: PackedStringArray = []
+	for t: Array in tried:
+		parts.append("%s: %s" % [Providers.NAMES[t[0]], Providers.short_error(str(t[1]))])
+	return "\n" + " | ".join(parts)
 
 
 func _error_text(err: String) -> String:
@@ -178,7 +202,7 @@ func _error_text(err: String) -> String:
 	if err.begins_with("http 401") or err.begins_with("http 403") or err == "bad account":
 		return "Account ID သို့မဟုတ် API Token မမှန်ပါ။ ဆက်တင်တွင် စစ်ပါ (Token တွင် Workers AI ခွင့်ပြုချက် လိုသည်)။"
 	if err.begins_with("http 429"):
-		return "Cloudflare ၏ တစ်နေ့စာ အခမဲ့ အသုံးပြုခွင့် ပြည့်နေပါသည်။ နောက်မှ ပြန်ကြိုးစားပါ။"
+		return "တစ်နေ့စာ အခမဲ့ အသုံးပြုခွင့် ပြည့်နေပါသည်။ (Cloudflare က မနက် ၆:၃၀ တွင် ပြန်စသည်) ဆက်တင်တွင် အရန် provider ထည့်နိုင်သည်။"
 	if err == "nokey":
 		return "API Token မရှိပါ။ ဆက်တင်တွင် ထည့်ပါ။"
 	return "ပုံမထုတ်နိုင်ပါ: " + err.left(160)
@@ -192,7 +216,7 @@ func _compose() -> void:
 	_preview.texture = ImageTexture.create_from_image(_image)
 	_set_busy(false)
 	if _bg != null:
-		_status.text = "အဆင်သင့်ပါပြီ။ သိမ်း သို့မဟုတ် မျှဝေပါ။ ကြိုက်မှ မရလျှင် \"ပုံအသစ်ထုတ်\" ကို နှိပ်ပါ။"
+		_status.text = "အဆင်သင့်ပါပြီ။ သိမ်း သို့မဟုတ် မျှဝေပါ။ ကြိုက်မှ မရလျှင် \"ပုံအသစ်ထုတ်\" ကို နှိပ်ပါ။" + _used_note
 
 
 ## PNG ကို user:// မှာ ရေး၊ Android ဆိုလျှင် gallery ထဲ ထပ်သိမ်းသည်။ uri ပြန်ပေးသည် ("" = မအောင်)။
