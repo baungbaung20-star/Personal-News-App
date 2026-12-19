@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-19T10:36:02Z",
+ "updated": "2026-12-19T11:01:47Z",
  "articles": [
+  {
+   "id": "a-b9ede1a9941214",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+   "title_my": "ဂါဇာအလယ်ပိုင်းကို အစ္စရေး လေကြောင်းတိုက်ခိုက်မှုကြောင့် မိခင်တစ်ဦးနှင့် ဆယ်ကျော်သက်သမီးဖြစ်သူ သေဆုံး",
+   "summary_my": "ဂါဇာဒေသခံများသည် အစ္စရေး၏ ကန့်သတ်ချက်များနှင့် ဆောင်းတွင်းအအေးဒဏ်တို့ကြားတွင် ရုန်းကန်နေရပြီး ကလေးငယ် သေဆုံးမှုများ မြင့်တက်လာကာ ဝင်ရောက်လာသည့် အကူအညီလည်း နည်းပါးနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+   "published": "2026-12-19T10:35:14Z"
+  },
   {
    "id": "a-93641c1da0970c",
    "source": "BBC Sport",
@@ -10,6 +20,16 @@
    "summary_my": "WBA စူပါဖယ်သာဝိတ်တန်း ချန်ပီယံ አንထိုနီ ကာကာစီနှင့် နစ်ခ် ဘောလ်တို့သည် စနေနေ့တွင် ဘဲလ်ဖတ်မြို့၌ ခရစ္စမတ်မတိုင်မီ ရင်ခုန်စရာပွဲစဉ်တစ်ရပ် ယှဉ်ပြိုင်ရန် အသင့်ဖြစ်နေပြီဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o",
    "published": "2026-12-19T10:29:38Z"
+  },
+  {
+   "id": "a-74f932e5e54901",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Rangers 'deeply concerned' over Rommens penalty denial",
+   "title_my": "ရွန်မန်စ်အတွက် ပင်နယ်တီ မရခြင်းအပေါ် ရိန်းဂျားစ်အသင်း အလွန်အမင်း စိုးရိမ်ပူပန်နေ",
+   "summary_my": "တနင်္ဂနွေနေ့က Hibernian အသင်းကို ပရီးမီးယားစပို့စ် ဖလားဗိုလ်လုပွဲတွင် အနိုင်ရရှိခဲ့ရာ၌ Tuur Rommens အပေါ် ဖาวကျူးမှုအတွက် ပင်နယ်တီ မပေးခဲ့သည့် လုပ်ငန်းစဉ်နှင့် ပတ်သက်၍ အလွန်အမင်း စိုးရိမ်မိကြောင်း ရိန်းဂျားစ်အသင်းက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo",
+   "published": "2026-12-19T10:29:06Z"
   },
   {
    "id": "a-87435116a70a11",
@@ -60,6 +80,16 @@
    "summary_my": "ရာသီ၏ အဆုံးအဖြတ်ဖြစ်လာနိုင်သည့် ကာလနီးကပ်လာချိန်တွင် Celtic အသင်း၏ ဂိုးသမားအခြေအနေနှင့် ပတ်သက်၍ BBC Scotland က သုံးသပ်တင်ပြထားသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo",
    "published": "2026-12-19T09:40:07Z"
+  },
+  {
+   "id": "a-1943cce19136fb",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
+   "title_my": "ဒိုင်ယန် မုန်တိုင်း အနောက်ဥရောပကို တိုက်ခတ်နေစဉ် ယူကေတွင် ယခု வாரကုန်၌ နေသာပြီး မိုးရွာမည်",
+   "summary_my": "ယူကေသည် ဒိုင်ယန် မုန်တိုင်း၏ ဆိုးရွားသော သက်ရောက်မှုများကို ရှောင်ရှားနိုင်ခဲ့သဖြင့် လူအများစုအတွက် သီတင်းပတ်ကုန်တွင် နေသာပြီး မိုးကြဲကြဲ ရွာမည်ဖြစ်သည်။ တိုမက်ဇ် ရှာဖာနာကာက အသေးစိတ် အချက်အလက်များကို တင်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo",
+   "published": "2026-12-19T09:38:37Z"
   },
   {
    "id": "a-6a0a6ea377d2ea",
@@ -2970,36 +3000,6 @@
    "summary_my": "စည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့အနေဖြင့် ကုမ္ပဏီများ၏ ကမ္ဘာလုံးဆိုင်ရာ ဝင်ငွေအပေါ်မူတည်၍ ဒဏ်ငွေရိုက်နိုင်စွမ်းမှာ \"အလွန်အကျွံ ဖြစ်နေသည်\" ဟု Meta က ဆိုသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
    "published": "2026-12-18T15:20:54Z"
-  },
-  {
-   "id": "a-0b77da38c14391",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
-   "title_my": "ThinkPlatform: အာကာသအတွင်း တည်ဆောက်ရေး၊ ပြန်လည်အသုံးပြုရေးနှင့် ထောက်ပံ့ပို့ဆောင်ရေးအတွက် ကိုယ်ပိုင်အုပ်ချုပ်ခွင့်ရ အာကာသအဆောက်အအုံပုံစံ",
-   "summary_my": "ThinkOrbital ကုမ္ပဏီသည် အာကာသအတွင်း ဧရာမအာကာသယာဉ်များနှင့် အခြေခံအဆောက်အအုံများ တည်ဆောက်ရန်အတွက် ThinkPlatform အာကာသဆိပ်ကမ်းစီမံကိန်းကို အဆိုပြုထားသည်။ ပထမအဆင့်လေ့လာမှုအရ အာကာသအတွင်း ဂဟေဆော်တည်ဆောက်ခြင်းသည် ပုံမှန်လွှတ်တင်ရေးယာဉ်များ၏ ကန့်သတ်ချက်ထက် ကျော်လွန်သော မစ်ရှင်များအတွက် ပိုမိုထိရောက်ကြောင်း တွေ့ရှိရသည်။",
-   "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
-   "published": "2026-12-18T15:20:37Z"
-  },
-  {
-   "id": "a-64d72d99320075",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "007 First Light is getting a sequel",
-   "title_my": "007 First Light ဂိမ်း၏ နောက်ဆက်တွဲဇာတ်လမ်း ထွက်ရှိလာမည်",
-   "summary_my": "Hitman ဂိမ်းကို ဖန်တီးသူ IO Interactive သည် James Bond ဇာတ်ကောင်ကို အခြေခံ၍ ဂိမ်းတစ်ခုကို အောင်မြင်စွာ ဖန်တီးနိုင်ခဲ့ပြီး ယခုအခါ ၎င်း၏ နောက်ဆက်တွဲဂိမ်းကို ဆက်လက်ဖန်တီးနေပြီဖြစ်သည်။ လက်ရှိတွင် ဇာတ်လမ်းအသေးစိတ်ကို မသိရှိရသေးသော်လည်း ဂိမ်းဖွံ့ဖြိုးတိုးတက်ရေး လုပ်ငန်းစဉ်များ စတင်နေပြီဖြစ်ကြောင်း စတူဒီယိုက ပြောကြားခဲ့သည်။",
-   "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-   "published": "2026-12-18T15:18:04Z"
-  },
-  {
-   "id": "a-f3e8ae0176d268",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "The 50 best albums of 2026 – Laura Snapes, Ben Beaumont-Thomas and Alexis Petridis answer your questions – live",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး တေးအယ်လ်ဘမ် 50 - Laura Snapes၊ Ben Beaumont-Thomas နှင့် Alexis Petridis တို့၏ တိုက်ရိုက်မေးဖြေခန်း",
-   "summary_my": "ကျွန်ုပ်တို့၏ ကျွမ်းကျင်သူများသည် အယ်လ်ဘမ်စာရင်းပြုစုပုံနှင့် ပတ်သက်၍ ပရိသတ်များ၏ မေးခွန်းများကို တိုက်ရိုက်ဖြေကြားပေးနေပါသည်။ လက်ရှိပေါ့ပ်၊ R&B နှင့် ဟစ်ဟော့ပ်တေးဂီတလောက၏ အခြေအနေများနှင့် ပတ်သက်၍လည်း ဆွေးနွေးထားသည်။",
-   "url": "https://www.theguardian.com/music/live/2026/dec/17/the-50-best-albums-of-2026-laura-snapes-ben-beaumont-thomas-and-alexis-petridis-answer-your-questions",
-   "published": "2026-12-18T15:14:17Z"
   }
  ]
 }
