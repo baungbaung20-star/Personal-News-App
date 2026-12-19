@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-19T15:31:47Z",
+ "updated": "2026-12-19T16:02:41Z",
  "articles": [
+  {
+   "id": "a-61abb99d7dfd75",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Sir Alex-owned 25-1 shot Wade Out wins Ascot's Long Walk",
+   "title_my": "ဆာအလက်ဇန်း ပိုင်ဆိုင်သော ၂၅-၁ စျေးရှိ ဝိတ်ဒ်အောက် မြင်းသည် အက်စကော့ပြိုင်ပွဲတွင် အနိုင်ရ",
+   "summary_my": "ဆာအလက်ဇန်း ဖာဂူဆန် ပိုင်ဆိုင်သည့် ဝိတ်ဒ်အောက်မြင်းသည် ဂျာကီ ဂယ်ဗင်ရှီးဟန်၏ အထူးကောင်းမွန်သော စီးနင်းမှုဖြင့် အက်စကော့ပွဲစဉ်တွင် အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o",
+   "published": "2026-12-19T15:53:28Z"
+  },
+  {
+   "id": "a-39f18c35d069bf",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Emotional Root leads England before Ackerman ton",
+   "title_my": "မာကျူ့ အက်ကာမန် ရဲ့ ရာနှုန်းပြည့် အမှတ်ပေးမှုအပြီး အင်္ဂလန်ကို ဦးဆောင်နေသည့် ဂျိုးရုဒ်",
+   "summary_my": "ဂျိုးရုဒ်၏ စိတ်လှုပ်ရှားဖွယ် ရာနှုန်းပြည့်သွင်းဂိုးက အင်္ဂလန်အသင်းကို တောင်အာဖရိକနှင့် ပထမဆုံး တက်စ်ပွဲစဉ်တွင် အနိုင်ရရန် နီးစပ်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o",
+   "published": "2026-12-19T15:53:14Z"
+  },
+  {
+   "id": "a-4234ac991788fc",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Poll: NFL scouts split on Manning as first-rounder if Texas QB opts to go pro",
+   "title_my": "သဘောတူညီချက်: ရှားကွာတားဘက်ခ် အာ့ချ်မန်းနင်း ပရိုသို့ပြောင်းပါက ပထမအဆင့် ရွေးချယ်ခံရမည့်အပေါ် အန်အက်ဖ်အယ်လ် စကောက်များ ကွဲပြားနေ",
+   "summary_my": "လာမည့်နှစ်တွင် မည်သည့်နေရာ၌ ကစားမည်ကို ဆုံးဖြတ်ရန် ကျန်ရှိနေသေးချိန်တွင် တက္ကဆား တိုက်စစ်မှူး အာ့ချ်မန်းနင်း ပရိုသို့ပြောင်းပါက ပထမအဆင့် ရွေးချယ်ခံရမည့်အပေါ် အန်အက်ဖ်အယ်လ် စကောက်များ အမြင်ကွဲပြားနေကြသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50827420/scouts-split-arch-manning-first-round-nfl-draft-pick",
+   "published": "2026-12-19T15:48:18Z"
+  },
+  {
+   "id": "a-8b4602d026a90f",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Vols RB Bishop to return, is full go for CFP showdown vs. Hawkeyes",
+   "title_my": "ဗွီအိုအယ်လ် ရန်းနင်းဘက်ခ် ဘစ်ရှော့ ပြန်လာမည်ဖြစ်ပြီး စီအက်ဖ်ပီ ဟာဝေးအိုက်စ် နှင့်ပွဲတွင် အပြည့်အဝ ပါဝင်မည်",
+   "summary_my": "၁၂၁၅ ကိုက်ဖြင့် အက်စ်အီးစီ၏ အပြေးအမြန်ဆုံး ကစားသမားဖြစ်သည့် တန်ဆာစီ ရန်းနင်းဘက်ခ် ဒီဆန်ဘစ်ရှော့သည် အိုင်အိုဝါနှင့် ကစားမည့် ကောလိပ်ဘောလုံးပွဲစဉ်တွင် အပြည့်အဝ ပါဝင်ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50827088/tennessee-rb-desean-bishop-return-vs-iowa-cfp",
+   "published": "2026-12-19T15:48:18Z"
+  },
+  {
+   "id": "a-0372ab4cbe50ea",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
+   "title_my": "နစ်ခ်စ်အသင်း ဝီဇာ့ဒ်ကို ရှုံးနိမ့်ပြီးနောက် နည်းပြ ဘရောင်းက ကစားသမားများကို ဝေဖန်",
+   "summary_my": "နစ်ခ်စ်အသင်း၏ ပွဲထွက်ကစားသမားများသည် ဝီဇာ့ဒ်အသင်းကို ရှုံးနိမ့်ခဲ့ပြီးနောက် နည်းပြ မိုက်ဘရောင်း၏ ဝေဖန်မှုကို ခံခဲ့ရသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards",
+   "published": "2026-12-19T15:48:18Z"
+  },
+  {
+   "id": "a-bbdec831f5cabe",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "😈 BYU trolls Curt Cignetti after beating Indiana in College Football Playoff",
+   "title_my": "ကောလိပ်ဘောလုံးပွဲတွင် အင်ဒီယားနားကို အနိုင်ယူပြီးနောက် ဘီဝိုင်ယူအသင်းက ကာ့တ် စီဂနက်တီကို လှောင်ပြောင်",
+   "summary_my": "ကူဂါစ်အသင်း၏ ဆိုရှယ်မီဒီယာအဖွဲ့သည် ကောလိပ်ဘောလုံးပွဲစဉ်တွင် အနိုင်ရရှိပြီးနောက် စီဂနက်တီ၏ ပြောစကားတစ်ခွန်းကို ပြန်လည်အသုံးချခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50824255/byu-cougars-troll-curt-cignetti",
+   "published": "2026-12-19T15:48:18Z"
+  },
+  {
+   "id": "a-2216d25cb2c553",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "title_my": "ယူအန် ငြိမ်းချမ်းရေးတပ်ဖွဲ့ဝင်များ ထွက်ခွာရန် ပြင်ဆင်နေချိန် လက်ဘနွန်တောင်ပိုင်းတွင် အစ္စရေး၏ တိုက်ခိုက်မှုကြောင့် နှစ်ဦးသေဆုံး",
+   "summary_my": "အစ္စရေးက နယ်မြေများကို ဆက်လက်သိမ်းပိုက်ထားသည့် လက်ဘနွန်တောင်ပိုင်းမှ ယူအန် ငြိမ်းချမ်းရေးတပ်ဖွဲ့ဝင်များ ထွက်ခွာရန် ပြင်ဆင်နေစဉ် ယခုတိုက်ခိုက်မှု ဖြစ်ပွားခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+   "published": "2026-12-19T15:45:05Z"
+  },
+  {
+   "id": "a-d1a2dc02f23a93",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+   "title_my": "လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်းက အက်စတန်ဗီလာကို အနိုင်ရပြီး မယ်ရီ အားပ့်စ်က ပင်နယ်တီကို ထပ်မံကာကွယ်နိုင်ခဲ့",
+   "summary_my": "ყოველအင်္ဂလန် ဂိုးသမား မယ်ရီ အားပ့်စ်သည် လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်း အက်စတန်ဗီလာကို ၁-၀ ဖြင့် နိုင်ပွဲရရှိစေရန် လေးရက်အတွင်း ပင်နယ်တီ ခြောက်ကြိမ်မြောက်အဖြစ် ကာကွယ်ပေးခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+   "published": "2026-12-19T15:36:58Z"
+  },
+  {
+   "id": "a-5d2bd928545816",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
+   "title_my": "MLS ချန်ပီယံ Vancouver Whitecaps အသင်းသည် အရန်ကစားသမားများ၏ စွမ်းဆောင်ရည်ဖြင့် အောင်ပွဲခံနိုင်ခဲ့",
+   "summary_my": "ကြယ်ပွင့်ကစားသမားများအပေါ် အဓိကထားသည့် လိဂ်ပြိုင်ပွဲတွင် Vancouver အသင်းသည် အရန်ကစားသမားနှစ်ဦး၏ အံ့အားသင့်ဖွယ် စွမ်းဆောင်ရည်ဖြင့် အနိုင်ရရှိခဲ့ခြင်းဖြစ်သည်။ Vancouver မြို့တွင် မိုးသည် တစ်ပတ်လုံး မရပ်မနားရွာသွန်းနေသော်လည်း အသင်းသည် ၎င်းတို့၏ အောင်ပွဲကို ဆက်လက်ထိန်းသိမ်းနိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
+   "published": "2026-12-19T15:32:04Z"
+  },
   {
    "id": "a-869c3e220b67ac",
    "source": "The Guardian",
@@ -170,6 +260,16 @@
    "summary_my": "စနေနေ့ညနေ ၃ နာရီပွဲစဉ်များမှ အပ်ဒိတ်သတင်းများနှင့် တိုက်ရိုက်ရမှတ်များကို တင်ဆက်ပေးနေပါသည်။",
    "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
    "published": "2026-12-19T13:48:37Z"
+  },
+  {
+   "id": "a-0a3928f3a8dd20",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "West End star Kerry Ellis 'unnerved' after hotel staff entered room",
+   "title_my": "ဟိုတယ်ဝန်ထမ်းများ အခန်းတွင်းသို့ ဝင်ရောက်လာမှုကြောင့် West End ကြယ်ပွင့် Kerry Ellis စိုးရိမ်ထိတ်လန့်",
+   "summary_my": "မိမိအိပ်ပျော်နေစဉ်အတွင်း ဟိုတယ်ဝန်ထမ်းများက အခန်းတွင်းသို့ ဝင်ရောက်ရန် ကြိုးပမ်းခဲ့ကြောင်း Kerry Ellis က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmd616794yp6o",
+   "published": "2026-12-19T13:45:40Z"
   },
   {
    "id": "a-8baa9d08fa41d0",
@@ -2900,106 +3000,6 @@
    "summary_my": "ဟောလိဝုဒ်တွင် ဒါရိုက်တာတစ်ဦးကို ကြယ်ပွင့်ဟု ခေါ်ဆိုခြင်းသည် အလွန်လွယ်ကူနေသော်လည်း Greta Gerwig နှင့် ဆွေးနွေးမှုများက ရုပ်ရှင်လောက၏ အမြင်များကို ထင်ဟပ်စေသည်။",
    "url": "https://variety.com/2026/film/features/greta-gerwig-lord-miller-ryan-gosling-narnia-1236978310/",
    "published": "2026-12-18T17:00:00Z"
-  },
-  {
-   "id": "a-8d225e30d81169",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Shootout in Glenville: Uncovered",
-   "title_my": "Glenville တွင် ဖြစ်ပွားခဲ့သည့် ပစ်ခတ်မှုအကြောင်း ဖော်ထုတ်ခြင်း",
-   "summary_my": "အမေရိကန်နိုင်ငံ၊ Cleveland မှ ကျောင်းသားများသည် 1968 ခုနှစ်က ဖြစ်ပွားခဲ့သည့် သေဆုံးမှုများရှိသော ပစ်ခတ်မှုတစ်ခုကို စုံစမ်းဖော်ထုတ်ခဲ့ပြီး လူမျိုးရေးခွဲခြားမှုနှင့် မတရားမှုများကို ထုတ်ဖော်ကာ တက်ကြွလှုပ်ရှားသူများ ဖြစ်လာခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
-   "published": "2026-12-18T17:00:00Z"
-  },
-  {
-   "id": "a-f124abfb74ac9a",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "The Chequered Flag Podcast",
-   "title_my": "The Chequered Flag ပေါ့တ်ကာစ်",
-   "summary_my": "The Chequered Flag အဖွဲ့သည် သမိုင်းဝင် 2026 Formula 1 ရာသီကို ပြန်လည်သုံးသပ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/iplayer/episode/m0036nkn",
-   "published": "2026-12-18T17:00:00Z"
-  },
-  {
-   "id": "a-67e2bb9a513865",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Ted Cruz Blocks Senate Resolution to Honor WNBA’s Valkyries Champion Team, Complaining It Included Language ‘Advancing DEI’",
-   "title_my": "WNBA ချန်ပီယံ Valkyries အသင်းကို ဂုဏ်ပြုမည့် အဆိုပြုချက်ကို DEI ပါဝင်သည်ဟုဆိုကာ Ted Cruz ပိတ်ပင်",
-   "summary_my": "တက္ကဆက်ပြည်နယ်မှ ရီပတ်ဘလစ်ကန်အမတ် Ted Cruz သည် WNBA ချန်ပီယံဖြစ်သည့် Golden State Valkyries အသင်းကို ဂုဏ်ပြုမည့် အဆိုပြုချက်တွင် DEI မူဝါဒပါဝင်သည်ဟုဆိုကာ ကန့်ကွက်ခဲ့သည်။",
-   "url": "https://variety.com/2026/sports/news/ted-cruz-blocks-resolution-wnba-valkyries-dei-1236978822/",
-   "published": "2026-12-18T16:56:51Z"
-  },
-  {
-   "id": "a-ed5c7173337383",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-   "title_my": "NASA ၏ Dragonfly သည် Saturn ဂြိုဟ်၏လ Titan ကို စူးစမ်းလေ့လာရန် အသင့်ပြင်ဆင်နေ",
-   "summary_my": "NASA ၏ Dragonfly ရဟတ်ယာဉ်ကို Saturn ဂြိုဟ်၏လ Titan သို့ ပို့ဆောင်ရန်အတွက် Johns Hopkins Applied Physics Laboratory တွင် တပ်ဆင်လျက်ရှိသည်။ Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS) ကိရိယာကို နိုဝင်ဘာလနှောင်းပိုင်းတွင် အာကာသယာဉ်နှင့် ချိတ်ဆက်တပ်ဆင်ပြီးဖြစ်ကာ ဇူလိုင်လတွင် လွှတ်တင်ရန် စီစဉ်ထားသည်။",
-   "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-   "published": "2026-12-18T16:56:28Z"
-  },
-  {
-   "id": "a-dcea96c674616c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "After heartbreak and summer exodus, can Hearts go again for a Scottish title?",
-   "title_my": "စိတ်ပျက်စရာများနှင့် ကစားသမားများ ထွက်ခွာသွားပြီးနောက် Hearts အသင်း စကော့တလန်လိဂ်ဖလားအတွက် ထပ်မံကြိုးပမ်းနိုင်မည်လား",
-   "summary_my": "ပြီးခဲ့သည့်ရာသီက စကော့တလန်လိဂ်ဖလားနှင့် နီးစပ်ခဲ့သော်လည်း လက်လွတ်ခဲ့ရသည့် Hearts အသင်းသည် ယခုအခါ ကစားသမားများနှင့် နည်းပြများ ပြောင်းရွှေ့သွားပြီးနောက် ပြန်လည်အားဖြည့်ရန် ကြိုးပမ်းနေသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50800972/hearts-scottish-title-heartbreak-celtic-rangers",
-   "published": "2026-12-18T16:54:12Z"
-  },
-  {
-   "id": "a-37e48696e361d3",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "What’s Next for AI, Creators, Robotics and Addressing Big Tech’s Image Problems at CES",
-   "title_my": "CES တွင် AI၊ ဖန်တီးရှင်များ၊ စက်ရုပ်နည်းပညာနှင့် Big Tech ကုမ္ပဏီများ၏ ပုံရိပ်ပြဿနာများအတွက် နောက်တစ်ဆင့်",
-   "summary_my": "နှစ်စဉ်ကျင်းပသည့် Consumer Electronics Show သည် နည်းပညာကုမ္ပဏီကြီးများနှင့် ဟောလိဝုဒ်တို့ ပူးပေါင်းဆောင်ရွက်မှုများကြောင့် မီဒီယာအာရုံစိုက်မှု ပိုမိုရရှိလာခဲ့သည်။",
-   "url": "https://variety.com/2026/biz/news/kinsey-fabrizio-ces-consumer-technology-vegas-strictly-1236978622/",
-   "published": "2026-12-18T16:45:32Z"
-  },
-  {
-   "id": "a-95e8959a07f986",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Kate Hudson to Lead Amazon Crime Thriller Series ‘Calamities’ From David Weil, Glen Powell",
-   "title_my": "Amazon ၏ 'Calamities' ရာဇဝတ်မှုသည်းထိတ်ရင်ဖိုဇာတ်လမ်းတွဲတွင် Kate Hudson ပါဝင်မည်",
-   "summary_my": "Amazon Prime Video ၏ 'Calamities' ဇာတ်လမ်းတွဲတွင် Kate Hudson က အဓိကဇာတ်ဆောင်အဖြစ် ပါဝင်မည်ဖြစ်ပြီး ဇာတ်လမ်းတွဲကို အပိုင်း ၈ ပိုင်းဖြင့် ရိုက်ကူးသွားမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/kate-hudson-amazon-series-calamities-david-weil-glen-powell-1236978830/",
-   "published": "2026-12-18T16:44:23Z"
-  },
-  {
-   "id": "a-dc30265060b829",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-   "title_my": "Epstein ဖိုင်များနှင့်ပတ်သက်၍ ကွန်ဂရက်က ဗီတိုအာဏာကို ကျော်လွန်ဆုံးဖြတ်ပြီးနောက် 'ဖုံးကွယ်စရာမရှိ' ဟု Trump ပြောကြား",
-   "summary_my": "Trump က အဆိုပါဥပဒေကြမ်းကို ဗီတိုအာဏာသုံး၍ ပယ်ချခဲ့သော်လည်း ကွန်ဂရက်က ပြန်လည်အတည်ပြုခဲ့ခြင်းဖြစ်ပြီး ၎င်းကမူ ဖုံးကွယ်စရာမရှိကြောင်း ပြောဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-   "published": "2026-12-18T16:43:38Z"
-  },
-  {
-   "id": "a-e859356d729c2b",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Warwick Thornton Commences Aboriginal Resistance Epic ‘First Warrior’ (EXCLUSIVE)",
-   "title_my": "Warwick Thornton က 'First Warrior' ရုပ်ရှင်ဇာတ်ကားကို စတင်ရိုက်ကူး",
-   "summary_my": "Cannes ဆုရှင် Warwick Thornton သည် ဗြိတိသျှကိုလိုနီနယ်ချဲ့သမားများကို ဆယ်စုနှစ်ကျော်ကြာ တိုက်ခိုက်ခဲ့သည့် Aboriginal စစ်သည် Pemulwuy အကြောင်း ရိုက်ကူးသည့် 'First Warrior' ဇာတ်ကားကို စတင်ရိုက်ကူးနေပြီဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/warwick-thornton-aboriginal-resistance-epic-first-warrior-1236978671/",
-   "published": "2026-12-18T16:40:00Z"
-  },
-  {
-   "id": "a-0376a91cb739c1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-   "title_my": "Chris Mason - Burnham သည် အထက်လွှတ်တော်ကို ဖျက်သိမ်းရန် ဆုံးဖြတ်ထားပုံရသော်လည်း အမှန်တကယ် လုပ်ဆောင်နိုင်ပါ့မလား",
-   "summary_my": "Andy Burnham သည် သူ၏ အထက်လွှတ်တော်ဆိုင်ရာ အစီအစဉ်ကို အကောင်အထည်ဖော်ရန် ကြီးမားသော စိန်ခေါ်မှုများနှင့် ရင်ဆိုင်နေရပြီး နန်းတော်နှင့် အငြင်းပွားမှုမှာ အစပျိုးခြင်းသာ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro",
-   "published": "2026-12-18T16:36:56Z"
   }
  ]
 }
