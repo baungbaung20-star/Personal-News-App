@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-19T23:01:58Z",
+ "updated": "2026-12-19T23:32:57Z",
  "articles": [
+  {
+   "id": "a-dd4bb13974affb",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Match of the Day",
+   "title_my": "ဒီနေ့ရဲ့ ပွဲစဉ်",
+   "summary_my": "မန်ချက်စတာစီးတီးအသင်းထံ အဝေးကွင်းသွားရောက်ကစားမည့် ဟားလ်အသင်း အပါအဝင် ပရီးမီးယားလိဂ် ပွဲစဉ် ၅ ပွဲ ပါဝင်သည်။",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m0035znn",
+   "published": "2026-12-19T23:37:55Z"
+  },
+  {
+   "id": "a-f3ebdae91bc08c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "title_my": "သူ့ရဲ့ အံ့အားသင့်စရာ စာမေးပွဲရလဒ်တွေက AI ဖြင့် လိမ်လည်မှုဆိုတဲ့ သံသယတွေကို ဖြစ်စေခဲ့ပြီးနောက် သူ့ကို သေဆုံးလျက် တွေ့ရှိခဲ့",
+   "summary_my": "လေ့လာရေးနည်းပြ လီဂျင်ဝူ သေဆုံးမှုက ကိုရီးယားလူငယ်တွေရဲ့ အနာဂတ်ကို ဆုံးဖြတ်ရာမှာ စာမေးပွဲတွေက ဘယ်လောက်ကြီးမားတဲ့ အခန်းကဏ္ဍက ပါဝင်နေတယ်ဆိုတာကို မီးမောင်းထိုးပြနေပါတယ်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+   "published": "2026-12-19T23:05:29Z"
+  },
   {
    "id": "a-0ca611ff444738",
    "source": "BBC Sport",
@@ -2980,26 +3000,6 @@
    "summary_my": "Plymouth Argyle အသင်းနည်းပြ Tom Cleverley သည် နော်ဝေကလပ် Rosenborg သို့ ပြောင်းရွှေ့ရန် နီးစပ်နေပြီဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo",
    "published": "2026-12-18T21:17:26Z"
-  },
-  {
-   "id": "a-0687a7df4e8a64",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "New BAFTA Game Awards Chair on ‘GTA 6’ Launch’s ‘Hugely Pivotal’ Impact on British Gaming Industry, Plans for Anniversary Show",
-   "title_my": "ဗြိတိန်ဂိမ်းလုပ်ငန်းအပေါ် 'GTA 6' ထွက်ရှိမှု၏ အရေးပါပုံနှင့် BAFTA Game Awards ၏ သစ်လွင်သောဥက္ကဋ္ဌ",
-   "summary_my": "The Game Awards ပြီးဆုံးသွားပြီဖြစ်သော်လည်း ဗီဒီယိုဂိမ်းလုပ်ငန်းဆိုင်ရာ ဆုပေးပွဲရာသီမှာ ယခုမှ စတင်နေပြီဖြစ်သည်။ BAFTA Game Awards သည် ဒီဇင်ဘာ ၈ ရက်နေ့က 'Grand Theft Auto VI' အတွက် ၁၂ ဆု ပါဝင်သည့် ၂၀၂၇ ခုနှစ် ရေပန်းစားစာရင်းကို ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://variety.com/2026/gaming/news/bafta-game-awards-gta-6-british-gaming-charu-desodt-1236978788/",
-   "published": "2026-12-18T21:15:00Z"
-  },
-  {
-   "id": "a-860c0d0c9ea1c2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Göteborg Festival to Open With the Awaited ‘Weird Elliot,’ from Sundance-Selected ‘Koko-di Koko-da’ Director Johannes Nyholm",
-   "title_my": "Sundance တွင် ရွေးချယ်ခံခဲ့ရသည့် 'Koko-di Koko-da' ဒါရိုက်တာ Johannes Nyholm ၏ 'Weird Elliot' ရုပ်ရှင်ဖြင့် Göteborg ပွဲတော်ကို ဖွင့်လှစ်မည်",
-   "summary_my": "ဆွီဒင်နိုင်ငံ၏ ၅၀ ကြိမ်မြောက် Göteborg ရုပ်ရှင်ပွဲတော်ကို ဇန်နဝါရီ ၂၉ ရက်နေ့တွင် ဒါရိုက်တာ Johannes Nyholm ၏ 'Weird Elliot' ရုပ်ရှင်ပြသမှုဖြင့် စတင်ဖွင့်လှစ်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/goteborg-festival-opener-weird-elliot-johannes-nyholm-1236979224/",
-   "published": "2026-12-18T21:10:02Z"
   }
  ]
 }
