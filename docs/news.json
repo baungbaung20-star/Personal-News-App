@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-18T23:31:32Z",
+ "updated": "2026-12-19T00:01:52Z",
  "articles": [
+  {
+   "id": "a-7f66b8e515fb73",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+   "title_my": "ဆာရာဒူတာတီကို စွပ်စွဲပြစ်တင်ခြင်းသည် ဖိလစ်ပိုင်ဒီမိုကရေစီအတွက် အောင်ပွဲမဟုတ်ပါ",
+   "summary_my": "၂၀၂၈ ခုနှစ် သမ္မတရွေးကောက်ပွဲအတွက် တိုက်ပွဲဝင်မှုသည် အကျင့်ပျက်ခြစားမှု တိုက်ဖျက်ရေးထက် ဦးစားပေးဖြစ်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+   "published": "2026-12-18T23:54:45Z"
+  },
+  {
+   "id": "a-92b78ba7f8d59c",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Linux app support fixes one of the Googlebooks’ biggest problems",
+   "title_my": "Linux အပ်ပလီကေးရှင်း ပံ့ပိုးမှုက Googlebooks ၏ အကြီးမားဆုံး ပြဿနာများကို ဖြေရှင်းပေး",
+   "summary_my": "Googlebooks တွင် ၎င်းတို့ အစောပိုင်းကတည်းက ပါရှိသင့်သည့် Chrome ၏ အပြည့်အစုံ Desktop ဗားရှင်းကို နောက်ဆုံးတွင် ရရှိလာပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+   "published": "2026-12-18T23:47:42Z"
+  },
+  {
+   "id": "a-2cdcfbd5f187b6",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "title_my": "AI လုံခြုံရေး အန္တရာယ်ကို မစိုးရိမ်သင့်ကြောင်း a16z ၏ ထင်ရှားသူ Martin Casado ပြောကြား",
+   "summary_my": "Andreessen Horowitz ၏ ထင်ရှားသော AI ရင်းနှီးမြှုပ်နှံသူ Martin Casado က AI နှင့်ပတ်သက်၍ သူ့တွင် စိုးရိမ်စရာများရှိသော်လည်း ဆိုက်ဘာလုံခြုံရေးက သူ့ကို မကြောက်လန့်စေကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "published": "2026-12-18T23:43:27Z"
+  },
   {
    "id": "a-40461f6e91f9d2",
    "source": "Al Jazeera",
@@ -2970,36 +3000,6 @@
    "summary_my": "Kerch တံတား ထပ်မံတိုက်ခိုက်ခံခဲ့ရပြီး ယူကရိန်း၏ ဒရုန်း 341 စင်းကို လေကြောင်းရန်ကာကွယ်ရေးစနစ်ဖြင့် ကြားဖြတ်ပစ်ချနိုင်ခဲ့ကြောင်း ရုရှားက ပြောကြားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
    "published": "2026-12-18T10:34:43Z"
-  },
-  {
-   "id": "a-5b0080ee08eb00",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘I want my brother back’: Families of missing Indian coal miners despair",
-   "title_my": "'ကျွန်တော့်အစ်ကိုကို ပြန်လိုချင်တယ်' - ပျောက်ဆုံးနေသည့် အိန္ဒိယကျောက်မီးသွေးတွင်းလုပ်သားများ၏ မိသားစုများ စိတ်ပျက်လက်ပျက်ဖြစ်နေ",
-   "summary_my": "ပေါက်ကွဲမှုကြောင့် သေဆုံးသူအရေအတွက် 42 ဦးအထိ မြင့်တက်လာချိန်တွင် မိသားစုဝင်များသည် လုံခြုံရေးအတားအဆီးနောက်ကွယ်၌ စိုးရိမ်တကြီး စောင့်ဆိုင်းနေကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
-   "published": "2026-12-18T10:32:27Z"
-  },
-  {
-   "id": "a-5c629a005ca744",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Huge demand for Grand Theft Auto VI drives up shop sales",
-   "title_my": "Grand Theft Auto VI အား အလွန်အမင်း ဝယ်လိုအားမြင့်တက်မှုကြောင့် ဆိုင်အရောင်းမြှင့်တင်ပေး",
-   "summary_my": "Black Friday လျှော့ဈေးများသည်လည်း ဝယ်လိုအားကို မြှင့်တင်ပေးခဲ့ပြီး နိုဝင်ဘာလတွင် အရောင်းပမာဏသည် ယခင်လထက် 0.3% မြင့်တက်လာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
-   "published": "2026-12-18T10:28:56Z"
-  },
-  {
-   "id": "a-514db742f062d1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ferrari fire head of track engineering Togninalli",
-   "title_my": "Ferrari အဖွဲ့က လမ်းကြောင်းအင်ဂျင်နီယာဌာန အကြီးအကဲ Togninalli ကို ရာထူးမှ ထုတ်ပယ်",
-   "summary_my": "Ferrari အဖွဲ့သည် လမ်းကြောင်းအင်ဂျင်နီယာဌာန အကြီးအကဲ Matteo Togninalli ကို ၎င်း၏ရာထူးမှ ထုတ်ပယ်လိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo",
-   "published": "2026-12-18T10:23:24Z"
   }
  ]
 }
