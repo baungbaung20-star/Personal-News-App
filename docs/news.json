@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-19T14:04:02Z",
+ "updated": "2026-12-19T14:31:49Z",
  "articles": [
+  {
+   "id": "a-2f0fd408457d21",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+   "title_my": "ယူကရိန်းနိုင်ငံ Zaporizhzhia ဒေသတွင် ရုရှား၏ တိုက်ခိုက်မှုကြောင့် ကလေးငယ်တစ်ဦး သေဆုံး",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "published": "2026-12-19T14:07:34Z"
+  },
+  {
+   "id": "a-e6d959b1ae835d",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Of course AI can’t make GTA VI",
+   "title_my": "AI သည် GTA VI ကို သေချာပေါက် မဖန်တီးနိုင်ပါ",
+   "summary_my": "ယခုနှစ်၏ အကြီးမားဆုံးနှင့် သြဇာအရှိဆုံး ယဉ်ကျေးမှုဆိုင်ရာ ဖန်တီးမှုမှာ လူတို့ကိုယ်တိုင် ဖန်တီးခဲ့ခြင်းဖြစ်သောကြောင့် ထင်ရှားသည်။ US တွင် ဗီဒီယိုဂိမ်းများအနက် အကြီးမားဆုံး ထွက်ရှိလာခဲ့သည့် Grand Theft Auto VI သည် နည်းပညာပိုင်းဆိုင်ရာ ကြီးမားသည့် အောင်မြင်မှုတစ်ခုဖြစ်ပြီး ဂရုတစိုက် ဖန်တီးထားသည့် အသေးစိတ်အချက်အလက်များလည်း ပါဝင်သည်။",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "published": "2026-12-19T14:00:00Z"
+  },
+  {
+   "id": "a-38918de659b28a",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+   "title_my": "LG သည် ယခုနှစ်အစောပိုင်းက TV ဘိုင့်ချ်မတ်များတွင် လိမ်လည်ရန် ကြိုးပမ်းခဲ့ပုံပေါ်သည်",
+   "summary_my": "ထုတ်ကုန်စမ်းသပ်သည့် Rtings ဝဘ်ဆိုက်၏ ယခုအပတ် ဗီဒီယိုတစ်ခုတွင် Samsung, Hisense, TCL နှင့် LG အပါအဝင် ကုမ္ပဏီအများအပြား၏ TV များ၏ ဖာမ်ဝဲတွင် သံသယဖြစ်ဖွယ် အချက်များကို တွေ့ရှိခဲ့သည်။ ၎င်းတွင် Rtings ၏ အမည်နှင့် ၎င်း၏ တိုင်းတာစမ်းသပ်မှုများနှင့် ဆက်စပ်သည့် အကိုးအကားများ ပါဝင်နေသည်။",
+   "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+   "published": "2026-12-19T14:00:00Z"
+  },
   {
    "id": "a-5b92a3e8db1734",
    "source": "The Guardian",
@@ -2970,36 +3000,6 @@
    "summary_my": "Alexandra Palace တွင် ကျင်းပသည့် 2027 ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှစ်ပြိုင်ပွဲအတွက် ပြိုင်ပွဲဝင်မည့် အချိန်ဇယားအပြည့်အစုံနှင့် ရလဒ်များဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o",
    "published": "2026-12-18T16:18:24Z"
-  },
-  {
-   "id": "a-3d1d4f0f46a79f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russian strike sets wooden Ukrainian church ablaze",
-   "title_my": "ရုရှား၏ တိုက်ခိုက်မှုကြောင့် ယူကရိန်ရှိ သစ်သားဘုရားကျောင်း မီးလောင်ကျွမ်း",
-   "summary_my": "ရုရှား၏ တိုက်ခိုက်မှုအပြီး ယူကရိန်နိုင်ငံ Zaporizhzhia ရှိ ကော့ဆက်စတိုင် သစ်သားဘုရားကျောင်းတစ်ကျောင်း မီးလောင်ကျွမ်းနေသည်ကို ရုပ်သံမှတ်တမ်းများတွင် တွေ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-   "published": "2026-12-18T16:17:39Z"
-  },
-  {
-   "id": "a-462d318136d16c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Football regulator opens investigation into Hull City",
-   "title_my": "ဘောလုံးဆိုင်ရာ စိစစ်ကွပ်ကဲရေးအဖွဲ့က Hull City အသင်းအား စုံစမ်းစစ်ဆေးမှု စတင်",
-   "summary_my": "လွတ်လပ်သော ဘောလုံးဆိုင်ရာ စိစစ်ကွပ်ကဲရေးအဖွဲ့သည် Hull City အသင်း၏ ဘောလုံးအုပ်ချုပ်ရေးဥပဒေ (Football Governance Act) ချိုးဖောက်နိုင်ခြေ ရှိမရှိကို စုံစမ်းစစ်ဆေးမှု စတင်လိုက်ပြီဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo",
-   "published": "2026-12-18T16:13:06Z"
-  },
-  {
-   "id": "a-9050a17a90291a",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "For Vancouver, MLS Cup is about a history honored – and hopefully continued",
-   "title_my": "ဗန်ကူးဗားအတွက် MLS Cup သည် ဂုဏ်ပြုမှတ်တမ်းတင်ခြင်းနှင့် ဆက်လက်ရှင်သန်ခြင်းအကြောင်း ဖြစ်သည်",
-   "summary_my": "ကနေဒါကလပ်အသင်းသည် သောကြာနေ့တွင် လိဂ်ချန်ပီယံရှစ်ပွဲစဉ်ကို လက်ခံကျင်းပမည်ဖြစ်ပြီး အသင်းပြောင်းရွှေ့မည်ဆိုသည့် ကောလာဟလများ ထွက်ပေါ်နေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/17/vancouver-whitecaps-revs-mls-cup-bc-place-relocation",
-   "published": "2026-12-18T16:00:11Z"
   }
  ]
 }
