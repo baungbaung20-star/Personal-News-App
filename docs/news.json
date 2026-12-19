@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-19T22:01:50Z",
+ "updated": "2026-12-19T22:32:01Z",
  "articles": [
+  {
+   "id": "a-abcfbfc47b849b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "CHK_Arsenalvs ManchesterUnited: Premier League – teams, prediction, lineups",
+   "title_my": "အာဆင်နယ်နှင့် မန်ချက်စတာယူနိုက်တက် ပရီးမီးယားလိဂ်ပွဲ- အသင်းများ၊ ခန့်မှန်းချက်နှင့် လူစာရင်းများ",
+   "summary_my": "မန်ယူအသင်းသည် ခရစ္စမတ်ကာလကို EPL ဇယားအောက်ဆုံးတွင် ရောက်ရှိသွားနိုင်သော်လည်း ရန်သူ့အသင်းမှာ တန်းဆင်းရမည်မဟုတ်ကြောင်း အာဆင်နယ်မန်နေဂျာက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "published": "2026-12-19T22:11:36Z"
+  },
+  {
+   "id": "a-99c9b198d63dcf",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Edwards submits Bouafia and calls out Van Steenis",
+   "title_my": "ဘိုယာဖီကို အနိုင်ယူပြီး ဗန်စတီနစ်ကို စိန်ခေါ်လိုက်သည့် အက်ဒဝပ်",
+   "summary_my": "ဗြိတိန်နိုင်ငံသား ဖေเบียนအက်ဒဝပ်သည် လိုင်ယွန်မြို့တွင် အီလီယန်ဘိုယာဖီကို ပထမအချီတွင်ပင် အနိုင်ယူခဲ့ပြီးနောက် PFL အလယ်အလတ်တန်း ချန်ပီယံ ကော့စတယ်လိုဗန်စတီနစ်ကို စိန်ခေါ်လိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6y4j49mwzdeo",
+   "published": "2026-12-19T22:10:23Z"
+  },
+  {
+   "id": "a-49eb4a8bf6458e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "King's Christmas message to come from Highgrove for first time",
+   "title_my": "ဘုရင်ကြီး၏ ခရစ္စမတ်သဝဏ်လွှာကို ဟိုင်းဂရို့ဗ်မှ ပထမဆုံးအကြိမ် ထုတ်လွှင့်မည်",
+   "summary_my": "ဘုရင်ကြီးသည် ခရစ္စမတ်မတိုင်မီရက်များတွင် ဂလော့စတာရှိုင်းယားရှိ ပုဂ္ဂလိကစံအိမ်တွင် အချိန်ကုန်ဆုံးလေ့ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o",
+   "published": "2026-12-19T22:02:29Z"
+  },
+  {
+   "id": "a-edd9c559bac1fe",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+   "title_my": "ဘင်္ဂလားဒေ့ရှ် လုံခြုံရေးတပ်ဖွဲ့များက ရှိတ်ဟာဆီနာကို ထောက်ခံသည့် ဆန္ဒပြပွဲတွင် လူ ၅ ဦးကို သတ်ဖြတ်ပြီး ၆၁ ဦးကို ဒဏ်ရာရစေခဲ့",
+   "summary_my": "ဘင်္ဂလားဒေ့ရှ်နိုင်ငံရှိ လုံခြုံရေးတပ်ဖွဲ့များသည် ရာထူးမှ ဖယ်ရှားခံခဲ့ရသော ခေါင်းဆောင် ရှိတ်ဟာဆီနာကို ထောက်ခံသူများနှင့် ဆန္ဒပြပွဲတွင် ထိပ်တိုက်ရင်ဆိုင်ခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+   "published": "2026-12-19T22:00:39Z"
+  },
   {
    "id": "a-cd1d365923a952",
    "source": "Variety",
@@ -10,6 +50,26 @@
    "summary_my": "ဒီသီတင်းပတ်ကုန်တွင် Top Rank Boxing သည် ကယ်လီဖိုးနီးယားသို့ သွားရောက်ကာ ထိပ်တန်းလက်ဝှေ့သမားနှစ်ဦး၏ ချန်ပီယံခါးပတ်ပေါင်းစည်းပွဲကို ကျင်းပမည်ဖြစ်သည်။ အမေရိကန်နိုင်ငံသား Devin Haney သည် ဩစတြေးလျလက်ဝှေ့သမား Liam Paro နှင့် ဝယ်တာဝိတ်တန်း ချန်ပီယံပွဲစဉ်အဖြစ် ယှဉ်ပြိုင်ထိုးသတ်မည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/",
    "published": "2026-12-19T22:00:00Z"
+  },
+  {
+   "id": "a-fadf996d06fb6d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+   "title_my": "ဂက်ပို၏ နှစ်ဂိုးသွင်းယူမှုက လီဗာပူးအတွက် ၎င်း၏ အရည်အသွေးကို အချိန်ကိုက် သတိပေးလိုက်",
+   "summary_my": "တိုဟမ်ကို အနိုင်ရရှိခဲ့သည့် လီဗာပူးအသင်း၏ ပွဲစဉ်က ကိုဒီဂက်ပိုသည် အန်တိုနီအီရာအိုလာ၏ အသင်းအတွက် တန်ဖိုးရှိသော ကစားသမားတစ်ဦးဖြစ်ဆဲဖြစ်ကြောင်း ပြသခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o",
+   "published": "2026-12-19T21:58:13Z"
+  },
+  {
+   "id": "a-253e9fc2dbdead",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Police fire tear gas as anti-government protests sweep France",
+   "title_my": "ပြင်သစ်တစ်ဝန်း အစိုးရဆန့်ကျင်ရေး ဆန္ဒပြပွဲများ ဖြစ်ပွားနေစဉ် ရဲတပ်ဖွဲ့က မမျက်ရည်ယိုဗုံးများ အသုံးပြု",
+   "summary_my": "ပြင်သစ်တစ်ဝန်း အစိုးရဆန့်ကျင်ရေး ဆန္ဒပြပွဲများ ပြင်းထန်လာစဉ် ရဲတပ်ဖွဲ့က မျက်ရည်ယိုဗုံးများ အသုံးပြုခဲ့ပြီး လူရာပေါင်းများစွာကို ဖမ်းဆီးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+   "published": "2026-12-19T21:53:46Z"
   },
   {
    "id": "a-aca43b4d4dedab",
@@ -2940,66 +3000,6 @@
    "summary_my": "AI ကုမ္ပဏီများ၊ ဘေးကင်းလုံခြုံရေး သုတေသီများနှင့် ဥပဒေပြုဆရာများက ပိုမိုအားကောင်းလာသော AI မော်ဒယ်များ ဖွံ့ဖြိုးတိုးတက်မှုကို ကန့်သတ်ရန် တိုက်တွန်းနေကြသော်လည်း Wall Street က Anthropic အတွက် ဒေါ်လာဘီလီယံနှင့်ချီသော ဝင်ငွေများကို ခန့်မှန်းထားသည်။",
    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
    "published": "2026-12-18T20:48:26Z"
-  },
-  {
-   "id": "a-0a2ed5945fe89e",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-   "title_my": "Anne of the Thousand Days နှင့် Coma တို့၏သရုပ်ဆောင် Geneviève Bujold အသက် 84 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "အော်စကာဆုအတွက် လျာထားခံခဲ့ရသော Bujold သည် သက်တမ်း 50 ရှိသော သူမ၏ သရုပ်ဆောင်သက်တမ်းအတွင်း ရုပ်ရှင်ပေါင်း 70 ကျော်တွင် ပါဝင်သရုပ်ဆောင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-   "published": "2026-12-18T20:48:02Z"
-  },
-  {
-   "id": "a-3335c0ca921844",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-   "title_my": "ဒရုန်းများနှင့် လက်နက်တင်ပို့မှု - ဂျပန်နိုင်ငံ၏ အမျိုးသားလုံခြုံရေး မဟာဗျူဟာသစ်တွင် မည်သည်တို့ ပါဝင်သနည်း",
-   "summary_my": "သောကြာနေ့တွင် ဂျပန်နိုင်ငံသည် ကာကွယ်ရေးအသုံးစရိတ်ကို သိသိသာသာ တိုးမြှင့်ခြင်းအပါအဝင် ၎င်း၏ လုံခြုံရေးမဟာဗျူဟာ စာရွက်စာတမ်းများ ပြင်ဆင်ချက်ကို အတည်ပြုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-   "published": "2026-12-18T20:47:45Z"
-  },
-  {
-   "id": "a-4dbfa0b17ed4ef",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-   "title_my": "ဆူဒန်ပဋိပက္ခကြောင့် လူသောင်းနှင့်ချီ ထွက်ပြေးရသဖြင့် ချဒ်နိုင်ငံတွင် အကူအညီလိုအပ်ချက် မြင့်တက်လာကြောင်း ကုလသမဂ္ဂပြော",
-   "summary_my": "ချဒ်နိုင်ငံသည် ကမ္ဘာ့အကြီးဆုံး ဒုက္ခသည်အကျပ်အတည်း၏ ရှေ့တန်းစစ်မျက်နှာပြင်တွင် ရှိနေကြောင်း ကုလသမဂ္ဂ ဒုက္ခသည်များဆိုင်ရာ မဟာမဌာန အရာရှိက သတိပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-   "published": "2026-12-18T20:47:38Z"
-  },
-  {
-   "id": "a-71d3ce61a7b170",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
-   "title_my": "ဥရောပဘောလုံးပွဲစဉ် - Frosinone ကို ဂိုးပြတ်အနိုင်ယူပြီးနောက် Lazio အသင်း Serie A ထိပ်ဆုံးနေရာကို ပိုမိုခိုင်မာစေ",
-   "summary_my": "ဦးဆောင်သူ Lazio အသင်းသည် ၆ ဂိုး ၂ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီးနောက် ၁၆ ပွဲဆက်တိုက် ရှုံးပွဲမရှိသေးပေ။ Frosinone ကွင်းတွင် ရရှိခဲ့သော ဤအနိုင်ပွဲကြောင့် ဂျန်နရို ဂက်တူဆို၏ အသင်းသည် ဆောင်းရာသီ အနားယူချိန်မတိုင်မီ ရမှတ် ၄၂ မှတ်ဖြင့် ထိပ်ဆုံးနေရာကို ဆက်လက်ထိန်းထားနိုင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
-   "published": "2026-12-18T20:30:34Z"
-  },
-  {
-   "id": "a-085f03d9c529f4",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-   "title_my": "သူမ၏ အိမ်တွင် သေနတ်ပစ်ခတ်မှု ဖြစ်ပွားစဉ် 'ဝိညာဉ်လွင့်ထွက်သွားသလို' ခံစားခဲ့ရကြောင်း Rihanna ပြော",
-   "summary_my": "ဘီဗာလီဟေးလ်ရှိ သူမ၏ အိမ်ခြံဝင်းအတွင်း ကျည်ဆံများ ကျရောက်လာစဉ် မြေပြင်ပေါ်သို့ လဲကျကာ တွားသွားခဲ့ရပုံကို အဆိုတော်က တရားရုံးထွက်ဆိုချက်အသစ်တွင် ပြန်ပြောင်းပြောပြခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
-   "published": "2026-12-18T20:23:54Z"
-  },
-  {
-   "id": "a-49192e3bcbb29d",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-   "title_my": "NASA ပံ့ပိုးသည့် Cryogenic လောင်စာဆီနည်းပညာစမ်းသပ်မည့်မစ်ရှင်",
-   "summary_my": "နယူးဇီလန်နိုင်ငံမှ လွှတ်တင်မည့် အာကာသယာဉ်တွင် အာကာသစူးစမ်းလေ့လာရေးအတွက် လိုအပ်သော တွန်းကန်အားနည်းပညာကို မြှင့်တင်ပေးမည့် NASA ၏ ပစ္စည်းကိရိယာများ ပါဝင်မည်ဖြစ်သည်။ LOXSAT ဟုခေါ်သော ထိုပစ္စည်းသည် ကမ္ဘာပတ်လမ်းကြောင်းအတွင်း အလွန်အေးခဲသော အရည်များကို စီမံခန့်ခွဲသည့်နည်းပညာကို ၉ လကြာ စမ်းသပ်သွားမည်ဖြစ်သည်။",
-   "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-   "published": "2026-12-18T20:21:49Z"
   }
  ]
 }
