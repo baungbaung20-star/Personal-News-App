@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-19T06:01:52Z",
+ "updated": "2026-12-19T06:31:29Z",
  "articles": [
+  {
+   "id": "a-9c42a148347e8a",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "How swimming is trying to catch the eye beyond the Olympics",
+   "title_my": "အိုလံပစ်ပြိုင်ပွဲပြင်ပတွင် ရေကူးအားကစားကို လူစိတ်ဝင်စားလာအောင် မည်သို့ကြိုးပမ်းနေကြသနည်း",
+   "summary_my": "အိုလံပစ်တောင်ကြီး၏ အပြင်ဘက်တွင် ရေကူးအားကစားကို ပံ့ပိုးကူညီရန် ကြိုးပမ်းနေသည့် ပြိုင်ပွဲနှစ်ခုကို BBC Sport က သုံးသပ်တင်ပြထားပါသည်။",
+   "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo",
+   "published": "2026-12-19T06:26:40Z"
+  },
+  {
+   "id": "a-36fd3d7721e96c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The people in football with a mission to save lives",
+   "title_my": "ဘောလုံးလောကအတွင်း အသက်ကယ်တင်ရန် ရည်မှန်းချက်ရှိသူများ",
+   "summary_my": "ယခုရာသီတွင် ပရီးမီးယားလိဂ်အသင်း ၂၀ လုံးသည် আত্মहत्याဆန့်ကျင်ရေး အတူတကွလှုပ်ရှားမှုတွင် ပါဝင်နေကြပါသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo",
+   "published": "2026-12-19T06:18:18Z"
+  },
+  {
+   "id": "a-279f54c3893f3a",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Heigh ho or hell no! Guardian critics on the UK’s Christmas and New Year film releases",
+   "title_my": "ယူကေ၏ ခရစ္စမတ်နှင့် နှစ်သစ်ကူး ရုပ်ရှင်ထွက်ရှိမှုများအပေါ် Guardian ဝေဖန်ရေးသမားများ၏ အမြင်",
+   "summary_my": "ကောင်းမွန်သည့် Dune အသစ်တစ်ခု၊ မကောင်းမွန်လှသည့် Avengers အသစ်တစ်ခု၊ လာဂရာဒီဗာမှ ဆယ်ကျော်သက်ပြဿနာများနှင့် စက္ကူကျားထဲမှ နယူးယောက်မြို့တော်ရှိ ကြီးမားသောပြဿနာများ ပါဝင်သည်။ ဆက်လက်ဖတ်ရှုပါ...",
+   "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/19/guardian-critics-christmas-new-year-films-avengers-dune-paper-tiger",
+   "published": "2026-12-19T06:00:32Z"
+  },
+  {
+   "id": "a-b258afcc1b8498",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "From Dune to Anything Goes: your complete entertainment guide to the week ahead",
+   "title_my": "Dune မှသည် Anything Goes အထိ - လာမည့်တစ်ပတ်အတွက် သင်၏ အပြည့်အစုံ ဖျော်ဖြေရေးလမ်းညွှန်",
+   "summary_my": "Denis Villeneuve ၏ တတိယမြောက် သဲဆန်သည့် သိပ္ပံစိတ်ကူးယဉ်ဇာတ်ကား ရုံတင်ပြသနေပြီဖြစ်ပြီး Cole Porter ၏ ဂီတဇာတ်င်္ကလည်း တင်ဆက်နေပြီဖြစ်သည်။",
+   "url": "https://www.theguardian.com/culture/2026/dec/19/going-out-staying-in-entertainment-guide-week-ahead-dune-avengers-unthanks-gwen-john-anything-goes",
+   "published": "2026-12-19T06:00:32Z"
+  },
   {
    "id": "a-f9c4fa16bf6b10",
    "source": "BBC News",
@@ -2960,46 +3000,6 @@
    "summary_my": "အာဆင်နယ်အသင်းသည် အမျိုးသမီးချန်ပီယံလိဂ် ပြိုင်ပွဲ၏ နောက်တစ်ဆင့်တက်ရောက်ရေး ခြေစစ်ပွဲတွင် ပါရီစိန်ဂျာမိန်းအသင်းနှင့် ရင်ဆိုင်ရမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo",
    "published": "2026-12-18T12:57:18Z"
-  },
-  {
-   "id": "a-e5a3228c525358",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Top 50 USMNT players, ranked by club performance: Which Americans end 2026 in form?",
-   "title_my": "ကလပ်စွမ်းဆောင်ရည်အရ အဆင့်သတ်မှတ်ထားသည့် အကောင်းဆုံး USMNT ကစားသမား 50 ဦး- 2026 ခုနှစ်ကုန်တွင် မည်သည့် အမေရိကန်ကစားသမားများ ခြေစွမ်းပြနေသနည်း။",
-   "summary_my": "2026 ခုနှစ် ကုန်ဆုံးတော့မည်ဖြစ်ရာ အကောင်းဆုံး USMNT ကစားသမား 50 ဦးမှာ မည်သူများနည်း။ ကျွန်ုပ်တို့၏ အဆင့်သတ်မှတ်ချက်တွင် နံပါတ် 1 နေရာရရှိသူက သင့်ကို အံ့အားသင့်စေနိုင်ပါသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50805080/ranked-top-50-usmnt-players-club-form-2026-performance-index",
-   "published": "2026-12-18T12:55:01Z"
-  },
-  {
-   "id": "a-d11cbb64fb9a16",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Our guide to remaining NFL Week 15 games: Matchup previews, predictions, picks and nuggets",
-   "title_my": "ကျန်ရှိသော NFL သီတင်းပတ် 15 ပွဲစဉ်များအတွက် ကျွန်ုပ်တို့၏ လမ်းညွှန်- ပွဲကြိုသုံးသပ်ချက်များ၊ ခန့်မှန်းချက်များနှင့် ရွေးချယ်မှုများ",
-   "summary_my": "Lions-Vikings၊ Browns-Giants၊ Bears-Bills၊ Cowboys-Rams နှင့် အခြားပွဲစဉ်များအတွက် ပြင်ဆင်ထားပါ။ ဒီသီတင်းပတ်ကုန်တွင် ကစားမည့် ပွဲစဉ် 15 ပွဲအတွက် ရွေးချယ်မှုများ၊ ခန့်မှန်းချက်များနှင့် အခြားအချက်အလက်များကို ဖော်ပြပေးထားပါသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
-   "published": "2026-12-18T12:50:39Z"
-  },
-  {
-   "id": "a-7d2e65c9080ab2",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Is Browns vs. Giants the biggest game at MetLife Stadium in a decade?",
-   "title_my": "Browns နှင့် Giants ပွဲစဉ်သည် တစ်ဆယ်စုနှစ်တစ်ခုအတွင်း MetLife ကွင်း၌ အကြီးမားဆုံး ပွဲစဉ်ဖြစ်လာမည်လား။",
-   "summary_my": "တနင်္ဂနွေနေ့၏ သီတင်းပတ် 15 ပွဲစဉ်သည် New York အတွက် ပလေးအော့ဖ်ပွဲစဉ်ကဲ့သို့ အရေးပါနေသဖြင့် MetLife ကွင်း၌ ကျင်းပခဲ့သည့် အကြီးမားဆုံး ပွဲစဉ်များကို ပြန်လည်ကြည့်ရှုလိုက်ရအောင်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade",
-   "published": "2026-12-18T12:50:39Z"
-  },
-  {
-   "id": "a-1c76b449de5c92",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Bobby Marks' NBA trade preview, version 1.1: Next steps for Denver, LA and every team",
-   "title_my": "Bobby Marks ၏ NBA အပြောင်းအရွှေ့ သုံးသပ်ချက် ဗားရှင်း 1.1- Denver၊ LA နှင့် အသင်းတိုင်းအတွက် နောက်ထပ် ခြေလှမ်းများ",
-   "summary_my": "NBA အပြောင်းအရွှေ့ ရာသီမှ ကြိုဆိုပါသည်။ ယင်းကို ဆင်နွှဲသည့်အနေဖြင့် အသင်း 30 စလုံးအတွက် အဓိက ဦးစားပေးများ၊ ပစ်မှတ်များ၊ ဒရပ်ဖ် ပိုင်ဆိုင်မှုများနှင့် ESPN Trade Lab အဆိုပြုချက်များကို လေ့လာသုံးသပ်ထားပါသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
-   "published": "2026-12-18T12:50:13Z"
   }
  ]
 }
