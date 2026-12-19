@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-19T01:02:08Z",
+ "updated": "2026-12-19T01:31:35Z",
  "articles": [
+  {
+   "id": "a-6cd3e038e7080a",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
+   "title_my": "MLS ဖလား ဗန်ကူးဗား ဝိုက်ကက်စ် နှင့် နယူးအင်္ဂလန် ရ evolución - တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "လူငယ်နောက်ခံလူများနှင့် ဘေးကွက်လပ်များသည် MLS ဖလားကို မည်သို့ပုံဖော်မည်နည်း။ BC Place တွင် အရှေ့ပိုင်းစံတော်ချိန် ည 9 နာရီတွင် စတင်မည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
+   "published": "2026-12-19T01:21:00Z"
+  },
+  {
+   "id": "a-6471771f0208fb",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "What Colossal didn’t say about its dire wolves",
+   "title_my": "Colossal ကုမ္ပဏီက ၎င်း၏ ဧရာမဝံပုလွေများနှင့်ပတ်သက်ပြီး မပြောခဲ့သည်များ",
+   "summary_my": "ဧရာမဝံပုလွေဇာတ်လမ်းမှာ တစစီပြိုကွဲလာနေပြီဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+   "published": "2026-12-19T01:10:18Z"
+  },
+  {
+   "id": "a-2fed64932d4638",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Death toll from mudslide in Peruvian Andes rises to 21",
+   "title_my": "ပီရူးနိုင်ငံ အန်းဒီးစ်တောင်တန်း မြေပြိုမှုကြောင့် သေဆုံးသူ ၂၁ ဦးအထိ မြင့်တက်လာ",
+   "summary_my": "ဟွန်ကာဗယ်လီကာ ဒေသကို ရွံ့နှင့်ကျောက်တုံးများ ဖုံးလွှမ်းသွားပြီးနောက် ပျောက်ဆုံးနေဆဲ လူ ၁၁ ဦးကို ကယ်ဆယ်ရေးအဖွဲ့များက ရှာဖွေနေကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+   "published": "2026-12-19T01:08:07Z"
+  },
+  {
+   "id": "a-e044262168b5d4",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Tech Now",
+   "title_my": "ቴክ နောင်း",
+   "summary_my": "Grand Theft Auto သည် ကမ္ဘာလုံးဆိုင်ရာ ဂိမ်းလောကတွင် မည်သို့ထင်ရှားလာခဲ့ကြောင်း လอร่า ကရက်စ်က လေ့လာတင်ဆက်ထားသည်။",
+   "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5",
+   "published": "2026-12-19T01:00:00Z"
+  },
+  {
+   "id": "a-d55555420e980f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump threatens to pull US troops in meeting with South Korean leader",
+   "title_my": "တောင်ကိုရီးယားခေါင်းဆောင်နှင့် တွေ့ဆုံစဉ် အမေရိကန်တပ်များကို ရုပ်သိမ်းမည်ဟု ထရမ့် ခြိမ်းခြောက်",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+   "published": "2026-12-19T00:52:41Z"
+  },
   {
    "id": "a-8f922c9706e37d",
    "source": "Al Jazeera",
@@ -2950,56 +3000,6 @@
    "summary_my": "ဝန်ကြီးချုပ် အလီအယ်လ်ဇိုင်ဒီသည် အီရတ်အစိုးရ၏ အုပ်ချုပ်မှုကို ခိုင်မာစေရန်အတွက် ကာတိုက်ဟစ်ဇ်ဘိုလာအဖွဲ့ကို နှိမ်နင်းလျက်ရှိသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
    "published": "2026-12-18T11:31:50Z"
-  },
-  {
-   "id": "a-64b01c38ce2a6c",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Volunteer 'goat checkers' wanted in city park",
-   "title_my": "မြို့ပြပန်းခြံတစ်ခုတွင် 'ဆိတ်စောင့်ကြည့်သူ' စေတနာ့ဝန်ထမ်းများ လိုအပ်နေ",
-   "summary_my": "ပန်းခြံ၏ သဘာဝပတ်ဝန်းကျင်ကို ထိန်းသိမ်းရန် လွှတ်ပေးထားသည့် ဆိတ် 10 ကောင်ကို အဆိုပါ စေတနာ့ဝန်ထမ်းများက စောင့်ကြည့်ရမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cje399959w01o",
-   "published": "2026-12-18T11:27:07Z"
-  },
-  {
-   "id": "a-57184ba27b3150",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Ursid meteor shower to light up the night sky this week",
-   "title_my": "Ursid ဥက္ကာပျံမိုးသည် ယခုသီတင်းပတ်အတွင်း ညကောင်းကင်ယံကို လင်းလက်စေမည်",
-   "summary_my": "Ursid ဥက္ကာပျံမိုးကို မည်သို့၊ မည်သည့်အချိန်နှင့် မည်သည့်နေရာတွင် အကောင်းဆုံး ကြည့်ရှုနိုင်မည်နည်း။",
-   "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro",
-   "published": "2026-12-18T11:23:49Z"
-  },
-  {
-   "id": "a-b6f5202244adf8",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Purdy powers 49ers past Chargers for seventh straight win",
-   "title_my": "Purdy ၏ လက်စွမ်းကြောင့် 49ers အသင်း Chargers ကို အနိုင်ရရှိပြီး 7 ပွဲဆက်တိုက် အနိုင်ရရှိမှု ရရှိ",
-   "summary_my": "Brock Purdy ၏ တိုက်စစ်ဆင်မှု 3 ကြိမ်ကြောင့် San Francisco 49ers အသင်းသည် Los Angeles Chargers အသင်းကို 31-21 ဖြင့် အနိုင်ရရှိခဲ့ပြီး 7 ပွဲဆက်တိုက် အနိုင်ရရှိမှုကို ရယူနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o",
-   "published": "2026-12-18T11:21:04Z"
-  },
-  {
-   "id": "a-dbe23461dc8348",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Photos: Qatar marks National Day with patriotic pride and public events",
-   "title_my": "ဓာတ်ပုံများ- ကာတာနိုင်ငံက အမျိုးသားနေ့ကို မျိုးချစ်စိတ်ဓာတ်နှင့် လူထုအခမ်းအနားများဖြင့် ကျင်းပ",
-   "summary_my": "ကာတာနိုင်ငံ ပေါင်းစည်းရေးနေ့ အထိမ်းအမှတ်အဖြစ် စည်ကားသိုက်မြိုက်သော စစ်ရေးပြပွဲနှင့် ပွဲလမ်းသဘင်များအတွက် လူထောင်ပေါင်းများစွာသည် ဒိုဟာ၏ Corniche သို့ စုဝေးရောက်ရှိခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
-   "published": "2026-12-18T11:19:03Z"
-  },
-  {
-   "id": "a-5c64a9d09eff39",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Kanye West settles lawsuit over house music sample on Donda 2",
-   "title_my": "Donda 2 အယ်လ်ဘမ်ပါ တေးဂီတနမူနာ သုံးစွဲမှုနှင့် ပတ်သက်၍ တရားစွဲဆိုမှုကို Kanye West ကျေအေးလိုက်ပြီ",
-   "summary_my": "ယခုအခါ Ye ဟု သိကြသည့် ရက်ပါသည် 1980 ပြည့်လွန်နှစ်များက ဟောက်စ်တေးဂီတ သီချင်းတစ်ပုဒ်ကို ခွင့်ပြုချက်မရှိဘဲ အသုံးပြုခဲ့သည်ဟု စွပ်စွဲခံခဲ့ရခြင်းဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo",
-   "published": "2026-12-18T11:17:04Z"
   }
  ]
 }
