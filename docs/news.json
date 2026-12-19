@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-19T04:31:34Z",
+ "updated": "2026-12-19T05:01:43Z",
  "articles": [
+  {
+   "id": "a-c8f33d2fc19158",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+   "title_my": "ဆာ ရာနုဖ် ဖိုင်းနစ်၏ မောင့်ဇနီးက တရားရုံး၏ ကိုယ်စားလှယ်လွှဲအပ်ခွင့် ဆုံးဖြတ်ချက်အပေါ် 'ကြီးမားသည့် သက်သာရာရမှု' ဟုဆို",
+   "summary_my": "ယင်းစူးစမ်းရှာဖွေသူ၏ ဆွေမျိုးတော်စပ်သူက သူ၏မိသားစုအနေဖြင့် ၎င်းထံသို့ သွားရောက်လည်ပတ်နိုင်မည့် မျှော်လင့်ချက်များ မြင့်တက်လာကြောင်း BBC Newsnight သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo",
+   "published": "2026-12-19T04:28:08Z"
+  },
   {
    "id": "a-a1e2eea379ae18",
    "source": "The Guardian",
@@ -2372,6 +2382,16 @@
    "published": "2026-12-18T15:21:17Z"
   },
   {
+   "id": "a-e2ef6912a0fd33",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "title_my": "Meta သည် Ofcom ၏ အွန်လိုင်းဘေးကင်းလုံခြုံရေးဥပဒေ ဒဏ်ငွေများအပေါ် တရားဥပဒေအရ အယူခံဝင်မှု ရှုံးနိမ့်",
+   "summary_my": "စည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့အနေဖြင့် ကုမ္ပဏီများ၏ ကမ္ဘာလုံးဆိုင်ရာ ဝင်ငွေအပေါ်မူတည်၍ ဒဏ်ငွေရိုက်နိုင်စွမ်းမှာ \"အလွန်အကျွံ ဖြစ်နေသည်\" ဟု Meta က ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
+   "published": "2026-12-18T15:20:54Z"
+  },
+  {
    "id": "a-0b77da38c14391",
    "source": "NASA",
    "category": "science",
@@ -2980,26 +3000,6 @@
    "summary_my": "တနင်္ဂနွေနေ့တွင် အာဆင်နယ်ထံ သွားရောက်ယှဉ်ပြိုင်ရမည်ဖြစ်ရာ မန်ယူအသင်းသည် ဇယားအောက်ဆုံးသို့ ရောက်ရှိသွားနိုင်သည့် လက်တွေ့ကျသော အခြေအနေနှင့် ရင်ဆိုင်နေရသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
    "published": "2026-12-18T12:31:23Z"
-  },
-  {
-   "id": "a-d6bd0d573357fd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-   "title_my": "ပူတင်က စစ်ပွဲကို ကာကွယ်ပြောဆိုခဲ့ပြီး ရက်ပိုင်းအကြာတွင် ယူကရိန်းက ၎င်း၏ တန်ဖိုးထားသော ခရိုင်းမီးယား တံတားကို တိုက်ခိုက်",
-   "summary_my": "ထိုအတောအတွင်း ရုရှားတပ်ဖွဲ့များသည် နယ်မြေသိမ်းပိုက်နိုင်ခြင်း မရှိဘဲ ရှေ့တန်းစခန်းများကို ဆုံးရှုံးနေရပုံရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-   "published": "2026-12-18T12:30:46Z"
-  },
-  {
-   "id": "a-126059f652b9d5",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Players will be happy to join Man City - Maresca",
-   "title_my": "ကစားသမားများသည် မန်စီးတီးသို့ ပူးပေါင်းရန် ဝမ်းမြောက်ကြလိမ့်မည် - မာရက်စကာ",
-   "summary_my": "မန်ချက်စတာစီးတီးသည် ဇန်နဝါရီတွင် ကစားသမားသစ် ခေါ်ယူရန် အစီအစဉ်မရှိသော်လည်း စည်းမျဉ်းချိုးဖောက်မှုကြောင့် အရေးယူခံရနိုင်ခြေ ရှိသော်လည်း ကစားသမားများသည် ပူးပေါင်းရန် \"အလွန်ဝမ်းမြောက်\" ကြလိမ့်မည်ဟု နည်းပြ အင်းဇို မာရက်စကာက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo",
-   "published": "2026-12-18T12:29:26Z"
   }
  ]
 }
