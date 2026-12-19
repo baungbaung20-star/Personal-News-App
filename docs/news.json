@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-19T16:02:41Z",
+ "updated": "2026-12-19T16:31:39Z",
  "articles": [
+  {
+   "id": "a-8ec5df35cd13cf",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Liverpool v Tottenham: Premier League – live",
+   "title_my": "လီဗာပူးနှင့် တော့တင်ဟမ် ပရီးမီးယားလိဂ် ပွဲစဉ် - တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "ဂျီအမ်တီ ညနေ 5:30 နာရီတွင် စတင်မည့် ပရီးမီးယားလိဂ် ပွဲစဉ်အချက်အလက်များကို တိုက်ရိုက်တင်ဆက်ပေးနေပါသည်။ တိုက်ရိုက်ရမှတ်များနှင့် မက်ဆေ့ဂျ်များကို ကြည့်ရှုနိုင်ပါသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+   "published": "2026-12-19T16:18:00Z"
+  },
+  {
+   "id": "a-b4e566b4bf8d7c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "title_my": "စစ်ဘက်အဆင့်မြင့် အရာရှိတစ်ဦး သေဆုံးခဲ့သည့် ကိယက်ဗ်မြို့ ကားဗုံးပေါက်ကွဲမှုတွင် သံသယရှိသူကို ဖော်ထုတ်နိုင်ခဲ့ပြီဟု ယူကရိန်းပြော",
+   "summary_my": "ယူကရိန်းအာဏာပိုင်များသည် အကြမ်းဖက်မှုစွဲချက်များဖြင့် တရားခံမရှိသေးဘဲ တရားစွဲဆိုလိုသူ၏ အမည်ကို ထုတ်ပြန်ကြေညာခြင်း မရှိသေးပေ။",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+   "published": "2026-12-19T15:59:59Z"
+  },
   {
    "id": "a-61abb99d7dfd75",
    "source": "BBC Sport",
@@ -2980,26 +3000,6 @@
    "summary_my": "အသက် 42 နှစ်အရွယ် Nick Cushing သည် 2029 ခုနှစ်အထိ သက်တမ်းရှိသည့် စာချုပ်ဖြင့် Arsenal အသင်းကို တာဝန်ယူမည်ဖြစ်ပြီး ဆုဖလားများရရှိရန် ရည်မှန်းထားသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
    "published": "2026-12-18T17:00:12Z"
-  },
-  {
-   "id": "a-dea06d568b9380",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Why Arsenal spent £850k to make Cushing manager",
-   "title_my": "Arsenal အသင်း Cushing ကို နည်းပြအဖြစ် ခန့်အပ်ရန် ပေါင် ၈၅၀၀၀၀ အသုံးပြုခဲ့သည့် အကြောင်းရင်း",
-   "summary_my": "Arsenal အမျိုးသမီးအသင်းသည် Denver Summit အသင်းတွင် ရှိနေသည့် Nick Cushing ၏ စာချုပ်ကို ပေါင် ၈၅၀၀၀၀ ဖြင့် ဝယ်ယူပြီးနောက် ၎င်းကို နည်းပြသစ်အဖြစ် ခန့်အပ်လိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
-   "published": "2026-12-18T17:00:07Z"
-  },
-  {
-   "id": "a-e012a095023833",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Greta Gerwig and Lord & Miller on Ryan Gosling’s Mythic Talent, the Heartbreak of Comedy, and Dreaming Big for ‘Narnia’",
-   "title_my": "Ryan Gosling ၏ ထူးချွန်မှု၊ ဟာသ၏ ဝမ်းနည်းဖွယ်ရာနှင့် Narnia အတွက် ကြီးမားသော အိပ်မက်များအကြောင်း Greta Gerwig နှင့် Lord & Miller တို့၏ ဆွေးနွေးချက်",
-   "summary_my": "ဟောလိဝုဒ်တွင် ဒါရိုက်တာတစ်ဦးကို ကြယ်ပွင့်ဟု ခေါ်ဆိုခြင်းသည် အလွန်လွယ်ကူနေသော်လည်း Greta Gerwig နှင့် ဆွေးနွေးမှုများက ရုပ်ရှင်လောက၏ အမြင်များကို ထင်ဟပ်စေသည်။",
-   "url": "https://variety.com/2026/film/features/greta-gerwig-lord-miller-ryan-gosling-narnia-1236978310/",
-   "published": "2026-12-18T17:00:00Z"
   }
  ]
 }
