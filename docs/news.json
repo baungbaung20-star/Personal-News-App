@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-19T08:01:58Z",
+ "updated": "2026-12-19T08:29:27Z",
  "articles": [
+  {
+   "id": "a-936d3416292330",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Liverpoool take on Tottenham as football’s festive season kicks off – matchday live",
+   "title_my": "လိဗာပူးလ်နှင့် တိုတင်ဟမ်တို့ ရင်ဆိုင်ကစားမည့် ဘောလုံးပွဲစဉ်များ စတင်",
+   "summary_my": "စနေနေ့၏ အဓိကပွဲစဉ်များ မတိုင်မီ နောက်ဆုံးရသတင်းများနှင့် ယနေ့ပွဲစဉ်ဇယားများကို တင်ဆက်ပေးလိုက်ပါသည်။ ပရီးမီးယားလိဂ် ပွဲစဉ်များကို စောင့်မျှော်ကြည့်ရှုနိုင်ပါသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
+   "published": "2026-12-19T08:10:02Z"
+  },
+  {
+   "id": "a-50d00eca116631",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Chinese premiere of Dune: Part Three cancelled",
+   "title_my": "တရုတ်နိုင်ငံတွင် Dune: Part Three ရုပ်ရှင်ပြသရန် စီစဉ်ထားမှု ဖျက်သိမ်း",
+   "summary_my": "တရုတ်နိုင်ငံရှိ မြို့အချို့မှ ရုပ်ရှင်ရုံများသည် ကြိုတင်လက်မှတ် ရောင်းချထားမှုများကိုလည်း ရုပ်သိမ်းခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+   "published": "2026-12-19T08:04:25Z"
+  },
+  {
+   "id": "a-c4d643bd33eb77",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+   "title_my": "ဇာဗာ ရှလာဂါ - ငါတို့ ခန္ဓာကိုယ်ကို နေ့စဉ် လေ့ကျင့်သလို စိတ်ကိုလည်း လေ့ကျင့်သင့်တယ်",
+   "summary_my": "နော်တင်ဟမ် ဖောရက်စ် အသင်း၏ ဩစတြီးယား ကွင်းလယ်လူသည် ကွင်းအတွင်းရော ကွင်းပြင်ပတွင်ပါ မိမိ၏ စွမ်းဆောင်ရည်ကို ပြသနေသည်။ သူသည် လေ့ကျင့်ရေးအသင်းသို့ စက်ဘီးဖြင့် တစ်ခါတရံ လာရောက်တတ်သူလည်း ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
+   "published": "2026-12-19T08:00:32Z"
+  },
   {
    "id": "a-e20f122fef7c22",
    "source": "Al Jazeera",
@@ -140,6 +170,66 @@
    "summary_my": "ကျွန်ုပ်တို့အများစုသည် ခရစ္စမတ်လက်ဆောင်များကို ဝယ်ယူရန် အလုပ်ရှုပ်နေကြသော်လည်း အခြားသူများ ငွေမည်မျှသုံးစွဲကြသည်ကို သိပါသလား။",
    "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o",
    "published": "2026-12-19T06:39:30Z"
+  },
+  {
+   "id": "a-a4a184beb07ddb",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Cignetti rues goal-line disaster on opening drive that sank Indiana's CFP hopes",
+   "title_my": "အင်ဒီယားနားအသင်း၏ CFP မျှော်လင့်ချက်ကို ထိခိုက်စေခဲ့သည့် ဂိုးစည်းအနီး အမှား",
+   "summary_my": "အင်ဒီယားနားအသင်းသည် ပွဲအစတွင် ဂိုးစည်းအနီး၌ ဘောလုံးပိုင်ဆိုင်ခွင့် ရရှိခဲ့သော်လည်း သုံးကြိမ်မြောက် အသာစီးရယူမှုတွင် BYU အသင်းကို အရေးနိမ့်ခဲ့ရသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50824999/indiana-curt-cignetti-rues-goal-line-disaster-cfp-loss-byu",
+   "published": "2026-12-19T06:39:19Z"
+  },
+  {
+   "id": "a-d387c63ad8984b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "BYU ends Indiana's title defense, secures date with Georgia in CFP quarters",
+   "title_my": "BYU အသင်းက အင်ဒီယားနားကို အနိုင်ယူပြီး CFP ကွာတားဖိုင်နယ်သို့ တက်ရောက်",
+   "summary_my": "သောကြာနေ့ညက ယှဉ်ပြိုင်ကစားခဲ့သည့် ကောလိပ်ဘောလုံးပွဲစဉ်တွင် BYU အသင်းက အင်ဒီယားနားကို 31-21 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50824248/byu-muzzles-indiana-secures-berth-cfp-quarterfinals",
+   "published": "2026-12-19T06:38:48Z"
+  },
+  {
+   "id": "a-47552f9c487364",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
+   "title_my": "MLB က Pride Night ဂျာစီဝတ်ဆင်မှုကို ပယ်ဖျက်",
+   "summary_my": "မေဂျာလိဂ်ဘောလုံးအဖွဲ့ချုပ်သည် အသင်းများအား Pride Night အထိမ်းအမှတ်အဖြစ် အထူးဝတ်စုံများနှင့် ဦးထုပ်များ ဝတ်ဆင်ခွင့်ပြုတော့မည် မဟုတ်ပေ။",
+   "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+   "published": "2026-12-19T06:38:48Z"
+  },
+  {
+   "id": "a-51966bde5b3562",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sources: Wake Forest closing in on Fresno State's Entz; announcement imminent",
+   "title_my": "ဝိတ်ဖောရက်စ်အသင်းသည် ဖ୍ରེစနိုစတိတ်မှ အန့်ဇ်ကို ခန့်အပ်ရန် နီးစပ်နေ",
+   "summary_my": "မက် အန့်ဇ်သည် ဝိတ်ဖောရက်စ်အသင်း၏ နည်းပြချုပ်အသစ် ဖြစ်လာရန် သတင်းရင်းမြစ်များက အတည်ပြုခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50823484/wake-forest-hire-fresno-state-matt-entz-next-coach",
+   "published": "2026-12-19T06:38:48Z"
+  },
+  {
+   "id": "a-04a23d5eb11d95",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Hours after eligibility restored, 'grateful' Clark has best game yet in LSU win",
+   "title_my": "အရည်အချင်းပြည့်မီခွင့် ပြန်လည်ရရှိပြီး နာရီပိုင်းအကြာတွင် LSU အနိုင်ပွဲ၌ စကိုင်းကလက် အကောင်းဆုံးခြေစွမ်းပြ",
+   "summary_my": "LSU အသင်း ဂတ်ဖ်ကစားသမား စကိုင်းကလက်သည် အယူခံတရားရုံးက အရည်အချင်းမပြည့်မီကြောင်း ဆုံးဖြတ်ပြီး ရက်ပိုင်းအကြာ လူဝီစီယానား တရားသူကြီးတစ်ဦး၏ ယာယီအမိန့်ဖြင့် High Point အသင်းနှင့်ပွဲတွင် သောကြာနေ့ညက ပါဝင်ကစားခွင့် ရရှိခဲ့သည်။",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50822066/lsu-tigers-basketball-skyy-clark-cleared-play-judge-grants-temporary-injunction",
+   "published": "2026-12-19T06:38:48Z"
+  },
+  {
+   "id": "a-7faaf304fb081d",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Vancouver wins 1st MLS Cup title as New England loses 6th straight final",
+   "title_my": "နယူးအင်္ဂလန်အသင်း ဆဋ္ဌမအကြိမ်မြောက် ဗိုလ်လုပွဲ ရှုံးနိမ့်ချိန်တွင် ဗန်ကူးဗားအသင်း ပထမဆုံး MLS ဖလား ဆွတ်ခူး",
+   "summary_my": "ဗန်ကူးဗား ဝှိုက်ကက်ပ်စ်အသင်းသည် သောကြာနေ့ည ဗိုလ်လုပွဲတွင် နယူးအင်္ဂလန် ရက်ဗိုလူရှင်းအသင်းကို ၁-၀ ဂိုးဖြင့် အနိုင်ရရှိပြီးနောက် ၎င်းတို့၏ ပထမဆုံး MLS ဖလားကို ရရှိခဲ့သည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution",
+   "published": "2026-12-19T06:38:48Z"
   },
   {
    "id": "a-8e77a7995db3ab",
@@ -2392,6 +2482,16 @@
    "published": "2026-12-18T16:00:00Z"
   },
   {
+   "id": "a-736963399d96cc",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+   "title_my": "Uber Eats နှင့် ပူးပေါင်းမှုနှင့် Olive Garden ရှင်သန်လာမှုကြောင့် Darden Restaurants ရှယ်ယာဈေးနှုန်း မြင့်တက်",
+   "summary_my": "Darden Restaurants သည် ၎င်း၏ ငွေကြေးဆိုင်ရာ ဒုတိယသုံးလပတ်အတွက် တူညီသောစတိုးဆိုင် အရောင်းတိုးတက်မှု ၃ ရာခိုင်နှုန်းကို တင်ပြခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+   "published": "2026-12-18T15:57:44Z"
+  },
+  {
    "id": "a-dd3b403cb976be",
    "source": "Variety",
    "category": "entertainment",
@@ -2900,106 +3000,6 @@
    "summary_my": "ပါကစ္စတန်စူပါလိဂ် (PSL) သည် ဆွဲဆောင်မှုရှိသော စာချုပ်များဖြင့် နိုင်ငံတကာမှ ထိပ်တန်းခရစ်ကက်ကစားသမားများကို ဆွဲဆောင်လျက်ရှိသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
    "published": "2026-12-18T14:18:33Z"
-  },
-  {
-   "id": "a-f32d97a58e6094",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-   "title_my": "Google Pixel 11a တွင် ပိုမိုကောင်းမွန်သော ပရိုဆက်ဆာနှင့် ဘက်ထရီပါဝင်မည်ဟု ပေါက်ကြားလာ",
-   "summary_my": "ဩစတြေးလျရှိ အီလက်ထရောနစ်အရောင်းဆိုင်တစ်ခုမှ Google ၏ နောက်ထပ် midrange ဖုန်းဖြစ်သည့် Pixel 11a နှင့်ပတ်သက်သော အချက်အလက်များ ပေါက်ကြားလာခဲ့သည်။ အဆိုပါဖုန်းတွင် ပိုမိုကောင်းမွန်သော ပရိုဆက်ဆာနှင့် ဘက်ထရီသက်တမ်းတို့ ပါဝင်လာမည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-   "published": "2026-12-18T14:18:28Z"
-  },
-  {
-   "id": "a-2eb47d57bc8db3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Liverpool vs Tottenham Hotspur: Premier League – Predictions, teams, form",
-   "title_my": "Liverpool နှင့် Tottenham Hotspur တို့၏ ပရီးမီးယားလိဂ်ပွဲစဉ် - ခန့်မှန်းချက်များ၊ အသင်းလူစာရင်းနှင့် လက်ရှိခြေစွမ်း",
-   "summary_my": "လိဂ်ဖလား ဆီမီးဖိုင်နယ်သို့ တက်ရောက်နိုင်ခဲ့သည့် အမှတ်ပေးဇယား အဆင့် ၄ နေရာမှ Liverpool အသင်းသည် အဆင့် ၁၂ နေရာမှ Spurs အသင်းကို အိမ်ကွင်းတွင် လက်ခံကစားမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/18/liverpool-vs-tottenham-hotspur-premier-league-predictions-teams-form?traffic_source=rss",
-   "published": "2026-12-18T14:16:22Z"
-  },
-  {
-   "id": "a-7a6447dcfb9f41",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "England full-back Furbank out with second head injury of season",
-   "title_my": "အင်္ဂလန်နောက်ခံလူ Furbank သည် ယခုရာသီအတွင်း ဒုတိယအကြိမ်မြောက် ဦးခေါင်းဒဏ်ရာရရှိမှုကြောင့် အနားယူရမည်",
-   "summary_my": "Harlequins အသင်း၏ အင်္ဂလန်နောက်ခံလူ George Furbank သည် ဦးခေါင်းဒဏ်ရာရရှိထားသဖြင့် ယခုသီတင်းပတ်ကုန်တွင် ကစားမည့် ပရီးမီးယားလိဂ်ပွဲစဉ်များတွင် ပါဝင်နိုင်မည်မဟုတ်ပေ။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o",
-   "published": "2026-12-18T14:01:45Z"
-  },
-  {
-   "id": "a-172f78a57eee36",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "007 will return - James Bond game sequel revealed to be in the works",
-   "title_my": "007 ပြန်လာမည် - James Bond ဂိမ်းနောက်ဆက်တွဲ ဖန်တီးနေကြောင်း ထုတ်ဖော်ပြောကြား",
-   "summary_my": "စတူဒီယိုဥက္ကဋ္ဌ Hakan Abrak က ဤဂိမ်းသည် \"နည်းလမ်းများစွာ\" ဖြင့် First Light ၏ ဆက်လက်လုပ်ဆောင်မှုတစ်ခု ဖြစ်လိမ့်မည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
-   "published": "2026-12-18T14:00:56Z"
-  },
-  {
-   "id": "a-9f3a62b7ecceaf",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "Tinashe on making the album of the year: ‘Pop is about sticky, fun songs, not this dumbed-down thing’",
-   "title_my": "တစ်နှစ်တာအကောင်းဆုံး တေးအယ်လ်ဘမ်ဖန်တီးမှုအပေါ် Tinashe ၏ ပြောကြားချက်",
-   "summary_my": "Tinashe သည် ပေါ့ပ်စတားဘဝအကြောင်း သီဆိုထားသည့် သူမ၏ အဋ္ဌမမြောက်အယ်လ်ဘမ်ဖြင့် ပင်မရေစီးကြောင်းတွင် အောင်မြင်မှုရရှိခဲ့သည်။ အဆိုပါအယ်လ်ဘမ်သည် သူမမျှော်လင့်ထားသည်ထက် ပိုမိုအောင်မြင်ခဲ့ပြီး အီလက်ထရောနစ်နှင့် R&B ဂီတပုံစံများ ရောနှောထားသည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/18/tinashe-popstar-guardian-no1-album-of-the-year-interview",
-   "published": "2026-12-18T14:00:12Z"
-  },
-  {
-   "id": "a-fdc91593f39254",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
-   "title_my": "007 First Light ဂိမ်း၏ နောက်ဆက်တွဲဇာတ်လမ်းကို ဖန်တီးနေပြီဖြစ်",
-   "summary_my": "GoldenEye ဂိမ်းနောက်ပိုင်း အကောင်းဆုံး Bond ဂိမ်းအဖြစ် သတ်မှတ်ခံထားရပြီး မိတ္တူ ၅ သန်းကျော် ရောင်းချခဲ့ရသည့် 007 First Light ဂိမ်း၏ နောက်ဆက်တွဲကို IO Interactive စတူဒီယိုက ဆက်လက်ဖန်တီးနေသည်။",
-   "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
-   "published": "2026-12-18T14:00:10Z"
-  },
-  {
-   "id": "a-7060c89bbde8aa",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "The 50 best albums of 2026: No 1 – Tinashe: Popstar",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး တေးအယ်လ်ဘမ် 50 - အမှတ် 1 - Tinashe: Popstar",
-   "summary_my": "အမေရိကန် ပေါ့ပ်ကြယ်ပွင့် Tinashe သည် သူမ၏ အောင်မြင်မှုအပေါ် ရှုပ်ထွေးနေသော သဘောထားများကို ကလပ်ပေါ့ပ်တေးဂီတများဖြင့် ထူးခြားစွာ ဖော်ပြထားသည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/18/the-50-best-albums-of-2026-no-1-tinashe-popstar",
-   "published": "2026-12-18T14:00:09Z"
-  },
-  {
-   "id": "a-00bd488d5b1584",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘The Odyssey,’ ‘Michael’ and ‘The Devil Wears Prada 2’ Land Costume Designers Guild Nominations",
-   "title_my": "‘The Odyssey’၊ ‘Michael’ နှင့် ‘The Devil Wears Prada 2’ တို့ ဝတ်စုံဒီဇိုင်နာများအသင်း ဆုဆန်ခါတင်စာရင်းတွင် ပါဝင်လာ",
-   "summary_my": "ဝတ်စုံဒီဇိုင်နာများအသင်းသည် 29 ကြိမ်မြောက် ဝတ်စုံဒီဇိုင်နာများအသင်း ဆုပေးပွဲအတွက် ဆန်ခါတင်စာရင်းများကို ကြေညာခဲ့သည်။ “The Odyssey”၊ “Michael”၊ “The Devil Wears Prada 2” နှင့် “La Bola Negra” ဇာတ်ကားတို့ ဆန်ခါတင်စာရင်းဝင်ခဲ့ပြီး Ellen Mirojnick က “The Odyssey” တွင် ပါဝင်ဆောင်ရွက်မှုအတွက် 11 ကြိမ်မြောက် ဆန်ခါတင်ဆု ရရှိခဲ့သည်။",
-   "url": "https://variety.com/2026/artisans/awards/costume-designers-guild-nominations-full-list-2027-1236978572/",
-   "published": "2026-12-18T14:00:00Z"
-  },
-  {
-   "id": "a-33d54d62b180bd",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Silksong’s first expansion feels like a grand pirate adventure",
-   "title_my": "Silksong ၏ ပထမဆုံး တိုးချဲ့မှုသည် ခမ်းနားသော ပင်လယ်ဓားပြစွန့်စားခန်းတစ်ခုကဲ့သို့ ခံစားရစေ",
-   "summary_my": "Hollow Knight: Silksong ဂိမ်းသည် Sea of Sorrow အခမဲ့ တိုးချဲ့မှု မထွက်ရှိမီကပင် ကျယ်ပြန့်သော ဂိမ်းတစ်ခု ဖြစ်သည်။ Team Cherry သည် အရောင်၊ အသံနှင့် တိုက်ခိုက်မှုပုံစံများကို အသုံးပြု၍ ထူးခြားသော ကမ္ဘာတစ်ခုကို ဖန်တီးထားသည်။",
-   "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-   "published": "2026-12-18T14:00:00Z"
-  },
-  {
-   "id": "a-5150705fbbf129",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "The 50 best albums of 2026",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး တေးအယ်လ်ဘမ် 50",
-   "summary_my": "ကျွန်ုပ်တို့၏ အကောင်းဆုံး တေးအယ်လ်ဘမ်များ စာရင်းတွင် နောက်ဆုံးအနေဖြင့် လူကြိုက်များသည့် ပေါ့ပ်တေးသီချင်းများပါဝင်သော အယ်လ်ဘမ်တစ်ခုကို ဖော်ပြလိုက်သည်။ သင်နှစ်သက်သည့် အယ်လ်ဘမ်များကို ဆိုရှယ်မီဒီယာတွင် မျှဝေနိုင်ပါသည်။",
-   "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
-   "published": "2026-12-18T13:59:43Z"
   }
  ]
 }
