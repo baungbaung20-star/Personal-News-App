@@ -168,7 +168,7 @@ func _generated(thread: Thread, r: Dictionary) -> void:
 		_status.text = "ထုတ်လာသော ပုံကို ဖတ်မရပါ။ ထပ်ကြိုးစားပါ။"
 		return
 	_bg = ImageTexture.create_from_image(img)
-	_used_note = "" if r["used"] == "cloudflare" else " (%s ဖြင့် ထုတ်သည်)" % Providers.NAMES[r["used"]]
+	_used_note = "  · %s ဖြင့် ထုတ်သည်" % Providers.NAMES[r["used"]]
 	await _compose()
 
 
