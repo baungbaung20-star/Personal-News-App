@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-19T07:01:41Z",
+ "updated": "2026-12-19T07:31:30Z",
  "articles": [
+  {
+   "id": "a-d2594e00d6d969",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Is it still affordable to study in Bristol?",
+   "title_my": "ဘယ်လ်စတိုးမြို့တွင် ကျောင်းတက်ရန် ငွေကြေးတတ်နိုင်ဆဲဖြစ်ပါသလား။",
+   "summary_my": "ယူကေတွင် အငှားဈေးအကြီးဆုံးနေရာများထဲမှ တစ်ခု၌ ကျောင်းသားများသည် ဘဝကို မည်သို့ ရုန်းကန်ရှင်သန်နေကြကြောင်း ရှင်းပြကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo",
+   "published": "2026-12-19T07:20:07Z"
+  },
+  {
+   "id": "a-cd44af2e24e0e7",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "The growing appeal of a handmade Christmas",
+   "title_my": "လက်လုပ် ခရစ္စမတ်လက်ဆောင်များ၏ ဆွဲဆောင်မှု တိုးလာနေခြင်း",
+   "summary_my": "ယခုနှစ် ခရစ္စမတ်တွင် လူအများအပြားသည် လက်ဆောင်များနှင့် အလှဆင်ပစ္စည်းများကို ကိုယ်တိုင်ဖန်တီးခြင်းတွင် တန်ဖိုးရှိသည်ဟု တွေ့ရှိလာကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o",
+   "published": "2026-12-19T07:15:33Z"
+  },
+  {
+   "id": "a-5c336fc557f34f",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Flat owners complain about 'unfair' service charges",
+   "title_my": "တိုက်ခန်းပိုင်ရှင်များ တရားမျှတမှုမရှိသော ဝန်ဆောင်ခများအပေါ် တိုင်ကြား",
+   "summary_my": "အသက် 33 နှစ်အရွယ် Emma Green က သူမအား ပေါင် 4,000 ကျော် ကျသင့်ငွေ နောက်ကြောင်းပြန် တောင်းခံခဲ့သည်ဟု ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo",
+   "published": "2026-12-19T07:12:39Z"
+  },
   {
    "id": "a-db63d76daf8c18",
    "source": "Al Jazeera",
@@ -830,6 +860,16 @@
    "summary_my": "အမေရိကန်သည် ကျူးဘားနိုင်ငံ၏ ငွေကြေးဝန်ဆောင်မှု၊ ကုန်ထုတ်လုပ်မှုနှင့် စွမ်းအင်ကဏ္ဍများကို ပစ်မှတ်ထားကာ ပိတ်ဆို့မှုအသစ်များ ပြုလုပ်မည်ဟု ကြေညာခဲ့သည်။",
    "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
    "published": "2026-12-18T22:43:57Z"
+  },
+  {
+   "id": "a-7f97c3b2c60534",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+   "title_my": "ပရီးမီးယားလိဂ် သတင်းများ - ယူနိုက်တက် ငွေအမြောက်အများ သုံးစရာမလိုဟု ပိုချက်တီနို ငြင်းဆိုပြီး ရပ်ရှ်ဖို့ဒ်ကို ထောက်ခံ",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက်၏ მთავបန်နည်းပြက စည်းကမ်းနှင့် စည်းမျဉ်းများအကြောင်း ဆွေးနွေးရန် မားကတ် ရပ်ရှ်ဖို့ဒ်ကို ခေါ်ယူတွေ့ဆုံခဲ့ကြောင်း ဖော်ပြသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+   "published": "2026-12-18T22:42:02Z"
   },
   {
    "id": "a-dc112db3445e34",
@@ -2960,46 +3000,6 @@
    "summary_my": "တစ်ညတာအတွင်း ရုပ်ရှင်ရုံရှိ ဖန်သားပြင်အားလုံးနီးပါးတွင် Avengers: Doomsday သို့မဟုတ် Dune: Part Three ဟူသည့် ရုပ်ရှင်နှစ်ကားကိုသာ ပြသခဲ့သည်။ အမေရိကန်နိုင်ငံ၏ ဝင်ငွေအကောင်းဆုံး ရုပ်ရှင်ရုံများထဲမှ တစ်ခုဖြစ်သည့် Times Square ရှိ AMC Empire ရုပ်ရှင်ရုံတွင် ပုံမှန်အားဖြင့် ရုပ်ရှင်ကားပေါင်း ၄၀ ခန့်ကို ပြသလေ့ရှိသည်။",
    "url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
    "published": "2026-12-18T13:36:46Z"
-  },
-  {
-   "id": "a-a925c36db8e2f2",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Free activities for families over Christmas",
-   "title_my": "ခရစ္စမတ်ကာလအတွင်း မိသားစုများအတွက် အခမဲ့လှုပ်ရှားမှုများ",
-   "summary_my": "Hull မြို့တစ်ဝန်းတွင် မိသားစုများအတွက် အခမဲ့ သို့မဟုတ် ကုန်ကျစရိတ်သက်သာသည့် လှုပ်ရှားမှုပေါင်း ၁၀၀ နီးပါးကို စီစဉ်ပေးထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o",
-   "published": "2026-12-18T13:30:41Z"
-  },
-  {
-   "id": "a-a8237bf76dbbad",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli forces fire stun grenades at Al Jazeera crew",
-   "title_my": "အစ္စရေးတပ်ဖွဲ့များ Al Jazeera သတင်းအဖွဲ့ကို အသံဗုံးများဖြင့် ပစ်ခတ်",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
-   "published": "2026-12-18T13:27:16Z"
-  },
-  {
-   "id": "a-133f9732abc0d3",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-   "title_my": "လေဆိပ်များ ပိုမိုလှပလာသော်လည်း လေကြောင်းခရီးစဉ်များတွင် ကြန့်ကြာမှုနှင့် လူကျပ်မှုများ ဆက်လက်ဖြစ်ပေါ်နေ",
-   "summary_my": "အမေရိကန်တစ်ဝန်းရှိ လေဆိပ်များကို ဒေါ်လာဘီလီယံပေါင်းများစွာ အကုန်အကျခံ၍ ပြုပြင်မွမ်းမံနေသော်လည်း လေကြောင်းခရီးစဉ်များတွင် ကြန့်ကြာမှု၊ လူကျပ်မှုနှင့် ပိတ်ဆို့မှုများ ဆက်လက်ဖြစ်ပေါ်နေဆဲဖြစ်သည်။",
-   "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-   "published": "2026-12-18T13:22:57Z"
-  },
-  {
-   "id": "a-a8b82ea5ef75ff",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Julian Maynard Smith obituary",
-   "title_my": "Julian Maynard Smith ၏ ဝမ်းနည်းကြောင်းသတင်း",
-   "summary_my": "Station House Opera ကို ပူးတွဲတည်ထောင်သူ Julian Maynard Smith သည် အသက် ၇၆ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။ သူသည် စွမ်းဆောင်ရည်အနုပညာနှင့် ပြဇာတ်ကို ပေါင်းစပ်ထားသည့် ထူးခြားသော ဖျော်ဖြေတင်ဆက်မှုများဖြင့် ပြဇာတ်လောကကို တိုးချဲ့ခဲ့သူဖြစ်သည်။",
-   "url": "https://www.theguardian.com/stage/2026/dec/18/julian-maynard-smith-obituary",
-   "published": "2026-12-18T13:22:27Z"
   }
  ]
 }
