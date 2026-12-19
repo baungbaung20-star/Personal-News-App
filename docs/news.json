@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-19T21:31:35Z",
+ "updated": "2026-12-19T21:56:12Z",
  "articles": [
+  {
+   "id": "a-aca43b4d4dedab",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Strictly Come Dancing crowns its latest winner",
+   "title_my": "Strictly Come Dancing အစီအစဉ်၏ နောက်ဆုံးဆုရှင်ကို ကြေညာ",
+   "summary_my": "ကျန်ရှိနေသေးသော စုံတွဲသုံးတွဲသည် စနေနေ့က ပြုလုပ်သည့် BBC One အစီအစဉ်၏ ဗိုလ်လုပွဲတွင် ကပြယှဉ်ပြိုင်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo",
+   "published": "2026-12-19T21:49:01Z"
+  },
+  {
+   "id": "a-4f524aab29b90f",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+   "title_my": "သုံးသပ်ချက်- Dune Part III ဖြင့် ရှားပါးလှသည့် သိပ္ပံဇာတ်လမ်းသုံးတွဲကို ပိုင်ဆိုင်လိုက်ရပြီ",
+   "summary_my": "ခံစားချက်ပိုင်းဆိုင်ရာ အလွန်ကောင်းမွန်သော်လည်း ဇာတ်လမ်း၏ ထင်ရှားသော လွဲမှားချက်များနှင့် Paul Atreides ၏ ဇာတ်ကြောင်းကိုမူ အလွန်အမင်း စဉ်းစားမနေသင့်ပါ။",
+   "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+   "published": "2026-12-19T21:46:30Z"
+  },
+  {
+   "id": "a-42e200c5949a45",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+   "title_my": "အင်္ဂလန်နည်းပြဟောင်း Steve McClaren သည် League Two အောက်ဆုံးအသင်းကို ယာယီကိုင်တွယ်မည်",
+   "summary_my": "Rotherham အသင်းသည် Alex Bruce ကို ရထိုက်မှ ထုတ်ပယ်ပြီးနောက် နည်းပြဟောင်း Steve McClaren ကို ယာယီနည်းပြအဖြစ် ခန့်အပ်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
+   "published": "2026-12-19T21:28:20Z"
+  },
   {
    "id": "a-bf7e826993dd83",
    "source": "TechCrunch",
@@ -2970,36 +3000,6 @@
    "summary_my": "Los Angeles တွင် ထင်းရှူးသားဖြင့် လက်မှုပညာဖြင့် ပြုလုပ်ထားပြီး အစိမ်းရောင် ကတ္တီပါသားဖြင့် စီခြယ်ထားသော Bee Keeper Collector's Box ထဲတွင် Vinyl တေးသံသွင်းများ ပါဝင်လာပြီး အချို့မှာ လက်မှတ်ရေးထိုးထားကာ ယခင်က ထုတ်လုပ်ဖူးခြင်းမရှိသော တေးသံသွင်းများ ဖြစ်သည်။",
    "url": "https://www.rollingstone.com/music/music-news/beyonce-empty-wood-boxes-contain-exclusive-vinyl-1235679475/",
    "published": "2026-12-18T20:12:34Z"
-  },
-  {
-   "id": "a-53eb25bd735d19",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "How tricky will it be to scrap the House of Lords?",
-   "title_my": "House of Lords ကို ဖျက်သိမ်းရန် မည်မျှခက်ခဲမည်နည်း",
-   "summary_my": "ဗြိတိန်ဝန်ကြီးချုပ် အန်ဒီ ဘန်းဟမ်၏ အံ့သြဖွယ်ကြေညာချက်ကြောင့် နိုင်ငံရေးကိစ္စများနှင့် ပတ်သက်၍ ဘုရင်စနစ်ဘက်မှ ရှားရှားပါးပါး တုံ့ပြန်မှုများ ထွက်ပေါ်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
-   "published": "2026-12-18T20:08:53Z"
-  },
-  {
-   "id": "a-d7f7008ab8ea64",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-   "title_my": "အိုင်ဇန်ကော့ - အစ္စရေးစစ်တပ်များသည် ဂါဇာတွင် ဆက်လက်ရှိနေမည်ဖြစ်ပြီး ဟားမတ်စ်ကို 'ဖြိုခွဲမည်' ဟု ကတိပြု",
-   "summary_my": "အစ္စရေးဝန်ကြီးချုပ် ဂါဒီ အိုင်ဇန်ကော့က အစ္စရေးစစ်တပ်များသည် ဂါဇာတွင် ဆက်လက်ရှိနေမည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-   "published": "2026-12-18T20:06:49Z"
-  },
-  {
-   "id": "a-8a0dc16ff61cb7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-   "title_my": "ငြိမ်းချမ်းရေးထိန်းသိမ်းမှုတပ်ဖွဲ့များ အဆင့်လိုက် ရုပ်သိမ်းရေး ကုလသမဂ္ဂ ဆုံးဖြတ်ချက်ကို လေဘနွန် သတိကြီးစွာဖြင့် ကြိုဆို",
-   "summary_my": "ဤသဘောတူညီချက်သည် လုံခြုံရေးကွက်လပ် ဖြစ်ပေါ်ခြင်းကို ရှောင်ရှားရန် အထောက်အကူဖြစ်စေမည်ဟု ဝန်ကြီးချုပ်က ပြောကြားခဲ့သော်လည်း အစ္စရေးဘက်မှ အပစ်အခတ်ရပ်စဲရေး သဘောတူညီချက် အမြဲတမ်းမရှိခြင်းအတွက် ဝမ်းနည်းကြောင်း ဖော်ပြခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-   "published": "2026-12-18T20:06:01Z"
   }
  ]
 }
