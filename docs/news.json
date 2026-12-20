@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-20T15:02:04Z",
+ "updated": "2026-12-20T15:43:58Z",
  "articles": [
+  {
+   "id": "a-c984b0014f2575",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Arsenal v Manchester United: Premier League – live",
+   "title_my": "အာဆင်နယ်နှင့် မန်ချက်စတာ ယူနိုက်တက် ပရီးမီးယားလိဂ်ပွဲစဉ် - တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "ဂရင်းနစ်စံတော်ချိန် ညနေ 4:30 နာရီတွင် စတင်မည့် ပရီးမီးယားလိဂ်ပွဲစဉ်အတွက် တိုက်ရိုက် အပ်ဒိတ်များကို တင်ဆက်ပေးနေပါသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
+   "published": "2026-12-20T15:36:43Z"
+  },
+  {
+   "id": "a-7e458e6d85a48e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+   "title_my": "ထမ့်၏ အီရန်အရေး အကျပ်အတည်း- 'စစ်လည်းမဖြစ် ငြိမ်းချမ်းရေးလည်းမရှိ' ဆိုသည့် မဟာဗျူဟာ အလုပ်ဖြစ်နေပါသလား",
+   "summary_my": "သုတေသီ ဗယ်လီ နာဆာက ထမ့်သည် အမေရိကန်ပြည်ထောင်စုအတွင်း နိုင်ငံရေးအရ အကုန်အကျများနိုင်သဖြင့် အီရန်နှင့် သဘောတူညီချက် လက်မှတ်မထိုးနိုင်ကြောင်း သုံးသပ်ထားသည်။",
+   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+   "published": "2026-12-20T15:16:10Z"
+  },
+  {
+   "id": "a-e6b6c8abcbf471",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Has Tribe created selection decision? SA-England player ratings",
+   "title_my": "ထရိုက်က ရွေးချယ်မှုဆိုင်ရာ ခေါင်းကိုက်စရာ ဖန်တီးခဲ့သလား၊ တောင်အာဖရိကနှင့် အင်္ဂလိပ် ကစားသမားများ၏ သုံးသပ်ချက်",
+   "summary_my": "အာဆာ ထရိုက်သည် တောင်အာဖရိကနှင့် ပထမဆုံး တက်စ်ပွဲစဉ်နံနက်ပိုင်းတွင်မှ အင်္ဂလန်အသင်းသို့ ရောက်ရှိလာခဲ့သော်လည်း ခြေစွမ်းပြကစားနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo",
+   "published": "2026-12-20T15:04:09Z"
+  },
+  {
+   "id": "a-617052bdab416d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+   "title_my": "ထိုင်းနိုင်ငံ လူသူမနေထိုင်သော ကျွန်းတစ်ကျွန်းတွင် ငွေညှစ်ရန် ဖမ်းဆီးခံထားရသည့် ရိုဟင်ဂျာများ",
+   "summary_my": "ဘင်္ဂလားဒေ့ရှ်၊ မြန်မာနှင့် ရိုဟင်ဂျာ လူမျိုးစုဝင် လူ ၁၀၀ ကျော်ကို ထိုင်းနိုင်ငံရှိ လူသူမနေထိုင်သော ကျွန်းတစ်ကျွန်းတွင် တွေ့ရှိခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+   "published": "2026-12-20T15:03:17Z"
+  },
+  {
+   "id": "a-dc943bb425ef32",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Explosion near Tehran kills two in suspected assassination",
+   "title_my": "တီဟန်းအနီး ပေါက်ကွဲမှုကြောင့် လူနှစ်ဦး သေဆုံးပြီး လုပ်ကြံသတ်ဖြတ်ခံရသည်ဟု ယူဆရ",
+   "summary_my": "အီရန် တရားစီရင်ရေးမဟာမင်းကြီးရုံးက အဆင့်မြင့် ကျွမ်းကျင်သူနှင့် ယာဉ်မောင်း သေဆုံးခဲ့ရသည့် ပေါက်ကွဲမှုနှင့်ပတ်သက်၍ စုံစမ်းစစ်ဆေးရန် အမိန့်ပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+   "published": "2026-12-20T14:58:40Z"
+  },
   {
    "id": "a-8d1bfbcb26b886",
    "source": "Al Jazeera",
@@ -10,6 +60,16 @@
    "summary_my": "အမြတ်ထုတ်ခံရသော အမျိုးသမီးများနှင့် လိမ်လည်လှည့်စားခံရသော မိဘများ။ ဂျော်ဂျียနိုင်ငံ၏ ငှားရမ်းကိုယ်ဝန်ဆောင်မှုလုပ်ငန်းများအတွင်းမှ ရှုပ်ထွေးမှုများကို ကျွန်ုပ်တို့ စုံစမ်းစစ်ဆေးထားပါသည်။",
    "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
    "published": "2026-12-20T14:51:39Z"
+  },
+  {
+   "id": "a-bc7e7c350878ac",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Root leads England to statement win in South Africa",
+   "title_my": "တောင်အာဖရိကကို အနိုင်ယူရာတွင် အင်္ဂလန်အသင်းကို ဦးဆောင်ပေးခဲ့သည့် ରୁଟ୍",
+   "summary_my": "အင်္ဂလန်အသင်းသည် ဂျိုဟန်နက်စဘတ်မြို့၏ ရာသီဥတုဆိုးရွားမှုကို ကျော်ဖြတ်ကာ တောင်အာဖရိကနှင့် ပထမဆုံး တက်စ်ပွဲစဉ်တွင် အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o",
+   "published": "2026-12-20T14:42:37Z"
   },
   {
    "id": "a-e50ed8007ad345",
@@ -30,6 +90,16 @@
    "summary_my": "လက်ဘနွန်အစိုးရနှင့် ဆယ်စုနှစ် 2 ခုနီးပါးအတွင်း အဆိုးရွားဆုံး ပဋိပက္ခဖြစ်ပွားနေချိန်တွင် လက်နက်ကိုင်အုပ်စု၏ ထောက်ခံသူများက ယခုကဲ့သို့ ဆန္ဒပြခဲ့ကြခြင်းဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
    "published": "2026-12-20T14:38:23Z"
+  },
+  {
+   "id": "a-66422e3d2dc8b9",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'Disappointing and embarrassing' - what now for Bristol City?",
+   "title_my": "စိတ်ပျက်စရာနှင့် ရှက်စရာကောင်းသည်၊ ဘယ်စတိုးစီးတီးအသင်းအတွက် နောင်ဘာဆက်ဖြစ်မည်နည်း",
+   "summary_my": "ကာဒิฟစီးတီးအသင်းကို ရှုံးနိမ့်ခဲ့မှုကြောင့် မန်နေဂျာမရှိတော့သည့် ဘယ်စတိုးစီးတီးအသင်းသည် ၂၀၁၇ ခုနှစ် မတ်လနောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် ချန်ပီယံရှစ် အောက်ဆုံးသုံးသင်းစာရင်းသို့ ရောက်ရှိသွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o",
+   "published": "2026-12-20T14:34:02Z"
   },
   {
    "id": "a-875887ba451bce",
@@ -2930,76 +3000,6 @@
    "summary_my": "အီရက်နိုင်ငံအလယ်ပိုင်း ဂျာ့ဖ်အယ်လ်ဆာခါ (Jurf al-Sakhar) မြို့မှ အီရန်ကျောထောက်နောက်ခံပြု ခါတိုက်ဘက်ဇိုလာ တပ်ဖွဲ့ဝင်များ ဆုတ်ခွာသွားကြပြီဖြစ်သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
    "published": "2026-12-19T12:10:09Z"
-  },
-  {
-   "id": "a-e8b2f50e0097c8",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "Rawness, extremes and pop stars going for broke: 2026’s best music existed far from the sluggish, broken charts | Alexis Petridis",
-   "title_my": "သဘာဝကျမှု၊ အစွန်းရောက်မှုနှင့် အပြည့်အဝကြိုးပမ်းနေကြသော ပော့ပ်အဆိုတော်များ - အလက်ဆစ် ပီထရီဒစ် (Alexis Petridis)",
-   "summary_my": "ပေါ့ပ်တေးသီချင်းလောကတွင် လုံခြုံစိတ်ချရသော နည်းလမ်းကိုသာ ရွေးချယ်နေကြချိန်၌ ရဲရင့်သောကြယ်ပွင့်သစ်များနှင့် အဖွဲ့များသည် ဤခေတ်ကြီးနှင့် ကိုက်ညီသည့် တေးသီချင်းများကို ဖန်တီးထုတ်လွှင့်ခဲ့ကြသည်။ 2026 ခုနှစ်သည် တေးဂီတလောကအတွက် ထူးဆန်းစွာဖြင့် တုံ့ဆိုင်းနေသည့်နှစ်တစ်နှစ်ကဲ့သို့ ထင်မှတ်ရပေသည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/19/most-thrilling-music-2026",
-   "published": "2026-12-19T12:00:36Z"
-  },
-  {
-   "id": "a-094de4f376215f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-   "title_my": "ပွဲကစားခွင့် နည်းပါးမှုအပေါ် စိုးရိမ်နေချိန်တွင် Real Madrid အသင်းမှ Endrick ထွက်ခွာခြင်းကို မိုရင်ဟို ပယ်ချ",
-   "summary_my": "ဒီသီတင်းပတ်အစောပိုင်းက ဘရာဇิลလက်ရွေးစင် Endrick က ပွဲကစားခွင့် နည်းပါးတာကြောင့် Real အသင်းကနေ ထွက်ခွာချင်တယ်လို့ ပြောကြားခဲ့ပါတယ်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-   "published": "2026-12-19T11:55:53Z"
-  },
-  {
-   "id": "a-2248ab7d75e184",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Brentford v Newcastle United: Premier League – live",
-   "title_my": "Brentford နှင့် Newcastle United ပရီးမီးယားလိဂ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "🇬🇲 12.30pm GMT ပွဲစတင်မှုမှ နောက်ဆုံးသတင်းများနှင့် တိုက်ရိုက်ရလဒ်များကို တင်ဆက်ပေးနေပါသည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
-   "published": "2026-12-19T11:45:22Z"
-  },
-  {
-   "id": "a-f473f47c3a8432",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Door 'even more closed' on Endrick exit - Mourinho",
-   "title_my": "Endrick ထွက်ခွာခွင့်မှာ ပို၍ပင် တံခါးပိတ်သွားပြီဟု မိုရင်ဟို ဆို",
-   "summary_my": "တိုက်စစ်မှူး Endrick က အသင်းကနေ ထွက်ခွာလိုကြောင်း လူသိရှင်ကြား တောင်းဆိုခဲ့ပြီးနောက် အသင်းကနေ ထွက်ခွာနိုင်ခြေမှာ ပို၍ပင် ဆိုးရွားသွားပြီဖြစ်ကြောင်း Real Madrid မန်နေဂျာ ဇိုသေး မိုရင်ဟိုက ပြောကြားခဲ့ပါတယ်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no",
-   "published": "2026-12-19T11:42:40Z"
-  },
-  {
-   "id": "a-b23fbf699627e3",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Three dead in house fire in Londonderry",
-   "title_my": "Londonderry မြို့ရှိ နေအိမ်တစ်လုံး မီးလောင်ကျွမ်းမှုကြောင့် လူ ၃ ဦး သေဆုံး",
-   "summary_my": "အရွယ်ရောက်ပြီးသူ ၃ ဦးမှာ ဖြစ်ပွားရာနေရာတွင်ပင် သေဆုံးခဲ့ပြီး အခြား ၂ ဦးကိုမူ မီးခိုးငွေ့ရှူရှိုက်မိခြင်းအတွက် ဆေးရုံသို့ ပို့ဆောင်ကုသလျက်ရှိကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo",
-   "published": "2026-12-19T11:35:15Z"
-  },
-  {
-   "id": "a-57c8f2d7a1e935",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why is the world fighting over AI chips?",
-   "title_my": "ကမ္ဘာကြီးသည် AI ချစ်ပ်များအတွက် အဘယ်ကြောင့် အပြိုင်အဆိုင် ဖြစ်နေကြသနည်း",
-   "summary_my": "အစိုးရများသည် အဆင့်မြင့် ကွန်ပျူတာချစ်ပ်များ နယ်စပ်ဖြတ်ကျော်တင်ပို့မှုကို တားဆီးနေကြသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-   "published": "2026-12-19T11:30:48Z"
-  },
-  {
-   "id": "a-2cdf798bbae50a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
-   "title_my": "ဝေါ့ဖ်ဖလားပြိုင်ပွဲသို့ နန်ဒီ၏ စီးပွားရေးလုပ်ငန်းသုံး ပျံသန်းခမှာ ပေါင် 25000 ကုန်ကျကြောင်း BBC သိရှိရ",
-   "summary_my": "အဆိုပါ သတင်းအချက်အလက် လွတ်လပ်ခွင့် ထုတ်ဖော်ပြသမှုသည် စကော့တလန် ပထမဝန်ကြီး John Swinney ၏ အလားတူ လေကြောင်းခရီးစဉ်များနှင့် ပတ်သက်၍ အငြင်းပွားမှု ဖြစ်ပွားပြီးနောက် ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o",
-   "published": "2026-12-19T11:30:36Z"
   }
  ]
 }
