@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-20T11:31:39Z",
+ "updated": "2026-12-20T12:02:06Z",
  "articles": [
+  {
+   "id": "a-c42d35410246ba",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "title_my": "သင်္ချာဘာသာရပ်၏ ကျော်ကြားသော Millennium Prize ပြဿနာတစ်ရပ်ကို ဖြေရှင်းနိုင်ခဲ့ပြီဟု OpenAI ဆို",
+   "summary_my": "ကမ္ဘာ့ထိပ်တန်း သင်္ချာပညာရှင်အချို့ ဆယ်စုနှစ်များစွာ မဖြေရှင်းနိုင်ခဲ့သည့် သင်္ချာပြဿနာကြီး တစ်ရပ်ကို ဖြေရှင်းနိုင်ခဲ့ပြီဟု OpenAI က ပြောကြားခဲ့သည်။ ၎င်းသည် AI နည်းပညာ၏ အောင်မြင်မှုများကို ပိုမိုတိုးပွားစေမည် ဖြစ်သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "published": "2026-12-20T11:59:15Z"
+  },
+  {
+   "id": "a-20bfdcbaa4f173",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Cacace overcomes spirited Ball to retain world title",
+   "title_my": "ကမ္ဘာ့ချန်ပီယံဆုကို ထိန်းသိမ်းနိုင်ရန်အတွက် ဘောလ်ကို အနိုင်ယူခဲ့သည့် ကာကာချီ",
+   "summary_my": "အန်သိုနီ ကာကာချီသည် ဘယ်ဖတ်စ်မြို့ရှိ O2 တွင် နစ်ခ် ဘောလ်ကို အနိုင်ယူပြီး WBA စူပါဖယ်သာဝိတ် တန်းချန်ပီယံဆုကို ဆက်လက်ထိန်းသိမ်းနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/videos/cry44yg2jdkwo",
+   "published": "2026-12-20T11:45:19Z"
+  },
+  {
+   "id": "a-fb7cfb84625d1c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+   "title_my": "လက်ဘနွန်တွင် အာဏာလုပွဲများ ပြင်းထန်လာစဉ် အစိုးရရုံးချုပ်အနီး ဟဇ်ဘိုလာတို့ စုဝေး",
+   "summary_my": "ဟဇ်ဘိုလာ အထွေထွေအတွင်းရေးမှူး နာအီမ် ကာဆင်၏ ရုပ်မြင်သံကြားမှ မိန့်ခွန်းမပြောကြားမီ ထောက်ခံသူများသည် ရီယာ့ဒ်အယ်လ်ဆိုလ် ရင်ပြင်တွင် စုဝေးခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+   "published": "2026-12-20T11:22:57Z"
+  },
+  {
+   "id": "a-28883da1655277",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+   "title_my": "အားနည်းသွားသော်လည်း ပြီးဆုံးမသွားသေးဘူးလား။ ဟဇ်ဘိုလာ၏ အနာဂတ်နှင့်ပတ်သက်ပြီး လက်ဘနွန် ရင်ဆိုင်နေရ",
+   "summary_my": "ဟဇ်ဘိုလာသည် နိုင်ငံတော်၏ လစ်ဟာနေမှုကို ဖြည့်ဆည်းပေးခဲ့သည်ဟု ထောက်ခံသူများက ဆိုကြသော်လည်း ၎င်းအဖွဲ့သည် နိုင်ငံတော်၏ ကြိုးပမ်းမှုများကို ထိခိုက်စေခဲ့သည်ဟု ဝေဖန်သူများက ထောက်ပြကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+   "published": "2026-12-20T11:22:43Z"
+  },
   {
    "id": "a-74ca30381738fa",
    "source": "The Guardian",
@@ -2960,46 +3000,6 @@
    "summary_my": "ဆိုမာလီ ဒုက္ခသည်များသည် အမေရိကန်နိုင်ငံအတွက် \"အမြဲတမ်း တိုက်ခိုက်မည့် အကြမ်းဖက်ခြိမ်းခြောက်မှု\" တစ်ရပ်ဖြစ်ကြောင်း နိုင်ငံခြားရေးဝန်ကြီးဌာနက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
    "published": "2026-12-19T07:27:23Z"
-  },
-  {
-   "id": "a-58a9150dac01e0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Diaz scores to put Bayern back on the winning trail against Bremen",
-   "title_my": "ဘရီမင်ကို အနိုင်ရပြီး ဘိုင်ယန်ကို အနိုင်လမ်းကြောင်းပေါ် ပြန်တင်ပေးခဲ့သည့် ဒီယက်ဇ်၏ ဂိုး",
-   "summary_my": "ဗင်ဆင့် ကွန်ပနီ၏ ဘိုင်ယန်မြူးနစ်အသင်းသည် တစ်ပွဲကစားရန် ကျန်ရှိနေသေးသော ဦးဆောင်သူ ဗော့ဒ်မွန်အသင်းနောက် တစ်မှတ်အကွာတွင် ရှိနေသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
-   "published": "2026-12-19T07:24:33Z"
-  },
-  {
-   "id": "a-d2594e00d6d969",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Is it still affordable to study in Bristol?",
-   "title_my": "ဘယ်လ်စတိုးမြို့တွင် ကျောင်းတက်ရန် ငွေကြေးတတ်နိုင်ဆဲဖြစ်ပါသလား။",
-   "summary_my": "ယူကေတွင် အငှားဈေးအကြီးဆုံးနေရာများထဲမှ တစ်ခု၌ ကျောင်းသားများသည် ဘဝကို မည်သို့ ရုန်းကန်ရှင်သန်နေကြကြောင်း ရှင်းပြကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo",
-   "published": "2026-12-19T07:20:07Z"
-  },
-  {
-   "id": "a-3294a796f86872",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UN extends peacekeeping mission in DR Congo for a year",
-   "title_my": "ဒီအယ်လ်အို (DR Congo) နိုင်ငံရှိ ကုလသမဂ္ဂ ငြိမ်းချမ်းရေး ထိန်းသိမ်းမှု လုပ်ငန်းစဉ်ကို တစ်နှစ် သက်တမ်းတိုး",
-   "summary_my": "ပြင်သစ် ဦးဆောင်သော ကုလသမဂ္ဂ ဆုံးဖြတ်ချက်က DRC အရှပိုင်းရှိ လက်နက်ကိုင် အုပ်စုများ အကြမ်းဖက်မှုကို ရပ်တန့်ရန် တိုက်တွန်းခဲ့ပြီး ရဝမ်ဒါ တပ်ဖွဲ့များ ဆုတ်ခွာရန် တောင်းဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
-   "published": "2026-12-19T07:17:08Z"
-  },
-  {
-   "id": "a-e8073d4aa5780d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
-   "title_my": "နိုင်ဂျာနိုင်ငံမှ နှင်ထုတ်ခံရသည့် အာရပ်ခြေသတ္တဝါ ထောင်ပေါင်းများစွာ နိုင်ဂျီးရီးယားနိုင်ငံတွင် ခိုလှုံရန် ရှာဖွေနေ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
-   "published": "2026-12-19T07:16:03Z"
   }
  ]
 }
