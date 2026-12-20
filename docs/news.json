@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-20T16:13:02Z",
+ "updated": "2026-12-20T16:32:08Z",
  "articles": [
+  {
+   "id": "a-2698a877c5079b",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
+   "title_my": "ခရစ္စတယ်ပဲလေ့စ်အသင်း အသာစီးရနေခဲ့သော်လည်း ဆန်းဒါးလန်းအသင်း နောက်ဆုံးမိနစ်တွင် သရေကျအောင် စွမ်းဆောင်နိုင်ခဲ့",
+   "summary_my": "ဆန်းဒါးလန်းအသင်း၏ နောက်တန်းလူ ကီဗင်ဒန်ဆိုသည် ၎င်း၏စွမ်းဆောင်ရည်ကောင်းများကြောင့် ပရိသတ်များ၏ ချီးကျူးမှုကို ရရှိခဲ့သည်။ ၎င်းသည် ဂျွန်ဖိလစ်ပီ မာတီတာကို ကာကွယ်နိုင်ခဲ့ပြီး အသင်းအတွက် အရေးပါသော ရလဒ်ကို ဖော်ဆောင်ပေးခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report",
+   "published": "2026-12-20T16:18:12Z"
+  },
+  {
+   "id": "a-35e154b11af9c6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+   "title_my": "အိုင်ဆန်ကော့က နေတန်ယာဟု၏ မူဝါဒများကို ဆက်လက်ကျင့်သုံးနေချိန်တွင် ဂါဇာ၌ အစ္စရေး၏ တိုက်ခိုက်မှုကြောင့် ၄ ဦး သေဆုံး",
+   "summary_my": "အစ္စရေးတင့်ကားများသည် ဒီယာအယ်ဘလာမြို့အတွင်းသို့ ထိုးဖောက်ဝင်ရောက်ခဲ့ပြီး ပါလက်စတိုင်းများကို ပစ်မှတ်ထား တိုက်ခိုက်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+   "published": "2026-12-20T16:17:54Z"
+  },
+  {
+   "id": "a-718040c772d73b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Allen fires 4 TD passes, Bills edge Bears, win AFC East",
+   "title_my": "အလန်ကတို့ချ် ၄ ကြိမ် ဖန်တီးပေးခဲ့ပြီး ဘီလ်စ်အသင်း ဘာယာကို အနိုင်ယူကာ AFC East ဆုကို ရရှိ",
+   "summary_my": "ဘီလ်စ်အသင်းအတွက် ကစားပေးခဲ့သော ဝေယာအီးဒီဂျေမိုးက တို့ချ် ၂ ကြိမ် ရယူပေးခဲ့ပြီး အသင်းသည် အစပိုင်းတွင် နှေးကွေးခဲ့သော်လည်း ဆက်တိုက်အမှတ်များ ရယူနိုင်ခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams",
+   "published": "2026-12-20T16:17:51Z"
+  },
+  {
+   "id": "a-8d6c724cdae114",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Scratch golfer Drayton reaches third round on debut",
+   "title_my": "ဂေါ့ဖ်ကစားသမားဟောင်း ဒရေးတန် ပွဲဦးထွက်တွင် တတိယအဆင့်သို့ တက်လှမ်းနိုင်ခဲ့",
+   "summary_my": "ဂျက်ဒရေးတန်သည် ဂေါ့ဖ်အစား မြားပစ်ကစားနည်းကို ရွေးချယ်ခဲ့ခြင်းက မှန်ကန်ကြောင်း ပြသခဲ့ပြီး PDC ကမ္ဘာ့ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ တတိယအဆင့်သို့ တက်လှမ်းနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo",
+   "published": "2026-12-20T16:17:31Z"
+  },
+  {
+   "id": "a-eef3957939c029",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Premier League live updates: Can Arsenal keep Man United bottom of the table?",
+   "title_my": "ပရီးမီးယားလိဂ် တိုက်ရိုက်သတင်းများ - အာဆင်နယ်အသင်းသည် မန်ယူနိုက်တက်ကို အောက်ဆုံးတွင် ဆက်လက်ထားရှိနိုင်မည်လော",
+   "summary_my": "မော်ရီစီယို ပိုချက်တီနို၏ မန်ယူနိုက်တက်အသင်းသည် အာဆင်နယ်နှင့်ပွဲတွင် ရှုံးပွဲမရှိစေရန် ကြိုးပမ်းရမည်ဖြစ်ပြီး မဟုတ်ပါက ခရစ္စမတ်ကာလကို ပရီးမီးယားလိဂ်ဇယားအောက်ဆုံးတွင် ကုန်ဆုံးရလိမ့်မည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united",
+   "published": "2026-12-20T16:15:59Z"
+  },
+  {
+   "id": "a-201739da9c2548",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "How Chloe Chicoine found the secret to her success at Louisville",
+   "title_my": "ကလိုဝီ ချီကိုင်း လူးဗီးလ်တွင် အောင်မြင်မှုရရှိသည့် လျှို့ဝှက်ချက်ကို မည်သို့တွေ့ရှိခဲ့သနည်း",
+   "summary_my": "ချီကိုင်းသည် သူမ၏နေရာအတွက် အရပ်ပုနေသော်လည်း ကွင်းအတွင်း၌ အလွန်ပြင်းထန်သော စွမ်းဆောင်ရည်ကို ပြသနိုင်ခဲ့သည်။",
+   "url": "https://www.espn.com/college-sports/story/_/id/50825186/2026-ncaa-womens-volleyball-louisville-chloe-chicoine",
+   "published": "2026-12-20T16:14:14Z"
+  },
+  {
+   "id": "a-26f3e78cdc4a97",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
+   "title_my": "နိုတင်ဟမ်ဖောရက်စ်အသင်း အီဗာတန်ကို အနိုင်ယူ",
+   "summary_my": "ဒေးဗစ်မိုယက်စ်အတွက် အီဗာတန်ကို ကိုင်တွယ်သည့် ပရီးမီးယားလိဂ်ပွဲစဉ် ၅၀၀ ပြည့်သည် စိတ်ပျက်စရာနှင့် ပြီးဆုံးခဲ့သည်။ ဖောရက်စ်အသင်းသည် အနိုင်ရလဒ်ကို ထိန်းသိမ်းနိုင်ခဲ့ပြီး အီဗာတန်မှာမူ ရလဒ်ဆိုးများနှင့် ဆက်လက်ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
+   "published": "2026-12-20T16:12:41Z"
+  },
   {
    "id": "a-727ee636288c65",
    "source": "TechCrunch",
@@ -10,6 +80,16 @@
    "summary_my": "Martin Casado သည် AI ကို အပြည့်အဝယုံကြည်အားကိုးနေကာ Westworld မှ လှုံ့ဆော်မှုယူထားသည့် ထာဝရကမ္ဘာတစ်ခုကို တည်ဆောက်နေပြီး ၎င်း၏အိမ်ကို Grokbot ထံ လွှဲပြောင်းပေးကာ Weird Science အမျိုးအစားအိမ်ကို တည်ဆောက်ခွင့်ပြုနေသည်။",
    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
    "published": "2026-12-20T16:10:00Z"
+  },
+  {
+   "id": "a-ec5eaab00a119e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Fourth baby dies from severe cold in Gaza",
+   "title_my": "ဂါဇာတွင် ပြင်းထန်သော အအေးမိရောဂါကြောင့် စတုတ္ထမြောက် ကလေးငယ် သေဆုံး",
+   "summary_my": "အစ္စရေးက ဂါဇာသို့ လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အကူအညီများ ပေးပို့မှုကို တားဆီးနေခြင်းကြောင့် ကလေးငယ်များနှင့် မိသားစုများ အန္တရာယ်နှင့် ရင်ဆိုင်နေရကြောင်း အစိုးရမဟုတ်သော အဖွဲ့အစည်းများက သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+   "published": "2026-12-20T16:02:09Z"
   },
   {
    "id": "a-e8e1e6a72f1f23",
@@ -410,6 +490,16 @@
    "summary_my": "တောင်ပိုင်း နီကိုပိုမြို့ရှိ မီးရထားလမ်းအပါအဝင် ဒေသ ၇ ခုရှိ ပစ်မှတ်များကို ရုရှားတို့က ညတွင်းချင်း တိုက်ခိုက်ခဲ့ကြောင်း ဇယ်လန်းစကီးက ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
    "published": "2026-12-20T13:05:44Z"
+  },
+  {
+   "id": "a-4c6bf37862010a",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Funeral home worker Sevada aiming to shock Littler",
+   "title_my": "နာရေးကူညီမှုလုပ်ငန်းဝန်ထမ်း ဆီဗာဒါသည် လစ်တလာကို အံ့အားသင့်စေရန် ပစ်မှတ်ထားနေ",
+   "summary_my": "အမေရိကန်နာရေးကူညီမှုလုပ်ငန်းဝန်ထမ်း အေဒမ် ဆီဗာဒါက တနင်္ဂနွေနေ့တွင် ကျင်းပမည့် PDC ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှစ် ဒုတိယအဆင့်ပွဲစဉ်၌ လုခ် လစ်တလာနှင့် ရင်ဆိုင်ယှဉ်ပြိုင်ရန် ပြင်ဆင်နေစဉ်အတွင်း မည်သူမဆို အနိုင်ယူခံရနိုင်သည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo",
+   "published": "2026-12-20T13:04:26Z"
   },
   {
    "id": "a-2c509c3c376a79",
@@ -2910,96 +3000,6 @@
    "summary_my": "ပွဲကြိုသုံးသပ်ချက်များ၊ အကဲဖြတ်ချက်များနှင့် တိုက်ရိုက် စာသားဖော်ပြချက်များ အပါအဝင် ပရီးမီးယားလိဂ် ပွဲစဉ်၏ နောက်ဆုံးရသတင်းများကို စောင့်ကြည့်လေ့လာပါ။",
    "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
    "published": "2026-12-19T14:30:00Z"
-  },
-  {
-   "id": "a-3d7fc5c5c4c01c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Mahjong revival: Why young Americans are trading phones for tiles",
-   "title_my": "မာဂျောင် ခေတ်စားလာမှု - အမေရိကန် လူငယ်များသည် အဘယ်ကြောင့် ဖုန်းများအစား မာဂျောင်တုံးများကို ရွေးချယ်လာကြသနည်း",
-   "summary_my": "အမေရိကန်တစ်ဝှမ်းရှိ လူငယ်ကစားသမားများသည် ဖုန်းကို မကြည့်ဘဲ စကားစမြည်ပြောဆိုရန် အခွင့်အရေးကောင်းဖြစ်သည်ဟု ဆိုကာ မာဂျောင်ဝိုင်းများတွင် ပြည့်နှက်နေကြသည်။",
-   "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
-   "published": "2026-12-19T14:28:08Z"
-  },
-  {
-   "id": "a-2f0fd408457d21",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-   "title_my": "ယူကရိန်းနိုင်ငံ Zaporizhzhia ဒေသတွင် ရုရှား၏ တိုက်ခိုက်မှုကြောင့် ကလေးငယ်တစ်ဦး သေဆုံး",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-   "published": "2026-12-19T14:07:34Z"
-  },
-  {
-   "id": "a-e6d959b1ae835d",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Of course AI can’t make GTA VI",
-   "title_my": "AI သည် GTA VI ကို သေချာပေါက် မဖန်တီးနိုင်ပါ",
-   "summary_my": "ယခုနှစ်၏ အကြီးမားဆုံးနှင့် သြဇာအရှိဆုံး ယဉ်ကျေးမှုဆိုင်ရာ ဖန်တီးမှုမှာ လူတို့ကိုယ်တိုင် ဖန်တီးခဲ့ခြင်းဖြစ်သောကြောင့် ထင်ရှားသည်။ US တွင် ဗီဒီယိုဂိမ်းများအနက် အကြီးမားဆုံး ထွက်ရှိလာခဲ့သည့် Grand Theft Auto VI သည် နည်းပညာပိုင်းဆိုင်ရာ ကြီးမားသည့် အောင်မြင်မှုတစ်ခုဖြစ်ပြီး ဂရုတစိုက် ဖန်တီးထားသည့် အသေးစိတ်အချက်အလက်များလည်း ပါဝင်သည်။",
-   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-   "published": "2026-12-19T14:00:00Z"
-  },
-  {
-   "id": "a-38918de659b28a",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-   "title_my": "LG သည် ယခုနှစ်အစောပိုင်းက TV ဘိုင့်ချ်မတ်များတွင် လိမ်လည်ရန် ကြိုးပမ်းခဲ့ပုံပေါ်သည်",
-   "summary_my": "ထုတ်ကုန်စမ်းသပ်သည့် Rtings ဝဘ်ဆိုက်၏ ယခုအပတ် ဗီဒီယိုတစ်ခုတွင် Samsung, Hisense, TCL နှင့် LG အပါအဝင် ကုမ္ပဏီအများအပြား၏ TV များ၏ ဖာမ်ဝဲတွင် သံသယဖြစ်ဖွယ် အချက်များကို တွေ့ရှိခဲ့သည်။ ၎င်းတွင် Rtings ၏ အမည်နှင့် ၎င်း၏ တိုင်းတာစမ်းသပ်မှုများနှင့် ဆက်စပ်သည့် အကိုးအကားများ ပါဝင်နေသည်။",
-   "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-   "published": "2026-12-19T14:00:00Z"
-  },
-  {
-   "id": "a-5b92a3e8db1734",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
-   "title_my": "Manchester City နှင့် Hull, Leeds နှင့် Fulham: Premier League, EFL နှင့် အခြားပွဲစဉ်များ - တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "စနေနေ့ညနေ ၃ နာရီပွဲစဉ်များမှ အပ်ဒိတ်သတင်းများနှင့် တိုက်ရိုက်ရမှတ်များကို တင်ဆက်ပေးနေပါသည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
-   "published": "2026-12-19T13:48:37Z"
-  },
-  {
-   "id": "a-0a3928f3a8dd20",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "West End star Kerry Ellis 'unnerved' after hotel staff entered room",
-   "title_my": "ဟိုတယ်ဝန်ထမ်းများ အခန်းတွင်းသို့ ဝင်ရောက်လာမှုကြောင့် West End ကြယ်ပွင့် Kerry Ellis စိုးရိမ်ထိတ်လန့်",
-   "summary_my": "မိမိအိပ်ပျော်နေစဉ်အတွင်း ဟိုတယ်ဝန်ထမ်းများက အခန်းတွင်းသို့ ဝင်ရောက်ရန် ကြိုးပမ်းခဲ့ကြောင်း Kerry Ellis က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmd616794yp6o",
-   "published": "2026-12-19T13:45:40Z"
-  },
-  {
-   "id": "a-8baa9d08fa41d0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-   "title_my": "ငြိမ်းချမ်းရေးတပ်ဖွဲ့ဝင်များ သေဆုံးမှုအတွက် တာဝန်ခံရန် နီပေါနှင့် ဆီးရီးယားတို့က အစ္စရေးကို တောင်းဆို",
-   "summary_my": "ယခုသัป္ပាហ်အတွင်း နီပေါနိုင်ငံသား ငြိမ်းချမ်းရေးတပ်ဖွဲ့ဝင် ၄ ဦး သေဆုံးခဲ့ရမှုနှင့် ပတ်သက်၍ အစ္စရေးကို နီပေါနှင့် ဆီးရီးယားတို့က တာဝန်ခံမှုရှိရန် တောင်းဆိုနေကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-   "published": "2026-12-19T13:41:45Z"
-  },
-  {
-   "id": "a-216b8a7700e7a0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-   "title_my": "ဂါဇာစစ်ရာဇဝတ်မှုများ ကျူးလွန်သည်ဟု စွပ်စွဲခံထားရသော ပါလက်စတိုင်း လက်နက်ကိုင်အဖွဲ့ ၅ ဖွဲ့ကို အစ္စရေးက ငွေကြေးထောက်ပံ့နေသလော",
-   "summary_my": "ဟားမတ်စ်ကို တိုက်ခိုက်နေသည့် အဆိုပါအဖွဲ့များကို အစ္စရေးက ငွေကြေး၊ ထောက်လှမ်းရေးအချက်အလက်များ၊ နည်းဗျူဟာဆိုင်ရာပစ္စည်းများနှင့် ဒရုန်းများ ထောက်ပံ့ပေးသည်ဟု စွပ်စွဲထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-   "published": "2026-12-19T13:33:31Z"
-  },
-  {
-   "id": "a-e85311ba99b3b0",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "World Darts Championship schedule and results",
-   "title_my": "ကမ္ဘာ့ဒတ်စ်ပြိုင်ပွဲ အချိန်ဇယားနှင့် ရလဒ်များ",
-   "summary_my": "Alexandra Palace တွင် ကျင်းပမည့် 2027 ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ အချိန်ဇယား၊ ပွဲစဉ်အစီအစဉ်နှင့် ရလဒ်များ။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o",
-   "published": "2026-12-19T13:31:53Z"
   }
  ]
 }
