@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-20T14:31:41Z",
+ "updated": "2026-12-20T15:02:04Z",
  "articles": [
+  {
+   "id": "a-8d1bfbcb26b886",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Nine Months of Lies",
+   "title_my": "လိမ်လည်မှု 9 လ",
+   "summary_my": "အမြတ်ထုတ်ခံရသော အမျိုးသမီးများနှင့် လိမ်လည်လှည့်စားခံရသော မိဘများ။ ဂျော်ဂျียနိုင်ငံ၏ ငှားရမ်းကိုယ်ဝန်ဆောင်မှုလုပ်ငန်းများအတွင်းမှ ရှုပ်ထွေးမှုများကို ကျွန်ုပ်တို့ စုံစမ်းစစ်ဆေးထားပါသည်။",
+   "url": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
+   "published": "2026-12-20T14:51:39Z"
+  },
+  {
+   "id": "a-e50ed8007ad345",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "title_my": "ပူတင်၏ ခရိုင်းမီးယားတံတားပေါ်သို့ လေကြောင်းတိုက်ခိုက်မှုအသစ်များကြောင့် ရထားလမ်းခရီးစဉ်များ ရပ်တန့်သွားကြောင်း ယူကရိန်းပြော",
+   "summary_my": "တံတားပေါ်တွင် ထိခိုက်ပျက်စီးမှု ရှိမရှိ တာဝန်ရှိသူများက စစ်ဆေးနေစဉ်အတွင်း ဝန်ဆောင်မှုများကို ရပ်ဆိုင်းထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+   "published": "2026-12-20T14:42:11Z"
+  },
+  {
+   "id": "a-062ede49f81585",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "title_my": "ဘေရွတ်မြို့လယ်တွင် ဟဇ်ဘိုလာကို ထောက်ခံသူ သောင်းနှင့်ချီ လူထုဆန္ဒပြပွဲပြုလုပ်",
+   "summary_my": "လက်ဘနွန်အစိုးရနှင့် ဆယ်စုနှစ် 2 ခုနီးပါးအတွင်း အဆိုးရွားဆုံး ပဋိပက္ခဖြစ်ပွားနေချိန်တွင် လက်နက်ကိုင်အုပ်စု၏ ထောက်ခံသူများက ယခုကဲ့သို့ ဆန္ဒပြခဲ့ကြခြင်းဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+   "published": "2026-12-20T14:38:23Z"
+  },
   {
    "id": "a-875887ba451bce",
    "source": "Al Jazeera",
@@ -2970,36 +3000,6 @@
    "summary_my": "အဆိုပါ သတင်းအချက်အလက် လွတ်လပ်ခွင့် ထုတ်ဖော်ပြသမှုသည် စကော့တလန် ပထမဝန်ကြီး John Swinney ၏ အလားတူ လေကြောင်းခရီးစဉ်များနှင့် ပတ်သက်၍ အငြင်းပွားမှု ဖြစ်ပွားပြီးနောက် ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o",
    "published": "2026-12-19T11:30:36Z"
-  },
-  {
-   "id": "a-820ba9ecc402f4",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Designs sought for new public art trail",
-   "title_my": "ပြည်သူ့အနုပညာလမ်းကြောင်းအသစ်အတွက် ဒီဇိုင်းများ ဖိတ်ခေါ်",
-   "summary_my": "ဂျာစီတိရစ္ဆာန်ဥယျာဉ်၏ ပြည်သူ့အနုပညာလမ်းကြောင်းအသစ်အတွက် ဒီဇိုင်းများကို တင်သွင်းရန် အနုပညာရှင်များကို ဖိတ်ခေါ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro",
-   "published": "2026-12-19T11:22:34Z"
-  },
-  {
-   "id": "a-95f4249cd08eb9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
-   "title_my": "လက်ဘနွန်တွင် UNIFIL ၏ ၄၈ နှစ်တာ: ကုလသမဂ္ဂ၏ အသေအပျောက်အများဆုံး မစ်ရှင်တစ်ခု၏ သမိုင်းကြောင်း",
-   "summary_my": "UNIFIL သည် ၄၈ နှစ်အကြာတွင် လက်ဘနွန်မှ ဆုတ်ခွာရန် စီစဉ်နေသည်။ အယ်လ်ဂျာဇီးယားက ၎င်း၏တပ်ဖွဲ့ဝင်များအပေါ် အသေအပျောက် အများဆုံး တိုက်ခိုက်မှုအချို့ကို ပြန်လည်ဖော်ပြထားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
-   "published": "2026-12-19T11:20:58Z"
-  },
-  {
-   "id": "a-0a04a12aec9573",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-   "title_my": "အီရတ်က Kataib Hezbollah လက်နက်များကို သိမ်းဆည်း: အဖွဲ့များကို လက်နက်စွန့်လွှတ်စေရန် တွန်းအားပေးမှု",
-   "summary_my": "ဝန်ကြီးချုပ် အလီ အယ်လ်ဇာအီဒီက အီရန်လိုလားသော အဖွဲ့နှင့် ချိတ်ဆက်နေသည့် PMF တပ်မဟာ သုံးခုကို ဖျက်သိမ်းလိုက်သည်။ အဘယ်ကြောင့် ယခုအချိန်တွင် လုပ်ဆောင်ရသနည်း။",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-   "published": "2026-12-19T11:17:13Z"
   }
  ]
 }
