@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-20T12:31:33Z",
+ "updated": "2026-12-20T13:01:45Z",
  "articles": [
+  {
+   "id": "a-80931c9abe2607",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
+   "title_my": "ဆန်းဒါးလန်း နှင့် ခရစ်စတယ်ပဲလေ့စ်၊ ဘရိုက်တန် နှင့် အစ်ချ်ဝစ်ချ်၊ နော်တင်ဟမ်ဖောရက်စ် နှင့် အဗာတန် - ပရီးမီးယားလိဂ် တိုက်ရိုက်ပွဲစဉ်",
+   "summary_my": "ဂရင်းနစ်စံတော်ချိန် နေ့လယ် ၂ နာရီတွင် စတင်မည့် ပရီးမီးယားလိဂ်ပွဲစဉ်များ၏ သတင်းများနှင့် တိုက်ရိုက်ရလဒ်များကို တင်ဆက်ပေးနေပါသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
+   "published": "2026-12-20T12:52:10Z"
+  },
+  {
+   "id": "a-176334225e81e7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+   "title_my": "အိုင်เซန်ကော့၏ ဂါဇာ မဟာဗျူဟာတွင် ထရမ့်၏ သံတမန်ရေးရာနှင့် စစ်ပွဲခြိမ်းခြောက်မှုအသစ်များ ရောနှောပါဝင်နေ",
+   "summary_my": "အမေရိကန်သမ္မတနှင့် မဆွေးနွေးမီတွင် အစ္စရေး၏ ဝန်ကြီးချုပ်သစ်က စစ်တပ်များသည် ဂါဇာတွင် ဆက်လက်တပ်စွဲထားမည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+   "published": "2026-12-20T12:46:41Z"
+  },
+  {
+   "id": "a-656ded0cc4746a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Drone attack in Sudan kills 13 civilians, rights group says",
+   "title_my": "ဆူဒန်နိုင်ငံတွင် ဒရုန်းဖြင့် တိုက်ခိုက်မှုကြောင့် အရပ်သား ၁၃ ဦး သေဆုံးကြောင်း လူ့အခွင့်အရေးအဖွဲ့ ပြောကြား",
+   "summary_my": "နီယာလာမြို့ရှိ ဒုက္ခသည်စခန်း ဘောလုံးကွင်းကို သေစေလောက်သည့် ဒရုန်းဖြင့် တိုက်ခိုက်ခဲ့မှုအတွက် အရေးပေါ်ရှေ့နေများအဖွဲ့က ဆူဒန်စစ်တပ်ကို အပြစ်တင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+   "published": "2026-12-20T12:33:11Z"
+  },
+  {
+   "id": "a-48f5e21fa54838",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Seven arrested after teenager injured in suspected shooting",
+   "title_my": "သံသယရှိဖွယ် သေနတ်ပစ်ခတ်မှုကြောင့် ဆယ်ကျော်သက်တစ်ဦး ဒဏ်ရာရရှိပြီးနောက် လူ ၇ ဦး ဖမ်းဆီးခံရ",
+   "summary_my": "ကန့် ရဲတပ်ဖွဲ့က သက်သေများကို ရှာဖွေနေပြီး သံသယဖြစ်ဖွယ် တစ်စုံတစ်ရာကို တွေ့ရှိခဲ့ပါက ရဲတပ်ဖွဲ့ထံ ဆက်သွယ်ကြရန် မေတ္တာရပ်ခံထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo",
+   "published": "2026-12-20T12:31:31Z"
+  },
+  {
+   "id": "a-cdb5d805f339c8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Algerian goalkeeper praised for helping collapsed opponent",
+   "title_my": "ပြိုလဲသွားသော ပြိုင်ဘက်ကို ကူညီပေးခဲ့သည့် အယ်လ်ဂျီးရီးယား ဂိုးသမား ချီးကျူးခံရ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
+   "published": "2026-12-20T12:31:29Z"
+  },
+  {
+   "id": "a-653a0353b84452",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
+   "title_my": "\"သူ ဝေလကို ချစ်တယ်\" - ယိုရသ်၏ ဝေလအမျိုးသားရေး ဂုဏ်ယူမှုကို လိုဂန် ပြန်ပြောင်းပြောပြ",
+   "summary_my": "တင်ဆက်သူ ဂက်ဘီ လိုဂန်က သူမ၏ ကွယ်လွန်သွားပြီဖြစ်သော ဖခင်၊ ဘောလုံးဂန္ထဝင် နိုင်ငံတကာကစားသမား ၎င်း၏နိုင်ငံအပေါ် ထားရှိသည့် ကြီးမားသော ဂုဏ်ယူမှုကို ပြန်လည်ပြောပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o",
+   "published": "2026-12-20T12:29:35Z"
+  },
   {
    "id": "a-7b6112781c2267",
    "source": "Al Jazeera",
@@ -2940,66 +3000,6 @@
    "summary_my": "Nine O'Clock Service 'ကိုးကွယ်မှု' တွင် ပါဝင်ခဲ့ကြသော အမျိုးသမီးများက ခရစ်ဘရိန်းကို ပိုမိုစောစီးစွာ တားဆီးခဲ့သင့်သည်ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/ckr5gg0g2zj1o",
    "published": "2026-12-19T08:24:04Z"
-  },
-  {
-   "id": "a-d143750361500b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-   "title_my": "ပျက်စီးနေသည့် အပျက်အစီးများကြားတွင် ဂါဇာကမ်းမြောင်၏ 'အနီရောင်ရွှေ' စတော်ဘယ်ရီသီးများ ပြန်လည်ဖြစ်ထွန်းလာ",
-   "summary_my": "Hashem Khudair ၏ ပုံမှန်စတော်ဘယ်ရီခြံငယ်လေးသည် စစ်ပွဲကြောင့် နှစ်ပေါင်းများစွာ ပျက်စီးခဲ့ရပြီးနောက် ဂါဇာ၏ စိုက်ပျိုးရေးစိတ်ဓာတ်ကို ပြန်လည်ရှင်သန်စေရန် ကြိုးပမ်းနေသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
-   "published": "2026-12-19T08:11:10Z"
-  },
-  {
-   "id": "a-936d3416292330",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Liverpoool take on Tottenham as football’s festive season kicks off – matchday live",
-   "title_my": "လိဗာပူးလ်နှင့် တိုတင်ဟမ်တို့ ရင်ဆိုင်ကစားမည့် ဘောလုံးပွဲစဉ်များ စတင်",
-   "summary_my": "စနေနေ့၏ အဓိကပွဲစဉ်များ မတိုင်မီ နောက်ဆုံးရသတင်းများနှင့် ယနေ့ပွဲစဉ်ဇယားများကို တင်ဆက်ပေးလိုက်ပါသည်။ ပရီးမီးယားလိဂ် ပွဲစဉ်များကို စောင့်မျှော်ကြည့်ရှုနိုင်ပါသည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
-   "published": "2026-12-19T08:10:02Z"
-  },
-  {
-   "id": "a-50d00eca116631",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Chinese premiere of Dune: Part Three cancelled",
-   "title_my": "တရုတ်နိုင်ငံတွင် Dune: Part Three ရုပ်ရှင်ပြသရန် စီစဉ်ထားမှု ဖျက်သိမ်း",
-   "summary_my": "တရုတ်နိုင်ငံရှိ မြို့အချို့မှ ရုပ်ရှင်ရုံများသည် ကြိုတင်လက်မှတ် ရောင်းချထားမှုများကိုလည်း ရုပ်သိမ်းခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
-   "published": "2026-12-19T08:04:25Z"
-  },
-  {
-   "id": "a-c4d643bd33eb77",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
-   "title_my": "ဇာဗာ ရှလာဂါ - ငါတို့ ခန္ဓာကိုယ်ကို နေ့စဉ် လေ့ကျင့်သလို စိတ်ကိုလည်း လေ့ကျင့်သင့်တယ်",
-   "summary_my": "နော်တင်ဟမ် ဖောရက်စ် အသင်း၏ ဩစတြီးယား ကွင်းလယ်လူသည် ကွင်းအတွင်းရော ကွင်းပြင်ပတွင်ပါ မိမိ၏ စွမ်းဆောင်ရည်ကို ပြသနေသည်။ သူသည် လေ့ကျင့်ရေးအသင်းသို့ စက်ဘီးဖြင့် တစ်ခါတရံ လာရောက်တတ်သူလည်း ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
-   "published": "2026-12-19T08:00:32Z"
-  },
-  {
-   "id": "a-a235086f948550",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
-   "title_my": "Old Firm ပွဲစဉ်များတွင် Hearts အသင်းက Ibrox ၌ အခွင့်အရေးကောင်းများ ရရှိနေ",
-   "summary_my": "လိဂ်ချန်ပီယံဆုနှင့် လက်တစ်ကမ်းအလိုတွင် လွဲချော်ခဲ့ရခြင်းသည် တစ်ကြိမ်တစ်ခါမျှသာ ဖြစ်ပျက်ခဲ့ခြင်းမဟုတ်ကြောင်း တွေ့ရှိရသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
-   "published": "2026-12-19T08:00:31Z"
-  },
-  {
-   "id": "a-e20f122fef7c22",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
-   "title_my": "အစ္စရေးသို့ ဒေါ်လာ ၆ ဘီလီယံဖိုး လက်နက်ရောင်းချမှုတွင် အိမ်ဖြူတော်က လွှတ်တော်ကို ကျော်လွန်လုပ်ဆောင်ခဲ့သည်ဟု စွပ်စွဲခံရ",
-   "summary_my": "အကြီးတန်း ဒီမိုကရက်တစ်ပါတီဝင်များက ထိုသတင်းထွက်ပေါ်နေသည့် သဘောတူညီချက်ကို အမြန်အတည်ပြုရန် အားလပ်ရက်ကာလအထိ စောင့်ဆိုင်းခဲ့သည်ဟု ထرمپအစိုးရအဖွဲ့ကို စွပ်စွဲလိုက်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
-   "published": "2026-12-19T07:49:57Z"
   }
  ]
 }
