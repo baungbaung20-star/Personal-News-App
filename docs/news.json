@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-20T09:31:31Z",
+ "updated": "2026-12-20T10:06:25Z",
  "articles": [
+  {
+   "id": "a-cfced295bf1ba1",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Bucks fined $15m for Trent Jr salary cap breach",
+   "title_my": "ဂယ်ရီ ထရင့် ဂျူနီယာ၏ လစာငွေ ကန့်သတ်ချက် စည်းမျဉ်း ချိုးဖောက်မှုအတွက် ဘက်စ်အသင်း ဒေါ်လာ ၁၅ သံ ဒဏ်ရိုက်ခံရ",
+   "summary_my": "မေလွော်ကီ ဘက်စ်အသင်းသည် ပြီးခဲ့သည့်နှစ်က ဂယ်ရီ ထရင့် ဂျူနီယာကို ခေါ်ယူစဉ် လစာငွေ ကန့်သတ်ချက် စည်းမျဉ်းများကို ချိုးဖောက်ခဲ့ခြင်းကြောင့် NBA က ဒေါ်လာ ၁၅ သန်း (ပေါင် ၁၁.၇ သန်း) ဒဏ်ရိုက်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do",
+   "published": "2026-12-20T09:50:34Z"
+  },
+  {
+   "id": "a-2c71f782c6e7e7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
+   "title_my": "ရှိတ်ဂျာရာတွင် ပါလက်စတိုင်းများ ဆက်လက်နေထိုင်ရန် ခက်ခဲပင်ပန်းစွာ ရုန်းကန်နေရမှုမှာ ပြီးဆုံးသွားခြင်း မရှိ",
+   "summary_my": "ဂျေရုဆလမ်အရှေ့ပိုင်း ရပ်ကွက်တွင် လူနေအိမ်များမှ နှင်ထုတ်ခြင်းကို ကမ္ဘာလုံးဆိုင်ရာ လှုပ်ရှားမှုတစ်ခုက ရပ်တန့်စေခဲ့သည်မှာ ၅ နှစ်အကြာတွင် အစိုးရနှင့် နယ်မြေအသစ် လာရောက်နေထိုင်သူများ ပြန်လည်ရောက်ရှိလာကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
+   "published": "2026-12-20T09:38:58Z"
+  },
+  {
+   "id": "a-702c436d8695de",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Iran bans sale of GTA 6 over violence and nudity",
+   "title_my": "အကြမ်းဖက်မှုနှင့် ကိုယ်လုံးတီးပြကွက်များကြောင့် GTA 6 ရောင်းချမှုကို အီရန်နိုင်ငံ ပိတ်ပင်",
+   "summary_my": "ကလေးငယ်များနှင့် မသင့်လျော်သည့် \"သရိုးသစဉ်မဟုတ်သော ဆက်ဆံရေးများ\" ပါဝင်နေကြောင်း နိုင်ငံ၏ ဂိမ်း ထိန်းကျောင်းရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+   "published": "2026-12-20T09:37:08Z"
+  },
+  {
+   "id": "a-b6ac6204695273",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "title_my": "ဂျေဒါမြို့ရှိ ဓာတ်ငွေ့စက်ရုံကို ဟူသီ ဒရုန်းဖြင့် တိုက်ခိုက်ခဲ့ကြောင်း ဆော်ဒီဦးဆောင်သော မဟာမိတ်အဖွဲ့ ပြောကြား",
+   "summary_my": "ဆော်ဒီ၏ ပင်လယ်နီဆိပ်ကမ်းများကို ပစ်မှတ်ထားမည်ဟု ဟူသီတို့ သတိပေးပြီး နာရီပိုင်းအကြာတွင် ခာဇင်း ဓာတ်ငွေ့ကုမ္ပဏီ တိုက်ခိုက်ခံခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+   "published": "2026-12-20T09:24:33Z"
+  },
   {
    "id": "a-37b08c52f956be",
    "source": "BBC News",
@@ -2960,46 +3000,6 @@
    "summary_my": "မက် အန့်ဇ်သည် ဝိတ်ဖောရက်စ်အသင်း၏ နည်းပြချုပ်အသစ် ဖြစ်လာရန် သတင်းရင်းမြစ်များက အတည်ပြုခဲ့သည်။",
    "url": "https://www.espn.com/college-football/story/_/id/50823484/wake-forest-hire-fresno-state-matt-entz-next-coach",
    "published": "2026-12-19T06:38:48Z"
-  },
-  {
-   "id": "a-04a23d5eb11d95",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Hours after eligibility restored, 'grateful' Clark has best game yet in LSU win",
-   "title_my": "အရည်အချင်းပြည့်မီခွင့် ပြန်လည်ရရှိပြီး နာရီပိုင်းအကြာတွင် LSU အနိုင်ပွဲ၌ စကိုင်းကလက် အကောင်းဆုံးခြေစွမ်းပြ",
-   "summary_my": "LSU အသင်း ဂတ်ဖ်ကစားသမား စကိုင်းကလက်သည် အယူခံတရားရုံးက အရည်အချင်းမပြည့်မီကြောင်း ဆုံးဖြတ်ပြီး ရက်ပိုင်းအကြာ လူဝီစီယానား တရားသူကြီးတစ်ဦး၏ ယာယီအမိန့်ဖြင့် High Point အသင်းနှင့်ပွဲတွင် သောကြာနေ့ညက ပါဝင်ကစားခွင့် ရရှိခဲ့သည်။",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50822066/lsu-tigers-basketball-skyy-clark-cleared-play-judge-grants-temporary-injunction",
-   "published": "2026-12-19T06:38:48Z"
-  },
-  {
-   "id": "a-7faaf304fb081d",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Vancouver wins 1st MLS Cup title as New England loses 6th straight final",
-   "title_my": "နယူးအင်္ဂလန်အသင်း ဆဋ္ဌမအကြိမ်မြောက် ဗိုလ်လုပွဲ ရှုံးနိမ့်ချိန်တွင် ဗန်ကူးဗားအသင်း ပထမဆုံး MLS ဖလား ဆွတ်ခူး",
-   "summary_my": "ဗန်ကူးဗား ဝှိုက်ကက်ပ်စ်အသင်းသည် သောကြာနေ့ည ဗိုလ်လုပွဲတွင် နယူးအင်္ဂလန် ရက်ဗိုလူရှင်းအသင်းကို ၁-၀ ဂိုးဖြင့် အနိုင်ရရှိပြီးနောက် ၎င်းတို့၏ ပထမဆုံး MLS ဖလားကို ရရှိခဲ့သည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution",
-   "published": "2026-12-19T06:38:48Z"
-  },
-  {
-   "id": "a-8e77a7995db3ab",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hull City under investigation by regulator over stadium security disclosure",
-   "title_my": "ကွင်းလုံခြုံရေးဆိုင်ရာ ဖော်ပြချက်များနှင့်ပတ်သက်၍ Hull City အသင်း စည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့၏ စစ်ဆေးမှုကို ခံနေရ",
-   "summary_my": "ပရိသတ် 25,000 ဆံ့ MKM స్టేડિયမ်တွင် ကစားသော Hull အသင်းသည် ပြီးခဲ့သည့် ဘောလုံးရာသီက ပရီးမီးယားလိဂ်သို့ တက်လှမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
-   "published": "2026-12-19T06:32:13Z"
-  },
-  {
-   "id": "a-834b767b5a7647",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Who am I? Plus today's other quizzes",
-   "title_my": "ကျွန်တော်က ဘယ်သူလဲ။ နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
-   "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser ပဟေဠိများဖြင့် သင့်ဘောလုံးဗဟုသုတကို စမ်းသပ်ပါ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o",
-   "published": "2026-12-19T06:30:52Z"
   }
  ]
 }
