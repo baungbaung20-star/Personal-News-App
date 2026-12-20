@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-20T03:01:54Z",
+ "updated": "2026-12-20T03:31:43Z",
  "articles": [
+  {
+   "id": "a-4ce7c5970fef37",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "When is the 2026 winter solstice, and what does it mean?",
+   "title_my": "2026 ခုနှစ် ဆောင်းဥတုဖြစ်ပေါ်ချိန်က ဘယ်အချိန်လဲ၊ ဘာကိုဆိုလိုတာလဲ",
+   "summary_my": "ယခုနှစ် ဆောင်းဥတုဖြစ်ပေါ်ချိန်သည် ဒီဇင်ဘာ 21 ရက်နေ့တွင် ကျရောက်မည်ဖြစ်သော်လည်း ၎င်းက ဘာကိုဆိုလိုသနည်း။",
+   "url": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no",
+   "published": "2026-12-20T03:20:28Z"
+  },
+  {
+   "id": "a-6cc5dfe8f6ff54",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+   "title_my": "ဘရာဇီးတရားရုံးက μπολσονارو (Bolsonaro) ကို ထောက်ခံသူ ဒါဇင်ပေါင်းများစွာ၏ ပြစ်ဒဏ်များကို လျှော့ချပေး",
+   "summary_my": "တရားရုံးချုပ် တရားသူကြီးက 2023 ခုနှစ် ဇန်နဝါရီလက ဘရာဇီးမြို့တော်ကို ဝင်ရောက်စီးနင်းခဲ့မှုနှင့် ပတ်သက်သည့် အမှု 100 အတွက် ပြစ်ဒဏ်များကို လျှော့ချပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+   "published": "2026-12-20T03:14:20Z"
+  },
+  {
+   "id": "a-07fecb8f2105b5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: 'Labour's civil war over King' and 'The greatest gift of all'",
+   "title_my": "သတင်းစာမျက်နှာဖုံးများ- 'ဘုရင်မင်းမြတ်အပေါ် အလုပ်သမားပါတီ၏ ပြည်တွင်းစစ်' နှင့် 'အကြီးမားဆုံး လက်ဆောင်'",
+   "summary_my": "အစိုးရအဖွဲ့အတွင်းမှနေ၍ ဘုရင်မင်းမြတ်အပေါ် တိုက်ခိုက်မှုများကို အန်ဒီဘာဟမ် (Andy Burnham) က ရှုတ်ချခဲ့ကြောင်း သတင်းစာမျက်နှာဖုံးများစွာတွင် ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o",
+   "published": "2026-12-20T03:11:07Z"
+  },
   {
    "id": "a-e3ba70894a9e81",
    "source": "The Guardian",
@@ -10,6 +40,16 @@
    "summary_my": "ဟေနီနှင့် ပါရိုတို့သည် ၁၄၇ ပေါင် ချန်ပီယံခါးပတ်များကို ပေါင်းစည်းရန်အတွက် ဆန်ဖရန်စစ္စကိုမြို့တွင် ရင်ဆိုင်ယှဉ်ပြိုင်ကြမည်ဖြစ်သည်။ ဟေနီသည် ကာလရှည် ရှုံးပွဲမရှိသေးဘဲ ပါရိုမှာလည်း အိုင်ဘက်ဖ် ဝယ်လ်တာဝိတ် ချန်ပီယံတစ်ဦးဖြစ်သည်။",
    "url": "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates",
    "published": "2026-12-20T02:55:03Z"
+  },
+  {
+   "id": "a-644b809a54eee8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Can a US military aircraft sale to Libya unite its rival forces?",
+   "title_my": "လစ်ဗျားနိုင်ငံသို့ အမေရိကန် စစ်ဘက်ဆိုင်ရာ လေယာဉ်များ ရောင်းချမှုက ပြိုင်ဘက်တပ်ဖွဲ့များကို ပေါင်းစည်းပေးနိုင်မည်လား",
+   "summary_my": "ဝါရှင်တန်အစိုးရ၏ အဆိုပြုထားသော ဒေါ်လာ 6 ဘီလီယံ တန်ဖိုးရှိ ပက်ကေ့ဂျ်သည် နိုင်ငံရေးအရ နက်ရှိုင်းသော ကွဲပြားမှုများနှင့် ပြည်ပနိုင်ငံများ၏ အကျိုးစီးပွား ပဋိပက္ခများကို ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+   "published": "2026-12-20T02:47:23Z"
   },
   {
    "id": "a-39a52b034af865",
@@ -2960,46 +3000,6 @@
    "summary_my": "၂၀၂၈ ခုနှစ် သမ္မတရွေးကောက်ပွဲအတွက် တိုက်ပွဲဝင်မှုသည် အကျင့်ပျက်ခြစားမှု တိုက်ဖျက်ရေးထက် ဦးစားပေးဖြစ်လာခဲ့သည်။",
    "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
    "published": "2026-12-18T23:54:45Z"
-  },
-  {
-   "id": "a-92b78ba7f8d59c",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Linux app support fixes one of the Googlebooks’ biggest problems",
-   "title_my": "Linux အပ်ပလီကေးရှင်း ပံ့ပိုးမှုက Googlebooks ၏ အကြီးမားဆုံး ပြဿနာများကို ဖြေရှင်းပေး",
-   "summary_my": "Googlebooks တွင် ၎င်းတို့ အစောပိုင်းကတည်းက ပါရှိသင့်သည့် Chrome ၏ အပြည့်အစုံ Desktop ဗားရှင်းကို နောက်ဆုံးတွင် ရရှိလာပြီဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-   "published": "2026-12-18T23:47:42Z"
-  },
-  {
-   "id": "a-2cdcfbd5f187b6",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "title_my": "AI လုံခြုံရေး အန္တရာယ်ကို မစိုးရိမ်သင့်ကြောင်း a16z ၏ ထင်ရှားသူ Martin Casado ပြောကြား",
-   "summary_my": "Andreessen Horowitz ၏ ထင်ရှားသော AI ရင်းနှီးမြှုပ်နှံသူ Martin Casado က AI နှင့်ပတ်သက်၍ သူ့တွင် စိုးရိမ်စရာများရှိသော်လည်း ဆိုက်ဘာလုံခြုံရေးက သူ့ကို မကြောက်လန့်စေကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "published": "2026-12-18T23:43:27Z"
-  },
-  {
-   "id": "a-40461f6e91f9d2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Drones hit three ships off Romania, leaving one captain missing",
-   "title_my": "ရိုမေးနီးယားကမ်းလွန်တွင် သင်္ဘော ၃ စင်း ဒရုန်းဖြင့် တိုက်ခိုက်ခံရပြီး သင်္ဘောအုပ်တစ်ဦး ပျောက်ဆုံးနေ",
-   "summary_my": "ယူကရိန်းနယ်စပ်အနီးရှိ ရိုမေးနီးယားနိုင်ငံ ဆူလီနာဆိပ်ကမ်းအနီးတွင် တိုက်ခိုက်မှုများ နှစ်ကြိမ် ဖြစ်ပွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-   "published": "2026-12-18T23:24:58Z"
-  },
-  {
-   "id": "a-6a4469b64a5fb1",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Chemists turn carbon dioxide from the air into recyclable plastic",
-   "title_my": "လေထုထဲမှ ကာဗွန်ဒိုင်အောက်ဆိုက်ကို ပြန်လည်အသုံးပြုနိုင်သည့် ပလတ်စติกအဖြစ်သို့ ဓာတုဗေဒပညာရှင်များ ပြောင်းလဲ",
-   "summary_my": "ပြန်လည်အသုံးပြုသည့်အခါ ကာဗွန်ဒိုင်အောက်ဆိုက်ကို သတ္တုဓာတ်တစ်ခုအတွင်းသို့ စုပ်ယူသိမ်းဆည်းသည်။",
-   "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-   "published": "2026-12-18T23:23:02Z"
   }
  ]
 }
