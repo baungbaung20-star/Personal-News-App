@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-20T23:01:55Z",
+ "updated": "2026-12-20T23:31:49Z",
  "articles": [
+  {
+   "id": "a-28de92b3d20e5e",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
+   "title_my": "မန်ချက်စတာယူနိုက်တက် အဆင့်အောက်ဆုံးရောက်နေသော်လည်း အာเซင်နယ်ကိုရှုံးနိမ့်ခြင်းက အပြောင်းအလဲတစ်ခု၏ အစပျိုးမှုဖြစ်နိုင်ပါသလား",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက်သည် ၁၉၃၆ ခုနှစ်နောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် ခရစ္စမတ်ကာလကို အမှတ်စာရင်းအောက်ဆုံးတွင် ဖြတ်သန်းရမည်ဖြစ်သော်လည်း တနင်္ဂနွေနေ့က အာเซင်နယ်ကို ရှုံးနိမ့်မှုက တန်းဆင်းရမည်မှာ သေချာနေသည်ဟု ဆိုလိုခြင်းမဟုတ်ပေ။",
+   "url": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
+   "published": "2026-12-20T23:18:39Z"
+  },
+  {
+   "id": "a-8e0295f7ec3fd4",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "All bark: Anthony Edwards trolls Luka Doncic via dog's Instagram",
+   "title_my": "အန်သိုနီ အက်ဒ်ဝပ်စ်က လူကာဒွန်ဆစ်ကို ခွေး၏အင်စတာဂရမ်မှတစ်ဆင့် နောက်ပြောင်",
+   "summary_my": "မင်နီဆိုတာ တင်ဘာဝုဖ်စ် ကြယ်ပွင့်က လော့စ်အိန်ဂျလိစ် လိတ်ကာစ် ကြယ်ပွင့် လူကာဒွန်ဆစ်ကို နောက်ပြောင်ရန်အတွက် သူ၏ခွေးလေး၏ အင်စတာဂရမ်စာမျက်နှာကို အသုံးပြုခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk",
+   "published": "2026-12-20T23:18:29Z"
+  },
+  {
+   "id": "a-e3acc122454678",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "'Bronco busters': Texas trolls Boise State after College Football Playoff win",
+   "title_my": "ကောလိပ်ဘောလုံးပွဲ အနိုင်ရပြီးနောက် ဗွိုင်းစတိတ်ကို တက္ကဆက်က နောက်ပြောင်",
+   "summary_my": "လောင်ဟွန်းစ်အသင်းသည် ၄၄-၁၈ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီးနောက် အလည်အပတ်ရောက်လာသည့် ဘရွန်ကိုစ်အသင်းကို လှောင်ပြောင်ခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
+   "published": "2026-12-20T23:18:29Z"
+  },
+  {
+   "id": "a-1b70ed66062c85",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Man Utd players need to acknowledge relegation battle - Rooney",
+   "title_my": "မန်ယူကစားသမားများအနေဖြင့် တန်းဆင်းရမည့်အရေးကို ဝန်ခံရန်လိုကြောင်း ရူနီပြော",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက်ကစားသမားများသည် အိုးလ်ထ୍ରက်ဖို့ဒ်တွင် မော်ရီစီယို ပိုချက်တီနို၏ လက်ထက်၌ အခြေအနေကို မပြောင်းလဲမီ တန်းဆင်းရမည့်အန္တရာယ်နှင့် ရင်ဆိုင်နေရကြောင်း လက်ခံရမည်ဟု ကျွမ်းကျင်သူများက ယုံကြည်ကြသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do",
+   "published": "2026-12-20T23:17:20Z"
+  },
+  {
+   "id": "a-2e8cb026b1683f",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "NCAA women's volleyball Way-Too-Early Top 10 for 2027",
+   "title_my": "၂၀၂၇ ခုနှစ်အတွက် NCAA အမျိုးသမီးဘော်လီဘော ကြိုတင်ခန့်မှန်းချက် ထိပ်တန်း ၁၀ စာရင်း",
+   "summary_my": "ပစ်ဇ်အသင်းသည် ၂၀၂၇ ခုနှစ်တွင် ချန်ပီယံကာကွယ်သူ ဖြစ်လာမည်ဖြစ်သည်။ ဝစ်စကွန်ဆင်၏ လူငယ်ကြယ်ပွင့်များသည် တစ်နှစ် ပိုကြီးလာမည်ဖြစ်ပြီး ထိပ်တန်း ၁၀ စာရင်းတွင် မည်သူများ ရပ်တည်မည်နည်း။",
+   "url": "https://www.espn.com/college-sports/story/_/id/50823010/ncaa-women-volleyball-way-too-early-top-10-2027",
+   "published": "2026-12-20T23:09:43Z"
+  },
   {
    "id": "a-af3eb5eba2634d",
    "source": "BBC News",
@@ -10,6 +60,16 @@
    "summary_my": "အမှတ်ပေးဇယား အောက်ဆုံးမှ ဒုတိယနေရာရှိ Manchester United အသင်း၏ အမှတ်ပေးဇယား ဦးဆောင်သူ Arsenal အသင်းထံ သွားရောက်ကစားမည့်ပွဲ အပါအဝင် ပွဲစဉ် ၄ ပွဲ ပါဝင်သည်။",
    "url": "https://www.bbc.co.uk/iplayer/episode/m0035xqv",
    "published": "2026-12-20T23:05:15Z"
+  },
+  {
+   "id": "a-6205224963b7c7",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’",
+   "title_my": "ပျားရည်ဆမ်းခရီးတွင် အထပ် ၃ ထပ်အမြင့်မှ ပြုတ်ကျပြီးနောက် ဆေးရုံတင်ထားရသည့် Real Housewives အוכ် ဘီဗာလီဟిల్စ် မှ စတား ဘိုဇိုမာ စိန်ဂျွန်",
+   "summary_my": "ဘိုဇိုမာ စိန်ဂျွန်သည် ကွန်ကရစ်ခုံပေါ်သို့ အထပ် ၃ ထပ်အမြင့်မှ ပြုတ်ကျခဲ့ပြီးနောက် ဆေးရုံတင်ထားရကြောင်း တနင်္ဂနွေနေ့က အင်စတာဂရမ်မှတစ်ဆင့် ကြေညာခဲ့သည်။ သူမ၏ခင်ပွန်းဖြစ်သူ ကီလီဝက်ဆင်နှင့်အတူ အိပ်မက်ဆန်သည့် ပျားရည်ဆမ်းခရီး၏ ပထမဆုံးနေ့တွင် ယခုကဲ့သို့ ဖြစ်ပွားခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/",
+   "published": "2026-12-20T23:02:08Z"
   },
   {
    "id": "a-73cb4a6c0beb4a",
@@ -22,6 +82,16 @@
    "published": "2026-12-20T22:51:37Z"
   },
   {
+   "id": "a-596973df206a0f",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "What are the best catches in Super Bowl history? Let's rank the top 10",
+   "title_my": "စူပါဘိုးလ်သမိုင်းတစ်လျှောက် အကောင်းဆုံးဘောလုံးဖမ်းယူမှုများက အဘယ်နည်း၊ ထိပ်တန်း ၁၀ ခုကို အဆင့်သတ်မှတ်ကြည့်ကြစို့",
+   "summary_my": "စူပါဘိုးလ် LXI မတိုင်မီ ပွဲကြီးပွဲကောင်းများအတွင်း အထင်ကရအကောင်းဆုံး ဖမ်းယူမှုများကို ကျွန်ုပ်တို့ အဆင့်သတ်မှတ်ခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history",
+   "published": "2026-12-20T22:38:04Z"
+  },
+  {
    "id": "a-0cded7b101580a",
    "source": "The Guardian",
    "category": "sport",
@@ -30,6 +100,16 @@
    "summary_my": "Chelsea အသင်းသည် အသင်းတွင် အခက်အခဲကြုံနေရသော တောင်ပံကစားသမား၏ အငှားစာချုပ်ကို အဆုံးသတ်ရန် အဆင်သင့်မဖြစ်သေးပေ။ Emery သည် အာဂျင်တီးနားကစားသမားကို လူစာရင်းမှ ဆက်လက်ချန်လှပ်ထားရန် မျှော်လင့်ရသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
    "published": "2026-12-20T22:30:17Z"
+  },
+  {
+   "id": "a-a16e31f1358f73",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Source: Cowboys' Pickens benched for 1st series for disciplinary reasons",
+   "title_my": "ကိုဘွိုင်းစ်အသင်းမှ ပစ်ကင်စ်ကို စည်းကမ်းပိုင်းဆိုင်ရာအရ ပထမပိုင်းပွဲစဉ်များတွင် ပါဝင်ခွင့်မပေးခဲ့ကြောင်း သတင်းရင်းမြစ်ဆို",
+   "summary_my": "ကိုဘွိုင်းစ်အသင်း၏ တောင်ပံကစားသမား ဂျော့ချ် ပစ်ကင်စ်သည် ကွင်းပြင်ပပြဿနာများကြောင့် တနင်္ဂနွေနေ့က ရမ်စ်အသင်းနှင့်ကစားသည့် ပထမပိုင်းပွဲစဉ်များတွင် ပါဝင်ခွင့်မရဘဲ စည်းကမ်းထိန်းသိမ်းခံခဲ့ရသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
+   "published": "2026-12-20T22:29:00Z"
   },
   {
    "id": "a-42483f8405e51e",
@@ -2920,86 +3000,6 @@
    "summary_my": "A24 ရဲ့ Elizabeth Holmes အကြောင်း ရိုက်ကူးထားတဲ့ မှတ်တမ်းရုပ်ရှင် 'You Can See Everything' နဲ့ပတ်သက်ပြီး သရုပ်ဆောင် John Leguizamo က သူရဲ့ခံစားချက်တွေကို ပွင့်ပွင့်လင်းလင်း ပြောကြားခဲ့ပါတယ်။ The Guardian နဲ့ ပြုလုပ်တဲ့ အင်တာဗျူးတစ်ခုမှာ သူက ဒီရုပ်ရှင်အပေါ် မနှစ်မြို့ကြောင်း ရှင်းပြခဲ့ပါတယ်။",
    "url": "https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017/",
    "published": "2026-12-19T22:36:54Z"
-  },
-  {
-   "id": "a-59525a08732b6a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Pochettino was once his 'protection', now Arteta is the benchmark",
-   "title_my": "တစ်ချိန်က သူ့အတွက် အကာအကွယ်ပေးခဲ့သူ Pochettino, ယခုအခါ စံနှုန်းဖြစ်လာတဲ့ Arteta",
-   "summary_my": "Mikel Arteta ဟာ ပထမဆုံး နည်းပြရာထူးကို စတင်တာဝန်ယူခဲ့ချိန်ကစလို့ လွန်ခဲ့တဲ့ 7 နှစ်အတွင်း Arsenal အသင်းကို ကြီးမားတဲ့ အပြောင်းအလဲတစ်ခု လုပ်ဆောင်နိုင်ခဲ့ပေမဲ့ စပိန်လူမျိုး နည်းပြအတွက် ရှေ့ဆက် ဘာတွေရှိနေသေးလဲဆိုတာ စောင့်ကြည့်ရမှာ ဖြစ်ပါတယ်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo",
-   "published": "2026-12-19T22:30:48Z"
-  },
-  {
-   "id": "a-538fd096a04bda",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
-   "title_my": "‘ကျေးဇူးအထူးတင်ပါတယ်’ - Arsenal အသင်းရဲ့ မှတ်တိုင်စိုက်ထူသူ Mikel Arteta အတွက် 7 နှစ်တာ ကာလသည် ကြာမြင့်သည်ဟု မခံစားရ",
-   "summary_my": "တနင်္ဂနွေနေ့မှာ Manchester United နဲ့ ယှဉ်ပြိုင်ရမယ့်ပွဲစဉ်ဟာ သူစတင်ရောက်ရှိလာခဲ့တာ 7 နှစ်တိတိ ပြည့်မြောက်မယ့်အချိန် ဖြစ်ပါတယ်။ ဒါပေမဲ့ ဘက်စ်က လူမျိုး နည်းပြဟာ အသင်းအတွက် ဆက်လက်လုပ်ဆောင်စရာတွေ အများကြီး ကျန်ရှိနေသေးပါတယ်။",
-   "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
-   "published": "2026-12-19T22:30:48Z"
-  },
-  {
-   "id": "a-abcfbfc47b849b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "CHK_Arsenalvs ManchesterUnited: Premier League – teams, prediction, lineups",
-   "title_my": "အာဆင်နယ်နှင့် မန်ချက်စတာယူနိုက်တက် ပရီးမီးယားလိဂ်ပွဲ- အသင်းများ၊ ခန့်မှန်းချက်နှင့် လူစာရင်းများ",
-   "summary_my": "မန်ယူအသင်းသည် ခရစ္စမတ်ကာလကို EPL ဇယားအောက်ဆုံးတွင် ရောက်ရှိသွားနိုင်သော်လည်း ရန်သူ့အသင်းမှာ တန်းဆင်းရမည်မဟုတ်ကြောင်း အာဆင်နယ်မန်နေဂျာက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-   "published": "2026-12-19T22:11:36Z"
-  },
-  {
-   "id": "a-99c9b198d63dcf",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Edwards submits Bouafia and calls out Van Steenis",
-   "title_my": "ဘိုယာဖီကို အနိုင်ယူပြီး ဗန်စတီနစ်ကို စိန်ခေါ်လိုက်သည့် အက်ဒဝပ်",
-   "summary_my": "ဗြိတိန်နိုင်ငံသား ဖေเบียนအက်ဒဝပ်သည် လိုင်ယွန်မြို့တွင် အီလီယန်ဘိုယာဖီကို ပထမအချီတွင်ပင် အနိုင်ယူခဲ့ပြီးနောက် PFL အလယ်အလတ်တန်း ချန်ပီယံ ကော့စတယ်လိုဗန်စတီနစ်ကို စိန်ခေါ်လိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6y4j49mwzdeo",
-   "published": "2026-12-19T22:10:23Z"
-  },
-  {
-   "id": "a-49eb4a8bf6458e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "King's Christmas message to come from Highgrove for first time",
-   "title_my": "ဘုရင်ကြီး၏ ခရစ္စမတ်သဝဏ်လွှာကို ဟိုင်းဂရို့ဗ်မှ ပထမဆုံးအကြိမ် ထုတ်လွှင့်မည်",
-   "summary_my": "ဘုရင်ကြီးသည် ခရစ္စမတ်မတိုင်မီရက်များတွင် ဂလော့စတာရှိုင်းယားရှိ ပုဂ္ဂလိကစံအိမ်တွင် အချိန်ကုန်ဆုံးလေ့ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o",
-   "published": "2026-12-19T22:02:29Z"
-  },
-  {
-   "id": "a-edd9c559bac1fe",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-   "title_my": "ဘင်္ဂလားဒေ့ရှ် လုံခြုံရေးတပ်ဖွဲ့များက ရှိတ်ဟာဆီနာကို ထောက်ခံသည့် ဆန္ဒပြပွဲတွင် လူ ၅ ဦးကို သတ်ဖြတ်ပြီး ၆၁ ဦးကို ဒဏ်ရာရစေခဲ့",
-   "summary_my": "ဘင်္ဂလားဒေ့ရှ်နိုင်ငံရှိ လုံခြုံရေးတပ်ဖွဲ့များသည် ရာထူးမှ ဖယ်ရှားခံခဲ့ရသော ခေါင်းဆောင် ရှိတ်ဟာဆီနာကို ထောက်ခံသူများနှင့် ဆန္ဒပြပွဲတွင် ထိပ်တိုက်ရင်ဆိုင်ခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
-   "published": "2026-12-19T22:00:39Z"
-  },
-  {
-   "id": "a-cd1d365923a952",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Here’s Where to Watch Devin Haney vs. Liam Paro Welterweight Unification Title Boxing Match Live Online",
-   "title_my": "Devin Haney နှင့် Liam Paro တို့၏ ဝယ်တာဝိတ် တန်းပေါင်းစည်းချန်ပီယံ လက်ဝှေ့ပွဲစဉ်ကို အွန်လိုင်းမှ တိုက်ရိုက်ကြည့်ရှုရန်",
-   "summary_my": "ဒီသီတင်းပတ်ကုန်တွင် Top Rank Boxing သည် ကယ်လီဖိုးနီးယားသို့ သွားရောက်ကာ ထိပ်တန်းလက်ဝှေ့သမားနှစ်ဦး၏ ချန်ပီယံခါးပတ်ပေါင်းစည်းပွဲကို ကျင်းပမည်ဖြစ်သည်။ အမေရိကန်နိုင်ငံသား Devin Haney သည် ဩစတြေးလျလက်ဝှေ့သမား Liam Paro နှင့် ဝယ်တာဝိတ်တန်း ချန်ပီယံပွဲစဉ်အဖြစ် ယှဉ်ပြိုင်ထိုးသတ်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/",
-   "published": "2026-12-19T22:00:00Z"
-  },
-  {
-   "id": "a-fadf996d06fb6d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-   "title_my": "ဂက်ပို၏ နှစ်ဂိုးသွင်းယူမှုက လီဗာပူးအတွက် ၎င်း၏ အရည်အသွေးကို အချိန်ကိုက် သတိပေးလိုက်",
-   "summary_my": "တိုဟမ်ကို အနိုင်ရရှိခဲ့သည့် လီဗာပူးအသင်း၏ ပွဲစဉ်က ကိုဒီဂက်ပိုသည် အန်တိုနီအီရာအိုလာ၏ အသင်းအတွက် တန်ဖိုးရှိသော ကစားသမားတစ်ဦးဖြစ်ဆဲဖြစ်ကြောင်း ပြသခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o",
-   "published": "2026-12-19T21:58:13Z"
   }
  ]
 }
