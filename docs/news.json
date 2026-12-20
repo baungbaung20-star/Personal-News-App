@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-20T01:01:49Z",
+ "updated": "2026-12-20T01:31:52Z",
  "articles": [
+  {
+   "id": "a-a3d901e6b0e49d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why are US servicemen leaving the military?",
+   "title_my": "US စစ်မှုထောက်များ အဘယ်ကြောင့် တပ်မှထွက်ခွာနေကြသနည်း။",
+   "summary_my": "အီရန်စစ်ပွဲကြောင့် US လေတပ်လေယာဉ်မှူး Alejandro Muniz ရာထူးမှနုတ်ထွက်ခဲ့ပြီး သူတစ်ဦးတည်းသာမဟုတ်ပေ။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+   "published": "2026-12-20T01:12:41Z"
+  },
+  {
+   "id": "a-a687afcec41bce",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
+   "title_my": "Denis Villeneuve က 'Dune 3' တွင် AI မပါဝင်ကြောင်း ပြောကြားသော်လည်း AI အသုံးပြုသော ဒါရိုက်တာများကို မဝေဖန်ပေ",
+   "summary_my": "Denis Villeneuve သည် ၎င်း၏ AI ဆန့်ကျင်ရေးရပ်တည်ချက်ကို ထပ်လောင်းအတည်ပြုခဲ့သည်။ Los Angeles Times သတင်းစာနှင့် ပြုလုပ်သော အင်တာဗျူးတစ်ခုတွင် ၎င်းက တတိယမြောက်ဇာတ်ကားအတွက် နည်းပညာကို မသုံးခြင်းနှင့် ပတ်သက်၍ ဆွေးနွေးခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
+   "published": "2026-12-20T01:08:40Z"
+  },
+  {
+   "id": "a-6357946ef32768",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Jack Lowden would have made a tremendous Bond, says Slow Horses author",
+   "title_my": "Jack Lowden သည် James Bond ဇာတ်ကောင်အတွက် အလွန်သင့်လျော်သူဖြစ်လာနိုင်သည်ဟု Slow Horses စာရေးဆရာကဆို",
+   "summary_my": "007 ဇာတ်ကောင်နေရာကို Robert Pattinson ရရှိသွားခဲ့သော်လည်း ဤသရုပ်ဆောင်၏ အသက်မွေးဝမ်းကျောင်းလမ်းကြောင်း ထိခိုက်မည်မဟုတ်ကြောင်း Mick Herron က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c623j3r4g120o",
+   "published": "2026-12-20T01:06:55Z"
+  },
+  {
+   "id": "a-0c10b1f25f1ec7",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Follow live: Miami hosts Texas Tech in Round 1 of College Football Playoff",
+   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှု - College Football Playoff ပထမအဆင့်တွင် Miami နှင့် Texas Tech တို့ ယှဉ်ပြိုင်မည်",
+   "summary_my": "",
+   "url": "https://www.espn.com/college-football/story/_/id/50819169/cfp-live-highlights-takeaways",
+   "published": "2026-12-20T01:01:36Z"
+  },
+  {
+   "id": "a-36b9dab00ff988",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iraqi militias protest government disarmament order",
+   "title_my": "အီရတ်ပြည်သူ့စစ်များ အစိုးရ၏ လက်နက်စွန့်လွှတ်ရေး အမိန့်ကို ကန့်ကွက်ဆန္ဒပြ",
+   "summary_my": "အစိုးရက လက်နက်စွန့်လွှတ်ရေးအမိန့် ထုတ်ပြန်ခဲ့ပြီးနောက် အီရတ်နိုင်ငံရှိ Kataib Hezbollah ၏ ထောက်ခံသူများသည် ဘာဆရာမြို့တွင် ဆန္ဒပြခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+   "published": "2026-12-20T01:00:05Z"
+  },
+  {
+   "id": "a-deb6eab46287b2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jordan to execute three men for deadly church attack, state media say",
+   "title_my": "အသေအပျောက်ရှိခဲ့သည့် ဘုရားကျောင်းတိုက်ခိုက်မှုအတွက် အမျိုးသား ၃ ဦးကို ဂျော်ဒန်က ကွပ်မျက်မည်",
+   "summary_my": "ဂျော်ဒန်နိုင်ငံသား ညီအစ်ကိုနှစ်ဦးနှင့် ၎င်းတို့၏ မတ်ဖြစ်သူတို့မှာ နိုဝင်ဘာလအတွင်းက သေဒဏ်ချမှတ်ခံခဲ့ရသူများ ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+   "published": "2026-12-20T00:54:42Z"
+  },
   {
    "id": "a-ecdf0a63c42df0",
    "source": "BBC News",
@@ -22,6 +82,16 @@
    "published": "2026-12-20T00:49:44Z"
   },
   {
+   "id": "a-7d56367ed93f18",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "College Football Playoff 2026: Quarterfinal first look",
+   "title_my": "College Football Playoff 2026: ကွာတားဖိုင်နယ် ပွဲကြိုသုံးသပ်ချက်",
+   "summary_my": "စောင့်ကြည့်ရမည့် ကစားသမားများနှင့် အသင်းတိုင်း အနိုင်ရနိုင်ခြေများ အပါအဝင် ကွာတားဖိုင်နယ် ပွဲစဉ်တိုင်းကို သုံးသပ်တင်ပြထားသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview",
+   "published": "2026-12-20T00:45:50Z"
+  },
+  {
    "id": "a-62cf7577e17f86",
    "source": "The Guardian",
    "category": "sport",
@@ -40,6 +110,16 @@
    "summary_my": "AI ဘော့တ်များသည် လူသားများအတွက် ဖုန်းခေါ်ဆိုမှုများကို သန်းနှင့်ချီ၍ ပြုလုပ်နေကြပြီဖြစ်သော်လည်း သတိပေးချက်တစ်ခု ရှိနေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
    "published": "2026-12-20T00:40:33Z"
+  },
+  {
+   "id": "a-b4951e5f65b79c",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Texas rolls over Boise State, setting up quarterfinal date vs. Wake in Rose Bowl",
+   "title_my": "Boise State ကို အနိုင်ယူပြီး Rose Bowl တွင် Wake နှင့် ကွာတားဖိုင်နယ်ယှဉ်ပြိုင်မည့် Texas အသင်း",
+   "summary_my": "စနေနေ့က ယှဉ်ပြိုင်ခဲ့သည့် College Football Playoff ပထမအဆင့်တွင် Boise State ကို 44-18 ဖြင့် အနိုင်ရရှိခဲ့ပြီး Texas အသင်းဘက်မှ Arch Manning က touchdown ၃ ကြိမ် ဖန်တီးပေးခဲ့ကာ Derrek Cooper ကလည်း အပြေးဘောဖြင့် အမှတ်များ ရယူပေးခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-wingo-lead-texas-first-round-cfp-win-boise-st",
+   "published": "2026-12-20T00:38:56Z"
   },
   {
    "id": "a-ce29bdfefaeb63",
@@ -2920,86 +3000,6 @@
    "summary_my": "တရားဝင် ဘိုးလ်ပွဲစဉ်ဇယား ထွက်ရှိလာပြီဖြစ်ပြီး ခြောက်ပတ်အတွင်း ဘိုးလ်ပွဲစဉ် ၃၇ ပွဲနှင့် CFP ပွဲစဉ် ၁၁ ပွဲ ယှဉ်ပြိုင်ကစားမည်ဖြစ်သည်။",
    "url": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
    "published": "2026-12-18T23:02:59Z"
-  },
-  {
-   "id": "a-043652fe8c55f9",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-   "title_my": "ကျွန်ုပ်တို့၏ တက်ကြွလှုပ်ရှားသူ သူငယ်ချင်းမှာ ထောင်ဒဏ် ၁၀ နှစ် ထပ်မံကျခံရပြီး သူတို့ကို ကျွန်ုပ်တို့ မေ့သွားမည်ကို စိုးရိမ်နေ",
-   "summary_my": "ဟောင်ကောင် တက်ကြွလှုပ်ရှားသူ၏ သူငယ်ချင်းများဆီသို့ ရေးသားခဲ့သော စာများသည် သူ၏ကမ္ဘာကြီး ရပ်တန့်သွားချိန်တွင် မြို့တော်နှင့် အဆက်အသွယ်မပြတ်စေရန် နည်းလမ်းတစ်ခု ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
-   "published": "2026-12-18T23:01:59Z"
-  },
-  {
-   "id": "a-9c4240eaa92cf5",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Late Christmas shopping surge 'essential' says retail association",
-   "title_my": "ခရစ္စမတ်ဈေးဝယ်ထွက်မှု နောက်ကျခြင်းက မရှိမဖြစ်လိုအပ်ကြောင်း လက်လီရောင်းချရေးအသ associação က ဆို",
-   "summary_my": "ကုန်ကျစရိတ်ကြီးမားမှု အကျပ်အတည်းကြောင့် ရောင်းဝယ်ဖောက်ကားမှုများ ထိခိုက်ခဲ့ရကြောင်း စကော့တလန် လက်လီရောင်းချသူများကွန်ဆိုးရှင်းက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo",
-   "published": "2026-12-18T23:01:42Z"
-  },
-  {
-   "id": "a-3dbb114480dd95",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Mourners honour Brooklyn subway station assault victim “Jacky”",
-   "title_my": "ဘရွတ်ကလင်း မြေအောက်ရထားဘူတာ တိုက်ခိုက်ခံရမှုတွင် သေဆုံးသူ “Jacky” ကို ဝမ်းနည်းဂုဏ်ပြု",
-   "summary_my": "မြေအောက်ရထားပေါ်တွင် တိုက်ခိုက်ခံရမှုကြောင့် သေဆုံးသွားခဲ့သော တရုတ်လူမျိုး စားဖိုမှူး \"Jacky\" Liang Jie Cai ကို ဂုဏ်ပြုရန် ဘရွတ်ကလင်းရှိ နာရေးအိမ်တွင် လူအများ စုဝေးခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
-   "published": "2026-12-18T22:59:22Z"
-  },
-  {
-   "id": "a-2905a6d5ee8c3c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "How lessons learned from Luka and Wemby can help forecast Brooks and Hachimura",
-   "title_my": "Luka နှင့် Wemby ထံမှ သင်ယူခဲ့ရသော သင်ခန်းစာများသည် Brooks နှင့် Hachimura တို့ကို မည်သို့ခန့်မှန်းရန် အထောက်အကူဖြစ်စေနိုင်ပုံ",
-   "summary_my": "အန်ဒရီက ကစားသမားများသည် သုံးစွဲမှုနှုန်းမြင့်မားမှုကို ဖန်တီးမှုအမှတ်များအဖြစ်သို့ မည်သို့ပြောင်းလဲကြသည်ကို လေ့လာခဲ့ပြီး တိုးတက်လာဖွယ်ရှိသည့် ကစားသမားများကို မည်သို့ရှာဖွေရမည်ကို ဖော်ပြထားသည်။",
-   "url": "https://www.espn.com/fantasy/basketball/story/_/id/50820071/fantasy-basketball-usage-rate-points-player-doncic",
-   "published": "2026-12-18T22:59:08Z"
-  },
-  {
-   "id": "a-c4eafe5620a7d3",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "PBS station learned “important lessons” after losing access to 50TB of data",
-   "title_my": "ဒေတာ TB 50 ကျော် ဆုံးရှုံးခဲ့ရပြီးနောက် အရေးကြီးသော သင်ခန်းစာများ ရရှိခဲ့ကြောင်း PBS ဘူတာရုံပြော",
-   "summary_my": "Nine PBS သည် ၎င်း၏ ကလောက်စ်ဆာဗာ ဝန်ဆောင်မှုပေးသူနှင့် အဆက်အသွယ်ပြတ်တောက်သွားပြီးနောက် ဒေတာများကို ရယူသုံးစွဲနိုင်ခြင်း မရှိခဲ့ပေ။",
-   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-   "published": "2026-12-18T22:55:08Z"
-  },
-  {
-   "id": "a-2c61a8fa942698",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NCAA files emergency request to keep Castellanos from playing in CFP",
-   "title_my": "CFP တွင် Castellanos မကစားနိုင်ရန် NCAA က အရေးပေါ် တောင်းဆိုချက်တင်သွင်း",
-   "summary_my": "တက္ကဆ proporción တရားရုံးချုပ်က NCAA ၏ အရေးပေါ်အမိန့်တောင်းဆိုမှုကို ပယ်ချခဲ့ပြီး Texas Tech ၏ QB Thomas Castellanos သည် College Football Playoff တွင် ဆက်လက်ကစားခွင့်ရရှိရန် လမ်းပွင့်သွားခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-   "published": "2026-12-18T22:54:18Z"
-  },
-  {
-   "id": "a-0e37ec719d8b0a",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Arizona State's Harris, top receiver in Big 12, to enter NFL draft",
-   "title_my": "Big 12 ၏ ထိပ်တန်းလက်ခံသူ Arizona State မှ Harris သည် NFL ဒရပ်ဖ်သို့ ဝင်ရောက်မည်",
-   "summary_my": "ESPN ၏ Mel Kiper က 18 ခုမြောက် အကောင်းဆုံး NFL ကစားသမားအဖြစ် သတ်မှတ်ထားသော Arizona State မှ Reed Harris သည် Big 12 တွင် လက်ခံရယူသည့် yards ပမာဏ 1,332 ဖြင့် ဦးဆောင်ခဲ့ပြီးနောက် ဒရပ်ဖ်သို့ ဝင်ရောက်မည်ဖြစ်သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50821305/arizona-state-wide-receiver-reed-harris-enter-nfl-draft",
-   "published": "2026-12-18T22:54:18Z"
-  },
-  {
-   "id": "a-99667d80613e90",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Niners optimistic that injured Evans, Samuel won't miss extended time",
-   "title_my": "ဒဏ်ရာရသွားသော Evans နှင့် Samuel တို့ အချိန်အကြာကြီး လွဲချော်မည်မဟုတ်ဟု 49ers အفاင်း အကောင်းမြင်",
-   "summary_my": "49ers နည်းပြ Kyle Shanahan က Mike Evans နှင့် Deebo Samuel တို့၏ ဒဏ်ရာများကို စောင့်ကြည့်သွားမည်ဖြစ်ပြီး ကစားသမားနှစ်ဦးစလုံး ရေရှည်အနားယူရမည်မဟုတ်ဟု အကောင်းမြင်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
-   "published": "2026-12-18T22:54:18Z"
   }
  ]
 }
