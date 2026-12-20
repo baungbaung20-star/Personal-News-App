@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-20T16:02:18Z",
+ "updated": "2026-12-20T16:13:02Z",
  "articles": [
+  {
+   "id": "a-727ee636288c65",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "title_my": "a16z မှ Martin Casado သည် AI တွင် အလွန်အောင်မြင်နေပြီး ၎င်း၏ကိုယ်ပိုင် Westworld ကို တည်ဆောက်နေသည်",
+   "summary_my": "Martin Casado သည် AI ကို အပြည့်အဝယုံကြည်အားကိုးနေကာ Westworld မှ လှုံ့ဆော်မှုယူထားသည့် ထာဝရကမ္ဘာတစ်ခုကို တည်ဆောက်နေပြီး ၎င်း၏အိမ်ကို Grokbot ထံ လွှဲပြောင်းပေးကာ Weird Science အမျိုးအစားအိမ်ကို တည်ဆောက်ခွင့်ပြုနေသည်။",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "published": "2026-12-20T16:10:00Z"
+  },
   {
    "id": "a-e8e1e6a72f1f23",
    "source": "Rolling Stone",
@@ -12,6 +22,56 @@
    "published": "2026-12-20T16:00:00Z"
   },
   {
+   "id": "a-28c248772199ee",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hidden In Plain Sight | True Crime Reports",
+   "title_my": "မျက်မြင်ကိုယ်တွေ့ ဖုံးကွယ်ထားမှု | စစ်မှန်သော ရာဇဝတ်မှု သတင်းများ",
+   "summary_my": "အိမ်မီးလောင်မှုတစ်ခုက မိဘများက သူ့ကို နှစ် 20 နီးပါး ဖုံးကွယ်ဝှက်ထားခဲ့သည်ဟု ဆိုသည့် အသက် 32 နှစ်အရွယ် အမျိုးသားတစ်ဦး၏ ထိတ်လန့်ဖွယ်ရာ ရှာဖွေတွေ့ရှိမှုကို ဖြစ်ပေါ်စေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
+   "published": "2026-12-20T15:58:26Z"
+  },
+  {
+   "id": "a-f1e22db7224dd5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+   "title_my": "ဟားမတ်စ်ကို တိုက်ခိုက်ရန် ဂါဇာရှိ ပါလက်စတိုင်း လက်နက်ကိုင်များကို အစ္စရေးက ငွေကြေးထောက်ပံ့နေကြောင်း Reuters ဖော်ပြ",
+   "summary_my": "အစ္စရေးသည် ဟားမတ်စ်ဆန့်ကျင်ရေး လက်နက်ကိုင်များကို ဂါဇာတွင် ငွေကြေးထောက်ပံ့ခဲ့သည်ဟု Reuters သတင်းဌာန၏ စုံစမ်းစစ်ဆေးမှုတွင် ဖော်ပြခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+   "published": "2026-12-20T15:57:23Z"
+  },
+  {
+   "id": "a-f866bbab4f4e69",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+   "title_my": "တောင်ကိုရီးယားရှိ အမေရိကန် စစ်သည်များအတွက် ကုန်ကျစရိတ် မည်မျှရှိသနည်း။ ထရမ့်က ဆိုးလ်ကို ငွေပိုပေးစေလိုသည့် အကြောင်းရင်း",
+   "summary_my": "အမေရိကန်နှင့် တောင်ကိုရီးယားတို့သည် ကုန်သွယ်ရေးလိုငွေပြမှုများနှင့် စစ်ရေးကုန်ကျစရိတ် သဘောထားကွဲလွဲမှုများကြောင့် တင်းမာမှုများ မြင့်တက်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+   "published": "2026-12-20T15:55:49Z"
+  },
+  {
+   "id": "a-7762004fac659c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+   "title_my": "အမေရိကန် ဆီးနိတ်လွှတ်တော်က ထရမ့်၏ ကိုလံဘီယာ သံအမတ်အမည်စာရင်းတင်သွင်းမှုကို ဖယ်ရှားပြီး ဆော်ဒီအမည်စာရင်းကို ရပ်တန့်ထား",
+   "summary_my": "သက်တမ်းကုန်ဆုံးတော့မည့် ကွန်ပတ်လီကန်တို့ ထိန်းချုပ်ထားသော ဆီးနိတ်လွှတ်တော်က ထရမ့်၏ အမည်စာရင်းတင်သွင်းမှု 100 ကျော်ကို အတည်ပြုပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
+   "published": "2026-12-20T15:40:39Z"
+  },
+  {
+   "id": "a-75aff228b86464",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+   "title_my": "ပထမအကြိမ် တက်စ်ပွဲစဉ်တွင် တောင်အ的ဖရိကကို ၂၁၈ ရေတွက်ဖြင့် အနိုင်ယူကာ အင်္ဂလန်က ၁-၀ ဖြင့် စီးရီးဦးဆောင်",
+   "summary_my": "ပထမတက်စ်ပွဲစဉ်၏ စတုတ္ထနေ့တွင် တောင်အဖရိကကို ၂၁၈ ရေတွက်ဖြင့် ပြတ်ပြတ်သားသား အနိုင်ရရှိခဲ့ရာ၌ Gus Atkinson က 4-51 ဖြင့် ပါဝင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+   "published": "2026-12-20T15:38:12Z"
+  },
+  {
    "id": "a-c984b0014f2575",
    "source": "The Guardian",
    "category": "sport",
@@ -20,6 +80,16 @@
    "summary_my": "ဂရင်းနစ်စံတော်ချိန် ညနေ 4:30 နာရီတွင် စတင်မည့် ပရီးမီးယားလိဂ်ပွဲစဉ်အတွက် တိုက်ရိုက် အပ်ဒိတ်များကို တင်ဆက်ပေးနေပါသည်။",
    "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
    "published": "2026-12-20T15:36:43Z"
+  },
+  {
+   "id": "a-7b58fe4596c220",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cuba warns against US invasion: Will Trump topple its communist government?",
+   "title_my": "အမေရိကန်၏ ကျူးကျော်မှုကို ကျူးဘား သတိပေးချက် - ထရမ့်သည် ၎င်း၏ ကွန်မြူနစ်အစိုးရကို ဖြုတ်ချမည်လော",
+   "summary_my": "အမေရိကန်၏ ဖြစ်နိုင်ခြေရှိသော စစ်ရေးအရ အရေးယူမှုများနှင့် ပတ်သက်၍ သတင်းများ ထွက်ပေါ်နေချိန်တွင် ကျူးဘားသမ္မတ Diaz-Canel က ကျူးကျော်သူများသည် မြေပြင်ပေါ်ရှိ നရကကို ရင်ဆိုင်ရလိမ့်မည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+   "published": "2026-12-20T15:29:28Z"
   },
   {
    "id": "a-7e458e6d85a48e",
@@ -2930,76 +3000,6 @@
    "summary_my": "Alexandra Palace တွင် ကျင်းပမည့် 2027 ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ အချိန်ဇယား၊ ပွဲစဉ်အစီအစဉ်နှင့် ရလဒ်များ။",
    "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o",
    "published": "2026-12-19T13:31:53Z"
-  },
-  {
-   "id": "a-4c6bf37862010a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Funeral home worker Sevada aiming to shock Littler",
-   "title_my": "သုဿန်လုပ်သား ဆီဗာဒါက လစ်တလာကို အံ့အားသင့်စေရန် ရည်မှန်းထား",
-   "summary_my": "အမေရိကန် သုဿန်လုပ်သား Adam Sevada သည် တနင်္ဂနွေနေ့တွင် ကျင်းပမည့် PDC ကမ္ဘာ့ဒက်စ်ပြိုင်ပွဲ ဒုတိယအဆင့်၌ Luke Littler နှင့် ရင်ဆိုင်ရန် ပြင်ဆင်နေစဉ်အတွင်း မည်သူ့ကိုမဆို အနိုင်ယူနိုင်သည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo",
-   "published": "2026-12-19T13:30:33Z"
-  },
-  {
-   "id": "a-18572cb425c56d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-   "title_my": "အီရန်က သင်္ဘောအချင်းချင်း ကုန်ကူးပြောင်းမှုကို ပစ်မှတ်ထား - ဟော်မုဇ် ရေလက်ကြား သယ်ယူပို့ဆောင်ရေးကို လျှော့ချနိုင်မည်လော",
-   "summary_my": "ပင်လယ်ပြင်တွင် ကုန်စည်လဲလှယ်နေသော ရေနံတင်သင်္ဘောများကို ပိုမိုပြင်းထန်သော စောင့်ကြည့်မှုများ ပြုလုပ်သွားမည်ဖြစ်ကြောင်း IRGC က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-   "published": "2026-12-19T13:29:43Z"
-  },
-  {
-   "id": "a-a42428ef5c951a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "France deploys police nationwide ahead of cost-of-living protests",
-   "title_my": "ကုန်ဈေးနှုန်း ဆန္ဒပြပွဲများမတိုင်မီ ပြင်သစ်က တစ်နိုင်ငံလုံးတွင် ရဲတပ်ဖွဲ့ကို ဖြန့်ကြက်ချထား",
-   "summary_my": "အောက်တိုဘာ ၁၇ ရက်က ဖြစ်ပွားခဲ့သော ပဋိပက္ခများနှင့် နိုင်ငံရေး မငြိမ်မသက်မှုများအပြီးတွင် ပြည်ထဲရေးဝန်ကြီးဌာနက အဓိကမြို့ကြီးများတွင် ဆန္ဒပြမှုများကို တားမြစ်ပိတ်ပင်လိုက်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
-   "published": "2026-12-19T13:26:57Z"
-  },
-  {
-   "id": "a-a18ac02f4d73a2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-   "title_my": "ယူကရိန်း၏ Zaporizhzhia ကို ရုရှားက တိုက်ခိုက်မှုကြောင့် တစ်ဦးသေဆုံးပြီး သုံးဦး ဒဏ်ရာရ",
-   "summary_my": "ညအချိန်တွင် ပြုလုပ်ခဲ့သော ယူကရိန်း၏ ဒရုန်းဖြင့် တိုက်ခိုက်မှုများကြောင့် ရုရှားနိုင်ငံ Rostov ဒေသရှိ လူအချို့ ဒဏ်ရာရရှိခဲ့ပြီး လျှပ်စစ်မီးလိုင်းများ ထိခိုက်ပျက်စီးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
-   "published": "2026-12-19T13:21:25Z"
-  },
-  {
-   "id": "a-95fe06e667409c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-   "title_my": "၁၇ နှစ်ကြာ လုပ်ကိုင်ခဲ့ပြီးနောက် BBC Breakfast မှ နာဂ မွန်ချက်တီ၏ စိတ်လှုပ်ရှားဖွယ် နှုတ်ဆက်မှု",
-   "summary_my": "အစီအစဉ် တင်ဆက်သူသည် သူမ၏ နောက်ဆုံးထုတ်လွှင့်မှုတွင် တွဲဖက်တင်ဆက်သူ ချာလီ စတိတ်အား ဂုဏ်ပြုစကားဆိုစဉ် မျက်ရည်ကို မနည်းထိန်းချုပ်ခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko",
-   "published": "2026-12-19T13:17:05Z"
-  },
-  {
-   "id": "a-4eea6b67de16d0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Sydney to host William's environmental Earthshot Prize in 2027",
-   "title_my": "ស៊ីဒနីမြို့တွင် ၂၀၂၇ ခုနှစ်အတွက် ဝီလီယံ၏ သဘာဝပတ်ဝန်းကျင်ဆိုင်ရာ Earthshot ဆုပေးပွဲကို လက်ခံကျင်းပမည်",
-   "summary_my": "ယင်းဒေသသည် ကျွန်ုပ်တို့၏ကမ္ဘာဂြိုဟ် ရင်ဆိုင်နေရသော စိန်ခေါ်မှုများစွာ၏ ရှေ့တန်းစစ်မျက်နှာပြင်တွင် ရှိနေကြောင်း වේልးမင်းသားက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
-   "published": "2026-12-19T13:01:23Z"
-  },
-  {
-   "id": "a-628588c4c4ef88",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Our favorite Installer things of 2026",
-   "title_my": "2026 ခုနှစ်အတွက် ကျွန်ုပ်တို့၏ အကြိုက်ဆုံး Installer အရာများ",
-   "summary_my": "မင်္ဂလာပါ မိတ်ဆွေတို့။ ယခုတစ်ပတ်တွင် AI ကွန်ပျူတာများနှင့် အခြားသော စိတ်ဝင်စားစရာ အကြောင်းအရာများကို ဖတ်ရှုခဲ့ရပါသည်။",
-   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-   "published": "2026-12-19T13:00:00Z"
   }
  ]
 }
