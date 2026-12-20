@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-20T17:01:49Z",
+ "updated": "2026-12-20T17:31:58Z",
  "articles": [
+  {
+   "id": "a-0f707a13a222b0",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Ex-NHL goaltender Niemi, who helped end Blackhawks' Cup drought, dies at 43",
+   "title_my": "Blackhawks အသင်း၏ ဖလားဆာလောင်မှုကို ချုပ်ငြိမ်းစေခဲ့သူ ဂိုးသမားဟောင်း Niemi ကွယ်လွန်",
+   "summary_my": "Blackhawks အသင်းကို ဆယ်စုနှစ် ၅ ခုနီးပါးအတွင်း ပထမဆုံး Stanley Cup ဖလား ရရှိအောင် စွမ်းဆောင်ပေးခဲ့သည့် NHL ဂိုးသမားဟောင်း Antti Niemi သည် အသက် ၄၃ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.espn.com/nhl/story/_/id/50837060/former-nhl-goaltender-antti-niemi-dies-age-43",
+   "published": "2026-12-20T17:26:59Z"
+  },
+  {
+   "id": "a-5ced0ec515177c",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Castellanos' improbable journey ends in heartbreak as Texas Tech falls in 2OT",
+   "title_my": "နှစ်ကြိမ်ဆက် အချိန်ပိုတွင် ရှုံးနိမ့်ခဲ့သဖြင့် Thomas Castellanos ၏ ခရီးလမ်း ဆုံးခန်းတိုင်",
+   "summary_my": "ဥပဒေရေးရာ တိုက်ပွဲများကို ထပ်မံအနိုင်ရပြီးနောက် ကွင်းထဲဝင်ရောက်ခဲ့သည့် Thomas Castellanos သည် Miami ကို ၃၅-၃၃ ဂိုးဖြင့် ရှုံးနိမ့်ခဲ့သည့် နှစ်ကြိမ်ဆက် အချိန်ပိုပွဲစဉ်တွင် Texas Tech ကို အနိုင်ရရှိအောင် စွမ်းဆောင်ပေးရန် တစ်လှမ်းအလိုတွင် လွဲချော်ခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50836154/thomas-castellanos-texas-tech-suffer-heartbreak-cfp-loss-miami",
+   "published": "2026-12-20T17:26:59Z"
+  },
+  {
+   "id": "a-ff44c1f8cc4f0b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Despite Hidalgo's fiery heroics, Irish handed 1st loss of season in Vegas by USC",
+   "title_my": "Hidalgo ၏ အကောင်းဆုံး ကြိုးပမ်းမှုများ ရှိသော်လည်း Vegas တွင် USC ကို ရှုံးနိမ့်ကာ Irish အသင်း ရာသီ၏ ပထမဆုံး ရှုံးပွဲကြုံ",
+   "summary_my": "အဆင့် ၅ ရှိ Notre Dame အသင်းသည် Hannah Hidalgo ၏ ထူးချွန်သော ကြိုးပမ်းအားထုတ်မှုများ ရှိသော်လည်း Players Era Showcase တွင် အဆင့် ၄ ရှိ USC အသင်းကို ၈၆-၇၅ ဖြင့် ရှုံးနိမ့်ကာ ယခုရာသီ၏ ပထမဆုံး ရှုံးပွဲနှင့် ရင်ဆိုင်ခဲ့ရသည်။",
+   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50836666/notre-dame-loses-usc-hannah-hidalgo-heroics",
+   "published": "2026-12-20T17:26:59Z"
+  },
+  {
+   "id": "a-b9ccf3875fc2f5",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Mayweather bets $1M on Paul to lose next fight on Christmas Eve",
+   "title_my": "ခရစ္စမတ်အကြိုနေ့တွင် တိုက်မည့်ပွဲ၌ Paul ရှုံးနိမ့်မည်ဟု Mayweather က ဒေါ်လာ ၁ သန်း လောင်းကြေးထပ်",
+   "summary_my": "Floyd Mayweather သည် ဂျိတ်ပေါလ်၏ ခရစ္စမတ်အကြိုနေ့တွင် ယှဉ်ပြိုင်မည့် လာမည့်ပွဲ၌ ရှုံးနိမ့်မည်ဟု ဒေါ်လာ ၁ သန်း လောင်းကြေးထပ်ခဲ့သည်။",
+   "url": "https://www.espn.com/boxing/story/_/id/50837451/floyd-mayweather-1m-jake-paul-cedric-doumbe",
+   "published": "2026-12-20T17:26:59Z"
+  },
+  {
+   "id": "a-a0b59f8d6d20dd",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "title_my": "Timothée Chalamet က AI စည်းမျဉ်းများ သတ်မှတ်ပေးရန် တောင်းဆိုချက်ဖြင့် SNL အစီအစဉ်ကို အဆုံးသတ်",
+   "summary_my": "Timothée Chalamet သည် “Saturday Night Live” အစီအစဉ်ကို စတုတ္ထအကြိမ်မြောက် တင်ဆက်မှုအဆုံးတွင် AI လုပ်ငန်းများကို ကန့်သတ်စည်းမျဉ်းများ ချမှတ်ပေးရန် တောင်းဆိုမှုနှင့်အတူ အဆုံးသတ်ခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "published": "2026-12-20T17:26:34Z"
+  },
+  {
+   "id": "a-47b869df776f9c",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
+   "title_my": "ရုံတင်ဝင်ငွေစာရင်း- ‘Avengers: Doomsday’ သည် ဒေါ်လာ ၉၇၅ သန်းဖြင့် သမိုင်းတစ်လျှောက် ဒုတိယမြောက် ကမ္ဘာ့ဝင်ငွေအများဆုံး ရုံတင်ပြသမှုအဖြစ် ရပ်တည်",
+   "summary_my": "Disney နှင့် Marvel တို့၏ “Avengers: Doomsday” ရုပ်ရှင်သည် ပထမဆုံးရက်သတ္တပတ်အတွင်း မြောက်အမေရိကမှ စံချိန်တင် ဒေါ်လာ ၃၆၅ သန်းနှင့် ပြည်ပမှ ဒေါ်လာ ၆၁၀ သန်းအပါအဝင် ကမ္ဘာတစ်ဝန်းတွင် ဒေါ်လာ ၉၇၅ သန်း ရရှိခဲ့သည်။ ဤလက်မှတ်ရောင်းချမှုသည် ၂၀၁၉ ခုနှစ်က ရရှိခဲ့သော ဒေါ်လာ ၁.၂ ဘီလီယံရှိသည့် “Avengers: Endgame” နောက်ပိုင်း သမိုင်းတစ်လျှောက် ဒုတိယမြောက် ကမ္ဘာ့ဝင်ငွေအများဆုံး ပွဲဦးထွက်အဖြစ် မှတ်တမ်းဝင်ခဲ့သည်။",
+   "url": "https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539/",
+   "published": "2026-12-20T17:23:44Z"
+  },
+  {
+   "id": "a-b63c20cf5d0c66",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Everton’s Hikaru Kitagawa taken to hospital for tests on neck injury in WSL",
+   "title_my": "WSL ပွဲစဉ်တွင် လည်ပင်းဒဏ်ရာအတွက် ဆေးစစ်ရန် Everton အသင်းမှ Hikaru Kitagawa ကို ဆေးရုံသို့ ပို့ဆောင်",
+   "summary_my": "Manchester City နှင့် ပွဲစဉ်သည် ၁၀ မိနစ်ခန့် ရပ်တန့်ခဲ့ပြီး Manchester United ၏ ရှုံးပွဲမရှိ စံချိန်မှာလည်း Spurs အသင်းနှင့် ပွဲတွင် ရပ်တန့်သွားခဲ့သည်။ Women’s Super League တွင် Manchester City က Everton ကို ၅-၁ ဖြင့် ရှုံးနိမ့်သည့်ပွဲ၏ ဒုတိယပိုင်း၌ ဂျပန်နောက်ခံလူ Hikaru Kitagawa သည် လည်ပင်းဒဏ်ရာ ရရှိခဲ့ခြင်းကြောင့် နောက်ထပ် ဆေးစစ်မှုများ ပြုလုပ်ရန် ဆေးရုံသို့ ပို့ဆောင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
+   "published": "2026-12-20T17:21:13Z"
+  },
+  {
+   "id": "a-5e10875c0c28a5",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "TechCrunch Mobility: From a beer run to a driverless truck business",
+   "title_my": "TechCrunch Mobility- ဘီယာဝယ်ထွက်ရာမှ အစပြုကာ ယာဉ်မောင်းမဲ့ ထရပ်ကား လုပ်ငန်းဆီသို့",
+   "summary_my": "သယ်ယူပို့ဆောင်ရေး၏ အနာဂတ်နှင့် ယခုအခါ AI က ပါဝင်ကစားနေသည့် အခန်းကဏ္ဍတို့အတွက် သင်၏ အဓိကနေရာဖြစ်သော TechCrunch Mobility မှ ကြိုဆိုပါတယ်။",
+   "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+   "published": "2026-12-20T17:05:00Z"
+  },
   {
    "id": "a-9becb8e6e74c4f",
    "source": "Variety",
@@ -2920,86 +3000,6 @@
    "summary_my": "နစ်ခ်စ်အသင်း၏ ပွဲထွက်ကစားသမားများသည် ဝီဇာ့ဒ်အသင်းကို ရှုံးနိမ့်ခဲ့ပြီးနောက် နည်းပြ မိုက်ဘရောင်း၏ ဝေဖန်မှုကို ခံခဲ့ရသည်။",
    "url": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards",
    "published": "2026-12-19T15:48:18Z"
-  },
-  {
-   "id": "a-bbdec831f5cabe",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "😈 BYU trolls Curt Cignetti after beating Indiana in College Football Playoff",
-   "title_my": "ကောလိပ်ဘောလုံးပွဲတွင် အင်ဒီယားနားကို အနိုင်ယူပြီးနောက် ဘီဝိုင်ယူအသင်းက ကာ့တ် စီဂနက်တီကို လှောင်ပြောင်",
-   "summary_my": "ကူဂါစ်အသင်း၏ ဆိုရှယ်မီဒီယာအဖွဲ့သည် ကောလိပ်ဘောလုံးပွဲစဉ်တွင် အနိုင်ရရှိပြီးနောက် စီဂနက်တီ၏ ပြောစကားတစ်ခွန်းကို ပြန်လည်အသုံးချခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50824255/byu-cougars-troll-curt-cignetti",
-   "published": "2026-12-19T15:48:18Z"
-  },
-  {
-   "id": "a-2216d25cb2c553",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-   "title_my": "ယူအန် ငြိမ်းချမ်းရေးတပ်ဖွဲ့ဝင်များ ထွက်ခွာရန် ပြင်ဆင်နေချိန် လက်ဘနွန်တောင်ပိုင်းတွင် အစ္စရေး၏ တိုက်ခိုက်မှုကြောင့် နှစ်ဦးသေဆုံး",
-   "summary_my": "အစ္စရေးက နယ်မြေများကို ဆက်လက်သိမ်းပိုက်ထားသည့် လက်ဘနွန်တောင်ပိုင်းမှ ယူအန် ငြိမ်းချမ်းရေးတပ်ဖွဲ့ဝင်များ ထွက်ခွာရန် ပြင်ဆင်နေစဉ် ယခုတိုက်ခိုက်မှု ဖြစ်ပွားခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-   "published": "2026-12-19T15:45:05Z"
-  },
-  {
-   "id": "a-d1a2dc02f23a93",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
-   "title_my": "လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်းက အက်စတန်ဗီလာကို အနိုင်ရပြီး မယ်ရီ အားပ့်စ်က ပင်နယ်တီကို ထပ်မံကာကွယ်နိုင်ခဲ့",
-   "summary_my": "ყოველအင်္ဂလန် ဂိုးသမား မယ်ရီ အားပ့်စ်သည် လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်း အက်စတန်ဗီလာကို ၁-၀ ဖြင့် နိုင်ပွဲရရှိစေရန် လေးရက်အတွင်း ပင်နယ်တီ ခြောက်ကြိမ်မြောက်အဖြစ် ကာကွယ်ပေးခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
-   "published": "2026-12-19T15:36:58Z"
-  },
-  {
-   "id": "a-5d2bd928545816",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
-   "title_my": "MLS ချန်ပီယံ Vancouver Whitecaps အသင်းသည် အရန်ကစားသမားများ၏ စွမ်းဆောင်ရည်ဖြင့် အောင်ပွဲခံနိုင်ခဲ့",
-   "summary_my": "ကြယ်ပွင့်ကစားသမားများအပေါ် အဓိကထားသည့် လိဂ်ပြိုင်ပွဲတွင် Vancouver အသင်းသည် အရန်ကစားသမားနှစ်ဦး၏ အံ့အားသင့်ဖွယ် စွမ်းဆောင်ရည်ဖြင့် အနိုင်ရရှိခဲ့ခြင်းဖြစ်သည်။ Vancouver မြို့တွင် မိုးသည် တစ်ပတ်လုံး မရပ်မနားရွာသွန်းနေသော်လည်း အသင်းသည် ၎င်းတို့၏ အောင်ပွဲကို ဆက်လက်ထိန်းသိမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
-   "published": "2026-12-19T15:32:04Z"
-  },
-  {
-   "id": "a-869c3e220b67ac",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘It’s unacceptable’: Mike Brown tears into struggling Knicks after seventh loss in 10 games",
-   "title_my": "ဒါက လက်ခံနိုင်စရာ မရှိဘူး - မိုက်ဘရောင်းက ရုန်းကန်နေရတဲ့ နစ်ခ်စ်အသင်းကို ဝေဖန်",
-   "summary_my": "NBA လက်ရှိချန်ပီယံ နစ်ခ်စ်အသင်းသည် နောက်ဆုံး ၁၀ ပွဲတွင် ၇ ပွဲအထိ ရှုံးနိမ့်ခဲ့ပြီး ဝါရှင်တန်ဝီဇတ်စ်အသင်းကို ၁၀၈ မှတ် ၁၀၅ မှတ်ဖြင့် ထပ်မံရှုံးနိမ့်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/19/new-york-knicks-mike-brown-washington-wizards-nba-slump",
-   "published": "2026-12-19T15:16:35Z"
-  },
-  {
-   "id": "a-f2246d18e9e544",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-   "title_my": "ဂျေရုစလင် နေ့စဉ်သတင်း - အစ္စရေးက သိမ်းပိုက်ထားသော Արևմտյան όχθη ပေါ်တွင် ဖိအားပိုတိုးလာ",
-   "summary_my": "အစ္စရေးစစ်တပ်သည် သိမ်းပိုက်ထားသော West Bank တစ်ခွင်တွင် မြို့များကို ဝင်ရောက်စီးနင်းပြီး ပါလက်စတိုင်းများကို ဖမ်းဆီးသည့် ကျယ်ပြန့်သော စစ်ဆင်ရေးတစ်ရပ်ကို စတင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-   "published": "2026-12-19T15:11:58Z"
-  },
-  {
-   "id": "a-87e469647a3350",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-   "title_my": "နီကိုလပ်စ် မာဒူရို၏ Polymarket လောင်းကြေးနှင့် ပတ်သက်၍ အမေရိကန်စစ်သား အပြစ်ရှိကြောင်း အမိန့်ချမှတ်ခံရပြီး အချို့စွဲချက်များမှ ကင်းလွတ်ခွင့်ရ",
-   "summary_my": "ဂန်နွန်ဗန်ဒိုက်သည် ဝါယာကြိုးလိမ်လည်မှုအတွက် ထောင်ဒဏ် ၂၀ အထိ ကျခံရနိုင်ပြီး ဖယ်ဒရယ်တရားသူကြီးက ဇွန်လ ၂၅ ရက်တွင် ပြစ်ဒဏ်ချမှတ်ရန် သတ်မှတ်ထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-   "published": "2026-12-19T15:11:18Z"
-  },
-  {
-   "id": "a-07293b8b295248",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "MLB bans Pride Night uniforms and rainbow caps citing ‘needless, counterproductive controversy’",
-   "title_my": "MLB က Pride Night ယူနီဖောင်းများနှင့် ရိန်းဘိုးဦးထုပ်များကို ပိတ်ပင်",
-   "summary_my": "မေဂျာလိဂ်ဘေ့စ်ဘောအသင်းများသည် Pride Night အထိမ်းအမှတ်အဖြစ် အထူးယူနီဖောင်းများနှင့် ဦးထုပ်များကို ဝတ်ဆင်ခွင့်ပြုတော့မည် မဟုတ်ပေ။",
-   "url": "https://www.theguardian.com/sport/2026/dec/19/mlb-pride-night-rainbow-caps-uniforms-ban-giants",
-   "published": "2026-12-19T15:04:50Z"
   }
  ]
 }
