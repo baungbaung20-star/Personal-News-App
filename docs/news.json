@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-20T07:02:23Z",
+ "updated": "2026-12-20T07:31:40Z",
  "articles": [
+  {
+   "id": "a-0a8c441bcebd41",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "US Senate sends landmark college sports overhaul to Trump’s desk",
+   "title_my": "အမေရိကန် ਸעနိတ်လွှတ်တော်က သမိုင်းဝင် ကောလိပ်အားကစား ပြုပြင်ပြောင်းလဲရေး ဥပဒေကြမ်းကို ထရမ့်ထံ ပေးပို့",
+   "summary_my": "ਸעနိတ်လွှတ်တော်က ထောက်ခံမဲ ၇၁ မဲ၊ ကန့်ကွက်မဲ ၂၇ မဲဖြင့် အဆိုပါ ဥပဒေကြမ်းကို အတည်ပြုခဲ့သည်။ ၎င်းဥပဒေသည် ကစားသမားများ ငွေကြေးရယူမှုနှင့် အသင်းပြောင်းရွှေ့မှုများကို တင်းကြပ်ထားသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
+   "published": "2026-12-20T07:08:51Z"
+  },
+  {
+   "id": "a-0ff0b91f49c956",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Ancient woodland purchase expands nature reserve",
+   "title_my": "ရှေးဟောင်းသစ်တော ဝယ်ယူမှုကြောင့် သဘာဝနယ်မြေ အကျယ်အဝန်း တိုးလာ",
+   "summary_my": "သဘာဝတရား ပြန်လည်ကောင်းမွန်လာစေရန်နှင့် ဖွံ့ဖြိုးလာစေရန် နေရာပိုပေးခြင်းဖြစ်ကြောင်း Kent Wildlife Trust က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o",
+   "published": "2026-12-20T07:05:49Z"
+  },
+  {
+   "id": "a-1f82a28c3015de",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "title_my": "ငါသည် မည်သူနည်း၊ နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
+   "summary_my": "ယနေ့ထုတ် Who Am I, Five in Five နှင့် Brainteaser ပဟေဠိများတွင် သင့်အားကစားဗဟုသုတကို စမ်းသပ်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o",
+   "published": "2026-12-20T07:02:56Z"
+  },
+  {
+   "id": "a-2f64155875c961",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
+   "title_my": "Raphinha ၏ သွင်းဂိုးများကြောင့် ၁၀ ယောက်သာပါသော ဘာစီလိုနာအသင်း Sociedad ကို အနိုင်ရပြီး ၁၁ မှတ်ဖြတ်ကာ ထိပ်ဆုံး၌ ရပ်တည်",
+   "summary_my": "ဘာစီလိုနာအသင်းသည် ပွဲချိန်တစ်ဝက်ကျော်ကို ကစားသမား ၁၀ ယောက်တည်းဖြင့် ကစားခဲ့ရသော်လည်း Real Sociedad ကို ၃ ဂိုး ဂိုးမရှိဖြင့် အနိုင်ရခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
+   "published": "2026-12-20T06:59:54Z"
+  },
+  {
+   "id": "a-29a522d5a2814d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Africa is not poor, but much of its wealth goes uncounted",
+   "title_my": "အာဖရိကသည် ဆင်းရဲသည်မဟုတ်သော်လည်း ၎င်း၏ စည်းစိမ်ဥစ္စာအများစုမှာ စာရင်းဇယားတွင် မပါဝင်ပေ",
+   "summary_my": "ကွန်โกနိုင်ငံ၏ သတ္တုတွင်းများကို ကမ္ဘာ့နိုင်ငံများက အပြေးအလွှား ရှာဖွေနေကြရာတွင် လက်လုပ်လက်စား သတ္တုတူးဖော်သူများအား တရားမျှတစွာ ပေးချေရန် လိုအပ်ချက်ကို လျစ်လျူရှုမိရန် ရှိနေသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
+   "published": "2026-12-20T06:58:01Z"
+  },
   {
    "id": "a-adcf95cd5738f3",
    "source": "Al Jazeera",
@@ -2950,56 +3000,6 @@
    "summary_my": "ဂျပန်ဒါရိုက်တာ Miike Takashi သည် Sato Sakichi ၏ ရုပ်ရှင်တွင် အဓိကသရုပ်ဆောင်တစ်ဦးအဖြစ် ပါဝင်ထားပြီး ပရိုမိုးရှင်းဗီဒီယိုအသစ် ထွက်ရှိလာခဲ့သည်။ ဘာစီလိုနာအခြေစိုက် Low Light Films က ဂျပန်နိုင်ငံမှလွဲ၍ ကမ္ဘာတစ်ဝန်း ဖြန့်ချိခွင့်ကို ရယူထားသည်။",
    "url": "https://variety.com/2026/film/news/miike-takashi-sato-sakichi-chain-of-roses-sales-clip-1236977982/",
    "published": "2026-12-19T03:00:00Z"
-  },
-  {
-   "id": "a-4be900d8dfa9a3",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Cybersecurity leaders are not alright",
-   "title_my": "ဆိုက်ဘာလုံခြုံရေးခေါင်းဆောင်များ စိုးရိမ်ပူပန်နေကြ",
-   "summary_my": "AI ဖြင့်ပြုလုပ်သော ဆိုက်ဘာတိုက်ခိုက်မှုများ သိသိသာသာ များပြားလာခြင်းကြောင့် အကြီးတန်းလုံခြုံရေးအရာရှိများသည် တိုက်ခိုက်မှုများကို ကာကွယ်နိုင်စွမ်းနှင့်ပတ်သက်၍ အလွန်အမင်း စိုးရိမ်ပူပန်နေကြသည်။ အချို့က အဆိုးရွားဆုံးအခြေအနေများ လာရန်ရှိသေးသည်ဟု ယုံကြည်နေကြသည်။",
-   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-   "published": "2026-12-19T02:45:00Z"
-  },
-  {
-   "id": "a-f871817fe13c64",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-   "title_my": "ဖိလစ်ပိုင်ဒုသဟတ္တဟောင်း Duterte သည် ရာထူးမှထုတ်ပယ်မှုကို လက်ခံပြီး ဆန္ဒမပြကြရန် တောင်းဆို",
-   "summary_my": "Sara Duterte က သူမ၏ စွပ်စွဲပြစ်တင်မှုဆိုင်ရာ တရားခွင်သည် တရားမျှတမှုမရှိကြောင်း ပြောကြားခဲ့ပြီး နောက်နှစ်တွင် ဘာလုပ်ရမည်ကို ဆုံးဖြတ်မည်ဟု ဆိုသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
-   "published": "2026-12-19T02:44:29Z"
-  },
-  {
-   "id": "a-6dac85249b89cd",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "MLBPA chief rips owners' 'offensive' view Latino players may break union ranks",
-   "title_my": "လက်တင်အမေရိက ကစားသမားများသည် သمဂ္ဂစည်းကို ဖျက်ဆီးနိုင်သည်ဟူသော ပိုင်ရှင်များ၏ အမြင်မှာ စော်ကားရာရောက်သည်ဟု MLBPA အကြီးအကဲ ပြောကြား",
-   "summary_my": "အားကစားသမားများ၏ အလုပ်သမားအရေး အငြင်းပွားမှုကြားတွင် လက်တင်အမေရိက ကစားသမားများသည် သမဂ္ဂစည်းကို ဖျက်ဆီးနိုင်သည်ဟု ပိုင်ရှင်များက ယူဆနေခြင်းမှာ စော်ကားရာရောက်သည်ဟု MLBPA အကြီးအကဲ Bruce Meyer က ESPN သို့ သောကြာနေ့တွင် ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks",
-   "published": "2026-12-19T02:22:26Z"
-  },
-  {
-   "id": "a-35b54caca1013b",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Injury-ravaged Thunder see Mitchell carried off court with apparent leg injury",
-   "title_my": "ဒဏ်ရာပြဿနာများစွာ ရင်ဆိုင်နေရသော Thunder အသင်းမှ Mitchell မှာ ခြေထောက်ဒဏ်ရာဖြင့် ကွင်းပြင်သို့ ထမ်းထုတ်သွားရ",
-   "summary_my": "စနေနေ့တွင် Charlotte အသင်းနှင့် ကစားမည့်ပွဲအတွက် လူအင်အားနည်းပါးနေပြီဖြစ်သော Thunder အသင်းသည် ဒုတိယပိုင်းပြီးခါနီးတွင် ဂတ်စ်ကစားသမား Ajay Mitchell ၏ ဘယ်ခြေထောက်ဒဏ်ရာကြောင့် ထပ်မံလက်လွှတ်ခဲ့ရသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50822800/thunder-ajay-mitchell-carried-court-apparent-leg-injury",
-   "published": "2026-12-19T02:22:26Z"
-  },
-  {
-   "id": "a-a7e61e0df3e4da",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Arizona's Godfrey remains ineligible after latest legal setback",
-   "title_my": "Arizona အသင်းမှ Godfrey မှာ နောက်ဆုံးတရားရေးဆိုင်ရာ ရှုံးနိမ့်မှုကြောင့် အရည်အချင်းပြည့်မီခြင်း မရှိသေး",
-   "summary_my": "Pima County Superior Court က ယာယီ restraining order နှင့် ရှေ့ပြေး တားမြစ်မိန့် တောင်းဆိုမှုကို ပယ်ချလိုက်ပြီးနောက် Arizona ရှေ့တန်းကစားသမား RJ Godfrey မှာ ဆက်လက်၍ အရည်အချင်းပြည့်မီခြင်း မရှိသေးပေ။",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50822307/arizona-basketball-rj-godfrey-remains-ineligible-judge-denies-tro-request",
-   "published": "2026-12-19T02:22:26Z"
   }
  ]
 }
