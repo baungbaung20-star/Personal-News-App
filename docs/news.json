@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-20T09:01:58Z",
+ "updated": "2026-12-20T09:31:31Z",
  "articles": [
+  {
+   "id": "a-37b08c52f956be",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+   "title_my": "သဘာဝထိန်းသိမ်းရေးနယ်မြေတွင် ရှားပါးပြီး အန္တရာယ်များသော 'သတ်ဖြတ်တတ်သည့် ငှက်' တစ်ကောင် ပေါ်လာ",
+   "summary_my": "အဆိုပါ မီးခိုးရောင် ငှက်ကြီးကို တာရပ်စ်ချိုင့်ဝှမ်းတွင် တွေ့ရှိခဲ့ခြင်းဖြစ်ပြီး ၎င်းသည် သားကောင်ကို ဖမ်းဆီးသတ်ဖြတ်ကာ နောင်စားရန်အတွက် ချွန်ထက်သော ပစ္စည်းများတွင် ထိုးစိုက်ထားတတ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o",
+   "published": "2026-12-20T09:23:15Z"
+  },
+  {
+   "id": "a-783e62e5d18bd1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Belgian students protest police brutality and tuition fees",
+   "title_my": "ဘယ်လ်ဂျီယံကျောင်းသားများ ရဲတပ်ဖွဲ့၏ အကြမ်းဖက်မှုနှင့် ကျောင်းလခများကို ဆန္ဒပြ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
+   "published": "2026-12-20T09:20:18Z"
+  },
+  {
+   "id": "a-912cec6009b84f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
+   "title_my": "ဖက်ဒရယ်နှင့်အတူ ကစားသည့် ရိုးစင်းသော ပြပွဲပွဲစဉ်တွင် တင်းနစ်ကစားခြင်းမှ အနားယူကြောင်း ဝေါရින්ကာ ကြေညာ",
+   "summary_my": "ဆွစ်ဇာလန်စုံတွဲသည် ပရဟိတရန်ပုံငွေရှာဖွေရန်အတွက် အန်ဒီမာရေးနှင့် ဂေးလ်မွန်ဖစ်တို့ကို ရင်ဆိုင်ရန် ပူးပေါင်းခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
+   "published": "2026-12-20T09:18:24Z"
+  },
+  {
+   "id": "a-5deca3aceee4fc",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Rhetoric vs reality: Israel’s new PR offensive",
+   "title_my": "ပြောဆိုချက်များနှင့် လက်တွေ့ဘဝ- အစ္စရေး၏ ပြည်သူ့ဆက်ဆံရေး ထိုးစစ်သစ်",
+   "summary_my": "ပါလက်စတိုင်းများအပေါ် အကြမ်းဖက်မှုများ ဆက်လက်ဖြစ်ပွားနေချိန်တွင် အစ္စရေးအစိုးရသစ်က နိုင်ငံ၏ပုံရိပ်ကို ပြန်လည်မြှင့်တင်ရန် ကြိုးပမ်းနေသည်။",
+   "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
+   "published": "2026-12-20T09:08:59Z"
+  },
+  {
+   "id": "a-5db9eac5905bee",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "New Zealand declare to set up thrilling finish v Australia",
+   "title_my": "သြစတြေးလျနှင့် ပွဲတွင် စိတ်လှုပ်ရှားဖွယ် အဆုံးသတ်ကို ဖန်တီးရန် နယူးဇီလန် ကြေညာ",
+   "summary_my": "ဒုတိယပွဲစဉ်၏ နောက်ဆုံးနေ့တွင် အိမ်ရှင်များကို ရည်မှန်းချက် ၃၅၁ မှတ် ပေးအပ်ပြီးနောက် နယူးဇီလန်သည် အာစတြေးလျကို အနိုင်ယူရန် မျှော်လင့်နေသည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o",
+   "published": "2026-12-20T09:05:24Z"
+  },
+  {
+   "id": "a-99d8ff15d972bc",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cyberattack hits Australia’s Home Affairs Department",
+   "title_my": "သြစတြေးလျ ပြည်ထဲရေးဌာန ဆိုက်ဘာတိုက်ခိုက်ခံရ",
+   "summary_my": "အဓိကမဟုတ်သော အွန်လိုင်းဝန်ဆောင်မှု အနည်းငယ်ကိုသာ ထိခိုက်စေသည့် ဆိုက်ဘာဖြစ်စဉ်တစ်ခုကို တုံ့ပြန်ဆောင်ရွက်နေကြောင်း ဌာနက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+   "published": "2026-12-20T09:04:55Z"
+  },
+  {
+   "id": "a-4fedf3a4e19c9e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "From Achilles rupture to gold - Sawyers' remarkable comeback",
+   "title_my": "အာခီလိစ်ကြောပြတ်ခြင်းမှ ရွှေတံဆိပ်ဆီသို့ - ဆောယားစ်၏ ထူးကဲသော ပြန်လည်လာရောက်မှု",
+   "summary_my": "ကစားသမားဘဝကို ခြိမ်းခြောက်နိုင်သည့် ဒဏ်ရာမှ ပြန်လည်နာလန်ထူလာပြီး ယခုနှစ်တွင် အဓိကဆုတံဆိပ်များ ရရှိခဲ့ပြီးနောက် ဂျက်ဇ်မင်ဆောယားစ်သည် ၂၀၂၈ လော့စ်အိန်ဂျလိစ် အိုလံပစ်ပွဲစဉ်ကို ပစ်မှတ်ထားနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o",
+   "published": "2026-12-20T09:03:42Z"
+  },
+  {
+   "id": "a-ed86ba50ec4c82",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "‘The song I want at my funeral? I’ll make my mind up on the day’: Shakin’ Stevens’ honest playlist",
+   "title_my": "'ကျွန်တော့်ရဲ့ဈာပနမှာ ဖွင့်ချင်တဲ့သီချင်းလား။ အဲဒီနေ့ကျမှပဲ ဆုံးဖြတ်မယ်': ရှာကင်စတီဗင်ဆင်၏ စိတ်ရင်းမှန်ဖြင့် ရွေးချယ်ထားသော သီချင်းစာရင်း",
+   "summary_my": "မစ်ရစ်ခ်စ်မတ်စ် အီဗရီဝမ်း သီချင်းဖြင့် နာမည်ကြီးသူသည် ပါတီပွဲများတွင် စတုန်းစ် တေးဂီတကို ဖျော်ဖြေလေ့ရှိပြီး တီးနားတာနာ၏ သီချင်းကြောင့် မျက်ရည်ကျခဲ့ရသည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/20/shakin-stevens-honest-playlist-interview-ray-charles-rolling-stones-dylan",
+   "published": "2026-12-20T09:00:01Z"
+  },
+  {
+   "id": "a-ba84f32eeb2268",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Joanna Page says festive film and TV roles means 'I am Christmas'",
+   "title_my": "ပွဲတော်ရာသီ ရုပ်ရှင်နှင့် ရုပ်သံဇာတ်රုပ်များက သူမကို ခရစ္စမတ်ပုံရိပ် ဖြစ်စေကြောင်း Joanna Page ပြော",
+   "summary_my": "Joanna Page သည် ခရစ္စမတ် အထူးအစီအစဉ်များနှင့် ရသစုံ ရုပ်ရှင်အချို့တွင် ပါဝင်သရုပ်ဆောင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o",
+   "published": "2026-12-20T08:52:15Z"
+  },
   {
    "id": "a-73dab542ec167d",
    "source": "BBC Sport",
@@ -100,6 +190,16 @@
    "summary_my": "ဟားလ်မြို့ရှိ အရာရှိတစ်ဦး၏ ပြောကြားချက်အရ သယ်ဆောင်ရလွယ်ကူသော အနွေးဓာတ်ပေးစက်များကြောင့် ဖြစ်ပွားသည့် မီးလောင်မှုများလည်း တိုးလာနေသည်ဟု သိရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o",
    "published": "2026-12-20T07:40:58Z"
+  },
+  {
+   "id": "a-d1f9923c42da20",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Doctors could have saved my husband's life - but they let him die",
+   "title_my": "ဆရာဝန်များသာဆိုလျှင် သူမ၏ခင်ပွန်း အသက်ရှင်နိုင်သော်လည်း သေဆုံးစေခဲ့သည်ဟုဆို",
+   "summary_my": "ဟောင်းနွမ်းစစ်မှုထောက်လှမ်းရေး Raymond Morris သည် အူခွဲစိတ်ကုသမှု အရေးတကြီး လိုအပ်ခဲ့သော်လည်း ဆရာဝန်များက မခွဲစိတ်ရန် ဆုံးဖြတ်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo",
+   "published": "2026-12-20T07:27:37Z"
   },
   {
    "id": "a-1bfd2732259179",
@@ -2900,106 +3000,6 @@
    "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser ပဟေဠိများဖြင့် သင့်ဘောလုံးဗဟုသုတကို စမ်းသပ်ပါ။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o",
    "published": "2026-12-19T06:30:52Z"
-  },
-  {
-   "id": "a-9c42a148347e8a",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "How swimming is trying to catch the eye beyond the Olympics",
-   "title_my": "အိုလံပစ်ပြိုင်ပွဲပြင်ပတွင် ရေကူးအားကစားကို လူစိတ်ဝင်စားလာအောင် မည်သို့ကြိုးပမ်းနေကြသနည်း",
-   "summary_my": "အိုလံပစ်တောင်ကြီး၏ အပြင်ဘက်တွင် ရေကူးအားကစားကို ပံ့ပိုးကူညီရန် ကြိုးပမ်းနေသည့် ပြိုင်ပွဲနှစ်ခုကို BBC Sport က သုံးသပ်တင်ပြထားပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo",
-   "published": "2026-12-19T06:26:40Z"
-  },
-  {
-   "id": "a-f4598d29dd2586",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
-   "title_my": "ပြင်သစ်သမ္မတ ရွေးကောက်ပွဲကို လှုပ်ခတ်နေသည့် Cannes မြို့တော်ဝန် David Lisnard ဆိုသည်မှာ မည်သူနည်း။",
-   "summary_my": "သူ၏ ပြည်သူ့ဘတ်ဂျက်သုံးစွဲမှုကို ဖြတ်တောက်ရန်နှင့် လူဝင်မှုကြီးကြပ်ရေး စည်းမျဉ်းများကို တင်းကျပ်ရန် ကတိကဝတ်များသည် ပြင်သစ်နိုင်ငံ၏ ရိုးရာဝါဒီ လက်ယာစွန်း မဲဆွယ်သူများကို ဆွဲဆောင်လျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
-   "published": "2026-12-19T06:19:27Z"
-  },
-  {
-   "id": "a-36fd3d7721e96c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The people in football with a mission to save lives",
-   "title_my": "ဘောလုံးလောကအတွင်း အသက်ကယ်တင်ရန် ရည်မှန်းချက်ရှိသူများ",
-   "summary_my": "ယခုရာသီတွင် ပရီးမီးယားလိဂ်အသင်း ၂၀ လုံးသည် আত্মहत्याဆန့်ကျင်ရေး အတူတကွလှုပ်ရှားမှုတွင် ပါဝင်နေကြပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo",
-   "published": "2026-12-19T06:18:18Z"
-  },
-  {
-   "id": "a-279f54c3893f3a",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Heigh ho or hell no! Guardian critics on the UK’s Christmas and New Year film releases",
-   "title_my": "ယူကေ၏ ခရစ္စမတ်နှင့် နှစ်သစ်ကူး ရုပ်ရှင်ထွက်ရှိမှုများအပေါ် Guardian ဝေဖန်ရေးသမားများ၏ အမြင်",
-   "summary_my": "ကောင်းမွန်သည့် Dune အသစ်တစ်ခု၊ မကောင်းမွန်လှသည့် Avengers အသစ်တစ်ခု၊ လာဂရာဒီဗာမှ ဆယ်ကျော်သက်ပြဿနာများနှင့် စက္ကူကျားထဲမှ နယူးယောက်မြို့တော်ရှိ ကြီးမားသောပြဿနာများ ပါဝင်သည်။ ဆက်လက်ဖတ်ရှုပါ...",
-   "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/19/guardian-critics-christmas-new-year-films-avengers-dune-paper-tiger",
-   "published": "2026-12-19T06:00:32Z"
-  },
-  {
-   "id": "a-b258afcc1b8498",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "From Dune to Anything Goes: your complete entertainment guide to the week ahead",
-   "title_my": "Dune မှသည် Anything Goes အထိ - လာမည့်တစ်ပတ်အတွက် သင်၏ အပြည့်အစုံ ဖျော်ဖြေရေးလမ်းညွှန်",
-   "summary_my": "Denis Villeneuve ၏ တတိယမြောက် သဲဆန်သည့် သိပ္ပံစိတ်ကူးယဉ်ဇာတ်ကား ရုံတင်ပြသနေပြီဖြစ်ပြီး Cole Porter ၏ ဂီတဇာတ်င်္ကလည်း တင်ဆက်နေပြီဖြစ်သည်။",
-   "url": "https://www.theguardian.com/culture/2026/dec/19/going-out-staying-in-entertainment-guide-week-ahead-dune-avengers-unthanks-gwen-john-anything-goes",
-   "published": "2026-12-19T06:00:32Z"
-  },
-  {
-   "id": "a-f9c4fa16bf6b10",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
-   "title_my": "နာဇီများကို လျှို့ဝှက်ချက်များ မှောင်ခိုသယ်ခဲ့ပုံကို ချာချီ၏ နောက်ဆုံးအသက်ရှင်လျက်ရှိသည့် အမျိုးသမီးထောက်လှမ်းရေးက ပြောပြ",
-   "summary_my": "အသက် 103 နှစ်ရှိပြီဖြစ်သော Paola Del Din က ဒုတိယကမ္ဘာစစ်၏ သင်ခန်းစာများကို လူတို့မေ့လျော့နေကြပြီဟု စိုးရိမ်ကြောင်း BBC သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo",
-   "published": "2026-12-19T05:57:02Z"
-  },
-  {
-   "id": "a-a8463ef7575575",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
-   "title_my": "MLS ဖလား - ဗန်ကူးဗား ဝှိုက်ကက်ပ်စ် အသင်းက နယူးအင်္ဂလန်ကို 1-0 ဖြင့် အနိုင်ယူကာ ပထမဆုံး ဖလားဆွတ်ခူး",
-   "summary_my": "ဗန်ကူးဗား ဝှိုက်ကက်ပ်စ် အသင်းသည် 31 ကြိမ်မြောက် MLS ဖလားကို ဆွတ်ခူးနိုင်ခဲ့ပြီးနောက် ခံစစ်ကစားသမား Mathias Laborda က ဒုတိယပိုင်းတွင် ဂိုးသွင်းယူခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
-   "published": "2026-12-19T05:45:38Z"
-  },
-  {
-   "id": "a-df1a9db8892c9f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-   "title_my": "မိသားစုများ ပြိုလဲမသွားအောင် ကာကွယ်ခြင်း - ယီမင်အမျိုးသမီးများ လစာနည်းအလုပ်များကို လုပ်ကိုင်လာကြ",
-   "summary_my": "စစ်ပွဲကြောင့် ကုန်ဈေးနှုန်းများ မြင့်တက်လာပြီး စီးပွားရေး အလွန်အမင်း ကျဆင်းလာသည်နှင့်အမျှ အမျိုးသမီးများသည် ပိုမိုဝန်ထုပ်ဝန်ပိုး ဖြစ်လာကြသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
-   "published": "2026-12-19T05:22:54Z"
-  },
-  {
-   "id": "a-669a141adee3cf",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hegseth casts himself apart from ‘boring’ conservatives",
-   "title_my": "ဟက်ဆက်သ်က သူသည် ပျင်းစရာကောင်းသော ရှေးရိုးစွဲဝါဒီများနှင့် ကွာခြားကြောင်း ထုတ်ဖော်ပြောဆို",
-   "summary_my": "အမေရိကန် ကာကွယ်ရေးဝန်ကြီး Pete Hegseth သည် Turning Point USA ၏ AmericaFest တွင် မဲဆွယ်စည်းရုံးရေးဆန်သော မိန့်ခွန်းတစ်ခုကို ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
-   "published": "2026-12-19T05:20:28Z"
-  },
-  {
-   "id": "a-af1fc90a285bb9",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video",
-   "title_my": "Rolling Stones အဖွဲ့သည် ဗီဒီယိုအသစ်တွင် Keith Richards ၏ မွေးနေ့နှင့် Mick Jagger နှင့် နှစ်ရှည်လများ ချစ်ကြည်ရင်းနှီးမှုကို ဂုဏ်ပြု",
-   "summary_my": "၎င်းတို့နှစ်ဦးသည် ၎င်းတို့၏ ဆယ်စုနှစ် ၈ စုနီးပါးကြာ မိတ်ဆွေဖြစ်မှုကို ပြသသည့် ရုပ်သံမှတ်တမ်းများကြားမှ Chuck Berry ၏ Beautiful Delilah သီချင်းကို တီးခတ်ခဲ့ကြသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/rolling-stones-celebrate-keith-richards-birthday-mick-jagger-1235680081/",
-   "published": "2026-12-19T05:05:40Z"
   }
  ]
 }
