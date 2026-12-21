@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-21T19:32:16Z",
+ "updated": "2026-12-21T19:43:05Z",
  "articles": [
+  {
+   "id": "a-5ad3f5f4ec3854",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+   "title_my": "RSF ၏ ရေခမ်းခြောက်စေမှု စွပ်စွဲချက်များကြားမှ ဆူဒန်မြို့သို့ အသက်ရှင်ကျန်ရစ်သူများ ပြန်လည်ရောက်ရှိ",
+   "summary_my": "ဆူဒန်နိုင်ငံ al-Hilaliya မြို့တွင် သေဆုံးမှုများနှင့် ဆက်စပ်နေသော ရေဆိပ်သင့်စေမှု အထောက်အထားများကို စုံစမ်းစစ်ဆေးမှုများက ဖော်ထုတ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+   "published": "2026-12-21T19:35:52Z"
+  },
   {
    "id": "a-03f0f5320e88ec",
    "source": "TechCrunch",
@@ -2142,6 +2152,16 @@
    "published": "2026-12-21T06:39:41Z"
   },
   {
+   "id": "a-c9248a0c2b09e6",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
+   "title_my": "ඩිမင်ရှားရောဂါ ရراضနာစစ်ဆေးတွေ့ရှိမှုအတွက် အထောက်အပံ့သည် လက်ကမ်းစာစောင်တစ်ခုထက် ပိုသင့်သည်ဟု ဆာ ဂျိုနာသန် ပရိုက်စ် ပြောကြား",
+   "summary_my": "ඩිမင်ရှားရောဂါသည် ဇာတ်ကောင်များကို သရုပ်ဆောင်ဖူးသည့် ဝေလသရုပ်ဆောင်က သူ၏မိသားစုအတွင်း ကြုံတွေ့ခဲ့ရမှုများကို ပြန်လည်ပြောပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go",
+   "published": "2026-12-21T06:31:12Z"
+  },
+  {
    "id": "a-d46717e679cb5a",
    "source": "BBC News",
    "category": "world",
@@ -2980,26 +3000,6 @@
    "summary_my": "စူပါဘိုးလ် LXI မတိုင်မီ ပွဲကြီးပွဲကောင်းများအတွင်း အထင်ကရအကောင်းဆုံး ဖမ်းယူမှုများကို ကျွန်ုပ်တို့ အဆင့်သတ်မှတ်ခဲ့သည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history",
    "published": "2026-12-20T22:38:04Z"
-  },
-  {
-   "id": "a-0cded7b101580a",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
-   "title_my": "Xabi Alonso သည် Alejandro Garnacho ကို Aston Villa မှ ထွက်ခွာခွင့် ပြုမည်မဟုတ်",
-   "summary_my": "Chelsea အသင်းသည် အသင်းတွင် အခက်အခဲကြုံနေရသော တောင်ပံကစားသမား၏ အငှားစာချုပ်ကို အဆုံးသတ်ရန် အဆင်သင့်မဖြစ်သေးပေ။ Emery သည် အာဂျင်တီးနားကစားသမားကို လူစာရင်းမှ ဆက်လက်ချန်လှပ်ထားရန် မျှော်လင့်ရသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
-   "published": "2026-12-20T22:30:17Z"
-  },
-  {
-   "id": "a-a16e31f1358f73",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Source: Cowboys' Pickens benched for 1st series for disciplinary reasons",
-   "title_my": "ကိုဘွိုင်းစ်အသင်းမှ ပစ်ကင်စ်ကို စည်းကမ်းပိုင်းဆိုင်ရာအရ ပထမပိုင်းပွဲစဉ်များတွင် ပါဝင်ခွင့်မပေးခဲ့ကြောင်း သတင်းရင်းမြစ်ဆို",
-   "summary_my": "ကိုဘွိုင်းစ်အသင်း၏ တောင်ပံကစားသမား ဂျော့ချ် ပစ်ကင်စ်သည် ကွင်းပြင်ပပြဿနာများကြောင့် တနင်္ဂနွေနေ့က ရမ်စ်အသင်းနှင့်ကစားသည့် ပထမပိုင်းပွဲစဉ်များတွင် ပါဝင်ခွင့်မရဘဲ စည်းကမ်းထိန်းသိမ်းခံခဲ့ရသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
-   "published": "2026-12-20T22:29:00Z"
   }
  ]
 }
