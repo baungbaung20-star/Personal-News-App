@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-21T09:33:38Z",
+ "updated": "2026-12-21T09:46:55Z",
  "articles": [
+  {
+   "id": "a-41e822b7a82bbe",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Real Madrid down Deportivo 3-0 as Mbappe scores twice, Atletico win",
+   "title_my": "ဒီပို့တီကိုကို အမ်ဘတ်ပီ ၂ ဂိုးသွင်းယူမှုအပါအဝင် ၃-၀ ဖြင့် ရီးရဲလ်မက်ဒရစ်အနိုင်ရပြီး အက်သလက်တီကိုလည်း အနိုင်ရ",
+   "summary_my": "ဇိုမော်ရင်ဟို၏ ဒုတိယနေရာတွင် ရပ်တည်နေသော အသင်းသည် အမှတ်ပေးဇယား အဆင့် ၁၃ တွင် ၁၉ မှတ်ဖြင့် ရှိနေသော ဒီပို့တီကိုကို အနိုင်ယူပြီးနောက် ၄૩ မှတ်သို့ ရောက်ရှိလာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/21/real-madrid-down-deportivo-3-0-as-mbappe-scores-twice-atletico-win?traffic_source=rss",
+   "published": "2026-12-21T09:35:31Z"
+  },
   {
    "id": "a-efd2e03c35b344",
    "source": "BBC Sport",
@@ -40,6 +50,26 @@
    "summary_my": "Working My Way Back to You နှင့် Walk Like a Man ကဲ့သို့သော နာမည်ကြီးသီချင်းများဖြင့် ထင်ရှားသည့် အဆိုတော် Frankie Valli သည် အသက် 92 နှစ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
    "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
    "published": "2026-12-21T09:03:43Z"
+  },
+  {
+   "id": "a-05cc10c884af96",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Shoplifter with homemade 'flamethrower' jailed for eight years",
+   "title_my": "လက်လုပ် မီးပက်သေနတ် ကိုင်ဆောင်ထားသည့် ပစ္စည်းခိုးသူကို ထောင်ဒဏ် ၈ နှစ် ချမှတ်",
+   "summary_my": "ဂျိမ်းဘက်ဆန်သည် စတိုးဆိုင်များမှ ဝန်ထမ်းများက သူ့ကို တားဆီးချိန်တွင် အမွှေးနံ့သာဖြန်းဆေးဗူးနှင့် မီးခြစ်ကို အသုံးပြု၍ တိုက်ခိုက်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm899wxqw828o",
+   "published": "2026-12-21T09:03:42Z"
+  },
+  {
+   "id": "a-4cff20e76dd4ea",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Jersey get ODI status & move closer to World Cup",
+   "title_my": "ဂျာစီအသင်း တစ်ရက်တာ နိုင်ငံတကာပွဲစဉ် (ODI) အဆင့်အတန်းရရှိပြီး ကမ္ဘာ့ဖလားနှင့် ပိုမိုနီးစပ်လာ",
+   "summary_my": "ဂျာစီအသင်းသည် တစ်ရက်တာ နိုင်ငံတကာပွဲစဉ်အဆင့်အတန်းကို ရရှိခဲ့ပြီး ၂၀၂၇ ခုနှစ် ၅၀ ఓဗာ ခရစ်ကက်ကမ္ဘာ့ဖလားသို့ ခြေစမ်းခွင့်ရရန် တစ်ဆင့်နီးစပ်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o",
+   "published": "2026-12-21T09:03:26Z"
   },
   {
    "id": "a-97f97a141f8dff",
@@ -2970,36 +3000,6 @@
    "summary_my": "Joanna Page သည် ခရစ္စမတ် အထူးအစီအစဉ်များနှင့် ရသစုံ ရုပ်ရှင်အချို့တွင် ပါဝင်သရုပ်ဆောင်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o",
    "published": "2026-12-20T08:52:15Z"
-  },
-  {
-   "id": "a-73dab542ec167d",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Wu ends Higgins' home title hopes in last-frame thriller",
-   "title_my": "စကော့တစ်ချန်ပီယံရှစ်ပြိုင်ပွဲတွင် ဟიဂင်စ်ကို အနိုင်ယူပြီး ဝူ ဖိုင်နယ်သို့ တက်ရောက်",
-   "summary_my": "ကမ္ဘာ့ချန်ပီယံ ဝူယီဇီသည် ဆီမီးဖိုင်နယ်တွင် ဂျွန်ဟီဂင်စ်ကို ၆ ဂိုး ၅ ဂိုးဖြင့် အကြိတ်အနယ် အနိုင်ယူခဲ့ပြီး တရုတ်နိုင်ငံသားချင်း ယှဉ်ပြိုင်မည့် ဖိုင်နယ်ပွဲစဉ်ကို ဖန်တီးနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/snooker/articles/cqn88lygmlneo",
-   "published": "2026-12-20T08:30:43Z"
-  },
-  {
-   "id": "a-00c140bbcae71b",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
-   "title_my": "SNL အစီအစဉ်- Charli XCX ၏ 'Camera' သီချင်းနှင့် 'Wuthering Heights' တေးသီချင်းတွဲ ဖျော်ဖြေမှုကို ကြည့်ရှုပါ",
-   "summary_my": "၂၀၂૬ ခုနှစ်တွင် အခွေနှစ်ခွေ ထွက်ရှိခဲ့သည့် ဗြိတိန် အဆိုတော်နှင့် တေးရေးဆရာမသည် SNL တွင် စတုတ္ထအကြိမ်မြောက် တေးဂီတဧည့်သည်တော်အဖြစ် ပါဝင်ခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/",
-   "published": "2026-12-20T08:17:17Z"
-  },
-  {
-   "id": "a-a6d7db3fd4de42",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Arsenal v Manchester United buildup; Palace bid to avoid being bottom at Christmas – matchday live",
-   "title_my": "အာဆင်နယ်နှင့် မန်ချက်စတာယူနိုက်တက် ပွဲကြိုသုံးသပ်ချက်၊ ခရစ္စမတ်တွင် အောက်ဆုံးနေရာမှ ရုန်းထွက်ရန် ကြိုးပမ်းနေသည့် ပဲလေ့စ် - တိုက်ရိုက်ပွဲစဉ်",
-   "summary_my": "တနင်္ဂနွေနေ့၏ အဓိကပွဲစဉ်များ မတိုင်မီ နောက်ဆုံးရ သတင်းများနှင့် ယနေ့ပွဲစဉ်များ၊ ရမှတ်ဇယားများကို တင်ဆက်ထားပါသည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
-   "published": "2026-12-20T08:12:11Z"
   }
  ]
 }
