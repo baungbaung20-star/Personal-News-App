@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-21T04:15:53Z",
+ "updated": "2026-12-21T04:31:50Z",
  "articles": [
+  {
+   "id": "a-19d2edb89be4da",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Frankie Valli, Doo-Wop and Rock Pioneer, Dead at 92",
+   "title_my": "ဒူဝပ်နှင့် ရော့ခ်ဂီတ ရှေ့ဆောင် ဖရန်ကီ ဗယ်လီ အသက် 92 နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "Four Seasons အဆိုတော်သည် \"Can't Take My Eyes Off You\" နှင့် \"Grease\" ကဲ့သို့သော ထာဝစဉ်ကျော်ကြားသည့် သီချင်းများကို သီဆိုခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-dead-obituary-1234810061/",
+   "published": "2026-12-21T04:25:58Z"
+  },
+  {
+   "id": "a-4c28be0f1ef588",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Four festive derbies key for Welsh URC prospects",
+   "title_my": "ဝေလ URC အသင်းများအတွက် အရေးပါသည့် ပွဲစဉ်များ",
+   "summary_my": "ပွဲစဉ်များသည် Cardiff၊ Dragons၊ Ospreys နှင့် Scarlets တို့၏ United Rugby Championship ရည်မှန်းချက်များကို ဆုံးဖြတ်ရာတွင် အဓိကကျမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cknvvy535y0qo",
+   "published": "2026-12-21T04:23:40Z"
+  },
   {
    "id": "a-d30bec3c12b535",
    "source": "Variety",
@@ -20,6 +40,26 @@
    "summary_my": "အီရတ်နှင့် ကာ့ဒ်အာဏာပိုင်များသည် နိုင်ငံတကာနယ်စပ်တစ်လျှောက် လုံခြုံရေးလုပ်ငန်းများကို ညှိနှိုင်းဆောင်ရွက်ရန် ပူးတွဲကွပ်ကဲရေးရုံးတစ်ခု တည်ထောင်မည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
    "published": "2026-12-21T03:41:30Z"
+  },
+  {
+   "id": "a-fa230606773cf4",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Frustrated Warren says Steelers lacking game plan, culture after tie vs. Ravens",
+   "title_my": "Ravens အသင်းနှင့် သရေကျပြီးနောက် စတီးလာ့စ်တွင် ကစားကွက်နှင့် ယဉ်ကျေးမှု ကင်းမဲ့နေသည်ဟု ဝါရင် ပြော",
+   "summary_my": "တနင်္ဂနွေနေ့က Ravens အသင်းနှင့် သရေကျခဲ့ပြီးနောက် စတီးလာ့စ်အသင်းတွင် ကစားကွက်နှင့် ယဉ်ကျေးမှု ကင်းမဲ့နေကြောင်း ဂျေလန် ဝါရင်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
+   "published": "2026-12-21T03:36:03Z"
+  },
+  {
+   "id": "a-27efa2069e5310",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "NBPA's VanVleet defends Trent, warns NBA of 'slippery slope'",
+   "title_my": "ထရန့်ကို ကာကွယ်ပြောဆိုပြီး NBA ကို သတိပေးလိုက်သည့် NBPA ဥက္ကဋ္ဌ ဗန်ဗလီ",
+   "summary_my": "NBPA ဥက္ကဋ္ဌ ဖရက်ဒ် ဗန်ဗလီသည် ဂယ်ရီ ထရန့် ဂျူနီယာ၏ စာချုပ်ကို ပြင်ဆင်ရန် အသင်း၏ ဆုံးဖြတ်ချက်အပေါ် ကာကွယ်ပြောဆိုခဲ့ပြီး ယခုအရေးယူမှုကို သတိထားရမည့် အခြေအနေအဖြစ် သတိပေးခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
+   "published": "2026-12-21T03:36:03Z"
   },
   {
    "id": "a-b2d38dd69888c2",
@@ -2960,46 +3000,6 @@
    "summary_my": "ဟေနီနှင့် ပါရိုတို့သည် ၁၄၇ ပေါင် ချန်ပီယံခါးပတ်များကို ပေါင်းစည်းရန်အတွက် ဆန်ဖရန်စစ္စကိုမြို့တွင် ရင်ဆိုင်ယှဉ်ပြိုင်ကြမည်ဖြစ်သည်။ ဟေနီသည် ကာလရှည် ရှုံးပွဲမရှိသေးဘဲ ပါရိုမှာလည်း အိုင်ဘက်ဖ် ဝယ်လ်တာဝိတ် ချန်ပီယံတစ်ဦးဖြစ်သည်။",
    "url": "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates",
    "published": "2026-12-20T02:55:03Z"
-  },
-  {
-   "id": "a-644b809a54eee8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Can a US military aircraft sale to Libya unite its rival forces?",
-   "title_my": "လစ်ဗျားနိုင်ငံသို့ အမေရိကန် စစ်ဘက်ဆိုင်ရာ လေယာဉ်များ ရောင်းချမှုက ပြိုင်ဘက်တပ်ဖွဲ့များကို ပေါင်းစည်းပေးနိုင်မည်လား",
-   "summary_my": "ဝါရှင်တန်အစိုးရ၏ အဆိုပြုထားသော ဒေါ်လာ 6 ဘီလီယံ တန်ဖိုးရှိ ပက်ကေ့ဂျ်သည် နိုင်ငံရေးအရ နက်ရှိုင်းသော ကွဲပြားမှုများနှင့် ပြည်ပနိုင်ငံများ၏ အကျိုးစီးပွား ပဋိပက္ခများကို ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-   "published": "2026-12-20T02:47:23Z"
-  },
-  {
-   "id": "a-39a52b034af865",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Milwaukee Bucks fined $15m and stripped of two first-round picks for NBA salary cap breach",
-   "title_my": "အန်ဘီအေ လစာငွေ ကန့်သတ်ချက်ကို ချိုးဖောက်ခဲ့သည့်အတွက် Milwaukee Bucks အသင်းကို ဒေါ်လာ ၁၅ သံဃာနှင့် ပထမအဆင့် ရွေးချယ်ခွင့် ၂ ခု ပိတ်ပင်",
-   "summary_my": "အန်ဘီအေ လစာငွေ စည်းမျဉ်းများကို ဖောက်ဖျက်ခဲ့ခြင်းကြောင့် Milwaukee Bucks အသင်းကို ဒဏ်ငွေ ဒေါ်လာ ၁၅ သန်း ပေးဆောင်စေခဲ့ပြီး ပထမအဆင့် ရွေးချယ်ခွင့်များကိုပါ ရုပ်သိမ်းခဲ့သည်။ အသင်း၏ အထွေထွေ မန်နေဂျာ ဂျွန်ဟော့စ်ကိုလည်း ဩဂုတ်လအထိ တားမြစ်ပိတ်ပင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch",
-   "published": "2026-12-20T02:39:37Z"
-  },
-  {
-   "id": "a-b805ec3b8a55f7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Thousands join Israel’s biggest protest yet against new government",
-   "title_my": "အစိုးရသစ်ကို ဆန့်ကျင်သည့် အစ္စရေး၏ အကြီးမားဆုံး ဆန္ဒပြပွဲတွင် လူထောင်ပေါင်းများစွာ ပါဝင်",
-   "summary_my": "ဆန္ဒပြသူများက မီးရှို့ခြင်းနှင့် အဓိကလမ်းမကြီးကို ပိတ်ဆို့ခြင်းတို့ ပြုလုပ်ခဲ့ရာ ရဲတပ်ဖွဲ့ဝင် ၂၉ ဦး ဒဏ်ရာရရှိခဲ့ပြီး လူ ၂၀ ကျော် ဖမ်းဆီးခံခဲ့ရကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-   "published": "2026-12-20T02:13:56Z"
-  },
-  {
-   "id": "a-4803cad61b4bed",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Serbia seeks international help to investigate factory explosion",
-   "title_my": "စက်ရုံပေါက်ကွဲမှုကို စုံစမ်းစစ်ဆေးရန် ဆားဘီးယားနိုင်ငံက နိုင်ငံတကာ၏ အကူအညီကို တောင်းခံ",
-   "summary_my": "လူ ၁၆ ဦး သေဆုံးစေခဲ့သော ယင်းပေါက်ကွဲမှုအတွက် မည်သည့်အကြောင်းရင်းကိုမျှ ပယ်ချထားခြင်း မရှိကြောင်း ဆားဘီးယားက ပြောကြားခဲ့ပြီး အမေရိကန် အရာရှိများကမူ ရုရှားသူလျှိုများကို အပြစ်တင်နေသည်ဟု စွပ်စွဲခံထားရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
-   "published": "2026-12-20T02:00:53Z"
   }
  ]
 }
