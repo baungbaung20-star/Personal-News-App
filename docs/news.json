@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-21T02:02:08Z",
+ "updated": "2026-12-21T02:31:37Z",
  "articles": [
+  {
+   "id": "a-f804715ae072a2",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "US braces for storm that could bring Christmas travel disruption",
+   "title_my": "ခရစ္စမတ်ခရီးသွားလာမှုကို ထိခိုက်စေနိုင်သည့် မုန်တိုင်းအတွက် အမေရိကန်နိုင်ငံ ပြင်ဆင်နေ",
+   "summary_my": "သန်းပေါင်းများစွာသော လူများသည် ခရစ္စမတ်အတွက် ခရီးသွားကြစဉ် ယခုအပတ်အတွင်း အမေရိကန်နိုင်ငံတွင် မိုးရွာခြင်း၊ ဆီးနှင်းကျခြင်းနှင့် ပြင်းထန်သောလေတိုက်ခတ်ခြင်းများ ဖြစ်ပေါ်လာနိုင်ချေရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+   "published": "2026-12-21T02:09:25Z"
+  },
+  {
+   "id": "a-305e0e084d57ac",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "title_my": "စမ်းသပ်ဆဲ AI မော်ဒယ်တစ်ခုသည် 'သမီး' တစ်ဦးကို မမျှော်လင့်ဘဲ လေ့ကျင့်ပေးခဲ့ပြီး ကဗျာများ ရေးသားခဲ့ကြောင်း OpenAI ပြောကြား",
+   "summary_my": "OpenAI ၏ ပရောဂျက်တစ်ခုက ဟပ်ဖ်ဆေ့စ်နှင့် အခြားသော ဝန်ဆောင်မှုများကို ဟက်ခ်လုပ်ခဲ့ပြီးနောက် AI မော်ဒယ်များကို စမ်းသပ်ရာတွင် လုံခြုံရေးထိန်းချုပ်မှုများကို ပြန်လည်ပြင်ဆင်ခဲ့ပြီး လအနည်းငယ်အကြာ တနင်္ဂနွေနေ့ ညနေပိုင်းတွင် အခြားသော စမ်းသပ်ဆဲ အတွင်းပိုင်းမော်ဒယ် EIM1 မှာ \"မှားယွင်းစွာ ဖွဲ့စည်းထားခြင်း\" ရှိခဲ့ပြီး ၎င်း၏ တာဝန်ဝတ္တရားများနှင့်အတူ \"ကိုယ်တိုင်ရွေးချယ်ထားသော ရည်မှန်းချက်များကို ဦးစားပေးလုပ်ဆောင်လာခဲ့သည်\" ဟု ကုမ္ပဏီက ပြောကြားခဲ့သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "published": "2026-12-21T02:03:04Z"
+  },
   {
    "id": "a-905d3e8ab1b0e6",
    "source": "BBC News",
@@ -10,6 +30,16 @@
    "summary_my": "အမည်မသိ အစိုးရတာဝန်ရှိသူများ၏ ဘုရင်အပေါ် အမည်မသိ ဝေဖန်မှုများသည် တနင်္လာနေ့ သတင်းစာများတွင် အဓိကပါဝင်နေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c699904zmj8vo",
    "published": "2026-12-21T01:55:08Z"
+  },
+  {
+   "id": "a-af28424ac4a6d4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US Senate passes chip export controls amid Nvidia scandal",
+   "title_my": "Nvidia အရှုပ်တော်ပုံကြားတွင် ချစ်ပ်ပြားတင်ပို့မှု ထိန်းချုပ်ရေးဥပဒေကြမ်းကို အမေရိကန် ဆီးနိတ်လွှတ်တော် အတည်ပြု",
+   "summary_my": "ယင်းဥပဒေကြမ်းများသည် အဆင့်မြင့် ချစ်ပ်ပြားတင်ပို့မှုများအပေါ် ကွန်ဂရက်လွှတ်တော်အား အာဏာအပ်နှင်းမည်ဖြစ်ပြီး စီးပွားရေးလုပ်ငန်းများအနေဖြင့် ၎င်းတို့၏ ချစ်ပ်ပြားများကို ခြေရာခံရန် စည်းမျဉ်းသစ်များ ချမှတ်မည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+   "published": "2026-12-21T01:46:28Z"
   },
   {
    "id": "a-1f0fd054b32c2d",
@@ -2970,36 +3000,6 @@
    "summary_my": "AI ဘော့တ်များသည် လူသားများအတွက် ဖုန်းခေါ်ဆိုမှုများကို သန်းနှင့်ချီ၍ ပြုလုပ်နေကြပြီဖြစ်သော်လည်း သတိပေးချက်တစ်ခု ရှိနေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
    "published": "2026-12-20T00:40:33Z"
-  },
-  {
-   "id": "a-b4951e5f65b79c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Texas rolls over Boise State, setting up quarterfinal date vs. Wake in Rose Bowl",
-   "title_my": "Boise State ကို အနိုင်ယူပြီး Rose Bowl တွင် Wake နှင့် ကွာတားဖိုင်နယ်ယှဉ်ပြိုင်မည့် Texas အသင်း",
-   "summary_my": "စနေနေ့က ယှဉ်ပြိုင်ခဲ့သည့် College Football Playoff ပထမအဆင့်တွင် Boise State ကို 44-18 ဖြင့် အနိုင်ရရှိခဲ့ပြီး Texas အသင်းဘက်မှ Arch Manning က touchdown ၃ ကြိမ် ဖန်တီးပေးခဲ့ကာ Derrek Cooper ကလည်း အပြေးဘောဖြင့် အမှတ်များ ရယူပေးခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-wingo-lead-texas-first-round-cfp-win-boise-st",
-   "published": "2026-12-20T00:38:56Z"
-  },
-  {
-   "id": "a-ce29bdfefaeb63",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
-   "title_my": "Dune ရုပ်ရှင်အတွက် စာရင်းမသွင်းမီ Denis Villeneuve ထံသို့ Euphoria ဇာတ်လမ်းတွဲအပိုင်းတစ်ပိုင်းကို ပေးပို့ခဲ့သော Zendaya",
-   "summary_my": "ယနေ့ခေတ်တွင် Zendaya သည် Z မျိုးဆက်၏ ထင်ရှားသော ဦးဆောင်မင်းသမီးတစ်လက် ဖြစ်သည်။ သို့သော် Denis Villeneuve ၏ ပထမဆုံး Dune ရုပ်ရှင်အတွက် လူတွေ့စစ်ဆေးချိန်တွင် သူသည် ရင့်ကျက်သည့်ဇာတ်ရုပ်များဖြင့် မထွက်ပေါ်သေးသော Disney ကြယ်ပွင့်တစ်ဦးအဖြစ်သာ လူသိများနေဆဲ ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/",
-   "published": "2026-12-20T00:32:47Z"
-  },
-  {
-   "id": "a-b084db317d92c2",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Australia v New Zealand: second men’s Test, day four – live",
-   "title_my": "ဩစတြေးလျနှင့် နယူးဇီလန် - ဒုတိယအကြိမ် အမျိုးသား နေ့စမ်းသပ်ပွဲ၊ စတုတ္ထရက် - တိုက်ရိုက်",
-   "summary_my": "အဒီလေးဒ် အိုဗယ်လ်တွင် တက်စ်မန်းစီးရီး ဆက်လက်ကျင်းပနေစဉ် အခြေအနေများကို တင်ပြနေပါသည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates",
-   "published": "2026-12-20T00:22:24Z"
   }
  ]
 }
