@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-21T11:32:08Z",
+ "updated": "2026-12-21T12:02:38Z",
  "articles": [
+  {
+   "id": "a-590a5bff973cd7",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "When we look at AI all we see is ourselves",
+   "title_my": "AI အကြောင်း ကျွန်ုပ်တို့ ကြည့်သောအခါ ကျွန်ုပ်တို့ကိုယ်တိုင်ကိုသာ မြင်ကြရသည်",
+   "summary_my": "လူအများစုသည် AI အကြောင်း ပြောဆိုကြသောအခါတွင် ၎င်းတို့ကိုယ်တိုင်ကိုသာ မြင်တွေ့ကြရသည်။ ထို့ကြောင့် Mark Zuckerberg သည် သူ၏ကိုယ်ပိုင်နှင့် မိသားစုဘဝကို စက်ယန္တရားဖြင့် အလိုအလျောက်လုပ်ဆောင်ရန် စိတ်ကူးယဉ်နေခြင်း ဖြစ်သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "published": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "a-fc23db324d84a0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Our boy was our whole world, say parents whose son died on their wedding day",
+   "title_my": "ကျွန်ုပ်တို့၏သားလေးသည် ကျွန်ုပ်တို့၏ကမ္ဘာတစ်ခုလုံးဖြစ်သည်ဟု မင်္ဂလာဆောင်နေ့တွင် သေဆုံးသွားသော သားဖြစ်သူ၏ မိဘများက ပြောကြား",
+   "summary_my": "အသက် ၅ နှစ်အရွယ် Silver Englefield ကို Newbury ရှိ မင်္ဂလာဆောင်ကျင်းပရာနေရာတွင် အကျယ်တဝင့် ရှာဖွေမှုများပြုလုပ်ပြီးနောက် အင်္ဂါနေ့က တွေ့ရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o",
+   "published": "2026-12-21T11:49:35Z"
+  },
+  {
+   "id": "a-0fb7ec81740b2e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Manchester United fans watch their team sink to 90-year low",
+   "title_my": "မန်ချက်စတာယူနိုက်တက် ပရိသတ်များ သူတို့၏အသင်း အနှစ် 90 အတွင်း အဆိုးရွားဆုံးအခြေအနေသို့ ကျဆင်းသွားသည်ကို ကြည့်ရှုနေကြရ",
+   "summary_my": "အာဆင်နယ်အသင်းကို ရှုံးနိမ့်ခဲ့ခြင်းကြောင့် ယူနိုက်တက်အသင်းသည် ခရစ္စမတ်နေ့တွင် ပရီးမီးယားလိဂ် အမှတ်စာရင်း၏ အောက်ဆုံးသို့ ရောက်ရှိသွားမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
+   "published": "2026-12-21T11:43:14Z"
+  },
+  {
+   "id": "a-c143722d244c3c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Australians rally against state gov’t plan to scrap First Nations treaty",
+   "title_my": "ဩစတြေးလျနိုင်ငံသားများက ပထမနိုင်ငံများ၏ စာချုပ်ကို ဖျက်သိမ်းရန် ပြည်နယ်အစိုးရ၏ အစီအစဉ်ကို ဆန့်ကျင်ဆန္ဒပြ",
+   "summary_my": "ဗစ်တိုးရီးယားအစိုးရသစ်က သဘောတူစာချုပ် လက်မှတ်ရေးထိုးပြီး ၁၂ လအကြာတွင် ဖျက်သိမ်းရန် အစီအစဉ်ကို ဆန္ဒပြသူများက ရှုတ်ချခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
+   "published": "2026-12-21T11:34:23Z"
+  },
   {
    "id": "a-e798d2c152dc3f",
    "source": "BBC Sport",
@@ -10,6 +50,56 @@
    "summary_my": "Tetairoa McMillan ၏ လက်တစ်ဖက်တည်းဖြင့် ဖမ်းယူမှုနှင့် RJ Harvey ၏ အံ့အားသင့်ဖွယ် အမြင့်ခုန်ကျော်မှုများအပါအဝင် NFL ပွဲစဉ် ၁၅ ၏ အကောင်းဆုံးကစားကွက်များကို ကြည့်ရှုနိုင်ပါသည်။",
    "url": "https://www.bbc.co.uk/sport/american-football/videos/crx22x1pkp9jo",
    "published": "2026-12-21T11:29:28Z"
+  },
+  {
+   "id": "a-fd20a2699107a6",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+   "title_my": "Dunesday ရောက်ရှိလာပြီ - Avengers: Doomsday နှင့် Dune: Part Three တို့ ရုံတင်ဝင်ငွေ စံချိန်တင်",
+   "summary_my": "မာဗယ်လ် ရုပ်ရှင်ဘလောက်ဘက်စတားသည် ပထမရက်အနည်းငယ်အတွင်းမှာပင် Spider-Man: Brand New Day ကို ကျော်တက်သွားခဲ့ပြီး Dune: Part Three ကလည်း မြောက်အမေရိက ရုံတင်ဝင်ငွေ သမိုင်းတွင် အကြီးမားဆုံး Σံချိန်တင် စနေတနင်္ဂနွေကို ဖန်တီးရာတွင် အထောက်အကူ ဖြစ်စေခဲ့သည်။ အစောပိုင်း ရုံတင်ဝင်ငွေ ရလဒ်များအရ အလွန်မျှော်လင့်ထားကြသော စူပါဟီးရိုး ရုပ်ရှင် Avengers: Doomsday သည် မြောက်အမေရိကတွင် အဖွင့်ရက် စံချိန်တင်ထားမှုကို ချိုးဖျက်နိုင်ခဲ့ကြောင်း သိရသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+   "published": "2026-12-21T11:28:45Z"
+  },
+  {
+   "id": "a-639fc9e5c2b6e3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+   "title_my": "နေတန်ယာဟု၏ မဟာဗျူဟာ - အကြမ်းဖက် ဆန္ဒပြမှုများကို အာဏာပြန်ရမည့် လမ်းကြောင်းအဖြစ် ပြောင်းလဲရန်",
+   "summary_my": "အကြမ်းဖက်မှုများ ဆက်လက်ဖြစ်ပွားနေချိန်တွင် နေတန်ယာဟုသည် အာရပ်မဟာမိတ်အဖွဲ့ကို အပုပ်ချရန်နှင့် Eisenkot ကို ဖြုတ်ချရန် ကြိုးပမ်းနေကြောင်း လေ့လာသုံးသပ်သူများက ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
+   "published": "2026-12-21T11:25:43Z"
+  },
+  {
+   "id": "a-4bb5b3d200089b",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Saturday Night Live: Timothée Chalamet drops surprise F-bomb in stellar episode",
+   "title_my": "Saturday Night Live: တင်ဆက်မှုကောင်းလှသော အပိုင်းတွင် Timothée Chalamet မှ မထင်မှတ်ဘဲ ကြမ်းတမ်းသည့် စကားလုံးသုံးစွဲမိ",
+   "summary_my": "Dune ရုပ်ရှင်ဇာတ်ကောင် မင်းသားသည် အကောင်းဆုံး ဧည့်ခံတင်ဆက်သူတစ်ဦးဖြစ်လာပြီး ထူးခြားသော ရာသီအလိုက် အစီအစဉ်တစ်ခုတွင် AI နှင့် ပတ်သက်၍ သတိထားကြရန် စွမ်းအားပြည့် မေတ္တာရပ်ခံချက်ကို ပြုလုပ်ခဲ့သည်။ နှစ်သစ်ကူးမတိုင်မီ နောက်ဆုံးထွက်ရှိမည့် Saturday Night Live အစီအစဉ်သည် အခြားသော ကွန်ဂရက်စ် ကြားနာပွဲတစ်ခုဖြင့် စတင်လာခဲ့သည်။",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/saturday-night-live-timothee-chalamet-snl-host-episode",
+   "published": "2026-12-21T11:24:09Z"
+  },
+  {
+   "id": "a-2faa5e507b439f",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
+   "title_my": "ရီချာလီဆန်ကို ရောင်းချရန် ထရက်ဘဇွန်စပေါအသင်းနှင့် ယူရို ၁၀ သန်းဖြင့် တော့တင်ဟမ် သဘောတူညီ",
+   "summary_my": "ဘရာဇီးတိုက်စစ်မှူးကို ယူရို ၁၀ သန်းအပြင် ထပ်ဆောင်းကြေး ယူရို ၂ သန်းဖြင့် တူရကီကလပ်သို့ ရောင်းချရန် သဘောတူညီခဲ့သည်။ ရာသီအစကတည်းက ပုံမှန်ပွဲထွက်ခွင့်မရတော့သည့် ယင်းကစားသမားအတွက် အဆိုပါပြောင်းရွှေ့မှုကို လက်ခံရန် တော့တင်ဟမ်အသင်းက လိုလားနေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
+   "published": "2026-12-21T11:23:21Z"
+  },
+  {
+   "id": "a-00005028a66c23",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "WSL talking points: Mead back among goals as Earps saves another penalty",
+   "title_my": "ဒဗလျူအက်စ်အယ်လ် ဆွေးနွေးချက်များ- ဂိုးပြန်သွင်းနိုင်ခဲ့သည့် မီးဒ်နှင့် ပင်နယ်တီကို ထပ်မံကာကွယ်နိုင်ခဲ့သည့် အာ့ပ်စ်",
+   "summary_my": "အင်္ဂလန်တိုက်စစ်မှူးသည် မန်ချက်စတာစီးတီးအသင်းအတွက် ပထမဆုံး ဒဗလျူအက်စ်အယ်လ်ဂိုးကို သွင်းယူခဲ့ပြီး လန်ဒန်စီးတီး ဂိုးသမားကလည်း အဆုံးအဖြတ်ပေးနိုင်ခဲ့သည်။ ဘရိုက်တန်အသင်းကို ၂-၁ ဂိုးဖြင့် ခက်ခက်ခဲခဲ အနိုင်ရရှိခဲ့ခြင်းက ဆိုနီယာ μποମ୍παστόρ ၏ လူငယ်မျိုးဆက်သစ်များသည်လည်း အလားတူ အရည်အသွေးများကို တည်ဆောက်နေကြောင်း ပြသနေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
+   "published": "2026-12-21T11:23:09Z"
   },
   {
    "id": "a-205f663dda73fa",
@@ -2910,96 +3000,6 @@
    "summary_my": "Niemi သည် 2010 ခုနှစ်တွင် Chicago အသင်းအတွက် ကစားစဉ်က NHL ၏ Stanley Cup ကို ရရှိခဲ့သည့် ပထမဆုံး ဖင်လန် ဂိုးသမား ဖြစ်လာခဲ့သည်။ သူ၏ ဂျူနီယာကလပ် Kiekko-Vantaa က ၎င်း၏ ကွယ်လွန်မှုကို တနင်္ဂနွေနေ့တွင် အတည်ပြု ကြေညာခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/20/antti-niemi-finnish-ice-hockey-legend-dies-aged-43",
    "published": "2026-12-20T12:55:59Z"
-  },
-  {
-   "id": "a-80931c9abe2607",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Sunderland v Crystal Palace, Brighton v Ipswich, Nottingham Forest v Everton: Premier League – live",
-   "title_my": "ဆန်းဒါးလန်း နှင့် ခရစ်စတယ်ပဲလေ့စ်၊ ဘရိုက်တန် နှင့် အစ်ချ်ဝစ်ချ်၊ နော်တင်ဟမ်ဖောရက်စ် နှင့် အဗာတန် - ပရီးမီးယားလိဂ် တိုက်ရိုက်ပွဲစဉ်",
-   "summary_my": "ဂရင်းနစ်စံတော်ချိန် နေ့လယ် ၂ နာရီတွင် စတင်မည့် ပရီးမီးယားလိဂ်ပွဲစဉ်များ၏ သတင်းများနှင့် တိုက်ရိုက်ရလဒ်များကို တင်ဆက်ပေးနေပါသည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/20/brighton-ipswich-nottingham-forest-everton-sunderland-crystal-palace-premier-league-live-updates",
-   "published": "2026-12-20T12:52:10Z"
-  },
-  {
-   "id": "a-e983944584278e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Two men held after British man's death in Pakistan",
-   "title_my": "ပါကစ္စတန်နိုင်ငံတွင် ဗြိတိန်နိုင်ငံသားတစ်ဦး သေဆုံးမှုနှင့်ပတ်သက်၍ အမျိုးသားနှစ်ဦး ဖမ်းဆီးခံရ",
-   "summary_my": "အဆိုပါ အမျိုးသားနှစ်ဦးအပေါ် တရားစွဲဆိုမှုမှန်သမျှသည် ၎င်းတို့၏ စစ်ဆေးတွေ့ရှိချက်များအပေါ် မူတည်မည်ဖြစ်ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo",
-   "published": "2026-12-20T12:48:24Z"
-  },
-  {
-   "id": "a-176334225e81e7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-   "title_my": "အိုင်เซန်ကော့၏ ဂါဇာ မဟာဗျူဟာတွင် ထရမ့်၏ သံတမန်ရေးရာနှင့် စစ်ပွဲခြိမ်းခြောက်မှုအသစ်များ ရောနှောပါဝင်နေ",
-   "summary_my": "အမေရိကန်သမ္မတနှင့် မဆွေးနွေးမီတွင် အစ္စရေး၏ ဝန်ကြီးချုပ်သစ်က စစ်တပ်များသည် ဂါဇာတွင် ဆက်လက်တပ်စွဲထားမည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
-   "published": "2026-12-20T12:46:41Z"
-  },
-  {
-   "id": "a-01d73fde998008",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "SNL France gets off to tepid start with crying rappers, crepes and a cost of afterlife crisis",
-   "title_my": "SNL France အစပြုမှု အားနည်းနေ",
-   "summary_my": "နာမည်ကြီး ဟာသအစီအစဉ်၏ ပြင်သစ်ဗားရှင်းအသစ်သည် ပထမဆုံးအစီအစဉ်တွင် ရပ်တည်ရန် ရုန်းကန်ရဖွယ်ရှိသည်။",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/snl-france-saturday-night-live-tepid-start-review",
-   "published": "2026-12-20T12:44:48Z"
-  },
-  {
-   "id": "a-656ded0cc4746a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Drone attack in Sudan kills 13 civilians, rights group says",
-   "title_my": "ဆူဒန်နိုင်ငံတွင် ဒရုန်းဖြင့် တိုက်ခိုက်မှုကြောင့် အရပ်သား ၁၃ ဦး သေဆုံးကြောင်း လူ့အခွင့်အရေးအဖွဲ့ ပြောကြား",
-   "summary_my": "နီယာလာမြို့ရှိ ဒုက္ခသည်စခန်း ဘောလုံးကွင်းကို သေစေလောက်သည့် ဒရုန်းဖြင့် တိုက်ခိုက်ခဲ့မှုအတွက် အရေးပေါ်ရှေ့နေများအဖွဲ့က ဆူဒန်စစ်တပ်ကို အပြစ်တင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
-   "published": "2026-12-20T12:33:11Z"
-  },
-  {
-   "id": "a-48f5e21fa54838",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Seven arrested after teenager injured in suspected shooting",
-   "title_my": "သံသယရှိဖွယ် သေနတ်ပစ်ခတ်မှုကြောင့် ဆယ်ကျော်သက်တစ်ဦး ဒဏ်ရာရရှိပြီးနောက် လူ ၇ ဦး ဖမ်းဆီးခံရ",
-   "summary_my": "ကန့် ရဲတပ်ဖွဲ့က သက်သေများကို ရှာဖွေနေပြီး သံသယဖြစ်ဖွယ် တစ်စုံတစ်ရာကို တွေ့ရှိခဲ့ပါက ရဲတပ်ဖွဲ့ထံ ဆက်သွယ်ကြရန် မေတ္တာရပ်ခံထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo",
-   "published": "2026-12-20T12:31:31Z"
-  },
-  {
-   "id": "a-cdb5d805f339c8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Algerian goalkeeper praised for helping collapsed opponent",
-   "title_my": "ပြိုလဲသွားသော ပြိုင်ဘက်ကို ကူညီပေးခဲ့သည့် အယ်လ်ဂျီးရီးယား ဂိုးသမား ချီးကျူးခံရ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
-   "published": "2026-12-20T12:31:29Z"
-  },
-  {
-   "id": "a-653a0353b84452",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
-   "title_my": "\"သူ ဝေလကို ချစ်တယ်\" - ယိုရသ်၏ ဝေလအမျိုးသားရေး ဂုဏ်ယူမှုကို လိုဂန် ပြန်ပြောင်းပြောပြ",
-   "summary_my": "တင်ဆက်သူ ဂက်ဘီ လိုဂန်က သူမ၏ ကွယ်လွန်သွားပြီဖြစ်သော ဖခင်၊ ဘောလုံးဂန္ထဝင် နိုင်ငံတကာကစားသမား ၎င်း၏နိုင်ငံအပေါ် ထားရှိသည့် ကြီးမားသော ဂုဏ်ယူမှုကို ပြန်လည်ပြောပြခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o",
-   "published": "2026-12-20T12:29:35Z"
-  },
-  {
-   "id": "a-7b6112781c2267",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "How severe is Iran’s energy crisis as winter sets in?",
-   "title_my": "အီရန်နိုင်ငံတွင် ဆောင်းရာသီ ရောက်လာချိန်၌ စွမ်းအင်အကျပ်အတည်း မည်မျှဆိုးရွားနေသနည်း။",
-   "summary_my": "နိုင်ငံ၏ အချို့ဒေသများတွင် வாரပတ်ကုန်ရက်များ၌ အပူချိန် သုညအောက် ကျဆင်းခဲ့ပြီးနောက် စွမ်းအင်ကို ချွေတာကြရန် အီရန်သမ္မတက တိုက်တွန်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
-   "published": "2026-12-20T12:08:06Z"
   }
  ]
 }
