@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-21T00:41:38Z",
+ "updated": "2026-12-21T01:01:52Z",
  "articles": [
+  {
+   "id": "a-53b50c02e22b87",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "title_my": "အိန္ဒိယနိုင်ငံတွင် AI နည်းပညာ၏ အကူအညီဖြင့် ဗေဒင်အက်ပ်များသည် ချိန်းတွေ့သည့်အက်ပ်များကို ကျော်တက်သွား",
+   "summary_my": "အိန္ဒိယနိုင်ငံတွင် ဇန်နဝါရီလမှ နိုဝင်ဘာလအတွင်း ဗေဒင်အက်ပ် ဒေါင်းလုပ်လုပ်မှုသည် တစ်နှစ်ထက်တစ်နှစ် 100% ကျော် မြင့်တက်လာခဲ့ပြီး ချိန်းတွေ့သည့်အက်ပ် ဒေါင်းလုပ်လုပ်မှုမှာမူ 15% ကျဆင်းသွားခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "published": "2026-12-21T01:00:00Z"
+  },
+  {
+   "id": "a-03ff89c4aab00a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+   "title_my": "ဟစ်ဇ်ဘိုလာအဖွဲ့ခေါင်းဆောင် နာအင်မ် ကာဆင်က အစ္စရေး၏ တိုက်ခိုက်မှုကြောင့် လူ 10,000 သေဆုံးခဲ့ဟု ဆို",
+   "summary_my": "ဟစ်ဇ်ဘိုလာခေါင်းဆောင် နာအင်မ် ကာဆင်က နှစ်နှစ်အတွင်း လူပေါင်း 10,000 သေဆုံးခဲ့ပြီး အနည်းဆုံး 30,000 ဒဏ်ရာရရှိခဲ့သည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+   "published": "2026-12-21T00:51:23Z"
+  },
+  {
+   "id": "a-ed9b0a7e943e56",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "title_my": "တံဆိပ်များကို မခွာဘဲ ချက်ချင်းပြန်ရောင်းပါ - မလိုလားအပ်သော ခရစ္စမတ်လက်ဆောင်များမှ ငွေရှာနည်း",
+   "summary_my": "တံဆိပ်များကို မပျက်မစီးထားရှိခြင်းမှသည် အွန်လိုင်းလိမ်လည်သူများကို ရှောင်ရှားခြင်းအထိ ကျွမ်းကျင်သူများက ၎င်းတို့၏ အကြံပြုချက်များကို မျှဝေထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
+   "published": "2026-12-21T00:43:14Z"
+  },
+  {
+   "id": "a-9b045b13bc0f96",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them",
+   "title_my": "သင်သည် လေစိုစုပ်စက်ကို မှားယွင်းသုံးစွဲနေပါသလလား။ ၎င်းကို အကောင်းဆုံးအသုံးချရန် ကျွမ်းကျင်သူ၏ အကြံပြုချက် 3 ချက်",
+   "summary_my": "အေးမြသော အိမ်များတွင် ရေငွေ့ရည်ဖွဲ့မှု ပိုမိုဖြစ်ပေါ်လေ့ရှိပြီး ယင်းက စိုစွတ်ခြင်း၊ မှိုတက်ခြင်းနှင့် ဓာတ်မတည့်မှုဆိုင်ရာ ပြဿနာများကို ဖြစ်စေနိုင်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo",
+   "published": "2026-12-21T00:41:33Z"
+  },
+  {
+   "id": "a-8123446599a472",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cyberattack targets Libya’s government websites, disrupts services",
+   "title_my": "လစ်ဗျားအစိုးရ၏ ဝက်ဘ်ဆိုက်များကို ಸိုက်ဘာတိုက်ခိုက်မှုပြုလုပ်ခဲ့ရာ ဝန်ဆောင်မှုများ ပြတ်တောက်",
+   "summary_my": "စိုက်ဘာတိုက်ခိုက်မှု မည်သည့်နေရာမှ စတင်ခဲ့သည်နှင့် ထိခိုက်မှုအတိုင်းအတာမှာ ရှင်းလင်းစွာ မသိရသေးဘဲ နည်းပညာအဖွဲ့များက လစ်ဗျားဆာဗာများအပေါ် တိုက်ခိုက်မှုကို စုံစမ်းစစ်ဆေးနေကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+   "published": "2026-12-21T00:37:47Z"
+  },
   {
    "id": "a-fad85782ff9cf6",
    "source": "BBC News",
@@ -10,6 +60,76 @@
    "summary_my": "သကြားနဲ့အဆီတွေက များပြားလာပြီး အမျှင်ဓာတ်က နည်းပါးသွားပါတယ်။ အစားအသောက်ဆိုင်ရာ ပညာရှင်တွေနဲ့ ကိုယ်ကာယလေ့ကျင့်ခန်းပြဆရာတွေက ဒီလို ရက်သတ္တပတ်အနည်းငယ်ကြာ အလွန်အကျွံစားသုံးမှုတွေက ကျွန်ုပ်တို့ရဲ့ခန္ဓာကိုယ်အပေါ် ဘာတွေသက်ရောက်မှုရှိလဲဆိုတာ ရှင်းပြထားပါတယ်။",
    "url": "https://www.bbc.co.uk/news/articles/cr1ew4y994ylo",
    "published": "2026-12-21T00:36:12Z"
+  },
+  {
+   "id": "a-0e4f1bfd1a2280",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sources: Eagles' Milton has high ankle sprain, rest of season in jeopardy",
+   "title_my": "သတင်းရင်းမြစ်များအလိုအရ Eagles အသင်းမှ Milton တွင် ခြေချင်းဝတ်ပြင်းထန်စွာနာကျင်သည့် ဒဏ်ရာရရှိခဲ့ပြီး ယခုဘောလုံးရာသီ ဆက်ကစားရန် မသေချာတော့",
+   "summary_my": "စနေနေ့က Seahawks အသင်းကို ရှုံးနိမ့်ခဲ့သည့်ပွဲတွင် ဂျိုးမီလ်တန်သရီးသည် ဘယ်ဘက်ခြေချင်းဝတ် ဒဏ်ရာပြင်းထန်စွာ ရရှိခဲ့ကြောင်း သတင်းရင်းမြစ်များက ESPN မှ အမ်ဒမ် ရှက်ဖ်တာကို ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain",
+   "published": "2026-12-21T00:25:21Z"
+  },
+  {
+   "id": "a-36cc36cc695c9d",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Hopper loses front teeth, but Packers still show plenty of bite in win over Dolphins",
+   "title_my": "ရှေ့သွားများ ကျိုးသွားသော်လည်း Dolphins ကို အနိုင်ရသည့်ပွဲတွင် Packers အသင်း ခြေစွမ်းပြနိုင်ဆဲဖြစ်",
+   "summary_my": "Green Bay နောက်ခံလူ Ty'Ron Hopper ၏ ရှေ့သွားနှစ်ချောင်း ကျိုးသွားခဲ့ရသည့် ခက်ခဲကြမ်းတမ်းသောပွဲတွင် Packers အသင်းသည် Miami Dolphins ကို 28-7 ဖြင့် အနိုင်ရရှိခဲ့ပြီး Running Back ကစားသမား Josh Jacobs ကို အဓိက အားကိုးခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins",
+   "published": "2026-12-21T00:25:21Z"
+  },
+  {
+   "id": "a-13c85270649268",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Hit hard by injuries, Bears set to bring back DB Gardner-Johnson",
+   "title_my": "ဒဏ်ရာပြဿနာများစွာနှင့် ရင်ဆိုင်နေရသော Bears အသင်းသည် ခံစစ်နောက်ခံလူ Gardner-Johnson ကို ပြန်လည်ခေါ်ယူမည်",
+   "summary_my": "ဒဏ်ရာဒဏ်ချက်များကြောင့် အခက်တွေ့နေသည့် Bears အသင်းသည် βးတွေ့ကြုံရင့်ကျვမ်းသည့် ခံစစ်နောက်ခံလူ C.J. Gardner-Johnson ကို ပြန်လည်ခေါ်ယူရန် မျှော်လင့်ထားကြောင်း နည်းပြ Ben Johnson က တနင်္ဂနွေနေ့တွင် ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson",
+   "published": "2026-12-21T00:25:21Z"
+  },
+  {
+   "id": "a-dcc1e05525ab9f",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Player of the year Babcock leads Pitt to 1st NCAA women's volleyball title",
+   "title_my": "နှစ်တာအကောင်းဆုံးကစားသမား Babcock က Pitt အသင်းကို ပထမဆုံး NCAA အမျိုးသမီးဘော်လီဘောချန်ပီယံဆု ရရှိအောင် ဦးဆောင်",
+   "summary_my": "တနင်္ဂနွေနေ့က ပြိုင်ပွဲတွင် Olivia Babcock က အမှတ်ရိုက်ချက် ၂၃ ကြိမ်နှင့် ဘောလုံးကာကွယ်မှု ၁၃ ကြိမ် ပြုလုပ်ခဲ့ပြီး Louisville အသင်းကို အနိုင်ယူကာ Atlantic Coast Conference သမိုင်းတွင် ပထမဆုံး NCAA အမျိုးသမီးဘော်လီဘောချန်ပီယံဆုနှင့် Panthers အသင်းအတွက် ပထမဆုံးဆုကို ဆွတ်ခူးပေးခဲ့သည်။",
+   "url": "https://www.espn.com/college-sports/story/_/id/50842763/pitt-beats-louisville-win-first-ncaa-women-volleyball-title",
+   "published": "2026-12-21T00:25:21Z"
+  },
+  {
+   "id": "a-c20486062e3fe8",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Source: 76ers' Embiid (ankle) to be reevaluated in 1 week",
+   "title_my": "သတင်းရင်းမြစ် - 76ers အသင်းမှ Embiid (ခြေကျင်းဝတ် ဒဏ်ရာ) ကို တစ်ပတ်အတွင်း ပြန်လည်စစ်ဆေးမည်",
+   "summary_my": "76ers အသင်း၏ စင်တာကစားသမား Joel Embiid သည် ဘယ်ဘက်ခြေကျင်းဝတ် ကျဉ်းပတ်ဒဏ်ရာ/အရိုးနာကျင်မှုကြောင့် တနင်္လာနေ့တွင် Charlotte Hornets အသင်းနှင့် ကစားမည့်ပွဲစဉ်ကို လွဲချော်မည်ဖြစ်ပြီး တစ်ပတ်အကြာတွင် ကျန်းမာရေးကို ထပ်မံစစ်ဆေးမည်ဖြစ်သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week",
+   "published": "2026-12-21T00:25:21Z"
+  },
+  {
+   "id": "a-dbf50da40401db",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Christmas comes early: MacKinnon back in Avalanche lineup way ahead of schedule",
+   "title_my": "ခရစ္စမတ်စောစောရောက်လာ - MacKinnon က မျှော်လင့်ထားသည်ထက် များစွာစောပြီး Avalanche လူစာရင်းသို့ ပြန်လည်ရောက်ရှိ",
+   "summary_my": "နိုဝင်ဘာ ၁၂ ရက်က ပွဲစဉ်တွင် ကိုယ်အောက်ပိုင်း ဒဏ်ရာရရှိခဲ့သော စင်တာကစားသမား Nathan MacKinnon သည် မျှော်လင့်ထားသည်ထက် ရက်သတ္တပတ်များစွာစောပြီး တနင်္ဂနွေနေ့ညက Seattle Kraken အသင်းနှင့်ပွဲအတွက် ဒဏ်ရာရစာရင်းမှ ထွက်ခွာခွင့်ရရှိခဲ့သည်။",
+   "url": "https://www.espn.com/nhl/story/_/id/50843163/mackinnon-back-avalanc-lineup-rapid-recovery",
+   "published": "2026-12-21T00:25:21Z"
+  },
+  {
+   "id": "a-a1e544a85a1814",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
+   "title_my": "ခရစ္စမတ်အချိန်တွင် ပရီးမီးယားလိဂ် အောက်ဆုံးသို့ ရောက်သွားသည့် Man United၊ တန်းဆင်းရမည်ကို စိုးရိမ်မှုများ မြင့်တက်လာ",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်းသည် တနင်္ဂနွေနေ့က အာဆင်နယ်အသင်းကို ရှုံးနိမ့်ခဲ့ပြီးနောက် ခရစ္စမတ်နေ့တွင် ပရီးမီးယားလိဂ် အမှတ်စာရင်း၏ အောက်ဆုံးသို့ ရောက်ရှိမည့် အရှက်ရစရာ အခြေအနေနှင့် ရင်ဆိုင်ရတော့မည်ဖြစ်သည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
+   "published": "2026-12-21T00:25:21Z"
   },
   {
    "id": "a-a9fb10a05e1926",
@@ -2880,126 +3000,6 @@
    "summary_my": "ပရီးမီးယားလိဂ်တွင် လိဒ်ယူနိုက်တက်က ဖူလ်ဟမ်ကို 3-0 ဖြင့် အနိုင်ရရှိသည့်ပွဲ၌ အင်္ဂလိပ်တိုက်စစ်မှူး ဒိုမිනිခ် ကယ်ဗတ်-လီဝင် က ဂိုးနှစ်ဂိုး သွင်းယူခဲ့ပြီးနောက် ၎င်း၏ ကစားသမားဘဝ အကောင်းဆုံး အနေအထားသို့ ရောက်ရှိနေသည်ဟု မက်ချ်အော့ဖ်ဒေး ဝေဖန်သုံးသပ်သူ ဒီယွန် ဒပ်ဘလင်က ယုံကြည်နေသည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/c6vg2gynvjvzo",
    "published": "2026-12-20T00:15:33Z"
-  },
-  {
-   "id": "a-d821d2248de940",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cuban president warns of ‘Hell on Earth’ if US invades",
-   "title_my": "အမေရိကန် ကျူးကျော်လာပါက ကမ္ဘာပေါ်တွင် ငရဲကျသကဲ့သို့ ဖြစ်လာမည်ဟု ကျူးဘားသမ္မတ သတိပေး",
-   "summary_my": "ကျူးဘားသမ္မတ မီဂူယယ် ဒီယက်ဇ်-ကာနယ် က ကျွန်းနိုင်ငံကို မည်သူမဆို တိုက်ခိုက်လာပါက ကမ္ဘာပေါ်တွင် ငရဲကျသကဲ့သို့ ဖြစ်လာမည်ဟု သတိပေးလိုက်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
-   "published": "2026-12-20T00:05:33Z"
-  },
-  {
-   "id": "a-f6dc2ce22d737e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Police officers injured as Israel anti-government protests turn violent",
-   "title_my": "အစ္စရေး အစိုးရဆန့်ကျင်ရေး ဆန္ဒပြပွဲများ အကြမ်းဖက်မှုဖြစ်ပွားရာမှ ရဲအရာရှိများ ဒဏ်ရာရ",
-   "summary_my": "ဝန်ကြီးချုပ်ဟောင်း बेންဂျမင် နေတန်ယာဟု၏ တိုက်တွန်းချက်အရ လူထောင်ပေါင်းများစွာတို့သည် တဲလ်အဗစ်မြို့တွင် လမ်းပေါ်ထွက် ဆန္ဒပြခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-   "published": "2026-12-20T00:05:23Z"
-  },
-  {
-   "id": "a-0730e3cb5d336f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Anti-govt protests erupt in Israel",
-   "title_my": "အစ္စရေးနိုင်ငံတွင် အစိုးရဆန့်ကျင်ရေး ဆန္ဒပြပွဲများ ပေါ်ပေါက်လာ",
-   "summary_my": "အစ္စရေးဝန်ကြီးချုပ်ဟောင်း बेންဂျမင် နေတန်ယာဟု သည် တဲလ်အဗစ်မြို့ရှိ အစိုးရဆန့်ကျင်ရေး ဆန္ဒပြသူ လူထောင်ပေါင်းများစွာရှေ့တွင် မိန့်ခွန်းပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
-   "published": "2026-12-20T00:04:24Z"
-  },
-  {
-   "id": "a-b0804bc2f048ad",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'He's forcing it' - What went wrong with Donnarumma blunder?",
-   "title_my": "'သူ အတင်းလုပ်နေတာပါ' - ဒွန်နာရွန်မာ ၏ မှားယွင်းမှုမှာ မည်သည့်နေရာတွင် အမှားပါသွားသနည်း",
-   "summary_my": "ပရီးမီးယားလိဂ်တွင် မန်ချက်စတာစီးရီး အသင်းက ဟားလ်စီးရီးကို 2-1 ဖြင့် အနိုင်ရရှိခဲ့သည့်ပွဲ၌ ဂိုးသမား ဂျန်လူဂျီ ဒွန်နာရွန်မာ က ပြိုင်ဘက်အသင်းကို ဂိုးလက်ဆောင်ပေးမိစေရန် မည်သည့်အရာက ဦးတည်စေခဲ့သည်ကို မက်ချ်အော့ဖ်ဒေး ဝေဖန်သုံးသပ်သူများဖြစ်ကြသော ဒီယွန် ဒပ်ဘလင်နှင့် ဂျိုး ဟတ် တို့က လေ့လာသုံးသပ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno",
-   "published": "2026-12-20T00:01:47Z"
-  },
-  {
-   "id": "a-4b9de3d503c64e",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Could Valdimarsson have saved Barnes' free-kick?",
-   "title_my": "ဗယ်လ်ဒီမာဆန်သည် ဘားနက်စ်၏ ဖရီးကစ်ကို ကာကွယ်နိုင်ခဲ့ပါသလား။",
-   "summary_my": "ဘရန့်ဖို့ဒ်အသင်း နယူးကာဆယ်ယူနိုက်တက်ကို ရှုံးနိမ့်ခဲ့သည့်ပွဲတွင် ကိုအင်ဗင် ကယ်လီဟာ အထုတ်ခံရပြီးနောက် လူစားဝင်လာခဲ့သော ဟာကွန် ဗယ်လ်ဒီမာဆန်သည် ဟာဗီ ဘားနက်စ်၏ ဖရီးကစ်ကို အဘယ်ကြောင့် မကာကွယ်နိုင်ခဲ့ကြောင်း Match of the Day မှ ဘောလုံးသုံးသပ်သူ ဂျိုး ဟတ်က ရှင်းပြခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o",
-   "published": "2026-12-20T00:01:33Z"
-  },
-  {
-   "id": "a-6f60e574280126",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း - တိုက်ပွဲများ ပြန်လည်စတင်ပါက ပိုမိုကြီးမားသော အန္တရာယ်များနှင့် ရင်ဆိုင်ရမည်ဟု တီဟီရန်က အမေရိကန်ကို သတိပေး",
-   "summary_my": "အစ္စရေး၏ လေကြောင်းတိုက်ခိုက်မှုကြောင့် നേಪಾളി ငြိမ်းချမ်းရေးတပ်ဖွဲ့ဝင် ၄ ဦး သေဆုံးခဲ့မှုအတွက် တာဝန်ခံရန် ဆီးရီးယားနှင့် നേಪಾڵတို့က တောင်းဆိုလိုက်ချိန်တွင် ယခုကဲ့သို့ သတိပေးချက် ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-   "published": "2026-12-20T00:00:26Z"
-  },
-  {
-   "id": "a-c93ace895523f7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why has Nigeria’s national power grid crashed again?",
-   "title_my": "နိုင်ဂျီးရီးယားနိုင်ငံ၏ အမျိုးသားလျှပ်စစ်မဟာဓာတ်အားလိုင်း အဘယ်ကြောင့် ထပ်မံပြိုလဲခဲ့သနည်း။",
-   "summary_my": "အာဖရိကတိုက်တွင် လူဦးရေအထူထပ်ဆုံးနှင့် ရေနံအများဆုံးထုတ်လုပ်သည့် နိုင်ငံ၌ လျှပ်စစ်မီးပြတ်တောက်မှုများ ဖြစ်ပေါ်လျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
-   "published": "2026-12-19T23:48:26Z"
-  },
-  {
-   "id": "a-358158ca036691",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-   "title_my": "ဟာစီနာ၏ ထောက်ခံသူများနှင့် ဘင်္ဂလားဒေ့ရှ် လုံခြုံရေးတပ်ဖွဲ့ဝင်များ ထိပ်တိုက်ရင်ဆိုင်မှုကြောင့် ၇ ဦး သေဆုံး",
-   "summary_my": "ဗဟိုဘင်္ဂလားဒေ့ရှ်နိုင်ငံရှိ အဓိကလမ်းမကြီးများကို ပိတ်ဆို့ဆန္ဒပြနေသူများကို လုံခြုံရေးတပ်ဖွဲ့ဝင်များက လူစုခွဲရန် ပစ်ခတ်ခဲ့ရာ လူ ၆၀ ကျော် ဒဏ်ရာရရှိခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-   "published": "2026-12-19T23:46:30Z"
-  },
-  {
-   "id": "a-a55e2d0f6cacd6",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Nathan Aspinall fights back to beat Jimmy van Schie at PDC World Darts",
-   "title_my": "PDC ကမ္ဘာ့ဒတ်စ်ပြိုင်ပွဲတွင် ဂျင်မီ ဗန် ရှီးကို အနိုင်ယူပြီး နာသန် အက်စပီနယ် ဒုတိယဆင့်သို့ တက်ရောက်",
-   "summary_my": "နာသန် အက်စပီနယ်သည် Alexandra Palace ၌ ကျင်းပသော ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှစ်ပြိုင်ပွဲတွင် ဂျင်မီ ဗန် ရှီးကို 3-1ဖြင့် အနိုင်ယူကာ နောက်တစ်ဆင့်သို့ တက်လှမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/19/nathan-aspinall-jimmy-van-schie-pdc-world-darts",
-   "published": "2026-12-19T23:44:55Z"
-  },
-  {
-   "id": "a-0a44da014c100f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran claims the US is arming dissidents. Is it true?",
-   "title_my": "အမေရိကန်သည် အစိုးရကိုဆန့်ကျင်သူများကို လက်နက်တပ်ဆင်ပေးနေသည်ဟု အီရန်စွပ်စွဲ",
-   "summary_my": "ပြီးခဲ့သည့်တစ်လအတွင်း တရားမဝင် λα ဝင်ရောက်လာသော လက်နက် ၅၀၀ နီးပါးကို ထောက်လှမ်းရေးဝန်ကြီးဌာနက ဖော်ထုတ်သိမ်းဆည်းရမိခဲ့သည်ဟု အီရန်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
-   "published": "2026-12-19T23:44:32Z"
-  },
-  {
-   "id": "a-1c0c23e8efa201",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "🔮 NFL Week 15 crystal ball: Five analysts make predictions, from upsets to TD scorers",
-   "title_my": "🔮 NFL အပတ်စဉ် 15 ခန့်မှန်းချက်များ - ရလဒ်ထူးများမှသည် တက်ချ်ဒေါင်း သွင်းယူမည့်သူများအထိ သုံးသပ်သူ ٥ ဦး၏ ခန့်မှန်းချက်များ",
-   "summary_my": "မက်သူး ဂိုးလ်ဒန် တက်ချ်ဒေါင်း ရရှိနိုင်မလား။ အပတ်စဉ် 15 အတွက် အချက် 15 ချက်ကို ခန့်မှန်းကြည့်ကြပါစို့။",
-   "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
-   "published": "2026-12-19T23:40:25Z"
-  },
-  {
-   "id": "a-4b45834dc24198",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Iowa moves on in CFP with thrilling win, moving Ferentz to tears",
-   "title_my": "စိတ်လှုပ်ရှားဖွယ် အနိုင်ရရှိမှုဖြင့် ကောလိပ်ဘောလုံးပလေးအော့ဖ်တွင် ရှေ့ဆက်သွားနိုင်ခဲ့သော အိုင်အိုဝါအသင်းနှင့် မျက်ရည်ကျခဲ့ရသော ဖယ်ရန်ဇ်",
-   "summary_my": "အိုင်အိုဝါအသင်းသည် တန်ဆာစီအသင်းကို အကြိတ်အနယ် ယှဉ်ပြိုင်ကစားပြီးနောက် အံ့အားသင့်ဖွယ် အနိုင်ရရှိကာ ကောလိပ်ဘောလုံးပလေးအော့ဖ်၏ ရှေ့ဆင့်သို့ တက်လှမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
-   "published": "2026-12-19T23:40:24Z"
   }
  ]
 }
