@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-21T19:02:33Z",
+ "updated": "2026-12-21T19:32:16Z",
  "articles": [
+  {
+   "id": "a-03f0f5320e88ec",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "title_my": "မြှင့်တင်ထားသော 3D စွမ်းရည်ပါရှိသည့် Sonnet နှင့် Opus မော်ဒယ်အသစ်များကို Anthropic ထုတ်ပြန်",
+   "summary_my": "မော်ဒယ်နှစ်ခုစလုံးအတွက် ဈေးနှုန်းမှာ ပြောင်းလဲမှုရှိမည်မဟုတ်ပါ။",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "published": "2026-12-21T19:30:00Z"
+  },
+  {
+   "id": "a-3c2f37ceabc4a9",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+   "title_my": "ပုဂ္ဂလိကကုမ္ပဏီများသည် အာကာသယာဉ်မှူးများကို လကမ္ဘာပေါ်သို့ ပို့ဆောင်မည်ဖြစ်သော်လည်း မည်သူက ကွပ်ကဲနေသနည်း",
+   "summary_my": "လကမ္ဘာလုပ်ငန်းများကို NASA က \"ကွပ်ကဲမှုနှင့် ထိန်းချုပ်မှု\" ဆက်လက်လုပ်ဆောင်ရန် လိုအပ်ကြောင်း အေဂျင်စီအကြီးအကဲက အလေးပေးပြောကြားခဲ့သည်။",
+   "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+   "published": "2026-12-21T19:11:18Z"
+  },
+  {
+   "id": "a-3387293c62beef",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+   "title_my": "နည်းပညာကုမ္ပဏီများတွင် ရှယ်ယာဝယ်ယူသည့် Trump ၏ သံသယဖြစ်ဖွယ်သဘောတူညီချက်များ၏ စည်းကမ်းချက်များကို ဖော်ထုတ်လိုသည့် ဒီမိုကရက်များ",
+   "summary_my": "Trump သည် ကုမ္ပဏီ 40 ကျော်တွင် အမေရိကန်၏ ရှယ်ယာများကို ရှာဖွေခဲ့ကြောင်း အစီရင်ခံစာက ဖော်ပြခဲ့သည်။",
+   "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+   "published": "2026-12-21T19:08:04Z"
+  },
+  {
+   "id": "a-1367e1ecf54405",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Burnley under transfer embargo for late accounts",
+   "title_my": "စာရင်းများ နောက်ကျတင်သွင်းမှုကြောင့် Burnley အသင်း ကစားသမားခေါ်ယူခွင့် ပိတ်ပင်ခံရ",
+   "summary_my": "နှစ်ပတ်လည်စာရင်းများကို နောက်ကျတင်သွင်းခဲ့သောကြောင့် Burnley အသင်းကို ကစားသမားခေါ်ယူခွင့် ပိတ်ပင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do",
+   "published": "2026-12-21T19:03:41Z"
+  },
+  {
+   "id": "a-0ac6cd33380b48",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Titanique’ Live Capture Movie in the Works From Universal, Bleecker Street and LD Entertainment",
+   "title_my": "Universal၊ Bleecker Street နှင့် LD Entertainment တို့မှ 'Titanique' ရုပ်ရှင်ကို ရိုက်ကူးမည်",
+   "summary_my": "Titanique သည် ကြီးမားသော ရုပ်ရှင်ကားကြီးအဖြစ် ရောက်ရှိလာမည်ဖြစ်သည်။ ၎င်းတေးဂီတဇာတ်စင်တင်ဆက်မှု၏ ရိုက်ကူးခွင့်များကို Universal Pictures Content Group၊ Bleecker Street ၏ Crosswalk နှင့် LD Entertainment တို့က ရယူထားသည်။",
+   "url": "https://variety.com/2026/film/news/titanique-musical-live-capture-movie-universal-1236981538/",
+   "published": "2026-12-21T19:03:15Z"
+  },
   {
    "id": "a-60c0e7ed2f2474",
    "source": "The Verge",
@@ -2950,56 +3000,6 @@
    "summary_my": "ကိုဘွိုင်းစ်အသင်း၏ တောင်ပံကစားသမား ဂျော့ချ် ပစ်ကင်စ်သည် ကွင်းပြင်ပပြဿနာများကြောင့် တနင်္ဂနွေနေ့က ရမ်စ်အသင်းနှင့်ကစားသည့် ပထမပိုင်းပွဲစဉ်များတွင် ပါဝင်ခွင့်မရဘဲ စည်းကမ်းထိန်းသိမ်းခံခဲ့ရသည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
    "published": "2026-12-20T22:29:00Z"
-  },
-  {
-   "id": "a-42483f8405e51e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-   "title_my": "အိန္ဒိယ သတ္တုတွင်း ပေါက်ကွဲမှုကြောင့် သေဆုံးသူ 50 ဦးအထိ မြင့်တက်လာပြီး ကယ်ဆယ်ရေးလုပ်ငန်းများ နောက်ဆုံးအဆင့်သို့ ရောက်ရှိ",
-   "summary_my": "အနောက်ဘင်္ဂလားပြည်နယ်ရှိ ကျောက်မီးသွေးတွင်း ပေါက်ကွဲမှုဖြစ်ပွားပြီး တစ်ပတ်အကြာတွင် ပျောက်ဆုံးနေသူများ၏ မိသားစုများကို အဆိုးဆုံးအခြေအနေအတွက် ပြင်ဆင်ထားကြရန် တာဝန်ရှိသူများက တိုက်တွန်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-   "published": "2026-12-20T22:28:58Z"
-  },
-  {
-   "id": "a-23d07612080201",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "State of play as European football enters winter break",
-   "title_my": "ဥရောပဘောလုံးရာသီ ဆောင်းရာသီအားလပ်ရက်သို့ ရောက်ရှိချိန် အခြေအနေများ",
-   "summary_my": "ဥရောပ၏ ထိပ်တန်းလိဂ်အများစု ဆောင်းရာသီ အနားယူချိန်သို့ ရောက်ရှိနေချိန်တွင် BBC Sport က ဥရောပတစ်ဝန်းရှိ အခြေအနေများကို သုံးသပ်ဖော်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o",
-   "published": "2026-12-20T22:18:55Z"
-  },
-  {
-   "id": "a-ca2690a9aa2c02",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
-   "title_my": "အာဆင်နယ်တို့ ရုန်းကန်ရပြီး မက်ဂွိုင်းယား လက်စွမ်းပြခဲ့သည့် ထူးဆန်းသော ပရီးမီးယားလိဂ် အခြေအနေများ",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်းသည် ချန်ပီယံအသင်း၏ ခံစစ်နှင့် ကွင်းလယ်ပိုင်းကို ထိုးဖောက်နိုင်ခဲ့ပြီး ပွဲစဉ်မှာ အလွန်ထူးဆန်းခဲ့သည်။ ပရီးမီးယားလိဂ် ရာသီဝက်ကာလတွင် အာဆင်နယ်အသင်းသည် 3-2 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
-   "published": "2026-12-20T22:10:03Z"
-  },
-  {
-   "id": "a-3912da7813ff9a",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "NFL roundup: Panthers expose Bengals; Ravens and Steelers settle for ugly tie",
-   "title_my": "NFL သုံးသပ်ချက် - ဘင်္ဂါးကို အနိုင်ယူခဲ့သော ပန်သာ့စ်နှင့် သရေကျခဲ့သည့် ရေဗန်နှင့် စတီလာ့စ်",
-   "summary_my": "စတီလာ့စ်နှင့် ရေဗန်တို့သည် အကြိတ်အနယ်ရှိလှသော NFL ပြိုင်ပွဲတွင် ရလဒ်ထူးဆန်းစွာဖြင့် သရေကျခဲ့သည်။ စတီလာ့စ်အသင်းသည် ခံစစ်ပိုင်း၏ ကောင်းမွန်သော လက်စွမ်းကြောင့် AFC North တွင် ရပ်တည်မှုကို ထိန်းထားနိုင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-sunday-football-scores",
-   "published": "2026-12-20T22:08:55Z"
-  },
-  {
-   "id": "a-c9248a0c2b09e6",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Slow Horses actor says dementia diagnosis needs more than a leaflet",
-   "title_my": "ဒီမင်ရှားဝေဒနာ ခံစားနေရသူများအတွက် လက်ကမ်းစာစောင်ထက် ပိုမိုသော အထောက်အပံ့များ လိုအပ်ကြောင်း Slow Horses သရုပ်ဆောင် ပြောကြား",
-   "summary_my": "ဆာ ဂျိုသန်ပရိုက်စ်က ဒီမင်ရှားဝေဒနာ ခံစားနေရသူများနှင့် မိသားစုဝင်များအတွက် ပိုမိုအားပေးကူညီမှုများ ပြုလုပ်ပေးရန် တောင်းဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go",
-   "published": "2026-12-20T22:03:12Z"
   }
  ]
 }
