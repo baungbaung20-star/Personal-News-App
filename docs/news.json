@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-21T02:31:37Z",
+ "updated": "2026-12-21T02:43:04Z",
  "articles": [
+  {
+   "id": "a-3ee55328289bc5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Saudi-led coalition releases video of Houthi missile interceptions",
+   "title_my": "ဟူသီတို့၏ ဒုံးကျည်ပစ်ခတ်မှုကို ဟန့်တားခဲ့သည့် ဗီဒီယိုဖိုင်ကို ဆော်ဒီဦးဆောင်သော ညွန့်ပေါင်းအဖွဲ့ ထုတ်ပြန်",
+   "summary_my": "ဟူသီအဖွဲ့ ပစ်လွှတ်ခဲ့သော ဒုံးကျည်နှင့် ဒရုန်းတစ်စင်းတို့ကို ကြားဖြတ် ဟန့်တားခဲ့ကြောင်း ပြသသည့် ဗီဒီယိုဖိုင်ကို ဆော်ဒီဦးဆောင်သော ညွန့်ပေါင်းအဖွဲ့က ထုတ်ပြန်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+   "published": "2026-12-21T02:25:07Z"
+  },
   {
    "id": "a-f804715ae072a2",
    "source": "BBC News",
@@ -2990,16 +3000,6 @@
    "summary_my": "ပစ်ကမ်သည် ကမ္ဘာ့အဆင့် ၂ ရှိ ကာရစ်ဆာမัวကို အနိုင်ယူကာ သူမ၏ ချန်ပီယံဆုကို ကာကွယ်နိုင်ခဲ့ပြီး ဘရာဇီးနိုင်ငံသား ဂါဗြီရယ် မယ်ဒီနာကလည်း စတုတ္ထမြောက်ဆုကို ရရှိခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/20/molly-picklum-wins-back-to-back-world-surfing-titles-as-medina-claims-his-fourth",
    "published": "2026-12-20T00:41:13Z"
-  },
-  {
-   "id": "a-d4790e1f4aca86",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "I asked an AI bot to make my phone calls. Here's what happened",
-   "title_my": "ကျွန်ုပ်၏ ဖုန်းခေါ်ဆိုမှုများကို လုပ်ဆောင်ပေးရန် AI ဘော့တ်ကို တောင်းဆိုခဲ့သည်။ ဤတွင် ဖြစ်ပျက်ခဲ့သည်များ",
-   "summary_my": "AI ဘော့တ်များသည် လူသားများအတွက် ဖုန်းခေါ်ဆိုမှုများကို သန်းနှင့်ချီ၍ ပြုလုပ်နေကြပြီဖြစ်သော်လည်း သတိပေးချက်တစ်ခု ရှိနေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
-   "published": "2026-12-20T00:40:33Z"
   }
  ]
 }
