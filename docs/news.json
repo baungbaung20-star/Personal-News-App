@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-21T11:02:27Z",
+ "updated": "2026-12-21T11:32:08Z",
  "articles": [
+  {
+   "id": "a-e798d2c152dc3f",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Hurdles and one-handed catches in NFL plays of the week",
+   "title_my": "NFL ပွဲစဉ်တစ်ပတ်တာ၏ အကောင်းဆုံးကစားကွက်များတွင် အမြင့်ခုန်ကျော်ခြင်းနှင့် လက်တစ်ဖက်တည်းဖြင့် ဖမ်းယူခြင်းများ ပါဝင်",
+   "summary_my": "Tetairoa McMillan ၏ လက်တစ်ဖက်တည်းဖြင့် ဖမ်းယူမှုနှင့် RJ Harvey ၏ အံ့အားသင့်ဖွယ် အမြင့်ခုန်ကျော်မှုများအပါအဝင် NFL ပွဲစဉ် ၁၅ ၏ အကောင်းဆုံးကစားကွက်များကို ကြည့်ရှုနိုင်ပါသည်။",
+   "url": "https://www.bbc.co.uk/sport/american-football/videos/crx22x1pkp9jo",
+   "published": "2026-12-21T11:29:28Z"
+  },
+  {
+   "id": "a-205f663dda73fa",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "title_my": "AI ချစ်ပ်တင်ပို့မှုကို ကန့်သတ်သည့် အမေရိကန်ဥပဒေများအပေါ် တရုတ်နိုင်ငံက အရေးယူဆောင်ရွက်မည်ဟု ခြိမ်းခြောက်",
+   "summary_my": "အဆိုပါဥပဒေကြမ်းများသည် အောက်လွှတ်တော်တွင် အတည်ပြုချက်ရယူပြီး အမေရိကန်သမ္မတ ဒေါ်နယ်ထရမ့်က လက်မှတ်ရေးထိုးမှသာ ဥပဒေအဖြစ် အသက်ဝင်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+   "published": "2026-12-21T11:21:05Z"
+  },
+  {
+   "id": "a-c3cac5ce482c5a",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+   "title_my": "ဇန်နဝါရီလတွင် Sam Kerr ကို Gotham FC မှ ပြန်လည်ခေါ်ယူရန် Chelsea စီစဉ်နေ",
+   "summary_my": "အသက် ၃၃ နှစ်အရွယ် သြစတြေးလျတိုက်စစ်မှူး Sam Kerr ကို ဇန်နဝါရီလ အပြောင်းအရွှေ့ကာလတွင် ပြန်လည်ခေါ်ယူရန် Chelsea အသင်းက စူးစမ်းလေ့လာနေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
+   "published": "2026-12-21T11:08:29Z"
+  },
+  {
+   "id": "a-f2169415d446f9",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Racist abuse of Cabango 'enraged' Wales boss Bellamy",
+   "title_my": "Cabango အပေါ် လူမျိုးရေးခွဲခြားမှုကြောင့် ဝေးလ်နည်းပြ Bellamy ဒေါသထွက်",
+   "summary_my": "Swansea City ကစားသမား Ben Cabango ကို လူမျိုးရေးခွဲခြား၍ အော်ဟစ်ခဲ့သူများကို အမြင့်ဆုံးပြစ်ဒဏ်ပေးရန် ဝေးလ်နည်းပြချုပ် Craig Bellamy က တောင်းဆိုလိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6jddk88en0ko",
+   "published": "2026-12-21T11:08:19Z"
+  },
+  {
+   "id": "a-abbde3fe34ac0f",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ Jack Elliott finally having his day?",
+   "title_my": "Dylan ကို လမ်းပြပေးခဲ့ပြီး Kerouac ကို စိတ်ကူးစိတ်သန်းပေးခဲ့သူ Ramblin’ Jack Elliott ၏ အောင်မြင်မှုအချိန်အခါ",
+   "summary_my": "အသက် ၉၅ နှစ်ရှိပြီဖြစ်သည့် အဆိုတော် Ramblin’ Jack Elliott သည် Woody Guthrie နှင့်အတူ နေထိုင်ခဲ့စဉ်က အတွေ့အကြုံများနှင့် ဂီတလောကသို့ ဝင်ရောက်လာပုံကို ပြန်လည်ပြောပြခဲ့သည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
+   "published": "2026-12-21T11:00:32Z"
+  },
   {
    "id": "a-561bea0afb132e",
    "source": "BBC News",
@@ -10,6 +60,26 @@
    "summary_my": "နာဂါ မန်ချက်တီ ထွက်ခွာသွားပြီးနောက် ဘီဘီစီ သတင်းနှင့် ရေဒီယို တင်ဆက်သူက တာဝန်ယူသွားမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o",
    "published": "2026-12-21T11:00:09Z"
+  },
+  {
+   "id": "a-9ae0493560162a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+   "title_my": "လက်ဘနွန်တွင် တင်းမာမှုများ မြင့်တက်လာချိန်၌ ပြင်သစ်သမ္မတ Macron ငြိမ်းချမ်းရေးတပ်ဖွဲ့ဝင်များကို သွားရောက်တွေ့ဆုံမည်",
+   "summary_my": "လက်ဘနွန်အစိုးရနှင့် ဟစ်ဇ်ဘိုလာတို့အကြား တင်းမာမှုများ ဖြစ်ပေါ်နေချိန်တွင် သမ္မတက ကုလသမဂ္ဂငြိမ်းချမ်းရေးတပ်ဖွဲ့ဝင်များနှင့် သွားရောက်တွေ့ဆုံခြင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+   "published": "2026-12-21T10:51:04Z"
+  },
+  {
+   "id": "a-876330a66a2e3b",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "South East Water shareholders exploring possible sale",
+   "title_my": "South East Water ၏ ရှယ်ယာရှင်များ ကုမ္ပဏီကို ရောင်းချရန် စဉ်းစားနေ",
+   "summary_my": "ရှယ်ယာရှင်များသည် ရွေးချယ်စရာများကို လေ့လာနေပြီး ဆွေးနွေးမှုများမှာ အစောပိုင်းအဆင့်တွင်သာ ရှိသေးကြောင်း South East Water က ပြောကြားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo",
+   "published": "2026-12-21T10:50:14Z"
   },
   {
    "id": "a-bfa7dbc8f0549e",
@@ -30,6 +100,26 @@
    "summary_my": "အိုက်စလန်နိုင်ငံ၏ အစောဆုံး အော်စကာဆန်ခွဲတင်ခံရမည့် မှတ်တမ်းတင်ရုပ်ရှင်တွင် လူ့ဘဝ၏ နောက်ဆုံးအခြေအနေများကို ထိမိစွာ ရိုက်ကူးထားသည်။",
    "url": "https://variety.com/2026/film/reviews/the-ground-beneath-our-feet-review-1236973287/",
    "published": "2026-12-21T10:44:39Z"
+  },
+  {
+   "id": "a-fff176af3e6e59",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "title_my": "ရုရှား၏ ခရိုင်းမီးယားအကျပ်အတည်း - ယူကရိန်းက Kerch တံတားကို မည်သို့ပြန်လည်တိုက်ခိုက်နေသနည်း",
+   "summary_my": "အဆိုပါတံတားသည် အဇော့ပင်လယ်နှင့် ပင်လယ်နက်ကို ပိုင်းခြားထားသည့် Kerch ရေလက်ကြားကို ဖြတ်ကျော်ကာ ခရိုင်းမီးယားနှင့် ရုရှားကို ဆက်သွယ်ထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+   "published": "2026-12-21T10:43:05Z"
+  },
+  {
+   "id": "a-4dd69c5eef09ad",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Thai authorities rescue 240 people, probe suspected trafficking network",
+   "title_my": "ထိုင်းအာဏာပိုင်များ လူ ၂၄၀ ကို ကယ်တင်ပြီး လူကုန်ကူးမှုကွန်ရက်ဟု သံသယရှိသူများကို စုံစမ်းစစ်ဆေး",
+   "summary_my": "ရဲတပ်ဖွဲ့သည် ထိုင်းကျွန်းများရှိ ထိန်းသိမ်းရေးစခန်းများတွင် ဖမ်းဆီးခံထားရသည့် ဘင်္ဂလားဒေ့ရှ်နိုင်ငံသားများနှင့် ရိုဟင်ဂျာအသိုင်းအဝိုင်းဝင်များအပါအဝင် ရွှေ့ပြောင်းနေထိုင်သူများကို တွေ့ရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+   "published": "2026-12-21T10:35:35Z"
   },
   {
    "id": "a-9bc2e84728deaf",
@@ -2910,96 +3000,6 @@
    "summary_my": "နိုင်ငံ၏ အချို့ဒေသများတွင် வாரပတ်ကုန်ရက်များ၌ အပူချိန် သုညအောက် ကျဆင်းခဲ့ပြီးနောက် စွမ်းအင်ကို ချွေတာကြရန် အီရန်သမ္မတက တိုက်တွန်းခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
    "published": "2026-12-20T12:08:06Z"
-  },
-  {
-   "id": "a-1542d11f4e0ded",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-   "title_my": "2026 ခုနှစ်၏ ဖြစ်စဉ်မရှိသော အပူချိန်နှင့် မုန်တိုင်းများကို အဘယ်အရာက ဖြစ်စေသနည်း။ El Niño သည် အဖြေ၏ တစ်စိတ်တစ်ပိုင်းသာ ဖြစ်သည်။",
-   "summary_my": "တစ်လတာလုံးအတွက် ကမ္ဘာ့မျက်နှာပြင်လေထု၏ ပျမ်းမျှအပူချိန်သည် ဒီဂရီဆဲလ်စီးယပ်စ် 2 ဒီဂရီကျော် ရှိခဲ့သည်။",
-   "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-   "published": "2026-12-20T12:05:36Z"
-  },
-  {
-   "id": "a-d413c58fbf85bf",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Need a last-minute Christmas present? The best books to give every type of reader",
-   "title_my": "နောက်ဆုံးမိနစ် ခရစ္စမတ်လက်ဆောင် လိုအပ်နေပါသလား၊ စာဖတ်သူအမျိုးအစားအလိုက် အကောင်းဆုံးစာအုပ်များ",
-   "summary_my": "ခရစ္စမတ်အတွက် စာအုပ်လက်ဆောင်ပေးလိုသူများအတွက် အကောင်းဆုံး လမ်းညွှန်ချက်ဖြစ်ပါသည်။",
-   "url": "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader",
-   "published": "2026-12-20T12:00:09Z"
-  },
-  {
-   "id": "a-159ccd0a3b0705",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "‘Olivia Colman had us round for Sunday lunch!’ Ella Bruccoleri on a breakout year and her world-conquering Jane Austen drama",
-   "title_my": "အိုလီဗာ ကိုလ်မန်က ကျွန်မတို့ကို တနင်္ဂနွေနေ့ နေ့လယ်စာအတွက် ဖိတ်ခဲ့တယ်! အောင်မြင်မှုကြီးရခဲ့တဲ့ တစ်နှစ်တာနဲ့ ဇိန်း အော်စတင် ဒရာမာအကြောင်း အဲလာ ဘရူကိုလေရီ ပြောပြချက်",
-   "summary_my": "The Other Bennet Sister ဇာတ်လမ်းတွဲသည် ကမ္ဘာတစ်ဝန်းတွင် အလွန်အောင်မြင်ခဲ့သည်။ ခရစ္စမတ်အထူးအစီအစဉ်မတိုင်မီ ပင်တိုင်သရုပ်ဆောင်က သူမ၏ သရုပ်ဆောင်ဘဝနှင့် အခြားအကြောင်းအရာများကို ဆွေးနွေးထားသည်။",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/ella-bruccoleri-the-other-bennet-sister-becoming-mrs-hayward-interview",
-   "published": "2026-12-20T12:00:05Z"
-  },
-  {
-   "id": "a-c42d35410246ba",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "title_my": "သင်္ချာဘာသာရပ်၏ ကျော်ကြားသော Millennium Prize ပြဿနာတစ်ရပ်ကို ဖြေရှင်းနိုင်ခဲ့ပြီဟု OpenAI ဆို",
-   "summary_my": "ကမ္ဘာ့ထိပ်တန်း သင်္ချာပညာရှင်အချို့ ဆယ်စုနှစ်များစွာ မဖြေရှင်းနိုင်ခဲ့သည့် သင်္ချာပြဿနာကြီး တစ်ရပ်ကို ဖြေရှင်းနိုင်ခဲ့ပြီဟု OpenAI က ပြောကြားခဲ့သည်။ ၎င်းသည် AI နည်းပညာ၏ အောင်မြင်မှုများကို ပိုမိုတိုးပွားစေမည် ဖြစ်သည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "published": "2026-12-20T11:59:15Z"
-  },
-  {
-   "id": "a-20bfdcbaa4f173",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Cacace overcomes spirited Ball to retain world title",
-   "title_my": "ကမ္ဘာ့ချန်ပီယံဆုကို ထိန်းသိမ်းနိုင်ရန်အတွက် ဘောလ်ကို အနိုင်ယူခဲ့သည့် ကာကာချီ",
-   "summary_my": "အန်သိုနီ ကာကာချီသည် ဘယ်ဖတ်စ်မြို့ရှိ O2 တွင် နစ်ခ် ဘောလ်ကို အနိုင်ယူပြီး WBA စူပါဖယ်သာဝိတ် တန်းချန်ပီယံဆုကို ဆက်လက်ထိန်းသိမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/videos/cry44yg2jdkwo",
-   "published": "2026-12-20T11:45:19Z"
-  },
-  {
-   "id": "a-fb7cfb84625d1c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-   "title_my": "လက်ဘနွန်တွင် အာဏာလုပွဲများ ပြင်းထန်လာစဉ် အစိုးရရုံးချုပ်အနီး ဟဇ်ဘိုလာတို့ စုဝေး",
-   "summary_my": "ဟဇ်ဘိုလာ အထွေထွေအတွင်းရေးမှူး နာအီမ် ကာဆင်၏ ရုပ်မြင်သံကြားမှ မိန့်ခွန်းမပြောကြားမီ ထောက်ခံသူများသည် ရီယာ့ဒ်အယ်လ်ဆိုလ် ရင်ပြင်တွင် စုဝေးခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-   "published": "2026-12-20T11:22:57Z"
-  },
-  {
-   "id": "a-28883da1655277",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
-   "title_my": "အားနည်းသွားသော်လည်း ပြီးဆုံးမသွားသေးဘူးလား။ ဟဇ်ဘိုလာ၏ အနာဂတ်နှင့်ပတ်သက်ပြီး လက်ဘနွန် ရင်ဆိုင်နေရ",
-   "summary_my": "ဟဇ်ဘိုလာသည် နိုင်ငံတော်၏ လစ်ဟာနေမှုကို ဖြည့်ဆည်းပေးခဲ့သည်ဟု ထောက်ခံသူများက ဆိုကြသော်လည်း ၎င်းအဖွဲ့သည် နိုင်ငံတော်၏ ကြိုးပမ်းမှုများကို ထိခိုက်စေခဲ့သည်ဟု ဝေဖန်သူများက ထောက်ပြကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
-   "published": "2026-12-20T11:22:43Z"
-  },
-  {
-   "id": "a-74ca30381738fa",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Charlton v Arsenal, Manchester City v Everton: Women’s Super League – live",
-   "title_my": "Charlton နှင့် Arsenal၊ Manchester City နှင့် Everton - အမျိုးသမီး စူပါလိဂ် - တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "ဂျီအမ်တီ စံတော်ချိန် မွန်းလွဲ 12 နာရီမှစတင်ကာ တနင်္ဂနွေနေ့ ပွဲစဉ်များကို တိုက်ရိုက်တင်ဆက်ပေးနေပါသည်။ ယူရိုပါလိဂ်ဝင်ခွင့်နှင့် တန်းဆင်းဇုန်လွတ်မြောက်ရေးတို့အတွက် အကြိတ်အနယ် ယှဉ်ပြိုင်ရမည့် ပွဲစဉ်များ ပါဝင်နေသည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
-   "published": "2026-12-20T11:00:04Z"
-  },
-  {
-   "id": "a-e1fff8dfa5a806",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Warm, witty and wise … Lauren Laverne’s final Desert Island Discs was truly fitting",
-   "title_my": "နွေးထွေးပြီး ဟာသဉာဏ်ရှိကာ ပညာသားပါသော လอရန် လာဗာနီ၏ နောက်ဆုံး Desert Island Discs အစီအစဉ်သည် အလွန်ပင် ကိုက်ညီမှုရှိခဲ့သည်",
-   "summary_my": "စီဂိုးနီ ဝီးဗားသည် လာဗာနီ၏ တာဝန်ထမ်းဆောင်မှုကာလအတွင်း နောက်ဆုံးပါဝင်ခဲ့သူဖြစ်ပြီး စိတ်ဝင်စားဖွယ် အင်တာဗิวများကို လုပ်ဆောင်ခဲ့သည်။ ကလဲ ဘောလ်ဒင်းအတွက် ဆက်ခံရန် တာဝန်ကြီးမားလှသည်။",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/desert-island-discs-review-lauren-laverne-last-episode-sigourney-weaver",
-   "published": "2026-12-20T11:00:03Z"
   }
  ]
 }
