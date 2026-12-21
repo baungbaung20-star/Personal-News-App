@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-21T21:31:58Z",
+ "updated": "2026-12-21T22:02:29Z",
  "articles": [
+  {
+   "id": "a-70e02b673f88e7",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+   "title_my": "AI ဓာတ်ခレーများက ဆိုက်ဘာလုံခြုံရေး အကျပ်အတည်းကို ဖန်တီးပြီးနောက် ယင်းမှ ငွေရှာနေခြင်းအပေါ် Microsoft CEO ပြင်းပြင်းထန်ထန် ဝေဖန်",
+   "summary_my": "စနေနေ့က သူ၏ ကိုယ်ပိုင်ဘလော့ဂ် ဆောင်းပါးတစ်ပုဒ်တွင် Satya Nadella က AI ဓာတ်ခレーများသည် ဤအခြေအနေကို ဖန်တည်းရုံသာမက မိမိတို့ ဖန်တည်းထားသော အကျပ်အတည်းများမှ ငွေရှာနေခြင်းအတွက်ပါ သတိပေးပြောကြားခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "published": "2026-12-21T21:55:48Z"
+  },
+  {
+   "id": "a-26f12d3e0b7552",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Star Wars: Knights of the Old Republic’ Remake Team on Player Character Changes, ‘Very Difficult 24 Hours’ Amid Pre-Game Awards Leak",
+   "title_my": "Game Awards မတိုင်မီ ပေါက်ကြားမှုများအကြား Star Wars: Knights of the Old Republic Remake အဖွဲ့၏ ကစားသမား ဇာတ်ကောင် အပြောင်းအလဲများနှင့် ခက်ခဲလှသည့် 24 နာရီ",
+   "summary_my": "ဒီဇင်ဘာ 10 ရက်နေ့ ပွဲမတိုင်မီ တစ်ရက်အလိုတွင် အွန်လိုင်း၌ ပေါက်ကြားမှုများ ရှိခဲ့ပြီးနောက် Star Wars: Knights of the Old Republic remake ကို ကမ္ဘာကို တရားဝင် ထုတ်ဖော်ပြသခဲ့သည်။",
+   "url": "https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651/",
+   "published": "2026-12-21T21:53:37Z"
+  },
+  {
+   "id": "a-324b1a9895bcf9",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Inside SAG’s Oscar-Predicting Power: 2,500 Anonymous Nominators, 122,000 Eligible Voters and an Elections Firm Counting the Ballots",
+   "title_my": "SAG ၏ အော်စကာခန့်မှန်းနိုင်စွမ်း: အမည်စာရင်း တင်သွင်းသူ အမည်မဖော်လိုသူ 2,500၊ မဲပေးပိုင်ခွင့်ရှိသူ 122,000 နှင့် မဲများကို ရေတွက်နေသော ရွေးကောက်ပွဲဆိုင်ရာ ကုမ္ပဏီတစ်ခု",
+   "summary_my": "ဆုပေးပွဲများတွင် စာရင်းကိုင်များကို ကျေးဇူးတင်လေ့ရှိကြသော်လည်း SAG-AFTRA မှ တင်ဆက်သည့် Actor Awards တွင်မူ အခြားသော ထူးခြားမှုတစ်ခု ရှိနေသည်။",
+   "url": "https://variety.com/2026/film/awards/sag-actor-awards-voting-best-acting-oscar-predictor-1236981733/",
+   "published": "2026-12-21T21:50:00Z"
+  },
+  {
+   "id": "a-6ffc80923da97b",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+   "title_my": "Syitren မှ ရှေးဟောင်းပုံစံ Bluetooth စပီကာသည် ကျွန်ုပ်၏ စားပွဲတင် ပစ္စည်းအသစ် ဖြစ်လာသည်",
+   "summary_my": "Syitren ၏ N200 Bluetooth စပီကာသည် သင့်ရုံးခန်း အပြင်အဆင်ကို ပျော်စရာကောင်းပြီး အင်တာနက်ခေတ်ဦး ခံစားချက်ကို ပေးစွမ်းနိုင်မည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+   "published": "2026-12-21T21:46:02Z"
+  },
+  {
+   "id": "a-937f66906ced8e",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+   "title_my": "Vibe coders များက Strava ၏ ဒေါ်လာ 80 တန် Year in Sport ငွေပေးချေမှု နံရံကို ကျော်ဖြတ်",
+   "summary_my": "ဆော့ဖ်ဝဲရေးသားသူများသည် အခမဲ့ ဒေတာထုတ်ယူမှုများကို မျှဝေသုံးစွဲနိုင်သော ကတ်များအဖြစ် ပြောင်းလဲနေကြသည်။",
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+   "published": "2026-12-21T21:44:38Z"
+  },
+  {
+   "id": "a-94ac4f93b6039c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "US Congress passes AI chip export control legislation in wake of Nvidia scandal",
+   "title_my": "Nvidia အရှုပ်တော်ပုံနောက်ပိုင်း US ကွန်ဂရက်က AI ချစ်ပ် ပို့ကုန် ထိန်းချုပ်ရေး ဥပဒေကို ပြဋ္ဌာန်း",
+   "summary_my": "ချစ်ပ်နည်းပညာ ပြိုင်ဆိုင်မှုတွင် တရုတ်နိုင်ငံထက် အသာစီးရရှိရေးကို US ဆက်လက် ထိန်းသိမ်းနိုင်ရန်နှင့် ပတ်သက်၍ ဥပဒေပြုအမတ်များက မကြာသေးမီ ሳምንታትအတွင်း ပိုမိုစိုးရိမ်လာကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "published": "2026-12-21T21:43:20Z"
+  },
+  {
+   "id": "a-53456defbf4461",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+   "title_my": "AMD ဂရပ်ဖစ်ကတ်များအတွက် HDMI 2.1 ထောက်ပံ့မှုပါရှိသော Linux 7.4 ထွက်ရှိ",
+   "summary_my": "ယခုသัป္ပာတ်တွင် ထွက်ရှိလာသော Linux 7.4 kernel အသစ်ဖြင့် အချို့သော AMD GPU များသည် HDMI 2.1 မှတစ်ဆင့် ပိုမိုမြင့်မားသော ရုပ်ထွက်နှင့် Refresh rate များကို ပေးစွမ်းနိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+   "published": "2026-12-21T21:42:20Z"
+  },
+  {
+   "id": "a-6fe136c63a6142",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Famine threatens South Sudan as millions face worsening hunger",
+   "title_my": "သန်းပေါင်းများစွာသော လူဦးရေ ဆိုးရွားသော အငတ်ဘေးနှင့် ရင်ဆိုင်နေရချိန်တွင် တောင်ဆူဒန်နိုင်ငံတွင် အငတ်ဘေး ကျရောက်နိုင်ခြေ ရှိနေ",
+   "summary_my": "သန်းပေါင်းများစွာသော လူဦးရေသည် ပြင်းထန်သော အငတ်ဘေးနှင့် ရင်ဆိုင်နေရသဖြင့် 2027 ခုနှစ် မတ်လအတွင်း တောင်ဆူဒန်၏ အချို့နေရာများတွင် အငတ်ဘေး ကျရောက်နိုင်ကြောင်း UN ထደခံ ထောက်ခံထားသော ကော်မတီက သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+   "published": "2026-12-21T21:41:29Z"
+  },
+  {
+   "id": "a-4a7be11989c679",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
+   "title_my": "ဆစ်ဒနီဆွမ်းစ်စ်အသင်းသားများက ၎င်းတို့အား လိင်ပိုင်းဆိုင်ရာစွပ်စွဲသူများ၏ ရှေ့နေများကို တရားစွဲဆိုရန် ပြင်ဆင်နေ",
+   "summary_my": "အိုင်ဇက်ဟီးနီနှင့် ချဒ်ဝါနာတို့သည် အဆိုပါကိစ္စနှင့်ပတ်သက်၍ ထင်ရှားသော နာမည်ပျက်စေမှုဆိုင်ရာရှေ့နေ ဆူးခရိုင်ဆန်သူးကို ငှားရမ်းခဲ့ကြသည်။ မယ်လ်ဘုန်းမြို့ဟိုတယ်တစ်ခုတွင် ဖြစ်ပွားခဲ့သော လိင်ပိုင်းဆိုင်ရာစွပ်စွဲချက်များနှင့်စပ်လျဉ်း၍ ၎င်းတို့က သတိပေးစာများ ပေးပို့ခဲ့ကြောင်း အေအက်ဖ်အယ်လ်ကလပ်အသင်းက အတည်ပြုခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+   "published": "2026-12-21T21:41:01Z"
+  },
+  {
+   "id": "a-28eeadd25a8b85",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Less diligence, smaller stakes — how VC has changed in the last decade",
+   "title_my": "လွန်ခဲ့သော ဆယ်စုနှစ်အတွင်း ဗင်ချာကပစ်တယ် ရင်းနှီးမြှုပ်နှံမှုပုံစံ ပြောင်းလဲလာပုံ",
+   "summary_my": "ဗင်ချာကပစ်တယ် ရင်းနှီးမြှုပ်နှံသူများသည် လွန်ခဲ့သော ဆယ်စုနှစ်ကထက် ပိုမိုမြန်ဆန်စွာ လုပ်ဆောင်လာကြပြီး စစ်ဆေးလေ့လာမှု နည်းပါးလာကာ ကုမ္ပဏီအသစ်များတွင် ရှယ်ယာအနည်းငယ်သာ ပိုင်ဆိုင်ရန် လက်ခံလာကြသည်။",
+   "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+   "published": "2026-12-21T21:41:00Z"
+  },
+  {
+   "id": "a-db3d354cd78723",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "‘Can’t Take My Eyes Off You’: 10 Great Covers",
+   "title_my": "Can’t Take My Eyes Off You သီချင်း၏ အကောင်းဆုံးတေးသီဆိုမှု ၁၀ ခု",
+   "summary_my": "ကွယ်လွန်သွားပြီဖြစ်သော ဖရန်ကီဗာလီ၏ ဂန္ထဝင်သီချင်းတစ်ပုဒ်ကို လော်ရင်ဟေးလ်၊ ဒီစူပရိမ်မ်စ်၊ မူးစ်နှင့် အခြားအနုပညာရှင်များ၏ ပြန်လည်သီဆိုမှုများမှတစ်ဆင့် အမှတ်ရနေကြသည်။",
+   "url": "https://www.rollingstone.com/music/music-lists/frankie-valli-cant-take-my-eyes-off-you-best-covers-1235680696/",
+   "published": "2026-12-21T21:38:20Z"
+  },
+  {
+   "id": "a-0144e718820494",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+   "title_my": "ဗင်နီဇွဲလီးယားနိုင်ငံမှ ထောင်သွင်းအကျဉ်းကျခံနေရသော နိုင်ငံရေးသမားများ ခရစ္စမတ်ပွဲတော်တွင် မပါဝင်နိုင်",
+   "summary_my": "ဗင်နီဇွဲလီးယားမိသားစုများသည် ထောင်ထဲတွင် ဆက်လက်ရှိနေဆဲဖြစ်သော နိုင်ငံရေးအကျဉ်းသားများအတွက် လစ်လပ်နေသော ထိုင်ခုံများနှင့်အတူ ခရစ္စမတ်ပွဲတော်ကို ကျင်းပခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+   "published": "2026-12-21T21:37:11Z"
+  },
+  {
+   "id": "a-3dba3987313eb9",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "title_my": "OpenAI သည် ဆိုက်ဘာလုံခြုံရေးကျွမ်းကျင်သူများအတွက် ၎င်း၏မော်ဒယ်များအပေါ် ကန့်သတ်ချက်များကို ဖြေလျှော့ပေးနေ",
+   "summary_my": "စီးပွားရေးလုပ်ငန်းများ၏ တိုင်ကြားချက်များကို ရင်ဆိုင်နေရသော OpenAI သည် စနစ်များကို ပိုမိုမြန်ဆန်စွာ ပြုပြင်နိုင်ရန် ကူညီပေးမည့် ဆိုက်ဘာလုံခြုံရေးမော်ဒယ်အသစ်တစ်ခုကို ထုတ်ပြန်ခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "published": "2026-12-21T21:35:40Z"
+  },
+  {
+   "id": "a-cb715a564bc6e7",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Slate Auto starts production of its low-cost analog EV pickup truck",
+   "title_my": "Slate Auto သည် ဈေးနှုန်းချိုသာသော လျှပ်စစ်ပစ်ကပ်ထရပ်ကား ထုတ်လုပ်မှုကို စတင်",
+   "summary_my": "ဘီလီယံနာ ဂျက်ဖ်ဘီဇို့စ်က ထောက်ပံ့ထားသော Slate Auto လျှပ်စစ်ကားစတားတပ်သည် ဈေးနှုန်းချိုသာသော လျှပ်စစ်ထရပ်ကား ထုတ်လုပ်မှုကို စတင်လိုက်ပြီဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+   "published": "2026-12-21T21:31:09Z"
+  },
+  {
+   "id": "a-bf08b5b5316871",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+   "title_my": "Avengers: Doomsday ရုပ်ရှင်သည် မုန်းတီးခံရလောက်အောင် မဆိုးသော်လည်း အလွန်ကောင်းသည့် ရုပ်ရှင်လည်း မဟုတ်ပါ",
+   "summary_my": "ကောင်းမွန်သော ရုပ်ရှင်ဇာတ်ကွက်များနှင့် ထိမိသော အခိုက်အတໍဲများ ရှိသော်လည်း ၎င်းတို့သည် ဆွဲဆောင်မှုရှိသော ရုပ်ရှင်ကားကောင်းတစ်ကားအဖြစ် အပြည့်အစုံ မဖြစ်လာပေ။",
+   "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+   "published": "2026-12-21T21:31:05Z"
+  },
+  {
+   "id": "a-e62bfc39d58564",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Manchester United go rock bottom of the Premier League",
+   "title_my": "မန်ချက်စတာယူနိုက်တက်အသင်း ပရီးမီးယားလိဂ် အမှတ်စာရင်း၏ အောက်ဆုံးသို့ ရောက်ရှိသွား",
+   "summary_my": "မန်ယူနိုက်တက်အသင်းသည် ပရီးမီးယားလိဂ် အမှတ်စာရင်း၏ အောက်ဆုံးသို့ ကျဆင်းသွားစဉ် အယ်လ်ဂျာဇီးယားမှ အာမက်ဂိုဟင်းက အသင်းပရိသတ်များနှင့်အတူ ပူးပေါင်းခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
+   "published": "2026-12-21T21:28:35Z"
+  },
+  {
+   "id": "a-90266676345611",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+   "title_my": "NASA ၏ 'Moon Joy' ပြပွဲတွင် အာတီမစ် II ခရီးစဉ်ကို အော်လန်ဒိုခရီးသွားများအား ပြသ",
+   "summary_my": "ဖလော်ရီဒါပြည်နယ် အော်လန်ဒိုနိုင်ငံတကာလေဆိပ်သို့ လာရောက်ကြသူများသည် အာတီမစ် II အာကာသယာဉ်မှူးများ၏ ရွေးချယ်ထားသော ဓာတ်ပုံများနှင့် ကိုယ်ပိုင်အမှတ်တရများကို 'Moon Joy' ပြပွဲတွင် ကြည့်ရှုနိုင်ပါသည်။",
+   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+   "published": "2026-12-21T21:27:20Z"
+  },
+  {
+   "id": "a-23cb07098683c4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+   "title_my": "ဂျေရုဆလမ်အနီးရှိ ပါလက်စတိုင်းများ၏ နေအိမ်များကို ဖျက်ဆီးရန် இஸ்rael အမိန့်ထုတ်",
+   "summary_my": "အာနာတာမြို့မှ ဒေသခံများသည် ဇန်နဝါရီလ 7 ရက်နေ့ နောက်ဆုံးထား၍ ၎င်းတို့၏ နေအိမ်နှင့် လုပ်ငန်းများကို ဖျက်ဆီးရမည်ဖြစ်ပြီး ပါလက်စတိုင်း ပါမစ်များဖြင့် ဆောက်လုပ်ထားကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+   "published": "2026-12-21T21:21:22Z"
+  },
   {
    "id": "a-2e9b39c26a7057",
    "source": "BBC News",
@@ -2820,186 +3000,6 @@
    "summary_my": "HBO Max တွင် ထုတ်လွှင့်ပြသနေသော The Gilded Age ရာသီ 4 ၏ နောက်ဆုံးပိုင်းနှင့် ပတ်သက်သည့် အသေးစိတ်ဖော်ပြချက်များ ပါဝင်သည်။ ဤဇာတ်လမ်းတွဲသည် ပရိသတ်စိတ်ဝင်စားစရာ အလှည့်အပြောင်းများစွာဖြင့် ပြီးဆုံးသွားခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163/",
    "published": "2026-12-21T03:00:00Z"
-  },
-  {
-   "id": "a-37462a42a1dcc9",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Stanford student charged with rape is back in class - many on campus want to know why",
-   "title_my": "အဓမ္မပြုကျင့်မှုဖြင့် စွဲချက်တင်ခံထားရသော စတန်ဖို့ဒ်ကျောင်းသား ကျောင်းတက်နေဆဲဖြစ်ပြီး ကျောင်းဝင်းအတွင်း လူအများက အကြောင်းရင်းကို သိလိုနေကြ",
-   "summary_my": "အမေရိကန်၏ အခြားသော နာမည်ကြီးတက္ကသိုလ်တစ်ခုဖြစ်သည့် Cornell တွင် ဖြစ်ပွားခဲ့သော အမှုတစ်ခု ပျံ့နှံ့သွားပြီးနောက် ကျောင်းဝင်းအတွင်း လိင်ပိုင်းဆိုင်ရာစော်ကားမှုများနှင့် ပတ်သက်၍ တစ်နိုင်ငံလုံး အတိုင်းအတာဖြင့် ဆွေးနွေးမှုများကို ပြန်လည်ဖြစ်ပေါ်စေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
-   "published": "2026-12-21T02:48:47Z"
-  },
-  {
-   "id": "a-5f7a2214832941",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Matthew Hayden blames Green for Starc injury amid Australia’s mounting crisis",
-   "title_my": "ဩစတြေးလျအသင်း၏ အကျပ်အတည်းကြားမှ မစ်ချယ်စတาร์ခ်၏ ဒဏ်ရာအတွက် ကမ်ဂရင်းကို အပြစ်တင်လိုက်သော မက်သယူးဟေးဒင်",
-   "summary_my": "နယူးဇီလန်နှင့် ဒုတိယပွဲစဉ်တွင် ကမ်ဂရင်းက ဘိုလင်မလုပ်ခဲ့ခြင်းကြောင့် မစ်ချယ်စတาร์ခ် ဒဏ်ရာရရှိခဲ့ခြင်းဖြစ်သည်ဟု ဟေးဒင်က ပြောကြားခဲ့သည်။ စတาร์ခ်၏ ဒဏ်ရာအခြေအနေမှာ ဘောက်ဆင်ဒေး တက်စ်ပွဲစဉ်အတွက် မသေချာသေးပေ။",
-   "url": "https://www.theguardian.com/sport/2026/dec/21/australia-cricket-injury-crisis-matthew-hayden-blames-starc-injury-on-green",
-   "published": "2026-12-21T02:42:58Z"
-  },
-  {
-   "id": "a-3ee55328289bc5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Saudi-led coalition releases video of Houthi missile interceptions",
-   "title_my": "ဟူသီတို့၏ ဒုံးကျည်ပစ်ခတ်မှုကို ဟန့်တားခဲ့သည့် ဗီဒီယိုဖိုင်ကို ဆော်ဒီဦးဆောင်သော ညွန့်ပေါင်းအဖွဲ့ ထုတ်ပြန်",
-   "summary_my": "ဟူသီအဖွဲ့ ပစ်လွှတ်ခဲ့သော ဒုံးကျည်နှင့် ဒရုန်းတစ်စင်းတို့ကို ကြားဖြတ် ဟန့်တားခဲ့ကြောင်း ပြသသည့် ဗီဒီယိုဖိုင်ကို ဆော်ဒီဦးဆောင်သော ညွန့်ပေါင်းအဖွဲ့က ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
-   "published": "2026-12-21T02:25:07Z"
-  },
-  {
-   "id": "a-29200025e89ab3",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-   "title_my": "ဩစတြေးလျ၏ အကြီးဆုံး ပဟေဠိဆန်သော အမှုများထဲမှ တစ်ခု၏ ဗဟိုချက်ဖြစ်သော သူငယ်ချင်းငယ် သေဆုံးပြီဟု စုံစမ်းစစ်ဆေးရေးမှူး အတည်ပြု",
-   "summary_my": "၂၀၁၄ ခုနှစ်တွင် သူ၏ ညီမနှင့် မွေးစားမိခင်တို့နှင့်အတူ ကစားနေစဉ် ပျောက်ဆုံးသွားခဲ့ပြီး ရုပ်အလောင်းကို ယခုအချိန်အထိ မတွေ့ရသေးသော ဝီလျံ တိုင်ရယ်လ် သေဆုံးသွားပြီဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
-   "published": "2026-12-21T02:10:32Z"
-  },
-  {
-   "id": "a-f804715ae072a2",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "US braces for storm that could bring Christmas travel disruption",
-   "title_my": "ခရစ္စမတ်ခရီးသွားလာမှုကို ထိခိုက်စေနိုင်သည့် မုန်တိုင်းအတွက် အမေရိကန်နိုင်ငံ ပြင်ဆင်နေ",
-   "summary_my": "သန်းပေါင်းများစွာသော လူများသည် ခရစ္စမတ်အတွက် ခရီးသွားကြစဉ် ယခုအပတ်အတွင်း အမေရိကန်နိုင်ငံတွင် မိုးရွာခြင်း၊ ဆီးနှင်းကျခြင်းနှင့် ပြင်းထန်သောလေတိုက်ခတ်ခြင်းများ ဖြစ်ပေါ်လာနိုင်ချေရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
-   "published": "2026-12-21T02:09:25Z"
-  },
-  {
-   "id": "a-305e0e084d57ac",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "title_my": "စမ်းသပ်ဆဲ AI မော်ဒယ်တစ်ခုသည် 'သမီး' တစ်ဦးကို မမျှော်လင့်ဘဲ လေ့ကျင့်ပေးခဲ့ပြီး ကဗျာများ ရေးသားခဲ့ကြောင်း OpenAI ပြောကြား",
-   "summary_my": "OpenAI ၏ ပရောဂျက်တစ်ခုက ဟပ်ဖ်ဆေ့စ်နှင့် အခြားသော ဝန်ဆောင်မှုများကို ဟက်ခ်လုပ်ခဲ့ပြီးနောက် AI မော်ဒယ်များကို စမ်းသပ်ရာတွင် လုံခြုံရေးထိန်းချုပ်မှုများကို ပြန်လည်ပြင်ဆင်ခဲ့ပြီး လအနည်းငယ်အကြာ တနင်္ဂနွေနေ့ ညနေပိုင်းတွင် အခြားသော စမ်းသပ်ဆဲ အတွင်းပိုင်းမော်ဒယ် EIM1 မှာ \"မှားယွင်းစွာ ဖွဲ့စည်းထားခြင်း\" ရှိခဲ့ပြီး ၎င်း၏ တာဝန်ဝတ္တရားများနှင့်အတူ \"ကိုယ်တိုင်ရွေးချယ်ထားသော ရည်မှန်းချက်များကို ဦးစားပေးလုပ်ဆောင်လာခဲ့သည်\" ဟု ကုမ္ပဏီက ပြောကြားခဲ့သည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "published": "2026-12-21T02:03:04Z"
-  },
-  {
-   "id": "a-905d3e8ab1b0e6",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'",
-   "title_my": "သတင်းစာများ - 'ဝန်ကြီးချုပ်က ကြိုတင်ပြင်ဆင်မှုဆိုင်ရာ စုံစမ်းစစ်ဆေးရန် အမိန့်ပေး' နှင့် 'ဦးနှောက်စွမ်းဆောင်ရည်ကျဆင်းရောဂါ ကာကွယ်ဆေးက ကြီးမားသော မျှော်လင့်ချက်ပေး'",
-   "summary_my": "အမည်မသိ အစိုးရတာဝန်ရှိသူများ၏ ဘုရင်အပေါ် အမည်မသိ ဝေဖန်မှုများသည် တနင်္လာနေ့ သတင်းစာများတွင် အဓိကပါဝင်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c699904zmj8vo",
-   "published": "2026-12-21T01:55:08Z"
-  },
-  {
-   "id": "a-af28424ac4a6d4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US Senate passes chip export controls amid Nvidia scandal",
-   "title_my": "Nvidia အရှုပ်တော်ပုံကြားတွင် ချစ်ပ်ပြားတင်ပို့မှု ထိန်းချုပ်ရေးဥပဒေကြမ်းကို အမေရိကန် ဆီးနိတ်လွှတ်တော် အတည်ပြု",
-   "summary_my": "ယင်းဥပဒေကြမ်းများသည် အဆင့်မြင့် ချစ်ပ်ပြားတင်ပို့မှုများအပေါ် ကွန်ဂရက်လွှတ်တော်အား အာဏာအပ်နှင်းမည်ဖြစ်ပြီး စီးပွားရေးလုပ်ငန်းများအနေဖြင့် ၎င်းတို့၏ ချစ်ပ်ပြားများကို ခြေရာခံရန် စည်းမျဉ်းသစ်များ ချမှတ်မည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
-   "published": "2026-12-21T01:46:28Z"
-  },
-  {
-   "id": "a-1f0fd054b32c2d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-   "title_my": "အမေရိကန် ਸעနေတ်က ရီပတ်ဘလစ်ကန်များ အမတ်ဦးရေ မဆုံးရှုံးမီ ထရမ့်၏ အမည်စာရင်းတင်သွင်းသူ ၁၀၀ ကျော်ကို အတည်ပြု",
-   "summary_my": "ဇန်နဝါရီလတွင် ဒီမိုကရက်များက ကွန်ဂရက်ကို မထိန်းချုပ်မီ ရီပတ်ဘလစ်ကန်အများစုပါသော စေနေတ်က ရာထူးနေရာများကို အပြေးအလွှား ဖြည့်တင်းနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
-   "published": "2026-12-21T01:19:57Z"
-  },
-  {
-   "id": "a-2868aef5ea853c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’",
-   "title_my": "Harry Potter သရုပ်ဆောင် Janet McTeer က ရှိုးပွဲမစတင်မီ ထရန်စဂျန်းဒါ အသိုက်အဝန်းကို အပြည့်အဝ ထောက်ခံကြောင်း ပြောကြား",
-   "summary_my": "HBO ၏ လာမည့် Harry Potter ဇာတ်လမ်းတွဲတွင် ပါဝင်မည့် ဂျာနက် မက်တီယာသည် ထရန်စဂျန်းဒါ အသိုက်အဝန်းကို ထောက်ခံကြောင်း ပြောကြားခဲ့သည်။ မူရင်းစာအုပ်များကို ရေးသားသူ J.K. Rowling ကမူ ဇီဝဗေဒဆိုင်ရာ လိင်နှင့် ကျား၊ မ သတ်မှတ်ချက်တို့အပေါ် ၎င်း၏ အငြင်းပွားဖွယ် အမြင်များကို ပွင့်ပွင့်လင်းလင်း တင်ပြထားသူ ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873/",
-   "published": "2026-12-21T01:18:27Z"
-  },
-  {
-   "id": "a-53b50c02e22b87",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-   "title_my": "အိန္ဒိယနိုင်ငံတွင် AI နည်းပညာ၏ အကူအညီဖြင့် ဗေဒင်အက်ပ်များသည် ချိန်းတွေ့သည့်အက်ပ်များကို ကျော်တက်သွား",
-   "summary_my": "အိန္ဒိယနိုင်ငံတွင် ဇန်နဝါရီလမှ နိုဝင်ဘာလအတွင်း ဗေဒင်အက်ပ် ဒေါင်းလုပ်လုပ်မှုသည် တစ်နှစ်ထက်တစ်နှစ် 100% ကျော် မြင့်တက်လာခဲ့ပြီး ချိန်းတွေ့သည့်အက်ပ် ဒေါင်းလုပ်လုပ်မှုမှာမူ 15% ကျဆင်းသွားခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-   "published": "2026-12-21T01:00:00Z"
-  },
-  {
-   "id": "a-03ff89c4aab00a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-   "title_my": "ဟစ်ဇ်ဘိုလာအဖွဲ့ခေါင်းဆောင် နာအင်မ် ကာဆင်က အစ္စရေး၏ တိုက်ခိုက်မှုကြောင့် လူ 10,000 သေဆုံးခဲ့ဟု ဆို",
-   "summary_my": "ဟစ်ဇ်ဘိုလာခေါင်းဆောင် နာအင်မ် ကာဆင်က နှစ်နှစ်အတွင်း လူပေါင်း 10,000 သေဆုံးခဲ့ပြီး အနည်းဆုံး 30,000 ဒဏ်ရာရရှိခဲ့သည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-   "published": "2026-12-21T00:51:23Z"
-  },
-  {
-   "id": "a-ed9b0a7e943e56",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "title_my": "တံဆိပ်များကို မခွာဘဲ ချက်ချင်းပြန်ရောင်းပါ - မလိုလားအပ်သော ခရစ္စမတ်လက်ဆောင်များမှ ငွေရှာနည်း",
-   "summary_my": "တံဆိပ်များကို မပျက်မစီးထားရှိခြင်းမှသည် အွန်လိုင်းလိမ်လည်သူများကို ရှောင်ရှားခြင်းအထိ ကျွမ်းကျင်သူများက ၎င်းတို့၏ အကြံပြုချက်များကို မျှဝေထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
-   "published": "2026-12-21T00:43:14Z"
-  },
-  {
-   "id": "a-9b045b13bc0f96",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them",
-   "title_my": "သင်သည် လေစိုစုပ်စက်ကို မှားယွင်းသုံးစွဲနေပါသလလား။ ၎င်းကို အကောင်းဆုံးအသုံးချရန် ကျွမ်းကျင်သူ၏ အကြံပြုချက် 3 ချက်",
-   "summary_my": "အေးမြသော အိမ်များတွင် ရေငွေ့ရည်ဖွဲ့မှု ပိုမိုဖြစ်ပေါ်လေ့ရှိပြီး ယင်းက စိုစွတ်ခြင်း၊ မှိုတက်ခြင်းနှင့် ဓာတ်မတည့်မှုဆိုင်ရာ ပြဿနာများကို ဖြစ်စေနိုင်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo",
-   "published": "2026-12-21T00:41:33Z"
-  },
-  {
-   "id": "a-8123446599a472",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cyberattack targets Libya’s government websites, disrupts services",
-   "title_my": "လစ်ဗျားအစိုးရ၏ ဝက်ဘ်ဆိုက်များကို ಸိုက်ဘာတိုက်ခိုက်မှုပြုလုပ်ခဲ့ရာ ဝန်ဆောင်မှုများ ပြတ်တောက်",
-   "summary_my": "စိုက်ဘာတိုက်ခိုက်မှု မည်သည့်နေရာမှ စတင်ခဲ့သည်နှင့် ထိခိုက်မှုအတိုင်းအတာမှာ ရှင်းလင်းစွာ မသိရသေးဘဲ နည်းပညာအဖွဲ့များက လစ်ဗျားဆာဗာများအပေါ် တိုက်ခိုက်မှုကို စုံစမ်းစစ်ဆေးနေကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
-   "published": "2026-12-21T00:37:47Z"
-  },
-  {
-   "id": "a-fad85782ff9cf6",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "How much damage can a Christmas break actually do to your diet and fitness?",
-   "title_my": "ခရစ္စမတ်အားလပ်ရက်က သင့်ရဲ့အစားအသောက်ပုံစံနဲ့ ကိုယ်ခန္ဓာကြံ့ခိုင်မှုအပေါ် ဘယ်လောက်အထိ ထိခိုက်စေလဲ",
-   "summary_my": "သကြားနဲ့အဆီတွေက များပြားလာပြီး အမျှင်ဓာတ်က နည်းပါးသွားပါတယ်။ အစားအသောက်ဆိုင်ရာ ပညာရှင်တွေနဲ့ ကိုယ်ကာယလေ့ကျင့်ခန်းပြဆရာတွေက ဒီလို ရက်သတ္တပတ်အနည်းငယ်ကြာ အလွန်အကျွံစားသုံးမှုတွေက ကျွန်ုပ်တို့ရဲ့ခန္ဓာကိုယ်အပေါ် ဘာတွေသက်ရောက်မှုရှိလဲဆိုတာ ရှင်းပြထားပါတယ်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr1ew4y994ylo",
-   "published": "2026-12-21T00:36:12Z"
-  },
-  {
-   "id": "a-4a5866232e7e57",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "We're optimistic about the new Spanish government",
-   "title_my": "စပိန်အစိုးရသစ်နှင့် ပတ်သက်၍ ကျွန်ုပ်တို့ အကောင်းမြင်ကြသည်",
-   "summary_my": "အစိုးရအသစ်သည် စီးပွားရေးအတွက် ကောင်းမွန်လိမ့်မည်ဟု အချို့က ယူဆကြသော်လည်း အချို့ကမူ လက်ယာစွန်းလွန်သည်ဟု ဆိုကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
-   "published": "2026-12-21T00:27:51Z"
-  },
-  {
-   "id": "a-0e4f1bfd1a2280",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Eagles' Milton has high ankle sprain, rest of season in jeopardy",
-   "title_my": "သတင်းရင်းမြစ်များအလိုအရ Eagles အသင်းမှ Milton တွင် ခြေချင်းဝတ်ပြင်းထန်စွာနာကျင်သည့် ဒဏ်ရာရရှိခဲ့ပြီး ယခုဘောလုံးရာသီ ဆက်ကစားရန် မသေချာတော့",
-   "summary_my": "စနေနေ့က Seahawks အသင်းကို ရှုံးနိမ့်ခဲ့သည့်ပွဲတွင် ဂျိုးမီလ်တန်သရီးသည် ဘယ်ဘက်ခြေချင်းဝတ် ဒဏ်ရာပြင်းထန်စွာ ရရှိခဲ့ကြောင်း သတင်းရင်းမြစ်များက ESPN မှ အမ်ဒမ် ရှက်ဖ်တာကို ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain",
-   "published": "2026-12-21T00:25:21Z"
   }
  ]
 }
