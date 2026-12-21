@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-21T06:07:30Z",
+ "updated": "2026-12-21T06:31:37Z",
  "articles": [
+  {
+   "id": "a-d6da97c6815b95",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Beavers return to Castle Howard estate",
+   "title_my": "Castle Howard အိမ်ခြံမြေသို့ ဖျံများ ပြန်လည်ရောက်ရှိလာ",
+   "summary_my": "မိခင်ဖျံနှင့် ဖျံပေါက်သုံးကောင်ကို စကော့တလန်မှ ခေါ်ဆောင်လာခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo",
+   "published": "2026-12-21T06:20:50Z"
+  },
+  {
+   "id": "a-657f256b738cdb",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Joanne Young says she will look ex-husband in the eye at sentencing over abuse",
+   "title_my": "အလွဲသုံးစားလုပ်မှုဖြင့် ပြစ်ဒဏ်ချမှတ်သည့်အခါ ყခင်ပွန်းဟောင်း၏ မျက်နှာကို တည့်တည့်ကြည့်မည်ဟု Joanne Young ပြော",
+   "summary_my": "Joanne Young အား ၁၃ နှစ်ကြာ လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားပြုခဲ့မှုဖြင့် Philip Young နှင့် အခြားအမျိုးသား ခြောက်ဦးတို့အား ပြစ်ဒဏ်ချမှတ်မည် ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o",
+   "published": "2026-12-21T06:16:59Z"
+  },
+  {
+   "id": "a-d03df32d50a06d",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Hundreds given free meals at Christmas event",
+   "title_my": "ခရစ္စမတ်ပွဲတော်တွင် လူရာပေါင်းများစွာကို အခမဲ့အစားအစာများ ကျွေးမွေး",
+   "summary_my": "အောင်မြင်သည့် ရန်ပုံငွေလှုံ့ဆော်မှုကြောင့် လူ ၃၀၀ ခန့်သည် ခရစ္စမတ်ညစာနှင့် လှူဒါန်းထားသော မရှိမဖြစ်ပစ္စည်းများကို လက်ခံရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o",
+   "published": "2026-12-21T05:49:49Z"
+  },
+  {
+   "id": "a-7626ddf87b54ae",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Judge gets emotional freeing man wrongly jailed for 16 years",
+   "title_my": "၁၆ နှစ်ကြာ မတရား အကျဉ်းချခံခဲ့ရသူကို လွှတ်ပေးစဉ် တရားသူကြီး မျက်ရည်ကျ",
+   "summary_my": "အမေရိကန်ပြည်ထောင်စု တင်နက်ဆီပြည်နယ်မှ တရားသူကြီးတစ်ဦးသည် Andrew Hayes ၏ လူသတ်မှု စွဲချက်ကို ပယ်ချစဉ် စိတ်လှုပ်ရှားစွာဖြင့် မိန့်ခွန်းပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
+   "published": "2026-12-21T05:39:29Z"
+  },
+  {
+   "id": "a-9bae9e7fdb479c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+   "title_my": "အယ်လ်နီညိုနှင့် ဆက်စပ်နေသော အီကွေဒอร์ ရေကြီးမှုကြောင့် သေဆုံးသူ ၁၉ ဦးအထိ မြင့်တက်လာ",
+   "summary_my": "ဆန်ဗီဆင်တေးတွင် မိုးသည်းထန်စွာ ရွာသွန်းမှုကြောင့် လူတစ်ဦး ပျောက်ဆုံးနေပြီး နေအိမ်များမှာ ရွှံ့ညွန်၊ ကျောက်တုံးများနှင့် အမှိုက်သရိုက်များအောက်တွင် မြုပ်သွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+   "published": "2026-12-21T05:20:53Z"
+  },
+  {
+   "id": "a-448a0127046b5e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "European investigators to arrive in Serbia to help establish cause of deadly explosion",
+   "title_my": "သေစေနိုင်သော ပေါက်ကွဲမှု၏ အကြောင်းရင်းကို ဖော်ထုတ်ရန် ဥရောပ စုံစမ်းစစ်ဆေးရေးမှူးများ ဆားဘီးယားသို့ ရောက်ရှိလာမည်",
+   "summary_my": "Eurojust မှ အဖွဲ့တစ်ဖွဲ့သည် ဥရောပ၏ အခြားနေရာများမှ ဖြစ်နိုင်ချေရှိသော မိစ္ဆာဝါဒ လုပ်ရပ်များနှင့် ဒရုန်းဖြင့် တိုက်ခိုက်မှုများကို ဒေသတွင်း တရားလိုရှေ့နေများအား နှိုင်းယှဉ်စစ်ဆေးရန် ကူညီပေးမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+   "published": "2026-12-21T05:14:59Z"
+  },
+  {
+   "id": "a-4779fcb48a9ed8",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "China detains 60 people in diseased pork scandal",
+   "title_my": "ရောဂါဖြစ်ပွားနေသော ဝက်သား အရှုပ်တော်ပုံကြောင့် တရုတ်နိုင်ငံတွင် လူ ၆၀ ကို ထိန်းသိမ်း",
+   "summary_my": "ဟာဘင်မြို့ရှိ ဒေသန္တရ သတင်းစာတစ်စောင်၏ တွေ့ရှိချက်အရ ဖျားနာနေပြီး သေဆုံးလုနီးပါး ဝက်များကို သတ်ရုံများသို့ လျှော့ဈေးဖြင့် ရောင်းချခဲ့ကြောင်း သိရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
+   "published": "2026-12-21T05:06:46Z"
+  },
+  {
+   "id": "a-ac9e7a33566758",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "title_my": "APOD: ၂၀၂၆ ဒီဇင်ဘာ ၂၁ – NGC 1365: ကြီးမားလှသည့် အလယ်ဗဟိုတွင် အစင်းပါသော ခရုပတ်ပုံစံ ဂလက်ဆီ",
+   "summary_my": "စကြာဝဠာကို ရှာဖွေပါ၊ ပရော်ဖက်ရှင်နယ် နက္ခတ္တဗေဒပညာရှင်တစ်ဦး ရေးသားထားသော အကျဉ်းချုပ် ရှင်းလင်းချက်နှင့်အတူ စိတ်ဝင်စားဖွယ် စကြာဝဠာ၏ ပုံရိပ်တစ်ခုကို နေ့စဉ် ဖော်ပြပေးနေပါသည်။",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+   "published": "2026-12-21T05:05:00Z"
+  },
   {
    "id": "a-9a0aba9d66b5b3",
    "source": "The Guardian",
@@ -2920,86 +3000,6 @@
    "summary_my": "တီမိုသီ ချာလာမက်သည် မိုက်ကယ် ဘီ ဂျော်ဒန်၊ တီးနာ ဖေးနှင့် ဂျေဆန် မိုမိုယာတို့နှင့်အတူ 2026 ခုနှစ်၏ နောက်ဆုံးပေါ် SNL အစီအစဉ်ကို တင်ဆက်ခဲ့သည်။ သူသည် Studio 8H စင်မြင့်ပေါ်မှနေ၍ ယခုနှစ်အတွင်း ကြုံတွေ့ခဲ့ရသော အကောင်းအဆိုးများကို ပြန်လည်ပြောပြခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/",
    "published": "2026-12-20T05:12:52Z"
-  },
-  {
-   "id": "a-eea94a2c58bfe4",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-   "title_my": "APOD: ၂၀၂၆ ဒီဇင်ဘာ ၂၀ ရက် – နေရပ်ပြန်လှည့်ချိန်၊ ကယ်လီဖိုးနီးယား၏ တစ်နှစ်တာ နေဝင်ဆည်းဆာများ",
-   "summary_my": "နေ့စဉ် နက္ခတ္တဗေဒ ဓာတ်ပုံ အစီအစဉ်မှ စကြဝဠာ၏ အံ့ဖွယ်များကို ဖော်ပြပေးနေပြီး ပညာရှင်များ၏ ရှင်းလင်းချက်များ ပါဝင်သည်။",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-   "published": "2026-12-20T05:05:00Z"
-  },
-  {
-   "id": "a-1e2196ad6cdc4d",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
-   "title_my": "Pete Davidson သည် SNL သို့ Howard Lutnick အဖြစ် ပြန်လည်ရောက်ရှိလာပြီး Trump ကို လှောင်ပြောင်",
-   "summary_my": "Pete Davidson သည် Saturday Night Live အစီအစဉ်၏ ဒီဇင်ဘာ 19 ရက်နေ့ အပိုင်းတွင် အမေရိကန် ကုန်သွယ်ရေးဝန်ကြီး Howard Lutnick အဖြစ် သရုပ်ဆောင်ခဲ့သည်။ ၎င်းသည် Jensen Huang နှင့် Nvidia အကြောင်း ဆွေးနွေးသည့် ဆီးနိတ်ဘဏ်လုပ်ငန်းကော်မတီ၏ ကြားနာပွဲကို အခြေခံ၍ သရုပ်ဖော်ခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/",
-   "published": "2026-12-20T04:53:38Z"
-  },
-  {
-   "id": "a-a4b9f1f79bcfad",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Reynolds chat inspires Kabore's first Wrexham goal",
-   "title_my": "ရိုင်ယန်နိုလော့ဇ်၏ စကားကြောင့် ရက်စ်တွမ်အတွက် ပထမဆုံးဂိုးကို သွင်းယူနိုင်ခဲ့သည်ဟု ကာဘိုရီ ပြော",
-   "summary_my": "မန်ချက်စတာစီးတီး နောက်ခံလူဟောင်း အီဆာ ကာဘိုရီသည် ကျူပီအာကို ၂ ဂိုး ၁ ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည့်ပွဲစဉ် မတိုင်မီနှင့် အပြီးတွင် အသပိုင်ရှင် ရိုင်ယန်နိုလော့ဇ်နှင့် စကားပြောခဲ့ရကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c8p3v3p5ln52o",
-   "published": "2026-12-20T04:40:20Z"
-  },
-  {
-   "id": "a-b06f1913f7b349",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
-   "title_my": "‘Dan Da Dan’ သည် 2028 ခုနှစ်တွင် ‘Zuma Arc’ ရုပ်ရှင်အဖြစ် ရုံတင်ပြသမည်ဖြစ်ပြီး Season 3 ကို ဇူလိုင်လတွင် စတင်မည်",
-   "summary_my": "နာမည်ကြီး anime တစ်ခုဖြစ်သည့် ‘Dan Da Dan’ ၏ ‘Zuma Arc’ ကို ရုပ်ရှင်အဖြစ် 2028 ခုနှစ်တွင် ရုံတင်ပြသမည်ဖြစ်သည်။ TV စီးရီး Season 3 ကိုမူ 2027 ခုနှစ် ဇူလိုင်လတွင် စတင်ထုတ်လွှင့်မည်ဖြစ်ကြောင်း Jump Festa 2027 တွင် ကြေညာခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/",
-   "published": "2026-12-20T04:40:00Z"
-  },
-  {
-   "id": "a-d87ebc543046ee",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US strike on alleged drug boat in Caribbean kills four",
-   "title_my": "ကာရေဘီယံတွင် မူးယစ်ဆေးဝါးတင်ဆောင်လာသည်ဟု ယူဆရသည့် လှေကို အမေရိကန် တိုက်ခိုက်မှုကြောင့် လူ 4 ဦး သေဆုံး",
-   "summary_my": "ကာရေဘီယံပင်လယ်ပြင်တွင် မူးယစ်ဆေးဝါးမှောင်ခိုကူးသည်ဟု ယူဆရသည့် လှေတစ်စင်းကို အမေရိကန်စစ်တပ်က တိုက်ခိုက်ခဲ့သည့် ဗီဒီယိုမှတ်တမ်းကို ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-   "published": "2026-12-20T04:32:33Z"
-  },
-  {
-   "id": "a-157858c07da2b7",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Vance calls out hecklers as he's booed at conservative conference",
-   "title_my": "ကွန်ဆာဗေးတစ်ညီလာခံတွင် ဟစ်အော်ကန့်ကွက်သူများကို Vance တုံ့ပြန်",
-   "summary_my": "ဒုတိယသမ္မတသည် Turning Point USA မှ ကျင်းပသည့် AmericaFest တွင် မိန့်ခွန်းပြောကြားစဉ် ဟစ်အော်ကန့်ကွက်မှုများနှင့် ကြုံတွေ့ခဲ့ရသည်။ အဆိုပါအဖွဲ့အစည်းကို 2025 ခုနှစ်တွင် လုပ်ကြံခံခဲ့ရသည့် ၎င်း၏ရင်းနှီးသောမိတ်ဆွေ Charlie Kirk က ဦးဆောင်ခဲ့ဖူးသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-   "published": "2026-12-20T04:15:07Z"
-  },
-  {
-   "id": "a-50d00eca116631",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Chinese premiere of Dune: Part Three cancelled",
-   "title_my": "တရုတ်နိုင်ငံတွင် Dune: Part Three ရုပ်ရှင် ပွဲဦးထွက်ပြသမှုကို ဖျက်သိမ်း",
-   "summary_my": "တရုတ်မြို့ကြီးအချို့ရှိ ရုပ်ရှင်ရုံများသည် ကြိုတင်ပြသမှုများကိုပါ ရုပ်သိမ်းခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
-   "published": "2026-12-20T03:56:01Z"
-  },
-  {
-   "id": "a-b7d67774d7ba66",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Australia’s Department of Home Affairs hit by cyberattack",
-   "title_my": "ဩစတြေးလျ ပြည်ထဲရေးဝန်ကြီးဌာန ဆိုက်ဘာတိုက်ခိုက်ခံရ",
-   "summary_my": "ဩစတြေးလျနိုင်ငံ၏ အင်အားအကောင်းဆုံး အစိုးရဌာနတစ်ခု ဆိုက်ဘာတိုက်ခိုက်မှုနှင့် ရင်ဆိုင်ခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-   "published": "2026-12-20T03:55:02Z"
   }
  ]
 }
