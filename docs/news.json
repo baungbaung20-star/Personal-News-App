@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-21T17:08:29Z",
+ "updated": "2026-12-21T17:34:10Z",
  "articles": [
+  {
+   "id": "a-bc8fe79b8420db",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Coinbase customers’ identity verification data was exposed in a data breach",
+   "title_my": "Coinbase ဖောက်သည်များ၏ ကိုယ်ရေးအချက်အလက် စိစစ်အတည်ပြုမှု အချက်အလက်များ ဒေတာပေါက်ကြားမှုတွင် ပါသွားခဲ့",
+   "summary_my": "တတိယပါတီ အထောက်အထား စိစစ်ရေးဝန်ဆောင်မှုတွင် သိမ်းဆည်းထားသော ဖောက်သည်များ၏ အချက်အလက်များကို ဟက်ကာများ ဝင်ရောက်ရယူခဲ့သည်။ ယင်းပေါက်ကြားသွားသော အချက်အလက်များကို အသုံးပြု၍ လူယောင်ဆောင်ခြင်း သို့မဟုတ် ပိုမိုယုံကြည်ရဖွယ်ရှိသော ဖစ်ရှင်းမက်ဆေ့ဂျ်များ ပေးပို့နိုင်သည်ဟု ကုမ္ပဏီက သတိပေးထားသည်။",
+   "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+   "published": "2026-12-21T17:22:16Z"
+  },
+  {
+   "id": "a-a765c13a0f8479",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
+   "title_my": "ရိုဘတ်တို မာទីနက်ဇ်တွင် USMNT ၏ နောက်ထပ်အခန်းကဏ္ဍကို ရေးထိုးရန်နှင့် သူ၏ ကိုယ်ပိုင်သမိုင်းကြောင်းကိုပါ ပြန်လည်ရေးသားရန် အခွင့်အရေးရှိနေသည်",
+   "summary_my": "အမေရိကန်နိုင်ငံရှိ စပိန်လူမျိုးနည်းပြ၏ တာဝန်ဝတ္တရားမှာ ဘယ်လ်ဂျီယံနှင့် ပေါ်တူဂီတို့တွင် လုပ်ကိုင်ခဲ့စဉ်က တာဝန်များနှင့် ကွာခြားနေသည်။ ဤအချက်က နှစ်ဖက်စလုံးအတွက် မျှော်လင့်ချက်များနှင့် အခွင့်အလမ်းများကို ဖြစ်ပေါ်စေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
+   "published": "2026-12-21T17:20:40Z"
+  },
+  {
+   "id": "a-c944582f3e4127",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Pizza delivery driver Gawlas makes slice of darts history",
+   "title_my": "ပီဇာပို့ဆောင်ရေးသမား ဂေါလက်စ် ဒတ်စ်မြားဝိုင်းပြိုင်ပွဲတွင် သမိုင်းသစ်စတင်",
+   "summary_my": "အချိန်ပိုင်း ပီဇာပို့ဆောင်ရေးသမား အဒမ် ဂေါလက်စ်သည် PDC ကမ္ဘာ့ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ တတိယအဆင့်သို့ ရောက်ရှိသည့် ပထမဆုံး ချက်သမ္မတနိုင်ငံသား ကစားသမားအဖြစ် သမိုင်းတွင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o",
+   "published": "2026-12-21T17:18:26Z"
+  },
+  {
+   "id": "a-8b14963246a885",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Two rides shut down by inspectors day before Glasgow carnival accident",
+   "title_my": "ဂလက်စဂို ပွဲတော် မတော်တဆမှုဖြစ်ပွားရန် တစ်ရက်အလိုတွင် စစ်ဆေးရေးသမားများက စီးနင်းကစားစရာ နှစ်ခုကို ပိတ်သိမ်းခဲ့",
+   "summary_my": "သောကြာနေ့တွင် ပွဲတော်စတင်ဖွင့်လှစ်ပြီးနောက်မကြာမီ Jumpin' Frog စီးနင်းကစားစရာ၌ အသက်အန္တရာယ် စိုးရိမ်ရသည့် ဒဏ်ရာများကို အသက် 44 နှစ်အရွယ် အမျိုးသမီးတစ်ဦး ရရှိခဲ့သည်ဟု ယူဆရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o",
+   "published": "2026-12-21T17:15:26Z"
+  },
+  {
+   "id": "a-a0ed191912ab06",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia accused of involvement in deadly Serbia factory blasts",
+   "title_my": "ဆားဘီးယားနိုင်ငံရှိ သေစေလောက်သော စက်ရုံပေါက်ကွဲမှုများတွင် ရုရှားပါဝင်ပတ်သက်သည်ဟု စွပ်စွဲခံရ",
+   "summary_my": "ဆားဘီးယားနိုင်ငံရှိ သေစေလောက်သော ပေါက်ကွဲမှုများနှင့် ရုရှား၏ စစ်ဘက်ဆိုင်ရာ ထောက်လှမ်းရေးအေဂျင်စီတို့ အဆက်အသွယ်ရှိကြောင်း အမေရိကန် ထောက်လှမ်းရေးက ဖော်ပြခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+   "published": "2026-12-21T17:08:05Z"
+  },
+  {
+   "id": "a-db2a76152938fb",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'There is hope and there is a life after this' - Joanne Young speaks after sentencing",
+   "title_my": "'ဒီအပြီးမှာ မျှော်လင့်ချက်နဲ့ ဘဝအသစ်တစ်ခု ရှိပါတယ်' - တရားရုံး အမိန့်ချမှတ်ပြီးနောက် ဂျိုအန်း ယန်း ပြောကြား",
+   "summary_my": "သူမ၏ခင်ပွန်းနှင့် အခြားအမျိုးသားလေးဦးတို့က မူးယစ်ဆေးတိုက်ပြီး အဓမ္မပြုကျင့်မှုအတွက် အမိန့်ချမှတ်ခံရပြီးနောက် ဂျိုအန်း ယန်းက တရားရုံးအပြင်ဘက်တွင် ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o",
+   "published": "2026-12-21T17:07:34Z"
+  },
+  {
+   "id": "a-7a2ef3a7038b87",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Price opts to sit out 2027 Premier League Darts",
+   "title_my": "ပရီးမီးယားလိဂ် ဒတ်စ်မြားပြိုင်ပွဲ 2027 ကို မယှဉ်ပြိုင်ရန် ပရိုက်စ် ဆုံးဖြတ်",
+   "summary_my": "ကမ္ဘာ့အဆင့် သုံးနေရာတွင် ရပ်တည်နေသော ဂါဝင်ပရိုက်စ်သည် 2027 ပရီးမီးယားလိဂ် ဒတ်စ်မြားပြိုင်ပွဲတွင် ဝင်ရောက်ယှဉ်ပြိုင်ခြင်းမှ ရှောင်ရှားမည် ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/ckgjjvq7pq44o",
+   "published": "2026-12-21T17:05:51Z"
+  },
+  {
+   "id": "a-d51385a094d6b8",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "The Angry Birds Movie 3 review – rage rate plummets as phone game spinoff birdsplains climate crisis",
+   "title_my": "The Angry Birds Movie 3 သုံးသပ်ချက် - ဖုန်းဂိမ်းမှ ဆင်းသက်လာသည့် ငှက်များက ရာသီဥတုအကျပ်အတည်းကို ရှင်းပြနေစဉ် ဒေါသထွက်မှုနှုန်း ကျဆင်းသွား",
+   "summary_my": "ပထမရုပ်ရှင်နှစ်ကား၏ ဆွဲဆောင်မှုရှိသော အစိတ်အပိုင်းများကို ဤရုပ်ရှင်တွင် လုံးဝမတွေ့ရတော့ဘဲ ဖရိုဖရဲဖြစ်နေကာ ရုပ်ရှင်ဇာတ်လမ်းတွဲကိုပါ အဆုံးသတ်သွားစေနိုင်ပါသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation",
+   "published": "2026-12-21T17:00:40Z"
+  },
   {
    "id": "a-24f7cebdd11cf8",
    "source": "TechCrunch",
@@ -32,6 +112,16 @@
    "published": "2026-12-21T17:00:00Z"
   },
   {
+   "id": "a-989ab0c5753d7e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Rory Stewart: The United States may no longer be on our side",
+   "title_my": "Rory Stewart - အမေရိကန်ပြည်ထောင်စုသည် ကျွန်ုပ်တို့ဘက်တွင် ရှိတော့မည်မဟုတ်ပေ",
+   "summary_my": "အမေရိကန်ပြည်ထောင်စုသည် မိမိတို့ဘက်တွင် ရှိတော့မည်မဟုတ်ကြောင်း အလယ်အလတ်အင်အားကြီးနိုင်ငံများအနေဖြင့် နားလည်ထားသင့်သည်ဟု ဗြိတိန်နိုင်ငံရေးသုံးသပ်သူ Rory Stewart က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
+   "published": "2026-12-21T17:00:00Z"
+  },
+  {
    "id": "a-bf6d19fc886974",
    "source": "Ars Technica",
    "category": "tech",
@@ -40,6 +130,26 @@
    "summary_my": "အစောဆုံးပေါ်ပေါက်ခဲ့သော ကြယ်များသည် ဟိုက်ဒရိုဂျင်နှင့် ဟီလီယမ်ဓာတ်ငွေ့များဖြင့်သာ အဓိကဖွဲ့စည်းထားခြင်းဖြစ်သည်။",
    "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
    "published": "2026-12-21T16:54:31Z"
+  },
+  {
+   "id": "a-00c7544eba1735",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+   "title_my": "ဂျေရုဆလင်နေ့စဉ်သတင်း - အစ္စရေးဆယ်ကျော်သက်များ ဆေးဆိုင်အပြင်ဘက်တွင် 'အာရပ်များ သေပါစေ' ဟု ကြွေးကြော်",
+   "summary_my": "Netanyahu ကို ထောက်ခံသူများ၏ ဆန္ဒပြမှုများသည် အစ္စရေးနိုင်ငံရှိ ပါလက်စတိုင်းနိုင်ငံသားများကို ပစ်မှတ်ထားနေပြီး အစ္စရေးတပ်ဖွဲ့များကလည်း West Bank တွင် စီးနင်းမှုများ ဆက်လက်လုပ်ဆောင်နေသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+   "published": "2026-12-21T16:51:09Z"
+  },
+  {
+   "id": "a-f5107387039062",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "France’s foreign minister briefly visits Gaza",
+   "title_my": "ပြင်သစ်နိုင်ငံခြားရေးဝန်ကြီး ဂါဇာကမ်းမြောင်ဒေသသို့ ခေတ္တသွားရောက်",
+   "summary_my": "ပြင်သစ်နိုင်ငံခြားရေးဝန်ကြီးသည် ပါလက်စတိုင်းမိသားစုများအတွက် အကူအညီများသယ်ဆောင်လာသည့် ထရပ်ကား ၇ စီးပါယာဉ်တန်းနှင့်အတူ ဂါဇာကမ်းမြောင်ဒေသသို့ သွားရောက်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+   "published": "2026-12-21T16:47:53Z"
   },
   {
    "id": "a-8b8a49163bfec1",
@@ -80,6 +190,26 @@
    "summary_my": "NASA ၏ 2001 Mars Odyssey အာကာသယာဉ်သည် နှစ်ပေါင်း 25 ကြာ အင်္ဂါဂြိုဟ်၏ မျက်နှာပြင်အချက်အလက်များကို စုဆောင်းပေးခဲ့ပြီးနောက် ဒီဇင်ဘာ 7 ရက်နေ့တွင် ၎င်း၏ တာဝန်ပြီးဆုံးသွားခဲ့သည်။",
    "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
    "published": "2026-12-21T16:36:57Z"
+  },
+  {
+   "id": "a-194be4e858323f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Boy, 16, dies and two teens arrested after e-motorbike crash",
+   "title_my": "လျှပ်စစ်ဆိုင်ကယ်တိုက်မှုကြောင့် အသက် ၁၆ နှစ်အရွယ် လူငယ်တစ်ဦးသေဆုံးပြီး နှစ်ဦးဖမ်းဆီးခံရ",
+   "summary_my": "အန္တရာယ်ရှိစွာ မောင်းနှင်မှုကြောင့် လူသေဆုံးစေမှုဖြင့် အသက် ၁၆ နှစ်အရွယ် လူငယ်နှစ်ဦးကို ဖမ်းဆီးထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm0qqevq2ndyo",
+   "published": "2026-12-21T16:30:30Z"
+  },
+  {
+   "id": "a-cc61a8248a404c",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Letters: Sir Stanley Wells obituary",
+   "title_my": "စာများ - Sir Stanley Wells ၏ ဝမ်းနည်းကြောင်းသဝဏ်လွှာ",
+   "summary_my": "Paul Edmondson က ရေးသားသည့် Stanley Wells ၏ ဝမ်းနည်းကြောင်းသဝဏ်လွှာတွင် ၎င်းတို့နှစ်ဦး ပူးပေါင်းဆောင်ရွက်ခဲ့မှုများကို ဖော်ပြထားသည်။ ၎င်းတို့သည် ၂၀၁၆ ခုနှစ်က Milton Keynes ရှိ စာကြည့်တိုက်တစ်ခုတွင် The Shakespeare Circle စာအုပ်အကြောင်း ဟောပြောပွဲတစ်ခုကို ပြုလုပ်ခဲ့ကြသည်။",
+   "url": "https://www.theguardian.com/culture/2026/dec/21/letters-sir-stanley-wells-obituary",
+   "published": "2026-12-21T16:27:23Z"
   },
   {
    "id": "a-3ad6af3aff0c6e",
@@ -162,6 +292,166 @@
    "published": "2026-12-21T16:02:33Z"
   },
   {
+   "id": "a-668a290e75594e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "At least three killed after Israel shells UNRWA building in Gaza",
+   "title_my": "ဂါဇာရှိ UNRWA အဆောက်အအုံကို အစ္စရေးပစ်ခတ်မှုကြောင့် အနည်းဆုံး ၃ ဦးသေဆုံး",
+   "summary_my": "နေရပ်စွန့်ခွာလာရသည့် ပါလက်စတိုင်းများ ခိုလှုံနေသည့် အဆိုပါဂိုဒေါင်ကို တိုက်ခိုက်မှုအတွင်း ကလေးငယ်တစ်ဦးလည်း သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+   "published": "2026-12-21T16:01:21Z"
+  },
+  {
+   "id": "a-ee068529252877",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+   "title_my": "ထူးခြားသည့် ဒီဇိုင်းနှင့် စွမ်းဆောင်ရည် - Mercedes-AMG GT 55 4-Door Coupe",
+   "summary_my": "600 kW အမြန်အားသွင်းစနစ်၊ axial flux မော်တာများ၊ active aero နှင့် F1 ဘက်ထရီနည်းပညာတို့ ပါဝင်သည်။",
+   "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+   "published": "2026-12-21T16:00:33Z"
+  },
+  {
+   "id": "a-6ebc0f48f35633",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Beau Greaves steals the darts spotlight and proves she is world-class, full stop",
+   "title_my": "Beau Greaves သည် ဒတ်စ်ကစားနည်းတွင် ထူးချွန်သူဖြစ်ကြောင်း သက်သေပြလိုက်ပြီ",
+   "summary_my": "Greaves သည် ဒတ်စ်ပြိုင်ပွဲ၏ တတိယအဆင့်သို့ တက်လှမ်းနိုင်သည့် ဒုတိယမြောက် အမျိုးသမီးကစားသမား ဖြစ်လာခဲ့သည်။ သူမသည် ငယ်စဉ်က မိမိကိုယ်ကို အရည်အချင်းမရှိဟု ထင်ခဲ့သော်လည်း ယခုအခါ ကမ္ဘာ့အဆင့်မီ ကစားသမားတစ်ဦးဖြစ်ကြောင်း သက်သေပြနိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/21/beau-greaves-darts-luke-littler-pdc-world-championship",
+   "published": "2026-12-21T16:00:05Z"
+  },
+  {
+   "id": "a-2b3f41306098be",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Dune 3’ Cinematographer Linus Sandgren on Why the 15-Minute Opening Battle Took Two Weeks to Shoot and Used Concert Screens the Size of Three Football Fields",
+   "title_my": "Dune 3 ရုပ်ရှင်၏ ၁၅ မိနစ်ကြာ တိုက်ပွဲဝင်ခန်းကို ရိုက်ကူးရန် ၂ ပတ်ကြာမြင့်ခဲ့ပြီး ဘောလုံးကွင်း ၃ ကွင်းစာရှိသည့် ဖန်သားပြင်များကို အသုံးပြုခဲ့ကြောင်း ရုပ်ရှင်ဓာတ်ပုံပညာရှင် Linus Sandgren ပြောကြား",
+   "summary_my": "ဒါရိုက်တာ Denis Villeneuve သည် Dune: Part Three ရုပ်ရှင်တွင် ပုံစံသစ်တစ်ခုကို ဖန်တီးလိုခဲ့သည်။ ဇာတ်လမ်းတွင် စိတ်လှုပ်ရှားမှုနှင့် တိုက်ခိုက်ခန်းများကို ပိုမိုထည့်သွင်းထားပြီး ကမ္ဘာသစ်များကို ဖန်တီးရန် ကြိုးပမ်းခဲ့သည်။",
+   "url": "https://variety.com/2026/artisans/awards/dune-3-cinematographer-linus-sandgren-opening-battle-scene-1236979354/",
+   "published": "2026-12-21T16:00:00Z"
+  },
+  {
+   "id": "a-02fe248deb5edc",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Hannah Stocking Stars in ‘Player’ Romantic-Revenge Microdrama, Premiering Exclusively on TikTok",
+   "title_my": "TikTok တွင် သီးသန့်ပြသသွားမည့် Player အချစ်နှင့် လက်စားချေမှုဆိုင်ရာ အသေးစားဇာတ်လမ်းတွဲတွင် Hannah Stocking ပါဝင်သရုပ်ဆောင်မည်",
+   "summary_my": "သရုပ်ဆောင်နှင့် အင်တာနက်ဖန်တီးရှင် Hannah Stocking သည် TikTok တွင် သီးသန့်ပြသမည့် Player အမည်ရှိ အချစ်နှင့် လက်စားချေမှုဆိုင်ရာ အသေးစားဇာတ်လမ်းတွဲတွင် ပါဝင်သရုပ်ဆောင်ထားသည်။ အဆိုပါဇာတ်လမ်းတွဲကို ဒီဇင်ဘာ ၂၉ ရက်တွင် TikTok နှင့် PineDrama အက်ပ်တို့တွင် စတင်ပြသမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/digital/news/hannah-stocking-player-microdrama-tiktok-trailer-1236978737/",
+   "published": "2026-12-21T16:00:00Z"
+  },
+  {
+   "id": "a-5867af6afc75fc",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'She's world-class' - Greaves' stock continues to rise",
+   "title_my": "ကမ္ဘာ့အဆင့်မီသူဟု ချီးကျူးခံရသည့် Greaves ၏ အောင်မြင်မှုများ ဆက်လက်တိုးတက်နေ",
+   "summary_my": "Beau Greaves သည် PDC ကမ္ဘာ့ချန်ပီယံပြိုင်ပွဲ၏ တတိယအဆင့်အထိ တက်လှမ်းနိုင်ခဲ့သဖြင့် ကမ္ဘာ့အဆင့် ၆၄ အတွင်း ယာယီဝင်ရောက်သွားပြီဖြစ်သည်။ BBC Sport က သူမ၏ အောင်မြင်မှုခရီးစဉ်ကို ပြန်လည်သုံးသပ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o",
+   "published": "2026-12-21T15:59:04Z"
+  },
+  {
+   "id": "a-bb0f567e546e63",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Frankie Valli’s Four Seasons Bandmate Bob Gaudio Pays Tribute: ‘There Was No Voice Like His’",
+   "title_my": "Frankie Valli ၏ Four Seasons အဖွဲ့ဝင် Bob Gaudio က 'သူ့လိုအသံမျိုး နောက်ထပ်မရှိတော့ပါ' ဟု ဂုဏ်ပြုစကားဆို",
+   "summary_my": "အဖွဲ့၏ နာမည်ကြီးသီချင်းများစွာကို ပူးတွဲရေးသားခဲ့သူ Gaudio က Valli နှင့် သူ၏ ခိုင်မြဲသော မိတ်ဆွေဖွဲ့မှုနှင့် ဂီတဆိုင်ရာ ပူးပေါင်းဆောင်ရွက်မှုတို့ကို အမှတ်ရစကားဆိုခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/frankie-valli-four-seasons-bob-gaudio-tribute-1235680436/",
+   "published": "2026-12-21T15:54:10Z"
+  },
+  {
+   "id": "a-4938e3976aabdb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
+   "title_my": "ဗြိတိန်တွင် အိမ်ခြေရာမဲ့ဦးရေ မြင့်တက်လာနေ",
+   "summary_my": "ခရစ္စမတ်မတိုင်မီ လမ်းပေါ်တွင် အိပ်စက်နေရသူများကို နေရာချထားပေးမည်ဟူသော ဝန်ကြီးချုပ်၏ ကတိကဝတ်ကို အကောင်အထည်ဖော်ရန် အစိုးရအနေဖြင့် အခက်အခဲများစွာနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss",
+   "published": "2026-12-21T15:49:22Z"
+  },
+  {
+   "id": "a-941c0b1acb4eba",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sudan drone attack kills more than 40 civilians, says MSF",
+   "title_my": "ဆူဒန်တွင် ဒရုန်းဖြင့် တိုက်ခိုက်မှုကြောင့် အရပ်သား ၄၀ ကျော် သေဆုံးဟု MSF ပြောကြား",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+   "published": "2026-12-21T15:48:12Z"
+  },
+  {
+   "id": "a-d9f21a865c4b3c",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+   "title_my": "Xbox Elite 3 ထိန်းချုပ်ကိရိယာအသစ်၏ ပုံစံငယ်များ ပေါက်ကြားလာပြီး အလွယ်တကူ ပြောင်းလဲတပ်ဆင်နိုင်မည့် အစိတ်အပိုင်းများ ပါဝင်လာမည်",
+   "summary_my": "Microsoft ၏ Xbox Elite 3 ထိန်းချုပ်ကိရိယာအသစ်တွင် အလွယ်တကူ ပြောင်းလဲတပ်ဆင်နိုင်မည့် အစိတ်အပိုင်းများ ပါဝင်လာမည်ဟု ပေါက်ကြားလာသည့် သတင်းများအရ သိရသည်။ အဆိုပါ ထိန်းချုပ်ကိရိယာ၏ ပုံစံအမျိုးမျိုးကို ပြသထားသည့် ပုံရိပ်များလည်း ထွက်ပေါ်လာခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+   "published": "2026-12-21T15:45:26Z"
+  },
+  {
+   "id": "a-d1c1809c2bd21c",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Manchester United target January move for Ollie Watkins in fight to avoid drop",
+   "title_my": "မန်ချက်စတာယူနိုက်တက်အသင်း တန်းဆင်းဇုန်မှ လွတ်မြောက်ရန် ဇန်နဝါရီတွင် Ollie Watkins ကို ခေါ်ယူရန် ကြိုးပမ်းနေ",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်းသည် တန်းဆင်းဇုန်မှ လွတ်မြောက်ရန်အတွက် ဇန်နဝါရီလတွင် Ollie Watkins ကို ခေါ်ယူရန် ပစ်မှတ်ထားနေသည်။ သို့သော် အသင်းအနေဖြင့် ၎င်းကို ခေါ်ယူရန် ခက်ခဲနိုင်ကြောင်းလည်း သိရှိထားသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+   "published": "2026-12-21T15:44:46Z"
+  },
+  {
+   "id": "a-763a33b6137770",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
+   "title_my": "Arsenal အသင်း၏ 2027 ခုနှစ်အတွက် ရည်မှန်းချက်မှာ ခက်ခဲအောင်လုပ်သည့် အလေ့အထကို စွန့်လွှတ်ရန်ဖြစ်",
+   "summary_my": "ချန်ပီယံအသင်းသည် အရာရာကို ခက်ခဲအောင်လုပ်သည့် အလေ့အထတစ်ခုကို ပိုင်ဆိုင်ထားပြီး ယခုအခါတွင်မူ ပြိုင်ဘက်ကို ဖိအားပေးနိုင်သည့် ထိန်းချုပ်မှုပုံစံကို ပြန်လည်ရှာဖွေရမည်ဖြစ်သည်။ Kai Havertz ၏ သွင်းဂိုးကြောင့် Arsenal ပရိသတ်များ စိတ်အေးသွားခဲ့ရပြီး အသင်းသည်လည်း 3-1 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league",
+   "published": "2026-12-21T15:43:54Z"
+  },
+  {
+   "id": "a-2186b3e372e98b",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The AirPods Max 2 are still down to their lowest price",
+   "title_my": "AirPods Max 2 သည် ယခုတိုင် ဈေးအသက်သာဆုံးနှုန်းထားဖြင့် ရောင်းချနေဆဲဖြစ်",
+   "summary_my": "အားလပ်ရက်ဈေးဝယ်ထွက်ရန် အချိန်ကျရောက်ပြီဖြစ်ပြီး Apple ထုတ်ကုန်များကို နှစ်သက်သူများအတွက် AirPods Max 2 သည် ဂီတချစ်သူများအတွက် အကောင်းဆုံးလက်ဆောင်တစ်ခု ဖြစ်လာမည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+   "published": "2026-12-21T15:42:24Z"
+  },
+  {
+   "id": "a-0cb139a8713a40",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "A Drone Hit a Chainsmoker in the Head During a Festival Performance",
+   "title_my": "ပွဲတော်တစ်ခုတွင် ဖျော်ဖြေနေစဉ် ဒရုန်းတစ်စင်း Drew Taggart ၏ ခေါင်းကို တိုက်မိ",
+   "summary_my": "Indian Sneaker Festival ပွဲစီစဉ်သူများက Drew Taggart ကို တိုက်မိခဲ့သည့် ဒရုန်းမှာ ၎င်းတို့အဖွဲ့နှင့် မသက်ဆိုင်ကြောင်း ပြောကြားပြီး အနူးအညွတ် တောင်းပန်ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/the-chainsmokers-drew-taggart-drone-festival-1235680404/",
+   "published": "2026-12-21T15:37:27Z"
+  },
+  {
+   "id": "a-0c611ca3c5f585",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Stokes named Kolkata Knight Riders captain",
+   "title_my": "Stokes ကို Kolkata Knight Riders အသင်းခေါင်းဆောင်အဖြစ် ခန့်အပ်",
+   "summary_my": "Kolkata Knight Riders အသင်းသည် အင်္ဂလန်အသင်းခေါင်းဆောင်ဟောင်း Ben Stokes ကို 2027 Indian Premier League အတွက် အသင်းခေါင်းဆောင်အဖြစ် ခန့်အပ်လိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo",
+   "published": "2026-12-21T15:34:29Z"
+  },
+  {
+   "id": "a-966299edee731b",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "Under our skin: Frankie Valli’s 10 greatest recordings",
+   "title_my": "Frankie Valli ၏ အကောင်းဆုံး တေးသီချင်း ၁၀ ပုဒ်",
+   "summary_my": "Four Seasons အဖွဲ့နှင့်အတူ သီဆိုခဲ့သည့် Frankie Valli ၏ သီချင်းများသည် 1960 နှင့် 70 ခုနှစ်များတွင် အလွန်ရေပန်းစားခဲ့ပြီး သူ့ကို ထာဝရကြယ်ပွင့်တစ်ဦး ဖြစ်လာစေခဲ့သည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
+   "published": "2026-12-21T15:30:38Z"
+  },
+  {
    "id": "a-73615dd49299d6",
    "source": "The Guardian",
    "category": "sport",
@@ -190,6 +480,16 @@
    "summary_my": "ဒီနှစ်ရဲ့ နောက်ဆုံးကြယ်ကြွေမိုးကို ဒီတစ်ပတ်ညဘက်ကောင်းကင်မှာ အထင်ရှားဆုံး မြင်တွေ့ရတော့မှာ ဖြစ်ပါတယ်။",
    "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo",
    "published": "2026-12-21T15:00:51Z"
+  },
+  {
+   "id": "a-7d18bd3a050a60",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+   "title_my": "NASA ၏ Hubble အချက်အလက်များက ကြက်ဥပုံသဏ္ဍာန်ရှိသော ဂြိုဟ်သိမ်ဂြိုဟ်မွှား၏ အတွင်းပိုင်းကို ဖော်ထုတ်ပေး",
+   "summary_my": "Haumea ဂြိုဟ်သိမ်ဂြိုဟ်မွှား၏ လျှို့ဝှက်ချက်များကို နားလည်ရန် ခက်ခဲသော်လည်း Hubble မှ ရရှိသည့် အချက်အလက်များက ၎င်း၏ ထူးခြားသော သဘာဝကို ဖော်ထုတ်ပေးလျက်ရှိသည်။",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+   "published": "2026-12-21T15:00:28Z"
   },
   {
    "id": "a-a731ef54126cc4",
@@ -272,6 +572,16 @@
    "published": "2026-12-21T15:00:00Z"
   },
   {
+   "id": "a-30d85cb9962d92",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Madonna Reached a New Peak on the Dance Floor This Year",
+   "title_my": "Madonna ယခုနှစ်တွင် Dance Floor ၌ အောင်မြင်မှုအသစ်တစ်ခု ရရှိ",
+   "summary_my": "သူမကို နာမည်ကြီးစေခဲ့သည့် နယ်ပယ်သို့ ပြန်လည်ရောက်ရှိလာပြီး အောင်မြင်မှုရယူပုံကို ပြသခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-features/madonna-confessions-ii-club-culture-dance-music-celebration-1235674602/",
+   "published": "2026-12-21T15:00:00Z"
+  },
+  {
    "id": "a-e85311ba99b3b0",
    "source": "BBC Sport",
    "category": "sport",
@@ -320,6 +630,16 @@
    "summary_my": "ဤဝယ်ယူမှုသည် Capital One Auto ၏ လုပ်ငန်းများကို Auto Navigator နှင့် Dealer Navigator တို့ထက် ပိုမိုကျယ်ပြန့်လာစေမည်ဖြစ်သည်။",
    "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
    "published": "2026-12-21T14:43:00Z"
+  },
+  {
+   "id": "a-0f46d47e2b1022",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+   "title_my": "နှလုံးရောဂါဆိုင်ရာ လမ်းညွှန်ချက်အသစ်များကြောင့် ဆရာဝန်များ၏ အန္တရာယ်တွက်ချက်မှုနှင့် လူနာများ၏ ကြိုတင်ကာကွယ်မှုပုံစံ ပြောင်းလဲလာ",
+   "summary_my": "လမ်းညွှန်ချက်အသစ်များတွင် တစ်သက်တာလုံး နှလုံးနှင့် သွေးကြောဆိုင်ရာ ရောဂါများ မဖြစ်ပွားစေရန် ကြိုတင်ကာကွယ်ရေးကို ပိုမိုအလေးပေးထားသည်။",
+   "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+   "published": "2026-12-21T14:41:07Z"
   },
   {
    "id": "a-ebfc115dac8393",
@@ -2680,326 +3000,6 @@
    "summary_my": "ဟဇ်ဘိုလာထောက်ခံသူများ၏ လူထုစုဝေးပွဲအပြီး ဘေရွတ်မြို့တွင် သေနတ်ဖြင့်ပစ်ခတ်မှုများ ဖြစ်ပွားခဲ့ရာ လူ ၁ ဦးသေဆုံးပြီး အများအပြား ဒဏ်ရာရရှိခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
    "published": "2026-12-20T19:32:57Z"
-  },
-  {
-   "id": "a-7cc6d3cf9f6909",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Marvel Fans Push Back Against ‘Avengers: Doomsday’ Earning the MCU’s Lowest Rotten Tomatoes Score: ‘Don’t Believe These Critics’",
-   "title_my": "MCU ၏ Rotten Tomatoes ရမှတ်အနိမ့်ဆုံးရရှိခဲ့သော 'Avengers: Doomsday' ကို Marvel ပရိသတ်များ ကာကွယ်ပြောဆို",
-   "summary_my": "ဒီသီတင်းပတ်ကုန်တွင် 'Avengers: Doomsday' ရုပ်ရှင်ကို ကြည့်ရှုမည့် Marvel ပရိသတ်တစ်ဦးဦးကို ၎င်းတို့၏ ရင်ခုန်စိတ်လှုပ်ရှားစရာ အကောင်းဆုံး ရုပ်ရှင်အတွေ့အကြုံအကြောင်း မေးမြန်းကြည့်ပါ။",
-   "url": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/",
-   "published": "2026-12-20T19:23:22Z"
-  },
-  {
-   "id": "a-5c04a4438dc587",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Another collapse and a worrying injury - Palace rue latest costly finale",
-   "title_my": "နောက်ထပ် ပြိုလဲမှုနှင့် စိုးရိမ်စရာ ဒဏ်ရာ - Crystal Palace အသင်း နောင်တရရမည့် ပွဲပြီးခါနီး အမှားများ",
-   "summary_my": "Crystal Palace အသင်းသည် တန်းလွတ်မြောက်ရေး တိုက်ပွဲတွင် ပွဲပြီးခါနီး၌ နောက်ထပ် အထိနာခဲ့ပြီး Sunderland အသင်းနှင့် ပွဲတွင် ဂိုးပေးလိုက်ရကာ တိုက်စစ်မှူး Jean-Philippe Mateta လည်း ဒဏ်ရာရသွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo",
-   "published": "2026-12-20T19:13:16Z"
-  },
-  {
-   "id": "a-a996d6698f7cb0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man Utd are bottom of the table at Christmas - what does history tell us?",
-   "title_my": "ခရစ္စမတ်တွင် ဇယားအောက်ဆုံးသို့ ရောက်သွားသော မန်ချက်စတားယူနိုက်တက် - သမိုင်းက ဘာကိုပြသနေလဲ။",
-   "summary_my": "မန်ချက်စတားယူနိုက်တက်အသင်းသည် ခရစ္စမတ်ကာလ ပရီးမီးယားလိဂ်ဇယားအောက်ဆုံးသို့ ရောက်ရှိနေပြီဖြစ်သော်လည်း ပွဲကျပ်ကာလ၏ အရေးပါမှုနှင့် ပတ်သက်၍ သမိုင်းက ဘာကိုဖော်ပြနေသနည်း။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o",
-   "published": "2026-12-20T18:53:52Z"
-  },
-  {
-   "id": "a-68151d68f21622",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "PDC World Darts second round: Beau Greaves and Luke Littler in action – live",
-   "title_my": "PDC ကမ္ဘာ့ဒက်စ်ပြိုင်ပွဲ ဒုတိယအဆင့် - ဗိုးဂရေ့ဗ်နှင့် လုခ်လစ်တလာတို့ ယှဉ်ပြိုင်မည်",
-   "summary_my": "ကမ္ဘာ့ချန်ပီယံသည် အဒမ်ဆက်ဗားဒါးနှင့် ရင်ဆိုင်ရမည်ဖြစ်ပြီး ကမ္ဘာ့အကောင်းဆုံး အမျိုးသားနှင့် အမျိုးသမီး ကစားသမားများဖြစ်ကြသော လုခ်လစ်တလာနှင့် ဗိုးဂရေ့ဗ်တို့ ပါဝင်ယှဉ်ပြိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/20/pdc-world-darts-second-round-beau-greaves-and-luke-littler-in-action-live",
-   "published": "2026-12-20T18:52:47Z"
-  },
-  {
-   "id": "a-3b07c8e13bf65b",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Kat Dennings Says a Studio Exec Oversaw Her ‘Nick & Norah’s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen",
-   "title_my": "ကတ်ဒနင်းစ်၏ ဝတ်စုံစမ်းသပ်မှုကို စတူဒီယိုအမှုဆောင်က ဝဝကစ်ကစ် မပေါ်စေရန် အနီးကပ်စောင့်ကြည့်ခဲ့ကြောင်း ပြောကြား",
-   "summary_my": "2 Broke Girls ဇာတ်လမ်းတွဲမင်းသမီး ကတ်ဒနင်းစ်က 2008 ခုနှစ်က ရိုက်ကူးခဲ့သည့် Nick & Norah's Infinite Playlist ရုပ်ရှင်အတွက် ဝတ်စုံစမ်းသပ်စဉ်က သူမ၏ အပေါ်ပိုင်းလက်မောင်းများ မထင်ရှားစေရန် စတူဒီယိုအမှုဆောင်တစ်ဦးက ကြည့်ရှုစစ်ဆေးခဲ့ကြောင်း ဖော်ပြခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610/",
-   "published": "2026-12-20T18:49:40Z"
-  },
-  {
-   "id": "a-9ec616ae7bf1c0",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
-   "title_my": "အာဆင်နယ်၏ တိုက်စစ်ကို တားဆီးနိုင်ခဲ့သော်လည်း ခရစ္စမတ်ကာလ ပရီးမီးယားလိဂ်အောက်ဆုံးသို့ ရောက်ရှိသွားသော မန်ယူ",
-   "summary_my": "မန်ချက်စတားယူနိုက်တက်အသင်းသည် ခရစ္စမတ်နေ့တွင် အမှတ်ပေးဇယားအောက်ဆုံး၌ ရှိနေမည်ဖြစ်ပြီး သမိုင်းကြောင်းအရ ဤအနေအရာမှ တန်းဆင်းရခြင်းမှ လွတ်မြောက်ခဲ့သည့်အသင်း လေးသင်းသာ ရှိခဲ့သည်။ သို့သော်လည်း ၎င်းတို့၏ ဒုတိယပိုင်းခြေစွမ်းကို ကြည့်ရှုသူတိုင်းက အသင်းအတွက် မျှော်လင့်ချက် ရှိနေသေးကြောင်း သိရှိကြမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
-   "published": "2026-12-20T18:46:41Z"
-  },
-  {
-   "id": "a-be03578adafff5",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-   "title_my": "ခရစ္စမတ်တွင် ထိပ်ဆုံးရောက်ရှိနေသော McInnes ၏ Rangers အသင်းသည် အမှန်တကယ် အလားအလာရှိနေပြီလား။",
-   "summary_my": "Rangers အသင်းသည် Ibrox ကွင်းတွင် Hearts အသင်းကို အနိုင်ယူကာ ၁၉ ပွဲတွင် ၁၇ ပွဲမြောက် အနိုင်ပွဲကို ရယူခဲ့ပြီး စကော့တလန် პሪမီးယားလိဂ် ချန်ပီယံပြိုင်ပွဲတွင် အနိုင်ယူရမည့် အသင်းဖြစ်လာနေပြီလား။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o",
-   "published": "2026-12-20T18:43:07Z"
-  },
-  {
-   "id": "a-37399e5f9fd45c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-   "title_my": "သိမ်းပိုက်ခံ ဝက်ဘန်းဒေသတွင် အစ္စရေးတို့၏ ဝင်ရောက်စီးနင်းမှုကြောင့် ပါလက်စတိုင်း ၆၀ ကျော် ဖမ်းဆီးခံရ",
-   "summary_my": "အဆိုပါ ဖမ်းဆီးမှုများသည် နယ်မြေအတွင်းရှိ အခြေချနေထိုင်သူများ၏ တိုက်ခိုက်မှုများနှင့် တိုက်ဆိုင်နေပြီး ပြင်သစ်နိုင်ငံက အဆိုပါ အကြမ်းဖက်လုပ်ရပ်များကို ရှုတ်ချခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-   "published": "2026-12-20T18:37:44Z"
-  },
-  {
-   "id": "a-9c1561fbfb9718",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "The underrated pleasures of an internet radio",
-   "title_my": "အင်တာနက် ရေဒီယိုတစ်လုံး၏ လျစ်လျူရှုခံထားရသော သက်သာရာရမှုများ",
-   "summary_my": "ဒီဂျစ်တယ် ပင်ပန်းနွမ်းနယ်မှုကို ခံစားနေရသူများအတွက် အင်တာနက် ရေဒီယိုသည် ကမ္ဘာတစ်ဝန်းရှိ ရေဒီယိုလိုင်း ထောင်ပေါင်းများစွာကို စခရင်မပါဘဲ နားဆင်နိုင်သည့် နည်းလမ်းတစ်ခုကို ပေးဆောင်သည်။",
-   "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-   "published": "2026-12-20T18:34:00Z"
-  },
-  {
-   "id": "a-e557c029c0baf6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Manchester United go bottom of Premier League table after defeat to Arsenal",
-   "title_my": "အာဆင်နယ်ကို ရှုံးနိမ့်ပြီးနောက် ပရီးမီးယားလိဂ် အမှတ်ပေးဇယား အောက်ဆုံးသို့ ကျသွားသော မန်ချက်စတားယူနိုက်တက်",
-   "summary_my": "အာဆင်နယ်အသင်းသည် မန်ချက်စတားယူနိုက်တက်ကို ၃ ဂိုး ၂ ဂိုးဖြင့် အနိုင်ရရှိကာ အမှတ်ပေးဇယားထိပ်ဆုံးတွင် ခြောက်မှတ်ဖြတ်ကာ ဦးဆောင်နေပြီး ပိုချက်တီနို၏ အသင်းမှာ ဆက်လက်ယိုယွင်းလျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
-   "published": "2026-12-20T18:33:17Z"
-  },
-  {
-   "id": "a-7b8891b9a9ae37",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "German knives, English socks: 23 gifts beloved globally that Americans are missing out on",
-   "title_my": "ဂျာမန် ဓားများ၊ အင်္ဂလိပ် ခြေအိတ်များ - အမေရိကန်တို့ လွတ်လပ်နေကြသည့် ကမ္ဘာတစ်ဝန်း နှစ်သက်ကြသော လက်ဆောင် ၂٣ မျိုး",
-   "summary_my": "ဂါးဒี้ยန် သတင်းဌာန ဝန်ထမ်းများ၏ နိုင်ငံတကာ အကြိုက်ဆုံး ပစ္စည်းများကို အမေရိကန်သို့ လေယာဉ်လက်မှတ် မဝယ်ဘဲ ခံစားနိုင်ပါသည်။ ပွဲတော်ရက်များအတွက် အကောင်းဆုံးဖြစ်ပြီး ကမ္ဘာတစ်ဝန်းမှ ကျွန်ုပ်တို့၏ အယ်ဒီတာများနှင့် စာရေးဆရာများ ရွေးချယ်ပေးထားခြင်း ဖြစ်ပါသည်။",
-   "url": "https://www.theguardian.com/thefilter-us/2026/nov/11/best-international-gifts",
-   "published": "2026-12-20T18:32:20Z"
-  },
-  {
-   "id": "a-bf714b97ef253f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-   "title_my": "ဂွီမာရက်စ် တောက်ပခဲ့ပြီး မောင့်အတွက် ညံ့ဖျင်းသောနေ့ - ආဆင်နယ် နှင့် မန်ယူ ကစားသမား အဆင့်သတ်မှတ်ချက်များ",
-   "summary_my": "ပရီးမီးယားလိဂ် ပွဲစဉ်တွင် အဆင်နယ်နှင့် မန်ချက်စတာ ယူနိုက်တက် ကစားသမားများ မည်ကဲ့သို့ စွမ်းဆောင်ခဲ့ကြသည်ကို ဖော်ပြထားပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o",
-   "published": "2026-12-20T18:28:51Z"
-  },
-  {
-   "id": "a-848450ad5b6c3d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-   "title_my": "ဂျေရုဆလမ် နေ့စဉ်သတင်း - အိုက်ဇန်ကော့ အစိုးရကို ဆန့်ကျင်သည့် အစ္စရေး ဆန္ဒပြမှုများ မြင့်တက်လာ",
-   "summary_my": "အစ္စရေးနိုင်ငံတွင် အစိုးရအသစ်ကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲများ မြင့်တက်လာပြီး ဆန္ဒပြသူ ၇,၀၀၀ ကျော်က သယ်လ်အဗစ်မြို့ရှိ အာယာလွန် အဝေးပြေးလမ်းမကြီးကို ပိတ်ဆို့ခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-   "published": "2026-12-20T18:25:29Z"
-  },
-  {
-   "id": "a-e4f9530a479785",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Dune: Part Three’ Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert",
-   "title_my": "Dune: Part Three ရုပ်ရှင်အတွက် အဘူဒါဘီသဲကန္တာရတွင် ပေ 300 ရှိသော သဲပိုးကောင်ကြီးကို ဖန်တီးတည်ဆောက်ခဲ့",
-   "summary_my": "သဲပိုးကောင်ကြီးများ ပြန်လည်ရောက်ရှိလာပြီဖြစ်သည်။ ဒါရိုက်တာ Denis Villeneuve ၏ Dune သုံးကားတွဲ ပြီးဆုံးသွားချိန်တွင် ဇာတ်လမ်းကို လုံးဝဆန်းသစ်စေလို၍ ထိုသို့ဖန်တီးခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/",
-   "published": "2026-12-20T18:24:00Z"
-  },
-  {
-   "id": "a-d5401f4257944b",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Storm to cause 'problems with Christmas travel' in the US",
-   "title_my": "အမေရိကန်နိုင်ငံတွင် မုန်တိုင်းကြောင့် ခရီးသွားလာရေး ပြဿနာများ ဖြစ်ပေါ်နိုင်",
-   "summary_my": "BBC ၏ ရာသီဥတုတင်ဆက်သူ Tomasz Schafernaker က အမေရိကန်နိုင်ငံ၏ ခရစ္စမတ် விடுရက်များမတိုင်မီ မျှော်လင့်နိုင်သည်များကို ရှင်းပြထားသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o",
-   "published": "2026-12-20T18:20:30Z"
-  },
-  {
-   "id": "a-060f879c6ad7a9",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-   "title_my": "“Dunesday” သည် ပြည်တွင်း ရုပ်ရှင်ရုံဝင်ငွေ စံချိန်သစ်များကို ချိုးဖျက်ခဲ့သော်လည်း လေ့လာသုံးသပ်သူများ၏ မျှော်မှန်းချက်မြင့်မားမှုကို မမှီခဲ့ပေ",
-   "summary_my": "Disney နှင့် Marvel ၏ \"Avengers: Doomsday\" နှင့် Warner Bros. ၏ \"Dune: Part Three\" တို့က ရုပ်ရှင်ရုံဝင်ငွေကို ခန့်မှန်းခြေ စံချိန်တင် အမေရိကန်ဒေါ်လာ 460.2 သန်းအထိ မြှင့်တင်ပေးခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-   "published": "2026-12-20T18:18:29Z"
-  },
-  {
-   "id": "a-1384a71837e26d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Spurs make WSL strides as Man Utd seek forward power",
-   "title_my": "Spurs အသင်း WSL တွင် အတက်ဘက်သို့ ဦးတည်နေပြီး Man Utd က တိုက်စစ်စွမ်းအားကို ရှာဖွေနေ",
-   "summary_my": "Tottenham အသင်းသည် Women's Super League ၏ ထိပ်ဆုံးသုံးသင်းစာရင်းဝင်ရန် နီးစပ်လာနေချိန်တွင် ကြီးမားသော တိုးတက်မှုများကို ပြုလုပ်နိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o",
-   "published": "2026-12-20T18:12:52Z"
-  },
-  {
-   "id": "a-24b6d212f272b8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Chile suspends Anglo American copper mine after toxic river spill",
-   "title_my": "အဆိပ်သင့် မြစ်ရေညစ်ညမ်းမှု ဖြစ်ပွားပြီးနောက် ချီလီနိုင်ငံက အန်ဂလို အမေရိကန် ကြေးနီသတ္တုတွင်းကို ရပ်ဆိုင်းလိုက်",
-   "summary_my": "ချီလီနိုင်ငံသည် မာပိုချိုမြစ်ကို ညစ်ညမ်းစေခဲ့သည့်အတွက် အန်ဂလို အမေရိကန်၏ လော့စ်ဘရွန်ເຊစ် ကြေးနီသတ္တုတွင်း လုပ်ငန်းများကို ရပ်ဆိုင်းရန် အမိန့်ပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-   "published": "2026-12-20T18:09:55Z"
-  },
-  {
-   "id": "a-35cc03bb9858c3",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Teenager Van den Berg gives Celtic glimpse of life without McGregor",
-   "title_my": "ဆယ်ကျော်သက်ကစားသမား Van den Berg က McGregor မပါဝင်တော့သည့် Celtic အသင်း၏ အနာဂတ်ပုံရိပ်ကို ပြသ",
-   "summary_my": "Celtic အသင်းတွင် တနင်္ဂနွေနေ့က ကပ္ပတိန် Callum McGregor ပါဝင်ခဲ့ခြင်း မရှိသော်လည်း ဆယ်ကျော်သက်ကစားသမား Joel van der Berg က ၎င်းမရှိခြင်းကို အာရုံမစိုက်မိစေရန် လုပ်ဆောင်နိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c60rrwznr0wzo",
-   "published": "2026-12-20T18:08:06Z"
-  },
-  {
-   "id": "a-e163b563150b95",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Man City put five past Everton to keep pressure on leaders Chelsea",
-   "title_my": "Everton ကို 5 ဂိုးပြတ်ဖြင့် အနိုင်ယူကာ ထိပ်ဆုံးမှ Chelsea ကို ဖိအားပေးလိုက်သည့် Man City",
-   "summary_my": "Manchester City သည် WSL တွင် Everton ကို 5-1 ဖြင့် အထင်ကြီးလောက်စရာ အနိုင်ရရှိခဲ့ပြီး အမှတ်ပေးဇယားထိပ်ဆုံးမှ Chelsea နှင့် အမှတ်ကွာဟချက်ကို 4 မှတ်အထိ လျှော့ချနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/ckj00827ge0do",
-   "published": "2026-12-20T18:05:58Z"
-  },
-  {
-   "id": "a-66312f3cf89ff2",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Despite loss, Curt Cignetti and Indiana are here to stay",
-   "title_my": "ရှုံးနိမ့်ခဲ့သော်လည်း Curt Cignetti နှင့် Indiana တို့ ရပ်တည်နိုင်ဆဲဖြစ်",
-   "summary_my": "Hoosiers အသင်းသည် အနိုင်ပွဲ 11 ပွဲနှင့် Big Ten ချန်ပီယံဆုများကို ဆက်တိုက်ရရှိရန် ခရီးရှည်ကြီးကို ဖြတ်သန်းလာခဲ့ရသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50831941/indiana-hoosiers-curt-cignetti-cfp",
-   "published": "2026-12-20T18:05:26Z"
-  },
-  {
-   "id": "a-272fa4eea5940a",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Sarries suffer first defeat of season - PWR round-up",
-   "title_my": "ရာသီ၏ ပထမဆုံးအကြိမ် ရှုံးပွဲကြုံတွေ့ခဲ့ရသည့် Sarries - PWR သုံးသပ်ချက်",
-   "summary_my": "ချန်ပီယံလက်စွဲ Saracens အသင်းသည် တနင်္ဂနွေနေ့က Gloucester-Hartpury ကို 32-29 ဖြင့် ရှုံးနိမ့်ကာ Premiership Women's Rugby ရာသီ၏ ပထမဆုံးအကြိမ် ရှုံးပွဲကြုံတွေ့ခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cme878e3l749o",
-   "published": "2026-12-20T18:02:31Z"
-  },
-  {
-   "id": "a-89d2a35976f430",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Verge’s 2026 holiday gift guide",
-   "title_my": "The Verge ၏ 2026 ခုနှစ် விடுရက်လက်ဆောင် လမ်းညွှန်",
-   "summary_my": "လက်ဆောင်ပေးခြင်းဆိုသည်မှာ သတ်မှတ်ထားသော ဘတ်ဂျက်အတွင်းမှ တစ်ခုခုကို ကောက်ယူဝယ်ယူလိုက်ခြင်း မဟုတ်ပေ။ ၎င်းသည် ချစ်ခြင်းမေတ္တာကို ဖော်ပြခြင်းဖြစ်ပြီး အခြားသူတစ်ဦးကို သင်မည်မျှ ကောင်းကောင်းသိရှိကြောင်း ပြသသည့်နည်းလမ်းတစ်ခုဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-   "published": "2026-12-20T18:00:00Z"
-  },
-  {
-   "id": "a-482724d94ba4b8",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Arsenal sweep past Charlton for third win in a row under Clarke-Reed",
-   "title_my": "ချာလ်တန်ကို ၃ ဂိုး ဂိုးမရှိဖြင့် အနိုင်ယူပြီး အာဆင်နယ် သုံးပွဲဆက် အနိုင်ရရှိ",
-   "summary_my": "ယာယီနည်းပြ မယ်လစ်ဆာ ကလက်ခ်-ရီးဒ်၏ လက်အောက်တွင် အာဆင်နယ်အသင်းသည် ဆောင်းရာသီအားလပ်ရက်မတိုင်မီ နောက်ဆုံးကစားခဲ့သည့် အမျိုးသမီးစူပါလိဂ်ပွဲစဉ်၌ ချာလ်တန်ကို ၃ ဂိုး ဂိုးမရှိဖြင့် အနိုင်ယူကာ သုံးပွဲဆက် အနိုင်ရရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/ckx22e43vdl7o",
-   "published": "2026-12-20T17:58:24Z"
-  },
-  {
-   "id": "a-97b48a77aa09c8",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "McDavid matches Mario: First to 80 by holidays since '92 Lemieux",
-   "title_my": "မက်ဒေးဗစ်သည် ၁၉၉၂ ခုနှစ်က လီမြူနောက်ပိုင်း အားလပ်ရက်များမတိုင်မီ ရမှတ် ၈၀ ရရှိသည့် ပထမဆုံးကစားသမားဖြစ်လာ",
-   "summary_my": "အက်ဒ်မန်တန်အသင်းမှ ကွန်နာ မက်ဒေးဗစ်သည် ၁၉၉၂-၉၃ ရာသီက မာရီယို လီမြူနောက်ပိုင်း အားလပ်ရက် မတိုင်မီ ရမှတ် ၈၀ ကို ပထမဆုံး စံချိန်တင် ရယူနိုင်ခဲ့ပြီး စနေနေ့က အချိန်ပိုအနိုင်ဂိုးဖြင့် အောင်မြင်မှု ရရှိခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.espn.com/nhl/story/_/id/50838636/connor-mcdavid-1st-80-points-holidays-lemieux",
-   "published": "2026-12-20T17:56:10Z"
-  },
-  {
-   "id": "a-edc75d46da8f9a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-   "title_my": "ပါတီစုံသဘောတူညီချက်ဖြင့် အမေရိကန် ထောက်လှမ်းရေး အာဏာသက်တမ်းတိုးမှုကို အတည်ပြုပြီး ထရမ့်ထံသို့ ပေးပို့",
-   "summary_my": "အမေရိကန် ဆီးနိတ်လွှတ်တော်က FISA သက်တမ်းတိုးမှုကို အတည်ပြုခဲ့ပြီး ကိုယ်ရေးလုံခြုံရေးနှင့် နိုင်ငံတော်လုံခြုံရေးဆိုင်ရာ စိုးရိမ်မှုများအပေါ် အကြိတ်အနယ် ဆွေးနွေးမှုများကြားမှ ထောက်လှမ်းရေး အာဏာများကို သက်တမ်းတိုးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
-   "published": "2026-12-20T17:55:17Z"
-  },
-  {
-   "id": "a-a84e657922c2bc",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "NFL week 15: Bengals v Panthers, Browns v Giants, Ravens v Steelers, and more – live",
-   "title_my": "NFL သီတင်းပတ် ၁၅ ပွဲစဉ်များ တိုက်ရိုက်တင်ဆက်မှု",
-   "summary_my": "တိုက်ရိုက်ထုတ်လွှင့်မှုများမှ NFL သတင်းအချက်အလက်များနှင့် ပလေးအောက်ပြိုင်ပွဲအတွက် ယှဉ်ပြိုင်နေမှုများကို တင်ဆက်ထားသည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/20/nfl-week-15-bengals-v-panthers-browns-v-giants-ravens-v-steelers-and-more-live",
-   "published": "2026-12-20T17:52:46Z"
-  },
-  {
-   "id": "a-9809aa5c646606",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Moyes questions desire as Everton's season continues to drift",
-   "title_my": "အဲဗာတန်အသင်း၏ ရလဒ်ဆိုးများကြောင့် မိုယက်စ်က ကစားသမားများ၏ ဇွဲလုံ့လအပေါ် သံသယရှိနေ",
-   "summary_my": "နော်တင်ဟမ်ဖောရက်စ်အသင်းကို ရှုံးနိမ့်ခဲ့ပြီးနောက် အဲဗာတန်အသင်း၏ နိုင်ပွဲပျောက်ဆုံးနေမှုကို ရှည်ကြာစေခဲ့ကာ နည်းပြ ဒေးဗစ်မိုယက်စ်က ကစားသမားများ၏ ဇွဲလုံ့လအပေါ် မေးခွန်းထုတ်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o",
-   "published": "2026-12-20T17:50:14Z"
-  },
-  {
-   "id": "a-46bcd4726a14cd",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "England still 'miles off' despite SA win - Root",
-   "title_my": "တောင်အာဖရိကကို အနိုင်ရခဲ့သော်လည်း အင်္ဂလန်သည် လိုအပ်ချက်များစွာ ရှိနေဆဲဖြစ်ကြောင်း ရုဒ် ပြောကြား",
-   "summary_my": "ဂျိုဟန်နက်စဘတ်မြို့တွင် တောင်အာဖရိကအသင်းကို ပထမတင်းနစ်ပွဲ၌ အထင်ကြီးလောက်စရာ အနိုင်ရရှိခဲ့သော်လည်း အသင်းတွင် လိုအပ်ချက်များစွာ ရှိနေဆဲဖြစ်ကြောင်း အင်္ဂလန်အသင်းခေါင်းဆောင် ဂျိုးရုဒ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo",
-   "published": "2026-12-20T17:47:56Z"
-  },
-  {
-   "id": "a-c6b74a8689e1b3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cuba ‘ready for dialogue’, ambassador to UN says",
-   "title_my": "ကျူးဘားသည် ဆွေးနွေးရန် အသင့်ရှိကြောင်း ကုလသမဂ္ဂဆိုင်ရာ သံအမတ်ကြီး ပြောကြား",
-   "summary_my": "ဝါရှင်တန်အစိုးရက ကျူးဘားအစိုးရကို ဖြုတ်ချရန် စစ်ရေးအရ လှုပ်ရှားမှုများ ပြင်ဆင်နေသည်ဟူသော ခန့်မှန်းချက်များ ထွက်ပေါ်နေချိန်တွင် ယခုကဲ့သို့ ပြောကြားခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
-   "published": "2026-12-20T17:46:07Z"
-  },
-  {
-   "id": "a-28bf436d8f24c0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-   "title_my": "အီးဗိုလာရောဂါ ဖြစ်ပွားနေသည့် ကွန်ဂိုဒီီအာရ် အရှေ့ပိုင်းသို့ သွားရောက်စဉ် WHO အကြီးအကဲက အပစ်အခတ်ရပ်စဲရန် တောင်းဆို",
-   "summary_my": "WHO အကြီးအကဲသည် အီးဗိုလာရောဂါ ဖြစ်ပွားနေသော ကွန်ဂိုဒီီအာရ် အရှေ့ပိုင်းဒေသသို့ သွားရောက်စဉ် အပစ်အခတ်ရပ်စဲရန် တောင်းဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-   "published": "2026-12-20T17:39:17Z"
-  },
-  {
-   "id": "a-3a8843a95d3f43",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Spurs end Man Utd's unbeaten run to boost European hopes",
-   "title_my": "မန်ချက်စတားယူနိုက်တက်၏ ရှုံးပွဲမရှိစံချိန်ကို ရပ်တန့်ကာ ဥရောပဝင်ခွင့်မျှော်လင့်ချက် မြှင့်တင်လိုက်သည့် စပါး",
-   "summary_my": "ဂျူလီ ဘလက်စတက်၏ တစ်ადတည်းသောသွင်းဂိုးဖြင့် တော့တင်ဟမ်အသင်းက အနိုင်ရရှိခဲ့ပြီး WSL တွင် တတိယနေရာမှ လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်းနှင့် ရမှတ်တူညီသွားခဲ့ကာ မန်ချက်စတားယူနိုက်တက်၏ ရှုံးပွဲမရှိစံချိန်လည်း ရပ်တန့်သွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c5kgg2nlpw38o",
-   "published": "2026-12-20T17:38:33Z"
   }
  ]
 }
