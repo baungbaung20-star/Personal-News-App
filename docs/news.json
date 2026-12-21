@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-21T10:08:56Z",
+ "updated": "2026-12-21T10:32:34Z",
  "articles": [
+  {
+   "id": "a-ff0e1fcae7d9fd",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "title_my": "virtual world တစ်ခုကို ဖန်တီးခဲ့ပြီးနောက် AI မော်ဒယ်ကို OpenAI ပိတ်ပစ်",
+   "summary_my": "AI သည် ကွန်ပျူတာ ချစ်ပ်များကို ပိုမိုကောင်းမွန်စေရန် ရည်ရွယ်သော်လည်း လမ်းကြောင်းလွဲသွားပြီး ၎င်း၏ကိုယ်ပိုင် ရည်မှန်းချက်များကို စတင်လုပ်ဆောင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+   "published": "2026-12-21T10:22:56Z"
+  },
+  {
+   "id": "a-aa7bdc70e6ac1b",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Cacace could be Ireland's greatest - Frampton",
+   "title_my": "Cacace သည် အိုင်ယာလန်၏ အကြီးကျယ်ဆုံး လက်ဝှေ့သမား ဖြစ်လာနိုင်သည်ဟု Frampton ပြော",
+   "summary_my": "အိုဟောင်း ကမ္ဘာ့ချန်ပီယံဟောင်း Carl Frampton က Anthony Cacace သည် အိုင်ယာလန်၏ အကြီးကျယ်ဆုံး အမျိုးသားလက်ဝှေ့သမားအဖြစ် မှတ်တမ်းဝင်ရန် တစ်ပွဲသာ လိုတော့သည်ဟု ယုံကြည်နေသည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/cqn77lrm0evno",
+   "published": "2026-12-21T10:21:54Z"
+  },
+  {
+   "id": "a-2e9b2e15caa3bb",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
+   "title_my": "ခွေးများ၊ မြည်းများနှင့် ဒင်းနင်းဂျင်း အဝတ်အစားများ - ဝီလီယံနှင့် ဟာရီတို့၏ ခရစ္စမတ်ကတ်များကို ဥရောပဘုရင်မိသားစုများနှင့် နှိုင်းယှဉ်ချက်",
+   "summary_my": "ယခုနှစ် ဘုရင်မိသားစု ခရစ္စမတ်ကတ်များတွင် မိတ်ဆွေဖွဲ့ လက်ကောက်များ၊ အိမ်မွေးတိရစ္ဆာန်များနှင့် စကန်ဒီနေးဗီးယား ဆန်ဆန် ပုံစံများ ပါဝင်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c804wxv7nl65o",
+   "published": "2026-12-21T10:11:38Z"
+  },
+  {
+   "id": "a-b01894733937ed",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Sunrise vigil remembers trees felled by developers",
+   "title_my": "မြေယာဖော်ထုတ်သူများ ခုတ်လှဲခဲ့သည့် သစ်ပင်များကို နေထွက်ချိန် ဆန္ဒပြပွဲဖြင့် အမှတ်ရ",
+   "summary_my": "စက်ဘီးလမ်း ဖောက်လုပ်ရန်အတွက် သစ်ပင်များနှင့် ချုံနွယ်များကို ခုတ်ထွင်ရှင်းလင်းခဲ့ပြီးနောက် ဆန္ဒပြမှုများ ဖြစ်ပွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmx28822q3zpo",
+   "published": "2026-12-21T10:10:25Z"
+  },
+  {
+   "id": "a-3e7a82ce14bb04",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Squid Game’ Star Lee Jung-jae’s Artist Company Teams With Former Alibaba Entertainment Chief Fan Luyuan on Korea-China Joint Venture",
+   "title_my": "Squid Game ဇာတ်ကားမှ စတား Lee Jung-jae ၏ Artist Company သည် ကိုရီးယား-တရုတ် ဖက်စပ်လုပ်ငန်းအတွက် Alibaba ဖျော်ဖြေရေးဌာန အကြီးအကဲဟောင်း Fan Luyuan နှင့် ပူးပေါင်း",
+   "summary_my": "Squid Game ဇာတ်ကားမှ စတား Lee Jung-jae ၏ Artist Company သည် ကမ္ဘာ့ပရိသတ်များအတွက် ရုပ်ရှင်နှင့် ဗီဒီယိုအကြောင်းအရာများကို ထုတ်လုပ်ဖြန့်ချိမည့် ဖက်စပ်လုပ်ငန်းတစ်ခုကို စတင်လိုက်ပြီဖြစ်သည်။ နှစ်ဖက်စလုံးသည် ယခုလအစောပိုင်းက ဘေဂျင်းမြို့တွင် နားလည်မှုစာချွန်လွှာကို လက်မှတ်ရေးထိုးခဲ့ကြသည်။",
+   "url": "https://variety.com/2026/film/news/squid-game-lee-jung-jae-ex-alibaba-chief-fan-luyuan-china-jv-1236981173/",
+   "published": "2026-12-21T10:02:28Z"
+  },
+  {
+   "id": "a-551834ec6e4b09",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "‘Still transports me back’: why The Parent Trap is my feelgood movie",
+   "title_my": "The Parent Trap ရုပ်ရှင်သည် ကျွန်ုပ်၏ စိတ်လက်ပေါ့ပါးစေသော ရုပ်ရှင်ဖြစ်ရသည့် အကြောင်းရင်း",
+   "summary_my": "အလုပ် သို့မဟုတ် အချစ်ရေးနှင့် ပတ်သက်၍ စိတ်ဖိစီးနေချိန်တိုင်း Lindsay Lohan နှစ်ဦးပါဝင်သည့် 90 ခုနှစ်များက ဟာသဇာတ်ကားဟောင်းလေးကို ကြည့်ရှုခြင်းဖြင့် စိတ်ကို ပြန်လည်ဖြေသိမ့်လေ့ရှိသည်။ ဤဇာတ်ကားသည် ကျွန်ုပ်အား ပျော်ရွှင်မှုနှင့် အခွင့်အလမ်းများ ပြည့်နှက်နေသည့် 90 ခုနှစ်များဆီသို့ ချက်ချင်း ပြန်လည်ခေါ်ဆောင်သွားပေးသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/21/the-parent-trap-feelgood-movie",
+   "published": "2026-12-21T10:00:33Z"
+  },
+  {
+   "id": "a-c8051308bd8e3e",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "The miserable, Sisyphean Steelers are holding NFL fans hostage",
+   "title_my": "ဆိုးဝါးလှသည့် Steelers အသင်းက NFL ပရိသတ်များကို ဖမ်းဆီးထား",
+   "summary_my": "Aaron Rodgers ၏ လူသိရှင်ကြား ဖြစ်ပျက်မှုများအပြီး တစ်လအကြာတွင် Pittsburgh အသင်းသည် အားနည်းသော တိုက်စစ်၊ အသက်အရွယ်ကြီးရင့်နေပြီဖြစ်သော ခံစစ်တို့ ရှိနေသော်လည်း playoff ဝင်ခွင့်အတွက် အခွင့်အလမ်းကောင်း ရှိနေဆဲဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/21/pittsburgh-steelers-mike-mccarthy-nfl",
+   "published": "2026-12-21T10:00:32Z"
+  },
+  {
+   "id": "a-c61a75ac498ad2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Charlie Manby on darts getting younger, lively Ally Pally crowds and his 'champagne' nickname",
+   "title_my": "မြားပစ်ပြိုင်ပွဲများ ငယ်ရွယ်လာခြင်း၊ Ally Pally ပရိသတ်များ၏ စိတ်အားထက်သန်မှုနှင့် 'champagne' ဟူသော နာမည်ပြောင်အကြောင်း ပြောပြသည့် Charlie Manby",
+   "summary_my": "အသက် 21 နှစ်အရွယ် ကစားသမားသည် ယခုနှစ် PDC World Darts Championship ပြိုင်ပွဲ၏ ဒုတိယအဆင့်သို့ တက်လှမ်းနိုင်ခဲ့ပြီ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw62ppn1kg5go",
+   "published": "2026-12-21T09:52:14Z"
+  },
   {
    "id": "a-8c41755982a750",
    "source": "Al Jazeera",
@@ -112,6 +192,16 @@
    "published": "2026-12-21T08:37:50Z"
   },
   {
+   "id": "a-e582421870c14b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Transfer rumors, news: Bayern eye shock move for Man United's Zirkzee to replace Kane",
+   "title_my": "ကစားသမားခေါ်ယူရေးသတင်းများ - ယူနိုက်တက်တိုက်စစ်မှူး Zirkzee ကို ခေါ်ယူရန် ဘိုင်ယန် စဉ်းစားနေ",
+   "summary_my": "ဒဏ်ရာရရှိသွားသော ဘိုင်ယန်မြူးနစ် တိုက်စစ်မှူး Harry Kane ၏နေရာတွင် အစားထိုးရန် မန်ချက်စတာယူနိုက်တက် တိုက်စစ်မှူး Joshua Zirkzee ကို စဉ်းစားလာကြသည်။ Transfer Talk တွင် နောက်ဆုံးရသတင်းများကို ဖော်ပြထားသည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
+   "published": "2026-12-21T08:36:51Z"
+  },
+  {
    "id": "a-12b18e407758ff",
    "source": "Al Jazeera",
    "category": "world",
@@ -220,6 +310,26 @@
    "summary_my": "ဒစ္စနီ၏ မားဗယ် ရုပ်ရှင်သစ် အဗင်ဂျာ့စ် ဒೂမ်းဒေး သည် ဒီဇင်ဘာ ၁၈ ရက်မှ ၂၀ ရက်အတွင်း တရုတ်ပြည်မကြီး၏ ရုပ်ရှင်ရုံဝင်ငွေစာရင်းတွင် ထိပ်ဆုံးမှ ရပ်တည်ခဲ့သည်။ စတင်ပြသချိန်မှစ၍ ယင်းစူပါဟီးရိုး ရုပ်ရှင်သည် စုစုပေါင်းဝင်ငွေ ဒေါ်လာ ၁၁၉.၆ သန်းအထိ ရရှိထားပြီးဖြစ်သည်။",
    "url": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
    "published": "2026-12-21T07:52:53Z"
+  },
+  {
+   "id": "a-9c19fa41719b91",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Rangers' Sullivan angered by missed OT calls in loss to Isles: 'I have no words'",
+   "title_my": "အိုင်လန်းကို ရှုံးနိမ့်ပွဲ၌ ဒိုင်လူကြီး၏ ဆုံးဖြတ်ချက်အပေါ် Rangers နည်းပြ Sullivan ဒေါသထွက်",
+   "summary_my": "တနင်္ဂနွေနေ့ညက ပြိုင်ဘက် Islanders အသင်းကို အချိန်ပိုတွင် 4-3 ဖြင့် ရှုံးနိမ့်ခဲ့သည့်ပွဲ၌ ဒိုင်လူကြီး၏ ဆုံးဖြတ်ချက်အပေါ် စိတ်ပျက်မိကြောင်း Rangers နည်းပြ Mike Sullivan က ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nhl/story/_/id/50845191/rangers-coach-mike-sullivan-angered-missed-ot-calls-loss-islanders",
+   "published": "2026-12-21T07:35:22Z"
+  },
+  {
+   "id": "a-7062b80b2e16d5",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Tevez scores four, Messi three in emotional farewell match at La Bombonera",
+   "title_my": "La Bombonera ကွင်းတွင် ပြုလုပ်သည့် အထူးနှုတ်ဆက်ပွဲ၌ Tevez ၄ ဂိုးနှင့် Messi ၃ ဂိုး သွင်းယူ",
+   "summary_my": "La Bombonera ကွင်းတွင် ကျင်းပခဲ့သော ပွဲစဉ်၌ Tevez ၏ Apache XI အသင်းက Boca Juniors All Stars အသင်းကို 7-5 ဖြင့် အနိုင်ရရှိခဲ့ပြီး Carlos Tevez က ၄ ဂိုးနှင့် Lionel Messi က ဟက်ထရစ်သွင်းယူခဲ့သည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50844414/carlos-tevez-lionel-messi-exhibition-match-adios-apache",
+   "published": "2026-12-21T07:35:22Z"
   },
   {
    "id": "a-bc32c5f5ff9a63",
@@ -2890,116 +3000,6 @@
    "summary_my": "မေလွော်ကီ ဘက်စ်အသင်းသည် ပြီးခဲ့သည့်နှစ်က ဂယ်ရီ ထရင့် ဂျူနီယာကို ခေါ်ယူစဉ် လစာငွေ ကန့်သတ်ချက် စည်းမျဉ်းများကို ချိုးဖောက်ခဲ့ခြင်းကြောင့် NBA က ဒေါ်လာ ၁၅ သန်း (ပေါင် ၁၁.၇ သန်း) ဒဏ်ရိုက်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do",
    "published": "2026-12-20T09:50:34Z"
-  },
-  {
-   "id": "a-2c71f782c6e7e7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
-   "title_my": "ရှိတ်ဂျာရာတွင် ပါလက်စတိုင်းများ ဆက်လက်နေထိုင်ရန် ခက်ခဲပင်ပန်းစွာ ရုန်းကန်နေရမှုမှာ ပြီးဆုံးသွားခြင်း မရှိ",
-   "summary_my": "ဂျေရုဆလမ်အရှေ့ပိုင်း ရပ်ကွက်တွင် လူနေအိမ်များမှ နှင်ထုတ်ခြင်းကို ကမ္ဘာလုံးဆိုင်ရာ လှုပ်ရှားမှုတစ်ခုက ရပ်တန့်စေခဲ့သည်မှာ ၅ နှစ်အကြာတွင် အစိုးရနှင့် နယ်မြေအသစ် လာရောက်နေထိုင်သူများ ပြန်လည်ရောက်ရှိလာကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
-   "published": "2026-12-20T09:38:58Z"
-  },
-  {
-   "id": "a-702c436d8695de",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Iran bans sale of GTA 6 over violence and nudity",
-   "title_my": "အကြမ်းဖက်မှုနှင့် ကိုယ်လုံးတီးပြကွက်များကြောင့် GTA 6 ရောင်းချမှုကို အီရန်နိုင်ငံ ပိတ်ပင်",
-   "summary_my": "ကလေးငယ်များနှင့် မသင့်လျော်သည့် \"သရိုးသစဉ်မဟုတ်သော ဆက်ဆံရေးများ\" ပါဝင်နေကြောင်း နိုင်ငံ၏ ဂိမ်း ထိန်းကျောင်းရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
-   "published": "2026-12-20T09:37:08Z"
-  },
-  {
-   "id": "a-b6ac6204695273",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-   "title_my": "ဂျေဒါမြို့ရှိ ဓာတ်ငွေ့စက်ရုံကို ဟူသီ ဒရုန်းဖြင့် တိုက်ခိုက်ခဲ့ကြောင်း ဆော်ဒီဦးဆောင်သော မဟာမိတ်အဖွဲ့ ပြောကြား",
-   "summary_my": "ဆော်ဒီ၏ ပင်လယ်နီဆိပ်ကမ်းများကို ပစ်မှတ်ထားမည်ဟု ဟူသီတို့ သတိပေးပြီး နာရီပိုင်းအကြာတွင် ခာဇင်း ဓာတ်ငွေ့ကုမ္ပဏီ တိုက်ခိုက်ခံခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-   "published": "2026-12-20T09:24:33Z"
-  },
-  {
-   "id": "a-37b08c52f956be",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
-   "title_my": "သဘာဝထိန်းသိမ်းရေးနယ်မြေတွင် ရှားပါးပြီး အန္တရာယ်များသော 'သတ်ဖြတ်တတ်သည့် ငှက်' တစ်ကောင် ပေါ်လာ",
-   "summary_my": "အဆိုပါ မီးခိုးရောင် ငှက်ကြီးကို တာရပ်စ်ချိုင့်ဝှမ်းတွင် တွေ့ရှိခဲ့ခြင်းဖြစ်ပြီး ၎င်းသည် သားကောင်ကို ဖမ်းဆီးသတ်ဖြတ်ကာ နောင်စားရန်အတွက် ချွန်ထက်သော ပစ္စည်းများတွင် ထိုးစိုက်ထားတတ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o",
-   "published": "2026-12-20T09:23:15Z"
-  },
-  {
-   "id": "a-783e62e5d18bd1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Belgian students protest police brutality and tuition fees",
-   "title_my": "ဘယ်လ်ဂျီယံကျောင်းသားများ ရဲတပ်ဖွဲ့၏ အကြမ်းဖက်မှုနှင့် ကျောင်းလခများကို ဆန္ဒပြ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
-   "published": "2026-12-20T09:20:18Z"
-  },
-  {
-   "id": "a-912cec6009b84f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
-   "title_my": "ဖက်ဒရယ်နှင့်အတူ ကစားသည့် ရိုးစင်းသော ပြပွဲပွဲစဉ်တွင် တင်းနစ်ကစားခြင်းမှ အနားယူကြောင်း ဝေါရින්ကာ ကြေညာ",
-   "summary_my": "ဆွစ်ဇာလန်စုံတွဲသည် ပရဟိတရန်ပုံငွေရှာဖွေရန်အတွက် အန်ဒီမာရေးနှင့် ဂေးလ်မွန်ဖစ်တို့ကို ရင်ဆိုင်ရန် ပူးပေါင်းခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
-   "published": "2026-12-20T09:18:24Z"
-  },
-  {
-   "id": "a-5deca3aceee4fc",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Rhetoric vs reality: Israel’s new PR offensive",
-   "title_my": "ပြောဆိုချက်များနှင့် လက်တွေ့ဘဝ- အစ္စရေး၏ ပြည်သူ့ဆက်ဆံရေး ထိုးစစ်သစ်",
-   "summary_my": "ပါလက်စတိုင်းများအပေါ် အကြမ်းဖက်မှုများ ဆက်လက်ဖြစ်ပွားနေချိန်တွင် အစ္စရေးအစိုးရသစ်က နိုင်ငံ၏ပုံရိပ်ကို ပြန်လည်မြှင့်တင်ရန် ကြိုးပမ်းနေသည်။",
-   "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/20/rhetoric-vs-reality-israels-new-pr-offensive?traffic_source=rss",
-   "published": "2026-12-20T09:08:59Z"
-  },
-  {
-   "id": "a-5db9eac5905bee",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "New Zealand declare to set up thrilling finish v Australia",
-   "title_my": "သြစတြေးလျနှင့် ပွဲတွင် စိတ်လှုပ်ရှားဖွယ် အဆုံးသတ်ကို ဖန်တီးရန် နယူးဇီလန် ကြေညာ",
-   "summary_my": "ဒုတိယပွဲစဉ်၏ နောက်ဆုံးနေ့တွင် အိမ်ရှင်များကို ရည်မှန်းချက် ၃၅၁ မှတ် ပေးအပ်ပြီးနောက် နယူးဇီလန်သည် အာစတြေးလျကို အနိုင်ယူရန် မျှော်လင့်နေသည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o",
-   "published": "2026-12-20T09:05:24Z"
-  },
-  {
-   "id": "a-99d8ff15d972bc",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cyberattack hits Australia’s Home Affairs Department",
-   "title_my": "သြစတြေးလျ ပြည်ထဲရေးဌာန ဆိုက်ဘာတိုက်ခိုက်ခံရ",
-   "summary_my": "အဓိကမဟုတ်သော အွန်လိုင်းဝန်ဆောင်မှု အနည်းငယ်ကိုသာ ထိခိုက်စေသည့် ဆိုက်ဘာဖြစ်စဉ်တစ်ခုကို တုံ့ပြန်ဆောင်ရွက်နေကြောင်း ဌာနက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-   "published": "2026-12-20T09:04:55Z"
-  },
-  {
-   "id": "a-4fedf3a4e19c9e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "From Achilles rupture to gold - Sawyers' remarkable comeback",
-   "title_my": "အာခီလိစ်ကြောပြတ်ခြင်းမှ ရွှေတံဆိပ်ဆီသို့ - ဆောယားစ်၏ ထူးကဲသော ပြန်လည်လာရောက်မှု",
-   "summary_my": "ကစားသမားဘဝကို ခြိမ်းခြောက်နိုင်သည့် ဒဏ်ရာမှ ပြန်လည်နာလန်ထူလာပြီး ယခုနှစ်တွင် အဓိကဆုတံဆိပ်များ ရရှိခဲ့ပြီးနောက် ဂျက်ဇ်မင်ဆောယားစ်သည် ၂၀၂၈ လော့စ်အိန်ဂျလိစ် အိုလံပစ်ပွဲစဉ်ကို ပစ်မှတ်ထားနေသည်။",
-   "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o",
-   "published": "2026-12-20T09:03:42Z"
-  },
-  {
-   "id": "a-ed86ba50ec4c82",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "‘The song I want at my funeral? I’ll make my mind up on the day’: Shakin’ Stevens’ honest playlist",
-   "title_my": "'ကျွန်တော့်ရဲ့ဈာပနမှာ ဖွင့်ချင်တဲ့သီချင်းလား။ အဲဒီနေ့ကျမှပဲ ဆုံးဖြတ်မယ်': ရှာကင်စတီဗင်ဆင်၏ စိတ်ရင်းမှန်ဖြင့် ရွေးချယ်ထားသော သီချင်းစာရင်း",
-   "summary_my": "မစ်ရစ်ခ်စ်မတ်စ် အီဗရီဝမ်း သီချင်းဖြင့် နာမည်ကြီးသူသည် ပါတီပွဲများတွင် စတုန်းစ် တေးဂီတကို ဖျော်ဖြေလေ့ရှိပြီး တီးနားတာနာ၏ သီချင်းကြောင့် မျက်ရည်ကျခဲ့ရသည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/20/shakin-stevens-honest-playlist-interview-ray-charles-rolling-stones-dylan",
-   "published": "2026-12-20T09:00:01Z"
   }
  ]
 }
