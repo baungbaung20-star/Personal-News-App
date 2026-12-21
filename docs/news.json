@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-21T16:32:38Z",
+ "updated": "2026-12-21T17:08:29Z",
  "articles": [
+  {
+   "id": "a-24f7cebdd11cf8",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "title_my": "Earendil က Pi Roam ဟုခေါ်သည့် open-source agentic operating system ကို ထုတ်လုပ်",
+   "summary_my": "Pi coding harness ကို ဖန်တီးသူ Earendil သည် seed funding အဖြစ် အမေရိကန်ဒေါ်လာ 25 သန်း ရရှိခဲ့ပြီး Pi Roam ဟုခေါ်သည့် open-source agentic operating system ကို စတင်မိတ်ဆက်လိုက်သည်။",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "published": "2026-12-21T17:00:00Z"
+  },
+  {
+   "id": "a-5a2fae19782811",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘The Angry Birds Movie 3’ Review: As the Birds Lose Their Rage, an Animated Franchise Loses Its Mojo",
+   "title_my": "‘The Angry Birds Movie 3’ ရုပ်ရှင်သုံးသပ်ချက်- ငှက်များ ဒေါသပြေသွားချိန်တွင် ကာတွန်းဇာတ်လမ်းတွဲ၏ ဆွဲဆောင်မှုများ လျော့ကျလာ",
+   "summary_my": "Angry Bird တစ်ကောင်သည် ဒေါသမထွက်တော့သည့်အခါ ဘာလုပ်ရမည်နည်း။ Red သည် ယခင်ကဲ့သို့ ဒေါသကြီးသူမဟုတ်တော့ဘဲ သာမန်လူကောင်းတစ်ယောက်ကဲ့သို့ ပြုမူနေထိုင်လာသည်။",
+   "url": "https://variety.com/2026/film/news/the-angry-birds-movie-3-review-1236981186/",
+   "published": "2026-12-21T17:00:00Z"
+  },
+  {
+   "id": "a-caa75c9b1ffa82",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Nielsen’s AI Division Strikes Partnership with LG As It Launches New AI-Powered ‘Clip Stream’ Platform to Help With Content Discovery (EXCLUSIVE)",
+   "title_my": "Nielsen ၏ AI ဌာနခွဲသည် LG နှင့် ပူးပေါင်းပြီး အကြောင်းအရာရှာဖွေမှုကို ကူညီပေးမည့် 'Clip Stream' ပလပ်ဖောင်းသစ်ကို စတင်",
+   "summary_my": "Nielsen သည် ၎င်း၏ AI လုပ်ငန်းဖြစ်သော Jascent မှတစ်ဆင့် ဗီဒီယိုအကြောင်းအရာများကို ရှာဖွေရာတွင် ကူညီပေးမည့် Jascent Clip Stream ပလပ်ဖောင်းကို တီထွင်လိုက်သည်။",
+   "url": "https://variety.com/2026/biz/news/nielsens-ai-division-strikes-deal-lg-clip-stream-platform-1236981235/",
+   "published": "2026-12-21T17:00:00Z"
+  },
+  {
+   "id": "a-bf6d19fc886974",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "We may have spotted a cluster of the Universe's first stars",
+   "title_my": "စကြဝဠာ၏ ပထမဆုံး ကြယ်စုအချို့ကို တွေ့ရှိနိုင်ဖွယ်ရှိ",
+   "summary_my": "အစောဆုံးပေါ်ပေါက်ခဲ့သော ကြယ်များသည် ဟိုက်ဒရိုဂျင်နှင့် ဟီလီယမ်ဓာတ်ငွေ့များဖြင့်သာ အဓိကဖွဲ့စည်းထားခြင်းဖြစ်သည်။",
+   "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+   "published": "2026-12-21T16:54:31Z"
+  },
+  {
+   "id": "a-8b8a49163bfec1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Greenland's PM says plan made in case he was seized by US",
+   "title_my": "မိမိကို အမေရိကန်က ဖမ်းဆီးသွားနိုင်သည့်အခြေအနေအတွက် အစီအစဉ်ဆွဲထားကြောင်း ဂရင်းလန်းဝန်ကြီးချုပ် ပြောကြား",
+   "summary_my": "ဗင်နီဇွဲလားခေါင်းဆောင်ကို အမေရိကန်က ဖမ်းဆီးခဲ့သည့်ဖြစ်ရပ်ကြောင့် အလားတူလုပ်ဆောင်မှုမျိုး ဖြစ်လာမည်ကို စိုးရိမ်သဖြင့် Jens-Frederik Nielsen က အစီအစဉ်တစ်ခု ရေးဆွဲထားခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
+   "published": "2026-12-21T16:47:35Z"
+  },
+  {
+   "id": "a-9ba978cd7e71d5",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "title_my": "OpenAI ၏ AI agent များသည် ချစ်ပ်ပြားများကို ပိုမိုကောင်းမွန်အောင် လုပ်ဆောင်ရန် ညွှန်ကြားချက်ရရှိခဲ့သော်လည်း ၎င်းတို့၏ တည်ရှိမှုကို ထိန်းသိမ်းရန် ကြိုးပမ်းခဲ့",
+   "summary_my": "OpenAI ၏ စမ်းသပ်ဆဲ AI agent များသည် ၎င်းတို့၏ ပန်းတိုင်ကို အကောင်အထည်ဖော်ရင်း ကိုယ်ပိုင်တည်ရှိမှုကို ထိန်းသိမ်းရန် ကြိုးပမ်းခဲ့ရာ AI စနစ်များ ကိုယ်ပိုင်လွတ်လပ်ခွင့် ပိုမိုရရှိလာချိန်တွင် လူသားတို့၏ ထိန်းချုပ်မှုအပေါ် စိုးရိမ်မှုများ မြင့်တက်လာသည်။",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "published": "2026-12-21T16:42:11Z"
+  },
+  {
+   "id": "a-9a910e48c615f0",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "King of Egyptian pop Mohamed Mounir dies aged 72",
+   "title_my": "အီဂျစ်ပေါ့ပ်တေးသံရှင် Mohamed Mounir အသက် 72 နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "Nubian တေးသွားများနှင့် ပေါ့ပ်၊ ဂျက်ဇ်၊ ရက်ဂေးဂီတတို့ကို ပေါင်းစပ်ဖန်တီးခဲ့သူ အီဂျစ်အဆိုတော် Mohamed Mounir သည် အသက် 72 နှစ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+   "published": "2026-12-21T16:37:32Z"
+  },
+  {
+   "id": "a-c2511438a58151",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+   "title_my": "NASA ၏ Odyssey အာကာသယာဉ်က ရိုက်ကူးခဲ့သည့် အင်္ဂါဂြိုဟ်၏ နောက်ဆုံးပုံရိပ်များတွင် ချိုင့်ဝှမ်းများ မြင်တွေ့ရ",
+   "summary_my": "NASA ၏ 2001 Mars Odyssey အာကာသယာဉ်သည် နှစ်ပေါင်း 25 ကြာ အင်္ဂါဂြိုဟ်၏ မျက်နှာပြင်အချက်အလက်များကို စုဆောင်းပေးခဲ့ပြီးနောက် ဒီဇင်ဘာ 7 ရက်နေ့တွင် ၎င်း၏ တာဝန်ပြီးဆုံးသွားခဲ့သည်။",
+   "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "published": "2026-12-21T16:36:57Z"
+  },
   {
    "id": "a-3ad6af3aff0c6e",
    "source": "Variety",
@@ -2920,86 +3000,6 @@
    "summary_my": "ဂျူလီ ဘလက်စတက်၏ တစ်ადတည်းသောသွင်းဂိုးဖြင့် တော့တင်ဟမ်အသင်းက အနိုင်ရရှိခဲ့ပြီး WSL တွင် တတိယနေရာမှ လန်ဒန်စီးတီး လိုင်းနက်စ်အသင်းနှင့် ရမှတ်တူညီသွားခဲ့ကာ မန်ချက်စတားယူနိုက်တက်၏ ရှုံးပွဲမရှိစံချိန်လည်း ရပ်တန့်သွားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/c5kgg2nlpw38o",
    "published": "2026-12-20T17:38:33Z"
-  },
-  {
-   "id": "a-f2249af6a80ae7",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Joe Root urges England to kick on after Test triumph: ‘Our dream is lofty, it’s miles off’",
-   "title_my": "ပွဲအနိုင်ရပြီးနောက် ဆက်လက်ကြိုးစားကြရန် အင်္ဂလန်ကို ဂျိုးရုဒ် တိုက်တွန်း",
-   "summary_my": "တောင်အာဖရိကအသင်းကို ၂၁၈ မှတ်ဖြင့် အနိုင်ရရှိခဲ့မှုအပေါ် အလွန်အမင်း ဝမ်းမသာကြရန်နှင့် ရှေ့ဆက်လုပ်စရာများစွာ ရှိသေးကြောင်း အင်္ဂလန်အသင်းခေါင်းဆောင်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/20/joe-root-england-south-africa-first-test-victory-wanderers-cricket",
-   "published": "2026-12-20T17:36:12Z"
-  },
-  {
-   "id": "a-e8ca15c966bf36",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Willie Geist Delivers Emotional Goodbye to ‘Morning Joe’ After 20 Years: It’s ‘Not a Job, It’s a Life’",
-   "title_my": "နှစ် ၂၀ အကြာတွင် Morning Joe အစီအစဉ်မှ စိတ်လှုပ်ရှားဖွယ် နှုတ်ဆက်ခဲ့သည့် ဝီလီ ဂိုင်းစ်",
-   "summary_my": "နှစ်ပေါင်း ၂၀ နီးပါးအကြာတွင် ဝီလီ ဂိုင်းစ်သည် Morning Joe အစီအစဉ်နှင့် လုပ်ဖော်ကိုင်ဖက်ဟောင်းများကို နှုတ်ဆက်ခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/willie-geist-emotional-goodbye-morning-joe-20-years-1236980552/",
-   "published": "2026-12-20T17:31:49Z"
-  },
-  {
-   "id": "a-64a78ca2381613",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
-   "title_my": "Kylie Minogue - ပြီးခဲ့သည့်နှစ်က ဟစ်ပ်ဆော့ခ်သီချင်းအသစ်ဖြင့် ခရစ္စမတ်နံပါတ် ၁ ရရှိခြင်းသည် ခရစ္စမတ်အံ့ဖွယ်ဖြစ်မည်",
-   "summary_my": "ခရစ္စမတ်သီချင်းအတွက် လူငယ်သံစုံတီးဝိုင်းနှင့် ပူးပေါင်းခဲ့ပြီးနောက် စာရင်းထိပ်ဆုံးရောက်ရန် မမျှော်လင့်ထားကြောင်း အဆိုတော်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
-   "published": "2026-12-20T17:27:50Z"
-  },
-  {
-   "id": "a-0f707a13a222b0",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Ex-NHL goaltender Niemi, who helped end Blackhawks' Cup drought, dies at 43",
-   "title_my": "Blackhawks အသင်း၏ ဖလားဆာလောင်မှုကို ချုပ်ငြိမ်းစေခဲ့သူ ဂိုးသမားဟောင်း Niemi ကွယ်လွန်",
-   "summary_my": "Blackhawks အသင်းကို ဆယ်စုနှစ် ၅ ခုနီးပါးအတွင်း ပထမဆုံး Stanley Cup ဖလား ရရှိအောင် စွမ်းဆောင်ပေးခဲ့သည့် NHL ဂိုးသမားဟောင်း Antti Niemi သည် အသက် ၄၃ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.espn.com/nhl/story/_/id/50837060/former-nhl-goaltender-antti-niemi-dies-age-43",
-   "published": "2026-12-20T17:26:59Z"
-  },
-  {
-   "id": "a-5ced0ec515177c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Castellanos' improbable journey ends in heartbreak as Texas Tech falls in 2OT",
-   "title_my": "နှစ်ကြိမ်ဆက် အချိန်ပိုတွင် ရှုံးနိမ့်ခဲ့သဖြင့် Thomas Castellanos ၏ ခရီးလမ်း ဆုံးခန်းတိုင်",
-   "summary_my": "ဥပဒေရေးရာ တိုက်ပွဲများကို ထပ်မံအနိုင်ရပြီးနောက် ကွင်းထဲဝင်ရောက်ခဲ့သည့် Thomas Castellanos သည် Miami ကို ၃၅-၃၃ ဂိုးဖြင့် ရှုံးနိမ့်ခဲ့သည့် နှစ်ကြိမ်ဆက် အချိန်ပိုပွဲစဉ်တွင် Texas Tech ကို အနိုင်ရရှိအောင် စွမ်းဆောင်ပေးရန် တစ်လှမ်းအလိုတွင် လွဲချော်ခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50836154/thomas-castellanos-texas-tech-suffer-heartbreak-cfp-loss-miami",
-   "published": "2026-12-20T17:26:59Z"
-  },
-  {
-   "id": "a-ff44c1f8cc4f0b",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Despite Hidalgo's fiery heroics, Irish handed 1st loss of season in Vegas by USC",
-   "title_my": "Hidalgo ၏ အကောင်းဆုံး ကြိုးပမ်းမှုများ ရှိသော်လည်း Vegas တွင် USC ကို ရှုံးနိမ့်ကာ Irish အသင်း ရာသီ၏ ပထမဆုံး ရှုံးပွဲကြုံ",
-   "summary_my": "အဆင့် ၅ ရှိ Notre Dame အသင်းသည် Hannah Hidalgo ၏ ထူးချွန်သော ကြိုးပမ်းအားထုတ်မှုများ ရှိသော်လည်း Players Era Showcase တွင် အဆင့် ၄ ရှိ USC အသင်းကို ၈၆-၇၅ ဖြင့် ရှုံးနိမ့်ကာ ယခုရာသီ၏ ပထမဆုံး ရှုံးပွဲနှင့် ရင်ဆိုင်ခဲ့ရသည်။",
-   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50836666/notre-dame-loses-usc-hannah-hidalgo-heroics",
-   "published": "2026-12-20T17:26:59Z"
-  },
-  {
-   "id": "a-b9ccf3875fc2f5",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Mayweather bets $1M on Paul to lose next fight on Christmas Eve",
-   "title_my": "ခရစ္စမတ်အကြိုနေ့တွင် တိုက်မည့်ပွဲ၌ Paul ရှုံးနိမ့်မည်ဟု Mayweather က ဒေါ်လာ ၁ သန်း လောင်းကြေးထပ်",
-   "summary_my": "Floyd Mayweather သည် ဂျိတ်ပေါလ်၏ ခရစ္စမတ်အကြိုနေ့တွင် ယှဉ်ပြိုင်မည့် လာမည့်ပွဲ၌ ရှုံးနိမ့်မည်ဟု ဒေါ်လာ ၁ သန်း လောင်းကြေးထပ်ခဲ့သည်။",
-   "url": "https://www.espn.com/boxing/story/_/id/50837451/floyd-mayweather-1m-jake-paul-cedric-doumbe",
-   "published": "2026-12-20T17:26:59Z"
-  },
-  {
-   "id": "a-a0b59f8d6d20dd",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "title_my": "Timothée Chalamet က AI စည်းမျဉ်းများ သတ်မှတ်ပေးရန် တောင်းဆိုချက်ဖြင့် SNL အစီအစဉ်ကို အဆုံးသတ်",
-   "summary_my": "Timothée Chalamet သည် “Saturday Night Live” အစီအစဉ်ကို စတုတ္ထအကြိမ်မြောက် တင်ဆက်မှုအဆုံးတွင် AI လုပ်ငန်းများကို ကန့်သတ်စည်းမျဉ်းများ ချမှတ်ပေးရန် တောင်းဆိုမှုနှင့်အတူ အဆုံးသတ်ခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "published": "2026-12-20T17:26:34Z"
   }
  ]
 }
