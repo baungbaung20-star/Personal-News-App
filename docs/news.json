@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-21T07:04:24Z",
+ "updated": "2026-12-21T07:31:57Z",
  "articles": [
+  {
+   "id": "a-bc32c5f5ff9a63",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "title_my": "ငါဟာ ဘယ်သူလဲ။ နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
+   "summary_my": "ယနေ့၏ ငါဟာ ဘယ်သူလဲ၊ Five in Five နှင့် Brainteaser ပဟေဠိများဖြင့် သင့်အသိပညာကို စမ်းသပ်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro",
+   "published": "2026-12-21T07:18:55Z"
+  },
+  {
+   "id": "a-3169fa310aeb2f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Councils confident they can offer all rough sleepers route off street by Christmas",
+   "title_my": "ခရစ္စမတ်မတိုင်မီ လမ်းပေါ်တွင် အိပ်စက်နေသူအားလုံးအတွက် နေရာထိုင်ခင်းပေးနိုင်မည်ဟု ကောင်စီများ ယုံကြည်နေ",
+   "summary_my": "အင်္ဂလန်နိုင်ငံအတွင်း လမ်းပေါ်တွင် အိပ်စက်နေသူအားလုံး ခရစ္စမတ်မတိုင်မီ နေရာထိုင်ခင်းရရှိမည်ဟု ကတိပေးပြီးနောက် အစိုးရက နိုဝင်ဘာလ ဒေတာများကို ထုတ်ပြန်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo",
+   "published": "2026-12-21T07:15:55Z"
+  },
   {
    "id": "a-44cc66d13faafc",
    "source": "BBC Sport",
@@ -20,6 +40,16 @@
    "summary_my": "Lions အသင်းသည် ခံစစ်စွမ်းဆောင်ရည်နှင့် Jahmyr Gibbs ၏ တာချ်ဒေါင်း 2 ကြိမ်တို့ဖြင့် Vikings အသင်းကို အနိုင်ရရှိခဲ့သည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
    "published": "2026-12-21T06:48:05Z"
+  },
+  {
+   "id": "a-09e34d729fbfe5",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Panthers and Jags clinch division titles - NFL week 15",
+   "title_my": "ပန်သာ့စ်နှင့် ဂျက်ဂ်စ် အသင်းများ ဒီပိုင်းရှင်းချန်ပီယံဆုများ ရရှိ - NFL သီတင်းပတ် ၁၅",
+   "summary_my": "တနင်္ဂနွေနေ့က ပလေးအော့ဖ် ပြိုင်ပွဲတွင် အပြောင်းအလဲများစွာ ဖြစ်ပေါ်ပြီးနောက် NFL အသင်း ၄ သင်းသည် စူပါဘိုးလ် ဗိုလ်လုပွဲအတွက် အခွင့်အရေး ရရှိသွားခဲ့ပြီ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo",
+   "published": "2026-12-21T06:41:26Z"
   },
   {
    "id": "a-e9d0eb6de0a1f8",
@@ -80,6 +110,16 @@
    "summary_my": "OpenAI ၏ GPT-6.3 Astra ကို လူကြိုက်များ စမ်းသပ်မှုများက စောင့်ကြည့်ထောက်လှမ်းမှု၊ ဆိုက်ဘာလုံခြုံရေးနှင့် သီးသန့်လွတ်လပ်ခွင့်ဆိုင်ရာ စိုးရိမ်ပူပန်မှုများကို မြင့်တက်စေခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
    "published": "2026-12-21T06:05:33Z"
+  },
+  {
+   "id": "a-e4f1aa83de26e0",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Premier League: 10 talking points from the weekend’s action",
+   "title_my": "ပရီးမီးယားလိဂ်- တနင်္ဂနွေနေ့ ပွဲစဉ်များမှ ပြောစရာ အချက် ၁၀ ချက်",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက်သည် အာဆင်နယ်အတွက် ခက်ခဲအောင် ဖန်တီးခဲ့ပြီး ဂျန်လุยဂျီ ဒွန်နာရုမာကမူ ညံ့ဖျင်းခဲ့ကာ ဘရိုက်တန်က ချန်ပီယံဆုကို မျှော်မှန်းနေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+   "published": "2026-12-21T06:00:30Z"
   },
   {
    "id": "a-d03df32d50a06d",
@@ -2752,6 +2792,16 @@
    "published": "2026-12-20T08:00:03Z"
   },
   {
+   "id": "a-9c2681bba77d9d",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Historic hall 'perfect spooky setting for film'",
+   "title_my": "သမိုင်းဝင်ခန်းမသည် 'ရုပ်ရှင်ရိုက်ကူးရန်အတွက် ခြောက်ခြားဖွယ်ရာ အကောင်းဆုံးနေရာ'",
+   "summary_my": "ချားလ်စ်ဒီကင်း၏ ဝတ္ထုကို ပြန်လည်ဆီလျော်အောင် ရိုက်ကူးထားသည့် The Bride's Chamber ဇာတ်လမ်းသည် BBC Two တွင် စတင်ပြသမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9ly4820d441o",
+   "published": "2026-12-20T07:57:11Z"
+  },
+  {
    "id": "a-b8999b963013fa",
    "source": "The Guardian",
    "category": "sport",
@@ -2950,56 +3000,6 @@
    "summary_my": "လေးပွဲသာ နိုင်ထားသည့် Philadelphia Eagles အသင်းကို အသာစီးရထားသော်လည်း Seattle Seahawks အသင်းသည် ဒုတိယပိုင်းတွင် ပြန်လည်တိုက်စစ်ဆင်ခဲ့ရပြီး စနေနေ့ညက Lincoln Financial Field တွင် 25-17 ဖြင့် အနိုင်ရရှိခဲ့သည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
    "published": "2026-12-20T06:38:35Z"
-  },
-  {
-   "id": "a-5ef4705ee1acc0",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "In final outing as teenager, Flagg pours in 48 points in Mavericks' victory",
-   "title_my": "ဆယ်ကျော်သက်ဘဝ၏ နောက်ဆုံးပွဲစဉ်တွင် ၄၈ မှတ်အထိ သွင်းယူကာ Mavericks အသင်းကို အနိုင်ယူပေးခဲ့သည့် Flagg",
-   "summary_my": "ဒဲလပ်စ် ကြယ်ပွင့် ကူပါ ဖလက်ဂ်သည် စနေနေ့ညက American Airlines Center တွင် Chicago Bulls အသင်းကို 128-107 ဖြင့် အနိုင်ရရှိအောင် ကူညီပေးခဲ့ရာ၌ ၄၈ မှတ်၊ ၇ ကြိမ် ဘောလုံးဖြတ်ယူမှုနှင့် အခြားအချက်အလက်များ ရရှိခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
-   "published": "2026-12-20T06:38:35Z"
-  },
-  {
-   "id": "a-86b8b5fd895fcb",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sarkisian: Manning's toughness personified in win over Boise, sets tone for CFP run",
-   "title_my": "Boise ကို အနိုင်ယူရာတွင် Manning ၏ ခံနိုင်ရည်ရှိမှုကို ချီးကျူးလိုက်သည့် Sarkisian",
-   "summary_my": "အာ့ချ် မန်ဆာသည် ရိုင်ယန် ဝင်ဂိုထံသို့ တို့ချ်ဒေါင်း ၃ ကြိမ် ပေးပို့ခဲ့ပြီး ဒါရက် ကူပါက ၁၄၃ ကိုက် ပြေးလွှားကာ အနိုင်ဂိုးသွင်းယူခဲ့သဖြင့် စနေနေ့က ကောလိပ်ဘောလုံးပွဲတွင် တက္ကဆ的က Boise State ကို 44-18 ဖြင့် အနိုင်ရရှိခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
-   "published": "2026-12-20T06:38:35Z"
-  },
-  {
-   "id": "a-aa6992f72fe804",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Haney cruises past Paro, targets Garcia-Lopez winner for undisputed crown",
-   "title_my": "ဟာနေးသည် ပါရိုကို အနိုင်ယူခဲ့ပြီး တစ်ကမ္ဘာလုံးဆိုင်ရာ ချန်ပီယံဆုအတွက် ဂါစီယာ-လိုပက် ပွဲအနိုင်ရသူကို ပစ်မှတ်ထား",
-   "summary_my": "ဒေဗင် ဟာနေးသည် လီယမ် ပါရိုကို အမှတ်ဖြင့် အနိုင်ယူကာ ၎င်း၏ WBO ခါးပတ်အပြင် IBF ခါးပတ်ကိုပါ ဆွတ်ခူးခဲ့ပြီးနောက် ဖေဖော်ဝါရီ ၆ ရက်နေ့ ကျင်းပမည့် ရိုင်ယန် ဂါစီယာ နှင့် တီယိုဖီမို လိုပက် ပွဲစဉ်မှ အနိုင်ရရှိသူကို ချန်ပီယံဆုအတွက် စိန်ခေါ်ခဲ့သည်။",
-   "url": "https://www.espn.com/boxing/story/_/id/50835403/devin-haney-unifies-belts-wants-ryan-garcia-teofimo-lopez-winner",
-   "published": "2026-12-20T06:38:35Z"
-  },
-  {
-   "id": "a-e12e3633437934",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man Utd's January signings need 'mentality for a relegation battle'",
-   "title_my": "မန်ယူအသင်း၏ ဇန်နဝါရီအပြောင်းအရွှေ့ ကစားသမားများသည် တန်းဆင်းဇုန်တိုက်ပွဲဝင်မည့် စိတ်ဓာတ် လိုအပ်နေ",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက် မန်နေဂျာ မော်ရီစီယို ပိုချက်တီနိုအနေဖြင့် ဇန်နဝါရီအပြောင်းအရွှေ့တွင် မည်သည့်ကစားသမားမျိုးကို လိုအပ်နေသနည်းနှင့် ကစားပုံစနစ်ကိုပါ အဘယ်ကြောင့် အနည်းငယ်ပြောင်းလဲရန် လိုအပ်သည်ကို တိုနီ ပူလစ်က ရှင်းပြခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do",
-   "published": "2026-12-20T06:37:35Z"
-  },
-  {
-   "id": "a-f8ec82c616f800",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Heavy rain triggers powerful mudslide in Ecuador",
-   "title_my": "အီကွေဒော်နိုင်ငံတွင် မိုးသည်းထန်စွာရွာသွန်းမှုကြောင့် ပြင်းထန်သော မြေပြိုမှုဖြစ်ပွား",
-   "summary_my": "အီကွေဒော်နိုင်ငံတွင် မိုးသည်းထန်စွာ ရွာသွန်းမှုကြောင့် လမ်းများနှင့် အိမ်များကို ရေစီးကြောင်းများက တိုက်စားသွားခဲ့ပြီးနောက် ကယ်ဆယ်ရေးသမားများသည် အသက်ရှင်ကျန်ရစ်သူများကို ရှာဖွေလျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
-   "published": "2026-12-20T06:26:42Z"
   }
  ]
 }
