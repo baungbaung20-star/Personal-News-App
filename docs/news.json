@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-21T05:01:52Z",
+ "updated": "2026-12-21T05:32:02Z",
  "articles": [
+  {
+   "id": "a-9a0aba9d66b5b3",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "What happened next: how Inde Navarrette went from obscurity to Obsession – by terrifying everyone",
+   "title_my": "အင်ဒီ နာဗာရက်တီ ဘယ်လို နာမည်ကြီးလာလဲနှင့် Obsession ရုပ်ရှင်အကြောင်း",
+   "summary_my": "ဟော်ရာဇာတ်ကား Obsession သည် ဝင်ငွေအများအပြားရရှိခဲ့ပြီး ယင်းတွင်ပါဝင်သည့် သရုပ်ဆောင်အမျိုးသမီး၏ အနာဂတ်အကြောင်းကို ဆွေးနွေးထားသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
+   "published": "2026-12-21T05:00:27Z"
+  },
   {
    "id": "a-a6617ce261d465",
    "source": "BBC News",
@@ -10,6 +20,16 @@
    "summary_my": "Four Seasons အဖွဲ့၏ အဆိုတော်သည် Grease နှင့် My Eyes Adored You ကဲ့သို့သော နာမည်ကြီး တေးသီချင်းများဖြင့် တစ်ကိုယ်တော် အသက်မွေးဝမ်းကျောင်းတွင်လည်း အောင်မြင်မှု ရရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o",
    "published": "2026-12-21T04:50:40Z"
+  },
+  {
+   "id": "a-ae8127bc765aca",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel suspected in Iranian scientist assassination",
+   "title_my": "အီရန်သိပ္ပံပညာရှင် လုပ်ကြံခံရမှုတွင် အစ္စရေး ပါဝင်ပတ်သက်သည်ဟု သံသယရှိ",
+   "summary_my": "တီဟီရန်မြို့ပြင်တွင် လူနှစ်ဦး လုပ်ကြံသတ်ဖြတ်ခံရမှုနှင့် ပတ်သက်၍ အီရန်အာဏာပိုင်များက စုံစမ်းစစ်ဆေးလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+   "published": "2026-12-21T04:47:03Z"
   },
   {
    "id": "a-27c89ffe7a5a72",
@@ -2980,26 +3000,6 @@
    "summary_my": "ဩစတြေးလျနိုင်ငံ၏ အင်အားအကောင်းဆုံး အစိုးရဌာနတစ်ခု ဆိုက်ဘာတိုက်ခိုက်မှုနှင့် ရင်ဆိုင်ခဲ့ရသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
    "published": "2026-12-20T03:55:02Z"
-  },
-  {
-   "id": "a-366fe76bde38ac",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US Vice President JD Vance jeered at conservative convention",
-   "title_my": "အမေရိကန် ဒုသမ္မတ JD Vance ကွန်ဆာဗေးတစ် ညီလာခံတွင် ဟစ်ကြွေးကန့်ကွက်ခံရ",
-   "summary_my": "Vance က Turning Point အခမ်းအနားတွင် စင်ပေါ်သို့ တက်ရောက်လာစဉ် လူအုပ်ထဲမှ လူငယ်များက \"Never Vance\" နှင့် \"စစ်ပွဲကို အဆုံးသတ်ပါ\" ဟု ဆောင့်ကြွေးကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
-   "published": "2026-12-20T03:47:48Z"
-  },
-  {
-   "id": "a-f46abcc0f217e6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Thief robs Brazilian reporter live on air",
-   "title_my": "ဘရာဇီးသတင်းထောက် တိုက်ရိုက်ထုတ်လွှင့်နေစဉ် ဖုန်းလုယက်ခံရ",
-   "summary_my": "ရီယိုဒီဂျင်နေးရိုးမြို့တွင် တိုက်ရိုက်ထုတ်လွှင့်နေစဉ် မော်တော်ဆိုင်ကယ်စီးသူတစ်ဦးက ဘရာဇီးသတင်းထောက် Bruna Carvalho ၏ ဖုန်းကို လုယူသွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
-   "published": "2026-12-20T03:41:10Z"
   }
  ]
 }
