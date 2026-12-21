@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-21T18:34:32Z",
+ "updated": "2026-12-21T19:02:33Z",
  "articles": [
+  {
+   "id": "a-60c0e7ed2f2474",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
+   "title_my": "Anthropic က AI သုတေသနအပေါ် ကန့်သတ်ချက်အသစ်များပါရှိသည့် မော်ဒယ်များကို မိတ်ဆက်",
+   "summary_my": "တနင်္လာနေ့တွင် Anthropic သည် Claude Opus 5.6 နှင့် Claude Sonnet 5.6 တို့ကို မိတ်ဆက်ခဲ့ပြီး ၎င်းတို့သည် နေ့စဉ် coding နှင့် ပရော်ဖက်ရှင်နယ်လုပ်ငန်းများအတွက် ပိုမိုစမတ်ကျသော မော်ဒယ်များဖြစ်ကြောင်း ဖော်ပြခဲ့သည်။ သို့သော် အဆိုပါမော်ဒယ်များအကြောင်း အဓိကသတင်းမှာ AI သုတေသနပုံစံအချို့တွင် ကူညီပေးခြင်းမှ ၎င်း၏မော်ဒယ်များကို ပိတ်ပင်ထားခြင်းဖြစ်သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "published": "2026-12-21T19:00:00Z"
+  },
+  {
+   "id": "a-a4de0849b07cf8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Chelsea v Aston Villa: Premier League – live",
+   "title_my": "ချယ်လ်ဆီးနှင့် အက်စတွန်ဗီလာ ပရီးမီးယားလိဂ်ပွဲစဉ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "အက်စတွန်ဗီလာအသင်းသည် လူစာရင်းတွင် အပြောင်းအလဲ ၄ ခုပြုလုပ်ခဲ့ပြီး ချယ်လ်ဆီးအသင်းကလည်း မန်ချက်စတာစီးတီးနှင့် ၃-၃ ဂိုးစီ သရေကျခဲ့သည့်ပွဲအပြီးတွင် လူစာရင်းကို အပြောင်းအလဲ ၃ ခုပြုလုပ်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
+   "published": "2026-12-21T18:56:07Z"
+  },
+  {
+   "id": "a-0b9b25d165a32b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Cambridge chancellor asked to step back after misconduct allegations",
+   "title_my": "ကျင့်ဝတ်ဖောက်ဖျမှုစွပ်စွဲချက်များကြောင့် ကိန်းဘရစ်ချန်ဆီလာကို ရာထူးမှဆင်းပေးရန် တောင်းဆို",
+   "summary_my": "Lord Chris Smith နှင့်ပတ်သက်၍ ထပ်မံစိုးရိမ်ပူပန်မှုများ ရှိလာကြောင်း တက္ကသိုလ်ကောင်စီက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o",
+   "published": "2026-12-21T18:53:31Z"
+  },
+  {
+   "id": "a-a2e9e55a9be132",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Ben Affleck Says Lawyers Told Him to ‘Take All the AI Out’ of His ‘Animals’ Movie, but Netflix Changed Course Two Weeks Before Release",
+   "title_my": "သူ့ရဲ့ 'Animals' ရုပ်ရှင်ထဲက AI တွေကို ဖယ်ရှားပစ်ဖို့ ရှေ့နေတွေက ပြောခဲ့ပေမယ့် Netflix က ဖြန့်ချိခါနီးမှ ပြောင်းလဲခဲ့တယ်လို့ Ben Affleck ပြော",
+   "summary_my": "Ben Affleck က သူ့ရဲ့ Netflix သည်းထိတ်ရင်ဖိုရုပ်ရှင် 'Animals' ထဲမှာ AI ကို အသုံးပြုခဲ့တာဟာ ရုပ်ရှင်ထဲမှာ AI ကို ကျင့်ဝတ်နဲ့အညီ အသုံးပြုပုံရဲ့ နမူနာကောင်းတစ်ခုဖြစ်တယ်လို့ ပြောကြားခဲ့ပါတယ်။",
+   "url": "https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/",
+   "published": "2026-12-21T18:46:06Z"
+  },
+  {
+   "id": "a-b66a96a31d17e5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Will Benjamin Netanyahu be able to make a comeback?",
+   "title_my": "ဘင်ဂျမင်နေတန်ယာហ៊ူ ပြန်လာနိုင်ဦးမလား",
+   "summary_my": "အစ္စရေးဝန်ကြီးချုပ်ဟောင်းက ထောက်ခံသူများကို ဆန္ဒပြကြရန် တိုက်တွန်းခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+   "published": "2026-12-21T18:41:17Z"
+  },
+  {
+   "id": "a-bce64b8335ce7d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "title_my": "ရုရှားတို့၏ တိုက်ခိုက်မှုကြောင့် 'ဒုက္ခရောက်နေသောမြို့' မှ ယူကရိန်းနိုင်ငံသားများ၏ ဘဝများ အလှန်ပြောင်းလဲသွား",
+   "summary_my": "ဇာပိုရစ်ဇ်ဇියාမြို့သည် အခြားသော အဓိကယူကရိန်းမြို့များထက် ရှေ့တန်းစစ်မျက်နှာနှင့် ပိုမိုနီးကပ်ပြီး မကြာသေးမီက လူသေဆုံးမှုများသော တိုက်ခိုက်မှုများ သိသိသာသာ မြင့်တက်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
+   "published": "2026-12-21T18:35:49Z"
+  },
+  {
+   "id": "a-ef2b324be4e255",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+   "title_my": "ခင်ပွန်းဟောင်းကို ထောင်ဒဏ်တစ်သက် ချမှတ်လိုက်ချိန်တွင် Joanne Young သည် 'ခေတ်သစ်သူရဲကောင်း' ဖြစ်ကြောင်း တရားသူကြီး ပြောကြား",
+   "summary_my": "Philip Young သည် ဇနီးဟောင်းအား မူးယစ်ဆေးတိုက်ပြီး အဓမ္မပြုကျင့်မှုအတွက် အနည်းဆုံး ထောင်ဒဏ် ၂၅ နှစ် ချမှတ်ခံခဲ့ရပြီး အခြားအမျိုးသား ၄ ဦးလည်း ပါဝင်ပတ်သက်မှုဖြင့် ထောင်ဒဏ်ချမှတ်ခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro",
+   "published": "2026-12-21T18:31:14Z"
+  },
   {
    "id": "a-0231cf20f03a79",
    "source": "Al Jazeera",
@@ -2930,76 +3000,6 @@
    "summary_my": "ဆာ ဂျိုသန်ပရိုက်စ်က ဒီမင်ရှားဝေဒနာ ခံစားနေရသူများနှင့် မိသားစုဝင်များအတွက် ပိုမိုအားပေးကူညီမှုများ ပြုလုပ်ပေးရန် တောင်းဆိုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go",
    "published": "2026-12-20T22:03:12Z"
-  },
-  {
-   "id": "a-b0687abd0f3ccd",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Bundesliga",
-   "title_my": "ဘွန်ဒက်လီဂါ",
-   "summary_my": "လစ်ပ်ဇิกနှင့် ဒေါ့မွန်၊ လီဗာကူเซင်နှင့် ဖရန့်ဖတ် ပွဲစဉ်များအပါအဝင် வாரအကုန်ပွဲစဉ်များ၏ သွင်းဂိုးများအားလုံးကို တင်ဆက်ထားသည်။",
-   "url": "https://www.bbc.co.uk/iplayer/episode/l0059717",
-   "published": "2026-12-20T21:54:15Z"
-  },
-  {
-   "id": "a-a7de0e012d46f7",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "‘Dune’ director says ‘there’s no AI in the film’",
-   "title_my": "Dune ရုပ်ရှင်ညွှန်ကြားရေးမှူးက ရုပ်ရှင်ထဲတွင် AI မပါဝင်ဟု ဆို",
-   "summary_my": "အကယ်၍ ၎င်းသည် လူသားတို့၏ ဖန်တီးနိုင်စွမ်းကို အစားထိုးမည်ဆိုပါက ပြဿနာရှိလာမည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-   "published": "2026-12-20T21:48:42Z"
-  },
-  {
-   "id": "a-036336ef63c5bd",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
-   "title_my": "Avengers: Doomsday ဇာတ်ကားတွင် Russo ညီအစ်ကိုတို့သည် ရိုက်ကွင်း၌ ဆန့်ကျင်ဘက် လမ်းညွှန်မှုများ ပေးခဲ့ကြကြောင်း သရုပ်ဆောင်များ ပြော",
-   "summary_my": "မကြာသေးမီက BBC Radio 1 နှင့် ပြုလုပ်ခဲ့သော အင်တာဗ്യൂတွင် Sebastian Stan က ၎င်းတို့၏ အတွေ့အကြုံများကို ပြောပြခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
-   "published": "2026-12-20T21:47:02Z"
-  },
-  {
-   "id": "a-da3c2c571a41b8",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Mick Rooney obituary",
-   "title_my": "Mick Rooney ၏ ဝမ်းနည်းဖွယ် မှတ်တမ်း",
-   "summary_my": "အသက် 82 နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သော ကျွန်တော့်၏ယောက္ခထီးနှင့် မိတ်ဆွေ Mick Rooney သည် ကျော်ကြားသည့် ပန်းချီဆရာတစ်ဦး ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/artanddesign/2026/dec/20/mick-rooney-obituary",
-   "published": "2026-12-20T21:37:04Z"
-  },
-  {
-   "id": "a-ed6577e703f1e1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-   "title_my": "တိုက်စစ်ကို မြှင့်တင်ရန် Arteta က အတောင်ပံကစားသမား Nusa ကို ပစ်မှတ်ထားနေ",
-   "summary_my": "ပရီးမီးယားလိဂ် အမှတ်ပေးဇယားကို ဦးဆောင်နေသည့် အာဆင်နယ်အသင်းသည် ဇန်နဝါရီလ အပြောင်းအရွှေ့အတွက် နော်ဝေ တောင်ပံကစားသမား Antonio Nusa ကို စိတ်ဝင်စားနေသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o",
-   "published": "2026-12-20T21:30:14Z"
-  },
-  {
-   "id": "a-9c8e1decfc881c",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Ellyse Perry becomes Australia’s greatest women’s run-scorer in ODI win over Sri Lanka",
-   "title_my": "သီရိလင်္ကာကို အနိုင်ရသည့် ODI ပွဲစဉ်တွင် အယ်လစ်ပယ်ရီသည် ဩစတြေးလျ၏ အမျိုးသမီး ဂိုးအများဆုံး သွင်းယူသူ ဖြစ်လာ",
-   "summary_my": "ဒမ်ဘူလာမြို့တွင် သီရိလင်္ကာကို ၅၁ မှတ်ဖြင့် အနိုင်ရခဲ့သော ODI ပွဲစဉ်၌ အယ်လစ်ပယ်ရီက ၁၁၅ မှတ်ဖြင့် အနိုင်မယူဘဲ ဆက်လက်ကစားခဲ့ပြီး ဩစတြေးလျအသင်းက စီးရီးပွဲစဉ်ကို အနိုင်ယူခဲ့သည်။ ဖိုးဘီလစ်ချ်ဖီးလ်က ၁၁၀ မှတ် သွင်းယူခဲ့ပြီး ታလီယာမက်ဂရပ်က ဝစ်ကက် ၅ ခု ရယူခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/21/sri-lanka-australia-third-odi-womens-one-day-international-report",
-   "published": "2026-12-20T21:28:51Z"
-  },
-  {
-   "id": "a-de89c6f608fb9d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What will the end of the UN mission in Lebanon mean?",
-   "title_my": "လက်ဘနွန်ရှိ ကုလသမဂ္ဂ မစ်ရှင် ပြီးဆုံးခြင်းက ဘာကို ဆိုလိုသနည်း",
-   "summary_my": "ကုလသမဂ္ဂ ငြိမ်းချမ်းရေးထိန်းသိမ်းမှုတပ်ဖွဲ့ဝင်များသည် လက်ဘနွန်မှ အဆင့်လိုက် ရုပ်သိမ်းသွားမည်ဖြစ်သော်လည်း ဆီးရီးယားရှိ ကုလသမဂ္ဂ မစ်ရှင်ကိုမူ သက်တမ်းတိုးမြှင့်ထားသည်။",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-   "published": "2026-12-20T21:16:55Z"
   }
  ]
 }
