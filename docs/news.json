@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-21T20:33:33Z",
+ "updated": "2026-12-21T21:02:08Z",
  "articles": [
+  {
+   "id": "a-1d1443ad36a5f0",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+   "title_my": "NASA ၏ Mars Odyssey ဂြိုဟ်တုမှ ရိုက်ကူးခဲ့သည့် နောက်ဆုံးပုံရိပ်များတွင် Curiosity စူးစမ်းလေ့လာခဲ့သော မီးတောင်ဝလည်း ပါဝင်",
+   "summary_my": "အင်္ဂါဂြိုဟ်ကို ၂၅ နှစ်ကြာ လှည့်ပတ်ပြီး မျက်နှာပြင်နှင့် လေထုပုံရိပ်ပေါင်း ၁.၅ သန်းကျော်ကို ရိုက်ကူးခဲ့သည့် NASA ၏ Odyssey ဂြိုဟ်တုသည် ဒီဇင်ဘာ ၇ ရက်တွင် ၎င်း၏တာဝန်ပြီးဆုံးခဲ့ပြီးနောက် နောက်ဆုံးရရှိခဲ့သော ပုံရိပ်များကို ထုတ်ပြန်ခဲ့သည်။ အဆိုပါ အဖြူအမည်းပုံရိပ်များတွင် Curiosity ရိုဗာယာဉ် ဆင်းသက်ခဲ့သည့် Gale မီးတောင်ဝကဲ့သို့သော နေရာများကို မြင်တွေ့ရသည်။",
+   "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+   "published": "2026-12-21T20:50:41Z"
+  },
+  {
+   "id": "a-00e9028ec71aa2",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+   "title_my": "Espanyol တိုက်စစ်မှူး Fernandez ကို ခေါ်ယူရန် Manchester United စိတ်ဝင်စားနေ",
+   "summary_my": "Manchester United အသင်းသည် Espanyol တိုက်စစ်မှူး Roberto Fernandez ကို ခေါ်ယူရန် စိတ်ဝင်စားနေပြီး Liverpool အသင်းက Rio Ngumoha ကို ရောင်းချမည်မဟုတ်သလို Arsenal အသင်းကလည်း ဒိန်းမတ်ကွင်းလယ်လူ Victor Froholdt ကို ခေါ်ယူလိုနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o",
+   "published": "2026-12-21T20:47:06Z"
+  },
+  {
+   "id": "a-968396b9bcc453",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "title_my": "AI မော်ဒယ်အသစ်များကြောင့် ဖြစ်ပေါ်လာသည့် အခွန်ဝန်ထုပ်ဝန်ပိုးကို Microsoft အကြီးအကဲ ဝေဖန်",
+   "summary_my": "Satya Nadella သည် AI နည်းပညာကို အဓိကထားသည့် ကုမ္ပဏီကြီးများသည် ၎င်းတို့ဖြေရှင်းပေးသည်ထက် ဆိုက်ဘာပြဿနာများကို ပိုမိုဖန်တီးနေသည်ဟု ဝေဖန်ပြောဆိုလိုက်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
+   "published": "2026-12-21T20:46:23Z"
+  },
+  {
+   "id": "a-2825fbbb0526ce",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Os Mutantes Co-Founder Sérgio Dias Retires From Music Following Atypical Parkinsonism Diagnosis",
+   "title_my": "Os Mutantes အဖွဲ့တည်ထောင်သူ Sérgio Dias ရောဂါအခြေအနေကြောင့် ဂီတလောကမှ အနားယူ",
+   "summary_my": "ဘရာဇီးလ် ဂစ်တာသမားတစ်ဦးဖြစ်သူ ၎င်းအား ၂၀၂၄ ခုနှစ်တွင် ရောဂါရှာဖွေတွေ့ရှိခဲ့ပြီးနောက် ဂစ်တာတီးခတ်နိုင်စွမ်းအပေါ် ထိခိုက်မှုများရှိလာခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/os-mutantes-sergio-dias-retirement-atypical-parkinsonism-1235680797/",
+   "published": "2026-12-21T20:44:57Z"
+  },
+  {
+   "id": "a-a9b569997995d5",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Frankie Valli’s Cause of Death Revealed",
+   "title_my": "Frankie Valli ကွယ်လွန်ရသည့်အကြောင်းရင်း ထုတ်ပြန်",
+   "summary_my": "Four Seasons အဖွဲ့၏ နာမည်ကျော် အဆိုတော် Frankie Valli သည် အဆုတ်ရောင်ရောဂါဖြင့် ကွယ်လွန်သွားကြောင်း ၎င်း၏ကိုယ်စားလှယ်က Rolling Stone သို့ အတည်ပြုပြောကြားသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/frankie-valli-cause-of-death-revealed-1235681073/",
+   "published": "2026-12-21T20:33:23Z"
+  },
+  {
+   "id": "a-e2064b9c76cf59",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Robots build solar farms as US solar power growth faces labor shortage",
+   "title_my": "အမေရိကန်တွင် ဆိုလာစွမ်းအင်လုပ်သား ရှားပါးမှုကြောင့် စက်ရုပ်များဖြင့် ဆိုလာခြံများ တည်ဆောက်နေ",
+   "summary_my": "စက်ရုပ်တစ်ရုပ်သည် လူသားလုပ်သားတစ်ဦးနှင့် တွဲဖက်၍ တစ်ရက်လျှင် ဆိုလာပြား ၆၀၀ အထိ တပ်ဆင်ပေးနိုင်သည်။",
+   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+   "published": "2026-12-21T20:29:59Z"
+  },
+  {
+   "id": "a-e6d153ebbd2de1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Spain’s traffic authority hit by cyberattack, services disrupted",
+   "title_my": "စပိန်နိုင်ငံ၏ ယာဉ်ထိန်းရုံး ဆိုက်ဘာတိုက်ခိုက်ခံရပြီး ဝန်ဆောင်မှုများ ရပ်တန့်",
+   "summary_my": "စပိန်ရထားလုပ်ငန်းကို ဆိုက်ဘာတိုက်ခိုက်ခံရပြီး ရက်ပိုင်းအကြာတွင် ယခုကဲ့သို့ ဖြစ်ပွားခဲ့ခြင်းဖြစ်ပြီး ပြည်သူများ၏ အချက်အလက်များမှာ လုံခြုံမှုရှိကြောင်း တာဝန်ရှိသူများက ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+   "published": "2026-12-21T20:27:31Z"
+  },
+  {
+   "id": "a-b0e7b232a28ff2",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "title_my": "AI ရှာဖွေမှုနှင့် ယာဉ်ကြောကျဆင်းမှုဆိုင်ရာ ဘလော့ဂ်ပို့စ် ဖျက်သိမ်းခဲ့ရခြင်းမှာ 'အယ်ဒီတာပိုင်း အမှား' ဟု Google ဝန်ခံ",
+   "summary_my": "ဖျက်သိမ်းလိုက်သည့် Google Cloud ပို့စ်သည် အလွန်အကျွံ ရေးသားထားခြင်းဖြစ်ပြီး ၎င်းတို့၏ ရှာဖွေရေးအဖွဲ့၏ တရားဝင်လမ်းညွှန်ချက်များကို ထင်ဟပ်ခြင်းမရှိကြောင်း ကုမ္ပဏီက ပြောကြားသည်။",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "published": "2026-12-21T20:14:47Z"
+  },
+  {
+   "id": "a-f152ec21095f28",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Ebenezer’ Prosthetics, Hair and Makeup Designers Break Down Johnny Depp and the Ghosts’ Looks",
+   "title_my": "‘Ebenezer’ ရုပ်ရှင်၏ မိတ်ကပ်နှင့် ပရိုစသက်တစ် ဒီဇိုင်နာများက Johnny Depp နှင့် တစ္ဆေပုံစံများကို ရှင်းပြ",
+   "summary_my": "“Ebenezer” သည် Charles Dickens ၏ “A Christmas Carol” ကို အခြေခံထားသော်လည်း ယခင်က မြင်ဖူးသည့် ပုံစံမျိုးမဟုတ်ဘဲ ကြောက်မက်ဖွယ်ကောင်းသည့် ရုပ်ရှင်တစ်ခုဖြစ်သည်။ Johnny Depp သည် Scrooge ဇာတ်ကောင်အဖြစ် သရုပ်ဆောင်ရန်အတွက် အထူးပြုလုပ်ထားသော မိတ်ကပ်နှင့် ပရိုစသက်တစ်များကို အသုံးပြုထားသည်။",
+   "url": "https://variety.com/2026/artisans/news/ebenezer-prosthetics-hair-makeup-johnny-depp-ghosts-1236978937/",
+   "published": "2026-12-21T20:12:36Z"
+  },
+  {
+   "id": "a-f6943814593996",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US issues travel restrictions on four members of UK-based Palestine Action",
+   "title_my": "ဗြိတိန်အခြေစိုက် Palestine Action အဖွဲ့ဝင် ၄ ဦးကို အမေရိကန် ခရီးသွားလာခွင့် ကန့်သတ်",
+   "summary_my": "အဆိုပါအဖွဲ့၏ ပူးတွဲတည်ထောင်သူက အမေရိကန်အစိုးရသည် ပါလက်စတိုင်းလိုလားသည့်အဖွဲ့ဝင်များ၏ အယူခံဝင်မှုကို လွှမ်းမိုးရန် ကြိုးပမ်းနေသည်ဟု စွပ်စွဲလိုက်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+   "published": "2026-12-21T20:00:50Z"
+  },
   {
    "id": "a-28b134e151e67d",
    "source": "Variety",
@@ -10,6 +110,26 @@
    "summary_my": "Fox ရုပ်သံလိုင်း၏ Animation Domination အစီအစဉ်မှ အဆိုပါ ရုပ်သံစီးရီးသုံးခုသည် ဖေဖော်ဝါရီ ၂၁ ရက် တနင်္ဂနွေနေ့တွင် ရာသီသစ်များဖြင့် ပြန်လည်ရောက်ရှိလာမည်ဖြစ်သည်။ Fox က ၎င်း၏ ၂၀၂၇ ခုနှစ် ဆောင်းတွင်းအစီအစဉ်များကို ထုတ်ဖော်ပြသရင်း အဆိုပါ ရှိုးပွဲများ ပြန်လည်လာမည့်အကြောင်းကို တနင်္လာနေ့က ကြေညာခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/family-guy-bobs-burgers-american-dad-2027-release-dates-1236981624/",
    "published": "2026-12-21T20:00:00Z"
+  },
+  {
+   "id": "a-056e465b9546db",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "title_my": "ဂါဇာတွင် အစ္စရေး၏ တိုက်ခိုက်မှုကြောင့် ၇ ဦး သေဆုံးဟု ကျန်းမာရေးတာဝန်ရှိသူများ ပြောကြား",
+   "summary_my": "အစ္စရေးစစ်တပ်က ဟားမားတိုက်ခိုက်ရေးသမားများကို ပစ်မှတ်ထားတိုက်ခိုက်ခဲ့ခြင်းဖြစ်ကြောင်း ပြောကြားခဲ့ပြီး၊ ထိုတိုက်ခိုက်မှုတစ်ခုအတွင်း ကုလသမဂ္ဂရုံးဟောင်းတွင် ခိုလှုံနေသည့် ကလေးငယ်တစ်ဦး သေဆုံးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+   "published": "2026-12-21T19:58:49Z"
+  },
+  {
+   "id": "a-9c60b82d89200b",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "title_my": "SpaceX ၏ Super Heavy Booster ကို လွှတ်တင်ရေးစင်သို့ ပို့ဆောင်",
+   "summary_my": "ဖလော်ရီဒါရှိ NASA ၏ Kennedy အာကာသစင်တာတွင် SpaceX ၏ Super Heavy Booster 24 ကို စမ်းသပ်မှုများပြုလုပ်ရန် လွှတ်တင်ရေးစင်သို့ ပို့ဆောင်ခဲ့သည်။ ၎င်းသည် Kennedy မှ Starship ကို ပထမဆုံးအကြိမ် လွှတ်တင်ရန်အတွက် ပြင်ဆင်ခြင်းဖြစ်သည်။",
+   "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+   "published": "2026-12-21T19:56:24Z"
   },
   {
    "id": "a-cf8a3c5963f3c2",
@@ -40,6 +160,16 @@
    "summary_my": "ဆူဒန်နိုင်ငံ al-Hilaliya မြို့တွင် သေဆုံးမှုများနှင့် ဆက်စပ်နေသော ရေဆိပ်သင့်စေမှု အထောက်အထားများကို စုံစမ်းစစ်ဆေးမှုများက ဖော်ထုတ်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
    "published": "2026-12-21T19:35:52Z"
+  },
+  {
+   "id": "a-79f33ffd8048d9",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Banksy artwork covered by wooden box with portable toilet next to it",
+   "title_my": "Banksy ၏ ပန်းချီကားကို သစ်သားသေတ္တာဖြင့် ဖုံးအုပ်ထားပြီး ဘေးတွင် ရွှေ့ပြောင်းနိုင်သော အိမ်သာထားရှိ",
+   "summary_my": "အဆိုပါ သစ်သားသေတ္တာတွင် စတုဂံပုံစံ ပြတင်းပေါက်တစ်ခုပါရှိပြီး Newport မြို့ခံများကြားတွင် အမျိုးမျိုးသော တုံ့ပြန်မှုများ ထွက်ပေါ်လျက်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo",
+   "published": "2026-12-21T19:33:03Z"
   },
   {
    "id": "a-03f0f5320e88ec",
@@ -100,6 +230,16 @@
    "summary_my": "တနင်္လာနေ့တွင် Anthropic သည် Claude Opus 5.6 နှင့် Claude Sonnet 5.6 တို့ကို မိတ်ဆက်ခဲ့ပြီး ၎င်းတို့သည် နေ့စဉ် coding နှင့် ပရော်ဖက်ရှင်နယ်လုပ်ငန်းများအတွက် ပိုမိုစမတ်ကျသော မော်ဒယ်များဖြစ်ကြောင်း ဖော်ပြခဲ့သည်။ သို့သော် အဆိုပါမော်ဒယ်များအကြောင်း အဓိကသတင်းမှာ AI သုတေသနပုံစံအချို့တွင် ကူညီပေးခြင်းမှ ၎င်း၏မော်ဒယ်များကို ပိတ်ပင်ထားခြင်းဖြစ်သည်။",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
    "published": "2026-12-21T19:00:00Z"
+  },
+  {
+   "id": "a-870d6b5a5770cf",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Two polar bears killed in Iceland after rare sighting in country",
+   "title_my": "အိုက်စလန်တွင် ရှားရှားပါးပါး တွေ့ရှိရသည့် ဝက်ဝံဖြူနှစ်ကောင်ကို သတ်ဖြတ်",
+   "summary_my": "မိခင်နှင့် သားငယ်ဟု ယူဆရသည့် ဝက်ဝံနှစ်ကောင်ကို ခန့်မှန်းရခက်သည့် သားရဲတိရစ္ဆာန်များဖြစ်သောကြောင့် ပစ်သတ်ခဲ့ရကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+   "published": "2026-12-21T18:58:37Z"
   },
   {
    "id": "a-a4de0849b07cf8",
@@ -2860,146 +3000,6 @@
    "summary_my": "ဒရုန်းများသည် ပါကစ္စတန်နယ်စပ်မှတစ်ဆင့် ဟီးရိုးင်းများကို သယ်ဆောင်လာကြရာ အိန္ဒိယနိုင်ငံ ပန်ဂျပ်ပြည်နယ်ရှိ မိသားစုများသည် မူးယစ်ဆေးဝါး အလွန်အကျွံသုံးစွဲမှုကြောင့် ၎င်းတို့၏ သားသမီးများကို ဆုံးရှုံးနေကြရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
    "published": "2026-12-21T00:12:22Z"
-  },
-  {
-   "id": "a-3ebbc269a099a9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-   "title_my": "မဟာမစ်အာရပ်လူမျိုးများ နိုက်ဂျာမှ နို်ဂျီးရီးယားသို့ အဘယ်ကြောင့် ထွက်ပြေးနေကြရသနည်း",
-   "summary_my": "နိုင်ဂျီးရီးယားနိုင်ငံ အရှေ့မြောက်ပိုင်းတွင် ခိုလှုံနေကြသော မိသားစုများက ၎င်းတို့၏ နေအိမ်များနှင့် အသက်မွေးဝမ်းကျောင်းလုပ်ငန်းများကို စွန့်ခွာထွက်ပြေးရန် အတင်းအကျပ် ခိုင်းစေခံခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
-   "published": "2026-12-21T00:10:26Z"
-  },
-  {
-   "id": "a-3087846ed781f7",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
-   "title_my": "VAR ကို ဘာအတွက် သုံးတာလဲ - မက်ဂွဲယား ပင်နယ်တီ ဆုံးဖြတ်ချက်ကို ရှီးရဲားနှင့် ရူနီ ဝေဖန်",
-   "summary_my": "Match of the Day မှ သုံးသပ်သူ Alan Shearer နှင့် Wayne Rooney တို့က Gabriel က Harry Maguire ကို ဆွဲကိုޅခဲ့မှုအတွက် ပင်နယ်တီပေးရန် ကွင်းလယ်ဒိုင်လူကြီး၏ ဆုံးဖြတ်ချက်ကို VAR က အတည်ပြုပေးခဲ့ခြင်းအပေါ် သဘောမတူကြပေ။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo",
-   "published": "2026-12-21T00:00:44Z"
-  },
-  {
-   "id": "a-31721115eaa4a3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်ထုတ်လွှင့်မှု - အမေရိကန်၏ ဒဏ်ခတ်ပိတ်ဆို့မှုများရှိသော်လည်း အီရန်နိုင်ငံသားများ ဒူးထောက်မည်မဟုတ်ဟု Araghchi ပြော",
-   "summary_my": "ဟော်မုဇ်ရေလက်ကြားတွင် ရေနံတင်သင်္ဘောနှစ်စင်း ထပ်မံ၍ ရေအောက်မိုင်းထိမှန်ကာ မီးလောင်ကျွမ်းခဲ့ကြောင်း အီရန်တပ်ဖွဲ့များက ပြောကြားလိုက်ချိန်တွင် ထိပ်တန်းသံတမန်၏ ယခုကဲ့သို့ မှတ်ချက်စကားများ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "published": "2026-12-21T00:00:00Z"
-  },
-  {
-   "id": "a-12f66d4272e951",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Tomasz Schafernaker presents his last forecast for BBC",
-   "title_my": "ဗီဒီယို - BBC အတွက် သူ၏နောက်ဆုံး ရာသီဥတုခန့်မှန်းချက်ကို တင်ဆက်ခဲ့သော Tomasz Schafernaker",
-   "summary_my": "ဗြိတိန်သတင်းဌာနတွင် ၂၅ နှစ်ကြာ လုပ်ကိုင်ခဲ့ပြီးနောက် Tomasz Schafernaker သည် တနင်္ဂနွေနေ့ညပိုင်း News at Ten အစီအစဉ်တွင် BBC အတွက် သူ၏နောက်ဆုံး ရာသီဥတုခန့်မှန်းချက်ကို တင်ဆက်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro",
-   "published": "2026-12-20T23:52:22Z"
-  },
-  {
-   "id": "a-85d347c2af9d34",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
-   "title_my": "ဥရောပဘောလုံးပွဲစဉ်များ - Real Madrid အသင်းအနိုင်ပွဲတွင် Mbappé နှစ်ဂိုးသွင်းယူပြီး Napoli ၏သရေပွဲက Allegri အပေါ် ဖိအားများပိုဖြစ်စေ",
-   "summary_my": "တနင်္ဂနွေနေ့ညက Deportivo A Coruña အသင်းကို 3-0 ဂိုးဖြင့် အနိုင်ရသည့်ပွဲတွင် Kylian Mbappé က နှစ်ဂိုးသွင်းယူခဲ့သောကြောင့် Real Madrid သည် La Liga ထိပ်သီး Barcelona အသင်းနှင့် ၈ မှတ်အကွာကို ထိန်းထားနိုင်ခဲ့သည်။ ပြင်သစ်လူမျိုးတိုက်စစ်မှူး Mbappé သည် ယခုရာသီ ပြိုင်ပွဲစုံတွင် ကလပ်အတွက် ၂၅ ဂိုးမြောက် သွင်းဂိုးကို ရရှိခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
-   "published": "2026-12-20T23:51:31Z"
-  },
-  {
-   "id": "a-fb1d7aad9a8eb9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Students narrowly escape university fire in Hama, Syria",
-   "title_my": "ဆီးရီးယားနိုင်ငံ ဟားမားမြို့ရှိ တက္ကသိုလ်မီးလောင်မှုမှ ကျောင်းသားများ သီသီလေးလွတ်မြောက်",
-   "summary_my": "ဆီးရီးယားနိုင်ငံ ဟားမားမြို့ရှိ တက္ကသိုလ်ကျောင်းသားဆောင် မီးလောင်မှုမှ ကျောင်းသားများ ထွက်ပြေးလွတ်မြောက်လာကြစဉ် ရှုပ်ထွေးနေပုံများကို ဗီဒီယိုများတွင် တွေ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-   "published": "2026-12-20T23:46:22Z"
-  },
-  {
-   "id": "a-e0cde62c8ec090",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-   "title_my": "ဟစ်ဇ်ဘိုလာဆန္ဒပြပွဲတွင် ပစ်ခတ်မှုကြောင့် သေဆုံးမှုဖြစ်ပွားပြီးနောက် လက်ဘနွန်ဝန်ကြီးချုပ် တုံ့ပြန်",
-   "summary_my": "ဘေရွတ်မြို့တွင် ဟစ်ဇ်ဘိုလာထောက်ခံသူများအပေါ် သေနတ်ဖြင့်ပစ်ခတ်မှုများ ဖြစ်ပွားခဲ့ပြီးနောက် လက်ဘနွန်ဝန်ကြီးချုပ် Nawaf Salam က အမျိုးသားညီညွတ်ရေးအတွက် တိုက်တွန်းပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-   "published": "2026-12-20T23:32:15Z"
-  },
-  {
-   "id": "a-4b95d0a0024642",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
-   "title_my": "ဘရာဇီးသမ္မတ လူလာက ၎င်း၏ ရင်းနှီးသည့်အကြံပေးပုဂ္ဂိုလ် Audo Faleiro ကို နိုင်ငံခြားရေးဝန်ကြီးအဖြစ် ခန့်အပ်",
-   "summary_my": "ပြန်လည်အရွေးခံရသော ဘရာဇီးသမ္မတသည် လက်ရှိဝန်ကြီးများဖြစ်ကြသည့် အခြားသော ကැබိနက်အဖွဲ့ဝင်သုံးဦးကိုလည်း ခန့်အပ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
-   "published": "2026-12-20T23:31:06Z"
-  },
-  {
-   "id": "a-28de92b3d20e5e",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
-   "title_my": "မန်ချက်စတာယူနိုက်တက် အဆင့်အောက်ဆုံးရောက်နေသော်လည်း အာเซင်နယ်ကိုရှုံးနိမ့်ခြင်းက အပြောင်းအလဲတစ်ခု၏ အစပျိုးမှုဖြစ်နိုင်ပါသလား",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက်သည် ၁၉၃၆ ခုနှစ်နောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် ခရစ္စမတ်ကာလကို အမှတ်စာရင်းအောက်ဆုံးတွင် ဖြတ်သန်းရမည်ဖြစ်သော်လည်း တနင်္ဂနွေနေ့က အာเซင်နယ်ကို ရှုံးနိမ့်မှုက တန်းဆင်းရမည်မှာ သေချာနေသည်ဟု ဆိုလိုခြင်းမဟုတ်ပေ။",
-   "url": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
-   "published": "2026-12-20T23:18:39Z"
-  },
-  {
-   "id": "a-8e0295f7ec3fd4",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "All bark: Anthony Edwards trolls Luka Doncic via dog's Instagram",
-   "title_my": "အန်သိုနီ အက်ဒ်ဝပ်စ်က လူကာဒွန်ဆစ်ကို ခွေး၏အင်စတာဂရမ်မှတစ်ဆင့် နောက်ပြောင်",
-   "summary_my": "မင်နီဆိုတာ တင်ဘာဝုဖ်စ် ကြယ်ပွင့်က လော့စ်အိန်ဂျလိစ် လိတ်ကာစ် ကြယ်ပွင့် လူကာဒွန်ဆစ်ကို နောက်ပြောင်ရန်အတွက် သူ၏ခွေးလေး၏ အင်စတာဂရမ်စာမျက်နှာကို အသုံးပြုခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk",
-   "published": "2026-12-20T23:18:29Z"
-  },
-  {
-   "id": "a-e3acc122454678",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "'Bronco busters': Texas trolls Boise State after College Football Playoff win",
-   "title_my": "ကောလိပ်ဘောလုံးပွဲ အနိုင်ရပြီးနောက် ဗွိုင်းစတိတ်ကို တက္ကဆက်က နောက်ပြောင်",
-   "summary_my": "လောင်ဟွန်းစ်အသင်းသည် ၄၄-၁၈ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီးနောက် အလည်အပတ်ရောက်လာသည့် ဘရွန်ကိုစ်အသင်းကို လှောင်ပြောင်ခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
-   "published": "2026-12-20T23:18:29Z"
-  },
-  {
-   "id": "a-1b70ed66062c85",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Man Utd players need to acknowledge relegation battle - Rooney",
-   "title_my": "မန်ယူကစားသမားများအနေဖြင့် တန်းဆင်းရမည့်အရေးကို ဝန်ခံရန်လိုကြောင်း ရူနီပြော",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက်ကစားသမားများသည် အိုးလ်ထ୍ରက်ဖို့ဒ်တွင် မော်ရီစီယို ပိုချက်တီနို၏ လက်ထက်၌ အခြေအနေကို မပြောင်းလဲမီ တန်းဆင်းရမည့်အန္တရာယ်နှင့် ရင်ဆိုင်နေရကြောင်း လက်ခံရမည်ဟု ကျွမ်းကျင်သူများက ယုံကြည်ကြသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do",
-   "published": "2026-12-20T23:17:20Z"
-  },
-  {
-   "id": "a-2e8cb026b1683f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NCAA women's volleyball Way-Too-Early Top 10 for 2027",
-   "title_my": "၂၀၂၇ ခုနှစ်အတွက် NCAA အမျိုးသမီးဘော်လီဘော ကြိုတင်ခန့်မှန်းချက် ထိပ်တန်း ၁၀ စာရင်း",
-   "summary_my": "ပစ်ဇ်အသင်းသည် ၂၀၂၇ ခုနှစ်တွင် ချန်ပီယံကာကွယ်သူ ဖြစ်လာမည်ဖြစ်သည်။ ဝစ်စကွန်ဆင်၏ လူငယ်ကြယ်ပွင့်များသည် တစ်နှစ် ပိုကြီးလာမည်ဖြစ်ပြီး ထိပ်တန်း ၁၀ စာရင်းတွင် မည်သူများ ရပ်တည်မည်နည်း။",
-   "url": "https://www.espn.com/college-sports/story/_/id/50823010/ncaa-women-volleyball-way-too-early-top-10-2027",
-   "published": "2026-12-20T23:09:43Z"
-  },
-  {
-   "id": "a-af3eb5eba2634d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Match of the Day",
-   "title_my": "ပွဲစဉ်များ",
-   "summary_my": "အမှတ်ပေးဇယား အောက်ဆုံးမှ ဒုတိယနေရာရှိ Manchester United အသင်း၏ အမှတ်ပေးဇယား ဦးဆောင်သူ Arsenal အသင်းထံ သွားရောက်ကစားမည့်ပွဲ အပါအဝင် ပွဲစဉ် ၄ ပွဲ ပါဝင်သည်။",
-   "url": "https://www.bbc.co.uk/iplayer/episode/m0035xqv",
-   "published": "2026-12-20T23:05:15Z"
   }
  ]
 }
