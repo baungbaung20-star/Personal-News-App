@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-21T21:02:08Z",
+ "updated": "2026-12-21T21:31:58Z",
  "articles": [
+  {
+   "id": "a-2e9b39c26a7057",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man City appeal hearing concludes with outcome expected in January",
+   "title_my": "မန်စီးတီးအသင်း၏ အယူခံစစ်ဆေးမှု ပြီးဆုံးသွားပြီး ရလဒ်ကို ဇန်နဝါရီလတွင် သိရှိရမည်",
+   "summary_my": "ပရီးမီးယားလိဂ် ဘဏ္ဍာရေးစည်းကမ်းများကို ဖောက်ဖျက်ကျူးလွန်ခဲ့ကြောင်း လွတ်လပ်သောကော်မရှင်၏ အမိန့်ချမှတ်မှုကို မန်စီးတီးအသင်းက အယူခံဝင်ခဲ့သည့် စစ်ဆေးမှုများ ပြီးဆုံးသွားပြီဖြစ်ကာ ရလဒ်ကို ဇန်နဝါရီလကုန်ပိုင်းတွင် သိရှိရမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo",
+   "published": "2026-12-21T21:09:37Z"
+  },
+  {
+   "id": "a-9dc6c01753d556",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "When AI can outthink us, what still makes humans special?",
+   "title_my": "AI သည် ကျွန်ုပ်တို့ထက် ပိုမိုတွေးခေါ်နိုင်သည့်အခါ လူသားများကို မည်သည့်အရာက အထူးခြားဆုံးဖြစ်စေသေးသနည်း",
+   "summary_my": "ကက်သလ。 ဖီလိုဆိုဖာတစ်ဦးက ဆီလီကွန်ဗယ်လီ၏ ကိုယ်ကျင့်တရားဆိုင်ရာ အမြင်အတွက် အခြားရွေးချယ်စရာတစ်ခုကို တင်ပြခဲ့သည်။",
+   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+   "published": "2026-12-21T21:08:03Z"
+  },
+  {
+   "id": "a-d2902cb2ff0535",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Four people killed in drone attack on Iraq highway",
+   "title_my": "အီရတ်အမြန်လမ်းပေါ်ရှိ ဒရုန်းတိုက်ခိုက်မှုကြောင့် လူ ၄ ဦး သေဆုံး",
+   "summary_my": "တောင်ပိုင်း အီရတ်နိုင်ငံ အယ်လ်ဘသ အမြန်လမ်းပေါ်ရှိ ကားတစ်စီး ပေါက်ကွဲမှုကြောင့် အနည်းဆုံး လူ ၄ ဦး သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+   "published": "2026-12-21T21:05:29Z"
+  },
+  {
+   "id": "a-717fa5069c5de8",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA Looks Ahead to Moon Base Mission Control",
+   "title_my": "လကမ္ဘာ အခြေစိုက်စခန်း မစ်ရှင်ထိန်းချုပ်ရေးအတွက် NASA မျှော်မှန်းပြင်ဆင်နေ",
+   "summary_my": "NASA ခေါင်းဆောင်များနှင့် အပိုလို ပျံသန်းရေးဒါရိုက်တာ ဂျင်းခရန်ဇ်တို့သည် ဂျွန်ဆင်အာကာသစခန်းတွင် တွေ့ဆုံခဲ့ကြပြီး လကမ္ဘာအခြေစိုက်စခန်း မစ်ရှင်ထိန်းချုပ်ရေးအတွက် အေဂျင်စီ၏ မျှော်မှန်းချက်များကို မျှဝေခဲ့ကြသည်။",
+   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "published": "2026-12-21T21:05:16Z"
+  },
+  {
+   "id": "a-acfe6b8c875818",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Making the Movie ‘Horrendous’",
+   "title_my": "Spider-Man: Brand New Day ရုပ်ရှင်ကို ကြည့်ရှုစစ်ဆေးမှုများက ရုပ်ရှင်ကို အလွန်ဆိုးရွားစေခဲ့သည်ဟု Tom Holland ဝေဖန်",
+   "summary_my": "Tom Holland သည် စာနာဝေဖန်မှုနှင့် စီးပွားရေးအရ အောင်မြင်မှုရရှိခဲ့သော Spider-Man: Brand New Day ရုပ်ရှင်ကို ရိုက်ကူးနေစဉ်အတွင်း ပရိသတ်များ၏ စမ်းသပ်ကြည့်ရှုစစ်ဆေးမှုများကြောင့် လမ်းကြောင်းလွဲသွားမည့်အရေးမှ မိမိ၏ဗီဇကို ယုံကြည်လာခဲ့သည်။ Grill Your Guest ပေါ့တ်ကတ်တွင် ၎င်း၏ညီဖြစ်သူ Sam နှင့် ပြောဆိုရာတွင် Holland က အဆိုပါဖြစ်စဉ်ကို အသေးစိတ်ပြောပြခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/",
+   "published": "2026-12-21T21:03:32Z"
+  },
+  {
+   "id": "a-a4ca13f7684378",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+   "title_my": "Pelicot ၏ ဖြစ်ရပ်မျိုးနှင့် တူညီသော ဇနီးဟောင်းကို မုဒိမ်းကျင့်သည့် အမျိုးသားအား ဗြိတိန်တရားရုံးက ထောင်ဒဏ်တစ်သက် ချမှတ်",
+   "summary_my": "Joanne Young က အခြားသော သားကောင်များလည်း ရှေ့ထွက်လာကြရန် မျှော်လင့်ကြောင်း ပြောကြားကာ သူမ၏ အမည်ဝှက်ထားခွင့်ကို စွန့်လွှတ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+   "published": "2026-12-21T20:59:07Z"
+  },
   {
    "id": "a-1d1443ad36a5f0",
    "source": "The Verge",
@@ -10,6 +70,16 @@
    "summary_my": "အင်္ဂါဂြိုဟ်ကို ၂၅ နှစ်ကြာ လှည့်ပတ်ပြီး မျက်နှာပြင်နှင့် လေထုပုံရိပ်ပေါင်း ၁.၅ သန်းကျော်ကို ရိုက်ကူးခဲ့သည့် NASA ၏ Odyssey ဂြိုဟ်တုသည် ဒီဇင်ဘာ ၇ ရက်တွင် ၎င်း၏တာဝန်ပြီးဆုံးခဲ့ပြီးနောက် နောက်ဆုံးရရှိခဲ့သော ပုံရိပ်များကို ထုတ်ပြန်ခဲ့သည်။ အဆိုပါ အဖြူအမည်းပုံရိပ်များတွင် Curiosity ရိုဗာယာဉ် ဆင်းသက်ခဲ့သည့် Gale မီးတောင်ဝကဲ့သို့သော နေရာများကို မြင်တွေ့ရသည်။",
    "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
    "published": "2026-12-21T20:50:41Z"
+  },
+  {
+   "id": "a-5de453b87fbdc6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Egyptian music legend Mohamed Mounir dies at 72",
+   "title_my": "အီဂျစ်ဂီတဒဏ္ဍာရီ Mohamed Mounir အသက် 72 နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "El Malik (ဘုရင်) ဟု လူသိများသော အီဂျစ်ဂီတဒဏ္ဍာရီ Mohamed Mounir သည် အသက် 72 နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+   "published": "2026-12-21T20:50:13Z"
   },
   {
    "id": "a-00e9028ec71aa2",
@@ -62,6 +132,16 @@
    "published": "2026-12-21T20:29:59Z"
   },
   {
+   "id": "a-3139b81164b972",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+   "title_my": "NASA သည် အာကာသယာဉ်များကို လောင်စာဆီ တစ်ကန်တည်းဖြင့် ဆယ်စုနှစ်များစွာ မောင်းနှင်နည်းကို လေ့လာတွေ့ရှိခဲ့",
+   "summary_my": "LRO သည် အာကာသယာဉ်၏ လောင်စာသုံးစွဲမှုအများစုကို ယခင်က အဓိကအသုံးပြုခဲ့ရသည့် အရေးကြီးလှသော လှုပ်ရှားမှုကို လုပ်ဆောင်ရန်အတွက် တွန်းကန်စက်များကို မီးညှိအသုံးပြုရန် လိုအပ်မှုကို လက်တွေ့ကျကျ ဖယ်ရှားနိုင်ခဲ့ပြီဖြစ်သည်။",
+   "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+   "published": "2026-12-21T20:28:21Z"
+  },
+  {
    "id": "a-e6d153ebbd2de1",
    "source": "Al Jazeera",
    "category": "world",
@@ -70,6 +150,16 @@
    "summary_my": "စပိန်ရထားလုပ်ငန်းကို ဆိုက်ဘာတိုက်ခိုက်ခံရပြီး ရက်ပိုင်းအကြာတွင် ယခုကဲ့သို့ ဖြစ်ပွားခဲ့ခြင်းဖြစ်ပြီး ပြည်သူများ၏ အချက်အလက်များမှာ လုံခြုံမှုရှိကြောင်း တာဝန်ရှိသူများက ပြောကြားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
    "published": "2026-12-21T20:27:31Z"
+  },
+  {
+   "id": "a-7ecca652a1ae28",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+   "title_my": "2026 ခုနှစ်- ထူးကဲသော သိပ္ပံနှစ် - ပြန်လည်ကြည့်ရှုကြပါစို့",
+   "summary_my": "2026 ခုနှစ်သည် NASA သိပ္ပံအတွက် အထူးအောင်မြင်သောနှစ်တစ်နှစ်ဖြစ်ပြီး ၎င်းကို သတ်မှတ်ခဲ့သော အဓိကပေါ်လွင်ချက်များကို ဝမ်းမြောက်စွာ ဝေမျှလိုပါသည်။ လူသားတို့၏ စွမ်းဆောင်နိုင်စွမ်း နယ်ပယ်များကို ချဲ့ထွင်ပေးခဲ့သော အထူးသမိုင်းဝင်တွေ့ရှိချက်များနှင့် အထူးမစ်ရှင်များကို အတူတကွ ပြန်လည်ကြည့်ရှုကြပါစို့။",
+   "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+   "published": "2026-12-21T20:25:40Z"
   },
   {
    "id": "a-b0e7b232a28ff2",
@@ -2910,96 +3000,6 @@
    "summary_my": "စနေနေ့က Seahawks အသင်းကို ရှုံးနိမ့်ခဲ့သည့်ပွဲတွင် ဂျိုးမီလ်တန်သရီးသည် ဘယ်ဘက်ခြေချင်းဝတ် ဒဏ်ရာပြင်းထန်စွာ ရရှိခဲ့ကြောင်း သတင်းရင်းမြစ်များက ESPN မှ အမ်ဒမ် ရှက်ဖ်တာကို ပြောကြားခဲ့သည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50842348/sources-eagles-joe-milton-iii-high-ankle-sprain",
    "published": "2026-12-21T00:25:21Z"
-  },
-  {
-   "id": "a-36cc36cc695c9d",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Hopper loses front teeth, but Packers still show plenty of bite in win over Dolphins",
-   "title_my": "ရှေ့သွားများ ကျိုးသွားသော်လည်း Dolphins ကို အနိုင်ရသည့်ပွဲတွင် Packers အသင်း ခြေစွမ်းပြနိုင်ဆဲဖြစ်",
-   "summary_my": "Green Bay နောက်ခံလူ Ty'Ron Hopper ၏ ရှေ့သွားနှစ်ချောင်း ကျိုးသွားခဲ့ရသည့် ခက်ခဲကြမ်းတမ်းသောပွဲတွင် Packers အသင်းသည် Miami Dolphins ကို 28-7 ဖြင့် အနိုင်ရရှိခဲ့ပြီး Running Back ကစားသမား Josh Jacobs ကို အဓိက အားကိုးခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50842617/tyron-hopper-loses-front-teeth-packers-win-dolphins",
-   "published": "2026-12-21T00:25:21Z"
-  },
-  {
-   "id": "a-13c85270649268",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Hit hard by injuries, Bears set to bring back DB Gardner-Johnson",
-   "title_my": "ဒဏ်ရာပြဿနာများစွာနှင့် ရင်ဆိုင်နေရသော Bears အသင်းသည် ခံစစ်နောက်ခံလူ Gardner-Johnson ကို ပြန်လည်ခေါ်ယူမည်",
-   "summary_my": "ဒဏ်ရာဒဏ်ချက်များကြောင့် အခက်တွေ့နေသည့် Bears အသင်းသည် βးတွေ့ကြုံရင့်ကျვမ်းသည့် ခံစစ်နောက်ခံလူ C.J. Gardner-Johnson ကို ပြန်လည်ခေါ်ယူရန် မျှော်လင့်ထားကြောင်း နည်းပြ Ben Johnson က တနင်္ဂနွေနေ့တွင် ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson",
-   "published": "2026-12-21T00:25:21Z"
-  },
-  {
-   "id": "a-dcc1e05525ab9f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Player of the year Babcock leads Pitt to 1st NCAA women's volleyball title",
-   "title_my": "နှစ်တာအကောင်းဆုံးကစားသမား Babcock က Pitt အသင်းကို ပထမဆုံး NCAA အမျိုးသမီးဘော်လီဘောချန်ပီယံဆု ရရှိအောင် ဦးဆောင်",
-   "summary_my": "တနင်္ဂနွေနေ့က ပြိုင်ပွဲတွင် Olivia Babcock က အမှတ်ရိုက်ချက် ၂၃ ကြိမ်နှင့် ဘောလုံးကာကွယ်မှု ၁၃ ကြိမ် ပြုလုပ်ခဲ့ပြီး Louisville အသင်းကို အနိုင်ယူကာ Atlantic Coast Conference သမိုင်းတွင် ပထမဆုံး NCAA အမျိုးသမီးဘော်လီဘောချန်ပီယံဆုနှင့် Panthers အသင်းအတွက် ပထမဆုံးဆုကို ဆွတ်ခူးပေးခဲ့သည်။",
-   "url": "https://www.espn.com/college-sports/story/_/id/50842763/pitt-beats-louisville-win-first-ncaa-women-volleyball-title",
-   "published": "2026-12-21T00:25:21Z"
-  },
-  {
-   "id": "a-c20486062e3fe8",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Source: 76ers' Embiid (ankle) to be reevaluated in 1 week",
-   "title_my": "သတင်းရင်းမြစ် - 76ers အသင်းမှ Embiid (ခြေကျင်းဝတ် ဒဏ်ရာ) ကို တစ်ပတ်အတွင်း ပြန်လည်စစ်ဆေးမည်",
-   "summary_my": "76ers အသင်း၏ စင်တာကစားသမား Joel Embiid သည် ဘယ်ဘက်ခြေကျင်းဝတ် ကျဉ်းပတ်ဒဏ်ရာ/အရိုးနာကျင်မှုကြောင့် တနင်္လာနေ့တွင် Charlotte Hornets အသင်းနှင့် ကစားမည့်ပွဲစဉ်ကို လွဲချော်မည်ဖြစ်ပြီး တစ်ပတ်အကြာတွင် ကျန်းမာရေးကို ထပ်မံစစ်ဆေးမည်ဖြစ်သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week",
-   "published": "2026-12-21T00:25:21Z"
-  },
-  {
-   "id": "a-dbf50da40401db",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Christmas comes early: MacKinnon back in Avalanche lineup way ahead of schedule",
-   "title_my": "ခရစ္စမတ်စောစောရောက်လာ - MacKinnon က မျှော်လင့်ထားသည်ထက် များစွာစောပြီး Avalanche လူစာရင်းသို့ ပြန်လည်ရောက်ရှိ",
-   "summary_my": "နိုဝင်ဘာ ၁၂ ရက်က ပွဲစဉ်တွင် ကိုယ်အောက်ပိုင်း ဒဏ်ရာရရှိခဲ့သော စင်တာကစားသမား Nathan MacKinnon သည် မျှော်လင့်ထားသည်ထက် ရက်သတ္တပတ်များစွာစောပြီး တနင်္ဂနွေနေ့ညက Seattle Kraken အသင်းနှင့်ပွဲအတွက် ဒဏ်ရာရစာရင်းမှ ထွက်ခွာခွင့်ရရှိခဲ့သည်။",
-   "url": "https://www.espn.com/nhl/story/_/id/50843163/mackinnon-back-avalanc-lineup-rapid-recovery",
-   "published": "2026-12-21T00:25:21Z"
-  },
-  {
-   "id": "a-a1e544a85a1814",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
-   "title_my": "ခရစ္စမတ်အချိန်တွင် ပရီးမီးယားလိဂ် အောက်ဆုံးသို့ ရောက်သွားသည့် Man United၊ တန်းဆင်းရမည်ကို စိုးရိမ်မှုများ မြင့်တက်လာ",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်းသည် တနင်္ဂနွေနေ့က အာဆင်နယ်အသင်းကို ရှုံးနိမ့်ခဲ့ပြီးနောက် ခရစ္စမတ်နေ့တွင် ပရီးမီးယားလိဂ် အမှတ်စာရင်း၏ အောက်ဆုံးသို့ ရောက်ရှိမည့် အရှက်ရစရာ အခြေအနေနှင့် ရင်ဆိုင်ရတော့မည်ဖြစ်သည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
-   "published": "2026-12-21T00:25:21Z"
-  },
-  {
-   "id": "a-a9fb10a05e1926",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Australia v New Zealand: second men’s Test, day five – live",
-   "title_my": "ဩစတြေးလျနှင့် နယူးဇီလန် အမျိုးသားတက်စ်ခရစ်ကက်ပွဲစဉ် ဒုတိယပွဲ၊ ပဉ္စမနေ့ - တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "အဓိက ကစားသမားတစ်ဦးရဲ့ မှတ်တမ်းနဲ့ ပွဲစဉ်အခြေအနေများကို တိုက်ရိုက်တင်ဆက်ပေးနေပါတယ်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
-   "published": "2026-12-21T00:24:23Z"
-  },
-  {
-   "id": "a-c76a34fb3e8eb6",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
-   "title_my": "ဟောလီးဝုဒ်ရဲ့ ရိုက်ကူးရေးလုပ်ငန်းများ ပြောင်းရွှေ့မှုကြောင့် Young Sheldon ရုပ်သံစီးရီး ဝန်ထမ်းများ ယူဘာ (Uber) မောင်းနေရပြီး အာမခံကြေးများ ဆုံးရှုံးနေရကြောင်း Annie Potts ပြော",
-   "summary_my": "Young Sheldon ရုပ်သံစီးရီးတွင် ပါဝင်သရုပ်ဆောင်ခဲ့သူ Annie Potts က ဟောလီးဝုဒ်၏ ရိုက်ကူးရေးလုပ်ငန်းများ ပြောင်းရွှေ့မှုကြောင့် သူမသာမက လုပ်ဖော်ကိုင်ဖက်များပါ မည်သို့ထိခိုက်ခံစားနေရကြောင်း Entertainment Weekly သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/",
-   "published": "2026-12-21T00:19:47Z"
-  },
-  {
-   "id": "a-884e5dc1a8d5f7",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-   "title_my": "မူးယစ်ဆေးဝါး သယ်ဆောင်လာသော ဒရုန်းများကြောင့် အိန္ဒိယနိုင်ငံ ပန်ဂျပ်ပြည်နယ်တွင် စိုးရိမ်ပူပန်မှုများနှင့် မူးယစ်စွဲလမ်းမှုများ ဖြစ်ပေါ်နေ",
-   "summary_my": "ဒရုန်းများသည် ပါကစ္စတန်နယ်စပ်မှတစ်ဆင့် ဟီးရိုးင်းများကို သယ်ဆောင်လာကြရာ အိန္ဒိယနိုင်ငံ ပန်ဂျပ်ပြည်နယ်ရှိ မိသားစုများသည် မူးယစ်ဆေးဝါး အလွန်အကျွံသုံးစွဲမှုကြောင့် ၎င်းတို့၏ သားသမီးများကို ဆုံးရှုံးနေကြရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
-   "published": "2026-12-21T00:12:22Z"
   }
  ]
 }
