@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-21T22:02:29Z",
+ "updated": "2026-12-21T22:31:51Z",
  "articles": [
+  {
+   "id": "a-a480256e6d8972",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "SpaceX successfully catches booster after Starship rocket launch",
+   "title_my": "Starship ဒုံးပျံ လွှတ်တင်ပြီးနောက် ဒုံးပျံအောက်ပိုင်းကို SpaceX အောင်မြင်စွာ ဖမ်းယူနိုင်ခဲ့",
+   "summary_my": "ယခုဒုံးပျံ လွှတ်တင်မှုကို လောင်စာဆီယိုစိမ့်မှုများကြောင့် တနင်္ဂနွေနေ့တွင် တစ်ရက် ရွှေ့ဆိုင်းခဲ့ပြီးနောက် တစ်ရက်အကြာတွင် ပြုလုပ်ခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo",
+   "published": "2026-12-21T22:13:31Z"
+  },
+  {
+   "id": "a-314d3d23b46816",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "EFF's new browser extension strips Google and Bing down to Just the Links",
+   "title_my": "Google နှင့် Bing တို့၏ AI အကျဉ်းချုပ်များကို ဖယ်ရှားပေးမည့် EFF ၏ ဘရောက်ဆာ တိုးချဲ့ဆော့ဖ်ဝဲအသစ်",
+   "summary_my": "အသုံးဝင်သော ရှာဖွေရေးကိရိယာများကို ဆက်လက်ထိန်းသိမ်းထားပြီး AI အကျဉ်းချုပ်များကို ဖယ်ရှားပေးမည့် နည်းလမ်းကောင်းတစ်ခု ဖြစ်သည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+   "published": "2026-12-21T22:11:56Z"
+  },
+  {
+   "id": "a-063db604dde119",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+   "title_my": "ရွှေ့ပြောင်းနေထိုင်သူ ဒါဇင်ဝက်ကျော် တင်ဆောင်လာသည်ဟု ယူဆရသည့် လှေတစ်စင်း San Diego ကမ်းခြေသို့ ဆိုက်ရောက်",
+   "summary_my": "ရွှေ့ပြောင်းနေထိုင်သူ ဒါဇင်ဝက်ကျော် တင်ဆောင်လာသည်ဟု ယူဆရသည့် လှေတစ်စင်း San Diego ကမ်းခြေသို့ ဆိုက်ရောက်လာခဲ့ပြီး လူများ ပြေးလွှားနေသည်ကို တွေ့ရှိခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+   "published": "2026-12-21T22:07:32Z"
+  },
+  {
+   "id": "a-bd01c2ae5899c9",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA Awards Contracts to Expand Moon Base Development",
+   "title_my": "လကမ္ဘာ အခြေစိုက်စခန်း တည်ဆောက်ရေး တိုးချဲ့ရန် NASA က စာချုပ်များ ချီးမြှင့်",
+   "summary_my": "လကမ္ဘာ အခြေစိုက်စခန်း တည်ဆောက်ရေး၏ ပထမအဆင့်အနေဖြင့် Northrop Grumman က တီထွင်ခဲ့သော LID-1 ကိရိယာကို လကမ္ဘာ၏ တောင်ဝင်ရိုးစွန်းဒေသသို့ ပို့ဆောင်ရန် Voyager Technologies ကို NASA က စာချုပ် ချီးမြှင့်ခဲ့သည်။ ပေါင်းစပ်ခြင်း၊ စမ်းသပ်ခြင်းနှင့် LID-1 ကို လကမ္ဘာ့မျက်နှာပြင်သို့ ပို့ဆောင်ခြင်းတို့အတွက် အဆိုပါစာချုပ် တန်ဖိုးမှာ ခန့်မှန်းခြေ အမေရိကန်ဒေါ်လာ ၁၆၀ သန်း ရှိသည်။",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "published": "2026-12-21T22:06:50Z"
+  },
+  {
+   "id": "a-47ff9e1a751780",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "SAG Actor Awards Predictions 2027: ‘The Odyssey’ and ‘Widow’s Bay’ Lead Early Projections as Penélope Cruz Competes Against Herself",
+   "title_my": "၂၀၂၇ SAG သရုပ်ဆောင်ဆု ခန့်မှန်းချက်များ - Penélope Cruz ယှဉ်ပြိုင်ရမည့် 'The Odyssey' နှင့် 'Widow’s Bay' တို့ ဦးဆောင်နေ",
+   "summary_my": "Variety ၏ ဆုပေးပွဲ သုံးသပ်ချက်ကဏ္ဍသည် လာမည့် အော်စကာ၊ အမ်မီ၊ ဂရမ်မီနှင့် တိုနီ ဆုပေးပွဲများအတွက် တရားဝင် ခန့်မှန်းချက်များအပါအဝင် တစ်နှစ်ပတ်လုံး ဆုပေးပွဲဆိုင်ရာ သတင်းများနှင့် အကြောင်းအရာများကို တင်ဆက်ပေးနေသည့်နေရာ ဖြစ်သည်။",
+   "url": "https://variety.com/lists/2027-sag-actor-awards-predictions/",
+   "published": "2026-12-21T22:05:00Z"
+  },
+  {
+   "id": "a-7857fe629c8a85",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+   "title_my": "ချယ်ဆီးကို အနိုင်ယူခဲ့သည့် အယ်လီဆန်၏ သွင်းဂိုးများနှင့် အက်စတွန်ဗီလာအသင်းအတွက် အနီကတ် အရှုပ်အထွေးများ",
+   "summary_my": "အက်စတွန်ဗီလာအသင်းသည် ချယ်ဆီးအသင်း၏ အားနည်းချက်များကို အသုံးချကာ စမတ်ကျကျ ကစားခဲ့ပြီး စတမ်းဖို့ဒ်ဘရစ်ချ်ကွင်းတွင် နောက်ဆုံး ၅ ကြိမ်သွားရောက်ကစားခဲ့ရာ၌ စတုတ္ထအကြိမ်မြောက် အနိုင်ပွဲကို ထိုက်ထိုက်တန်တန် ရရှိခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+   "published": "2026-12-21T22:00:56Z"
+  },
+  {
+   "id": "a-98e16030e805e3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "title_my": "Nvidia အရှုပ်တော်ပုံကြားတွင် တရုတ်နိုင်ငံသို့ AI ချစ်ပ်များ တင်ပို့မှုကို တင်းကျပ်ရန် အမေရိကန် အောက်လွှတ်တော် မဲခွဲဆုံးဖြတ်",
+   "summary_my": "အစီအမံအသစ်များသည် AI ချစ်ပ် တင်ပို့မှုအပေါ် ကွန်ဂရက်လွှတ်တော်၏ စောင့်ကြည့်ထိန်းချုပ်မှုကို ပိုမိုအားကောင်းစေမည်ဖြစ်ပြီး ကုမ္ပဏီများအနေဖြင့် သတ်မှတ်ထားသော ချစ်ပ်များကို ခြေရာခံရန် တောင်းဆိုမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+   "published": "2026-12-21T21:55:59Z"
+  },
   {
    "id": "a-70e02b673f88e7",
    "source": "TechCrunch",
@@ -450,6 +520,16 @@
    "summary_my": "မော်ဒယ်နှစ်ခုစလုံးအတွက် ဈေးနှုန်းမှာ ပြောင်းလဲမှုရှိမည်မဟုတ်ပါ။",
    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
    "published": "2026-12-21T19:30:00Z"
+  },
+  {
+   "id": "a-f804715ae072a2",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "title_my": "ခရစ္စမတ်ခရီးသွားလာမှုကို ခြိမ်းခြောက်နေသည့် ဆောင်းရာသီ မုန်တိုင်းကြောင့် အမေရိကန် အနောက်မြောက်ပိုင်းတွင် လူထောင်ပေါင်းများစွာ မီးပြတ်တောက်",
+   "summary_my": "ယခုသัป္ပာတ်တွင် ခရစ္စမတ်အတွက် လူသန်းပေါင်းများစွာ ခရီးသွားကြစဉ် အမေရိကန်နိုင်ငံ၌ မိုးသည်းထန်ခြင်း၊ ဆီးနှင်းကျခြင်းနှင့် ပြင်းထန်သောလေပြတ်တိုက်ခတ်မှုများ ဖြစ်ပေါ်လာနိုင်ချေ ရှိနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+   "published": "2026-12-21T19:12:03Z"
   },
   {
    "id": "a-3c2f37ceabc4a9",
@@ -2712,6 +2792,16 @@
    "published": "2026-12-21T05:47:29Z"
   },
   {
+   "id": "a-9cd0076fb1adde",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "TV stars inspired by girl, 10, for Christmas song",
+   "title_my": "၁၀ နှစ်အရွယ် မိန်းကလေးငယ်တစ်ဦးထံမှ အတုယူကာ ခရစ္စမတ်သီချင်း ဖန်တီးခဲ့ကြသည့် တီဗီကြယ်ပွင့်များ",
+   "summary_my": "ပိ ဝစ်နှင့် ဆမ် သွန်မ်ဆန်တို့သည် အသက် ၁၀ နှစ်အရွယ် ဖလိုရီနှင့်အတူ ၎င်းတို့၏ ခရစ္စမတ်သီချင်းတွင် ပါဝင်အားဖြည့်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8lydyw65y0no",
+   "published": "2026-12-21T05:45:19Z"
+  },
+  {
    "id": "a-63a22fc5b5f673",
    "source": "BBC News",
    "category": "world",
@@ -2910,96 +3000,6 @@
    "summary_my": "အသံအနိမ့်အမြင့်ကို ကျွမ်းကျင်ပိုင်နိုင်စွာ သီဆိုနိုင်ပြီး နာမည်ကျော် The Four Seasons အဖွဲ့၏ ခေါင်းဆောင်အဆိုတော် Frankie Valli ကွယ်လွန်သွားပြီဖြစ်သည်။ ၎င်း၏သေဆုံးမှုကို People မဂ္ဂဇင်းက ပထမဆုံး အတည်ပြုဖော်ပြခဲ့သည်။",
    "url": "https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048/",
    "published": "2026-12-21T04:15:10Z"
-  },
-  {
-   "id": "a-86084e36f12947",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iraq, Kurdish authorities reach border deal amid tensions",
-   "title_my": "တင်းမာမှုများ ဖြစ်ပွားနေစဉ် အီရတ်နှင့် ကာ့ဒ်အာဏာပိုင်များ နယ်စပ်ရေးရာ သဘောတူညီချက်ရရှိ",
-   "summary_my": "အီရတ်နှင့် ကာ့ဒ်အာဏာပိုင်များသည် နိုင်ငံတကာနယ်စပ်တစ်လျှောက် လုံခြုံရေးလုပ်ငန်းများကို ညှိနှိုင်းဆောင်ရွက်ရန် ပူးတွဲကွပ်ကဲရေးရုံးတစ်ခု တည်ထောင်မည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
-   "published": "2026-12-21T03:41:30Z"
-  },
-  {
-   "id": "a-fa230606773cf4",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Frustrated Warren says Steelers lacking game plan, culture after tie vs. Ravens",
-   "title_my": "Ravens အသင်းနှင့် သရေကျပြီးနောက် စတီးလာ့စ်တွင် ကစားကွက်နှင့် ယဉ်ကျေးမှု ကင်းမဲ့နေသည်ဟု ဝါရင် ပြော",
-   "summary_my": "တနင်္ဂနွေနေ့က Ravens အသင်းနှင့် သရေကျခဲ့ပြီးနောက် စတီးလာ့စ်အသင်းတွင် ကစားကွက်နှင့် ယဉ်ကျေးမှု ကင်းမဲ့နေကြောင်း ဂျေလန် ဝါရင်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
-   "published": "2026-12-21T03:36:03Z"
-  },
-  {
-   "id": "a-27efa2069e5310",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NBPA's VanVleet defends Trent, warns NBA of 'slippery slope'",
-   "title_my": "ထရန့်ကို ကာကွယ်ပြောဆိုပြီး NBA ကို သတိပေးလိုက်သည့် NBPA ဥက္ကဋ္ဌ ဗန်ဗလီ",
-   "summary_my": "NBPA ဥက္ကဋ္ဌ ဖရက်ဒ် ဗန်ဗလီသည် ဂယ်ရီ ထရန့် ဂျူနီယာ၏ စာချုပ်ကို ပြင်ဆင်ရန် အသင်း၏ ဆုံးဖြတ်ချက်အပေါ် ကာကွယ်ပြောဆိုခဲ့ပြီး ယခုအရေးယူမှုကို သတိထားရမည့် အခြေအနေအဖြစ် သတိပေးခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
-   "published": "2026-12-21T03:36:03Z"
-  },
-  {
-   "id": "a-b2d38dd69888c2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Randeep Hooda Makes South Indian Debut With Kannada Film ‘Paraak’ Opposite Sriimurali (EXCLUSIVE)",
-   "title_my": "သရုပ်ဆောင် ရန်ဒီပ် ဟူဒါ သည် Sriimurali နှင့်အတူ ကန္နဒါရုပ်ရှင် 'Paraak' ဖြင့် တောင်ပိုင်းအိန္ဒိယရုပ်ရှင်လောကသို့ စတင်ဝင်ရောက်မည်",
-   "summary_my": "ရန်ဒီပ် ဟူဒါသည် ဟိန္ဒူမဟာဗျာဒိတ်ကျမ်းလာ အശ്ဝတ်ထာမ၏ စရိုက်ကို အခြေခံထားသော ကန္နဒါဘာသာစကားရုပ်ရှင် 'Paraak' တွင် ပါဝင်သရုပ်ဆောင်မည်ဖြစ်သည်။ ကန္နဒါမင်းသား Sriimurali ကလည်း အဆိုပါရုပ်ရှင်တွင် အဓိကပါဝင်ထားသည်။",
-   "url": "https://variety.com/2026/film/news/randeep-hooda-south-indian-debut-kannada-film-paraak-1236980507/",
-   "published": "2026-12-21T03:30:00Z"
-  },
-  {
-   "id": "a-1ea4d1ef26121f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "The giant winter waves of Nazare, Portugal are back",
-   "title_my": "ပေါ်တူဂီနိုင်ငံ နာဇာရီကမ်းရိုးတန်း၏ ဆောင်းရာသီ ရေလှိုင်းကြီးများ ပြန်လည်ရောက်ရှိလာ",
-   "summary_my": "ကမ္ဘာတစ်ဝန်းမှ ဆာဖာသမားများသည် ပေါ်တူဂီနိုင်ငံ နာဇာရီကမ်းရိုးတန်းတွင် ၂၀ မီတာအထိ မြင့်တက်လာနိုင်သည့် ကြီးမားသောရေလှိုင်းများကို ရင်ဆိုင်နေကြရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
-   "published": "2026-12-21T03:19:13Z"
-  },
-  {
-   "id": "a-894968ab1e86ee",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Copper mine in Chile still spilling contaminated water into river",
-   "title_my": "ချီလီနိုင်ငံရှိ ကြေးနီသတ္တုတွင်းမှ မြစ်ထဲသို့ ညစ်ညမ်းရေများ ဆက်လက် စီးဆင်းနေဆဲဖြစ်",
-   "summary_my": "ယူကေအခြေစိုက် သတ္တုတွင်းလုပ်ငန်းရှင် Anglo American က အဆိုပါယိုစိမ့်မှုသည် အန်းဒီးစ်တောင်တန်းမှ ဆီးနှင်းများ အရည်ပျော်ကျလာမှုကြောင့် ရေစီးကြောင်း မြင့်တက်လာခြင်းကြောင့် ဖြစ်သည်ဟု ဆိုသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-   "published": "2026-12-21T03:15:23Z"
-  },
-  {
-   "id": "a-e232c38137076e",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Lance Henriksen, Star of ‘Aliens,’ ‘Millennium,’ Dies at 86",
-   "title_my": "‘Aliens’ နှင့် ‘Millennium’ ရုပ်ရှင်သရုပ်ဆောင် လန့်စ် ဟန်ရစ်ဆင် အသက် 86 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "Alien ရုပ်ရှင်ဇာတ်လမ်းတွဲများတွင် ဘစ်ရှော့အဖြစ် သရုပ်ဆောင်ခဲ့ပြီး Fox ၏ လူကြိုက်များသော Millennium ဇာတ်လမ်းတွဲတွင် ပါဝင်ခဲ့သူ လန့်စ် ဟန်ရစ်ဆင်သည် ဒီဇင်ဘာ 17 ရက်နေ့တွင် ကွယ်လွန်သွားခဲ့သည်။ သူသည် အသက် 86 နှစ် ရှိပြီဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/",
-   "published": "2026-12-21T03:07:35Z"
-  },
-  {
-   "id": "a-1127c75188d955",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "OpenAI says it paused use of model after it began training ‘daughter’",
-   "title_my": "‘သမီး’ ကို စတင်လေ့ကျင့်ပေးပြီးနောက် ၎င်း၏ မော်ဒယ်အသုံးပြုမှုကို ခေတ္တရပ်ဆိုင်းထားကြောင်း OpenAI ပြောကြား",
-   "summary_my": "ChatGPT ကို ဖန်တီးသူများက စမ်းသပ်မော်ဒယ်တစ်ခု ဖန်တီးထားသော အေဂျင်များအနေဖြင့် မိမိကိုယ်ကိုနှင့် စုပေါင်းလက္ခဏာကို ထိန်းသိမ်းရန် အဆင့်များ လုပ်ဆောင်ခဲ့သည်ဟု ဆိုသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
-   "published": "2026-12-21T03:03:25Z"
-  },
-  {
-   "id": "a-084c6578231bc2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
-   "title_my": "The Gilded Age ဇာတ်လမ်းတွဲ ဖန်တီးသူများက အစွယ်တော်နှင့် အင်နစ်တို့က မာရီယန်၏ ကလေးကို အဘယ်ကြောင့် မွေးစားရန် ငြင်းပယ်ခဲ့ကြသည်ကို ရှင်းပြ",
-   "summary_my": "HBO Max တွင် ထုတ်လွှင့်ပြသနေသော The Gilded Age ရာသီ 4 ၏ နောက်ဆုံးပိုင်းနှင့် ပတ်သက်သည့် အသေးစိတ်ဖော်ပြချက်များ ပါဝင်သည်။ ဤဇာတ်လမ်းတွဲသည် ပရိသတ်စိတ်ဝင်စားစရာ အလှည့်အပြောင်းများစွာဖြင့် ပြီးဆုံးသွားခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163/",
-   "published": "2026-12-21T03:00:00Z"
   }
  ]
 }
