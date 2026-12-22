@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-22T20:02:40Z",
+ "updated": "2026-12-22T20:32:45Z",
  "articles": [
+  {
+   "id": "a-4bb9fe875a5a46",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Dirty Wrap is the latest in a string of Linux kernel vulnerabilities",
+   "title_my": "Linux kernel တွင် တွေ့ရှိရသည့် နောက်ဆုံးပေါ် အားနည်းချက်အသစ်မှာ Dirty Wrap ဖြစ်သည်",
+   "summary_my": "အဆိုပါ အခွင့်ထူးတိုးမြှင့်မှုဆိုင်ရာ ချို့ယွင်းချက်သည် ၂၀၁၈ ခုနှစ် ဒီဇင်ဘာလကတည်းက စတင်ခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+   "published": "2026-12-22T20:30:45Z"
+  },
+  {
+   "id": "a-972dd767b10921",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "SpaceX recovered Starship and its booster together for the first time",
+   "title_my": "SpaceX သည် Starship ဒုံးပျံနှင့် အထောက်အကူပြု ဒုံးပျံကို ပထမဆုံးအကြိမ် ပူးတွဲဆယ်ယူနိုင်ခဲ့",
+   "summary_my": "SpaceX ၏ ၁၆ ကြိမ်မြောက် Starship ဒုံးပျံ စမ်းသပ်ပျံသန်းမှုတွင် ကုမ္ပဏီသည် အလေးချိန်များသော ဒုံးပျံနှင့် အာကာသယာဉ် နှစ်ခုစလုံးကို ပထမဆုံးအကြိမ် အတူတကွ ပြန်လည်ဆယ်ယူနိုင်ခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+   "published": "2026-12-22T20:30:12Z"
+  },
+  {
+   "id": "a-c2ef2dd60c2f51",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Meet AMÉRICA, Latin Pop’s Bubbly New Star",
+   "title_my": "လက်တင်ប៉ុပ်ဂီတလောက၏ တက်သစ်စကြယ်ပွင့် AMÉRICA နှင့် မိတ်ဆက်ခြင်း",
+   "summary_my": "အဆိုတော် မမသည် လက်တင်ဂီတလောကတွင် အလားအလာရှိသော အသံရှင်အသစ်တစ်ဦးအဖြစ် ထွက်ပေါ်လာပြီး ဂီတလောကထဲသို့ ရှုထောင့်အသစ်များနှင့် ထူးခြားသော ကိုယ်ပိုင်ဟန်ကို ယူဆောင်လာခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-latin/america-fernandez-hybe-1235679910/",
+   "published": "2026-12-22T20:30:00Z"
+  },
+  {
+   "id": "a-9bfe0b7c7877d4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ipswich close to appointing England assistant Barry",
+   "title_my": "Ipswich အသင်းသည် အင်္ဂလန်လက်ထောက်နည်းပြ Barry ကို ခန့်အပ်ရန် နီးစပ်နေ",
+   "summary_my": "Ipswich Town အသင်းသည် အင်္ဂလန်အသင်း၏ လက်ထောက်နည်းပြ Anthony Barry ကို အဓိကနည်းပြအဖြစ် ခန့်အပ်ရန် ပိုမိုနီးစပ်လာနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo",
+   "published": "2026-12-22T20:19:51Z"
+  },
+  {
+   "id": "a-2eaa3d535a963f",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "SpaceX makes historic double catch of Starship rocket",
+   "title_my": "SpaceX သည် Starship ဒုံးပျံကို သမိုင်းဝင် နှစ်ထပ်ဖမ်းဆုပ်မှုကို ပြုလုပ်နိုင်ခဲ့",
+   "summary_my": "Starship Flight 16 ၏ အပေါ်ပိုင်း အဆင့်ကို ဖမ်းဆုပ်နိုင်ခဲ့ခြင်းသည် ဂြိုဟ်ပတ်လမ်းကြောင်းသွား ဒုံးပျံ၏ အဆင့်နှစ်ခုစလုံးကို ပထမဆုံးအကြိမ် ပြန်လည်ဆယ်ယူနိုင်ခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
+   "published": "2026-12-22T20:13:34Z"
+  },
+  {
+   "id": "a-7186712453f3be",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
+   "title_my": "ဟောလီးဝုဒ်၏ ယိုယွင်းပျက်စီးစေပြီး အပေါ်ယံဆန်သည့် သဘောသဘာဝကြောင့် Los Angeles ရှိ ရုပ်ရှင်ပွဲဦးထွက်များကို တက်ရောက်ရန် Taylor Sheridan ငြင်းဆန်",
+   "summary_my": "ဟောလီးဝုဒ်၏ နာမည်အကြီးဆုံး ဖန်တီးရှင်တစ်ဦးဖြစ်သူ Taylor Sheridan သည် ဟောလီးဝုဒ်မြို့သို့ ခြေမချလိုတော့ကြောင်း ပြောကြားခဲ့သည်။ Yellowstone၊ Landman နှင့် Lioness စသည့် ရှိုးပွဲများကို ဖန်တီးခဲ့သူက မြို့၏ အပေါ်ယံဆန်မှုကြောင့် ပွဲဦးထွက်များကို မတက်ရောက်တော့ကြောင်း ရှိုးပွဲတစ်ခုတွင် ပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/tv/news/taylor-sheridan-refuses-la-premieres-hollywood-1236983078/",
+   "published": "2026-12-22T20:11:21Z"
+  },
+  {
+   "id": "a-812b818cd298c1",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "MIKE Makes a Group Effort Out of Soul-Searching on ‘Hang in There, It Gets Worse’",
+   "title_my": "MIKE ၏ ‘Hang in There, It Gets Worse’ အခွေသစ်တွင် ကိုယ်ကျင့်တရားရှာဖွေမှုကို အဖွဲ့လိုက်ကြိုးပမ်းမှုအဖြစ် ဖန်တီးထား",
+   "summary_my": "Brooklyn မြို့မှ ရက်ပ်အဆိုတော်သည် သူ၏ အကောင်းဆုံး ပုံဖော်ထားသည့် အခွေသစ်တွင် တိုက်ရိုက်ဖျော်ဖြေပွဲများ၏ လွတ်လပ်ပျော်ရွှင်ဖွယ် မှော်ဆန်မှုကို ဖမ်းယူပြသထားသည်။",
+   "url": "https://www.rollingstone.com/music/music-album-reviews/mike-hang-in-there-it-gets-worse-album-review-1235682115/",
+   "published": "2026-12-22T20:07:37Z"
+  },
+  {
+   "id": "a-dac2dca80b7faa",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘The Murder of JonBenét Ramsey’ Jumps 52%, Hitting 12 Million Views in Second Week on Netflix",
+   "title_my": "‘The Murder of JonBenét Ramsey’ ဇာတ်လမ်းတွဲသည် Netflix တွင် ဒုတိယပတ်၌ ၅၂ ရာခိုင်နှုန်း မြင့်တက်လာပြီး ကြည့်ရှုသူ သန်း ၁၂ သန်းသို့ ရောက်ရှိ",
+   "summary_my": "Melissa McCarthy ပါဝင်သည့် Netflix ၏ ရာဇဝတ်မှုဇာတ်လမ်းတွဲသည် ဒီဇင်ဘာ ၁၄ ရက်မှ ၂၀ ရက်အတွင်း ကြည့်ရှုသူ သန်း ၁၂ သန်းအထိ ရရှိခဲ့သည်။ ဤစုစုပေါင်း ရလဒ်ဖြင့် အဆိုပါဇာတ်လမ်းတွဲသည် ဝင်ရောက်လာစဉ်က နံပါတ် ၃ နေရာတွင် ရပ်တည်ခဲ့ပြီးမှ ၅၂ ရာခိုင်နှုန်း မြင့်တက်ကာ ယခုအပတ်အတွက် Netflix ၏ ကြည့်ရှုသူအများဆုံး ဇာတ်လမ်းတွဲ ဖြစ်လာခဲ့သည်။",
+   "url": "https://variety.com/2026/tv/news/murder-of-jonbenet-ramsey-ratings-netflix-1236983108/",
+   "published": "2026-12-22T20:06:10Z"
+  },
+  {
+   "id": "a-b3eaa513701603",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "What we know about Ukraine's new ballistic missile",
+   "title_my": "ယူကရိန်း၏ ဒုံးပျံပဲ့ထိန်းတပ် ဒုံးကျည်သစ်အကြောင်း သိထားသမျှ",
+   "summary_my": "ပြည်တွင်း၌ ထုတ်လုပ်ထားသော ဒုံးပျံပဲ့ထိန်းတပ် ဒုံးကျည်တစ်စင်းသည် ရုရှား၏ ပစ်မှတ်တစ်ခုကို ပထမဆုံးအကြိမ် အောင်မြင်စွာ ထိမှန်ခဲ့ကြောင်း သမ္မတ ဇယ်လန်းစကီးက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo",
+   "published": "2026-12-22T20:04:03Z"
+  },
+  {
+   "id": "a-225f94c1da9a46",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှု - အစ္စရေး ဝန်ကြီးချုပ်အဖြစ် ပထမဆုံး ပြည်ပခရီးစဉ်အတွင်း Eisenkot သည် ထရမ့်နှင့် တွေ့ဆုံမည်",
+   "summary_my": "Eisenkot သည် အမေရိကန်သို့ ပထမဆုံးအကြိမ် လာရောက်သည့် ခရီးစဉ်အတွင်း အိမ်ဖြူတော်နှင့် ဝါရှင်တန်ကို ကျော်လွန်၍ ဖလော်ရီဒါရှိ ထရမ့်၏ နေအိမ်၌ တွေ့ဆုံမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+   "published": "2026-12-22T20:01:27Z"
+  },
   {
    "id": "a-8012379b4f57c4",
    "source": "Variety",
@@ -10,6 +110,16 @@
    "summary_my": "ဇာတ်လမ်းအကြောင်း ကြိုတင်ပြောပြထားချက် ပါဝင်သည်- ဤဆောင်းပါးတွင် ရုပ်ရှင်ရုံများ၌ ပြသနေပြီဖြစ်သော “Avengers: Doomsday” ဇာတ်လမ်းအကြောင်း အချက်အလက်များ ပါဝင်သည်။ “Avengers: Doomsday” သို့ ဦးတည်သည့် ရုပ်ရှင် 38 ကားနှင့် TV ရှိုး 12 ခုခန့် ရှိသည်။",
    "url": "https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054/",
    "published": "2026-12-22T20:00:00Z"
+  },
+  {
+   "id": "a-b73f9c10a04871",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+   "title_my": "ပီရူးတွင် မြေပြိုမှုကြောင့် ယာဉ်များကို မြစ်ထဲသို့ မျောပါသွားပြီး အနည်းဆုံး 23 ဦး သေဆုံး",
+   "summary_my": "ဒါဟာ အယ်လ်နီညို ရာသီဥတုနှင့် ဆက်စပ်သည့် မိုးသည်းထန်စွာ ရွာသွန်းမှုကြောင့် 2 ပတ်အတွင်း နိုင်ငံအတွင်း ဒုတိယအကြိမ် ကြီးမားသော မြေပြိုမှု ဖြစ်ပွားခြင်း ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+   "published": "2026-12-22T19:57:51Z"
   },
   {
    "id": "a-fa75b63c93680a",
@@ -1492,6 +1602,16 @@
    "published": "2026-12-22T12:25:34Z"
   },
   {
+   "id": "a-3b2a80ee2e91e0",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "title_my": "ရေအားလျှပ်စစ် စီမံကိန်းကြောင့် အိန္ဒိယ၏ ဇီဝမျိုးစုံမျိုးကွဲ အကြွယ်ဝဆုံး ဒေသတစ်ခု ခြိမ်းခြောက်ခံနေရ",
+   "summary_my": "သန့်ရှင်းသော စွမ်းအင် ရရှိရေး ကြိုးပမ်းမှုသည် Western Ghats ဒေသရှိ သစ်တောများနှင့် လူ့အသိုင်းအဝိုင်းများ၏ အနာဂတ်အတွက် စိုးရိမ်မှုများ မြင့်တက်စေလျက်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
+   "published": "2026-12-22T12:25:25Z"
+  },
+  {
    "id": "a-53e22804197826",
    "source": "BBC Sport",
    "category": "sport",
@@ -2880,126 +3000,6 @@
    "summary_my": "အင်္ဂလန်နိုင်ငံရှိ ဒေသအချို့တွင် အရေးကြီးသော ကျန်းမာရေးစစ်ဆေးမှုများအတွက် ကျန်းမာရေးဝန်ထမ်းများကို ကျယ်ကျယ်ပြန့်ပြန့် အသုံးမပြုနေကြောင်း BBC က တွေ့ရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o",
    "published": "2026-12-22T00:08:36Z"
-  },
-  {
-   "id": "a-b5a7d6407a5cd3",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
-   "title_my": "ဗီလာအသင်း၏ ပေါင် 10 သန်းတန် ဘရာဇီးကစားသမားသစ် အဲလစ်ဆင်က အက်စတီဗာအိုကို ကျော်လွန်ပြီး ထပ်မံခြေစွမ်းပြ",
-   "summary_my": "ချယ်လ်ဆီးအသင်းက အက်စတန်ဗီလာနှင့် ယှဉ်ပြိုင်ကစားချိန်တွင် အရည်အချင်းရှိ လူငယ်ဘရာဇီး တောင်ပံကစားသမားတစ်ဦး သတင်းကြီးလာမည်ဟု မျှော်လင့်ထားခဲ့ပြီး စတမ်းဖို့ဒ်ဘရิดချ်ရှိ လူအများစု မျှော်လင့်ထားသည်နှင့် မတူဘဲ ထိုသို့ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
-   "published": "2026-12-22T00:07:19Z"
-  },
-  {
-   "id": "a-5dc5b1be79c935",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "One rushed and one overturned - Aston Villa's red card chaos",
-   "title_my": "အနီကတ်တစ်ကတ် အလျင်စလိုပြသခံရပြီး တစ်ကတ် ပယ်ဖျက်ခံရခြင်း - အက်စတန်ဗီလာအသင်း၏ အနီကတ် ရှုပ်ထွေးမှုများ",
-   "summary_my": "အနီကတ်တစ်ကတ် ပယ်ဖျက်ခံခဲ့ရသော်လည်း တနင်္လာနေ့က ချယ်လ်ဆီးကို 2-0 ဖြင့် အနိုင်ရရှိခဲ့ပြီး လူ ၁၀ ဦးဖြင့် ပွဲသိမ်းခဲ့ရခြင်းမှာ အက်စတန်ဗီလာအတွက် ကံဆိုးနေဆဲပင်လော။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
-   "published": "2026-12-22T00:06:14Z"
-  },
-  {
-   "id": "a-dadd4364090f3f",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "'They could end up being your boss': The risks and rewards of workplace romances",
-   "title_my": "\"သူတို့ဟာ သင့်ရဲ့ αφεντικό ဖြစ်လာနိုင်ပါတယ်\": လုပ်ငန်းခွင်အတွင်း ချစ်ကြိုက်ခြင်း၏ အကျိုးအမြတ်များနှင့် အန္တရာယ်များ",
-   "summary_my": "អារម្មណ៍ဆိုင်ရာနှင့် ပရော်ဖက်ရှင်နယ်ဆိုင်ရာ အန္တရာယ်များစွာ ရှိနေသော်လည်း ဆက်ဆံရေးများစွာသည် လုပ်ငန်းခွင်တွင် စတင်လေ့ရှိကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko",
-   "published": "2026-12-22T00:01:13Z"
-  },
-  {
-   "id": "a-bd9e0ccb5ddb23",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း: ကူဝိတ်ကို တိုက်ခိုက်ခဲ့ကြောင်း IRGC အတည်ပြု၊ အီရတ်နိုင်ငံအတွင်း တိုက်ခိုက်မှုကြောင့် အီရန် ၃ ဦး သေဆုံး",
-   "summary_my": "အီရတ်နိုင်ငံ ဘግዳဒ်မြို့တောင်ပိုင်းတွင် လူသေဆုံးစေခဲ့သော ဒရုန်းဖြင့် တိုက်ခိုက်မှုကို အီရတ်က ရှုတ်ချလိုက်ပြီး IRGC ကမူ ကူဝိတ်လေတပ်စခန်းရှိ Patriot ဒုံးကျည်များကို ပစ်မှတ်ထားခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-   "published": "2026-12-22T00:00:00Z"
-  },
-  {
-   "id": "a-a7398b51ab849f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Who has made Troy's Premier League team of the week?",
-   "title_my": "ထွိုင်းလ်၏ ပရီးမီးယားလိဂ် တစ်ပတ်တာအကောင်းဆုံး လူစာရင်းတွင် မည်သူများ ပါဝင်လာသနည်း",
-   "summary_my": "ယခုရာသီ ပရီးမီးယားလိဂ် ပွဲစဉ်တိုင်းအပြီးတွင် ထွိုင်းလ်ဒီနီက တစ်ပတ်တာအကောင်းဆုံး လူစာရင်းကို ကျွန်ုပ်တို့အား ပေးအပ်လေ့ရှိသည်။ သူ့၏ ရွေးချယ်မှုများကို သင် သဘောတူပါသလား။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo",
-   "published": "2026-12-21T23:59:48Z"
-  },
-  {
-   "id": "a-5f0a11aa873b2f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Chelsea desperately need help in winter transfer window as loss to Aston Villa serves as warning",
-   "title_my": "Aston Villa ကို ရှုံးနိမ့်ခဲ့ခြင်းက သတိပေးချက်တစ်ခုဖြစ်ပြီး Chelsea အသင်း ဆောင်းရာသီအပြောင်းအရွှေ့တွင် အကူအညီများစွာ လိုအပ်နေ",
-   "summary_my": "Chelsea အသင်းအနေဖြင့် Premier League ပြိုင်ဘက်ကောင်းတစ်ခုအဖြစ် ပြောင်းလဲနိုင်ရန်အတွက် အပြောင်းအရွှေ့ကာလတွင် Aston Villa အသင်း၏ပုံစံကို အတုယူသင့်သည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
-   "published": "2026-12-21T23:50:20Z"
-  },
-  {
-   "id": "a-14eee5bc2ab3e0",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’",
-   "title_my": "Britney Spears က Justin Timberlake ကို ခုခံကာကွယ်ပြောဆိုပြီး သူမ၏အတ္ထုပ္ပတ္တိကို စီးပွားရေးရည်ရွယ်ချက်ဖြင့်သာ ရေးသားခဲ့ခြင်းဖြစ်ကြောင်း ပြောကြား",
-   "summary_my": "Britney Spears က Timberlake အကြောင်း မှတ်တမ်းရုပ်ရှင်ထွက်ရှိလာပြီးနောက် Justin ကို လူတွေက အနှောင့်အယှက်မပေးဘဲ မုန်းတီးခြင်းကို ရပ်တန့်စေချင်ကြောင်း ပြောကြားခဲ့သည်။ သူမက Justin နှင့်ပတ်သက်သည့် အတိတ်ကအကြောင်းအရာများကိုလည်း ထည့်သွင်းပြောဆိုခဲ့သည်။",
-   "url": "https://variety.com/2026/music/news/britney-spears-defends-justin-timberlake-memoir-business-1236981933/",
-   "published": "2026-12-21T23:49:40Z"
-  },
-  {
-   "id": "a-cc24e0e4e0552a",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Man United are bottom at Christmas. So what? They can get out of trouble",
-   "title_my": "Man United အသင်း ခရစ္စမတ်ကာလတွင် အမှတ်ပေးဇယားအောက်ဆုံး၌ ရှိနေသော်လည်း ရုန်းထွက်နိုင်သေး",
-   "summary_my": "ခရစ္စမတ်ကာလတွင် အောက်ဆုံး၌ရှိနေခြင်းက Man United အသင်းအတွက် အဆုံးသတ်မဟုတ်ပေ။ အီတလီတွင်လည်း Juventus အသင်းက Roma အသင်း၏ ထိပ်ဆုံး 4 သင်းစာရင်းဝင်နိုင်မည့် အခွင့်အရေးကို လျော့နည်းစေခဲ့သည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
-   "published": "2026-12-21T23:48:56Z"
-  },
-  {
-   "id": "a-87c840bdb57c67",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Nike cuts ties with KD, in talks with LeBron over competing youth circuit",
-   "title_my": "Nike က KD နှင့် စာချုပ်ဖျက်သိမ်းပြီး LeBron နှင့် လူငယ်ပြိုင်ပွဲများအတွက် ဆွေးနွေးနေ",
-   "summary_my": "Nike ကုမ္ပဏီသည် Houston Rockets ကြယ်ပွင့် Kevin Durant နှင့် လက်တွဲမှုကို ချက်ချင်းအကျိုးသက်ရောက်စေရန် ဖျက်သိမ်းလိုက်ကြောင်း ESPN သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
-   "published": "2026-12-21T23:45:28Z"
-  },
-  {
-   "id": "a-7bb08279639bff",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Steelers turning to Howard as QB1 with Rudolph out with hamstring injury",
-   "title_my": "Rudolph ဒဏ်ရာရရှိသွားသဖြင့် Steelers အသင်း Howard ကို ပထမဦးစားပေး QB အဖြစ် အသုံးပြုမည်",
-   "summary_my": "တနင်္ဂနွေနေ့တွင် Panthers အသင်းနှင့် ယှဉ်ပြိုင်ရမည့်ပွဲ၌ Will Howard ကို quarterback အဖြစ် စတင်အသုံးပြုမည်ဖြစ်ကြောင်း နည်းပြ Mike McCarthy က တနင်္လာနေ့တွင် ကြေညာခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
-   "published": "2026-12-21T23:45:28Z"
-  },
-  {
-   "id": "a-cc3004d2120809",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Ravens' Bateman indicted by Georgia grand jury in domestic violence case",
-   "title_my": "Ravens အသင်းမှ Bateman အိမ်တွင်းအကြမ်းဖက်မှုအမှုဖြင့် Georgia တရားရုံးတွင် တရားစွဲဆိုခံရ",
-   "summary_my": "Ravens အသင်း၏ wide receiver Rashod Bateman သည် ၎င်း၏ကလေးမိခင်နှင့်ပတ်သက်သည့် အိမ်တွင်းအကြမ်းဖက်မှုအမှုဖြင့် သောကြာနေ့က Georgia ပြည်နယ် တရားရုံးတွင် တရားစွဲဆိုခံခဲ့ရသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50851930/ravens-rashod-bateman-indicted-domestic-violence-case",
-   "published": "2026-12-21T23:45:28Z"
-  },
-  {
-   "id": "a-357ed0bed05dc9",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Lions' St. Brown gets good news on injury, has chance to face Giants",
-   "title_my": "Lions အသင်းမှ St. Brown ၏ ဒဏ်ရာအခြေအနေ ကောင်းမွန်ပြီး Giants နှင့် ယှဉ်ပြိုင်နိုင်မည့် အခွင့်အရေးရှိ",
-   "summary_my": "Lions အသင်း၏ WR Amon-Ra St. Brown ၏ နံရိုးဒဏ်ရာကို စစ်ဆေးကြည့်ရာ ရေရှည်ထိခိုက်မှုမရှိကြောင်း သိရသဖြင့် Giants နှင့်ပွဲတွင် ပါဝင်ကစားနိုင်ဖွယ်ရှိသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
-   "published": "2026-12-21T23:45:28Z"
   }
  ]
 }
