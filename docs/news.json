@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-22T22:31:50Z",
+ "updated": "2026-12-22T23:01:55Z",
  "articles": [
+  {
+   "id": "a-21babb00ff7ff7",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "title_my": "Grammarly ၏ AI အထူးပြုသုံးသပ်ချက် လုပ်ဆောင်ချက်နှင့် ပတ်သက်၍ စာရေးဆရာများ၏ တရားစွဲဆိုမှုကို ဖြေရှင်း",
+   "summary_my": "Grammarly ၏ မိခင်ကုမ္ပဏီ Superhuman သည် သတင်းထောက်များနှင့် အခြားကျွမ်းကျင်သူများ၏ အမည်များကို ခွင့်ပြုချက်မရှိဘဲ အသုံးပြုခဲ့သည့် Expert Review AI လုပ်ဆောင်ချက်ကြောင့် တရားစွဲဆိုမှုကို ဖြေရှင်းရန် ဒေါ်လာ ၃ သန်းမှ ၃ ဒသမ ၅ သန်းအထိ ပေးချေရန် သဘောတူခဲ့သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "published": "2026-12-22T22:54:35Z"
+  },
+  {
+   "id": "a-ab26f2630dd634",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Sky Ferreira Claims Charli XCX’s ‘Chains of Love’ Was Based on Her Old Demos",
+   "title_my": "Charli XCX ၏ Chains of Love သီချင်းသည် သူမ၏ ရှေးဟောင်းသီချင်းနမူနာများကို အခြေခံထားကြောင်း Sky Ferreira ဆို",
+   "summary_my": "Ferreira သည် Wuthering Heights တွင် ပံ့ပိုးကူညီမှုများအတွက် သင့်လျော်သော အသိအမှတ်ပြုမှု မရရှိခဲ့ကြောင်း စွပ်စွဲချက်များကို ထပ်မံထုတ်ဖော်ခဲ့ပြီး သူမအား အမှိုက်ကဲ့သို့ ဆက်ဆံခံခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/sky-ferreira-charli-xcx-chains-of-love-demo-1235682294/",
+   "published": "2026-12-22T22:39:09Z"
+  },
+  {
+   "id": "a-1007da4798cca7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+   "title_my": "ဆော်ဒီအာရေဗียအတွက် ဒေါ်လာ ၁၂ ဘီလီယံတန်ဖိုးရှိ ပဲ့ထိန်းဒုံးကျည် သတိပေးစနစ်ကို အမေရိကန် အတည်ပြု",
+   "summary_my": "အဆိုပြုထားသော ရောင်းချမှုသည် အမေရိကန်၏ နိုင်ငံခြားရေးဝါဒနှင့် အမျိုးသားလုံခြုံရေး ရည်မှန်းချက်များကို ရှေ့တန်းရောက်စေမည်ဖြစ်ကြောင်း နိုင်ငံခြားရေးဌာနက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+   "published": "2026-12-22T22:36:31Z"
+  },
+  {
+   "id": "a-1255573675ecfa",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+   "title_my": "SpaceX သည် တောင်တက္ကဆီကို ရွှံ့နွံများတွင် ဒုံးပျံနည်းပညာ၏ အဓိက အောင်မြင်မှုကို ရယူနိုင်ခဲ့",
+   "summary_my": "ဒုံးပျံနည်းပညာ၏ အဓိက အောင်မြင်မှုသည် ကျောက်မျက်ရတနာနှင့် ရွှေဖြင့် ပြုလုပ်ထားခြင်း မဟုတ်ဘဲ ငွေရောင်နှင့် အနက်ရောင်ဖြစ်ကြောင်း တွေ့ရှိရသည်။",
+   "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+   "published": "2026-12-22T22:30:19Z"
+  },
+  {
+   "id": "a-226ca576375150",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+   "title_my": "မရိုးသားဘဲ ရှုံးရတာကို ပိုနှစ်သက်တယ်ဟု ဒီဇာဘီ ပြောကြား",
+   "summary_my": "စပါးစ်အသင်း၏ နည်းပြချုပ် ရိုဘર્တို ဒီဇာဘီက ပင်နယ်တီရရန် သရုပ်ဆောင်ခိုင်းမည့်အစား ပွဲရှုံးသွားသည်ကိုသာ ပိုနှစ်သက်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+   "published": "2026-12-22T22:30:15Z"
+  },
+  {
+   "id": "a-76e9cf2d836def",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Tech Life",
+   "title_my": "နည်းပညာဘဝ",
+   "summary_my": "စိတ်ကူးယဉ် အခြေအနေတစ်ခုက AI အရေးပေါ်အခြေအနေများကို မည်သို့ကိုင်တွယ်ရမည်ကို နိုင်ငံတကာ ကျွမ်းကျင်သူများအား စမ်းသပ်ပေးသည်။",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1",
+   "published": "2026-12-22T22:30:00Z"
+  },
+  {
+   "id": "a-892ee1f748388d",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "title_my": "NASA သည် Artemis III အတွက် ဒုံးပျံလွှတ်တင်ရန် အဆင်သင့်ဖြစ်နေပြီ",
+   "summary_my": "NASA သည် Artemis III မစ်ရှင်အတွက် SLS ဒုံးပျံကို လွှတ်တင်ရေးစင်သို့ ပို့ဆောင်ကာ လောင်စာဖြည့်တင်းမှု စမ်းသပ်မှုများ ပြုလုပ်ရန် ပြင်ဆင်နေသည်။",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "published": "2026-12-22T22:28:49Z"
+  },
   {
    "id": "a-59f23f14666c51",
    "source": "The Guardian",
@@ -20,6 +90,16 @@
    "summary_my": "အစ္စတန်ဘူလ်မြို့ ဆီလီဗရီ ခရိုင်အတွင်း ဆောက်လုပ်ရေး κραနျ် တစ်ခုသည် ခြောက်ထပ်တိုက် တိုက်ခန်းတွဲပေါ်သို့ ပြိုကျခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
    "published": "2026-12-22T22:17:06Z"
+  },
+  {
+   "id": "a-6198be67f685cc",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Mexico’s president condemns death of another Mexican in US ICE custody",
+   "title_my": "အမေရိကန် ICE ထိန်းသိမ်းရေးစခန်းတွင် မက္ကဆီကိုနိုင်ငံသား တစ်ဦးထပ်မံသေဆုံးမှုကို မက္ကဆီကို သမ္မတ ရှုတ်ချ",
+   "summary_my": "ဤသည်မှာ အလွန်စက်ဆုပ်ဖွယ်ကောင်းကြောင်း မက္ကဆီကို သမ္မတ ကလอဒီယာ ရှိန်ဘောင်းက ရီကာໂດ ရိုဂျက်စ်-မိုရာလက်စ် သေဆုံးမှုအတွက် ရှုတ်ချပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+   "published": "2026-12-22T22:13:39Z"
   },
   {
    "id": "a-f069c193f24c97",
@@ -2920,86 +3000,6 @@
    "summary_my": "ယခုနှစ်၏ Bait ဇာတ်ကားသည် ဂျိမ်းစ်ဘွန်း ရွေးချယ်မှုကို ပြက်ရယ်ပြုထားပြီး ဟောလိဝုဒ်စတားများကို အံ့အားသင့်စေခဲ့သည်။",
    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
    "published": "2026-12-22T06:00:57Z"
-  },
-  {
-   "id": "a-4af370a0e8e089",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-   "title_my": "'သူတို့က မျိုးဆက်တစ်ခုလုံးကို စိတ်ဒဏ်ရာရစေချင်တာ' - အီရန်နိုင်ငံတွင် ညှဉ်းပန်းနှိပ်စက်မှုနှင့် ကွပ်မျက်မှုများ တိုးမြင့်လာကြောင်း ပြောဆို",
-   "summary_my": "ဇန်နဝါရီလအတွင်း နှိမ်နင်းမှုများပြုလုပ်ပြီးနောက်ပိုင်း အီရန်အာဏာပိုင်များသည် ဖမ်းဆီးခံထားရသူများကို ညှဉ်းပန်းနှိပ်စက်မှု ပိုမိုပြင်းထန်လာကြောင်း လူ့အခွင့်အရေးအဖွဲ့များက ပြောကြားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
-   "published": "2026-12-22T06:00:17Z"
-  },
-  {
-   "id": "a-f0c123f0a13207",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Inside the benefits hotspot where young people are fighting to escape joblessness",
-   "title_my": "အလုပ်လက်မဲ့ပြဿနာကို ရုန်းကန်ဖြေရှင်းနေသည့် လူငယ်များရှိရာ နေရာသို့",
-   "summary_my": "အစိုးရက လူမှုဖူလုံရေးဆိုင်ရာ ပြုပြင်ပြောင်းလဲမှုများကို စဉ်းစားနေချိန်တွင် အလုပ်အကိုင်ရရှိရေးအတွက် အတားအဆီးများကို ကျော်လွှားရန် ကြိုးစားနေသည့် လူငယ်များနှင့် တွေ့ဆုံခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po",
-   "published": "2026-12-22T06:00:13Z"
-  },
-  {
-   "id": "a-9cd7d0d84fdeaa",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "David Corenswet Says ‘Man of Tomorrow’ Will ‘Develop’ Superman and Lex Luthor’s Rivalry: We Get to ‘Take Things a Little Deeper’ and See ‘They’re Not So Different’",
-   "title_my": "Superman ဇာတ်ကားသစ်သည် Superman နှင့် Lex Luthor တို့၏ ရန်ဘက်ဆက်ဆံရေးကို ပိုမိုနက်ရှိုင်းစွာ ဖော်ပြမည်ဟု David Corenswet ပြောကြား",
-   "summary_my": "သရုပ်ဆောင် David Corenswet က လာမည့် Superman ဇာတ်ကားတွင် Clark Kent နှင့် Lex Luthor တို့၏ ဆက်ဆံရေးနှင့် ရန်ဘက်ဖြစ်မှုကို ပိုမိုဖော်ပြသွားမည်ဖြစ်ကြောင်း DC ပရိသတ်များကို ပြောကြားခဲ့သည်။ ၎င်းတို့နှစ်ဦး မည်မျှတူညီကြသည်ကို ပိုမိုနက်ရှိုင်းစွာ မြင်တွေ့ရမည်ဖြစ်ကြောင်း ၎င်းက ဆိုသည်။",
-   "url": "https://variety.com/2026/film/news/david-corenswet-man-of-tomorrow-superman-lex-luthor-rivalry-1236982294/",
-   "published": "2026-12-22T05:59:10Z"
-  },
-  {
-   "id": "a-3264c90cecc0e7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-   "title_my": "ပါလက်စတိုင်း သတင်းပတ်စဉ် - အစ္စရေးအစိုးရသစ်က ပြောင်းလဲမှုများကို ပြောဆိုသော်လည်း တိုက်ခိုက်မှုများ ဆက်လက်ဖြစ်ပွားနေ",
-   "summary_my": "အစ္စရေးအစိုးရသစ်သည် ၎င်းတို့၏ ပထမဆုံး အပတ်စဉ်အတွင်း ထိန်းသိမ်းဆောင်ရွက်မည်ဟု ကတိပြုခဲ့သည်။ သို့သော် ဖမ်းဆီးမှုများ၊ အခြေချနေထိုင်မှု အတည်ပြုချက်များနှင့် သတ်ဖြတ်မှုများ ဆက်လက်ဖြစ်ပွားနေဆဲဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-   "published": "2026-12-22T05:30:27Z"
-  },
-  {
-   "id": "a-94dcede9ab3126",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped",
-   "title_my": "ဇာတ်လမ်းကုန်သွားပြီဖြစ်၍ Taken 4 ရိုက်ကူးရန် မရှိတော့ကြောင်း လီယမ်နီဆန် ပြောကြား",
-   "summary_my": "ဇာတ်အိမ်၏ အဓိကအချက်မှာ ပြီးဆုံးသွားပြီဖြစ်သောကြောင့် Taken ရုပ်ရှင်အသစ် ထပ်မံထွက်ရှိလာရန် မရှိတော့ကြောင်း လီယမ်နီဆန်က ပြောကြားခဲ့သည်။ သို့သော် သူ၏ မြေးဖြစ်သူ ပြန်လက်ခံရသည့် ဇာတ်လမ်းမျိုးဆိုပါက ဖြစ်နိုင်ချေရှိသည်ဟု ဆိုသည်။",
-   "url": "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
-   "published": "2026-12-22T05:24:18Z"
-  },
-  {
-   "id": "a-cec7a80355d827",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Drone tech and ball tracking: MCG curator goes to great lengths to avoid another short Boxing Day Test",
-   "title_my": "ဒရုန်းနည်းပညာနှင့် ဘောလုံးခြေရာခံစနစ် - MCG ပဥ္စလက်ပညာရှင်သည် ၂ ရက်ဖြင့် ပြီးဆုံးသွားသည့် Boxing Day Test ပွဲမျိုး ထပ်မံမဖြစ်ပွားစေရန် ကြိုးပမ်းနေ",
-   "summary_my": "MCG ၏ ပင်မကွင်းထိန်းသိမ်းသူ Matthew Page သည် ပြီးခဲ့သည့်နှစ်က ၂ ရက်သာကြာမြင့်ခဲ့သော Test ပွဲအတွက် ဝေဖန်ခံရမှုများကြောင့် စိတ်မကောင်းဖြစ်ခဲ့ရသည်။ ယခုနှစ်တွင် ပွဲစဉ်ကို နောက်ဆုံးနေ့အထိ ဆက်လက်ကစားနိုင်ရန် နည်းပညာအသစ်များကို အသုံးပြုသွားမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/22/mcg-curator-melbourne-cricket-ground-pitch-grass-boxing-day-test",
-   "published": "2026-12-22T05:21:08Z"
-  },
-  {
-   "id": "a-de637c183ec19d",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Tommy DeVito outplays Mahomes as Patriots stun Chiefs on last-minute TD",
-   "title_my": "ပက်ထရီယော့စ်အသင်းက ချိဖ်စ်အသင်းကို နောက်ဆုံးမိနစ် ဂိုးဖြင့် အနိုင်ယူ",
-   "summary_my": "နယူးအင်္ဂလန် ပက်ထရီယော့စ်အသင်းသည် ကန်ဆပ်စီးတီး ချိဖ်စ်အသင်းကို ၂၃ ဂိုး၊ ၂၀ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး ပလေးအော့ဖ်ဝင်ခွင့် မျှော်လင့်ချက်ကို မြှင့်တင်နိုင်ခဲ့သည်။ ပွဲပြီးဆုံးရန် ၈ စက္ကန့်အလိုတွင် တိုမီဒီဗီတိုက ဟန်တာဟင်နရီထံသို့ တိုချ်ဒေါင်းဘော ပေးပို့နိုင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/22/chiefs-patriots-monday-night-football-tommy-devito-patrick-mahomes",
-   "published": "2026-12-22T05:14:04Z"
-  },
-  {
-   "id": "a-4622e6db1a79c3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UN appoints caretaker chief as search for Guterres successor stalls",
-   "title_my": "ဂူတာရက်စ်၏နေရာကို ဆက်ခံမည့်သူ ရှာဖွေမှုကြန့်ကြာနေစဉ် ကုလသမဂ္ဂက ယာယီအကြီးအကဲ ခန့်အပ်",
-   "summary_my": "ကတ်သရင်း ပိုလာ့ဒ်သည် ဇန်နဝါရီ ၁ ရက်မှစတင်၍ ကုလသမဂ္ဂ၏ ယာယီအထွေထွေအတွင်းရေးမှူးချုပ်အဖြစ် တာဝန်ထမ်းဆောင်မည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-   "published": "2026-12-22T05:11:45Z"
   }
  ]
 }
