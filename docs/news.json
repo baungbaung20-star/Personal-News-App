@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-22T10:03:24Z",
+ "updated": "2026-12-22T10:32:34Z",
  "articles": [
+  {
+   "id": "a-565d507bf3736d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man Utd target Watkins has 'no interest' in Premier League return",
+   "title_my": "မန်ယူနိုက်တက်၏ ပစ်မှတ်ဖြစ်သူ ဝက်ကင်စ် ပရီးမီးယားလိဂ်သို့ ပြန်လာရန် စိတ်ဝင်စားမှုမရှိ",
+   "summary_my": "အက်စတွန်ဗီလာတိုက်စစ်မှူးဟောင်း အိုလီဝက်ကင်စ်သည် မန်ယူနိုက်တက်နှင့် တိုတင်ဟမ်အသင်းတို့နှင့် သတင်းထွက်နေသော်လည်း ပရီးမီးယားလိဂ်သို့ ပြန်လည်ပြောင်းရွှေ့ရန် စိတ်ဝင်စားမှုမရှိကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o",
+   "published": "2026-12-22T10:12:36Z"
+  },
+  {
+   "id": "a-322fbd115d90e9",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Fraser-McGurk hits fastest Big Bash century off 32 balls",
+   "title_my": "ဖရေဇာ-မက်ဂတ်ခ် ဘစ်ဘက်ရှ်လိဂ်တွင် ဘောလုံး ၃၂ လုံးဖြင့် အမြန်ဆုံးရာစုသွင်းယူ",
+   "summary_my": "သြစတြေးလျဘက်တာ ဂျိတ်ဖရေဇာ-မက်ဂတ်ခ်သည် ဘစ်ဘက်ရှ်လိဂ်တွင် မဲလ်ဘုန်းရီနီဂိတ်အသင်းအတွက် ဆစ်ဒနီဆစ်ခ်ဆာအသင်းကို ရင်ဆိုင်ရာ၌ ဘောလုံး ၅၀ တွင် ၁၃၆ မှတ်ဖြင့် ပွဲသိမ်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo",
+   "published": "2026-12-22T10:09:54Z"
+  },
+  {
+   "id": "a-e8516b998b1ea2",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
+   "title_my": "ကမ္ဘာ့ဖလားပြိုင်ပွဲကြီးများနှင့် မြောက်အမေရိက၏ ဘောလုံးလောကအနာဂတ်အကြောင်း ဖီဖာအမှုဆောင်ဟောင်း ဂျိမ်းစ်ဂျွန်ဆင် ပြောကြား",
+   "summary_my": "၂၀၂၆ ကမ္ဘာ့ဖလားပြိုင်ပွဲ၏ အောင်မြင်မှုသည် မြောက်အမေရိကသည် ကမ္ဘာ့ဘောလုံးလောက၏ ဗဟိုချက်ဖြစ်လာကြောင်း သက်သေပြနေသည်ဟု ကနေဒါပရီးမီးယားလိဂ်ကော်မရှင်နာ ဂျိမ်းစ်ဂျွန်ဆင်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
+   "published": "2026-12-22T10:00:50Z"
+  },
+  {
+   "id": "a-9dcbd4168138bb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+   "title_my": "မာရာဒိုနာ၏ ၂၀၂၀ ခုနှစ် သေဆုံးမှုနှင့်ပတ်သက်သည့် တရားစီရင်ချက်ကို အာဂျင်တီးနားတရားရုံး ထုတ်ပြန်မည်",
+   "summary_my": "ဆရာဝန် ၃ ဦး၊ သူနာပြု ၂ ဦးနှင့် စိတ်ပညာရှင် ၁ ဦးတို့သည် ၆ လကြာမြင့်ခဲ့သည့် အဆိုပါတရားခွင်၏ စီရင်ချက်ကို စောင့်ဆိုင်းနေကြသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
+   "published": "2026-12-22T09:56:59Z"
+  },
+  {
+   "id": "a-4571b06ec876f7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+   "title_my": "ပါကစ္စတန်တွင် တိုက်ခိုက်မှုဖြစ်ပွားပြီးနောက် ကနေဒါကုမ္ပဏီတစ်ခု လုပ်ငန်းရပ်ဆိုင်းကြောင်း ကြေညာ",
+   "summary_my": "ပါကစ္စတန်နိုင်ငံက အိန္ဒိယနှင့် အာဖဂန်နစ္စတန်တို့နှင့် ဆက်စပ်သည့် အထောက်အထားများရှိကြောင်း ပြောကြားထားချိန်တွင် ဘာရစ်ခ်ကုမ္ပဏီက ကြေးနီ-ရွှေတူးဖော်ရေးစီမံကိန်းကို ရပ်ဆိုင်းလိုက်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
+   "published": "2026-12-22T09:51:07Z"
+  },
   {
    "id": "a-0f16b4567dc23d",
    "source": "BBC News",
@@ -10,6 +60,26 @@
    "summary_my": "ယခုကဲ့သို့ အလွဲသုံးစားလုပ်မှုမျိုးသည် ကျွန်ုပ်တို့ယခင်က ထင်ထားသည်ထက် ပိုမို၍ အဖြစ်များကြောင်း Rape Crisis ၏ အမှုဆောင်အရာရှိချုပ်က သတိပေးထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo",
    "published": "2026-12-22T09:42:03Z"
+  },
+  {
+   "id": "a-c470d7465f192e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Thousands watch winter solstice Stonehenge sunrise",
+   "title_my": "စတုန်းဟန်းတွင် ဆောင်းရာသီ၏ အတိုဆုံးနေ့အပြီး နေထွက်ချိန်ကို လူထောင်ပေါင်းများစွာ ကြည့်ရှု",
+   "summary_my": "နှစ်တစ်နှစ်၏ အတိုဆုံးနေ့အပြီး ပထမဆုံးနေထွက်ချိန်ကို လူအုပ်ကြီးက အော်ဟစ်အားပေးမှုများနှင့်အတူ ဒရူးအစ်ဘာသာရေးအခမ်းအနားများဖြင့် ကြိုဆိုခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqzjj9e9jm8do",
+   "published": "2026-12-22T09:39:18Z"
+  },
+  {
+   "id": "a-6848656301f74a",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+   "title_my": "အာဆင်နယ်လူငယ်ကစားသမား ချားလ်စ်ဆာဂိုဂျူနီယာ၏ ဘောလုံးလောကခရီး",
+   "summary_my": "BBC Sport သည် အာဆင်နယ်အသင်း၏ လူငယ်ကစားသမား ချားလ်စ်ဆာဂိုဂျူနီယာနှင့် တွေ့ဆုံပြီး အကယ်ဒမီမှသည် ဥရောပတွင် ကစားခွင့်ရသည်အထိ သူ၏ခရီးစဉ်အကြောင်း မေးမြန်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo",
+   "published": "2026-12-22T09:37:14Z"
   },
   {
    "id": "a-b933548fdbce03",
@@ -2930,76 +3000,6 @@
    "summary_my": "နျူကလီးယားပိုင်ဆိုင်ထားသည့် အိမ်နီးချင်းနှစ်နိုင်ငံကြား အက်ကြောင်းများ ပိုမိုနက်ရှိုင်းလာပြီး ရန်လိုမှုများသည် ခရစ်ကက်ကွင်းများနှင့် OTT ပလပ်ဖောင်းများဆီသို့လည်း ပျံ့နှံ့လာနေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
    "published": "2026-12-21T13:40:58Z"
-  },
-  {
-   "id": "a-2de2676b040120",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Fish & Hunt,’ a 2027 Genre Title to Savor, Explores Narcissistic Masculinity in a Nightmarish Backwoods Survival Thriller",
-   "title_my": "‘Fish & Hunt’ ရုပ်ရှင်သည် ကြောက်မက်ဖွယ် တောတွင်းရှင်သန်ရေး သရဲဇာတ်လမ်းတစ်ပုဒ်အဖြစ် အမျိုးသားဝါဒကို ဖော်ပြထား",
-   "summary_my": "ယူရူဂွေးနိုင်ငံမှ ဂီလာမို ကာဗိုနယ်၏ ရိုက်ကူးတင်ဆက်ထားသည့် ကြောက်မက်ဖွယ် တောတွင်းရှင်သန်ရေး သရဲဇာတ်လမ်းဖြစ်သော ‘Fish & Hunt’ သည် Ventana Sur ရုပ်ရှင်ဈေးကွက်တွင် စိတ်ဝင်စားမှုအများဆုံး ရရှိခဲ့သည်။",
-   "url": "https://variety.com/2026/film/global/fish-hunt-nightmarish-backwoods-survival-thriller-1236980519/",
-   "published": "2026-12-21T13:35:49Z"
-  },
-  {
-   "id": "a-27c89ffe7a5a72",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Four Seasons singer Frankie Valli dies aged 92",
-   "title_my": "Four Seasons အဆိုတော် Frankie Valli အသက် 92 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "အမေရိကန်အဆိုတော်သည် 1960 နှင့် 1970 ခုနှစ်များတွင် ကျော်ကြားလာခဲ့ပြီး Oh What a Night နှင့် Can't Take My Eyes Off You ကဲ့သို့သော နာမည်ကြီးသီချင်းများဖြင့် လူသိများသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
-   "published": "2026-12-21T13:26:08Z"
-  },
-  {
-   "id": "a-7b5b44ae6a83c7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-   "title_my": "ဆားဘီးယားနိုင်ငံက ပေါက်ကွဲမှုများနှင့် ပတ်သက်၍ စုံစမ်းစစ်ဆေးရန် တောင်းဆိုနေပြီး ရုရှားကို အဘယ်ကြောင့် အပြစ်တင်နေသနည်း",
-   "summary_my": "မော်စကိုသည် မကြာသေးမီနှစ်များအတွင်း ဥရောပတစ်ဝန်းရှိ ဖျက်ဆီးရေး လုပ်ရပ်များနှင့် ဆက်စပ်နေသည်ဟူသော စွပ်စွဲချက်များနှင့်အတူ ရုရှားအပေါ် အပြစ်တင်မှုများ ထွက်ပေါ်လာနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
-   "published": "2026-12-21T13:24:24Z"
-  },
-  {
-   "id": "a-a26a55cbae4d26",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Luke Littler says Christmas wish is for Manchester United to avoid relegation",
-   "title_my": "မန်ချက်စတာယူနိုက်တက် တန်းမဆင်းရဖို့က ခရစ္စမတ်ဆုတောင်းပါလို့ လုခ်လစ်လာ ပြော",
-   "summary_my": "ကမ္ဘာ့အမှတ် ၁ ကစားသမား လုခ်လစ်လာက မန်ချက်စတာယူနိုက်တက်အသင်း တန်းမဆင်းရရေးသည် မိမိ၏ တစ်ခုတည်းသော ခရစ္စမတ်ဆုတောင်းဖြစ်ကြောင်း ပြောကြားခဲ့သည်။ ယူနိုက်တက်အသင်းသည် ပရီးမီးယားလိဂ် အမှတ်စာရင်း၏ အောက်ဆုံးတွင် ရပ်တည်နေသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round",
-   "published": "2026-12-21T13:20:16Z"
-  },
-  {
-   "id": "a-fdd3a0fbf705c5",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Wimbledon expansion plans survive legal challenge",
-   "title_my": "ဝမ်ဘယ်လေ တိုးချဲ့ရေးအစီအစဉ်များ တရားရင်ဆိုင်မှုမှ လွတ်မြောက်",
-   "summary_my": "အောလ်အင်္ဂလန်ကလပ်သည် ဝမ်ဘယ်လေတွင် တင်းနစ်ကွင်း အသစ် ၃၈ ကွင်းနှင့် ပရိသတ် ၈၀၀၀ ဆံ့ အားကစားကွင်း တစ်ကွင်းကို တည်ဆောက်လိုနေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5744lry7g0po",
-   "published": "2026-12-21T13:16:04Z"
-  },
-  {
-   "id": "a-0c4c0ab913865c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-   "title_my": "အစ္စရေးသည် ယခုအခါ အလွတ်စစ်ဆေးမှု လက်မှတ် မရတော့ပါ - အိုက်စင်ကော့ ဖလော်ရီဒါတွင် ထမ့်ပ်နှင့် တွေ့ဆုံမည်",
-   "summary_my": "အိုက်စင်ကော့၏ ခရီးစဉ်ကို လေ့လာသူများက ပုံစံပြပွဲ တစ်ခုဟု သတ်မှတ်ကြသော်လည်း အမေရိကန်၏ ထောက်ခံမှု ကျဆင်းလာချိန်တွင် အရေးပါလျက် ရှိသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
-   "published": "2026-12-21T13:13:56Z"
-  },
-  {
-   "id": "a-bd55a2dafa3562",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Buzz off! Swarm of bees stops game in Benin",
-   "title_my": "ပျားအုပ်ကြောင့် ဘီနင်နိုင်ငံရှိ ဘောလုံးပွဲ ရပ်နားခဲ့ရ",
-   "summary_my": "ဘီနင်နိုင်ငံရှိ ထိပ်တန်းလိဂ် ဘောလုံးပွဲ တစ်ပွဲတွင် ကစားသမားများ ရှောင်တိမ်းခဲ့ရပြီး ပျားအုပ်ကြောင့် ပွဲခေတ္တရပ်နားခဲ့ရသည့် အချိန်ကို ကြည့်ရှုပါ။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo",
-   "published": "2026-12-21T13:11:29Z"
   }
  ]
 }
