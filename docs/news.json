@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-22T19:31:54Z",
+ "updated": "2026-12-22T20:02:40Z",
  "articles": [
+  {
+   "id": "a-8012379b4f57c4",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "I’d Never Seen an ‘Avengers’ Movie. So I Started With ‘Doomsday’",
+   "title_my": "ကျွန်တော် 'Avengers' ရုပ်ရှင် တစ်ကားမှ မကြည့်ဖူးခဲ့ပါ။ ထို့ကြောင့် 'Doomsday' ဖြင့် စတင်ကြည့်ရှုခဲ့သည်",
+   "summary_my": "ဇာတ်လမ်းအကြောင်း ကြိုတင်ပြောပြထားချက် ပါဝင်သည်- ဤဆောင်းပါးတွင် ရုပ်ရှင်ရုံများ၌ ပြသနေပြီဖြစ်သော “Avengers: Doomsday” ဇာတ်လမ်းအကြောင်း အချက်အလက်များ ပါဝင်သည်။ “Avengers: Doomsday” သို့ ဦးတည်သည့် ရုပ်ရှင် 38 ကားနှင့် TV ရှိုး 12 ခုခန့် ရှိသည်။",
+   "url": "https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054/",
+   "published": "2026-12-22T20:00:00Z"
+  },
+  {
+   "id": "a-fa75b63c93680a",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+   "title_my": "ShinyHunters ဟက်ကာအဖွဲ့မှ အဓိက သံသယရှိသူ 2 ဦးအား ဖော်ထုတ်သည့် စွဲချက်လွှာကို အမေရိကန် ထုတ်ပြန်",
+   "summary_my": "ပြစ်မှုထင်ရှားစီရင်ခြင်းခံရပါက စွပ်စွဲခံထားရသော ShinyHunters ဟက်ကာများသည် ထောင်ဒဏ် ဆယ်စုနှစ်ပေါင်းများစွာ ကျခံရနိုင်သည်။",
+   "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+   "published": "2026-12-22T19:55:05Z"
+  },
+  {
+   "id": "a-6ba2e9d9fd55d2",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "The Best Concerts of 2026",
+   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး ဂီတဖျော်ဖြေပွဲများ",
+   "summary_my": "ယခုနှစ်တွင် လက်မှတ်စျေးနှုန်းများထက် ပိုမိုမြင့်တက်ခဲ့သည်မှာ ပွဲကြည့်ရုံအတွင်းသို့ ရောက်ရှိသွားချိန်တွင် ဖြစ်ပေါ်လာသည့် လူတိုင်း၏ စိတ်လှုပ်ရှားမှုဖြစ်သည်။ မိမိနှစ်သက်သည့် ထူးချွန်သော ဖျော်ဖြေတင်ဆက်သူကို ကိုယ်တိုင်တိုက်ရိုက် ကြည့်ရှုရသည့် ပျော်ရွှင်မှုသည် အကောင်းဆုံး အပန်းဖြေမှုတစ်ခု ဖြစ်ပြီး AI ခေတ်တွင် ပို၍ပင် တန်ဖိုးရှိလှသည်။",
+   "url": "https://variety.com/lists/best-concerts-of-2026/",
+   "published": "2026-12-22T19:50:49Z"
+  },
+  {
+   "id": "a-7f3d34cb161e57",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man Utd consider move for England striker Toney",
+   "title_my": "အင်္ဂလန် တိုက်စစ်မှူး Toney အား ခေါ်ယူရန် Man Utd စဉ်းစားနေ",
+   "summary_my": "ဇန်နဝါရီ အပြောင်းအရွှေ့ကာလတွင် အသင်းကို မည်သို့ အားဖြည့်ရမည်နည်း စဉ်းစားနေစဉ် Manchester United သတိပြုစောင့်ကြည့်နေသော တိုက်စစ်မှူးများထဲတွင် အင်္ဂလန် တိုက်စစ်မှူး Ivan Toney လည်း ပါဝင်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
+   "published": "2026-12-22T19:46:42Z"
+  },
+  {
+   "id": "a-17308d4c212a4b",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Mathematicians challenge OpenAI to show its receipts",
+   "title_my": "သင်္ချာပညာရှင်များက ၎င်းတို့၏ တွက်ချက်မှုအထောက်အထားများကို ပြသရန် OpenAI အား စိန်ခေါ်",
+   "summary_my": "OpenAI နှင့် Anthropic တို့သည် ကမ္ဘာပေါ်ရှိ အကြီးမားဆုံး သင်္ချာပုစ္ဆာအချို့ကို ဖြေရှင်းနိုင်ခဲ့ပြီဟု အခိုင်အမာ ပြောဆိုကြသည်။ သို့သော် ၎င်းတို့သည် ဤနယ်ပယ်၏ အခြေခံစည်းမျဉ်းဖြစ်သည့် \"တွက်ချက်ပုံအဆင့်ဆင့်ကို ပြသရန်\" တုံ့ဆိုင်းနေပုံရသည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "published": "2026-12-22T19:43:10Z"
+  },
+  {
+   "id": "a-9f6df5a47f1162",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Can the war in Sudan widen into a regional conflict?",
+   "title_my": "ဆူဒန်စစ်ပွဲသည် ဒေသတွင်း ပဋိပက္ခအဖြစ်သို့ ကျယ်ပြန့်သွားနိုင်ပါသလား",
+   "summary_my": "တိုက်ပွဲများသည် နိုင်ငံတစ်ဝန်း ပျံ့နှံ့နေပြီး သေဆုံးမှုများနှင့် နေရပ်စွန့်ခွာရမှုများကို ပိုမိုဖြစ်ပေါ်စေလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+   "published": "2026-12-22T19:40:30Z"
+  },
+  {
+   "id": "a-a8dcb099df46c0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jerusalem Daily: French FM visits Gaza crossing",
+   "title_my": "Jerusalem Daily- ပြင်သစ် နိုင်ငံခြားရေးဝန်ကြီး ဂါဇာ နယ်စပ်ဂိတ်သို့ သွားရောက်",
+   "summary_my": "ဂါဇာ ပိတ်ဆို့ထားမှုကို ဖယ်ရှားလိုက်ပြီဟု ပြင်သစ် နိုင်ငံခြားရေးဝန်ကြီးက ပြောကြားသော်လည်း ယခုဆောင်းရာသီတွင် မွေးကင်းစကလေး 5 ဦး အအေးဒဏ်ကြောင့် သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+   "published": "2026-12-22T19:39:23Z"
+  },
+  {
+   "id": "a-99af495fec1e39",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Severe storm to cause major holiday disruption in the US",
+   "title_my": "ပြင်းထန်သော မုန်တိုင်းကြောင့် အမေရိကန်တွင် အားလပ်ရက် ခရီးသွားလာမှုများ အကြီးအကျယ် အနှောင့်အယှက်ဖြစ်နိုင်",
+   "summary_my": "ခရစ္စမတ် ခရီးသွားလာရေး ကာလအတွင်း မုန်တိုင်းသည် အမေရိကန်ပြည်ထောင်စု အရှေ့ဘက်သို့ ဦးတည်ရွေ့လျားနေသဖြင့် မိုးသည်းထန်စွာရွာသွန်းခြင်း၊ နှင်းကျခြင်းနှင့် ရုတ်တရက် ရေကြီးခြင်းတို့ ဖြစ်ပွားနိုင်သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo",
+   "published": "2026-12-22T19:30:55Z"
+  },
+  {
+   "id": "a-b01460976885ef",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+   "title_my": "အစ္စရေးကျောင်းသားတစ်ဦးက ကျောင်းတွင်းဆွေးနွေးပွဲတွင် အာရပ်လူမျိုးထက် နာဇီဖြစ်ရသည်က ပိုကောင်းသည်ဟု ပြောကြား",
+   "summary_my": "ပါလက်စတိုင်းလူမျိုးများ၏ လူ့အခွင့်အရေးနှင့် လူသားဆန်မှုကို ငြင်းပယ်ခဲ့သည့် အစ္စရေးစာသင်ခန်းတစ်ခုမှ ဗီဒီယိုဖိုင်တစ်ခုမှာ လူမှုကွန်ရက်တွင် ပျံ့နှံ့လျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+   "published": "2026-12-22T19:30:41Z"
+  },
+  {
+   "id": "a-544771a39b17af",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Live-action Legend of Zelda gets first trailer",
+   "title_my": "Live-action Legend of Zelda ရုပ်ရှင်၏ ပထမဆုံးနမူနာဗီဒီယို ထွက်ရှိ",
+   "summary_my": "ကျွန်ုပ်တို့သိထားသည့် ကမ္ဘာကြီးသည် ပြောင်းလဲနေပြီး မကောင်းဆိုးဝါးကြီးတစ်ခု ပေါ်ပေါက်လာနေသည်။ မကြာမီတွင် ကျွန်ုပ်တို့သိထားသမျှ အရာအားလုံး ပျောက်ကွယ်သွားတော့မည်ဖြစ်သည်။",
+   "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+   "published": "2026-12-22T19:30:18Z"
+  },
+  {
+   "id": "a-09449d0fed7a0e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US FCC appeals a court ruling in Disney licence renewal dispute",
+   "title_my": "Disney လိုင်စင်သက်တမ်းတိုးမှု အငြင်းပွားမှုတွင် အမေရိကန် FCC က တရားရုံးဆုံးဖြတ်ချက်ကို အယူခံဝင်",
+   "summary_my": "ဤအယူခံဝင်မှုသည် အမေရိကန်ပြည်ထောင်စုအတွင်း သတင်းလွတ်လပ်ခွင့်အတွက် ဖြစ်ပွားနေသော ပိုမိုကျယ်ပြန့်သည့် တိုက်ပွဲ၏ နောက်ဆုံးခြေလှမ်းတစ်ခု ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+   "published": "2026-12-22T19:25:15Z"
+  },
   {
    "id": "a-850f9e3b7487d7",
    "source": "BBC News",
@@ -10,6 +120,16 @@
    "summary_my": "1985 ခုနှစ်က Top of 1985 တွင် ပွဲဦးထွက်ပြီးနောက် သူ၏ အနုပညာလမ်းကြောင်းမှာ အလွန်အောင်မြင်သွားခဲ့သည်ဟု The Walking in the Air သီချင်းဆိုသူက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cme33wjywn2eo",
    "published": "2026-12-22T19:18:49Z"
+  },
+  {
+   "id": "a-75442e2d323145",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+   "title_my": "အမေရိကန်၏ ပိတ်ဆို့မှုများမှ ကာကွယ်ရန် နိုင်ငံများအနေဖြင့် 'ယခုချက်ချင်း' လုပ်ဆောင်ရမည်ဟု ICC ထိပ်တန်းအရာရှိ ပြောကြား",
+   "summary_my": "ICC သည် တရားရုံး၏ လုပ်ငန်းစဉ်များကို ကာကွယ်ရန်အတွက် ငွေကြေးစနစ်များကို အမေရိကန်ဒေါ်လာမှ ခွဲထုတ်ရန် ကြိုးပမ်းနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+   "published": "2026-12-22T19:15:10Z"
   },
   {
    "id": "a-5c5f84d1c81bcd",
@@ -2880,126 +3000,6 @@
    "summary_my": "Lions အသင်း၏ WR Amon-Ra St. Brown ၏ နံရိုးဒဏ်ရာကို စစ်ဆေးကြည့်ရာ ရေရှည်ထိခိုက်မှုမရှိကြောင်း သိရသဖြင့် Giants နှင့်ပွဲတွင် ပါဝင်ကစားနိုင်ဖွယ်ရှိသည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
    "published": "2026-12-21T23:45:28Z"
-  },
-  {
-   "id": "a-2bc2466cb029ea",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Michigan QB Underwood, former No. 1 recruit, entering transfer portal",
-   "title_my": "Michigan အသင်း၏ QB Underwood အပြောင်းအရွှေ့စာရင်းသို့ ဝင်ရောက်",
-   "summary_my": "Michigan အသင်း၏ quarterback Bryce Underwood သည် NCAA အပြောင်းအရွှေ့စာရင်းသို့ ဝင်ရောက်သွားပြီဖြစ်ကြောင်း ၎င်း၏ကိုယ်စားလှယ်က ပြောကြားခဲ့သည်။ Underwood သည် 2025 ခုနှစ်အတွက် နံပါတ် 1 အဆင့်ရှိ ကစားသမားဖြစ်သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal",
-   "published": "2026-12-21T23:45:28Z"
-  },
-  {
-   "id": "a-49fdd02735a553",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
-   "title_my": "Potato Bowl ပြိုင်ပွဲတွင် Texas State အသင်း Western Michigan ကို 65 မှတ်ဖြင့် အနိုင်ယူ",
-   "summary_my": "တနင်္လာနေ့က Albertsons အားကစားကွင်း၌ ကျင်းပသည့် Famous Idaho Potato Bowl ပြိုင်ပွဲတွင် Texas State အသင်းက Western Michigan အသင်းကို 65-17 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50852413/texas-state-drops-65-points-wmu-potato-bowl-rout",
-   "published": "2026-12-21T23:45:28Z"
-  },
-  {
-   "id": "a-9c6d38979381a9",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-   "title_my": "Curiosity ဘလော့ဂ်၊ Sols 5104-5110: Valle Grande ရှိ အနည်ကျ ကျောက်ဖြစ်စဉ်များကို ရိုက်ကူးခြင်း",
-   "summary_my": "ယခုအပတ်တွင် Gale ကျောက်တောင်ကြားအတွင်း ဆက်လက်ရှာဖွေမှုများပြုလုပ်ရန် Valle Grande ဒေသသို့ ကျွန်ုပ်တို့ ဆက်လက်တက်ရောက်ခဲ့ကြသည်။ မာကျူရီဂြိုဟ်တွင် ဆောင်းရာသီဖြစ်သောကြောင့် စီမံချက်ချရာတွင် ရရှိနိုင်သော လျှပ်စစ်ဓာတ်အားပမာဏကို ကျွန်ုပ်တို့ စဉ်းစားရမည်ဖြစ်သည်။",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-   "published": "2026-12-21T23:43:48Z"
-  },
-  {
-   "id": "a-7554723fac7364",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "North Korea adopts new measures to strengthen nuclear arsenal",
-   "title_my": "မြောက်ကိုရီးယားနိုင်ငံ နျူကလီးယားလက်နက် အင်အားတိုးမြှင့်ရန် အစီအမံသစ်များ ချမှတ်",
-   "summary_my": "မြောက်ကိုရီးယား၏ နျူကလီးယားနိုင်ငံအဖြစ် ရပ်တည်ချက်မှာ ပြောင်းလဲ၍မရနိုင်ကြောင်း ခေါင်းဆောင် ကင်ဂျုံအွန်က ထပ်လောင်းအတည်ပြုပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-   "published": "2026-12-21T23:43:42Z"
-  },
-  {
-   "id": "a-aad3068a7ac3b2",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
-   "title_my": "Aston Villa ကို ရှုံးနိမ့်ပြီးနောက် Chelsea အသင်း၏ ခံစစ်ပိုင်းအပေါ် Alonso မကျေနပ်",
-   "summary_my": "ကစားသမား 10 ဦးသာပါဝင်သည့် Aston Villa အသင်းကို 2-0 ဖြင့် ရှုံးနိမ့်ခဲ့ပြီးနောက် Chelsea အသင်း၏ ခံစစ်ပိုင်းအားနည်းချက်များအတွက် Alonso က ဝေဖန်ခဲ့သည်။ Chelsea အသင်းသည် ယခုရာသီတွင် 16 ပွဲကစားထားရာ၌ 29 ဂိုးအထိ ပေးထားရသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
-   "published": "2026-12-21T23:43:10Z"
-  },
-  {
-   "id": "a-39ae5c873cc5c2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Who is Saddam Haftar, the new military commander of east Libya?",
-   "title_my": "အရှေ့လစ်ဗျား၏ စစ်ဘက်ဆိုင်ရာ တပ်မှူးသစ် Saddam Haftar ဆိုသည်မှာ မည်သူနည်း",
-   "summary_my": "လစ်ဗျားနိုင်ငံ အရှေ့ပိုင်းစစ်တပ်၏ အာဏာရှိတပ်မှူး၏သားဖြစ်သူသည် နိုင်ငံပြန်လည်ပေါင်းစည်းရေး ကြိုးပမ်းမှုများကြားတွင် သမ္မတရာထူးကို မျှော်မှန်းနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
-   "published": "2026-12-21T23:42:12Z"
-  },
-  {
-   "id": "a-73d81eb83151c4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iraq condemns drone strike amid suspicion of assassination",
-   "title_my": "လုပ်ကြံမှုဟု သံသယရှိသည့် ဒရုန်းဖြင့် တိုက်ခိုက်မှုကို အီရတ်နိုင်ငံ ရှုတ်ချ",
-   "summary_my": "အီရတ်နိုင်ငံတောင်ပိုင်းရှိ ယာဉ်တစ်စီးကို ဒရုန်းဖြင့် တိုက်ခိုက်ခဲ့မှုအတွက် Kataib Hezbollah အဖွဲ့က 'ဇီယွန်ဝါဒီ-အမေရိကန် ရန်သူ' များ၏ လက်ချက်ဟု စွပ်စွဲပြောဆိုသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-   "published": "2026-12-21T23:38:01Z"
-  },
-  {
-   "id": "a-7fc669a7ff8ed5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
-   "title_my": "ဒရုန်းတိုက်ခိုက်မှုကြောင့် လူ 4 ဦးသေဆုံးပြီးနောက် အီရတ်အစိုးရ စုံစမ်းစစ်ဆေးရန် အမိန့်ထုတ်",
-   "summary_my": "အီရတ်ဝန်ကြီးချုပ် al-Zaidi က ယင်းတိုက်ခိုက်မှုကို နိုင်ငံတကာဥပဒေကို ပြောင်ပြောင်တင်းတင်း ချိုးဖောက်ခြင်းဖြစ်ကြောင်း ပြောကြားပြီး ချက်ချင်းစုံစမ်းစစ်ဆေးရန် အမိန့်ပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
-   "published": "2026-12-21T23:35:31Z"
-  },
-  {
-   "id": "a-bea3328ef6170e",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Nancy Sinatra, Barry Gibb, and More Remember Frankie Valli: ‘One of the Greatest Singers of All Time’",
-   "title_my": "Nancy Sinatra၊ Barry Gibb နှင့် အခြားသူများက Frankie Valli ကို အမှတ်ရဂုဏ်ပြု - 'အချိန်ကာလ၏ အကောင်းဆုံး အဆိုတော်တစ်ဦး'",
-   "summary_my": "Stevie Van Zandt နှင့် Four Seasons အဖွဲ့မှ Bob Gaudio တို့ကလည်း ထိုဒဏ္ဍာရီလာ အဆိုတော်အတွက် ဂုဏ်ပြုစကားဆိုခဲ့ကြသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/frankie-valli-tributes-nancy-sinatra-barry-gibb-1235681143/",
-   "published": "2026-12-21T23:17:10Z"
-  },
-  {
-   "id": "a-3b2a80ee2e91e0",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Hydropower project threatens one of India's richest biodiversity hotspots",
-   "title_my": "ရေအားလျှပ်စစ်စီမံကိန်းကြောင့် အိန္ဒိယနိုင်ငံ၏ ဇီဝမျိုးစုံမျိုးကွဲအကြွယ်ဝဆုံးနေရာတစ်ခု ခြိမ်းခြောက်ခံနေရ",
-   "summary_my": "သန့်ရှင်းသောစွမ်းအင်ကို အားပေးခြင်းက Western Ghats ဒေသရှိ သစ်တောများနှင့် ဒေသခံအသိုင်းအဝိုင်းများ၏ အနာဂတ်အတွက် စိုးရိမ်ပူပန်မှုများကို မြင့်တက်စေလျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
-   "published": "2026-12-21T23:06:49Z"
-  },
-  {
-   "id": "a-73718ec6f83773",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
-   "title_my": "Nvidia အရှုပ်တော်ပုံကြောင့် ကွန်ဂရက်လွှတ်တော်က ချစ်ပ်ပြားတင်ပို့မှုကို တင်းကျပ်ရန် လုပ်ဆောင်လာ",
-   "summary_my": "Nvidia တွင် လုံခြုံရေးဆိုင်ရာ အရှုပ်တော်ပုံကြီး ဖြစ်ပွားပြီးနောက် ဥပဒေပြုအမတ်များ တစ်သဘောတည်းဖြစ်သွားကြပြီး ကွန်ဂရက်လွှတ်တော်က ချစ်ပ်တင်ပို့မှု ထိန်းချုပ်ရေးဥပဒေကြမ်း ၃ ခုကို သမ္မတ Donald Trump ထံ ပေးပို့ခဲ့သည်။",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "published": "2026-12-21T23:05:26Z"
-  },
-  {
-   "id": "a-096252d725d329",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Low Cut Connie Remembers Frankie Valli: ‘His Voice Will Live Forever’",
-   "title_my": "Low Cut Connie က Frankie Valli ကို အမှတ်ရနေဆဲ ဖြစ်ပြီး 'သူ့အသံက ထာဝရရှင်သန်နေမှာပါ' ဟု ဆို",
-   "summary_my": "Valli ကွယ်လွန်သွားပြီးနောက် Adam Weiner က နယူးဂျာစီဒေသမှ ဒဏ္ဍာရီလာ အဆိုတော်နှင့် အမေရိကန် ပေါ့ပ်ဂီတအပေါ် သူ၏ ကြီးမားသော လွှမ်းမံ့မှုတို့အကြောင်းကို ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-features/franklie-valli-four-seasons-low-cut-connie-tribute-1235681239/",
-   "published": "2026-12-21T22:55:11Z"
   }
  ]
 }
