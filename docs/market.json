@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:32:00Z",
+ "updated": "2026-12-22T22:01:22Z",
  "note": "ငွေလဲနှုန်းများသည် နိုင်ငံတကာ ရည်ညွှန်းနှုန်း (MMK အတွက် တရားဝင်နှုန်း) ဖြစ်ပြီး ပြည်တွင်း ဈေးကွက်ဈေးနှင့် ကွာနိုင်သည်။ ရွှေဈေးမှာ ကမ္ဘာ့ဈေး (USD) ဖြစ်ပြီး ပြည်တွင်းရွှေဈေး မဟုတ်ပါ။",
  "groups": [
   {
@@ -129,33 +129,33 @@
      "label": "ရွှေ (တစ်အောင်စ)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 3598.48999,
+     "value": 3599.51001,
      "decimals": 2,
      "day": "2026-12-22",
      "prev": 3629.090088,
-     "change_pct": -0.84
+     "change_pct": -0.82
     },
     {
      "id": "XAU-G",
      "label": "ရွှေ (တစ်ဂရမ်)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 115.69413969823464,
+     "value": 115.72693410274957,
      "decimals": 2,
      "day": "2026-12-22",
      "prev": 116.67795569400782,
-     "change_pct": -0.84
+     "change_pct": -0.82
     },
     {
      "id": "XAG",
      "label": "ငွေ (တစ်အောင်စ)",
      "symbol": "XAG",
      "unit": "USD",
-     "value": 41.487499,
+     "value": 41.582001,
      "decimals": 2,
      "day": "2026-12-22",
      "prev": 42.195,
-     "change_pct": -1.68
+     "change_pct": -1.45
     },
     {
      "id": "HG",
@@ -180,22 +180,22 @@
      "label": "Bitcoin",
      "symbol": "BTC",
      "unit": "USD",
-     "value": 47809.21875,
+     "value": 47945.308594,
      "decimals": 0,
      "day": "2026-12-22",
      "prev": 44902.871094,
-     "change_pct": 6.47
+     "change_pct": 6.78
     },
     {
      "id": "ETH",
      "label": "Ethereum",
      "symbol": "ETH",
      "unit": "USD",
-     "value": 1534.530029,
+     "value": 1547.73999,
      "decimals": 0,
      "day": "2026-12-22",
      "prev": 1480.130005,
-     "change_pct": 3.68
+     "change_pct": 4.57
     }
    ]
   }
