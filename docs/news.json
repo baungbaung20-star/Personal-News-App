@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-22T01:31:45Z",
+ "updated": "2026-12-22T01:54:47Z",
  "articles": [
+  {
+   "id": "a-7a9936cc928b8c",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusively",
+   "title_my": "Infinity Vision အထူးပြသမှုတွင်သာ ပါရှိသည့် 'Avengers: Doomsday' ၏ နောက်ဆုံးခရက်ဒစ်မြင်ကွင်းကို ပြသမှုအားလုံးသို့ ထည့်သွင်း",
+   "summary_my": "Disney ၏ PLF ဖော်မတ်ဖြစ်သော Infinity Vision တွင်သာ သီးသန့်ပြသခဲ့ပြီးနောက် 'Avengers: Doomsday' ရုပ်ရှင်၏ နောက်ဆုံးခရက်ဒစ်မြင်ကွင်းကို Marvel ၏ ရုပ်ရှင်ပြသမှုအားလုံးသို့ ထည့်သွင်းလိုက်ပြီဖြစ်သည်။ ယခုကဲ့သို့ ပြုလုပ်ခြင်းမှာ အချို့သော Marvel ပရိသတ်များသည် ၎င်းတို့၏ ဒေသတွင် Infinity Vision ပြသမှုများ မရှိခြင်းကြောင့် နောက်ဆုံးခရက်ဒစ်မြင်ကွင်းကို ကြည့်ရှုခွင့်မရရှိခဲ့သဖြင့် အွန်လိုင်းတွင် မကျေမနပ်ဖြစ်ခဲ့ကြပြီးနောက်တွင် ဖြစ်လာခြင်းဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
+   "published": "2026-12-22T01:33:26Z"
+  },
+  {
+   "id": "a-c294bf106a32ae",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Six-storey building collapses in Konya, Turkiye",
+   "title_my": "တူရကီနိုင်ငံ Konya မြို့တွင် ၆ ထပ်တိုက် ပြိုကျ",
+   "summary_my": "တူရကီနိုင်ငံအလယ်ပိုင်းတွင် ၆ ထပ်တိုက်တိုက်ခန်းတွဲ ပြိုကျမှုကြောင့် လူ ၁ ဦး သေဆုံးခဲ့ပြီး ၆ ဦးကို အသက်ရှင်လျက် ကယ်တင်နိုင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+   "published": "2026-12-22T01:31:01Z"
+  },
   {
    "id": "a-b9078564cc6b5b",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "ရိုးရာခရစ္စမတ်ရုပ်ရှင်များကို ကြည့်ရတာ ငြီးငွေ့နေပါသလား။ သမားရိုးကျမဟုတ်သည့် အခြားရွေးချယ်စရာ ခရစ္စမတ်ရုပ်ရှင်များကို ဤနေရာတွင် ဖော်ပြပေးလိုက်ပါသည်။",
    "url": "https://www.theguardian.com/culture/2026/dec/21/alternative-christmas-film-tv-and-music-bjork-fantasia-sopranos-gremlins",
    "published": "2026-12-21T08:00:29Z"
-  },
-  {
-   "id": "a-f364732d80e99a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "China confirms three MERS cases to WHO",
-   "title_my": "တရုတ်နိုင်ငံတွင် MERS လူနာ ၃ ဦး တွေ့ရှိကြောင်း WHO သို့ အတည်ပြု",
-   "summary_my": "တရုတ်နိုင်ငံ၏ အမျိုးသား ရောဂါထိန်းချုပ်ရေးနှင့် ကာကွယ်ရေး အုပ်ချုပ်ရေးအဖွဲ့က ကုလသမဂ္ဂ အေဂျင်စီထံ အတည်ပြုလူနာ ၃ ဦး ရှိကြောင်း အကြောင်းကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
-   "published": "2026-12-21T07:58:16Z"
-  },
-  {
-   "id": "a-bd0107b9e9d85c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "How Israel turned Jordan’s water scarcity into political dependency",
-   "title_my": "အစ္စရေးက ဂျော်ဒန်နိုင်ငံ၏ ရေရှားပါးမှုကို မည်သို့ နိုင်ငံရေးအရ မှီခိုမှုအဖြစ် ပြောင်းလဲခဲ့သနည်း",
-   "summary_my": "ဆယ်စုနှစ်များစွာကြာ ရေကို သိမ်းပိုက်ခြင်းနှင့် မမျှတသော သဘောတူညီချက်များက ဂျော်ဒန်နိုင်ငံ၏ သဘာဝရေရှားပါးမှုကို ပိုမိုဆိုးရွားစေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
-   "published": "2026-12-21T07:58:14Z"
   }
  ]
 }
