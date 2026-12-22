@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-22T18:31:56Z",
+ "updated": "2026-12-22T19:02:16Z",
  "articles": [
+  {
+   "id": "a-6f281dcb8d1297",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "CNN Renews ‘Have I Got News For You’ With Expanded Sixth Season",
+   "title_my": "CNN က 'Have I Got News For You' အစီအစဉ်ကို ဆဋ္ဌမမြောက်ရာသီအဖြစ် သက်တမ်းတိုး",
+   "summary_my": "CNN သည် လူကြည့်အများဆုံး ဟာသသတင်းအစီအစဉ် တစ်ခုဖြစ်သော အဆိုပါအစီအစဉ်ကို အပိုင်းသစ် ၂၀ ဖြင့် ဆဋ္ဌမအကြိမ်မြောက် ဆက်လက်ထုတ်လွှင့်ရန် သက်တမ်းတိုးလိုက်သည်။ ဇန်နဝါရီလ ၃၀ ရက် စနေနေ့တွင် စတင်ပြသမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/news/cnn-have-i-got-news-for-you-renews-expanded-sixth-season-1236982432/",
+   "published": "2026-12-22T19:00:00Z"
+  },
+  {
+   "id": "a-248edb70572564",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "50 Cent’s Drug Possession Conviction Pardoned by New York Governor",
+   "title_my": "ရက်ပ်အဆိုတော် 50 Cent ၏ မူးယစ်ဆေးဝါးလက်ဝယ်တွေ့ရှိမှု ပြစ်ဒဏ်ကို နူးယောက် ආဘော်နယ်ချုပ် လွတ်ငြိမ်းချမ်းသာခွင့်ပေး",
+   "summary_my": "လွန်ခဲ့သော ဆယ်စုနှစ် ၃ ခုကျော်က အမှားများကို အသိအမှတ်ပြုပေးသည့်အတွက် ကျေးဇူးတင်ရှိကြောင်း အဆိုပါ ရက်ပ်အဆိုတော်က Kathy Hochul ကို ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/50-cent-pardoned-drug-charges-new-york-governor-1235681807/",
+   "published": "2026-12-22T18:36:36Z"
+  },
+  {
+   "id": "a-c75bdd3249eb0d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+   "title_my": "အမေရိကန်ကြက်ခြေနီအသင်း၏ သမိုင်းဝင်ရုံးချုပ်ကို Trump မိသားစုအဖွဲ့အစည်းထံ ဒေါ်လာ ၂၅ သန်းဖြင့် ရောင်းချမှုအပေါ် ရှုတ်ချ",
+   "summary_my": "ဒီမိုကရက်တစ်ခေါင်းဆောင်ကြီးက ဝါရှင်တန်ဒီစီရှိ သမိုင်းဝင်ပစ္စည်းများကို Donald J Trump Presidential Library Foundation ထံ တင်ဒါမခေါ်ဘဲ ရောင်းချခြင်းသည် အဂတိလိုက်စားမှုဖြစ်သည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+   "published": "2026-12-22T18:34:17Z"
+  },
+  {
+   "id": "a-08029fd81aaa90",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "France’s Macron proposes new multinational force in Lebanon",
+   "title_my": "ပြင်သစ်သမ္မတ Macron က လေဘနွန်နိုင်ငံတွင် ဘက်စုံနိုင်ငံတကာတပ်ဖွဲ့အသစ် စေလွှတ်ရန် အဆိုပြု",
+   "summary_my": "Macron သည် လေဘနွန်နိုင်ငံတောင်ပိုင်းမှ အစ္စရေးတပ်များ ဆုတ်ခွာရန် တောင်းဆိုခဲ့ပြီး ကုလသမဂ္ဂ ငြိမ်းချမ်းရေး ထိန်းသိမ်းမှု လုပ်ငန်းများ ပြီးဆုံးချိန်တွင် ဘေရွတ်မြို့ကို ထောက်ပံ့မည်ဟု ကတိပြုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+   "published": "2026-12-22T18:29:48Z"
+  },
+  {
+   "id": "a-fa5c546302f5f8",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Source of Mers virus cases in China remains unexplained",
+   "title_my": "တရုတ်နိုင်ငံအတွင်း Mers ဗိုင်းရပ်စ်ကူးစက်မှု၏ မူလအစကို ရှင်းလင်းစွာ မသိရသေး",
+   "summary_my": "ကူးစက်ခံရသူများအကြား ဆက်စပ်မှုကို မတွေ့ရှိရသေးသဖြင့် ဤရောဂါဖြစ်ပွားမှုကို ဂရုတစိုက် ကိုင်တွယ်ဆောင်ရွက်ရန် သိပ္ပံပညာရှင်များက တိုက်တွန်းထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo",
+   "published": "2026-12-22T18:28:47Z"
+  },
   {
    "id": "a-5af54b0d25b3d7",
    "source": "Variety",
@@ -2950,56 +3000,6 @@
    "summary_my": "ကြာရှည်စွာ အငြင်းပွားဖွယ်ဖြစ်ခဲ့ပြီးနောက် ဖက်ဒရယ်အစိုးရအား နိုင်ငံခြားသားများ၏ ဆက်သွယ်မှုများကို ဝရမ်းမပါဘဲ ကြားဖြတ်စောင့်ကြည့်ခွင့်ပြုသည့် နိုင်ငံခြားထောက်လှမ်းရေး စောင့်ကြည့်ထောက်လှမ်းမှု အက်ဥပဒေ ပုဒ်မ 702 ကို ကွန်ဂရက်က အတည်ပြုခဲ့သည်။",
    "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
    "published": "2026-12-21T22:37:01Z"
-  },
-  {
-   "id": "a-07aba056362e71",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
-   "title_my": "ဟယ်ရီပေါ်တာအဖြစ်သို့ နောက်တစ်ကြိမ် 'ပြန်မလာချင်တော့ပါ' ဟု Daniel Radcliffe ပြော",
-   "summary_my": "ဘရော့ဝေးပြဇာတ်ဖြစ်သော 'ဟယ်ရီပေါ်တာနှင့် ကျိန်စာသင့်ရင်သွေး' တွင် မူလသရုပ်ဆောင်အချို့ ပြန်လည်ပါဝင်ခဲ့ကြသော်လည်း ဟယ်ရီပေါ်တာအဖြစ် နာမည်ကျော်ခဲ့သူ Daniel Radcliffe ကတော့ ပြန်လည်ပါဝင်လိုစိတ်မရှိတော့ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/",
-   "published": "2026-12-21T22:32:47Z"
-  },
-  {
-   "id": "a-e22ea9177e2cca",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Timothée Chalamet’s Anti-AI ‘SNL’ Plea Suggests Hollywood’s Aversion to the Tech Will Carry Into 2027",
-   "title_my": "Timothée Chalamet ၏ AI ဆန့်ကျင်ရေး တောင်းဆိုချက်က ဟောလိဝုဒ်၏ ဤနည်းပညာအပေါ် စိုးရိမ်မှုသည် ၂၀၂၇ ခုနှစ်အထိ ဆက်ရှိနေမည်ကို ညွှန်ပြနေ",
-   "summary_my": "ဟောလိဝုဒ်သည် AI က လူ့စွမ်းအားအရင်းအမြစ်များကို အစားထိုးလာမည်ကို စိုးရိမ်မှုများဖြင့် ၂၀၂၆ ခုနှစ်ကို စတင်ခဲ့ပြီး နှစ်ကုန်ပိုင်းတွင် အော်စကာဆန်ခါတင် ၃ ကြိမ်ပါဝင်ဖူးသူက နိုင်ငံခေါင်းဆောင်များအား AI ကြောင့် ဖြစ်လာမည့် ဘေးဥပဒ်များကို ကာကွယ်ပေးရန် တောင်းဆိုခဲ့သည်။",
-   "url": "https://variety.com/2026/digital/news/timothee-chalamet-anti-ai-snl-speech-hollywood-fears-1236981860/",
-   "published": "2026-12-21T22:31:21Z"
-  },
-  {
-   "id": "a-a480256e6d8972",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "SpaceX successfully catches booster after Starship rocket launch",
-   "title_my": "Starship ဒုံးပျံ လွှတ်တင်ပြီးနောက် ဒုံးပျံအောက်ပိုင်းကို SpaceX အောင်မြင်စွာ ဖမ်းယူနိုင်ခဲ့",
-   "summary_my": "ယခုဒုံးပျံ လွှတ်တင်မှုကို လောင်စာဆီယိုစိမ့်မှုများကြောင့် တနင်္ဂနွေနေ့တွင် တစ်ရက် ရွှေ့ဆိုင်းခဲ့ပြီးနောက် တစ်ရက်အကြာတွင် ပြုလုပ်ခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo",
-   "published": "2026-12-21T22:13:31Z"
-  },
-  {
-   "id": "a-314d3d23b46816",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "EFF's new browser extension strips Google and Bing down to Just the Links",
-   "title_my": "Google နှင့် Bing တို့၏ AI အကျဉ်းချုပ်များကို ဖယ်ရှားပေးမည့် EFF ၏ ဘရောက်ဆာ တိုးချဲ့ဆော့ဖ်ဝဲအသစ်",
-   "summary_my": "အသုံးဝင်သော ရှာဖွေရေးကိရိယာများကို ဆက်လက်ထိန်းသိမ်းထားပြီး AI အကျဉ်းချုပ်များကို ဖယ်ရှားပေးမည့် နည်းလမ်းကောင်းတစ်ခု ဖြစ်သည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-   "published": "2026-12-21T22:11:56Z"
-  },
-  {
-   "id": "a-063db604dde119",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
-   "title_my": "ရွှေ့ပြောင်းနေထိုင်သူ ဒါဇင်ဝက်ကျော် တင်ဆောင်လာသည်ဟု ယူဆရသည့် လှေတစ်စင်း San Diego ကမ်းခြေသို့ ဆိုက်ရောက်",
-   "summary_my": "ရွှေ့ပြောင်းနေထိုင်သူ ဒါဇင်ဝက်ကျော် တင်ဆောင်လာသည်ဟု ယူဆရသည့် လှေတစ်စင်း San Diego ကမ်းခြေသို့ ဆိုက်ရောက်လာခဲ့ပြီး လူများ ပြေးလွှားနေသည်ကို တွေ့ရှိခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
-   "published": "2026-12-21T22:07:32Z"
   }
  ]
 }
