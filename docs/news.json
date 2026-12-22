@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-22T08:36:21Z",
+ "updated": "2026-12-22T09:05:14Z",
  "articles": [
+  {
+   "id": "a-ff2fcc5580ac82",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "SpaceX successfully catches booster after Starship rocket launch",
+   "title_my": "SpaceX သည် Starship ဒုံးပျံကို အောင်မြင်စွာ လွှတ်တင်ပြီး အပိုတွန်းကန်အားပေးစက်ကို ပြန်လည်ဖမ်းယူနိုင်ခဲ့",
+   "summary_my": "SpaceX သည် Starship ဒုံးပျံကို အောင်မြင် We လွှတ်တင်ခဲ့ပြီး ကမ္ဘာမြေသို့ ပြန်လည်ရောက်ရှိလာသော Super Heavy တွန်းကန်အားပေးစက်ကို ဖမ်းယူနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o",
+   "published": "2026-12-22T08:53:39Z"
+  },
+  {
+   "id": "a-f32357f75f58c6",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Watch Taylor Swift Cheer on Travis Kelce at Monday Night Chiefs Game",
+   "title_my": "တနင်္လာနေ့ညက Chiefs ပွဲစဉ်တွင် Travis Kelce ကို အားပေးနေသည့် Taylor Swift ကို ကြည့်ရှုပါ",
+   "summary_my": "အဆိုတော်မလေးသည် Kansas City အသင်း New England Patriots ကို ရင်ဆိုင်ကစားစဉ် ပွဲလမ်းသဘင်ဝတ်စုံဖြင့် အနီရောင်အပြည့် ဝတ်ဆင်အားပေးခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/taylor-swift-travis-kelce-monday-night-chiefs-game-nfl-1235681544/",
+   "published": "2026-12-22T08:36:06Z"
+  },
   {
    "id": "a-09e34d729fbfe5",
    "source": "BBC Sport",
@@ -10,6 +30,26 @@
    "summary_my": "NFL အသင်း ၄ သင်းမှာ Play-offs အဆင့်သို့ တက်ရောက်နိုင်ခဲ့ပြီဖြစ်သော်လည်း တနင်္လာနေ့က New England ၏ အနိုင်ရရှိမှုကြောင့် Denver Broncos တို့ နောက်ထပ်တစ်ပတ် စောင့်ဆိုင်းရဦးမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo",
    "published": "2026-12-22T08:34:53Z"
+  },
+  {
+   "id": "a-fd243fcf370c1c",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Neymar extends contract with Santos",
+   "title_my": "Neymar သည် Santos အသင်းနှင့် စာချုပ်သက်တမ်းတိုး",
+   "summary_my": "Neymar သည် ဘရာဇီးကလပ် Santos အသင်းနှင့် 2027 ဒီဇင်ဘာလအထိ စာချုပ်သစ်ချုပ်ဆိုကာ သူ၏အနာဂတ်နှင့်ပတ်သက်သော ထင်ကြေးပေးမှုများကို အဆုံးသတ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o",
+   "published": "2026-12-22T08:34:53Z"
+  },
+  {
+   "id": "a-5dea7de87da43a",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Top for Christmas but will 2027 deliver for Boro?",
+   "title_my": "ခရစ္စမတ်အတွက် ထိပ်ဆုံးတွင်ရှိနေသော်လည်း Boro အတွက် 2027 က အောင်မြင်မှုပေးနိုင်မည်လား",
+   "summary_my": "Middlesbrough သည် Championship ၏ ထိပ်ဆုံးနေရာတွင် ခရစ္စမတ်ကို ပျော်ရွှင်စွာ ဖြတ်သန်းနိုင်သော်လည်း ၎င်းတို့လိုချင်သော Premier League လက်ဆောင်ကို ရရှိနိုင်မည်လား။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cv622rew623do",
+   "published": "2026-12-22T08:33:12Z"
   },
   {
    "id": "a-c456e6127f8e0d",
@@ -112,6 +152,16 @@
    "published": "2026-12-22T07:54:31Z"
   },
   {
+   "id": "a-23cc1021b8d4e4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "India bans foreigners from joining anti-government protests",
+   "title_my": "အစိုးရဆန့်ကျင်ရေး ဆန္ဒပြပွဲများတွင် နိုင်ငံခြားသားများ ပါဝင်မှုကို အိန္ဒိယပိတ်ပင်",
+   "summary_my": "ဘောလဝုဒ်သရုပ်ဆောင် Imran Khan ဆန္ဒပြပွဲတွင် ပါဝင်ခဲ့ပြီးနောက် အိန္ဒိယနိုင်ငံမှ ထွက်ခွာရန် အမိန့်ပေးခံရပြီး ရက်သတ္တပတ်အနည်းငယ်အကြာတွင် ယခုကဲ့သို့ အမိန့်ထုတ်ပြန်ခြင်းဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
+   "published": "2026-12-22T07:46:08Z"
+  },
+  {
    "id": "a-3cebc0396d3c99",
    "source": "Al Jazeera",
    "category": "world",
@@ -120,6 +170,16 @@
    "summary_my": "ဂျွန်ဂလေပြည်နယ်ရှိ အတိုက်အခံများ ထိန်းချုပ်ထားသော ခရိုင် ၃ ခုတွင် ငတ်မွတ်ခေါင်းပါးမှု ဖြစ်ပွားနိုင်ကြောင်း ငတ်မွတ်ခေါင်းပါးမှုဆိုင်ရာ ပြန်လည်သုံးသပ်ရေးကော်မတီက ခန့်မှန်းထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
    "published": "2026-12-22T07:43:20Z"
+  },
+  {
+   "id": "a-b29b0dfed86290",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "On the front line of the fight to stop Ebola spreading in DR Congo",
+   "title_my": "ကွန်ဂိုဒီမိုကရက်တစ်သမ္မတနိုင်ငံ၌ အီးဗိုလာဗိုင်းရပ်စ်ပျံ့နှံ့မှုကို တားဆီးရန် တိုက်ပွဲဝင်နေသည့် ရှေ့တန်းမှအခြေအနေ",
+   "summary_my": "ကူးစက်ရောဂါ အထူးကုဆရာဝန်မကြီး Dr Geraldine O'Hara သည် ဗိုင်းရပ်စ် ξ ပျံ့နှံ့မှုကို တိုက်ဖျက်ရာတွင် ကူညီပေးလျက်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no",
+   "published": "2026-12-22T07:35:32Z"
   },
   {
    "id": "a-20af302dc98c0a",
@@ -2940,66 +3000,6 @@
    "summary_my": "El Niño ရာသီဥတုကြောင့် မိုးသည်းထန်စွာရွာသွန်းပြီး မြစ်ရေလျှံတက်လာသဖြင့် San Vicente မြို့တွင် ရုတ်တရက်ရေကြီးမှုများ ဖြစ်ပွားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
    "published": "2026-12-21T12:47:35Z"
-  },
-  {
-   "id": "a-1a81df401a40f7",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
-   "title_my": "Schick ၏ ဦးဆောင်မှုဖြင့် Bayer Leverkusen အသင်း Bundesliga ထိပ်ဆုံးနေရာသို့ ပြန်လည်ရောက်ရှိ",
-   "summary_my": "Bayer Leverkusen အသင်းသည် Eintracht Frankfurt အသင်းကို အနိုင်ယူကာ Bundesliga အမှတ်ပေးဇယား၏ ထိပ်ဆုံးနေရာသို့ ပြန်လည်ရောက်ရှိလာခဲ့သည်။ သို့သော်လည်း နည်းပြဖြစ်သူမှာ အသင်း၏ကစားပုံအပေါ် အပြည့်အဝကျေနပ်မှုမရှိကြောင်း သိရသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/21/patrik-schick-bayer-leverkusen-eintracht-frankfurt-top-of-bundesliga",
-   "published": "2026-12-21T12:46:16Z"
-  },
-  {
-   "id": "a-ee211e9cf582e1",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Why would I deceive you? How the techlash took over screens in 2026",
-   "title_my": "သင့်ကို ဘာကြောင့် လှည့်စားရမှာလဲ။ ၂၀၂၆ ခုနှစ်တွင် နည်းပညာဆန့်ကျင်ရေး လှုပ်ရှားမှုများ ဖန်သားပြင်များပေါ်သို့ ဘယ်လိုရောက်ရှိလာသလဲ",
-   "summary_my": "Artificial, The Altruists နှင့် You Can See Everything ရုပ်ရှင်များသည် ယခုနှစ်တွင် အဓိကနည်းပညာကုမ္ပဏီများကို ရင်ဆိုင်ခဲ့ကြပြီး လူသားမျိုးနွယ်အပေါ် ခြိမ်းခြောက်မှုများကို ဖော်ပြခဲ့ကြသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
-   "published": "2026-12-21T12:46:00Z"
-  },
-  {
-   "id": "a-3fabf2bf861fe7",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man who ran towards my car seemed like 'hostile threat', Andrew tells court",
-   "title_my": "ကားဆီသို့ ပြေးလာသူမှာ ရန်လိုသည့်ခြိမ်းခြောက်မှုတစ်ခုဟု ထင်ရကြောင်း Andrew တရားရုံးတွင် ထွက်ဆို",
-   "summary_my": "Suffolk ဒေသ၊ Stowmarket မှ အသက် ၃၉ နှစ်အရွယ် Alex Jenkinson သည် ၎င်းအပေါ်စွပ်စွဲထားသည့် ပြစ်မှုများကို ငြင်းဆိုထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo",
-   "published": "2026-12-21T12:39:58Z"
-  },
-  {
-   "id": "a-5ce64aa19a938f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "England assistant Barry on Ipswich job shortlist",
-   "title_my": "အင်္ဂလန်လက်ထောက်နည်းပြ Barry သည် Ipswich အသင်း၏ နည်းပြသစ်ရွေးချယ်မှုစာရင်းတွင် ပါဝင်",
-   "summary_my": "Ipswich Town အသင်းသည် Gary O'Neil ၏နေရာတွင် အစားထိုးရန် နည်းပြသစ်ရှာဖွေနေပြီး အင်္ဂလန်လက်ထောက်နည်းပြ Anthony Barry သည်လည်း ရွေးချယ်ခံရနိုင်သည့် စာရင်းတွင် ပါဝင်နေကြောင်း သိရသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo",
-   "published": "2026-12-21T12:35:27Z"
-  },
-  {
-   "id": "a-af8670303eb75c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "U.K. Court Rejects Performers Union Equity’s Bid to Label Casting Platform Spotlight an Employment Agency",
-   "title_my": "ယူကေတရားရုံးက Casting ပလက်ဖောင်း Spotlight ကို အလုပ်အကိုင်ရှာဖွေရေးအေဂျင်စီအဖြစ် သတ်မှတ်ရန် Equity သမဂ္ဂ၏ တောင်းဆိုမှုကို ပယ်ချ",
-   "summary_my": "စတင်ခဲ့သည့် တရားရုံးဆုံးဖြတ်ချက်အရ Spotlight သည် အလုပ်အကိုင်ရှာဖွေရေးအေဂျင်စီမဟုတ်ကြောင်း တရားရုံးက တနင်္လာနေ့တွင် အတည်ပြုခဲ့သည်။ ၎င်းပလက်ဖောင်း၏ စာရင်းသွင်းခကောက်ခံမှုနှင့် ပတ်သက်၍ အနုပညာရှင်များသမဂ္ဂ Equity ၏ အငြင်းပွားမှုကို တရားရုံးက ပယ်ချခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://variety.com/2026/biz/news/uk-court-rejects-equity-bid-label-spotlight-employment-agency-1236981201/",
-   "published": "2026-12-21T12:23:09Z"
-  },
-  {
-   "id": "a-53ac6d697ae291",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Gold coins tucked away at home sell for nearly £70,000 at auction",
-   "title_my": "အိမ်တွင် သိမ်းဆည်းထားသည့် ရွှေဒင်္ဂါးပြားများ လေလံတင်ရာတွင် ပေါင် ၇၀၀၀၀ နီးပါး ရရှိ",
-   "summary_my": "Wales အလယ်ပိုင်းတွင် တွေ့ရှိခဲ့သည့် ရွှေဒင်္ဂါးစုဆောင်းမှုထဲမှ ပေါင် ၅ တန်ဖိုးရှိ ရွှေဒင်္ဂါးပြားတစ်ပြားကို ဒီဇင်ဘာ ၁၆ ရက်တွင် ပေါင် ၂၇၀၀ ဖြင့် ရောင်းချခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq9884k78rdyo",
-   "published": "2026-12-21T12:21:30Z"
   }
  ]
 }
