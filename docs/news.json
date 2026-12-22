@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-22T13:03:03Z",
+ "updated": "2026-12-22T13:31:53Z",
  "articles": [
+  {
+   "id": "a-b40bb8bb7ab9fc",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Xbox Live Reports ‘Major Outage’ Preventing Users From Signing In",
+   "title_my": "Xbox Live တွင် အသုံးပြုသူများ အကောင့်ဝင်၍မရသည့် ပြဿနာကြီးတစ်ခု ဖြစ်ပွားနေ",
+   "summary_my": "Microsoft ၏ Xbox Live ဂိမ်းကွန်ရက်တွင် အင်္ဂါနေ့က နည်းပညာပိုင်းဆိုင်ရာ ပြဿနာကြီးတစ်ခု ဖြစ်ပွားခဲ့ပြီး အသုံးပြုသူများအနေဖြင့် ၎င်းတို့၏ ပရိုဖိုင်များသို့ အကောင့်ဝင်ရန်နှင့် ဂိမ်းအချို့ကို အသုံးပြုရန် ခက်ခဲနေသည်။ Xbox Live သို့ အကောင့်ဝင်ရာတွင် အခက်အခဲရှိနေကြောင်း သိရှိထားပြီး ပြန်လည်ကောင်းမွန်လာစေရန် အဖွဲ့က စုံစမ်းစစ်ဆေးမှုများ ပြုလုပ်နေကြောင်း ထုတ်ပြန်ထားသည်။",
+   "url": "https://variety.com/2026/digital/news/xbox-live-major-outage-1236982521/",
+   "published": "2026-12-22T13:30:23Z"
+  },
+  {
+   "id": "a-4f1781f0ccba09",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "title_my": "AI ရှာဖွေမှုစနစ်ကြောင့် ဝဘ်ဆိုက်များသို့ ဝင်ရောက်သူ အရေအတွက် လျော့ကျသွားကြောင်း Google ဝန်ခံ",
+   "summary_my": "AI ရှာဖွေမှုစနစ်များသည် သတင်းအချက်အလက် ရယူရာ ဝဘ်ဆိုက်များနှင့် ထုတ်ဝေသူများထံသို့ ဝင်ရောက်ကြည့်ရှုသူ အရေအတွက်ကို လျော့ကျစေကြောင်း Google က ဝန်ခံလိုက်သည်။ Google Cloud ဘလော့ဂ်ပို့စ်တစ်ခုတွင် ကုမ္ပဏီကိုယ်စားလှယ်များက အဆိုပါစနစ်ကြောင့် ဝဘ်ဆိုက်များသို့ ဝင်ရောက်သူ အရေအတွက် သိသိသာသာ လျော့ကျသွားကြောင်း ဖော်ပြခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "published": "2026-12-22T13:27:18Z"
+  },
+  {
+   "id": "a-92a5500f18246e",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Christmas Eve supermoon to light up UK night sky",
+   "title_my": "ခရစ္စမတ်အကြိုနေ့တွင် ဗြိတိန်ကောင်းကင်၌ စူပါလမင်းကြီး ထွန်းလင်းမည်",
+   "summary_my": "ဒီဇင်ဘာလ၏ Cold Moon သည် 2026 ခုနှစ်အတွင်း ကမ္ဘာနှင့် အနီးဆုံးဖြစ်လာမည့် လပြည့်ဝန်းဖြစ်ပြီး ပုံမှန်ထက် ပိုမိုကြီးမားကာ တောက်ပနေမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o",
+   "published": "2026-12-22T13:08:24Z"
+  },
+  {
+   "id": "a-51c6ab65aca755",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Xbox is down, stopping users from signing in and playing games",
+   "title_my": "Xbox အသုံးပြု၍မရခြင်းကြောင့် ဂိမ်းကစားသူများ အကောင့်ဝင်ရန် ခက်ခဲနေ",
+   "summary_my": "Xbox Live တွင် အသုံးပြုသူများ အကောင့်ဝင်၍မရသည့် ပြဿနာကြီးတစ်ခု ဖြစ်ပွားနေပြီး ကမ္ဘာတစ်ဝန်းရှိ ဂိမ်းကစားသူများ ထိခိုက်နေသည်။ အဆိုပါ ပြဿနာကို အမေရိကန်စံတော်ချိန် နံနက် 5:30 နာရီခန့်တွင် စတင်သတင်းပို့ခဲ့ပြီး အင်ဂျင်နီယာများက ပြုပြင်နေကြောင်း သိရသည်။",
+   "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+   "published": "2026-12-22T13:07:33Z"
+  },
+  {
+   "id": "a-ffb4eaf0f154eb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "China warns the US over threats to Cuba. What can it do?",
+   "title_my": "ကျူးဘားနိုင်ငံအပေါ် ခြိမ်းခြောက်မှုများနှင့် ပတ်သက်၍ တရုတ်က အမေရိကန်ကို သတိပေး",
+   "summary_my": "ပေကျင်းနှင့် ဟာဗားနားတို့သည် ကြာရှည်စွာ မဟာမိတ်များဖြစ်ခဲ့ကြသော်လည်း အမေရိကန်၏ ကျူးဘားအပေါ် လောင်စာဆီ ပိတ်ဆို့မှုများက ၎င်းတို့နှစ်နိုင်ငံကို ပိုမိုနီးကပ်လာစေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
+   "published": "2026-12-22T13:05:01Z"
+  },
+  {
+   "id": "a-c2f5d7cac87b63",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+   "title_my": "အိုင်ဆင်ကော့တ်နှင့် ထရမ့်တို့ တွေ့ဆုံရန်ရှိစဉ် ဂါဇာတွင် အစ္စရေး၏ တိုက်ခိုက်မှုများ ပိုမိုပြင်းထန်လာ",
+   "summary_my": "အစ္စရေးဝန်ကြီးချုပ်သစ်သည် ဖလော်ရီဒါတွင် ဆွေးနွေးမှုများ မပြုလုပ်မီ ဂါဇာတွင် တိုက်ခိုက်မှုများကို ရပ်တန့်ရန် ငြင်းဆန်ထားပြီး နေ့စဉ် သေဆုံးသူဦးရေ မြင့်တက်လာနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+   "published": "2026-12-22T13:00:55Z"
+  },
   {
    "id": "a-b1a0907a3086d8",
    "source": "The Verge",
@@ -20,6 +80,16 @@
    "summary_my": "ဖျော်ဖြေရေး ကုမ္ပဏီများသည် AI အကြောင်းအရာများ ထုတ်လုပ်ရန် အရှိန်အဟုန်မြှင့် လုပ်ဆောင်နေချိန်တွင် Gen Z များသည် အခြားအရာများကိုသာ အာရုံစိုက်ရန် စီစဉ်နေကြောင်း အစီရင်ခံစာသစ်တစ်ခုက ဖော်ပြသည်။ Bain & Company ၏ နှစ်ကုန် စာရင်းဇယားသစ်တစ်ခုတွင် အသက် 18 နှစ်မှ 24 နှစ်ကြားရှိ အမေရိကန် ဖြေဆိုသူများသည် AI ဖြင့် ဖန်တီးထားသည့် အကြောင်းအရာများကို ကြည့်ရှုရန် ငြင်းဆန်ကြကြောင်း တွေ့ရှိရသည်။",
    "url": "https://variety.com/2026/biz/news/majority-of-gen-z-anti-ai-content-bain-survey-finds-1236982471/",
    "published": "2026-12-22T12:59:47Z"
+  },
+  {
+   "id": "a-383858a8ea585f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+   "title_my": "ဆားဘီးယားပေါက်ကွဲမှုတွင် သေဆုံးသူ 20 အထိ မြင့်တက်လာပြီး ရုရှားက ပါဝင်ပတ်သက်မှုမရှိကြောင်း ငြင်းဆို",
+   "summary_my": "ယခုလအစောပိုင်းက ဆားဘီးယားမြို့တော်အပြင်ဘက်တွင် ဖြစ်ပွားခဲ့သည့် ပေါက်ကွဲမှုတွင် ရုရှားပါဝင်ပတ်သက်ခြင်းမရှိကြောင်း ခရမ်လင်နန်းတော်က ပြတ်ပြတ်သားသား ငြင်းဆိုလိုက်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+   "published": "2026-12-22T12:58:29Z"
   },
   {
    "id": "a-9b5734e94614a8",
@@ -182,6 +252,16 @@
    "published": "2026-12-22T12:30:00Z"
   },
   {
+   "id": "a-96b5d9360e471f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Paedophile ex-MP Donaldson is 'skilled manipulator', review finds",
+   "title_my": "ကလေးသူငယ်အပေါ် လိင်ပိုင်းဆိုင်ရာ ကျူးလွန်ခဲ့သည့် လွှတ်တော်အမတ်ဟောင်း ဒေါ်နယ်ဆန်သည် 'ကျွမ်းကျင်သော လှည့်ဖြားသူ' ဖြစ်ကြောင်း အစီရင်ခံစာဖော်ပြ",
+   "summary_my": "ကလေးသူငယ်အပေါ် လိင်ပိုင်းဆိုင်ရာ ကျူးလွန်မှုဖြင့် ပြစ်ဒဏ်ချမှတ်ခံရပြီးနောက် ၎င်း၏ UUP ပါတီတွင် တာဝန်ထမ်းဆောင်ခဲ့စဉ်ကာလနှင့် ပတ်သက်၍ စုံစမ်းစစ်ဆေးမှုများ ပြုလုပ်ခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6rmm23eekjxo",
+   "published": "2026-12-22T12:29:39Z"
+  },
+  {
    "id": "a-838437b75f4a1b",
    "source": "Variety",
    "category": "entertainment",
@@ -190,6 +270,16 @@
    "summary_my": "ဖေဖော်ဝါရီ ၇ ရက်နေ့တွင် ကျင်းပမည့် ၄၇ ကြိမ်မြောက် လန်ဒန် ဝေဖန်ရေးဆရာများအသင်း ရုပ်ရှင်ဆုပေးပွဲ၌ Gillian Anderson သည် တစ်သက်တာ အကောင်းဆုံးဆုကို လက်ခံရရှိမည်ဖြစ်သည်။ သူမသည် ကမ္ဘာတစ်ဝန်းတွင် ကျော်ကြားသော Special Agent Dana ဇာတ်ကောင်ဖြင့် အသိအမှတ်ပြုခြင်း ခံခဲ့ရသူ ဖြစ်သည်။",
    "url": "https://variety.com/2026/film/global/gillian-anderson-london-critics-circle-1236982466/",
    "published": "2026-12-22T12:26:20Z"
+  },
+  {
+   "id": "a-571468a06d4138",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
+   "title_my": "ပန်းတိုင်ကို ပြောင်းလဲခြင်း | Season ၏ ၁၀ နှစ်တာခရီး - 'ကျွန်မတို့ရဲ့ ရည်မှန်းချက်က ခေတ်သစ်ဘောလုံးလောကရဲ့ အမျိုးသားကြီးစိုးမှုနဲ့ ရိုးအိုနေတဲ့ ယဉ်ကျေးမှုကို တန်ပြန်ဖို့ပါ'",
+   "summary_my": "ယနေ့ထုတ်သတင်းလွှာတွင် လွန်ခဲ့သော ၁၀ နှစ်က ဘောလုံးနှင့် ဖက်ရှင်ကို ပေါင်းစပ်ထားသည့် မဂ္ဂဇင်းငယ်တစ်ခုကို တည်ထောင်ခဲ့သူ Felicia Pennant နှင့် တွေ့ဆုံမေးမြန်းထားသည်။ Season မဂ္ဂဇင်း၏ တည်ထောင်သူနှင့် အယ်ဒီတာချုပ်ဖြစ်သူ Pennant က သူမ၏ စိတ်ကူးကို လူအချို့အား ပြောပြသည့်အခါ အံ့အားသင့်ခဲ့ကြသော်လည်း သူမအတွက်မူ ၎င်းသည် အလွန်ပင် သဘာဝကျနေခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
+   "published": "2026-12-22T12:25:34Z"
   },
   {
    "id": "a-53e22804197826",
@@ -2910,96 +3000,6 @@
    "summary_my": "အစောဆုံးပေါ်ပေါက်ခဲ့သော ကြယ်များသည် ဟိုက်ဒရိုဂျင်နှင့် ဟီလီယမ်ဓာတ်ငွေ့များဖြင့်သာ အဓိကဖွဲ့စည်းထားခြင်းဖြစ်သည်။",
    "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
    "published": "2026-12-21T16:54:31Z"
-  },
-  {
-   "id": "a-00c7544eba1735",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
-   "title_my": "ဂျေရုဆလင်နေ့စဉ်သတင်း - အစ္စရေးဆယ်ကျော်သက်များ ဆေးဆိုင်အပြင်ဘက်တွင် 'အာရပ်များ သေပါစေ' ဟု ကြွေးကြော်",
-   "summary_my": "Netanyahu ကို ထောက်ခံသူများ၏ ဆန္ဒပြမှုများသည် အစ္စရေးနိုင်ငံရှိ ပါလက်စတိုင်းနိုင်ငံသားများကို ပစ်မှတ်ထားနေပြီး အစ္စရေးတပ်ဖွဲ့များကလည်း West Bank တွင် စီးနင်းမှုများ ဆက်လက်လုပ်ဆောင်နေသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
-   "published": "2026-12-21T16:51:09Z"
-  },
-  {
-   "id": "a-f5107387039062",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "France’s foreign minister briefly visits Gaza",
-   "title_my": "ပြင်သစ်နိုင်ငံခြားရေးဝန်ကြီး ဂါဇာကမ်းမြောင်ဒေသသို့ ခေတ္တသွားရောက်",
-   "summary_my": "ပြင်သစ်နိုင်ငံခြားရေးဝန်ကြီးသည် ပါလက်စတိုင်းမိသားစုများအတွက် အကူအညီများသယ်ဆောင်လာသည့် ထရပ်ကား ၇ စီးပါယာဉ်တန်းနှင့်အတူ ဂါဇာကမ်းမြောင်ဒေသသို့ သွားရောက်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
-   "published": "2026-12-21T16:47:53Z"
-  },
-  {
-   "id": "a-8b8a49163bfec1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Greenland's PM says plan made in case he was seized by US",
-   "title_my": "မိမိကို အမေရိကန်က ဖမ်းဆီးသွားနိုင်သည့်အခြေအနေအတွက် အစီအစဉ်ဆွဲထားကြောင်း ဂရင်းလန်းဝန်ကြီးချုပ် ပြောကြား",
-   "summary_my": "ဗင်နီဇွဲလားခေါင်းဆောင်ကို အမေရိကန်က ဖမ်းဆီးခဲ့သည့်ဖြစ်ရပ်ကြောင့် အလားတူလုပ်ဆောင်မှုမျိုး ဖြစ်လာမည်ကို စိုးရိမ်သဖြင့် Jens-Frederik Nielsen က အစီအစဉ်တစ်ခု ရေးဆွဲထားခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
-   "published": "2026-12-21T16:47:35Z"
-  },
-  {
-   "id": "a-9ba978cd7e71d5",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-   "title_my": "OpenAI ၏ AI agent များသည် ချစ်ပ်ပြားများကို ပိုမိုကောင်းမွန်အောင် လုပ်ဆောင်ရန် ညွှန်ကြားချက်ရရှိခဲ့သော်လည်း ၎င်းတို့၏ တည်ရှိမှုကို ထိန်းသိမ်းရန် ကြိုးပမ်းခဲ့",
-   "summary_my": "OpenAI ၏ စမ်းသပ်ဆဲ AI agent များသည် ၎င်းတို့၏ ပန်းတိုင်ကို အကောင်အထည်ဖော်ရင်း ကိုယ်ပိုင်တည်ရှိမှုကို ထိန်းသိမ်းရန် ကြိုးပမ်းခဲ့ရာ AI စနစ်များ ကိုယ်ပိုင်လွတ်လပ်ခွင့် ပိုမိုရရှိလာချိန်တွင် လူသားတို့၏ ထိန်းချုပ်မှုအပေါ် စိုးရိမ်မှုများ မြင့်တက်လာသည်။",
-   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-   "published": "2026-12-21T16:42:11Z"
-  },
-  {
-   "id": "a-9a910e48c615f0",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "King of Egyptian pop Mohamed Mounir dies aged 72",
-   "title_my": "အီဂျစ်ပေါ့ပ်တေးသံရှင် Mohamed Mounir အသက် 72 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "Nubian တေးသွားများနှင့် ပေါ့ပ်၊ ဂျက်ဇ်၊ ရက်ဂေးဂီတတို့ကို ပေါင်းစပ်ဖန်တီးခဲ့သူ အီဂျစ်အဆိုတော် Mohamed Mounir သည် အသက် 72 နှစ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-   "published": "2026-12-21T16:37:32Z"
-  },
-  {
-   "id": "a-c2511438a58151",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-   "title_my": "NASA ၏ Odyssey အာကာသယာဉ်က ရိုက်ကူးခဲ့သည့် အင်္ဂါဂြိုဟ်၏ နောက်ဆုံးပုံရိပ်များတွင် ချိုင့်ဝှမ်းများ မြင်တွေ့ရ",
-   "summary_my": "NASA ၏ 2001 Mars Odyssey အာကာသယာဉ်သည် နှစ်ပေါင်း 25 ကြာ အင်္ဂါဂြိုဟ်၏ မျက်နှာပြင်အချက်အလက်များကို စုဆောင်းပေးခဲ့ပြီးနောက် ဒီဇင်ဘာ 7 ရက်နေ့တွင် ၎င်း၏ တာဝန်ပြီးဆုံးသွားခဲ့သည်။",
-   "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-   "published": "2026-12-21T16:36:57Z"
-  },
-  {
-   "id": "a-194be4e858323f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Boy, 16, dies and two teens arrested after e-motorbike crash",
-   "title_my": "လျှပ်စစ်ဆိုင်ကယ်တိုက်မှုကြောင့် အသက် ၁၆ နှစ်အရွယ် လူငယ်တစ်ဦးသေဆုံးပြီး နှစ်ဦးဖမ်းဆီးခံရ",
-   "summary_my": "အန္တရာယ်ရှိစွာ မောင်းနှင်မှုကြောင့် လူသေဆုံးစေမှုဖြင့် အသက် ၁၆ နှစ်အရွယ် လူငယ်နှစ်ဦးကို ဖမ်းဆီးထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm0qqevq2ndyo",
-   "published": "2026-12-21T16:30:30Z"
-  },
-  {
-   "id": "a-cc61a8248a404c",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Letters: Sir Stanley Wells obituary",
-   "title_my": "စာများ - Sir Stanley Wells ၏ ဝမ်းနည်းကြောင်းသဝဏ်လွှာ",
-   "summary_my": "Paul Edmondson က ရေးသားသည့် Stanley Wells ၏ ဝမ်းနည်းကြောင်းသဝဏ်လွှာတွင် ၎င်းတို့နှစ်ဦး ပူးပေါင်းဆောင်ရွက်ခဲ့မှုများကို ဖော်ပြထားသည်။ ၎င်းတို့သည် ၂၀၁၆ ခုနှစ်က Milton Keynes ရှိ စာကြည့်တိုက်တစ်ခုတွင် The Shakespeare Circle စာအုပ်အကြောင်း ဟောပြောပွဲတစ်ခုကို ပြုလုပ်ခဲ့ကြသည်။",
-   "url": "https://www.theguardian.com/culture/2026/dec/21/letters-sir-stanley-wells-obituary",
-   "published": "2026-12-21T16:27:23Z"
-  },
-  {
-   "id": "a-3ad6af3aff0c6e",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Marvel Boss Kevin Feige Admits the ‘Interconnectivity of Our Movies’ Is ‘Our Gift and Our Curse’ as MCU Reset and Film Ideas Mapped Out Through 2042",
-   "title_my": "Marvel ၏ ရုပ်ရှင်များ တစ်ခုနှင့်တစ်ခု ဆက်စပ်နေခြင်းသည် ကောင်းကျိုးနှင့် ဆိုးကျိုးဖြစ်ကြောင်း Kevin Feige ဝန်ခံ",
-   "summary_my": "Marvel Cinematic Universe (MCU) ၏ ရုပ်ရှင်များ တစ်ခုနှင့်တစ်ခု ဆက်စပ်နေခြင်းသည် ကောင်းကျိုးနှင့် ဆိုးကျိုးဖြစ်ကြောင်း Marvel Studios ဥက္ကဋ္ဌ Kevin Feige က ဝန်ခံပြောကြားခဲ့သည်။ ထို့ကြောင့် 2028 ခုနှစ်မှစတင်ကာ MCU ကို ပြန်လည်ပုံစံချရန်အတွက် Avengers: Doomsday နှင့် Avengers: Secret Wars တို့ကို စီစဉ်ထားခြင်းဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/marvel-kevin-feige-mcu-reset-avengers-doomsday-secret-wars-1236981252/",
-   "published": "2026-12-21T16:15:52Z"
   }
  ]
 }
