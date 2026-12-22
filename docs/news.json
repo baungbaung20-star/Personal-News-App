@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-22T12:02:35Z",
+ "updated": "2026-12-22T12:32:03Z",
  "articles": [
+  {
+   "id": "a-838437b75f4a1b",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Gillian Anderson to Be Honored by London Critics’ Circle",
+   "title_my": "လန်ဒန် ဝေဖန်ရေးဆရာများအသင်းက Gillian Anderson ကို ဂုဏ်ပြုမည်",
+   "summary_my": "ဖေဖော်ဝါရီ ၇ ရက်နေ့တွင် ကျင်းပမည့် ၄၇ ကြိမ်မြောက် လန်ဒန် ဝေဖန်ရေးဆရာများအသင်း ရုပ်ရှင်ဆုပေးပွဲ၌ Gillian Anderson သည် တစ်သက်တာ အကောင်းဆုံးဆုကို လက်ခံရရှိမည်ဖြစ်သည်။ သူမသည် ကမ္ဘာတစ်ဝန်းတွင် ကျော်ကြားသော Special Agent Dana ဇာတ်ကောင်ဖြင့် အသိအမှတ်ပြုခြင်း ခံခဲ့ရသူ ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/global/gillian-anderson-london-critics-circle-1236982466/",
+   "published": "2026-12-22T12:26:20Z"
+  },
+  {
+   "id": "a-a7300a04822104",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
+   "title_my": "ထိုင်းကျွန်းရှိ λα တရားမဝင် လူကုန်ကူးသူများ၏ စခန်းတွင် ကြုံတွေ့ခဲ့ရမှုများကို ရွှေ့ပြောင်းအလုပ်သမားက ပြောပြ",
+   "summary_my": "လူသူကင်းမဲ့သော ထိုင်းကျွန်းတစ်ကျွန်းမှ ကယ်တင်ခံခဲ့ရသည့် ရွှေ့ပြောင်းအလုပ်သမားတစ်ဦးက ၎င်းတို့မှာ ပြန်ပေးဆွဲခံရခြင်း၊ အရိုက်ခံရခြင်းနှင့် ငွေညှစ်ခံရခြင်းတို့ ကြုံခဲ့ရကြောင်း Al Jazeera သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
+   "published": "2026-12-22T12:15:54Z"
+  },
+  {
+   "id": "a-7c9d3aa405a08a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+   "title_my": "Ben Stokes သည် ၂၀၂၇ IPL ရာသီအတွက် Kolkata Knight Riders အသင်းခေါင်းဆောင်အဖြစ် ခန့်အပ်ခံရ",
+   "summary_my": "အင်္ဂလန်အသင်း၏ ყୂတ်ဖက် အਲရာުންဒာ ကစားသမားသည် ၂၀၂٣ ခုနှစ်နောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် Indian Premier League သို့ ပြန်လည်ရောက်ရှိလာပြီး KKR အသင်းကို ဦးဆောင်မည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
+   "published": "2026-12-22T12:15:24Z"
+  },
+  {
+   "id": "a-87fbc56b2efd46",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Enemies on Yemen’s battlefield, loving brothers on the phone",
+   "title_my": "ယီမင်စစ်မြေပြင်တွင် ရန်သူများ၊ ဖုန်းထဲတွင်မူ ချစ်ခင်ကြင်နာသော ညီအစ်ကိုများ",
+   "summary_my": "ယီမင်စစ်ပွဲတွင် ဆန့်ကျင်ဘက် အခြမ်းများမှနေ၍ တိုက်ခိုက်နေကြသော်လည်း ညီအစ်ကိုနှစ်ဦးသည် ရန်သူ့မျဉ်းများကို ကျော်လွန်ကာ မိသားစုအဆက်အသွယ်ကို ဆက်လက်ထိန်းသိမ်းထားကြသည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
+   "published": "2026-12-22T12:13:59Z"
+  },
+  {
+   "id": "a-43655d2e7af749",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+   "title_my": "အစ္စရေးတပ်ဖွဲ့များ Balata ဒုက္ခသည်စခန်းကို ဝိုင်းဝန်းထားပြီး West Bank စစ်ဆင်ရေးများတွင် လူဒါဇင်ပေါင်းများစွာကို ဖမ်းဆီး",
+   "summary_my": "စစ်သားများက နေအိမ်များကို ဝင်ရောက်သိမ်းပိုက်နေသဖြင့် ဒေသခံများမှာ အစုလိုက်အပြုံလိုက် အိုးအိမ်စွန့်ခွာရမည်ကို စိုးရိမ်နေကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
+   "published": "2026-12-22T12:12:37Z"
+  },
+  {
+   "id": "a-0f638a08fb0020",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Bodies of Iranians killed in drone strike arrive in Iran",
+   "title_my": "ဒရုန်းတိုက်ခိုက်မှုကြောင့် သေဆုံးခဲ့ရသည့် အီရန်နိုင်ငံသားများ၏ ရုပ်အလောင်းများ အီရန်သို့ ရောက်ရှိ",
+   "summary_my": "အီရတ်နိုင်ငံတောင်ပိုင်းတွင် ဒရုန်းဖြင့် တိုက်ခိုက်ခံရမှုကြောင့် သေဆုံးခဲ့ရသည့် အီရန်နိုင်ငံသား ၃ ဦး၏ ရုပ်အလောင်းများသည် အီရန်နိုင်ငံသို့ ရောက်ရှိလာပြီဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+   "published": "2026-12-22T12:12:33Z"
+  },
+  {
+   "id": "a-b6036830fc8a18",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "title_my": "အစ္စရေးဝန်ကြီးချုပ်သစ် Eisenkot သည် Trump နှင့် ပထမဆုံးအကြိမ် တွေ့ဆုံမည်ဖြစ်ပြီး အီရန်အရေးမှာ ထိပ်တန်း အဓိကအချက်ဖြစ်လာ",
+   "summary_my": "အစ္စရေးဝန်ကြီးချုပ်သစ်သည် Donald Trump နှင့် ဆက်ဆံရေး၏ အခြေအနေကို သတ်မှတ်ပေးမည့် ခရီးစဉ်အဖြစ် ဖလော်ရီဒါသို့ လေကြောင်းခရီးဖြင့် ထွက်ခွာသွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+   "published": "2026-12-22T12:11:00Z"
+  },
+  {
+   "id": "a-26529738590472",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "The 10 best Black Christmas movies of all time",
+   "title_my": "အချိန်ကာလအားဖြင့် အကောင်းဆုံး Black Christmas ရုပ်ရှင် ၁၀ ကား",
+   "summary_my": "စိတ်လှုပ်ရှားဖွယ် သီဆိုမှုများ၊ အချစ်ဇာတ်လမ်းများနှင့် ဖော်ထုတ်ပြသထားသော လျှို့ဝှက်ချက်များသည် Black ရုပ်ရှင်လောကတွင် အမှတ်တရ အရှိဆုံး အားလပ်ရက် ဇာတ်လမ်းများကို ဖြစ်ပေါ်စေသည်။ အကောင်းဆုံး Black Christmas ရုပ်ရှင်များသည် လူများကို ၎င်းတို့၏ ချစ်ခင်ရသူများ၊ ယဉ်ကျေးမှုအမွေအနှစ်များနှင့် ပိုမိုနီးစပ်စေကာ ကောင်းမွန်သော ခံစားချက်ကို ပေးစွမ်းနိုင်သော ရုပ်ရှင်များ ဖြစ်ကြသည်။",
+   "url": "https://www.theguardian.com/culture/ng-interactive/2026/dec/22/the-10-best-black-christmas-movies-of-all-time",
+   "published": "2026-12-22T12:00:05Z"
+  },
+  {
+   "id": "a-98f9dead05e46c",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Fans weigh new Harry Potter series against JK Rowling’s politics: ‘I don’t feel guilty’",
+   "title_my": "Harry Potter ဇာတ်လမ်းတွဲအသစ်နှင့် ဂျေကေ ရိုးလင်း၏ နိုင်ငံရေးရပ်တည်ချက်အပေါ် ပရိသတ်များ၏ အမြင်",
+   "summary_my": "စာရေးဆရာမ၏ လိင်ပြောင်းလဲသူများအရေး လှုပ်ရှားမှုများသည် ဟယ်ရီပေါ့တ် ပရိသတ်အချို့ကို စိတ်ပျက်စေခဲ့သော်လည်း HBO Max ဇာတ်လမ်းတွဲအသစ်က ၎င်းတို့ကို ပြန်လည်ဆွဲဆောင်နိုင်မည်လော။",
+   "url": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
+   "published": "2026-12-22T12:00:05Z"
+  },
+  {
+   "id": "a-e1cf07190be58e",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "The best of 2026 in culture seen from across Europe",
+   "title_my": "ဥရောပတစ်ဝန်းမှ မြင်တွေ့ရသော 2026 ခုနှစ်၏ အကောင်းဆုံး ယဉ်ကျေးမှုလက်ရာများ",
+   "summary_my": "စပိန်ပေါ့ပ်ဂီတ အောင်ပွဲမှသည် ဗင်းနစ်ပွဲတော်မှ အော်စတြီးယား၏ ရုပ်ရှင်လက်ရာအထိ ဥရောပတစ်ဝန်းမှ ဝေဖန်ရေးသမားများက ၎င်းတို့၏ နှစ်အလိုက် အထူးကောင်းမွန်သည့် လက်ရာများကို ရွေးချယ်ဖော်ပြခဲ့ကြသည်။",
+   "url": "https://www.theguardian.com/culture/2026/dec/22/the-best-of-2026-in-culture-seen-from-across-europe",
+   "published": "2026-12-22T12:00:03Z"
+  },
+  {
+   "id": "a-03a33fbd125dc2",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "My Christmas ritual at this little London jazz shop has brought so much to my life",
+   "title_my": "လန်ဒန်မြို့ရှိ ဂျက်ဇ်တေးသံစုံဆိုင်ငယ်လေးတွင် ကျွန်မပြုလုပ်လေ့ရှိသည့် ခရစ္စမတ် ရိုးရာဓလေ့",
+   "summary_my": "နှစ် 30 ကျော်ကြာအောင် ကျွန်မသည် အဒေါ်ဖြစ်သူ Sara နှင့်အတူ Ray's Jazz Shop သို့ လာရောက်ခဲ့ပြီး ဆိုင်က ပိုသေးငယ်လာသော်လည်း ကျွန်ုပ်တို့၏ ခိုင်မာသည့် ဆက်ဆံရေးကမူ မပြောင်းလဲပေ။",
+   "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
+   "published": "2026-12-22T12:00:02Z"
+  },
   {
    "id": "a-5ba450c45cd12d",
    "source": "The Verge",
@@ -30,6 +140,36 @@
    "summary_my": "အမေရိကန် ဖက်ဒရယ်အေဂျင်စီက အဆိုပါ ဂိမ်းပလက်ဖောင်းသည် ကကလေးသူငယ် လုံခြုံရေးထက် ဝင်ငွေရှာဖွေမှုကို ဦးစားပေးနေကြောင်း စွပ်စွဲထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
    "published": "2026-12-22T11:56:42Z"
+  },
+  {
+   "id": "a-c1fd52d8b946c7",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Cushing takes charge at Arsenal as Spurs make history – Women’s Football Weekly",
+   "title_my": "အာဆင်နယ်အသင်းကို တာဝန်ယူလိုက်သည့် ကူရှင်းနှင့် သမိုင်းတွင်ခဲ့သည့် စပါးအသင်း - အမျိုးသမီးဘောလုံး အပတ်စဉ်ဂျာနယ်",
+   "summary_my": "နစ်ခ် ကူရှင်းသည် WSL သို့ ပြန်လည်ရောက်ရှိလာပြီဖြစ်ပြီး အာဆင်နယ်အသင်း၏ နည်းပြသစ်အဖြစ် တာဝန်ယူလိုက်ပြီဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/audio/2026/dec/22/arsenal-nick-cushing-tottenham-manchester-city-womens-football-weekly-podcast",
+   "published": "2026-12-22T11:54:45Z"
+  },
+  {
+   "id": "a-20cd143c61938a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+   "title_my": "အစိုးရဆန့်ကျင်ရေး ဆန္ဒပြမှုများတွင် ပြည်ပရောက် အိန္ဒိယနိုင်ငံသားများနှင့် နိုင်ငံခြားသားများ ပါဝင်ခွင့်ကို အိန္ဒိယပိတ်ပင်",
+   "summary_my": "အိန္ဒိယနိုင်ငံသားအဖြစ် ပြည်ပတွင် နေထိုင်ခွင့်ကတ်ပြား ကိုင်ဆောင်ထားသူများနှင့် နိုင်ငံခြားသားများကို သပိတ်မှောက်မှုများနှင့် ဆန္ဒပြမှုများတွင် ပါဝင်ခြင်းမှ တားမြစ်လိုက်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
+   "published": "2026-12-22T11:52:13Z"
+  },
+  {
+   "id": "a-eb378e83297e7a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "China decries US disruption of its Latin America ties after visas revoked",
+   "title_my": "ဗီဇာပိတ်ပင်ခံရပြီးနောက် လက်တင်အမေရိကနှင့် ဆက်ဆံရေးကို အမေရိကန်က နှောင့်ယှက်မှုကို တရုတ်နိုင်ငံ ဝေဖန်",
+   "summary_my": "တရုတ်နိုင်ငံ၏ သြဇာလွှမ်းမိုးရေး လုပ်ငန်းစဉ်များနှင့် ပတ်သက်သည်ဟုဆိုကာ လက်တင်အမေရိကတစ်ဝန်းရှိ လူပုဂ္ဂိုလ် 9 ဦးအပေါ် အမေရိကန်က ဗီဇာကန့်သတ်ချက်များ ချမှတ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
+   "published": "2026-12-22T11:45:55Z"
   },
   {
    "id": "a-03c0f6694378d6",
@@ -1822,6 +1962,16 @@
    "published": "2026-12-21T21:08:03Z"
   },
   {
+   "id": "a-443e209588d1a5",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Capital One to buy Cars.com for about $993 million",
+   "title_my": "Capital One က Cars.com ကို အမေရိကန်ဒေါ်လာ 993 သန်းခန့်ဖြင့် ဝယ်ယူမည်",
+   "summary_my": "ယခုဝယ်ယူမှုကြောင့် Capital One Auto ၏ လုပ်ငန်းစုဆောင်းမှုကို Auto Navigator နှင့် Dealer Navigator ထက် ကျယ်ပြန့်လာစေမည်ဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "published": "2026-12-21T21:05:55Z"
+  },
+  {
    "id": "a-d2902cb2ff0535",
    "source": "Al Jazeera",
    "category": "world",
@@ -2850,156 +3000,6 @@
    "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်းသည် တန်းဆင်းဇုန်မှ လွတ်မြောက်ရန်အတွက် ဇန်နဝါရီလတွင် Ollie Watkins ကို ခေါ်ယူရန် ပစ်မှတ်ထားနေသည်။ သို့သော် အသင်းအနေဖြင့် ၎င်းကို ခေါ်ယူရန် ခက်ခဲနိုင်ကြောင်းလည်း သိရှိထားသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
    "published": "2026-12-21T15:44:46Z"
-  },
-  {
-   "id": "a-763a33b6137770",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
-   "title_my": "Arsenal အသင်း၏ 2027 ခုနှစ်အတွက် ရည်မှန်းချက်မှာ ခက်ခဲအောင်လုပ်သည့် အလေ့အထကို စွန့်လွှတ်ရန်ဖြစ်",
-   "summary_my": "ချန်ပီယံအသင်းသည် အရာရာကို ခက်ခဲအောင်လုပ်သည့် အလေ့အထတစ်ခုကို ပိုင်ဆိုင်ထားပြီး ယခုအခါတွင်မူ ပြိုင်ဘက်ကို ဖိအားပေးနိုင်သည့် ထိန်းချုပ်မှုပုံစံကို ပြန်လည်ရှာဖွေရမည်ဖြစ်သည်။ Kai Havertz ၏ သွင်းဂိုးကြောင့် Arsenal ပရိသတ်များ စိတ်အေးသွားခဲ့ရပြီး အသင်းသည်လည်း 3-1 ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league",
-   "published": "2026-12-21T15:43:54Z"
-  },
-  {
-   "id": "a-2186b3e372e98b",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The AirPods Max 2 are still down to their lowest price",
-   "title_my": "AirPods Max 2 သည် ယခုတိုင် ဈေးအသက်သာဆုံးနှုန်းထားဖြင့် ရောင်းချနေဆဲဖြစ်",
-   "summary_my": "အားလပ်ရက်ဈေးဝယ်ထွက်ရန် အချိန်ကျရောက်ပြီဖြစ်ပြီး Apple ထုတ်ကုန်များကို နှစ်သက်သူများအတွက် AirPods Max 2 သည် ဂီတချစ်သူများအတွက် အကောင်းဆုံးလက်ဆောင်တစ်ခု ဖြစ်လာမည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-   "published": "2026-12-21T15:42:24Z"
-  },
-  {
-   "id": "a-0cb139a8713a40",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "A Drone Hit a Chainsmoker in the Head During a Festival Performance",
-   "title_my": "ပွဲတော်တစ်ခုတွင် ဖျော်ဖြေနေစဉ် ဒရုန်းတစ်စင်း Drew Taggart ၏ ခေါင်းကို တိုက်မိ",
-   "summary_my": "Indian Sneaker Festival ပွဲစီစဉ်သူများက Drew Taggart ကို တိုက်မိခဲ့သည့် ဒရုန်းမှာ ၎င်းတို့အဖွဲ့နှင့် မသက်ဆိုင်ကြောင်း ပြောကြားပြီး အနူးအညွတ် တောင်းပန်ခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/the-chainsmokers-drew-taggart-drone-festival-1235680404/",
-   "published": "2026-12-21T15:37:27Z"
-  },
-  {
-   "id": "a-0c611ca3c5f585",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Stokes named Kolkata Knight Riders captain",
-   "title_my": "Stokes ကို Kolkata Knight Riders အသင်းခေါင်းဆောင်အဖြစ် ခန့်အပ်",
-   "summary_my": "Kolkata Knight Riders အသင်းသည် အင်္ဂလန်အသင်းခေါင်းဆောင်ဟောင်း Ben Stokes ကို 2027 Indian Premier League အတွက် အသင်းခေါင်းဆောင်အဖြစ် ခန့်အပ်လိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo",
-   "published": "2026-12-21T15:34:29Z"
-  },
-  {
-   "id": "a-966299edee731b",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "Under our skin: Frankie Valli’s 10 greatest recordings",
-   "title_my": "Frankie Valli ၏ အကောင်းဆုံး တေးသီချင်း ၁၀ ပုဒ်",
-   "summary_my": "Four Seasons အဖွဲ့နှင့်အတူ သီဆိုခဲ့သည့် Frankie Valli ၏ သီချင်းများသည် 1960 နှင့် 70 ခုနှစ်များတွင် အလွန်ရေပန်းစားခဲ့ပြီး သူ့ကို ထာဝရကြယ်ပွင့်တစ်ဦး ဖြစ်လာစေခဲ့သည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
-   "published": "2026-12-21T15:30:38Z"
-  },
-  {
-   "id": "a-73615dd49299d6",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Manchester United’s bottom place misery echoes relegation season of 1936-37",
-   "title_my": "မန်ချက်စတာယူနိုက်တက်အသင်း၏ အမှတ်ပေးဇယားအောက်ဆုံးသို့ ရောက်ရှိမှုသည် ၁၉၃၆-၃၇ ရာသီက တန်းဆင်းခဲ့ရသည့် အခြေအနေနှင့် ဆင်တူနေ",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်းသည် ၁၉၃၆-၃၇ ရာသီက တန်းဆင်းခဲ့ရစဉ်ကဲ့သို့ပင် လက်ရှိတွင် အမှတ် ၁၁ မှတ်ဖြင့် အမှတ်ပေးဇယား၏ အောက်ဆုံးနေရာတွင် ရောက်ရှိနေသည်။ ထိုစဉ်က အသင်းသည် ရာသီကုန်တွင် တန်းဆင်းခဲ့ရပြီး မြို့ခံပြိုင်ဘက် မန်ချက်စတာစီးတီးအသင်းက ချန်ပီယံဖြစ်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-bottom-place-misery-echoes-relegation-season-1936-37",
-   "published": "2026-12-21T15:20:21Z"
-  },
-  {
-   "id": "a-e12893b31bb3ef",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "This off-road Aston Martin is Fernando Alonso’s new race car",
-   "title_my": "ဖာနန်ဒို အလွန်ဆို၏ စီးနင်းမည့် Off-road Aston Martin ကားသစ်",
-   "summary_my": "မိုင် ၅၀၀၀ နီးပါး ရှည်လျားသည့် ပင်ပန်းနွမ်းနယ်ဖွယ် ပြိုင်ပွဲတစ်ခုသည် F1 ပြိုင်ပွဲမှ စိတ်ပျက်စရာများကို မေ့ပျောက်စေရန်အတွက် အကောင်းဆုံးဖြစ်သည်။",
-   "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-   "published": "2026-12-21T15:19:10Z"
-  },
-  {
-   "id": "a-39403827b32bf5",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "‘I did not get the hype over Widow’s Bay’: our TV editors on the best shows of 2026 – as it happened",
-   "title_my": "'Widow’s Bay' ကို လူပြောများတာ ကျွန်တော် သဘောမကျဘူး- ၂၀၂૬ ခုနှစ်၏ အကောင်းဆုံး ရုပ်သံအစီအစဉ်များအကြောင်း ကျွန်ုပ်တို့၏ TV အယ်ဒီတာများ ပြောကြားချက်",
-   "summary_my": "TV အယ်ဒီတာ Kate Abbott နှင့် TV အယ်ဒီတာအရန် Hollie Richardson တို့က ကျွန်ုပ်တို့၏ ထိပ်တန်း 50 စာရင်းနှင့် ၎င်းကို မည်သို့ဖန်တီးသည်ဆိုသည်နှင့် ပတ်သက်သည့် မေးခွန်းများကို ဖြေကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/tv-and-radio/live/2026/dec/20/was-widows-bay-robbed-ask-our-tv-editors-about-the-best-shows-of-2026",
-   "published": "2026-12-21T15:16:23Z"
-  },
-  {
-   "id": "a-846a9b4a55a827",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "How to spot the peak of the Ursid meteor shower this week",
-   "title_my": "ဒီတစ်ပတ်မှာ Ursid ကြယ်ကြွေမိုးကို အကောင်းဆုံးမြင်တွေ့နိုင်မည့်နည်းလမ်း",
-   "summary_my": "ဒီနှစ်ရဲ့ နောက်ဆုံးကြယ်ကြွေမိုးကို ဒီတစ်ပတ်ညဘက်ကောင်းကင်မှာ အထင်ရှားဆုံး မြင်တွေ့ရတော့မှာ ဖြစ်ပါတယ်။",
-   "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo",
-   "published": "2026-12-21T15:00:51Z"
-  },
-  {
-   "id": "a-7d18bd3a050a60",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-   "title_my": "NASA ၏ Hubble အချက်အလက်များက ကြက်ဥပုံသဏ္ဍာန်ရှိသော ဂြိုဟ်သိမ်ဂြိုဟ်မွှား၏ အတွင်းပိုင်းကို ဖော်ထုတ်ပေး",
-   "summary_my": "Haumea ဂြိုဟ်သိမ်ဂြိုဟ်မွှား၏ လျှို့ဝှက်ချက်များကို နားလည်ရန် ခက်ခဲသော်လည်း Hubble မှ ရရှိသည့် အချက်အလက်များက ၎င်း၏ ထူးခြားသော သဘာဝကို ဖော်ထုတ်ပေးလျက်ရှိသည်။",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-   "published": "2026-12-21T15:00:28Z"
-  },
-  {
-   "id": "a-a731ef54126cc4",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Phoebe Bridgers on Her Triumphant, Phone-Free 2026 Return",
-   "title_my": "ဖုန်းမသုံးဘဲ အောင်မြင်စွာ ပြန်လည်ရောက်ရှိလာသည့် Phoebe Bridgers",
-   "summary_my": "အများပြည်သူနဲ့ အဆက်အသွယ်ဖြတ်ပြီး အနားယူခဲ့ပြီးနောက် သူမဟာ ထူးချွန်တဲ့ တေးအယ်လ်ဘမ်သစ်နဲ့အတူ ဂီတဖျော်ဖြေပွဲတွေနဲ့ ပြန်လည်ရောက်ရှိလာခဲ့ပါတယ်။",
-   "url": "https://www.rollingstone.com/music/music-features/phoebe-bridgers-lost-weekend-tour-interview-1235674572/",
-   "published": "2026-12-21T15:00:00Z"
-  },
-  {
-   "id": "a-668d210ab4bda3",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Bruce Springsteen Took a Stand in 2026, Consequences Be Damned",
-   "title_my": "Bruce Springsteen ၏ 2026 ခုနှစ်အတွင်း ရဲရင့်သောရပ်တည်ချက်",
-   "summary_my": "နိုင်ငံတစ်ဝန်း ဆန္ဒပြမှုတွေ မြင့်တက်လာပြီး ကြားဖြတ်ရွေးကောက်ပွဲတွေ နီးကပ်လာချိန်မှာ သူဟာ ဂီတခရီးစဉ်တွေကို ဆက်လုပ်ရင်း သူ့ရဲ့ အထိရောက်ဆုံး နိုင်ငံရေးသီချင်းကို ရေးသားခဲ့ပါတယ်။",
-   "url": "https://www.rollingstone.com/music/music-features/bruce-springsteen-against-maga-activism-protest-tour-1235674555/",
-   "published": "2026-12-21T15:00:00Z"
-  },
-  {
-   "id": "a-9431ada9b7679a",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Jack White’s Year of Making Noise and Fighting Trump",
-   "title_my": "Jack White ၏ အသံဆူညံမှုများဖြင့် Trump ကို တိုက်ခိုက်ခဲ့သည့် တစ်နှစ်တာ",
-   "summary_my": "ရော့ခ်ဂီတလောကရဲ့ ဝါရင့်ပုဂ္ဂိုလ်တစ်ဦးအနေနဲ့ သူဟာ အကောင်းဆုံးဖျော်ဖြေပွဲတွေကို တင်ဆက်ခဲ့ပြီး ဘယ်သူ့ကိုမှ အလျှော့မပေးဘဲ ရပ်တည်ခဲ့ပါတယ်။",
-   "url": "https://www.rollingstone.com/music/music-features/jack-white-2026-tour-rock-music-anti-trump-1235674501/",
-   "published": "2026-12-21T15:00:00Z"
-  },
-  {
-   "id": "a-be67d5ff92074d",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Kevin Parker Was Everywhere in 2026",
-   "title_my": "2026 ခုနှစ်တွင် နေရာအနှံ့အပြား၌ ရှိနေခဲ့သူ Kevin Parker",
-   "summary_my": "Tame Impala ကနေ ဂီတဇယားထိပ်ဆုံးအထိ၊ ပြီးတော့ Vice City အထိပါ ပါဝင်ခဲ့တဲ့ ဒီသြစတြေးလျအနုပညာရှင်ဟာ ဒီနှစ်မှာ အလွန်ကို ထင်ရှားကျော်ကြားခဲ့ပါတယ်။",
-   "url": "https://www.rollingstone.com/music/music-features/kevin-parker-tame-impala-dracula-grand-theft-auto-1235674609/",
-   "published": "2026-12-21T15:00:00Z"
-  },
-  {
-   "id": "a-6f66ab28bc6355",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-   "title_my": "ဘီလ်ဂိတ်၊ အီလွန်မတ်စ်နှင့် AI တို့နှင့် ပတ်သက်သည့် မေးခွန်းများကို နီလေး ပတေလ် ဖြေကြား",
-   "summary_my": "ဤအင်တာဗျူးကို အကြောင်းအရာ ပိုမိုရှင်းလင်းစေရန်အတွက် အနည်းငယ် ပြင်ဆင်တည်းဖြတ်ထားသည်။ ၎င်းသည် နီလေး ပတေလ်၏ Decoder အစီအစဉ်မှ အင်တာဗျူးတစ်ခုဖြစ်သည်။",
-   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-   "published": "2026-12-21T15:00:00Z"
   }
  ]
 }
