@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-22T15:03:28Z",
+ "updated": "2026-12-22T15:32:18Z",
  "articles": [
+  {
+   "id": "a-a8410ca949dfc0",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Gen Z Loves Movies, TikTok Sells Tickets and More Findings From Cinema United’s 2026 Impact Report",
+   "title_my": "ဇန်ဇက်မျိုးဆက်က ရုပ်ရှင်ကို နှစ်သက်ပြီး TikTok က လက်မှတ်ရောင်းချနေကာ Cinema United ၏ ၂၀၂၆ ခုနှစ် သက်ရောက်မှု အစီရင်ခံစာမှ အခြားတွေ့ရှိချက်များ",
+   "summary_my": "Cinema United သည် ပြည်တွင်းရုပ်ရှင်ကြည့်ရှုမှု အချက်အလက်များကို လေ့လာထားသည့် ၂၀၂၆ ခုနှစ်အတွက် နှစ်ပတ်လည် သက်ရောက်မှု အစီရင်ခံစာကို ထုတ်ပြန်ခဲ့သည်။ ယခုနှစ် အစီရင်ခံစာတွင် ရုပ်ရှင်ကြည့်ရှုသူများ တိုးတက်လာမှုကို မီးမောင်းထိုးပြထားပြီး ရုပ်ရှင်ရုံများ၏ ယဉ်ကျေးမှုဆိုင်ရာ သက်ရောက်မှုများကို အဓိကထား ဖော်ပြထားသည်။",
+   "url": "https://variety.com/2026/film/news/cinema-united-exhibition-gen-z-tiktok-1236981890/",
+   "published": "2026-12-22T15:30:00Z"
+  },
+  {
+   "id": "a-f12cc8b76ba965",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Judges to deliver verdict in trial over Maradona's death",
+   "title_my": "မာရာဒိုနာ သေဆုံးမှု တရားစွဲဆိုမှုအတွက် တရားသူကြီးများက အမိန့်ချမှတ်မည်",
+   "summary_my": "မာရာဒိုနာ၏ ဆေးကုသရေးအဖွဲ့ဝင် ၆ ဦးသည် ၎င်း၏သေဆုံးမှုအတွက် ရာဇဝတ်မှုအရ တာဝန်ရှိမရှိ တရားရုံးက အဆုံးအဖြတ်ပေးမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
+   "published": "2026-12-22T15:23:32Z"
+  },
+  {
+   "id": "a-a386ab1209a64a",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Congress is no longer reaffirming the Space Launch System",
+   "title_my": "ကွန်ဂရက်လွှတ်တော်က Space Launch System ကို ထပ်မံအတည်ပြုခြင်း မရှိတော့ပါ",
+   "summary_my": "အကြောင်းမှာ ကျွန်ုပ်သည် လုံလောက်သော အရပ်အမောင်းရှိပြီး လုံလောက်သော အရောင်ရှိသော်လည်း အထက်လွှတ်တော်အမတ်များက ကျွန်ုပ်ကို မကြိုက်တော့ပေ။",
+   "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+   "published": "2026-12-22T15:22:25Z"
+  },
+  {
+   "id": "a-bb3d20785a0c08",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+   "title_my": "Comcast ၏ တွဲဖက် ዋናအမှုဆောင်အရာရှိချုပ် Brian Roberts သည် Versant တွင်ရှိသော ရှယ်ယာများကို ရင်းနှီးမြှုပ်နှံသူ Len Blavatnik ထံသို့ ရောင်းချမည်",
+   "summary_my": "Len Blavatnik ၏ AI Media Investments ကုမ္ပဏီသည် အဆိုပါ မီဒီယာကုမ္ပဏီ၏ မဲဆن့အခွင့်အာဏာ 33.3% ကို ပိုင်ဆိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+   "published": "2026-12-22T15:21:45Z"
+  },
+  {
+   "id": "a-d6eafcc0c5c805",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "FTC sues Roblox for allegedly misleading parents about child safety",
+   "title_my": "ကလေးသူငယ် လုံခြုံရေးနှင့် ပတ်သက်၍ မိဘများကို လှည့်ဖြားသည်ဟုဆိုကာ FTC က Roblox ကို တရားစွဲဆို",
+   "summary_my": "စက်တင်ဘာလ တနင်္လာနေ့က FTC သည် Roblox နှင့် ၎င်း၏ ዋናအမှုဆောင်အရာရှိချုပ် David Baszuckiတို့ကို မမှန်မကန် လုပ်ကိုင်မှုများ လုပ်ဆောင်ခြင်း၊ လုံခြုံရေး အင်္ဂါရပ်များနှင့် ပတ်သက်၍ မိဘများကို လှည့်ဖြားခြင်းတို့အတွက် ပင်ဆယ်လ်ဗေးနီးယားနှင့် ယူတားပြည်နယ်တို့တွင် တရားစွဲဆိုခဲ့ကြောင်း Reuters က ဖော်ပြခဲ့သည်။",
+   "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+   "published": "2026-12-22T15:19:40Z"
+  },
+  {
+   "id": "a-afa68cf7113279",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Southampton fined £80,000 over provocative ‘Spygate’ celebrations",
+   "title_my": "ရန်စသည့် 'Spygate' အထိမ်းအမှတ် အခမ်းအနားများကြောင့် Southampton အသင်း ပေါင် 80,000 ဒဏ်ရိုက်ခံရ",
+   "summary_my": "Middlesbrough ပရိသတ်များရှေ့တွင် Finn Azaz ၏ ရန်စသည့် အထိမ်းအမှတ်လုပ်ရပ်ကြောင့် ကွင်းအတွင်း ရန်ပွဲဖြစ်ပွားခဲ့ပြီးနောက် Southampton အသင်းကို ဘောလုံးအဖွဲ့ချုပ်က ပေါင် 80,000 ဒဏ်ရိုက်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough",
+   "published": "2026-12-22T15:14:24Z"
+  },
+  {
+   "id": "a-f9e35272976620",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man convicted of threatening Andrew Mountbatten-Windsor",
+   "title_my": "Andrew Mountbatten-Windsor ကို ခြိမ်းခြောက်မှုဖြင့် လူတစ်ဦး အပြစ်ရှိကြောင်း ဆုံးဖြတ်ခံရ",
+   "summary_my": "အသက် 39 နှစ်အရွယ် Alex Jenkinson သည် မေလအတွင်း Sandringham အိမ်ယာအနီးတွင် မျက်နှာဖုံးစွပ်ကာ မင်းသားဟောင်း၏ ကਾਰနောက်သို့ ပြေးလိုက်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o",
+   "published": "2026-12-22T15:11:13Z"
+  },
+  {
+   "id": "a-27d47c3bffa948",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+   "title_my": "ဆော်ဒီအာရေဗျသို့ ဒေါ်လာ ၁၂ ဘီလီယံတန်ဖိုးရှိ ပဲ့ထိန်းဒုံးကျည် သတိပေးစနစ် ရောင်းချမှုကို အမေရိကန် အတည်ပြု",
+   "summary_my": "ရီယက်ဒ်မြို့သည် ယီမင်အခြေစိုက် ဟူသီတို့၏ တိုက်ခိုက်မှုများကို ရင်ဆိုင်နေရပြီး ၎င်းက လေကြောင်းရန် ကာကွယ်ရေးနှင့် ပတ်သက်၍ မေးခွန်းထုတ်စရာ ဖြစ်လာစေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+   "published": "2026-12-22T15:06:08Z"
+  },
+  {
+   "id": "a-508aebefa251c0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Festive 1p supermarket veg sale causes farmer fury",
+   "title_my": "စူပါမားကတ်များတွင် ဟင်းသီးဟင်းရွက်များကို ၁ ပီနီဖြင့် ရောင်းချမှုအပေါ် တောင်သူများ ဒေါသထွက်",
+   "summary_my": "ကုန်ကျစရိတ်များ မြင့်တက်လာမှုကြောင့် အခက်အခဲဖြစ်နေချိန်တွင် စူပါမားကတ်များက ဟင်းသီးဟင်းရွက်အိတ်များကို ၁ ပီနီဖြင့် ရောင်းချနေခြင်းအပေါ် တောင်သူများက ဒေါသထွက်နေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
+   "published": "2026-12-22T15:02:11Z"
+  },
   {
    "id": "a-bb5b5535dff822",
    "source": "TechCrunch",
@@ -20,6 +110,16 @@
    "summary_my": "ဘရိုက်ဒီ ဒရိတ် သည် သူမ၏ မွေးရပ်မြေ ယဉ်ကျေးမှုနှင့် ထူးခြားချက်များကို ಪ್ರತಿഫလစေသည့် အကြောင်းအရာများကို ကိုင်တွယ်ဖြေရှင်းရာတွင် ကျွမ်းကျင်သော ရှေ့ဆောင် YouTube အကြောင်းအရာဖန်တီးသူတစ်ဦးအနေဖြင့် ဩစတြေးလျတွင် ပေါ့ပ်ယဉ်ကျေးမှု စတားတစ်ဦး ဖြစ်လာခဲ့သည်။ ယခုအခါ သူမသည် အခြားကမ္ဘာခြမ်းဘက်သို့ ချဉ်းကပ်ရန် ရည်မှန်းထားသည်။",
    "url": "https://variety.com/2026/biz/news/bridey-drake-pure-averge-night-sweet-thing-arc-collective-1236982135/",
    "published": "2026-12-22T15:00:00Z"
+  },
+  {
+   "id": "a-8fb7f1b5d0ab7e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Grieving families receive bodies of miners killed in India blast",
+   "title_my": "အိန္ဒိယမိုင်းတွင်းပေါက်ကွဲမှုတွင် သေဆုံးခဲ့သည့် အလုပ်သမားများ၏ ရုပ်အလောင်းများကို မိသားစုဝင်များ ပြန်လည်လက်ခံရရှိ",
+   "summary_my": "ဒီဇင်ဘာ ၁၃ ရက်က အိန္ဒိယနိုင်ငံရှိ Chinakuri မိုင်းတွင်းတွင် ဖြစ်ပွားခဲ့သော ပေါက်ကွဲမှုကြောင့် သေဆုံးခဲ့သည့် ကျောက်မီးသွေးတွင်းအလုပ်သမားများ၏ ရုပ်အလောင်းများကို မိသားစုဝင်များက ပြန်လည်လက်ခံရရှိနေပြီဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+   "published": "2026-12-22T14:58:17Z"
   },
   {
    "id": "a-a5f7ad2767bed3",
@@ -2900,106 +3000,6 @@
    "summary_my": "အက်စတွန်ဗီလာအသင်းသည် လူစာရင်းတွင် အပြောင်းအလဲ ၄ ခုပြုလုပ်ခဲ့ပြီး ချယ်လ်ဆီးအသင်းကလည်း မန်ချက်စတာစီးတီးနှင့် ၃-၃ ဂိုးစီ သရေကျခဲ့သည့်ပွဲအပြီးတွင် လူစာရင်းကို အပြောင်းအလဲ ၃ ခုပြုလုပ်ခဲ့သည်။",
    "url": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates",
    "published": "2026-12-21T18:56:07Z"
-  },
-  {
-   "id": "a-0b9b25d165a32b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Cambridge chancellor asked to step back after misconduct allegations",
-   "title_my": "ကျင့်ဝတ်ဖောက်ဖျမှုစွပ်စွဲချက်များကြောင့် ကိန်းဘရစ်ချန်ဆီလာကို ရာထူးမှဆင်းပေးရန် တောင်းဆို",
-   "summary_my": "Lord Chris Smith နှင့်ပတ်သက်၍ ထပ်မံစိုးရိမ်ပူပန်မှုများ ရှိလာကြောင်း တက္ကသိုလ်ကောင်စီက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o",
-   "published": "2026-12-21T18:53:31Z"
-  },
-  {
-   "id": "a-a2e9e55a9be132",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Ben Affleck Says Lawyers Told Him to ‘Take All the AI Out’ of His ‘Animals’ Movie, but Netflix Changed Course Two Weeks Before Release",
-   "title_my": "သူ့ရဲ့ 'Animals' ရုပ်ရှင်ထဲက AI တွေကို ဖယ်ရှားပစ်ဖို့ ရှေ့နေတွေက ပြောခဲ့ပေမယ့် Netflix က ဖြန့်ချိခါနီးမှ ပြောင်းလဲခဲ့တယ်လို့ Ben Affleck ပြော",
-   "summary_my": "Ben Affleck က သူ့ရဲ့ Netflix သည်းထိတ်ရင်ဖိုရုပ်ရှင် 'Animals' ထဲမှာ AI ကို အသုံးပြုခဲ့တာဟာ ရုပ်ရှင်ထဲမှာ AI ကို ကျင့်ဝတ်နဲ့အညီ အသုံးပြုပုံရဲ့ နမူနာကောင်းတစ်ခုဖြစ်တယ်လို့ ပြောကြားခဲ့ပါတယ်။",
-   "url": "https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/",
-   "published": "2026-12-21T18:46:06Z"
-  },
-  {
-   "id": "a-b66a96a31d17e5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Will Benjamin Netanyahu be able to make a comeback?",
-   "title_my": "ဘင်ဂျမင်နေတန်ယာហ៊ူ ပြန်လာနိုင်ဦးမလား",
-   "summary_my": "အစ္စရေးဝန်ကြီးချုပ်ဟောင်းက ထောက်ခံသူများကို ဆန္ဒပြကြရန် တိုက်တွန်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
-   "published": "2026-12-21T18:41:17Z"
-  },
-  {
-   "id": "a-bce64b8335ce7d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "title_my": "ရုရှားတို့၏ တိုက်ခိုက်မှုကြောင့် 'ဒုက္ခရောက်နေသောမြို့' မှ ယူကရိန်းနိုင်ငံသားများ၏ ဘဝများ အလှန်ပြောင်းလဲသွား",
-   "summary_my": "ဇာပိုရစ်ဇ်ဇියාမြို့သည် အခြားသော အဓိကယူကရိန်းမြို့များထက် ရှေ့တန်းစစ်မျက်နှာနှင့် ပိုမိုနီးကပ်ပြီး မကြာသေးမီက လူသေဆုံးမှုများသော တိုက်ခိုက်မှုများ သိသိသာသာ မြင့်တက်လာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
-   "published": "2026-12-21T18:35:49Z"
-  },
-  {
-   "id": "a-ef2b324be4e255",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
-   "title_my": "ခင်ပွန်းဟောင်းကို ထောင်ဒဏ်တစ်သက် ချမှတ်လိုက်ချိန်တွင် Joanne Young သည် 'ခေတ်သစ်သူရဲကောင်း' ဖြစ်ကြောင်း တရားသူကြီး ပြောကြား",
-   "summary_my": "Philip Young သည် ဇနီးဟောင်းအား မူးယစ်ဆေးတိုက်ပြီး အဓမ္မပြုကျင့်မှုအတွက် အနည်းဆုံး ထောင်ဒဏ် ၂၅ နှစ် ချမှတ်ခံခဲ့ရပြီး အခြားအမျိုးသား ၄ ဦးလည်း ပါဝင်ပတ်သက်မှုဖြင့် ထောင်ဒဏ်ချမှတ်ခံခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro",
-   "published": "2026-12-21T18:31:14Z"
-  },
-  {
-   "id": "a-0231cf20f03a79",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-   "title_my": "ပန်တဂံရန်ပုံငွေဥပဒေကြမ်း မအောင်မြင်ပြီးနောက် အီရန်နိုင်ငံသည် မျှော်လင့်ချက်လက်မှတ် ရရှိသွားပြီဟု ထရမ့်ပြော",
-   "summary_my": "အီရန်နှင့်စစ်ပွဲကို ကန့်သတ်ရန် တိုက်တွန်းမှုတွင် ၁.၁ ထရီလီယံတန်ဖိုးရှိ နှစ်ပတ်လည် ပန်တဂံဘတ်ဂျက်ကို ကန့်ကွက်ခဲ့ကြသည့် ဒီမိုကရက်တစ်ပါတီဝင်များကို အမေရိကန်သမ္မတက ပြစ်တင်ရှုတ်ချခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-   "published": "2026-12-21T18:26:21Z"
-  },
-  {
-   "id": "a-cc02ab2f579d01",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Pickups: Add Blue Jackets for quantity, Flyers for matchup quality",
-   "title_my": "ပစ်ကပ်များ- အရအတွက်အတွက် Blue Jackets ကို ထည့်ပါ၊ ပွဲစဉ်အရည်အသွေးအတွက် Flyers ကို ထည့်ပါ",
-   "summary_my": "သင့်လိုင်းအပ်တွင် ထည့်သွင်းရန် ရှေ့လူ၊ နောက်ခံလူ၊ ဂိုးသမားများနှင့် ကစားသမားများဖြင့် သင်၏ ဖန်တက်စီ ဟော်ကီအပတ်စဉ်ကို စတင်ပါ။",
-   "url": "https://www.espn.com/fantasy/hockey/story/_/id/50849421/fantasy-hockey-picks-forwards-defense-goalies-streamers",
-   "published": "2026-12-21T18:25:16Z"
-  },
-  {
-   "id": "a-a90d4a62e1cd12",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Frankie Valli Reflects on His Life in an Unpublished Interview: From Landing on His Signature Falsetto ‘by Mistake’ to Putting ‘Jersey Boys’ in the American Firmament",
-   "title_my": "မထုတ်ဝေရသေးသော အင်တာဗျူးတစ်ခုတွင် သူ၏ဘဝကို ပြန်ပြောင်းပြောပြခဲ့သော ဖရန်ကီဗာလီ- သူ၏ လက်မှတ်ဖြစ်သော ဖာဆက်တိုကို 'မှားယွင်းမှု' ဖြင့် ရရှိခဲ့ခြင်းမှသည် 'Jersey Boys' ကို အမေရိကန်တွင် ထင်ရှားစေခြင်းအထိ",
-   "summary_my": "ဖရန်ကီဗာလီသည် တနင်္ဂနွေနေ့က အသက် ٩၂ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။ သူသည် ၁၉၅၁ ခုနှစ်မှစတင်ကာ ဤလုပ်ငန်းနယ်ပယ်တွင် ၇၅ နှစ်တိုင်တိုင် ရပ်တည်ခဲ့သူဖြစ်သည်။",
-   "url": "https://variety.com/2026/music/news/frankie-valli-died-lost-interview-1236981386/",
-   "published": "2026-12-21T18:21:36Z"
-  },
-  {
-   "id": "a-6a0df7dd2618a0",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "The best freshmen, plus surprises, mid-major stars and future names to watch",
-   "title_my": "အကောင်းဆုံး ပထမနှစ်ကျောင်းသားများ၊ အံ့အားသင့်စရာများနှင့် အနာဂတ်တွင် စောင့်ကြည့်ရမည့် ကြယ်ပွင့်များ",
-   "summary_my": "အရီဇိုးနားမှ ကေးလက်ဟိုလ် သည် ထူးချွန်လာပြီး အံ့အားသင့်စရာဖြစ်စေကာ တောက်ပရန် အခွင့်အရေးစောင့်ဆောက်နေသော ပထမနှစ်ကျောင်းသား ၄၄ ဦးစာရင်းတွင် ထိပ်ဆုံးမှ ပါဝင်နေသည်။",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50841763/midseason-freshman-breakdown-best-surprises-watch",
-   "published": "2026-12-21T18:20:10Z"
-  },
-  {
-   "id": "a-b5f8bf486f1918",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "AP Top 25 poll breakdown: Kentucky is back, Illinois remains No. 1",
-   "title_my": "AP ထိပ်တန်း ၂٥ ဦး စစ်တမ်းသုံးသပ်ချက်- ကန်တပ်ကီ ပြန်လည်ရောက်ရှိလာပြီး အီလီနွိုက်က နံပါတ် ၁ နေရာတွင် ဆက်လက်ရပ်တည်",
-   "summary_my": "လူးဗီးလ်နှင့် မြောက်ကယ်ရိုနိုင်းနားတို့ကို အနိုင်ယူပြီးနောက် ကန်တပ်ကီသည် ထိပ်တန်းစာရင်းတွင် ပြန်လည်ပါဝင်လာခဲ့သည်။ အီလီနွိုက်၊ တက္ကဆပ်နှင့် ဟူစတန်တို့က ထိပ်တန်း ၃ နေရာတွင် ဆက်လက်ရပ်တည်နေသည်။",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50848650/ap-mens-top-25-poll-reaction-week-7",
-   "published": "2026-12-21T18:20:09Z"
   }
  ]
 }
