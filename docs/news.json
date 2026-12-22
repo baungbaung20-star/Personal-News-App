@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-22T08:32:51Z",
+ "updated": "2026-12-22T08:36:21Z",
  "articles": [
+  {
+   "id": "a-09e34d729fbfe5",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Patriots fight back for late win at Chiefs - NFL week 15",
+   "title_my": "NFL သီတင်းပတ် ၁၅ - Chiefs ကို အနိုင်ယူပြီး Patriots တို့ အမှတ်ပြန်တက်လာ",
+   "summary_my": "NFL အသင်း ၄ သင်းမှာ Play-offs အဆင့်သို့ တက်ရောက်နိုင်ခဲ့ပြီဖြစ်သော်လည်း တနင်္လာနေ့က New England ၏ အနိုင်ရရှိမှုကြောင့် Denver Broncos တို့ နောက်ထပ်တစ်ပတ် စောင့်ဆိုင်းရဦးမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo",
+   "published": "2026-12-22T08:34:53Z"
+  },
   {
    "id": "a-c456e6127f8e0d",
    "source": "Al Jazeera",
@@ -60,6 +70,16 @@
    "summary_my": "ယခုနှစ် ကမ္ဘာ့အကောင်းဆုံး ကစားသမားများကို ရွေးချယ်မှုတွင် အေယုဘ် ဘူအာဒီ၊ ယာန် ဒီယိုမန်ဒီနှင့် ဒွန်ယယ် မာเลင်တို့သည် အဆင့် 70 မှ 41 အတွင်း ပါဝင်နေသည်။",
    "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
    "published": "2026-12-22T08:00:06Z"
+  },
+  {
+   "id": "a-ae934ddb9087eb",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
+   "title_my": "ခရစ္စမတ်သီချင်း အမှတ်စဉ် ၁ နေရာအတွက် ပြိုင်ဆိုင်မှုတွင် Amazon နှင့် အငြင်းပွားဖွယ်ရာများ အဘယ်ကြောင့် လွှမ်းမိုးနေသနည်း",
+   "summary_my": "ခရစ္စမတ်သီချင်း အမှတ်စဉ် ၁ နေရာအတွက် ပြိုင်ဆိုင်မှုသည် ဗြိတိန်တို့၏ ရိုးရာဓလေ့တစ်ခုဖြစ်သော်လည်း လက်ရှိတွင် ၎င်း၏ ဆွဲဆောင်မှုများ လျော့နည်းလာနေသည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
+   "published": "2026-12-22T08:00:03Z"
   },
   {
    "id": "a-00599a98097125",
@@ -2980,26 +3000,6 @@
    "summary_my": "Wales အလယ်ပိုင်းတွင် တွေ့ရှိခဲ့သည့် ရွှေဒင်္ဂါးစုဆောင်းမှုထဲမှ ပေါင် ၅ တန်ဖိုးရှိ ရွှေဒင်္ဂါးပြားတစ်ပြားကို ဒီဇင်ဘာ ၁၆ ရက်တွင် ပေါင် ၂၇၀၀ ဖြင့် ရောင်းချခဲ့ရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq9884k78rdyo",
    "published": "2026-12-21T12:21:30Z"
-  },
-  {
-   "id": "a-0d10cb774fd1e3",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-   "title_my": "Jump Festa 2027 ပွဲတော်တွင် One Piece, Naruto နှင့် Bleach ဖန်တီးသူများမှ အသစ်အဆန်းများကို ထုတ်ဖော်ပြသ",
-   "summary_my": "ဂျပန်မန်ဂါနှင့် အန်နီမေးလောက၏ နာမည်ကြီးသုံးခုက ပရိသတ်တွေ့ဆုံပွဲတွင် အဓိကကြေညာချက်များကို ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko",
-   "published": "2026-12-21T12:15:31Z"
-  },
-  {
-   "id": "a-a2b620b5cf5e4d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
-   "title_my": "ဖိလစ်ပိုင်သမ္မတက ဟာသသရုပ်ဆောင်ဟောင်း Vicente Sotto ကို ဒုသမ္မတအဖြစ် ရွေးချယ်",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
-   "published": "2026-12-21T12:13:02Z"
   }
  ]
 }
