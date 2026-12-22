@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-22T11:33:07Z",
+ "updated": "2026-12-22T12:02:35Z",
  "articles": [
+  {
+   "id": "a-5ba450c45cd12d",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The smart home in 2026 was all talk",
+   "title_my": "၂၀၂၆ ခုနှစ်တွင် စမတ်အိမ်များမှာ စကားပြောခြင်းဖြင့်သာ လည်ပတ်နေသည်",
+   "summary_my": "နံနက်ခင်းအများစုတွင် Alexa ကို အသုံးပြု၍ ကော်ဖီခိုင်းသောအခါ Bosch စက်က အဆင်ပြေစွာ ပြုလုပ်ပေးသော်လည်း တစ်ခါတရံတွင်မူ အမှားအယွင်းများ ရှိတတ်သည်။",
+   "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+   "published": "2026-12-22T12:00:00Z"
+  },
+  {
+   "id": "a-46006ad8131995",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Legia Warsaw fans given suspended jail terms over Villa clashes",
+   "title_my": "Aston Villa ပွဲစဉ်အတွင်း ဖြစ်ပွားခဲ့သော ပဋိပက္ခများအတွက် Legia Warsaw ပရိသတ်များကို ထောင်ဒဏ်မှ လွတ်ငြိမ်းခွင့်ဖြင့် ပြစ်ဒဏ်ချမှတ်",
+   "summary_my": "Birmingham မြို့တွင် ရဲတပ်ဖွဲ့ဝင် ၄ ဦး ထိခိုက်ဒဏ်ရာရရှိခဲ့သည့် ၂၀၂૩ ခုနှစ် ပဋိပက္ခများနှင့် ပတ်သက်၍ လူ ၈ ဦးကို အမိန့်ချမှတ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckz6qq6je168o",
+   "published": "2026-12-22T11:59:43Z"
+  },
+  {
+   "id": "a-c244b57e84c96e",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "title_my": "ကလေးသူငယ် လုံခြုံရေးဆိုင်ရာ မမှန်ကန်သော ကတိပေးမှုများအတွက် Roblox နှင့် ၎င်း၏ CEO ကို FTC တရားစွဲဆို",
+   "summary_my": "အမေရိကန် ဖက်ဒရယ်အေဂျင်စီက အဆိုပါ ဂိမ်းပလက်ဖောင်းသည် ကကလေးသူငယ် လုံခြုံရေးထက် ဝင်ငွေရှာဖွေမှုကို ဦးစားပေးနေကြောင်း စွပ်စွဲထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
+   "published": "2026-12-22T11:56:42Z"
+  },
+  {
+   "id": "a-03c0f6694378d6",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘The Bend in the River’ Review: Time Stretches, Skips and Stalls for Five Boomers in a Wise, Bittersweet Reflection on Aging and Acceptance",
+   "title_my": "‘The Bend in the River’ ရုပ်ရှင်သုံးသပ်ချက်- အိုမင်းခြင်းနှင့် လက်ခံခြင်းအကြောင်း တင်ပြထားမှု",
+   "summary_my": "ရှည်လျားသော မှတ်တမ်းရုပ်ရှင် ရိုက်ကူးရေး ပရောဂျက်များတွင် အချိန်ကာလကြောင့် ပြောင်းလဲသွားသော လူသားတို့၏ ဘဝကို မြင်တွေ့ရသည်။",
+   "url": "https://variety.com/2026/film/news/the-bend-in-the-river-review-1236982359/",
+   "published": "2026-12-22T11:45:28Z"
+  },
+  {
+   "id": "a-a6cd2f7515889d",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "David Squires on … Santa Haaland bringing joy to the football world",
+   "title_my": "ဘောလုံးလောကသို့ ပျော်ရွှင်မှုများ ယူဆောင်လာပေးသည့် Santa Haaland အကြောင်း David Squires ၏ ဖော်ပြချက်",
+   "summary_my": "မန်ချက်စတာစီးတီး တိုက်စစ်မှူး၏ ထူးဆန်းသော တောင်းဆိုမှုများနှင့် ပတ်သက်၍ ကျွန်ုပ်တို့၏ ကာတွန်းဆရာက ရေးဆွဲထားသည်။",
+   "url": "https://www.theguardian.com/football/picture/2026/dec/22/david-squires-on-santa-haaland-bringing-joy-to-the-football-world",
+   "published": "2026-12-22T11:38:31Z"
+  },
+  {
+   "id": "a-d3ca638adf9567",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "PM says smartphones for young children like giving them cigarettes",
+   "title_my": "ငယ်ရွယ်သော ကလေးငယ်များအတွက် စမတ်ဖုန်းပေးခြင်းမှာ ဆေးလိပ်ပေးသည်နှင့် တူသည်ဟု ဝန်ကြီးချုပ်ပြောကြား",
+   "summary_my": "ဖုန်းဝယ်ပေးရန် ဖိအားပေးခံနေရသော မိဘများကို လမ်းညွှန်ချက်အသစ်များက ကူညီပေးနိုင်မည်ဖြစ်ကြောင်း Andy Burnham က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo",
+   "published": "2026-12-22T11:33:04Z"
+  },
   {
    "id": "a-7910cb17994d12",
    "source": "BBC Sport",
@@ -312,6 +372,16 @@
    "published": "2026-12-22T09:07:35Z"
   },
   {
+   "id": "a-00afa4437977d1",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Transfer rumors, news: Arsenal want Porto midfielder Froholdt",
+   "title_my": "ကစားသမား အပြောင်းအရွှေ့ သတင်းများ- အာဆင်နယ်အသင်းက ပေါ်တိုကွင်းလယ်လူ Froholdt ကို ခေါ်ယူလိုနေ",
+   "summary_my": "အာဆင်နယ်အသင်းသည် FC Porto မှ ကွင်းလယ်လူ Victor Froholdt ကို ခေါ်ယူရန် စဉ်းစားနေသည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
+   "published": "2026-12-22T08:54:58Z"
+  },
+  {
    "id": "a-ff2fcc5580ac82",
    "source": "BBC News",
    "category": "science",
@@ -492,6 +562,26 @@
    "published": "2026-12-22T07:35:32Z"
   },
   {
+   "id": "a-b3a038ee8d05db",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers?",
+   "title_my": "Lions၊ Broncos နှင့် Panthers တို့၏ အနိုင်ရရှိမှုများနှင့် Steelers အသင်းအတွက် မေးခွန်းထုတ်စရာများ",
+   "summary_my": "ကျွန်ုပ်တို့၏ သတင်းထောက်များသည် စနေနှင့် တနင်္ဂနွေနေ့များက ပွဲစဉ်တစ်ခုချင်းစီအပေါ် ပြန်လည်သုံးသပ်ထားသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+   "published": "2026-12-22T07:31:43Z"
+  },
+  {
+   "id": "a-7791b506700c8c",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
+   "title_my": "Steelers မှ Chiefs အထိ 49ers ကို အနိုင်ယူရန် ဖြစ်နိုင်ခြေရှိသော ပြိုင်ပွဲဝင် ၁၂ ဦးကို စာရင်းပြုစုကြပါစို့",
+   "summary_my": "၁၃-၁ မှတ်ဖြင့် 49ers သည် မလွှဲမရှောင်သာ ဆူပါဘိုးလ်ချန်ပီယံများ ဖြစ်လာမည်လား။ Bills၊ Lions၊ Jaguars သို့မဟုတ် Bears တို့သည် တကယ့်ခြိမ်းခြောက်မှုများ ဖြစ်ပါသလား။",
+   "url": "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell",
+   "published": "2026-12-22T07:31:42Z"
+  },
+  {
    "id": "a-20af302dc98c0a",
    "source": "BBC News",
    "category": "world",
@@ -500,6 +590,16 @@
    "summary_my": "နည်းပြ Thomas Tuchel သည် အင်္ဂလန်တိုက်စစ်မှူး Harry Kane အတွက် ရေရှည်အစားထိုးမည့်သူကို ရှာဖွေရမည်ဖြစ်သည်။ ၎င်းအတွက် အဖြေမှာ ပေါ်တူဂီနှင့် ဗင်နီဇွဲလားတို့အတွက် ကစားပေးထားပြီးဖြစ်သည့် ပြင်သစ်တွင် ကစားနေသော အသက် 18 နှစ်အရွယ် လူငယ်ကစားသမား ဖြစ်နိုင်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o",
    "published": "2026-12-22T07:31:03Z"
+  },
+  {
+   "id": "a-ab11cd7dc03186",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "DeVito, Patriots shock Chiefs with late TD, improve playoff chances",
+   "title_my": "DeVito နှင့် Patriots တို့ နောက်ကျဂိုးဖြင့် Chiefs ကို အံ့အားသင့်စေကာ ပလေးအော့ဖ်မျှော်လင့်ချက် မြှင့်တင်",
+   "summary_my": "Tommy DeVito က New England ကို ဦးဆောင်နိုင်ခဲ့သဖြင့် Chiefs သည် ပြီးခဲ့သော ၄ ပွဲတွင် ၃ ပွဲ ရှုံးနိမ့်ခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf",
+   "published": "2026-12-22T07:30:00Z"
   },
   {
    "id": "a-111073869b87e2",
@@ -530,6 +630,26 @@
    "summary_my": "ဂျိုးရုဒ်သည် စာချင်တန်ဒူကာ၏ မှတ်တိုင်ဆီသို့ ပိုမိုနီးကပ်လာသည်နှင့်အမျှ အင်္ဂလန်ခေါင်းဆောင်သည် Test ပွဲသွင်းဂိုးစံချိန်ကို မည်သည့်အချိန်တွင် ချိုးဖျက်နိုင်မည်ကို BBC Sport က လေ့လာထားသည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o",
    "published": "2026-12-22T07:15:36Z"
+  },
+  {
+   "id": "a-2a7f9b970e40a2",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "DeVito steers Patriots through 'street fight' in MNF upset of Chiefs",
+   "title_my": "Chiefs ကို အနိုင်ယူခဲ့သည့် MNF ပွဲစဉ်တွင် Patriots ကို DeVito ဦးဆောင်",
+   "summary_my": "New England Patriots နောက်ခံလူ Tommy DeVito သည် တနင်္လာနေ့ညက Arrowhead స్టేడిယမ်တွင် Kansas City Chiefs အား ၂၃-၂၀ ဖြင့် ပြန်လည်အနိုင်ယူနိုင်ခဲ့ပြီး ၎င်းတို့၏ ပလေးအော့ဖ်မျှော်လင့်ချက်များကို ဆက်လက်ထိန်းသိမ်းနိုင်ခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs",
+   "published": "2026-12-22T07:08:28Z"
+  },
+  {
+   "id": "a-c08f53b84e99ce",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Hart warns 'trades will be made' if struggling Knicks don't improve",
+   "title_my": "ရုန်းကန်နေရသော Knicks အသင်း တိုးတက်မှုမရှိပါက 'ကစားသမားအပြောင်းအရွှေ့များ ရှိလာမည်' ဟု Hart သတိပေး",
+   "summary_my": "Cleveland တွင် တနင်္လာနေ့က ရှုံးနိမ့်ခဲ့ပြီးနောက် .500 အမှတ်အောက်သို့ ရောက်ရှိသွားသော Knicks အသင်း အခြေအနေမတိုးတက်ပါက 'ကစားသမားအပြောင်းအရွှေ့များ ရှိလာမည်' ဟု Josh Hart က သတိပေးခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
+   "published": "2026-12-22T07:08:28Z"
   },
   {
    "id": "a-41a646420c8bba",
@@ -2880,126 +3000,6 @@
    "summary_my": "ဤအင်တာဗျူးကို အကြောင်းအရာ ပိုမိုရှင်းလင်းစေရန်အတွက် အနည်းငယ် ပြင်ဆင်တည်းဖြတ်ထားသည်။ ၎င်းသည် နီလေး ပတေလ်၏ Decoder အစီအစဉ်မှ အင်တာဗျူးတစ်ခုဖြစ်သည်။",
    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
    "published": "2026-12-21T15:00:00Z"
-  },
-  {
-   "id": "a-45da35475b7374",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "The Womack Sisters Tapped Into a Classic Sound — and the World Is Listening",
-   "title_my": "ဂန္ထဝင်တေးသံစဉ်များကို ဖော်ထုတ်ခဲ့သည့် The Womack Sisters အား ကမ္ဘာက စိတ်ဝင်စား",
-   "summary_my": "Vintage R&B ဂီတသည် ၎င်းတို့မိသားစု၏ အမွေအနှစ်ဖြစ်ပြီး ဤစွမ်းအားပြည့် အဆိုတော်ညီအစ်မများသည် ယင်းဂီတကို ပြန်လည်ဖော်ထုတ်နေသည်။",
-   "url": "https://www.rollingstone.com/music/music-features/womack-sisters-classic-soul-breakthrough-2026-1235674622/",
-   "published": "2026-12-21T15:00:00Z"
-  },
-  {
-   "id": "a-efaf8bc1fcc057",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "How Drake Came Back and Boldly Moved Forward",
-   "title_my": "ဒရိတ် (Drake) မည်သို့ ပြန်လည်အောင်မြင်ပြီး ရှေ့ဆက်လှမ်းခဲ့သနည်း",
-   "summary_my": "အဆိုတော် ဒရိတ်သည် လူသိရှင်ကြား ဖြစ်ပွားခဲ့သော ပြဿနာများမှ ပြန်လည်ထွက်ပေါ်လာပြီး ဂီတပုံစံသစ်များကို စမ်းသပ်ကာ ဆက်လက်အောင်မြင်နေသည်။",
-   "url": "https://www.rollingstone.com/music/music-features/drake-comeback-iceman-trilogy-1235674610/",
-   "published": "2026-12-21T15:00:00Z"
-  },
-  {
-   "id": "a-d092f858bd6c95",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Remi Wolf Got Seriously Vulnerable — And Came Away With Her Best Album Yet",
-   "title_my": "Remi Wolf ၏ ရင်ဖွင့်မှုနှင့်အတူ ထွက်ရှိလာသည့် အကောင်းဆုံး တေးအယ်လ်ဘမ်",
-   "summary_my": "အဆိုတော်၏ Mud အယ်လ်ဘမ်သည် ပရိသတ်များအား ဝမ်းနည်းကြေကွဲမှု၊ စိတ်ထိခိုက်မှုနှင့် စွဲလမ်းမှုများမှ ကျော်လွှားနိုင်ရန် ကူညီပေးခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-features/remi-wolf-mud-album-best-new-artist-grammy-1235674492/",
-   "published": "2026-12-21T15:00:00Z"
-  },
-  {
-   "id": "a-30d85cb9962d92",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Madonna Reached a New Peak on the Dance Floor This Year",
-   "title_my": "Madonna ယခုနှစ်တွင် Dance Floor ၌ အောင်မြင်မှုအသစ်တစ်ခု ရရှိ",
-   "summary_my": "သူမကို နာမည်ကြီးစေခဲ့သည့် နယ်ပယ်သို့ ပြန်လည်ရောက်ရှိလာပြီး အောင်မြင်မှုရယူပုံကို ပြသခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-features/madonna-confessions-ii-club-culture-dance-music-celebration-1235674602/",
-   "published": "2026-12-21T15:00:00Z"
-  },
-  {
-   "id": "a-e85311ba99b3b0",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "World Darts Championship schedule and results",
-   "title_my": "ကမ္ဘာ့ဒတ်စ် (Darts) ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ အချိန်ဇယားနှင့် ရလဒ်များ",
-   "summary_my": "Alexandra Palace မှာ ကျင်းပတဲ့ 2027 ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှစ်ပြိုင်ပွဲရဲ့ အချိန်ဇယား၊ ကစားမည့်အစီအစဉ်နဲ့ ရလဒ်များ ဖြစ်ပါတယ်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o",
-   "published": "2026-12-21T14:57:36Z"
-  },
-  {
-   "id": "a-c304cf275ca669",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-   "title_my": "AT&T ၏ အချက်အလက်ပေါက်ကြားမှုကြောင့် အမေရိကန်ပြည်နယ်များ ဒေါ်လာ 59 သန်း လျော်ကြေးရရှိ",
-   "summary_my": "2024 ခုနှစ်က ဖြစ်ပွားခဲ့တဲ့ AT&T ရဲ့ အချက်အလက်ပေါက်ကြားမှုနှစ်ခုနဲ့ ပတ်သက်ပြီး TechCrunch ရဲ့ ဖော်ပြချက်အပြီးမှာ အမေရိကန်ရှေ့နေချုပ် 43 ဦးက သုံးစွဲသူတွေအတွက် လျော်ကြေးငွေတွေကို ရယူပေးနိုင်ခဲ့ပါတယ်။",
-   "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-   "published": "2026-12-21T14:56:40Z"
-  },
-  {
-   "id": "a-9d5c7c324c85b9",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-   "title_my": "AI agent Instinct ဖြင့် Amazon တွင် ရှာဖွေနိုင်ပြီဖြစ်သော်လည်း ငွေပေးချေရန် Alexa လိုအပ်မည်",
-   "summary_my": "Amazon နှင့် Instinct တို့ ပူးပေါင်းဆောင်ရွက်ခဲ့သော်လည်း Amazon ၏ သဘောတူညီချက်အရ ငွေပေးချေမှုအတွက် Alexa ကိုသာ အသုံးပြုရမည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-   "published": "2026-12-21T14:52:36Z"
-  },
-  {
-   "id": "a-6fa8a3eefa3723",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Martinez confirmed as new USA manager",
-   "title_my": "မာတီနက်ဇ်ကို အမေရိကန်အမျိုးသားအသင်း၏ နည်းပြသစ်အဖြစ် အတည်ပြု",
-   "summary_my": "ပေါ်တူဂီအသင်း၏ နည်းပြဟောင်း ရော်ဘတ်တို မာတီနက်ဇ်ကို အမေရိကန်အမျိုးသားအသင်း၏ နည်းပြသစ်အဖြစ် တရားဝင် အတည်ပြုလိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo",
-   "published": "2026-12-21T14:52:15Z"
-  },
-  {
-   "id": "a-443e209588d1a5",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Capital One to buy Cars.com for about $993 million",
-   "title_my": "Capital One သည် Cars.com ကို အမေရိကန်ဒေါ်လာ ၉၉၃ သန်းခန့်ဖြင့် ဝယ်ယူမည်",
-   "summary_my": "ဤဝယ်ယူမှုသည် Capital One Auto ၏ လုပ်ငန်းများကို Auto Navigator နှင့် Dealer Navigator တို့ထက် ပိုမိုကျယ်ပြန့်လာစေမည်ဖြစ်သည်။",
-   "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "published": "2026-12-21T14:43:00Z"
-  },
-  {
-   "id": "a-0f46d47e2b1022",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-   "title_my": "နှလုံးရောဂါဆိုင်ရာ လမ်းညွှန်ချက်အသစ်များကြောင့် ဆရာဝန်များ၏ အန္တရာယ်တွက်ချက်မှုနှင့် လူနာများ၏ ကြိုတင်ကာကွယ်မှုပုံစံ ပြောင်းလဲလာ",
-   "summary_my": "လမ်းညွှန်ချက်အသစ်များတွင် တစ်သက်တာလုံး နှလုံးနှင့် သွေးကြောဆိုင်ရာ ရောဂါများ မဖြစ်ပွားစေရန် ကြိုတင်ကာကွယ်ရေးကို ပိုမိုအလေးပေးထားသည်။",
-   "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-   "published": "2026-12-21T14:41:07Z"
-  },
-  {
-   "id": "a-e83611b2fea1ec",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-   "title_my": "AI ၏ အမြန်နှုန်းကို ထိန်းချုပ်ရာတွင် 'perplexity' က အထောက်အကူဖြစ်စေနိုင်ဟု OpenAI ယူဆသော်လည်း သုတေသီများက အားနည်းချက်များကို ထောက်ပြ",
-   "summary_my": "Perplexity သည် အဆင့်မြင့် AI မော်ဒယ်များ၏ စွမ်းဆောင်ရည်များကို တိကျစွာ တိုင်းတာရန် နည်းလမ်းတစ်ခုကို ပေးစွမ်းသော်လည်း ထင်သလောက်တော့ မရိုးရှင်းပေ။",
-   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "published": "2026-12-21T14:34:10Z"
-  },
-  {
-   "id": "a-b9ebcd0484aaca",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "US to host Billie Jean King Cup Finals from 2027",
-   "title_my": "အမေရိကန်နိုင်ငံသည် ၂၀၂၇ ခုနှစ်မှစ၍ Billie Jean King Cup ဖိုင်နယ်ပွဲများကို အိမ်ရှင်အဖြစ် လက်ခံကျင်းပမည်",
-   "summary_my": "Billie Jean King Cup ဖိုင်နယ်ပွဲများကို နှစ်ရှည်စာချုပ်ဖြင့် ၂၀၂၇ ခုနှစ်မှစတင်ကာ အမေရိကန်နိုင်ငံသို့ ရွှေ့ပြောင်းကျင်းပမည်ဖြစ်ကြောင်း ကမ္ဘာ့တင်းနစ်အဖွဲ့ချုပ်က ကြေညာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/c6877g28vw4qo",
-   "published": "2026-12-21T14:25:59Z"
   }
  ]
 }
