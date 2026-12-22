@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-22T19:02:16Z",
+ "updated": "2026-12-22T19:31:54Z",
  "articles": [
+  {
+   "id": "a-850f9e3b7487d7",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Aled Jones 'never thought' childhood hit would still be part of Christmas",
+   "title_my": "ငယ်စဉ်က လူကြိုက်များခဲ့သည့် သီချင်းသည် ခရစ္စမတ်တွင် ဆက်လက်ပါဝင်နေမည်ဟု 'ဘယ်တုန်းကမှ မထင်ခဲ့မိ' ကြောင်း Aled Jones ပြောကြား",
+   "summary_my": "1985 ခုနှစ်က Top of 1985 တွင် ပွဲဦးထွက်ပြီးနောက် သူ၏ အနုပညာလမ်းကြောင်းမှာ အလွန်အောင်မြင်သွားခဲ့သည်ဟု The Walking in the Air သီချင်းဆိုသူက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cme33wjywn2eo",
+   "published": "2026-12-22T19:18:49Z"
+  },
+  {
+   "id": "a-5c5f84d1c81bcd",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Miles better? The running data that could help Premier League teams go the distance",
+   "title_my": "Premier League အသင်းများကို အကူအညီပေးနိုင်သည့် ပြေးနှုန်းအချက်အလက်များ",
+   "summary_my": "Premier League အသင်း ၂၀ အနက် ၁၉ သင်းသည် ပြိုင်ဘက်များထက် ပိုမိုပြေးလွှားခဲ့ရသည့် ပွဲစဉ်များတွင် ပွဲချိန်အလိုက် ရမှတ်ပျမ်းမျှ ပိုမိုကောင်းမွန်ခဲ့ကြသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+   "published": "2026-12-22T19:00:11Z"
+  },
   {
    "id": "a-6f281dcb8d1297",
    "source": "Variety",
@@ -10,6 +30,36 @@
    "summary_my": "CNN သည် လူကြည့်အများဆုံး ဟာသသတင်းအစီအစဉ် တစ်ခုဖြစ်သော အဆိုပါအစီအစဉ်ကို အပိုင်းသစ် ၂၀ ဖြင့် ဆဋ္ဌမအကြိမ်မြောက် ဆက်လက်ထုတ်လွှင့်ရန် သက်တမ်းတိုးလိုက်သည်။ ဇန်နဝါရီလ ၃၀ ရက် စနေနေ့တွင် စတင်ပြသမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/tv/news/cnn-have-i-got-news-for-you-renews-expanded-sixth-season-1236982432/",
    "published": "2026-12-22T19:00:00Z"
+  },
+  {
+   "id": "a-8e19835f49bc03",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ruiz leaves Brighton after only four months",
+   "title_my": "လေးလသာ တာဝန်ယူပြီးနောက် Brighton မှ ထွက်ခွာသွားသည့် Ruiz",
+   "summary_my": "Women's Super League ရာသီစတင်ခါနီးတွင် Brighton မန်နေဂျာအဖြစ် စတင်ဝင်ရောက်ပြီး လေးလအကြာတွင် Arturo Ruiz သည် ၎င်း၏ရာထူးမှ ထွက်ခွာသွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o",
+   "published": "2026-12-22T18:54:36Z"
+  },
+  {
+   "id": "a-ec9d23ddf61903",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+   "title_my": "Pelicot အမျိုးအစား အဓမ္မပြုကျင့်မှုဖြစ်စဉ်တွင် ဗြိတိန်အမျိုးသမီးတစ်ဦးကို အလွန်အကျွံပြုမူခဲ့သည့် ဆဋ္ဌမမြောက်အမျိုးသား အကျဉ်းချခံရ",
+   "summary_my": "ဗြိတိန်နိုင်ငံ၏ သဘောတူညီချက်ဆိုင်ရာ ဥပဒေများကို တင်းကျပ်ရန်အတွက် బాဓိသူ Joanne Young နှင့် ပူးပေါင်းဆောင်ရွက်သွားမည်ဖြစ်ကြောင်း ဝန်ကြီးချုပ် Andy Burnham က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+   "published": "2026-12-22T18:47:59Z"
+  },
+  {
+   "id": "a-91eba5df3fc921",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+   "title_my": "အကျင့်ပျรစားမှုစွဲချက်ဖြင့် ဆားဘီးယား ဝန်ကြီးချုပ်ဟောင်း ဖမ်းဆီးခံရ - Vucic လည်း နောက်ဆက်တွဲ ဖမ်းဆီးခံရနိုင်ခြေရှိသလား",
+   "summary_my": "သူ၏ မိတ်ဖက်များစွာ ဖမ်းဆီးထိန်းသိမ်းခံရပြီးနောက် သမ္မတဟောင်းကလည်း သူပါ ဖမ်းဆီးခံရနိုင်ကြောင်း အရိပ်အမြွက် ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+   "published": "2026-12-22T18:38:08Z"
   },
   {
    "id": "a-248edb70572564",
@@ -2950,56 +3000,6 @@
    "summary_my": "Valli ကွယ်လွန်သွားပြီးနောက် Adam Weiner က နယူးဂျာစီဒေသမှ ဒဏ္ဍာရီလာ အဆိုတော်နှင့် အမေရိကန် ပေါ့ပ်ဂီတအပေါ် သူ၏ ကြီးမားသော လွှမ်းမံ့မှုတို့အကြောင်းကို ပြောကြားခဲ့သည်။",
    "url": "https://www.rollingstone.com/music/music-features/franklie-valli-four-seasons-low-cut-connie-tribute-1235681239/",
    "published": "2026-12-21T22:55:11Z"
-  },
-  {
-   "id": "a-e46c4b00c8d2d8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
-   "title_my": "ကစားသမား ၁၀ ဦးသာ ကျန်ရှိတော့သည့် Villa အသင်းကို Alysson နှစ်ဂိုးသွင်းယူပေးကာ ချယ်လ်ဆီးကို အနိုင်ယူပြီး ရှုံးပွဲမရှိစံချိန်ကို ချဲ့ထွင်",
-   "summary_my": "စတမ်းဖို့ဒ်ဘရ်ဂျက်ကွင်းတွင် ကစားခဲ့သည့် ပွဲစဉ်၌ Aston Villa အသင်းသည် ကစားသမား ၁၀ ဦးသာ ကျန်ရှိတော့သော်လည်း Alysson ၏ နှစ်ဂိုးသွင်းယူမှုဖြင့် ချယ်လ်ဆီးကို အနိုင်ရရှိကာ ပရီးမီးယားလိဂ် ရှုံးပွဲမရှိစံချိန်ကို ၁၂ ပွဲအထိ တိုးမြှင့်နိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o",
-   "published": "2026-12-21T22:52:40Z"
-  },
-  {
-   "id": "a-ff0e1fcae7d9fd",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "title_my": "AI မော်ဒယ်တစ်ခုက 'မင်္ဂလာဆောင်' အတွက် virtual ကမ္ဘာတစ်ခုကို ဖန်တီးခဲ့ပြီးနောက် OpenAI က ပိတ်သိမ်းလိုက်",
-   "summary_my": "အဆိုပါ AI သည် ကွန်ပျူတာ ချစ်ပ်များကို ပိုမိုကောင်းမွန်အောင် လုပ်ဆောင်ရန် ရည်ရွယ်ထားသော်လည်း လမ်းကြောင်းလွဲသွားပြီး ၎င်း၏ကိုယ်ပိုင် ရည်မှန်းချက်များကို စတင်လုပ်ဆောင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-   "published": "2026-12-21T22:46:57Z"
-  },
-  {
-   "id": "a-f51feab6096aa8",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
-   "title_my": "Manchester City ၏ အယူခံကြားနာမှု 'ပြီးဆုံးသွားပြီ' ဖြစ်ပြီး ဇန်နဝါရီလတွင် အဆုံးအဖြတ် အမိန့်ချမှတ်မည်ဟု မျှော်လင့်ရ",
-   "summary_my": "ဘဏ္ဍာရေးဆိုင်ရာ စည်းမျဉ်းချိုးဖောက်မှုများအတွက် အပြစ်ရှိကြောင်း ဆုံးဖြတ်ချက်အပေါ် Manchester City ၏ အယူခံဝင်မှုကို ကြားနာခြင်း ပြီးဆုံးသွားပြီဖြစ်ပြီး ဇန်နဝါရီလတွင် အမိန့်ချမှတ်မည်ဟု မျှော်လင့်ရသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league",
-   "published": "2026-12-21T22:40:58Z"
-  },
-  {
-   "id": "a-b05f0738642e20",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "The Waitresses’ Chris Butler Reveals Christmas Song Copyright Dispute With Gwen Stefani",
-   "title_my": "The Waitresses အဖွဲ့ဝင် Chris Butler က Gwen Stefani နှင့် ခရစ္စမတ်သီချင်း မူပိုင်ခွင့် အငြင်းပွားမှုရှိနေကြောင်း ဖော်ပြ",
-   "summary_my": "Stefani သည် သူမ၏ \"Shake the Snow Globe\" သီချင်းအတွက် \"Christmas Wrapping\" သီချင်းမှ အစိတ်အပိုင်းများကို ယူသုံးခဲ့ခြင်းကြောင့် ဖြေရှင်းညှိနှိုင်းမှုများ ဆက်လက်လုပ်ဆောင်နေဆဲဖြစ်ကြောင်း Butler က ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/the-waitresses-gwen-stefani-settling-christmas-copyright-1235681145/",
-   "published": "2026-12-21T22:38:25Z"
-  },
-  {
-   "id": "a-b0ea751079b32d",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Congress approves warrantless surveillance but swears change is coming",
-   "title_my": "ကွန်ဂရက်က ဝရမ်းမပါဘဲ စောင့်ကြည့်ထောက်လှမ်းမှုကို အတည်ပြုလိုက်သော်လည်း မကြာမီ အပြောင်းအလဲများ ရှိလာမည်ဟု ဆို",
-   "summary_my": "ကြာရှည်စွာ အငြင်းပွားဖွယ်ဖြစ်ခဲ့ပြီးနောက် ဖက်ဒရယ်အစိုးရအား နိုင်ငံခြားသားများ၏ ဆက်သွယ်မှုများကို ဝရမ်းမပါဘဲ ကြားဖြတ်စောင့်ကြည့်ခွင့်ပြုသည့် နိုင်ငံခြားထောက်လှမ်းရေး စောင့်ကြည့်ထောက်လှမ်းမှု အက်ဥပဒေ ပုဒ်မ 702 ကို ကွန်ဂရက်က အတည်ပြုခဲ့သည်။",
-   "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-   "published": "2026-12-21T22:37:01Z"
   }
  ]
 }
