@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-22T09:33:23Z",
+ "updated": "2026-12-22T10:03:24Z",
  "articles": [
+  {
+   "id": "a-0f16b4567dc23d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Rape charity 'inundated' with calls after Joanne Young case",
+   "title_my": "Joan Young အမှုဖြစ်ပွားပြီးနောက် မုဒိမ်းမှုပပျောက်ရေး ပရဟိတအဖွဲ့တွင် ဖုန်းခေါ်ဆိုမှုများဖြင့် ပြည့်နှက်နေ",
+   "summary_my": "ယခုကဲ့သို့ အလွဲသုံးစားလုပ်မှုမျိုးသည် ကျွန်ုပ်တို့ယခင်က ထင်ထားသည်ထက် ပိုမို၍ အဖြစ်များကြောင်း Rape Crisis ၏ အမှုဆောင်အရာရှိချုပ်က သတိပေးထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo",
+   "published": "2026-12-22T09:42:03Z"
+  },
+  {
+   "id": "a-b933548fdbce03",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Lyon overlooked again as Australia call up Murphy",
+   "title_my": "နယူးဇီလန်နှင့် စမ်းသပ်ပွဲစဉ်များတွင် လူနာမည်စာရင်းမှ လိုင်ယန်ကို ထပ်မံချန်လှပ်ထားပြီး မာဖီကို ခေါ်ယူ",
+   "summary_my": "နယူးဇီလန်အသင်းနှင့် လက်ရှိကစားနေဆဲ Test ပွဲစဉ်များတွင် ဒဏ်ရာပြဿနာများ ရှိနေသော်လည်း ဩစတြေးလျအသင်းသည် နာသန် လိုင်ယန်ကို ချန်လှပ်ခဲ့ပြီး off-spinner တောဒ် မာဖီကို ခေါ်ယူခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo",
+   "published": "2026-12-22T09:29:59Z"
+  },
+  {
+   "id": "a-2c85de9fd21be5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+   "title_my": "အမေရိကန်တွင် ခရစ္စမတ်မတိုင်မီ မုန်တိုင်းဒဏ်ကြောင့် လေကြောင်းခရီးစဉ် ရာနှင့်ချီ ဖျက်သိမ်း",
+   "summary_my": "ပစိဖိတ်အနောက်မြောက်ပိုင်းဒေသ၏ ပြင်းထန်သောနှင်းမုန်တိုင်းကြောင့် ခရစ္စမတ်ခရီးသွားလာမှုများ ရှုပ်ထွေးခဲ့ရပြီး ဆီယက်တဲလ်မြို့တွင် လူသိန်းပေါင်းများစွာ မီးပြတ်တောက်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
+   "published": "2026-12-22T09:26:52Z"
+  },
+  {
+   "id": "a-ae1aed695794ab",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+   "title_my": "ကြားဖြတ် ကုလသမဂ္ဂအကြီးအကဲ ကက်သရင်း ပိုလာ့ဒ် ဆိုသည်မှာ မည်သူနည်း၊ နောက်ထပ် ဘာတွေဆက်ဖြစ်မလဲ",
+   "summary_my": "ကမ္ဘာ့အင်အားကြီးနိုင်ငံများအကြား သဘောတူညီမှုမရရှိဘဲ အကျပ်အတည်းဖြစ်ပွားနေခြင်းကြောင့် ကုလသမဂ္ဂသည် ဦးဆောင်မှုအကျပ်အတည်းနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
+   "published": "2026-12-22T09:25:20Z"
+  },
+  {
+   "id": "a-4bee99de652ed5",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Draper enters qualifying for Australian Open",
+   "title_my": "ဩစတြေးလျအိုးပင်း ခြေစစ်ပွဲသို့ ဒရိပါ ဝင်ရောက်ယှဉ်ပြိုင်",
+   "summary_my": "ဗြိတိန်နိုင်ငံမှ ဂျက် ဒရိပါသည် ဒဏ်ရာပြဿနာများကြောင့် ပင်မပြိုင်ပွဲနေရာ လွတ်သွားခဲ့ပြီးနောက် ဩစတြေးလျအိုးပင်း ခြေစစ်ပွဲသို့ ဝင်ရောက်ယှဉ်ပြိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/ckjwwd26806xo",
+   "published": "2026-12-22T09:24:50Z"
+  },
   {
    "id": "a-8ec56aa8ec1206",
    "source": "BBC Sport",
@@ -2950,56 +3000,6 @@
    "summary_my": "ဘီနင်နိုင်ငံရှိ ထိပ်တန်းလိဂ် ဘောလုံးပွဲ တစ်ပွဲတွင် ကစားသမားများ ရှောင်တိမ်းခဲ့ရပြီး ပျားအုပ်ကြောင့် ပွဲခေတ္တရပ်နားခဲ့ရသည့် အချိန်ကို ကြည့်ရှုပါ။",
    "url": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo",
    "published": "2026-12-21T13:11:29Z"
-  },
-  {
-   "id": "a-991adb0b8757e9",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Lions’ Jack Campbell out of hospital and ‘making progress’ weeks after serious neck injury",
-   "title_my": "ပြင်းထန်သော လည်ပင်းဒဏ်ရာ ရရှိပြီးနောက် လိုင်းယွန်းစ်အသင်းမှ ဂျက်ကမ်ဘဲလ် ဆေးရုံဆင်းလာပြီး တိုးတက်မှုများ ရှိလာ",
-   "summary_my": "ပြန်လည်ကောင်းမွန်လာမည့် အလားအလာကောင်းများ ဆက်လက်ရှိနေဆဲဖြစ်ကြောင်း NBC က ထုတ်လွှင့်ခဲ့သည်။ အသက် ၂၆ နှစ်အရွယ် ကစားသမားသည် နိုဝင်ဘာ ၁ ရက်နေ့က ပွဲစဉ်တစ်ခုတွင် ဒဏ်ရာရရှိခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/21/jack-campbell-lions-neck-injury-update",
-   "published": "2026-12-21T13:11:24Z"
-  },
-  {
-   "id": "a-68c077cb55eec7",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Aliens and Terminator actor Lance Henriksen dies at 86",
-   "title_my": "Aliens နှင့် Terminator ရုပ်ရှင်သရုပ်ဆောင် လန့်စ်ဟန်ရစ်ဆင် အသက် ၈၆ နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "အဆိုပါ အမေရိကန်သရုပ်ဆောင်သည် ၁၉၇၇ ခုနှစ်က စတီבןစပီးလ်ဘတ်၏ Close Encounters of the Third Kind ရုပ်ရှင်တွင်လည်း ပါဝင်သရုပ်ဆောင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o",
-   "published": "2026-12-21T13:01:36Z"
-  },
-  {
-   "id": "a-4972d673f3bdaf",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "The Protect College Sports Act protects just about everyone except the athletes",
-   "title_my": "Protect College Sports Act ဥပဒေသည် အားကစားသမားများမှလွဲ၍ ကျန်ရှိသူ အားလုံးနီးပါးကို ကာကွယ်ပေးသည်",
-   "summary_my": "ကွန်ဂရက်လွှတ်တော်က NCAA ကို ကျယ်ကျယ်ပြန့်ပြန့် ကာကွယ်မှုများ ပေးအပ်ခဲ့သော်လည်း ဘီလီယံနှင့်ချီသော ငွေကြေးများကို ရှာဖွေပေးနေသည့် အားကစားသမားများ၏ လုပ်ငန်းခွင် အခြေအနေများအပေါ်တွင်မူ အဓိပ္ပာယ်ရှိရှိ ပါဝင်ခွင့်ကို ပိတ်ပင်ထားသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/21/protect-college-sports-act-ncaa-athletes-rights-pay-transfers",
-   "published": "2026-12-21T13:00:37Z"
-  },
-  {
-   "id": "a-e8684bcd894b9d",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "‘I clearly blacked out – because I threw a grenade!’ Emmy Rossum on rage, refusing to be nice and her smash-hit TV thriller",
-   "title_my": "Emmy Rossum က ဒေါသ၊ ဖော်ရွေမှုကို ငြင်းဆန်ခြင်းနှင့် သူမ၏ နာမည်ကြီး TV thriller ဇာတ်လမ်းတွဲအကြောင်း ပြောပြ",
-   "summary_my": "Furious ဇာတ်လမ်းတွဲတွင် စိတ်ပိုင်းဆိုင်ရာ ထိခိုက်ခံစားနေရသော FBI အေးဂျင့်အဖြစ် ပါဝင်သရုပ်ဆောင်ခဲ့သည့် ၎င်း၏ အတွေ့အကြုံများကို ဆွေးနွေးထားသည်။",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/emmy-rossum-furious-smash-hit-tv-thriller",
-   "published": "2026-12-21T13:00:37Z"
-  },
-  {
-   "id": "a-b3e9eab6b121ae",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Tiger Woods’ TMRW Sports Closes Series B Fundraising Round That Values Company at $1.2 Billion",
-   "title_my": "Tiger Woods ၏ TMRW Sports ကုမ္ပဏီသည် ဒေါ်လာ ၁.၂ ဘီလီယံတန်ဖိုးရှိ Series B ရန်ပုံငွေရှာဖွေမှုကို အောင်မြင်စွာပိတ်သိမ်း",
-   "summary_my": "ဂေါက်သီးရိုက်ကစားသမားများဖြစ်ကြသည့် Tiger Woods နှင့် Rory McIlroy တို့တည်ထောင်ထားသော TMRW Sports ကုမ္ပဏီသည် ဒေါ်လာ ၁.၂ ဘီလီယံတန်ဖိုးရှိ Series B ရန်ပုံငွေရှာဖွေမှုကို အောင်မြင်စွာပိတ်သိမ်းနိုင်ခဲ့သည်။ ၂၀၂၂ ခုနှစ်တွင် တည်ထောင်ခဲ့သည့် အဆိုပါကုမ္ပဏီသည် ခေတ်မီအားကစားလိဂ်များဖန်တီးရန် ရည်ရွယ်ထားသည်။",
-   "url": "https://variety.com/2026/tv/news/tiger-woods-tmrw-sports-rory-mcilroy-mccarley-tgl-flag-1236981051/",
-   "published": "2026-12-21T13:00:00Z"
   }
  ]
 }
