@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-22T09:05:14Z",
+ "updated": "2026-12-22T09:33:23Z",
  "articles": [
+  {
+   "id": "a-8ec56aa8ec1206",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "McIlroy wins BBC NI Sports Personality of the Year",
+   "title_my": "မက်ကေးလ်ရွိုင်း BBC NI နှစ်အကောင်းဆုံး အားကစားသမားဆု ရရှိ",
+   "summary_my": "မက်စတာပြိုင်ပွဲတွင် နှစ်ကြိမ်ဆက်တိုက် ချန်ပီယံဖြစ်ခဲ့သူ ရိုရီ မက်ကေးလ်ရွိုင်းသည် BBC မြောက်အိုင်ယာလန်၏ နှစ်အကောင်းဆုံး အားကစားသမားဆုကို ဒုတိယနှစ်အဖြစ် ဆက်တိုက် ဆွတ်ခူးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/golf/articles/cr9335eqkllwo",
+   "published": "2026-12-22T09:13:22Z"
+  },
+  {
+   "id": "a-3a4d8d9e64734e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Singapore jails man who punched passenger for reclining seat on flight",
+   "title_my": "လေယာဉ်ပေါ်တွင် ထိုင်ခုံနောက်မှီချမှုကြောင့် ခရီးသည်တစ်ဦးကို ထိုးကြိတ်ခဲ့သူကို စင်ကာပူတွင် ထောင်ဒဏ်ချမှတ်",
+   "summary_my": "အင်ဘာရက်ချ်သည် ထိုင်ခုံကို မတ်မတ်ပြန်ထိုင်ရန် ငြင်းဆန်ခဲ့ပြီးနောက် ခရီးသည်တစ်ဦး၏ ညာဘက်မျက်လုံးနှင့် ခေါင်းကို ထိုးကြိတ်ခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo",
+   "published": "2026-12-22T09:11:43Z"
+  },
+  {
+   "id": "a-d0f46f626da316",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+   "title_my": "တအိဇ်မြို့တွင် ငတ်မွတ်ခေါင်းပါးမှု ဖြစ်ပွားနိုင်ကြောင်း ကုလသတိပေးစဉ် ဆော်ဒီဦးဆောင်သော မဟာမိတ်တပ်များ ဟူသီပစ်မှတ်များကို တိုက်ခိုက်",
+   "summary_my": "ဝိုင်းရံခံထားရသော ယီမင်မြို့ပတ်ဝန်းကျင်တွင် တိုက်ပွဲများ ပိုမိုပြင်းထန်လာပြီး ကလေးငယ် 12.2 သန်း လူသားချင်းစာနာမှု အကူအညီ လိုအပ်နေကြောင်း UNICEF က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+   "published": "2026-12-22T09:07:35Z"
+  },
   {
    "id": "a-ff2fcc5580ac82",
    "source": "BBC News",
@@ -2970,36 +3000,6 @@
    "summary_my": "ဂေါက်သီးရိုက်ကစားသမားများဖြစ်ကြသည့် Tiger Woods နှင့် Rory McIlroy တို့တည်ထောင်ထားသော TMRW Sports ကုမ္ပဏီသည် ဒေါ်လာ ၁.၂ ဘီလီယံတန်ဖိုးရှိ Series B ရန်ပုံငွေရှာဖွေမှုကို အောင်မြင်စွာပိတ်သိမ်းနိုင်ခဲ့သည်။ ၂၀၂၂ ခုနှစ်တွင် တည်ထောင်ခဲ့သည့် အဆိုပါကုမ္ပဏီသည် ခေတ်မီအားကစားလိဂ်များဖန်တီးရန် ရည်ရွယ်ထားသည်။",
    "url": "https://variety.com/2026/tv/news/tiger-woods-tmrw-sports-rory-mcilroy-mccarley-tgl-flag-1236981051/",
    "published": "2026-12-21T13:00:00Z"
-  },
-  {
-   "id": "a-515efbef0fa047",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘The Godfather’ Movies Put Corleone on Global Tourism Map, but Town’s Mayor Is Not Pleased",
-   "title_my": "The Godfather ရုပ်ရှင်ကြောင့် Corleone မြို့ ကမ္ဘာလှည့်ခရီးသွားများကြား နာမည်ကြီးလာသော်လည်း မြို့တော်ဝန် မကျေနပ်",
-   "summary_my": "The Godfather ရုပ်ရှင်ကြောင့် စစ္စလီကျွန်းရှိ Corleone မြို့သည် ခရီးသွားလုပ်ငန်းတွင် အကျိုးအမြတ်များရရှိခဲ့သည်။ သို့သော်လည်း မာဖီးယားခရီးသွားလုပ်ငန်းများ ပိုမိုများပြားလာသည့်အတွက် မြို့တော်ဝန်က ဒဏ်ငွေများချမှတ်၍ တားဆီးမှုများပြုလုပ်နေသည်။",
-   "url": "https://variety.com/2026/film/global/godfather-movies-corleone-global-tourism-map-mayor-1236981177/",
-   "published": "2026-12-21T12:56:18Z"
-  },
-  {
-   "id": "a-fad45fea1151b6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
-   "title_my": "အိန္ဒိယနှင့် သီရိလင်္ကာ T20 ခရစ်ကက်ပြိုင်ပွဲ- အချိန်ဇယား၊ အသင်းများနှင့် တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "ကမ္ဘာ့ချန်ပီယံ အိန္ဒိယအသင်းသည် နှစ်ကုန်ပိုင်းတွင် အိမ်ရှင်အဖြစ် သီရိလင်္ကာအသင်းနှင့် T20 ပွဲစဉ် ၃ ပွဲ ယှဉ်ပြိုင်ကစားမည်ဖြစ်သည်။ သိထားသင့်သည့်အချက်အလက်များကို ဖော်ပြပေးလိုက်ပါသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
-   "published": "2026-12-21T12:49:40Z"
-  },
-  {
-   "id": "a-04b08a88525387",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-   "title_my": "အီကွေဒေါကမ်းရိုးတန်းမြို့တွင် ရုတ်တရက်ရေကြီးမှုကြောင့် ကလေး ၅ ဦးအပါအဝင် ၁၉ ဦး သေဆုံး",
-   "summary_my": "El Niño ရာသီဥတုကြောင့် မိုးသည်းထန်စွာရွာသွန်းပြီး မြစ်ရေလျှံတက်လာသဖြင့် San Vicente မြို့တွင် ရုတ်တရက်ရေကြီးမှုများ ဖြစ်ပွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
-   "published": "2026-12-21T12:47:35Z"
   }
  ]
 }
