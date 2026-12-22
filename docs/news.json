@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-22T17:03:50Z",
+ "updated": "2026-12-22T17:31:58Z",
  "articles": [
+  {
+   "id": "a-9085bec2ae906d",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Uber and WeRide expand self-driving vehicle partnership to London",
+   "title_my": "Uber နှင့် WeRide တို့က လန်ဒန်မြို့တွင် ကိုယ်တိုင်မောင်းနှင်သည့် မော်တော်ယာဉ် ပူးပေါင်းဆောင်ရွက်မှုကို တိုးချဲ့",
+   "summary_my": "WeRide သည် လာမည့်အပတ်များအတွင်း ၎င်း၏ GXR ကိုယ်တိုင်မောင်းနှင်သည့် ယာဉ်များကို လန်ဒန်သို့ ယူဆောင်လာရန် မျှော်လင့်ထားသည်။",
+   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+   "published": "2026-12-22T17:21:13Z"
+  },
+  {
+   "id": "a-e910a601dff810",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "title_my": "ထရမ့်အနေဖြင့် တရုတ်နှင့် ကုန်သွယ်ရေး အပစ်အခတ်ရပ်စဲမှုကို ထိန်းသိမ်းရန် ကွန်ဂရက်က ပိုမိုခက်ခဲအောင် ပြုလုပ်လိုက်သည်",
+   "summary_my": "ကွန်ဂရက်က ၎င်းကို \"အချိန်တိုင်း၏ အပြင်းထဆုံး ပို့ကုန်ထိန်းချုပ်ရေး အစုအဝေး\" ဟု ခေါ်ဆိုခဲ့သည်။ တရုတ်ကမူ ၎င်းကို \"အတင်းအကျပ် ခြိမ်းခြောက်မှု\" ဟု ခေါ်ဆိုသည်။",
+   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "published": "2026-12-22T17:20:26Z"
+  },
+  {
+   "id": "a-78b7729ce5211f",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Solange Launches Artistic ‘A Seat at the Table’ 10th Anniversary Site Featuring Reissues for Charity",
+   "title_my": "Solange က အလှူငွေအတွက် ပြန်လည်ထုတ်ဝေမှုများပါဝင်သည့် ‘A Seat at the Table’ 10 နှစ်ပြည့် အနုပညာဝက်ဘ်ဆိုက်ကို စတင်လိုက်သည်",
+   "summary_my": "အနုပညာရှင်သည် သူမ၏ မူပိုင်ခွင့်ကြေးအားလုံးကို \"အထူးသဖြင့် ကိုယ်ခံအားကျဆင်းမှု ရောဂါများ ခံစားနေရသော အမျိုးသမီးများအတွက် သုတေသနပြုလုပ်ခြင်းနှင့် အထောက်အပံ့ပေးခြင်းဆိုင်ရာ အဖွဲ့အစည်းများ\" သို့ လှူဒါန်းမည်ဖြစ်သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/solange-a-seat-at-the-table-10-anniversary-reissues-charity-1235681688/",
+   "published": "2026-12-22T17:19:58Z"
+  },
+  {
+   "id": "a-b74f33e5e84da8",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
+   "title_my": "The Legend of Zelda ရုပ်ရှင်နိတ်ဖူးတွင် ကျွန်ုပ်တို့ သိရှိခဲ့ရသော အရာများ (နှင့် အချို့ကို မသိရှိခဲ့ရ)",
+   "summary_my": "Nintendo စီးရီးကို အခြေခံထားသော The Legend of Zelda ၏ တိုက်ရိုက်သရုပ်ဆောင် ရုပ်ရှင်သည် ဧပြီလတွင် ရုံတင်ပြသမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo",
+   "published": "2026-12-22T17:18:30Z"
+  },
+  {
+   "id": "a-84768ddb1053c8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli attacks kill five Palestinians across Gaza",
+   "title_my": "အစ္စရေး၏ တိုက်ခိုက်မှုများကြောင့် ဂါဇာတစ်ဝှမ်းတွင် ပါလက်စတိုင်း ၅ ဦး သေဆုံး",
+   "summary_my": "အစ္စရေး၏ လက်နက်ကြီးဖြင့် ပစ်ခတ်မှုနှင့် လေကြောင်းတိုက်ခိုက်မှုများကြောင့် အမျိုးသမီး ၂ ဦး အပါအဝင် ပါလက်စတိုင်း ၅ ဦး သေဆုံးခဲ့ပြီး အခြား ၁၈ ဦး ဒဏ်ရာရရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+   "published": "2026-12-22T17:15:14Z"
+  },
+  {
+   "id": "a-de44ceebb25f60",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Chris Hemsworth Speaks Out After Thor’s [SPOILER] in ‘Avengers Doomsday’: ‘So Full of Gratitude and Love for All of You’",
+   "title_my": "Avengers Doomsday ထွက်ရှိပြီးနောက် Thor ၏ [SPOILER] နှင့် ပတ်သက်၍ Chris Hemsworth ပြောကြားချက် - ‘သင်တို့အားလုံးအပေါ် ကျေးဇူးတင်မှုနှင့် မေတ္တာတို့ဖြင့် ပြည့်နှက်နေသည်’",
+   "summary_my": "သတိပေးချက် - ဤဆောင်းပါးတွင် ယခုအခါ ရုပ်ရှင်ရုံများတွင် ပြသနေသော “Avengers: Doomsday” နှင့် ပတ်သက်သည့် အဓိက ဖော်ပြချက်များ ပါဝင်သည်။ Chris Hemsworth သည် သူ၏ နော့ဒ် သူရဲကောင်း Thor သေဆုံးမှု အပါအဝင် စံချိန်တင် ဝင်ငွေရရှိခဲ့သော “Avengers: Doomsday” ၏ အဖွင့် வாரကုန်ပိုင်းအပြီးတွင် ပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/thor-death-chris-hemsworth-avengers-doomsday-1236982834/",
+   "published": "2026-12-22T17:12:26Z"
+  },
+  {
+   "id": "a-950d55240516a1",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Godfather of AI’ Geoffrey Hinton on ‘Artificial,’ Sam Altman, Elon Musk and Why AI Must Stop Being a ‘Competition Between Sociopaths’",
+   "title_my": "AI ၏ ဖခင်ကြီး Geoffrey Hinton က ‘Artificial’၊ Sam Altman၊ Elon Musk နှင့် AI သည် ‘ဆိုရှိုးပတ့်များအကြား ယှဉ်ပြိုင်မှု’ တစ်ခု ဖြစ်ရပ်ကို အဘယ်ကြောင့် ရပ်တန့်ရမည် ဖြစ်ကြောင်း ပြောကြား",
+   "summary_my": "လွန်ခဲ့သည့် வாரကုန်ပိုင်းက Timothée Chalamet သည် “Saturday Night Live” တွင် စတုတ္ထအကြိမ်မြောက် အိမ်ရှင်အဖြစ် ဆောင်ရွက်မှုကို စိတ်အားထက်သန်စွာ တောင်းဆိုချက်ဖြင့် အဆုံးသတ်ခဲ့သည်။",
+   "url": "https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/",
+   "published": "2026-12-22T17:00:00Z"
+  },
+  {
+   "id": "a-c2a35a474c4f1b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Hood sees off Noppert again to reach third round",
+   "title_my": "တတိယအဆင့်သို့ တက်လှောက်ရန် Noppert ကို Hood က ထပ်မံအနိုင်ယူ",
+   "summary_my": "Justin Hood သည် PDC ကမ္ဘာ့ချန်ပီယံရှစ် ဒုတိယအဆင့်တွင် နယ်သာလန်နိုင်ငံသား Danny Noppert ကို ဆက်တိုက်ဒုတိယနှစ်အဖြစ် အနိုင်ယူခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo",
+   "published": "2026-12-22T16:55:30Z"
+  },
+  {
+   "id": "a-16f12133f80794",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Bringing Rosalía’s ‘Lux’ to the World: Inside the Elaborate Campaign That Helped Make a Complex Orchestral Album a Top Grammy Contender",
+   "title_my": "Rosalía ၏ 'Lux' အယ်လ်ဘမ်ကို ကမ္ဘာသို့မိတ်ဆက်ခြင်း - ရှုပ်ထွေးလှသော တူရိယာတေးဂီတအယ်လ်ဘမ်ကို Grammy ဆုအတွက် ထိပ်တန်းပြိုင်ဘက်ဖြစ်လာစေရန် ပြုလုပ်ခဲ့သည့် အသေးစိတ်လှုပ်ရှားမှု",
+   "summary_my": "Rosalía ၏ စတုတ္ထမြောက်အယ်လ်ဘမ် 'Lux' သည် လူကြိုက်များသော တေးဂီတလောကတွင် ဆယ်စုနှစ်များအတွင်း အထူးခြားဆုံး အယ်လ်ဘမ်တစ်ခုဖြစ်သည်။ အမျိုးသမီးသူတော်စင်များ၏ ဘဝအကြောင်းကို ဘာသာစကား 14 မျိုးဖြင့် သီဆိုထားသည့် ဤတေးဂီတလက်ရာသည် အလွန်လှပပြီး ထူးခြားလှသည်။",
+   "url": "https://variety.com/2026/music/news/rosalia-lux-inside-the-campaign-1236982819/",
+   "published": "2026-12-22T16:51:19Z"
+  },
+  {
+   "id": "a-d7ebc2a3619c85",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Avengers: Doomsday’ Shatters U.K., Ireland Box Office Records as ‘Dune: Part Three’ Hits Franchise High",
+   "title_my": "'Avengers: Doomsday' ရုပ်ရှင်သည် UK နှင့် အိုင်ယာလန်တွင် Box Office စံချိန်သစ်တင်ပြီး 'Dune: Part Three' လည်း အောင်မြင်မှုရရှိ",
+   "summary_my": "Disney ၏ Marvel ရုပ်ရှင် 'Avengers: Doomsday' သည် UK နှင့် အိုင်ယာလန်တွင် 5 ရက်အတွင်း ပေါင် 44.1 သန်း (ဒေါ်လာ 56.4 သန်း) ဖြင့် ရုံတင်ပြသမှု အောင်မြင်ဆုံးဖြစ်လာခဲ့သည်။ ဤဝင်ငွေသည် 'Avengers: Endgame' နှင့် 'Spectre' တို့၏ စံချိန်များကို ကျော်ဖြတ်နိုင်ခဲ့သည်။",
+   "url": "https://variety.com/2026/film/box-office/uk-ireland-box-office-avengers-doomsday-records-dune-part-three-1236982783/",
+   "published": "2026-12-22T16:44:57Z"
+  },
+  {
+   "id": "a-8100670d07e30f",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "title_my": "Cognition သည် ၎င်း၏ AI coding agent Devin ကို iPhone နှင့် iPad များတွင် အသုံးပြုနိုင်အောင် ပြုလုပ်",
+   "summary_my": "ဆော့ဖ်ဝဲရေးသားသူများသည် ကွန်ပျူတာရှေ့တွင် ထိုင်နေစရာမလိုဘဲ Devin ကိုအသုံးပြု၍ ကုဒ်ရေးသားခြင်း၊ pull request များကို စစ်ဆေးခြင်းနှင့် ကုဒ်များကို ပေါင်းစပ်ခြင်းများ ပြုလုပ်နိုင်ပြီဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "published": "2026-12-22T16:41:50Z"
+  },
+  {
+   "id": "a-7d0e09c06d783a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+   "title_my": "စပိန်တရားရုံးချုပ်က ကမ္ဘာ့ဖလားပွဲအပြီး အနမ်းပေးမှုအတွက် Luis Rubiales ၏ ပြစ်ဒဏ်ကို အတည်ပြု",
+   "summary_my": "Rubiales သည် 2023 ခုနှစ် ကမ္ဘာ့ဖလားဗိုလ်လုပွဲအပြီးတွင် အသင်းခေါင်းဆောင် Jenni Hermoso ကို သဘောတူညီချက်မပါဘဲ နမ်းခဲ့မှုအတွက် ပြစ်ဒဏ်ချမှတ်ခံခဲ့ရခြင်းဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo",
+   "published": "2026-12-22T16:41:08Z"
+  },
+  {
+   "id": "a-5cea8a0e4f4410",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Maradona doctors given prison terms of up to 10 years over his death",
+   "title_my": "Maradona ၏ သေဆုံးမှုအတွက် တာဝန်ရှိသည့် ဆရာဝန်များကို ထောင်ဒဏ် 10 နှစ်အထိ ချမှတ်",
+   "summary_my": "အာဂျင်တီးနား ဘောလုံးကျော် Maradona ၏ ဆေးကုသရေးအဖွဲ့ဝင် 6 ဦးသည် 2020 ခုနှစ်တွင် သူသေဆုံးခဲ့မှုနှင့် ပတ်သက်၍ ပြစ်မှုထင်ရှားကြောင်း တွေ့ရှိခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+   "published": "2026-12-22T16:40:36Z"
+  },
+  {
+   "id": "a-ca4d8b62436bab",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "FTC sues Roblox for allegedly deceiving parents about child safety",
+   "title_my": "ကလေးသူငယ်လုံခြုံရေးနှင့် ပတ်သက်၍ မိဘများကို လှည့်ဖြားမှုဖြင့် Roblox ကို FTC တရားစွဲဆို",
+   "summary_my": "Utah ပြည်နယ် ဖက်ဒရယ်တရားရုံးတွင် တနင်္လာနေ့က တိုင်ကြားခဲ့သည့် အဆိုပါအမှုတွင် Roblox သည် ကလေးများအား အရွယ်ရောက်ပြီးသူများနှင့် လိင်ပိုင်းဆိုင်ရာ ရာဇဝတ်ကောင်များထံမှ ကာကွယ်ပေးနိုင်စွမ်းနှင့် ပတ်သက်၍ မိဘများကို လှည့်ဖြားခဲ့သည်ဟု စွပ်စွဲထားသည်။",
+   "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+   "published": "2026-12-22T16:36:21Z"
+  },
+  {
+   "id": "a-8b6144b4a26b45",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "title_my": "လျှို့ဝှက်ဒရုန်းတိုက်ခိုက်မှုကြောင့် အီရတ်နိုင်ငံသားတစ်ဦးနှင့် အီရန်နိုင်ငံသား သုံးဦး သေဆုံး - လက်ရှိသိရှိရသမျှ",
+   "summary_my": "အီရတ်နိုင်ငံသည် ၎င်း၏ အချုပ်အခြာအာဏာကို ခိုင်မာစေရန် ကြိုးပမ်းနေချိန်တွင် တီဟီရန်နှင့် ဝါရှင်တန်တို့၏ အားပြိုင်မှုကြားတွင် ညပ်နေရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+   "published": "2026-12-22T16:35:18Z"
+  },
   {
    "id": "a-6b9fc1c38e230d",
    "source": "The Guardian",
@@ -2850,156 +3000,6 @@
    "summary_my": "ကွယ်လွန်သွားပြီဖြစ်သော ဖရန်ကီဗာလီ၏ ဂန္ထဝင်သီချင်းတစ်ပုဒ်ကို လော်ရင်ဟေးလ်၊ ဒီစူပရိမ်မ်စ်၊ မူးစ်နှင့် အခြားအနုပညာရှင်များ၏ ပြန်လည်သီဆိုမှုများမှတစ်ဆင့် အမှတ်ရနေကြသည်။",
    "url": "https://www.rollingstone.com/music/music-lists/frankie-valli-cant-take-my-eyes-off-you-best-covers-1235680696/",
    "published": "2026-12-21T21:38:20Z"
-  },
-  {
-   "id": "a-0144e718820494",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-   "title_my": "ဗင်နီဇွဲလီးယားနိုင်ငံမှ ထောင်သွင်းအကျဉ်းကျခံနေရသော နိုင်ငံရေးသမားများ ခရစ္စမတ်ပွဲတော်တွင် မပါဝင်နိုင်",
-   "summary_my": "ဗင်နီဇွဲလီးယားမိသားစုများသည် ထောင်ထဲတွင် ဆက်လက်ရှိနေဆဲဖြစ်သော နိုင်ငံရေးအကျဉ်းသားများအတွက် လစ်လပ်နေသော ထိုင်ခုံများနှင့်အတူ ခရစ္စမတ်ပွဲတော်ကို ကျင်းပခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-   "published": "2026-12-21T21:37:11Z"
-  },
-  {
-   "id": "a-3dba3987313eb9",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "title_my": "OpenAI သည် ဆိုက်ဘာလုံခြုံရေးကျွမ်းကျင်သူများအတွက် ၎င်း၏မော်ဒယ်များအပေါ် ကန့်သတ်ချက်များကို ဖြေလျှော့ပေးနေ",
-   "summary_my": "စီးပွားရေးလုပ်ငန်းများ၏ တိုင်ကြားချက်များကို ရင်ဆိုင်နေရသော OpenAI သည် စနစ်များကို ပိုမိုမြန်ဆန်စွာ ပြုပြင်နိုင်ရန် ကူညီပေးမည့် ဆိုက်ဘာလုံခြုံရေးမော်ဒယ်အသစ်တစ်ခုကို ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "published": "2026-12-21T21:35:40Z"
-  },
-  {
-   "id": "a-cb715a564bc6e7",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Slate Auto starts production of its low-cost analog EV pickup truck",
-   "title_my": "Slate Auto သည် ဈေးနှုန်းချိုသာသော လျှပ်စစ်ပစ်ကပ်ထရပ်ကား ထုတ်လုပ်မှုကို စတင်",
-   "summary_my": "ဘီလီယံနာ ဂျက်ဖ်ဘီဇို့စ်က ထောက်ပံ့ထားသော Slate Auto လျှပ်စစ်ကားစတားတပ်သည် ဈေးနှုန်းချိုသာသော လျှပ်စစ်ထရပ်ကား ထုတ်လုပ်မှုကို စတင်လိုက်ပြီဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-   "published": "2026-12-21T21:31:09Z"
-  },
-  {
-   "id": "a-bf08b5b5316871",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
-   "title_my": "Avengers: Doomsday ရုပ်ရှင်သည် မုန်းတီးခံရလောက်အောင် မဆိုးသော်လည်း အလွန်ကောင်းသည့် ရုပ်ရှင်လည်း မဟုတ်ပါ",
-   "summary_my": "ကောင်းမွန်သော ရုပ်ရှင်ဇာတ်ကွက်များနှင့် ထိမိသော အခိုက်အတໍဲများ ရှိသော်လည်း ၎င်းတို့သည် ဆွဲဆောင်မှုရှိသော ရုပ်ရှင်ကားကောင်းတစ်ကားအဖြစ် အပြည့်အစုံ မဖြစ်လာပေ။",
-   "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
-   "published": "2026-12-21T21:31:05Z"
-  },
-  {
-   "id": "a-e62bfc39d58564",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Manchester United go rock bottom of the Premier League",
-   "title_my": "မန်ချက်စတာယူနိုက်တက်အသင်း ပရီးမီးယားလိဂ် အမှတ်စာရင်း၏ အောက်ဆုံးသို့ ရောက်ရှိသွား",
-   "summary_my": "မန်ယူနိုက်တက်အသင်းသည် ပရီးမီးယားလိဂ် အမှတ်စာရင်း၏ အောက်ဆုံးသို့ ကျဆင်းသွားစဉ် အယ်လ်ဂျာဇီးယားမှ အာမက်ဂိုဟင်းက အသင်းပရိသတ်များနှင့်အတူ ပူးပေါင်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
-   "published": "2026-12-21T21:28:35Z"
-  },
-  {
-   "id": "a-90266676345611",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-   "title_my": "NASA ၏ 'Moon Joy' ပြပွဲတွင် အာတီမစ် II ခရီးစဉ်ကို အော်လန်ဒိုခရီးသွားများအား ပြသ",
-   "summary_my": "ဖလော်ရီဒါပြည်နယ် အော်လန်ဒိုနိုင်ငံတကာလေဆိပ်သို့ လာရောက်ကြသူများသည် အာတီမစ် II အာကာသယာဉ်မှူးများ၏ ရွေးချယ်ထားသော ဓာတ်ပုံများနှင့် ကိုယ်ပိုင်အမှတ်တရများကို 'Moon Joy' ပြပွဲတွင် ကြည့်ရှုနိုင်ပါသည်။",
-   "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-   "published": "2026-12-21T21:27:20Z"
-  },
-  {
-   "id": "a-23cb07098683c4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-   "title_my": "ဂျေရုဆလမ်အနီးရှိ ပါလက်စတိုင်းများ၏ နေအိမ်များကို ဖျက်ဆီးရန် இஸ்rael အမိန့်ထုတ်",
-   "summary_my": "အာနာတာမြို့မှ ဒေသခံများသည် ဇန်နဝါရီလ 7 ရက်နေ့ နောက်ဆုံးထား၍ ၎င်းတို့၏ နေအိမ်နှင့် လုပ်ငန်းများကို ဖျက်ဆီးရမည်ဖြစ်ပြီး ပါလက်စတိုင်း ပါမစ်များဖြင့် ဆောက်လုပ်ထားကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-   "published": "2026-12-21T21:21:22Z"
-  },
-  {
-   "id": "a-2e9b39c26a7057",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man City appeal hearing concludes with outcome expected in January",
-   "title_my": "မန်စီးတီးအသင်း၏ အယူခံစစ်ဆေးမှု ပြီးဆုံးသွားပြီး ရလဒ်ကို ဇန်နဝါရီလတွင် သိရှိရမည်",
-   "summary_my": "ပရီးမီးယားလိဂ် ဘဏ္ဍာရေးစည်းကမ်းများကို ဖောက်ဖျက်ကျူးလွန်ခဲ့ကြောင်း လွတ်လပ်သောကော်မရှင်၏ အမိန့်ချမှတ်မှုကို မန်စီးတီးအသင်းက အယူခံဝင်ခဲ့သည့် စစ်ဆေးမှုများ ပြီးဆုံးသွားပြီဖြစ်ကာ ရလဒ်ကို ဇန်နဝါရီလကုန်ပိုင်းတွင် သိရှိရမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo",
-   "published": "2026-12-21T21:09:37Z"
-  },
-  {
-   "id": "a-9dc6c01753d556",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "When AI can outthink us, what still makes humans special?",
-   "title_my": "AI သည် ကျွန်ုပ်တို့ထက် ပိုမိုတွေးခေါ်နိုင်သည့်အခါ လူသားများကို မည်သည့်အရာက အထူးခြားဆုံးဖြစ်စေသေးသနည်း",
-   "summary_my": "ကက်သလ。 ဖီလိုဆိုဖာတစ်ဦးက ဆီလီကွန်ဗယ်လီ၏ ကိုယ်ကျင့်တရားဆိုင်ရာ အမြင်အတွက် အခြားရွေးချယ်စရာတစ်ခုကို တင်ပြခဲ့သည်။",
-   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-   "published": "2026-12-21T21:08:03Z"
-  },
-  {
-   "id": "a-443e209588d1a5",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Capital One to buy Cars.com for about $993 million",
-   "title_my": "Capital One က Cars.com ကို အမေရိကန်ဒေါ်လာ 993 သန်းခန့်ဖြင့် ဝယ်ယူမည်",
-   "summary_my": "ယခုဝယ်ယူမှုကြောင့် Capital One Auto ၏ လုပ်ငန်းစုဆောင်းမှုကို Auto Navigator နှင့် Dealer Navigator ထက် ကျယ်ပြန့်လာစေမည်ဖြစ်သည်။",
-   "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "published": "2026-12-21T21:05:55Z"
-  },
-  {
-   "id": "a-d2902cb2ff0535",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Four people killed in drone attack on Iraq highway",
-   "title_my": "အီရတ်အမြန်လမ်းပေါ်ရှိ ဒရုန်းတိုက်ခိုက်မှုကြောင့် လူ ၄ ဦး သေဆုံး",
-   "summary_my": "တောင်ပိုင်း အီရတ်နိုင်ငံ အယ်လ်ဘသ အမြန်လမ်းပေါ်ရှိ ကားတစ်စီး ပေါက်ကွဲမှုကြောင့် အနည်းဆုံး လူ ၄ ဦး သေဆုံးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-   "published": "2026-12-21T21:05:29Z"
-  },
-  {
-   "id": "a-717fa5069c5de8",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Looks Ahead to Moon Base Mission Control",
-   "title_my": "လကမ္ဘာ အခြေစိုက်စခန်း မစ်ရှင်ထိန်းချုပ်ရေးအတွက် NASA မျှော်မှန်းပြင်ဆင်နေ",
-   "summary_my": "NASA ခေါင်းဆောင်များနှင့် အပိုလို ပျံသန်းရေးဒါရိုက်တာ ဂျင်းခရန်ဇ်တို့သည် ဂျွန်ဆင်အာကာသစခန်းတွင် တွေ့ဆုံခဲ့ကြပြီး လကမ္ဘာအခြေစိုက်စခန်း မစ်ရှင်ထိန်းချုပ်ရေးအတွက် အေဂျင်စီ၏ မျှော်မှန်းချက်များကို မျှဝေခဲ့ကြသည်။",
-   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "published": "2026-12-21T21:05:16Z"
-  },
-  {
-   "id": "a-acfe6b8c875818",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Making the Movie ‘Horrendous’",
-   "title_my": "Spider-Man: Brand New Day ရုပ်ရှင်ကို ကြည့်ရှုစစ်ဆေးမှုများက ရုပ်ရှင်ကို အလွန်ဆိုးရွားစေခဲ့သည်ဟု Tom Holland ဝေဖန်",
-   "summary_my": "Tom Holland သည် စာနာဝေဖန်မှုနှင့် စီးပွားရေးအရ အောင်မြင်မှုရရှိခဲ့သော Spider-Man: Brand New Day ရုပ်ရှင်ကို ရိုက်ကူးနေစဉ်အတွင်း ပရိသတ်များ၏ စမ်းသပ်ကြည့်ရှုစစ်ဆေးမှုများကြောင့် လမ်းကြောင်းလွဲသွားမည့်အရေးမှ မိမိ၏ဗီဇကို ယုံကြည်လာခဲ့သည်။ Grill Your Guest ပေါ့တ်ကတ်တွင် ၎င်း၏ညီဖြစ်သူ Sam နှင့် ပြောဆိုရာတွင် Holland က အဆိုပါဖြစ်စဉ်ကို အသေးစိတ်ပြောပြခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/",
-   "published": "2026-12-21T21:03:32Z"
-  },
-  {
-   "id": "a-a4ca13f7684378",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-   "title_my": "Pelicot ၏ ဖြစ်ရပ်မျိုးနှင့် တူညီသော ဇနီးဟောင်းကို မုဒိမ်းကျင့်သည့် အမျိုးသားအား ဗြိတိန်တရားရုံးက ထောင်ဒဏ်တစ်သက် ချမှတ်",
-   "summary_my": "Joanne Young က အခြားသော သားကောင်များလည်း ရှေ့ထွက်လာကြရန် မျှော်လင့်ကြောင်း ပြောကြားကာ သူမ၏ အမည်ဝှက်ထားခွင့်ကို စွန့်လွှတ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
-   "published": "2026-12-21T20:59:07Z"
-  },
-  {
-   "id": "a-1d1443ad36a5f0",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-   "title_my": "NASA ၏ Mars Odyssey ဂြိုဟ်တုမှ ရိုက်ကူးခဲ့သည့် နောက်ဆုံးပုံရိပ်များတွင် Curiosity စူးစမ်းလေ့လာခဲ့သော မီးတောင်ဝလည်း ပါဝင်",
-   "summary_my": "အင်္ဂါဂြိုဟ်ကို ၂၅ နှစ်ကြာ လှည့်ပတ်ပြီး မျက်နှာပြင်နှင့် လေထုပုံရိပ်ပေါင်း ၁.၅ သန်းကျော်ကို ရိုက်ကူးခဲ့သည့် NASA ၏ Odyssey ဂြိုဟ်တုသည် ဒီဇင်ဘာ ၇ ရက်တွင် ၎င်း၏တာဝန်ပြီးဆုံးခဲ့ပြီးနောက် နောက်ဆုံးရရှိခဲ့သော ပုံရိပ်များကို ထုတ်ပြန်ခဲ့သည်။ အဆိုပါ အဖြူအမည်းပုံရိပ်များတွင် Curiosity ရိုဗာယာဉ် ဆင်းသက်ခဲ့သည့် Gale မီးတောင်ဝကဲ့သို့သော နေရာများကို မြင်တွေ့ရသည်။",
-   "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-   "published": "2026-12-21T20:50:41Z"
   }
  ]
 }
