@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-22T10:32:34Z",
+ "updated": "2026-12-22T11:02:33Z",
  "articles": [
+  {
+   "id": "a-0974f0e107b400",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Sixth man jailed for sexual abuse of Joanne Young",
+   "title_my": "ဂျိုအန်ယောင် အပေါ် လိင်ပိုင်းဆိုင်ရာ မုဒိမ်းမှုကျူးလွန်ခဲ့သည့် ဆဋ္ဌမမြောက်အမျိုးသား ထောင်ဒဏ်ချမှတ်ခံရ",
+   "summary_my": "မိုဟာမက် ဟာဆန်သည် ဂျိုအန်ယောင်၏ ခင်ပွန်းဖြစ်သူက မူးယစ်ဆေးတိုက်ပြီး အွန်လိုင်းတွင် တစ်ပါးသူများထံ ကြော်ငြာပေးခဲ့ပြီးနောက် တိုက်ခိုက်ခဲ့သူများထဲမှ တစ်ဦးဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo",
+   "published": "2026-12-22T10:56:16Z"
+  },
+  {
+   "id": "a-c4f983226633bc",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "How to watch the Ursid meteor shower",
+   "title_my": "ဥာဆစ် ကြယ်ကြွေမိုးကို မည်သို့ကြည့်ရှုရမည်နည်း",
+   "summary_my": "ဥာဆစ် ကြယ်ကြွေမိုးသည် ဒီဇင်ဘာ ၁၇ ရက်မှ ၂၆ ရက်အထိ ဖြစ်ပေါ်ပြီး ဒီဇင်ဘာ ၂၂ ရက်ခန့်တွင် အထွတ်အထိပ်သို့ ရောက်ရှိမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o",
+   "published": "2026-12-22T10:47:39Z"
+  },
+  {
+   "id": "a-ea13722bb6763d",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Meta Muses can now talk to each other",
+   "title_my": "Meta ၏ Muse များ ယခုအခါ အချင်းချင်း စကားပြောနိုင်ပြီ",
+   "summary_my": "Meta သည် ၎င်း၏ Muse အေးဂျนต์များကို မျှဝေထားသော ရည်မှန်းချက်များအတွက် အချင်းချင်း ဆက်သွယ်ကာ ပူးပေါင်းလုပ်ဆောင်နိုင်စွမ်းကို ပေးအပ်လိုက်ပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "published": "2026-12-22T10:41:22Z"
+  },
+  {
+   "id": "a-05f075ed9efaf9",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Irish Olympian ‘heartbroken’ after medals stolen from her car in Cambridge",
+   "title_my": "ကိန်းဘริดချ်တွင် ကားပေါ်မှ ဆုတံဆိပ်များ ခိုးယူခံရပြီးနောက် အိုင်ယာလန်အိုလံပິກ အားကစားသမား စိတ်နှလုံးနာကျင်နေ",
+   "summary_my": "အိုလံပິກ ကျောပိုးအိတ်ပါသွားပြီးနောက် စက်ဘီးစီး ဆုတံဆိပ်များကို ပြန်ပေးရန် အဲလစ် ရှပ်က မေတ္တာရပ်ခံခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
+   "published": "2026-12-22T10:32:43Z"
+  },
+  {
+   "id": "a-7ac0765c0607c6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+   "title_my": "ဂျပန်နိုင်ငံ၏ ဒေါ်လာ ၄၁၀ ဘီလီယံတန်ဖိုးရှိ ကာကွယ်ရေး ပြုပြင်ပြောင်းလဲမှုသည် တရုတ်ကို တန်ပြန်ရန် ရည်ရွယ်ပါသလား",
+   "summary_my": "အာရှပစိဖိတ်ဒေသတွင် စစ်ရေးစိန်ခေါ်မှုများ တိုးလာနေချိန်၌ တိုကျိုသည် ကာကွယ်ရေးအတွက် ဘီလီယံနှင့်ချီ သုံးစွဲမည်ဟု အစီအစဉ် ထုတ်ပြန်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
+   "published": "2026-12-22T10:24:45Z"
+  },
+  {
+   "id": "a-78f09e7ae7dedf",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+   "title_my": "တိုက်ခိုက်မှုများနှင့်ပတ်သက်၍ တာဝန်ရှိသူ၏ ပြောဆိုချက်ကြောင့် အာရပ်စော်ဘွားများပြည်ထောင်စု (UAE) ကို ကုလသမဂ္ဂလုံခြုံရေးကောင်စီသို့ တိုင်ကြားရန် အီရန်ပြင်ဆင်",
+   "summary_my": "တီဟီရန်သည် UAE အစိုးရထံသို့လည်း ကန့်ကွက်ကြောင်း တရားဝင် ပေးပို့ခဲ့သည်ဟု အီရန်နိုင်ငံခြားရေးဝန်ကြီးဌာန ပြောရေးဆိုခွင့်ရှိသူက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+   "published": "2026-12-22T10:18:30Z"
+  },
   {
    "id": "a-565d507bf3736d",
    "source": "BBC News",
@@ -30,6 +90,16 @@
    "summary_my": "၂၀၂၆ ကမ္ဘာ့ဖလားပြိုင်ပွဲ၏ အောင်မြင်မှုသည် မြောက်အမေရိကသည် ကမ္ဘာ့ဘောလုံးလောက၏ ဗဟိုချက်ဖြစ်လာကြောင်း သက်သေပြနေသည်ဟု ကနေဒါပရီးမီးယားလိဂ်ကော်မရှင်နာ ဂျိမ်းစ်ဂျွန်ဆင်က ပြောကြားခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
    "published": "2026-12-22T10:00:50Z"
+  },
+  {
+   "id": "a-344eceb69d10a4",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "The 20 best video games of 2026",
+   "title_my": "၂၀၂၆ ခုနှစ်၏ အကောင်းဆုံး ဗီဒီယိုဂိမ်း ၂၀",
+   "summary_my": "ကျွန်ုပ်တို့၏ ဝေဖန်ရေးသမားများက ယခုနှစ်၏ အကောင်းဆုံးဂိမ်းများကို သုံးသပ်တင်ပြထားသည်။",
+   "url": "https://www.theguardian.com/games/2026/dec/22/20-best-video-games-of-2026",
+   "published": "2026-12-22T10:00:49Z"
   },
   {
    "id": "a-9dcbd4168138bb",
@@ -490,6 +560,16 @@
    "summary_my": "ကမ္ဘာ့ဖလားနှင့် အိုလံပစ်ဆုတံဆိပ်ရှင်များမှသည် ရေကူးနှင့် ဆာဖာချန်ပီယံများအထိ အသက် 20 သို့မဟုတ် ထိုထက်ငယ်သော ထူးချွန်သူများသည် ယခုနှစ်တွင် ထင်ရှားကျော်ကြားခဲ့သည်။ Formula One ကားမောင်းသူ Antonelli သည် အသက် 20 မပြည့်မီမှာပင် ကမ္ဘာ့ချန်ပီယံဖြစ်လာခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/22/year-of-the-young-the-wonderkids-who-ruled-the-sports-world-in-2026",
    "published": "2026-12-22T06:00:58Z"
+  },
+  {
+   "id": "a-a09b1c41eb97a2",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "‘I taught Patrick Stewart the word bloodclaat!’ Riz Ahmed on his wickedly funny hit show",
+   "title_my": "‘ကျွန်တော် ပက်ထ్రిခ်စတူးဝර့්ကို bloodclaat ဆိုတဲ့စကားလုံး သင်ပေးခဲ့တယ်!’ - ၎င်း၏ ရယ်စရာကောင်းသော ဟာသရှိုးအကြောင်း ပြောပြသည့် ရစ်ဇ် အာမက်",
+   "summary_my": "ယခုနှစ်၏ Bait ဇာတ်ကားသည် ဂျိမ်းစ်ဘွန်း ရွေးချယ်မှုကို ပြက်ရယ်ပြုထားပြီး ဟောလိဝုဒ်စတားများကို အံ့အားသင့်စေခဲ့သည်။",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
+   "published": "2026-12-22T06:00:57Z"
   },
   {
    "id": "a-4af370a0e8e089",
@@ -2920,86 +3000,6 @@
    "summary_my": "Roberto Martínez ကို အမေရိကန်အမျိုးသားဘောလုံးအသင်း၏ နည်းပြသစ်အဖြစ် တနင်္လာနေ့နံနက်တွင် ကြေညာခဲ့သည်။ ၎င်းသည် Mauricio Pochettino ထွက်ခွာသွားပြီးနောက် လစ်လပ်နေသောနေရာတွင် အစားထိုးဝင်ရောက်လာခြင်းဖြစ်ပြီး ဘယ်လ်ဂျီယံနှင့် ပေါ်တူဂီအသင်းတို့ကို ကိုင်တွယ်ခဲ့ဖူးသူဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach",
    "published": "2026-12-21T14:01:54Z"
-  },
-  {
-   "id": "a-0590049c18c064",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Football match in Benin halted after swarm of bees invades pitch",
-   "title_my": "ဘီနင်နိုင်ငံတွင် ပျားအုပ်များ ကွင်းအတွင်း ကျူးကျော်ဝင်ရောက်မှုကြောင့် ဘောလုံးပွဲ ရပ်နားခဲ့ရ",
-   "summary_my": "ဘီနင်နိုင်ငံတွင် ပြုလုပ်သည့် ဘောလုံးပွဲတစ်ခုအတွင်း ပျားအုပ်များ ကွင်းအတွင်းသို့ ဝင်ရောက်လာသောကြောင့် ကစားသမားများ ဘေးလွတ်ရာသို့ ရှောင်တိမ်းခဲ့ရပြီး ပွဲကို ရပ်နားခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
-   "published": "2026-12-21T14:01:14Z"
-  },
-  {
-   "id": "a-ff73e609b73031",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "The 19 best Australian albums of 2026",
-   "title_my": "၂၀၂၆ ခုနှစ်၏ အကောင်းဆုံး ဩစတြေးလျ တေးစီးရီး ၁၉ ခု",
-   "summary_my": "ယခုနှစ်တွင် Avalanches၊ Genesis Owusu၊ Troye Sivan၊ Daine နှင့် အခြားသော အနုပညာရှင်များ၏ တေးသီဆိုမှုအသစ်များဖြင့် ကျွန်ုပ်တို့၏ နားဆင်မှုများကို အထူးပင် ကျေနပ်စေခဲ့သည်။ ၂၀၂၆ ခုနှစ်၏ သင်အကြိုက်ဆုံး တေးစီးရီးများနှင့် အကောင်းဆုံး ဩစတြေးလျ တီဗီရှိုးများနှင့် ရုပ်ရှင်များကို ကျွန်ုပ်တို့အား ပြောပြပေးပါ။",
-   "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/22/best-australian-albums-2026",
-   "published": "2026-12-21T14:00:38Z"
-  },
-  {
-   "id": "a-699b8559461b00",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "A murderer, a makeover for Handel and a moshpit – our writers pick their best live classical events of 2026",
-   "title_my": "လူသတ်သမား၊ Handel အတွက် ပုံစံသစ်နှင့် moshpit - ၂၀၂६ ခုနှစ်၏ အကောင်းဆုံး တိုက်ရိုက် ဂီတပွဲများကို ကျွန်ုပ်တို့၏ စာရေးဆရာများ ရွေးချယ်",
-   "summary_my": "Gesualdo Six အဖွဲ့၏ Death of Gesualdo ပွဲသည် မှော်ဆန်ခဲ့ပြီး Paraorchestra က Steve Reich ၏ အသက် 90 ပြည့် မွေးနေ့ကို ဂုဏ်ပြုခဲ့ကာ Barrie Kosky ၏ Siegfried က Ring Cycle ၏ အားအနည်းဆုံး အပိုင်းကို စိတ်ဝင်စားဖွယ် ဖြစ်စေခဲ့သည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/22/best-live-classical-events-of-2026",
-   "published": "2026-12-21T14:00:36Z"
-  },
-  {
-   "id": "a-51276a57bbae9c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Mr. Irrelevant’ Review: David Corenswet Shines as a True-Life Super Man — a New York Giant Who Succeeds Because He Believes",
-   "title_my": "‘Mr. Irrelevant’ သုံးသပ်ချက် - ဒေးဗစ် ကိုရင်စ်ဝက်ထ်သည် လက်တွေ့ဘဝ စူပါမန်းတစ်ဦးအဖြစ် ထူးချွန်ပြောင်မြောက်နေ",
-   "summary_my": "ကိုရင်စ်ဝက်ထ်၏ သရုပ်ဆောင်ချက်သည် ဂျက်ဖ် ဘရစ်ဂျက်စ်ငယ်ဘဝကို ပြန်လည်အမှတ်ရစေမည့် သဘာဝကျပြီး ဆွဲဆောင်မှုရှိသော ဖျော်ဖြေမှုတစ်ခု ဖြစ်သည်။ သူသည် ဇာတ်ကောင်စရိုက်ကို စေတနာအပြည့်နှင့် ချစ်စဖွယ်ကောင်းအောင် အကောင်းဆုံး သရုပ်ဖော်ထားသည်။",
-   "url": "https://variety.com/2026/film/reviews/mr-irrelevant-review-david-corenswet-1236980734/",
-   "published": "2026-12-21T14:00:18Z"
-  },
-  {
-   "id": "a-130099018c7820",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Instinct is the first AI agent given access to Amazon listings",
-   "title_my": "Instinct သည် Amazon စာရင်းများကို ဝင်ရောက်ကြည့်ရှုခွင့်ရသည့် ပထမဆုံး AI ကိုယ်စားလှယ် ဖြစ်လာ",
-   "summary_my": "Instinct သည် ၎င်း၏ AI ကိုယ်စားလှယ်ကို ထုတ်ကုန်အကြံပြုချက်များတွင် Amazon စာရင်းများ ထည့်သွင်းခွင့်ပြုမည့် မိတ်ဖက် ဆက်ဆံရေးကို ဖော်ဆောင်ခဲ့သည်။ ဤသည်မှာ အခြားသော ကိုယ်စားလှယ်များကို ပိတ်ပင်ထားပြီးနောက် Amazon ၏ ဈေးဝယ်စနစ်နှင့် ချိတ်ဆက်ခွင့်ရသည့် ပထမဆုံး တတိယပါတီ ကိုယ်စားလှယ် ဖြစ်လာစေသည်။",
-   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "published": "2026-12-21T14:00:00Z"
-  },
-  {
-   "id": "a-79fa90f817e21d",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Obsession,’ ‘Digger’ and ‘Michael’ Lead Make-Up Artists and Hair Stylists Guild Nominations",
-   "title_my": "‘Obsession’၊ ‘Digger’ နှင့် ‘Michael’ ရုပ်ရှင်တို့ မိတ်ကပ်နှင့် ဆံပင်ပြင်ဆင်ရေး အသင်း၏ ဆန်ခါတင်စာရင်းတွင် ဦးဆောင်နေ",
-   "summary_my": "အန်တွမ် ဖူကွာ၏ “Michael” ရုပ်ရှင်သည် ၁၄ ကြိမ်မြောက် မိတ်ကပ်ပညာရှင်နှင့် ဆံပင်ပြင်ဆင်ရေးအသင်း ဆုပေးပွဲ ဆန်ခါတင်စာရင်းတွင် ဦးဆောင်နေသည်။ မိုက်ကယ်ဂျက်ဆင်၏ ကိုယ်ရေးအတ္ထုပ္ပတ္တိ ရုပ်ရှင်သည် အကောင်းဆုံး ဆံပင်ပြင်ဆင်မှု၊ အထူးမိတ်ကပ်နှင့် ခေတ်ကာလဆိုင်ရာ မိတ်ကပ်ဆုများ အပါအဝင် ဆန်ခါတင် ၃ ခု ရရှိခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/makeup-hairstylist-guild-nominations-2027-1236979104/",
-   "published": "2026-12-21T14:00:00Z"
-  },
-  {
-   "id": "a-b871e221e74219",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
-   "title_my": "ဒီ လอရန်တီစ်က စကားများကို တိုက်ရိုက်ပြောဆိုသဖြင့်နာပိုလီအသင်း အပြစ်တင်မှုများ ကြုံတွေ့နေရ",
-   "summary_my": "ကလပ်အသင်း၏ ရုပ်ရှင်ထုတ်လုပ်သူ ပိုင်ရှင်သည် ဆယ်ရီအေ ရလဒ်ဆိုးတစ်ခုပြီးနောက် ဆိုရှယ်မီဒီယာနှင့် ရုပ်မြင်သံကြား ဖုန်းဆက်သွယ်ရေးတို့တွင် ပြင်းပြင်းထန်ထန် ဝေဖန်ပြောဆိုခဲ့သည်။ ခရစ္စမတ်မတိုင်မီ နောက်ဆုံးပတ်တွင် ဆယ်ရီအေလိဂ်သည် ငြိမ်သက်သွားခြင်း မရှိဘဲ ပြိုင်ဆိုင်မှုများ ပြင်းထန်နေဆဲ ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a",
-   "published": "2026-12-21T13:43:56Z"
-  },
-  {
-   "id": "a-e269e36c6de8d5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-   "title_my": "အိန္ဒိယ နယ်စပ်တပ်ဖွဲ့များက ပါကစ္စတန်နိုင်ငံသားတစ်ဦးကို သတ်ဖြတ်မှုကြောင့် သံတမန်ရေးရာ တင်းမာမှုများ မြင့်တက်လာ",
-   "summary_my": "နျူကလီးယားပိုင်ဆိုင်ထားသည့် အိမ်နီးချင်းနှစ်နိုင်ငံကြား အက်ကြောင်းများ ပိုမိုနက်ရှိုင်းလာပြီး ရန်လိုမှုများသည် ခရစ်ကက်ကွင်းများနှင့် OTT ပလပ်ဖောင်းများဆီသို့လည်း ပျံ့နှံ့လာနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
-   "published": "2026-12-21T13:40:58Z"
   }
  ]
 }
