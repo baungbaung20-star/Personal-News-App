@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-22T00:02:35Z",
+ "updated": "2026-12-22T00:31:49Z",
  "articles": [
+  {
+   "id": "a-494cc7c28dad25",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sirens sound as Kuwait comes under Iranian attack",
+   "title_my": "ကူဝိတ်နိုင်ငံအပေါ် အီရန်၏ တိုက်ခိုက်မှုကြောင့် သတိပေးဥဩသံများ မြည်ဟည်းလာ",
+   "summary_my": "ဒုံးကျည်နှင့် ဒရုန်းဖြင့် ခြိမ်းခြောက်မှုများကို စစ်တပ်က တုံ့ပြန်နေစဉ် ကူဝိတ်စီးတီးတစ်ဝိုက်တွင် သတိပေးဥဩသံများ မြည်ဟည်းလာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+   "published": "2026-12-22T00:20:07Z"
+  },
+  {
+   "id": "a-d19a23415e151e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+   "title_my": "အင်္ဂလန်နိုင်ငံ၏ အချို့ဒေသများတွင် မွေးကင်းစကလေး ကျန်းမာရေးစစ်ဆေးမှုများကို အရည်အချင်းပြည့်မီမှု နည်းပါးသော ဝန်ထမ်းများက လုပ်ဆောင်နေဟု စစ်ဆေးတွေ့ရှိ",
+   "summary_my": "အင်္ဂလန်နိုင်ငံရှိ ဒေသအချို့တွင် အရေးကြီးသော ကျန်းမာရေးစစ်ဆေးမှုများအတွက် ကျန်းမာရေးဝန်ထမ်းများကို ကျယ်ကျယ်ပြန့်ပြန့် အသုံးမပြုနေကြောင်း BBC က တွေ့ရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o",
+   "published": "2026-12-22T00:08:36Z"
+  },
+  {
+   "id": "a-b5a7d6407a5cd3",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+   "title_my": "ဗီလာအသင်း၏ ပေါင် 10 သန်းတန် ဘရာဇီးကစားသမားသစ် အဲလစ်ဆင်က အက်စတီဗာအိုကို ကျော်လွန်ပြီး ထပ်မံခြေစွမ်းပြ",
+   "summary_my": "ချယ်လ်ဆီးအသင်းက အက်စတန်ဗီလာနှင့် ယှဉ်ပြိုင်ကစားချိန်တွင် အရည်အချင်းရှိ လူငယ်ဘရာဇီး တောင်ပံကစားသမားတစ်ဦး သတင်းကြီးလာမည်ဟု မျှော်လင့်ထားခဲ့ပြီး စတမ်းဖို့ဒ်ဘရิดချ်ရှိ လူအများစု မျှော်လင့်ထားသည်နှင့် မတူဘဲ ထိုသို့ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
+   "published": "2026-12-22T00:07:19Z"
+  },
+  {
+   "id": "a-5dc5b1be79c935",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "One rushed and one overturned - Aston Villa's red card chaos",
+   "title_my": "အနီကတ်တစ်ကတ် အလျင်စလိုပြသခံရပြီး တစ်ကတ် ပယ်ဖျက်ခံရခြင်း - အက်စတန်ဗီလာအသင်း၏ အနီကတ် ရှုပ်ထွေးမှုများ",
+   "summary_my": "အနီကတ်တစ်ကတ် ပယ်ဖျက်ခံခဲ့ရသော်လည်း တနင်္လာနေ့က ချယ်လ်ဆီးကို 2-0 ဖြင့် အနိုင်ရရှိခဲ့ပြီး လူ ၁၀ ဦးဖြင့် ပွဲသိမ်းခဲ့ရခြင်းမှာ အက်စတန်ဗီလာအတွက် ကံဆိုးနေဆဲပင်လော။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
+   "published": "2026-12-22T00:06:14Z"
+  },
+  {
+   "id": "a-dadd4364090f3f",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "'They could end up being your boss': The risks and rewards of workplace romances",
+   "title_my": "\"သူတို့ဟာ သင့်ရဲ့ αφεντικό ဖြစ်လာနိုင်ပါတယ်\": လုပ်ငန်းခွင်အတွင်း ချစ်ကြိုက်ခြင်း၏ အကျိုးအမြတ်များနှင့် အန္တရာယ်များ",
+   "summary_my": "អារម្មណ៍ဆိုင်ရာနှင့် ပရော်ဖက်ရှင်နယ်ဆိုင်ရာ အန္တရာယ်များစွာ ရှိနေသော်လည်း ဆက်ဆံရေးများစွာသည် လုပ်ငန်းခွင်တွင် စတင်လေ့ရှိကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko",
+   "published": "2026-12-22T00:01:13Z"
+  },
+  {
+   "id": "a-bd9e0ccb5ddb23",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း: ကူဝိတ်ကို တိုက်ခိုက်ခဲ့ကြောင်း IRGC အတည်ပြု၊ အီရတ်နိုင်ငံအတွင်း တိုက်ခိုက်မှုကြောင့် အီရန် ၃ ဦး သေဆုံး",
+   "summary_my": "အီရတ်နိုင်ငံ ဘግዳဒ်မြို့တောင်ပိုင်းတွင် လူသေဆုံးစေခဲ့သော ဒရုန်းဖြင့် တိုက်ခိုက်မှုကို အီရတ်က ရှုတ်ချလိုက်ပြီး IRGC ကမူ ကူဝိတ်လေတပ်စခန်းရှိ Patriot ဒုံးကျည်များကို ပစ်မှတ်ထားခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+   "published": "2026-12-22T00:00:00Z"
+  },
+  {
+   "id": "a-a7398b51ab849f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Who has made Troy's Premier League team of the week?",
+   "title_my": "ထွိုင်းလ်၏ ပရီးမီးယားလိဂ် တစ်ပတ်တာအကောင်းဆုံး လူစာရင်းတွင် မည်သူများ ပါဝင်လာသနည်း",
+   "summary_my": "ယခုရာသီ ပရီးမီးယားလိဂ် ပွဲစဉ်တိုင်းအပြီးတွင် ထွိုင်းလ်ဒီနီက တစ်ပတ်တာအကောင်းဆုံး လူစာရင်းကို ကျွန်ုပ်တို့အား ပေးအပ်လေ့ရှိသည်။ သူ့၏ ရွေးချယ်မှုများကို သင် သဘောတူပါသလား။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo",
+   "published": "2026-12-21T23:59:48Z"
+  },
   {
    "id": "a-5f0a11aa873b2f",
    "source": "ESPN",
@@ -2930,76 +3000,6 @@
    "summary_my": "ඩිမင်ရှားရောဂါသည် ဇာတ်ကောင်များကို သရုပ်ဆောင်ဖူးသည့် ဝေလသရုပ်ဆောင်က သူ၏မိသားစုအတွင်း ကြုံတွေ့ခဲ့ရမှုများကို ပြန်လည်ပြောပြခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go",
    "published": "2026-12-21T06:31:12Z"
-  },
-  {
-   "id": "a-d46717e679cb5a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "We have a fire station - but there's usually nobody in it to tackle a blaze in our village",
-   "title_my": "ကျွန်ုပ်တို့ရွာတွင် မီးသတ်စခန်းရှိသော်လည်း မီးလောင်မှုကို ဝင်ရောက်ငြှိမ်းသတ်ပေးမည့်သူ မရှိသလောက်ပင် ဖြစ်နေသည်",
-   "summary_my": "လူမှုအသိုင်းအဝိုင်းများစွာသည် အရေးပေါ်အချိန်တွင် အသင့်စောင့်ဆိုင်းနေသည့် ဝန်ထမ်းများကို အဓိကထား အားကိုးကြသော်လည်း ၎င်းတို့အနေဖြင့် အရေးပေါ်အခြေအနေများကို မကြာခဏဆိုသလို တုံ့ပြန်နိုင်ခြင်း မရှိပေ။",
-   "url": "https://www.bbc.co.uk/news/articles/c3y0xxxq5jd4o",
-   "published": "2026-12-21T06:27:33Z"
-  },
-  {
-   "id": "a-bfdf0c557171e8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Professional & disciplined England is just what was needed - Agnew",
-   "title_my": "ကြေးစားဆန်ပြီး စည်းကမ်းရှိသည့် အင်္ဂလန်အသင်း၏ စွမ်းဆောင်ရည်သည် လိုအပ်နေသည့် အရာပင်ဖြစ်ကြောင်း Agnew ပြော",
-   "summary_my": "တောင်အာဖရိကနှင့် ပထမအကြိမ် Test ပွဲစဉ် အနိုင်ရရှိမှုတွင် Stephen Fleming နှင့် Joe Root တို့သည် အင်္ဂလန်အသင်း မျှော်လင့်ထားသည့် ကြေးစားဆန်ပြီး စည်းကမ်းရှိသော စွမ်းဆောင်ရည်ကို ပြသနိုင်ခဲ့ကြောင်း Jonathan Agnew က ရေးသားထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o",
-   "published": "2026-12-21T06:23:45Z"
-  },
-  {
-   "id": "a-d6da97c6815b95",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Beavers return to Castle Howard estate",
-   "title_my": "Castle Howard အိမ်ခြံမြေသို့ ဖျံများ ပြန်လည်ရောက်ရှိလာ",
-   "summary_my": "မိခင်ဖျံနှင့် ဖျံပေါက်သုံးကောင်ကို စကော့တလန်မှ ခေါ်ဆောင်လာခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo",
-   "published": "2026-12-21T06:20:50Z"
-  },
-  {
-   "id": "a-657f256b738cdb",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Joanne Young says she will look ex-husband in the eye at sentencing over abuse",
-   "title_my": "အလွဲသုံးစားလုပ်မှုဖြင့် ပြစ်ဒဏ်ချမှတ်သည့်အခါ ყခင်ပွန်းဟောင်း၏ မျက်နှာကို တည့်တည့်ကြည့်မည်ဟု Joanne Young ပြော",
-   "summary_my": "Joanne Young အား ၁၃ နှစ်ကြာ လိင်ပိုင်းဆိုင်ရာ အလွဲသုံးစားပြုခဲ့မှုဖြင့် Philip Young နှင့် အခြားအမျိုးသား ခြောက်ဦးတို့အား ပြစ်ဒဏ်ချမှတ်မည် ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o",
-   "published": "2026-12-21T06:16:59Z"
-  },
-  {
-   "id": "a-8d48a80bc4a649",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
-   "title_my": "ဝေးကွာသော စစ်ပွဲများ၏ ရိုက်ခတ်မှုကြောင့် ကက်ရှ်မီးယား၏ စက္ကူစုပ် ခရစ္စမတ် လက်မှုပညာ ထိခိုက်",
-   "summary_my": "ဆယ်စုနှစ်များစွာကြာ ပဋိပက္ခဖြစ်ပွားရာ ဒေသမှ လက်မှုပညာရှင်များအတွက် ခရစ္စမတ် အမှာစာများသည် အရေးပါသော ဝင်ငွေအရင်းအမြစ်တစ်ခု ဖြစ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
-   "published": "2026-12-21T06:15:49Z"
-  },
-  {
-   "id": "a-6c077ec310dec8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
-   "title_my": "Chat GPT-6.3 Astra - AI က သီးသန့်လွတ်လပ်ခွင့်ကို ထာဝစဉ် ဖျက်ဆီးလိုက်ပြီလား",
-   "summary_my": "OpenAI ၏ GPT-6.3 Astra ကို လူကြိုက်များ စမ်းသပ်မှုများက စောင့်ကြည့်ထောက်လှမ်းမှု၊ ဆိုက်ဘာလုံခြုံရေးနှင့် သီးသန့်လွတ်လပ်ခွင့်ဆိုင်ရာ စိုးရိမ်ပူပန်မှုများကို မြင့်တက်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
-   "published": "2026-12-21T06:05:33Z"
-  },
-  {
-   "id": "a-e4f1aa83de26e0",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Premier League: 10 talking points from the weekend’s action",
-   "title_my": "ပရီးမီးယားလိဂ်- တနင်္ဂနွေနေ့ ပွဲစဉ်များမှ ပြောစရာ အချက် ၁၀ ချက်",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက်သည် အာဆင်နယ်အတွက် ခက်ခဲအောင် ဖန်တီးခဲ့ပြီး ဂျန်လุยဂျီ ဒွန်နာရုမာကမူ ညံ့ဖျင်းခဲ့ကာ ဘရိုက်တန်က ချန်ပီယံဆုကို မျှော်မှန်းနေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
-   "published": "2026-12-21T06:00:30Z"
   }
  ]
 }
