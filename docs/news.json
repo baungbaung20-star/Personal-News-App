@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-22T23:01:55Z",
+ "updated": "2026-12-22T23:31:42Z",
  "articles": [
+  {
+   "id": "a-a79e07f5a160e1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Inside Trump's $25m deal to buy American Red Cross building",
+   "title_my": "အမေရိကန်ကြက်ခြေနီအသင်း အဆောက်အအုံကို ဝယ်ယူရန် ဒေါ်လာ ၂၅ သန်းဖြင့် ဒေါ်နယ်ထရမ့်၏ သဘောတူညီချက်",
+   "summary_my": "ဝါရှင်တန်မြို့ရှိ သမိုင်းဝင် အမေရိကန်ကြက်ခြေနီအသင်း ရုံးချုပ်ကို ထရမ့်သမ္မတစာကြည့်တိုက် ဖောင်ဒေးရှင်းသို့ ရောင်းချရန် ထရမ့်အစိုးရအဖွဲ့က သဘောတူညီခဲ့သည်။ ဤသဘောတူညီချက်၏ အဓိပ္ပာယ်နှင့် ထရမ့် ရင်ဆိုင်နေရသော ကန့်ကွက်မှုများကို BBC မှ ဒန်နီယယ်ဘုရှ်က ရှင်းပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo",
+   "published": "2026-12-22T23:17:10Z"
+  },
+  {
+   "id": "a-0cc9e39c8a75b7",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "NASA schedules emergency spacewalks for space station due to thermal issue",
+   "title_my": "အပူချိန်ပြဿနာကြောင့် အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်းအတွက် အရေးပေါ်အာကာသထွက်ခွာမှုများကို NASA အချိန်ဇယားဆွဲ",
+   "summary_my": "သမိုင်းကြောင်းအရ NASA သည် အအေးပေးစနစ်ဆိုင်ရာ ပြဿနာများကို ဖြေရှင်းရန် လျင်မြန်စွာ လုပ်ဆောင်ခဲ့သည်။",
+   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+   "published": "2026-12-22T23:14:44Z"
+  },
+  {
+   "id": "a-4b50ea059dfcf8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Flying Scotsman Gary Anderson steamrolls Michael Smith in battle of former champions",
+   "title_my": "ဟောင်းနွမ်းသော ချန်ပီယံများ၏ ပွဲစဉ်တွင် မိုက်ကယ်စမစ်ကို ဂယ်ရီအန်ဒါสัน အနိုင်ယူ",
+   "summary_my": "အသက် ၅၆ နှစ်ပြည့်မွေးနေ့တွင် ချန်ပီယံဟောင်း ဂယ်ရီအန်ဒါဆန်က မိုက်ကယ်စမစ်ကို ၃-၀ ဖြင့် အနိုင်ယူခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/22/darts-pdc-world-championship-round-two-gary-anderson-beats-michael-smith",
+   "published": "2026-12-22T23:09:42Z"
+  },
+  {
+   "id": "a-b34dc82c8ac6e8",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "NBA owners unanimously approve Las Vegas expansion team",
+   "title_my": "လာ့စ်ဗီးဂတ်စ်မြို့အတွက် ဘတ်စကက်ဘောအသင်းသစ် ထူထောင်မှုကို NBA ပိုင်ရှင်များ တညီတညွတ်တည်း အတည်ပြု",
+   "summary_my": "ဒေါ်လာ ၁၀.၅ ဘီလီယံဖြင့် လာ့စ်ဗီးဂတ်စ်တွင် အသင်းသစ်တည်ထောင်ခွင့်ကို Walmart ၏ အမွေစား အနန်စီဝေါလ်တန်လော်ရီနှင့် ခင်ပွန်းဖြစ်သူတို့အား ပေးအပ်ရန် NBA အုပ်ချုပ်ရေးဘုတ်အဖွဲ့က မဲခွဲဆုံးဖြတ်ခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
+   "published": "2026-12-22T23:03:10Z"
+  },
+  {
+   "id": "a-1954db3b7d8e98",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sources: Embattled Bucks fire GM Horst after 10 seasons",
+   "title_my": "ရာထူးမှ ထုတ်ပယ်ခံရသော Bucks အသင်းသည် ရာသီ ၁၀ ခုအပြီးတွင် ဂျင်မ် ဟော့စ်ကို ထုတ်ပယ်",
+   "summary_my": "လစာကန့်သတ်ချက်ကို ကျော်လွှားရန် ကြိုးပမ်းသည့် သဘောတူညီချက်တစ်ခုကြောင့် NBA ၏ ဆိုင်းငံ့ခံရပြီးနောက် Milwaukee Bucks အသင်းသည် အထွေထွေမန်နေဂျာ ဂျွန် ဟော့စ်ကို အင်္ဂါနေ့က ရာထူးမှ ထုတ်ပယ်ခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
+   "published": "2026-12-22T23:03:10Z"
+  },
+  {
+   "id": "a-bf4ecc42add8e0",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Titans induct ex-RB Johnson into Ring of Honor in private ceremony at his home",
+   "title_my": "တိုက်တန်စ်အသင်းသည် ဟောင်းနွမ်းသော ကစားသမား ဂျွန်ဆင်အား ၎င်း၏အိမ်တွင် ကျင်းပသည့် သီးသန့်အခမ်းအနား၌ ဂုဏ်ပြု",
+   "summary_my": "တိုက်တန်စ်အသင်းသည် တိုက်စစ်မှူးဟောင်း ခရစ်ဂျွန်ဆင်အား ဖလော်ရီဒါပြည်နယ်၊ ორလန်ဒိုမြို့ရှိ ၎င်း၏အိမ်တွင် အင်္ဂါနေ့က ကျင်းပသော အခမ်းအနား၌ ဂုဏ်ပြုခဲ့ကြောင်း အသင်းက ကြေညာခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50861587/titans-induct-chris-johnson-ring-honor-home",
+   "published": "2026-12-22T23:03:10Z"
+  },
+  {
+   "id": "a-e4c1552b21ae8d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+   "title_my": "ထရမ့်နှင့် ပထမဆုံးအကြိမ် တွေ့ဆုံရန် အီဇန်ကော့တ် မာရာလာဂိုသို့ ရောက်ရှိ",
+   "summary_my": "အစ္စရေးဝန်ကြီးချုပ် ဂါဒီ အီဇန်ကော့တ်သည် အမေရိကန်သမ္မတ ဒေါ်နယ်ထရမ့်နှင့် တွေ့ဆုံရန် ၎င်း၏ မာရာလာဂိုအိမ်တော်သို့ ရောက်ရှိလာပြီဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+   "published": "2026-12-22T22:55:17Z"
+  },
   {
    "id": "a-21babb00ff7ff7",
    "source": "The Verge",
@@ -12,6 +82,16 @@
    "published": "2026-12-22T22:54:35Z"
   },
   {
+   "id": "a-756214d36419d0",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "The painstakingly crafted eyeballs on display in a major puppet exhibition | Hidden Gems – video",
+   "title_my": "ရုပ်သေးပြပွဲကြီးတစ်ခုတွင် ပြသထားသော သေသေသပ်သပ် ဖန်တီးထားသည့် မျက်လုံးများ",
+   "summary_my": "ကမ္ဘာတစ်ဝန်းမှ ရုပ်သေးရုပ် ၅၀ ကျော်ကို မဲလ်ဘုန်းမြို့ Acmi တွင် ပြသလျက်ရှိသည်။",
+   "url": "https://www.theguardian.com/culture/video/2026/dec/23/the-painstakingly-crafted-eyeballs-on-display-in-a-major-puppet-exhibition-hidden-gems-video",
+   "published": "2026-12-22T22:46:35Z"
+  },
+  {
    "id": "a-ab26f2630dd634",
    "source": "Rolling Stone",
    "category": "music",
@@ -20,6 +100,16 @@
    "summary_my": "Ferreira သည် Wuthering Heights တွင် ပံ့ပိုးကူညီမှုများအတွက် သင့်လျော်သော အသိအမှတ်ပြုမှု မရရှိခဲ့ကြောင်း စွပ်စွဲချက်များကို ထပ်မံထုတ်ဖော်ခဲ့ပြီး သူမအား အမှိုက်ကဲ့သို့ ဆက်ဆံခံခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.rollingstone.com/music/music-news/sky-ferreira-charli-xcx-chains-of-love-demo-1235682294/",
    "published": "2026-12-22T22:39:09Z"
+  },
+  {
+   "id": "a-f8f9f9d7e0065d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+   "title_my": "အသက် 19 နှစ်အရွယ်က ကျူးလွန်ခဲ့သည့် မူးယစ်ဆေးဝါးရာဇဝတ်မှုများအတွက် ရပ်ပါာအဆိုတော် 50 Cent လွတ်ငြိမ်းချမ်းသာခွင့်ရ",
+   "summary_my": "ဂရမ်မီဆုရှင် အသက် 51 နှစ်ရှိပြီဖြစ်သော အဆိုတော်က အကြမ်းဖက်မှုမရှိသော ယင်းပြစ်မှုများသည် သူ၏ဘဝနှင့် အသက်မွေးဝမ်းကျောင်းတွင် ယခုတိုင် အဟန့်အတားကြီးများ ဖြစ်စေဆဲဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o",
+   "published": "2026-12-22T22:37:13Z"
   },
   {
    "id": "a-1007da4798cca7",
@@ -2910,96 +3000,6 @@
    "summary_my": "Jess Wolfe နှင့် Holly Laessig တို့၏ အသံနှစ်ခု ပေါင်းစပ်သွားသည့် Lucius အဖွဲ့၏ ဖျော်ဖြေမှုသည် ကြည့်ရှုသူများကို အထူး စွဲဆောင်နိုင်ခဲ့သည်။",
    "url": "https://variety.com/2026/music/concert-reviews/lucius-concert-review-largo-history-worth-repeating-tour-1236982301/",
    "published": "2026-12-22T06:34:13Z"
-  },
-  {
-   "id": "a-e7f7500b571110",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'I used to dread Christmas' - an athlete's experience of festive challenges",
-   "title_my": "ခရစ္စမတ်ကာလက ကျွန်မအတွက် ကြောက်စရာပါ - အားကစားသမားတစ်ဦး၏ အတွေ့အကြုံ",
-   "summary_my": "ဗြိတိန် ရေကူးက్రీဇာတ်ဟောင်း Amber Keegan က အစားအသောက်ဆိုင်ရာ ရောဂါဝေဒနာ ခံစားခဲ့ရစဉ်က အားကစားသမားများအတွက် ခရစ္စမတ်ကာလ မည်မျှ ခက်ခဲနိုင်ကြောင်း BBC Sport သို့ ပြောပြခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o",
-   "published": "2026-12-22T06:31:41Z"
-  },
-  {
-   "id": "a-21a4ae9c793370",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama ‘Baawri’ (EXCLUSIVE)",
-   "title_my": "Anubhav Sinha ထုတ်လုပ်သည့် Prime Video ၏ ရဲဇာတ်လမ်း 'Baawri' တွင် Taapsee Pannu နှင့် Sakshi Tanwar တို့ ပါဝင်သရုပ်ဆောင်မည်",
-   "summary_my": "Rajasthan ကျေးလက်ဒေသတွင် ဖြစ်ပွားသည့် သံသယဖြစ်ဖွယ် သေဆုံးမှုများကို လိုက်လံစုံစမ်းသည့် ရဲအရာရှိနှစ်ဦးအကြောင်း ရိုက်ကူးထားသော Baawri ဟိန္ဒီရာဇဝတ်မှုဇာတ်လမ်းကို ဇန်နဝါရီ 8 ရက်တွင် Prime Video ၌ ပြသမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/taapsee-pannu-sakshi-tanwar-prime-video-cop-drama-baawri-1236981181/",
-   "published": "2026-12-22T06:24:00Z"
-  },
-  {
-   "id": "a-5220941cb49a84",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Families to miss out on free Christmas holiday clubs",
-   "title_my": "မိသားစုများ ခရစ္စမတ်အားလပ်ရက် အခမဲ့ အစီအစဉ်များ လက်လွတ်ရမည်",
-   "summary_my": "Covid-19 ကပ်ရောဂါနောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် ကလေးငယ်များသည် ခရစ္စမတ်ကာလအတွင်း ကျောင်းမှပေးသည့် အခမဲ့ အစားအစာ ဘောက်ချာများ ရရှိတော့မည်မဟုတ်ပေ။",
-   "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo",
-   "published": "2026-12-22T06:16:27Z"
-  },
-  {
-   "id": "a-7b4933ab71d1e3",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
-   "title_my": "ဆယ်ကျော်သက်ကို သတ်မှုနှင့်ပတ်သက်ပြီး အသက် 14 နှစ်အရွယ် ကောင်လေးအား မိဘများ တောင်းပန်နေမှုကို ကိုယ်တိုင်တပ်ဆင်ကင်မရာ ဗီဒီယိုတွင် ဖော်ပြ",
-   "summary_my": "Lily Jones ကို သတ်မှုဖြင့် အပြစ်ရှိကြောင်း ထင်ရှားတွေ့ရှိခဲ့ရသော အဆိုပါ ကောင်လေးကို နောင်နှစ်တွင် အမိန့်ချမှတ်မည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo",
-   "published": "2026-12-22T06:15:16Z"
-  },
-  {
-   "id": "a-bddec44dadf24a",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Plans to expand Atlantic rainforest on remote Highland peninsula",
-   "title_my": "Highland ကျွန်းဆွယ်တွင် Atlantic မိုးသစ်တောများ တိုးချဲ့ရန် စီစဉ်",
-   "summary_my": "Knoydart Estate အသိုင်းအဝိုင်းသည် ၎င်းတို့ပိုင်ဆိုင်သည့် ဒေသရင်းသစ်တောဧရိယာများကို တိုးချဲ့ရန် မျှော်လင့်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o",
-   "published": "2026-12-22T06:04:16Z"
-  },
-  {
-   "id": "a-7fbd1a1b85dd0f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'How can I be happy?' Finding hope amid grief at Christmas",
-   "title_my": "ဘယ်လိုလုပ် ပျော်ရွှင်နိုင်မှာလဲ - ခရစ္စမတ်တွင် ဝမ်းနည်းပူဆွေးမှုကြားမှ မျှော်လင့်ချက် ရှာဖွေခြင်း",
-   "summary_my": "ချစ်ရသူများကို ဆုံးရှုံးထားရသည့် မိသားစုများအတွက် ခရစ္စမတ်သည် ဆုံးရှုံးသွားသူများကို ပိုမို သတိရစေသည့် အချိန်ကာလတစ်ခု ဖြစ်လာတတ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmj44x02kz9xo",
-   "published": "2026-12-22T06:03:07Z"
-  },
-  {
-   "id": "a-f81641f7f80fd2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why cleaning human waste in Pakistan is a question of caste",
-   "title_my": "ပါကစ္စတန်တွင် လူ့စွန့်ပစ်ပစ္စည်းများ သန့်ရှင်းရေးလုပ်ခြင်းသည် အဘယ်ကြောင့် လူတန်းစားပြဿနာ ဖြစ်နေသနည်း",
-   "summary_my": "သူတို့သည် မိလ္လာမြောင်းများထဲသို့ ဆင်းကာ လူ့စွန့်ပစ်ပစ္စည်းများကို လက်ဖြင့် တိုက်ရိုက်ရှင်းလင်းနေရပြီး အဆိပ်သင့်ဓာတ်ငွေ့များကြောင့် အသက်ဆုံးရှုံးနိုင်သည့် အန္တရာယ်နှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
-   "published": "2026-12-22T06:01:05Z"
-  },
-  {
-   "id": "a-7582a097bf1d27",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Year of the young: the wonderkids who ruled the sports world in 2026",
-   "title_my": "လူငယ်များ၏နှစ် - 2026 ခုနှစ် အားကစားလောကကို လွှမ်းမိုးခဲ့သည့် ထူးချွန်လူငယ်များ",
-   "summary_my": "ကမ္ဘာ့ဖလားနှင့် အိုလံပစ်ဆုတံဆိပ်ရှင်များမှသည် ရေကူးနှင့် ဆာဖာချန်ပီယံများအထိ အသက် 20 သို့မဟုတ် ထိုထက်ငယ်သော ထူးချွန်သူများသည် ယခုနှစ်တွင် ထင်ရှားကျော်ကြားခဲ့သည်။ Formula One ကားမောင်းသူ Antonelli သည် အသက် 20 မပြည့်မီမှာပင် ကမ္ဘာ့ချန်ပီယံဖြစ်လာခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/22/year-of-the-young-the-wonderkids-who-ruled-the-sports-world-in-2026",
-   "published": "2026-12-22T06:00:58Z"
-  },
-  {
-   "id": "a-a09b1c41eb97a2",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "‘I taught Patrick Stewart the word bloodclaat!’ Riz Ahmed on his wickedly funny hit show",
-   "title_my": "‘ကျွန်တော် ပက်ထ్రిခ်စတူးဝර့්ကို bloodclaat ဆိုတဲ့စကားလုံး သင်ပေးခဲ့တယ်!’ - ၎င်း၏ ရယ်စရာကောင်းသော ဟာသရှိုးအကြောင်း ပြောပြသည့် ရစ်ဇ် အာမက်",
-   "summary_my": "ယခုနှစ်၏ Bait ဇာတ်ကားသည် ဂျိမ်းစ်ဘွန်း ရွေးချယ်မှုကို ပြက်ရယ်ပြုထားပြီး ဟောလိဝုဒ်စတားများကို အံ့အားသင့်စေခဲ့သည်။",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
-   "published": "2026-12-22T06:00:57Z"
   }
  ]
 }
