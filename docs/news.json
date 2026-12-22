@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-22T03:01:43Z",
+ "updated": "2026-12-22T03:31:59Z",
  "articles": [
+  {
+   "id": "a-a6eea8749e0ecd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+   "title_my": "AI အလွဲသုံးစားပြုမှုကို တားဆီးရန် Claude ၏ 'ဖွဲ့စည်းပုံ' ကို Anthropic အပ်ဒိတ်လုပ်",
+   "summary_my": "အခြား AI စနစ်များနှင့် လုပ်ဆောင်ရာတွင် Claude လိုက်နာရမည့် စည်းမျဉ်းများကို ပြင်ဆင်ထားသော စာတမ်းတွင် ဖော်ပြထားသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+   "published": "2026-12-22T03:24:09Z"
+  },
+  {
+   "id": "a-94cbe893e30ed6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: 'He has broken me' and 'Silence isn't an option'",
+   "title_my": "သတင်းစာများ - 'သူက ငါ့ကို ဖျက်ဆီးပစ်ခဲ့တယ်' နှင့် 'တိတ်ဆိတ်နေ၍ မရတော့ပါ'",
+   "summary_my": "မူးယစ်ဆေးဝါးသုံးစွဲပြီး မုဒိမ်းကျင့်ခံခဲ့ရသူ Joanne Young ၏ ခင်ပွန်းဟောင်းအား ပြစ်ဒဏ်ချမှတ်မှုသည် အင်္ဂါနေ့ထုတ် သတင်းစာများ၏ မျက်နှာဖုံးသတင်း ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw077e72y5mxo",
+   "published": "2026-12-22T03:04:51Z"
+  },
+  {
+   "id": "a-8338246394fbec",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UN Security Council recommends Catherine Pollard as interim chief",
+   "title_my": "ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီက Catherine Pollard ကို ကြားဖြတ်အကြီးအကဲအဖြစ် အကြံပြု",
+   "summary_my": "လက်ရှိအတွင်းရေးမှူးချုပ် Antonio Guterres ၏နေရာတွင် ဆက်ခံမည့်သူကို ရှာဖွေရာ၌ ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီအတွင်း သဘောထားကွဲလွဲမှုများကြောင့် ကြန့်ကြာနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+   "published": "2026-12-22T03:03:14Z"
+  },
+  {
+   "id": "a-5b73c6f4325552",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
+   "title_my": "ဂျပန်တွင် 'Crush videos' အတွက် ဟမ်းစတားများကို သတ်ဖြတ်ခဲ့သူ ထောင်ဒဏ်ချမှတ်ခံရ",
+   "summary_my": "အသက် 36 နှစ်အရွယ် ကျောင်းဝန်ထမ်းတစ်ဦးသည် အမျိုးသမီးနှစ်ဦးနှင့် ပူးပေါင်းကာ ဟိုတယ်အခန်းများအတွင်း ဟမ်းစတား 55 ကောင်ကို သတ်ဖြတ်ခဲ့မှုဖြင့် ပြစ်ဒဏ်စီရင်ခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo",
+   "published": "2026-12-22T02:57:03Z"
+  },
+  {
+   "id": "a-de8d71e5b50bac",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Britney Spears Urges People to ‘Leave Justin Alone’ Over ‘Timberlake’ Docuseries",
+   "title_my": "'Timberlake' မှတ်တမ်းရုပ်ရှင်နှင့် ပတ်သက်၍ Justin ကို 'အေးဆေးနေခိုင်းရန်' Britney Spears တိုက်တွန်း",
+   "summary_my": "Justin က သူမ၏ ကိုယ်ဝန်ဖျက်ချမှုနှင့် ဖောက်ပြန်မှု စွပ်စွဲချက်များကို ကင်မရာရှေ့တွင် ဖြေရှင်းပြီးနောက် Spears က သူမ၏ ခင်ပွန်းဟောင်းဘက်မှ ခုခံကာကွယ်ပြောဆိုခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-docuseries-defense-1235681413/",
+   "published": "2026-12-22T02:53:11Z"
+  },
   {
    "id": "a-500bd1c5096d05",
    "source": "Al Jazeera",
@@ -2950,56 +3000,6 @@
    "summary_my": "အဒီလေးဒိတ်မြို့တွင် ကစားခဲ့သည့် ပွဲပြီးခါနီး အကြိတ်အနယ် ယှဉ်ပြိုင်မှုအပြီး၌ လူအင်အား နည်းပါးနေသော နယူးဇီလန်အသင်းသည် ၁၅ နှစ်အတွင်း ဩစတြေးလျအပေါ် ပထမဆုံးအကြိမ်အဖြစ် တက်စ်ပွဲ အနိုင်ရရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o",
    "published": "2026-12-21T08:45:25Z"
-  },
-  {
-   "id": "a-4a3aba6ab6e0fd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Two more ships attacked in Hormuz as Iran remains defiant",
-   "title_my": "အီရန်နိုင်ငံ ဆက်လက်မာကျောနေချိန် ဟོမုဇ်ရေလက်ကြားတွင် သင်္ဘော ၂ စင်း ထပ်မံတိုက်ခိုက်ခံရ",
-   "summary_my": "အမေရိကန်၏ ဖိအားပေးမှုများရှိသော်လည်း ရန်သူ့ရှေ့တွင် ဒူးထောက်မည်မဟုတ်ကြောင်း နိုင်ငံခြားရေးဝန်ကြီး အဘက်စ် အာရာချီက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-   "published": "2026-12-21T08:37:50Z"
-  },
-  {
-   "id": "a-e582421870c14b",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Transfer rumors, news: Bayern eye shock move for Man United's Zirkzee to replace Kane",
-   "title_my": "ကစားသမားခေါ်ယူရေးသတင်းများ - ယူနိုက်တက်တိုက်စစ်မှူး Zirkzee ကို ခေါ်ယူရန် ဘိုင်ယန် စဉ်းစားနေ",
-   "summary_my": "ဒဏ်ရာရရှိသွားသော ဘိုင်ယန်မြူးနစ် တိုက်စစ်မှူး Harry Kane ၏နေရာတွင် အစားထိုးရန် မန်ချက်စတာယူနိုက်တက် တိုက်စစ်မှူး Joshua Zirkzee ကို စဉ်းစားလာကြသည်။ Transfer Talk တွင် နောက်ဆုံးရသတင်းများကို ဖော်ပြထားသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-   "published": "2026-12-21T08:36:51Z"
-  },
-  {
-   "id": "a-12b18e407758ff",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
-   "title_my": "ဘေရွတ်ပေါက်ကွဲမှုအတွက် တပ်မတော်ဦးစီးချုပ်ဟောင်းကို ဖမ်းဝရမ်းထုတ်လိုက်သည့် လက်ဘနွန်တရားသူကြီး",
-   "summary_my": "၂၀۲۰ ခုနှစ်က ဆိပ်ကမ်းပေါက်ကွဲမှုကို ဦးဆောင်စစ်ဆေးနေသည့် တရားသူကြီးသည် စစ်ဘက်ဆိုင်ရာ အဆင့်မြင့် အရာရှိဟောင်းများအတွက် ဖမ်းဝရမ်းများ ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
-   "published": "2026-12-21T08:28:59Z"
-  },
-  {
-   "id": "a-dd5969e2b0271f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Ship ablaze at Yemeni port after reported Saudi-led strike",
-   "title_my": "ဆော်ဒီဦးဆောင်သည့် တိုက်ခိုက်မှုဟု ယူဆရပြီးနောက် ယမန်နေဆိပ်ကမ်းတွင် သင်္ဘောတစ်စင်း မီးလောင်",
-   "summary_my": "ဟူသီများကို ပစ်မှတ်ထားသည်ဟု ယူဆရသော ဆော်ဒီဦးဆောင်သည့် မဟာမိတ်တပ်ဖွဲ့၏ တိုက်ခိုက်မှုကြောင့် ယီမင်နိုင်ငံရှိ သင်္ဘောတစ်စင်း မီးလောင်ကျွမ်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
-   "published": "2026-12-21T08:24:17Z"
-  },
-  {
-   "id": "a-4557a7ec01112c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Korea Box Office: ‘Avengers: Doomsday’ Captures 75% Market Share Ahead of ‘Dune: Part Three’",
-   "title_my": "ကိုရီးယား ရုပ်ရှင်ရုံများတွင် 'Avengers: Doomsday' က 'Dune: Part Three' ကို ကျော်ဖြတ်၍ ဈေးကွက်ဝေစု ၇၅ ရာခိုင်နှုန်း ရရှိ",
-   "summary_my": "Marvel Studios ရဲ့ 'Avengers: Doomsday' ရုပ်ရှင်ဟာ ဒီဇင်ဘာ ၁၈ ရက်မှ ၂၀ ရက်ဝန်းကျင်မှာ တောင်ကိုရီးယား ရုပ်ရှင်ရုံတွေပြသခဲ့ပြီး ဝင်ငွေ ၇၅.၅၂ ရာခိုင်နှုန်း ရရှိခဲ့ပါတယ်။ KOBIS ရဲ့ စာရင်းများအရ ယင်းစူပါဟီးရိုး ရုပ်ရှင်ဟာ ဝင်ငွေ ၁၃.၉ သန်း ရရှိခဲ့ပါတယ်။",
-   "url": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/",
-   "published": "2026-12-21T08:19:53Z"
   }
  ]
 }
