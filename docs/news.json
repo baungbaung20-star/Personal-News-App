@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-22T22:02:45Z",
+ "updated": "2026-12-22T22:31:50Z",
  "articles": [
+  {
+   "id": "a-59f23f14666c51",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
+   "title_my": "ဂူစတပ်ဗ် အီဆက်ဆင်၏ သွင်းဂล်နှစ်ဂล်ဖြင့် လာဇီယိုအသင်း အင်တာမီလန်ကို အနိုင်ယူကာ စူပါကိုပါ ချန်ပီယံဆု ရရှိ",
+   "summary_my": "ဆန်ဆီရိုကွင်းတွင် ဂူစတပ်ဗ် အီဆက်ဆင်၏ သွင်းဂล်များနှင့် ဂိုးသမား ခရစ်တိုစ် မန်ဒက်စ်၏ လက်စွမ်းပြ ကာကွယ်မှုများကြောင့် လာဇီယိုအသင်းက အင်တာမီလန်ကို 2-1 ဖြင့် အနိုင်ရကာ အီတလီစူပါကိုပါ ဆုကို ဆွတ်ခူးခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen",
+   "published": "2026-12-22T22:27:36Z"
+  },
+  {
+   "id": "a-153ce3662cbf5a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Crane falls onto six-storey apartment building in Istanbul",
+   "title_my": "အစ္စတန်ဘူလ်မြို့တွင် ဆောက်လုပ်ရေး κραနျ် စုစုပေါင်း ၆ ထပ်ရှိ တိုက်ခန်းတွဲပေါ်သို့ ပြိုကျ",
+   "summary_my": "အစ္စတန်ဘူလ်မြို့ ဆီလီဗရီ ခရိုင်အတွင်း ဆောက်လုပ်ရေး κραနျ် တစ်ခုသည် ခြောက်ထပ်တိုက် တိုက်ခန်းတွဲပေါ်သို့ ပြိုကျခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+   "published": "2026-12-22T22:17:06Z"
+  },
+  {
+   "id": "a-f069c193f24c97",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "More than 70 quarantined in Swiss border city after measles outbreak",
+   "title_my": "ဆွစ်ဇာလန်နယ်စပ်မြို့တွင် ဝက်သက်ရောဂါ ဖြစ်ပွားပြီးနောက် လူ ၇၀ ကျော်ကို Quarantine ချထား",
+   "summary_my": "လွန်ခဲ့သောသប္ပတ်က ဘာဇယ်မြို့တွင် ဝက်သက်ရောဂါ လူနာ ၃ ဦး တွေ့ရှိခဲ့ရပြီးနောက် ဆွစ်ဇာလန်၊ ပြင်သစ်နှင့် ဂျာမနီတို့တွင် လူ ၃၅၀ ကျော်ကို လိုက်လံစစ်ဆေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+   "published": "2026-12-22T22:06:12Z"
+  },
+  {
+   "id": "a-7f39814c48d0ab",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "title_my": "အပူချိန်ပြဿနာကို ဖြေရှင်းရန်နှင့် ပန့်မော်ဂျူးလဲလှယ်ရန် အမေရိကန်အာကာသ လမ်းလျှောက်မှုများကို NASA ထုတ်လွှင့်မည်",
+   "summary_my": "ဒီဇင်ဘာ ၂၁ ရက်က အအေးပေးစနစ် ပိတ်သွားခဲ့သည့် အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်း၏ ပြင်ပအအေးပေးစနစ်ကို ပြန်လည်ပြုပြင်ရန်အတွက် အမေရိကန်၏ အာကာသလမ်းလျှောက်မှုများကို NASA က ထုတ်လွှင့်ပြသမည်ဖြစ်သည်။",
+   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "published": "2026-12-22T21:57:06Z"
+  },
   {
    "id": "a-1938fcd65cba92",
    "source": "BBC News",
@@ -50,6 +90,16 @@
    "summary_my": "လျှပ်စစ်ဓာတ်အား လက်ကားဈေးနှုန်း မြင့်တက်လာမှုကို ထပ်မံ \"ကျခံ\" ပေးနိုင်တော့မည် မဟုတ်ကြောင်း အဆိုပါ ဓာတ်အားဖြန့်ဖြူးသူက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo",
    "published": "2026-12-22T21:37:36Z"
+  },
+  {
+   "id": "a-8d174482e5a6e3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Maradona’s medical team sentenced over football legend’s death",
+   "title_my": "ဘောလုံးဂန္ထဝင်မာရာဒိုနာ သေဆုံးမှုအတွက် ဆေးကုသပေးသည့်အဖွဲ့ ထောင်ဒဏ်ကျခံရ",
+   "summary_my": "အာဂျင်တီးနားနိုင်ငံ တရားရုံးက ၂၀၂၀ ခုနှစ်တွင် ဒီယေဂို မာရာဒိုနာ သေဆုံးခဲ့ရမှုနှင့် ပတ်သက်၍ ၎င်း၏ ဆေးကုသရေးအဖွဲ့ဝင် ၃ ဦးကို ထောင်ဒဏ် ချမှတ်လိုက်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+   "published": "2026-12-22T21:34:26Z"
   },
   {
    "id": "a-07643f7d679d90",
@@ -2950,56 +3000,6 @@
    "summary_my": "ကတ်သရင်း ပိုလာ့ဒ်သည် ဇန်နဝါရီ ၁ ရက်မှစတင်၍ ကုလသမဂ္ဂ၏ ယာယီအထွေထွေအတွင်းရေးမှူးချုပ်အဖြစ် တာဝန်ထမ်းဆောင်မည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
    "published": "2026-12-22T05:11:45Z"
-  },
-  {
-   "id": "a-7ad7a7fc7238dd",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Mahmood's immigration rules threaten future of science in UK, academics warn",
-   "title_my": "မဟ်မွတ်၏ လူဝင်မှုကြီးကြပ်ရေး စည်းမျဉ်းများသည် ယူကေနိုင်ငံ၏ သိပ္ပံပညာအနာဂတ်ကို ခြိမ်းခြောက်နေကြောင်း ပညာရှင်များ သတိပေး",
-   "summary_my": "အကန့်အသတ်မရှိ နေထိုင်ခွင့်ဆိုင်ရာ အပြောင်းအလဲများကို ပြန်လည်စဥ်းစားပေးရန် သိပ္ပံပညာရှင် ၁၀၀ ကျော်က ပြည်ထဲရေးဝန်ကြီးထံ စာရေးသား တောင်းဆိုခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o",
-   "published": "2026-12-22T05:06:48Z"
-  },
-  {
-   "id": "a-4addd4cb6021eb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "NASA chief urges Space Force protection amid ‘threatening assets’",
-   "title_my": "ခြိမ်းခြောက်လာနိုင်သည့် ပစ္စည်းများရှိနေသဖြင့် အာကာသတပ်ဖွဲ့က ကာကွယ်ပေးရန် NASA အကြီးအကဲ တိုက်တွန်း",
-   "summary_my": "အာကာသအတွင်း စိုးရိမ်ဖွယ်ရာများကို တွေ့ရှိရပြီးနောက် လကမ္ဘာခရီးစဥ်များကို ကာကွယ်ပေးရန် ဂျာရက် အိုင်ဇက်မန်းက အမေရိကန် အာကာသတပ်ဖွဲ့ကို တောင်းဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
-   "published": "2026-12-22T05:06:16Z"
-  },
-  {
-   "id": "a-037d31d48c6b88",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Death toll rises to 19 as search for Ecuador flood victims continues",
-   "title_my": "အီကွေဒေါ ရေဘေးသင့်ပြည်သူများကို ရှာဖွေရာတွင် သေဆုံးသူ ၁၉ ဦးအထိ မြင့်တက်လာ",
-   "summary_my": "အီကွေဒေါနိုင်ငံတွင် ဖြစ်ပွားခဲ့သော ရုတ်တရက် ရေကြီးရေလျှံမှုများကြောင့် သေဆုံးသူအရေအတွက်မှာ ၁၉ ဦးအထိ နှစ်ဆကျော် တိုးလာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-   "published": "2026-12-22T05:05:02Z"
-  },
-  {
-   "id": "a-6c2d31b95e5064",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-   "title_my": "APOD: 2026 ဒီဇင်ဘာ 22 - Gaia နှင့်အတူ ကခုန်သီဆိုနေသော ကြယ်များ",
-   "summary_my": "နက္ခတ္တဗေဒပညာရှင်များ ရေးသားထားသည့် ရှင်းလင်းချက်များနှင့်အတူ စကြဝဠာ၏ စိတ်ဝင်စားဖွယ် ပုံရိပ်များကို နေ့စဉ်ဖော်ပြပေးနေသည်။",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-   "published": "2026-12-22T05:05:00Z"
-  },
-  {
-   "id": "a-616b885b07a285",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-   "title_my": "ထရမ့်သည် အစ္စရေး၏ အစ်ဇန်ကော့နှင့် ဖလော်ရီဒါတွင် တွေ့ဆုံမည် - မျှော်လင့်ရသည်များ",
-   "summary_my": "အစ္စရေးဝန်ကြီးချုပ်သစ်သည် အမေရိကန်နိုင်ငံရေး ကွဲပြားမှုများကြောင့် ထိခိုက်ခဲ့ရသော ဆက်ဆံရေးကို ပြန်လည်တည်ဆောက်ရန် စိန်ခေါ်မှုများနှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
-   "published": "2026-12-22T05:00:41Z"
   }
  ]
 }
