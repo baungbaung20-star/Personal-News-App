@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-22T01:02:18Z",
+ "updated": "2026-12-22T01:31:45Z",
  "articles": [
+  {
+   "id": "a-b9078564cc6b5b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Poland detains four suspected of Russia-linked arson plots",
+   "title_my": "ရုရှားနှင့်ဆက်နွှယ်သည့် မီးရှို့မှုကြံစက်မှုများတွင် သံသယရှိသူ ၄ ဦးကို ပိုလန်ဖမ်းဆီး",
+   "summary_my": "ယူကရိန်းအကူအညီပေးရေး ဂိုဒေါင်တစ်ခုကို မီးရှို့ရန်ကြံစည်မှုကို ပိုလန်က ဟန့်တားခဲ့ပြီး စောင့်ဆိုင်းဖမ်းဆီးမှုအတွင်း သံသယရှိသူများကို ဖမ်းမိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+   "published": "2026-12-22T01:12:23Z"
+  },
+  {
+   "id": "a-e2ab6778243128",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing Day Test",
+   "title_my": "ဘောက်ဆင်ဒေး တက်စ့်ပွဲအတွက် သမ်ကွန်စတပ်စ်ကို ဩစတြေးလျခေါ်ယူပြီး လိုင်ယန်ကို ဆက်လက်ချန်လှပ်ကာ မာဖီကို ရွေးချယ်",
+   "summary_my": "ဒဏ်ရာပြဿနာများကြောင့် လူငယ်ဖွင့်ကစားသမားကို လူစာရင်းတွင် ထည့်သွင်းခဲ့ပြီး နေသန်လိုင်ယန်၏အစား တော့ဒ်မာဖီကို ရွေးချယ်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/22/australia-cricket-sam-konstas-boxing-day-test-squad-todd-murphy",
+   "published": "2026-12-22T01:10:02Z"
+  },
+  {
+   "id": "a-f5fdc91cb53fbb",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+   "title_my": "ယခုနှစ်အတွက် အကြီးမားဆုံး သိပ္ပံနည်းကျ ရှာဖွေတွေ့ရှိချက် ၇ ခုနှင့် သီးသန့်ဖော်ပြချက်",
+   "summary_my": "အဏုဇီဝအမှုန်များမှသည် ရှေးဟောင်းသင်္ဘောပျက်များအထိ ယခုနှစ်သည် ဂုဏ်ပြုစရာ ရှာဖွေတွေ့ရှိချက်များစွာကို ပေးစွမ်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o",
+   "published": "2026-12-22T01:03:42Z"
+  },
   {
    "id": "a-0fc08dc29dbfe7",
    "source": "BBC News",
@@ -40,6 +70,16 @@
    "summary_my": "မိသားစုတစ်စုလုံးကို လက်ခံဧည့်ခံခြင်းမှသည် တစ်ဦးတည်းနေထိုင်သည့် တစ်နေ့တာအထိ လူတို့သည် အဘယ်ကြောင့် တစ်ကိုယ်တော် ခရစ်စမတ်ကို ရွေးချယ်နေကြသည်ကို ဤနေရာတွင် ဖော်ပြထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo",
    "published": "2026-12-22T00:50:11Z"
+  },
+  {
+   "id": "a-a8822c82fc6d16",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "New York City parents get a free night off just before the holidays",
+   "title_my": "နယူးယောက်မြို့ မိဘများအတွက် အားလပ်ရက်မတိုင်မီ အခမဲ့ညတစ်ည ရရှိ",
+   "summary_my": "နယူးယောက်မြို့တော် ပန်းခြံဌာနက မိဘများညထွက်ပွဲများတွင် ကလေးထိန်းသိမ်းစောင့်ရှောက်မှုကို ၄ နာရီကြာ အခမဲ့ပေးအပ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwlym7jzjx0ro",
+   "published": "2026-12-22T00:48:32Z"
   },
   {
    "id": "a-23b6a7af129d9a",
@@ -2960,46 +3000,6 @@
    "summary_my": "ဆယ်စုနှစ်များစွာကြာ ရေကို သိမ်းပိုက်ခြင်းနှင့် မမျှတသော သဘောတူညီချက်များက ဂျော်ဒန်နိုင်ငံ၏ သဘာဝရေရှားပါးမှုကို ပိုမိုဆိုးရွားစေခဲ့သည်။",
    "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
    "published": "2026-12-21T07:58:14Z"
-  },
-  {
-   "id": "a-c7737bc02511da",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
-   "title_my": "တရုတ်ရုပ်ရှင်ရုံဝင်ငွေ - ဒုန်း ပါ့သ် ထရီး ရုံတင်မည့်ရက် မသေချာတော့ချိန်တွင် အဗင်ဂျာ့စ် ဒೂမ်းဒေး ရုပ်ရှင်က ဒေါ်လာ ၁၁၉ သန်းဖြင့် စံချိန်တင်အောင်ပွဲခံ",
-   "summary_my": "ဒစ္စနီ၏ မားဗယ် ရုပ်ရှင်သစ် အဗင်ဂျာ့စ် ဒೂမ်းဒေး သည် ဒီဇင်ဘာ ၁၈ ရက်မှ ၂၀ ရက်အတွင်း တရုတ်ပြည်မကြီး၏ ရုပ်ရှင်ရုံဝင်ငွေစာရင်းတွင် ထိပ်ဆုံးမှ ရပ်တည်ခဲ့သည်။ စတင်ပြသချိန်မှစ၍ ယင်းစူပါဟီးရိုး ရုပ်ရှင်သည် စုစုပေါင်းဝင်ငွေ ဒေါ်လာ ၁၁၉.၆ သန်းအထိ ရရှိထားပြီးဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
-   "published": "2026-12-21T07:52:53Z"
-  },
-  {
-   "id": "a-9c19fa41719b91",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Rangers' Sullivan angered by missed OT calls in loss to Isles: 'I have no words'",
-   "title_my": "အိုင်လန်းကို ရှုံးနိမ့်ပွဲ၌ ဒိုင်လူကြီး၏ ဆုံးဖြတ်ချက်အပေါ် Rangers နည်းပြ Sullivan ဒေါသထွက်",
-   "summary_my": "တနင်္ဂနွေနေ့ညက ပြိုင်ဘက် Islanders အသင်းကို အချိန်ပိုတွင် 4-3 ဖြင့် ရှုံးနိမ့်ခဲ့သည့်ပွဲ၌ ဒိုင်လူကြီး၏ ဆုံးဖြတ်ချက်အပေါ် စိတ်ပျက်မိကြောင်း Rangers နည်းပြ Mike Sullivan က ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nhl/story/_/id/50845191/rangers-coach-mike-sullivan-angered-missed-ot-calls-loss-islanders",
-   "published": "2026-12-21T07:35:22Z"
-  },
-  {
-   "id": "a-7062b80b2e16d5",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Tevez scores four, Messi three in emotional farewell match at La Bombonera",
-   "title_my": "La Bombonera ကွင်းတွင် ပြုလုပ်သည့် အထူးနှုတ်ဆက်ပွဲ၌ Tevez ၄ ဂိုးနှင့် Messi ၃ ဂိုး သွင်းယူ",
-   "summary_my": "La Bombonera ကွင်းတွင် ကျင်းပခဲ့သော ပွဲစဉ်၌ Tevez ၏ Apache XI အသင်းက Boca Juniors All Stars အသင်းကို 7-5 ဖြင့် အနိုင်ရရှိခဲ့ပြီး Carlos Tevez က ၄ ဂိုးနှင့် Lionel Messi က ဟက်ထရစ်သွင်းယူခဲ့သည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50844414/carlos-tevez-lionel-messi-exhibition-match-adios-apache",
-   "published": "2026-12-21T07:35:22Z"
-  },
-  {
-   "id": "a-bc32c5f5ff9a63",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Who am I? Plus today's other quizzes",
-   "title_my": "ငါဟာ ဘယ်သူလဲ။ နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
-   "summary_my": "ယနေ့၏ ငါဟာ ဘယ်သူလဲ၊ Five in Five နှင့် Brainteaser ပဟေဠိများဖြင့် သင့်အသိပညာကို စမ်းသပ်ပါ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro",
-   "published": "2026-12-21T07:18:55Z"
   }
  ]
 }
