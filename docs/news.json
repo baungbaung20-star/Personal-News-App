@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-22T08:02:24Z",
+ "updated": "2026-12-22T08:32:51Z",
  "articles": [
+  {
+   "id": "a-c456e6127f8e0d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "The German government risks losing the public on foreign policy",
+   "title_my": "ဂျာမန်အစိုးရသည် နိုင်ငံခြားရေးမူဝါဒနှင့် ပတ်သက်၍ ပြည်သူများ၏ ယုံကြည်မှုကို ဆုံးရှုံးရမည့် အန္တရာယ်ရှိနေသည်",
+   "summary_my": "នိုနိုင်ငံရေးဗဟိုချက်မသည် ငြိမ်းချမ်းရေးဆိုင်ရာ အသုံးအနှုန်းများကို လက်ယာနှင့် လက်ဝဲစွန်းရောက်များထံတွင် ဆုံးရှုံးခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+   "published": "2026-12-22T08:18:29Z"
+  },
+  {
+   "id": "a-4d1adf14de8e64",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Lee Byung-hun’s ‘The Americans’ Reimagining ‘The Koreans,’ Park Seo-joon’s ‘Born Guilty’ Get First Looks From Disney+ and Hulu",
+   "title_my": "Disney+ နှင့် Hulu တို့က လီဗန်ဟွန် ပါဝင်သည့် The Americans ဇာတ်လမ်းတွဲကို ကိုရီးယားဗားရှင်းအဖြစ် ပြန်လည်ဆန်းသစ်ထားသည့် The Koreans နှင့် ပါဆာဂျွန်း၏ Born Guilty တို့ကို ပထမဆုံးအကြိမ် ထုတ်ဖော်ပြသ",
+   "summary_my": "Disney+ နှင့် Hulu တို့သည် 2027 ခုနှစ်တွင် ပြသမည့် ကိုရီးယားဇာတ်လမ်းတွဲ 7 ခုအနက် လီဗန်ဟွန် ဦးဆောင်ပါဝင်သည့် The Koreans ဇာတ်လမ်းတွဲ၏ ပထမဆုံးပုံစံကို ထုတ်ဖော်ပြသခဲ့သည်။",
+   "url": "https://variety.com/2026/tv/news/lee-byung-hun-the-koreans-first-look-disney-hulu-1236982339/",
+   "published": "2026-12-22T08:18:29Z"
+  },
+  {
+   "id": "a-8a3744bf5e14ec",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran’s IRGC says it hit US Patriot missile site at Kuwait military base",
+   "title_my": "အီရန်နိုင်ငံ၏ IRGC က કુዌတ် စစ်စခန်းရှိ အမေရိကန်၏ Patriot ဒုံးကျည်စခန်းကို တိုက်ခိုက်ခဲ့ကြောင်း ပြောကြား",
+   "summary_my": "ကူဝိတ်နိုင်ငံက လေကြောင်းကာကွယ်ရေးတပ်ဖွဲ့များသည် ဒုံးကျည်များနှင့် ဒရုန်းများကို ခုခံတိုက်ခိုက်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+   "published": "2026-12-22T08:14:20Z"
+  },
+  {
+   "id": "a-14926abcf0fe93",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "The UFC fighter who also works as a paramedic",
+   "title_my": "အရေးပေါ်ဆေးဘက်ဆိုင်ရာ ကျွမ်းကျင်သူအဖြစ်ပါ လုပ်ကိုင်နေသည့် UFC တိုက်ခိုက်ရေးသမား",
+   "summary_my": "UFC တိုက်ခိုက်ရေးသမား မယ်လီဆာ ကရိုဒင်သည် ကွင်းအတွင်း ယှဉ်ပြိုင်ခြင်းနှင့် အရေးပေါ်ဆေးဘက်ဆိုင်ရာ ကျွမ်းကျင်သူအဖြစ် အသက်ကယ်တင်ခြင်းတို့ကို မျှတစွာ လုပ်ဆောင်နေသည်။",
+   "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno",
+   "published": "2026-12-22T08:13:35Z"
+  },
+  {
+   "id": "a-d0ee806e80bc8f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Rooney to star in new BBC football quiz show",
+   "title_my": "ဘီဘီစီ၏ ဘောလုံးပဟေဠိအသစ်တွင် ရွန်နီ ပါဝင်မည်",
+   "summary_my": "အင်္ဂလန်နှင့် မန်ချက်စတာယူနိုက်တက်အသင်း၏ మాజీ ကပ္ပတိန် ဝိန်းရွန်နီသည် Can You Beat Wayne Rooney ဟုခေါ်သည့် ဘီဘီစီ၏ ဘောလုံးပဟေဠိအစီအစဉ်အသစ်တွင် ပါဝင်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko",
+   "published": "2026-12-22T08:00:07Z"
+  },
+  {
+   "id": "a-e9e4d6e86e041c",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "The 100 best male footballers in the world 2026 – Nos 100-41",
+   "title_my": "၂၀၂၆ ခုနှစ် ကမ္ဘာ့အကောင်းဆုံး အမျိုးသားဘောလုံးသမား ၁၀၀ - အဆင့် ၁၀၀ မှ ၄၁ ထိ",
+   "summary_my": "ယခုနှစ် ကမ္ဘာ့အကောင်းဆုံး ကစားသမားများကို ရွေးချယ်မှုတွင် အေယုဘ် ဘူအာဒီ၊ ယာန် ဒီယိုမန်ဒီနှင့် ဒွန်ယယ် မာเลင်တို့သည် အဆင့် 70 မှ 41 အတွင်း ပါဝင်နေသည်။",
+   "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+   "published": "2026-12-22T08:00:06Z"
+  },
+  {
+   "id": "a-00599a98097125",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+   "title_my": "လူငယ်ဝါသနာရှင် ဒိုင်လူကြီးများကို အနာဂတ် ပရော်ဖက်ရှင်နယ်များအဖြစ် ပြောင်းလဲပေးနေသည့် ပြင်းထန်သော FA လေ့ကျင့်ရေးစခန်းများ",
+   "summary_my": "အုပ်ချုပ်ရေးအဖွဲ့က ဒိုင်လူကြီးစနစ်ကို ပြုပြင်ပြောင်းလဲရန် တွန်းအားပေးနေချိန်တွင် ပြင်းထန်သော လေ့ကျင့်ရေးစခန်းများက မျိုးဆက်သစ်များအတွက် ကျွမ်းကျင်မှုနှင့် ကြံ့ကြံ့ခံနိုင်ရည်များကို သင်ကြားပေးနေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
+   "published": "2026-12-22T08:00:02Z"
+  },
+  {
+   "id": "a-0f97ead2ade7bf",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "MERS cases confirmed in China: Here’s what you need to know",
+   "title_my": "တရုတ်နိုင်ငံတွင် MERS ရောဂါ ဖြစ်ပွားသူများ အတည်ပြုတွေ့ရှိ၊ သိသင့်သည်များ",
+   "summary_my": "ဥရုချီမြို့တွင် MERS ရောဂါ ကူးစက်ခံရသူ 3 ဦး ရှိလာသော်လည်း ကုလသမဂ္ဂ ကျန်းမာရေးအဖွဲ့က တရုတ်နိုင်ငံသို့ ခရီးသွားလာမှု ကန့်သတ်ချက်များ မလုပ်ရန် အကြံပြုထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+   "published": "2026-12-22T07:55:59Z"
+  },
   {
    "id": "a-028f34093a84b6",
    "source": "BBC News",
@@ -10,6 +90,16 @@
    "summary_my": "Reform UK ပါတီမှ လွှတ်တော်အမတ် Robert Jenrick က အဆိုပါကိစ္စကို အများပြည်သူထံမှ အဘယ်ကြောင့် ဖုံးကွယ်ထားရန် ရွေးချယ်ခဲ့သနည်းဆိုသည်ကို HMRC အနေဖြင့် လူသိရှင်ကြား ရှင်းပြရန် တောင်းဆိုထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
    "published": "2026-12-22T07:54:31Z"
+  },
+  {
+   "id": "a-3cebc0396d3c99",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Famine to hit several areas of South Sudan imminently, experts warn",
+   "title_my": "တောင်ဆူဒန်နိုင်ငံ၏ ဒေသအချို့တွင် ငတ်မွတ်ခေါင်းပါးမှု ဖြစ်ပွားတော့မည်ဟု ကျွမ်းကျင်သူများ သတိပေး",
+   "summary_my": "ဂျွန်ဂလေပြည်နယ်ရှိ အတိုက်အခံများ ထိန်းချုပ်ထားသော ခရိုင် ၃ ခုတွင် ငတ်မွတ်ခေါင်းပါးမှု ဖြစ်ပွားနိုင်ကြောင်း ငတ်မွတ်ခေါင်းပါးမှုဆိုင်ရာ ပြန်လည်သုံးသပ်ရေးကော်မတီက ခန့်မှန်းထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+   "published": "2026-12-22T07:43:20Z"
   },
   {
    "id": "a-20af302dc98c0a",
@@ -2910,96 +3000,6 @@
    "summary_my": "",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
    "published": "2026-12-21T12:13:02Z"
-  },
-  {
-   "id": "a-f5fc6c5af73a48",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "North Korea’s growing nuclear and missile arsenal, visualised",
-   "title_my": "မြောက်ကိုရီးယား၏ တိုးပွားလာသော နူက្លီးယားနှင့် ಕ್ಷုံးပစ်ဒုံးကျည် အင်အားစုများကို မြင်တွေ့ရပုံ",
-   "summary_my": "ဖียงယန်သည် နူက្លီးယားစမ်းသပ်မှု ၆ ကြိမ်ပြုလုပ်ခဲ့ပြီး ခန့်မှန်းခြေ နူက្លီးယားထိပ်ဖူး ၆၀ ပိုင်ဆိုင်ကာ အမေရိကန်သို့ ရောက်ရှိနိုင်သော ဒုံးကျည်များရှိသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
-   "published": "2026-12-21T12:12:28Z"
-  },
-  {
-   "id": "a-09dc7d4505e23a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘Door to Gaza is open’: French FM calls on Israel to lift blockade",
-   "title_my": "ဂါဇာတံခါး ပွင့်နေပြီဖြစ်ကြောင်း ပြင်သစ်နိုင်ငံခြားရေးဝန်ကြီးက အစ္စရေးကို ပိတ်ဆို့မှုများ ဖြေလျှော့ရန် တိုက်တွန်း",
-   "summary_my": "အစ္စရေးစစ်တပ်က တိုက်ခိုက်မှုများ ဆက်လက်လုပ်ဆောင်နေစဉ် Jean-Noel Barrot က လူသားချင်းစာနာထောက်ထားမှု အကူအညီများ၊ သံတမန်ရေးရာနှင့် ပွင့်လင်းမြင်သာမှုပိုမိုရှိလာရန် တောင်းဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-   "published": "2026-12-21T12:12:28Z"
-  },
-  {
-   "id": "a-698325b08f5e18",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "After Fury-Joshua, British boxing heads into new era",
-   "title_my": "Fury-Joshua ပွဲအပြီးတွင် ဗြိတိသျှလက်ဝှေ့လောက ခေတ်သစ်တစ်ခုဆီသို့ ဦးတည်",
-   "summary_my": "Anthony Joshua က Tyson Fury ကို အနိုင်ယူပြီးနောက် ၂၀၂၇ ခုနှစ်တွင် ဗြိတိသျှလက်ဝှေ့လောက၏ အနာဂတ်မည်သို့ရှိမည်ကို BBC Sport က သုံးသပ်ဖော်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/c6eq4qvzqej9o",
-   "published": "2026-12-21T12:11:43Z"
-  },
-  {
-   "id": "a-ed4f9b61ced1da",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Stockfish Festival Bows Residency and Looks to Latin America Under New Industry Head Tania Zarak Quintana",
-   "title_my": "လုပ်ငန်းသစ်အကြီးအကဲ Tania Zarak Quintana ၏ လက်အောက်တွင် Stockfish ပွဲတော်က Residency အစီအစဉ်သစ် စတင်ပြီး လက်တင်အမေရိကသို့ ချဲ့ထွင်",
-   "summary_my": "အိုက်စလန်နိုင်ငံ၏ ရုပ်ရှင်နှင့်လုပ်ငန်းရှင်များပွဲတော်မှ အတွေ့အကြုံရှိ ရုပ်ရှင်ထုတ်လုပ်သူများအတွက် ရည်ရွယ်သည့် Reykjavík Residency အစီအစဉ်သစ်ကို စတင်လိုက်ပြီဖြစ်သည်။ မက္ကဆီကိုနိုင်ငံမှ ရုပ်ရှင်ထုတ်လုပ်သူ Tania Zarak Quintana ဦးဆောင်သည့် ဤအစီအစဉ်သည် ဧပြီ ၁၄ ရက်မှ ၁၈ ရက်အထိ ကျင်းပမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/stockfish-festival-residency-mexico-u-s-iceland-1236980741/",
-   "published": "2026-12-21T12:10:31Z"
-  },
-  {
-   "id": "a-f0aae8182f4d1f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "I block critics on social media - Kerkez",
-   "title_my": "ဆိုရှယ်မီဒီယာပေါ်က ဝေဖန်သူတွေကို ကျွန်တော် ဘလ็อกပါတယ် - Kerkez",
-   "summary_my": "လစ်ဗာပူးအသင်းမှ Milos Kerkez က ဆိုရှယ်မီဒီယာဝေဖန်မှုများကို ရင်ဆိုင်ပုံ၊ နောက်ခံလူတစ်ဦးအနေဖြင့် တိုးတက်လာပုံနှင့် Andoni Iraola လက်အောက်ရှိ ဘဝအကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o",
-   "published": "2026-12-21T12:01:07Z"
-  },
-  {
-   "id": "a-12ce2ce351f0cc",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "“The answer is no”: What comes next after Americans voted against data centers?",
-   "title_my": "“အဖြေက မဟုတ်ပါဘူး”: အမေရိကန်ပြည်သူများက အချက်အလက်စင်တာများကို ဆန့်ကျင်မဲပေးပြီးနောက် အဘယ်ဆက်ဖြစ်မည်နည်း",
-   "summary_my": "အမေရိကန်များက အချက်အလက်စင်တာများကို ပယ်ချခဲ့ပြီးနောက် ၂၀2၇ ခုနှစ်အတွက် ကြီးမားသော AI မေးခွန်းများ ပေါ်ထွက်လာသည်။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-   "published": "2026-12-21T12:00:51Z"
-  },
-  {
-   "id": "a-fc910dfa0a9b29",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'People expected us to get smashed' - Atkinson on 'huge' win",
-   "title_my": "“ကျွန်ုပ်တို့ အရေးနိမ့်လိမ့်မယ်လို့ လူတွေက မျှော်လင့်ခဲ့ကြတာ” - ကြီးမားတဲ့ အနိုင်ရရှိမှုအပေါ် အက်ကင်ဆန် ရဲ့ ပြောကြားချက်",
-   "summary_my": "ဂျိုဟန်နက်စဘတ်မြို့တွင် ခရီးသွားအသင်း အရေးနိမ့်မည်ဟု အချို့က မျှော်လင့်ထားခဲ့ကြပြီးနောက် တောင်အာဖရိကနှင့် ပထမအကြိမ် တੈစ်ပွဲတွင် အင်္ဂလန်၏ အနိုင်ရရှိမှုသည် \"ကြီးမားသည်\" ဟု ဂတ်စ် အက်ကင်ဆန်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo",
-   "published": "2026-12-21T12:00:06Z"
-  },
-  {
-   "id": "a-590a5bff973cd7",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "When we look at AI all we see is ourselves",
-   "title_my": "AI အကြောင်း ကျွန်ုပ်တို့ ကြည့်သောအခါ ကျွန်ုပ်တို့ကိုယ်တိုင်ကိုသာ မြင်ကြရသည်",
-   "summary_my": "လူအများစုသည် AI အကြောင်း ပြောဆိုကြသောအခါတွင် ၎င်းတို့ကိုယ်တိုင်ကိုသာ မြင်တွေ့ကြရသည်။ ထို့ကြောင့် Mark Zuckerberg သည် သူ၏ကိုယ်ပိုင်နှင့် မိသားစုဘဝကို စက်ယန္တရားဖြင့် အလိုအလျောက်လုပ်ဆောင်ရန် စိတ်ကူးယဉ်နေခြင်း ဖြစ်သည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-   "published": "2026-12-21T12:00:00Z"
-  },
-  {
-   "id": "a-da69fb83420086",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-   "title_my": "ထောင်နှင့်ချီ လူထုဆန္ဒပြ၊ တစ်ဦးသေဆုံး: လေဘနွန်နိုင်ငံရှိ ဟစ်ဘိုလာ ဆန္ဒပြမှုများက စိုးရိမ်စရာဖြစ်လာ",
-   "summary_my": "ဆန္ဒပြသူ သေဆုံးမှုအပေါ် စုံစမ်းစစ်ဆေးရန် အစိုးရက အမိန့်ပေးခဲ့ပြီး ဟစ်ဘိုလာက ဂိုဏ်းဂဏပဋိပက္ခ ဖြစ်ပွားမည်ကို စိုးရိမ်ပူပန်မှုများကို လျှော့ချပြောဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
-   "published": "2026-12-21T11:59:08Z"
   }
  ]
 }
