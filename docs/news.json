@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-22T07:02:38Z",
+ "updated": "2026-12-22T07:32:13Z",
  "articles": [
+  {
+   "id": "a-111073869b87e2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Government borrows less than expected in November",
+   "title_my": "နိုဝင်ဘာလတွင် အစိုးရသည် မျှော်မှန်းထားသည်ထက် ချေးငွေရယူမှု နည်းပါးခဲ့",
+   "summary_my": "တရားဝင်အချက်အလက်များအရ နိုင်ငံတော်သည် ပြီးခဲ့သည့်လက ပေါင် ၈.၇ ဘီလီယံ ချေးယူခဲ့ပြီး စီးပွားရေးတိုးတက်မှုနှုန်းကိုလည်း လျှော့ချပြင်ဆင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
+   "published": "2026-12-22T07:24:58Z"
+  },
+  {
+   "id": "a-d51a32ddaa8d4d",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "title_my": "ကျွန်ုပ်သည် မည်သူနည်း၊ နှင့် ယနေ့၏ အခြားဉာဏ်စမ်းပဟေဠိများ",
+   "summary_my": "ယနေ့၏ Who Am I, Five နှင့် Brainteaser ပဟေဠိများတွင် သင့်ဘောလုံးဗဟုသုတကို စမ်းသပ်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo",
+   "published": "2026-12-22T07:18:25Z"
+  },
+  {
+   "id": "a-2e8f01fe9529ef",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Catchin' Sachin - predicting when Root might break run-scoring record",
+   "title_my": "សଚិនကို မီရန် - ရုဒ်သည် သွင်းဂိုးစံချိန်ကို မည်သည့်အချိန်တွင် ချိုးဖျက်နိုင်မည်နည်း",
+   "summary_my": "ဂျိုးရုဒ်သည် စာချင်တန်ဒူကာ၏ မှတ်တိုင်ဆီသို့ ပိုမိုနီးကပ်လာသည်နှင့်အမျှ အင်္ဂလန်ခေါင်းဆောင်သည် Test ပွဲသွင်းဂိုးစံချိန်ကို မည်သည့်အချိန်တွင် ချိုးဖျက်နိုင်မည်ကို BBC Sport က လေ့လာထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o",
+   "published": "2026-12-22T07:15:36Z"
+  },
+  {
+   "id": "a-41a646420c8bba",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "As the AfD enters power, some in eastern Germany organise to resist",
+   "title_my": "AfD ပါတီ အာဏာရလာချိန်တွင် အရှေ့ဂျာမနီမှ အချို့သောသူများ ဆန့်ကျင်ရန် စည်းရုံးလျက်ရှိ",
+   "summary_my": "အရှေ့ဂျာမနီတွင် ακροδεξιά အနိုင်ရရှိပြီးနောက် ဒေသတွင်းနိုင်ငံရေးသမားများနှင့် တက်ကြွလှုပ်ရှားသူများက လူထုပူးပေါင်းပါဝင်မှုဖြင့် ဆန့်ကျင်လျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
+   "published": "2026-12-22T07:05:48Z"
+  },
+  {
+   "id": "a-35b6c3e2e50fb6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Are Israel’s far-right media outlets and Nation State Law under attack?",
+   "title_my": "ဣသရေလ၏ လက်ယာစွန်း မီဒီယာများနှင့် နိုင်ငံတော်ဥပဒေတို့ တိုက်ခိုက်ခံနေရပါသလော",
+   "summary_my": "နေတန်ယာဟု၏ စွပ်စွဲချက်များအပြီးတွင် ဝန်ကြီးချုပ် အီစန်ကော့က ဥပဒေကို ရုပ်သိမ်းရန် သို့မဟုတ် လက်ယာစွန်း မီဒီယာများကို ပိတ်ပစ်ရန် အစီအစဉ်မရှိကြောင်း ငြင်းဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
+   "published": "2026-12-22T07:02:18Z"
+  },
+  {
+   "id": "a-7db900b8f71406",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+   "title_my": "Dune သည် ဉာဏ်ရည်တု၏ အန္တရာယ်များအကြောင်း သတိပေးချက်တစ်ခုဖြစ်သည်။ ကျွန်ုပ်တို့ အာရုံစိုက်ရမည်",
+   "summary_my": "ဖရန့်ဟာဘတ်သည် ဉာဏ်ရည်တု၏ ဘေးဥပဒ်များကို သတိပေးခဲ့ပြီး ယခုအခါ ကျွန်ုပ်တို့သည် ကိုယ်ပိုင်တွေးခေါ်နိုင်စွမ်းအတွက် ရုန်းကန်နေရသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+   "published": "2026-12-22T07:00:57Z"
+  },
   {
    "id": "a-d5c1b60a2d9a35",
    "source": "Variety",
@@ -2102,6 +2162,16 @@
    "published": "2026-12-21T15:59:04Z"
   },
   {
+   "id": "a-205f663dda73fa",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "China vows measures against US laws to restrict AI chip exports",
+   "title_my": "AI ချစ်ပ် တင်ပို့မှုကို ကန့်သတ်သည့် အမေရိကန် ဥပဒေများကို တရုတ်က အစီအမံများဖြင့် တုံ့ပြန်မည်ဟု ကတိပြု",
+   "summary_my": "Nvidia မှ ဂျန်ဆန်ဟွမ်သည် တရုတ်နိုင်ငံသို့ ချစ်ပ်များ λαθρεμπόριο လုပ်ဆောင်နေခြင်း ရှိမရှိ ကွန်ဂရက်၏ စစ်ဆေးမေးမြန်းမှုကို ခံခဲ့ရပြီးနောက် ယခုကဲ့သို့ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+   "published": "2026-12-21T15:54:41Z"
+  },
+  {
    "id": "a-bb0f567e546e63",
    "source": "Rolling Stone",
    "category": "music",
@@ -2930,76 +3000,6 @@
    "summary_my": "အသက် ၅ နှစ်အရွယ် Silver Englefield ကို Newbury ရှိ မင်္ဂလာဆောင်ကျင်းပရာနေရာတွင် အကျယ်တဝင့် ရှာဖွေမှုများပြုလုပ်ပြီးနောက် အင်္ဂါနေ့က တွေ့ရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o",
    "published": "2026-12-21T11:49:35Z"
-  },
-  {
-   "id": "a-0fb7ec81740b2e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Manchester United fans watch their team sink to 90-year low",
-   "title_my": "မန်ချက်စတာယူနိုက်တက် ပရိသတ်များ သူတို့၏အသင်း အနှစ် 90 အတွင်း အဆိုးရွားဆုံးအခြေအနေသို့ ကျဆင်းသွားသည်ကို ကြည့်ရှုနေကြရ",
-   "summary_my": "အာဆင်နယ်အသင်းကို ရှုံးနိမ့်ခဲ့ခြင်းကြောင့် ယူနိုက်တက်အသင်းသည် ခရစ္စမတ်နေ့တွင် ပရီးမီးယားလိဂ် အမှတ်စာရင်း၏ အောက်ဆုံးသို့ ရောက်ရှိသွားမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
-   "published": "2026-12-21T11:43:14Z"
-  },
-  {
-   "id": "a-c143722d244c3c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Australians rally against state gov’t plan to scrap First Nations treaty",
-   "title_my": "ဩစတြေးလျနိုင်ငံသားများက ပထမနိုင်ငံများ၏ စာချုပ်ကို ဖျက်သိမ်းရန် ပြည်နယ်အစိုးရ၏ အစီအစဉ်ကို ဆန့်ကျင်ဆန္ဒပြ",
-   "summary_my": "ဗစ်တိုးရီးယားအစိုးရသစ်က သဘောတူစာချုပ် လက်မှတ်ရေးထိုးပြီး ၁၂ လအကြာတွင် ဖျက်သိမ်းရန် အစီအစဉ်ကို ဆန္ဒပြသူများက ရှုတ်ချခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
-   "published": "2026-12-21T11:34:23Z"
-  },
-  {
-   "id": "a-e798d2c152dc3f",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Hurdles and one-handed catches in NFL plays of the week",
-   "title_my": "NFL ပွဲစဉ်တစ်ပတ်တာ၏ အကောင်းဆုံးကစားကွက်များတွင် အမြင့်ခုန်ကျော်ခြင်းနှင့် လက်တစ်ဖက်တည်းဖြင့် ဖမ်းယူခြင်းများ ပါဝင်",
-   "summary_my": "Tetairoa McMillan ၏ လက်တစ်ဖက်တည်းဖြင့် ဖမ်းယူမှုနှင့် RJ Harvey ၏ အံ့အားသင့်ဖွယ် အမြင့်ခုန်ကျော်မှုများအပါအဝင် NFL ပွဲစဉ် ၁၅ ၏ အကောင်းဆုံးကစားကွက်များကို ကြည့်ရှုနိုင်ပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/american-football/videos/crx22x1pkp9jo",
-   "published": "2026-12-21T11:29:28Z"
-  },
-  {
-   "id": "a-fd20a2699107a6",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
-   "title_my": "Dunesday ရောက်ရှိလာပြီ - Avengers: Doomsday နှင့် Dune: Part Three တို့ ရုံတင်ဝင်ငွေ စံချိန်တင်",
-   "summary_my": "မာဗယ်လ် ရုပ်ရှင်ဘလောက်ဘက်စတားသည် ပထမရက်အနည်းငယ်အတွင်းမှာပင် Spider-Man: Brand New Day ကို ကျော်တက်သွားခဲ့ပြီး Dune: Part Three ကလည်း မြောက်အမေရိက ရုံတင်ဝင်ငွေ သမိုင်းတွင် အကြီးမားဆုံး Σံချိန်တင် စနေတနင်္ဂနွေကို ဖန်တီးရာတွင် အထောက်အကူ ဖြစ်စေခဲ့သည်။ အစောပိုင်း ရုံတင်ဝင်ငွေ ရလဒ်များအရ အလွန်မျှော်လင့်ထားကြသော စူပါဟီးရိုး ရုပ်ရှင် Avengers: Doomsday သည် မြောက်အမေရိကတွင် အဖွင့်ရက် စံချိန်တင်ထားမှုကို ချိုးဖျက်နိုင်ခဲ့ကြောင်း သိရသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
-   "published": "2026-12-21T11:28:45Z"
-  },
-  {
-   "id": "a-639fc9e5c2b6e3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Netanyahu’s strategy: Turn violent protests into a path back to power",
-   "title_my": "နေတန်ယာဟု၏ မဟာဗျူဟာ - အကြမ်းဖက် ဆန္ဒပြမှုများကို အာဏာပြန်ရမည့် လမ်းကြောင်းအဖြစ် ပြောင်းလဲရန်",
-   "summary_my": "အကြမ်းဖက်မှုများ ဆက်လက်ဖြစ်ပွားနေချိန်တွင် နေတန်ယာဟုသည် အာရပ်မဟာမိတ်အဖွဲ့ကို အပုပ်ချရန်နှင့် Eisenkot ကို ဖြုတ်ချရန် ကြိုးပမ်းနေကြောင်း လေ့လာသုံးသပ်သူများက ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
-   "published": "2026-12-21T11:25:43Z"
-  },
-  {
-   "id": "a-4bb5b3d200089b",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Saturday Night Live: Timothée Chalamet drops surprise F-bomb in stellar episode",
-   "title_my": "Saturday Night Live: တင်ဆက်မှုကောင်းလှသော အပိုင်းတွင် Timothée Chalamet မှ မထင်မှတ်ဘဲ ကြမ်းတမ်းသည့် စကားလုံးသုံးစွဲမိ",
-   "summary_my": "Dune ရုပ်ရှင်ဇာတ်ကောင် မင်းသားသည် အကောင်းဆုံး ဧည့်ခံတင်ဆက်သူတစ်ဦးဖြစ်လာပြီး ထူးခြားသော ရာသီအလိုက် အစီအစဉ်တစ်ခုတွင် AI နှင့် ပတ်သက်၍ သတိထားကြရန် စွမ်းအားပြည့် မေတ္တာရပ်ခံချက်ကို ပြုလုပ်ခဲ့သည်။ နှစ်သစ်ကူးမတိုင်မီ နောက်ဆုံးထွက်ရှိမည့် Saturday Night Live အစီအစဉ်သည် အခြားသော ကွန်ဂရက်စ် ကြားနာပွဲတစ်ခုဖြင့် စတင်လာခဲ့သည်။",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/saturday-night-live-timothee-chalamet-snl-host-episode",
-   "published": "2026-12-21T11:24:09Z"
-  },
-  {
-   "id": "a-2faa5e507b439f",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
-   "title_my": "ရီချာလီဆန်ကို ရောင်းချရန် ထရက်ဘဇွန်စပေါအသင်းနှင့် ယူရို ၁၀ သန်းဖြင့် တော့တင်ဟမ် သဘောတူညီ",
-   "summary_my": "ဘရာဇီးတိုက်စစ်မှူးကို ယူရို ၁၀ သန်းအပြင် ထပ်ဆောင်းကြေး ယူရို ၂ သန်းဖြင့် တူရကီကလပ်သို့ ရောင်းချရန် သဘောတူညီခဲ့သည်။ ရာသီအစကတည်းက ပုံမှန်ပွဲထွက်ခွင့်မရတော့သည့် ယင်းကစားသမားအတွက် အဆိုပါပြောင်းရွှေ့မှုကို လက်ခံရန် တော့တင်ဟမ်အသင်းက လိုလားနေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
-   "published": "2026-12-21T11:23:21Z"
   }
  ]
 }
