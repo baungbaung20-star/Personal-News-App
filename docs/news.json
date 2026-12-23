@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-22T23:31:42Z",
+ "updated": "2026-12-23T00:02:15Z",
  "articles": [
+  {
+   "id": "a-32a4ded83d414c",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "NBA approves new franchise in Las Vegas",
+   "title_my": "Las Vegas တွင် NBA အသင်းသቋးသစ် ဖွင့်လှစ်ခွင့်ပြု",
+   "summary_my": "Walmart ၏ အမွေစား Nancy Walton Laurie နှင့် ခင်ပွန်း Bill Laurie တို့ ဦးဆောင်သော အုပ်စုထံမှ အမေရိကန်ဒေါ်လာ 13 ဘီလီယံတန်ဖိုးရှိ လေလံဆွဲမှုကို လက်ခံရရှိပြီးနောက် NBA က Las Vegas အခြေစိုက် အသင်းသစ်ကို အတည်ပြုပေးလိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo",
+   "published": "2026-12-22T23:50:17Z"
+  },
+  {
+   "id": "a-50551b156af989",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Former Australia tennis prodigy Akira Santillan handed record seven-year doping ban",
+   "title_my": "ဩစတြေးလျ တင်းနစ်ကစားသမားဟောင်း Akira Santillan ကို စံချိန်တင် ၇ နှစ် ပြိုင်ပွဲပိတ်ပင်",
+   "summary_my": "ကမ္ဘာ့အဆင့် 372 ရှိ Japan နိုင်ငံသား Santillan သည် တားမြစ်ဆေး clenbuterol ကို သုံးစွဲခဲ့ကြောင်း ဝန်ခံခဲ့ပြီး ITIA က ယင်းသည် ဒိုပင်စစ်ဆေးမှု ချိုးဖောက်မှုအတွက် အကြီးမားဆုံး အရေးယူမှုဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/23/former-australia-tennis-prodigy-akira-santillan-seven-year-doping-ban",
+   "published": "2026-12-22T23:45:03Z"
+  },
+  {
+   "id": "a-c04d99a21201e4",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game",
+   "title_my": "‘Tomb Raider: Legacy of Atlantis’ ရုပ်ရှင် သရုပ်ဆောင်က Croft Manor ကို ပြန်လည်ဆန်းသစ်မှုနှင့် Lara ၏ မူလဇာတ်ကြောင်းအကြောင်း ပြောကြား",
+   "summary_my": "Tomb Raider ပရိသတ်များသည် 1996 မူရင်းဗားရှင်းကို ပြန်လည်ဆန်းသစ်ထားသည့် Legacy of Atlantis ထွက်ရှိရန် နှစ်လနီးပါးသာ လိုတော့သည်။ ယခုပြန်လည်ဆန်းသစ်မှုသည် လာမည့်ဂိမ်းအတွက် ရည်ရွယ်ထားသော ဇာတ်လမ်းနှင့် တိုက်ရိုက်ချိတ်ဆက်မည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098/",
+   "published": "2026-12-22T23:32:46Z"
+  },
+  {
+   "id": "a-6fc0044e052277",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "PCSA clears way for all '22 recruits to play fifth NCAA season",
+   "title_my": "NCAA တွင် 2022 ခုနှစ် ကျောင်းသားသစ်များ ပဉ္စမမြောက်နှစ် ကစားခွင့်ကို PCSA က ခွင့်ပြု",
+   "summary_my": "Protect College Sports Act ကြောင့် 2022 ခုနှစ် အထက်တန်းကျောင်းသား အားကစားသမားများသည် ကောလိပ်အားကစားတွင် ပဉ္စမမြောက်နှစ် ဆက်လက်ကစားခွင့် ရရှိမည်ဖြစ်ကြောင်း NCAA က ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
+   "published": "2026-12-22T23:29:57Z"
+  },
   {
    "id": "a-a79e07f5a160e1",
    "source": "BBC News",
@@ -2960,46 +3000,6 @@
    "summary_my": "Cleveland တွင် တနင်္လာနေ့က ရှုံးနိမ့်ခဲ့ပြီးနောက် .500 အမှတ်အောက်သို့ ရောက်ရှိသွားသော Knicks အသင်း အခြေအနေမတိုးတက်ပါက 'ကစားသမားအပြောင်းအရွှေ့များ ရှိလာမည်' ဟု Josh Hart က သတိပေးခဲ့သည်။",
    "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
    "published": "2026-12-22T07:08:28Z"
-  },
-  {
-   "id": "a-41a646420c8bba",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "As the AfD enters power, some in eastern Germany organise to resist",
-   "title_my": "AfD ပါတီ အာဏာရလာချိန်တွင် အရှေ့ဂျာမနီမှ အချို့သောသူများ ဆန့်ကျင်ရန် စည်းရုံးလျက်ရှိ",
-   "summary_my": "အရှေ့ဂျာမနီတွင် ακροδεξιά အနိုင်ရရှိပြီးနောက် ဒေသတွင်းနိုင်ငံရေးသမားများနှင့် တက်ကြွလှုပ်ရှားသူများက လူထုပူးပေါင်းပါဝင်မှုဖြင့် ဆန့်ကျင်လျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
-   "published": "2026-12-22T07:05:48Z"
-  },
-  {
-   "id": "a-35b6c3e2e50fb6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Are Israel’s far-right media outlets and Nation State Law under attack?",
-   "title_my": "ဣသရေလ၏ လက်ယာစွန်း မီဒီယာများနှင့် နိုင်ငံတော်ဥပဒေတို့ တိုက်ခိုက်ခံနေရပါသလော",
-   "summary_my": "နေတန်ယာဟု၏ စွပ်စွဲချက်များအပြီးတွင် ဝန်ကြီးချုပ် အီစန်ကော့က ဥပဒေကို ရုပ်သိမ်းရန် သို့မဟုတ် လက်ယာစွန်း မီဒီယာများကို ပိတ်ပစ်ရန် အစီအစဉ်မရှိကြောင်း ငြင်းဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
-   "published": "2026-12-22T07:02:18Z"
-  },
-  {
-   "id": "a-7db900b8f71406",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
-   "title_my": "Dune သည် ဉာဏ်ရည်တု၏ အန္တရာယ်များအကြောင်း သတိပေးချက်တစ်ခုဖြစ်သည်။ ကျွန်ုပ်တို့ အာရုံစိုက်ရမည်",
-   "summary_my": "ဖရန့်ဟာဘတ်သည် ဉာဏ်ရည်တု၏ ဘေးဥပဒ်များကို သတိပေးခဲ့ပြီး ယခုအခါ ကျွန်ုပ်တို့သည် ကိုယ်ပိုင်တွေးခေါ်နိုင်စွမ်းအတွက် ရုန်းကန်နေရသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
-   "published": "2026-12-22T07:00:57Z"
-  },
-  {
-   "id": "a-d5c1b60a2d9a35",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits Largo in L.A.: Concert Review",
-   "title_my": "Lucius ၏ နှစ် 20 ပြည့် ဖျော်ဖြေပွဲ ခရီးစဉ် L.A. မြို့ Largo သို့ ရောက်ရှိလာခြင်း သုံးသပ်ချက်",
-   "summary_my": "Jess Wolfe နှင့် Holly Laessig တို့၏ အသံနှစ်ခု ပေါင်းစပ်သွားသည့် Lucius အဖွဲ့၏ ဖျော်ဖြေမှုသည် ကြည့်ရှုသူများကို အထူး စွဲဆောင်နိုင်ခဲ့သည်။",
-   "url": "https://variety.com/2026/music/concert-reviews/lucius-concert-review-largo-history-worth-repeating-tour-1236982301/",
-   "published": "2026-12-22T06:34:13Z"
   }
  ]
 }
