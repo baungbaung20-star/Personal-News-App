@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-23T11:31:59Z",
+ "updated": "2026-12-23T12:03:38Z",
  "articles": [
+  {
+   "id": "a-a6417903912763",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+   "title_my": "အဖြစ်များသော သွေးကင်ဆာကုသမှုကို ပြောင်းလဲစေနိုင်သည့် ဆေးဝါးအသစ်တစ်မျိုးကို J&J ဦးဆောင်နေ",
+   "summary_my": "J&J ၏ စမ်းသပ်ဆဲဆေးဝါးဖြစ်သော ramantamig သည် multiple myeloma ရောဂါအတွက် နောက်ဆုံးအဆင့် ဖွံ့ဖြိုးတိုးတက်မှုသို့ ရောက်ရှိလာသည့် ပထမဆုံးသော trispecific ဆေးဝါးဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+   "published": "2026-12-23T12:00:01Z"
+  },
+  {
+   "id": "a-544dbd742c349e",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "No human in the loop",
+   "title_my": "လူသားပါဝင်ပတ်သက်မှု မရှိပါ",
+   "summary_my": "Timeback သည် ကျွန်ုပ်လေးဆယ်စုနှစ်အတွင်း တည်ဆောက်ခဲ့ဖူးသမျှ အကောင်းဆုံးထုတ်ကုန်တစ်ခုဖြစ်သည်ဟု ဂျိုး လီမန့်က ၂၀၂၅ ခုနှစ် ဩဂုတ်လတွင် ပြောကြားခဲ့သည်။",
+   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "published": "2026-12-23T12:00:00Z"
+  },
+  {
+   "id": "a-61c94d6d826bce",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ex-officer in Couzens' Met unit jailed for rape",
+   "title_my": "ကူဇန့်၏ ရဲတပ်ဖွဲ့မှ ရဲအရာဟောင်းတစ်ဦး အဓမ္မပြုကျင့်မှုဖြင့် ထောင်ဒဏ်ချမှတ်ခံရ",
+   "summary_my": "မာ့က် တိုင်ရယ်လ်သည် အဓမ္မပြုကျင့်မှု၊ လိင်ပိုင်းဆိုင်ရာ စော်ကားမှု ၃ မှုနှင့် တရားစီရင်ရေးကို လမ်းလွှဲရန်ကြိုးပမ်းမှု ၁ မှုတို့ဖြင့် ထောင်ဒဏ်ချမှတ်ခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8933yvgg9wgo",
+   "published": "2026-12-23T11:55:07Z"
+  },
+  {
+   "id": "a-430dd2c21ab797",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'It could have been Wales' - Beirne on unlikely rise",
+   "title_my": "ဝေလဖြစ်ခဲ့နိုင်သည် - မထင်မှတ်ထားသော အောင်မြင်မှုအပေါ် ဘိုင်ယာ၏ ပြောကြားချက်",
+   "summary_my": "တာ့ဂ် ဘိုင်ယာသည် အိုင်ယာလန် ရပ်ဘီအသင်း၏ အဓိကကျသော ကစားသမားတစ်ဦး ဖြစ်လာနိုင်သော်လည်း ထိပ်တန်းသို့ ရောက်ရှိလာသည့်ခရီးလမ်းမှာ လွယ်ကူလှသည်တော့ မဟုတ်ပေ။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yy50vz3gyo",
+   "published": "2026-12-23T11:49:23Z"
+  },
+  {
+   "id": "a-2f19cfb9443073",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
+   "title_my": "အမေရိကန် ကြက်ခြေနီအဆောက်အအုံကို ထရမ့်ဖောင်ဒေးရှင်းသို့ ရောင်းချခြင်းအပေါ် အဘယ်ကြောင့် ကန့်ကွက်မှုများ ထွက်ပေါ်လာသနည်း",
+   "summary_my": "အစိုးရက ဒေါ်လာ ၂၅ သန်းတန်ဖိုးရှိ အဆိုပါ သဘောတူညီချက်သည် ကုန်ကျစရိတ်ကို လျှော့ချသည့် အစီအမံတစ်ခုဖြစ်ကြောင်း ပြောကြားခဲ့သော်လည်း ဝေဖန်သူများက ပုဂ္ဂလိက ဖောင်ဒေးရှင်းတစ်ခုသို့ ရောင်းချခြင်းအပေါ် မေးခွန်းထုတ်နေကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
+   "published": "2026-12-23T11:45:11Z"
+  },
+  {
+   "id": "a-f0277b462360de",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "What we know about the planned sale of Red Cross HQ to Trump foundation",
+   "title_my": "ကြက်ခြေနီ ရုံးချုပ်ကို ထရမ့်ဖောင်ဒေးရှင်းသို့ ရောင်းချရန် အစီအစဉ်အပေါ် သိရှိရသမျှ",
+   "summary_my": "လူသားချင်းစာနာထောက်ထားမှု အဖွဲ့အစည်းတစ်ခု အသုံးပြုနေသည့် အဆောက်အအုံကို ရောင်းချရန် ထရမ့်အစိုးရအဖွဲ့၏ အစီအစဉ်သည် ဝါရှင်တန်တွင် အငြင်းပွားဖွယ်ရာ ဖြစ်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o",
+   "published": "2026-12-23T11:36:45Z"
+  },
+  {
+   "id": "a-991b5df52f0ec7",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Indian ‘Gogglebox’ in the Works as Banijay Asia’s Deepak Dhar Plots New ‘Bigg Boss’ Languages and Season 2 of ‘Monk’ Adaptation ‘Mistry’ (EXCLUSIVE)",
+   "title_my": "Banijay Asia မှ Deepak Dhar က ဘာသာစကားအသစ်များနှင့် Bigg Boss အပါအဝင် အိန္ဒိယနိုင်ငံသုံး Gogglebox ကို ဖန်တီးနေ",
+   "summary_my": "ဗြိတိန်၏ နာမည်ကြီး Gogglebox ရုပ်သံအစီအစဉ်ကို အိန္ဒိယဗားရှင်းအဖြစ် မကြာမီ ထုတ်လုပ်တော့မည်ဖြစ်ကြောင်း Banijay Asia ၏ တည်ထောင်သူ ဒီပက် ဒါ က ပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/tv/news/indian-gogglebox-bigg-boss-monk-banijay-asia-1236983582/",
+   "published": "2026-12-23T11:31:14Z"
+  },
+  {
+   "id": "a-dc9afdf5f069a8",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Joey Barton remains in prison as bail refused",
+   "title_my": "အာမခံ ငြင်းပယ်ခံရသဖြင့် ဂျိုး ဘာတန် ဆက်လက် အကျဉ်းကျနေ",
+   "summary_my": "အသက် ၄၄ နှစ်အရွယ်ရှိ ၎င်းသည် ရည်ရွယ်ချက်ရှိရှိဖြင့် ပြင်းထန်သော ထိခိုက်ဒဏ်ရာဖြစ်စေမှု စွဲချက်ဖြင့် လာမည့်နှစ်တွင် တရားရုံးတင် စစ်ဆေးခံရမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o",
+   "published": "2026-12-23T11:26:55Z"
+  },
   {
    "id": "a-146c5e3dba7549",
    "source": "BBC Sport",
@@ -10,6 +90,16 @@
    "summary_my": "နည်းပြ Derek McInnes သည် AEK Athens မှ ငှားရမ်းစာချုပ် ပြီးဆုံးပြီးနောက် ဘယ်နောက်ခံလူ James Penrice အနေဖြင့် Rangers အသင်းတွင် ဆက်လက်ရှိနေမည်ဟု မျှော်လင့်ထားသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o",
    "published": "2026-12-23T11:14:22Z"
+  },
+  {
+   "id": "a-afb1889d43b278",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Rick and Rachel say goodbye to 5 Live Breakfast show",
+   "title_my": "Rick နှင့် Rachel တို့ 5 Live Breakfast အစီအစဉ်မှ နှုတ်ဆက်",
+   "summary_my": "ပူးတွဲတင်ဆက်သူများသည် 5 Live Breakfast အစီအစဉ်မှ နှုတ်ဆက်ခဲ့ကြပြီး ယင်းအစီအစဉ်ကို ဇန်နဝါရီလမှစတင်၍ Naga Munchetty က တင်ဆက်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cqlyyl719d34o",
+   "published": "2026-12-23T10:57:50Z"
   },
   {
    "id": "a-6c0ddd2485f43f",
@@ -2910,96 +3000,6 @@
    "summary_my": "စကော့တလန် တိုက်စစ်မှူး လอရမ် ဒေးဗစ်ဆန် သည် နော်ဝေ ჩန်ပီယံ SK Brann အသင်းမှ ပြောင်းရွှေ့ရန် သဘောတူညီခဲ့ပြီးနောက် ဇန်နဝါရီလတွင် Tottenham သို့ ရောက်ရှိမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo",
    "published": "2026-12-22T14:43:21Z"
-  },
-  {
-   "id": "a-94ac4f93b6039c",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "China and EU criticise US move to restrict AI chip exports",
-   "title_my": "AI ချစ်ပ်တင်ပို့မှုကို ကန့်သတ်ရန် အမေရိကန်၏ လုပ်ရပ်ကို တရုတ်နှင့် EU ဝေဖန်",
-   "summary_my": "အမေရိကန်က ဥပဒေအသစ်များပြဋ္ဌာန်းပြီး ဆက်လက်လုပ်ဆောင်မည်ဆိုပါက တန်ပြန်အစီအမံများ လုပ်ဆောင်သွားမည်ဖြစ်ကြောင်း ပေကျင်းမြို့ရှိ ကူးသန်းရောင်းဝယ်ရေးဝန်ကြီးဌာနက သတိပေးထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "published": "2026-12-22T14:38:28Z"
-  },
-  {
-   "id": "a-f470d0da864610",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
-   "title_my": "အိုက်ဆန်ကော့ သည် အစ္စရေး၏ ရန်သူများနှင့်ပတ်သက်၍ သဘောတူညီချက်ကို ရရှိသော်လည်း မိတ်ဆွေများနှင့်မူ မရရှိပေ",
-   "summary_my": "အစ္စရေး ပါလီမန်ဆွေးနွေးပွဲများအကြောင်း အသစ်တွေ့ရှိချက်များက အိုက်ဆန်ကော့၏ သံတမန်ရေးရာ တိုက်စစ်ဆင်မှုနောက်ကွယ်မှ ပြည်တွင်းရေးရာနိုင်ငံရေးကို ဖော်ပြနေသည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
-   "published": "2026-12-22T14:37:56Z"
-  },
-  {
-   "id": "a-52e0fad04f1176",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "The Best International Films of 2026",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး နိုင်ငံတကာ ရုပ်ရှင်များ",
-   "summary_my": "ယခုဆုပေးပွဲရာသီတွင် နိုင်ငံတကာရုပ်ရှင်များသည် အမေရိကန်ရုပ်ရှင်များ စိုးမိုးထားရာ နယ်မြေများသို့ သိသာစွာထိုးဖောက်ဝင်ရောက်လာခဲ့သည်။ ဤလှုပ်ရှားမှုသည် ကန်းရုပ်ရှင်ပွဲတော်မှ စတင်ခဲ့ခြင်းဖြစ်ပြီး ယခုနှစ်၏ အကောင်းဆုံးကမ္ဘာ့ရုပ်ရှင်အချို့ကို မိတ်ဆက်ပေးခဲ့သည်။",
-   "url": "https://variety.com/lists/best-international-films-2026/",
-   "published": "2026-12-22T14:30:00Z"
-  },
-  {
-   "id": "a-fe794a770f3db5",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
-   "title_my": "Boro နှင့် ပွဲစဉ်တွင် 'လှုံ့ဆော်မှုဖြစ်စေသော' အပြုအမူကြောင့် Southampton ကို ပေါင် 80,000 ဒဏ်ရိုက်ခံရ",
-   "summary_my": "ပြီးခဲ့သည့်လက Middlesbrough ကို အနိုင်ရရှိခဲ့သည့်ပွဲတွင် Southampton ၏ အပြုအမူသည် \"လှုံ့ဆော်မှုဖြစ်စေသည်\" ဟု ဖော်ပြခံခဲ့ရပြီး FA က Saints အသင်းအား ပေါင် 80,000 ဒဏ်ရိုက်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo",
-   "published": "2026-12-22T14:26:55Z"
-  },
-  {
-   "id": "a-25cd27c5e54969",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Comcast Boss Brian Roberts to Sell His Stake in Versant Media to Len Blavatnik’s Access Industries",
-   "title_my": "Comcast အကြီးအကဲ Brian Roberts သည် Versant Media တွင်ရှိသော သူ၏ ရှယ်ယာများကို Len Blavatnik ၏ Access Industries သို့ ရောင်းချမည်",
-   "summary_my": "Comcast မှ NBCUniversal ကို မခွဲထုတ်မီ Brian Roberts သည် Versant Media တွင် သူပိုင်ဆိုင်သည့်ရှယ်ယာများကို ဘီလီယံနာသူဌေး Len Blavatnik ထံသို့ ရောင်းချနေသည်။ ဤသဘောတူညီချက်တွင် Blavatnik ၏ Access Industries နှင့် ဆက်နွှယ်နေသော AI Media Investments က ပါဝင်ဆောင်ရွက်နေသည်။",
-   "url": "https://variety.com/2026/tv/news/brian-roberts-sells-versant-stake-len-blavatnik-access-industries-1236982613/",
-   "published": "2026-12-22T14:12:31Z"
-  },
-  {
-   "id": "a-d260391a0476f7",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-   "title_my": "ဝတ်ဆင်နိုင်သော စောင့်ကြည့်ထောက်လှမ်းမှု အိပ်မက်ဆိုးကြီး၏ အစသာရှိသေးသည်",
-   "summary_my": "ကုမ္ပဏီများသည် စမတ်မျက်မှန်များကို လူအများ စိတ်မလုံခြုံမှုမဖြစ်စေရန် ကြိုးပမ်းနေကြသည်။ သို့သော် ၎င်းတို့သည် သင့်ပတ်ဝန်းကျင်ရှိ အရာအားလုံးကို မှတ်တမ်းတင်နေသည့် တစ်ခုတည်းသော ကိရိယာများ မဟုတ်ကြပေ။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-   "published": "2026-12-22T14:12:21Z"
-  },
-  {
-   "id": "a-67dc47954c5ba9",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-   "title_my": "ပထမဆုံး The Legend of Zelda ရုပ်ရှင် τrailer တွင် Hyrule နယ်မြေ အသက်ဝင်လာ",
-   "summary_my": "Nintendo သည် The Legend of Zelda ၏ အနှစ် 40 ပြည့် နှစ်ပတ်လည်ကို ဂုဏ်ပြုသည့်အနေဖြင့် လာမည့်ဇာတ်လမ်းစုံရုပ်ရှင်၏ ပထမဆုံး trailer ကို ယနေ့ ထုတ်လွှင့်လိုက်သည်။ ဤ trailer တွင် Hyrule နယ်မြေ၏ ရှုခင်းများနှင့် Triforce ကဲ့သို့သော ရင်းနှီးပြီးသား အစိတ်အပိုင်းများကို မြင်တွေ့ရသည်။",
-   "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-   "published": "2026-12-22T14:09:36Z"
-  },
-  {
-   "id": "a-97621ddfd18b3a",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Legend of Zelda’ Trailer: Link and Zelda Team Up to Defeat Ganondorf in Epic First Look at Live-Action Video Game Movie",
-   "title_my": "Legend of Zelda ရုပ်ရှင် trailer: ဇာတ်ကောင် Link နှင့် Zelda တို့ Ganondorf ကို တိုက်ထုတ်ရန် ပူးပေါင်း",
-   "summary_my": "နာမည်ကြီး Nintendo ဗီဒီယိုဂိမ်းစီးရီးကို အခြေခံထားသည့် The Legend of Zelda ရုပ်ရှင်၏ ပထမဆုံး trailer ကို Sony က ထုတ်လွှင့်လိုက်ပြီဖြစ်သည်။ Bo Bragason နှင့် Benjamin Evan Ainsworth တို့က မင်းသမီး Zelda နှင့် ဓားသမား Link တို့အဖြစ် ပါဝင်သရုပ်ဆောင်ထားကြသည်။",
-   "url": "https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690/",
-   "published": "2026-12-22T14:07:13Z"
-  },
-  {
-   "id": "a-b763c21d14f0f6",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Cara Delevingne Shares the Songs That Shaped Her Life: ‘I Hate Boxes, It’s Not My Shape’",
-   "title_my": "သူ့ဘဝကို ပုံဖော်ပေးခဲ့သည့် သီချင်းများကို မျှဝေလိုက်သော Cara Delevingne",
-   "summary_my": "The Beatles, Cat Stevens, Spice Girls, Eminem နှင့် Notorious B.I.G. တို့သည် ဤနာမည်ကျော် မော်ဒယ်၊ သရုပ်ဆောင်နှင့် တေးဂီတပညာရှင်၏ စာရင်းတွင် ပါဝင်သော အနုပညာရှင်များ ဖြစ်ကြသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/cara-delevingne-life-in-top-songs-video-1235681405/",
-   "published": "2026-12-22T14:03:52Z"
   }
  ]
 }
