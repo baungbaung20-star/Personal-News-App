@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-23T00:31:33Z",
+ "updated": "2026-12-23T01:02:09Z",
  "articles": [
+  {
+   "id": "a-a5ac37e5de79ff",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Jon Hamm Smoked So Many Fake Cigarettes on ‘Mad Men’ He ‘Shredded’ His Voice and Needed Vocal Cord Surgery",
+   "title_my": "Mad Men ရိုက်ကူးစဉ်အတွင်း ဇာတ်တူမီးခြစ်ဆေးလိပ် အလွန်အကျွံသောက်သုံးခဲ့ရသဖြင့် Jon Hamm ၏ အသံအိုး ထိခိုက်ပျက်စီးကာ ခွဲစိတ်ကုသမှု ခံယူခဲ့ရ",
+   "summary_my": "Mad Men ရုပ်ရှင်ထဲက ဆေးလိပ်တွေက အစစ်မဟုတ်ပေမဲ့ ဂျွန်ဟမ်းရဲ့ ခန္ဓာကိုယ်ကို ထိခိုက်စေခဲ့ပါတယ်။ ၂၀၁३ ခုနှစ်မှာ အသံအိုးခွဲစိတ်ကုသမှု ခံယူခဲ့ရတယ်လို့ သူက ပြောကြားခဲ့ပါတယ်။",
+   "url": "https://variety.com/2026/tv/news/jon-hamm-vocal-surgery-smoking-fake-cigarettes-mad-men-1236983303/",
+   "published": "2026-12-23T01:00:00Z"
+  },
+  {
+   "id": "a-a69626a79833ca",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "How to enjoy playing family games at Christmas (no arguments necessary)",
+   "title_my": "ခရစ္စမတ်တွင် မိသားစုဂိမ်းများကို စိတ်ဝမ်းကွဲစရာမလိုဘဲ ပျော်ရွှင်စွာ ဆော့ကစားနည်း",
+   "summary_my": "ခရစ္စမတ်ကာလတွင် အေးချမ်းပျော်ရွှင်စွာ ဆော့ကစားနိုင်ရန် စိတ်ပညာရှင်များနှင့် ဘုတ်ဂိမ်းကျွမ်းကျင်သူများက အကြံပြုချက်များကို မျှဝေထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c61wr217njx2o",
+   "published": "2026-12-23T00:44:43Z"
+  },
+  {
+   "id": "a-0acf9861150765",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "An uncontacted tribe has emerged from the Brazil's Amazon. What should happen now?",
+   "title_my": "ဘရာဇီးနိုင်ငံ အမေဇုန်တောနက်မှ လူ့အဖွဲ့အစည်းနှင့် အဆက်အသွယ်မရှိသေးသည့် လူမျိုးစု ပေါ်ထွက်လာခြင်းနှင့် ရှေ့ဆက်လုပ်ဆောင်သင့်သည်များ",
+   "summary_my": "ဘရာဇီးနိုင်ငံ၏ လူ့အဖွဲ့အစည်းနှင့် အဆက်အသွယ်မရှိသေးသော လူမျိုးစုတစ်ခု ပေါ်ထွက်လာခြင်းက နိုင်ငံတော်၏ မူဝါဒအပေါ် မေးခွန်းထုတ်စရာ ဖြစ်လာစေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
+   "published": "2026-12-23T00:36:26Z"
+  },
+  {
+   "id": "a-8fb30b9eaf38ee",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+   "title_my": "အိုလံပิกလုပ်သားများ လစာစောင့်ဆိုင်းနေချိန်တွင် ဆီနီဂေါအတွက် ဒေါ်လာ ၂ ဘီလီယံ ချေးငွေကို IMF အတည်ပြု",
+   "summary_my": "IMF ၏ ဒေါ်လာ ၂ ဘီလီယံ ချေးငွေ ရရှိထားသော်လည်း ဆီနီဂေါနိုင်ငံရှိ အိုလံပิกလုပ်သား ၈၀၀ ကျော်မှာ လစာ မရရှိသေးပေ။",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+   "published": "2026-12-23T00:33:28Z"
+  },
   {
    "id": "a-432432470aaebe",
    "source": "Rolling Stone",
@@ -10,6 +50,16 @@
    "summary_my": "ယခင် ရက်ပ်အဆိုတော်သည် ၁၉၉၉ ခုနှစ်က နယူးယောက်မြို့ရှိ လူစည်ကားသော ညကလပ်တစ်ခုတွင် သေနတ်ဖောက်ခဲ့မှုဖြင့် အပြစ်ဒဏ်ခံရစဉ်က အသက် ၂၃ နှစ်သာ ရှိသေးသည်။",
    "url": "https://www.rollingstone.com/music/music-news/moses-shyne-barrow-pardoned-governor-kathy-hochul-1235682451/",
    "published": "2026-12-23T00:22:42Z"
+  },
+  {
+   "id": "a-33aa4ce00b0518",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "title_my": "ခရစ္စမတ် အပစ်အခတ်ရပ်စဲရေးမတိုင်မီ ရုရှားက ယူကရိန်း၏ ကျီဗ်နှင့် ဇာပိုရီဇီးရှားမြို့များကို တိုက်ခိုက်",
+   "summary_my": "ကျီဗ်မြို့အပေါ် ပဲ့ထိန်းဒုံးကျည်ဖြင့် တိုက်ခိုက်မှုကြောင့် တစ်ဦးသေဆုံးခဲ့ပြီး ဇာပိုရီဇီးရှားမြို့ တိုက်ခိုက်မှုများတွင်လည်း ခြောက်ဦး သေဆုံးခဲ့ကြောင်း တာဝန်ရှိသူများက ပြောသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "published": "2026-12-23T00:18:25Z"
   },
   {
    "id": "a-e9ca696abfa034",
@@ -2562,6 +2612,16 @@
    "published": "2026-12-22T10:39:11Z"
   },
   {
+   "id": "a-111073869b87e2",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "UK government borrows less than expected in November",
+   "title_my": "နိုဝင်ဘာလတွင် ဗြိတိန်အစိုးရ၏ ချေးငွေပမာဏ ခန့်မှန်းထားသည်ထက် လျော့နည်း",
+   "summary_my": "အတည်ပြုထားသော အချက်အလက်များအရ ပြီးခဲ့သည့်လက အစိုးရ၏ ချေးငွေပမာဏမှာ ပေါင် ၈.၇ ဘီလီယံ ရှိခဲ့ပြီး စီးပွားရေးတိုးတက်မှုနှုန်းမှာလည်း လျော့ကျသွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
+   "published": "2026-12-22T10:32:49Z"
+  },
+  {
    "id": "a-05f075ed9efaf9",
    "source": "The Guardian",
    "category": "sport",
@@ -2940,66 +3000,6 @@
    "summary_my": "ဂျွန်ဂလေပြည်နယ်ရှိ အတိုက်အခံများ ထိန်းချုပ်ထားသော ခရိုင် ၃ ခုတွင် ငတ်မွတ်ခေါင်းပါးမှု ဖြစ်ပွားနိုင်ကြောင်း ငတ်မွတ်ခေါင်းပါးမှုဆိုင်ရာ ပြန်လည်သုံးသပ်ရေးကော်မတီက ခန့်မှန်းထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
    "published": "2026-12-22T07:43:20Z"
-  },
-  {
-   "id": "a-b29b0dfed86290",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "On the front line of the fight to stop Ebola spreading in DR Congo",
-   "title_my": "ကွန်ဂိုဒီမိုကရက်တစ်သမ္မတနိုင်ငံ၌ အီးဗိုလာဗိုင်းရပ်စ်ပျံ့နှံ့မှုကို တားဆီးရန် တိုက်ပွဲဝင်နေသည့် ရှေ့တန်းမှအခြေအနေ",
-   "summary_my": "ကူးစက်ရောဂါ အထူးကုဆရာဝန်မကြီး Dr Geraldine O'Hara သည် ဗိုင်းရပ်စ် ξ ပျံ့နှံ့မှုကို တိုက်ဖျက်ရာတွင် ကူညီပေးလျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no",
-   "published": "2026-12-22T07:35:32Z"
-  },
-  {
-   "id": "a-b3a038ee8d05db",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers?",
-   "title_my": "Lions၊ Broncos နှင့် Panthers တို့၏ အနိုင်ရရှိမှုများနှင့် Steelers အသင်းအတွက် မေးခွန်းထုတ်စရာများ",
-   "summary_my": "ကျွန်ုပ်တို့၏ သတင်းထောက်များသည် စနေနှင့် တနင်္ဂနွေနေ့များက ပွဲစဉ်တစ်ခုချင်းစီအပေါ် ပြန်လည်သုံးသပ်ထားသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
-   "published": "2026-12-22T07:31:43Z"
-  },
-  {
-   "id": "a-7791b506700c8c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
-   "title_my": "Steelers မှ Chiefs အထိ 49ers ကို အနိုင်ယူရန် ဖြစ်နိုင်ခြေရှိသော ပြိုင်ပွဲဝင် ၁၂ ဦးကို စာရင်းပြုစုကြပါစို့",
-   "summary_my": "၁၃-၁ မှတ်ဖြင့် 49ers သည် မလွှဲမရှောင်သာ ဆူပါဘိုးလ်ချန်ပီယံများ ဖြစ်လာမည်လား။ Bills၊ Lions၊ Jaguars သို့မဟုတ် Bears တို့သည် တကယ့်ခြိမ်းခြောက်မှုများ ဖြစ်ပါသလား။",
-   "url": "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell",
-   "published": "2026-12-22T07:31:42Z"
-  },
-  {
-   "id": "a-20af302dc98c0a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The teenager capped by three countries and tipped to replace Kane",
-   "title_my": "နိုင်ငံ 3 နိုင်ငံအတွက် ကစားပေးခဲ့ပြီး Harry Kane ၏ နေရာတွင် အစားထိုးရန် ရေပန်းစားနေသည့် ဆယ်ကျော်သက်ကစားသမား",
-   "summary_my": "နည်းပြ Thomas Tuchel သည် အင်္ဂလန်တိုက်စစ်မှူး Harry Kane အတွက် ရေရှည်အစားထိုးမည့်သူကို ရှာဖွေရမည်ဖြစ်သည်။ ၎င်းအတွက် အဖြေမှာ ပေါ်တူဂီနှင့် ဗင်နီဇွဲလားတို့အတွက် ကစားပေးထားပြီးဖြစ်သည့် ပြင်သစ်တွင် ကစားနေသော အသက် 18 နှစ်အရွယ် လူငယ်ကစားသမား ဖြစ်နိုင်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o",
-   "published": "2026-12-22T07:31:03Z"
-  },
-  {
-   "id": "a-ab11cd7dc03186",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "DeVito, Patriots shock Chiefs with late TD, improve playoff chances",
-   "title_my": "DeVito နှင့် Patriots တို့ နောက်ကျဂိုးဖြင့် Chiefs ကို အံ့အားသင့်စေကာ ပလေးအော့ဖ်မျှော်လင့်ချက် မြှင့်တင်",
-   "summary_my": "Tommy DeVito က New England ကို ဦးဆောင်နိုင်ခဲ့သဖြင့် Chiefs သည် ပြီးခဲ့သော ၄ ပွဲတွင် ၃ ပွဲ ရှုံးနိမ့်ခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf",
-   "published": "2026-12-22T07:30:00Z"
-  },
-  {
-   "id": "a-23b6a7af129d9a",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-   "title_my": "'သူ့ရဲ့ ဗင်ကားပေါ်အထိ ရောက်သွားခဲ့တယ်' - ငွေကြေး တစ်ပြားတစ်ချပ်မှ မပေးလှူရသေးခင် လိမ်လည်မှု လက္ခဏာတွေကို ကျွန်တော် ဘယ်လို သတိပြုမိခဲ့သလဲ",
-   "summary_my": "BBC Radio 4 ရဲ့ Scam Secrets နားဆင်သူ အမ် ချီကန်က သူမရဲ့ ပေါ့ဒ်ကတ်စ်မှာ ကြားခဲ့ရတဲ့ အကြံဉာဏ်တွေကို လက်တွေ့မှာ ဘယ်လို အသုံးချခဲ့တယ်ဆိုတာကို ပြောပြခဲ့ပါတယ်။",
-   "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo",
-   "published": "2026-12-22T07:28:17Z"
   }
  ]
 }
