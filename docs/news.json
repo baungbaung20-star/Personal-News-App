@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-23T04:31:28Z",
+ "updated": "2026-12-23T05:01:59Z",
  "articles": [
+  {
+   "id": "a-186c0ce9738e87",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "What happened next: the Anne Hathaway baby bump conspiracy theory",
+   "title_my": "Anne Hathaway ၏ ကိုယ်ဝန်ဗိုက်နှင့် ပတ်သက်သည့် ကြံစည်ဖန်တီးမှု သီအိုရီ",
+   "summary_my": "Beyoncé နှင့် Meghan တို့သည် ကိုယ်ဝန်တုဆောင်သည်ဟူသော စွပ်စွဲချက်များနှင့် ရင်ဆိုင်ခဲ့ရပြီး ၎င်းက အမျိုးသမီးများ၏ ခန္ဓာကိုယ်အပေါ် စောင့်ကြည့်ထိန်းချုပ်မှုများကို ဖော်ပြနေသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
+   "published": "2026-12-23T05:00:23Z"
+  },
+  {
+   "id": "a-239ac0e5e42225",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+   "title_my": "ဟောလိဝုဒ်၏ သင်္ကေတ Clint Eastwood အသက် 96 နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "လုပ်ဖော်ကိုင်ဖက်များက ဆယ်စုနှစ် 7 ခုကြာ ထင်ရှားသော Eastwood ၏ အသက်မွေးဝမ်းကျောင်းလုပ်ငန်းနှင့် နောက်ကွယ်မှ သူငယ်ချင်းကောင်းပီသမှုကို အမှတ်ရနေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+   "published": "2026-12-23T04:51:32Z"
+  },
+  {
+   "id": "a-c6a6aee1304ee5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UK man filmed threatening to ‘go to mosque and kill’",
+   "title_my": "ဗလီသို့သွားပြီး လူသတ်မည်ဟု ခြိမ်းခြောက်သည့် ဗွီဒီယိုရိုက်ခံရသူ ဗြိတိန်အမျိုးသား ဖမ်းဆီးခံရ",
+   "summary_my": "ဗြိတိန်ရဲတပ်ဖွဲ့က ဗလီသို့သွားကာ တတ်နိုင်သမျှ လူသတ်မည်ဟု ခြိမ်းခြောက်ကြောင်း ဗွီဒီယိုရိုက်ခံရသူ အသက် 41 နှစ်အရွယ် အမျိုးသားတစ်ဦးကို ဖမ်းဆီးလိုက်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
+   "published": "2026-12-23T04:38:18Z"
+  },
+  {
+   "id": "a-f1ea774dc797fd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Clint Eastwood dead at 96",
+   "title_my": "Clint Eastwood အသက် 96 နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "ဟောလိဝုဒ်မင်းသားနှင့် အော်စကာဆုရဒါရိုက်တာ Clint Eastwood သည် အသက် 96 နှစ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
+   "published": "2026-12-23T04:34:14Z"
+  },
   {
    "id": "a-a59c50ecddb062",
    "source": "BBC News",
@@ -2960,46 +3000,6 @@
    "summary_my": "မိုဟာမက် ဟာဆန်သည် ဂျိုအန်ယောင်၏ ခင်ပွန်းဖြစ်သူက မူးယစ်ဆေးတိုက်ပြီး အွန်လိုင်းတွင် တစ်ပါးသူများထံ ကြော်ငြာပေးခဲ့ပြီးနောက် တိုက်ခိုက်ခဲ့သူများထဲမှ တစ်ဦးဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo",
    "published": "2026-12-22T10:56:16Z"
-  },
-  {
-   "id": "a-6d43bbd0907ed7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-   "title_my": "အီရန်လူမျိုး သုံးဦးနှင့် အီရတ်လူမျိုး တစ်ဦး သေဆုံးခဲ့ရသော အီရတ်တိုက်ခိုက်မှုအတွက် အမေရိကန်ကို အီရန်က အပြစ်တင်",
-   "summary_my": "ဒီကာပြည်နယ်ရှိ မော်တော်ယာဉ်တစ်စီးအပေါ် တိုက်ခိုက်မှုအား အမေရိကန်တို့ လုပ်ဆောင်ခဲ့ကြောင်း တီဟီရန်က စွပ်စွဲခဲ့ပြီး အီရတ်ဝန်ကြီးချုပ်က စုံစမ်းစစ်ဆေးရန် အမိန့်ပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-   "published": "2026-12-22T10:54:11Z"
-  },
-  {
-   "id": "a-bd6d7e531d138d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "With Smith set to return, what are England's options?",
-   "title_my": "စမစ် ပြန်လည်ရောက်ရှိလာမည်ဖြစ်ရာ အင်္ဂလန်အတွက် မည်သည့်ရွေးချယ်စရာများ ရှိနေသနည်း",
-   "summary_my": "ဂျေမီ စမစ် လေ့ကျင့်ခန်းသို့ ပြန်လည်ဝင်ရောက်တော့မည်ဖြစ်ရာ တောင်အာဖရိကနှင့် ဒုတိယမြောက် Test ပွဲစဉ်အတွက် အင်္ဂလန်၏ ရွေးချယ်စရာများကို သုံးသပ်ထားပြီး သင်၏ ပွဲထွက်လူစာရင်း ၁၁ ဦးအတွက် မဲပေးနိုင်ပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo",
-   "published": "2026-12-22T10:52:44Z"
-  },
-  {
-   "id": "a-c4f983226633bc",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "How to watch the Ursid meteor shower",
-   "title_my": "ဥာဆစ် ကြယ်ကြွေမိုးကို မည်သို့ကြည့်ရှုရမည်နည်း",
-   "summary_my": "ဥာဆစ် ကြယ်ကြွေမိုးသည် ဒီဇင်ဘာ ၁၇ ရက်မှ ၂၆ ရက်အထိ ဖြစ်ပေါ်ပြီး ဒီဇင်ဘာ ၂၂ ရက်ခန့်တွင် အထွတ်အထိပ်သို့ ရောက်ရှိမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o",
-   "published": "2026-12-22T10:47:39Z"
-  },
-  {
-   "id": "a-ea13722bb6763d",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Meta Muses can now talk to each other",
-   "title_my": "Meta ၏ Muse များ ယခုအခါ အချင်းချင်း စကားပြောနိုင်ပြီ",
-   "summary_my": "Meta သည် ၎င်း၏ Muse အေးဂျนต์များကို မျှဝေထားသော ရည်မှန်းချက်များအတွက် အချင်းချင်း ဆက်သွယ်ကာ ပူးပေါင်းလုပ်ဆောင်နိုင်စွမ်းကို ပေးအပ်လိုက်ပြီဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "published": "2026-12-22T10:41:22Z"
   }
  ]
 }
