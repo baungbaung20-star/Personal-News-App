@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-23T15:33:10Z",
+ "updated": "2026-12-23T15:58:36Z",
  "articles": [
+  {
+   "id": "a-eb44bac0839a0b",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Brandi Carlile and Emmylou Harris Demolish Myths About Women’s Shelf Life in Music",
+   "title_my": "Brandi Carlile နှင့် Emmylou Harris တို့က ဂီတလောကရှိ အမျိုးသမီးများ၏ အသက်အရွယ်နှင့် ပတ်သက်သည့် အယူအဆမှားများကို ချေဖျက်",
+   "summary_my": "တီထွင်ဖန်တီးမှု၊ ပူးပေါင်းဆောင်ရွက်မှုနှင့် အသက်အရွယ်အလိုက် လှပစွာ အိုမင်းခြင်းတို့အကြောင်း ဆွေးနွေးပွဲတွင် Harris က သူမအသက် 40 အရွယ်၌ တေးသံသွင်းကုမ္ပဏီက သူမကို အသက်ကြီးလွန်းသည်ဟု ယူဆခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-country/brandi-carlile-emmylou-harris-interview-podcast-1235682484/",
+   "published": "2026-12-23T15:53:50Z"
+  },
+  {
+   "id": "a-d12a70d8e73466",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Medals stolen from ex armed forces minister's home",
+   "title_my": "စစ်ဘက်ဆိုင်ရာ ဝန်ကြီးဟောင်း၏ နေအိမ်မှ ဆုတံဆိပ်များ ခိုးယူခံရ",
+   "summary_my": "Al Carns က သူမ၏ Distinguished Service Order (DSO)၊ Military Cross နှင့် OBE ဆုတံဆိပ်များ ခိုးယူခံခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o",
+   "published": "2026-12-23T15:49:16Z"
+  },
+  {
+   "id": "a-d16b82a08f4b84",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran’s strategy for a wider war and building economic resilience",
+   "title_my": "အီရန်၏ စစ်ပွဲချဲ့ထွင်ရေး ဗျူဟာနှင့် စီးပွားရေး ခံနိုင်ရည် တည်ဆောက်မှု",
+   "summary_my": "တီဟီရန်သည် အမေရိကန်၏ ပိတ်ဆို့မှုများကို ခံနိုင်ရည်ရှိစေရန် စီးပွားရေးကို ပြန်လည်ဖွဲ့စည်းနေစဉ်အတွင်း စစ်ရေးအရ ဟန့်တားနိုင်စွမ်းကိုလည်း ချဲ့ထွင်နေသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+   "published": "2026-12-23T15:43:05Z"
+  },
+  {
+   "id": "a-5e3400b4af37fc",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Swansea face midfield crisis as Stamenic ruled out",
+   "title_my": "Stamenic ဒဏ်ရာရရှိမှုကြောင့် Swansea အသင်း ကွင်းလယ်ပိုင်း အကျပ်ရိုက်",
+   "summary_my": "Marko Stamenic သည် ခြေကျင်းဝတ်ဒဏ်ရာကြောင့် ၈ ပတ်ခန့် အနားယူရမည်ဖြစ်ရာ Swansea City အသင်းသည် ကွင်းလယ်ပိုင်းတွင် ကစားသမား အကျပ်ရိုက်မှုနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqd00z9jk720o",
+   "published": "2026-12-23T15:40:25Z"
+  },
+  {
+   "id": "a-083770789c4d99",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Chelsea’s Cole Palmer has home burgled during Premier League game",
+   "title_my": "Chelsea ကစားသမား Cole Palmer ၏ နေအိမ် ပရီးမီးယားလိဂ်ပွဲစဉ်အတွင်း ဖောက်ထွင်းခံရ",
+   "summary_my": "အင်္ဂလန်တိုက်စစ်မှူး၏ လန်ဒန်မြို့ပြင်ရှိ နေအိမ်သည် Aston Villa နှင့် ပရီးမီးယားလိဂ်ပွဲစဉ် ကစားနေစဉ်အတွင်း ဖောက်ထွင်းခံခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
+   "published": "2026-12-23T15:35:54Z"
+  },
+  {
+   "id": "a-bc6bfb93b51fc3",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Starship’s triumph in Texas this week is a victory for NASA, too",
+   "title_my": "ယခုသီတင်းပတ်အတွင်း တက္ကဆက်၌ Starship အောင်မြင်မှုသည် NASA အတွက်လည်း အောင်ပွဲဖြစ်",
+   "summary_my": "Starship သည် ထူးဆန်းသော လကမ္ဘာဆင်းသက်ယာဉ် ဖြစ်နိုင်သော်လည်း NASA အနေဖြင့် ၎င်း၏ အောင်မြင်မှု လိုအပ်နေသည်။",
+   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+   "published": "2026-12-23T15:34:47Z"
+  },
+  {
+   "id": "a-6322c0244af355",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+   "title_my": "Ekitike နှင့် Bradley တို့၏ ပြန်လည်သက်သာလာမှု မျှော်လင့်ထားသည်ထက် နှေးကွေးနေကြောင်း Iraola ပြောကြား",
+   "summary_my": "Giovanni Leoni သည် Liverpool အသင်းသို့ ပြန်လည်ရောက်ရှိလာမည်ဖြစ်သော်လည်း Conor Bradley နှင့် Hugo Ekitike တို့မှာမူ ဒဏ်ရာအနည်းငယ် ထပ်မံရရှိထားကြောင်း Andoni Iraola က အတည်ပြုပြောကြားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
+   "published": "2026-12-23T15:34:40Z"
+  },
+  {
+   "id": "a-5b60cd5a9caf64",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Promes drug smuggling sentence extended",
+   "title_my": "Promes ၏ မူးယစ်ဆေးဝါးမှောင်ခိုမှု ပြစ်ဒဏ် တိုးမြှင့်",
+   "summary_my": "နယ်သာလန်လက်ရွေးစင်ဟောင်း Quincy Promes ၏ မူးယစ်ဆေးဝါးမှောင်ခိုမှုနှင့် ပြင်းထန်သော ရန်ပြုမှုအတွက် ချမှတ်ထားသည့် ထောင်ဒဏ်ကို ၆ လ တိုးမြှင့်၍ ၈ နှစ်အထိ ပြင်ဆင်သတ်မှတ်လိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo",
+   "published": "2026-12-23T15:32:59Z"
+  },
   {
    "id": "a-c4992319b6a623",
    "source": "Ars Technica",
@@ -280,6 +360,16 @@
    "summary_my": "ဂါယာဝီလ်မာသည် ဂျယ်ဘာတိုဂေး၏ တေးများကို ပြန်လည်ဆန်းသစ်ထားပြီး ဆီရိုကိုလို ၇ က ကခုန်စင်မြင့်အတွက် တေးသံများကို ဖန်တီးပေးထားသည်။ ဘရာဇီးနိုင်ငံသား ဂျွိုင်းစ်မိုရီနိုကလည်း ၎င်း၏ ဂီတသက်တမ်းနှောင်းပိုင်းတွင် လက်ရာမြောက်သည့် တေးစီးရီးတစ်ခုကို ဖန်တီးခဲ့သည်။",
    "url": "https://www.theguardian.com/music/2026/dec/23/the-10-best-global-albums-of-2026",
    "published": "2026-12-23T14:00:35Z"
+  },
+  {
+   "id": "a-29ba21746eae4e",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "‘I feel like a walking miracle’: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
+   "title_my": "Boy Soda သည် Terrigal မှ Tokyo အထိ အောင်မြင်မှုများဖြင့် နှစ်ကုန်ပိုင်းကို ဖြတ်သန်း",
+   "summary_my": "ဩစတြေးလျအဆိုတော် Boy Soda သည် ယခင်က အလုပ်ကြမ်းများလုပ်ကိုင်ခဲ့ရသော်လည်း ယခုအခါ Aria ဆုများရရှိကာ New York တွင် ဖျော်ဖြေနိုင်သည်အထိ အောင်မြင်လာခဲ့သည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
+   "published": "2026-12-23T14:00:34Z"
   },
   {
    "id": "a-361fcae4e2cefe",
@@ -850,6 +940,16 @@
    "summary_my": "အဆိုပါလေဆိပ်သည် လက်ဘနွန်မှ နိုင်ငံတကာလေကြောင်းခရီးစဉ်များအတွက် ဒုတိယမြောက် အဓိက trung tâm ဖြစ်လာခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
    "published": "2026-12-23T10:26:58Z"
+  },
+  {
+   "id": "a-05bffbcfe3bf8c",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Dozens killed in second deadly mudslide in Peru in a week",
+   "title_my": "Peru နိုင်ငံတွင် တစ်ပတ်အတွင်း ဒုတိယအကြိမ်မြောက် မြေပြိုမှုကြောင့် လူအများအပြား သေဆုံး",
+   "summary_my": "ယခုမြေပြိုမှုများသည် ယခုနှစ်၏ အပြင်းထန်ဆုံး El Niño ဖြစ်စဉ်ကြောင့် ဖြစ်ပေါ်လာသည့် မိုးသည်းထန်စွာရွာသွန်းမှုနှင့် ရေကြီးမှုများအတွင်း ဖြစ်ပွားခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
+   "published": "2026-12-23T10:18:51Z"
   },
   {
    "id": "a-dcc228359993ca",
@@ -2900,106 +3000,6 @@
    "summary_my": "Premier League အသင်း ၂၀ အနက် ၁၉ သင်းသည် ပြိုင်ဘက်များထက် ပိုမိုပြေးလွှားခဲ့ရသည့် ပွဲစဉ်များတွင် ပွဲချိန်အလိုက် ရမှတ်ပျမ်းမျှ ပိုမိုကောင်းမွန်ခဲ့ကြသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
    "published": "2026-12-22T19:00:11Z"
-  },
-  {
-   "id": "a-6f281dcb8d1297",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "CNN Renews ‘Have I Got News For You’ With Expanded Sixth Season",
-   "title_my": "CNN က 'Have I Got News For You' အစီအစဉ်ကို ဆဋ္ဌမမြောက်ရာသီအဖြစ် သက်တမ်းတိုး",
-   "summary_my": "CNN သည် လူကြည့်အများဆုံး ဟာသသတင်းအစီအစဉ် တစ်ခုဖြစ်သော အဆိုပါအစီအစဉ်ကို အပိုင်းသစ် ၂၀ ဖြင့် ဆဋ္ဌမအကြိမ်မြောက် ဆက်လက်ထုတ်လွှင့်ရန် သက်တမ်းတိုးလိုက်သည်။ ဇန်နဝါရီလ ၃၀ ရက် စနေနေ့တွင် စတင်ပြသမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/cnn-have-i-got-news-for-you-renews-expanded-sixth-season-1236982432/",
-   "published": "2026-12-22T19:00:00Z"
-  },
-  {
-   "id": "a-8e19835f49bc03",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ruiz leaves Brighton after only four months",
-   "title_my": "လေးလသာ တာဝန်ယူပြီးနောက် Brighton မှ ထွက်ခွာသွားသည့် Ruiz",
-   "summary_my": "Women's Super League ရာသီစတင်ခါနီးတွင် Brighton မန်နေဂျာအဖြစ် စတင်ဝင်ရောက်ပြီး လေးလအကြာတွင် Arturo Ruiz သည် ၎င်း၏ရာထူးမှ ထွက်ခွာသွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o",
-   "published": "2026-12-22T18:54:36Z"
-  },
-  {
-   "id": "a-ec9d23ddf61903",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
-   "title_my": "Pelicot အမျိုးအစား အဓမ္မပြုကျင့်မှုဖြစ်စဉ်တွင် ဗြိတိန်အမျိုးသမီးတစ်ဦးကို အလွန်အကျွံပြုမူခဲ့သည့် ဆဋ္ဌမမြောက်အမျိုးသား အကျဉ်းချခံရ",
-   "summary_my": "ဗြိတိန်နိုင်ငံ၏ သဘောတူညီချက်ဆိုင်ရာ ဥပဒေများကို တင်းကျပ်ရန်အတွက် బాဓိသူ Joanne Young နှင့် ပူးပေါင်းဆောင်ရွက်သွားမည်ဖြစ်ကြောင်း ဝန်ကြီးချုပ် Andy Burnham က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
-   "published": "2026-12-22T18:47:59Z"
-  },
-  {
-   "id": "a-91eba5df3fc921",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
-   "title_my": "အကျင့်ပျรစားမှုစွဲချက်ဖြင့် ဆားဘီးယား ဝန်ကြီးချုပ်ဟောင်း ဖမ်းဆီးခံရ - Vucic လည်း နောက်ဆက်တွဲ ဖမ်းဆီးခံရနိုင်ခြေရှိသလား",
-   "summary_my": "သူ၏ မိတ်ဖက်များစွာ ဖမ်းဆီးထိန်းသိမ်းခံရပြီးနောက် သမ္မတဟောင်းကလည်း သူပါ ဖမ်းဆီးခံရနိုင်ကြောင်း အရိပ်အမြွက် ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
-   "published": "2026-12-22T18:38:08Z"
-  },
-  {
-   "id": "a-248edb70572564",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "50 Cent’s Drug Possession Conviction Pardoned by New York Governor",
-   "title_my": "ရက်ပ်အဆိုတော် 50 Cent ၏ မူးယစ်ဆေးဝါးလက်ဝယ်တွေ့ရှိမှု ပြစ်ဒဏ်ကို နူးယောက် ආဘော်နယ်ချုပ် လွတ်ငြိမ်းချမ်းသာခွင့်ပေး",
-   "summary_my": "လွန်ခဲ့သော ဆယ်စုနှစ် ၃ ခုကျော်က အမှားများကို အသိအမှတ်ပြုပေးသည့်အတွက် ကျေးဇူးတင်ရှိကြောင်း အဆိုပါ ရက်ပ်အဆိုတော်က Kathy Hochul ကို ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/50-cent-pardoned-drug-charges-new-york-governor-1235681807/",
-   "published": "2026-12-22T18:36:36Z"
-  },
-  {
-   "id": "a-c75bdd3249eb0d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-   "title_my": "အမေရိကန်ကြက်ခြေနီအသင်း၏ သမိုင်းဝင်ရုံးချုပ်ကို Trump မိသားစုအဖွဲ့အစည်းထံ ဒေါ်လာ ၂၅ သန်းဖြင့် ရောင်းချမှုအပေါ် ရှုတ်ချ",
-   "summary_my": "ဒီမိုကရက်တစ်ခေါင်းဆောင်ကြီးက ဝါရှင်တန်ဒီစီရှိ သမိုင်းဝင်ပစ္စည်းများကို Donald J Trump Presidential Library Foundation ထံ တင်ဒါမခေါ်ဘဲ ရောင်းချခြင်းသည် အဂတိလိုက်စားမှုဖြစ်သည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
-   "published": "2026-12-22T18:34:17Z"
-  },
-  {
-   "id": "a-08029fd81aaa90",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "France’s Macron proposes new multinational force in Lebanon",
-   "title_my": "ပြင်သစ်သမ္မတ Macron က လေဘနွန်နိုင်ငံတွင် ဘက်စုံနိုင်ငံတကာတပ်ဖွဲ့အသစ် စေလွှတ်ရန် အဆိုပြု",
-   "summary_my": "Macron သည် လေဘနွန်နိုင်ငံတောင်ပိုင်းမှ အစ္စရေးတပ်များ ဆုတ်ခွာရန် တောင်းဆိုခဲ့ပြီး ကုလသမဂ္ဂ ငြိမ်းချမ်းရေး ထိန်းသိမ်းမှု လုပ်ငန်းများ ပြီးဆုံးချိန်တွင် ဘေရွတ်မြို့ကို ထောက်ပံ့မည်ဟု ကတိပြုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
-   "published": "2026-12-22T18:29:48Z"
-  },
-  {
-   "id": "a-fa5c546302f5f8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Source of Mers virus cases in China remains unexplained",
-   "title_my": "တရုတ်နိုင်ငံအတွင်း Mers ဗိုင်းရပ်စ်ကူးစက်မှု၏ မူလအစကို ရှင်းလင်းစွာ မသိရသေး",
-   "summary_my": "ကူးစက်ခံရသူများအကြား ဆက်စပ်မှုကို မတွေ့ရှိရသေးသဖြင့် ဤရောဂါဖြစ်ပွားမှုကို ဂရုတစိုက် ကိုင်တွယ်ဆောင်ရွက်ရန် သိပ္ပံပညာရှင်များက တိုက်တွန်းထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo",
-   "published": "2026-12-22T18:28:47Z"
-  },
-  {
-   "id": "a-5af54b0d25b3d7",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Sundance-Bound ‘Memorial,’ Starring ‘Sirat’s’ Sergi López, Picked Up by Films Boutique (EXCLUSIVE)",
-   "title_my": "Sergi López ပါဝင်သည့် Sundance တွင် ပြသမည့် 'Memorial' ရုပ်ရှင်ကို Films Boutique က ဝယ်ယူ",
-   "summary_my": "ဘာလင်အခြေစိုက် Films Boutique ကုမ္ပဏီက ဆာဂျီပီရက်ဇ်၏ 'Memorial' ရုပ်ရှင်ကို ဝယ်ယူခဲ့သည်။ ၎င်းရုပ်ရှင်ကို Sundance Film Festival တွင် ကမ္ဘာ့ပထမဆုံးအကြိမ် ပြသမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/sergi-perez-memorial-sergi-lopez-films-boutique-sundance-1236982914/",
-   "published": "2026-12-22T18:17:47Z"
-  },
-  {
-   "id": "a-c27b7333cc09c0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Trump announces deal to sell Red Cross building to his library foundation",
-   "title_my": "ကြက်ခြေနီအဆောက်အအုံကို ၎င်း၏ဖောင်ဒေးရှင်းသို့ ရောင်းချမည့် သဘောတူညီချက်ကို Trump ကြေညာ",
-   "summary_my": "ယင်းတန်ဖိုး၏ လေးပုံတစ်ပုံသာ ရှိသည်ဟု သတင်းထွက်ပေါ်နေသော်လည်း အမေရိကန်အစိုးရဌာနတစ်ခုကမူ ဥပဒေအားလုံးနှင့်အညီ လုပ်ဆောင်ခဲ့သည်ဟု ဆိုသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
-   "published": "2026-12-22T18:10:32Z"
   }
  ]
 }
