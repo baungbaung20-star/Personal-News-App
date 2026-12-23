@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-23T13:32:42Z",
+ "updated": "2026-12-23T14:02:48Z",
  "articles": [
+  {
+   "id": "a-e0ab5e11db00b8",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Remi Wolf Was a ‘Raw Nerve’ While Making ‘Mud.’ Her Honesty Resonated",
+   "title_my": "Mud အခွေပြုလုပ်စဉ်က Remi Wolf တစ်ယောက် အာရုံကြောတင်းမာနေခဲ့ပြီး သူမ၏ရိုးသားမှုက ပရိသတ်ကို ထိရှစေခဲ့သည်",
+   "summary_my": "ဂီတလောက၏ ထူးခြားသူတစ်ဦးက သူမ၏ နောက်ဆုံးထွက် LP အခွေအတွက် ခရီးကြမ်း၊ Best New Artist ဆန်ခါတင်စာရင်းပါဝင်မှုနှင့် SpongeBob ascension ၏ အရေးပါပုံတို့ကို ရင်ဖွင့်ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-features/remi-wolf-mud-grammy-nomination-tour-sobriety-1235681502/",
+   "published": "2026-12-23T14:00:00Z"
+  },
+  {
+   "id": "a-fd1a7fa5ded19f",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
+   "title_my": "မန်နေဂျာ O'Neill ကို စွဲချက်တင်မှုအတွက် Celtic အသင်း ခိုင်မာစွာ ခုခံချေပမည်",
+   "summary_my": "Hearts အသင်းကို ရှုံးနိမ့်ပြီးနောက် ပြောကြားခဲ့သော မှတ်ချက်များနှင့်ပတ်သက်၍ မန်နေဂျာ Martin O'Neill အပေါ် မှားယွင်းစွဲချက်တင်မှုကို Celtic အသင်းက ခိုင်မာစွာ ခုခံချေပသွားမည် ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo",
+   "published": "2026-12-23T13:33:43Z"
+  },
   {
    "id": "a-671c0cb259a67a",
    "source": "Variety",
@@ -10,6 +30,56 @@
    "summary_my": "“Obsession” ရုပ်ရှင်ဒါရိုက်တာ Curry Barker သည် ၎င်း၏ ဒုတိယမြောက် ရုပ်ရှင်ရှည်ဖြစ်သော “Anything but Ghosts” ၏ နမူနာဗီဒီယိုကို ထုတ်လွှင့်ပြသခဲ့သည်။ Focus Features က ဤဟာသသည်းထိတ်ရင်ဖို ရုပ်ရှင်ကို မေ 7 ရက်တွင် ရုံတင်ပြသရန် စီစဉ်ထားသည်။",
    "url": "https://variety.com/2026/film/news/anything-but-ghosts-trailer-curry-barker-obsession-director-1236981495/",
    "published": "2026-12-23T13:30:36Z"
+  },
+  {
+   "id": "a-1782f8efef19e7",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+   "title_my": "နောက်ဆုံးပေါ် MacBook Neo ပြိုင်ဘက် ლပ်တော့ပ် ၅ လုံးကို စမ်းသပ်ကြည့်ခဲ့ရာ အံ့သြစရာကောင်းလောက်အောင် ကောင်းမွန်နေသည်",
+   "summary_my": "Windows ლပ်တော့ပ် ထုတ်လုပ်သူများသည် MacBook Neo နှင့် ယှဉ်ပြိုင်ရန် တစ်နှစ်နီးပါး ကြိုးပမ်းခဲ့ကြပြီး ယခုအခါ ပြိုင်ဆိုင်မှုများ ထွက်ပေါ်လာပြီဖြစ်သည်။ ၎င်းတို့ထဲမှ အများစုမှာ အမှန်တကယ်ပင် ကောင်းမွန်နေကြသည်။",
+   "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+   "published": "2026-12-23T13:30:00Z"
+  },
+  {
+   "id": "a-6295dc93b1b5d5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+   "title_my": "ဘေရွတ်မြို့တွင် ဟဇ်ဘိုလာကို ထောက်ခံသူများ လမ်းပိတ်ဆန္ဒပြမှုကြောင့် ယာဉ်ကြောပိတ်ဆို့မှုများ ဖြစ်ပေါ်",
+   "summary_my": "ဘေရွတ်မြို့တွင် လမ်းပိတ်ဆို့ခြင်း၊ တာယာမီးရှို့ခြင်းနှင့် နိုင်ငံရေးတင်းမာမှုများ မြင့်တက်လာခြင်းတို့ကြောင့် မတည်ငြိမ်မှုများ ဖြစ်ပေါ်နေသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+   "published": "2026-12-23T13:27:48Z"
+  },
+  {
+   "id": "a-a77ba2cf581974",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "title_my": "ဆန္ဒပြပွဲများ ပြင်းထန်လာချိန်တွင် ဟဇ်ဘိုလာကို ထောက်ခံသူများ ဘေရွတ်လေဆိပ် သွားရာလမ်းကို ပိတ်ဆို့ဟန့်တား",
+   "summary_my": "ဟဇ်ဘိုလာအဖွဲ့ လက်နက်ဖြုတ်သိမ်းရေးကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲများ ပြင်းထန်လာသည်နှင့်အမျှ ဘေရွတ်မြို့ရှိ ဆန္ဒပြသူများသည် မြို့တော်လေဆိပ်သို့ သွားသည့်လမ်းများကို ပိတ်ဆို့ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+   "published": "2026-12-23T13:25:05Z"
+  },
+  {
+   "id": "a-e06316a9ff88ea",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Kenya’s all-female biker group raise road safety awareness",
+   "title_my": "ကင်ညာနိုင်ငံရှိ အမျိုးသမီးသီးသန့် မော်တော်ဆိုင်ကယ်အဖွဲ့ လမ်းအန္တရာယ်ကင်းရှင်းရေး အသိပညာပေးလုပ်ဆောင်",
+   "summary_my": "ကင်ညာနိုင်ငံရှိ အမျိုးသမီးသီးသန့် မော်တော်ဆိုင်ကယ်အဖွဲ့သည် အမျိုးသားများသာ မော်တော်ဆိုင်ကယ်စီးနိုင်သည်ဟူသော အစွဲအလန်းကို စိန်ခေါ်လျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness?traffic_source=rss",
+   "published": "2026-12-23T13:21:50Z"
+  },
+  {
+   "id": "a-7d090aea029e83",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jake Paul and his titanium jaw ready for boxing return",
+   "title_my": "ဘောက်ဆင်ပွဲသို့ ပြန်လာရန် အဆင်သင့်ဖြစ်နေပြီဖြစ်သော Jake Paul နှင့် သူ၏ တိုက်တေနီယမ်မေးရိုး",
+   "summary_my": "ကြာသပတေးနေ့တွင် ပြင်သစ်နိုင်ငံသား Cedric Doumbe နှင့် ထိုးသတ်မည့်ပွဲ၌သာ ရှုံးနိမ့်ခဲ့ပါက ဘောက်ဆင်ထိုးခြင်းကို ရပ်နားမည်ဖြစ်ကြောင်း Jake Paul က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jake-paul-and-his-titanium-jaw-ready-for-boxing-return?traffic_source=rss",
+   "published": "2026-12-23T13:19:08Z"
   },
   {
    "id": "a-9d898c6c14c3e7",
@@ -2930,76 +3000,6 @@
    "summary_my": "သြစတြေးလျတိုက်စစ်မှူး Sam Kerr သည် Gotham FC မှ Chelsea အသင်းသို့ 3 နှစ်ခွဲစာချုပ်ဖြင့် ပြန်လည်ပြောင်းရွှေ့လာခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo",
    "published": "2026-12-22T16:30:02Z"
-  },
-  {
-   "id": "a-d0346c470becf1",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "ABC News and Audiochuck Alum Reena Mehta Named CEO of Pushkin Industries",
-   "title_my": "ABC News နှင့် Audiochuck မှ Reena Mehta ကို Pushkin Industries ၏ CEO အဖြစ် ခန့်အပ်",
-   "summary_my": "မဲလ်ကွန် ဂလက်ဒ်ဝဲလ်၏ အသံထွက်အကြောင်းအရာများနှင့် ထိပ်တန်းစီးရီးများ ထုတ်လုပ်ရာ ပေါ့တ်ကတ်ကုမ္ပဏီ Pushkin Industries ၏ CEO အဖြစ် Reena Mehta ကို ခန့်အပ်လိုက်ပြီဖြစ်သည်။ Mehta သည် ဇန်နဝါရီ 4 ရက်နေ့တွင် အမှုဆောင်အရာရှိချုပ်အဖြစ် စတင်တာဝန်ယူမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/digital/news/reena-mehta-pushkin-revisionist-malcolm-gladwell-podcast-1236982180/",
-   "published": "2026-12-22T16:30:00Z"
-  },
-  {
-   "id": "a-19ddccb0666f28",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Avengers: Doomsday’ Earns $1 Billion in Six Days, Tying ‘Spider-Man: Brand New Day’ as Second-Fastest Movie to Hit the Milestone",
-   "title_my": "‘Avengers: Doomsday’ ရုပ်ရှင်သည် ၆ ရက်အတွင်း ဝင်ငွေ ဒေါ်လာ ၁ ဘီလီယံ ရရှိခဲ့ပြီး ‘Spider-Man: Brand New Day’ နှင့် စံချိန်တူညီ",
-   "summary_my": "“Avengers: Doomsday” ရုပ်ရှင်သည် ကမ္ဘာတစ်ဝန်းတွင် ၆ ရက်အတွင်း ဝင်ငွေ ဒေါ်လာ ၁ ဘီလီယံ ကျော်လွန်သွားခဲ့ပြီး အမြန်ဆုံးဝင်ငွေရရှိသည့် ဒုတိယမြောက်ရုပ်ရှင်အဖြစ် ရပ်တည်နေသည်။ 2019 ခုနှစ်ကထွက်ရှိခဲ့သော Marvel ၏ “Avengers: Endgame” ရုပ်ရှင်ကသာ ယခုထက် ပိုမိုမြန်ဆန်စွာ အဆိုပါမှတ်တိုင်သို့ ရောက်ရှိခဲ့သည်။",
-   "url": "https://variety.com/2026/film/box-office/avengers-doomsday-1-billion-six-days-tying-spider-man-brand-new-day-record-1236981384/",
-   "published": "2026-12-22T16:25:42Z"
-  },
-  {
-   "id": "a-7f864cc9753f4c",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Bellingham on 'unconditional love' for hometown Dudley",
-   "title_my": "ဇာတိမြေ Dudley အပေါ်ထားရှိသည့် 'အကြွင်းမဲ့မေတ္တာ' အကြောင်း ပြောကြားလိုက်သော Bellingham",
-   "summary_my": "Jude Bellingham သည် Dudley မြို့၏ ဂုဏ်ထူးဆောင်နိုင်ငံသားဆု (Freedom of the Borough) ကို လက်ခံရရှိပြီးနောက် မိသားစုနှင့် သူကြီးပြင်းလာခဲ့သော လူ့အသိုင်းအဝိုင်းကို ကျေးဇူးတင်စကား ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cvp88ezz2l32o",
-   "published": "2026-12-22T16:24:56Z"
-  },
-  {
-   "id": "a-9e3b26e22d984d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Brook to come out of retirement to face Eubank in Manchester",
-   "title_my": "မန်ချက်စတာမြို့တွင် Eubank ကို ရင်ဆိုင်ရန် အနားယူနေရာမှ ပြန်လည်ထွက်ပေါ်လာမည့် Brook",
-   "summary_my": "ကမ္ဘာ့ချန်ပီယံဟောင်း Kell Brook သည် ဗြိတိန်နိုင်ငံသား Chris Eubank Jr ကို မန်ချက်စတာမြို့ရှိ AO Arena တွင် မတ်လ 6 ရက်နေ့၌ ရင်ဆိုင်ရန်အတွက် အားကစားမှ အနားယူနေရာမှ ပြန်လည်ထွက်ပေါ်လာမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno",
-   "published": "2026-12-22T16:20:10Z"
-  },
-  {
-   "id": "a-664fbc6e1fd626",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "With ‘Avengers: Doomsday,’ Disney Launches Tie-Ins Across 10 Video Games — the ‘Largest Theatrical Gaming Initiative’ in Marvel History",
-   "title_my": "ဒစ္စနီသည် Avengers: Doomsday ရုပ်ရှင်အတွက် ဗီဒီယိုဂိမ်း ၁၀ ခုတွင် ပူးတွဲမိတ်ဆက်မှုများ ပြုလုပ်ခဲ့",
-   "summary_my": "Avengers: Doomsday ရုပ်ရှင်ထွက်ရှိမှုအတွက် ဒစ္စနီက အကြီးစားစျေးကွက်မြှင့်တင်ရေး လှုပ်ရှားမှုများကို ပြုလုပ်ခဲ့သည်။ ၎င်းလှုပ်ရှားမှုတွင် Marvel Games က Robert Downey Jr. ၏ ပါဝင်မှုအတွက် အကြီးဆုံးဂိမ်းဆိုင်ရာ ပူးပေါင်းဆောင်ရွက်မှုကို ပြုလုပ်ခဲ့သည်။",
-   "url": "https://variety.com/2026/gaming/news/avengers-doomsday-game-tie-ins-fortnite-marvel-rivals-1236981866/",
-   "published": "2026-12-22T16:06:21Z"
-  },
-  {
-   "id": "a-69efd3d28b2c95",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Diego Maradona: The people’s anti-colonial footballer",
-   "title_my": "ဒီယို မာရာဒိုနာ - ပြည်သူများ၏ ကိုလိုနီဆန့်ကျင်ရေး ဘောလုံးသမား",
-   "summary_my": "အယ်လ်ဂျာဇီးယားမှ သတင်းထောက် Ahmed Ghoneim က မာရာဒိုနာ၏ ကိုလိုနီဆန့်ကျင်ရေး နိုင်ငံရေးခံယူချက်များသည် သူ၏ ထင်ရှားကျော်ကြားလှသော ဂုဏ်သတင်းကို ဖန်တီးရာတွင် မည်ကဲ့သို့ အထောက်အကူပြုခဲ့ကြောင်းကို တင်ပြထားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
-   "published": "2026-12-22T16:03:58Z"
-  },
-  {
-   "id": "a-86e6d506b7b961",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Box Office Studio Report Card: A24 Shines and Warner Bros. Flops Amid a Year of Major Studio Successes",
-   "title_my": "ရုပ်ရှင်စတူဒီယိုများ၏ Box Office အစီရင်ခံစာ - အဓိကစတူဒီယိုများ အောင်မြင်နေချိန်တွင် A24 တောက်ပပြီး Warner Bros ကျရှုံး",
-   "summary_my": "COVID ဖြစ်ပွားပြီးနောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် ပြည်တွင်းဝင်ငွေ ဒေါ်လာ 10 ဘီလီယံ ကျော်လွန်လာခဲ့ပြီး 2026 ခုနှစ်တွင် ရုပ်ရှင်လက်မှတ်ရောင်းအား 20% တက်လာခဲ့သည်။",
-   "url": "https://variety.com/2026/film/box-office/box-office-office-winners-losers-a24-warner-bros-flops-1236971797/",
-   "published": "2026-12-22T16:00:00Z"
   }
  ]
 }
