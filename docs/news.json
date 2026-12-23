@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-23T02:01:51Z",
+ "updated": "2026-12-23T02:31:29Z",
  "articles": [
+  {
+   "id": "a-a4d076ec092ff6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Clint Eastwood: gunslinging Hollywood giant turned Oscar-winning director",
+   "title_my": "ကလင့် အိစ့်ဝုဒ် - ဟောလိဝုဒ်၏ သေနတ်ကိုင် ဇာတ်ကောင်မှ အော်စကာဆုရ ဒါရိုက်တာတစ်ဦးအဖြစ်သို့",
+   "summary_my": "အိစ့်ဝုဒ်သည် western ဇာတ်ကားများကို ပြန်လည်ရှင်သန်စေခဲ့ပြီး ကင်မရာနောက်ကွယ်တွင်လည်း အလွန်အောင်မြင်ကြောင်း သက်သေပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o",
+   "published": "2026-12-23T02:27:39Z"
+  },
+  {
+   "id": "a-9318bb5e85de0a",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Clint Eastwood’s Career in Photos: From ‘Fistful of Dollars,‘ ’Dirty Harry’ and More",
+   "title_my": "ဓာတ်ပုံများထဲက ကလင့် အိစ့်ဝုဒ်၏ အနုပညာဘဝ - Fistful of Dollars၊ Dirty Harry နှင့် အခြားဇာတ်ကားများ",
+   "summary_my": "၁၉၅၀ ပြည့်လွန်နှစ်များမှ ၂၀၂၀ ပြည့်လွန်နှစ်များအထိ ဆယ်စုနှစ် ၈ ခုကျော်ကြာအောင် အသက် ၉၆ နှစ်အရွယ် အင်္ဂါနေ့က ကွယ်လွန်သွားခဲ့သည့် ကလင့် အိစ့်ဝုဒ်သည် ရုပ်ရှင်လောကတွင် အမိုက်စားနှင့် အမှတ်တရအရှိဆုံး ဇာတ်ကောင်အချို့ကို သရုပ်ဆောင်ခဲ့သည်။",
+   "url": "https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry/",
+   "published": "2026-12-23T02:16:42Z"
+  },
+  {
+   "id": "a-391ac384ee703a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "title_my": "အိုက်ဇန်ကော့နှင့် တွေ့ဆုံပြီးနောက် အီရန်နိုင်ငံအပေါ် နောက်ထပ် စစ်ရေးအရ အရေးယူရန် လက်တလော အစီအစဉ်မရှိဟု ထရမ့်ပြော",
+   "summary_my": "အမေရိကန်သမ္မတနှင့် ပထမဆုံးအကြိမ် တွေ့ဆုံရာတွင် အစ္သရေးဝန်ကြီးချုပ်သစ်က ထရမ့်ကို \"အစ္စရေး၏ အကောင်းဆုံးမိတ်ဆွေ\" ဟု တင်စားပြောဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "published": "2026-12-23T02:16:02Z"
+  },
+  {
+   "id": "a-78b806f822de41",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest",
+   "title_my": "မူးယစ်ဆေးသုံးစွဲပြီး မောင်းနှင်မှုဖြင့် ဖမ်းဆီးခံရပြီးနောက် မိမိကိုယ်ကို တန်ဖိုးမရှိဟု ခံစားခဲ့ရကြောင်း ဂျပ်စတင် တင်ဘာလေ့ ပြော",
+   "summary_my": "အဆိုပါကြယ်ပွင့်သည် Apple TV+ ရုပ်ရှင် မှတ်တမ်းရုပ်ရှင် Timberlake တွင် ၂၀၂၄ ခုနှစ် ဇွန်လက ဖမ်းဆီးခံရသည့် အဖြစ်အပျက်ကို ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/justin-timberlake-talks-dwi-arrest-new-documentary-1235676793/",
+   "published": "2026-12-23T02:08:32Z"
+  },
   {
    "id": "a-28bd84a19fbe74",
    "source": "Variety",
@@ -2960,46 +3000,6 @@
    "summary_my": "နယူးဇီလန်အသင်းနှင့် လက်ရှိကစားနေဆဲ Test ပွဲစဉ်များတွင် ဒဏ်ရာပြဿနာများ ရှိနေသော်လည်း ဩစတြေးလျအသင်းသည် နာသန် လိုင်ယန်ကို ချန်လှပ်ခဲ့ပြီး off-spinner တောဒ် မာဖီကို ခေါ်ယူခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo",
    "published": "2026-12-22T09:29:59Z"
-  },
-  {
-   "id": "a-2c85de9fd21be5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-   "title_my": "အမေရိကန်တွင် ခရစ္စမတ်မတိုင်မီ မုန်တိုင်းဒဏ်ကြောင့် လေကြောင်းခရီးစဉ် ရာနှင့်ချီ ဖျက်သိမ်း",
-   "summary_my": "ပစိဖိတ်အနောက်မြောက်ပိုင်းဒေသ၏ ပြင်းထန်သောနှင်းမုန်တိုင်းကြောင့် ခရစ္စမတ်ခရီးသွားလာမှုများ ရှုပ်ထွေးခဲ့ရပြီး ဆီယက်တဲလ်မြို့တွင် လူသိန်းပေါင်းများစွာ မီးပြတ်တောက်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
-   "published": "2026-12-22T09:26:52Z"
-  },
-  {
-   "id": "a-ae1aed695794ab",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
-   "title_my": "ကြားဖြတ် ကုလသမဂ္ဂအကြီးအကဲ ကက်သရင်း ပိုလာ့ဒ် ဆိုသည်မှာ မည်သူနည်း၊ နောက်ထပ် ဘာတွေဆက်ဖြစ်မလဲ",
-   "summary_my": "ကမ္ဘာ့အင်အားကြီးနိုင်ငံများအကြား သဘောတူညီမှုမရရှိဘဲ အကျပ်အတည်းဖြစ်ပွားနေခြင်းကြောင့် ကုလသမဂ္ဂသည် ဦးဆောင်မှုအကျပ်အတည်းနှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
-   "published": "2026-12-22T09:25:20Z"
-  },
-  {
-   "id": "a-4bee99de652ed5",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Draper enters qualifying for Australian Open",
-   "title_my": "ဩစတြေးလျအိုးပင်း ခြေစစ်ပွဲသို့ ဒရိပါ ဝင်ရောက်ယှဉ်ပြိုင်",
-   "summary_my": "ဗြိတိန်နိုင်ငံမှ ဂျက် ဒရိပါသည် ဒဏ်ရာပြဿနာများကြောင့် ပင်မပြိုင်ပွဲနေရာ လွတ်သွားခဲ့ပြီးနောက် ဩစတြေးလျအိုးပင်း ခြေစစ်ပွဲသို့ ဝင်ရောက်ယှဉ်ပြိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/ckjwwd26806xo",
-   "published": "2026-12-22T09:24:50Z"
-  },
-  {
-   "id": "a-8ec56aa8ec1206",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "McIlroy wins BBC NI Sports Personality of the Year",
-   "title_my": "မက်ကေးလ်ရွိုင်း BBC NI နှစ်အကောင်းဆုံး အားကစားသမားဆု ရရှိ",
-   "summary_my": "မက်စတာပြိုင်ပွဲတွင် နှစ်ကြိမ်ဆက်တိုက် ချန်ပီယံဖြစ်ခဲ့သူ ရိုရီ မက်ကေးလ်ရွိုင်းသည် BBC မြောက်အိုင်ယာလန်၏ နှစ်အကောင်းဆုံး အားကစားသမားဆုကို ဒုတိယနှစ်အဖြစ် ဆက်တိုက် ဆွတ်ခူးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/golf/articles/cr9335eqkllwo",
-   "published": "2026-12-22T09:13:22Z"
   }
  ]
 }
