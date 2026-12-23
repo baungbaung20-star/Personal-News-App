@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-23T09:02:10Z",
+ "updated": "2026-12-23T09:31:33Z",
  "articles": [
+  {
+   "id": "a-81a76b1939e0f4",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Baseball wants to be the NFL. It should be careful what it wishes for",
+   "title_my": "ဘေ့စ်ဘောအားကစားသည် NFL ကဲ့သို့ ဖြစ်လာလိုနေပြီး ဆန္ဒပြုရာတွင် သတိထားသင့်သည်",
+   "summary_my": "လုပ်ငန်းရပ်ဆိုင်းမှုသည် လစာကန့်သတ်ချက်ထက် ပိုများသည်။ ဘေ့စ်ဘောပိုင်ရှင်များသည် NFL ၏ ကြွယ်ဝချမ်းသာမှုနှင့် အားပေးသူများ၏ ထောက်ခံမှုကို မနာလိုဖြစ်နေကြသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor",
+   "published": "2026-12-23T09:00:31Z"
+  },
+  {
+   "id": "a-fed4fc782edbd3",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Tributes paid after death of Robert Bell, founding member of The Blue Nile",
+   "title_my": "The Blue Nile အဖွဲ့၏ တည်ထောင်သူအဖွဲ့ဝင် Robert Bell ကွယ်လွန်သွားမှုအတွက် ဝမ်းနည်းစကားများ ဆိုကြ",
+   "summary_my": "ဂီတပညာရှင်နှင့် သီချင်းရေးဆရာသည် Glasgow မြို့ကို ကိုယ်စားပြုသော Tinseltown in the Rain သီချင်းဖြင့် ထင်ရှားသည့် ဂီတအဖွဲ့ကို ပူးတွဲတည်ထောင်ခဲ့သူဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmy443eqk4y0o",
+   "published": "2026-12-23T08:56:31Z"
+  },
   {
    "id": "a-e26f1e20458a6b",
    "source": "BBC News",
@@ -320,6 +340,16 @@
    "summary_my": "ဥရောပ ပန်းမှိုပင်တွင် အစီအစဉ်တကျ စုစည်းနိုင်ခဲ့သမျှသော သက်ရှိများအားလုံးတွင် အကြီးမားဆုံး ဂျီနုမ်း ပါရှိသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo",
    "published": "2026-12-23T06:00:05Z"
+  },
+  {
+   "id": "a-29a323c5297921",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Kevin McKidd 'back where it began' for new gang drama The Young Team",
+   "title_my": "The Young Team လူဆိုးဂိုဏ်းဇာတ်လမ်းသစ်အတွက် မူလနေရာသို့ ပြန်ရောက်လာသည့် Kevin McKidd",
+   "summary_my": "သရုပ်ဆောင်သည် လွန်ခဲ့သော နှစ် 30 က Small Faces ဇာတ်ကားဖြင့် ရုပ်ရှင်လောကသို့ စတင်ဝင်ရောက်ခဲ့ပြီး ယခုအခါ BBC ဇာတ်လမ်းတွဲသစ် ရိုက်ကူးရန် စကော့တလန်သို့ ပြန်လည်ရောက်ရှိလာပြီ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c64ggl8r3z20o",
+   "published": "2026-12-23T05:58:09Z"
   },
   {
    "id": "a-a932694e33d4eb",
@@ -2970,36 +3000,6 @@
    "summary_my": "5 နှစ်ကျော်ကြာ တည်ဆောက်ခဲ့ပြီးနောက် ယခုသီတင်းပတ်တွင် တရားဝင် ဝန်ဆောင်မှုရပ်ဆိုင်းတော့မည့် Arc ဝဘ်ဘရောက်ဆာနှင့် ပတ်သက်၍ နားလည်ထားရန် အရေးကြီးသည့် အချက် 2 ချက်ရှိသည်။ ပထမအချက်မှာ ယင်းသည် ထုတ်ကုန်နှင့် ထုတ်လုပ်သူ The Browser Company တို့ကို အလွန်နှစ်သက်သည့် အခိုင်အမာအားပေးသူများ ရှိခဲ့သည့် ချစ်ခင်နှစ်သက်ဖွယ် ဘရောက်ဆာတစ်ခု ဖြစ်ခဲ့ခြင်းပင်ဖြစ်သည်။",
    "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
    "published": "2026-12-22T13:00:00Z"
-  },
-  {
-   "id": "a-78a48d1b43163d",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Majority of Gen Z Remains Anti-AI When It Comes to Content, Survey Finds",
-   "title_my": "အကြောင်းအရာများ ဖန်တီးမှုတွင် Gen Z အများစုသည် AI ကို ဆက်လက် ဆန့်ကျင်နေဆဲဖြစ်ကြောင်း စာရင်းဇယားများအရ သိရ",
-   "summary_my": "ဖျော်ဖြေရေး ကုမ္ပဏီများသည် AI အကြောင်းအရာများ ထုတ်လုပ်ရန် အရှိန်အဟုန်မြှင့် လုပ်ဆောင်နေချိန်တွင် Gen Z များသည် အခြားအရာများကိုသာ အာရုံစိုက်ရန် စီစဉ်နေကြောင်း အစီရင်ခံစာသစ်တစ်ခုက ဖော်ပြသည်။ Bain & Company ၏ နှစ်ကုန် စာရင်းဇယားသစ်တစ်ခုတွင် အသက် 18 နှစ်မှ 24 နှစ်ကြားရှိ အမေရိကန် ဖြေဆိုသူများသည် AI ဖြင့် ဖန်တီးထားသည့် အကြောင်းအရာများကို ကြည့်ရှုရန် ငြင်းဆန်ကြကြောင်း တွေ့ရှိရသည်။",
-   "url": "https://variety.com/2026/biz/news/majority-of-gen-z-anti-ai-content-bain-survey-finds-1236982471/",
-   "published": "2026-12-22T12:59:47Z"
-  },
-  {
-   "id": "a-383858a8ea585f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-   "title_my": "ဆားဘီးယားပေါက်ကွဲမှုတွင် သေဆုံးသူ 20 အထိ မြင့်တက်လာပြီး ရုရှားက ပါဝင်ပတ်သက်မှုမရှိကြောင်း ငြင်းဆို",
-   "summary_my": "ယခုလအစောပိုင်းက ဆားဘီးယားမြို့တော်အပြင်ဘက်တွင် ဖြစ်ပွားခဲ့သည့် ပေါက်ကွဲမှုတွင် ရုရှားပါဝင်ပတ်သက်ခြင်းမရှိကြောင်း ခရမ်လင်နန်းတော်က ပြတ်ပြတ်သားသား ငြင်းဆိုလိုက်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
-   "published": "2026-12-22T12:58:29Z"
-  },
-  {
-   "id": "a-9b5734e94614a8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Serbia blast death toll rises to 20 as Russia denies involvement",
-   "title_my": "ဆားဘီးယား ပေါက်ကွဲမှုကြောင့် သေဆုံးသူ 20 အထိ မြင့်တက်လာပြီး ရုရှားက ပါဝင်ပတ်သက်မှု မရှိကြောင်း ငြင်းဆို",
-   "summary_my": "ဆားဘီးယား အာဏာပိုင်များသည် မသမာသော ဖျက်ဆီးမှုကို ဖယ်ထုတ်ထားခြင်း မရှိသေးဘဲ ရုရှားကမူ ယင်းဖြစ်စဉ်တွင် ၎င်းတို့ ပါဝင်ပတ်သက်မှု ရှိသည်ဟူသော အမေရိကန်၏ အစီရင်ခံစာကို ပြင်းပြင်းထန်ထန် ငြင်းဆိုထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
-   "published": "2026-12-22T12:57:35Z"
   }
  ]
 }
