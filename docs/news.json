@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-23T21:01:51Z",
+ "updated": "2026-12-23T21:14:21Z",
  "articles": [
+  {
+   "id": "a-01bbcf162a1ae6",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+   "title_my": "စတီယာရင်ဘီးမပါသော ပထမဆုံး Cybercab ကို Tesla ကုမ္ပဏီက သီးသန့်ဝယ်ယူသူထံ ပို့ဆောင်ပေး",
+   "summary_my": "ကုမ္ပဏီ၏ ပထမဆုံးအကြိမ်အဖြစ် ယာဉ်မောင်းလုံးဝမပါရှိသည့် မော်တော်ယာဉ်ကို သီးသန့်ဝယ်ယူသူထံ လွတ်လပ်စွာ မောင်းနှင်ပို့ဆောင်ပေးခဲ့ခြင်းဖြစ်ကြောင်း Tesla က ဖော်ပြခဲ့သည်။ Cybercab သည် Gigafactory မှ ပိုင်ရှင်၏အိမ်သို့ ကိုယ်တိုင်မောင်းနှင်လာခဲ့သည့် ဒုတိယမြောက် ကိုယ်ပိုင်မောင်းနှင်နိုင်သော ယာဉ်ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+   "published": "2026-12-23T21:09:22Z"
+  },
+  {
+   "id": "a-0ab17c699bac9a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
+   "title_my": "ဟောလီးဝုဒ်သေနတ်သမား သရုပ်ဆောင် Clint Eastwood ဒေသန္တရနိုင်ငံရေးဘက်သို့ အဘယ်ကြောင့် ဦးလှည့်ခဲ့သနည်း",
+   "summary_my": "Clint Eastwood သည် ၁၉၈၀ ပြည့်လွန်နှစ်များနှောင်းပိုင်းက ကယ်လီဖိုးနီးယားပြည်နယ် Carmel-by-the-Sea မြို့တော်ဝန်အဖြစ် ၂ နှစ်တာ တာဝန်ထမ်းဆောင်ခဲ့ပြီး အဆိုပါ ကမ်းရိုးတန်းမြို့ငယ်လေး၏ မြေယာဇုန်ဥပဒေများကို ပြုပြင်ပြောင်းလဲခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3177l7el8peo",
+   "published": "2026-12-23T21:08:04Z"
+  },
+  {
+   "id": "a-729e4ba6c158d2",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
+   "title_my": "မာဗယ်က Kang နေရာမှ ထုတ်ပယ်ခဲ့သော်လည်း Avengers: Doomsday ရုပ်ရှင်ကို အားပေးကြည့်ရှုရန် စောင့်မနေနိုင်တော့ကြောင်း Jonathan Majors ပြောကြား",
+   "summary_my": "Jonathan Majors သည် Kang the Conqueror နေရာမှ ၎င်းကို မာဗယ်က ဖယ်ရှားခဲ့ခြင်းကြောင့်သာ ဖြစ်ပေါ်လာသည့် Avengers: Doomsday ရုပ်ရှင်ကို ကြည့်ရှုအားပေးရန် အစီအစဉ်ရှိကြောင်း TMZ သတင်းဌာန၏ ဗီဒီယိုအင်တာဗျူးတွင် ပြောကြားခဲ့သည်။ ၎င်းတို့ အားလုံးကို မည်ကဲ့သို့ ပုံဖော်ထားသည်ကို ကြည့်ရှုလိုကြောင်း ၎င်းက ဆိုခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987/",
+   "published": "2026-12-23T21:04:30Z"
+  },
+  {
+   "id": "a-17c04131e9b21f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ukraine and Russia two-day Christmas ceasefire period begins",
+   "title_my": "ယူကရိန်းနှင့် ရုရှားတို့၏ နှစ်ရက်တာ ခရစ္စမတ်အပစ်အခတ်ရပ်စဲရေး စတင်",
+   "summary_my": "နွေဦးရာသီနောက်ပိုင်း ပထမဆုံးအကြိမ် တစ်နိုင်ငံလုံးအတိုင်းအတာဖြင့် အပစ်အခတ်ရပ်စဲခြင်းက နောက်ထပ်စစ်ပွဲနှစ်တစ်နှစ် ကုန်ဆုံးချိန်တွင် သက်သာရာရစေမည်ဟု ယူကရိန်းပြည်သူများ မျှော်လင့်နေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+   "published": "2026-12-23T21:02:40Z"
+  },
+  {
+   "id": "a-70d1a57d32e96b",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "title_my": "ကွန်ဂရက်လွှတ်တော်၏ စုံစမ်းစစ်ဆေးမှုများနှင့် ရင်ဆိုင်နေရချိန်တွင် SpaceX က ယူကရိန်းနိုင်ငံရှိ Starlink အပေါ် ကန့်သတ်ချက်များကို အသေးစိတ်ဖော်ပြ",
+   "summary_my": "ယူကရိန်း၏ ဒရုန်းဆက်သွယ်ရေးအပေါ် ၎င်းချမှတ်ထားသော ကန့်သတ်ချက်များကို လေတပ်က သဘောတူညီခဲ့ကြောင်း SpaceX က ပြောကြားခဲ့သည်။",
+   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "published": "2026-12-23T21:00:50Z"
+  },
+  {
+   "id": "a-af21fb0ade82ea",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+   "title_my": "ခရစ္စမတ်အပစ်အခတ်ရပ်စဲရေးမတိုင်မီ အပေးအယူလုပ်ရန် ရုရှားငြင်းဆို",
+   "summary_my": "၄၈ နာရီကြာ ခရစ္စမတ်အပစ်အခတ်ရပ်စဲရေးမတိုင်မီ ရုရှားသည် ယူကရိန်းသို့ ပဲ့ထိန်းဒရုန်းနှင့် ဒုံးကျည်များစွာကို ပစ်လွှတ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+   "published": "2026-12-23T20:45:07Z"
+  },
   {
    "id": "a-1c9cfb43a38cdc",
    "source": "Variety",
@@ -10,6 +70,16 @@
    "summary_my": "ဂီတလောကက 2026 ခုနှစ်အတွက် ထူးချွန်သူများကို သတ်မှတ်နေချိန်တွင် အိုင်ယာလန်ပေါ့ပ်စတား CMAT လည်း ပါဝင်လာခဲ့သည်။ သူမသည် ပွဲတော်များတွင် လူကြိုက်များထင်ရှားလာခဲ့သည်။",
    "url": "https://variety.com/2026/music/news/cmat-rising-star-irish-interview-1236984045/",
    "published": "2026-12-23T20:43:40Z"
+  },
+  {
+   "id": "a-212924ad6ff61e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+   "title_my": "ခရစ္စမတ်အပစ်အခတ်ရပ်စဲရေးမတိုင်မီ နာရီပိုင်းအလိုက ကိယက်ဗ်မြို့တွင် ရုရှား၏ တိုက်ခိုက်မှုကြောင့် အနည်းဆုံး ၇ ဦး သေဆုံး",
+   "summary_my": "ကနေဒါသံတမန် နေထိုင်ရာအဆောက်အအုံကို ရုရှားဒရုန်းဖြင့် တိုက်ခိုက်ခံရပြီးနောက် ကနေဒါနိုင်ငံသည် မော်စကိုသံအမတ်ကြီးကို အော်တိုဝါမြို့သို့ ခေါ်ယူခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+   "published": "2026-12-23T20:42:49Z"
   },
   {
    "id": "a-13e1fd402bc6e9",
@@ -2930,76 +3000,6 @@
    "summary_my": "အရာရာ တန်ဖိုးကြီးမြင့်လာချိန်တွင် ရုပ်မြင်သံကြားစက်များသည် ပိုမိုတန်ဖိုးရှိလာကြသည်။ ဤသို့ဖြစ်ရခြင်းမှာ အဘယ်ကြောင့်နည်း။",
    "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
    "published": "2026-12-23T00:01:37Z"
-  },
-  {
-   "id": "a-0a0abff074cea4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း - အီရတ်တိုက်ခိုက်မှုတွင် အီရန်နိုင်ငံသား ၄ ဦး သေဆုံးကြောင်း IRGC ပြောကြားပြီး တုံ့ပြန်မည်ဟု ကတိပြု",
-   "summary_my": "အီရတ်နိုင်ငံအတွင်း တိုက်ခိုက်မှုတစ်ခုကြောင့် အီရန်နိုင်ငံသား ၄ ဦး သေဆုံးခဲ့ကြောင်း အီရန်တော်လှန်ရေးအစောင့်တပ်ဖွဲ့ (IRGC) က ပြောကြားပြီး အမေရိကန်အနေဖြင့် ပြင်းထန်သော တုံ့ပြန်မှုကို ခံရလိမ့်မည်ဟု သတိပေးလိုက်သည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-   "published": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "a-32a4ded83d414c",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "NBA approves new franchise in Las Vegas",
-   "title_my": "Las Vegas တွင် NBA အသင်းသቋးသစ် ဖွင့်လှစ်ခွင့်ပြု",
-   "summary_my": "Walmart ၏ အမွေစား Nancy Walton Laurie နှင့် ခင်ပွန်း Bill Laurie တို့ ဦးဆောင်သော အုပ်စုထံမှ အမေရိကန်ဒေါ်လာ 13 ဘီလီယံတန်ဖိုးရှိ လေလံဆွဲမှုကို လက်ခံရရှိပြီးနောက် NBA က Las Vegas အခြေစိုက် အသင်းသစ်ကို အတည်ပြုပေးလိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo",
-   "published": "2026-12-22T23:50:17Z"
-  },
-  {
-   "id": "a-50551b156af989",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Former Australia tennis prodigy Akira Santillan handed record seven-year doping ban",
-   "title_my": "ဩစတြေးလျ တင်းနစ်ကစားသမားဟောင်း Akira Santillan ကို စံချိန်တင် ၇ နှစ် ပြိုင်ပွဲပိတ်ပင်",
-   "summary_my": "ကမ္ဘာ့အဆင့် 372 ရှိ Japan နိုင်ငံသား Santillan သည် တားမြစ်ဆေး clenbuterol ကို သုံးစွဲခဲ့ကြောင်း ဝန်ခံခဲ့ပြီး ITIA က ယင်းသည် ဒိုပင်စစ်ဆေးမှု ချိုးဖောက်မှုအတွက် အကြီးမားဆုံး အရေးယူမှုဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/23/former-australia-tennis-prodigy-akira-santillan-seven-year-doping-ban",
-   "published": "2026-12-22T23:45:03Z"
-  },
-  {
-   "id": "a-c04d99a21201e4",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game",
-   "title_my": "‘Tomb Raider: Legacy of Atlantis’ ရုပ်ရှင် သရုပ်ဆောင်က Croft Manor ကို ပြန်လည်ဆန်းသစ်မှုနှင့် Lara ၏ မူလဇာတ်ကြောင်းအကြောင်း ပြောကြား",
-   "summary_my": "Tomb Raider ပရိသတ်များသည် 1996 မူရင်းဗားရှင်းကို ပြန်လည်ဆန်းသစ်ထားသည့် Legacy of Atlantis ထွက်ရှိရန် နှစ်လနီးပါးသာ လိုတော့သည်။ ယခုပြန်လည်ဆန်းသစ်မှုသည် လာမည့်ဂိမ်းအတွက် ရည်ရွယ်ထားသော ဇာတ်လမ်းနှင့် တိုက်ရိုက်ချိတ်ဆက်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098/",
-   "published": "2026-12-22T23:32:46Z"
-  },
-  {
-   "id": "a-6fc0044e052277",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "PCSA clears way for all '22 recruits to play fifth NCAA season",
-   "title_my": "NCAA တွင် 2022 ခုနှစ် ကျောင်းသားသစ်များ ပဉ္စမမြောက်နှစ် ကစားခွင့်ကို PCSA က ခွင့်ပြု",
-   "summary_my": "Protect College Sports Act ကြောင့် 2022 ခုနှစ် အထက်တန်းကျောင်းသား အားကစားသမားများသည် ကောလိပ်အားကစားတွင် ပဉ္စမမြောက်နှစ် ဆက်လက်ကစားခွင့် ရရှိမည်ဖြစ်ကြောင်း NCAA က ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
-   "published": "2026-12-22T23:29:57Z"
-  },
-  {
-   "id": "a-a79e07f5a160e1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Inside Trump's $25m deal to buy American Red Cross building",
-   "title_my": "အမေရိကန်ကြက်ခြေနီအသင်း အဆောက်အအုံကို ဝယ်ယူရန် ဒေါ်လာ ၂၅ သန်းဖြင့် ဒေါ်နယ်ထရမ့်၏ သဘောတူညီချက်",
-   "summary_my": "ဝါရှင်တန်မြို့ရှိ သမိုင်းဝင် အမေရိကန်ကြက်ခြေနီအသင်း ရုံးချုပ်ကို ထရမ့်သမ္မတစာကြည့်တိုက် ဖောင်ဒေးရှင်းသို့ ရောင်းချရန် ထရမ့်အစိုးရအဖွဲ့က သဘောတူညီခဲ့သည်။ ဤသဘောတူညီချက်၏ အဓိပ္ပာယ်နှင့် ထရမ့် ရင်ဆိုင်နေရသော ကန့်ကွက်မှုများကို BBC မှ ဒန်နီယယ်ဘုရှ်က ရှင်းပြထားသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo",
-   "published": "2026-12-22T23:17:10Z"
-  },
-  {
-   "id": "a-0cc9e39c8a75b7",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "NASA schedules emergency spacewalks for space station due to thermal issue",
-   "title_my": "အပူချိန်ပြဿနာကြောင့် အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်းအတွက် အရေးပေါ်အာကာသထွက်ခွာမှုများကို NASA အချိန်ဇယားဆွဲ",
-   "summary_my": "သမိုင်းကြောင်းအရ NASA သည် အအေးပေးစနစ်ဆိုင်ရာ ပြဿနာများကို ဖြေရှင်းရန် လျင်မြန်စွာ လုပ်ဆောင်ခဲ့သည်။",
-   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-   "published": "2026-12-22T23:14:44Z"
   }
  ]
 }
