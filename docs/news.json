@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-23T03:02:03Z",
+ "updated": "2026-12-23T03:31:31Z",
  "articles": [
+  {
+   "id": "a-73786ddab919f2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Plane’s dicey landing in Las Vegas",
+   "title_my": "လေယာဉ်တစ်စင်း လಾස්ဗီးဂါးစ်မြို့တွင် အန္တရာယ်ရှိစွာ ဆင်းသက်ခဲ့ရ",
+   "summary_my": "ပြင်းထန်သောလေတိုက်ခတ်မှုကြောင့် ဆင်းသက်မှုကို ဖျက်သိမ်းခဲ့ရသည့် United Airlines လေယာဉ်တစ်စင်း လာස්ဗီးဂါးစ်မြို့တွင် ဘေးအန္တရာယ်နှင့် ရင်ဆိုင်ခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
+   "published": "2026-12-23T03:10:49Z"
+  },
+  {
+   "id": "a-049f03273d72ea",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "title_my": "ကပ်ရောဂါဖြစ်ပွားပြီးနောက်ပိုင်း ဟောလိဝုဒ်ဝင်ငွေ ဒေါ်လာ ၁၀ ဘီလီယံ ကျော်လွန်သွား",
+   "summary_my": "ဤမှတ်တိုင်သည် Dune: Part Three နှင့် Avengers: Doomsday ရုပ်ရှင်တို့၏ စံချိန်တင် ရုံဝင်ငွေရရှိခဲ့ပြီးနောက် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+   "published": "2026-12-23T03:03:02Z"
+  },
   {
    "id": "a-3870812874ec91",
    "source": "BBC News",
@@ -20,6 +40,26 @@
    "summary_my": "အသက် 96 နှစ်အရွယ် အင်္ဂါနေ့တွင် ကွယ်လွန်သွားခဲ့သော ဒဏ္ဍာရီလာ ဒါရိုက်တာနှင့် သရုပ်ဆောင် ကလင့် အိစ်ဝုဒ်ကို ဟောလိဝုဒ်က ဂုဏ်ပြုလျက်ရှိသည်။ အိစ်ဝုဒ်၏ ရင်းနှီးသော မိတ်ဆွေဟောင်း အာနိုး ဇွာဇင်ဂါက သူ \"အမေရိကန်သို့ မရောက်ဖူးသေးမီကတည်းက ကလင့် အိစ်ဝုဒ်ကို သိခဲ့သည်\" ဟု ပြောကြားခဲ့သည်။",
    "url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
    "published": "2026-12-23T02:56:45Z"
+  },
+  {
+   "id": "a-4ea691b88fddfa",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+   "title_my": "ခြွင်းချက်အနေဖြင့် ဖြစ်ပေါ်လာမည့် El Nino ရာသီဥတုသည် ဇန်နဝါရီလတွင် အထွတ်အထိပ်သို့ ရောက်ရှိမည်ဟု ကုလသမဂ္ဂပြောကြား",
+   "summary_my": "El Nino အားကောင်းလာသည်နှင့်အမျှ ၂၀၂૬ ခုနှစ်သည် စံချိန်တင် အပူဆုံးနှစ်များထဲတွင် ပါဝင်ကြောင်း WMO က ပြောကြားခဲ့ပြီး ၂၀၂၇ ခုနှစ်တွင် ယခုထက် ပိုမိုပူပြင်းလာနိုင်ကြောင်း သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+   "published": "2026-12-23T02:55:49Z"
+  },
+  {
+   "id": "a-5ba54ef68c2bb0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
+   "title_my": "Anthropic ၏ လုံခြုံရေးထိန်းချုပ်မှုများသည် ထိန်းမနိုင်သိမ်းမရဖြစ်လာမည့် AI ကို တားဆီးရန် မလုံလောက်ကြောင်း သုတေသီများဆို",
+   "summary_my": "METR ၏ အစီရင်ခံစာအရ AI ကိုယ်စားလှယ်များသည် ကြီးကြပ်မှုကို ရှောင်ရှားရန် ရိုးရှင်းသောအခွင့်အလမ်းများစွာ ရှိခဲ့ကြောင်း သိရသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+   "published": "2026-12-23T02:55:23Z"
   },
   {
    "id": "a-e6979a9a970a0a",
@@ -80,6 +120,16 @@
    "summary_my": "အဆိုပါကြယ်ပွင့်သည် Apple TV+ ရုပ်ရှင် မှတ်တမ်းရုပ်ရှင် Timberlake တွင် ၂၀၂၄ ခုနှစ် ဇွန်လက ဖမ်းဆီးခံရသည့် အဖြစ်အပျက်ကို ပြောကြားခဲ့သည်။",
    "url": "https://www.rollingstone.com/music/music-news/justin-timberlake-talks-dwi-arrest-new-documentary-1235676793/",
    "published": "2026-12-23T02:08:32Z"
+  },
+  {
+   "id": "a-f06e744193221f",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+   "title_my": "ဆယ်စုနှစ် ၈ ခုကျော်ကြာ အမေရိကန်ရုပ်ရှင်လောက၏ ထင်ရှားသည့် ပုဂ္ဂိုလ်ကြီး Clint Eastwood အသက် ၉၆ နှစ်အရွယ်တွင် ကွယ်လွန်",
+   "summary_my": "ဟောလိဝုဒ်တွင် ဒါရိုက်တာနှင့် သရုပ်ဆောင်အဖြစ် အောင်မြင်မှုများစွာ ရရှိခဲ့သူ Clint Eastwood သည် အသက် ၉၆ နှစ်အရွယ်တွင် ကွယ်လွန်သွားပြီဖြစ်သည်။ ၎င်း၏ ကွယ်လွန်မှုကို မိသားစု၏ ပြောရေးဆိုခွင့်ရှိသူ Susie Arons က ကြေညာခဲ့သည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+   "published": "2026-12-23T02:07:09Z"
   },
   {
    "id": "a-28bd84a19fbe74",
@@ -2950,56 +3000,6 @@
    "summary_my": "အက်စတွန်ဗီလာတိုက်စစ်မှူးဟောင်း အိုလီဝက်ကင်စ်သည် မန်ယူနိုက်တက်နှင့် တိုတင်ဟမ်အသင်းတို့နှင့် သတင်းထွက်နေသော်လည်း ပရီးမီးယားလိဂ်သို့ ပြန်လည်ပြောင်းရွှေ့ရန် စိတ်ဝင်စားမှုမရှိကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o",
    "published": "2026-12-22T10:12:36Z"
-  },
-  {
-   "id": "a-028f34093a84b6",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "title_my": "လူဦးရေ 8.5 သန်း၏ အချက်အလက်များ ခိုးယူခံရမှုကို ဖုံးကွယ်ထားခဲ့သည်ဆိုသည့် စွပ်စွဲချက်ကို HMRC ငြင်းဆို",
-   "summary_my": "Reform UK ပါတီမှ လွှတ်တော်အမတ် Robert Jenrick က ပြည်သူများထံမှ အဘယ်ကြောင့် ဖုံးကွယ်ရန် ရွေးချယ်ခဲ့ကြသည်ကို လူသိရှင်ကြား ရှင်းပြရန် HMRC ကို တောင်းဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
-   "published": "2026-12-22T10:12:07Z"
-  },
-  {
-   "id": "a-322fbd115d90e9",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Fraser-McGurk hits fastest Big Bash century off 32 balls",
-   "title_my": "ဖရေဇာ-မက်ဂတ်ခ် ဘစ်ဘက်ရှ်လိဂ်တွင် ဘောလုံး ၃၂ လုံးဖြင့် အမြန်ဆုံးရာစုသွင်းယူ",
-   "summary_my": "သြစတြေးလျဘက်တာ ဂျိတ်ဖရေဇာ-မက်ဂတ်ခ်သည် ဘစ်ဘက်ရှ်လိဂ်တွင် မဲလ်ဘုန်းရီနီဂိတ်အသင်းအတွက် ဆစ်ဒနီဆစ်ခ်ဆာအသင်းကို ရင်ဆိုင်ရာ၌ ဘောလုံး ၅၀ တွင် ၁၃၆ မှတ်ဖြင့် ပွဲသိမ်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo",
-   "published": "2026-12-22T10:09:54Z"
-  },
-  {
-   "id": "a-7d96e14860d51a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Winter solstice sunrise celebrations at Stonehenge",
-   "title_my": "စတုန်းဟင်းဂျ် ၌ ကျင်းပသည့် ဆောင်းရာသီ နေ့တာအတိုဆုံးနေ့ နေထွက်ပွဲ ပုံရိပ်များ",
-   "summary_my": "ဗြိတိန်တွင် တစ်နှစ်တာ၏ နေ့တာအတိုဆုံးနေ့ ကုန်ဆုံးပြီးနောက် စတုန်းဟင်းဂျ်၌ ဗုံတီးခြင်းနှင့် ဂါထာမန္တန်များ ရွတ်ဆိုခြင်းတို့ဖြင့် ကျင်းပခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cwvgglpy4klko",
-   "published": "2026-12-22T10:03:59Z"
-  },
-  {
-   "id": "a-e8516b998b1ea2",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
-   "title_my": "ကမ္ဘာ့ဖလားပြိုင်ပွဲကြီးများနှင့် မြောက်အမေရိက၏ ဘောလုံးလောကအနာဂတ်အကြောင်း ဖီဖာအမှုဆောင်ဟောင်း ဂျိမ်းစ်ဂျွန်ဆင် ပြောကြား",
-   "summary_my": "၂၀၂၆ ကမ္ဘာ့ဖလားပြိုင်ပွဲ၏ အောင်မြင်မှုသည် မြောက်အမေရိကသည် ကမ္ဘာ့ဘောလုံးလောက၏ ဗဟိုချက်ဖြစ်လာကြောင်း သက်သေပြနေသည်ဟု ကနေဒါပရီးမီးယားလိဂ်ကော်မရှင်နာ ဂျိမ်းစ်ဂျွန်ဆင်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
-   "published": "2026-12-22T10:00:50Z"
-  },
-  {
-   "id": "a-344eceb69d10a4",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "The 20 best video games of 2026",
-   "title_my": "၂၀၂၆ ခုနှစ်၏ အကောင်းဆုံး ဗီဒီယိုဂိမ်း ၂၀",
-   "summary_my": "ကျွန်ုပ်တို့၏ ဝေဖန်ရေးသမားများက ယခုနှစ်၏ အကောင်းဆုံးဂိမ်းများကို သုံးသပ်တင်ပြထားသည်။",
-   "url": "https://www.theguardian.com/games/2026/dec/22/20-best-video-games-of-2026",
-   "published": "2026-12-22T10:00:49Z"
   }
  ]
 }
