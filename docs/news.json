@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-23T10:32:13Z",
+ "updated": "2026-12-23T11:01:56Z",
  "articles": [
+  {
+   "id": "a-6c0ddd2485f43f",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "This $99 phone has a vibe-codable OS",
+   "title_my": "USD 99 တန် ဒီဖုန်းတွင် ကိုယ်ပိုင်ဖန်တီးနိုင်သော OS ပါရှိသည်",
+   "summary_my": "AI ကိုအသုံးပြု၍ ကိုယ်ပိုင်အက်ပ်များကို ကုဒ်ရေးသားခြင်းသည် လူကြိုက်များလာပြီး ယခုအခါ ဆော့ဖ်ဝဲအများစုကို ကိုယ်တိုင်ဖန်တီးနိုင်သည့် ဖုန်းတစ်လုံး ထွက်ရှိလာပြီဖြစ်သည်။ Immortal Protocols မှ ထုတ်လုပ်သည့် USD 99 တန် Violet Phone သည် iOS, Android နှင့် Linux ကဲ့သို့သော OS များကို အစားထိုးရန် ဒီဇိုင်းထုတ်ထားပြီး အရင်းအမြစ်ဖွင့်ထားသော VioletOS ဖြင့် ထွက်ရှိလာခြင်းဖြစ်သည်။",
+   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "published": "2026-12-23T10:39:56Z"
+  },
+  {
+   "id": "a-8063f6c120fcb2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli attacks kill at least four people in Gaza",
+   "title_my": "ဂါဇာတွင် အစ္စရေး၏ တိုက်ခိုက်မှုများကြောင့် လူလေးဦးထက်မနည်း သေဆုံး",
+   "summary_my": "ဟားမက်စ်အဖွဲ့က အမေရိကန်ဦးဆောင်သော ငြိမ်းချမ်းရေးဘုတ်အဖွဲ့သည် ဂါဇာတွင် သတ်ဖြတ်မှုများကို လျစ်လျူရှုနေသည်ဟု စွပ်စွဲခဲ့ပြီး အစ္စရေးက သုံးလအတွင်း လက်နက်စွန့်လွှတ်ရန် တောင်းဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+   "published": "2026-12-23T10:39:05Z"
+  },
+  {
+   "id": "a-20574f73527b3c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Pet owners given more information on vet costs as reforms kick in",
+   "title_my": "ပြုပြင်ပြောင်းလဲမှုများ စတင်လာသည်နှင့်အမျှ အိမ်မွေးတိရစ္ဆာန်ပိုင်ရှင်များအတွက် တိရစ္ဆာန်ဆေးကုသခ အချက်အလက်များကို ပိုမိုသိရှိလာရ",
+   "summary_my": "ယူကေရှိ အဓိကတိရစ္ဆာန်ဆေးကုခန်းကြီးများသည် သာမန်ကုသမှုများအတွက် ဈေးနှုန်းစာရင်းများနှင့် တိရစ္ဆာန်စောင့်ရှောက်မှု အစီအစဉ်များ၏ ကုန်ကျစရိတ်များကို ပိုမိုရှင်းလင်းစွာ ထုတ်ပြန်ကြေညာရတော့မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+   "published": "2026-12-23T10:39:00Z"
+  },
+  {
+   "id": "a-a18417700a1cc2",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Travis Scott teases GTA 6 music video with Lucia actress",
+   "title_my": "ထရီဗစ်စကော့က Lucia သရုပ်ဆောင်နှင့်အတူ GTA 6 သီချင်းဗီဒီယိုကို အရိပ်အမြွက်ပြသ",
+   "summary_my": "ထရီဗစ်စကော့သည် ဇာတ်ဆောင် Lucia အဖြစ် ပါဝင်သရုပ်ဆောင်ထားသော သူ၏ GTA 6 သီချင်းအတွက် ဗီဒီယိုတစ်ခုကို အရိပ်အမြွက်ပြသခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo",
+   "published": "2026-12-23T10:38:28Z"
+  },
+  {
+   "id": "a-524f57ac58f669",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+   "title_my": "ပါကစ္စတန်၏ အာဖဂန်နစ္စတန်အပေါ် တိုက်ခိုက်မှုကြောင့် ကလေးငယ်များ သေဆုံးခဲ့ကြောင်း တာလီဘန်တို့ ပြောကြား",
+   "summary_my": "တာလီဘန်အစိုးရ၏ အဆိုအရ အာဖဂန်နစ္စတန်အတွင်းသို့ ပါကစ္စတန်၏ တိုက်ခိုက်မှုကြောင့် အများစုမှာ အမျိုးသမီးများနှင့် ကလေးငယ်များအပါအဝင် လူ 12 ဦး သေဆုံးခဲ့သည်ဟု ဆိုသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
+   "published": "2026-12-23T10:27:45Z"
+  },
+  {
+   "id": "a-c4cf0e515a30b7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+   "title_my": "လက်ဘနွန်နိုင်ငံရှိ Rene Mouawad လေဆိပ်မှ ပထမဆုံး စီးပွားဖြစ်လေယာဉ် ထွက်ခွာ",
+   "summary_my": "အဆိုပါလေဆိပ်သည် လက်ဘနွန်မှ နိုင်ငံတကာလေကြောင်းခရီးစဉ်များအတွက် ဒုတိယမြောက် အဓိက trung tâm ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
+   "published": "2026-12-23T10:26:58Z"
+  },
   {
    "id": "a-dcc228359993ca",
    "source": "BBC News",
@@ -2940,66 +3000,6 @@
    "summary_my": "James Trotman သည် ဗြိတိန်၏ Davis Cup အသင်းခေါင်းဆောင်အဖြစ် ကြာရှည်တာဝန်ထမ်းဆောင်ခဲ့သော Leon Smith ၏နေရာတွင် ဆက်ခံလိုက်ပြီဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/tennis/articles/c6lyy7zwykpvo",
    "published": "2026-12-22T14:00:39Z"
-  },
-  {
-   "id": "a-7d3b98229c8bd2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Jumanji: Open World’ Review: The Fifth ‘Jumanji’ Movie Replays the Body-Swap Hijinks of the Previous Two Films, to More Frivolously Empty Effect",
-   "title_my": "‘Jumanji: Open World’ ရုပ်ရှင်သုံးသပ်ချက်- ခန္ဓာကိုယ်ချင်း အစားထိုးသည့် ပုံစံကို ထပ်မံအသုံးပြုထားသော်လည်း ယခင်ဇာတ်ကားများထက် ပိုမိုအားနည်းနေ",
-   "summary_my": "“Open World” သည် ခန္ဓာကိုယ်ချင်း အစားထိုးသည့် ဟာသဇာတ်လမ်းပုံစံကို အသုံးပြုထားသည့် တတိယမြောက် Jumanji ဇာတ်ကားဖြစ်သည်။ သရုပ်ဆောင်များအနေဖြင့်လည်း ၎င်းတို့၏ ဇာတ်ကောင်နေရာတွင် ရှိနေသူများကို ပီပြင်အောင် သရုပ်ဆောင်နိုင်ခြင်း မရှိပေ။",
-   "url": "https://variety.com/2026/film/reviews/jumanji-open-world-review-dwayne-johnson-jack-black-1236981726/",
-   "published": "2026-12-22T14:00:34Z"
-  },
-  {
-   "id": "a-adc16b623d23bb",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Jumanji: Open World review – final time around the block for Dwayne Johnson rumble in the jungle",
-   "title_my": "Jumanji: Open World သုံးသပ်ချက် - Dwayne Johnson ၏ တောတွင်းစွန့်စားခန်းနောက်ဆုံး အပိုင်း",
-   "summary_my": "ပထမဆုံးအကြိမ် ထွက်ရှိခဲ့ပြီး နှစ် 30 အကြာတွင် ဤနောက်ဆုံးအကြိမ် စွန့်စားခန်းသည် ကြီးမားသော franchise များအတွက် ဟာသနှောသည့် တုံ့ပြန်မှုတစ်ခုကို ပေးစွမ်းလာသည်။ ဤရုပ်ရှင်သည် Indiana Jones ၏ မှတ်ဉာဏ်များကို ပျော်ရွှင်ဖွယ် ပြန်လည်အမှတ်ရစေမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
-   "published": "2026-12-22T14:00:06Z"
-  },
-  {
-   "id": "a-e05817f35710c5",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "The 10 best jazz albums of 2026",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး ဂျاز တေး ალဘမ် 10 ခု",
-   "summary_my": "Enrico Rava နှင့် အခြားသော ထင်ရှားသည့် အနုပညာရှင်များ၏ 2026 ခုနှစ်အတွက် အကောင်းဆုံး ဂျاز တေးသီချင်းများနှင့် တေးစီးရီးများကို စုစည်းဖော်ပြထားသည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
-   "published": "2026-12-22T14:00:05Z"
-  },
-  {
-   "id": "a-19e8939fdba72b",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
-   "title_my": "ပရီးမီးယားလိဂ်သို့ မမျှော်လင့်ဘဲ တက်လှမ်းလာရပြီးနောက် ကလပ်အသင်းတစ်ခု၏ လူငယ်အကယ်ဒမီသို့ ဘာတွေဖြစ်သွားသနည်း",
-   "summary_my": "ပရီးမီးယားလိဂ်သို့ တက်လှမ်းခြင်းသည် ပရိသတ်များအတွက် အိပ်မက်တစ်ခုဖြစ်သော်လည်း အသင်းကြီးတွင် နေရာရရန် ကြိုးစားနေသည့် လူငယ်ကစားသမားများအတွက်မူ အခက်အခဲများနှင့် ရင်ဆိုင်ရနိုင်ပါသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton",
-   "published": "2026-12-22T14:00:04Z"
-  },
-  {
-   "id": "a-4895b2b3a8342e",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE)",
-   "title_my": "Netflix ၏ ဘရာဇီးဇာတ်လမ်းတွဲ ‘Grifters’ ဒုတိယရာသီအတွက် သက်တမ်းတိုးမြှင့်",
-   "summary_my": "Netflix တွင် ပထမဆုံးရက်သတ္တပတ်အတွင်း ကြည့်ရှုသူ ၆ သန်းကျော်ဖြင့် စံချိန်တင်ခဲ့သည့် ဘရာဇီးဇာတ်လမ်းတွဲ ‘Grifters’ ကို ဒုတိယရာသီအတွက် ဆက်လက်ရိုက်ကူးရန် သက်တမ်းတိုးလိုက်ပြီဖြစ်သည်။ ဒီဇင်ဘာ ၉ ရက်တွင် ကမ္ဘာတစ်ဝန်း စတင်ပြသပြီးနောက် အဆိုပါဇာတ်လမ်းတွဲသည် Netflix ၏ အင်္ဂလိပ်ဘာသာမဟုတ်သော ဇာတ်လမ်းတွဲများစာရင်းတွင် နံပါတ် ၁ နေရာသို့ ရောက်ရှိခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/global/netflix-brazilan-hit-grifters-renewed-ted-sarandos-scammed-1236982334/",
-   "published": "2026-12-22T14:00:01Z"
-  },
-  {
-   "id": "a-4f05fa0c255aca",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Beau Willimon to Receive WGA East’s Richard B. Jablow Award for Devoted Service (EXCLUSIVE)",
-   "title_my": "Beau Willimon အား WGA East ၏ Richard B. Jablow ဆု ချီးမြှင့်မည်",
-   "summary_my": "Writers Guild of America East (WGAE) သည် ဖေဖော်ဝါရီလတွင် ကျင်းပမည့် ၇၉ ကြိမ်မြောက် WGA အခမ်းအနား၌ Beau Willimon အား Richard B. Jablow ဆု ချီးမြှင့်မည်ဖြစ်သည်။ အဆိုပါဆုကို WGAE ကို တည်ထောင်သူ Richard B. Jablow အား ဂုဏ်ပြုသောအားဖြင့် ဖန်တီးထားခြင်းဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/beau-willimon-honored-79th-annual-writers-guild-awards-1236981628/",
-   "published": "2026-12-22T14:00:00Z"
   }
  ]
 }
