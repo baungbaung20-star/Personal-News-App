@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:01:27Z",
+ "updated": "2026-12-23T12:31:12Z",
  "note": "ငွေလဲနှုန်းများသည် နိုင်ငံတကာ ရည်ညွှန်းနှုန်း (MMK အတွက် တရားဝင်နှုန်း) ဖြစ်ပြီး ပြည်တွင်း ဈေးကွက်ဈေးနှင့် ကွာနိုင်သည်။ ရွှေဈေးမှာ ကမ္ဘာ့ဈေး (USD) ဖြစ်ပြီး ပြည်တွင်းရွှေဈေး မဟုတ်ပါ။",
  "groups": [
   {
@@ -129,44 +129,44 @@
      "label": "ရွှေ (တစ်အောင်စ)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 3603.399902,
+     "value": 3598.800049,
      "decimals": 2,
      "day": "2026-12-23",
      "prev": 3606.330078,
-     "change_pct": -0.08
+     "change_pct": -0.21
     },
     {
      "id": "XAU-G",
      "label": "ရွှေ (တစ်ဂရမ်)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 115.85199703462091,
+     "value": 115.70410832656496,
      "decimals": 2,
      "day": "2026-12-23",
      "prev": 115.94620438059837,
-     "change_pct": -0.08
+     "change_pct": -0.21
     },
     {
      "id": "XAG",
      "label": "ငွေ (တစ်အောင်စ)",
      "symbol": "XAG",
      "unit": "USD",
-     "value": 41.491001,
+     "value": 41.379501,
      "decimals": 2,
      "day": "2026-12-23",
      "prev": 41.670502,
-     "change_pct": -0.43
+     "change_pct": -0.7
     },
     {
      "id": "HG",
      "label": "ကြေးနီ (တစ်ပေါင်)",
      "symbol": "HG",
      "unit": "USD",
-     "value": 5.372348,
+     "value": 5.36872,
      "decimals": 3,
      "day": "2026-12-23",
      "prev": 5.363589,
-     "change_pct": 0.16
+     "change_pct": 0.1
     }
    ]
   },
@@ -180,22 +180,22 @@
      "label": "Bitcoin",
      "symbol": "BTC",
      "unit": "USD",
-     "value": 47197.890625,
+     "value": 47344.890625,
      "decimals": 0,
      "day": "2026-12-23",
      "prev": 48224.820312,
-     "change_pct": -2.13
+     "change_pct": -1.82
     },
     {
      "id": "ETH",
      "label": "Ethereum",
      "symbol": "ETH",
      "unit": "USD",
-     "value": 1518.219971,
+     "value": 1524.23999,
      "decimals": 0,
      "day": "2026-12-23",
      "prev": 1552.349976,
-     "change_pct": -2.2
+     "change_pct": -1.81
     }
    ]
   }
