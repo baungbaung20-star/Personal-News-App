@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-23T05:01:59Z",
+ "updated": "2026-12-23T05:31:35Z",
  "articles": [
+  {
+   "id": "a-410ad6b1677cb4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+   "title_my": "ဒရုန်းအစိတ်အပိုင်း ထုတ်လုပ်သည့် ကုမ္ပဏီကို မီးရှို့ရန် ကြံစည်မှုဖြင့် ဂျာမနီတွင် လတ်ဗီးယားနိုင်ငံသား ၂ ဦး ဖမ်းဆီးခံရ",
+   "summary_my": "ယူကရိန်းတွင် အသုံးပြုသည့် အစိတ်အပိုင်းများကို ထုတ်လုပ်သော ကုမ္ပဏီအနီးတွင် ၎င်းတို့သည် မိုလိုတော့ကော့တေး ပြုလုပ်ရန် ပစ္စည်းများကို ဝှက်ထားခဲ့ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+   "published": "2026-12-23T05:14:58Z"
+  },
   {
    "id": "a-186c0ce9738e87",
    "source": "The Guardian",
@@ -10,6 +20,16 @@
    "summary_my": "Beyoncé နှင့် Meghan တို့သည် ကိုယ်ဝန်တုဆောင်သည်ဟူသော စွပ်စွဲချက်များနှင့် ရင်ဆိုင်ခဲ့ရပြီး ၎င်းက အမျိုးသမီးများ၏ ခန္ဓာကိုယ်အပေါ် စောင့်ကြည့်ထိန်းချုပ်မှုများကို ဖော်ပြနေသည်။",
    "url": "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
    "published": "2026-12-23T05:00:23Z"
+  },
+  {
+   "id": "a-9afa1bd91fefa0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US says all Somali refugees must leave by February 15 or face deportation",
+   "title_my": "ဆိုမာလီဒုက္ခသည်များအားလုံး ဖေဖော်ဝါရီ ၁၅ ရက် နောက်ဆုံးထားပြီး ထွက်ခွာရန် သို့မဟုတ်ပါက ပြည်နှင်ဒဏ်ခံရမည်ဟု အမေရိကန်ပြောကြား",
+   "summary_my": "ဥပဒေကြောင်းအရ ဝင်ရောက်လာကြသော ဆိုမာလီဒုက္ခသည် ၄၀၀၀ ကျော်သည် ဖေဖော်ဝါရီလ နောက်ဆုံးထား၍ ကိုယ်တိုင်ထွက်ခွာရန် သို့မဟုတ် ချက်ချင်း ပြည်နှင်ဒဏ်ခံရမည့်အရေးနှင့် ရင်ဆိုင်နေရကြောင်း ပြည်တွင်းလုံခြုံရေးဌာနက သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+   "published": "2026-12-23T04:54:18Z"
   },
   {
    "id": "a-239ac0e5e42225",
@@ -729,6 +749,16 @@
    "title_my": "နည်းပညာဘဝ",
    "summary_my": "စိတ်ကူးယဉ် အခြေအနေတစ်ခုက AI အရေးပေါ်အခြေအနေများကို မည်သို့ကိုင်တွယ်ရမည်ကို နိုင်ငံတကာ ကျွမ်းကျင်သူများအား စမ်းသပ်ပေးသည်။",
    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1",
+   "published": "2026-12-22T22:30:00Z"
+  },
+  {
+   "id": "a-360ade214ae700",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Tech Life",
+   "title_my": "နည်းပညာဘဝ",
+   "summary_my": "စိတ်ကူးယဉ် အခြေအနေတစ်ခုက AI အရေးပေါ်အခြေအနေကို မည်ကဲ့သို့ ကိုင်တွယ်ဖြေရှင်းရမည်ကို နိုင်ငံတကာ ကျွမ်းကျင်သူများအား စမ်းသပ်စစ်ဆေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
    "published": "2026-12-22T22:30:00Z"
   },
   {
@@ -2970,36 +3000,6 @@
    "summary_my": "ကမ္ဘာ့ထိပ်တန်း ရုပ်ရှင်ရုံလုပ်ကိုင်သူများထဲတွင် တစ်ခုအပါအဝင်ဖြစ်သော Vue သည် ပေါင် ၁.၅ ဘီလီယံ (ဒေါ်လာ ၁.၉၂ ဘီလီယံ) ကမ်းလှမ်းမှုနှင့် ပတ်သက်၍ အမေရိကန်အခြေစိုက် ရင်းနှီးမြှုပ်နှံသူ Elliott Advisors နှင့် ဆွေးနွေးလျက်ရှိကြောင်း သိရသည်။ Vue ၏ ပိုင်ရှင်များသည် မေလတွင် ကုမ္ပဏီကို ရောင်းချရန် သို့မဟုတ် စတော့ရှယ်ယာဈေးကွက်သို့ တင်သွင်းရန် Rothschild ကို တာဝန်ပေးအပ်ခဲ့ပြီး ကမ်းလှမ်းမှုနောက်ဆုံးရက် ကျော်လွန်သွားပြီဖြစ်သည်။",
    "url": "https://variety.com/2026/film/global/vue-bid-box-office-surges-1236982402/",
    "published": "2026-12-22T11:11:36Z"
-  },
-  {
-   "id": "a-8a094b60ac522c",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "'Extraordinary response' as charity raises £13m to save historic estate",
-   "title_my": "သမိုင်းဝင် အိမ်ခြံမြေကို ကယ်တင်ရန် ပရဟိတအဖွဲ့က ပေါင် ၁၃ သန်း ရရှိခဲ့ပြီးနောက် 'ထူးကဲသော တုံ့ပြန်မှု' ဖြစ်ပေါ်",
-   "summary_my": "The Woodland Trust အဖွဲ့သည် უဝေလ်းမြောက်ပိုင်း Eryri ရှိ သမိုင်းဝင် Nannau အိမ်ခြံမြေကို 'ကာကွယ်ရန်နှင့် ပြန်လည်ထူထောင်ရန်' ကတိပြုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o",
-   "published": "2026-12-22T11:04:36Z"
-  },
-  {
-   "id": "a-fd572d7ca8f3b8",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Patriots beat Chiefs after dramatic late touchdown",
-   "title_my": "နောက်ဆုံးမိနစ် ဒရမ်မာဆန်ဆန်တို့ချက်ဖြင့် ချိဖ်စ်ကို პက်ထရီယော့စ် အနိုင်ယူ",
-   "summary_my": "နယူးအင်္ဂလန် ပက်ထရီယော့စ် အသင်းသည် NFL ၏ အပတ် ၁၅ ပွဲစဉ်တွင် ကန်းဆက်စီးတီး ချိဖ်စ် အသင်းကို ၂၃-၂၀ ဂိုးဖြင့် ပြန်လည်အနိုင်ယူခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/american-football/videos/cwp995ymzlv9o",
-   "published": "2026-12-22T11:01:45Z"
-  },
-  {
-   "id": "a-0974f0e107b400",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Sixth man jailed for sexual abuse of Joanne Young",
-   "title_my": "ဂျိုအန်ယောင် အပေါ် လိင်ပိုင်းဆိုင်ရာ မုဒိမ်းမှုကျူးလွန်ခဲ့သည့် ဆဋ္ဌမမြောက်အမျိုးသား ထောင်ဒဏ်ချမှတ်ခံရ",
-   "summary_my": "မိုဟာမက် ဟာဆန်သည် ဂျိုအန်ယောင်၏ ခင်ပွန်းဖြစ်သူက မူးယစ်ဆေးတိုက်ပြီး အွန်လိုင်းတွင် တစ်ပါးသူများထံ ကြော်ငြာပေးခဲ့ပြီးနောက် တိုက်ခိုက်ခဲ့သူများထဲမှ တစ်ဦးဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo",
-   "published": "2026-12-22T10:56:16Z"
   }
  ]
 }
