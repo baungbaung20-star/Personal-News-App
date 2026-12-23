@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-23T22:01:44Z",
+ "updated": "2026-12-23T22:31:28Z",
  "articles": [
+  {
+   "id": "a-afb5de3acfc742",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "title_my": "ဖက်ဒရယ် အေဂျင်စီအသစ်တစ်ခု ဖန်တီးရန် Sam Altman အဆိုပြု၊ AI လုံခြုံရေးအတွက် ဖက်ဒရယ်အစိုးရ၏ အာရုံစိုက်မှု လိုအပ်သည်ဟု ဆို",
+   "summary_my": "မော်ဒယ်များသည် အချို့သော အရေးကြီးသည့် နည်းလမ်းများတွင် လူများထက် ပိုမိုထက်မြက်လာပြီဖြစ်ကြောင်း Altman က X လူမှုကွန်ရက်တွင် ရေးသားခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "published": "2026-12-23T22:19:38Z"
+  },
+  {
+   "id": "a-a4b3be182b78e7",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "title_my": "ခရီးသွားလာမှု အများဆုံးဖြစ်သည့် ခရစ္စမတ်အကြိုနေ့တွင် အမေရိကန်နိုင်ငံတစ်ဝန်း ဆိုးရွားသော ရာသီဥတုဆိုးရွားမှုများ ဝင်ရောက်",
+   "summary_my": "အမေရိကန်အလယ်ပိုင်း ဒေသအများအပြားတွင် မိုးသည်းထန်စွာ ရွာသွန်းပြီး မုန်တိုင်းတိုက်ခတ်မည့် သတိပေးချက်များ ထုတ်ပြန်ထားကာ တောင်ပိုင်းတွင် ရုတ်တရက် ရေကြီးမှုနှင့် တორနီဒို မုန်တိုင်းအန္တရာယ်များ ရှိနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+   "published": "2026-12-23T22:16:20Z"
+  },
+  {
+   "id": "a-d1bc3f9262652a",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Matthew Mercer on ‘Critical Role’ Live-Action Movie Script, Unique ‘Warframe’ Role and What Disney IP He Wants in ‘Kingdom Hearts 4’",
+   "title_my": "Critical Role ဇာတ်ကားအတွက် ဇာတ်ညွှန်း၊ Warframe ပါဝင်မှုနှင့် Kingdom Hearts 4 တွင် ပါဝင်လိုသည့် Disney IP တို့အကြောင်း Matthew Mercer ပြောကြား",
+   "summary_my": "Critical Role မှ စတားတစ်ဦးဖြစ်သော Matthew Mercer သည် ယခုနှစ်အတွင်း D&D စားပွဲပြင်ပတွင် အလုပ်များစွာ လုပ်ကိုင်ခဲ့သည်။",
+   "url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721/",
+   "published": "2026-12-23T22:15:00Z"
+  },
+  {
+   "id": "a-db30239fdec277",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Why ‘Timberlake’ Didn’t Rescue Justin Timberlake’s Problematic Reputation",
+   "title_my": "Timberlake သည် Justin Timberlake ၏ ပြဿနာရှိသော ဂုဏ်သတင်းကို အဘယ်ကြောင့် မကယ်တင်နိုင်ခဲ့သနည်း",
+   "summary_my": "Timberlake သည် အလားတူ ပေါ့ပ်ကြယ်ပွင့်များအတွက် သတိပေးသင်ခန်းစာတစ်ခု ဖြစ်လာပုံပေါ်သည်။",
+   "url": "https://variety.com/2026/music/columns/timberlake-finale-review-justin-timberlake-apple-tv-1236984074/",
+   "published": "2026-12-23T22:13:57Z"
+  },
+  {
+   "id": "a-e42d9a56e53e52",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+   "title_my": "Michael van Gerwen ရှေ့ဆက်တက်လှမ်းနိုင်ခဲ့သော်လည်း ခရစ္စမတ်မတိုင်မီ ထိပ်သီးကစားသမား အများအပြား ပြိုင်ပွဲမှ ထွက်ခွာခဲ့ရ",
+   "summary_my": "မျက်စိနာရောဂါ ခံစားနေရသော်လည်း Van Gerwen က Keane Barry ကို အနိုင်ယူကာ PDC ကမ္ဘာ့ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ နောက်ဆုံး 32 ဦးစာရင်းသို့ တက်လှမ်းနိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+   "published": "2026-12-23T22:09:43Z"
+  },
+  {
+   "id": "a-19ff7c292364bd",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
+   "title_my": "Highgrove မှနေ၍ ကိုယ်ပိုင်ခရစ္စမတ်သဝဏ်လွှာကို ပေးပို့ရန် ဘုရင်၏ ရွေးချယ်မှုနောက်ကွယ်မှ အကြောင်းရင်း",
+   "summary_my": "ဘုရင်၏ သဝဏ်လွှာပါ အကြောင်းအရာများကို လျှို့ဝှက်ထားဆဲဖြစ်သော်လည်း Hawkstone Farmers Choir အဖွဲ့ ပါဝင်လာမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3x22ller1dno",
+   "published": "2026-12-23T22:00:01Z"
+  },
+  {
+   "id": "a-60d66873b44d60",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+   "title_my": "ထရမ့်၏ ဒေါ်လာ ၂၅ သန်းတန် Red Cross အဆောက်အအုံ အရောင်းအဝယ်ကို ဒီမိုကရက်တစ်များ အဘယ်ကြောင့် ထောက်ပြနေကြသနည်း",
+   "summary_my": "ထရမ့်အစိုးရအဖွဲ့သည် အမေရိကန်ကြက်ခြေနီအသင်း၏ သိုင်းသမိုင်းဝင် ရုံးချုပ်ကို ပုဂ္ဂလိက ဖောင်ဒေးရှင်းတစ်ခုထံ ရောင်းချရန် သဘောတူညီခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+   "published": "2026-12-23T21:54:24Z"
+  },
   {
    "id": "a-054547020f046c",
    "source": "Variety",
@@ -40,6 +110,26 @@
    "summary_my": "ဟားမတ်စ်အနေဖြင့် လက်နက်စွန့်ရမည်ဖြစ်ပြီး သံတမန်ရေးရာ လမ်းကြောင်းတွင် တိကျသော အချိန်ဇယားရှိကြောင်း ငြိမ်းချမ်းရေးဘုတ်အဖွဲ့ အကြံပေးပုဂ္ဂိုလ် ဂရွန်ဘောင်းက ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
    "published": "2026-12-23T21:43:13Z"
+  },
+  {
+   "id": "a-c777b28070ed5b",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+   "title_my": "အလွဲသုံးစားလုပ်မှုကို တားဆီးရန် ယူကရိန်းရှိ Starlink ကို ရည်ရွယ်ချက်ရှိရှိ နှေးကွေးစေခဲ့သည်ဟု SpaceX ဆို",
+   "summary_my": "အောက်တိုဘာလအတွင်းက မြန်နှုန်းမြင့် ကိရိယာများ၏ ချိတ်ဆက်မှုကို အဘယ်ကြောင့် ကန့်သတ်ခဲ့ရသည်နှင့် ပတ်သက်၍ SpaceX က ရှင်းလင်းချက်အချို့ ထုတ်ပြန်ခဲ့သည်။",
+   "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+   "published": "2026-12-23T21:40:44Z"
+  },
+  {
+   "id": "a-d8784dbf730ca6",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Man Utd push for January Nunez deal - Thursday's gossip",
+   "title_my": "ဇန်နဝါရီလတွင် Darwin Nunez ကို ခေါ်ယူရန် Manchester United ကြိုးပမ်းနေ",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက် နည်းပြ Mauricio Pochettino သည် Darwin Nunez ကို ခေါ်ယူရန် တွန်းအားပေးနေပြီး အဲဗာတန်ကလည်း Michael Keane ကို ရောင်းချရန် အဆင်သင့် မဖြစ်သေးပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo",
+   "published": "2026-12-23T21:39:20Z"
   },
   {
    "id": "a-09225b13872b26",
@@ -2910,96 +3000,6 @@
    "summary_my": "ပုံမှန်မဟုတ်ဘဲ နွေးထွေးသော ရာသီဥတုကြောင့် ဗြိတိန်နိုင်ငံ၏ အချို့နေရာများတွင် ခရစ္စမတ်အကြိုနေ့နှင့် ခရစ္စမတ်နေ့တို့၌ အပူချိန်စံချိန်များ ချိုးဖျက်ခံရနိုင်ချေရှိသည်။",
    "url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo",
    "published": "2026-12-23T01:32:25Z"
-  },
-  {
-   "id": "a-f36af494dae14c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Eisenkot thanks ‘best friend of Israel’ Trump",
-   "title_my": "အစ္စရေး၏ 'အကောင်းဆုံး မိတ်ဆွေ' Donald Trump ကို Eisenkot ကျေးဇူးတင်",
-   "summary_my": "အစ္စရေးနိုင်ငံ၏ ဝန်ကြီးချုပ်သစ် Gadi Eisenkot က အမေရိကန်သမ္မတ Donald Trump ၏ ထောက်ပံ့ကူညီမှုကို ကျေးဇူးတင်ရှိကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-   "published": "2026-12-23T01:20:45Z"
-  },
-  {
-   "id": "a-b3b3ce03a2ec9d",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "SpaceX completes first full recovery of Starship rocket",
-   "title_my": "Starship ဒုံးပျံကို ပထမဆုံးအကြိမ် အပြည့်အစုံ ပြန်လည်ဆယ်တင်နိုင်ခဲ့ကြောင်း SpaceX ပြော",
-   "summary_my": "Starship Flight 16 ၏ အပေါ်ပိုင်းကို ဖမ်းယူနိုင်ခဲ့ခြင်းမှာ ပတ်လမ်းသွား ဒုံးပျံနှစ်ဆင့်စလုံးကို ပထမဆုံးအကြိမ် ပြန်လည်ဆယ်တင်နိုင်ခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo",
-   "published": "2026-12-23T01:19:18Z"
-  },
-  {
-   "id": "a-63827dff5ad951",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote",
-   "title_my": "မဲခွဲဆုံးဖြတ်ချက်အရ Las Vegas အသင်းသည် 2029-30 ရာသီတွင် NBA သို့ ဝင်ရောက်မည်",
-   "summary_my": "လိဂ်၏ ဘုတ်အဖွဲ့မှ တစ်ညီတစ်ညွတ်တည်း မဲခွဲဆုံးဖြတ်ခဲ့ပြီးနောက် 31 ခုမြောက် NBA အသင်းကို Las Vegas သို့ ပေးအပ်ခဲ့သည်။ ယင်းအသင်းသည် 2029-30 ရာသီတွင် စတင်ယှဉ်ပြိုင်မည် ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
-   "published": "2026-12-23T01:09:34Z"
-  },
-  {
-   "id": "a-77b1dbb4795e37",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-   "title_my": "ဘေရွတ်ပေါက်ကွဲမှုနှင့် ပတ်သက်၍ လူ 50 ကျော် လူသတ်မှုဖြင့် စွပ်စွဲခံရ၊ ယခင် ဝန်ကြီးချုပ်လည်း ပါဝင်",
-   "summary_my": "2020 ခုနှစ် ဩဂုတ်လ 4 ရက်နေ့က ဖြစ်ပွားခဲ့သော ပေါက်ကွဲမှုကြောင့် လူ 220 ကျော် သေဆုံးခဲ့ပြီး ထောင်နှင့်ချီ ဒဏ်ရာရရှိကာ လက်ဘနွန်မြို့တော်၏ အစိတ်အပိုင်းများ ပျက်စီးခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-   "published": "2026-12-23T01:08:42Z"
-  },
-  {
-   "id": "a-a5ac37e5de79ff",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Jon Hamm Smoked So Many Fake Cigarettes on ‘Mad Men’ He ‘Shredded’ His Voice and Needed Vocal Cord Surgery",
-   "title_my": "Mad Men ရိုက်ကူးစဉ်အတွင်း ဇာတ်တူမီးခြစ်ဆေးလိပ် အလွန်အကျွံသောက်သုံးခဲ့ရသဖြင့် Jon Hamm ၏ အသံအိုး ထိခိုက်ပျက်စီးကာ ခွဲစိတ်ကုသမှု ခံယူခဲ့ရ",
-   "summary_my": "Mad Men ရုပ်ရှင်ထဲက ဆေးလိပ်တွေက အစစ်မဟုတ်ပေမဲ့ ဂျွန်ဟမ်းရဲ့ ခန္ဓာကိုယ်ကို ထိခိုက်စေခဲ့ပါတယ်။ ၂၀၁३ ခုနှစ်မှာ အသံအိုးခွဲစိတ်ကုသမှု ခံယူခဲ့ရတယ်လို့ သူက ပြောကြားခဲ့ပါတယ်။",
-   "url": "https://variety.com/2026/tv/news/jon-hamm-vocal-surgery-smoking-fake-cigarettes-mad-men-1236983303/",
-   "published": "2026-12-23T01:00:00Z"
-  },
-  {
-   "id": "a-fb267d8766088e",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "RAYE performs her Mercury Prize-winning album with a live orchestra",
-   "title_my": "RAYE သည် သူမ၏ Mercury ဆုရ အယ်လ်ဘမ်ကို တူရိယာအဖွဲ့နှင့်အတူ ဖျော်ဖြေ",
-   "summary_my": "RAYE သည် Royal Albert Hall တွင် Heritage Orchestra နှင့် Flames Collective အဆိုတော်အဖွဲ့တို့နှင့်အတူ တိုက်ရိုက်ဖျော်ဖြေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls",
-   "published": "2026-12-23T00:52:49Z"
-  },
-  {
-   "id": "a-bda235693d37c8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "SpaceX completes historic double-catch of orbital rocket",
-   "title_my": "ပတ်လမ်းသွား ဒုံးပျံကို သမိုင်းဝင် နှစ်ထပ်ဖမ်းယူမှု SpaceX အောင်မြင်စွာ လုပ်ဆောင်နိုင်",
-   "summary_my": "SpaceX သည် ၎င်း၏ Starship အာကာသယာဉ်ကို သမိုင်းဝင် နှစ်ထပ်ဖမ်းယူမှုကို အောင်မြင်စွာ လုပ်ဆောင်နိုင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-   "published": "2026-12-23T00:47:26Z"
-  },
-  {
-   "id": "a-a69626a79833ca",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "How to enjoy playing family games at Christmas (no arguments necessary)",
-   "title_my": "ခရစ္စမတ်တွင် မိသားစုဂိမ်းများကို စိတ်ဝမ်းကွဲစရာမလိုဘဲ ပျော်ရွှင်စွာ ဆော့ကစားနည်း",
-   "summary_my": "ခရစ္စမတ်ကာလတွင် အေးချမ်းပျော်ရွှင်စွာ ဆော့ကစားနိုင်ရန် စိတ်ပညာရှင်များနှင့် ဘုတ်ဂိမ်းကျွမ်းကျင်သူများက အကြံပြုချက်များကို မျှဝေထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c61wr217njx2o",
-   "published": "2026-12-23T00:44:43Z"
-  },
-  {
-   "id": "a-0acf9861150765",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "An uncontacted tribe has emerged from the Brazil's Amazon. What should happen now?",
-   "title_my": "ဘရာဇီးနိုင်ငံ အမေဇုန်တောနက်မှ လူ့အဖွဲ့အစည်းနှင့် အဆက်အသွယ်မရှိသေးသည့် လူမျိုးစု ပေါ်ထွက်လာခြင်းနှင့် ရှေ့ဆက်လုပ်ဆောင်သင့်သည်များ",
-   "summary_my": "ဘရာဇီးနိုင်ငံ၏ လူ့အဖွဲ့အစည်းနှင့် အဆက်အသွယ်မရှိသေးသော လူမျိုးစုတစ်ခု ပေါ်ထွက်လာခြင်းက နိုင်ငံတော်၏ မူဝါဒအပေါ် မေးခွန်းထုတ်စရာ ဖြစ်လာစေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
-   "published": "2026-12-23T00:36:26Z"
   }
  ]
 }
