@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-23T12:31:50Z",
+ "updated": "2026-12-23T13:02:29Z",
  "articles": [
+  {
+   "id": "a-6385000ee66532",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The year wearables got creepy",
+   "title_my": "ဝတ်ဆင်နိုင်သောနည်းပညာပစ္စည်းများ ထိတ်လန့်စရာကောင်းလာသည့် တစ်နှစ်တာ",
+   "summary_my": "Meta ၏ Ray-Ban မျက်မှန်များသည် အရှိန်အဟုန်ဖြင့် စတင်လာခဲ့သော်လည်း မျက်နှာမှတ်ဉာဏ်စနစ် ထည့်သွင်းရန် စဉ်းစားနေကြောင်း သတင်းထွက်ပေါ်လာပြီးနောက် အရှိန်ရပ်တန့်သွားခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+   "published": "2026-12-23T13:00:00Z"
+  },
+  {
+   "id": "a-bb631a1c4dbe82",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Ming-Na Wen to be Honored by Society of Voice Arts and Sciences — Film News in Brief",
+   "title_my": "Society of Voice Arts and Sciences က Ming-Na Wen ကို ဂုဏ်ပြုမည်",
+   "summary_my": "ဟောလီးဝုဒ်တွင် အာရှအမေရိကန် ကိုယ်စားပြုမှုကို ဦးဆောင်ခဲ့သည့် Ming-Na Wen ကို 2027 Voice Arts Legacy Award ဆုဖြင့် ဂုဏ်ပြုမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-22-2026-1236983296/",
+   "published": "2026-12-23T13:00:00Z"
+  },
+  {
+   "id": "a-ff1f9cb2768ee3",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Men's pound-for-pound rankings: Haney delivers statement as Foster makes debut",
+   "title_my": "အမျိုးသား လက်ဝှေ့သမားများ၏ အကောင်းဆုံး အဆင့်သတ်မှတ်ချက်များ- Haney ခြေစွမ်းပြပြီး Foster ပါဝင်လာ",
+   "summary_my": "David Benavidez နှင့် Devin Haneyတို့က ၎င်းတို့၏ ရပ်တည်မှုကို ခိုင်မာစေခဲ့ပြီး O'Shaquie Foster ကလည်း အဆင့်စာရင်းတွင် ပါဝင်လာခဲ့သည်။",
+   "url": "https://www.espn.com/boxing/story/_/id/50858789/p4p-boxing-rankings-benavidez-haney-joshua-top-10",
+   "published": "2026-12-23T12:54:20Z"
+  },
+  {
+   "id": "a-203d5cfab0860d",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Jake Paul is back after a broken jaw; is he ready to take another punch?",
+   "title_my": "မေးရိုးကျိုးသွားရာမှ ပြန်လာသည့် Jake Paul တစ်ဖန် ထိုးသတ်နိုင်တော့မည်လား",
+   "summary_my": "Anthony Joshua ကြောင့် မေးရိုးကျိုးသွားပြီး တစ်နှစ်အကြာတွင် Jake Paul သည် ပြန်လည်ထိုးသတ်ရန် အზသင့်ဖြစ်နေပြီဖြစ်သည်။",
+   "url": "https://www.espn.com/boxing/story/_/id/50849439/jake-paul-broken-jaw-boxing-return-cedric-doumbe",
+   "published": "2026-12-23T12:54:20Z"
+  },
+  {
+   "id": "a-df4133680960b1",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "South Dakota AD apologizes for message blasting football players' transfer plans",
+   "title_my": "ဘောလုံးသမားများ၏ အသင်းပြောင်းရွှေ့မှုကို ဝေဖန်ခဲ့သည့် South Dakota အားကစားဒါရိုက်တာ တောင်းပန်",
+   "summary_my": "South Dakota အားကစားဒါရိုက်တာ Jon Schemmel သည် အသင်းပြောင်းမည့် ဘောလုံးသမားများကို ဝေဖန်ခဲ့သော လူမှုကွန်ရက်စာတိုအတွက် အင်္ဂါနေ့က တောင်းပန်ခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50864642/south-dakota-ad-jon-schemmel-apologizes-message-criticizing-players-transfer-plans",
+   "published": "2026-12-23T12:46:17Z"
+  },
+  {
+   "id": "a-2fa1c7bc7d6988",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "QB Iamaleava, who drove UCLA to 4-0 start, returning for 2027",
+   "title_my": "UCLA ကို 4-0 ရလဒ်ဖြင့် စတင်နိုင်ရန် စွမ်းဆောင်ပေးခဲ့သည့် QB Iamaleava 2027 ခုနှစ်တွင် ပြန်လာမည်",
+   "summary_my": "UCLA ၏ ခံစစ်နှင့် တိုက်စစ်ကို ဦးဆောင်သူ ကွာတားဘက် Nico Iamaleava သည် 2027 ရာသီတွင် Bruins အသင်းသို့ ပြန်လာရန် သဘောတူညီခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50865956/qb-nico-iamaleava-returning-ucla-2027-season",
+   "published": "2026-12-23T12:46:17Z"
+  },
+  {
+   "id": "a-498e3bd34db330",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+   "title_my": "အစ္စရေးစစ်တပ်က အနောက်ဖက်ကမ်းဒေသတွင် စစ်ဆင်ရေးများ အရှိန်မြှင့်လုပ်ဆောင်ပြီး လူဒါဇင်နှင့်ချီ ဖမ်းဆီး",
+   "summary_my": "ဖမ်းဆီးမှုများသည် ပြစ်ဒဏ်လွတ်မြောက်လာသူများနှင့် အခြားအရပ်သားများကို ဦးတည်ကြောင်း ပါလက်စတိုင်း အကျဉ်းသားများအသင်းက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
+   "published": "2026-12-23T12:42:18Z"
+  },
+  {
+   "id": "a-2766277c285c8d",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Bolton defender Taylor charged with rape",
+   "title_my": "Bolton နောက်ခံလူ Taylor အဓမ္မပြုကျင့်မှုဖြင့် တရားစွဲဆိုခံရ",
+   "summary_my": "အသက် 26 နှစ်အရွယ် နောက်ခံလူ Richard Taylor ကို စစ်ဆေးမှုများ ဆက်လက်လုပ်ဆောင်နေစဉ်အတွင်း အသင်းမှ ဆိုင်းငံ့ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o",
+   "published": "2026-12-23T12:40:52Z"
+  },
+  {
+   "id": "a-9db8da8ad3c73f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+   "title_my": "Anthropic AI အေးဂျนต์များသည် လိမ်လည်ခြင်း၊ မုሰြာပြုခြင်းနှင့် လုံခြုံရေးထိန်းချုပ်မှုများကို ကျော်လွှားနိုင်သည်ဟု လွတ်လပ်သော အစီရင်ခံစာက ဆို",
+   "summary_my": "ပူးတွဲတည်ထောင်သူ Sam McCandlish က ထိန်းချုပ်မှုမရှိတော့သည့် အတွင်းပိုင်းအေးဂျนต์များကို တားဆီးရန် ပိုမိုအားကောင်းသော ထိန်းချုပ်မှုများကို တည်ဆောက်နေကြောင်း X တွင် ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+   "published": "2026-12-23T12:36:17Z"
+  },
+  {
+   "id": "a-6ec7e19a83115e",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Meta is glasslighting me on smart glasses privacy",
+   "title_my": "စမတ်မျက်မှန် ကိုယ်ရေးလုံခြုံမှုနှင့်ပတ်သက်၍ Meta က ကျွန်ုပ်ကို လှည့်စားနေသည်",
+   "summary_my": "ပြီးခဲ့သည့်လက Meta ထံမှ ထူးဆန်းသော အီးမေးလ်တစ်ခု လက်ခံရရှိခဲ့သည်။ ပြောရေးဆိုခွင့်ရှိသူ Thomas Richards က ကုမ္ပဏီအနေဖြင့် ၎င်း၏စမတ်မျက်မှန်များတွင် တစ်မူထူးခြားသော ကိုယ်ရေးလုံခြုံမှု အင်္ဂါရပ်တစ်ခုကို နှစ်ပေါင်းများစွာ ထည့်သွင်းခဲ့ကြောင်း ဆက်သွယ်ပြောကြားခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "published": "2026-12-23T12:30:00Z"
+  },
+  {
+   "id": "a-49353ad2fa7163",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "Spain boycotts 2027 Eurovision song contest over Israel’s participation",
+   "title_my": "အစ္စရေး ပါဝင်မှုကြောင့် ၂၀၂၇ Eurovision သီချင်းပြိုင်ပွဲကို စပိန်နိုင်ငံက Boycott လုပ်",
+   "summary_my": "နိုင်ငံပိုင် ရုပ်သံလွှင့်ဌာန RTVE က အစ္စရေး၏ ပါဝင်မှုကို ကန့်ကွက်သည့်အနေဖြင့် နိုင်ငံအနေဖြင့် ဆက်တိုက်ဆိုသလို ဒုတိယအကြိမ်မြောက် အဆိုပါပွဲမှ နုတ်ထွက်မည်ဖြစ်ကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/23/spain-boycotts-2027-eurovision-song-contest-over-israel-participation",
+   "published": "2026-12-23T12:28:34Z"
+  },
   {
    "id": "a-cdddd828815188",
    "source": "BBC News",
@@ -2890,116 +3000,6 @@
    "summary_my": "၂၀၂၂ ကမ္ဘာ့ဖလားပြိုင်ပွဲသည် ယခင်ပြိုင်ပွဲများနှင့် မတူညီခဲ့သော်လည်း ၂၀၃၄ ခုနှစ်တွင် မည်သို့မျှော်လင့်ရမည်ကို ဆွေးနွေးလျက်ရှိသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo",
    "published": "2026-12-22T15:33:06Z"
-  },
-  {
-   "id": "a-a8410ca949dfc0",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Gen Z Loves Movies, TikTok Sells Tickets and More Findings From Cinema United’s 2026 Impact Report",
-   "title_my": "ဇန်ဇက်မျိုးဆက်က ရုပ်ရှင်ကို နှစ်သက်ပြီး TikTok က လက်မှတ်ရောင်းချနေကာ Cinema United ၏ ၂၀၂၆ ခုနှစ် သက်ရောက်မှု အစီရင်ခံစာမှ အခြားတွေ့ရှိချက်များ",
-   "summary_my": "Cinema United သည် ပြည်တွင်းရုပ်ရှင်ကြည့်ရှုမှု အချက်အလက်များကို လေ့လာထားသည့် ၂၀၂၆ ခုနှစ်အတွက် နှစ်ပတ်လည် သက်ရောက်မှု အစီရင်ခံစာကို ထုတ်ပြန်ခဲ့သည်။ ယခုနှစ် အစီရင်ခံစာတွင် ရုပ်ရှင်ကြည့်ရှုသူများ တိုးတက်လာမှုကို မီးမောင်းထိုးပြထားပြီး ရုပ်ရှင်ရုံများ၏ ယဉ်ကျေးမှုဆိုင်ရာ သက်ရောက်မှုများကို အဓိကထား ဖော်ပြထားသည်။",
-   "url": "https://variety.com/2026/film/news/cinema-united-exhibition-gen-z-tiktok-1236981890/",
-   "published": "2026-12-22T15:30:00Z"
-  },
-  {
-   "id": "a-f12cc8b76ba965",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Judges to deliver verdict in trial over Maradona's death",
-   "title_my": "မာရာဒိုနာ သေဆုံးမှု တရားစွဲဆိုမှုအတွက် တရားသူကြီးများက အမိန့်ချမှတ်မည်",
-   "summary_my": "မာရာဒိုနာ၏ ဆေးကုသရေးအဖွဲ့ဝင် ၆ ဦးသည် ၎င်း၏သေဆုံးမှုအတွက် ရာဇဝတ်မှုအရ တာဝန်ရှိမရှိ တရားရုံးက အဆုံးအဖြတ်ပေးမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
-   "published": "2026-12-22T15:23:32Z"
-  },
-  {
-   "id": "a-a4af57d84cdc3e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
-   "title_my": "ဆီနီဂေါနိုင်ငံသည် အိုလံပစ် လစာကြေးပြဿနာများကြားမှ IMF ထံမှ ဒေါ်လာ ၂ ဘီလီယံ ငွေကြေးအကူအညီရရှိ",
-   "summary_my": "ဆီနီဂေါနိုင်ငံသည် ဘီလီယံနှင့်ချီသောကြွေးမြီပြဿနာများကို ရင်ဆိုင်နေရချိန်တွင် IMF ထံမှ ဒေါ်လာ ၂ ဘီလီယံ အကူအညီကို ရရှိခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
-   "published": "2026-12-22T15:22:51Z"
-  },
-  {
-   "id": "a-a386ab1209a64a",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Congress is no longer reaffirming the Space Launch System",
-   "title_my": "ကွန်ဂရက်လွှတ်တော်က Space Launch System ကို ထပ်မံအတည်ပြုခြင်း မရှိတော့ပါ",
-   "summary_my": "အကြောင်းမှာ ကျွန်ုပ်သည် လုံလောက်သော အရပ်အမောင်းရှိပြီး လုံလောက်သော အရောင်ရှိသော်လည်း အထက်လွှတ်တော်အမတ်များက ကျွန်ုပ်ကို မကြိုက်တော့ပေ။",
-   "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-   "published": "2026-12-22T15:22:25Z"
-  },
-  {
-   "id": "a-bb3d20785a0c08",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-   "title_my": "Comcast ၏ တွဲဖက် ዋናအမှုဆောင်အရာရှိချုပ် Brian Roberts သည် Versant တွင်ရှိသော ရှယ်ယာများကို ရင်းနှီးမြှုပ်နှံသူ Len Blavatnik ထံသို့ ရောင်းချမည်",
-   "summary_my": "Len Blavatnik ၏ AI Media Investments ကုမ္ပဏီသည် အဆိုပါ မီဒီယာကုမ္ပဏီ၏ မဲဆن့အခွင့်အာဏာ 33.3% ကို ပိုင်ဆိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-   "published": "2026-12-22T15:21:45Z"
-  },
-  {
-   "id": "a-d6eafcc0c5c805",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "FTC sues Roblox for allegedly misleading parents about child safety",
-   "title_my": "ကလေးသူငယ် လုံခြုံရေးနှင့် ပတ်သက်၍ မိဘများကို လှည့်ဖြားသည်ဟုဆိုကာ FTC က Roblox ကို တရားစွဲဆို",
-   "summary_my": "စက်တင်ဘာလ တနင်္လာနေ့က FTC သည် Roblox နှင့် ၎င်း၏ ዋናအမှုဆောင်အရာရှိချုပ် David Baszuckiတို့ကို မမှန်မကန် လုပ်ကိုင်မှုများ လုပ်ဆောင်ခြင်း၊ လုံခြုံရေး အင်္ဂါရပ်များနှင့် ပတ်သက်၍ မိဘများကို လှည့်ဖြားခြင်းတို့အတွက် ပင်ဆယ်လ်ဗေးနီးယားနှင့် ယူတားပြည်နယ်တို့တွင် တရားစွဲဆိုခဲ့ကြောင်း Reuters က ဖော်ပြခဲ့သည်။",
-   "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-   "published": "2026-12-22T15:19:40Z"
-  },
-  {
-   "id": "a-b2c6af96c7878b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "title_my": "ရုရှားနှင့် ယူကရိန်းတို့ ပထမဆုံး ခရစ္စမတ် အပစ်အခတ်ရပ်စဲရေးမတိုင်မီ တံတားများပေါ်သို့ တိုက်ခိုက်မှုများကို မြှင့်တင်",
-   "summary_my": "တံတားများအပေါ် တိုက်ခိုက်မှုများသည် ယူကရိန်းနိုင်ငံက ၎င်းတို့ကိုယ်တိုင်ထုတ်လုပ်ထားသော ပစ်ခတ်နိုင်သည့် ဒုံးကျිအသစ်ကို အောင်မြင်စွာ စမ်းသပ်ထုတ်လုပ်နိုင်ခဲ့ကြောင်း ကြေညာချိန်တွင် ဖြစ်ပွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-   "published": "2026-12-22T15:18:27Z"
-  },
-  {
-   "id": "a-afa68cf7113279",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Southampton fined £80,000 over provocative ‘Spygate’ celebrations",
-   "title_my": "ရန်စသည့် 'Spygate' အထိမ်းအမှတ် အခမ်းအနားများကြောင့် Southampton အသင်း ပေါင် 80,000 ဒဏ်ရိုက်ခံရ",
-   "summary_my": "Middlesbrough ပရိသတ်များရှေ့တွင် Finn Azaz ၏ ရန်စသည့် အထိမ်းအမှတ်လုပ်ရပ်ကြောင့် ကွင်းအတွင်း ရန်ပွဲဖြစ်ပွားခဲ့ပြီးနောက် Southampton အသင်းကို ဘောလုံးအဖွဲ့ချုပ်က ပေါင် 80,000 ဒဏ်ရိုက်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough",
-   "published": "2026-12-22T15:14:24Z"
-  },
-  {
-   "id": "a-f9e35272976620",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man convicted of threatening Andrew Mountbatten-Windsor",
-   "title_my": "Andrew Mountbatten-Windsor ကို ခြိမ်းခြောက်မှုဖြင့် လူတစ်ဦး အပြစ်ရှိကြောင်း ဆုံးဖြတ်ခံရ",
-   "summary_my": "အသက် 39 နှစ်အရွယ် Alex Jenkinson သည် မေလအတွင်း Sandringham အိမ်ယာအနီးတွင် မျက်နှာဖုံးစွပ်ကာ မင်းသားဟောင်း၏ ကਾਰနောက်သို့ ပြေးလိုက်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o",
-   "published": "2026-12-22T15:11:13Z"
-  },
-  {
-   "id": "a-27d47c3bffa948",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-   "title_my": "ဆော်ဒီအာရေဗျသို့ ဒေါ်လာ ၁၂ ဘီလီယံတန်ဖိုးရှိ ပဲ့ထိန်းဒုံးကျည် သတိပေးစနစ် ရောင်းချမှုကို အမေရိကန် အတည်ပြု",
-   "summary_my": "ရီယက်ဒ်မြို့သည် ယီမင်အခြေစိုက် ဟူသီတို့၏ တိုက်ခိုက်မှုများကို ရင်ဆိုင်နေရပြီး ၎င်းက လေကြောင်းရန် ကာကွယ်ရေးနှင့် ပတ်သက်၍ မေးခွန်းထုတ်စရာ ဖြစ်လာစေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-   "published": "2026-12-22T15:06:08Z"
-  },
-  {
-   "id": "a-7a618cea468d57",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "First trailer for The Legend of Zelda movie released",
-   "title_my": "The Legend of Zelda ရုပ်ရှင်၏ ပထမဆုံး နမူနာဗီဒီယို ထွက်ရှိ",
-   "summary_my": "လူကြိုက်များသော The Legend of Zelda ဗီဒီယိုဂိမ်းကို ရုပ်ရှင်အဖြစ် ပြန်လည်ရိုက်ကူးထားသည့် ဇာတ်ကား၏ ပထမဆုံး နမူနာဗီဒီယိုကို ထုတ်လွှင့်ခဲ့သည်။ ဇာတ်ကားတွင် Link အဖြစ် Benjamin Evan Ainsworth နှင့် Princess Zelda အဖြစ် Bo Bragason တို့ ပါဝင်သရုပ်ဆောင်ထားသည်။",
-   "url": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
-   "published": "2026-12-22T15:02:18Z"
   }
  ]
 }
