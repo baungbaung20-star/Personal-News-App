@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-24T08:31:58Z",
+ "updated": "2026-12-24T09:01:46Z",
  "articles": [
+  {
+   "id": "a-4196d23f3db216",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Medal thieves are scum of the earth, MP Carns says",
+   "title_my": "တံဆိပ်ဆုခိုးသူများသည် လူ့အသိုင်းအဝိုင်း၏ အောက်တန်းအကျဆုံးများဖြစ်ကြောင်း လွှတ်တော်အမတ် Carns ပြောကြား",
+   "summary_my": "စစ်တပ်ဝန်ကြီးဟောင်း Al Carns က ပေါင် 50,000 ဆုငွေက ခိုးသူများကို တစ်ဦးကိုတစ်ဦး ပြန်လည်လက်သီးပြန်လှန်ကြရန် တွန်းအားပေးလိမ့်မည်ဟု မျှော်လင့်နေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro",
+   "published": "2026-12-24T08:41:20Z"
+  },
+  {
+   "id": "a-a2f306590831ad",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+   "title_my": "ယူကရိန်း၏ ပထမဆုံး ပြည်တွင်းထုတ် FP-7 ဒုံးကျည်ဆိုသည်မှာ အဘယ်နည်း။",
+   "summary_my": "သမ္မတ ဇယ်လန်းစကီးက ယူကရိန်း၏ FP-7 ဒုံးကျည် အောင်မြင်မှုကို နိုင်ငံ၏ ကာကွယ်ရေးစွမ်းရည်အတွက် အရေးပါသော တိုးတက်မှုတစ်ခုအဖြစ် ချီးကျူးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+   "published": "2026-12-24T08:25:13Z"
+  },
+  {
+   "id": "a-60316449c55bfc",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Church vandalised ahead of Christmas in Syria",
+   "title_my": "ဆီးရီးယားနိုင်ငံတွင် ခရစ္စမတ်မတိုင်မီ தேவாကျောင်း ဖျက်ဆီးခံရ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+   "published": "2026-12-24T08:22:59Z"
+  },
   {
    "id": "a-fde1c43b90109e",
    "source": "BBC Sport",
@@ -2222,6 +2252,16 @@
    "published": "2026-12-23T15:15:42Z"
   },
   {
+   "id": "a-20574f73527b3c",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Pet owners given more information on vet costs as reforms kick in",
+   "title_my": "ပြုပြင်ပြောင်းလဲမှုများ စတင်လာသည်နှင့်အမျှ အိမ်မွေးတိရစ္ဆာန်ပိုင်ရှင်များအား တိရစ္ဆာန်ဆေးကုသခ အချက်အလက်များကို ပိုမိုပေးအပ်",
+   "summary_my": "ဗြိတိန်နိုင်ငံရှိ အဓိကတိရစ္ဆာန်ဆေးကုခန်းများသည် အသုံးများသော ကုသမှုများအတွက် ဈေးနှုန်းစာရင်းများနှင့် အိမ်မွေးတိရစ္ဆာန် စောင့်ရှောက်မှုအစီအစဉ်များ၏ အသေးစိတ်အချက်အလက်များကို ယခုအခါ ထုတ်ပြန်ကြေညာရမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+   "published": "2026-12-23T15:14:00Z"
+  },
+  {
    "id": "a-5998c93a595b85",
    "source": "The Verge",
    "category": "tech",
@@ -2960,46 +3000,6 @@
    "summary_my": "တာ့ဂ် ဘိုင်ယာသည် အိုင်ယာလန် ရပ်ဘီအသင်း၏ အဓိကကျသော ကစားသမားတစ်ဦး ဖြစ်လာနိုင်သော်လည်း ထိပ်တန်းသို့ ရောက်ရှိလာသည့်ခရီးလမ်းမှာ လွယ်ကူလှသည်တော့ မဟုတ်ပေ။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yy50vz3gyo",
    "published": "2026-12-23T11:49:23Z"
-  },
-  {
-   "id": "a-2f19cfb9443073",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
-   "title_my": "အမေရိကန် ကြက်ခြေနီအဆောက်အအုံကို ထရမ့်ဖောင်ဒေးရှင်းသို့ ရောင်းချခြင်းအပေါ် အဘယ်ကြောင့် ကန့်ကွက်မှုများ ထွက်ပေါ်လာသနည်း",
-   "summary_my": "အစိုးရက ဒေါ်လာ ၂၅ သန်းတန်ဖိုးရှိ အဆိုပါ သဘောတူညီချက်သည် ကုန်ကျစရိတ်ကို လျှော့ချသည့် အစီအမံတစ်ခုဖြစ်ကြောင်း ပြောကြားခဲ့သော်လည်း ဝေဖန်သူများက ပုဂ္ဂလိက ဖောင်ဒေးရှင်းတစ်ခုသို့ ရောင်းချခြင်းအပေါ် မေးခွန်းထုတ်နေကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
-   "published": "2026-12-23T11:45:11Z"
-  },
-  {
-   "id": "a-f0277b462360de",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "What we know about the planned sale of Red Cross HQ to Trump foundation",
-   "title_my": "ကြက်ခြေနီ ရုံးချုပ်ကို ထရမ့်ဖောင်ဒေးရှင်းသို့ ရောင်းချရန် အစီအစဉ်အပေါ် သိရှိရသမျှ",
-   "summary_my": "လူသားချင်းစာနာထောက်ထားမှု အဖွဲ့အစည်းတစ်ခု အသုံးပြုနေသည့် အဆောက်အအုံကို ရောင်းချရန် ထရမ့်အစိုးရအဖွဲ့၏ အစီအစဉ်သည် ဝါရှင်တန်တွင် အငြင်းပွားဖွယ်ရာ ဖြစ်စေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o",
-   "published": "2026-12-23T11:36:45Z"
-  },
-  {
-   "id": "a-991b5df52f0ec7",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Indian ‘Gogglebox’ in the Works as Banijay Asia’s Deepak Dhar Plots New ‘Bigg Boss’ Languages and Season 2 of ‘Monk’ Adaptation ‘Mistry’ (EXCLUSIVE)",
-   "title_my": "Banijay Asia မှ Deepak Dhar က ဘာသာစကားအသစ်များနှင့် Bigg Boss အပါအဝင် အိန္ဒိယနိုင်ငံသုံး Gogglebox ကို ဖန်တီးနေ",
-   "summary_my": "ဗြိတိန်၏ နာမည်ကြီး Gogglebox ရုပ်သံအစီအစဉ်ကို အိန္ဒိယဗားရှင်းအဖြစ် မကြာမီ ထုတ်လုပ်တော့မည်ဖြစ်ကြောင်း Banijay Asia ၏ တည်ထောင်သူ ဒီပက် ဒါ က ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/indian-gogglebox-bigg-boss-monk-banijay-asia-1236983582/",
-   "published": "2026-12-23T11:31:14Z"
-  },
-  {
-   "id": "a-dc9afdf5f069a8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Joey Barton remains in prison as bail refused",
-   "title_my": "အာမခံ ငြင်းပယ်ခံရသဖြင့် ဂျိုး ဘာတန် ဆက်လက် အကျဉ်းကျနေ",
-   "summary_my": "အသက် ၄၄ နှစ်အရွယ်ရှိ ၎င်းသည် ရည်ရွယ်ချက်ရှိရှိဖြင့် ပြင်းထန်သော ထိခိုက်ဒဏ်ရာဖြစ်စေမှု စွဲချက်ဖြင့် လာမည့်နှစ်တွင် တရားရုံးတင် စစ်ဆေးခံရမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o",
-   "published": "2026-12-23T11:26:55Z"
   }
  ]
 }
