@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-24T14:31:38Z",
+ "updated": "2026-12-24T15:02:08Z",
  "articles": [
+  {
+   "id": "a-ff1d0d2ea57e63",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Popular to-do app Things now works with ChatGPT and Claude",
+   "title_my": "နာမည်ကြီး လုပ်စရာစာရင်းအက်ပ် Things ကို ယခုအခါ ChatGPT နှင့် Claude တို့ဖြင့် အသုံးပြုနိုင်ပြီ",
+   "summary_my": "အသုံးပြုသူများသည် ၎င်းတို့နှစ်သက်သော AI လက်ထောက်ကို သုံး၍ Things တွင် လုပ်စရာများကို ဖန်တီးခြင်း၊ ပရောဂျက်များကို စီစဉ်ခြင်းနှင့် အချိန်ဇယားများကို စီမံခန့်ခွဲခြင်းတို့ ပြုလုပ်ခိုင်းနိုင်ပြီဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "published": "2026-12-24T15:00:00Z"
+  },
+  {
+   "id": "a-d8036e8ec12635",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Justin Timberlake’s Doc Wasn’t a Redemption Arc — But Maybe That Was the Point",
+   "title_my": "Justin Timberlake ၏ မှတ်တမ်းတင်ဇာတ်ကားသည် အပြစ်လွတ်ခွင့်ရရေး ကြိုးပမ်းချက်မဟုတ်ပါ - သို့သော် ၎င်းကသာ ရည်ရွယ်ချက်ဖြစ်နိုင်သည်",
+   "summary_my": "ယင်းစီးရီးမှတစ်ဆင့် အဆိုတော်သည် ဆုံးဖြတ်ချက်ချပြီးသား ပရိသတ်ထံမှ ခွင့်လွှတ်မှုကို တောင်းခံသည်ထက် သူ၏ ရှည်လျားပြီး နားလည်မှုလွဲခံခဲ့ရသော အသက်မွေးဝမ်းကျောင်းခရီးအတွက် နောက်ခံအကြောင်းအရာများကို တင်ပြထားသည်။",
+   "url": "https://www.rollingstone.com/music/music-features/justin-timberlake-documentary-wasnt-meant-to-redeem-1235681222/",
+   "published": "2026-12-24T15:00:00Z"
+  },
+  {
+   "id": "a-d440dde771959b",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Parkinson welcomes Keillor-Dunn's Wrexham return",
+   "title_my": "Keillor-Dunn Wrexham သို့ ပြန်လာခြင်းကို Parkinson ကြိုဆို",
+   "summary_my": "Sheffield Wednesday ထံ အငှားချထားခြင်းမှ ပြန်လည်ရောက်ရှိလာသော တိုက်စစ်မှူး Davis Keillor-Dunn သည် အသင်းလူစာရင်းတွင် ချက်ချင်းပါဝင်လာမည်ဖြစ်ကြောင်း Wrexham နည်းပြ Phil Parkinson က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwx22l76rg43o",
+   "published": "2026-12-24T14:47:59Z"
+  },
+  {
+   "id": "a-b92c09010f66ef",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+   "title_my": "Man City နှင့် Arsenal ဘောလုံးသမားများ ၂O၂၆ ခုနှစ်တွင် ပွဲစဉ်နှင့် မိနစ်အများဆုံးကစားခဲ့သည့် စာရင်းထိပ်ဆုံးသို့ ရောက်ရှိ",
+   "summary_my": "၂O၂၆ ခုနှစ် ဘောလုံးသုံးသပ်ချက်အရ မိနစ်နှင့် ပွဲစဉ်အများဆုံး ကစားခဲ့ကြသည့် ကစားသမားစာရင်းတွင် Rayan Cherki နှင့် Gabri တို့က ထိပ်ဆုံးမှ ရပ်တည်နေသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
+   "published": "2026-12-24T14:47:19Z"
+  },
+  {
+   "id": "a-d6bf5235fefa22",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+   "title_my": "တူရကီသည် F-35 တိုက်လေယာဉ်များအတွက် S-400 စနစ်များကို စွန့်လွှတ်လိုက်ပြီ - ရုရှားသည် ကမ္ဘာ့လက်နက်စျေးကွက်ကို ဆုံးရှုံးနေပြီလား",
+   "summary_my": "အန်ကာရာသည် ၎င်း၏ ရုရှားလေကြောင်းရန်ကာကွယ်ရေးစနစ်များကို လက်လွှတ်ရန် သတ်မှတ်ချက်ဖြင့် F-35 အစီအစဉ်တွင် ပြန်လည်ပါဝင်ရန် နီးစပ်လာနေပြီဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+   "published": "2026-12-24T14:39:19Z"
+  },
   {
    "id": "a-46c4473433f974",
    "source": "BBC News",
@@ -10,6 +60,16 @@
    "summary_my": "Chandra စူးစမ်းလေ့လာရေးယာဉ်သည် ဓာတ်ငွေ့နှင့် ဖုန်မှုန့်တိမ်တိုက်များကြားမှ အရောင်အသွေးစုံလင်စွာ တောက်აპနေသော ထိုကြယ်များကို ဖမ်းယူရရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
    "published": "2026-12-24T14:22:48Z"
+  },
+  {
+   "id": "a-5fac697e0fca71",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+   "title_my": "ဒီမိုကရက်တစ် ကွန်ဂိုသမ္မတနိုင်ငံ (DRC) တိုက်ပွဲများကြောင့် အီဗိုလာကို ထိန်းချုပ်ရန် ခက်ခဲနေကြောင်း အာဖရိက CDC ပြောကြား",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+   "published": "2026-12-24T14:19:26Z"
   },
   {
    "id": "a-431b6844f48d17",
@@ -170,6 +230,16 @@
    "summary_my": "ဈေးနှုန်းချိုသာသော ဟာ့ဒ်ဝဲ၊ စိတ်ကြိုက်ဖာမ်းဝဲနှင့် ကိုယ်တိုင်ပြုလုပ်ရခြင်းမှ ရရှိသည့် ထာဝရပျော်ရွှင်မှုတို့ ဖြစ်ကြသည်။",
    "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
    "published": "2026-12-24T13:00:41Z"
+  },
+  {
+   "id": "a-d19130667d36a7",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "‘A weird lost format’: inside the UK’s last dedicated cassette shop",
+   "title_my": "'ဆန်းပြားပြီး ပျောက်ကွယ်သွားသည့် ပုံစံ': ဗြိတိန်၏ နောက်ဆုံးသော ကက်ဆက်ခွေဆိုင်အကြောင်း",
+   "summary_my": "မန်ချက်စတာမြို့ရှိ Mars Tapes ဆိုင်တွင် လူငယ်အသစ်များသည် တေးဂီတများကို စထရိမ်းဖြင့် နားဆင်ခြင်း၏ အစားထိုး သို့မဟုတ် ဖြည့်စွက်အနေဖြင့် ကက်ဆက်ခွေများကို ဝယ်ယူနေကြသည်။",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop",
+   "published": "2026-12-24T13:00:24Z"
   },
   {
    "id": "a-a7ee5db21bd849",
@@ -2930,76 +3000,6 @@
    "summary_my": "နယူးဂျာစီပြည်နယ်၊ နယူးဝပ်မြို့၏ မြို့တော်ဝန်ဟောင်း Baye Adofo-Wilson ပိုင်ဆိုင်သည့် New York Cosmos အသင်းသည် အဆင့် 3 USL League One တွင် တစ်ရာသီသာ ပါဝင်ပြီးနောက် လုပ်ငန်းများ ဆိုင်းငံ့မည်ဟု ဗုဒ္ဓဟူးနေ့တွင် ကြေညာခဲ့သည်။ ရာသီပိတ်ကာလအတွင်း USL တွင် လုပ်ငန်းရပ်ဆိုင်းကြောင်း ကြေညာသည့် အသင်းပေါင်း 7 သင်းအထိ ရှိလာခဲ့ပြီ ဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
    "published": "2026-12-23T15:51:03Z"
-  },
-  {
-   "id": "a-d12a70d8e73466",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Medals stolen from ex armed forces minister's home",
-   "title_my": "စစ်ဘက်ဆိုင်ရာ ဝန်ကြီးဟောင်း၏ နေအိမ်မှ ဆုတံဆိပ်များ ခိုးယူခံရ",
-   "summary_my": "Al Carns က သူမ၏ Distinguished Service Order (DSO)၊ Military Cross နှင့် OBE ဆုတံဆိပ်များ ခိုးယူခံခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o",
-   "published": "2026-12-23T15:49:16Z"
-  },
-  {
-   "id": "a-d16b82a08f4b84",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran’s strategy for a wider war and building economic resilience",
-   "title_my": "အီရန်၏ စစ်ပွဲချဲ့ထွင်ရေး ဗျူဟာနှင့် စီးပွားရေး ခံနိုင်ရည် တည်ဆောက်မှု",
-   "summary_my": "တီဟီရန်သည် အမေရိကန်၏ ပိတ်ဆို့မှုများကို ခံနိုင်ရည်ရှိစေရန် စီးပွားရေးကို ပြန်လည်ဖွဲ့စည်းနေစဉ်အတွင်း စစ်ရေးအရ ဟန့်တားနိုင်စွမ်းကိုလည်း ချဲ့ထွင်နေသည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-   "published": "2026-12-23T15:43:05Z"
-  },
-  {
-   "id": "a-5e3400b4af37fc",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Swansea face midfield crisis as Stamenic ruled out",
-   "title_my": "Stamenic ဒဏ်ရာရရှိမှုကြောင့် Swansea အသင်း ကွင်းလယ်ပိုင်း အကျပ်ရိုက်",
-   "summary_my": "Marko Stamenic သည် ခြေကျင်းဝတ်ဒဏ်ရာကြောင့် ၈ ပတ်ခန့် အနားယူရမည်ဖြစ်ရာ Swansea City အသင်းသည် ကွင်းလယ်ပိုင်းတွင် ကစားသမား အကျပ်ရိုက်မှုနှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqd00z9jk720o",
-   "published": "2026-12-23T15:40:25Z"
-  },
-  {
-   "id": "a-083770789c4d99",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Chelsea’s Cole Palmer has home burgled during Premier League game",
-   "title_my": "Chelsea ကစားသမား Cole Palmer ၏ နေအိမ် ပရီးမီးယားလိဂ်ပွဲစဉ်အတွင်း ဖောက်ထွင်းခံရ",
-   "summary_my": "အင်္ဂလန်တိုက်စစ်မှူး၏ လန်ဒန်မြို့ပြင်ရှိ နေအိမ်သည် Aston Villa နှင့် ပရီးမီးယားလိဂ်ပွဲစဉ် ကစားနေစဉ်အတွင်း ဖောက်ထွင်းခံခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
-   "published": "2026-12-23T15:35:54Z"
-  },
-  {
-   "id": "a-bc6bfb93b51fc3",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Starship’s triumph in Texas this week is a victory for NASA, too",
-   "title_my": "ယခုသီတင်းပတ်အတွင်း တက္ကဆက်၌ Starship အောင်မြင်မှုသည် NASA အတွက်လည်း အောင်ပွဲဖြစ်",
-   "summary_my": "Starship သည် ထူးဆန်းသော လကမ္ဘာဆင်းသက်ယာဉ် ဖြစ်နိုင်သော်လည်း NASA အနေဖြင့် ၎င်း၏ အောင်မြင်မှု လိုအပ်နေသည်။",
-   "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-   "published": "2026-12-23T15:34:47Z"
-  },
-  {
-   "id": "a-6322c0244af355",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
-   "title_my": "Ekitike နှင့် Bradley တို့၏ ပြန်လည်သက်သာလာမှု မျှော်လင့်ထားသည်ထက် နှေးကွေးနေကြောင်း Iraola ပြောကြား",
-   "summary_my": "Giovanni Leoni သည် Liverpool အသင်းသို့ ပြန်လည်ရောက်ရှိလာမည်ဖြစ်သော်လည်း Conor Bradley နှင့် Hugo Ekitike တို့မှာမူ ဒဏ်ရာအနည်းငယ် ထပ်မံရရှိထားကြောင်း Andoni Iraola က အတည်ပြုပြောကြားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
-   "published": "2026-12-23T15:34:40Z"
-  },
-  {
-   "id": "a-5b60cd5a9caf64",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Promes drug smuggling sentence extended",
-   "title_my": "Promes ၏ မူးယစ်ဆေးဝါးမှောင်ခိုမှု ပြစ်ဒဏ် တိုးမြှင့်",
-   "summary_my": "နယ်သာလန်လက်ရွေးစင်ဟောင်း Quincy Promes ၏ မူးယစ်ဆေးဝါးမှောင်ခိုမှုနှင့် ပြင်းထန်သော ရန်ပြုမှုအတွက် ချမှတ်ထားသည့် ထောင်ဒဏ်ကို ၆ လ တိုးမြှင့်၍ ၈ နှစ်အထိ ပြင်ဆင်သတ်မှတ်လိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo",
-   "published": "2026-12-23T15:32:59Z"
   }
  ]
 }
