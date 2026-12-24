@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-24T10:34:24Z",
+ "updated": "2026-12-24T11:02:59Z",
  "articles": [
+  {
+   "id": "a-a9858620e385be",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ukraine and European allies call for 48-hour truce to be extended",
+   "title_my": "ယူเครนနှင့် ဥရောပမဟာမิตรများက ၄၈ နာရီ အပစ်အခတ်ရပ်စဲရေးကို သက်တမ်းတိုးရန် တောင်းဆို",
+   "summary_my": "ကိယက်ฟ์မြို့အပါအဝင် ဗြိတိန်နှင့် ပြင်သစ်ကဲ့သို့သော နိုင်ငံအချို့က လက်ရှိ အပစ်အခတ်ရပ်စဲရေးကို အနည်းဆုံး နှစ်ပတ် သို့မဟုတ် ထိုထက်ပို၍ သက်တမ်းတိုးရန် အဆိုပြုထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+   "published": "2026-12-24T10:53:36Z"
+  },
+  {
+   "id": "a-59aa7564c36372",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "title_my": "ကဗျာစပ်ပြီး မင်္ဂလာဆောင်ကျင်းပခဲ့သော AI မော်ဒယ်ကို စမ်းသပ်မှု OpenAI ပြန်လည်စတင်",
+   "summary_my": "OpenAI သည် ၎င်း၏ စမ်းသပ်ဆဲ EIM-1 မော်ဒယ်ကို ပိုမိုတင်းကျပ်သော အခြေအနေများအောက်တွင် ထပ်မံစမ်းသပ်နေပြီဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "published": "2026-12-24T10:50:37Z"
+  },
+  {
+   "id": "a-cfa6f378082f5d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+   "title_my": "ဂါဇာတွင် ကလေးဆေးရုံ ဂျင်နရေတာ ပျက်စီးသွားပြီး အစ္စရေး၏ လေကြောင်းတိုက်ခိုက်မှုကြောင့် နှစ်ဦးသေဆုံး",
+   "summary_my": "အစ္စရေး၏ တိုက်ခိုက်မှုကြောင့် ပါလက်စတိုင်းအမျိုးသားတစ်ဦးနှင့် ဇနီးဖြစ်သူတို့ သေဆုံးခဲ့ပြီး ၎င်းတို့၏ ကလေးငယ်များ ထိခိုက်ဒဏ်ရာရရှိခဲ့ကြောင်း ဆေးဘက်ဆိုင်ရာ သတင်းရင်းမြစ်များက ဆိုသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+   "published": "2026-12-24T10:46:42Z"
+  },
+  {
+   "id": "a-1e5fb2c78821c5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "International Stabilisation Force to deploy in Gaza by February",
+   "title_my": "ဖေဖော်ဝါရီလတွင် ဂါဇာသို့ နိုင်ငံတကာ တည်ငြိမ်ရေးတပ်ဖွဲ့ စေလွှတ်မည်",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+   "published": "2026-12-24T10:44:22Z"
+  },
+  {
+   "id": "a-bfd6b616ba3af2",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "The 100 best footballers of 2026: put your questions to our football team",
+   "title_my": "၂၀26 ခုနှစ်၏ အကောင်းဆုံး ဘောလုံးသမား ၁၀၀ - ကျွန်ုပ်တို့၏ ဘောလုံးအဖွဲ့ကို မေးခွန်းများ မေးမြန်းပါ",
+   "summary_my": "ဂျူရီလူကြီးများက ရွေးချယ်ပြီးပြီဖြစ်ရာ ယခုအခါ သင့်အလှည့်ရောက်ရှိလာပြီ ဖြစ်သည်။ ဒီဇင်ဘာလ ၂၄ ရက် ကြာသပတေးနေ့ မွန်းတည့်အချိန်တွင် သင့်မေးခွန်းများကို ဖြေကြားပေးမည် ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+   "published": "2026-12-24T10:37:56Z"
+  },
+  {
+   "id": "a-43c9f8add8c8ca",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+   "title_my": "ရုရှား-ယူเครน အပစ်အခတ်ရပ်စဲရေး စတင်ပြီဖြစ်သော်လည်း ဤသို့သော သဘောတူညီချက်များ တည်မြဲရန်ခဲယဉ်းကြောင်း သမိုင်းက ဖော်ပြ",
+   "summary_my": "ယူเครนတစ်ဝန်း ရုရှား၏ တိုက်ခိုက်မှုများကြောင့် လူ ၂၀ ထက်မနည်း သေဆုံးပြီးနောက် နာရီပိုင်းအကြာတွင် ၄၈ နာရီကြာ ခရစ္စမတ် အပစ်အခတ်ရပ်စဲရေး စတင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+   "published": "2026-12-24T10:34:32Z"
+  },
   {
    "id": "a-b2593026b0376b",
    "source": "BBC News",
@@ -92,6 +152,26 @@
    "published": "2026-12-24T10:00:03Z"
   },
   {
+   "id": "a-678f81bc44e480",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "title_my": "နာဆာ၏ Hubble အဝေးကြည့်မှန်ပြောင်းက ဂြိုဟ်၏လေထုကို ဖယ်ရှားနေသည့် မိခင်ကြယ်ကို တွေ့ရှိ",
+   "summary_my": "နာဆာ၏ အဝေးကြည့်မှန်ပြောင်းကို အသုံးပြုသည့် နက္ခတ္တဗေဒပညာရှင်များသည် ၎င်း၏လေထု ဖယ်ရှားခံနေရသော ဂြိုဟ်တစ်စင်းကို ရှشفတွေ့ခဲ့သည်။",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "published": "2026-12-24T10:00:00Z"
+  },
+  {
+   "id": "a-f1fcc20265babe",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Holiday travellers face delays as storms sweep across US",
+   "title_my": "အမေရိကန်တစ်ဝန်း မုန်တိုင်းများ ကျရောက်သဖြင့် အားလပ်ရက် ခရီးသွားများ နှောင့်နှေးကြန့်ကြာမှုများ နှင့် ရင်ဆိုင်ရ",
+   "summary_my": "ခရစ္စမတ် အားလပ်ရက်မတိုင်မီ အမေရိကန်ပြည်ထောင်စု၏ ဒေသအချို့တွင် ပြင်းထန်သော ဆောင်းရာသီ ရာသီဥတုကြောင့် ခရီးသွားလာမှုများကို အနှောင့်အယှက် ဖြစ်စေလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+   "published": "2026-12-24T09:59:33Z"
+  },
+  {
    "id": "a-68ee6d0020fc8f",
    "source": "Variety",
    "category": "entertainment",
@@ -110,6 +190,16 @@
    "summary_my": "ဗြိတိန် ကမ္ဘာ့ချန်ပီယံ ရှန်တယ်လ် ကာမရွန် သည် ပွဲတော်ရာသီ ရိုးရာများကို စွန့်လွှတ်ကာ ဒူဘိုင်းတွင် အမေရိကန် ဖိုက်တာ မီခေးလား မေယာ နှင့် ခရစ္စမတ်နေ့၌ ပြန်လည်ယှဉ်ပြိုင် ထိုးသတ်သွားမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go",
    "published": "2026-12-24T09:29:45Z"
+  },
+  {
+   "id": "a-c9440a67ee2ba9",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "How many seeds have been knocked out at World Darts Championship?",
+   "title_my": "ကမ္ဘာ့ဒါ့တ်ပြိုင်ပွဲတွင် ထိပ်တန်းကစားသမားမည်မျှ ထွက်ခွာခဲ့ရပြီနည်း",
+   "summary_my": "2027 ကမ္ဘာ့ဒါ့တ်ပြိုင်ပွဲ၏ ပထမအဆင့်များတွင် ထိပ်တန်းသတ်မှတ်ခံထားရသော ကစားသမားမည်မျှ ထွက်ခွာခဲ့ရသည်ကို လေ့လာသုံးသပ်ချက်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cwlyy2rq9djro",
+   "published": "2026-12-24T09:29:12Z"
   },
   {
    "id": "a-f85a4e90bd8835",
@@ -160,6 +250,16 @@
    "summary_my": "လက်ဝှေ့သမား Ramla Ali သည် နိုဝင်ဘာလတွင် မည်သည့်အားကစားနည်းတွင်မဆို ဆာမာလီယာ၏ ပထမဆုံး အမျိုးသမီး ကမ္ဘာ့ချန်ပီယံ ဖြစ်လာခဲ့သော်လည်း သူမ၏ မွေးရပ်မြေတွင် သူရဲကောင်းတစ်ဦး ဖြစ်နှင့်ပြီးဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo",
    "published": "2026-12-24T08:40:13Z"
+  },
+  {
+   "id": "a-efca26756b24d1",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "EFL preview: Boro going up? McClaren going down?",
+   "title_my": "EFL ဘောလုံးပွဲ သုံးသပ်ချက် - ဘိုရို တက်လှမ်းနိုင်မည်လား၊ මැကလာရင် ကျဆင်းမည်လား",
+   "summary_my": "ဘောက်ဆིင်နေ့ EFL ပွဲစဉ်များမှ အဓိကဆွေးနွေးစရာ အချက် ၅ ချက်ကို BBC Sport က ရွေးချယ်ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o",
+   "published": "2026-12-24T08:26:09Z"
   },
   {
    "id": "a-a2f306590831ad",
@@ -2722,6 +2822,16 @@
    "published": "2026-12-23T13:53:39Z"
   },
   {
+   "id": "a-a6417903912763",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+   "title_my": "သွေးကင်ဆာကုထုံးအသစ်သည် ရောဂါကုသမှုကို ပြောင်းလဲစေနိုင်ပြီး J&J ကုမ္ပဏီက ဦးဆောင်နေ",
+   "summary_my": "J&J ၏ စမ်းသပ်ဆဲဆေးဝါး ramantamig သည် multiple myeloma သွေးကင်ဆာအတွက် နောက်ဆုံးအဆင့် ဖွံ့ဖြိုးတိုးတက်မှုသို့ ရောက်ရှိလာသည့် ပထမဆုံးဆေးဝါးဖြစ်သည်။",
+   "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+   "published": "2026-12-23T13:51:38Z"
+  },
+  {
    "id": "a-a92122444f934f",
    "source": "Al Jazeera",
    "category": "world",
@@ -2890,116 +3000,6 @@
    "summary_my": "Vickrum Digwa ၏ မိခင်ဖြစ်သူ Kiran Kaur သည် ဇန်နဝါရီ 9 ရက်နေ့တွင် ပြည်နှင်ဒဏ်ပေးခံရမည်ဖြစ်ကြောင်း အကြောင်းကြားခံခဲ့ရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o",
    "published": "2026-12-23T13:00:23Z"
-  },
-  {
-   "id": "a-6385000ee66532",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The year wearables got creepy",
-   "title_my": "ဝတ်ဆင်နိုင်သောနည်းပညာပစ္စည်းများ ထိတ်လန့်စရာကောင်းလာသည့် တစ်နှစ်တာ",
-   "summary_my": "Meta ၏ Ray-Ban မျက်မှန်များသည် အရှိန်အဟုန်ဖြင့် စတင်လာခဲ့သော်လည်း မျက်နှာမှတ်ဉာဏ်စနစ် ထည့်သွင်းရန် စဉ်းစားနေကြောင်း သတင်းထွက်ပေါ်လာပြီးနောက် အရှိန်ရပ်တန့်သွားခဲ့သည်။",
-   "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-   "published": "2026-12-23T13:00:00Z"
-  },
-  {
-   "id": "a-bb631a1c4dbe82",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Ming-Na Wen to be Honored by Society of Voice Arts and Sciences — Film News in Brief",
-   "title_my": "Society of Voice Arts and Sciences က Ming-Na Wen ကို ဂုဏ်ပြုမည်",
-   "summary_my": "ဟောလီးဝုဒ်တွင် အာရှအမေရိကန် ကိုယ်စားပြုမှုကို ဦးဆောင်ခဲ့သည့် Ming-Na Wen ကို 2027 Voice Arts Legacy Award ဆုဖြင့် ဂုဏ်ပြုမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/awards/news/film-news-in-brief-dec-22-2026-1236983296/",
-   "published": "2026-12-23T13:00:00Z"
-  },
-  {
-   "id": "a-2bb10ec53e764f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-   "title_my": "ဆီးရီးယားတွင် အစ္စရေး၏ တိုက်ခိုက်မှုကြောင့် သေဆုံးခဲ့သည့် ကုလသမဂ္ဂ ငြိမ်းချမ်းရေးထိန်းသိမ်းသူများ၏ ရုပ်အလောင်းများကို နီပေါ လက်ခံရရှိ",
-   "summary_my": "ဝန်ကြီးချုပ် Shah သည် ခတ္တမန္ဒူး လေဆိပ်တွင် ကျဆုံးသွားသော စစ်သည်များ၏ ခေါင်းပေါ်၌ နိုင်ငံတော်အလံများ လွှမ်းခြုံပေးကာ ဂုဏ်ပြုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
-   "published": "2026-12-23T12:58:12Z"
-  },
-  {
-   "id": "a-f84607fd4e72e6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-   "title_my": "Eisenkot နှင့် ဆွေးနွေးပြီးနောက် ဆီးရီးယားမှ အစ္စရေး တပ်ဖွဲ့များ ရုပ်သိမ်းရေးကို Trump ဆွေးနွေးပွဲတွင် ထည့်သွင်းစဉ်းစားခဲ့",
-   "summary_my": "အစ္စရေး ဝန်ကြီးချုပ်သစ်သည် ဆီးရီးယားမှအပ ကျန်ကိစ္စများတွင် ယခင်ဝန်ကြီးချုပ်၏ မူဝါဒအတိုင်း ဆက်လက်ကျင့်သုံးဖွယ်ရှိကြောင်း လေ့လာသုံးသပ်သူများက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
-   "published": "2026-12-23T12:55:20Z"
-  },
-  {
-   "id": "a-ff1f9cb2768ee3",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Men's pound-for-pound rankings: Haney delivers statement as Foster makes debut",
-   "title_my": "အမျိုးသား လက်ဝှေ့သမားများ၏ အကောင်းဆုံး အဆင့်သတ်မှတ်ချက်များ- Haney ခြေစွမ်းပြပြီး Foster ပါဝင်လာ",
-   "summary_my": "David Benavidez နှင့် Devin Haneyတို့က ၎င်းတို့၏ ရပ်တည်မှုကို ခိုင်မာစေခဲ့ပြီး O'Shaquie Foster ကလည်း အဆင့်စာရင်းတွင် ပါဝင်လာခဲ့သည်။",
-   "url": "https://www.espn.com/boxing/story/_/id/50858789/p4p-boxing-rankings-benavidez-haney-joshua-top-10",
-   "published": "2026-12-23T12:54:20Z"
-  },
-  {
-   "id": "a-203d5cfab0860d",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Jake Paul is back after a broken jaw; is he ready to take another punch?",
-   "title_my": "မေးရိုးကျိုးသွားရာမှ ပြန်လာသည့် Jake Paul တစ်ဖန် ထိုးသတ်နိုင်တော့မည်လား",
-   "summary_my": "Anthony Joshua ကြောင့် မေးရိုးကျိုးသွားပြီး တစ်နှစ်အကြာတွင် Jake Paul သည် ပြန်လည်ထိုးသတ်ရန် အზသင့်ဖြစ်နေပြီဖြစ်သည်။",
-   "url": "https://www.espn.com/boxing/story/_/id/50849439/jake-paul-broken-jaw-boxing-return-cedric-doumbe",
-   "published": "2026-12-23T12:54:20Z"
-  },
-  {
-   "id": "a-4e4ef27d6e6ed3",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Severe weather threatens busy US holiday travel",
-   "title_my": "အမေရိကန်နိုင်ငံ၏ ခရီးသွားလာမှုများပြားသည့် ကာလတွင် ပြင်းထန်သော ရာသီဥတုဒဏ် ခံရနိုင်",
-   "summary_my": "ခရစ္စမတ်မတိုင်မီ အမေရိကန်နိုင်ငံ၏ ဒေသအများစုတွင် ပြင်းထန်သော ဆောင်းရာသီမုန်တိုင်းများ ဝင်ရောက်လျက်ရှိပြီး မိုးသည်းထန်စွာရွာသွန်းခြင်းနှင့် နှင်းကျခြင်းများ ဖြစ်ပေါ်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o",
-   "published": "2026-12-23T12:54:11Z"
-  },
-  {
-   "id": "a-df4133680960b1",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "South Dakota AD apologizes for message blasting football players' transfer plans",
-   "title_my": "ဘောလုံးသမားများ၏ အသင်းပြောင်းရွှေ့မှုကို ဝေဖန်ခဲ့သည့် South Dakota အားကစားဒါရိုက်တာ တောင်းပန်",
-   "summary_my": "South Dakota အားကစားဒါရိုက်တာ Jon Schemmel သည် အသင်းပြောင်းမည့် ဘောလုံးသမားများကို ဝေဖန်ခဲ့သော လူမှုကွန်ရက်စာတိုအတွက် အင်္ဂါနေ့က တောင်းပန်ခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50864642/south-dakota-ad-jon-schemmel-apologizes-message-criticizing-players-transfer-plans",
-   "published": "2026-12-23T12:46:17Z"
-  },
-  {
-   "id": "a-2fa1c7bc7d6988",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "QB Iamaleava, who drove UCLA to 4-0 start, returning for 2027",
-   "title_my": "UCLA ကို 4-0 ရလဒ်ဖြင့် စတင်နိုင်ရန် စွမ်းဆောင်ပေးခဲ့သည့် QB Iamaleava 2027 ခုနှစ်တွင် ပြန်လာမည်",
-   "summary_my": "UCLA ၏ ခံစစ်နှင့် တိုက်စစ်ကို ဦးဆောင်သူ ကွာတားဘက် Nico Iamaleava သည် 2027 ရာသီတွင် Bruins အသင်းသို့ ပြန်လာရန် သဘောတူညီခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50865956/qb-nico-iamaleava-returning-ucla-2027-season",
-   "published": "2026-12-23T12:46:17Z"
-  },
-  {
-   "id": "a-498e3bd34db330",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli forces intensify occupied West Bank raids, arrest dozens",
-   "title_my": "အစ္စရေးစစ်တပ်က အနောက်ဖက်ကမ်းဒေသတွင် စစ်ဆင်ရေးများ အရှိန်မြှင့်လုပ်ဆောင်ပြီး လူဒါဇင်နှင့်ချီ ဖမ်းဆီး",
-   "summary_my": "ဖမ်းဆီးမှုများသည် ပြစ်ဒဏ်လွတ်မြောက်လာသူများနှင့် အခြားအရပ်သားများကို ဦးတည်ကြောင်း ပါလက်စတိုင်း အကျဉ်းသားများအသင်းက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
-   "published": "2026-12-23T12:42:18Z"
-  },
-  {
-   "id": "a-2766277c285c8d",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Bolton defender Taylor charged with rape",
-   "title_my": "Bolton နောက်ခံလူ Taylor အဓမ္မပြုကျင့်မှုဖြင့် တရားစွဲဆိုခံရ",
-   "summary_my": "အသက် 26 နှစ်အရွယ် နောက်ခံလူ Richard Taylor ကို စစ်ဆေးမှုများ ဆက်လက်လုပ်ဆောင်နေစဉ်အတွင်း အသင်းမှ ဆိုင်းငံ့ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o",
-   "published": "2026-12-23T12:40:52Z"
   }
  ]
 }
