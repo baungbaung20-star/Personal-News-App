@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-24T11:32:09Z",
+ "updated": "2026-12-24T12:02:17Z",
  "articles": [
+  {
+   "id": "a-ec3aab4dd015bc",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The night sky is not your server farm",
+   "title_my": "ညကောင်းကင်ယံသည် သင်၏ ဒေတာစင်တာ မဟုတ်ပါ",
+   "summary_my": "ဒေတာစင်တာများကို လူတိုင်းနီးပါး မနှစ်သက်ကြသော်လည်း ကွန်ပျူတာစွမ်းအားကို ပိုမိုလိုချင်နေကြသည်။ ဤပြဿနာကို ဖြေရှင်းရန်အတွက် SpaceX ကုမ္ပဏီက ဒေတာစင်တာများကို အာကာသထဲသို့ ပို့ဆောင်ရန် စီစဉ်နေသည်။",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "published": "2026-12-24T12:00:00Z"
+  },
+  {
+   "id": "a-2c00804db8fa0c",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
+   "title_my": "အန်သိုနီ ဘယ်ရီကို ခန့်အပ်ရန် ကြိုးပမ်းမှုကို အစ်ပွစ်ချ ဖျက်သိမ်းပြီး မန်နေဂျာသစ်ကို ဆက်လက်ရှာဖွေ",
+   "summary_my": "အန်သိုနီ ဘယ်ရီကို ခန့်အပ်ရန် ဆွေးနွေးမှုများ ရပ်တန့်သွားပြီးနောက် အစ်ပွစ်ချ ကလပ်အသင်းက ၎င်းတို့၏ စိတ်ဝင်စားမှုကို ရုပ်သိမ်းခဲ့သည်။ အသင်းသည် ပို့တ်မန်းရုဒ်သို့ ပြောင်းရွှေ့ရန် ၎င်းတွင် ဆန္ဒရှိမရှိ သံသୟဝင်လာသောကြောင့် အခြားရွေးချယ်စရာများကို ရှာဖွေရန် ဆုံးဖြတ်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
+   "published": "2026-12-24T11:51:43Z"
+  },
+  {
+   "id": "a-a78279eb29f42b",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Christmas supermoon shines in festive skies",
+   "title_my": "ခရစ္စမတ် စူပါလွန် လမင်းကြီး ပုံမှန်ထက် ပိုမိုတောက်ပလာ",
+   "summary_my": "ဒီဇင်ဘာလ၏ စူပါလွန် လမင်းကြီးသည် ယခုနှစ်အတွင်း အကြီးဆုံးဖြစ်ပြီး 2018 ခုနှစ်နောက်ပိုင်း အကြီးမားဆုံး လမင်းကြီးလည်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do",
+   "published": "2026-12-24T11:39:33Z"
+  },
+  {
+   "id": "a-9d8b751a7d4517",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "'I feel like an alien' says Zoella as she returns to YouTube",
+   "title_my": "ယူကျုသို့ ပြန်လည်ရောက်ရှိလာချိန်တွင် ဂြိုလ်သားတစ်ဦးကဲ့သို့ ခံစားရကြောင်း Zoella ပြောကြား",
+   "summary_my": "Zoe Sugg သည် 2025 ခုနှစ်တွင် ဗီဒီယိုတင်ဆက်မှုကို ရပ်တန့်ခဲ့ပြီး သူမ၏ ပရိသတ်သန်းပေါင်းများစွာတွင် မေးခွန်းများ ရှိနေမည်ဖြစ်ကြောင်း ဝန်ခံခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo",
+   "published": "2026-12-24T11:35:53Z"
+  },
+  {
+   "id": "a-adce55a3bd04c7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "India vs Sri Lanka LIVE: Second T20 cricket international",
+   "title_my": "အိန္ဒိယနှင့် သီရိလင်္ကာ T20 ခရစ်ကက် တိုက်ရိုက်ပွဲစဉ်",
+   "summary_my": "အသင်းသတင်းများနှင့် အကြွေစေ့လှန်မှုများအပါအဝင် နောက်ဆုံးရ တိုက်ရိုက်သတင်းများကို ကျွန်ုပ်တို့၏ စာသားမှတ်ချက်ပေးမှုမှတစ်ဆင့် လိုက်ပါကြည့်ရှုပါ။",
+   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
+   "published": "2026-12-24T11:32:38Z"
+  },
+  {
+   "id": "a-87ffbfe0907704",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+   "title_my": "ဘောလီးဝုဒ် ဘုရင် ရှာရုခ် ခန်း ပြန်လည်ရောက်ရှိလာမှုကြောင့် အိန္ဒိယတစ်ဝှမ်း အားပေးမှုများ မြင့်တက်",
+   "summary_my": "သုံးနှစ်ကြာ အနားယူပြီးနောက် ၎င်း၏ ရုပ်ရှင်ပြန်လည်ထွက်ရှိလာမှုကြောင့် အိန္ဒိယနိုင်ငံတစ်ဝှမ်းရှိ ပရိသတ်များက မနက်အစောပိုင်း ရုပ်ရှင်ရုံများအထိ သွားရောက်ကာ အခမ်းအနားများဖြင့် အောင်ပွဲခံခဲ့ကြသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+   "published": "2026-12-24T11:29:23Z"
+  },
+  {
+   "id": "a-a80564e6f739b0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Australian mainland set for first white Christmas in 20 years",
+   "title_my": "သြစတြေးလျတွင် နှစ် 20 အတွင်း ပထမဆုံးအကြိမ် ဆီးနှင်းကျသည့် ခရစ္စမတ် ကြုံတွေ့ရဖွယ်ရှိ",
+   "summary_my": "နူးဆาทဝေးလ် ဒေသအချို့တွင် နွေရာသီ၌ ဆီးနှင်းအချို့ ကျဆင်းလာခြင်းကြောင့် ရှားပါးသည့် ဆီးနှင်းကျသော ခရစ္စမတ်ပွဲတော်ကို ကြုံတွေ့ရဖွယ် ရှိနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
+   "published": "2026-12-24T11:29:05Z"
+  },
+  {
+   "id": "a-b76d60ed72f419",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "LeBron James sells stake in youth league, retains Nike ‘lifetime’ status",
+   "title_my": "လီဘรွန် ဂျိမ်းစ်သည် လူငယ်လိဂ်မှ ရှယ်ယာများကို ရောင်းချခဲ့ပြီး Nike နှင့် တစ်သက်တာ စာချုပ်ကို ဆက်လက်ထိန်းသိမ်း",
+   "summary_my": "ကီဗင် ဒူရန်ကို Nike က စာချုပ်ဖျက်သိမ်းခဲ့ပြီးနောက် လီဘรွန် ဂျိမ်းစ်၏ ယခုကဲ့သို့ လုပ်ဆောင်မှု ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
+   "published": "2026-12-24T11:27:19Z"
+  },
   {
    "id": "a-cf46db0ee3d6fa",
    "source": "The Verge",
@@ -70,6 +150,16 @@
    "summary_my": "ကလီမင့်သည် ကင်ဆာရောဂါအတွက် ဆေးကုသမှုခံယူနေရသဖြင့် Norwich အသင်းသည် တိုမာဆန် ကို ယာယီနည်းပြချုပ်အဖြစ် ခန့်အပ်ရန် စီစဉ်နေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
    "published": "2026-12-24T11:03:26Z"
+  },
+  {
+   "id": "a-d79c490c34c1bc",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her",
+   "title_my": "Bonnie Tyler ၏ မိသားစုသည် သူမကို စောင့်ရှောက်ပေးခဲ့သော ဆေးရုံဝန်ထမ်းများအား ခရစ္စမတ်ခြင်းတောင်း ၁၀၀ ထောက်ပံ့ပေး",
+   "summary_my": "Faro ဆေးရုံက အဆိုတော်၏ မိသားစုအား ကျေးဇူးတင်စကား ဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cjy55lwvqpwyo",
+   "published": "2026-12-24T10:57:27Z"
   },
   {
    "id": "a-a9858620e385be",
@@ -250,6 +340,16 @@
    "summary_my": "PVR Inox နှင့် Cinepolis India တို့မှ တာဝန်ရှိသူများ၏ ပြောကြားချက်အရ အိန္ဒိယ၏ စံချိန်တင် ရုပ်ရှင်ရုံ ဝင်ငွေရရှိသည့် နှစ်သည် ရုံပြည့်ရုံလျှံ ကြည့်ရှုမှုနှင့် လက်မှတ်ခများ စျေးကြီးလာမှုတို့ကြောင့် ဖြစ်ပြီး ဟောလီးဝုဒ်သည်လည်း ဈေးကွက်ဝေစု ပိုမိုရရှိလာသည်ဟု ရှုမြင်ကြသည်။ ဇန်နဝါရီလမှ နိုဝင်ဘာလအထိ ရုံတင်ခဲ့သော ရုပ်ရှင်များသည် အိန္ဒိယရူပီး 14,471 ကုဋေ (အမေရိကန်ဒေါ်လာ 1.56 ဘီလီယံ) ဝင်ငွေရရှိခဲ့ပြီး 24% တိုးတက်လာခဲ့သည်။",
    "url": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
    "published": "2026-12-24T09:56:33Z"
+  },
+  {
+   "id": "a-7fde1c133186e2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Warning for Christmas Day swims as large waves and high tides forecast",
+   "title_my": "လှိုင်းကြီးပြီး ဒီရေတက်နိုင်သဖြင့် ခရစ္စမတ်နေ့ ရေကူးခြင်းအတွက် သတိပေးချက် ထုတ်ပြန်",
+   "summary_my": "RNLI က ရေကူးမည့်သူများအား သတိပေးချက်ထုတ်ပြန်ခဲ့ပြီး ယခုနှစ် ပွဲတော်ကာလ ရေကူးပွဲများတွင် ခက်ခဲသော အခြေအနေများ ရှိလာနိုင်ပါသည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po",
+   "published": "2026-12-24T09:54:32Z"
   },
   {
    "id": "a-5d68e2edb116f0",
@@ -2900,106 +3000,6 @@
    "summary_my": "J&J ၏ စမ်းသပ်ဆဲဆေးဝါး ramantamig သည် multiple myeloma သွေးကင်ဆာအတွက် နောက်ဆုံးအဆင့် ဖွံ့ဖြိုးတိုးတက်မှုသို့ ရောက်ရှိလာသည့် ပထမဆုံးဆေးဝါးဖြစ်သည်။",
    "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
    "published": "2026-12-23T13:51:38Z"
-  },
-  {
-   "id": "a-a92122444f934f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "French students from Jewish schools ‘volunteered at Israeli bases’",
-   "title_my": "ဂျူးကျောင်းများမှ ပြင်သစ်ကျောင်းသားများ 'အစ္စရေးစခန်းများတွင် စေတနာ့ဝန်ထမ်း လုပ်ခဲ့ကြ'",
-   "summary_my": "ဂျူးကျောင်းသားများသည် တာဝန်ထမ်းဆောင်နေသော အစ္စရေးစစ်သားများကို ကူညီခဲ့သည်ဟူသော သတင်းများထွက်ပေါ်လာပြီးနောက် ပြင်သစ်နိုင်ငံက စုံစမ်းစစ်ဆေးမှု စတင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
-   "published": "2026-12-23T13:47:47Z"
-  },
-  {
-   "id": "a-54db1411b547ab",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "It's been agreed about half the penalties were possibly incorrect - Baxter",
-   "title_my": "ဒဏ်ခတ်ချက်များအနက် ထက်ဝက်ခန့်မှာ မှားယွင်းနိုင်သည်ဟု သဘောတူညီခဲ့ကြောင်း ဘက်စတာ ပြော",
-   "summary_my": "အက်ဆက်တာ ရပ်ဂဘီဒါရိုက်တာ ရော့ဘ်ဘက်စတာသည် နော်သမ်တန်အသင်းနှင့် ၁၉-၁၉ ဂိုးဖြင့် သရေကျခဲ့သည့်ပွဲအပြီးတွင် ဒိုင်လူကြီး ခရိတ်မက်စ်ဝဲလ်ကီးစ်နှင့် ဆွေးနွေးမှုများ ပြုလုပ်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6233kdymg9eo",
-   "published": "2026-12-23T13:43:09Z"
-  },
-  {
-   "id": "a-fd1a7fa5ded19f",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
-   "title_my": "မန်နေဂျာ O'Neill ကို စွဲချက်တင်မှုအတွက် Celtic အသင်း ခိုင်မာစွာ ခုခံချေပမည်",
-   "summary_my": "Hearts အသင်းကို ရှုံးနိမ့်ပြီးနောက် ပြောကြားခဲ့သော မှတ်ချက်များနှင့်ပတ်သက်၍ မန်နေဂျာ Martin O'Neill အပေါ် မှားယွင်းစွဲချက်တင်မှုကို Celtic အသင်းက ခိုင်မာစွာ ခုခံချေပသွားမည် ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo",
-   "published": "2026-12-23T13:33:43Z"
-  },
-  {
-   "id": "a-671c0cb259a67a",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Anything but Ghosts’ Trailer: ‘Obsession’ Director Curry Barker Unveils His Wild Next Horror Movie",
-   "title_my": "‘Anything but Ghosts’ နမူနာဗီဒီယို- ‘Obsession’ ဒါရိုက်တာ Curry Barker က ၎င်း၏ နောက်ထပ် သည်းထိတ်ရင်ဖို ရုပ်ရှင်သစ်ကို မိတ်ဆက်",
-   "summary_my": "“Obsession” ရုပ်ရှင်ဒါရိုက်တာ Curry Barker သည် ၎င်း၏ ဒုတိယမြောက် ရုပ်ရှင်ရှည်ဖြစ်သော “Anything but Ghosts” ၏ နမူနာဗီဒီယိုကို ထုတ်လွှင့်ပြသခဲ့သည်။ Focus Features က ဤဟာသသည်းထိတ်ရင်ဖို ရုပ်ရှင်ကို မေ 7 ရက်တွင် ရုံတင်ပြသရန် စီစဉ်ထားသည်။",
-   "url": "https://variety.com/2026/film/news/anything-but-ghosts-trailer-curry-barker-obsession-director-1236981495/",
-   "published": "2026-12-23T13:30:36Z"
-  },
-  {
-   "id": "a-1782f8efef19e7",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-   "title_my": "နောက်ဆုံးပေါ် MacBook Neo ပြိုင်ဘက် ლပ်တော့ပ် ၅ လုံးကို စမ်းသပ်ကြည့်ခဲ့ရာ အံ့သြစရာကောင်းလောက်အောင် ကောင်းမွန်နေသည်",
-   "summary_my": "Windows ლပ်တော့ပ် ထုတ်လုပ်သူများသည် MacBook Neo နှင့် ယှဉ်ပြိုင်ရန် တစ်နှစ်နီးပါး ကြိုးပမ်းခဲ့ကြပြီး ယခုအခါ ပြိုင်ဆိုင်မှုများ ထွက်ပေါ်လာပြီဖြစ်သည်။ ၎င်းတို့ထဲမှ အများစုမှာ အမှန်တကယ်ပင် ကောင်းမွန်နေကြသည်။",
-   "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-   "published": "2026-12-23T13:30:00Z"
-  },
-  {
-   "id": "a-6295dc93b1b5d5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
-   "title_my": "ဘေရွတ်မြို့တွင် ဟဇ်ဘိုလာကို ထောက်ခံသူများ လမ်းပိတ်ဆန္ဒပြမှုကြောင့် ယာဉ်ကြောပိတ်ဆို့မှုများ ဖြစ်ပေါ်",
-   "summary_my": "ဘေရွတ်မြို့တွင် လမ်းပိတ်ဆို့ခြင်း၊ တာယာမီးရှို့ခြင်းနှင့် နိုင်ငံရေးတင်းမာမှုများ မြင့်တက်လာခြင်းတို့ကြောင့် မတည်ငြိမ်မှုများ ဖြစ်ပေါ်နေသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
-   "published": "2026-12-23T13:27:48Z"
-  },
-  {
-   "id": "a-a77ba2cf581974",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "title_my": "ဆန္ဒပြပွဲများ ပြင်းထန်လာချိန်တွင် ဟဇ်ဘိုလာကို ထောက်ခံသူများ ဘေရွတ်လေဆိပ် သွားရာလမ်းကို ပိတ်ဆို့ဟန့်တား",
-   "summary_my": "ဟဇ်ဘိုလာအဖွဲ့ လက်နက်ဖြုတ်သိမ်းရေးကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲများ ပြင်းထန်လာသည်နှင့်အမျှ ဘေရွတ်မြို့ရှိ ဆန္ဒပြသူများသည် မြို့တော်လေဆိပ်သို့ သွားသည့်လမ်းများကို ပိတ်ဆို့ခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
-   "published": "2026-12-23T13:25:05Z"
-  },
-  {
-   "id": "a-e06316a9ff88ea",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Kenya’s all-female biker group raise road safety awareness",
-   "title_my": "ကင်ညာနိုင်ငံရှိ အမျိုးသမီးသီးသန့် မော်တော်ဆိုင်ကယ်အဖွဲ့ လမ်းအန္တရာယ်ကင်းရှင်းရေး အသိပညာပေးလုပ်ဆောင်",
-   "summary_my": "ကင်ညာနိုင်ငံရှိ အမျိုးသမီးသီးသန့် မော်တော်ဆိုင်ကယ်အဖွဲ့သည် အမျိုးသားများသာ မော်တော်ဆိုင်ကယ်စီးနိုင်သည်ဟူသော အစွဲအလန်းကို စိန်ခေါ်လျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness?traffic_source=rss",
-   "published": "2026-12-23T13:21:50Z"
-  },
-  {
-   "id": "a-7d090aea029e83",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Jake Paul and his titanium jaw ready for boxing return",
-   "title_my": "ဘောက်ဆင်ပွဲသို့ ပြန်လာရန် အဆင်သင့်ဖြစ်နေပြီဖြစ်သော Jake Paul နှင့် သူ၏ တိုက်တေနီယမ်မေးရိုး",
-   "summary_my": "ကြာသပတေးနေ့တွင် ပြင်သစ်နိုင်ငံသား Cedric Doumbe နှင့် ထိုးသတ်မည့်ပွဲ၌သာ ရှုံးနိမ့်ခဲ့ပါက ဘောက်ဆင်ထိုးခြင်းကို ရပ်နားမည်ဖြစ်ကြောင်း Jake Paul က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jake-paul-and-his-titanium-jaw-ready-for-boxing-return?traffic_source=rss",
-   "published": "2026-12-23T13:19:08Z"
-  },
-  {
-   "id": "a-9d898c6c14c3e7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cooper Flagg leads Mavericks past Warriors as Stephen Curry misses out",
-   "title_my": "Stephen Curry မပါဝင်နိုင်ချိန်တွင် Cooper Flagg က Mavericks အသင်းအား Warriors အား အနိုင်ရအောင် ဦးဆောင်",
-   "summary_my": "Warriors အသင်းမှ ဝါရင့်ကစားသမားများဖြစ်ကြသော Stephen Curry၊ Draymond Green နှင့် Al Horford တို့ အနားယူနေချိန်တွင် Cooper Flagg က Mavericks အသင်းအတွက် 29 မှတ် သွင်းယူပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/23/cooper-flagg-leads-mavericks-past-warriors-as-stephen-curry-misses-out?traffic_source=rss",
-   "published": "2026-12-23T13:10:46Z"
   }
  ]
 }
