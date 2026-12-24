@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-24T06:02:18Z",
+ "updated": "2026-12-24T06:31:54Z",
  "articles": [
+  {
+   "id": "a-6cd5ecf78676d9",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Almost four out of 10 pints are short measures",
+   "title_my": "ဘီယာပုလင်း သို့မဟုတ် ခွက် ၁၀ ခုတွင် ၄ ခုနီးပါး ပမာဏလျော့နည်းနေ",
+   "summary_my": "စားသုံးသူအချို့သည် ဘီယာတစ်ခွက်လျှင် 70p ဖိုးအထိ လျော့နည်းရရှိနေကြောင်း ကောင်စီတစ်ခုက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o",
+   "published": "2026-12-24T06:25:07Z"
+  },
+  {
+   "id": "a-c73fccf44e62f1",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Record numbers juggling two jobs, university says",
+   "title_my": "အလုပ်နှစ်ခုကို တွဲလုပ်နေသူ စံချိန်တင်များပြားလာကြောင်း သုတေသနကဆို",
+   "summary_my": "သင့်တင့်သော လူနေမှုစရိတ်ကို ရပ်တည်နိုင်ရန်အတွက် လူအများအပြားသည် အလုပ်နှစ်ခုကို တွဲလုပ်နေကြကြောင်း သုတေသနက ဖော်ပြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko",
+   "published": "2026-12-24T06:22:37Z"
+  },
+  {
+   "id": "a-8a43188a76864e",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "title_my": "ကျွန်ုပ်သည် မည်သူနည်း။ နှင့် ယနေ့အတွက် အခြားဉာဏ်စမ်းပဟေဠိများ",
+   "summary_my": "ယနေ့ထုတ် Who Am I, Five in Five နှင့် Brainteaser ဉာဏ်စမ်းများဖြင့် သင်၏ အားကစားဗဟုသုတကို စမ်းသပ်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo",
+   "published": "2026-12-24T06:22:07Z"
+  },
+  {
+   "id": "a-12daf59f0e7b11",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Premier League cult heroes - tell us your stories",
+   "title_my": "Premier League ၏ လူကြိုက်များသော သူရဲကောင်းများ - သင်၏ဇာတ်လမ်းများကို ပြောပြပါ",
+   "summary_my": "ကလပ်တိုင်းတွင် အထင်ကရ သူရဲကောင်းတစ်ဦးစီရှိသည်။ Premier League ၏ အကြီးကျယ်ဆုံး သူရဲကောင်း ၁၀ ဦးကို ပြန်ပြောင်းပြောပြထားပြီး သင်၏ဇာတ်လမ်းများကိုလည်း ကြားလိုပါသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro",
+   "published": "2026-12-24T06:20:16Z"
+  },
+  {
+   "id": "a-44faf16f4f60bc",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Beavers return to valley after 500-year absence",
+   "title_my": "နှစ် ၅၀၀ ကြာ ပျောက်ကွယ်နေပြီးနောက် ဖျံများ တောင်ကြားသို့ ပြန်လည်ရောက်ရှိလာ",
+   "summary_my": "ဖျံမိသားစုသည် West Yorkshire ရှိ ဧက ၂,၅၀၀ ရှိသော မြေယာတွင် အوطိမ်ပြုလုပ်နေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o",
+   "published": "2026-12-24T06:17:34Z"
+  },
+  {
+   "id": "a-74b746d39a2a3f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Are female athletes being left behind in battle for brand power?",
+   "title_my": "အမျိုးသမီး အားကစားသမားများသည် ကုန်အမှတ်တံဆိပ် စွမ်းအားပြိုင်ပွဲတွင် နောက်ကျကျန်ရစ်နေသလား",
+   "summary_my": "SportsPro ၏ နှစ်စဉ် စျေးကွက်တင်နိုင်ဆုံး အားကစားသမား ၅၀ စာရင်းတွင် အမျိုးသမီး ၁၆ ဦးသာ ပါဝင်ပြီး ယင်းကဲ့သို့ ဖြစ်ရသည့် အကြောင်းရင်းနှင့် ကွာဟချက်ကို မည်သို့ချုံ့ရမည်ကို BBC Sport က လေ့လာတင်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o",
+   "published": "2026-12-24T06:15:01Z"
+  },
+  {
+   "id": "a-2bc2fa755622fd",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Foodbank welcomes Christmas vouchers to help families",
+   "title_my": "မိသားစုများကို ကူညီရန် ခရစ္စမတ်ဘောက်ချာများကို အစားအစာဘဏ်က ကြိုဆို",
+   "summary_my": "North Tyneside မိသားစုများသည် ခရစ္စမတ်ကာလအတွင်း အစားအသောက်စရိတ်အတွက် ပေါင် ၅၀ တန် ဘောက်ချာများကို လျှောက်ထားနိုင်ပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo",
+   "published": "2026-12-24T06:13:23Z"
+  },
+  {
+   "id": "a-e5c211a78e8540",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Charity food market helps families at Christmas",
+   "title_my": "ခရစ္စမတ်တွင် မိသားစုများကို ကူညီပေးသည့် ပရဟိတ အစားအစာဈေး",
+   "summary_my": "စားသုံးသူများသည် သစ်သီးဝလံ၊ ဟင်းသီးဟင်းရွက်နှင့် အသားများအပါအဝင် ပစ္စည်းများအတွက် တတ်နိုင်သမျှ လှူဒါန်းနိုင်ပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c65yywykjyplo",
+   "published": "2026-12-24T06:10:51Z"
+  },
+  {
+   "id": "a-a12abb06f1c390",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Festive party offers relief to struggling families",
+   "title_my": "အခက်အခဲကြုံနေရသော မိသားစုများအတွက် ပွဲတော်ပါတီက ဖေးမကူညီပေး",
+   "summary_my": "ကုန်ကျစရိတ်များ မြင့်တက်နေချိန်တွင် ခရစ္စမတ်ပျော်ရွှင်မှုကို မည်သို့ဆက်လက်ထိန်းသိမ်းထားကြကြောင်း အက်ရှ်ဖို့ဒ်မြို့မှ မိသားစုများက ပြောပြကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmn002nqve5po",
+   "published": "2026-12-24T06:09:24Z"
+  },
+  {
+   "id": "a-75ea3695951624",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
+   "title_my": "ယေရှုဖွားမြင်ရာနေရာဟု ယူဆရသည့်ဂူသည် နှစ်ပေါင်း 600 အတွင်း ပထမဆုံးအကြိမ် ပြင်ဆင်မွမ်းမံမှုပြုလုပ်",
+   "summary_my": "ခရစ်ယာန်ဘာသာ၏ အသန့်ရှင်းဆုံးနေရာတစ်ခုတွင် ပြုပြင်ထိန်းသိမ်းရေးလုပ်ငန်းများကို 2027 ခုနှစ် အလယ်ပိုင်းတွင် အပြီးသတ်မည်ဟု မျှော်လင့်ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5744lpv293jo",
+   "published": "2026-12-24T06:01:20Z"
+  },
+  {
+   "id": "a-c1b685f9e2a3bf",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "One in four Church of England senior bishop posts vacant at Christmas",
+   "title_my": "ခရစ္စမတ်တွင် အင်္ဂလန်ချာ့ချ်၏ အကြီးတန်းဂိုဏ်းချုပ်ဆရာတော်ရာထူး လေးပုံတစ်ပုံ လစ်လပ်နေ",
+   "summary_my": "ခန့်အပ်မှုစနစ်သည် နိုင်ငံရေးကွဲပြားမှုများကြောင့် ပိတ်ဆို့နေသည်ဟူသော စွပ်စွဲချက်များနှင့် ချာ့ချ်အဖွဲ့အစည်း ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo",
+   "published": "2026-12-24T06:00:04Z"
+  },
   {
    "id": "a-04831facd68990",
    "source": "BBC Business",
@@ -12,6 +122,16 @@
    "published": "2026-12-24T05:58:39Z"
   },
   {
+   "id": "a-72f745da477b4a",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "NBA All-Value Team: Why Luka and LeBron headline our 15-player roster",
+   "title_my": "NBA တန်ဖိုးအရှိဆုံးကစားသမားများစာရင်းတွင် Luka နှင့် LeBron တို့ ထိပ်ဆုံးမှပါဝင်ရခြင်းအကြောင်း",
+   "summary_my": "ဘော်ဘီ မတ်စ်က စာချုပ်တန်ဖိုးထက် များစွာသာလွန်ကောင်းမွန်သော စွမ်းဆောင်ရည်ပြသနေသည့် ကစားသမားများကိုသာ ရွေးချယ်ထားသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
+   "published": "2026-12-24T05:50:01Z"
+  },
+  {
    "id": "a-a3fd1884a1cdd7",
    "source": "Al Jazeera",
    "category": "world",
@@ -20,6 +140,56 @@
    "summary_my": "Trump က ၄၈ နာရီကြာ အပစ်အခတ်ရပ်စဲမှုကို ငြိမ်းချမ်းရေးအတွက် အစမ်းခြေလှမ်းတစ်ရပ်အဖြစ် ခေါ်ဆိုခဲ့ပြီး နှစ်ဖက်စလုံးအနေဖြင့် ၎င်းတို့၏ ကတိကဝတ်များကို အပြည့်အဝ လိုက်နာကြရန် တိုက်တွန်းခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
    "published": "2026-12-24T05:45:04Z"
+  },
+  {
+   "id": "a-fd83130d6ceb44",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Bowl MVPs: Stanford's Davis Warren breaks program's bowl passing record",
+   "title_my": "ဘိုးလ်ပွဲစဉ်များ၏ အကောင်းဆုံးကစားသမားများ - Stanford မှ Davis Warren က ဘိုးလ်ပွဲပေးပို့မှုစံချိန်သစ်တင်",
+   "summary_my": "ကျွန်ုပ်တို့၏ ကောလိပ်ဘောလုံးကျွမ်းကျင်သူများသည် ပလေအောက်မဟုတ်သော ဘိုးလ်ပွဲစဉ် 37 ခုစလုံးမှ အကောင်းဆုံးကစားသမားများကို ရွေးချယ်ပေးသွားမည်ဖြစ်သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+   "published": "2026-12-24T05:39:26Z"
+  },
+  {
+   "id": "a-1de8f4489d61cb",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Bowl season is here! We predicted the score of every game, including the CFP",
+   "title_my": "ဘိုးလ်ရာသီရောက်ရှိလာပြီဖြစ်ပြီး CFP အပါအဝင် ပွဲစဉ်တိုင်း၏ရလဒ်များကို ခန့်မှန်းထား",
+   "summary_my": "ဘိုးလ်ပွဲစဉ်ဇယားများ ထွက်ပေါ်လာပြီဖြစ်ရာ ပလေအောက်ပွဲစဉ်များအပါအဝင် ပွဲစဉ်တိုင်း မည်သို့ပြီးဆုံးမည်ကို တင်ပြထားပါသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+   "published": "2026-12-24T05:39:26Z"
+  },
+  {
+   "id": "a-4ed3cd4d9c05d9",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Durant, sporting KD19s, open to reconciliation with Nike",
+   "title_my": "KD19 ဖိနပ်ကို ဝတ်ဆင်ထားသည့် Durant သည် Nike နှင့် ပြန်လည်သင့်မြတ်ရေးအတွက် ဆွေးနွေးရန် အသင့်ရှိ",
+   "summary_my": "ကီဗင် ဒူရန့်သည် Nike က ၎င်းနှင့် ပူးပေါင်းဆောင်ရွက်မှုကို ရပ်ဆိုင်းခဲ့ပြီးနောက် ပြန်လည်သင့်မြတ်ရေးအတွက် လုပ်ဆောင်လိုကြောင်း ဗုဒ္ဓဟူးနေ့တွင် ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
+   "published": "2026-12-24T05:38:02Z"
+  },
+  {
+   "id": "a-87ba2e39423cd3",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "LeBron dissolving interest in youth circuit: 'Nothing is changing with Nike and me'",
+   "title_my": "LeBron သည် လူငယ်လိဂ်ဘောလုံးပြိုင်ပွဲအပေါ် စိတ်ဝင်စားမှု ရပ်စဲလိုက်ပြီး Nike နှင့် မိမိအကြား မည်သည့်အပြောင်းအလဲမှ မရှိဟု ဆို",
+   "summary_my": "လီဘรွန် ဂျိမ်းစ်သည် Futures League ကို စိတ်ဝင်စားမှု ရပ်စဲလိုက်ပြီဖြစ်ကြောင်း ကြေညာကာ ဗုဒ္ဓဟူးနေ့ညက Nike အပေါ် သစ္စာစောင့်သိမှုကို ထပ်လောင်းအတည်ပြုခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50870505/lebron-james-dissolving-interest-competitor-nike-programs",
+   "published": "2026-12-24T05:38:02Z"
+  },
+  {
+   "id": "a-4b06c21bedbaec",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Lakers star Doncic exits early because of quad contusion",
+   "title_my": "ပေါင်ခြံထိခိုက်ဒဏ်ရာရမှုကြောင့် လိတ်ကာစတာ ဒွန်ဆစ် ပွဲချိန်မတိုင်မီ ထွက်ခွာခဲ့ရ",
+   "summary_my": "ဒန်းဗားနက်ဂက်စ်အသင်းနှင့်ပွဲစဉ်တွင် လိတ်ကာစတာ လူကာ ဒွန်ဆစ်သည် ညာဘက်ပေါင်ခြံ ဒဏ်ရာရရှိခဲ့သဖြင့် ဗုဒ္ဓဟူးနေ့ပွဲစဉ်ကို ဆက်လက်မကစားနိုင်ခဲ့ကြောင်း အသင်းက ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50871337/lakers-luka-doncic-injures-right-quad-nuggets",
+   "published": "2026-12-24T05:38:02Z"
   },
   {
    "id": "a-59e2b95bc84cf8",
@@ -2830,176 +3000,6 @@
    "summary_my": "ဘွိုက်ကော့လုပ်သည့် ဆန့်ကျင်ရေးဥပဒေများကို တိုးချဲ့ရန် အစ္စရေးအစိုးရက တွန်းအားပေးခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
    "published": "2026-12-23T08:42:43Z"
-  },
-  {
-   "id": "a-63798b8e342711",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
-   "title_my": "ပြိုကွဲပျက်စီးမှုများကြားမှ မီးရောင်များ - ဂါဇာတွင် နေရပ်စွန့်ခွာရသည့် ခရစ်ယာန်များ ခရစ္စမတ်အတွက် ပြင်ဆင်နေ",
-   "summary_my": "ဟိုလီဖမ်မလီဘုရားကျောင်းသည် ယခုနှစ် ခရစ္စမတ်ရာသီတွင် စစ်ပွဲ၏ဒဏ်ကို ခံနေရသည့် ဂါဇာခရစ်ယာန်များအတွက် ခိုလှုံရာနှင့် အစဉ်အလာများကို ပံ့ပိုးပေးနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
-   "published": "2026-12-23T08:33:21Z"
-  },
-  {
-   "id": "a-582d437660d7e5",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Bollywood Star Govinda Confirmed for ‘Alliance’ Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
-   "title_my": "Prime Video ၏ ပထမဆုံးကြည့်ရှုမှုကို ထုတ်ဖော်ပြသလိုက်ပြီးနောက် Alliance ရာသီ 2 တွင် ဘောလီးဝုဒ်စတား Govinda ပါဝင်မည်ကို အတည်ပြု",
-   "summary_my": "ဇန်နဝါရီ 14 ရက်နေ့ မပြသမီတွင် အိန္ဒိယနေ့စဉ် რეရယ်တီစီးရီး Alliance ၏ ဒုတိယရာသီအတွက် ဘောလီးဝုဒ်သရုပ်ဆောင် Govinda ပါဝင်မည်ဖြစ်ကြောင်း Prime Video က အတည်ပြုခဲ့ပြီး ၎င်း၏ ပထမဆုံးပုံစံကို ထုတ်ဖော်ပြသခဲ့သည်။ Govinda သည် အသစ်ထွက်ရှိမည့်ရာသီအတွက် စထရီးမားက တရားဝင်အမည်စာရင်းတင်သွင်းထားသည့် ပထမဆုံးပြိုင်ပွဲဝင်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512/",
-   "published": "2026-12-23T08:16:59Z"
-  },
-  {
-   "id": "a-146e22d25fd848",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'My story won't end against a tree in the Czech Republic'",
-   "title_my": "ချက်သမ္မတနိုင်ငံတွင် သစ်ပင်တစ်ပင်နှင့်တိုက်မိ၍ ကျွန်ုပ်၏ဇာတ်လမ်း ပြီးဆုံးသွားမည်မဟုတ်ပါ",
-   "summary_my": "Liam Regan သည် ဥရောပ ရက်လီချန်ပီယံရှစ်ပြိုင်ပွဲတွင် မတော်တဆမှုတစ်ခုဖြစ်ပွားခဲ့ပြီး ပြင်းထန်သောဒဏ်ရာများရရှိခဲ့ကာ ၎င်းမှ ပြန်လည်သက်သာလာပုံကို BBC Sport NI သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/motorsport/articles/cmq5vnwz4xq6o",
-   "published": "2026-12-23T08:10:02Z"
-  },
-  {
-   "id": "a-0425f81e2d4410",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
-   "title_my": "ဆားဘီးယားသမ္မတ Vučić ရာထူးမှဆင်းသွားပြီး နှစ်လအကြာတွင် ကျောင်းသားလှုပ်ရှားမှုက ဝန်ကြီးချုပ်အမည်စာရင်းကို နောက်ဆုံးတွင် သဘောတူညီ",
-   "summary_my": "ဆားဘီးယားနိုင်ငံတော်ဘဏ်၏ ყოფილიအုပ်ချုပ်ရေးမှူး Dejan Šoškić သည် အဓိကပြည်နယ်အဖွဲ့အစည်းတစ်ခုကို လုပ်ကိုင်ဖူးသည့် အတွေ့အကြုံရှိသော Student List မှ လူနည်းစုထဲတွင် တစ်ဦးအပါအဝင်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
-   "published": "2026-12-23T08:03:46Z"
-  },
-  {
-   "id": "a-7c0cbfe19125c7",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Clint Eastwood: tributes and reaction after iconic Hollywood star’s death aged 96 – updates",
-   "title_my": "ဟောလိဝုဒ်စတား Clint Eastwood အသက် 96 နှစ်တွင် ကွယ်လွန်သွားခြင်းအတွက် ဂုဏ်ပြုလွှာများနှင့် တုံ့ပြန်မှုများ",
-   "summary_my": "1950 ခုနှစ်များက ရုပ်မြင်သံကြားသရုပ်ဆောင်တစ်ဦးဖြစ်ပြီး 1960 ခုနှစ်များကတည်းက ရုပ်ရှင်စတားတစ်ဦးဖြစ်ခဲ့သည့် Eastwood သည် ကင်မရာနှစ်ဖက်စလုံးတွင် ထင်ရှားသောသမိုင်းကြောင်းများကို ချန်ထားခဲ့သော ထူးချွန်သူတစ်ဦးဖြစ်သည်။",
-   "url": "https://www.theguardian.com/film/live/2026/dec/23/clint-eastwood-death-reaction-cause-tributes-movies-live-updates",
-   "published": "2026-12-23T08:01:48Z"
-  },
-  {
-   "id": "a-508d8f73daceb7",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "Samaritans angers volunteers with plan to close music festival service",
-   "title_my": "Samaritans ၏ ဂီတပွဲတော်ဝန်ဆောင်မှုကို ပိတ်သိမ်းရန်အစီအစဉ်ကြောင့် စေတနာ့ဝန်ထမ်းများ ဒေါသထွက်နေ",
-   "summary_my": "စိတ်ကျန်းမာရေးပရဟိတအဖွဲ့၏ ပွဲတော်များဌာနသည် Glastonbury ကဲ့သို့သော ပွဲတော်များတွင် နှစ် 50 ကျော်ကြာ အချိန်ပြည့်အကူအညီများ ပံ့ပိုးပေးခဲ့သည်။ Samaritans သည် UK ၏ အကြီးဆုံးတိုက်ရိုက်ပွဲများစွာတွင် လူသောင်းနှင့်ချီအား စိတ်ပိုင်းဆိုင်ရာပံ့ပိုးမှုပေးခဲ့သော ၎င်း၏ဂီတပွဲတော်ဝန်ဆောင်မှုကို ပိတ်သိမ်းတော့မည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/society/2026/dec/23/samaritans-angers-volunteers-with-plan-to-close-music-festival-service",
-   "published": "2026-12-23T08:00:27Z"
-  },
-  {
-   "id": "a-b6bd150d853f93",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
-   "title_my": "ဘေရွတ်မြို့ Martyrs’ Square ရှိ ခရစ္စမတ်သစ်ပင် မီးလောင်ကျွမ်း",
-   "summary_my": "ဘေရွတ်မြို့ Martyrs’ Square ရှိ ခရစ္စမတ်သစ်ပင်သည် ဆန္ဒပြမှုများ ဖြစ်ပွားနေစဉ်အတွင်း မီးလောင်ကျွမ်းခဲ့ပြီး အရေးပေါ်တုံ့ပြန်မှုများ လုပ်ဆောင်ခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
-   "published": "2026-12-23T07:55:34Z"
-  },
-  {
-   "id": "a-00c801adc3478e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-   "title_my": "ပထမဆုံးတွေ့ဆုံမှုတွင် Trump နှင့် Eisenkot တို့ အီရန်စစ်ပွဲနှင့်ပတ်သက်၍ သဘောတူညီမှုရခဲ့ကြသလော",
-   "summary_my": "အစ္စရေးဝန်ကြီးချုပ် Gadi Eisenkot သည် အမေရိကန်သမ္မတ Donald Trump နှင့် ပထမဆုံးအကြိမ် တွေ့ဆုံခဲ့သည်။ အာဂျာဇီးယားသတင်းဌာနမှ Alan Fisher က သတင်းပေးပို့ထားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
-   "published": "2026-12-23T07:55:25Z"
-  },
-  {
-   "id": "a-ccf2ae5f02b347",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Santillan given record seven-year ban over doping offences",
-   "title_my": "ဒိုးပင်းစွဲချက်များကြောင့် ဆန်တီလန်ကို စံချိန်တင် ၇ နှစ် ပိတ်ပင်",
-   "summary_my": "ဂျပန်နိုင်ငံသား အာကီရာ ဆန်တီလန်သည် ဒိုးပင်းစွဲချက်များကြောင့် နိုင်ငံတကာ တင်းနစ်သမာဓိစောင့်ကြည့်ရေးအဖွဲ့၏ စံချိန်တင် ၇ နှစ် လူ့ဘောင်ကင်းဝေးစေမှုကို ခံခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/c3j44dgpv5p2o",
-   "published": "2026-12-23T07:40:33Z"
-  },
-  {
-   "id": "a-58e6547a36036a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "A broken jaw and a thriving business - why is Paul still fighting?",
-   "title_my": "မေးရိုးကျိုးခြင်းနှင့် အောင်မြင်နေသော စီးပွားရေးလုပ်ငန်း - Paul သည် အဘယ်ကြောင့် ဆက်လက်တိုက်ပွဲဝင်နေဆဲနည်း",
-   "summary_my": "ခရစ္စမတ်အကြိုနေ့တွင် ထိုးသတ်မည့် Jake Paul သည် လက်ဝှေ့လောက၏ ထိပ်တန်းဆွဲဆောင်မှုရှိသူတစ်ဦး ဖြစ်လာခဲ့သော်လည်း Anthony Joshua ကို ရှုံးနိမ့်ပြီးနောက် ၎င်း၏ဆွဲဆောင်မှု မည်မျှကျန်ရှိနေသေးသနည်း။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo",
-   "published": "2026-12-23T07:28:17Z"
-  },
-  {
-   "id": "a-c74cf90df3babd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
-   "title_my": "ဟော်မုဇ်အတွက် ကာတာ၏ အာမခံချက်နှင့် အခြားသော အခွင့်အလမ်းများ",
-   "summary_my": "အမေရိကန် LNG ကို ဝယ်ယူခြင်းက ကာတာကို ထောက်ပံ့ရေး ပုံစံကွဲပြားစေရန် အထောက်အကူပြုသော်လည်း ရေရှည်စီးပွားရေး ကြံ့ခိုင်မှုအတွက် သဘာဝဓာတ်ငွေ့ထက် ကျော်လွန်၍ ရင်းနှီးမြှုပ်နှံရန် လိုအပ်သည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
-   "published": "2026-12-23T07:23:19Z"
-  },
-  {
-   "id": "a-8139e685c1e8b1",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Who am I? Plus today's other quizzes",
-   "title_my": "ကျွန်ုပ်သည် မည်သူနည်း။ နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
-   "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser တို့ဖြင့် သင့်ဘောလုံးဗဟုသုတကို စမ်းသပ်ပါ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo",
-   "published": "2026-12-23T07:07:41Z"
-  },
-  {
-   "id": "a-c8c89011d6321a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Pakistan launches deadly air raids on Afghanistan",
-   "title_my": "ပါကစ္စတန်က အာဖဂန်နစ္ဆန်ကို လူသေဆုံးမှုများသော လေကြောင်းမှ တိုက်ခိုက်မှုများ ပြုလုပ်",
-   "summary_my": "ပါကစ္စတန်စစ်တပ်က အာဖဂန်နစ္ဆန်နိုင်ငံ ပက်တစ်ကာပြည်နယ်ရှိ နေရာ ၂ ခုကို တိုက်ခိုက်ခဲ့ရာ လက်နက်ကိုင်အဖွဲ့ဝင် ၁၉ ဦး သေဆုံးခဲ့ကြောင်း ပါကစ္စတန်က ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
-   "published": "2026-12-23T07:05:53Z"
-  },
-  {
-   "id": "a-57e3380f3d8e02",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Julian Clary, Lena Dunham, Bez, Sandra Oh and more! The best Guardian portraits of 2026 – in pictures",
-   "title_my": "ဂျူလီယန် ਕ්လာရီ၊ လီနာ ဒါဟမ်၊ ဘက်ဇ်၊ ဆန်ဒရာ ଓ နှင့် အခြားသူများ! 2026 ခုနှစ်၏ အကောင်းဆုံး ဂါဒီယန် ပုံတူများ",
-   "summary_my": "လက်ဝှေ့ထိုးသူများနှင့် ဘွတ်ကာဆုရှင်များမှသည် OnlyFans မော်ဒယ်ငယ်တစ်ဦးအထိ ဤထူးချွန်သော ရုပ်ပုံများသည် ယခုနှစ်၏ ထင်ရှားကျော်ကြားသူများကို ရိုက်ကူးထားသည်။ ဆက်လက်ဖတ်ရှုရန်...",
-   "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/23/julian-clary-lena-dunham-bez-sandra-oh-and-more-the-best-guardian-portraits-of-2026-in-pictures",
-   "published": "2026-12-23T07:00:26Z"
-  },
-  {
-   "id": "a-2ce2cbb5714b88",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Christmas turkeys: the 10 worst films released in 2026",
-   "title_my": "ခရစ္စမတ် တူရကီငှက်များ- 2026 ခုနှစ်တွင် ထွက်ရှိခဲ့သော အဆိုးဆုံး ရုပ်ရှင် ၁၀ ကား",
-   "summary_my": "ယခုနှစ်သည် လက်ရာမြောက်သည့် ရုပ်ရှင်များချည်းသာ မဟုတ်ဘဲ အလွန်ဆိုးရွားသော ရုပ်ရှင်များကိုလည်း ကျွန်ုပ်တို့ ရရှိခဲ့သည်။ 2026 ခုနှစ်၏ ဘေးဥပဒ်များကို ဤနေရာတွင် ရွေးချယ်ပြသထားသည်။ ဆက်လက်ဖတ်ရှုရန်...",
-   "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
-   "published": "2026-12-23T07:00:25Z"
-  },
-  {
-   "id": "a-a6b7234f2c013f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'What happened to us can happen today' - Man Utd's relegation warning",
-   "title_my": "'ငါတို့ဆီ ဖြစ်ပျက်ခဲ့တာတွေက ဒီနေ့မှာလည်း ဖြစ်နိုင်တယ်' - မန်ယူအသင်း၏ တန်းဆင်းရမည့် အရေး သတိပေးချက်",
-   "summary_my": "1973-74 မန်ချက်စတာယူနိုက်တက် တန်းဆင်းခဲ့ရသည့် ကာလမှ ဝါရင့်ကစားသမား ဆမ်မီ မက်လ်ရွိုင်းက လွန်ခဲ့သော နှာစ် ၅၃ နှစ်က တန်းဆင်းခဲ့ရစဉ်က အကြောင်းကို ပြန်ပြောင်းပြောပြခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
-   "published": "2026-12-23T06:57:24Z"
-  },
-  {
-   "id": "a-78050db89bf496",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "‘Do I feel lucky? Well, do ya, punk?’: six of Clint Eastwood’s best action movie moments",
-   "title_my": "Clint Eastwood ၏ အကောင်းဆုံး အက်ရှင်ရုပ်ရှင်အခန်းကဏ္ဍ ၆ ခု",
-   "summary_my": "သမ္မတအတွက် ကျည်ဆန်ကာကွယ်ပေးခြင်းမှသည် Gran Torino ရုပ်ရှင်၏ နောက်ဆုံးစွန့်လွှတ်အနစ်နာခံမှုအထိ၊ ရုပ်ရှင်လောက၏ ထိပ်တန်းပုဂ္ဂိုလ် Clint Eastwood ၏ မေ့မရနိုင်သော အခန်းကဏ္ဍအချို့ကို ဖော်ပြလိုက်ပါသည်။ အမေရိကန်ရုပ်ရှင်လောက၏ ၈ ဆယ်စုနှစ်ကျော် အထင်ကရပုဂ္ဂိုလ် Clint Eastwood သည် အသက် 96 နှစ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-best-action-movie-moments",
-   "published": "2026-12-23T06:50:07Z"
   }
  ]
 }
