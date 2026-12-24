@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-24T17:31:59Z",
+ "updated": "2026-12-24T18:03:01Z",
  "articles": [
+  {
+   "id": "a-a81e4787a74c9f",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
+   "title_my": "NBC တွင် Peacock ၏ The Traitors ရာသီသစ်ဦးထွက်နှင့် Ariana Grande ၏ ဖျော်ဖြေပွဲရုပ်ရှင်ကို အထူးပြသမည်",
+   "summary_my": "Ariana Grande ၏ The Eternal Sunshine Tour ဖျော်ဖြေပွဲရုပ်ရှင်နှင့် The Traitors ရာသီ ၅ ဦးထွက်တို့ကို NBC တွင် အထူးပြသသွားမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/",
+   "published": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "a-e1557d3a77d57f",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
+   "title_my": "Werwulf ရုပ်ရှင်၏ ရင်ထိတ်စရာ အသွင်ပြောင်းကွက်များနှင့် ပတ်သက်၍ ဒါရိုက်တာ Robert Eggers ၏ ဖြေကြားချက်",
+   "summary_my": "ဒါရိုက်တာ Robert Eggers က သူ၏ ပဉ္စမမြောက် ရုပ်ရှင်ဖြစ်သော Werwulf ကို Focus Features မှတစ်ဆင့် ရုံတင်ပြသလျက်ရှိသည်။",
+   "url": "https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/",
+   "published": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "a-f81ad1e25c7c14",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
+   "title_my": "King ရုပ်ရှင်သုံးသပ်ချက် - ဘောလိဝုဒ်မင်းသား Shah Rukh Khan ၏ ဆွဲဆောင်မှုရှိပြီး ရယ်စရာကောင်းသည့် သရုပ်ဆောင်ချက်များ",
+   "summary_my": "၃ နာရီ မိနစ် ၂၀ ကြာမြင့်သည့် အဆိုပါ ခရစ္စမတ် அதிரዲဇာတ်ကားတွင် Shah Rukh Khan က သူ၏သမီးဖြစ်သူ Suhana နှင့်အတူ ပါဝင်သရုပ်ဆောင်ထားသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
+   "published": "2026-12-24T17:51:08Z"
+  },
+  {
+   "id": "a-c30ee9c7f252b7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Yemen’s children take on the burden of feeding families as war rages",
+   "title_my": "စစ်ပွဲဒဏ်ကြောင့် ယီမင်နိုင်ငံမှ ကလေးငယ်များ မိသားစုအတွက် စားဝတ်နေရေး တာဝန်ကို ထမ်းဆောင်နေရ",
+   "summary_my": "ယီမင်နိုင်ငံ၏ စစ်ပွဲနှင့် စီးပွားရေးအခက်အခဲများက ကလေးငယ်များကို အလုပ်သမားဈေးကွက်ထဲသို့ တွန်းပို့နေပြီး မိသားစုအတွက် တစ်ဲကူစရာ ဖြစ်လာစေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+   "published": "2026-12-24T17:38:04Z"
+  },
+  {
+   "id": "a-585129d526d96b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+   "title_my": "ဩစတြေးလျတွင် ဖြစ်ပေါ်နေသည့် ရှားပါးခရစ္စမတ်နှင်းကျမှုများကို ပြည်သူများ ပျော်ရွှင်စွာ ပါဝင်ဆင်နွှဲ",
+   "summary_my": "ဩစတြေးလျနိုင်ငံသားများသည် နှင်းလျှောစီးအပန်းဖြေစခန်းများ တည်ရှိရာ Snowy Mountains တွင် နွေရာသီနှင်းကျသည့် ဗီဒီယိုဖိုင်များကို မျှဝေခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o",
+   "published": "2026-12-24T17:33:06Z"
+  },
   {
    "id": "a-8c33d4926290c5",
    "source": "BBC Sport",
@@ -10,6 +60,16 @@
    "summary_my": "ဒီဇင်ဘာ ၂۶ ရက်နေ့တွင် St Helen's ၌ Ospreys က Scarlets ကို အိမ်ကွင်းတွင် လက်ခံကစားမည့် ပွဲစဉ်သည် ၎င်းတို့၏ ဆွမ်ဆီးမြို့သစ်တွင် ပထမဆုံးအကြိမ် ကျင်းပမည့် Boxing Day ဒယ်ဘီပွဲ ဖြစ်လာမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o",
    "published": "2026-12-24T17:22:42Z"
+  },
+  {
+   "id": "a-6b78fee1f539aa",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Why Dragons are hoping it's 24th time lucky",
+   "title_my": "Dragons အသင်းအနေဖြင့် ၂၄ ကြိမ်မြောက်တွင် အနိုင်ရရှိရန် အဘယ်ကြောင့် မျှော်လင့်နေကြသနည်း",
+   "summary_my": "Dragons အသင်းသည် ဒီဇင်ဘာ ၂၆ ရက်နေ့တွင် Cardiff အသင်းနှင့် Rodney Parade ၌ ရင်ဆိုင်ကစားမည်ဖြစ်ပြီး ယခင်က ရှုံးနိမ့်ခဲ့မှုများကို အဆုံးသတ်လိုနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm2kkdg145w3o",
+   "published": "2026-12-24T17:22:30Z"
   },
   {
    "id": "a-b3c8c962e8f8ce",
@@ -2940,66 +3000,6 @@
    "summary_my": "ကောင်းမွန်သော အမိန့်ပေးချက် (prompt) များ မရှိပါက AI သည် စကားလုံးများကို အလွန်မြန်ဆန်စွာနှင့် အလွန်အကျွံ ရေးသားနေခြင်းဖြစ်သည်။",
    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
    "published": "2026-12-23T18:30:32Z"
-  },
-  {
-   "id": "a-976b72d4c96412",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
-   "title_my": "စပိုင်ဝဲ အရှုပ်တော်ပုံတွင် ထွက်ဆိုရန် ငြင်းဆိုသဖြင့် ဂရိဝန်ကြီးချုပ်၏ တူဖြစ်သူ ခေတ္တထိန်းသိမ်းခံရ",
-   "summary_my": "Grigoris Dimitriadis သည် Predator စပိုင်ဝဲနှင့် ပတ်သက်သည့် အရှုပ်တော်ပုံ တရားခွင်တွင် ထွက်ဆိုချက်ပေးရန် အကြိမ်ကြိမ် ငြင်းဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck622rypgmezo",
-   "published": "2026-12-23T18:27:54Z"
-  },
-  {
-   "id": "a-21fe4a110e024b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-   "title_my": "ချီလီနိုင်ငံ၏ အဆိပ်သင့်မြစ်ရေညစ်ညမ်းမှု ဖြစ်ပွားရသည့် အကြောင်းရင်းကို Anglo American ဥက္ကဋ္ဌများ ဖုံးကွယ်ခဲ့ကြသလော",
-   "summary_my": "စန်တီယာโกမြို့ရှိ လူဦးရေ 500,000 ကို ရေပေးဝေနေသည့် မြစ်ထဲသို့ ရေဆိုးများ စီးဝင်ခဲ့မှုကြောင့် မန်နေဂျာ နှစ်ဦးသည် ရာဇဝတ်မှုဆိုင်ရာ တရားစွဲဆိုမှုကို ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
-   "published": "2026-12-23T18:27:32Z"
-  },
-  {
-   "id": "a-faed5c0aa55d51",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘The Further Mis-Adventures of Cliff Booth’ Location Guide: Why It Couldn’t Film at Quentin Tarantino’s New Beverly Cinema and Restoring Lucy’s El Adobe",
-   "title_my": "‘The Further Mis-Adventures of Cliff Booth’ ရိုက်ကူးရေးနေရာလမ်းညွှန်- Quentin Tarantino ၏ New Beverly ရုပ်ရှင်ရုံတွင် အဘယ်ကြောင့် မရိုက်ကူးနိုင်ခဲ့သနည်း",
-   "summary_my": "David Fincher ၏ ဤရုပ်ရှင်သည် ၁၉၇၀ ပြည့်လွန်နှစ်များက Los Angeles မြို့၏ ပတ်ဝန်းကျင်ကို ပုံဖော်ထားသည်။ Quentin Tarantino ၏ ဇာတ်ညွှန်းဖြင့် Brad Pitt ပါဝင်သရုပ်ဆောင်ထားပြီး Cliff Booth ၏ ဇာတ်လမ်းကို ဆက်လက်ရိုက်ကူးထားခြင်းဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/cliff-booth-location-guide-tarantino-new-beverly-cinema-1236982174/",
-   "published": "2026-12-23T18:15:00Z"
-  },
-  {
-   "id": "a-f5c85fb931b065",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "title_my": "AI လုံခြုံရေးခြိမ်းခြောက်မှုများကို ကိုင်တွယ်ရန် Terra Security ကို ဝယ်ယူမည့် Palo Alto Networks",
-   "summary_my": "ဤဝယ်ယူမှုသည် AI တိုက်ခိုက်သူများ အခွင့်ကောင်းမယူမီ အဖွဲ့အစည်းများအား လုံခြုံရေးဆိုင်ရာ အားနည်းချက်များကို ပြင်ဆင်နိုင်ရန် ကူညီပေးမည်ဖြစ်ကြောင်း Palo Alto Networks က ပြောကြားခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "published": "2026-12-23T18:12:10Z"
-  },
-  {
-   "id": "a-a6b75c7036cc6a",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Heated Rivalry’ Season 2 Will Be the ‘Same Smutty Show’ With ‘A Lot of Sex,’ Promises Creator",
-   "title_my": "‘Heated Rivalry’ ရာသီ ၂ သည် ယခင်အတိုင်းပင် ရိုင်းစိုင်းသော အချစ်ဇာတ်လမ်းများဖြင့် ပြန်လာမည်ဟု ဖန်တီးသူ ကတိပြု",
-   "summary_my": "‘Heated Rivalry’ ရာသီ ၂ တွင် ဟော်ကီကစားသမားများဖြစ်ကြသည့် Shane နှင့် Ilya တို့၏ ဆက်ဆံရေးနှင့် အရွယ်ရောက်သူများ ကြုံတွေ့ရသည့် ပြဿနာများကို ပိုမိုဖော်ပြသွားမည်ဖြစ်သည်။ သို့သော်လည်း အပိုင်းသစ်များသည် ယခင်ကဲ့သို့ပင် စိတ်လှုပ်ရှားဖွယ်ကောင်းနေဦးမည်ဖြစ်ကြောင်း အမှုဆောင်ထုတ်လုပ်သူ Brendan Brady က ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/heated-rivalry-season-2-smutty-sex-1236983842/",
-   "published": "2026-12-23T18:02:18Z"
-  },
-  {
-   "id": "a-2418cb1072bfb3",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Spain Will Not Participate in Eurovision Song Contest 2027",
-   "title_my": "စပိန်နိုင်ငံသည် ၂၀၂၇ Eurovision သီချင်းဆိုပြိုင်ပွဲတွင် ပါဝင်မည်မဟုတ်",
-   "summary_my": "စပိန်နိုင်ငံပိုင် ရုပ်သံလွှင့်ဌာန RTVE က လာမည့်နှစ် Eurovision သီချင်းဆိုပြိုင်ပွဲတွင် ပါဝင်မည်မဟုတ်ကြောင်း အတည်ပြုခဲ့သည်။ ၂၀၂၇ ပြိုင်ပွဲကို ဘူလ်ဂေးရီးယားနိုင်ငံတွင် ကျင်းပရန် စီစဉ်ထားသည်။",
-   "url": "https://variety.com/2026/music/global/spain-eurovision-song-contest-2027-1236983764/",
-   "published": "2026-12-23T18:00:46Z"
   }
  ]
 }

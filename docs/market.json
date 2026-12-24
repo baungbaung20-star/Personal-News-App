@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:31:09Z",
+ "updated": "2026-12-24T18:01:25Z",
  "note": "ငွေလဲနှုန်းများသည် နိုင်ငံတကာ ရည်ညွှန်းနှုန်း (MMK အတွက် တရားဝင်နှုန်း) ဖြစ်ပြီး ပြည်တွင်း ဈေးကွက်ဈေးနှင့် ကွာနိုင်သည်။ ရွှေဈေးမှာ ကမ္ဘာ့ဈေး (USD) ဖြစ်ပြီး ပြည်တွင်းရွှေဈေး မဟုတ်ပါ။",
  "groups": [
   {
@@ -129,44 +129,44 @@
      "label": "ရွှေ (တစ်အောင်စ)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 3632.959961,
+     "value": 3632.310059,
      "decimals": 2,
      "day": "2026-12-24",
      "prev": 3626.030029,
-     "change_pct": 0.19
+     "change_pct": 0.17
     },
     {
      "id": "XAU-G",
      "label": "ရွှေ (တစ်ဂရမ်)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 116.8023750000836,
+     "value": 116.78148016558714,
      "decimals": 2,
      "day": "2026-12-24",
      "prev": 116.57957251261377,
-     "change_pct": 0.19
+     "change_pct": 0.17
     },
     {
      "id": "XAG",
      "label": "ငွေ (တစ်အောင်စ)",
      "symbol": "XAG",
      "unit": "USD",
-     "value": 42.561501,
+     "value": 42.509998,
      "decimals": 2,
      "day": "2026-12-24",
      "prev": 42.143002,
-     "change_pct": 0.99
+     "change_pct": 0.87
     },
     {
      "id": "HG",
      "label": "ကြေးနီ (တစ်ပေါင်)",
      "symbol": "HG",
      "unit": "USD",
-     "value": 5.40735,
+     "value": 5.406594,
      "decimals": 3,
      "day": "2026-12-24",
      "prev": 5.36651,
-     "change_pct": 0.76
+     "change_pct": 0.75
     }
    ]
   },
@@ -180,22 +180,22 @@
      "label": "Bitcoin",
      "symbol": "BTC",
      "unit": "USD",
-     "value": 49735.96875,
+     "value": 49532.5,
      "decimals": 0,
      "day": "2026-12-24",
      "prev": 47019.339844,
-     "change_pct": 5.78
+     "change_pct": 5.34
     },
     {
      "id": "ETH",
      "label": "Ethereum",
      "symbol": "ETH",
      "unit": "USD",
-     "value": 1579.719971,
+     "value": 1571.180054,
      "decimals": 0,
      "day": "2026-12-24",
      "prev": 1523.02002,
-     "change_pct": 3.72
+     "change_pct": 3.16
     }
    ]
   }
