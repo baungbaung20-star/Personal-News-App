@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-24T23:02:22Z",
+ "updated": "2026-12-24T23:31:26Z",
  "articles": [
+  {
+   "id": "a-350251e3f074b5",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Australia make four changes for Boxing Day Test, with Pat Cummins back as captain",
+   "title_my": "သြစတြေးလျအသင်းသည် ဘောက်ဆིင်ဒေး တက်စ်ပွဲအတွက် ကစားသမား လေးဦး အပြောင်းအလဲလုပ်ခဲ့ပြီး ပက်ကမ်းမင်းစ် ပြန်လည် ကပ္ပတိန်အဖြစ် တာဝန်ယူမည်",
+   "summary_my": "သြစတြေးလျအသင်းသည် နယူးဇီလန်အသင်းနှင့် ပွဲစဉ်အတွက် လူစာရင်းကို ပြင်ဆင်ခဲ့သည်။ ကပ္ပတိန် ပက်ကမ်းမင်းစ်နှင့် အမြန်ဘော ပစ်ကစားသမား ဂျော့ရှ် ဟာဇယ်ဝုဒ်တို့ ပွဲထွက်လာမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/25/australia-make-four-changes-for-boxing-day-test-with-pat-cummins-back-as-captain",
+   "published": "2026-12-24T23:14:54Z"
+  },
+  {
+   "id": "a-0fca78cc3f7adc",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "DR Congo floods kill at least 115 in Kinshasa",
+   "title_my": "ဒီမိုကရက်တစ် ကွန်ဂိုနိုင်ငံ၊ ကင်ရှာဆာမြို့တွင် ရေကြီးမှုကြောင့် အနည်းဆုံး လူ ၁၁၅ ဦး သေဆုံး",
+   "summary_my": "သီတင်းပတ်အတွင်း ရေနစ်သေဆုံးသူများ ရှိသကဲ့သို့ လျှပ်စစ်ဓာတ်လိုက်ခြင်းနှင့် အဆောက်အအုံများ ပြိုကျခြင်းကြောင့် သေဆုံးသူများလည်း ရှိကြောင်း တာဝန်ရှိသူများက ပြောသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+   "published": "2026-12-24T23:14:26Z"
+  },
+  {
+   "id": "a-8cc434179f6b7d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+   "title_my": "၂၀၂၇ ခုနှစ်တွင် ဘောလုံးလောက၏ အနိုင်ရမည့်သူနှင့် ရှုံးနိမ့်မည့်သူများ မည်သူဖြစ်လာမည်နည်း - ဘီဘီစီ စပို့၏ ခန့်မှန်းချက်များ",
+   "summary_my": "ပရီးမီးယားလိဂ်၊ ဒဗလျူအက်စ်အယ်လ်၊ ဥရောပနှင့် အမျိုးသမီး ကမ္ဘာ့ဖလားတို့တွင် ယခုရာသီ၌ မည်သူတို့ အဓိက အနိုင်နှင့် အရှုံး ရှိလာမည်ကို ဘီဘီစီ စပို့က ခန့်မှန်းထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
+   "published": "2026-12-24T23:02:45Z"
+  },
   {
    "id": "a-abb171a472aa3e",
    "source": "Variety",
@@ -1330,6 +1360,16 @@
    "summary_my": "အာဆာ တရိုက်သည် ကြာသပတေးနေ့က အင်္ဂလန်အသင်း၏ လေ့ကျင့်ခန်းကို လွတ်သွားခဲ့ပြီး ဘောက်ဆင်ဒေးတွင် စတင်မည့် တောင်အာဖရိကအသင်းနှင့် ဒုတိယမြောက် တက်စ်ပွဲစဉ်တွင် ပါဝင်ကစားရန် သံသယရှိနေသည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo",
    "published": "2026-12-24T12:57:25Z"
+  },
+  {
+   "id": "a-23e42147f32dc9",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "title_my": "ယူကရိန်းတွင် ဒရုန်းစစ်ပွဲများကြောင့် ဂြိုဟ်တုအမြန်နှုန်းကို ကန့်သတ်ခဲ့ကြောင်း မတ်စ်၏ SpaceX ပြော",
+   "summary_my": "ယူကရိန်းဘက်က ခွင့်ပြုချက်မရှိဘဲ ကျယ်ကျယ်ပြန့်ပြန့် ဒရုန်းလုပ်ဆောင်ချက်များ လုပ်ဆောင်ခဲ့သည်ဟု စွပ်စွဲကာ ကုမ္ပဏီက ၎င်း၏ ဆုံးဖြတ်ချက်ကို မှန်ကန်ကြောင်း ထုတ်ဖော်ပြောဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+   "published": "2026-12-24T12:52:12Z"
   },
   {
    "id": "a-ee648ce0942bf2",
@@ -2960,46 +3000,6 @@
    "summary_my": "Timberlake သည် အလားတူ ပေါ့ပ်ကြယ်ပွင့်များအတွက် သတိပေးသင်ခန်းစာတစ်ခု ဖြစ်လာပုံပေါ်သည်။",
    "url": "https://variety.com/2026/music/columns/timberlake-finale-review-justin-timberlake-apple-tv-1236984074/",
    "published": "2026-12-23T22:13:57Z"
-  },
-  {
-   "id": "a-e42d9a56e53e52",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
-   "title_my": "Michael van Gerwen ရှေ့ဆက်တက်လှမ်းနိုင်ခဲ့သော်လည်း ခရစ္စမတ်မတိုင်မီ ထိပ်သီးကစားသမား အများအပြား ပြိုင်ပွဲမှ ထွက်ခွာခဲ့ရ",
-   "summary_my": "မျက်စိနာရောဂါ ခံစားနေရသော်လည်း Van Gerwen က Keane Barry ကို အနိုင်ယူကာ PDC ကမ္ဘာ့ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ နောက်ဆုံး 32 ဦးစာရင်းသို့ တက်လှမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
-   "published": "2026-12-23T22:09:43Z"
-  },
-  {
-   "id": "a-19ff7c292364bd",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
-   "title_my": "Highgrove မှနေ၍ ကိုယ်ပိုင်ခရစ္စမတ်သဝဏ်လွှာကို ပေးပို့ရန် ဘုရင်၏ ရွေးချယ်မှုနောက်ကွယ်မှ အကြောင်းရင်း",
-   "summary_my": "ဘုရင်၏ သဝဏ်လွှာပါ အကြောင်းအရာများကို လျှို့ဝှက်ထားဆဲဖြစ်သော်လည်း Hawkstone Farmers Choir အဖွဲ့ ပါဝင်လာမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3x22ller1dno",
-   "published": "2026-12-23T22:00:01Z"
-  },
-  {
-   "id": "a-60d66873b44d60",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-   "title_my": "ထရမ့်၏ ဒေါ်လာ ၂၅ သန်းတန် Red Cross အဆောက်အအုံ အရောင်းအဝယ်ကို ဒီမိုကရက်တစ်များ အဘယ်ကြောင့် ထောက်ပြနေကြသနည်း",
-   "summary_my": "ထရမ့်အစိုးရအဖွဲ့သည် အမေရိကန်ကြက်ခြေနီအသင်း၏ သိုင်းသမိုင်းဝင် ရုံးချုပ်ကို ပုဂ္ဂလိက ဖောင်ဒေးရှင်းတစ်ခုထံ ရောင်းချရန် သဘောတူညီခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-   "published": "2026-12-23T21:54:24Z"
-  },
-  {
-   "id": "a-054547020f046c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
-   "title_my": "Avengers: Doomsday ရုပ်ရှင်ညွှန်ကြားရေးမှူးများက သေဆုံးမှုများနှင့် ညံ့ဖျင်းသော သုံးသပ်ချက်များကို တုံ့ပြန်ပြောကြား",
-   "summary_my": "သတိပေးချက်- ဤဆောင်းပါးတွင် ယခုပြသနေသော Avengers: Doomsday ရုပ်ရှင်၏ အဓိကဇာတ်ကွက်များ ပါဝင်သည်။ Marvel ပရိသတ်များသည် ရုပ်ရှင်ရုံများသို့ အပြေးအလွှားသွားရောက်ခဲ့ကြပြီး ဝင်ငွေ ဒေါ်လာ 365 သန်းဖြင့် အကြီးမားဆုံး အဖွင့်စံချိန်ကို ချိုးဖောက်ခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/avengers-doomsday-directors-bad-reviews-deaths-kids-movie-1236984067/",
-   "published": "2026-12-23T21:49:18Z"
   }
  ]
 }
