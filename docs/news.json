@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T04:31:28Z",
+ "updated": "2026-12-24T05:01:37Z",
  "articles": [
+  {
+   "id": "a-25128d90dc5e57",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+   "title_my": "ဆော်ဒီတပ်ဖွဲ့များက ဒုံးကျည်နှင့် ဒရုန်းများကို ပစ်ချ၊ ဟူဒီတို့က စွမ်းအင်ဌာနများကို တိုက်ခိုက်ခဲ့ကြောင်း ကြေညာ",
+   "summary_my": "ဆားနာမြို့ ဗုံးကြဲခံရပြီး တိုက်ပွဲများ ပြင်းထန်နေချိန်တွင် ဟူဒီသူပုန်များသည် ဆော်ဒီအာရေဗျရှိ စွမ်းအင်နေရာ ၃ ခုကို တိုက်ခိုက်ခဲ့ကြောင်း ပြောဆိုကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+   "published": "2026-12-24T04:36:40Z"
+  },
   {
    "id": "a-edbe5628c5aea9",
    "source": "Variety",
@@ -30,6 +40,16 @@
    "summary_my": "အမေရိကန်သမ္မတ ဒေါ်လာဘီလီယံ ၁၄၀၀ နီးပါးတန်ဖိုးရှိ စိုက်ပျိုးရေးဥပဒေကြမ်းကို လက်မှတ်ရေးထိုးခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
    "published": "2026-12-24T03:43:41Z"
+  },
+  {
+   "id": "a-7a51f6173457cf",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Peru landslide death toll jumps as rescue efforts continue",
+   "title_my": "ကယ်ဆယ်ရေးလုပ်ငန်းများ ဆက်လက်လုပ်ဆောင်နေစဉ် ပီရူးနိုင်ငံ မြေပြိုမှုကြောင့် သေဆုံးသူအရေအတွက် မြင့်တက်လာ",
+   "summary_my": "အယ်လ်နီညိုနှင့် ဆက်စပ်နေသော မိုးသည်းထန်စွာရွာသွန်းမှုကြောင့် မြေပြိုကျခဲ့ရာ အိမ်များပျက်စီးပြီး ကီလိုမီတာနှင့်ချီသော အဝေးပြေးလမ်းမကြီးများ ပျက်စီးကာ မော်တော်ယာဉ်များ ရွှံ့နွံနှင့် ကျောက်တုံးများအောက်တွင် မြုပ်သွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
+   "published": "2026-12-24T03:38:18Z"
   },
   {
    "id": "a-0d06b2217a71f8",
@@ -70,6 +90,16 @@
    "summary_my": "Eastwood သည် ဝက်စတန်ရုပ်ရှင် ዘန်ယာနာကို ပြန်လည်ရှင်သန်စေခဲ့ပြီး ကင်မရာနောက်ကွယ်တွင်လည်း အလွန် အောင်မြင်ကြောင်း သက်သေပြခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o",
    "published": "2026-12-24T03:00:39Z"
+  },
+  {
+   "id": "a-3db4946176321a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Santa's many faces and festivities around the world",
+   "title_my": "ဗီဒီယိုကြည့်ရှုရန်- ကမ္ဘာတစ်ဝှမ်းရှိ ဆန်တာကလော့စ် ပုံစံအမျိုးမျိုးနှင့် ပွဲတော်အထိမ်းအမှတ်များ",
+   "summary_my": "မိန်းတွင် စကိတ်စီးခြင်း၊ ဖလော်ရီဒာတွင် ဆာဖิร์ဖ်စီးခြင်းနှင့် ရီယိုတွင် ရေကူးခြင်းတို့ဖြင့် ဆန်တာကလော့စ်များသည် ကမ္ဘာတစ်ဝှမ်းရှိ ဒေသအသီးသီးသို့ ၎င်းတို့၏ ထူးခြားသောနည်းလမ်းဖြင့် ပွဲတော်ရာသီကို ယူဆောင်လာကြသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o",
+   "published": "2026-12-24T02:57:57Z"
   },
   {
    "id": "a-6c60a83a41906e",
@@ -2970,36 +3000,6 @@
    "summary_my": "တီယာ ဖရီမန်၏ 2026 ခုနှစ်သည် ပလေးအော့ဖ် အောင်မြင်မှုများနှင့် စံချိန်တင် SLB အနိုင်ရရှိမှုတို့နှင့်အတူ ဂရိတ်ဗြိတိန် ပွဲဦးထွက်ပါ ပါဝင်ခဲ့သည့် ထူးခြားသောနှစ်တစ်နှစ် ဖြစ်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/basketball/articles/c6q8lp18kly4o",
    "published": "2026-12-23T06:16:18Z"
-  },
-  {
-   "id": "a-d24529eed33ea5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why ancient Greece and Rome still matter to the European far right",
-   "title_my": "ရှေးခေတ် ဂရိနှင့် ရိုးမားတို့သည် ဥရောပ အစွန်းရောက်များအတွက် ယခုတိုင် အဘယ်ကြောင့် အရေးပါနေဆဲနည်း",
-   "summary_my": "နာဇီဝါဒနှင့် ဖက်ဆစ်ဝါဒတို့သည် ၎င်းတို့၏ ရည်မှန်းချက်များအတွက် ရှေးခေတ် အတိတ်ကာလကို ပုံဖော်ခဲ့ကြပြီး ဤနည်းဗျူဟာကို ယနေ့တိုင် အသုံးပြုနေဆဲဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
-   "published": "2026-12-23T06:14:47Z"
-  },
-  {
-   "id": "a-859676e8bb9f94",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Cost of living squeeze hitting foodbank donations",
-   "title_my": "ကုန်ကျစရိတ် မြင့်မားလာမှုကြောင့် စားသောက်ကုန်ဘဏ် လှူဒါန်းမှုများကို ထိခိုက်စေ",
-   "summary_my": "ဝပ်သင်းနှင့် အက်ဖ်ဖီးလ်ရှိ စားသောက်ကုန်ဘဏ် တာဝန်ရှိသူများက လှူဒါန်းမှု လျော့နည်းလာပြီး တောင်းဆိုမှု မြင့်တက်လာသည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o",
-   "published": "2026-12-23T06:09:08Z"
-  },
-  {
-   "id": "a-088e4f14b47354",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
-   "title_my": "ဝါရှင်တန်ကို ပြန်လည်ပြင်ဆင်မည့် ထမ့်ပ်၏ နောက်ဆုံးအစီအစဉ်များသည် နှစ်သစ်ကူးကြိုည အထူးအစည်းအဝေးပေါ် မူတည်နေနိုင်",
-   "summary_my": "ဇန်နဝါရီလတွင် ရီပတ်ဗလစ်ကန်များက ကွန်ဂရက်လွှတ်တော်၏ ထိန်းချုပ်မှုကို လက်လွှတ်ရတော့မည်ဖြစ်ရာ ထမ့်ပ်သည် အဓိကကျသော နှစ်ကုန်ပိုင်း အစည်းအဝေးက ၎င်း၏ ဆောက်လုပ်ရေး ရည်မှန်းချက်များကို အာမခံချက်ပေးလိမ့်မည်ဟု မျှော်လင့်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq1j6j01yn0po",
-   "published": "2026-12-23T06:08:17Z"
   }
  ]
 }
