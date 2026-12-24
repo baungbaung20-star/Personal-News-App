@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-24T16:31:53Z",
+ "updated": "2026-12-24T17:02:31Z",
  "articles": [
+  {
+   "id": "a-8e04e3f313ab36",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Tube strike on New Year's Eve called off",
+   "title_my": "နှစ်သစ်ကူးညတွင် ပြုလုပ်ရန်ရှိသည့် မြေအောက်ရထား သပိတ်မှောက်မှုကို ဖျက်သိမ်း",
+   "summary_my": "TSSA သမဂ္ဂ၏ အလုပ်သမားများ ဆန္ဒပြမှုကြောင့် Piccadilly လိုင်းရှိ ဝန်ဆောင်မှုများ ထိခိုက်နိုင်ခြေ ရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo",
+   "published": "2026-12-24T16:51:34Z"
+  },
+  {
+   "id": "a-1d34c77b11e05c",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Glen Hansard commemorated in Christmas Eve busk",
+   "title_my": "ခရစ္စမတ်အကြိုနေ့ လမ်းဘေးဖျော်ဖြေပွဲတွင် Glen Hansard ကို အမှတ်တရ ဂုဏ်ပြု",
+   "summary_my": "ဇူလိုင်လက ယာဉ်မတော်တဆမှုဖြင့် ကွယ်လွန်ခဲ့သော အိုင်ယာလန် တေးသရုပ်ဆောင်သည် နှစ်စဉ် ပရဟိတရန်ပုံငွေပွဲကို စီစဉ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo",
+   "published": "2026-12-24T16:48:30Z"
+  },
+  {
+   "id": "a-597752b0193d66",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "NBA Power Rankings: The holiday wish list for each of the 30 teams",
+   "title_my": "NBA စွမ်းဆောင်ရည် အဆင့်သတ်မှတ်ချက်များ- အသင်း 30 စလုံးအတွက် အားလပ်ရက် ဆန္ဒပြုချက်များ",
+   "summary_my": "သင်နှစ်သက်သော အသင်းတွင် ဤအားလပ်ရက်ရာသီအတွက် မည်သည့်ဆန္ဒများ ရှိနေသနည်း။ ကျွန်ုပ်တို့၏ NBA ကျွမ်းကျင်သူများက ဤအပတ်၏ အဆင့်သတ်မှတ်ချက်များတွင် ဖော်ပြထားပါသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+   "published": "2026-12-24T16:47:25Z"
+  },
+  {
+   "id": "a-c194a224078bbd",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "'We don't get handouts like that': Why Philly's embrace of LeBron differs from L.A.'s",
+   "title_my": "ဖီလာဒဲလ်ဖီးယားက LeBron ကို လက်ခံပုံသည် L.A. နှင့် အဘယ်ကြောင့် ကွာခြားသနည်း",
+   "summary_my": "ဖီလာဒဲလ်ဖီးယား၏ LeBron James ကို လက်ခံမှုသည် L.A. နှင့် ဆက်ဆံရေး၏ အေးစက်စက် အနေအထားနှင့် ကွာခြားချက်ကြီး ဖြစ်စေခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la",
+   "published": "2026-12-24T16:47:25Z"
+  },
+  {
+   "id": "a-82d1d3a3f36485",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+   "title_my": "Maven Pet သည် သင့်ခွေး၏ ကျန်းမာရေးအချက်အလက်များကို AI ဖြင့် ဆွေးနွေးနိုင်ရန် ခြေရာခံပေးသည်",
+   "summary_my": "Maven Pet သည် သင့်အိမ်မွေးတိရစ္ဆာန်၏ လည်ပတ်ကြိုးကို chatbot ပါဝင်သော Fitbit ကဲ့သို့ ပြောင်းလဲပေးသည်။",
+   "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+   "published": "2026-12-24T16:38:02Z"
+  },
+  {
+   "id": "a-8979acfd904505",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "26 miners rescued from flooded gold mine in northern Bolivia",
+   "title_my": "ဘိုလီးဗီးယားမြောက်ပိုင်း ရေနစ်မြုပ်နေသော ရွှေတွင်းမှ မိုင်းတွင်းလုပ်သား 26 ဦး ကယ်တင်နိုင်ခဲ့",
+   "summary_my": "ဘိုလီးဗီးယားမြောက်ပိုင်း ရေနစ်မြုပ်နေသော ရွှေတွင်းတစ်တွင်းတွင် တနင်္လာနေ့ညကတည်းက ပိတ်မိနေသည့် မိုင်းတွင်းလုပ်သား 26 ဦးကို ကယ်တင်နိုင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+   "published": "2026-12-24T16:36:17Z"
+  },
+  {
+   "id": "a-755eddf18e4d79",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
+   "title_my": "'King' ရုပ်ရှင်သုံးသပ်ချက်- ဘောလီးဝုဒ်၏ မင်းသားကြီး Shah Rukh Khan ၏ AI အက်ရှင်ကား",
+   "summary_my": "ဟောလိဝုဒ်သည် Clint Eastwood ကွယ်လွန်မှုနှင့် “Avengers: Doomsday” ရုပ်ရှင်ထွက်ရှိမှုတို့ကို ကျော်ဖြတ်နိုင်သော်လည်း ဟိန္ဒီဘာသာစကားသုံး ရုပ်ရှင်လောکကမူ အသက်ဆက်ရန် လိုအပ်နေသည်။ မင်းသားကြီး Shah Rukh Khan ပါဝင်သရုပ်ဆောင်ထားသည့် Siddharth Anand ၏ 'King' အက်ရှင်ဇာတ်ကားသည် ရုပ်ရှင်ထက် စာသားဆန်ဆန် ပုံစံမျိုး ဖြစ်နေသည်။",
+   "url": "https://variety.com/2026/film/news/king-review-1236984165/",
+   "published": "2026-12-24T16:33:50Z"
+  },
+  {
+   "id": "a-f1cd87304bedd7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man arrested after teenager found with fatal stab wounds after car accident",
+   "title_my": "ကားမတော်တဆမှုအပြီး ဆယ်ကျော်သက်တစ်ဦး ဒဏ်ရာများနှင့် သေဆုံးနေသည်ကို တွေ့ရှိရပြီးနောက် အမျိုးသားတစ်ဦး ဖမ်းဆီးခံရ",
+   "summary_my": "အင်္ဂါနေ့က Greenwich တွင် ကားမတော်တဆမှု ဖြစ်ပွားကြောင်း သတင်းပေးပို့ချက်အရ ရဲတပ်ဖွဲ့နှင့် လန်ဒန်လူနာတင်ယာဉ်ဝန်ဆောင်မှုတို့ ရောက်ရှိလာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o",
+   "published": "2026-12-24T16:28:41Z"
+  },
+  {
+   "id": "a-ef9b6a007eebd1",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "🍼 Connor and Lauren Kyle McDavid announce they're expecting their first child",
+   "title_my": "🍼 ကော်နာနှင့် လော်ရန် မက်ဒေးဗစ်တို့ ပထမဆုံးရင်သွေးရတနာ ရတော့မည်ဟု ကြေညာ",
+   "summary_my": "မက်ဒေးဗစ်စုံတွဲသည် လော်ရန်၏ ကိုယ်ဝန်ဗိုက်နှင့် ရိုက်ကူးထားသော ဓာတ်ပုံအပြင် အာထရာဆောင်းပုံကိုပါ Instagram တွင် တွဲဖက်တင်តា်ခဲ့သည်။",
+   "url": "https://www.espn.com/nhl/story/_/id/50866845/connor-mcdavid-lauren-kyle-baby",
+   "published": "2026-12-24T16:25:52Z"
+  },
+  {
+   "id": "a-5a53f2d23d3e2b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Cowboys' Lamb vents about NFL fines: 'If you don't want me here just say dat'",
+   "title_my": "NFL ၏ ဒဏ်ငွေပေးဆောင်ရမှုအပေါ် ကောင်းဘွိုင်းစ်အသင်းမှ လမ်ဗ် ညည်းညူ",
+   "summary_my": "ဒဲလက်စ် ကောင်းဘွိုင်းစ်အသင်း၏ တိုက်စစ်ကစားသမား ဆီဒီ လမ်ဗ်သည် ယခုရာသီတွင် NFL ၏ ဒဏ်ငွေအကြိမ်ကြိမ် ချမှတ်ခံနေရခြင်းအပေါ် မကျေမနပ်ဖြစ်ကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50873723/cowboys-ceedee-lamb-upset-fined-well-200k",
+   "published": "2026-12-24T16:25:51Z"
+  },
+  {
+   "id": "a-82343e540b8a43",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Curry's flurry falls short as star still bothered by 'mysterious' injury in loss",
+   "title_my": "ကလစ်ပါ့စ်အသင်းကို ရှုံးနိမ့်ခဲ့သည့်ပွဲတွင် ကျန်းမာရေးပြဿနာကြောင့် စတီဖင် ကာရီ၏ အစွမ်းပြမှု မလုံလောက်ခဲ့",
+   "summary_my": "စတီဖင် ကာရီသည် ပွဲပြန်ကစားချိန်၌ ရမှတ် 32 မှတ် ရယူနိုင်ခဲ့သော်လည်း ကလစ်ပါ့စ်အသင်းနှင့် ရှုံးနိမ့်ခဲ့သည့်ပွဲစဉ်တွင် လက်ဒဏ်ရာ ကြောင့် ခြေစွမ်းပြရန် ခက်ခဲခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
+   "published": "2026-12-24T16:25:51Z"
+  },
+  {
+   "id": "a-b2e8b7ee4e17aa",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Márta Mészáros obituary",
+   "title_my": "ဟန်ဂေရီ ရုပ်ရှင်ဒါရိုက်တာ မာတာ မီဇာရို့စ် ကွယ်လွန်",
+   "summary_my": "အမျိုးသမီးများ၏ ဘဝနှင့် နိုင်ငံရေးသမိုင်းကြောင်းကို ရိုက်ကူးခဲ့သည့် နာမည်ကျော် ဟန်ဂေရီ ရုပ်ရှင်ဒါရိုက်တာ မာတာ မီဇာရို့စ်သည် အသက် 95 နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary",
+   "published": "2026-12-24T16:23:22Z"
+  },
   {
    "id": "a-1e51289ef69443",
    "source": "Variety",
@@ -130,6 +250,16 @@
    "summary_my": "သဘောတူညီချက်အရ ကလေးငယ်များအား လိင်ပိုင်းဆိုင်ရာ အမြတ်ထုတ်သူများနှင့် မသင့်လျော်သော အကြောင်းအရာများမှ ကာကွယ်ရန် Roblox က ပြုပြင်ပြောင်းလဲမှုများ လုပ်ဆောင်ရမည်ဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
    "published": "2026-12-24T15:40:17Z"
+  },
+  {
+   "id": "a-ea427b59414831",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+   "title_my": "ချန်ပီယံရှစ် ပွဲစဉ်များ၏ တစ်ဝက်တစ်ပျက် သုံးသပ်ချက်",
+   "summary_my": "Final Score ဘောလုံးသုံးသပ်သူ ဆမ် ပါကင်က ယခုရာသီ ချန်ပီယံရှစ်ပြိုင်ပွဲတွင် ထူးချွန်ပြောင်မြောက်နေသည့် ကစားသမားများကို သုံးသပ်တင်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero",
+   "published": "2026-12-24T15:38:55Z"
   },
   {
    "id": "a-30c9a881cf11af",
@@ -2870,136 +3000,6 @@
    "summary_my": "အသက် ၉၆ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သော Clint Eastwood ကို Leonardo DiCaprio က အမှတ်ရ ဂုဏ်ပြုစကားဆိုခဲ့သည်။ ၎င်းတို့နှစ်ဦးသည် ၂၀၁၁ ခုနှစ်က ထွက်ရှိခဲ့သော J. Edgar ရုပ်ရှင်တွင် အတူတကွ လက်တွဲလုပ်ကိုင်ခဲ့ဖူးသည်။",
    "url": "https://variety.com/2026/film/news/clint-eastwood-dead-leonardo-dicaprio-tribute-j-edgar-1236983500/",
    "published": "2026-12-23T17:45:01Z"
-  },
-  {
-   "id": "a-36b035c2513f03",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Argentina approves tax breaks to attract AI data centre investment",
-   "title_my": "အာဂျင်တီးနားသည် AI ဒေတာစင်တာ ရင်းနှီးမြှုပ်နှံမှုများကို ဆွဲဆောင်ရန် အခွန်ကင်းလွတ်ခွင့်ကို အတည်ပြု",
-   "summary_my": "Milei သည် လာမည့်နှစ် ရွေးချယ်ပွဲများမတိုင်မီ စီးပွားရေးကို မြှင့်တင်ရန် ကြိုးပမ်းနေသော်လည်း ဝေဖန်သူများက ရေနှင့် စွမ်းအင်ထောက်ပံ့မှုများအတွက် အန္တရာယ်ရှိနိုင်ကြောင်း သတိပေးထားသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-   "published": "2026-12-23T17:36:55Z"
-  },
-  {
-   "id": "a-be02ff5599ef4c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "No One Loved Clint Eastwood Like France: Thierry Fremaux, Claude Lelouch and More Hail a ‘Man of His Time’",
-   "title_my": "ဖရန့်ဇ်နိုင်ငံကဲ့သို့ Clint Eastwood ကို ချစ်ခင်သူ မရှိပါ",
-   "summary_my": "အင်္ဂါနေ့တွင် အသက် ၉၆ နှစ်အရွယ်ဖြင့် ကွယ်လွန်သွားခဲ့သော ဟောလိဝုဒ်ဂန္ထဝင်ပုဂ္ဂိုလ်အတွက် နိုင်ငံတဝန်း ဝမ်းနည်းကြေကွဲလျက်ရှိသည်။ Eastwood သည် ပြင်သစ်နိုင်ငံတွင် စစ်မှန်သော သင်္ကေတတစ်ခုအဖြစ် လေးစားမှုကို ခံရသူဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/france-clint-eastwood-thierry-fremaux-claude-lelouch-cannes-1236983755/",
-   "published": "2026-12-23T17:33:57Z"
-  },
-  {
-   "id": "a-ae97cbe2d0bfbc",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Firefighter & guide-dog raiser Soutar battles through",
-   "title_my": "မီးသတ်သမားနှင့် လမ်းပြခွေးပြုစုသူ ဆူတာ အပြင်းအထန် ယှဉ်ပြိုင်အနိုင်ရ",
-   "summary_my": "စကော့တလန်နိုင်ငံသား အလန် ဆူတာသည် အတက်ကြွဆုံး ယှဉ်ပြိုင်ရသည့် ပွဲစဉ်တွင် ဩစတြေးလျနိုင်ငံသား ရေမွန် စမစ်ကို အနိုင်ယူကာ PDC ကမ္ဘာ့ချန်ပီယံရှစ် တတိယအဆင့်သို့ တက်လှမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo",
-   "published": "2026-12-23T17:24:29Z"
-  },
-  {
-   "id": "a-1ba3804944262f",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-   "title_my": "Trump က အကြီးစား ကုန်သွယ်ရေးစစ်ပွဲဖြစ်လာနိုင်ကြောင်း သတိပေးလိုက်ပြီးနောက် 2027 ခုနှစ်တွင် ချစ်ပ်ပြတ်လပ်မှု ပိုမိုဆိုးရွားလာမည်ဟု ခန့်မှန်း",
-   "summary_my": "ရှားပါးသတ္တုများအပေါ် တရုတ်နိုင်ငံ၏ တင်းကျပ်မှုကြောင့် ကမ္ဘာတစ်ဝန်း ချစ်ပ်ထုတ်လုပ်မှု နှေးကွေးသွားနိုင်သည်ဟု စိုးရိမ်နေကြသည်။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-   "published": "2026-12-23T17:22:03Z"
-  },
-  {
-   "id": "a-39c8366d1e519b",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Roku's home screen is recommending Fox apps following acquisition",
-   "title_my": "ဝယ်ယူမှုအပြီးတွင် Roku ၏ ပင်မစာမျက်နှာက Fox အက်ပ်များကို အကြံပြုနေ",
-   "summary_my": "သုံးစွဲသူများသည် အကြံပြုချက်များကို လက်မခံဘဲ ပယ်ရှားနိုင်ပါသည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-   "published": "2026-12-23T17:20:38Z"
-  },
-  {
-   "id": "a-e7b472633c08de",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Christmas hamper scheme marks 15th anniversary",
-   "title_my": "ခရစ္စမတ် ရိက္ခာတောင်း အစီအစဉ်သည် တည်ထောင်ခြင်း 15 နှစ်မြောက် အထိမ်းအမှတ်သို့ ရောက်ရှိ",
-   "summary_my": "မွတ်စလင်နှင့် ခရစ်ယာန် အမျိုးသမီးများသည် ခရစ္စမတ် ရိက္ခာတောင်းများကို ပူးပေါင်းထုပ်ပိုး၍ ပို့ဆောင်ပေးကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o",
-   "published": "2026-12-23T17:15:48Z"
-  },
-  {
-   "id": "a-ba7e1d7e3bbbde",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
-   "title_my": "ပရီးမီးယားလိဂ် သတင်းများ - Saka ကို အسر်အစပ် မလုပ်လိုဟု Arteta သတိထားနေပြီး Van Dijk မပါရှိခြင်းမှာ 'မလွယ်ကူ' ကြောင်း Iraola ဝန်ခံ",
-   "summary_my": "အာဆင်နယ် မန်နေဂျာသည် Bukayo Saka ပြန်လာခြင်းအတွက် အဆုံးအဖြတ်ပေးနိုင်သည်ဟု ယူဆကာ ဖြစ်နိုင်ချေရှိသော အန္တရာယ်များကို အနည်းဆုံးဖြစ်အောင် လုပ်ဆောင်လိုနေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-   "published": "2026-12-23T17:08:58Z"
-  },
-  {
-   "id": "a-3697408abb7ce8",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "title_my": "NASA ၏ MoonFall လဆင်း ဒရုန်းများကို JPL တွင် တည်ဆောက်လျက်ရှိ",
-   "summary_my": "NASA ၏ မာ့စ်ဂြိုဟ် သုတေသန ဒရုန်း ပျံသန်းမှုများကို အတုယူကာ လကမ္ဘာ၏ တောင်ဝင်ရိုးစွန်း ဒေသသို့ ပျံသန်းမည့် ဒရုန်းအဖွဲ့တစ်ဖွဲ့ကို လွှတ်တင်ရန် ဆောင်ရွက်နေသည်။",
-   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "published": "2026-12-23T17:00:09Z"
-  },
-  {
-   "id": "a-fec2bda6c93ff5",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "The Best Documentaries of 2026",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး မှတ်တမ်းတင်ရုပ်ရှင်များ",
-   "summary_my": "အမှန်တရားဆိုသည်မှာ အဘယ်နည်း။ ဤသည်မှာ မှတ်တမ်းတင်ရုပ်ရှင်များ ဖြေကြားရန် ရည်ရွယ်ခဲ့သည့် မေးခွန်းတစ်ခုဖြစ်သည်။",
-   "url": "https://variety.com/lists/best-documentaries-2026-you-can-see-everything/",
-   "published": "2026-12-23T17:00:00Z"
-  },
-  {
-   "id": "a-13ac37f5a9158b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Is NATO still fit for purpose? Military chief on a changing threat",
-   "title_my": "နေတိုး (NATO) အဖွဲ့သည် လက်ရှိအခြေအနေနှင့် ထပ်တူကျဆဲပင်လည်းလား",
-   "summary_my": "အမေရိကန်ပြည်ထောင်စုက ၎င်း၏ တာဝန်ယူမှုများကို လျှော့ချလာချိန်တွင် မဟာမိတ်အဖွဲ့သည် လိုအပ်ချက်များကို ဖြည့်ဆည်းရန် ရင်းနှီးမြှုပ်နှံမှုများ လုပ်ဆောင်နေကြောင်း နေတိုး၏ စစ်ဘက်ဆိုင်ရာ အကြီးအကဲက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
-   "published": "2026-12-23T17:00:00Z"
-  },
-  {
-   "id": "a-66067415ff6c74",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "title_my": "ရုရှားနိုင်ငံနှင့် အရှေ့ဘက်နယ်စပ်ကို ဖြတ်ကျော်လာသည့် လူမဲ့ယာဉ်တစ်စီးကို ပစ်ချခဲ့ကြောင်း ဖင်လန်နိုင်ငံ ပြောကြား",
-   "summary_my": "အဆိုပါပစ္စည်းမှာ လူမဲ့လေယာဉ် သို့မဟုတ် ဒုံးကျည်တစ်စင်းဖြစ်ဖွယ်ရှိကြောင်း တာဝန်ရှိသူများက ပြောကြားခဲ့သော်လည်း ရုရှားဘက်မှ ပစ်လွှတ်ခြင်းဟုတ်မဟုတ်ကို ပြောဆိုရန် ငြင်းဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
-   "published": "2026-12-23T16:54:36Z"
-  },
-  {
-   "id": "a-d25c67d906bef2",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "A new kind of hero: Clint Eastwood’s reinvention of the western was his finest achievement",
-   "title_my": "သူရဲကောင်းအသမျိုးစစား - Clint Eastwood ၏ ဝက်စတန် ရုပ်ရှင်အမျိုးအစားကို ပြန်လည်ဆန်းသစ်မှုသည် သူ၏ အကောင်းဆုံး အောင်မြင်မှုဖြစ်",
-   "summary_my": "Clint Eastwood သည် ကابိကာဝါဘாய் ရုပ်ရှင်များကို အကြိမ်ကြိမ် ကယ်တင်ခဲ့ပြီး အမေရိကန် ရုပ်ရှင်လောက၏ ကြီးကျယ်ခမ်းနားသော ပုဂ္ဂိုလ်တစ်ဦးဖြစ်ကာ အသက် 96 နှစ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
-   "published": "2026-12-23T16:54:28Z"
-  },
-  {
-   "id": "a-a3a5e952ff3013",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-   "title_my": "ဆမ်ဆောင်း၏ မီးဖိုအသစ်သည် အိုးမှရေမလျှံကျစေရန် စောင့်ကြည့်ပေးမည်",
-   "summary_my": "နောက် ၂ ပတ်အတွင်း ကျင်းပတော့မည့် CES 2027 ပွဲမတိုင်မီ ဆမ်ဆောင်းက ကြေညာချက်အချို့ကို ကြိုတင်ထုတ်ဖော်ပြသခဲ့သည်။ ၎င်းတို့ထဲတွင် အိုးမှရေမလျှံကျစေရန် အာမခံပေးမည့် induction မီးဖိုအသစ်လည်း ပါဝင်သည်။",
-   "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-   "published": "2026-12-23T16:46:55Z"
   }
  ]
 }
