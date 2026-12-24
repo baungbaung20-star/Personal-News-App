@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-24T02:31:42Z",
+ "updated": "2026-12-24T03:01:43Z",
  "articles": [
+  {
+   "id": "a-a4d076ec092ff6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Man With No Name who became a giant of American cinema",
+   "title_my": "အမည်မသိလူမှ အမေရိကန်ရုပ်ရှင်လောက၏ ဧရာမပုဂ္ဂိုလ်တစ်ဦးဖြစ်လာသူ",
+   "summary_my": "Eastwood သည် ဝက်စတန်ရုပ်ရှင် ዘန်ယာနာကို ပြန်လည်ရှင်သန်စေခဲ့ပြီး ကင်မရာနောက်ကွယ်တွင်လည်း အလွန် အောင်မြင်ကြောင်း သက်သေပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o",
+   "published": "2026-12-24T03:00:39Z"
+  },
+  {
+   "id": "a-6c60a83a41906e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Can West Africa stay economically united after the Sahel split?",
+   "title_my": "ဆာဟယ်ဒေသ ကွဲထွက်သွားပြီးနောက် အနောက်အာဖရိက စီးပွားရေးအရ ဆက်လက်စည်းလုံးနိုင်မည်လော",
+   "summary_my": "ကုန်သွယ်ရေးနှင့် သယ်ယူပို့ဆောင်ရေး လမ်းကြောင်းများသည် ဆာဟယ်နိုင်ငံများကို ၎င်းတို့၏ ECOWAS မိတ်ဖက်ဟောင်းများနှင့် ဆက်လက် ချိတ်ဆက်ပေးနေဆဲဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+   "published": "2026-12-24T02:33:44Z"
+  },
   {
    "id": "a-162fd12c8ec7eb",
    "source": "BBC News",
@@ -30,6 +50,16 @@
    "summary_my": "ယူကရိန်းသည် စာချုပ်ပါစည်းကမ်းချက်များကို ချိုးဖောက်ခဲ့ကြောင်း အီလွန်မတ်စ်၏ ကုမ္ပဏီက ပြောကြားသော်လည်း ဝန်ဆောင်မှုကို အလွဲသုံးစားလုပ်ခဲ့ကြောင်း အကြောင်းကြားခြင်းမရှိခဲ့ဟု ကိယက်ဗ်ဘက်က ဆိုသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
    "published": "2026-12-24T02:10:17Z"
+  },
+  {
+   "id": "a-67aaa3a9ec8849",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase",
+   "title_my": "အာကာသယာဉ်များကို ရှာဖွေနေသည်ဆိုသော စင်ကာပူဘတ်စ်ကားမောင်းသူ ဒရမ်မာဆန်ဆန် အဝေးပြေးလမ်းမပေါ်တွင် လိုက်လံဖမ်းဆီးခံရပြီးနောက် ရဲ၏ပစ်ခတ်ခံရ",
+   "summary_my": "ယာဉ် ၄၅ စီး ထိခိုက်ပျက်စီးခဲ့ပြီး လူ ၂၁ ဦးမှာ အသက်အန္တရာယ် မစိုးရိမ်ရသော ဒဏ်ရာများဖြင့် ဆေးကုသမှု ခံယူခဲ့ရကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
+   "published": "2026-12-24T02:01:59Z"
   },
   {
    "id": "a-895686f5c5d84b",
@@ -1632,6 +1662,16 @@
    "published": "2026-12-23T15:13:22Z"
   },
   {
+   "id": "a-a68f4d11ef2148",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "'Camera captures a lot if you allow it to': Eastwood on being an introvert",
+   "title_my": "ခွင့်ပြုမည်ဆိုပါက ကင်မရာသည် အများကြီး ဖမ်းယူနိုင်သည်- လူစုလူဝေးကို ရှောင်တတ်သူဖြစ်ခြင်းအကြောင်း Eastwood ပြောကြားချက်",
+   "summary_my": "",
+   "url": "https://www.bbc.co.uk/programmes/p0pvtx80",
+   "published": "2026-12-23T15:12:59Z"
+  },
+  {
    "id": "a-af59ce4fa7e814",
    "source": "The Guardian",
    "category": "entertainment",
@@ -2960,46 +3000,6 @@
    "summary_my": "သရုပ်ဆောင်သည် လွန်ခဲ့သော နှစ် 30 က Small Faces ဇာတ်ကားဖြင့် ရုပ်ရှင်လောကသို့ စတင်ဝင်ရောက်ခဲ့ပြီး ယခုအခါ BBC ဇာတ်လမ်းတွဲသစ် ရိုက်ကူးရန် စကော့တလန်သို့ ပြန်လည်ရောက်ရှိလာပြီ ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c64ggl8r3z20o",
    "published": "2026-12-23T05:58:09Z"
-  },
-  {
-   "id": "a-a932694e33d4eb",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Girl, 12, finds 700,000-year-old mammoth tooth",
-   "title_my": "အသက် ၁၂ နှစ်အရွယ် မိန်းကလေးငယ် တစ်ဦး နှစ် ၇၀၀,၀၀၀ သက်တမ်းရှိ မန်မေါ့သွားကို တွေ့ရှိ",
-   "summary_my": "ဂျက်စ်၏ တွေ့ရှိမှုသည် သမိုင်းမတင်မီခေတ်က တိရစ္ဆာန်တစ်ကောင်၏ အစိတ်အပိုင်းဖြစ်ကြောင်း East Anglia တက္ကသိုလ်မှ ကျွမ်းကျင်သူများက အတည်ပြုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo",
-   "published": "2026-12-23T05:57:57Z"
-  },
-  {
-   "id": "a-114538b5d9700c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Clint Eastwood Was the Last of the Hollywood Demigods",
-   "title_my": "ക്ಲಿന്റ് ഈസ്റ്റ്ဝုඩ් သည် ဟောလိဝုඩ්၏ နောက်ဆုံး နတ်ဘုရားတစ်ပါး ဖြစ်ခဲ့သည်",
-   "summary_my": "သူသည် ရုပ်ရှင်မင်းသားနှင့် သင်္ကေတတစ်ဦးဖြစ်ပြီး သူရဲကောင်းနှင့် သူရဲကောင်းမဟုတ်သူလည်း ဖြစ်သည်။ သူသည် ဒါရိုက်တာတစ်ဦး၊ ဒဏ္ဍာရီဖန်တီးသူတစ်ဦး၊ ဟောလိဝုඩ් ကစားသမားတစ်ဦးနှင့် လုံးဝလွတ်လပ်သော အပြင်လူတစ်ဦး ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446/",
-   "published": "2026-12-23T05:53:27Z"
-  },
-  {
-   "id": "a-59d8966a9a502d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-   "title_my": "အော်စကာဆုရ ဟောလိဝုဒ်ဒါရိုက်တာ Clint Eastwood အသက် 96 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "Dirty Harry နှင့် Unforgiven ရုပ်ရှင်များဖြင့် ကျော်ကြားသော ဒဏ္ဍာရီလာ သရုပ်ဆောင်သည် ကယ်လီဖိုးနီးယားရှိ သူ၏ခြံဝင်းတွင် သဘာဝအတိုင်း ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
-   "published": "2026-12-23T05:32:08Z"
-  },
-  {
-   "id": "a-200bd640fe948a",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "‘The poncho. The cigar. The squint’: Steven Spielberg and Morgan Freeman lead tributes to Clint Eastwood",
-   "title_my": "ကလින့් အိစ့်ဝုဒ် ကွယ်လွန်မှုအတွက် စတီבן စပီးလ်ဗတ်နှင့် မော်ဂန် ဖရီးမန်းတို့ အပါအဝင် အများအပြား ဝမ်းနည်းစကားဆို",
-   "summary_my": "အမေရိကန် ရုပ်ရှင်လောက၏ ထင်ရှားသည့် ရုပ်ရှင်သရုပ်ဆောင်နှင့် ဒါရိုက်တာ ကလင်း အစ်စ့်ဝုဒ်သည် အသက် ၉၆ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
-   "published": "2026-12-23T05:25:09Z"
   }
  ]
 }
