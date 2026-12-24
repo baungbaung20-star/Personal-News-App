@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-24T18:31:57Z",
+ "updated": "2026-12-24T19:02:09Z",
  "articles": [
+  {
+   "id": "a-7ddd194c30394f",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+   "title_my": "Animal Oddballs ဖြင့် သဘာဝတရား၏ ထူးဆန်းအံ့သြဖွယ် သတ္တဝါများကို ဂုဏ်ပြုဆင်နွှဲပါ",
+   "summary_my": "Ryan Reynolds သည် NatGeo အတွက် ရယ်စရာကောင်းသော မှတ်တမ်းရုပ်ရှင်စီးရီးအသစ်ကို ဇာတ်ကြောင်းပြောပြထားပြီး ၎င်းသည် ပြီးခဲ့သည့်နှစ်က ထွက်ရှိခဲ့သော Underdogs ၏ ဆက်လက်ရိုက်ကူးမှုတစ်မျိုး ဖြစ်ပါသည်။",
+   "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+   "published": "2026-12-24T18:44:38Z"
+  },
+  {
+   "id": "a-edde4e0d33f91a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Draper won't make injury comeback in Australia",
+   "title_my": "Draper သည် သြစတြေးလျတွင် ဒဏ်ရာမှ ပြန်လည်သက်သာလာပြီးနောက် ပြိုင်ပွဲဝင်မည် မဟုတ်",
+   "summary_my": "Jack Draper သည် Australian Open တွင် ဇန်နဝါရီလအတွင်း ဒဏ်ရာမှ ပြန်လည်သက်သာလာပြီး ယှဉ်ပြိုင်ရန် ဆုံးဖြတ်ချက်ကို ပယ်ဖျက်လိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do",
+   "published": "2026-12-24T18:41:07Z"
+  },
+  {
+   "id": "a-cb0da918fb6098",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+   "title_my": "လက်ဘနွန် ဝန်ကြီးချုပ်က ဆန္ဒပြသူများကို ရှုတ်ချလိုက်ပြီးနောက် ဟစ်ဇ်ဘိုလာအဖွဲ့က ခရစ္စမတ်အတွက် ဆန္ဒပြမှုများကို ခေတ္တရပ်ဆိုင်း",
+   "summary_my": "ဝန်ကြီးချုပ် Nawaf Salam က ခရစ္စမတ်သစ်ပင် မီးရှို့ခံရပြီးနောက် အကြမ်းဖက်ဆန္ဒပြသူများအပေါ် ပိုမိုတင်းကျပ်စွာ အရေးယူရန် တောင်းဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+   "published": "2026-12-24T18:38:02Z"
+  },
+  {
+   "id": "a-a317847fd66dd1",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Couple told to move caravan parked outside their flood-wrecked home",
+   "title_my": "ရေဘေးသင့်နေအိမ်အပြင်ဘက်တွင် ရပ်ထားသော ကားဗင်ကို ရွှေ့ပြောင်းရန် စုံတွဲအား ညွှန်ကြား",
+   "summary_my": "ကျောက် quarry ပေါက်ကွဲမှုကြောင့် ရေကြီးရေလျှံမှုများ ဖြစ်ပွားပြီးနောက် Mike Dowling နှင့် Lindsey Jenkins တို့သည် ကားဗင်ကားပေါ်သို့ ပြောင်းရွှေ့ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo",
+   "published": "2026-12-24T18:33:42Z"
+  },
   {
    "id": "a-3bdf628bf3c1e1",
    "source": "BBC News",
@@ -110,6 +150,16 @@
    "summary_my": "၃ နာရီ မိနစ် ၂၀ ကြာမြင့်သည့် အဆိုပါ ခရစ္စမတ် அதிரዲဇာတ်ကားတွင် Shah Rukh Khan က သူ၏သမီးဖြစ်သူ Suhana နှင့်အတူ ပါဝင်သရုပ်ဆောင်ထားသည်။",
    "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
    "published": "2026-12-24T17:51:08Z"
+  },
+  {
+   "id": "a-b53e548bb7c3b2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Sharon Osbourne donation feeds hundreds at Christmas meal",
+   "title_my": "Sharon Osbourne ၏ လှူဒါန်းမှုဖြင့် ခရစ္စမတ်စားပွဲတွင် လူရာပေါင်းများစွာ အစားအသောက် ရရှိ",
+   "summary_my": "ဘာမင်ဂမ်မြို့ရှိ New Street Station တွင် လူ ၃၀၀ ကျော်အား အခမဲ့ ခရစ္စမတ်အကြိုနေ့ ညစာ ကျွေးမွေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo",
+   "published": "2026-12-24T17:40:07Z"
   },
   {
    "id": "a-c30ee9c7f252b7",
@@ -2950,56 +3000,6 @@
    "summary_my": "အစ္စရေးနိုင်ငံရှိ ပါလက်စတိုင်းနိုင်ငံသားများသည် Netanyahu ကို ထောက်ခံသူများ၏ လူမျိုးရေးခွဲခြားသည့် တိုက်ခိုက်မှုများ၊ ခြိမ်းခြောက်မှုများနှင့် အနိုင်ကျင့်မှုများကို ရင်ဆိုင်နေရသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
    "published": "2026-12-23T19:10:14Z"
-  },
-  {
-   "id": "a-509df88e4ab94b",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Translator used local dialects in Welsh-dubbed Star Wars",
-   "title_my": "Star Wars ဝဲလ်ဘာသာစကားဗားရှင်းတွင် ဒေသန္တရစကားပြောပုံစံများကို အသုံးပြု",
-   "summary_my": "Star Wars: Gobaith Newydd ရုပ်ရှင်တွင် ဟောလိဝုဒ်ကြယ်ပွင့်များဖြစ်သည့် Matthew Rhys နှင့် Rhys Ifans တို့၏ အသံဖြင့် ပါဝင်သရုပ်ဆောင်ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6800r0kv7xvo",
-   "published": "2026-12-23T19:01:26Z"
-  },
-  {
-   "id": "a-8190ffbf190506",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "England’s Ollie Robinson named cricket’s world number one Test bowler",
-   "title_my": "အင်္ဂလန်မှ Ollie Robinson ကမ္ဘာ့အဆင့် (၁) တက်စ်ဘိုးလာအဖြစ် သတ်မှတ်ခံရ",
-   "summary_my": "အင်္ဂလန်အသင်း၏ ဘိုးလာ Ollie Robinson က Mitchell Starc ကို ကျော်ဖြတ်ပြီး တက်စ်ဘိုးလာအဆင့် (၁) နေရာသို့ ရောက်ရှိလာခြင်းမှာ မယုံနိုင်စရာကောင်းကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
-   "published": "2026-12-23T19:01:05Z"
-  },
-  {
-   "id": "a-611051dcbff0fe",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
-   "title_my": "Cody Gakpo သည် အမြင်သဘောထား ကွဲပြားစေသော်လည်း Liverpool အတွက် အလွန်ထိရောက်သော ကစားသမားဖြစ်",
-   "summary_my": "ဤတိုက်စစ်မှူးသည် အဓိကဇာတ်ဆောင်တစ်ဦးကဲ့သို့ မခံစားရသော်လည်း Spurs နှင့်ပွဲတွင် သူ၏စွမ်းဆောင်ရည်က သူဘာလုပ်နိုင်သည်ကို သတိပေးလိုက်ခြင်းဖြစ်သည်။ ဇန်နဝါရီ 2023 တွင် PSV မှ ပြောင်းရွှေ့လာပြီးနောက် Liverpool အတွက် 196 ပွဲတွင် 55 ဂိုး သွင်းယူထားသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
-   "published": "2026-12-23T19:00:40Z"
-  },
-  {
-   "id": "a-c1acc2c1cde9f0",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "One of the most intricate planetary missions ever stung by its own complexity",
-   "title_my": "အလွန်ရှုပ်ထွေးသော ဂြိုဟ်ဆိုင်ရာ မစ်ရှင်တစ်ခုသည် ၎င်း၏ ရှုပ်ထွေးမှုကြောင့် အခက်အခဲကြုံတွေ့",
-   "summary_my": "BepiColombo ၏ နေကာအကာကို မစွန့်ပစ်နိုင်ခြင်းသည် သိပ္ပံဆိုင်ရာ ရလဒ်များအပေါ် ကန့်သတ်ချက်များ ဖြစ်ပေါ်စေနိုင်သည်။",
-   "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-   "published": "2026-12-23T19:00:10Z"
-  },
-  {
-   "id": "a-291a45af7d346d",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Where to Stream Clint Eastwood’s Biggest Movies",
-   "title_my": "Clint Eastwood ၏ အကြီးစား ရုပ်ရှင်များကို ဘယ်မှာ ကြည့်ရှုနိုင်မလဲ",
-   "summary_my": "ဒီဇင်ဘာ ၂၂ ရက်တွင် အသက် 96 နှစ်ဖြင့် ကွယ်လွန်ခဲ့သော Clint Eastwood သည် ရုပ်ရှင်နှင့် တီဗီရှိုး ဒါဇင်ပေါင်းများစွာတွင် ဆယ်စုနှစ် 7 ခုတိုင်အောင် ပါဝင်ခဲ့သည့် ထင်ရှားကျော်ကြားသော သရုပ်ဆောင်နှင့် အော်စကာဆုရ ဒါဇင်တိုက်တိုက် ဖြစ်သည်။ Warner Bros. က သူ့အတွက် ဂုဏ်ပြုလွှာကို အင်္ဂါနေ့က ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/where-to-stream-clint-eastwood-movies-1236983821/",
-   "published": "2026-12-23T18:58:16Z"
   }
  ]
 }
