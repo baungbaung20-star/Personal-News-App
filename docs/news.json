@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-24T20:49:37Z",
+ "updated": "2026-12-24T21:01:44Z",
  "articles": [
+  {
+   "id": "a-8a2fc0ae9cb34e",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "title_my": "အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်းတွင် ခရစ္စမတ်အကြိုနေ့ အာကာသထွက် হেঁটেသွားလာမှုကို ချိတ်ဆက်ကိရိယာ အခက်အခဲကြောင့် အနှောင့်အယှက်ဖြစ်",
+   "summary_my": "အရေးပေါ်တာဝန်အတွက် အာကာသယာဉ်မှူးနှစ်ဦး အပြင်ဘက်သို့ ထွက်ခဲ့ကြသော်လည်း ပျက်စီးနေသော အအေးပေးပန့်ပေါ်ရှိ အမိုးနီးယားပိုက် လေးကြောင်းအနက် တစ်ကြောင်းကို မဖြုတ်နိုင်ခဲ့ကြပေ။",
+   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+   "published": "2026-12-24T20:54:43Z"
+  },
+  {
+   "id": "a-918077dff7fa3d",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Jack Draper to miss Australian Open as he continues recovery from arm injury",
+   "title_my": "ဂျက်ဒီပါသည် လက်မောင်းဒဏ်ရာမှ ပြန်လည်သက်သာလာစေရန် လုပ်ဆောင်နေဆဲဖြစ်သဖြင့် သြစတြေးလျအိုးပင်းတင်းနစ်ပြိုင်ပွဲကို လွဲချော်မည်",
+   "summary_my": "ဗြိတိန်နိုင်ငံသား ဒီပါသည် ကြာသပတေးနေ့က လူမှုကွန်ရက်မှတစ်ဆင့် ကြေညာခဲ့ရာတွင် လာမည့် သြစတြေးလျအိုးပင်းပြိုင်ပွဲကို ဝင်ရောက်ယှဉ်ပြိုင်မည်မဟုတ်ကြောင်း သိရသည်။ သူသည် အရိုးထိခိုက်ဒဏ်ရာကြောင့် ဩဂုတ်လကတည်းက ယှဉ်ပြိုင်ကစားနိုင်ခြင်း မရှိသေးပေ။",
+   "url": "https://www.theguardian.com/sport/2026/dec/24/tennis-jack-draper-misses-australian-open-arm-injury",
+   "published": "2026-12-24T20:45:53Z"
+  },
+  {
+   "id": "a-dd586207ead4b7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+   "title_my": "ဂျေရုဆလင်နေ့စဉ်သတင်း: ပါလက်စတိုင်းများ ခရစ္စမတ်အကြိုနေ့ကို တိတ်ဆိတ်စွာ ကျင်းပ",
+   "summary_my": "ပါလက်စတိုင်းများသည် သိမ်းပိုက်မှုအောက်တွင် ခရစ္စမတ်အကြိုနေ့ကို တိတ်ဆိတ်စွာ ကျင်းပခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+   "published": "2026-12-24T20:30:39Z"
+  },
+  {
+   "id": "a-8a7194690de396",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+   "title_my": "ပြင်းထန်သော မုန်တိုင်းကြောင့် ခရစ္စမတ်မတိုင်မီ အမေရိကန်အိမ်ခြေ ၂၅၀၀၀၀ ကျော် မီးပြတ်တောက်",
+   "summary_my": "နိုင်ငံတစ်ဝန်း ကျယ်ပြန့်သော ဆောင်းရာသီမုန်တိုင်းကြီးကြောင့် အမေရိကန်၏ လျှပ်စစ်ဓာတ်အားစနစ် ထိခိုက်ခဲ့ပြီး လေကြောင်းခရီးစဉ်များ ရပ်ဆိုင်းကာ အားလပ်ရက် ခရီးသွားလာမှုများလည်း ရှုပ်ထွေးခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+   "published": "2026-12-24T20:24:59Z"
+  },
   {
    "id": "a-0d28485636ec27",
    "source": "Al Jazeera",
@@ -2960,46 +3000,6 @@
    "summary_my": "ဂီတလောကက 2026 ခုနှစ်အတွက် ထူးချွန်သူများကို သတ်မှတ်နေချိန်တွင် အိုင်ယာလန်ပေါ့ပ်စတား CMAT လည်း ပါဝင်လာခဲ့သည်။ သူမသည် ပွဲတော်များတွင် လူကြိုက်များထင်ရှားလာခဲ့သည်။",
    "url": "https://variety.com/2026/music/news/cmat-rising-star-irish-interview-1236984045/",
    "published": "2026-12-23T20:43:40Z"
-  },
-  {
-   "id": "a-212924ad6ff61e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
-   "title_my": "ခရစ္စမတ်အပစ်အခတ်ရပ်စဲရေးမတိုင်မီ နာရီပိုင်းအလိုက ကိယက်ဗ်မြို့တွင် ရုရှား၏ တိုက်ခိုက်မှုကြောင့် အနည်းဆုံး ၇ ဦး သေဆုံး",
-   "summary_my": "ကနေဒါသံတမန် နေထိုင်ရာအဆောက်အအုံကို ရုရှားဒရုန်းဖြင့် တိုက်ခိုက်ခံရပြီးနောက် ကနေဒါနိုင်ငံသည် မော်စကိုသံအမတ်ကြီးကို အော်တိုဝါမြို့သို့ ခေါ်ယူခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-   "published": "2026-12-23T20:42:49Z"
-  },
-  {
-   "id": "a-13e1fd402bc6e9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Is Iran’s influence in the Middle East waning?",
-   "title_my": "အရှေ့အလယ်ပိုင်းတွင် အီရန်၏သြဇာအာဏာ ကျဆင်းလာနေပြီလား",
-   "summary_my": "ဗግዳဒ်မြို့အနီး ဒရုန်းဖြင့်တိုက်ခိုက်မှုကြောင့် အီရန်လိုလားသည့် အီရတ်လက်နက်ကိုင်အဖွဲ့၏ တပ်မှူးတစ်ဦး သေဆုံးသွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-   "published": "2026-12-23T20:29:35Z"
-  },
-  {
-   "id": "a-fc8ceb38589811",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Cannes Chief Thierry Frémaux Pays Tribute to Clint Eastwood: ‘His Body of Work Is Inseparable From His Presence, His Face, His Physicality’",
-   "title_my": "Cannes ပွဲတော် အကြီးအကဲ Thierry Frémaux က Clint Eastwood ကို ဂုဏ်ပြုစကားဆို",
-   "summary_my": "ကမ္ဘာတဝှမ်းရှိ လူတိုင်းကဲ့သို့ပင် ကျွန်ုပ် βα အလွန်အမင်း ဝမ်းနည်းကြေကွဲရပါသည်။ Clint သည် ကျွန်ုပ်တို့အားလုံးအတွက် အမြဲတမ်း ရှိနေခဲ့ပြီး သူ၏ ရုပ်ရှင်များမှတဆင့် ဆက်လက် ရှိနေဦးမည် ဖြစ်ပါသည်။",
-   "url": "https://variety.com/2026/film/global/cannes-thierry-fremaux-remembers-clint-eastwood-1236984039/",
-   "published": "2026-12-23T20:19:45Z"
-  },
-  {
-   "id": "a-3c0fd56f8d6d3c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘Toyflation’ hits Christmas gift prices in US",
-   "title_my": "အမေရိကန်နိုင်ငံတွင် ခရစ္စမတ်လက်ဆောင် ပစ္စည်းဈေးနှုန်းများ 'Toyflation' ဖြစ်ပေါ်",
-   "summary_my": "အီရန်စစ်ပွဲ စတင်ကတည်းက အကောက်ခွန်နှင့် သင်္ဘောခ မြင့်တက်လာမှုကြောင့် အမေရိကန်ရှိ အရုပ်ဈေးနှုန်းများ 13% မြင့်တက်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-   "published": "2026-12-23T20:01:07Z"
   }
  ]
 }
