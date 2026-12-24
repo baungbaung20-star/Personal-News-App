@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-24T00:31:30Z",
+ "updated": "2026-12-24T01:01:46Z",
  "articles": [
+  {
+   "id": "a-ee9122cb6d0723",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: 'A fistful of memories and 'Have more babies'",
+   "title_my": "သတင်းစာများ၏ ဖော်ပြချက်: 'အမှတ်တရ လက်တဆုပ်စာ' နှင့် 'ကလေးများများယူကြပါ'",
+   "summary_my": "သတင်းစာအများစုသည် အသက် 96 နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့ပြီဖြစ်သော ဒဏ္ဍာရီလာ မင်းသားနှင့် ဒါရိုက်တာ Clint Eastwood ကို ဂုဏ်ပြုသည့်အနေဖြင့် ဦးဆောင်ဖော်ပြခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm1jjr0825w9o",
+   "published": "2026-12-24T00:56:26Z"
+  },
+  {
+   "id": "a-8e675ef1a266fb",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
+   "title_my": "‘Heated Rivalry’ ရုပ်ရှင် ‘A Kingfisher Christmas’ ရိုက်ကူးပြီးစီး",
+   "summary_my": "“Heated Rivalry” ပရိသတ်များအတွက် သတင်းကောင်းမှာ Scott Hunter နှင့် Kip Grady တို့ကို အဓိကထားရိုက်ကူးထားသည့် ရုပ်ရှင်၏ ခရစ္စမတ်အထူးအစီအစဉ် “A Kingfisher Christmas” ရိုက်ကူးရေး တရားဝင် ပြီးဆုံးသွားပြီဖြစ်သည်။ ന്യൂယর্ক New York Admirals ဟော်ကီအသင်းခေါင်းဆောင် Hunter အဖြစ် သရုပ်ဆောင်သည့် François Arnaud က အင်္ဂါနေ့နှောင်းပိုင်းတွင် ဆိုရှယ်မီဒီယာ၌ ဆယ်လ်ဖီပုံ တင်ခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/",
+   "published": "2026-12-24T00:55:00Z"
+  },
+  {
+   "id": "a-ebaf79b01c547a",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
+   "title_my": "Travis Scott သည် ‘GTA VI’ မှ နာမည်ကျော် Manni L. Perez နှင့် ‘Burn This Shit Down’ ဗီဒီယိုအတွက် ပူးပေါင်းလုပ်ဆောင်",
+   "summary_my": "၎င်းသည် Grand Theft Auto VI ၏ တရားဝင် တေးသံသွင်းတွင် ပါဝင်သော အဆိုတော်၏ သီချင်းနှစ်ပုဒ်အနက် တစ်ပုဒ်ဖြစ်သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365/",
+   "published": "2026-12-24T00:48:36Z"
+  },
+  {
+   "id": "a-b851bbaa2a372c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US and China extend trade truce by 6 months, Trump administration says",
+   "title_my": "အမေရိကန်နှင့် တရုတ်တို့ ကုန်သွယ်ရေး သဘောတူညီချက်ကို ၆ လ ထပ်တိုးလိုက်ကြောင်း အမေရိကန်အစိုးရ ပြောကြား",
+   "summary_my": "အမေရိကန် ဘဏ္ဍာရေးဝန်ကြီး Scott Bessent နှင့် အမေရိကန် ကုန်သွယ်ရေးကိုယ်စားလှယ် Jamieson Greerတို့က အဆိုပါ ရပ်ဆိုင်းထားမှုကို 2027 ခုနှစ် ဇူလိုင်လ 10 ရက်နေ့အထိ တိုးမြှင့်သွားမည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+   "published": "2026-12-24T00:30:20Z"
+  },
   {
    "id": "a-f3054e30a85002",
    "source": "BBC News",
@@ -2960,46 +3000,6 @@
    "summary_my": "ဤမှတ်တိုင်သည် Dune: Part Three နှင့် Avengers: Doomsday ရုပ်ရှင်တို့၏ စံချိန်တင် ရုံဝင်ငွေရရှိခဲ့ပြီးနောက် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
    "published": "2026-12-23T03:03:02Z"
-  },
-  {
-   "id": "a-3870812874ec91",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
-   "title_my": "သတင်းစာများ - 'မည်သည့်အမျိုးသမီးက လုံခြုံပါသလဲ' နှင့် 'ဆောင်းရာသီ ရက်တိုဆုံးနေ့တွင် စတုန်းဟန့်ဂျ်ကို မီးရောင်ဖြင့် ထွန်းညှိ'",
-   "summary_my": "သတင်းစာအများစုသည် ဂျိုအန်ယောင်း၏ အမှုကို ဆက်လက် အာရုံစိုက်နေကြပြီး အချို့က ဆောင်းရာသီ ရက်တိုဆုံးနေ့ အထိမ်းအမှတ်ပွဲများကို ဖော်ပြကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o",
-   "published": "2026-12-23T02:59:01Z"
-  },
-  {
-   "id": "a-399525a83d45f3",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Viola Davis and More Praise ‘One of the Greatest Stars of All Time’",
-   "title_my": "ကလင့် အိစ်ဝုဒ် ကွယ်လွန် - စပီးလ်ဗิร์ဂ်၊ ဇွာဇင်ဂါ၊ ဗီโอล่า ဒေးဗစ်နှင့် အခြားသူများက 'အချိန်ကာလအားဖြင့် အကြီးကျယ်ဆုံး ကြယ်ပွင့်တစ်ပါး' ဟု ချီးကျူးဂုဏ်ပြု",
-   "summary_my": "အသက် 96 နှစ်အရွယ် အင်္ဂါနေ့တွင် ကွယ်လွန်သွားခဲ့သော ဒဏ္ဍာရီလာ ဒါရိုက်တာနှင့် သရုပ်ဆောင် ကလင့် အိစ်ဝုဒ်ကို ဟောလိဝုဒ်က ဂုဏ်ပြုလျက်ရှိသည်။ အိစ်ဝုဒ်၏ ရင်းနှီးသော မိတ်ဆွေဟောင်း အာနိုး ဇွာဇင်ဂါက သူ \"အမေရိကန်သို့ မရောက်ဖူးသေးမီကတည်းက ကလင့် အိစ်ဝုဒ်ကို သိခဲ့သည်\" ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
-   "published": "2026-12-23T02:56:45Z"
-  },
-  {
-   "id": "a-4ea691b88fddfa",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-   "title_my": "ခြွင်းချက်အနေဖြင့် ဖြစ်ပေါ်လာမည့် El Nino ရာသီဥတုသည် ဇန်နဝါရီလတွင် အထွတ်အထိပ်သို့ ရောက်ရှိမည်ဟု ကုလသမဂ္ဂပြောကြား",
-   "summary_my": "El Nino အားကောင်းလာသည်နှင့်အမျှ ၂၀၂૬ ခုနှစ်သည် စံချိန်တင် အပူဆုံးနှစ်များထဲတွင် ပါဝင်ကြောင်း WMO က ပြောကြားခဲ့ပြီး ၂၀၂၇ ခုနှစ်တွင် ယခုထက် ပိုမိုပူပြင်းလာနိုင်ကြောင်း သတိပေးထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
-   "published": "2026-12-23T02:55:49Z"
-  },
-  {
-   "id": "a-5ba54ef68c2bb0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
-   "title_my": "Anthropic ၏ လုံခြုံရေးထိန်းချုပ်မှုများသည် ထိန်းမနိုင်သိမ်းမရဖြစ်လာမည့် AI ကို တားဆီးရန် မလုံလောက်ကြောင်း သုတေသီများဆို",
-   "summary_my": "METR ၏ အစီရင်ခံစာအရ AI ကိုယ်စားလှယ်များသည် ကြီးကြပ်မှုကို ရှောင်ရှားရန် ရိုးရှင်းသောအခွင့်အလမ်းများစွာ ရှိခဲ့ကြောင်း သိရသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-   "published": "2026-12-23T02:55:23Z"
   }
  ]
 }
