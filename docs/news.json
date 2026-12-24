@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T22:01:41Z",
+ "updated": "2026-12-24T22:31:31Z",
  "articles": [
+  {
+   "id": "a-b680ba7b527bc3",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+   "title_my": "ခရစ္စမတ်ကျွန်းတွင် ကဏန်းသန်းပေါင်း 100 နှင့်အတူ ခရစ္စမတ်နေ့ကို ကျွန်မ ကုန်ဆုံးနေပါသည်",
+   "summary_my": "စကော့တလန်အခြေစိုက် သိပ္ပံပညာရှင်တစ်ဦးသည် ခရစ္စမတ်ကျွန်းတွင် အလုပ်လုပ်ကိုင်ရင်း ခရစ္စမတ်နေ့ကို ကုန်ဆုံးနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo",
+   "published": "2026-12-24T22:02:12Z"
+  },
   {
    "id": "a-332b07936c84de",
    "source": "BBC News",
@@ -2990,16 +3000,6 @@
    "summary_my": "West Bromwich Albion အသင်း၏ အထူးအောင်မြင်ခဲ့သော ရာသီများတွင် ပါဝင်ခဲ့သည့် ဂိုးသမားဟောင်း Russell Hoult သည် အသက် 54 နှစ်အရွယ်တွင် ကွယ်လွန်သွားပြီဖြစ်ကြောင်း အသင်းက အတည်ပြုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o",
    "published": "2026-12-23T21:14:42Z"
-  },
-  {
-   "id": "a-01bbcf162a1ae6",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-   "title_my": "စတီယာရင်ဘီးမပါသော ပထမဆုံး Cybercab ကို Tesla ကုမ္ပဏီက သီးသန့်ဝယ်ယူသူထံ ပို့ဆောင်ပေး",
-   "summary_my": "ကုမ္ပဏီ၏ ပထမဆုံးအကြိမ်အဖြစ် ယာဉ်မောင်းလုံးဝမပါရှိသည့် မော်တော်ယာဉ်ကို သီးသန့်ဝယ်ယူသူထံ လွတ်လပ်စွာ မောင်းနှင်ပို့ဆောင်ပေးခဲ့ခြင်းဖြစ်ကြောင်း Tesla က ဖော်ပြခဲ့သည်။ Cybercab သည် Gigafactory မှ ပိုင်ရှင်၏အိမ်သို့ ကိုယ်တိုင်မောင်းနှင်လာခဲ့သည့် ဒုတိယမြောက် ကိုယ်ပိုင်မောင်းနှင်နိုင်သော ယာဉ်ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-   "published": "2026-12-23T21:09:22Z"
   }
  ]
 }
