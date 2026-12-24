@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-24T21:31:39Z",
+ "updated": "2026-12-24T22:01:41Z",
  "articles": [
+  {
+   "id": "a-332b07936c84de",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+   "title_my": "ခရစ္စမတ်မတိုင်မီည လေဟာနယ်လမ်းလျှောက်အဖွဲ့ အရေးပေါ်ပြုပြင်မှုအတွင်း ထပ်တလဲလဲပြဿနာများနှင့် ရင်ဆိုင်ရ",
+   "summary_my": "အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်း (ISS) ပေါ်ရှိ ချို့ယွင်းနေသော စုပ်စက်ကို လဲလှယ်ရန် ရည်ရွယ်သည့် လေဟာနယ်လမ်းလျှောက်ခြင်းသည် ခက်ခဲသော ချိတ်ဆက်ကိရိယာကြောင့် အဟန့်အတားဖြစ်ခဲ့ရသည်ဟု Nasa က ပြောကြားသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego",
+   "published": "2026-12-24T21:34:42Z"
+  },
+  {
+   "id": "a-8550b9a14bce66",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+   "title_my": "ကုလသမဂ္ဂ၏ ငြိမ်းချမ်းရေးတပ်ဖွဲ့ဝင်များ - ငြိမ်းချမ်းရေးအတွက် မည်သူတို့က အသက်စွန့်နေကြသနည်း။",
+   "summary_my": "ကုလသမဂ္ဂ ငြိမ်းချမ်းရေး ထိန်းသိမ်းမှု လုပ်ငန်းများအတွက် အများဆုံးပါဝင်ကူညီနေသည့် ထိပ်တန်းနိုင်ငံ ၁၀ နိုင်ငံစလုံးမှာ Global South ဒေသမှ နိုင်ငံများဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+   "published": "2026-12-24T21:29:16Z"
+  },
   {
    "id": "a-febdabda674579",
    "source": "BBC News",
@@ -19,6 +39,16 @@
    "title_my": "ဘီဘီစီ၏ အင်စိုက် ဆိုင်းယင့်စ်",
    "summary_my": "အစွန်းရောက် ရာသီဥတုဖြစ်စဉ် အယ်လ်နီညို၏ သိပ္ပံနည်းကျ အချက်အလက်များနှင့် ကမ္ဘာတစ်ဝန်း သက်ရောက်မှုများကို လေ့လာတင်ပြထားပါသည်။",
    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
+   "published": "2026-12-24T21:00:00Z"
+  },
+  {
+   "id": "a-2c1be3b9551edf",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "BBC Inside Science",
+   "title_my": "ဘီဘီစီ အင်ဆိုက်ဆိုင်းယင့်",
+   "summary_my": "အစွန်းရောက် ရာသီဥတုဖြစ်စဉ် အယ်လ်နီညို၏ သိပ္ပံပညာနှင့် ကမ္ဘာ့တစ်ဝန်း နီးပါး သက်ရောက်မှုများကို လေ့လာစူးစမ်းထားပါသည်။",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct978s",
    "published": "2026-12-24T21:00:00Z"
   },
   {
@@ -2970,36 +3000,6 @@
    "summary_my": "ကုမ္ပဏီ၏ ပထမဆုံးအကြိမ်အဖြစ် ယာဉ်မောင်းလုံးဝမပါရှိသည့် မော်တော်ယာဉ်ကို သီးသန့်ဝယ်ယူသူထံ လွတ်လပ်စွာ မောင်းနှင်ပို့ဆောင်ပေးခဲ့ခြင်းဖြစ်ကြောင်း Tesla က ဖော်ပြခဲ့သည်။ Cybercab သည် Gigafactory မှ ပိုင်ရှင်၏အိမ်သို့ ကိုယ်တိုင်မောင်းနှင်လာခဲ့သည့် ဒုတိယမြောက် ကိုယ်ပိုင်မောင်းနှင်နိုင်သော ယာဉ်ဖြစ်လာခဲ့သည်။",
    "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
    "published": "2026-12-23T21:09:22Z"
-  },
-  {
-   "id": "a-0ab17c699bac9a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
-   "title_my": "ဟောလီးဝုဒ်သေနတ်သမား သရုပ်ဆောင် Clint Eastwood ဒေသန္တရနိုင်ငံရေးဘက်သို့ အဘယ်ကြောင့် ဦးလှည့်ခဲ့သနည်း",
-   "summary_my": "Clint Eastwood သည် ၁၉၈၀ ပြည့်လွန်နှစ်များနှောင်းပိုင်းက ကယ်လီဖိုးနီးယားပြည်နယ် Carmel-by-the-Sea မြို့တော်ဝန်အဖြစ် ၂ နှစ်တာ တာဝန်ထမ်းဆောင်ခဲ့ပြီး အဆိုပါ ကမ်းရိုးတန်းမြို့ငယ်လေး၏ မြေယာဇုန်ဥပဒေများကို ပြုပြင်ပြောင်းလဲခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3177l7el8peo",
-   "published": "2026-12-23T21:08:04Z"
-  },
-  {
-   "id": "a-729e4ba6c158d2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
-   "title_my": "မာဗယ်က Kang နေရာမှ ထုတ်ပယ်ခဲ့သော်လည်း Avengers: Doomsday ရုပ်ရှင်ကို အားပေးကြည့်ရှုရန် စောင့်မနေနိုင်တော့ကြောင်း Jonathan Majors ပြောကြား",
-   "summary_my": "Jonathan Majors သည် Kang the Conqueror နေရာမှ ၎င်းကို မာဗယ်က ဖယ်ရှားခဲ့ခြင်းကြောင့်သာ ဖြစ်ပေါ်လာသည့် Avengers: Doomsday ရုပ်ရှင်ကို ကြည့်ရှုအားပေးရန် အစီအစဉ်ရှိကြောင်း TMZ သတင်းဌာန၏ ဗီဒီယိုအင်တာဗျူးတွင် ပြောကြားခဲ့သည်။ ၎င်းတို့ အားလုံးကို မည်ကဲ့သို့ ပုံဖော်ထားသည်ကို ကြည့်ရှုလိုကြောင်း ၎င်းက ဆိုခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/jonathan-majors-supports-avengers-doomsday-marvel-firing-1236983987/",
-   "published": "2026-12-23T21:04:30Z"
-  },
-  {
-   "id": "a-17c04131e9b21f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ukraine and Russia two-day Christmas ceasefire period begins",
-   "title_my": "ယူကရိန်းနှင့် ရုရှားတို့၏ နှစ်ရက်တာ ခရစ္စမတ်အပစ်အခတ်ရပ်စဲရေး စတင်",
-   "summary_my": "နွေဦးရာသီနောက်ပိုင်း ပထမဆုံးအကြိမ် တစ်နိုင်ငံလုံးအတိုင်းအတာဖြင့် အပစ်အခတ်ရပ်စဲခြင်းက နောက်ထပ်စစ်ပွဲနှစ်တစ်နှစ် ကုန်ဆုံးချိန်တွင် သက်သာရာရစေမည်ဟု ယူကရိန်းပြည်သူများ မျှော်လင့်နေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
-   "published": "2026-12-23T21:02:40Z"
   }
  ]
 }
