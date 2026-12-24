@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-24T18:03:01Z",
+ "updated": "2026-12-24T18:31:57Z",
  "articles": [
+  {
+   "id": "a-3bdf628bf3c1e1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Where's Santa? Follow his sleigh with US military's annual tracker",
+   "title_my": "សាន់តាក្លូស ဘယ်မှာလဲ။ အမေရိကန်စစ်တပ်၏ နှစ်စဉ်ကျင်းပမြဲဖြစ်သော စانតားခြေရာခံစနစ်ဖြင့် လိုက်လံကြည့်ရှုပါ",
+   "summary_my": "စန်តားအတွက် မှားယွင်းပုံနှိပ်ထားသော ကြော်ငြာတစ်ခုကြောင့် ကလေးငယ်တစ်ဦးက စစ်တပ်၏ ဟော့လိုင်းဖုန်းနံပါတ်ကို မှားယွင်းခေါ်ဆိုမိခဲ့ရာမှ လွန်ခဲ့သော ၇၁ နှစ်က ဤအစဉ်အလာ စတင်ပေါ်ပေါက်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
+   "published": "2026-12-24T18:08:52Z"
+  },
+  {
+   "id": "a-b36e78c4ec7302",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+   "title_my": "အီသီโอပီးယားဝန်ကြီးချုပ် အဘီက ဆူဒန်စစ်သွေးကြွ RSF အဖွဲ့အား နယ်စပ်နှင့် ဝေးဝေးနေရန် သတိပေး",
+   "summary_my": "အီသီโอပီးယားနယ်မြေဘက်မှနေ၍ ဒရုန်းများဖြင့် တိုက်ခိုက်ခဲ့ကြောင်း ဆူဒန်စစ်တပ်က ပြောကြားခဲ့ရာ ပိုမိုကျယ်ပြန့်လာမည့် ဒေသတွင်း ပဋိပက္ခအတွက် စိုးရိမ်မှုများကို မြင့်တက်စေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+   "published": "2026-12-24T18:01:52Z"
+  },
+  {
+   "id": "a-871e9dc4fded5d",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+   "title_my": "မန်ချက်စတာယူနိုက်တက်အသင်းအနေဖြင့် ကျိုးကြောင်းဆီလျော်သော လူခေါ်ယူမှု မဟာဗျူဟာအတွက် ပြိုင်ဘက် ဖอរེސްଟ် အသင်းကို အတုယူသင့်သည်",
+   "summary_my": "အတိတ်က အမှားများမှ သင်ခန်းစာယူကာ ရှင်းလင်းသော အစီအစဉ်တစ်ခုကို ချမှတ်ခဲ့ပြီးနောက် မစ်ဒ်လန်းကလပ်အသင်းသည် တည်ငြိမ်လာခဲ့သည်။ သို့သော် ਓଲ်ဒ်ထ୍ରੈဖོର୍ଡ တွင်မူ ထိုကဲ့သို့သော ပြောင်းလဲမှုမျိုး ဖြစ်လာရန် မသေချာသေးပေ။",
+   "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+   "published": "2026-12-24T18:00:30Z"
+  },
   {
    "id": "a-a81e4787a74c9f",
    "source": "Variety",
@@ -20,6 +50,56 @@
    "summary_my": "ဒါရိုက်တာ Robert Eggers က သူ၏ ပဉ္စမမြောက် ရုပ်ရှင်ဖြစ်သော Werwulf ကို Focus Features မှတစ်ဆင့် ရုံတင်ပြသလျက်ရှိသည်။",
    "url": "https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/",
    "published": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "a-dd87d41dc2fa5c",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "title_my": "Rabbit R1 သည် OS3 ဆော့ဖ်ဝဲအသစ်ဖြင့် 'ပြန်လည်မွေးဖွားလာ'",
+   "summary_my": "ဝေဖန်မှုများစွာ ခံခဲ့ရသော ဟာ့ဒ်ဝဲအတွက် 'ပြန်လည်မွေးဖွားခြင်း' ဟုခေါ်ဆိုသည့် ဆော့ဖ်ဝဲအသစ်ဖြင့် ဈေးကွက်အတွင်း ပထမဆုံး AI ကိရိယာများထဲမှ တစ်ခုဖြစ်သော Rabbit R1 ကို ကုမ္ပဏီက အပ်ဒိတ်လုပ်ခဲ့သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "published": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "a-29cc3d9ba373c2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+   "title_my": "သီရိလင်္ကာကို ၃၀ မှတ်ဖြင့် အနိုင်ယူကာ T20 စီးရီးကို ၂-၀ ဖြင့် အနိုင်ရရှိခဲ့သည့်ပွဲတွင် ਕਿሻန် က ၈၂ မှတ် သွင်းယူ",
+   "summary_my": "ဒုတိယအကြိမ် T20 ပွဲစဉ်တွင် အိန္ဒိယအသင်း၏ ၁၉၁-၈ မှတ်ကို လိုက်လံယှဉ်ပြိုင်ရာ၌ သီရိလင်္ကာအသင်း အမှားများ ကျူးလွန်ခဲ့ပြီး သာရင်ဒူနှင့် ကီရှန်တို့က အသီးသီး ငါးဆယ်မှတ်စီ သွင်းယူခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+   "published": "2026-12-24T17:56:22Z"
+  },
+  {
+   "id": "a-c7a6763beb3381",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "David Firmstone obituary",
+   "title_my": "ዴวิด ဖာမ်စတូន ၏ ဝမ်းနည်းဖွယ် ကြေညာချက်",
+   "summary_my": "အသက် ၈၃ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သော ကျွန်ုပ်၏ဦးလေး ဒေးဗစ် ဖာမ်စတូនသည် အနုပညာဆရာနှင့် ဒေသန္တရအာဏာပိုင် အနုပညာအကြံပေးအဖြစ် နှစ်ပေါင်းများစွာ တာဝန်ထမ်းဆောင်ခဲ့သည်။ သူသည် အသက် ၅၀ ကျော်အရွယ်တွင် မိမိကိုယ်ပိုင်ဟန်ဖြင့် အလွန်ချီးကျူးခံရသော ပန်းချီဆရာတစ်ဦး ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/24/david-firmstone-obituary",
+   "published": "2026-12-24T17:54:36Z"
+  },
+  {
+   "id": "a-07f2b9994b1e8e",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Jerome Barkum, whose TD ended Jets' 11-year playoff drought, dies at 76",
+   "title_my": "Jets အသင်း၏ ၁၁ နှစ်ကြာ ပလေးအော့ဖ် မဝင်နိုင်မှုကို အဆုံးသတ်စေခဲ့သည့် TD ဂိုးကို သွင်းယူခဲ့သူ ဂျេរ៉ូម ဘာကမ် အသက် ၇၆ နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "ဂျက်စ်အသင်းတွင် ၁၂ နှစ်တာ ကစားသမားဘဝတစ်ခုလုံးကို ကုန်ဆုံးခဲ့ပြီး အသင်းသမိုင်းတွင် အမှတ်ရစရာအကောင်းဆုံး TD ဂိုးများထဲမှ တစ်ခုကို သွင်းယူပေးခဲ့သော ဂျេរ៉ូម ဘာကမ်သည် အသက် ၇၆ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50873889/jerome-barkum-td-ended-jets-playoff-drought-dies",
+   "published": "2026-12-24T17:53:10Z"
+  },
+  {
+   "id": "a-c81384a46674ed",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sources: Sixers' Brown partners with ANTA to power his own brand",
+   "title_my": "သတင်းရင်းမြစ်များ - Sixers အသင်းမှ ဘရောင်းသည် ၎င်း၏ကိုယ်ပိုင်အမှတ်တံဆိပ်အတွက် ANTA နှင့် ပူးပေါင်း",
+   "summary_my": "Sixers အသင်း၏ ကြယ်ပွင့်ကစားသမား ဂျေလန် ဘရောင်းသည် ၎င်း၏ ကိုယ်ပိုင်ပိုင်ဆိုင်သည့် 741 Performance အမှတ်တံဆိပ်ကို ကမ္ဘာတစ်ဝန်းတွင် ချဲ့ထွင်ရန် တရုတ်ကုမ္ပဏီ ANTA နှင့် ပူးပေါင်းခဲ့ကြောင်း ESPN သတင်းရင်းမြစ်များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50874352/sources-76ers-jaylen-brown-partners-anta-power-741",
+   "published": "2026-12-24T17:53:10Z"
   },
   {
    "id": "a-f81ad1e25c7c14",
@@ -2920,86 +3000,6 @@
    "summary_my": "ဒီဇင်ဘာ ၂၂ ရက်တွင် အသက် 96 နှစ်ဖြင့် ကွယ်လွန်ခဲ့သော Clint Eastwood သည် ရုပ်ရှင်နှင့် တီဗီရှိုး ဒါဇင်ပေါင်းများစွာတွင် ဆယ်စုနှစ် 7 ခုတိုင်အောင် ပါဝင်ခဲ့သည့် ထင်ရှားကျော်ကြားသော သရုပ်ဆောင်နှင့် အော်စကာဆုရ ဒါဇင်တိုက်တိုက် ဖြစ်သည်။ Warner Bros. က သူ့အတွက် ဂုဏ်ပြုလွှာကို အင်္ဂါနေ့က ထုတ်ပြန်ခဲ့သည်။",
    "url": "https://variety.com/2026/film/news/where-to-stream-clint-eastwood-movies-1236983821/",
    "published": "2026-12-23T18:58:16Z"
-  },
-  {
-   "id": "a-71d2569987c961",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
-   "title_my": "ကမ္ဘာ့အချမ်းသာဆုံးပုဂ္ဂိုလ် Elon Musk ၏ ကြွယ်ဝမှု 2026 ခုနှစ်တွင် 203 ဘီလီယံဒေါ်လာ တိုးတက်",
-   "summary_my": "ကမ္ဘာလုံးဆိုင်ရာ ကြွယ်ဝမှု မညီမျှမှုများ ဆက်လက်မြင့်တက်နေချိန်တွင် SpaceX ၏ CEO ဖြစ်သူ၏ ပိုင်ဆိုင်မှုတန်ဖိုးမှာ ယခုအခါ 930 ဘီလီယံဒေါ်လာခန့် ရှိနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
-   "published": "2026-12-23T18:55:34Z"
-  },
-  {
-   "id": "a-a2ea64b69f5809",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US new home sales hit four-year low amid mortgage rate spike",
-   "title_my": "အိမ်ချေးငွေအတိုးနှုန်း မြင့်တက်လာမှုကြောင့် အမေရိကန်တွင် အိမ်သစ်ရောင်းချမှု 4 နှစ်အတွင်း အနိမ့်ဆုံးသို့ ကျဆင်း",
-   "summary_my": "အမေရိကန် အိမ်ခြံမြေဈေးကွက်တွင် ဒေသအလိုက် ကွာဟချက်များ ရှိနေပြီး အရှေ့မြောက်၊ အနောက်နှင့် တောင်ပိုင်းတို့တွင် အရောင်းကျဆင်းသော်လည်း အလယ်ပိုင်းဒေသတွင် မြင့်တက်လာသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
-   "published": "2026-12-23T18:53:07Z"
-  },
-  {
-   "id": "a-29bcd21346cda1",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Millennium’ Creator Chris Carter Pays Tribute to Lance Henriksen, Says His Reboot Script Had a ‘Minor, But Important Role’ for the Late Star",
-   "title_my": "“Millennium” ဖန်တီးသူ Chris Carter က Lance Henriksen ကို ဂုဏ်ပြုစကားဆို",
-   "summary_my": "Fox ဒရာမာ “Millennium” တွင် 1996-99 ခုနှစ်များက ပါဝင်သရုပ်ဆောင်ခဲ့သော Lance Henriksen သည် ဒီဇင်ဘာ ၁၇ ရက်တွင် အသက် 86 နှစ်ဖြင့် ကွယ်လွန်ခဲ့သည်။ Variety က ၎င်း၏ ကွယ်လွန်ခြင်းအတွက် ဝမ်းနည်းဂုဏ်ပြုလွှာ ရေးသားပေးရန် ဖန်တီးသူ Chris Carter ကို တောင်းဆိုခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/lance-henriksen-chris-carter-tribute-millennium-reboot-1236983312/",
-   "published": "2026-12-23T18:52:19Z"
-  },
-  {
-   "id": "a-cd2da7871ea33d",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "title_my": "Anthropic တွင် AI agent များက ဦးဆောင်နေပြီး လူသားများက လိုက်မီအောင် ကြိုးပမ်းနေရ",
-   "summary_my": "ပထမဆုံး လူသိရှင်ကြား ရောင်းချသည့် AI ကုမ္ပဏီဖြစ်သော Anthropic ကို agent သောင်းပေါင်းများစွာဖြင့် လည်ပတ်နေပြီး ဝန်ထမ်းများနှင့် သုတေသီများ၏ အဆိုအရ လူသားများမှာ နောက်က လိုက်မီအောင် ကြိုးစားနေရဆဲ ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "published": "2026-12-23T18:51:10Z"
-  },
-  {
-   "id": "a-1f55af2eef5a40",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-   "title_my": "Kobo Libra Colour သည် ယနေ့တွင် 30 ဒေါ်လာ လျှော့စျေးဖြင့် ရရှိနိုင်သည့် ကောင်းမွန်သော Kindle အစားထိုးပစ္စည်း တစ်ခု ဖြစ်သည်",
-   "summary_my": "Kobo Libra Colour သည် ခရီးဝေးများတွင် အပန်းဖြေရန် သို့မဟုတ် နှစ်သစ်တွင် စာအုပ်ပိုဖတ်ရန် ရှာဖွေနေသူများအတွက် စွယ်စုံသုံးနိုင်သော e-reader တစ်ခု ဖြစ်သည်။ ယခုအခါ ၎င်းကို Amazon, Best Buy နှင့် Kobo တို့တွင် 229.99 ဒေါ်လာဖြင့် (30 ဒေါ်လာ လျှော့စျေး) ဝယ်ယူနိုင်ပြီ ဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-   "published": "2026-12-23T18:47:35Z"
-  },
-  {
-   "id": "a-3829ed3abf7747",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Gay Romantic Drama ‘Coward’ Was Inspired By Gender-Bending World War I Photos: ‘When So Many Men Who Loved Men Met Each Other for the First Time,’ Says Director Lukas Dhont",
-   "title_my": "လိင်တူချစ်ကြည်ရေး ဒရာမာ “Coward” ကို ပထမကမ္ဘာစစ် ဓာတ်ပုံများမှ စိတ်ကူးရခဲ့သည်ဟု ဒါရိုက်တာ Lukas Dhont ဆို",
-   "summary_my": "အော်စကာဆုအတွက် လျာထားခြင်းခံရသော ဘယ်လ်ဂျီယံ ရုပ်ရှင်ဒရိုက်တာ Lukas Dhont သည် ပထမကမ္ဘာစစ် ဓာတ်ပုံများကို ကြည့်ရှုစဉ် သူ၏ “Coward” ရုပ်ရှင်အတွက် စိတ်ကူးရခဲ့ခြင်း ဖြစ်သည်။ တပ်စခန်းများ၏ နောက်ကွယ်တွင် ဤအမျိုးသားများသည် အချိန်ဖြုန်းရန်နှင့် စိတ်ဓာတ်မြှင့်တင်ရန်အတွက် ဖျော်ဖြေပွဲငယ်များကို ပြုလုပ်ခဲ့ကြသည်ဟု ဆိုသည်။",
-   "url": "https://variety.com/2026/film/columns/gay-romantic-drama-coward-world-war-i-lukas-dhont-1236983717/",
-   "published": "2026-12-23T18:46:30Z"
-  },
-  {
-   "id": "a-ee0a3a895ba7af",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "IBU ban on Russian athletes remains in place after CAS ruling",
-   "title_my": "CAS ၏ ဆုံးဖြတ်ချက်အပြီးတွင် ရုရှားအားကစားသမားများကို IBU ၏ ပိတ်ပင်မှု ဆက်လက်တည်ရှိ",
-   "summary_my": "ယူကရိန်းစစ်ပွဲအတွင်း ပိတ်ပင်ခံရမှုအပေါ် ရုရှားဘီသလွန်အဖွဲ့ချုပ်၏ အားကစားခုံရုံးတွင် အယူခံဝင်မှုမှာ မအောင်မြင်ခဲ့ပါ။",
-   "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-   "published": "2026-12-23T18:39:31Z"
-  },
-  {
-   "id": "a-a22e85875d454a",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-   "title_my": "AI အသုံးပြုမှုနှင့်ပတ်သက်၍ တိုင်ကြားမှုများ များပြားလာသဖြင့် အမေရိကန်စကားလုံးများကို ရှောင်ရှားရန် ဗြိတိန်တရားသူကြီး အကြံပြု",
-   "summary_my": "ကောင်းမွန်သော အမိန့်ပေးချက် (prompt) များ မရှိပါက AI သည် စကားလုံးများကို အလွန်မြန်ဆန်စွာနှင့် အလွန်အကျွံ ရေးသားနေခြင်းဖြစ်သည်။",
-   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-   "published": "2026-12-23T18:30:32Z"
   }
  ]
 }
