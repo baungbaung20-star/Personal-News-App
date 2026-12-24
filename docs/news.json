@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-24T01:01:46Z",
+ "updated": "2026-12-24T01:32:01Z",
  "articles": [
+  {
+   "id": "a-912271d63d64f7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
+   "title_my": "ခရစ္စမတ်မွေးနေ့ကြိုညတွင် ဆိုင်များမည်သည့်အချိန်တွင် ပိတ်မည်နည်းနှင့် ယနေ့ ပါဆယ်များ ပို့ပေးမည်လား။ ခရစ္စမတ်အတွက် မရှိမဖြစ် လမ်းညွှန်ချက်",
+   "summary_my": "လမ်းများ၊ စူပါမားကတ်များမှသည် ဆရာဝန်များနှင့် သွားဆရာဝန်များအထိ ခရစ္စမတ်နှင့် နှစ်သစ်ကူးကာလအကြောင်း သင်သိထားသင့်သမျှကို ဤနေရာတွင် ဖော်ပြထားပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no",
+   "published": "2026-12-24T01:26:32Z"
+  },
+  {
+   "id": "a-98671ec59b09a4",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Manfred, in letter to Congress, says MLB has lost money for seven years",
+   "title_my": "မန်ဖရက်ဒ်က ကွန်ဂရက်သို့ ပေးပို့သောစာတွင် MLB သည် ၇ နှစ်ဆက်တိုက် ငွေကြေးဆုံးရှုံးခဲ့သည်ဟု ဆို",
+   "summary_my": "လစာအထက်အဆန့်သတ်သတ်မှတ်ရန် ကြိုးပမ်းမှုကို ခုခံပြောကြားရင်း ရော့ဘ်မန်ဖရက်ဒ်က ဗုဒ္ဓဟူးနေ့တွင် ကွန်ဂရက်ကို ပြောကြားရာ၌ MLB သည် ၇ နှစ်အတွင်း ငွေကြေးဆုံးရှုံးခဲ့သည်ဟု ဆိုသည်။",
+   "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
+   "published": "2026-12-24T01:13:17Z"
+  },
+  {
+   "id": "a-052cf2194b9b6b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Liberty GM Kolb charged in incident with delivery driver",
+   "title_my": "Liberty ဂျင်နရယ်မန်နေဂျာ ကိုလ်ဘ် ပို့ဆောင်ရေးယာဉ်မောင်းနှင့် ဖြစ်ပွားသည့်အမှုတွင် တရားစွဲဆိုခံရ",
+   "summary_my": "ယော်နာသန် ကိုလ်ဘ်ကို ဗုဒ္ဓဟူးနေ့က ဖမ်းဆီးခဲ့ပြီး ကြီးလေးသော သူခိုးမှု၊ သာမန်သူခိုးမှုနှင့် ခိုးရာပါပစ္စည်း လက်ဝယ်တွေ့ရှိမှုတို့ဖြင့် တရားစွဲဆိုထားကြောင်း နယူးယောက်မြို့ ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/wnba/story/_/id/50869965/liberty-gm-kolb-charged-incident-delivery-driver",
+   "published": "2026-12-24T01:13:17Z"
+  },
+  {
+   "id": "a-bf7c0913e8bef8",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Rams rule star WR Adams out for Christmas showdown vs. Seahawks",
+   "title_my": "Rams အသင်းသည် ခရစ္စမတ်ပွဲစဉ်အဖြစ် Seahawks နှင့် ကစားမည့်ပွဲအတွက် ကြယ်ပွင့်တိုက်စစ်ကစားသမား အဒမ်စ်ကို ပယ်ထုတ်",
+   "summary_my": "Rams အသင်း၏ Wide Receiver ကစားသမား ဒေဗန်တေ အဒမ်စ်သည် ယခုတစ်ပတ် ဒဏ်ရာရကစားသမားစာရင်းမှ ပြန်လည်ထွက်ပေါ်လာမည်မဟုတ်သဖြင့် သောကြာနေ့တွင် Seahawks အသင်းနှင့်ကစားမည့်ပွဲကို လွဲချော်မည်ဖြစ်သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+   "published": "2026-12-24T01:13:17Z"
+  },
+  {
+   "id": "a-93c3973db04147",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Eagles place Saquon on IR, ending RB's injury-plagued season",
+   "title_my": "Eagles အသင်းက ဆာကွန်ကို ဒဏ်ရာရကစားသမားစာရင်း (IR) သို့ ပို့လိုက်သဖြင့် ကြယ်ပွင့် တိုက်စစ်ကစားသမား၏ ဒဏ်ရာပြဿနာများဖြင့် ပြည့်နှက်နေသော ရာသီ ကုန်ဆုံးသွားပြီဖြစ်",
+   "summary_my": "Eagles အသင်းသည် ဆာကွန် ဘာ့ကလေကို ဒဏ်ရာရကစားသမားစာရင်း (IR) သို့ ပို့လိုက်ပြီး ၎င်း၏ ဒဏ်ရာပြဿနာများဖြင့် ပြည့်နှက်နေသော ရာသီကို အဆုံးသတ်စေခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
+   "published": "2026-12-24T01:13:17Z"
+  },
+  {
+   "id": "a-85f222d5d3db0b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Tiger to use exemption in '27, opening the door for more tournament play",
+   "title_my": "တိုက်ဂါးသည် ၂၀၂၇ ခုနှစ်တွင် အထူးခွင့်ပြုချက်ကို အသုံးပြုမည်ဖြစ်ပြီး ပွဲစဉ်များ ပိုမိုကစားရန် လမ်းပွင့်သွားပြီဖြစ်",
+   "summary_my": "တိုက်ဂါး ဝုဒ်စ်သည် ၂၀၂၇ PGA Tour ရာသီအတွက် ကာလရှောက်ဝင်ငွေအထူးခွင့်ပြုချက်ကို အသုံးပြုမည်ဖြစ်ရာ ၎င်း၏ ကစားခွင့်အရည်အချင်းကို ထိန်းသိမ်းထားနိုင်ပြီး ဆန္ဒရှိပါက ပြိုင်ပွဲများ ပိုမိုကစားနိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.espn.com/golf/story/_/id/50868735/tiger-use-exemption-27-possibly-play-more-tournaments",
+   "published": "2026-12-24T01:13:17Z"
+  },
+  {
+   "id": "a-4767a4fdc741c5",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Packers' Hopper gets new choppers, vows to never play without mouthguard again",
+   "title_my": "Packers အသင်းမှ ဟော်ပါသည် သွားတုအသစ်တပ်ဆင်ခဲ့ပြီး ပါးစပ်ကာကွယ်ရေးပစ္စည်း မပါဘဲ နောက်တစ်ကြိမ် လုံးဝမကစားတော့ဟု ကတိပြု",
+   "summary_my": "တနင်္ဂနွေနေ့က ဒေါဖင်စ်အသင်းကို အနိုင်ရရှိခဲ့သည့်ပွဲတွင် ရှေ့သွားကျိုးသွားခဲ့သော Packers အသင်းမှ လိုင်းဘက်ကာ တိုင်ရွန် ဟော်ပါက ပါးစပ်ကာကွယ်ရေးပစ္စည်း မပါဘဲ နောက်တစ်ကြိမ် လုံးဝမကစားတော့ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50869139/packers-tyron-hopper-gets-new-teeth-vows-use-mouthguard",
+   "published": "2026-12-24T01:13:17Z"
+  },
+  {
+   "id": "a-f6569326a13920",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Villanova's Royal arrested after 143 mph police chase in Ohio",
+   "title_my": "ဗီလာနိုဗာအသင်းမှ ရွိုင်ရယ်သည် အိုဟိုင်းယိုးပြည်နယ်တွင် တစ်နာရီလျှင် မိုင် ၁၄၃ နှုန်းဖြင့် ရဲကားများက လိုက်လံဖမ်းဆီးစဉ် အဖမ်းခံရ",
+   "summary_my": "ဗီလာနိုဗာအသင်းမှ ဖော်ဝါඩ්ကစားသမား ဒယ်ဗင် ရွိုင်ရယ်သည် ဗုဒ္ဓဟူးနေ့ နံနက်စောစောပိုင်းက ကိုလံဘတ်စ်မြို့အပြင်ဘက်တွင် တစ်နာရီလျှင် မိုင် ၁၄၃ နှုန်းဖြင့် မောင်းနှင်ထွက်ပြေးစဉ် ရဲတပ်ဖွဲ့၏ လိုက်လံဖမ်းဆီးမှုကြောင့် အိုဟိုင်းယိုးပြည်နယ်တွင် အဖမ်းခံရပြီးနောက် စွဲချက်မျိုးစုံနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867632/villanova-royal-arrested-felony-misdemeanor-charges",
+   "published": "2026-12-24T01:13:17Z"
+  },
+  {
+   "id": "a-5874e249a2a478",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
+   "title_my": "အမေရိကန်လက်ရွေးစင်ကြယ်ပ้ว Wilson သည် 7 နှစ်အကြာတွင် Portland ကိုစွန့်ခွာမည်: နှုတ်ဆက်ချိန်ရောက်ပြီ",
+   "summary_my": "Portland Thorns တိုက်စစ်မှူး Sophia Wilson သည် 2027 ရာသီတွင် ကလပ်အသင်းသို့ ပြန်လာမည်မဟုတ်ကြောင်း ဗုဒ္ဓဟူးနေ့က ကြေညာခဲ့သည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50869878/sophia-wilson-leaving-portland-thorns",
+   "published": "2026-12-24T01:13:17Z"
+  },
+  {
+   "id": "a-d15e94afcbd25a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US judge halts Trump administration’s bid to expel Somali refugees",
+   "title_my": "ဆိုမာလီဒုက္ခသည်များကို ပြည်နှင်ဒဏ်ပေးမည့် ထရမ့်အစိုးရ၏ ကြိုးပမ်းမှုကို အမေရိကန်တရားသူကြီး ရပ်ဆိုင်း",
+   "summary_my": "အစိုးရ၏ ဆိုမာလီဒုက္ခသည်များ ပြည်နှင်ဒဏ်ပေးရေး ကြိုးပမ်းမှုကို အခြေအမြစ်မရှိသော တိုက်ခိုက်မှုတစ်ခုအဖြစ် ဖော်ပြကာ လှုပ်ရှားသူများက တားမြစ်မိန့်ကို ကြိုဆိုခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+   "published": "2026-12-24T01:12:41Z"
+  },
+  {
+   "id": "a-aaf34fce7a611d",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "New York Liberty GM Jonathan Kolb accused of taking Amazon driver’s phone after argument",
+   "title_my": "New York Liberty ဂျင်နရယ်မန်နေဂျာ Jonathan Kolb သည် အငြင်းပွားမှုအပြီး Amazon ယာဉ်မောင်း၏ဖုန်းကို ယူဆောင်သွားသည်ဟု စွပ်စွဲခံရ",
+   "summary_my": "Kolb က အကြီးစားနှင့် အသေးစား ခိုးယူမှုစွဲချက်များအတွက် အပြစ်မရှိကြောင်း ထွက်ဆိုခဲ့သည်။ Brooklyn ရှိ ယာဉ်လမ်းကြောင်း ပိတ်ဆို့မှုနှင့် ပတ်သက်၍ အငြင်းပွားပြီးနောက် ဤကဲ့သို့ စွဲချက်တင်ခံရခြင်း ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/23/new-york-liberty-jonathan-kolb-arrest-amazon-driver-larceny",
+   "published": "2026-12-24T01:07:28Z"
+  },
   {
    "id": "a-ee9122cb6d0723",
    "source": "BBC News",
@@ -30,6 +140,16 @@
    "summary_my": "၎င်းသည် Grand Theft Auto VI ၏ တရားဝင် တေးသံသွင်းတွင် ပါဝင်သော အဆိုတော်၏ သီချင်းနှစ်ပုဒ်အနက် တစ်ပုဒ်ဖြစ်သည်။",
    "url": "https://www.rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365/",
    "published": "2026-12-24T00:48:36Z"
+  },
+  {
+   "id": "a-341a9ba8ee671c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Catherine Pollard becomes first woman to lead UN on interim basis",
+   "title_my": "Catherine Pollard သည် ကုလသမဂ္ဂကို ယာယီတာဝန်ဖြင့် ပထမဆုံးဦးဆောင်သည့် အမျိုးသမီးဖြစ်လာ",
+   "summary_my": "ကုလသမဂ္ဂသည် கายာနာနိုင်ငံမှ Catherine Pollard ကို ယာယီအတွင်းရေးမှူးချုပ်အဖြစ် ခန့်အပ်လိုက်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+   "published": "2026-12-24T00:40:39Z"
   },
   {
    "id": "a-b851bbaa2a372c",
@@ -2880,126 +3000,6 @@
    "summary_my": "ပရော်ဖက်ရှင်နယ် နက္ခတ္တဗေဒပညာရှင်တစ်ဦး ရေးသားထားသော အတိုချုံး ရှင်းလាချက်နှင့်အတူ စိတ်ဝင်စားဖွယ် စကြဝဠာကို ရှာဖွေပါ။",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
    "published": "2026-12-23T05:05:00Z"
-  },
-  {
-   "id": "a-186c0ce9738e87",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "What happened next: the Anne Hathaway baby bump conspiracy theory",
-   "title_my": "Anne Hathaway ၏ ကိုယ်ဝန်ဗိုက်နှင့် ပတ်သက်သည့် ကြံစည်ဖန်တီးမှု သီအိုရီ",
-   "summary_my": "Beyoncé နှင့် Meghan တို့သည် ကိုယ်ဝန်တုဆောင်သည်ဟူသော စွပ်စွဲချက်များနှင့် ရင်ဆိုင်ခဲ့ရပြီး ၎င်းက အမျိုးသမီးများ၏ ခန္ဓာကိုယ်အပေါ် စောင့်ကြည့်ထိန်းချုပ်မှုများကို ဖော်ပြနေသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
-   "published": "2026-12-23T05:00:23Z"
-  },
-  {
-   "id": "a-9afa1bd91fefa0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US says all Somali refugees must leave by February 15 or face deportation",
-   "title_my": "ဆိုမာလီဒုက္ခသည်များအားလုံး ဖေဖော်ဝါရီ ၁၅ ရက် နောက်ဆုံးထားပြီး ထွက်ခွာရန် သို့မဟုတ်ပါက ပြည်နှင်ဒဏ်ခံရမည်ဟု အမေရိကန်ပြောကြား",
-   "summary_my": "ဥပဒေကြောင်းအရ ဝင်ရောက်လာကြသော ဆိုမာလီဒုက္ခသည် ၄၀၀၀ ကျော်သည် ဖေဖော်ဝါရီလ နောက်ဆုံးထား၍ ကိုယ်တိုင်ထွက်ခွာရန် သို့မဟုတ် ချက်ချင်း ပြည်နှင်ဒဏ်ခံရမည့်အရေးနှင့် ရင်ဆိုင်နေရကြောင်း ပြည်တွင်းလုံခြုံရေးဌာနက သတိပေးထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-   "published": "2026-12-23T04:54:18Z"
-  },
-  {
-   "id": "a-239ac0e5e42225",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
-   "title_my": "ဟောလိဝုဒ်၏ သင်္ကေတ Clint Eastwood အသက် 96 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "လုပ်ဖော်ကိုင်ဖက်များက ဆယ်စုနှစ် 7 ခုကြာ ထင်ရှားသော Eastwood ၏ အသက်မွေးဝမ်းကျောင်းလုပ်ငန်းနှင့် နောက်ကွယ်မှ သူငယ်ချင်းကောင်းပီသမှုကို အမှတ်ရနေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
-   "published": "2026-12-23T04:51:32Z"
-  },
-  {
-   "id": "a-c6a6aee1304ee5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UK man filmed threatening to ‘go to mosque and kill’",
-   "title_my": "ဗလီသို့သွားပြီး လူသတ်မည်ဟု ခြိမ်းခြောက်သည့် ဗွီဒီယိုရိုက်ခံရသူ ဗြိတိန်အမျိုးသား ဖမ်းဆီးခံရ",
-   "summary_my": "ဗြိတိန်ရဲတပ်ဖွဲ့က ဗလီသို့သွားကာ တတ်နိုင်သမျှ လူသတ်မည်ဟု ခြိမ်းခြောက်ကြောင်း ဗွီဒီယိုရိုက်ခံရသူ အသက် 41 နှစ်အရွယ် အမျိုးသားတစ်ဦးကို ဖမ်းဆီးလိုက်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
-   "published": "2026-12-23T04:38:18Z"
-  },
-  {
-   "id": "a-f1ea774dc797fd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Clint Eastwood dead at 96",
-   "title_my": "Clint Eastwood အသက် 96 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "ဟောလိဝုဒ်မင်းသားနှင့် အော်စကာဆုရဒါရိုက်တာ Clint Eastwood သည် အသက် 96 နှစ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
-   "published": "2026-12-23T04:34:14Z"
-  },
-  {
-   "id": "a-a59c50ecddb062",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out",
-   "title_my": "ကော်ဖီ၊ ကိတ်မုန့်နှင့် 'ကြောက်လန့်နေသော' ကြောင်များ- ကြောင်ကဖေးဟောင်းမှ ဝန်ထမ်းများ၏ ပြောဆိုချက်များ",
-   "summary_my": "ကြောင်ကဖေးဆိုင်ခွဲတစ်ခုမှ ဝန်ထမ်းဟောင်းများသည် အဆိုပါလုပ်ငန်းက တိရစ္ဆာန်များကို အလွဲသုံးစားလုပ်ခဲ့ကြောင်း စွပ်စွဲခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c935ry5zke5o",
-   "published": "2026-12-23T04:11:17Z"
-  },
-  {
-   "id": "a-77e4cdc2364475",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Lily Collins hints Emily in Paris could return after final series",
-   "title_my": "နောက်ဆုံးစီးရီးပြီးနောက် Emily in Paris ပြန်လည်ရောက်ရှိလာနိုင်ကြောင်း လယ်လီ ကလင်စ် အရိပ်အမြွက်ပြောကြား",
-   "summary_my": "ဘာရက်ဦးထုပ်များ၊ မုန့်များနှင့် ဆယ်လ်ဖီဓာတ်ပုံများဖြင့် ခြောက်နှစ်ကြာပြီးနောက် Emily in Paris သည် ၎င်း၏နောက်ဆုံးရာသီသို့ ရောက်ရှိလာပြီဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o",
-   "published": "2026-12-23T04:06:40Z"
-  },
-  {
-   "id": "a-d6e71a02d5f6fe",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
-   "title_my": "Charli xcx က 'Chains of Love' သီချင်းမူရင်းနှင့်ပတ်သက်၍ Sky Ferreira ၏ စွပ်စွဲချက်များကို ငြင်းဆိုလိုက်ပြီး ၎င်းမှာ ထိခိုက်နစ်နာစေပြီး ဖျက်ဆီးလိုစိတ်ရှိသည်ဟု ဆို",
-   "summary_my": "Charli xcx နှင့် Sky Ferreira တို့သည် အင်္ဂါနေ့က ၎င်းတို့၏ တေးသီချင်းခရက်ဒစ်များနှင့်ပတ်သက်၍ အပြန်အလှန် အငြင်းပွားခဲ့ကြသည်။ အဆိုပါ အငြင်းပွားမှုသည် ၂၀၂૬ ခုနှစ် ဧပြီလတွင် စတင်ခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/",
-   "published": "2026-12-23T03:57:59Z"
-  },
-  {
-   "id": "a-1abcfb423264a8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-   "title_my": "ခရစ္စမတ် အပစ်အခတ်ရပ်စဲရေးအကြိုနေ့တွင် ယူကရိန်း၌ ရုရှား၏ လေကြောင်းတိုက်ခိုက်မှုကြောင့် အနည်းဆုံး ၇ ဦး သေဆုံး",
-   "summary_my": "၄၈ နာရီကြာ အပစ်အခတ်ရပ်စဲရေး ၃ ကြိမ်အနက် ပထမအကြိမ် စတင်ရန် နာရီပိုင်းအလိုတွင် နှစ်ဖက်စလုံးက တံတားများအပေါ် တိုက်ခိုက်မှုများကိုပါ တိုးမြှင့်လုပ်ဆောင်ခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-   "published": "2026-12-23T03:54:52Z"
-  },
-  {
-   "id": "a-09458af0ca62b1",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Inside ‘Timberlake’: How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences",
-   "title_my": "‘Timberlake’ မှတ်တမ်းရုပ်ရှင်အတွင်း - Justin Timberlake အား Britney Spears၊ Janet Jackson နှင့် ကိုယ်ရေးကိုယ်တာအတွေ့အကြုံများအကြောင်း ပွင့်ပွင့်လင်းလင်း ပြောပြရန် Fisher Stevens က မည်သို့စည်းရုံးခဲ့ပုံ",
-   "summary_my": "Fisher Stevens သည် Justin Timberlake နှင့် ပထမဆုံး မလုပ်ကိုင်မီက သူ၏ဂီတကို စိတ်မဝင်စားခဲ့ကြောင်း ဝန်ခံခဲ့သည်။ သို့သော် သူ၏သရုပ်ဆောင်စွမ်းရည်ကိုမူ အထင်ကြီးလေးစားခဲ့သည်။",
-   "url": "https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/",
-   "published": "2026-12-23T03:45:00Z"
-  },
-  {
-   "id": "a-73786ddab919f2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Plane’s dicey landing in Las Vegas",
-   "title_my": "လေယာဉ်တစ်စင်း လಾස්ဗီးဂါးစ်မြို့တွင် အန္တရာယ်ရှိစွာ ဆင်းသက်ခဲ့ရ",
-   "summary_my": "ပြင်းထန်သောလေတိုက်ခတ်မှုကြောင့် ဆင်းသက်မှုကို ဖျက်သိမ်းခဲ့ရသည့် United Airlines လေယာဉ်တစ်စင်း လာස්ဗီးဂါးစ်မြို့တွင် ဘေးအန္တရာယ်နှင့် ရင်ဆိုင်ခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
-   "published": "2026-12-23T03:10:49Z"
-  },
-  {
-   "id": "a-049f03273d72ea",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "title_my": "ကပ်ရောဂါဖြစ်ပွားပြီးနောက်ပိုင်း ဟောလိဝုဒ်ဝင်ငွေ ဒေါ်လာ ၁၀ ဘီလီယံ ကျော်လွန်သွား",
-   "summary_my": "ဤမှတ်တိုင်သည် Dune: Part Three နှင့် Avengers: Doomsday ရုပ်ရှင်တို့၏ စံချိန်တင် ရုံဝင်ငွေရရှိခဲ့ပြီးနောက် ထွက်ပေါ်လာခြင်းဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
-   "published": "2026-12-23T03:03:02Z"
   }
  ]
 }
