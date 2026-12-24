@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-24T17:02:31Z",
+ "updated": "2026-12-24T17:31:59Z",
  "articles": [
+  {
+   "id": "a-8c33d4926290c5",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Ospreys and Scarlets aim to prove who is best in west",
+   "title_my": "Ospreys နှင့် Scarlets တို့ အနောက်ပိုင်းတွင် အကောင်းဆုံးဖြစ်ကြောင်း သက်သေပြရန် ရည်မှန်းနေ",
+   "summary_my": "ဒီဇင်ဘာ ၂۶ ရက်နေ့တွင် St Helen's ၌ Ospreys က Scarlets ကို အိမ်ကွင်းတွင် လက်ခံကစားမည့် ပွဲစဉ်သည် ၎င်းတို့၏ ဆွမ်ဆီးမြို့သစ်တွင် ပထမဆုံးအကြိမ် ကျင်းပမည့် Boxing Day ဒယ်ဘီပွဲ ဖြစ်လာမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o",
+   "published": "2026-12-24T17:22:42Z"
+  },
+  {
+   "id": "a-b3c8c962e8f8ce",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+   "title_my": "မန်ချက်စတာယူနိုက်တက်သည် ဇန်နဝါရီ အပြောင်းအရွှေ့ကာလတွင် 'တိုက်ခိုက်ရေးသမားများ' လိုအပ်သည်ဟု ပိုချက်တီနို ပြောကြား",
+   "summary_my": "ပရီးမီးယားလိဂ် အောက်ခြေမှ တက်လှမ်းရန် ကြိုးပမ်းနေသည့် မန်ချက်စတာယူနိုက်တက်အတွက် ဇန်နဝါရီလတွင် ကစားသမားသစ် ခေါ်ယူမှုများ ပြုလုပ်ရန် အလွန်အရေးကြီးကြောင်း ၎င်းတို့၏ နည်းပြက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
+   "published": "2026-12-24T17:21:51Z"
+  },
+  {
+   "id": "a-646343febfd5a1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+   "title_my": "ကိုယ်ရေးလုံခြုံမှု စိုးရိမ်မှုများကြောင့် Meta ၏ စမတ်မျက်မှန်ရောင်းချမှုကို ရပ်ဆိုင်းရန် ဒတ်ချ်တရားရုံး အမိန့်ပေး",
+   "summary_my": "စမတ်မျက်မှန်များသည် ခိုးဝှက်ရိုက်ကူးမှုကို အထောက်အကူပြုကြောင်း တရားရုံးက တွေ့ရှိပြီးနောက် အယူခံဝင်မည်ဖြစ်ကြောင်း Meta က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+   "published": "2026-12-24T17:00:29Z"
+  },
+  {
+   "id": "a-79bb49440e1625",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Belgium's king uses Christmas message to call for end to political crisis",
+   "title_my": "နိုင်ငံရေး အကျပ်အတည်း အဆုံးသတ်ရန် ခရစ္စမတ်သတင်းစကားတွင် ဘယ်လ်ဂျီယံဘုရင် တိုက်တွန်း",
+   "summary_my": "ဝန်ကြီးချုပ် နုတ်ထွက်သွားပြီးနောက် ပြုလုပ်သော မိန့်ခွန်းတွင် ဘုရင် ဖိလစ်က 'ပါတီစွဲ အကျိုးစီးပွားများ' သည် 'ပြည်သူ့အကျိုးစီးပွား' ထက် လွှမ်းမိုးနေကြောင်း ဝေဖန်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+   "published": "2026-12-24T16:58:08Z"
+  },
+  {
+   "id": "a-66e99d799b9590",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+   "title_my": "နိုင်းမြစ် ရေအရင်းအမြစ် စီမံကိန်းများအတွက် အီဂျစ်က ဒေါ်လာ ၂۲.၅ ဘီလီယံ ပေးဆောင်ရန် အီသီယိုးပီးရှားက အဘယ်ကြောင့် တောင်းဆိုနေသနည်း",
+   "summary_my": "အာဖရိက၏ အကြီးဆုံး ရေအားလျှပ်စစ်စက်ရုံ အပါအဝင် ရေအရင်းအမြစ် စီမံကိန်းများအတွက် ရန်ပုံငွေရရှိမှုကို ကိုင်ရိုအစိုးရက ပိတ်ပင်ထားကြောင်း အဒစ်အဘားဘက်က စွပ်စွဲထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+   "published": "2026-12-24T16:57:21Z"
+  },
   {
    "id": "a-8e04e3f313ab36",
    "source": "BBC News",
@@ -2950,56 +3000,6 @@
    "summary_my": "စပိန်နိုင်ငံပိုင် ရုပ်သံလွှင့်ဌာန RTVE က လာမည့်နှစ် Eurovision သီချင်းဆိုပြိုင်ပွဲတွင် ပါဝင်မည်မဟုတ်ကြောင်း အတည်ပြုခဲ့သည်။ ၂၀၂၇ ပြိုင်ပွဲကို ဘူလ်ဂေးရီးယားနိုင်ငံတွင် ကျင်းပရန် စီစဉ်ထားသည်။",
    "url": "https://variety.com/2026/music/global/spain-eurovision-song-contest-2027-1236983764/",
    "published": "2026-12-23T18:00:46Z"
-  },
-  {
-   "id": "a-4ea832f863b6de",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Doumbe charges Paul at chaotic weigh-in",
-   "title_my": "ဒူမ်ဘေးသည် ရှုပ်ထွေးလှသော အချိန်ချိန်ဆွဲကာလတွင် ပေါလ်ကို ဝင်ရောက်တိုက်ခိုက်",
-   "summary_my": "ဒူဘိုင်းမြို့၌ ကျင်းပမည့် ၎င်းတို့၏ ခရုဇာဝိတ်တိုက်ပွဲမတိုင်မီ အပူတပြင်း အချိန်ချိန်ဆွဲနေစဉ် Cedrid Doumbe က Jake Paul ကို ဝင်ရောက်တိုက်ခိုက်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo",
-   "published": "2026-12-23T17:53:47Z"
-  },
-  {
-   "id": "a-64168dbd5c41b9",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Five of Clint Eastwood's essential films and how to watch them",
-   "title_my": "Clint Eastwood ၏ အရေးအပါဆုံး ရုပ်ရှင်ငါးကားနှင့် ကြည့်ရှုနိုင်သည့် နည်းလမ်းများ",
-   "summary_my": "Eastwood သည် သရုပ်ဆောင်နှင့် ဒါရိုက်တာတစ်ဦးအနေဖြင့် ဂန္ထဝင်ဟောလိဝုဒ်ရုပ်ရှင်များစွာကို ရိုက်ကူးခဲ့သူဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo",
-   "published": "2026-12-23T17:53:00Z"
-  },
-  {
-   "id": "a-c2408371918006",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Researchers find many papers have randomly generated data",
-   "title_my": "သုတေသီများက သုတေသနစာတမ်းများစွာတွင် ကျပန်းထုတ်လုပ်ထားသော အချက်အလက်များပါရှိသည်ကို တွေ့ရှိ",
-   "summary_my": "သို့သော် ဖြစ်ရပ်အချို့တွင်သာ ကျပန်းအချက်အလက်များကို စစ်မှန်ကြောင်း တင်ပြထားသည်။",
-   "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-   "published": "2026-12-23T17:50:51Z"
-  },
-  {
-   "id": "a-a48ab500db34f2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Who is in Ballon d'Or contention at halfway point?",
-   "title_my": "ရာသီဝက်အလွန်တွင် Ballon d'Or ဆုအတွက် မည်သူများ ယှဉ်ပြိုင်နေကြသနည်း",
-   "summary_my": "ရာသီဝက်သာ ရှိသေးသော်လည်း ၂၀၂၇ Ballon d'Or ဆုအတွက် မည်သူများ ပါဝင်ယှဉ်ပြိုင်လာနိုင်သည်ကို အချို့က စဉ်းစားနေကြသည်။ BBC Sport က ယှဉ်ပြိုင်မည့်သူများကို သုံးသပ်တင်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro",
-   "published": "2026-12-23T17:45:27Z"
-  },
-  {
-   "id": "a-ab9760ddb0a5e7",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Leonardo DiCaprio Praises Clint Eastwood’s ‘Unwavering Trust in Actors’ in Tribute to His ‘J. Edgar’ Director: ‘An Absolute Original’",
-   "title_my": "Leonardo DiCaprio က Clint Eastwood ၏ သရုပ်ဆောင်များအပေါ် ယုံကြည်မှုကို ချီးကျူးဂုဏ်ပြု",
-   "summary_my": "အသက် ၉၆ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သော Clint Eastwood ကို Leonardo DiCaprio က အမှတ်ရ ဂုဏ်ပြုစကားဆိုခဲ့သည်။ ၎င်းတို့နှစ်ဦးသည် ၂၀၁၁ ခုနှစ်က ထွက်ရှိခဲ့သော J. Edgar ရုပ်ရှင်တွင် အတူတကွ လက်တွဲလုပ်ကိုင်ခဲ့ဖူးသည်။",
-   "url": "https://variety.com/2026/film/news/clint-eastwood-dead-leonardo-dicaprio-tribute-j-edgar-1236983500/",
-   "published": "2026-12-23T17:45:01Z"
   }
  ]
 }
