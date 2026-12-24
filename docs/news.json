@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T15:30:27Z",
+ "updated": "2026-12-24T15:31:57Z",
  "articles": [
+  {
+   "id": "a-b543c165d02285",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+   "title_my": "Aqara ၏ လုပ်ဆောင်ချက်စုံလင်သော စမတ်သာမိုစတက်ကို ယနေ့တစ်ရက်တည်းသာ ၂၅ ရာခိုင်နှုန်း လျှော့စျေးဖြင့် ရောင်းချနေသည်",
+   "summary_my": "ဒီဆောင်းရာသီမှာ အပူပေးစရိတ်တွေ တက်လာနေတယ်ဆိုရင် စမတ်သာမိုစတက်က သက်တောင့်သက်သာရှိမှုကို မထိခိုက်စေဘဲ စွမ်းအင်ကုန်ကျစရိတ်ကို လျှော့ချပေးနိုင်တဲ့ နည်းလမ်းတစ်ခု ဖြစ်ပါတယ်။ Aqara ၏ Thermostat Hub W200 ဟာ အင်္ဂါရပ်စုံလင်တဲ့ ရွေးချယ်မှုတစ်ခုဖြစ်ပြီး ဒီဇင်ဘာ ၂၄ ရက် ယနေ့ကုန်ဆုံးသည်အထိ Amazon မှာ အမေရိကန်ဒေါ်လာ ၁၁၉.၉၉ ဒေါ်လာဖြင့် စံချိန်တင်စျေးအနိမ့်ဆုံးသို့ ရောက်ရှိနေပါတယ်။",
+   "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+   "published": "2026-12-24T15:30:00Z"
+  },
   {
    "id": "a-d4403ce8fd3d08",
    "source": "ESPN",
@@ -2990,16 +3000,6 @@
    "summary_my": "ဗုဒ္ဓဟူးနေ့တွင် NASA ၏ Curiosity ယာဉ်သည် အင်္ဂါဂြိုဟ်မျက်နှာပြင်ပေါ်တွင် သက်တမ်းအရှည်ဆုံး လည်ပတ်သည့် မစ်ရှင်စံချိန်ကို ချိုးဖျက်နိုင်ခဲ့သည်။ ၂၀၁၂ ခုနှစ်တွင် Gale Crater သို့ ဆင်းသက်ခဲ့ပြီးနောက် ယင်းယာဉ်သည် အင်္ဂါဂြိုဟ်ရက်ပေါင်း ၅,၁၁၂ ရက်ကြာ လည်ပတ်ခဲ့ပြီးဖြစ်သည်။",
    "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
    "published": "2026-12-23T16:02:41Z"
-  },
-  {
-   "id": "a-239ac0e5e42225",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-   "title_my": "အသက် 96 နှစ်အရွယ်တွင် ကွယ်လွန်သွားသော ဒါရိုက်တာ ကလင့်စတင်းဝုဒ်ကို ဟောလိဝုဒ်က ဂုဏ်ပြု",
-   "summary_my": "နာမည်ကျော် သရုပ်ဆောင်နှင့် ဒါရိုက်တာကို ဂုဏ်ပြုစကားဆိုသူများတွင် အာနိုးရှဝါဇက်နီဂါလည်း ပါဝင်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
-   "published": "2026-12-23T16:02:19Z"
   }
  ]
 }
