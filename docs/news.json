@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-24T14:02:19Z",
+ "updated": "2026-12-24T14:31:38Z",
  "articles": [
+  {
+   "id": "a-46c4473433f974",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+   "title_my": "ခရစ္စမတ်အကြိုနေ့တွင် 'ခရစ္စမတ်သစ်ပင်' ကြယ်စုတန်း၏ ပုံရိပ်ကို Nasa ထုတ်ပြန်",
+   "summary_my": "Chandra စူးစမ်းလေ့လာရေးယာဉ်သည် ဓာတ်ငွေ့နှင့် ဖုန်မှုန့်တိမ်တိုက်များကြားမှ အရောင်အသွေးစုံလင်စွာ တောက်აპနေသော ထိုကြယ်များကို ဖမ်းယူရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+   "published": "2026-12-24T14:22:48Z"
+  },
+  {
+   "id": "a-431b6844f48d17",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "The 10 best folk albums of 2026",
+   "title_my": "၂၀၂၆ ခုနှစ်၏ အကောင်းဆုံး ဖိုးလ်ခွေ ၁၀ ခု",
+   "summary_my": "အဆိုပါ တွေများသည် ၁၉၇၀ ပြည့်လွန်နှစ်များက ဖိုးလ်ရော့ခ်ဂီတ၏ အရသာကို ပေးစွမ်းနိုင်ပြီး ရိုးရာတေးဂီတနှင့် ခေတ်ပေါ်တေးဂီတတို့ အံ့သြဖွယ်ကောင်းလောက်အောင် ပေါင်းစပ်ထားသည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/24/the-10-best-folk-albums-of-2026",
+   "published": "2026-12-24T14:00:26Z"
+  },
   {
    "id": "a-014b0cde234108",
    "source": "Rolling Stone",
@@ -30,6 +50,16 @@
    "summary_my": "အယ်လ်ဇာအီဒီ၏ အီရန်ဩဇာလွှမ်းမိုးမှုကို ကန့်သတ်ရန်နှင့် အမေရိကန်နှင့် ဆက်ဆံရေး တိုးမြှင့်ရန် ကြိုးပမ်းမှုသည် အီရတ်နိုင်ငံကို တိုက်ရိုက် စစ်မြေပြင်တစ်ခု ဖြစ်လာစေရန် တွန်းပို့နေကြောင်း ကျွမ်းကျင်သူများက ဆိုသည်။",
    "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
    "published": "2026-12-24T13:54:46Z"
+  },
+  {
+   "id": "a-5dee32518d8ed3",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Asa Tribe in isolation after missing training as illness fears hit England before Test",
+   "title_my": "အင်္ဂလန်အသင်း Test ပွဲမတိုင်မီ ရောဂါကူးစက်မည်ကို စိုးရိမ်နေရစဉ် Asa Tribe ကို သီးသန့်ခွဲထား",
+   "summary_my": "ခရစ္စမတ်အကြိုနေ့တွင် လေ့ကျင့်ခန်းဆင်းရန် ပျက်ကွက်ခဲ့ပြီးနောက် Asa Tribe ကို သီးသန့်ခွဲထားခဲ့ရပြီး အသင်းအတွင်း ရောဂါကူးစက်မည်ကို စိုးရိမ်နေကြသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket",
+   "published": "2026-12-24T13:48:25Z"
   },
   {
    "id": "a-1c454096287dff",
@@ -2970,36 +3000,6 @@
    "summary_my": "နယ်သာလန်လက်ရွေးစင်ဟောင်း Quincy Promes ၏ မူးယစ်ဆေးဝါးမှောင်ခိုမှုနှင့် ပြင်းထန်သော ရန်ပြုမှုအတွက် ချမှတ်ထားသည့် ထောင်ဒဏ်ကို ၆ လ တိုးမြှင့်၍ ၈ နှစ်အထိ ပြင်ဆင်သတ်မှတ်လိုက်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo",
    "published": "2026-12-23T15:32:59Z"
-  },
-  {
-   "id": "a-c4992319b6a623",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-   "title_my": "Trump နှင့် ၎င်း၏သားများထံ ဒေါ်လာသန်းပေါင်းများစွာ လွှဲပြောင်းရန် အသုံးပြုခဲ့သည့် ခရစ်ပတို ပိုက်ဆံအိတ်များကို ရှာဖွေတွေ့ရှိ",
-   "summary_my": "Artificial Intelligence သည် အကောင့်ပေါင်း ဒါဇင်ပေါင်းများစွာကြား ပြုလုပ်ခဲ့သည့် ငွေလွှဲမှုပေါင်း သောင်းပေါင်းများစွာတွင် ပုံစံများကို စုံစမ်းဖော်ထုတ်နိုင်ခဲ့သည်။",
-   "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-   "published": "2026-12-23T15:30:14Z"
-  },
-  {
-   "id": "a-2eee865b4e6127",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
-   "title_my": "'ခွင့်ပြုရင် ကင်မရာက အများကြီး ရိုက်ကူးနိုင်ပါတယ်' - အထီးကျန်ဆန်သူ ဖြစ်ခြင်းအကြောင်း Eastwood ပြောကြား",
-   "summary_my": "တင်ဆက်သူ Michael Parkinson သည် 2003 ခုနှစ်တွင် Clint Eastwood ၏ အထီးကျန်ဆန်သော ကိုယ်ရည်ကိုယ်သွေးနှင့် ပတ်သက်၍ မေးမြန်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o",
-   "published": "2026-12-23T15:16:52Z"
-  },
-  {
-   "id": "a-81b36459bac153",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
-   "title_my": "Pikmin 4 သည် Nintendo Switch ၏ အကောင်းဆုံးဂိမ်းများထဲမှ တစ်ခုဖြစ်ပြီး ယနေ့တွင် ဒေါ်လာ 20 လျှော့စျေး ရရှိနိုင်",
-   "summary_my": "Zelda၊ Mario၊ Donkey Kong နှင့် Metroid ကဲ့သို့သော Nintendo ဂိမ်းများသည် ချီးကျူးမှုများစွာ ရရှိထားသော်လည်း ၎င်းတို့တစ်ခုတည်းသာ ကြည့်ရှုသင့်သည်မဟုတ်ပါ။ ယနေ့အထိ Pikmin 4 သည် အကောင်းဆုံး Nintendo Switch ဂိမ်းများထဲမှ တစ်ခုအဖြစ် ရပ်တည်နေပြီး ၎င်း၏ ဒီဂျစ်တယ်ဗားရှင်းကို Walmart တွင် ဒေါ်လာ 39.99 (ဒေါ်လာ 20 လျှော့စျေး) ဖြင့် စံချိန်တင် အသက်သာဆုံးစျေးနှုန်းသို့ ပြန်လည်ရောက်ရှိနေပြီဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-   "published": "2026-12-23T15:15:42Z"
   }
  ]
 }
