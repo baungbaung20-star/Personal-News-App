@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-24T09:01:46Z",
+ "updated": "2026-12-24T09:33:08Z",
  "articles": [
+  {
+   "id": "a-bcaa123af59b6d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Death toll from Nepal flood disaster rises to 4,568",
+   "title_my": "နီပေါ ရေဘေးဒုက္ခကြောင့် သေဆုံးသူအရေအတွက် 4,568 ဦးအထိ မြင့်တက်လာ",
+   "summary_my": "ဩဂုတ်လ ရေကြီးရေလျှံမှုများပြီးနောက် သေဆုံးကြောင်း အတည်ပြုထားသူများထဲတွင် နိုင်ငံခြားသား 38 ဦး အပါအဝင် အနည်းဆုံး လူ 541 ဦး ပါဝင်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+   "published": "2026-12-24T08:57:40Z"
+  },
+  {
+   "id": "a-e5bef8caa3c809",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Suicide attack kills several at funeral in Pakistan",
+   "title_my": "ပါကစ္စတန်ရှိ ဈာပနပွဲတစ်ခုတွင် အသေခံဗုံးခွဲတိုက်ခိုက်မှုကြောင့် လူအများအပြား သေဆုံး",
+   "summary_my": "ပါကစ္စတန်နိုင်ငံ၊ ပက်ရှာဝါမြို့အနီး ဈာပနအခမ်းအနားတစ်ခုအတွင်း ဖြစ်ပွားခဲ့သော အသေခံဗုံးခွဲတိုက်ခိုက်မှုကြောင့် အနည်းဆုံး လူ 12 ဦး သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+   "published": "2026-12-24T08:46:50Z"
+  },
   {
    "id": "a-4196d23f3db216",
    "source": "BBC News",
@@ -10,6 +30,16 @@
    "summary_my": "စစ်တပ်ဝန်ကြီးဟောင်း Al Carns က ပေါင် 50,000 ဆုငွေက ခိုးသူများကို တစ်ဦးကိုတစ်ဦး ပြန်လည်လက်သီးပြန်လှန်ကြရန် တွန်းအားပေးလိမ့်မည်ဟု မျှော်လင့်နေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro",
    "published": "2026-12-24T08:41:20Z"
+  },
+  {
+   "id": "a-e0aa5c43fc0090",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "How 'the Beyonce of Somalia' was targeted by a terror group",
+   "title_my": "'ဆာမာလီယာ၏ ဘီယွန်ဆေး' ဟု တင်စားခံရသူ အကြမ်းဖက်အဖွဲ့၏ ပစ်မှတ်ထားခြင်းခံခဲ့ရပုံ",
+   "summary_my": "လက်ဝှေ့သမား Ramla Ali သည် နိုဝင်ဘာလတွင် မည်သည့်အားကစားနည်းတွင်မဆို ဆာမာလီယာ၏ ပထမဆုံး အမျိုးသမီး ကမ္ဘာ့ချန်ပီယံ ဖြစ်လာခဲ့သော်လည်း သူမ၏ မွေးရပ်မြေတွင် သူရဲကောင်းတစ်ဦး ဖြစ်နှင့်ပြီးဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/boxing/articles/ck62254g6wyzo",
+   "published": "2026-12-24T08:40:13Z"
   },
   {
    "id": "a-a2f306590831ad",
@@ -2970,36 +3000,6 @@
    "summary_my": "J&J ၏ စမ်းသပ်ဆဲဆေးဝါးဖြစ်သော ramantamig သည် multiple myeloma ရောဂါအတွက် နောက်ဆုံးအဆင့် ဖွံ့ဖြိုးတိုးတက်မှုသို့ ရောက်ရှိလာသည့် ပထမဆုံးသော trispecific ဆေးဝါးဖြစ်သည်။",
    "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
    "published": "2026-12-23T12:00:01Z"
-  },
-  {
-   "id": "a-544dbd742c349e",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "No human in the loop",
-   "title_my": "လူသားပါဝင်ပတ်သက်မှု မရှိပါ",
-   "summary_my": "Timeback သည် ကျွန်ုပ်လေးဆယ်စုနှစ်အတွင်း တည်ဆောက်ခဲ့ဖူးသမျှ အကောင်းဆုံးထုတ်ကုန်တစ်ခုဖြစ်သည်ဟု ဂျိုး လီမန့်က ၂၀၂၅ ခုနှစ် ဩဂုတ်လတွင် ပြောကြားခဲ့သည်။",
-   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "published": "2026-12-23T12:00:00Z"
-  },
-  {
-   "id": "a-61c94d6d826bce",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ex-officer in Couzens' Met unit jailed for rape",
-   "title_my": "ကူဇန့်၏ ရဲတပ်ဖွဲ့မှ ရဲအရာဟောင်းတစ်ဦး အဓမ္မပြုကျင့်မှုဖြင့် ထောင်ဒဏ်ချမှတ်ခံရ",
-   "summary_my": "မာ့က် တိုင်ရယ်လ်သည် အဓမ္မပြုကျင့်မှု၊ လိင်ပိုင်းဆိုင်ရာ စော်ကားမှု ၃ မှုနှင့် တရားစီရင်ရေးကို လမ်းလွှဲရန်ကြိုးပမ်းမှု ၁ မှုတို့ဖြင့် ထောင်ဒဏ်ချမှတ်ခံခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c8933yvgg9wgo",
-   "published": "2026-12-23T11:55:07Z"
-  },
-  {
-   "id": "a-430dd2c21ab797",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'It could have been Wales' - Beirne on unlikely rise",
-   "title_my": "ဝေလဖြစ်ခဲ့နိုင်သည် - မထင်မှတ်ထားသော အောင်မြင်မှုအပေါ် ဘိုင်ယာ၏ ပြောကြားချက်",
-   "summary_my": "တာ့ဂ် ဘိုင်ယာသည် အိုင်ယာလန် ရပ်ဘီအသင်း၏ အဓိကကျသော ကစားသမားတစ်ဦး ဖြစ်လာနိုင်သော်လည်း ထိပ်တန်းသို့ ရောက်ရှိလာသည့်ခရီးလမ်းမှာ လွယ်ကူလှသည်တော့ မဟုတ်ပေ။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yy50vz3gyo",
-   "published": "2026-12-23T11:49:23Z"
   }
  ]
 }
