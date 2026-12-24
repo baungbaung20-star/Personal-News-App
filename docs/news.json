@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-24T13:01:59Z",
+ "updated": "2026-12-24T13:31:55Z",
  "articles": [
+  {
+   "id": "a-96b7d1014f1247",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Saracens sign England and Lions prop Sinckler",
+   "title_my": "စာရာဆင်အသင်းသည် အင်္ဂလန်နှင့် လိုင်းစ်အသင်းတို့၏ ရှေ့တန်းလူ ဆင်ကလာကို ခေါ်ယူလိုက်",
+   "summary_my": "အင်္ဂလန်နှင့် ဗြိတိသျှနှင့် အိုင်ယာလိုင်းစ် ရှေ့တန်းလူ ကိုင်း ဆင်ကလာသည် စာရာဆင်အသင်းနှင့် တစ်နှစ်စာချုပ် ချုပ်ဆိုခဲ့ပြီးနောက် တတိယအကြိမ်မြောက် ကမ္ဘာ့ဖလားပြိုင်ပွဲအတွက် ပါဝင်ယှဉ်ပြိုင်ခွင့် ရရှိမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o",
+   "published": "2026-12-24T13:17:18Z"
+  },
+  {
+   "id": "a-ef080b5efb9135",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "title_my": "AI ၏ ဖြေကြားချက်များသည် သတင်းထုတ်ဝေသူများထံမှ ဝင်ရောက်ကြည့်ရှုမှုကို လျော့ကျစေနိုင်ကြောင်း မေတာ ဝန်ထမ်းများ သိရှိခဲ့",
+   "summary_my": "Entrepreneur မဂ္ဂဇင်းနှင့် မေတာတို့အကြား မူပိုင်ခွင့်အရေး တရားစွဲဆိုမှုတွင် တည်းဖြတ်မထားသော စာတမ်းတစ်စောင်က မေတာဝန်ထမ်းများ၏ ပြောဆိုချက်များကို ဖော်ပြထားသည်။ ၎င်းတို့၏ AI မော်ဒယ်များသည် လေ့ကျင့်သင်ကြားခံရသည့် ဝဘ်ဆိုက်များကို မည်သို့ ထိခိုက်စေနိုင်သည်ကို ဆွေးနွေးခဲ့ကြသည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "published": "2026-12-24T13:08:03Z"
+  },
+  {
+   "id": "a-a068e97b40ad51",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Russell Brand’s Production Company Threatened With Closure",
+   "title_my": "ရတ်ဆယ်ဘရန်၏ ထုတ်လုပ်ရေးကုမ္ပဏီ ပိတ်သိမ်းခံရမည့်အရေးနှင့် ရင်ဆိုင်နေရ",
+   "summary_my": "ဗြိတိန်နိုင်ငံ၏ စီးပွားရေးလုပ်ငန်း မှတ်ပုံတင်ဌာနသို့ လိုအပ်သော စာရွက်စာတမ်းများ တင်သွင်းရန် ပျက်ကွက်ခဲ့သောကြောင့် ရတ်ဆယ်ဘရန်၏ ထုတ်လုပ်ရေးကုမ္ပဏီမှာ ပိတ်သိမ်းခံရမည့်အရေးနှင့် ရင်ဆိုင်နေရသည်။ ၎င်း၏ တီဗီနှင့် ဗီဒီယိုထုတ်လုပ်ရေး လုပ်ငန်းများအတွက် ၂၀၀၆ ခုနှစ်တွင် တည်ထောင်ခဲ့သော ကုမ္ပဏီသည် နှစ်ပတ်လည် အတည်ပြုစာတမ်း တင်သွင်းရန် ပျက်ကွက်ခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/global/russell-brand-production-company-closure-1236984214/",
+   "published": "2026-12-24T13:04:10Z"
+  },
+  {
+   "id": "a-141812b25c439a",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+   "title_my": "၂၀၂૬ ခုနှစ်၏ အကောင်းဆုံး နည်းပညာမှာ ကုမ္ပဏီများက ကျွန်ုပ်ကို ဝယ်ယူစေလိုသည့် ပစ္စည်းများ မဟုတ်ပေ",
+   "summary_my": "ဈေးနှုန်းချိုသာသော ဟာ့ဒ်ဝဲ၊ စိတ်ကြိုက်ဖာမ်းဝဲနှင့် ကိုယ်တိုင်ပြုလုပ်ရခြင်းမှ ရရှိသည့် ထာဝရပျော်ရွှင်မှုတို့ ဖြစ်ကြသည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+   "published": "2026-12-24T13:00:41Z"
+  },
+  {
+   "id": "a-a7ee5db21bd849",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+   "title_my": "အီးယူနှင့် အစ္စရေးတို့ အိုင်เซန်ကော့ လက်ထက်တွင် ဆက်ဆံရေးအသစ်စတင်ရန် သဘောတူ",
+   "summary_my": "နေတန်ယာဟု လက်ထက်တွင် ဥရောပသမဂ္ဂနှင့် အစ္စရေးတို့၏ ဆက်ဆံရေးမှာ သိသိသာသာ ဆိုးရွားလာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+   "published": "2026-12-24T13:00:19Z"
+  },
   {
    "id": "a-cb7abed354f4bd",
    "source": "The Verge",
@@ -10,6 +60,26 @@
    "summary_my": "ခရစ္စမတ်အတွက် လက်ဆောင်များ အချိန်မီရောက်ရှိရန် အချိန်အကန့်အသတ်ရှိသော်လည်း လက်ဆောင်တိုင်းကို သစ်ပင်အောက်တွင် ရုပ်ပိုင်းဆိုင်ရာ ထားရှိရန် မလိုအပ်ပါ။ အင်တာနက်သည် အမြန်ပို့ဆောင်ခ အမြောက်အမြားပေးဆောင်စရာမလိုဘဲ စဉ်းစားတွေးခေါ်မှုပါသော လက်ဆောင်များကို ပေးဆောင်ရန် နည်းလမ်းများစွာကို ပေးစွမ်းသည်။",
    "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
    "published": "2026-12-24T13:00:00Z"
+  },
+  {
+   "id": "a-a3364c7f98e87f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Barry to remain with England as Ipswich move off",
+   "title_my": "ဘယ်ရီသည် အင်္ဂလန်အသင်းတွင် ဆက်လက်ရှိနေမည်ဖြစ်ပြီး အစ်ဝစ်ချ်သို့ သွားရောက်မည့်အရေး ရပ်တန့်သွား",
+   "summary_my": "အန်သိုနီ ဘယ်ရီသည် အစ်ဝစ်ချ်တောင်း အသင်း၏ နည်းပြချုပ်အဖြစ် တာဝန်ယူရန် ဆွေးနွေးမှုများ ရပ်တန့်သွားပြီးနောက် အင်္ဂလန်အသင်း၏ လက်ထောက်နည်းပြအဖြစ် ဆက်လက်ရှိနေမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o",
+   "published": "2026-12-24T12:59:24Z"
+  },
+  {
+   "id": "a-a889c68538189a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How advertising and commerce shaped Christmas traditions",
+   "title_my": "ကြော်ငြာများနှင့် ကုန်သွယ်ရေးက ခရစ္စမတ်အစဉ်အလာများကို မည်သို့ပုံဖော်ခဲ့ကြသနည်း",
+   "summary_my": "ဆန်တာဘိုးမှသည် ပွဲတော်သုံး အချိုရည်များအထိ သုံးသပ်သူများက ကုမ္ပဏီများသည် လူများစွာ အခိုင်အမာယူဆကြသည့် ဓလေ့ထုံးတမ်းများကို ဖန်တီးရာတွင် အထောက်အကူဖြစ်စေခဲ့သည်ဟု ဆိုကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
+   "published": "2026-12-24T12:58:09Z"
   },
   {
    "id": "a-8ce046568517e3",
@@ -50,6 +120,26 @@
    "summary_my": "ဂျိမ်းစ် ဘိုသမ်သည် ဝေလနိုင်ငံတကာကစားသမားဖော်များဖြစ်ကြသည့် ဘန် သောမတ်စ်နှင့် တိန် ဘာရှမ်တို့နှင့်အတူ ကာဒิฟ်အသင်းတွင် ရေရှည်ဆက်လက်ကစားရန် သဘောတူညီခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c64gglgvpnm3o",
    "published": "2026-12-24T12:30:11Z"
+  },
+  {
+   "id": "a-37762214c3e0f5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+   "title_my": "ကြည့်ရှုရန်- အပစ်အခတ်ရပ်စဲရေးကာလအတွင်း အပြည့်အဝ အနားယူခွင့်ရသည့်အတွက် ယူကရိန်းနိုင်ငံသားများ ဝမ်းသာနေကြ",
+   "summary_my": "ရုရှားနှင့် ယူကရိန်းတို့အကြား နှစ်ရက်ကြာ ခရစ္စမတ်အပစ်အခတ်ရပ်စဲရေးမှာ တည်ငြိမ်နေပုံရသည်ဟု အာဏာပိုင်များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo",
+   "published": "2026-12-24T12:22:55Z"
+  },
+  {
+   "id": "a-a27003c714b8cc",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+   "title_my": "ဘရိုက်တန်အသင်းက အမျိုးသမီးဘောလုံးကွင်းသစ် တည်ဆောက်မည်",
+   "summary_my": "ဘရိုက်တန်အသင်းသည် အခြားအသင်းများလည်း အတုယူလာကြရန် မျှော်လင့်ချက်ဖြင့် သမိုင်းဝင် အမျိုးသမီးဘောလုံးကွင်းသစ်ကို တည်ဆောက်ရန် စီစဉ်နေသည်။ ၎င်းတို့၏ ယခင်ကွင်းဟောင်း ဆုံးရှုံးခဲ့ရသည့် သမိုင်းကြောင်းက ယခုကဲ့သို့ သမိုင်းဝင်စီမံကိန်းအတွက် လမ်းခင်းပေးခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+   "published": "2026-12-24T12:17:26Z"
   },
   {
    "id": "a-83a0633a941f5d",
@@ -2910,96 +3000,6 @@
    "summary_my": "ကြီးမားသောစတူဒီယိုဘတ်ဂျက်ဖြင့် ရိုက်ကူးထားသည့် ဤဇာတ်ကားသည် ပရိသတ်များကို စမ်းသပ်မှုအသစ်တစ်ခု လုပ်ဆောင်ထားသည်။ ၎င်းသည် ၎င်း၏ ၂၀၂၄ ခုနှစ်က နာမည်ကြီးခဲ့သော ‘Nosferatu’ ကဲ့သို့ပင် ဖြစ်သည်။",
    "url": "https://variety.com/2026/film/reviews/werwulf-review-1236983535/",
    "published": "2026-12-23T15:00:00Z"
-  },
-  {
-   "id": "a-204ef3db27a9c5",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Counting Crows’ Adam Duritz Goes Deep on Making ‘A Long December’",
-   "title_my": "Counting Crows အဖွဲ့ဝင် Adam Duritz က ‘A Long December’ သီချင်းဖန်တီးပုံအကြောင်း ပြောကြား",
-   "summary_my": "Counting Crows တေးဂီတအဖွဲ့မှ Duritz က သူတို့အဖွဲ့၏ လူကြိုက်အများဆုံးသီချင်းကို မည်သို့ရေးသားခဲ့ကြောင်း ရှင်းပြခဲ့ပြီး သူနှစ်သက်သော အခြားသော ရာသီစာဂန္ထဝင်သီချင်းများကိုလည်း ပြောပြခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-features/counting-crows-adam-duritz-making-a-long-december-1235681685/",
-   "published": "2026-12-23T15:00:00Z"
-  },
-  {
-   "id": "a-d212852c8bcea2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Heidi Klum Joins ‘Germany’s Got Talent’ for Netflix Europe",
-   "title_my": "Netflix Europe အတွက် ‘Germany’s Got Talent’ အစီအစဉ်တွင် Heidi Klum ပါဝင်လာ",
-   "summary_my": "Heidi Klum သည် Netflix အတွက် ဂျာမန်စတိုင် ‘America’s Got Talent’ အစီအစဉ်တွင် ပါဝင်မည်ဖြစ်သည်။ ဤအစီအစဉ်ကို ဂျာမနီ၊ သြစတြီးယားနှင့် ဆွစ်ဇာလန်နိုင်ငံတို့တွင် ထုတ်လွှင့်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/global/heidi-klum-germanys-got-talent-netflix-1236983686/",
-   "published": "2026-12-23T14:56:05Z"
-  },
-  {
-   "id": "a-4944cede3e08ea",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Sergio Leone’s Family Remembers Clint Eastwood and the Westerns That Made Him a Star: ‘It Was an Incredible Encounter, the Kind That Truly Changes a Life’",
-   "title_my": "Sergio Leone ၏ မိသားစုက Clint Eastwood နှင့် သူနာမည်ကြီးလာစေသည့် ဝက်စတန်ဇာတ်ကားများကို ပြန်ပြောင်းပြောပြ",
-   "summary_my": "ကွယ်လွန်သွားပြီဖြစ်သော အီတလီဒါရိုက်တာ Sergio Leone သည် ၁၉၆၀ ပြည့်လွန်နှစ်များအတွင်း Clint Eastwood ကို နိုင်ငံတကာတွင် နာမည်ကြီးလာစေခဲ့သည်။ သူတို့၏ ပူးပေါင်းဆောင်ရွက်မှုသည် လူတစ်ဦး၏ဘဝကို အမှန်တကယ်ပြောင်းလဲစေခဲ့သည်။",
-   "url": "https://variety.com/2026/film/global/sergio-leone-family-tribute-clint-eastwood-westerns-1236983604/",
-   "published": "2026-12-23T14:46:30Z"
-  },
-  {
-   "id": "a-eedd118b97732e",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "How the British Royal Family Is Stealing Harry and Meghan’s TV Crown With a New Streaming Push",
-   "title_my": "ဗြိတိသျှတော်ဝင်မိသားစုက Streaming အသစ်ဖြင့် Harry နှင့် Meghan တို့၏ ရုပ်သံနေရာကို မည်သို့လွှမ်းမိုးနေကြသနည်း",
-   "summary_my": "ဝင်းဆရာတော်တိုက်တွင် ပြုလုပ်ခဲ့သော ပွဲတစ်ခု၌ ဗြိတိသျှဘုရင် ချာလ်စ်က ဇာတ်ကားကြီးတွင် သူကိုယ်တိုင်ပါဝင်မှုကို မြင်တွေ့ရခြင်းမှာ အလွန်ဆိုးရွားကြောင်း ပြောကြားခဲ့သည်။ သို့သော် ယခုအခါ ဘုရင်ချာလ်စ်ကိုယ်တိုင် ဦးဆောင်သည့် မှတ်တမ်းရုပ်ရှင်အသစ်တစ်ခု ထွက်ရှိလာခဲ့ပြီဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/british-royal-family-is-stealing-harry-and-meghan-tv-crown-1236983276/",
-   "published": "2026-12-23T14:43:38Z"
-  },
-  {
-   "id": "a-7eec5c1431dd1f",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Slate starts truck production, says deliveries will start in 2026",
-   "title_my": "Slate က ထရပ်ကားထုတ်လုပ်မှုကို စတင်ခဲ့ပြီး ၂၀၂६ ခုနှစ်တွင် စတင်ပို့ဆောင်မည်ဟုဆို",
-   "summary_my": "ကြိုတင်မှာယူမှုများအနက် မည်မျှအမှန်တကယ် ဝယ်ယူမည်ကို ယခုအခါ စောင့်ကြည့်ရတော့မည်ဖြစ်သည်။",
-   "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-   "published": "2026-12-23T14:41:35Z"
-  },
-  {
-   "id": "a-00e889044577b5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Argentine president mocks opposition members of parliament",
-   "title_my": "အာဂျင်တီးနားသမ္မတက အတိုက်အခံပါလီမန်အမတ်များကို လှောင်ပြောင်",
-   "summary_my": "အာဂျင်တီးနားသမ္မတ Javier Milei သည် ပါလီမန်အတွင်း အတိုက်အခံဥပဒေပြုအမတ်များကို ငိုဟန်ဆောင်ကာ လှောင်ပြောင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss",
-   "published": "2026-12-23T14:39:57Z"
-  },
-  {
-   "id": "a-c52943b95dbc72",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "The Best International TV Shows of 2026",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး နိုင်ငံတကာ ရုပ်သံအစီအစဉ်များ",
-   "summary_my": "ကမ္ဘာလုံးဆိုင်ရာ စထရီးမင်းလုပ်ငန်း အရှိန်အဟုန်ကောင်းလာမှုကြောင့် 2026 ခုနှစ်တွင် နိုင်ငံတကာ ရုပ်သံဇာတ်လမ်းများသည် ဟောလီးဝုဒ် ရုပ်ရှင်ကြီးများနှင့် ရင်ဘོរတန်း ယှဉ်ပြိုင်လာနိုင်ပြီဖြစ်သည်။",
-   "url": "https://variety.com/lists/best-international-tv-shows-2026/",
-   "published": "2026-12-23T14:30:00Z"
-  },
-  {
-   "id": "a-7578b8a018a7d9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Man United’s Lammens says Forest game is ‘most important of our lives’",
-   "title_my": "မန်ယူအသင်းမှ လမ်မန်စ်က ဖောရက်စ်နှင့်ပွဲသည် 'ကျွန်ုပ်တို့ဘဝ၏ အရေးအကြီးဆုံး' ဟုဆို",
-   "summary_my": "မန်ချက်စတာယူအသင်း ဂိုးသမား ဆန်နီ လမ်မန်စ်သည် တနင်္ဂနွေနေ့တွင် ယှဉ်ပြိုင်မည့် နော့တင်ဟမ်ဖောရက်စ်နှင့် ပရီးမီးယားလိဂ် တန်းဆင်းဇုန်တိုက်ပွဲကို အရှိန်မြှင့်တင်လိုက်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss",
-   "published": "2026-12-23T14:27:33Z"
-  },
-  {
-   "id": "a-dab8f64436047a",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-   "title_my": "ဇိမ်ခံ လျှပ်စစ်ကားများနှင့် ရိုဘိုတက္ကစီများ ထုတ်လုပ်နေသည့် Lucid ၏ စက်ရုံအတွင်းပိုင်း",
-   "summary_my": "Uber နှင့် Nuro တို့နှင့် ဖက်စပ်လုပ်ကိုင်မည်ဟု ကြေညာပြီးနောက် 18 လအတွင်း EV ထုတ်လုပ်သူသည် ၎င်း၏ ပထမဆုံး စီးပွားဖြစ် ရိုဘိုတက္ကစီများကို ကယ်လီဖိုးနီးယားသို့ တင်ပို့ခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-   "published": "2026-12-23T14:24:32Z"
   }
  ]
 }
