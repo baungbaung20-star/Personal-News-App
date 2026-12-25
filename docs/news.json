@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25T09:01:50Z",
+ "updated": "2026-12-25T09:31:57Z",
  "articles": [
+  {
+   "id": "a-9f8b21e5c6b391",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+   "title_my": "ခရစ္စမတ်ကျွန်းတွင် ကဏန်း သန်း ၁၀၀ နှင့်အတူ ခရစ္စမတ်နေ့ကို ကျွန်ုပ် ကုန်ဆုံးနေပါသည်",
+   "summary_my": "စကော့တလန်အခြေစိုက် သိပ္ပံပညာရှင်တစ်ဦးသည် အနီရောင်ကဏန်းများ နှစ်စဉ် ရွှေ့ပြောင်းနေထိုင်မှုကို လေ့လာရန် ခရစ္စမတ်ကျွန်း၌ အလုပ်လုပ်ရင်း ခရစ္စမတ်နေ့ကို ဖြတ်သန်းနေသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o",
+   "published": "2026-12-25T09:14:22Z"
+  },
+  {
+   "id": "a-6e504ce8af06f6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Syrians celebrate Christmas amid instability",
+   "title_my": "မတည်ငြိမ်မှုများကြားတွင် ဆီးရီးယားနိုင်ငံသားများ ခရစ္စမတ်ပွဲတော်ကို ကျင်းပ",
+   "summary_my": "ခရစ်ယာန်ဆီးရီးယားနိုင်ငံသားများသည် ငြိမ်းချမ်းရေးနှင့် တည်ငြိမ်ရေးကို မျှော်လင့်လျက် ဒမတ်စကတ်မြို့တွင် ခရစ္စမတ်ပွဲတော်ကို ကျင်းပကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+   "published": "2026-12-25T09:00:52Z"
+  },
   {
    "id": "a-9015c125637ec3",
    "source": "Variety",
@@ -10,6 +30,36 @@
    "summary_my": "တန်ပြန်ရန်သူတိုင်းကို လက်သီးတစ်ချက်တည်းဖြင့် အနိုင်ယူနိုင်သော သူရဲကောင်းအကြောင်း ရိုက်ကူးထားသည့် “One-Punch Man” အန်နီမေးရှင်း၏ တတိယရာသီ ပိုင်း ၂ ကို ဂျပန်နိုင်ငံတွင် ပွဲဦးထွက်ပြသမည့် ဇန်နဝါရီ 9 ရက်နေ့တွင်ပင် Crunchyroll၊ Disney+၊ Hulu နှင့် Netflix တို့တွင် စတင်ပြသတော့မည် ဖြစ်သည်။ ဤထုတ်လွှင့်မှုကို Viz Media က ကြေညာခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/",
    "published": "2026-12-25T09:00:00Z"
+  },
+  {
+   "id": "a-22158a2f106174",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+   "title_my": "ထိုင်းနိုင်ငံအပေါ် AI ချစ်ပ်ကန့်သတ်ချက်များပါသည့် ဥပဒေကြမ်းကို လက်မှတ်ရေးထိုးရန် ထရမ့် အသင့်ဖြစ်နေ",
+   "summary_my": "Nvidia အရှုပ်တော်ပုံကြောင့် ပေါ်ပေါက်လာသော ပို့ကုန်ထိန်းချုပ်မှု ပြန်လည်ပြင်ဆင်မှုကို ဥပဒေအဖြစ် လက်မှတ်ရေးထိုးမည်ဖြစ်ကြောင်း အမေရိကန်သမ္မတက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+   "published": "2026-12-25T08:54:51Z"
+  },
+  {
+   "id": "a-8f6eb18bac5305",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pope Leo XIV calls for peace around the world at Christmas mass",
+   "title_my": "ခရစ္စမတ်တရားဟောပွဲတွင် တစ်ကမ္ဘာလုံး ငြိမ်းချမ်းရေးအတွက် ပုပ်ရဟန်းမင်းကြီး လီယို ၁၄ က တိုက်တွန်း",
+   "summary_my": "ပုပ်ရဟန်းမင်းကြီး လီယို ၁၄ သည် ခရစ္စမတ်အကြို တရားဟောပွဲတွင် မျှော်လင့်ချက်နှင့် ငြိမ်းချမ်းရေး သတင်းစကားကို ပေးပို့ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+   "published": "2026-12-25T08:49:21Z"
+  },
+  {
+   "id": "a-62fd6a709de678",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "A Christmas of grief for Venezuela families six months after earthquake",
+   "title_my": "ငလျင်လှုပ်ခတ်ပြီး ခြောက်လအကြာတွင် ဗင်နီဇွဲလားမိသားစုများအတွက် ဝမ်းနည်းကြေကွဲစရာ ခရစ္စမတ်တစ်ရပ်",
+   "summary_my": "အဆမတန် ငလျင်လှုပ်ခတ်ပြီး ခြောက်လအကြာတွင် ဗင်နီဇွဲလားမိသားစုများသည် ချစ်ခင်ရသူများကို အောက်မေ့ရန် ခရစ္စမတ်အကြိုနေ့က ပြိုကျပျက်စီးရာနေရာများသို့ ပြန်လာခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+   "published": "2026-12-25T08:46:24Z"
   },
   {
    "id": "a-ca81ebe9f55cf5",
@@ -2950,56 +3000,6 @@
    "summary_my": "ခန့်အပ်မှုစနစ်သည် နိုင်ငံရေးကွဲပြားမှုများကြောင့် ပိတ်ဆို့နေသည်ဟူသော စွပ်စွဲချက်များနှင့် ချာ့ချ်အဖွဲ့အစည်း ရင်ဆိုင်နေရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo",
    "published": "2026-12-24T06:00:04Z"
-  },
-  {
-   "id": "a-04831facd68990",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Community spirit helps people in need at Christmas",
-   "title_my": "ခရစ္စမတ်ကာလတွင် အသိုင်းအဝိုင်း၏ စိတ်ဓာတ်ဖြင့် လိုအပ်နေသူများကို ကူညီ",
-   "summary_my": "Handsworth ဒေသရှိ စေတနာ့ဝန်ထမ်းများနှင့် အဖွဲ့အစည်းများသည် လိုအပ်နေသူများအား အစားအစာ၊ လက်ဆောင်များနှင့် ပွဲတော်ကာလ အထောက်အပံ့များကို မျှဝေပေးခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6y9949lz2w7o",
-   "published": "2026-12-24T05:58:39Z"
-  },
-  {
-   "id": "a-72f745da477b4a",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NBA All-Value Team: Why Luka and LeBron headline our 15-player roster",
-   "title_my": "NBA တန်ဖိုးအရှိဆုံးကစားသမားများစာရင်းတွင် Luka နှင့် LeBron တို့ ထိပ်ဆုံးမှပါဝင်ရခြင်းအကြောင်း",
-   "summary_my": "ဘော်ဘီ မတ်စ်က စာချုပ်တန်ဖိုးထက် များစွာသာလွန်ကောင်းမွန်သော စွမ်းဆောင်ရည်ပြသနေသည့် ကစားသမားများကိုသာ ရွေးချယ်ထားသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
-   "published": "2026-12-24T05:50:01Z"
-  },
-  {
-   "id": "a-a3fd1884a1cdd7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-   "title_my": "ရုရှားနှင့် ယူကရိန်းတို့ လူသေဆုံးမှုများရှိခဲ့သော တိုက်ခိုက်မှုများအပြီး ခရစ္စမတ် အပစ်အခတ်ရပ်စဲရေး စတင်",
-   "summary_my": "Trump က ၄၈ နာရီကြာ အပစ်အခတ်ရပ်စဲမှုကို ငြိမ်းချမ်းရေးအတွက် အစမ်းခြေလှမ်းတစ်ရပ်အဖြစ် ခေါ်ဆိုခဲ့ပြီး နှစ်ဖက်စလုံးအနေဖြင့် ၎င်းတို့၏ ကတိကဝတ်များကို အပြည့်အဝ လိုက်နာကြရန် တိုက်တွန်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-   "published": "2026-12-24T05:45:04Z"
-  },
-  {
-   "id": "a-fd83130d6ceb44",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Bowl MVPs: Stanford's Davis Warren breaks program's bowl passing record",
-   "title_my": "ဘိုးလ်ပွဲစဉ်များ၏ အကောင်းဆုံးကစားသမားများ - Stanford မှ Davis Warren က ဘိုးလ်ပွဲပေးပို့မှုစံချိန်သစ်တင်",
-   "summary_my": "ကျွန်ုပ်တို့၏ ကောလိပ်ဘောလုံးကျွမ်းကျင်သူများသည် ပလေအောက်မဟုတ်သော ဘိုးလ်ပွဲစဉ် 37 ခုစလုံးမှ အကောင်းဆုံးကစားသမားများကို ရွေးချယ်ပေးသွားမည်ဖြစ်သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
-   "published": "2026-12-24T05:39:26Z"
-  },
-  {
-   "id": "a-1de8f4489d61cb",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Bowl season is here! We predicted the score of every game, including the CFP",
-   "title_my": "ဘိုးလ်ရာသီရောက်ရှိလာပြီဖြစ်ပြီး CFP အပါအဝင် ပွဲစဉ်တိုင်း၏ရလဒ်များကို ခန့်မှန်းထား",
-   "summary_my": "ဘိုးလ်ပွဲစဉ်ဇယားများ ထွက်ပေါ်လာပြီဖြစ်ရာ ပလေအောက်ပွဲစဉ်များအပါအဝင် ပွဲစဉ်တိုင်း မည်သို့ပြီးဆုံးမည်ကို တင်ပြထားပါသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-   "published": "2026-12-24T05:39:26Z"
   }
  ]
 }
