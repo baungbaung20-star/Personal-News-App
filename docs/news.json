@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-25T00:01:54Z",
+ "updated": "2026-12-25T00:31:32Z",
  "articles": [
+  {
+   "id": "a-3be78b82776620",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "What it's like to work the Christmas shift - by those on the NHS front line",
+   "title_my": "ခရစ္စမတ်နေ့ အလုပ်ချိန်မှာ တာဝန်ထမ်းဆောင်ရတာ ဘယ်လိုလဲ - NHS ရှေ့တန်းဝန်ထမ်းတွေရဲ့ ပြောပြချက်",
+   "summary_my": "လူနာတွေအတွက် ခရစ္စမတ်နေ့မှာ အလုပ်လုပ်ရတာကို ဘာကြောင့် တန်ဖိုးထားကြတယ်ဆိုတာနဲ့ပတ်သက်ပြီး နိုင်ငံတစ်ဝန်းက ကျန်းမာရေးပညာရှင်တွေကို ကျွန်ုပ်တို့ မေးမြန်းခဲ့ပါတယ်။",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o",
+   "published": "2026-12-25T00:06:55Z"
+  },
+  {
+   "id": "a-2b1de9782c7a79",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+   "title_my": "ကမ္ဘာ့ခိုင်မာပုံရတဲ့ အာဏာစက်တွေဟာ သူတို့ထင်ထားတာထက် ပိုပြီး ပျက်စီးလွယ်နေနိုင်တာ ဘာကြောင့်လဲ",
+   "summary_my": "ရုတ်တရက် အပြောင်းအလဲတွေဟာ လူတိုင်းထင်ထားတာထက် ပိုပြီး မြန်မြန်ဆန်ဆန် ရောက်လာနိုင်ပါသလားလို့ BBC ရဲ့ ကမ္ဘာ့ရေးရာ အယ်ဒီတာက မေးမြန်းထားပါတယ်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o",
+   "published": "2026-12-25T00:02:53Z"
+  },
+  {
+   "id": "a-f089590f27831c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း: ဟော်မုဇ်ရေလက်ကြားမှာ ရေနံတင်သင်္ဘောတွေ မိုင်းထိတယ်ဆိုတာ အီရန်က လိမ်ညာနေတယ်လို့ အမေရိကန်ပြော",
+   "summary_my": "ဟော်မုဇ်ရေလက်ကြားအနီးမှာ ၂ ရက်အတွင်း ရေနံတင်သင်္ဘော ၁၄ စင်း မိုင်းထိခဲ့တယ်လို့ အီရန်က ဆိုပေမဲ့ အမေရိကန်ကတော့ ဒီသတင်းတွေဟာ အမှန်မဟုတ်ဘူးလို့ ပြောပါတယ်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+   "published": "2026-12-25T00:00:00Z"
+  },
   {
    "id": "a-8e6d25bbb7f8bf",
    "source": "BBC News",
@@ -2970,36 +3000,6 @@
    "summary_my": "BBC မှ Nada Tawfik က အဆိုပါ သရုပ်ဆောင်၏ နိုင်ငံရေးအမွေအနှစ်နှင့် သူ၏ ရုပ်ရှင်ဇာတ်ရုပ်နှင့် ကိုယ်ပိုင်နိုင်ငံရေးတို့အကြား ကွဲပြားမှုကို လေ့လာသုံးသပ်ထားသည်။",
    "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o",
    "published": "2026-12-23T22:56:45Z"
-  },
-  {
-   "id": "a-904a9c6ad9d27c",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-   "title_my": "ကျူရီယိုစတီ ဘလော့ဂ်၊ Sols 5111-5124: အင်္ဂါဂြိုဟ်ပေါ်ရှိ အားလပ်ရက်ရာသီတွင် ရိုဗာဖြင့် ပျော်ရွှင်နေမှုများ",
-   "summary_my": "ကနေဒါနိုင်ငံ၊ University of New Brunswick မှ အကြီးတန်း သုတေသနပညာရှင် Lucy Thompson က ရေးသားထားသည်။ ကျူရီယိုစတီအတွက် မည်မျှ အံ့သြစရာကောင်းသော နှစ်တစ်နှစ် ဖြစ်ခဲ့ကြောင်း ဖော်ပြထားသည်။",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-   "published": "2026-12-23T22:42:08Z"
-  },
-  {
-   "id": "a-5cb17fa9e738b8",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "See Black Sabbath’s Tony Iommi Recall Band’s Earliest Days in New Documentary",
-   "title_my": "Black Sabbath မှ Tony Iommi ၏ အစောပိုင်းကာလများကို မှတ်တမ်းတင်ရိုက်ကူးထားသည့် ရုပ်ရှင်အသစ်တွင် ကြည့်ရှုနိုင်",
-   "summary_my": "ဂစ်တာပညာရှင်က Godfather of Heavy Metal: Volume Two တွင် \"ကျွန်တော်တို့မှာ နှစ်ရက်ပဲ ရှိတယ်\" ဟု ပြန်ပြောင်းပြောပြခဲ့သည်။ \"တစ်ရက်က အသံသွင်းဖို့ဖြစ်ပြီး ဒုတိယရက်ကတော့ မစ်ဆင်းလုပ်ဖို့ပါပဲ\"",
-   "url": "https://www.rollingstone.com/music/music-news/black-sabbath-tony-iommi-first-album-documentary-1235683295/",
-   "published": "2026-12-23T22:34:53Z"
-  },
-  {
-   "id": "a-84f5a8151f8822",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Chile shuts down major copper mine amid environmental contamination crisis",
-   "title_my": "ပတ်ဝန်းကျင်ညစ်ညမ်းမှု အကျပ်အတည်းကြောင့် ချီလီနိုင်ငံက ကြေးနီသတ္တုတွင်းကြီးကို ပိတ်သိမ်း",
-   "summary_my": "Anglo American မှ အကြီးတန်းအရာရှိများသည် နိုင်ငံ၏ 'အကြီးမားဆုံး သဘာဝပတ်ဝန်းကျင်ဆိုင်ရာ ကပ်ဘေး' နှင့်ပတ်သက်၍ တရားရေးအရ စစ်ဆေးမှုများနှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-   "published": "2026-12-23T22:32:54Z"
   }
  ]
 }
