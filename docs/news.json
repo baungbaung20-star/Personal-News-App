@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25T04:01:52Z",
+ "updated": "2026-12-25T04:31:28Z",
  "articles": [
+  {
+   "id": "a-0cb452a4c36748",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+   "title_my": "ရုရှား-ယူเครน ခရစ္စမတ် အပစ်အခတ်ရပ်စဲရေးကို ထရမ့် ကြိုဆို",
+   "summary_my": "အမေရိကန်သမ္မတ ဒေါ်နယ်ထရမ့်က ယူเครนသမ္မတနှင့် ရုရှားသမ္မတ ဗလာဒီမာ ပူတင်တို့နှင့် ဆွေးနွေးခဲ့သည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+   "published": "2026-12-25T03:58:01Z"
+  },
+  {
+   "id": "a-564ae51b2c0e85",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+   "title_my": "ဒီမိုကရက်တစ် ကွန်ဂိုသမ္မတနိုင်ငံ၌ မိုးသည်းထန်စွာရွာသွန်းပြီး ရုတ်တရက်ရေကြီးမှုကြောင့် ကားများမျောပါသွား",
+   "summary_my": "ဒီမိုကရက်တစ် ကွန်ဂိုသမ္မတနိုင်ငံ၏ မြို့တော် ကင်ရှាសာတွင် ရုတ်တရက်ရေကြီးမှုကြောင့် လူ ၁၁၅ ဦးထက်မနည်း သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+   "published": "2026-12-25T03:45:37Z"
+  },
   {
    "id": "a-e08968deffb303",
    "source": "Al Jazeera",
@@ -2979,26 +2999,6 @@
    "title_my": "တိုက်ဂါးသည် ၂၀၂၇ ခုနှစ်တွင် အထူးခွင့်ပြုချက်ကို အသုံးပြုမည်ဖြစ်ပြီး ပွဲစဉ်များ ပိုမိုကစားရန် လမ်းပွင့်သွားပြီဖြစ်",
    "summary_my": "တိုက်ဂါး ဝုဒ်စ်သည် ၂၀၂၇ PGA Tour ရာသီအတွက် ကာလရှောက်ဝင်ငွေအထူးခွင့်ပြုချက်ကို အသုံးပြုမည်ဖြစ်ရာ ၎င်း၏ ကစားခွင့်အရည်အချင်းကို ထိန်းသိမ်းထားနိုင်ပြီး ဆန္ဒရှိပါက ပြိုင်ပွဲများ ပိုမိုကစားနိုင်မည်ဖြစ်သည်။",
    "url": "https://www.espn.com/golf/story/_/id/50868735/tiger-use-exemption-27-possibly-play-more-tournaments",
-   "published": "2026-12-24T01:13:17Z"
-  },
-  {
-   "id": "a-4767a4fdc741c5",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Packers' Hopper gets new choppers, vows to never play without mouthguard again",
-   "title_my": "Packers အသင်းမှ ဟော်ပါသည် သွားတုအသစ်တပ်ဆင်ခဲ့ပြီး ပါးစပ်ကာကွယ်ရေးပစ္စည်း မပါဘဲ နောက်တစ်ကြိမ် လုံးဝမကစားတော့ဟု ကတိပြု",
-   "summary_my": "တနင်္ဂနွေနေ့က ဒေါဖင်စ်အသင်းကို အနိုင်ရရှိခဲ့သည့်ပွဲတွင် ရှေ့သွားကျိုးသွားခဲ့သော Packers အသင်းမှ လိုင်းဘက်ကာ တိုင်ရွန် ဟော်ပါက ပါးစပ်ကာကွယ်ရေးပစ္စည်း မပါဘဲ နောက်တစ်ကြိမ် လုံးဝမကစားတော့ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50869139/packers-tyron-hopper-gets-new-teeth-vows-use-mouthguard",
-   "published": "2026-12-24T01:13:17Z"
-  },
-  {
-   "id": "a-f6569326a13920",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Villanova's Royal arrested after 143 mph police chase in Ohio",
-   "title_my": "ဗီလာနိုဗာအသင်းမှ ရွိုင်ရယ်သည် အိုဟိုင်းယိုးပြည်နယ်တွင် တစ်နာရီလျှင် မိုင် ၁၄၃ နှုန်းဖြင့် ရဲကားများက လိုက်လံဖမ်းဆီးစဉ် အဖမ်းခံရ",
-   "summary_my": "ဗီလာနိုဗာအသင်းမှ ဖော်ဝါඩ්ကစားသမား ဒယ်ဗင် ရွိုင်ရယ်သည် ဗုဒ္ဓဟူးနေ့ နံနက်စောစောပိုင်းက ကိုလံဘတ်စ်မြို့အပြင်ဘက်တွင် တစ်နာရီလျှင် မိုင် ၁၄၃ နှုန်းဖြင့် မောင်းနှင်ထွက်ပြေးစဉ် ရဲတပ်ဖွဲ့၏ လိုက်လံဖမ်းဆီးမှုကြောင့် အိုဟိုင်းယိုးပြည်နယ်တွင် အဖမ်းခံရပြီးနောက် စွဲချက်မျိုးစုံနှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867632/villanova-royal-arrested-felony-misdemeanor-charges",
    "published": "2026-12-24T01:13:17Z"
   }
  ]
