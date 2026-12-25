@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-25T15:02:10Z",
+ "updated": "2026-12-25T15:14:19Z",
  "articles": [
+  {
+   "id": "a-7897cb31784bc3",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+   "title_my": "နည်းပညာသည် လူသားဆန်မှု အလင်းရောင်ကို ဘယ်သောအခါမှ မလွှမ်းမိုးသင့်ကြောင်း ခရစ္စမတ် ရုပ်သံမိန့်ခွန်းတွင် ဘုရင်မင်းမြတ် မိန့်ကြား",
+   "summary_my": "ယခုနှစ်၏ သမားရိုးကျ ခရစ္စမတ်သဝဏ်လွှာကို ဘုရင်မင်းမြတ်၏ ကိုယ်ပိုင်နေအိမ်တွင် မှတ်တမ်းတင်ခဲ့ခြင်းဖြစ်ရာ ပုဂ္ဂိုလ်ရေးဆန်သော ခံစားချက်ကို ပေးစွမ်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o",
+   "published": "2026-12-25T15:10:04Z"
+  },
+  {
+   "id": "a-dde3ef82a85761",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
+   "title_my": "Muscle Shoals နှင့် Elvis Presley တို့၏ ကျော်ကြားသော ဘေ့စ်ဂစ်တာသမား Norbert Putnam အသက် 84 နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "အလာဘားမားပြည်နယ်တွင် မွေးဖွားခဲ့သော ဂီတပညာရှင်သည် Muscle Shoals မှ နက်ရှ်ဗီးလ်မြို့၏ ထိပ်တန်းအဆင့်သို့ ရောက်ရှိလာခဲ့ပြီး Willie Nelson၊ Joan Baez၊ Tony Joe White တို့နှင့်အတူ လုပ်ကိုင်ခဲ့ကာ Elvis Presley နှင့်လည်း အချိန်အကြာကြီး လက်တွဲခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/",
+   "published": "2026-12-25T15:04:04Z"
+  },
+  {
+   "id": "a-d813414ff05bae",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Wham's Last Christmas makes history as the 75th Christmas number one",
+   "title_my": "Wham ၏ Last Christmas သီချင်းသည် သမိုင်းတွင် ပထမဆုံးအကြိမ် ခရစ္စမတ် နံပါတ် ၁ ဆုကို 75 ကြိမ်မြောက် ရရှိ",
+   "summary_my": "အဆိုတော် George Michael ကွယ်လွန်ခြင်း ၁၀ နှစ်မြောက် နှစ်ပတ်လည်နေ့တွင် ဤပွဲတော်လာ ဂန္ထဝင်သီချင်းသည် ဇယားထိပ်ဆုံးသို့ ရောက်ရှိလာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o",
+   "published": "2026-12-25T15:00:03Z"
+  },
   {
    "id": "a-e0d272d8185760",
    "source": "ESPN",
@@ -2970,36 +3000,6 @@
    "summary_my": "လူတိုင်းသည် အလက်စီယာ ပူเตလပ်စ် သို့မဟုတ် ဟယ်ရီ ကိန်း ဖြစ်မလာနိုင်သဖြင့် ဤနေရာတွင် ထူးဆန်းသော စာရင်းအင်းဆိုင်ရာ ထိပ်တန်းရေပန်းစားမှုများကို တစ်ဖက်တစ်လမ်းမှ လေ့လာတင်ပြထားသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
    "published": "2026-12-24T10:00:07Z"
-  },
-  {
-   "id": "a-188de6677ca943",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty",
-   "title_my": "ဒဏ်ရာပြဿနာများက အိုကလာဟိုးမားစီးတီး သန်းဒါးအသင်း၏ ဖြစ်လာနိုင်ဖွယ်ရှိသည့် NBA မင်းဆက်ကို မည်သို့ ခြုံငုံခဲ့သနည်း",
-   "summary_my": "အိုကလာဟိုးမားစီးတီးသည် NBA ကို နှစ်ပေါင်းများစွာ စိုးမိုးရန် အသင့်ဖြစ်နေပုံပေါ်သည်။ ၎င်းတို့၏ ကံဆိုးမှုများက ခေတ်သစ်အားကစားပြိုင်ပွဲများ၏ ရုပ်ပိုင်းဆိုင်ရာ ကုန်ကျစရိတ်များကို သတိပေးနေသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander",
-   "published": "2026-12-24T10:00:06Z"
-  },
-  {
-   "id": "a-97cc50927867f1",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Sex! Demons! Awkwardness! Writers on the most unforgettable movie moments of 2026",
-   "title_my": "လိင်၊ နတ်ဆိုးများ၊ အဆင်မပြေမှုများ - ၂၀၂၆ ခုနှစ်၏ အမှတ်ရစရာအကောင်းဆုံး ရုပ်ရှင်အခန်းဝင်များအကြောင်း ရေးသားသူများ",
-   "summary_my": "Obsession နှင့် Artificial မှစ၍ You Can See Everything အထိ ဂါးဒီယန်း စာရေးဆရာများသည် ၎င်းတို့၏ စိတ်ထဲတွင် စွဲထင်ကျန်ရစ်ခဲ့သော မြင်ကွင်းများကို ရွေးချယ်ဖော်ပြထားကြသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026",
-   "published": "2026-12-24T10:00:05Z"
-  },
-  {
-   "id": "a-ce5e41af73e910",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-   "title_my": "အာဆင်နယ်အသင်းသည် အားရစရာ မရှိဖြစ်နေသလော - ပရီးမီးယားလိဂ် အမှတ်ပေးဇယားထိပ်ဆုံးအသင်းအတွက် အဓိက မေးခွန်းသုံးခု",
-   "summary_my": "ဂန်းနားအသင်းသည် ခရစ္စမတ်ကာလတွင် အမှတ်ပေးဇယားထိပ်ဆုံး၌ တစ်ဖန် ပြန်လည်ရပ်တည်နေသည်။ သို့သော် လတ်တလော ပွဲစဉ်ခြောက်ပွဲတွင် နှစ်ပွဲသာ နိုင်ထားခြင်းက မျှော်လင့်ထားသည်ထက် များစွာ လျော့နည်းနေစေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
-   "published": "2026-12-24T10:00:03Z"
   }
  ]
 }
