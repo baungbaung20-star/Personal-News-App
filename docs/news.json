@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-25T18:31:37Z",
+ "updated": "2026-12-25T19:01:51Z",
  "articles": [
+  {
+   "id": "a-8291ff34c02a3a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Strictly Come Dancing crowns its Christmas champions",
+   "title_my": "Strictly Come Dancing အစီအစဉ်၏ ခရစ္စမတ်ချန်ပီယံများကို သရဖူဆောင်းပေး",
+   "summary_my": "ဒိုင်လူကြီးများနှင့် ပရိသတ်တို့က ယခင်က Strictly တွင် ပါဝင်ခဲ့ဖူးသော နာမည်ကျော်များပါဝင်သည့် အတွဲ ခြောက်တွဲကို မဲပေးရွေးချယ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o",
+   "published": "2026-12-25T18:38:38Z"
+  },
+  {
+   "id": "a-e29cc92f7b8e70",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+   "title_my": "ခရစ္စမတ်အကြိုနေ့ ရုံတင်ဝင်ငွေ: Avengers: Doomsday က ဒေါ်လာ ၂၄ သန်းဖြင့် ဦးဆောင်နေပြီး Jumanji 3 က ကြိုတင်ပြသမှုတွင် ဒေါ်လာ ၅.၆ သန်း ရရှိ",
+   "summary_my": "Avengers: Doomsday ရုပ်ရှင်သည် ခရစ္စမတ်အကြိုနေ့တွင် ရုံတင်ဝင်ငွေ အများဆုံးရရှိခဲ့ပြီး မြောက်အမေရိက ရုပ်ရှင်ရုံ 4020 မှ ဒေါ်လာ 24.2 သန်း ရရှိခဲ့သည်။ ၎င်းသည် ဒုတိယအပတ်တွင် ဒေါ်လာ 115 သန်းမှ 130 သန်းအထိ ရရှိရန် ခန့်မှန်းထားသည်။",
+   "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
+   "published": "2026-12-25T18:37:40Z"
+  },
+  {
+   "id": "a-08e0df6ba0d3ff",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+   "title_my": "အစ္စလာမာဘတ်ရှိ ၎င်း၏ရုံးခန်းကို ပိတ်သိမ်းရန် ပါကစ္စတန်၏ လုပ်ဆောင်မှုကို Al Jazeera က ပြင်းထန်စွာ ရှုတ်ချ",
+   "summary_my": "၎င်းသည် နောက်ဆုံးရ သတင်းတစ်ပုဒ် ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+   "published": "2026-12-25T18:23:08Z"
+  },
+  {
+   "id": "a-873d6c47e82807",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How is Iran exporting oil despite the US naval blockade?",
+   "title_my": "အမေရိကန် بحရိပိတ်ဆို့မှုကို ကျော်လွန်၍ အီရန်နိုင်ငံက ရေနံကို မည်သို့တင်ပို့နေသနည်း",
+   "summary_my": "အမေရိကန်၏ ရေနံတင်ပို့မှု ပိတ်ဆို့ထားခြင်းကို တီဟီရန်က တရားဝင်မဟုတ်သော လမ်းကြောင်းများရှာဖွေကာ တင်ပို့မှုကို ကွဲပြားအောင် လုပ်ဆောင်လျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+   "published": "2026-12-25T18:18:20Z"
+  },
   {
    "id": "a-c8685149366ca5",
    "source": "Variety",
@@ -2960,46 +3000,6 @@
    "summary_my": "ကီဗင် ဒူရန်ကို Nike က စာချုပ်ဖျက်သိမ်းခဲ့ပြီးနောက် လီဘรွန် ဂျိမ်းစ်၏ ယခုကဲ့သို့ လုပ်ဆောင်မှု ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
    "published": "2026-12-24T11:27:19Z"
-  },
-  {
-   "id": "a-cf46db0ee3d6fa",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The FCC is retroactively banning ‘DJI white-label’ products",
-   "title_my": "FCC သည် DJI ၏ အမည်ခံထုတ်ကုန်များကို သက်တမ်းနောက်ပြန်ဆုတ်၍ ပိတ်ပင်",
-   "summary_my": "FCC သည် Xtra ကင်မراများနှင့် Skyrover ဒရုန်းများအပါအဝင် DJI ၏ အမည်ခံကုမ္ပဏီ ၉ ခုမှ အတည်ပြုပြီးသား ထقကုန်များကို သက်တမ်းနောက်ပြန်ဆုတ်၍ ပိတ်ပင်လိုက်သည်။ ကုမ္ပဏီများနှင့် လက်လီရောင်းချသူများသည် ရက်ပေါင်း ၆၀ အတွင်း လိုက်နာဆောင်ရွက်ရမည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-   "published": "2026-12-24T11:27:03Z"
-  },
-  {
-   "id": "a-4d86d8288f4034",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
-   "title_my": "ထင်ရှားသော ဆေးရွက်ကြီးကုမ္ပဏီ Imperial Brands သည် ပေါင် ဘီလီယံ ၃၀ ဖြင့် လုပ်ငန်းဝယ်ယူမှုတွင် လန်ဒန်မြို့မှ ထွက်ခွာမည်",
-   "summary_my": "Davidoff စီးကရက်နှင့် Blu ဗိတ်များကို ပိုင်ဆိုင်သည့် Imperial Brands သည် FTSE 100 မှ ထွက်ခွာသည့် နောက်ဆုံးပေါ် ဗြိတိသျှကုမ္ပဏီကြီး ဖြစ်လာမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
-   "published": "2026-12-24T11:22:53Z"
-  },
-  {
-   "id": "a-e1c6f8bab53ca1",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Four big derbies in Irish Premiership on Boxing Day",
-   "title_my": "Boxing Day တွင် အိုင်ယာလန် ပရီးမီးယားလိဂ် ဒါဘီပွဲစဉ်ကြီး ၄ ပွဲ ယှဉ်ပြိုင်မည်",
-   "summary_my": "BBC Sport NI သည် အိုင်ယာလန် ပရီးမီးယားလိဂ်၏ Boxing Day ပွဲစဉ် ၆ ပွဲစလုံးကို သုံးသပ်ဖော်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/cwkggn4emn4ko",
-   "published": "2026-12-24T11:20:10Z"
-  },
-  {
-   "id": "a-cc5397c08c80d8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'In the dark ages' - or is rugby finally letting stars shine?",
-   "title_my": "rugby အားကစားသည် အမှောင်ခေတ်တွင် ရှိနေသလား သို့မဟုတ် ကြယ်ပွင့်များကို တောက်ပခွင့်ပြုနေပြီလား",
-   "summary_my": "အသင်းလိုက် စိတ်ဓာတ်ကို အဓိကထားခြင်းက rugby union အားကစားကို တိုးတက်မှုနှေးကွေးစေခဲ့သလား။ လူပုဂ္ဂိုလ်တစ်ဦးချင်းစီ၏ ထင်ရှားကျော်ကြားမှု စွမ်းအားများ ထွက်ပေါ်လာနေပြီလား။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o",
-   "published": "2026-12-24T11:18:37Z"
   }
  ]
 }
