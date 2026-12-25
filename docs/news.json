@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-25T15:14:19Z",
+ "updated": "2026-12-25T15:31:55Z",
  "articles": [
+  {
+   "id": "a-9da01ae76f6f52",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Europe’s far right says it is saving Christmas; but from whom?",
+   "title_my": "ဥရောပမှ လက်ယာစွန်းအုပ်စုများက ခရစ္စမတ်ကို ကယ်တင်နေသည်ဟု ဆိုသော်လည်း မည်သူ့ထံမှနည်း",
+   "summary_my": "ခရစ္စမတ်သီချင်းများမှသည် သခင်ယေရှုဖွားမြင်ခန်းအထိ ခရစ်ယာန်သင်္ကေတများကို နိုင်ငံရေးတံဆိပ်တစ်ခုသ့ེဝယ် အသုံးပြုလာကြသည်ဟု လေ့လာသူများက ပြောသည်။",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+   "published": "2026-12-25T15:11:51Z"
+  },
   {
    "id": "a-7897cb31784bc3",
    "source": "BBC News",
@@ -10,6 +20,26 @@
    "summary_my": "ယခုနှစ်၏ သမားရိုးကျ ခရစ္စမတ်သဝဏ်လွှာကို ဘုရင်မင်းမြတ်၏ ကိုယ်ပိုင်နေအိမ်တွင် မှတ်တမ်းတင်ခဲ့ခြင်းဖြစ်ရာ ပုဂ္ဂိုလ်ရေးဆန်သော ခံစားချက်ကို ပေးစွမ်းခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o",
    "published": "2026-12-25T15:10:04Z"
+  },
+  {
+   "id": "a-6c2f429d71ce09",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: The King's Christmas message in full",
+   "title_my": "ဘုရင်မင်းမြတ်၏ ခရစ္စမတ်သဝဏ်လွှာ အပြည့်အစုံကို ကြည့်ရှုပါ",
+   "summary_my": "ဘုရင် ချာလ်စ် တတိယမြောက်သည် ဗြိတိန်နိုင်ငံနှင့် ဓနသဟာယနိုင်ငံများအတွက် နှစ်စဉ်ကျင်းပမြဲဖြစ်သော ခရစ္စမတ်နေ့ သဝဏ်လွှာကို ပေးပို့ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo",
+   "published": "2026-12-25T15:10:04Z"
+  },
+  {
+   "id": "a-ed31524a70ae3d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Finland says it likely shot down an armed Russian cruise missile",
+   "title_my": "လက်နက်တပ်ဆင်ထားသည့် ရုရှား ခရုစ်ဒုံးကျည်တစ်စင်းကို ဖင်လန်နိုင်ငံက ပစ်ချခဲ့ဖွယ်ရှိဟု ဆို",
+   "summary_my": "ဖင်လန်နိုင်ငံသည် ရုရှားသံအမတ်ကြီးကို ခေါ်ယူတွေ့ဆုံခဲ့ပြီး ၎င်းတို့နိုင်ငံအား တမင်သက်သက် ရည်ရွယ်တိုက်ခိုက်ခဲ့ခြင်းဖြစ်ကြောင်း အထောက်အထားမရှိကြောင်း သမ္မတက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+   "published": "2026-12-25T15:10:00Z"
   },
   {
    "id": "a-dde3ef82a85761",
@@ -2970,36 +3000,6 @@
    "summary_my": "ဂျေဒီ ဂက်ဆာမာသည် ရိန်းဂျားစ်အသင်းနှင့် စာချုပ်သစ်ချုပ်ဆိုခဲ့ပြီး အဆိုပါတောင်ပံကစားသမားသည် ၂၀၃၀ ပြည့်နှစ် နွေရာသီအထိ အိုင်ဘရော့စ်တွင် ဆက်ရှိနေမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o",
    "published": "2026-12-24T10:04:16Z"
-  },
-  {
-   "id": "a-cd6b8b9f5edb19",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "UK could see one of its warmest Christmas Days on record",
-   "title_my": "ယူကေတွင် စံချိန်တင် အနွေးထွေးဆုံး ခရစ္စမတ်နေ့များထဲမှ တစ်ရက် ဖြစ်လာနိုင်",
-   "summary_my": "အပူချိန်သည် ၁၆ ဒီဂရီဆဲလ်စီးယပ်စ်အထိ ရောက်ရှိလာနိုင်ကြောင်း မိုးလေဝသဌာနက ပြောကြားခဲ့သည်။ လက်ရှိ ခရစ္စမတ်နေ့ အပူချိန်စံချိန်မှာ ၁၉၂၀ ပြည့်နှစ်က သတ်မှတ်ခဲ့သော ၁၅.၆ ဒီဂရီဆဲလ်စီးယပ်စ် ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c3wyy5175qjro",
-   "published": "2026-12-24T10:01:05Z"
-  },
-  {
-   "id": "a-4302c37c2c0684",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Chris Mason: Why a chart about disposable income helps explain politics now",
-   "title_my": "ခရစ် မေဆန်- သုံးစွဲနိုင်သော ဝင်ငွေဆိုင်ရာ ဇယားတစ်ခုက လက်ရှိ နိုင်ငံရေးကို ရှင်းပြရာတွင် အဘယ်ကြောင့် အထောက်အကူပြုသနည်း",
-   "summary_my": "လွန်ခဲ့သည့် 7 စုနှစ်အတွင်း သုံးစွဲနိုင်သော ဝင်ငွေကို ဖော်ပြထားသည့် ဘဏ္ဍာရေး လေ့လာမှုများဆိုင်ရာ အင်စတီကျု (IFS) ၏ ဇယားတစ်ခုတွင် လာမည့်နှစ်များ၏ နိုင်ငံရေးအတွက် သင်ခန်းစာများ ပါဝင်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo",
-   "published": "2026-12-24T10:01:04Z"
-  },
-  {
-   "id": "a-0cbc06e83ef262",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
-   "title_my": "မှားယွင်းပစ်ခတ်မှုများ၊ ဖาวလ်အများဆုံးနှင့် စူပါဆပ်ကစားသမားများ - ၂၀၂၆ ပရီးမီးယားလိဂ်အတွက် အခြားသောဆုများ",
-   "summary_my": "လူတိုင်းသည် အလက်စီယာ ပူเตလပ်စ် သို့မဟုတ် ဟယ်ရီ ကိန်း ဖြစ်မလာနိုင်သဖြင့် ဤနေရာတွင် ထူးဆန်းသော စာရင်းအင်းဆိုင်ရာ ထိပ်တန်းရေပန်းစားမှုများကို တစ်ဖက်တစ်လမ်းမှ လေ့လာတင်ပြထားသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
-   "published": "2026-12-24T10:00:07Z"
   }
  ]
 }
