@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25T02:01:44Z",
+ "updated": "2026-12-25T02:31:56Z",
  "articles": [
+  {
+   "id": "a-96dfb84162a076",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
+   "title_my": "ကြီးမားသော ညစာစားပွဲ၊ လျှို့ဝှက်ဆנטာနှင့် ပင်ဂွင်းငှက်များ- အန္တာတတိယတိုက်တွင် ခရစ္စမတ်ကို ကျွန်ုပ်မည်ကဲ့သို့ ကုန်ဆုံးနေသနည်း",
+   "summary_my": "အသက် 28 နှစ်အရွယ် Milly Dunne သည် အန္တာတတိယတိုက်ရှိ Rothera သုတေသနစခန်းတွင် ခရစ္စမတ်ကို ကုန်ဆုံးနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o",
+   "published": "2026-12-25T02:05:23Z"
+  },
+  {
+   "id": "a-aef4e143884e1e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Royal Family to attend traditional Christmas service at Sandringham",
+   "title_my": "တော်ဝင်မိသားစုသည် Sandringham ရှိ သမားရိုးကျ ခရစ္စမတ်ဝတ်ပြုဆုတောင်းပွဲသို့ တက်ရောက်မည်",
+   "summary_my": "တော်ဝင်မိသားစုဝင်များသည် Norfolk စံအိမ်တော်တွင် နှစ်စဉ်ကျင်းပသည့် ဝတ်ပြုဆုတောင်းပွဲသို့ တက်ရောက်ရန် စုဝေးနေကြသော လူအုပ်ကြီးကို နှုတ်ဆက်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o",
+   "published": "2026-12-25T01:59:32Z"
+  },
   {
    "id": "a-9b372a61944f23",
    "source": "The Guardian",
@@ -112,6 +132,16 @@
    "published": "2026-12-25T00:36:09Z"
   },
   {
+   "id": "a-b4f94f99cd634a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "title_my": "ဘင်္ဂလားဒေ့ရှ်၏ ဖယ်ရှားခံထားရသော ခေါင်းဆောင်က မည်သည့်အချိန်မဆို ပြန်လာမည်ဟု ဆိုသဖြင့် ပြည်သူများ အကြမ်းဖက်မှုကို စိုးရိမ်နေကြ",
+   "summary_my": "လူသားမျိုးနွယ်အပေါ် ကျူးလွန်သည့် ရာဇဝတ်မှုများဖြင့် အပြစ်ရှိကြောင်း တွေ့ရှိရပြီးနောက် သေဒဏ်ချမှတ်ခံထားရသော်လည်း Sheikh Hasina က ပြန်လာမည်ဟု အခိုင်အမာ ပြောကြားနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+   "published": "2026-12-25T00:22:28Z"
+  },
+  {
    "id": "a-4810b6cedf06aa",
    "source": "Al Jazeera",
    "category": "world",
@@ -120,6 +150,16 @@
    "summary_my": "ခရစ္စမတ်အကြိုနေ့ မှတ်ချက်စကားများတွင် အမေရိကန် သမ္မတက အစိုးရအပြောင်းအလဲအတွက် လုပ်ဆောင်ရန် မငြင်းဆိုခဲ့ပေ။",
    "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
    "published": "2026-12-25T00:21:25Z"
+  },
+  {
+   "id": "a-2d4b55c89e66b7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Nairobi roundabout home to 50 churches",
+   "title_my": "ဘုရားကျောင်း 50 တည်ရှိရာ Nairobi မြို့ပတ်လမ်းဆုံ",
+   "summary_my": "ယင်းမြို့ပတ်လမ်းဆုံသည် Nairobi ၏ အစည်ကားဆုံး လမ်းမကြီးတစ်ခုပေါ်တွင် တည်ရှိသော်လည်း ဘုရားကျောင်းများသည် ယခုအခါ မသေချာမရေရာသော အနာဂတ်နှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo",
+   "published": "2026-12-25T00:09:13Z"
   },
   {
    "id": "a-3be78b82776620",
@@ -2960,46 +3000,6 @@
    "summary_my": "ကုလသမဂ္ဂသည် கายာနာနိုင်ငံမှ Catherine Pollard ကို ယာယီအတွင်းရေးမှူးချုပ်အဖြစ် ခန့်အပ်လိုက်သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
    "published": "2026-12-24T00:40:39Z"
-  },
-  {
-   "id": "a-b851bbaa2a372c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US and China extend trade truce by 6 months, Trump administration says",
-   "title_my": "အမေရိကန်နှင့် တရုတ်တို့ ကုန်သွယ်ရေး သဘောတူညီချက်ကို ၆ လ ထပ်တိုးလိုက်ကြောင်း အမေရိကန်အစိုးရ ပြောကြား",
-   "summary_my": "အမေရိကန် ဘဏ္ဍာရေးဝန်ကြီး Scott Bessent နှင့် အမေရိကန် ကုန်သွယ်ရေးကိုယ်စားလှယ် Jamieson Greerတို့က အဆိုပါ ရပ်ဆိုင်းထားမှုကို 2027 ခုနှစ် ဇူလိုင်လ 10 ရက်နေ့အထိ တိုးမြှင့်သွားမည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-   "published": "2026-12-24T00:30:20Z"
-  },
-  {
-   "id": "a-f3054e30a85002",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Notable deaths 2026",
-   "title_my": "2026 ခုနှစ်အတွင်း ကွယ်လွန်ခဲ့ကြသည့် ထင်ရှားသူများ",
-   "summary_my": "2026 ခုနှစ်အတွင်း ကントリーတေးဂီတ စူပါစတားတစ်ဦး၊ ဗြိတိသျှရုပ်ရှင် အိုင်ကွန်တစ်ဦးနှင့် အမေရိကန် လူ့အခွင့်အရေး ရှေ့ဆောင်တစ်ဦးတို့ အပါအဝင် အခြားသူများ ကွယ်လွန်ခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko",
-   "published": "2026-12-24T00:09:06Z"
-  },
-  {
-   "id": "a-5f8cf9bce19d38",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-   "title_my": "ဘာရီဆန်နာရှင်နယ် နုတ်ထွက်မှုမှ အန်ဝါ လွတ်မြောက်ခဲ့သော်လည်း ခက်ခဲသော စမ်းသပ်မှုများ ရင်ဆိုင်ရဦးမည်",
-   "summary_my": "ဘာရီဆန်နာရှင်နယ် နုတ်ထွက်သွားပြီးနောက် အန်ဝါ အီဘရာဟิม သည် အာဏာကို ဆက်လက် ဆုပ်ကိုင်ထားနိုင်ခဲ့သော်လည်း ရုန်းကန်ရမည့် လများစွာနှင့် 2028 ခုနှစ် မတိုင်မီ ပြုလုပ်မည့် ခက်ခဲသော ရွေးကောက်ပွဲကို ရင်ဆိုင်ရမည် ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-   "published": "2026-12-24T00:01:20Z"
-  },
-  {
-   "id": "a-e72dba065e104d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Drone restrictions introduced at over 150 UK defence sites",
-   "title_my": "ယူကေ၏ ကာကွယ်ရေးစခန်း ၁၅၀ ကျော်တွင် ဒရုန်းပျံသန်းမှု ကန့်သတ်ချက်များ စတင်ထုတ်ပြန်",
-   "summary_my": "မကြာသေးမီလများအတွင်း စစ်စခန်းများ၌ ထင်ရှားသည့် ဖြစ်ရပ်များစွာ ဖြစ်ပွားခဲ့ပြီးနောက် ယခုကဲ့သို့ လေကြောင်းပိုင်နက် ကန့်သတ်ချက်များ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o",
-   "published": "2026-12-24T00:00:08Z"
   }
  ]
 }
