@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-25T17:02:20Z",
+ "updated": "2026-12-25T17:31:53Z",
  "articles": [
+  {
+   "id": "a-52a9c15736a045",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "title_my": "အသက် 33 နှစ်အရွယ် တောင်အာဖရိก အင်ဖလူယင်ဆာ Sbahle Mpisane ကို ဂျိုဟန်နက်စဘิร์ုတွင် သေဆုံးလျက် တွေ့ရှိ",
+   "summary_my": "ကြံ့ခိုင်ရေး အင်ဖလူယင်ဆာနှင့် ရှင်သန်မှု ရုပ်သံအစီအစဉ် စတားတစ်ဦးဖြစ်သော Mpisane မှာ ထိုးသွင်းဒဏ်ရာဖြင့် သေဆုံးခဲ့ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+   "published": "2026-12-25T17:00:53Z"
+  },
   {
    "id": "a-a018ff42ae39fa",
    "source": "Variety",
@@ -40,6 +50,16 @@
    "summary_my": "ပုပ်ရဟန်းမင်းကြီးက მიმდინარე ගැටුම්များ၏ မှောင်မိုက်မှုအပြင် တစ်ကိုယ်တည်းဖြစ်နေသူများနှင့် အိုးအိမ်မဲ့များ ကြုံတွေ့နေရသည့် အခက်အခဲများကိုပါ မိန့်ကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
    "published": "2026-12-25T16:09:00Z"
+  },
+  {
+   "id": "a-175ba6a61718db",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Vomiting and elation: the dangerous, pulse-racing thrill of Great Lakes sailing",
+   "title_my": "အန်ခြင်းနှင့် ပီတိဖြစ်ခြင်း- Great Lakes ရွက်လွှင့်ခြင်း၏ အန္တရာယ်ရှိပြီး ရင်ခုန်စရာ စိန်ခေါ်မှု",
+   "summary_my": "လျင်မြန်စွာ ရွေ့လျားနေသော မုန်တိုင်းများနှင့် လှိုင်းတံပိုးများက ရွက်တိုင်ကျိုးခြင်းနှင့် ရွက်လွှင့်ခြင်းဆိုင်ရာ စိန်ခေါ်မှုအသစ်များကို ဖြစ်စေသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/25/dangerous-great-lakes-sailing",
+   "published": "2026-12-25T16:00:56Z"
   },
   {
    "id": "a-93cbc454d1e0e1",
@@ -2980,26 +3000,6 @@
    "summary_my": "ကိယက်ฟ์မြို့အပါအဝင် ဗြိတိန်နှင့် ပြင်သစ်ကဲ့သို့သော နိုင်ငံအချို့က လက်ရှိ အပစ်အခတ်ရပ်စဲရေးကို အနည်းဆုံး နှစ်ပတ် သို့မဟုတ် ထိုထက်ပို၍ သက်တမ်းတိုးရန် အဆိုပြုထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
    "published": "2026-12-24T10:53:36Z"
-  },
-  {
-   "id": "a-59aa7564c36372",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "title_my": "ကဗျာစပ်ပြီး မင်္ဂလာဆောင်ကျင်းပခဲ့သော AI မော်ဒယ်ကို စမ်းသပ်မှု OpenAI ပြန်လည်စတင်",
-   "summary_my": "OpenAI သည် ၎င်း၏ စမ်းသပ်ဆဲ EIM-1 မော်ဒယ်ကို ပိုမိုတင်းကျပ်သော အခြေအနေများအောက်တွင် ထပ်မံစမ်းသပ်နေပြီဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "published": "2026-12-24T10:50:37Z"
-  },
-  {
-   "id": "a-cfa6f378082f5d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-   "title_my": "ဂါဇာတွင် ကလေးဆေးရုံ ဂျင်နရေတာ ပျက်စီးသွားပြီး အစ္စရေး၏ လေကြောင်းတိုက်ခိုက်မှုကြောင့် နှစ်ဦးသေဆုံး",
-   "summary_my": "အစ္စရေး၏ တိုက်ခိုက်မှုကြောင့် ပါလက်စတိုင်းအမျိုးသားတစ်ဦးနှင့် ဇနီးဖြစ်သူတို့ သေဆုံးခဲ့ပြီး ၎င်းတို့၏ ကလေးငယ်များ ထိခိုက်ဒဏ်ရာရရှိခဲ့ကြောင်း ဆေးဘက်ဆိုင်ရာ သတင်းရင်းမြစ်များက ဆိုသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-   "published": "2026-12-24T10:46:42Z"
   }
  ]
 }
