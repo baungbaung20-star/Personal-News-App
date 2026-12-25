@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-25T17:31:53Z",
+ "updated": "2026-12-25T18:02:44Z",
  "articles": [
+  {
+   "id": "a-c17db1adfbae72",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "‘NSync Were Planning a Stadium Tour Reunion, But Justin Timberlake ‘Never Committed’",
+   "title_my": "NSync အဖွဲ့သည် ကွင်းကြီးများတွင် ဖျော်ဖြေမည့် ပြန်လည်ဆုံစည်းရေး ခရီးစဉ်ကို စီစဉ်ခဲ့သော်လည်း ဂျပ်စတင် တင်ဘာလိတ်က အတည်မပြုခဲ့ပေ",
+   "summary_my": "တင်ဘာလိတ်အကြောင်း ရိုက်ကူးနေသည့် မှတ်တမ်းရုပ်ရှင်အသစ်အတွက် အင်တာဗျူးများ လုပ်ဆောင်နေစဉ်အတွင်း အဆိုပါ ဖျော်ဖြေရေးခရီးစဉ်ကို ဆွေးနွေးခဲ့ကြကြောင်း သတင်းရင်းမြစ်များက Rolling Stone သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-features/nsync-reunion-tour-justin-timberlake-never-committed-1235677998/",
+   "published": "2026-12-25T17:44:57Z"
+  },
   {
    "id": "a-52a9c15736a045",
    "source": "BBC News",
@@ -10,6 +20,16 @@
    "summary_my": "ကြံ့ခိုင်ရေး အင်ဖလူယင်ဆာနှင့် ရှင်သန်မှု ရုပ်သံအစီအစဉ် စတားတစ်ဦးဖြစ်သော Mpisane မှာ ထိုးသွင်းဒဏ်ရာဖြင့် သေဆုံးခဲ့ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
    "published": "2026-12-25T17:00:53Z"
+  },
+  {
+   "id": "a-572c7a9a67bbce",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
+   "title_my": "မန်ချက်စတာယူနိုက်တက်သည် တန်းဆင်းရမည့်အရေးနှင့် ရင်ဆိုင်နေရသော်လည်း သမိုင်းကြောင်းအရ မျှော်လင့်ချက် ရှိသေးသည်",
+   "summary_my": "ခရစ္စမတ်နေ့တွင် အောက်ဆုံးစာရင်း၌ ရှိနေသော အသင်းအများစုမှာ တန်းဆင်းခဲ့ရသော်လည်း ယူနိုက်တက်အတွက် မျှော်လင့်ချက်ပေးနိုင်သည့် အချက်အလက်များ ရှိနေဆဲဖြစ်သည်။ ပြီးခဲ့သည့် ရာသီက တတိယနေရာ ရရှိခဲ့ပြီးနောက် ယခုကဲ့သို့ အဆင့်ကျဆင်းသွားခြင်းမှာ အံ့သြစရာပင် ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
+   "published": "2026-12-25T17:00:00Z"
   },
   {
    "id": "a-a018ff42ae39fa",
@@ -2980,26 +3000,6 @@
    "summary_my": "ကလီမင့်သည် ကင်ဆာရောဂါအတွက် ဆေးကုသမှုခံယူနေရသဖြင့် Norwich အသင်းသည် တိုမာဆန် ကို ယာယီနည်းပြချုပ်အဖြစ် ခန့်အပ်ရန် စီစဉ်နေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
    "published": "2026-12-24T11:03:26Z"
-  },
-  {
-   "id": "a-d79c490c34c1bc",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her",
-   "title_my": "Bonnie Tyler ၏ မိသားစုသည် သူမကို စောင့်ရှောက်ပေးခဲ့သော ဆေးရုံဝန်ထမ်းများအား ခရစ္စမတ်ခြင်းတောင်း ၁၀၀ ထောက်ပံ့ပေး",
-   "summary_my": "Faro ဆေးရုံက အဆိုတော်၏ မိသားစုအား ကျေးဇူးတင်စကား ဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cjy55lwvqpwyo",
-   "published": "2026-12-24T10:57:27Z"
-  },
-  {
-   "id": "a-a9858620e385be",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ukraine and European allies call for 48-hour truce to be extended",
-   "title_my": "ယူเครนနှင့် ဥရောပမဟာမิตรများက ၄၈ နာရီ အပစ်အခတ်ရပ်စဲရေးကို သက်တမ်းတိုးရန် တောင်းဆို",
-   "summary_my": "ကိယက်ฟ์မြို့အပါအဝင် ဗြိတိန်နှင့် ပြင်သစ်ကဲ့သို့သော နိုင်ငံအချို့က လက်ရှိ အပစ်အခတ်ရပ်စဲရေးကို အနည်းဆုံး နှစ်ပတ် သို့မဟုတ် ထိုထက်ပို၍ သက်တမ်းတိုးရန် အဆိုပြုထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-   "published": "2026-12-24T10:53:36Z"
   }
  ]
 }
