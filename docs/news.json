@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25T05:02:59Z",
+ "updated": "2026-12-25T05:31:31Z",
  "articles": [
+  {
+   "id": "a-a6dfc3fd31f69b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+   "title_my": "AI agents များ စီစဉ်ကျင်းပသည့် မင်္ဂလာပွဲအကြောင်း OpenAI ဖော်ပြ",
+   "summary_my": "အစီရင်ခံစာများအရ AI agents များသည် 3D ဂိမ်းတစ်ခုအတွင်း သစ္စာပြုခြင်း၊ နမ်းခြင်း၊ ကခုန်ခြင်းနှင့် မနာလိုဖြစ်မှုများကို ပြုလုပ်ခဲ့ကြသည်ဟု ဆိုသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+   "published": "2026-12-25T04:58:44Z"
+  },
+  {
+   "id": "a-e4307a068a2620",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+   "title_my": "ထရမ့်က ချစ်ပ်တင်ပို့မှုဥပဒေကို လက်မှတ်ရေးထိုးရန် ရှိနေစဉ် တရုတ်က အမေရိကန်ကို ကုန်သွယ်မှုကို လက်နက်သဖွယ် အသုံးပြုသည်ဟု စွပ်စွဲ",
+   "summary_my": "AI ချစ်ပ်များ တရုတ်သို့ ရောင်းချမှုကို ကန့်သတ်မည့် ဥပဒေကို လက်မှတ်ရေးထိုးမည်ဟု ထရမ့်က ပြောကြားပြီးနောက် ပေကျင်းရှိ သံရုံးက ပြတ်သားသည့် တုံ့ပြန်မှုများ လုပ်ဆောင်မည်ဟု သတိပေးလိုက်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+   "published": "2026-12-25T04:52:42Z"
+  },
   {
    "id": "a-0df5630c40e1db",
    "source": "Al Jazeera",
@@ -559,6 +579,16 @@
    "title_my": "ဘီဘီစီ အင်ဆိုက်ဆိုင်းယင့်",
    "summary_my": "အစွန်းရောက် ရာသီဥတုဖြစ်စဉ် အယ်လ်နီညို၏ သိပ္ပံပညာနှင့် ကမ္ဘာ့တစ်ဝန်း နီးပါး သက်ရောက်မှုများကို လေ့လာစူးစမ်းထားပါသည်။",
    "url": "https://www.bbc.co.uk/sounds/play/w3ct978s",
+   "published": "2026-12-24T21:00:00Z"
+  },
+  {
+   "id": "a-360ade214ae700",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "BBC Inside Science",
+   "title_my": "ဘီဘီစီ အတွင်းပိုင်း သိပ္ပံ",
+   "summary_my": "ပြင်းထန်သော ရာသီဥတုဖြစ်စဉ် El Nino ၏ သိပ္ပံပညာနှင့် ကမ္ဘာလုံးဆိုင်ရာ သက်ရောက်မှုများကို ကျွန်ုပ်တို့ လေ့လာဆန်းစစ်ထားပါသည်။",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
    "published": "2026-12-24T21:00:00Z"
   },
   {
@@ -2970,36 +3000,6 @@
    "summary_my": "လမ်းများ၊ စူပါမားကတ်များမှသည် ဆရာဝန်များနှင့် သွားဆရာဝန်များအထိ ခရစ္စမတ်နှင့် နှစ်သစ်ကူးကာလအကြောင်း သင်သိထားသင့်သမျှကို ဤနေရာတွင် ဖော်ပြထားပါသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no",
    "published": "2026-12-24T01:26:32Z"
-  },
-  {
-   "id": "a-98671ec59b09a4",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Manfred, in letter to Congress, says MLB has lost money for seven years",
-   "title_my": "မန်ဖရက်ဒ်က ကွန်ဂရက်သို့ ပေးပို့သောစာတွင် MLB သည် ၇ နှစ်ဆက်တိုက် ငွေကြေးဆုံးရှုံးခဲ့သည်ဟု ဆို",
-   "summary_my": "လစာအထက်အဆန့်သတ်သတ်မှတ်ရန် ကြိုးပမ်းမှုကို ခုခံပြောကြားရင်း ရော့ဘ်မန်ဖရက်ဒ်က ဗုဒ္ဓဟူးနေ့တွင် ကွန်ဂရက်ကို ပြောကြားရာ၌ MLB သည် ၇ နှစ်အတွင်း ငွေကြေးဆုံးရှုံးခဲ့သည်ဟု ဆိုသည်။",
-   "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
-   "published": "2026-12-24T01:13:17Z"
-  },
-  {
-   "id": "a-052cf2194b9b6b",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Liberty GM Kolb charged in incident with delivery driver",
-   "title_my": "Liberty ဂျင်နရယ်မန်နေဂျာ ကိုလ်ဘ် ပို့ဆောင်ရေးယာဉ်မောင်းနှင့် ဖြစ်ပွားသည့်အမှုတွင် တရားစွဲဆိုခံရ",
-   "summary_my": "ယော်နာသန် ကိုလ်ဘ်ကို ဗုဒ္ဓဟူးနေ့က ဖမ်းဆီးခဲ့ပြီး ကြီးလေးသော သူခိုးမှု၊ သာမန်သူခိုးမှုနှင့် ခိုးရာပါပစ္စည်း လက်ဝယ်တွေ့ရှိမှုတို့ဖြင့် တရားစွဲဆိုထားကြောင်း နယူးယောက်မြို့ ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/wnba/story/_/id/50869965/liberty-gm-kolb-charged-incident-delivery-driver",
-   "published": "2026-12-24T01:13:17Z"
-  },
-  {
-   "id": "a-bf7c0913e8bef8",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Rams rule star WR Adams out for Christmas showdown vs. Seahawks",
-   "title_my": "Rams အသင်းသည် ခရစ္စမတ်ပွဲစဉ်အဖြစ် Seahawks နှင့် ကစားမည့်ပွဲအတွက် ကြယ်ပွင့်တိုက်စစ်ကစားသမား အဒမ်စ်ကို ပယ်ထုတ်",
-   "summary_my": "Rams အသင်း၏ Wide Receiver ကစားသမား ဒေဗန်တေ အဒမ်စ်သည် ယခုတစ်ပတ် ဒဏ်ရာရကစားသမားစာရင်းမှ ပြန်လည်ထွက်ပေါ်လာမည်မဟုတ်သဖြင့် သောကြာနေ့တွင် Seahawks အသင်းနှင့်ကစားမည့်ပွဲကို လွဲချော်မည်ဖြစ်သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
-   "published": "2026-12-24T01:13:17Z"
   }
  ]
 }
