@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-25T01:08:30Z",
+ "updated": "2026-12-25T01:31:33Z",
  "articles": [
+  {
+   "id": "a-d913d33f98411c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
+   "title_my": "2026 ခုနှစ် နှစ်ပတ်လည် ပဟေဠိ အပိုင်း 1 - ဤလက်ဝှေ့သမားသည် ပွဲအတွင်း ဆံပင်များ အဘယ်ကြောင့် ကျွတ်ထွက်သွားခဲ့သနည်း။",
+   "summary_my": "2026 ခုနှစ် ဇန်နဝါရီလမှ မတ်လအတွင်း ကမ္ဘာပေါ်တွင် ဖြစ်ပျက်ခဲ့သည်များကို သင်မည်မျှအထိ သတိထားမိခဲ့သနည်း။",
+   "url": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o",
+   "published": "2026-12-25T01:25:04Z"
+  },
+  {
+   "id": "a-5be98e705ed17d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gaza’s Christians mark fourth Christmas amid genocide",
+   "title_my": "လူမျိုးတုံးသတ်ဖြတ်မှုကြားတွင် ဂါဇာကမ္ပည်းဝင် ခရစ်ယာန်များ စတုတ္ထအကြိမ်မြောက် ခရစ္စမတ်ပွဲတော်ကို ကျင်းပ",
+   "summary_my": "လေးနှစ်ကြာမြင့်နေပြီဖြစ်သော လူမျိုးတုံးသတ်ဖြတ်မှု ဆက်လက်ဖြစ်ပွားနေစဉ် ပါလက်စတိုင်းခရစ်ယာန်များသည် ငြိမ်းချမ်းရေးအတွက် ဆုတောင်းရင်း ခရစ္စမတ်အကြိုည တရားပွဲသို့ စုဝေးရောက်ရှိခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+   "published": "2026-12-25T01:19:07Z"
+  },
+  {
+   "id": "a-529b1baafe1a7f",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Follow live: Eagles host Texans on Thursday Night Football",
+   "title_my": "တိုက်ရိုက်ကြည့်ရှုရန် - Eagles အသင်းသည် Thursday Night Football တွင် Texans အသင်းကို အိမ်ကွင်း၌ လက်ခံကစားမည်",
+   "summary_my": "",
+   "url": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
+   "published": "2026-12-25T01:15:38Z"
+  },
+  {
+   "id": "a-9b27a1347a47d6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Libya reopens Tripoli International Airport after 12 years of closure",
+   "title_my": "လစ်ဗျားနိုင်ငံသည် 12 နှစ်ကြာ ပိတ်ထားခဲ့ရသည့် ထရီပိုလီအပြည်ပြည်ဆိုင်ရာလေဆိပ်ကို ပြန်လည်ဖွင့်လှစ်",
+   "summary_my": "ဝန်ကြီးချုပ် Dbeibah က တာမင်နယ် 1 သည် ခရီးသည်များအတွက် အဆင်သင့်ဖြစ်နေပြီဖြစ်ပြီး ဒုတိယတာမင်နယ်အတွက် ဆောက်လုပ်ရေးလုပ်ငန်းများ စတင်မည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+   "published": "2026-12-25T01:15:21Z"
+  },
+  {
+   "id": "a-8a9598fa5d57dd",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Through grief, change and a ring, KAT knows his 'value'",
+   "title_my": "ဝမ်းနည်းပူဆွေးမှု၊ အပြောင်းအလဲနှင့် လက်စွပ်တစ်ကွင်းတို့မှတစ်ဆင့် KAT သည် သူ၏ 'တန်ဖိုး' ကို သိရှိထား",
+   "summary_my": "Karl-Anthony Towns သည် Knicks အသင်းနှင့် စာချုပ်ညှိနှိုင်းမှုများတွင် သူ၏တန်ဖိုးကို မည်မျှရှိသည်ဟု ယုံကြည်ကြောင်းကို ဘယ်သောအခါမှ အလျှော့မပေးခဲ့ပေ။",
+   "url": "https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset",
+   "published": "2026-12-25T01:12:27Z"
+  },
+  {
+   "id": "a-0f37724a68147b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Knicks lock up All-Star center Towns with four-year, $220 million extension",
+   "title_my": "Knicks အသင်းသည် အယ်လ်စတာစင်တာလူနာ Karl-Anthony Towns ကို 4 နှစ်၊ အမေရိကန်ဒေါ်လာ 220 သန်းဖြင့် စာချုပ်သက်တမ်းတိုး",
+   "summary_my": "လက်ရှိ NBA ချန်ပီယံ Knicks အသင်းနှင့် Karl-Anthony Towns တို့သည် 4 နှစ်၊ အမေရိကန်ဒေါ်လာ 220 သန်းဖြင့် စာချုပ်သက်တမ်းတိုးရန် သဘောတူညီခဲ့ကြပြီး 2030-31 ရာသီအထိ အသင်း၏ အဓိကမဏ္ဍိုင်တစ်ဦးကို ထိန်းသိမ်းနိုင်ခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+   "published": "2026-12-25T01:11:42Z"
+  },
+  {
+   "id": "a-f728646e411b79",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Jake Paul knocked out cold by Doumbe, casting doubt on his boxing future",
+   "title_my": "Jake Paul သည် Doumbe ၏ ထိုးနှက်ချက်ကြောင့် အသိစိတ်လွတ် ترလဲကျခဲ့ရပြီး ၎င်း၏ လက်ဝှေ့အနာဂတ်အတွက် သံသယဝင်စရာဖြစ်လာ",
+   "summary_my": "Anthony Joshua ကို အရေးနိမ့်ခဲ့ပြီးနောက် ပထမဆုံးအကြိမ်အဖြစ် ရင်ပြင်သို့ ပြန်လည်ရောက်ရှိလာသော Jake Paul သည် ပြင်သစ် ကစ်ဘောက်ဆင်ဝါရင့် Cedric Doumbe ၏ ပြင်းထန်သော တစ်ချက်ထိုးအလဲထိုးခံရမှုနှင့် ကြုံတွေ့ခဲ့ရသည်။",
+   "url": "https://www.espn.com/boxing/story/_/id/50875440/jake-paul-knocked-cedric-doumbe-second-straight-ko-loss",
+   "published": "2026-12-25T01:11:42Z"
+  },
+  {
+   "id": "a-fbcdf122eb2df5",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sources: DeRozan, Nuggets exploring split amid frustration over his role",
+   "title_my": "သတင်းရင်းမြစ်များ - DeRozan နှင့် Nuggets အသင်းတို့သည် ၎င်း၏ အခန်းကဏ္ဍအပေါ် မကျေနပ်မှုများကြောင့် လမ်းခွဲရန် စဉ်းစားနေ",
+   "summary_my": "အသင်းတွင် ၎င်း၏နေရာ အားနည်းလာခြင်းကြောင့် စိတ်ပျက်နေသော DeMar DeRozan သည် အသင်းမှ အပြောင်းအရွှေ့ သို့မဟုတ် စာချုပ်ဖျက်သိမ်းမှုကို ရှာဖွေနေစဉ် နီးကပ်သော အနာဂတ်တွင် Nuggets အသင်းသို့ ပြန်လည်ရောက်ရှိလာရန် မရှိတော့ကြောင်း ESPN သတင်းရင်းမြစ်များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+   "published": "2026-12-25T01:11:42Z"
+  },
+  {
+   "id": "a-ddd493d447e55b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sources: Former five-star CB Dijon Lee Jr. to enter transfer portal, leaving Alabama",
+   "title_my": "သတင်းရင်းမြစ်များအဆိုအရ Alabama အသင်းမှထွက်ခွာမည့် ၎င်း၏ဂုဏ်ဒြပ်ငါးကြယ်ပွင့် cornerback Dijon Lee Jr. သည် transfer portal သို့ ဝင်ရောက်ရန်ရှိ",
+   "summary_my": "ယခင်က ဂုဏ်ဒြပ်ငါးကြယ်ပွင့် ဒုတိယနှစ် cornerback ဖြစ်သူ Dijon Lee Jr. သည် transfer portal သို့ ဝင်ရောက်ရန် စီစဉ်နေကြောင်း ESPN သတင်းရင်းမြစ်များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50875719/cb-dijon-lee-jr-enter-transfer-portal-two-seasons-alabama",
+   "published": "2026-12-25T01:11:42Z"
+  },
   {
    "id": "a-fdd3877f16e2a9",
    "source": "Al Jazeera",
@@ -2910,96 +3000,6 @@
    "summary_my": "Alex Sanderson သည် ၎င်း၏အသင်းအား Prem ၏ ထိပ်သီးလေးသင်းစာရင်းဝင်ရန် ကြိုးပမ်းရာတွင် သားကောင်ရှာသည့် တိရစ္ဆာန်ကဲ့သို့သော စိတ်ဓာတ်မျိုး မွေးမြူကြရန် တိုက်တွန်းခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c50mmzv7z930o",
    "published": "2026-12-23T23:43:57Z"
-  },
-  {
-   "id": "a-2adf69a11fc30a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "US-China trade truce extended by six months, Bessent says",
-   "title_my": "ယူအက်စ်-တရုတ် ကုန်သွယ်ရေး အပစ်အခတ်ရပ်စဲမှုကို ခြောက်လ သက်တမ်းတိုးမည်ဟု Bessent ပြော",
-   "summary_my": "ယခုကဲ့သို့ ဆောင်ရွက်လာခြင်းသည် တရုတ်က ရှုတ်ချထားသည့် အမေရိကန်၏ ချစ်ပ်ပြား ကန့်သတ်ချက်များကို Trump က တင်းကျပ်ရန် စဉ်းစားနေချိန်တွင် ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-   "published": "2026-12-23T23:38:51Z"
-  },
-  {
-   "id": "a-010692455c46d8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Myanmar to pause offensives over Christmas as air strikes continue",
-   "title_my": "လေကြောင်း တိုက်ခိုက်မှုများ ဆက်လက်ဖြစ်ပွားနေချိန်တွင် မြန်မာနိုင်ငံက ခရစ္စမတ်ကာလ၌ ထိုးစစ်ဆင်မှုများကို ရပ်ဆဲမည်",
-   "summary_my": "ဒီဇင်ဘာ ၂၄ ရက်မှ ၂၆ ရက်အထိ ထိုးစစ်ဆင်မှုများကို ရပ်ဆဲသွားမည်ဖြစ်ကြောင်း ဗိုလ်ချုပ်မှူးကြီး မင်းအောင်လှိုင်က ပြောကြားခဲ့သည်။ အတိုက်အ的ခံများကမူ ဤလုပ်ရပ်ကို ယုံကြည်၍မရဟု ဆိုသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-   "published": "2026-12-23T23:37:15Z"
-  },
-  {
-   "id": "a-b5bbac5535f9d2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-   "title_my": "ခေါင်းဆောင်ပိုင်း အကျပ်အတည်းကြားတွင် Catherine Pollard သည် ကုလသမဂ္ဂယာယီအကြီးအကဲအဖြစ် ကျမ်းသစ္စာကျိန်ဆို",
-   "summary_my": "လုံခြုံရေးကောင်စီတွင် ဆက်ခံမည့်သူနှင့်ပတ်သက်၍ အမြွှာကွဲနေဆဲဖြစ်စဉ် အထွေထွေညီလာခံက Pollard အား ကုလသမဂ္ဂ၏ ယာယီအကြီးအကဲအဖြစ် တစ်ညီတစ်ညွတ်တည်း အတည်ပြုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-   "published": "2026-12-23T23:36:16Z"
-  },
-  {
-   "id": "a-a06c03cf11692e",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
-   "title_my": "West Brom အသင်း၏ ဂိုးသမားနှင့် သူရဲကောင်း Russell Hoult အသက် ၅၄ နှစ်အရွယ်တွင် ကွယ်လွန်",
-   "summary_my": "ကင်ဆာရောဂါ ခံစားနေရသည့် ရပ်ဆယ်ဟော့သည် ကွယ်လွန်သွားပြီဖြစ်ပြီး ၎င်း၏ကွယ်လွန်မှုအတွက် West Brom၊ Derby နှင့် Leicester အသင်းများက ဝမ်းနည်းကြောင်း အမှတ်တရစကားများ ဆိုခဲ့ကြသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
-   "published": "2026-12-23T23:26:01Z"
-  },
-  {
-   "id": "a-2597498aac53c6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-   "title_my": "ခရစ္စမတ်အပစ်အခတ်ရပ်စဲရေးမတိုင်မီ ရုရှား၏ တိုက်ခိုက်မှုများကို ဇလန်းစကီး ရှုတ်ချ",
-   "summary_my": "ယူကရိန်းသမ္မတ ဗိုလိုဒီမာ ဇလန်းစကီးသည် သဘောတူညီထားသည့် အပစ်အခတ်ရပ်စဲရေးမတိုင်မီ ရုရှား၏ ဒုံးကျည်နှင့် ဒရုန်းဖြင့် တိုက်ခိုက်မှုများကို ရှုတ်ချခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "published": "2026-12-23T23:23:27Z"
-  },
-  {
-   "id": "a-639b4894317436",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "In Memoriam: Clint Eastwood",
-   "title_my": "ဂုဏ်ပြုမှတ်တမ်း - Clint Eastwood",
-   "summary_my": "Ars မှ ကျွန်ုပ်တို့ အကြိုက်ဆုံး Eastwood ရုပ်ရှင် ဒါဇင်နှင့်ချီ၍ ကွယ်လွန်သွားပြီဖြစ်သော ဂရိတ်စိုက် သရုပ်ဆောင်နှင့် ဒါရိုက်တာကို ဂုဏ်ပြုထားပါသည်။",
-   "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-   "published": "2026-12-23T23:10:59Z"
-  },
-  {
-   "id": "a-e18d0568f93c45",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
-   "title_my": "ဘက်သလီဟမ် နံရံပေါ်တွင် ကဖီးယားပိတ်စ ဆင်မြန်းထားသည့် သန္ဓေသားယေရှု ပုံသဏ္ဌာန် ရေးဆွဲထား",
-   "summary_my": "အမေရိကန် အနုပညာရှင် Maggie Eileen သည် ဘက်သလီဟမ်မြို့ ခွဲထုတ်ရေးနံရံပေါ်တွင် ပါလက်စတိုင်း ကဖီးယားပိတ်စ ဆင်မြန်းထားသော ယေရှုကလေးငယ်၏ နံရံဆေးရေးပန်းချီကို ရေးဆွဲခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
-   "published": "2026-12-23T23:08:24Z"
-  },
-  {
-   "id": "a-11687405ed5ce6",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-   "title_my": "ကြက်ကြော်၊ စတော်ဘယ်ရီကိတ်နှင့် ချိန်းဆိုတွေ့ဆုံမှု - ဂျပန်စတိုင် ခရစ္စမတ်ပွဲတော်",
-   "summary_my": "ဂျပန်နိုင်ငံတွင် မီးရောင်စုံများ၊ ကိတ်မုန့်များနှင့် ချိန်းဆိုတွေ့ဆုံမှုများပါဝင်သည့် ၎င်းတို့၏ကိုယ်ပိုင် ခရစ္စမတ်ပုံစံ ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno",
-   "published": "2026-12-23T23:00:52Z"
-  },
-  {
-   "id": "a-8bb5103e90eb7e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-   "title_my": "ရှိတ်ခ် ဟာစီနာ၏ မြန်မာနိုင်ငံ (သို့မဟုတ်) ဘင်္ဂလားဒေ့ရှ်သို့ ပြန်လာမည့် ကတိကဝတ်က အဘယ်ကြောင့် ကွဲပြားမှုများ ဖြစ်စေနေသနည်း",
-   "summary_my": "သေဒဏ် ရင်ဆိုင်နေရသော ဘင်္ဂလားဒေ့ရှ်နိုင်ငံသို့ ရှိတ်ခ် ဟာစီနာ ပြန်လာမည်ဟု ကတိပြုထားမှုအကြောင်း သိထားသင့်သည်များ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
-   "published": "2026-12-23T23:00:48Z"
   }
  ]
 }
