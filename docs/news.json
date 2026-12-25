@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-25T12:01:45Z",
+ "updated": "2026-12-25T12:31:40Z",
  "articles": [
+  {
+   "id": "a-eab06b4fdaba35",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘Somali refugees can seek other relief options against deportation,’ says U",
+   "title_my": "ဆိုမာလီဒုက္ခသည်များသည် ပြည်နှင်ဒဏ်ပေးခြင်းမှ ကာကွယ်ရန် အခြားသော တရားဝင်ဖြေရှင်းချက်များကို ရှာဖွေနိုင်သည်ဟု အမေရိကန်က ပြောကြား",
+   "summary_my": "ဆိုမာလီဒုက္ခသည်များသည် အခြားသော တရားဝင်ကယ်ဆယ်ရေးနည်းလမ်းများကို ဆက်လက်ရှာဖွေနိုင်ဆဲဖြစ်ကြောင်း အမေရိကန် လူဝင်မှုကြီးကြပ်ရေးရှေ့နေ အာဖီယာ ယူနုစ်က အယ်လ်ဂျာဇီးယားသို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+   "published": "2026-12-25T12:20:19Z"
+  },
+  {
+   "id": "a-bbc496092de3a0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+   "title_my": "ဂါဇာမှ မုဆိုးမများ- မိခင်ဘဝ၊ စိတ်ဒဏ်ရာနှင့် အဆုံးမရှိသော တာဝန်များကြားတွင်",
+   "summary_my": "သေစေလောက်သော အစ္စရေး၏ တိုက်ခိုက်မှုများကို လွတ်မြောက်လာခဲ့ကြသည့် ပါလက်စတိုင်းအမျိုးသမီးများသည် စိတ်ဒဏ်ရာများကို ရင်ဆိုင်ရင်း ကလေးများကို ကျွေးမွေးပြုစုရန် ရုန်းကန်နေကြရသည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+   "published": "2026-12-25T12:05:58Z"
+  },
+  {
+   "id": "a-18b80cc2df61bb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sudan accuses RSF of launching attacks from Ethiopia",
+   "title_my": "အီသီယိုးပီးရှားနိုင်ငံဘက်မှနေ၍ တိုက်ခိုက်မှုများ ပြုလုပ်နေကြောင်း RSF ကို ဆူဒန်စွပ်စွဲ",
+   "summary_my": "ဂါဒါရစ်တွင် တိုက်ခိုက်မှုများပြုလုပ်ရန် RSF တိုက်ခိုက်ရေးသမားများသည် အီသီယိုးပီးရှားနယ်မြေဘက်မှ ဖြတ်ကျော်လာခဲ့ကြကြောင်း ဆူဒန်စစ်တပ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+   "published": "2026-12-25T12:05:27Z"
+  },
+  {
+   "id": "a-6ccec564bdc942",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "66 goals in 10 games - the most remarkable day in English football history?",
+   "title_my": "ပွဲစဉ် ၁၀ ပွဲတွင် ဂိုး ၆၀ ကျော် သွင်းယူခဲ့ခြင်း - အင်္ဂလန်ဘောလုံးသမိုင်းတွင် အထူးခြားဆုံးနေ့တစ်နေ့လား",
+   "summary_my": "ယခုလိုနှစ်အစပိုင်း လူမှုကွန်ရက်များတွင် ၁၉၆၃ ခုနှစ် ဘောက်ဆིင်ဒေး ဘောလုံးပွဲရလဒ်များ၏ ဖန်သားပြင်ဓာတ်ပုံကို ရှောင်ရှားရန်မှာ မဖြစ်နိုင်သလောက်ပင်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
+   "published": "2026-12-25T12:02:24Z"
+  },
+  {
+   "id": "a-df65121749a9cd",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+   "title_my": "လစ်ဗာပူးအသင်း၏ ကွင်းလယ်တွင် ဆိုဘိုစလိုင်အတွက် နေရာရှိနေဆဲဖြစ်ကြောင်း အီရာအိုလာ အခိုင်အမာပြောကြား",
+   "summary_my": "ဟန်ဂေရီအသင်းခေါင်းဆောင်သည် စပါးအသင်းနှင့်ပွဲစဉ်တွင် နောက်တန်းညာခြမ်း၌ ဝင်ရောက်ကစားခဲ့သည်။ အသင်း၏နည်းပြက အသက် ၂၆ နှစ်အရွယ် ကစားသမား၏ ဘက်စုံကစားနိုင်စွမ်းကို နှစ်သက်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+   "published": "2026-12-25T12:00:52Z"
+  },
+  {
+   "id": "a-c1091c55604d60",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Jensen Huang and the dark side of the founder myth",
+   "title_my": "ဂျန်ဆင် ဟွမ်နှင့် တည်ထောင်သူ ဒဏ္ဍာရီ၏ အမှောင်ဘက်ခြမ်း",
+   "summary_my": "ဂျန်ဆင် ဟွမ်ကို Nvidia ၏ တာဝန်သို့ ပြန်လည်ခန့်အပ်ခြင်းသည် အလွန်တရာမှ မိုက်မဲသည့်အစပြုမှုတစ်ခုဖြစ်ပြီး ဘုတ်အဖွဲ့က ယင်းသို့လုပ်ဆောင်ခဲ့ခြင်းအပေါ် အံ့အားသင့်မိသည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "published": "2026-12-25T12:00:00Z"
+  },
+  {
+   "id": "a-24bf34fe365c0d",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Volkswagen is the canary in China’s automotive coal mine",
+   "title_my": "ဗိုလ်တိုဗင်သည် တရုတ်နိုင်ငံ၏ မော်တော်ကားလုပ်ငန်းအတွက် သတိပေးချက်တစ်ခု ဖြစ်လာ",
+   "summary_my": "ဗိုလ်တိုဗင်အုပ်စုသည် လက်ရှိတွင် အကျပ်အတည်းနှင့် ရင်ဆိုင်နေရသည်။ ဂျာမန်မော်တော်ကားလုပ်ငန်းကြီးသည် ဒေါ်လာ ၆.၅ ဘီလီယံ ဆုံးရှုံးမှုနှင့်အတူ ငွေကြေးဖြင့်သာ ဖြေရှင်း၍မရနိုင်သော ကြီးမားသည့် ခြိမ်းခြောက်မှုကို ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+   "published": "2026-12-25T12:00:00Z"
+  },
   {
    "id": "a-5216b8246fb33d",
    "source": "BBC News",
@@ -2930,76 +3000,6 @@
    "summary_my": "Khyber Pakhtunkhwa ပြည်နယ် Qambar Khel ရွာရှိပေါက်ကွဲမှုတွင်အနည်းဆုံးလူ ၃၀ ဒဏ်ရာရရှိခဲ့ကြောင်းသတင်းရင်းမြစ်များကAl Jazeera သို့ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
    "published": "2026-12-24T07:41:07Z"
-  },
-  {
-   "id": "a-6500c63ac06393",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Triumph, heartache & towels - Welsh football's year",
-   "title_my": "အောင်မြင်မှု၊ နှမြောတသမှုနှင့် တဘက်များ - ဝေလဘောလုံးလောက၏ ၂၀၂၆ ခုနှစ်",
-   "summary_my": "BBC Sport Wales သည် ၂၀၂၆ ခုနှစ်အတွင်း ဝေလဘောလုံးလောက၏ အဓိကအခိုက်အတန့်များကို ပေါ့ပေါ့ပါးပါး ပြန်လည်ကြည့်ရှုထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o",
-   "published": "2026-12-24T07:40:37Z"
-  },
-  {
-   "id": "a-e4479bc28faf11",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
-   "title_my": "‘ဒါ မလွယ်ကူခဲ့ပါဘူး’၊ အပြည်ပြည်ဆိုင်ရာ တရားရုံး (ICJ) သို့ သွားရောက်ပြီး ရှားပါးသည့် လူမျိုးသုဉ်းသတ်ဖြတ်မှု ဆုံးဖြတ်ချက်ကို ရယူခဲ့ကြသည့် ရိုဟင်ဂျာများ",
-   "summary_my": "ဒုက္ခသည်များသည် မြန်မာနိုင်ငံ၏ ရက်စက်ကြမ်းကြုတ်မှုများနှင့်ပတ်သက်သည့် ထွက်ဆိုချက်များကို စုဆောင်းခဲ့ကြပြီး ဘင်္ဂလားဒေ့ရှ်ဒုက္ခသည်စခန်းများမှသည် တရားစွဲဆိုမှုအတွက် ဟိဂ်မြို့သို့ သွားရောက်ခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
-   "published": "2026-12-24T07:33:27Z"
-  },
-  {
-   "id": "a-ae150201f72182",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
-   "title_my": "အပတ်စဉ် အားကစားပဟေဠိ - မန်ယူအသင်းသည် ခရစ္စမတ်ကာလတွင် နောက်ဆုံးအကြိမ် အောက်ဆုံးသို့ မည်သည့်အခါက ရောက်ခဲ့သနည်း။",
-   "summary_my": "လွန်ခဲ့သော ၇ ရက်အတွင်း ကမ္ဘာ့အားကစားလောကတွင် ဖြစ်ပျက်ခဲ့သည်များကို သင်မည်မျှအာရုံစိုက်ခဲ့သနည်း။",
-   "url": "https://www.bbc.co.uk/sport/articles/cmdeen04w042o",
-   "published": "2026-12-24T07:23:37Z"
-  },
-  {
-   "id": "a-7dca5b5cf19504",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Malaysia king orders ministers who resigned to stay on amid political row",
-   "title_my": "နိုင်ငံရေး အကျပ်အတည်းကြားတွင် ရာထူးမှ နုတ်ထွက်ခဲ့သော ဝန်ကြီးများကို ဆက်လက် တာဝန်ထမ်းဆောင်ရန် မလေးရှားဘုရင် အမိန့်ပေး",
-   "summary_my": "Barisan Nasional အစုအဖွဲ့ နုတ်ထွက်သွားခြင်းသည် ၂၀22 ခုနှစ်တွင် ဝန်ကြီးချုပ်ဖြစ်လာပြီးနောက်ပိုင်း အန်ဝါအတွက် အကြီးမားဆုံး အာဏာစမ်းသပ်မှု ဖြစ်လာသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
-   "published": "2026-12-24T07:13:41Z"
-  },
-  {
-   "id": "a-dac07d0821435d",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "‘I’ve never simultaneously hated so many characters but enjoyed a movie so much’: your best films of 2026",
-   "title_my": "ဇာတ်ကောင်တွေကို ဒီလောက်တောင် မုန်းတီးမိပြီး ရုပ်ရှင်ကို ဒီလောက်တောင် သဘောကျမိတာမျိုး တစ်ခါမှ မရှိဖူးဘူး - ၂၀၂۶ ခုနှစ်အတွက် သင်တို့၏ အကောင်းဆုံးရုပ်ရှင်များ",
-   "summary_my": "ယခုနှစ်၏ အကြိုက်ဆုံးဇာတ်ကားများသည် ဒရာမာ၊ မှတ်တမ်းနှင့် ဟာသဇာတ်လမ်းများ ပါဝင်သည်။ Andy Weir ၏ စာအုပ်ကို အထူးအားပေးသူတစ်ဦးအနေဖြင့် ဤဇာတ်ကားကို အနည်းငယ် စိုးရိမ်မိခဲ့သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/24/ive-never-simultaneously-hated-so-many-characters-but-enjoyed-a-movie-so-much-your-best-films-of-2026",
-   "published": "2026-12-24T07:00:55Z"
-  },
-  {
-   "id": "a-c2d1bac3842d78",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Chilean police clash with protestors over copper mine spill",
-   "title_my": "ကြေးနီသတ္တုတွင်း ယိုစိမ့်မှုနှင့်ပတ်သက်၍ ချီလီရဲနှင့် ဆန္ဒပြသူများ ထိပ်တိုက်ရင်ဆိုင်",
-   "summary_my": "ဆန်တီเอဂိုမြို့ရှိ Anglo American ၏ ရုံးခန်းများရှု့တွင် ဆန္ဒပြနေသူများကို ချီလီရဲတပ်ဖွဲ့က ရေပိုက်ကားများဖြင့် လူစုခွဲခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
-   "published": "2026-12-24T06:55:16Z"
-  },
-  {
-   "id": "a-e1c3c650b21ec6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why I find little comfort in the Christmas truce in Ukraine",
-   "title_my": "ယူကရိန်းနိုင်ငံ ခရစ္စမတ်အပစ်အခတ်ရပ်စဲရေးတွင် အဘယ်ကြောင့် နှစ်သိမ့်မှု အနည်းငယ်သာ ရရှိသည်ကို",
-   "summary_my": "တိုက်ပွဲများ ရပ်နားနေသည့်ရက်များတွင်ပင် စစ်ပွဲ၏အမှတ်တရများ သို့မဟုတ် နောင်လာမည့်အခြေအနေများကို ကြောက်ရွံ့ခြင်းမှ ကျွန်ုပ်တို့ မလွတ်မြောက်နိုင်ပါ။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-   "published": "2026-12-24T06:46:27Z"
   }
  ]
 }
