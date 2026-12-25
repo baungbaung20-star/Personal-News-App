@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-25T19:01:51Z",
+ "updated": "2026-12-25T19:31:48Z",
  "articles": [
+  {
+   "id": "a-0b071b09790cc4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli strikes leave widespread destruction across Gaza",
+   "title_my": "အစ္စရေး၏ တိုက်ခိုက်မှုများကြောင့် ဂါဇာကမ်းမြောင်တစ်ခွင်တွင် ကျယ်ကျယ်ပြန့်ပြန့် ပျက်စီးဆုံးရှုံးမှုများ ဖြစ်ပေါ်",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+   "published": "2026-12-25T19:15:44Z"
+  },
+  {
+   "id": "a-38e0dc42be5ce8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+   "title_my": "ရာဇဝတ်ကောင်များနှင့် လူဝင်မှုကြီးကြပ်ရေးကို ဝေဖန်ရင်း ဇွန်ဘိုက 'MERRY CHRISTMAS' ဟု ပြောကြား",
+   "summary_my": "အမေရိကန်သမ္မတသည် ရာဇဝတ်မှုနှင့် ပြည်နှင်ဒဏ်ပေးရေးဆိုင်ရာ ၎င်း၏အစိုးရ၏ မှတ်တမ်းများကို ချီးကျူးခဲ့ပြီး ရီပတ်ဘလစ်ကန်တို့၏ ကြားဖြတ်ရွေးကောက်ပွဲ ရှုံးနိမ့်မှုများကို လျှော့ချပြောဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+   "published": "2026-12-25T19:12:43Z"
+  },
+  {
+   "id": "a-2e401887303cc1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "title_my": "ဂျေရုဆလင်နေ့စဉ်သတင်းစာ - အစ္စရေးစစ်စခန်းတွင် အသက် 74 နှစ်အရွယ် ပါလက်စတိုင်းအမျိုးသမီးတစ်ဦး တိုက်ခိုက်ခံရ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+   "published": "2026-12-25T18:45:31Z"
+  },
   {
    "id": "a-8291ff34c02a3a",
    "source": "BBC News",
@@ -2372,6 +2402,16 @@
    "published": "2026-12-24T15:30:00Z"
   },
   {
+   "id": "a-4d86d8288f4034",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "title_my": "ပေါင် 30 ဘီလီယံဖြင့် ဝယ်ယူမှုကြောင့် ဆေးလိပ်ကုမ္ပဏီကြီး Imperial Brands သည် UK စတော့ရှယ်ယာဈေးကွက်မှ ထွက်ခွာမည်",
+   "summary_my": "Davidoff စီးရီးနှင့် Blu Vapes တို့ကို ပိုင်ဆိုင်သော Imperial Brands သည် FTSE 100 မှ ထွက်ခွာသည့် နောက်ဆုံးပေါ် UK ကုမ္ပဏီကြီး ဖြစ်လာမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+   "published": "2026-12-24T15:28:06Z"
+  },
+  {
    "id": "a-d4403ce8fd3d08",
    "source": "ESPN",
    "category": "sport",
@@ -2960,46 +3000,6 @@
    "summary_my": "Zoe Sugg သည် 2025 ခုနှစ်တွင် ဗီဒီယိုတင်ဆက်မှုကို ရပ်တန့်ခဲ့ပြီး သူမ၏ ပရိသတ်သန်းပေါင်းများစွာတွင် မေးခွန်းများ ရှိနေမည်ဖြစ်ကြောင်း ဝန်ခံခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo",
    "published": "2026-12-24T11:35:53Z"
-  },
-  {
-   "id": "a-adce55a3bd04c7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "India vs Sri Lanka LIVE: Second T20 cricket international",
-   "title_my": "အိန္ဒိယနှင့် သီရိလင်္ကာ T20 ခရစ်ကက် တိုက်ရိုက်ပွဲစဉ်",
-   "summary_my": "အသင်းသတင်းများနှင့် အကြွေစေ့လှန်မှုများအပါအဝင် နောက်ဆုံးရ တိုက်ရိုက်သတင်းများကို ကျွန်ုပ်တို့၏ စာသားမှတ်ချက်ပေးမှုမှတစ်ဆင့် လိုက်ပါကြည့်ရှုပါ။",
-   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
-   "published": "2026-12-24T11:32:38Z"
-  },
-  {
-   "id": "a-87ffbfe0907704",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
-   "title_my": "ဘောလီးဝုဒ် ဘုရင် ရှာရုခ် ခန်း ပြန်လည်ရောက်ရှိလာမှုကြောင့် အိန္ဒိယတစ်ဝှမ်း အားပေးမှုများ မြင့်တက်",
-   "summary_my": "သုံးနှစ်ကြာ အနားယူပြီးနောက် ၎င်း၏ ရုပ်ရှင်ပြန်လည်ထွက်ရှိလာမှုကြောင့် အိန္ဒိယနိုင်ငံတစ်ဝှမ်းရှိ ပရိသတ်များက မနက်အစောပိုင်း ရုပ်ရှင်ရုံများအထိ သွားရောက်ကာ အခမ်းအနားများဖြင့် အောင်ပွဲခံခဲ့ကြသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
-   "published": "2026-12-24T11:29:23Z"
-  },
-  {
-   "id": "a-a80564e6f739b0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Australian mainland set for first white Christmas in 20 years",
-   "title_my": "သြစတြေးလျတွင် နှစ် 20 အတွင်း ပထမဆုံးအကြိမ် ဆီးနှင်းကျသည့် ခရစ္စမတ် ကြုံတွေ့ရဖွယ်ရှိ",
-   "summary_my": "နူးဆาทဝေးလ် ဒေသအချို့တွင် နွေရာသီ၌ ဆီးနှင်းအချို့ ကျဆင်းလာခြင်းကြောင့် ရှားပါးသည့် ဆီးနှင်းကျသော ခရစ္စမတ်ပွဲတော်ကို ကြုံတွေ့ရဖွယ် ရှိနေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
-   "published": "2026-12-24T11:29:05Z"
-  },
-  {
-   "id": "a-b76d60ed72f419",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "LeBron James sells stake in youth league, retains Nike ‘lifetime’ status",
-   "title_my": "လီဘรွန် ဂျိမ်းစ်သည် လူငယ်လိဂ်မှ ရှယ်ယာများကို ရောင်းချခဲ့ပြီး Nike နှင့် တစ်သက်တာ စာချုပ်ကို ဆက်လက်ထိန်းသိမ်း",
-   "summary_my": "ကီဗင် ဒူရန်ကို Nike က စာချုပ်ဖျက်သိမ်းခဲ့ပြီးနောက် လီဘรွန် ဂျိမ်းစ်၏ ယခုကဲ့သို့ လုပ်ဆောင်မှု ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/24/lebron-james-sells-stake-in-youth-league-retains-nike-lifetime-status?traffic_source=rss",
-   "published": "2026-12-24T11:27:19Z"
   }
  ]
 }
