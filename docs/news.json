@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25T07:41:15Z",
+ "updated": "2026-12-25T08:01:44Z",
  "articles": [
+  {
+   "id": "a-11914017e8cfd5",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Christmas shows 'our fears can be met with hope beyond measure'",
+   "title_my": "ခရစ္စမတ်ပွဲတော်က 'ကျွန်ုပ်တို့၏စိုးရိမ်ပူပန်မှုများကို အတိုင်းအဆမရှိသော မျှော်လင့်ချက်ဖြင့် ရင်ဆိုင်နိုင်သည်' ကို ပြသနေသည်",
+   "summary_my": "အိုင်အယ်လ်အော့ဖ်မန်း (Isle of Man) မြို့တော်ဝန် Tricia Hillas က အနာဂတ်အတွက် မျှော်လင့်ချက်သတင်းစကားသည် ခရစ္စမတ်၏ အဓိကအနှစ်သာရဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo",
+   "published": "2026-12-25T07:52:16Z"
+  },
+  {
+   "id": "a-1d74b3ea860ee7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+   "title_my": "အပစ်အခတ်ရပ်စဲရေးမတိုင်မီ ရုရှားက ယူကရိန်းကို ပြင်းထန်စွာ တိုက်ခိုက်ပြီး အနိုင်ရနေကြောင်း အခိုင်အမာဆို",
+   "summary_my": "ရုရှားသည် ခရစ္စမတ်အပစ်အခတ်ရပ်စဲရေး မလုပ်မီကီယက်နှင့် အခြားမြို့များကို ဦးတည်၍ ယူကရိန်းအပေါ် လေကြောင်းမှ အဓိကတိုက်ခိုက်မှုကြီးများ စတင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+   "published": "2026-12-25T07:26:31Z"
+  },
   {
    "id": "a-33f25df02cc444",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "Yellowstone ရုပ်သံဇာတ်လမ်းတွဲကို မဖန်တီးမီက တေလာ ရှယ်ရီဒန်သည် လော့စ်အိန်ဂျလိစ်မြို့တွင် သရုပ်ဆောင်နည်းပြအဖြစ် လုပ်ကိုင်ခဲ့သည်။ သူ၏ သင်တန်းသားများထဲတွင် အသက် ၁၇ နှစ်အရွယ် ဂျင်နီဖာ လောရဲင့်လည်း ပါဝင်ခဲ့ပြီး သူမ၏ မိခင်ထံမှ သင်ခန်းစာအတွက် ငွေကြေးတစ်ပြားတစ်ချပ်မှ လက်မခံခဲ့ပေ။",
    "url": "https://variety.com/2026/film/news/taylor-sheridan-jennifer-lawrence-acting-lesson-perfect-1236984143/",
    "published": "2026-12-24T03:51:12Z"
-  },
-  {
-   "id": "a-53919108320c63",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Finland shoots down flying object, probes suspected airspace violation",
-   "title_my": "ဖင်လန်နိုင်ငံက ပျံသန်းနေသည့် အရာဝတ္ထုတစ်ခုကို ပစ်ချပြီး လေပိုင်နက်ချိုးဖောက်မှု သံသယဖြင့် စစ်ဆေးနေ",
-   "summary_my": "ဒရုန်း သို့မဟုတ် ဒုံးကျည်ဖြစ်ဖွယ်ရှိသည့် အရာဝတ္ထုတစ်ခုကို ပစ်ချခဲ့ပြီးနောက် နယ်မြေပိုင်နက် ချိုးဖောက်မှု သံသယရှိခြင်းအတွက် တာဝန်ရှိသူများက စုံစမ်းစစ်ဆေးမှု စတင်နေပြီဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-   "published": "2026-12-24T03:46:57Z"
-  },
-  {
-   "id": "a-614220660d9e97",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump signs $1.4 trillion farm bill into law",
-   "title_my": "သမ္မတ ထရမ့်က ဒေါ်လာ ၁.၄ ထရီလီယံတန်ဖိုးရှိ စိုက်ပျိုးရေးဥပဒေကြမ်းကို လက်မှတ်ရေးထိုးပြဋ္ဌာန်း",
-   "summary_my": "အမေရိကန်သမ္မတ ဒေါ်လာဘီလီယံ ၁၄၀၀ နီးပါးတန်ဖိုးရှိ စိုက်ပျိုးရေးဥပဒေကြမ်းကို လက်မှတ်ရေးထိုးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-   "published": "2026-12-24T03:43:41Z"
   }
  ]
 }
