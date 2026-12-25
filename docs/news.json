@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25T05:31:31Z",
+ "updated": "2026-12-25T06:02:13Z",
  "articles": [
+  {
+   "id": "a-0c9da7e26da4d2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "A Ukrainian soldier prays for peace on Christmas",
+   "title_my": "ယူကရိန်းစစ်သားတစ်ဦး ခရစ္စမတ်နေ့တွင် ငြိမ်းချမ်းရေးအတွက် ဆုတောင်း",
+   "summary_my": "Loki ဟု အမည်ဝှက်ထားသော အသက် 37 နှစ်ရှိ ယူကရိန်းစစ်သားက သူ၏ အကြီးမားဆုံး ခရစ္စမတ်ဆုတောင်းမှာ စစ်ပွဲ დასဆုံးရန်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+   "published": "2026-12-25T05:47:58Z"
+  },
+  {
+   "id": "a-9f564cc6e6245b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Khartoum’s Christians look to church for hope after years of Sudan war",
+   "title_my": "ဆူဒန်နိုင်ငံစစ်ပွဲ နှစ်များစွာကြာပြီးနောက် ခာတုမ်မြို့မှ ခရစ်ယာန်များ ဘုရားကျောင်းတွင် မျှော်လင့်ချက်ရှာဖွေ",
+   "summary_my": "ဆူဒန်နိုင်ငံ၏ မြို့တော်သို့ ပြန်လည်ရောက်ရှိလာကြသော ခရစ်ယာန်များအနေဖြင့် လူစုကွဲနေကြရသဖြင့် အတူတကွ ဝတ်ပြုကိုးကွယ်ရန် ခက်ခဲလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+   "published": "2026-12-25T05:28:55Z"
+  },
   {
    "id": "a-a6dfc3fd31f69b",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "ကူဝိတ်နိုင်ငံတွင် ကျင်းပသည့် ဆော်ဒီစူပါဖလား ဗိုလ်လုပွဲ၌ Al-Nassr အသင်းက Al-Ahli ကို 3-1 ဖြင့် အနိုင်ယူခဲ့သည်။ သြစတြေးလျ နည်းပြ Ange Postecoglou သည် အသင်းကို စတင်ကိုင်တွယ်ပြီး ခြောက်လအတွင်း ဆော်ဒီဆုတံဆိပ်ကို ရယူနိုင်ခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty",
    "published": "2026-12-24T01:41:10Z"
-  },
-  {
-   "id": "a-04924ac4033e33",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Cummins and Hazlewood near return but injury clouds linger over Boxing Day Test",
-   "title_my": "Boxing Day ပွဲစဉ်တွင် ပါဝင်ရန် နီးစပ်လာကြသော်လည်း ဒဏ်ရာပြဿနာများ ရှိနေဆဲဖြစ်သည့် Cummins နှင့် Hazlewood",
-   "summary_my": "ကြာသပတေးနေ့ နံနက်ပိုင်း လေ့ကျင့်ခန်းတွင် ပါဝင်ခဲ့ကြသဖြင့် ပုံမှန်မြန်နှုန်းဖြင့် ဘိုလင်းပစ်ကာ ဘက်ဆက်လိုက်ကစားခဲ့ကြသည်။ သြစတြေးလျအသင်းအတွက် ၎င်းတို့ ပြန်လည်ပါဝင်လာနိုင်ခြေ ရှိသော်လည်း မိုးရွာသွန်းမှုများကြောင့် လေ့ကျင့်ခန်းကို အိမ်တွင်းသို့ ပြောင်းရွှေ့ခဲ့ရသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/24/cummins-hazlewood-return-australia-boxing-day-test-cricket",
-   "published": "2026-12-24T01:26:55Z"
-  },
-  {
-   "id": "a-912271d63d64f7",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
-   "title_my": "ခရစ္စမတ်မွေးနေ့ကြိုညတွင် ဆိုင်များမည်သည့်အချိန်တွင် ပိတ်မည်နည်းနှင့် ယနေ့ ပါဆယ်များ ပို့ပေးမည်လား။ ခရစ္စမတ်အတွက် မရှိမဖြစ် လမ်းညွှန်ချက်",
-   "summary_my": "လမ်းများ၊ စူပါမားကတ်များမှသည် ဆရာဝန်များနှင့် သွားဆရာဝန်များအထိ ခရစ္စမတ်နှင့် နှစ်သစ်ကူးကာလအကြောင်း သင်သိထားသင့်သမျှကို ဤနေရာတွင် ဖော်ပြထားပါသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no",
-   "published": "2026-12-24T01:26:32Z"
   }
  ]
 }
