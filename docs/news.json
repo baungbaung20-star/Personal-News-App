@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25T14:02:32Z",
+ "updated": "2026-12-25T14:31:33Z",
  "articles": [
+  {
+   "id": "a-4dd4106c7f8cdf",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Where is Santa: How a wrong phone call started a Christmas tradition",
+   "title_my": "စန်တာဘိုးအိုး ဘယ်မှာလဲ - ဖုန်းမှားခေါ်မိရာကနေ ခရစ္စမတ် ဓလေ့တစ်ခု ဘယ်လိုစတင်ခဲ့သလဲ",
+   "summary_my": "၁၉၅၅ ခုနှစ်က ဖုန်းနံပါတ်မှားခေါ်မိခဲ့မှုကနေ NORAD ရဲ့ စန်တာဘိုးအိုးကို လိုက်လံစောင့်ကြည့်တဲ့ ခရစ္စမတ်ဓလေ့ကို စတင်ပေါ်ပေါက်စေခဲ့ပြီး ယနေ့တိုင် ဆက်လက်ရှိနေဆဲ ဖြစ်ပါတယ်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+   "published": "2026-12-25T14:15:09Z"
+  },
+  {
+   "id": "a-e1fbe43bf0e66f",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "The 10 best experimental albums of 2026",
+   "title_my": "၂၀၂૬ ခုနှစ်အတွက် အကောင်းဆုံး စမ်းသပ်ဆန်းသစ်သော တေးစီးရီး ၁၀ ခု",
+   "summary_my": "Vanishing Twin က သူတို့ရဲ့ အကောင်းဆုံးဟန်ကို ရှشာတွေ့ခဲ့ပြီး Sofie Birch က ပျော်ရွှင်မှုကို ဖော်ကျူးထားကာ Tara Clerkin Trio ကလည်း ၎င်းတို့ရဲ့ ဂီတပုံစံများကို သီချင်းပုံစံအဖြစ်သို့ တိုးမြှင့်ဖန်တီးထားပါတယ်။ ၂၀၂၆ ခုနှစ်ရဲ့ အကောင်းဆုံးဂီတနှင့် ယဉ်ကျေးမှုဆိုင်ရာ အချက်အလက်များကို ဆက်လက်ဖတ်ရှုနိုင်ပါတယ်။",
+   "url": "https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026",
+   "published": "2026-12-25T14:00:54Z"
+  },
   {
    "id": "a-73d52c482ebfcf",
    "source": "Rolling Stone",
@@ -2980,26 +3000,6 @@
    "summary_my": "ဗြိတိန် ကမ္ဘာ့ချန်ပီယံ ရှန်တယ်လ် ကာမရွန် သည် ပွဲတော်ရာသီ ရိုးရာများကို စွန့်လွှတ်ကာ ဒူဘိုင်းတွင် အမေရိကန် ဖိုက်တာ မီခေးလား မေယာ နှင့် ခရစ္စမတ်နေ့၌ ပြန်လည်ယှဉ်ပြိုင် ထိုးသတ်သွားမည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go",
    "published": "2026-12-24T09:29:45Z"
-  },
-  {
-   "id": "a-c9440a67ee2ba9",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "How many seeds have been knocked out at World Darts Championship?",
-   "title_my": "ကမ္ဘာ့ဒါ့တ်ပြိုင်ပွဲတွင် ထိပ်တန်းကစားသမားမည်မျှ ထွက်ခွာခဲ့ရပြီနည်း",
-   "summary_my": "2027 ကမ္ဘာ့ဒါ့တ်ပြိုင်ပွဲ၏ ပထမအဆင့်များတွင် ထိပ်တန်းသတ်မှတ်ခံထားရသော ကစားသမားမည်မျှ ထွက်ခွာခဲ့ရသည်ကို လေ့လာသုံးသပ်ချက်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cwlyy2rq9djro",
-   "published": "2026-12-24T09:29:12Z"
-  },
-  {
-   "id": "a-f85a4e90bd8835",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
-   "title_my": "ကလေးဘဝ မှတ်ဉာဏ်ချို့ယွင်းမှု ဝေဒနာခံစားနေရသော 6 နှစ်အရွယ် ကလေး၏ မိခင်၊ ၎င်း၏ အမည်ဖြင့် ရန်ပုံငွေကောက်ခံသည့် လိမ်လည်သူများ၏ ပစ်မှတ်ဖြစ်လာ",
-   "summary_my": "တိဒ် မက်ဒေးဒ် (Tate McDaid) သည် Sanfilippo ရောဂါစုကို ခံစားနေရသူဖြစ်ပြီး ၎င်း၏ အကြောင်းကို ခွင့်ပြုချက်မရှိဘဲ အွန်လိုင်းတွင် ရန်ပုံငွေ ကောက်ခံမှုတစ်ခု၌ အသုံးပြုခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o",
-   "published": "2026-12-24T09:11:00Z"
   }
  ]
 }
