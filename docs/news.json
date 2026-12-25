@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-25T13:01:57Z",
+ "updated": "2026-12-25T13:33:58Z",
  "articles": [
+  {
+   "id": "a-99a62b64b2bdda",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "title_my": "အမေရိကန်တွင် မုန်တိုင်းများကြောင့် ခရစ္စမတ်နေ့၌ လူ 200,000 ကျော် လျှပ်စစ်မီးပြတ်တောက်ပြီး ခရီးသွားလာမှုများ နှောင့်နှေးကြန့်ကြာခဲ့ရ",
+   "summary_my": "အရှေ့ဘက်ကမ်းရိုးတန်းဒေသတွင် အဓိကအားဖြင့် သုံးစွဲသူ 239,000 ခန့် မီးပြတ်တောက်လျက်ရှိပြီး လေကြောင်းလိုင်း ခရီးစဉ် ရာပေါင်းများစွာကိုလည်း ဖျက်သိမ်းခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+   "published": "2026-12-25T13:26:26Z"
+  },
+  {
+   "id": "a-eb95bf02432ba0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia says ceasefire holding as both sides report thousands of violations",
+   "title_my": "နှစ်ဖက်စလုံးက ချိုးဖောက်မှု ထောင်ပေါင်းများစွာရှိကြောင်း သတင်းထုတ်ပြန်သော်လည်း အပစ်အခတ်ရပ်စဲရေး တည်ငြိမ်နေဆဲဟု ရုရှားပြောကြား",
+   "summary_my": "ယူကရန်းက 24 နာရီအတွင်း ကာမီကာဇေ ဒရုန်း 4,000 ခန့်ဖြင့် တိုက်ခိုက်ခံရကြောင်း သတင်းထုတ်ပြန်ချိန်တွင် ရုရှားကလည်း ခရစ္စမတ် အပစ်အခတ်ရပ်စဲရေးကို ကီးယက်ဗ်က အကြိမ် 3,000 ကျော် ချိုးဖောက်ခဲ့သည်ဟု စွပ်စွဲထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+   "published": "2026-12-25T13:23:27Z"
+  },
+  {
+   "id": "a-0abfe2a67a0189",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Harry Potter fans and critics give their verdicts on new TV show",
+   "title_my": "Harry Potter ရုပ်သံအစီအစဉ်သစ်အပေါ် ပရိသတ်များနှင့် ဝေဖန်ရေးဆရာများ၏ သုံးသပ်ချက်များ ထွက်ပေါ်",
+   "summary_my": "နှစ်ပေါင်းများစွာ စောင့်ဆိုင်းခဲ့ရပြီးနောက် Harry Potter ရုပ်သံအစီအစဉ်သစ်၏ ပထမဆုံး အပိုင်း 2 ပိုင်း ထွက်ရှိလာပြီဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
+   "published": "2026-12-25T13:00:11Z"
+  },
   {
    "id": "a-09d056366df8ee",
    "source": "Variety",
@@ -9,6 +39,16 @@
    "title_my": "Bridgerton ၏ ပဉ္စမမြောက်ရာသီ ပထမဆုံးအကြည့် - ဖရန်စက်ကာနှင့် မီခယ်လာတို့၏ အချစ်ဇာတ်လမ်းကို မေလတွင် ပြသမည်ဖြစ်ပြီး အပိုင်းအားလုံးကို တစ်ပြိုင်နက် တင်ဆက်မည်",
    "summary_my": "Bridgerton ပဉ္စမရာသီကို ၂၀၂၇ ခုနှစ် မေလ ၁၃ ရက်နေ့တွင် စတင်ပြသမည်ဖြစ်သည်။ Netflix တွင် ထွက်ရှိမည့် အဆိုပါရာသီအတွက် အပိုင်း ၈ ပပိုင်းစလုံးကို တစ်ပြိုင်နက်တည်း တင်ဆက်ပေးသွားမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
+   "published": "2026-12-25T13:00:00Z"
+  },
+  {
+   "id": "a-eed303663640fe",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+   "title_my": "Adam Mosseri ၏ ဒေါ်လာ 300 တန် Negroni ကော့တေးကို ကျွန်ုပ် သောက်ကြည့်ခဲ့ရာ ကံမကောင်းစွာဖြင့် မတန်တဆ ကောင်းမွန်နေခဲ့သည်",
+   "summary_my": "ယခုနှစ်အစောပိုင်းက Instagram စတိုရီများကို ကြည့်ရှုစဉ် Negroni ကော့တေးဖျော်နည်းတစ်ခုကြောင့် ကျွန်ုပ် သတိထားမိခဲ့သည်။ ယင်းပိုစ့်မှာ Meta ၏ Instagram အကြီးအကဲ Adam Mosseri တင်ခဲ့ခြင်းဖြစ်ပြီး သူနှင့် သူငယ်ချင်းများ ပူးပေါင်းဖန်တီးထားသော Negroni ဖျော်နည်းဖြစ်ကာ Negroni မှာ နာမည်ကြီး ရိုးရှင်းသော ကော့တေးတစ်မျိုးဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
    "published": "2026-12-25T13:00:00Z"
   },
   {
@@ -2960,46 +3000,6 @@
    "summary_my": "သမ္မတ ဇယ်လန်းစကီးက ယူကရိန်း၏ FP-7 ဒုံးကျည် အောင်မြင်မှုကို နိုင်ငံ၏ ကာကွယ်ရေးစွမ်းရည်အတွက် အရေးပါသော တိုးတက်မှုတစ်ခုအဖြစ် ချီးကျူးခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
    "published": "2026-12-24T08:25:13Z"
-  },
-  {
-   "id": "a-60316449c55bfc",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Church vandalised ahead of Christmas in Syria",
-   "title_my": "ဆီးရီးယားနိုင်ငံတွင် ခရစ္စမတ်မတိုင်မီ தேவாကျောင်း ဖျက်ဆီးခံရ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
-   "published": "2026-12-24T08:22:59Z"
-  },
-  {
-   "id": "a-fde1c43b90109e",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Ex-UFC fighter Poirier says he has brain damage",
-   "title_my": "ဦးစားပေး UFC တိုက်ခိုက်ရေးသမားဟောင်း ပိုရီယာတွင် ဦးနှောက်ပျက်စီးမှု ရှိနေကြောင်း ပြော",
-   "summary_my": "စောစောပိုင်းက ရောနှောကိုယ်ခံပညာမှ အနားယူခဲ့ပြီး 17 လအကြာတွင် ၎င်း၌ အမြဲတမ်းဦးနှောက်ပျက်စီးမှုနှင့် ရင်ဆိုင်နေရကြောင်း UFC တိုက်ခိုက်ရေးသမားဟောင်း Dustin Poirier က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cw8ddm600evno",
-   "published": "2026-12-24T08:13:28Z"
-  },
-  {
-   "id": "a-dc2a27544de2a8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "South Korean students protest against chief justice’s impeachment",
-   "title_my": "တောင်ကိုရီးယား ကျောင်းသားများ တရားသူကြီးချုပ် စွပ်စွဲပြစ်တင်မှုကို ကန့်ကွက်ဆန္ဒပြ",
-   "summary_my": "စွပ်စွဲပြစ်တင်မှုများ ဖြစ်ပွားလာပြီးနောက်ပိုင်း တောင်ကိုရီးယား သမ္မတ၏ လူကြိုက်များမှုနှုန်း ကျဆင်းသွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
-   "published": "2026-12-24T08:07:24Z"
-  },
-  {
-   "id": "a-42a053e5a868e6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "The Arab world must tame the panther of identity",
-   "title_my": "အာရပ်ကမ္ဘာသည် ခွဲခြားမရနိုင်သော ရေပန်းစားသည့် လက္ခဏာရပ်များကို ထိန်းချုပ်ရမည်",
-   "summary_my": "မော်ရိုကိုမှ အီရတ်အထိ အသိအမှတ်ပြုခံရရေး တိုက်ပွဲက ဘုံနိုင်ငံသားဆိုင်ရာ ဝိသေသလက္ခဏာ လိုအပ်နေကြောင်း ဖော်ပြနေသည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
-   "published": "2026-12-24T08:04:35Z"
   }
  ]
 }
