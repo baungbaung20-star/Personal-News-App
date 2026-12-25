@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-25T14:31:33Z",
+ "updated": "2026-12-25T15:02:10Z",
  "articles": [
+  {
+   "id": "a-e0d272d8185760",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Revenge game? No. 1 seed? Bills aren't feeding into hype ahead of Broncos matchup",
+   "title_my": "လက်စားချေမည့်ပွဲလား။ နံပါတ် ၁ နေရာလား။ ဘေလ်စ်အသင်းက ဘရွန်ကို့စ်နှင့်ပွဲစဉ်မတိုင်မီ ပွဲဆူနေမှုများကို ဂရုမစိုက်",
+   "summary_my": "ဒင်ဗာမြို့တွင် ခရစ္စမတ်နေ့၌ ယှဉ်ပြိုင်ရမည့်ပွဲစဉ် နီးကပ်လာချိန်တွင် ဘတ်ဖလိုအသင်းက Playoff မျှော်မှန်းချက်များစွာပါဝင်သည့် ယခုပွဲစဉ်ကို အလေးအနက်မထားဘဲ ပေါ့ပေါ့ပါးပါးပင် ဆက်ဆံနေသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50851504/bills-broncos-matchup-afc-no-1-seed",
+   "published": "2026-12-25T14:53:53Z"
+  },
+  {
+   "id": "a-6ea1f92e45a871",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "The NBA's most fearsome duo? It might be Wemby and the backboard",
+   "title_my": "NBA ၏ အကြောက်ရဆုံးအတွဲလား။ ဝမ်ဘီနှင့် နောက်ခံဘုတ်ပြား ဖြစ်နိုင်သည်",
+   "summary_my": "စန်အန်တိုနီယိုအသင်း၏ ၇ ပေ ၄ လက်မအမြင့်ရှိ စူပါစတားက NBA ခံစစ်များကို ဒုက္ခပေးရန် နည်းလမ်းသစ်တစ်ခု ရှာဖွေတွေ့ရှိခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop",
+   "published": "2026-12-25T14:30:28Z"
+  },
+  {
+   "id": "a-6ef23ac791b3a6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+   "title_my": "ခရစ္စမတ်နေ့ ဆုတောင်းမေတ္တာပို့သမှုတွင် ပုပ်ရဟန်းမင်းကြီးလီယိုက ဂါဇာ၊ ဆူဒန်နှင့် ယူကရိန်းတို့၏ ဒုက္ခရောက်မှုများကို ဝမ်းနည်းပူဆွေးပြ",
+   "summary_my": "ပုပ်ရဟန်းမင်းကြီးက အတူတကွ ပူးပေါင်းတည်ဆောက်ခြင်းမရှိဘဲ AI ၏ ခြိမ်းခြောက်မှုနှင့် လူတို့၏ 'အမြတ်အစွန်းနှင့် အောင်မြင်မှုအတွက် တပ်မက်မှု' တို့ကိုလည်း ပြစ်တင်ရှုတ်ချခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+   "published": "2026-12-25T14:29:32Z"
+  },
+  {
+   "id": "a-5d67a634ef698d",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "🎁 Why holiday gift exchanges are a marquee event in NFL",
+   "title_my": "🎁 NFL တွင် အားလပ်ရက် လက်ဆောင်ဖလှယ်ပွဲများက အဘယ်ကြောင့် အဓိကပွဲတစ်ရပ် ဖြစ်လာရသနည်း",
+   "summary_my": "ပျော်စရာအတွက်ဖြစ်စေ၊ မေတ္တာတရားအတွက်ဖြစ်စေ NFL ၏ လက်ဆောင်ဖလှယ်ပွဲများသည် အသင်းဝတ်စုံလဲခန်းအတွက် အလွန်အရေးပါနိုင်ပေသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents",
+   "published": "2026-12-25T14:28:47Z"
+  },
+  {
+   "id": "a-d75d21cdca7f10",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "China launches remote-sensing satellites",
+   "title_my": "တရုတ်နိုင်ငံက အဝေးမှလှမ်းမြင်နိုင်သော အာရုံခံဂြိုဟ်တုများကို လွှတ်တင်",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+   "published": "2026-12-25T14:28:11Z"
+  },
   {
    "id": "a-4dd4106c7f8cdf",
    "source": "Al Jazeera",
@@ -2950,56 +3000,6 @@
    "summary_my": "ဂန်းနားအသင်းသည် ခရစ္စမတ်ကာလတွင် အမှတ်ပေးဇယားထိပ်ဆုံး၌ တစ်ဖန် ပြန်လည်ရပ်တည်နေသည်။ သို့သော် လတ်တလော ပွဲစဉ်ခြောက်ပွဲတွင် နှစ်ပွဲသာ နိုင်ထားခြင်းက မျှော်လင့်ထားသည်ထက် များစွာ လျော့နည်းနေစေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
    "published": "2026-12-24T10:00:03Z"
-  },
-  {
-   "id": "a-678f81bc44e480",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "title_my": "နာဆာ၏ Hubble အဝေးကြည့်မှန်ပြောင်းက ဂြိုဟ်၏လေထုကို ဖယ်ရှားနေသည့် မိခင်ကြယ်ကို တွေ့ရှိ",
-   "summary_my": "နာဆာ၏ အဝေးကြည့်မှန်ပြောင်းကို အသုံးပြုသည့် နက္ခတ္တဗေဒပညာရှင်များသည် ၎င်း၏လေထု ဖယ်ရှားခံနေရသော ဂြိုဟ်တစ်စင်းကို ရှشفတွေ့ခဲ့သည်။",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-   "published": "2026-12-24T10:00:00Z"
-  },
-  {
-   "id": "a-f1fcc20265babe",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Holiday travellers face delays as storms sweep across US",
-   "title_my": "အမေရိကန်တစ်ဝန်း မုန်တိုင်းများ ကျရောက်သဖြင့် အားလပ်ရက် ခရီးသွားများ နှောင့်နှေးကြန့်ကြာမှုများ နှင့် ရင်ဆိုင်ရ",
-   "summary_my": "ခရစ္စမတ် အားလပ်ရက်မတိုင်မီ အမေရိကန်ပြည်ထောင်စု၏ ဒေသအချို့တွင် ပြင်းထန်သော ဆောင်းရာသီ ရာသီဥတုကြောင့် ခရီးသွားလာမှုများကို အနှောင့်အယှက် ဖြစ်စေလျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
-   "published": "2026-12-24T09:59:33Z"
-  },
-  {
-   "id": "a-68ee6d0020fc8f",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
-   "title_my": "'Avengers: Doomsday' နှင့် 'Dune: Part Three' တို့က အိန္ဒိယ၏ စံချိန်တင် ရုပ်ရှင်ရုံ ဝင်ငွေရရှိသည့် နှစ်ကို ပိုမိုမြင့်တက်စေပြီး ဟောလီးဝုဒ် ဖွံ့ဖြိုးတိုးတက်မှုအပေါ် ရုပ်ရှင်ရုံတန်း အာဏာပိုင်များ မျှော်လင့်ထားကြ- 'ဖရန့်ချိုင်း ရုပ်ရှင်များ၏ အားပေးမှုက နောက်ထပ် အဆင့်တစ်ခုသို့ ရောက်ရှိသွားပြီ'",
-   "summary_my": "PVR Inox နှင့် Cinepolis India တို့မှ တာဝန်ရှိသူများ၏ ပြောကြားချက်အရ အိန္ဒိယ၏ စံချိန်တင် ရုပ်ရှင်ရုံ ဝင်ငွေရရှိသည့် နှစ်သည် ရုံပြည့်ရုံလျှံ ကြည့်ရှုမှုနှင့် လက်မှတ်ခများ စျေးကြီးလာမှုတို့ကြောင့် ဖြစ်ပြီး ဟောလီးဝုဒ်သည်လည်း ဈေးကွက်ဝေစု ပိုမိုရရှိလာသည်ဟု ရှုမြင်ကြသည်။ ဇန်နဝါရီလမှ နိုဝင်ဘာလအထိ ရုံတင်ခဲ့သော ရုပ်ရှင်များသည် အိန္ဒိယရူပီး 14,471 ကုဋေ (အမေရိကန်ဒေါ်လာ 1.56 ဘီလီယံ) ဝင်ငွေရရှိခဲ့ပြီး 24% တိုးတက်လာခဲ့သည်။",
-   "url": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/",
-   "published": "2026-12-24T09:56:33Z"
-  },
-  {
-   "id": "a-7fde1c133186e2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Warning for Christmas Day swims as large waves and high tides forecast",
-   "title_my": "လှိုင်းကြီးပြီး ဒီရေတက်နိုင်သဖြင့် ခရစ္စမတ်နေ့ ရေကူးခြင်းအတွက် သတိပေးချက် ထုတ်ပြန်",
-   "summary_my": "RNLI က ရေကူးမည့်သူများအား သတိပေးချက်ထုတ်ပြန်ခဲ့ပြီး ယခုနှစ် ပွဲတော်ကာလ ရေကူးပွဲများတွင် ခက်ခဲသော အခြေအနေများ ရှိလာနိုင်ပါသည်။",
-   "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po",
-   "published": "2026-12-24T09:54:32Z"
-  },
-  {
-   "id": "a-5d68e2edb116f0",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
-   "title_my": "'ခရစ္စမတ်နေ့မှာ ထိုးသတ်မည်' - မေယာ နှင့် ပြန်လည်ယှဉ်ပြိုင်မည့် ပွဲအပေါ် ကာမရွန်၏ ပြောကြားချက်",
-   "summary_my": "ဗြိတိန် ကမ္ဘာ့ချန်ပီယံ ရှန်တယ်လ် ကာမရွန် သည် ပွဲတော်ရာသီ ရိုးရာများကို စွန့်လွှတ်ကာ ဒူဘိုင်းတွင် အမေရိကန် ဖိုက်တာ မီခေးလား မေယာ နှင့် ခရစ္စမတ်နေ့၌ ပြန်လည်ယှဉ်ပြိုင် ထိုးသတ်သွားမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go",
-   "published": "2026-12-24T09:29:45Z"
   }
  ]
 }
