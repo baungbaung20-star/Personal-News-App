@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-25T01:31:33Z",
+ "updated": "2026-12-25T02:01:44Z",
  "articles": [
+  {
+   "id": "a-9b372a61944f23",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Jake Paul’s Christmas Day knockout nightmare in Dubai – in pictures",
+   "title_my": "ဒူဘိုင်းမြို့တွင် ခရစ္စမတ်နေ့၌ ဂျိတ်ပေါလ် အလဲထိုးခံရမှု ပုံရိပ်များ",
+   "summary_my": "ဒူဘိုင်းမြို့၌ ခရစ္စမတ်နေ့ သန်းခေါင်ယံအချိန်က ပြုလုပ်သော ပွဲတွင် ပြင်သစ်နိုင်ငံသား စီဒริက် ဒွမ်ဘေးက ဂျိတ်ပေါလ်ကို ဆဋ္ဌမအချီတွင် အလဲထိုးခဲ့ပြီး ယူကျုဘာမှ လက်ဝှေ့သမားဘဝသို့ ကူးပြောင်းလာသူ၏ ဒုတိယမြောက် အသက်မွေးဝမ်းကျောင်းလမ်းကြောင်းမှာ အလှည့်အပြောင်းတွင် ရှိနေသည်။",
+   "url": "https://www.theguardian.com/sport/gallery/2026/dec/24/jake-paul-cedric-doumbe-christmas-day-knockout-dubai-boxing-in-pictures",
+   "published": "2026-12-25T01:48:16Z"
+  },
   {
    "id": "a-d913d33f98411c",
    "source": "BBC News",
@@ -1300,6 +1310,16 @@
    "summary_my": "စစ်ဘက်ဆိုင်ရာ ဒရုန်းလုပ်ငန်းများအတွက် အသုံးပြုမှုသည် ငြိမ်းချမ်းရေးမူဝါဒနှင့် ဆန့်ကျင်သည်ဟုဆိုကာ ယူကရိန်းရှိ Starlink ကန့်သတ်ချက်များကို SpaceX က ကာကွယ်ပြောဆိုခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
    "published": "2026-12-24T14:36:36Z"
+  },
+  {
+   "id": "a-2adf69a11fc30a",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "US and China agree to extend trade truce by six months",
+   "title_my": "ကုန်သွယ်ရေး အပစ်အခတ်ရပ်စဲမှုကို ခြောက်လ သက်တမ်းတိုးရန် အမေရိကန်နှင့် တရုတ် သဘောတူ",
+   "summary_my": "အမေရိကန် သမ္မတ ထရမ့်က ချစ်ပ်ပြား ကန့်သတ်ချက်များကို တင်းကျပ်ရန် စဉ်းစားနေချိန်တွင် ယခုကဲ့သို့ သဘောတူညီမှု ထွက်ပေါ်လာခြင်းဖြစ်ပြီး ပေကျင်းက ၎င်းကို ဝေဖန်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "published": "2026-12-24T14:25:11Z"
   },
   {
    "id": "a-46c4473433f974",
@@ -2980,26 +3000,6 @@
    "summary_my": "မကြာသေးမီလများအတွင်း စစ်စခန်းများ၌ ထင်ရှားသည့် ဖြစ်ရပ်များစွာ ဖြစ်ပွားခဲ့ပြီးနောက် ယခုကဲ့သို့ လေကြောင်းပိုင်နက် ကန့်သတ်ချက်များ ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o",
    "published": "2026-12-24T00:00:08Z"
-  },
-  {
-   "id": "a-8432b03c8189d3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း: ရီယာ့စ်ကို ဟူဒီဒရုန်းများ တိုက်ခိုက်၊ ဟော်မုဇ်တွင် ရေနံတင်သင်္ဘော ၄ စင်း မီးလောင်",
-   "summary_my": "အီရန်က ဟော်မုဇ်တွင် ရေနံတင်သင်္ဘော ၄ စင်း ရေမိုင်းထိမှန်ခဲ့သည်ဟု ပြောကြားပြီးနောက် ဆော်ဒီဦးဆောင်သော မဟာမိတ်အဖွဲ့က ရီယာ့စ်မြို့သို့ လွှတ်တင်ခဲ့သည့် ဟူဒီဒရုန်း ၄ စင်းကို ပစ်ချခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-   "published": "2026-12-24T00:00:00Z"
-  },
-  {
-   "id": "a-9528c35798223a",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'Shark or seal?' - Sanderson on Sale's form turnaround",
-   "title_my": "ငါးမန်းလား၊ ဖျံလား - Sale အသင်း၏ ခြေစွမ်းတိုးတက်လာမှုအပေါ် Sanderson ၏ သုံးသပ်ချက်",
-   "summary_my": "Alex Sanderson သည် ၎င်း၏အသင်းအား Prem ၏ ထိပ်သီးလေးသင်းစာရင်းဝင်ရန် ကြိုးပမ်းရာတွင် သားကောင်ရှာသည့် တိရစ္ဆာန်ကဲ့သို့သော စိတ်ဓာတ်မျိုး မွေးမြူကြရန် တိုက်တွန်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c50mmzv7z930o",
-   "published": "2026-12-23T23:43:57Z"
   }
  ]
 }
