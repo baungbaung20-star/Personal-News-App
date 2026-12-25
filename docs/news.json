@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-25T08:01:44Z",
+ "updated": "2026-12-25T08:31:48Z",
  "articles": [
+  {
+   "id": "a-ca66516e37d09c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "BBC Sport's big cricket quiz of the year",
+   "title_my": "BBC Sport ၏ တစ်နှစ်တာ ခရစ်ကတ် အဓိကပဟေဠိ",
+   "summary_my": "2026 ခုနှစ် BBC Sport ၏ ခရစ်ကတ်ပဟေဠိကြီးဖြင့် သင်၏ အသိပညာကို စမ်းသပ်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo",
+   "published": "2026-12-25T08:25:35Z"
+  },
+  {
+   "id": "a-126ead2a9ba94f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "What is it like to play sport on Christmas Day?",
+   "title_my": "ခရစ္စမတ်နေ့တွင် အားကစားကစားရခြင်းသည် မည်သို့ရှိသနည်း",
+   "summary_my": "NBA နှင့် NFL နှစ်ခုစလုံးတွင် ခရစ္စမတ်နေ့၌ ပွဲစဉ်များ လက်ခံကျင်းပသည့် ရှည်လျားသော ရိုးရာဓလေ့များရှိသည်။",
+   "url": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo",
+   "published": "2026-12-25T08:13:50Z"
+  },
+  {
+   "id": "a-9bf526d4e38ceb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Christmas is becoming a luxury for too many Africans",
+   "title_my": "ခရစ္စမတ်သည် အာဖရိကန်လူမျိုး အများအပြားအတွက် ဇိမ်ခံပစ္စည်းတစ်ခု ဖြစ်လာနေသည်",
+   "summary_my": "စီးပွားရေးတိုးတက်မှုရှိသော်လည်း အာဖရိကမိသားစုများသည် စားဝတ်နေရေးအတွက် ရုန်းကန်နေရပြီး ချစ်ခင်ရသူများနှင့် ပြန်လည်ဆုံစည်းရန် ခက်ခဲနေကြသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+   "published": "2026-12-25T08:06:18Z"
+  },
+  {
+   "id": "a-5d69fb02db2b9d",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+   "title_my": "အောင်မြင်သော နည်းပြဘဝ အစပြုပြီးနောက် Bristol City ၏ ထိပ်တန်းပစ်မှတ်ဖြစ်လာသည့် Aaron Ramsey",
+   "summary_my": "Ramsey သည် Oxford အသင်းကို League One တွင် ဒုတိယနေရာသို့ ပို့ဆောင်ပေးခဲ့ပြီး Bristol City အသင်း၏ နည်းပြချုပ်နေရာအတွက် ဆွေးနွေးမှုများ ပြုလုပ်လျက်ရှိသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+   "published": "2026-12-25T08:00:49Z"
+  },
   {
    "id": "a-11914017e8cfd5",
    "source": "BBC Business",
@@ -10,6 +50,16 @@
    "summary_my": "အိုင်အယ်လ်အော့ဖ်မန်း (Isle of Man) မြို့တော်ဝန် Tricia Hillas က အနာဂတ်အတွက် မျှော်လင့်ချက်သတင်းစကားသည် ခရစ္စမတ်၏ အဓိကအနှစ်သာရဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo",
    "published": "2026-12-25T07:52:16Z"
+  },
+  {
+   "id": "a-d892a6483faaac",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Japan boosts five-year spending on US troops to record $10.25bn",
+   "title_my": "ဂျပန်နိုင်ငံသည် အမေရိကန်တပ်ဖွဲ့များအတွက် ၅ နှစ်စာ သုံးစွဲငွေကို စံချိန်တင် အမေရိကန်ဒေါ်လာ ၁၀.၂၅ ဘီလီယံအထိ တိုးမြှင့်",
+   "summary_my": "တိုကျိုမြို့သည် ဒေသတွင်း တင်းမာမှုများ မြင့်တက်လာနေချိန်တွင် အမေရိကန်တပ်ဖွဲ့များကို လက်ခံმასپᱲفتရန် ကတိပြုခဲ့ပြီး ၎င်း၏ ထည့်ဝင်ငွေကို ၅၁ ရာခိုင်နှုန်း တိုးမြှင့်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+   "published": "2026-12-25T07:47:58Z"
   },
   {
    "id": "a-1d74b3ea860ee7",
@@ -2950,56 +3000,6 @@
    "summary_my": "Netflix ၏ Emily in Paris ဇာတ်လမ်းတွဲသည် ဆဋ္ဌမမြောက် နောက်ဆုံးရာသီဖြင့် ပြီးဆုံးတော့မည်ဖြစ်သော်လည်း ပရိသတ်များအနေဖြင့် ဇာတ်ကောင်များနှင့် အပြီးတိုင် နှုတ်ဆက်ရခြင်း မဟုတ်နိုင်ကြောင်း သူမက ဆိုသည်။",
    "url": "https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/",
    "published": "2026-12-24T05:18:54Z"
-  },
-  {
-   "id": "a-6d938dfcbf34f4",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-   "title_my": "APOD: ၂၀၂၆ ဒီဇင်ဘာ ၂၄ - X-rays ရောင်ခြည်ဖြင့် တွေ့ရှိရသည့် ခရစ္စမတ်သစ်ပင် ကြယ်အစုအဝေး",
-   "summary_my": "ယနေ့အတွက် အာကာသပုံရိပ် (APOD) ဖြစ်ပြီး ကျွန်ုပ်တို့၏ စိတ်ဝင်စားဖွယ်ကောင်းသော စကြဝဠာကြီးမှ နေ့စဉ်ပုံရိပ်တစ်ခုကို ပညာရှင်များ၏ ရှင်းလုချက်နှင့်အတူ ဖော်ပြထားသည်။",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-   "published": "2026-12-24T05:05:00Z"
-  },
-  {
-   "id": "a-e9da3df903d082",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Sound and light: that’s what I’m looking forward to in 2027 | Alexander Hurst",
-   "title_my": "အသံနှင့် အလင်းရောင် - 2027 ခုနှစ်တွင် ကျွန်တော် မျှော်လင့်နေသည့်အရာ | Alexander Hurst",
-   "summary_my": "ယခုနှစ်အတွင်း ကျွန်တော့်ကို စွဲဆောင်နိုင်ခဲ့သော ပြပွဲများနှင့် အတွေ့အကြုံများသည် အဆုံးမရှိ စခရုလိပ်၍ ကြည့်ရှုစေသည့် အရာများအတွက် ဆေးတစ်ခွက် ဖြစ်လာခဲ့သည်။ ကျွန်ုပ်တို့တွင် ယင်းကဲ့သို့သော အရာများ ပိုမိုလိုအပ်နေပါသည်။",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/24/sound-light-sensory-experience-looking-forward-2027-art-exhibit-new-year",
-   "published": "2026-12-24T05:00:53Z"
-  },
-  {
-   "id": "a-796a4dccfb7b9c",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "What’s Barry’s final mince pie count? It’s the Christmas mailbag – Football Weekly",
-   "title_my": "Barry ၏နောက်ဆုံးမင်းစပိုင်း မုန့်အရေအတွက်ကဘယ်လောက်လဲ။ ၎င်းသည်ခရစ္စမတ်စာတိုက်ပုံး - Football Weekly ဖြစ်သည်",
-   "summary_my": "Max Rushden နှင့်အတူ Barry Glendenning၊ John Brewin နှင့် Jonathan Wilson တို့သည်စာဖတ်သူများ၏မေးခွန်းများကိုဖြေကြားသည့်အစီအစဉ်အတွက်ပါဝင်လာကြသည်။ Apple Podcasts တွင်အဆင့်သတ်မှတ်ခြင်း၊ သုံးသပ်ခြင်းနှင့်မျှဝေခြင်းတို့ပြုလုပ်ပါ။",
-   "url": "https://www.theguardian.com/football/audio/2026/dec/24/whats-barrys-final-mince-pie-count-its-the-christmas-mailbag-football-weekly",
-   "published": "2026-12-24T05:00:52Z"
-  },
-  {
-   "id": "a-25128d90dc5e57",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-   "title_my": "ဆော်ဒီတပ်ဖွဲ့များက ဒုံးကျည်နှင့် ဒရုန်းများကို ပစ်ချ၊ ဟူဒီတို့က စွမ်းအင်ဌာနများကို တိုက်ခိုက်ခဲ့ကြောင်း ကြေညာ",
-   "summary_my": "ဆားနာမြို့ ဗုံးကြဲခံရပြီး တိုက်ပွဲများ ပြင်းထန်နေချိန်တွင် ဟူဒီသူပုန်များသည် ဆော်ဒီအာရေဗျရှိ စွမ်းအင်နေရာ ၃ ခုကို တိုက်ခိုက်ခဲ့ကြောင်း ပြောဆိုကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-   "published": "2026-12-24T04:36:40Z"
-  },
-  {
-   "id": "a-edbe5628c5aea9",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Lesson as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
-   "title_my": "တေလာ ရှယ်ရီဒန်သည် ဂျင်နီဖာ လောရဲင့် ငယ်စဉ်က သရုပ်ဆောင်သင်ခန်းစာအတွက် ငွေကြေးပြန်အမ်းပေးခဲ့သည်၊ အကြောင်းမှာ သူမသည် ထိုစဉ်ကပင် 'ပြီးပြည့်စုံနေပြီး' '၅ နှစ်အတွင်း အော်စကာဆုရရှိမည့်သူ' ဖြစ်နေသောကြောင့်တည်း",
-   "summary_my": "Yellowstone ရုပ်သံဇာတ်လမ်းတွဲကို မဖန်တီးမီက တေလာ ရှယ်ရီဒန်သည် လော့စ်အိန်ဂျလိစ်မြို့တွင် သရုပ်ဆောင်နည်းပြအဖြစ် လုပ်ကိုင်ခဲ့သည်။ သူ၏ သင်တန်းသားများထဲတွင် အသက် ၁၇ နှစ်အရွယ် ဂျင်နီဖာ လောရဲင့်လည်း ပါဝင်ခဲ့ပြီး သူမ၏ မိခင်ထံမှ သင်ခန်းစာအတွက် ငွေကြေးတစ်ပြားတစ်ချပ်မှ လက်မခံခဲ့ပေ။",
-   "url": "https://variety.com/2026/film/news/taylor-sheridan-jennifer-lawrence-acting-lesson-perfect-1236984143/",
-   "published": "2026-12-24T03:51:12Z"
   }
  ]
 }
