@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-25T10:03:54Z",
+ "updated": "2026-12-25T10:33:52Z",
  "articles": [
+  {
+   "id": "a-c2e61fca4cdae4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "title_my": "အီသီယိုးပီးယားနယ်စပ်ကို ဖြတ်ကျော်လာသော RSF တိုက်ခိုက်ရေးသမားများနှင့် စူဒန်စစ်တပ်တို့ တိုက်ပွဲဖြစ်ပွားနေကြောင်း ဆို",
+   "summary_my": "အီသီယိုးပီးယားနယ်စပ်အနီးတွင် RSF ၏ နယ်စပ်ဖြတ်ကျော် တိုက်ခိုက်မှုကို ဟန့်တားနိုင်ခဲ့ကြောင်း စူဒန်စစ်တပ်က ပြောကြားခဲ့ပြီး ဒေသတွင်းတင်းမာမှုများ မြင့်တက်လာစေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+   "published": "2026-12-25T10:04:12Z"
+  },
+  {
+   "id": "a-e637b4dd2f5ff8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery",
+   "title_my": "မျက်စိခွဲစိတ်ကုသမှု ခံယူခဲ့ရပြီးနောက် တောင်အာဖရိကနှင့် ကစားမည့် အင်္ဂလန်၏ ကျန်ရှိသော Test ပွဲစဉ်များကို လွဲချော်မည့် Asa Tribe",
+   "summary_my": "ကူးစက်တတ်သောရောဂါမဟုတ်သည့် ဖျားနာမှုကြောင့် ၎င်း၏မျက်စိကို ခွဲစိတ်ကုသခဲ့ရခြင်းဖြစ်ပြီး ဂျိုဟန်နက်စဘတ် ဆေးရုံတွင် ဆေးကုသမှုခံယူနေသည်။ ခရစ္စမတ်အကြိုနေ့က အောင်မြင်သော မျက်စိခွဲစိတ်ကုသမှု ခံယူခဲ့ရပြီးနောက် Asa Tribe သည် အင်္ဂလန်အသင်း၏ ကျန်ရှိသော Test ပွဲစဉ်များမှ လက်လွှတ်ရတော့မည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
+   "published": "2026-12-25T10:04:01Z"
+  },
+  {
+   "id": "a-64648387797f58",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "UK records its mildest Christmas Day morning on record",
+   "title_my": "ယူကေနိုင်ငံတွင် စံချိန်တင် အနွေးထွေးဆုံး ခရစ္စမတ်နေ့ မနက်ခင်းကို မှတ်တမ်းတင်နိုင်ခဲ့",
+   "summary_my": "မှတ်တမ်းတင်စဥ်ကတည်းက အနွေးထွေးဆုံး ခရစ္စမတ်မနက်ခင်းပြီးနောက် ခရစ္စမတ်နေ့တွင် အပူချိန်စံချိန်အသစ်များ ထပ်မံကြုံတွေ့ရနိုင်ခြေရှိကြောင်း Simon King က ရှင်းပြထားသည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo",
+   "published": "2026-12-25T09:58:08Z"
+  },
+  {
+   "id": "a-7e3c3af9b21249",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli army probe finds it killed its own soldier in Gaza",
+   "title_my": "ဂါဇာတွင် ၎င်းတို့၏ စစ်သားတစ်ဦးကို မိမိတို့တပ်ဖွဲ့ကပင် ပစ်ခတ်သတ်မိခဲ့ကြောင်း အစ္စရေးစစ်တပ် စစ်ဆေးတွေ့ရှိ",
+   "summary_my": "ဆာဂျင့် Tamir Nimrodi သည် ၂၀၂၃ ခုနှစ် အောက်တိုဘာလ ၉ ရက်နေ့က အစ္စရေးတပ်ဖွဲ့များ၏ ဂါဇာကို ပစ်ခတ်တိုက်ခိုက်မှုအတွင်း သေဆုံးခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+   "published": "2026-12-25T09:54:06Z"
+  },
   {
    "id": "a-4ea21b4821c3a2",
    "source": "BBC News",
@@ -10,6 +50,16 @@
    "summary_my": "ခရစ္စမတ်အကြိုနေ့တွင် မျက်စိခွဲစိတ်ကုသမှုခံယူခဲ့ရပြီးနောက် အာဆာ ထရိုက်သည် ဘောက်ဆིင်ဒေး တက်စ်ပွဲစဉ်နှင့် တောင်အာဖရိကသို့ အင်္ဂလန်အသင်း၏ ခရီးစဉ် ကျန်ရှိသည်များကို ဆက်လက်ယှဉ်ပြိုင်နိုင်တော့မည် မဟုတ်ပေ။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo",
    "published": "2026-12-25T09:43:10Z"
+  },
+  {
+   "id": "a-170ecc3f8a3c09",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "The language of Jesus, on the lips of Syria’s children",
+   "title_my": "ဆီးရီးယားနိုင်ငံမှ ကလေးငယ်များ၏ နှုတ်ဖျားတွင် ရှိနေဆဲဖြစ်သော ယေရှုခရစ်တော်၏ ဘာသာစကား",
+   "summary_my": "ဆီးရီးယားနိုင်ငံ တောင်တန်းဒေသများတွင် ခရစ်ယာန်များနှင့် မွတ်ဆလင်များသည် ၎င်းတို့၏ ဘုံဘာသာစကားကို ဆက်လက်ရှင်သန်စေရန် ကြိုးပမ်းလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+   "published": "2026-12-25T09:28:42Z"
   },
   {
    "id": "a-9f8b21e5c6b391",
@@ -2950,56 +3000,6 @@
    "summary_my": "ဖျံမိသားစုသည် West Yorkshire ရှိ ဧက ၂,၅၀၀ ရှိသော မြေယာတွင် အوطိမ်ပြုလုပ်နေကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o",
    "published": "2026-12-24T06:17:34Z"
-  },
-  {
-   "id": "a-74b746d39a2a3f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Are female athletes being left behind in battle for brand power?",
-   "title_my": "အမျိုးသမီး အားကစားသမားများသည် ကုန်အမှတ်တံဆိပ် စွမ်းအားပြိုင်ပွဲတွင် နောက်ကျကျန်ရစ်နေသလား",
-   "summary_my": "SportsPro ၏ နှစ်စဉ် စျေးကွက်တင်နိုင်ဆုံး အားကစားသမား ၅၀ စာရင်းတွင် အမျိုးသမီး ၁၆ ဦးသာ ပါဝင်ပြီး ယင်းကဲ့သို့ ဖြစ်ရသည့် အကြောင်းရင်းနှင့် ကွာဟချက်ကို မည်သို့ချုံ့ရမည်ကို BBC Sport က လေ့လာတင်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o",
-   "published": "2026-12-24T06:15:01Z"
-  },
-  {
-   "id": "a-2bc2fa755622fd",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Foodbank welcomes Christmas vouchers to help families",
-   "title_my": "မိသားစုများကို ကူညီရန် ခရစ္စမတ်ဘောက်ချာများကို အစားအစာဘဏ်က ကြိုဆို",
-   "summary_my": "North Tyneside မိသားစုများသည် ခရစ္စမတ်ကာလအတွင်း အစားအသောက်စရိတ်အတွက် ပေါင် ၅၀ တန် ဘောက်ချာများကို လျှောက်ထားနိုင်ပါသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo",
-   "published": "2026-12-24T06:13:23Z"
-  },
-  {
-   "id": "a-e5c211a78e8540",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Charity food market helps families at Christmas",
-   "title_my": "ခရစ္စမတ်တွင် မိသားစုများကို ကူညီပေးသည့် ပရဟိတ အစားအစာဈေး",
-   "summary_my": "စားသုံးသူများသည် သစ်သီးဝလံ၊ ဟင်းသီးဟင်းရွက်နှင့် အသားများအပါအဝင် ပစ္စည်းများအတွက် တတ်နိုင်သမျှ လှူဒါန်းနိုင်ပါသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c65yywykjyplo",
-   "published": "2026-12-24T06:10:51Z"
-  },
-  {
-   "id": "a-a12abb06f1c390",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Festive party offers relief to struggling families",
-   "title_my": "အခက်အခဲကြုံနေရသော မိသားစုများအတွက် ပွဲတော်ပါတီက ဖေးမကူညီပေး",
-   "summary_my": "ကုန်ကျစရိတ်များ မြင့်တက်နေချိန်တွင် ခရစ္စမတ်ပျော်ရွှင်မှုကို မည်သို့ဆက်လက်ထိန်းသိမ်းထားကြကြောင်း အက်ရှ်ဖို့ဒ်မြို့မှ မိသားစုများက ပြောပြကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmn002nqve5po",
-   "published": "2026-12-24T06:09:24Z"
-  },
-  {
-   "id": "a-75ea3695951624",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
-   "title_my": "ယေရှုဖွားမြင်ရာနေရာဟု ယူဆရသည့်ဂူသည် နှစ်ပေါင်း 600 အတွင်း ပထမဆုံးအကြိမ် ပြင်ဆင်မွမ်းမံမှုပြုလုပ်",
-   "summary_my": "ခရစ်ယာန်ဘာသာ၏ အသန့်ရှင်းဆုံးနေရာတစ်ခုတွင် ပြုပြင်ထိန်းသိမ်းရေးလုပ်ငန်းများကို 2027 ခုနှစ် အလယ်ပိုင်းတွင် အပြီးသတ်မည်ဟု မျှော်လင့်ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5744lpv293jo",
-   "published": "2026-12-24T06:01:20Z"
   }
  ]
 }
