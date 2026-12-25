@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25T10:33:52Z",
+ "updated": "2026-12-25T11:02:19Z",
  "articles": [
+  {
+   "id": "a-342a0084808314",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
+   "title_my": "‘Harry Potter’ ပွဲဦးထွက်တွင် ဗိုလ်ဒီမို့က ဟယ်ရီ၏ မိဘများကို သတ်ဖြတ်သည့် အခန်း၊ ရွန်နှင့် ဟာမီယိုနီတို့၏ မိသားစုဘဝများ အပါအဝင် အခန်းသစ်များ ထည့်သွင်းထား",
+   "summary_my": "သတိပေးချက် - ဤသတင်းတွင် HBO Max တွင် ထုတ်လွှင့်နေပြီဖြစ်သော “Harry Potter and the Philosopher’s Stone” ဇာတ်လမ်းတွဲ ပထမပိုင်းနှစ်ခုမှ အသေးစိတ်အချက်အလက်များ ပါဝင်သည်။ ဟော့ဝှတ်စ်သို့ ပြန်လည်သွားရောက်ရန် အချိန်ကျရောက်ပြီဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/",
+   "published": "2026-12-25T11:00:00Z"
+  },
+  {
+   "id": "a-e5759647dbdb38",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+   "title_my": "NFL နောက်ဆုံးအဆင့် ယှဉ်ပြိုင်မှု - Rams အသင်းသည် ခရစ္စမတ်နေ့တွင် Seattle ၌ ၎င်းတို့၏ ရာသီအရေးပါသည့် ပွဲစဉ်ကို ရင်ဆိုင်ရမည်",
+   "summary_my": "ခရစ္စမတ်နေ့တွင် အနိုင်ရပါက Rams အသင်းသည် NFC ၏ နောက်ဆုံး wild card နေရာအတွက် Seattle နှင့် ရမှတ်တူညီသွားမည်ဖြစ်သည်။ ရှုံးနိမ့်ပါက ၎င်းတို့၏ ဆီမီးဖိုင်နယ်မျှော်လင့်ချက်များ ကုန်ဆုံးသွားမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+   "published": "2026-12-25T10:45:50Z"
+  },
   {
    "id": "a-c2e61fca4cdae4",
    "source": "Al Jazeera",
@@ -140,6 +160,26 @@
    "summary_my": "တိရစ္ဆာန်ထိန်းသိမ်းစောင့်ရှောက်သူများသည် ခရစ္စမတ်ပွဲတော်ကို ဂုဏ်ပြုသည့်အနေဖြင့် ရောက်ရှိလာကြသော တိရစ္ဆာန်အသစ်အဆန်းများနှင့် ပတ်သက်၍ BBC သို့ ပြောကြားခဲ့ပြီး တိရစ္ဆာန်ငယ်လေးများ၏ ပုံရိပ်အသစ်များကို မျှဝေခဲ့ကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo",
    "published": "2026-12-25T08:32:25Z"
+  },
+  {
+   "id": "a-0ebd0a8de2c565",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "The Premier League has a transfer market bubble ... and it's going to pop",
+   "title_my": "ပရီးမီးယားလိဂ်တွင် ကစားသမားဈေးကွက် ပူဖောင်းရှိနေပြီး မကြာမီ ပေါက်ကွဲတော့မည်",
+   "summary_my": "ဘောလုံးကစားသမား အပြောင်းအရွှေ့ဈေးကွက်သည် ကစားသမား ရောင်းဝယ်မှုများနှင့် ကြေးနှုန်း မြင့်တက်လာမှုတို့ကြောင့် နှစ်ပေါင်းများစွာ လည်ပတ်ခဲ့သည်။ သို့သော် ယခုအခါ ထိုပူဖောင်းသည် ပေါက်ကွဲတော့မည့်ပုံပေါ်နေပြီး ကောင်းမွန်သည့် အခြေအနေ ဖြစ်လာမည်မဟုတ်ပေ။",
+   "url": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window",
+   "published": "2026-12-25T08:29:05Z"
+  },
+  {
+   "id": "a-b51a6161d501f1",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move",
+   "title_my": "အပြောင်းအရွှေ့ သတင်းများ - အာဆင်နယ်အသင်းသည် ဗီနီဆီးယပ်စ် ဂျူနီယာကို အငှားဖြင့် ခေါ်ယူရန် စဉ်းစားနေ",
+   "summary_my": "ရီးရဲမက်ဒရစ် တောင်ပံကစားသမား ဗီနီဆီးယပ်စ် ဂျူနီယာသည် ဇန်နဝါရီလတွင် အငှားဖြင့် ထွက်ခွာဖွယ်ရှိနေပြီး ၎င်းကို အာဆင်နယ်အသင်းက ထပ်မံစိတ်ဝင်စားလာသည်။ Transfer Talk တွင် နောက်ဆုံးရသတင်းများကို ဖတ်ရှုနိုင်ပါသည်။",
+   "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+   "published": "2026-12-25T08:28:47Z"
   },
   {
    "id": "a-ca66516e37d09c",
@@ -2960,46 +3000,6 @@
    "summary_my": "ဝေဖန်သံနှင့် အားပေးသံတိုင်းအပြင် ရောင်းချရသည့် လက်မှတ်တိုင်းသည် တစ်နှစ်ပတ်လုံး အထောက်အပံ့ဖြစ်စေသည်ဟု ပြဇာတ်ရုံများက BBC သို့ ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm0ev3nd7qqgo",
    "published": "2026-12-24T06:24:36Z"
-  },
-  {
-   "id": "a-c73fccf44e62f1",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Record numbers juggling two jobs, university says",
-   "title_my": "အလုပ်နှစ်ခုကို တွဲလုပ်နေသူ စံချိန်တင်များပြားလာကြောင်း သုတေသနကဆို",
-   "summary_my": "သင့်တင့်သော လူနေမှုစရိတ်ကို ရပ်တည်နိုင်ရန်အတွက် လူအများအပြားသည် အလုပ်နှစ်ခုကို တွဲလုပ်နေကြကြောင်း သုတေသနက ဖော်ပြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko",
-   "published": "2026-12-24T06:22:37Z"
-  },
-  {
-   "id": "a-8a43188a76864e",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Who am I? Plus today's other quizzes",
-   "title_my": "ကျွန်ုပ်သည် မည်သူနည်း။ နှင့် ယနေ့အတွက် အခြားဉာဏ်စမ်းပဟေဠိများ",
-   "summary_my": "ယနေ့ထုတ် Who Am I, Five in Five နှင့် Brainteaser ဉာဏ်စမ်းများဖြင့် သင်၏ အားကစားဗဟုသုတကို စမ်းသပ်ပါ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo",
-   "published": "2026-12-24T06:22:07Z"
-  },
-  {
-   "id": "a-12daf59f0e7b11",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Premier League cult heroes - tell us your stories",
-   "title_my": "Premier League ၏ လူကြိုက်များသော သူရဲကောင်းများ - သင်၏ဇာတ်လမ်းများကို ပြောပြပါ",
-   "summary_my": "ကလပ်တိုင်းတွင် အထင်ကရ သူရဲကောင်းတစ်ဦးစီရှိသည်။ Premier League ၏ အကြီးကျယ်ဆုံး သူရဲကောင်း ၁၀ ဦးကို ပြန်ပြောင်းပြောပြထားပြီး သင်၏ဇာတ်လမ်းများကိုလည်း ကြားလိုပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro",
-   "published": "2026-12-24T06:20:16Z"
-  },
-  {
-   "id": "a-44faf16f4f60bc",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Beavers return to valley after 500-year absence",
-   "title_my": "နှစ် ၅၀၀ ကြာ ပျောက်ကွယ်နေပြီးနောက် ဖျံများ တောင်ကြားသို့ ပြန်လည်ရောက်ရှိလာ",
-   "summary_my": "ဖျံမိသားစုသည် West Yorkshire ရှိ ဧက ၂,၅၀၀ ရှိသော မြေယာတွင် အوطိမ်ပြုလုပ်နေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o",
-   "published": "2026-12-24T06:17:34Z"
   }
  ]
 }
