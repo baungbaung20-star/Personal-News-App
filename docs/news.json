@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:44:03Z",
+ "updated": "2026-12-26T07:01:57Z",
  "articles": [
   {
    "id": "a-bf19a4cb674379",
@@ -12,6 +12,16 @@
    "published": "2026-12-26T06:27:25Z"
   },
   {
+   "id": "a-e5304bebb63e72",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "War and inflation define uncertain future prospects for Iranians",
+   "title_my": "စစ်ပွဲနှင့် ငွေကြေးဖောင်းပွမှုတို့က အီရန်နိုင်ငံသားများ၏ မသေချာသော အနာဂတ်အလားအလာများကို ဖော်ပြနေ",
+   "summary_my": "အလုပ်အကိုင် ဆုံးရှုံးမှုများ၊ စွမ်းအင် အကျပ်အတည်းများနှင့် အစားအသောက် ရှားပါးမှုတို့က စီးပွားရေး မတည်ငြိမ်မှု စက်ဝန်းအတွင်း မိနေသော အီရန်နိုင်ငံသားများ၏ အခက်အခဲများကို ပိုမိုဆိုးရွားစေသည်။",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+   "published": "2026-12-26T06:26:45Z"
+  },
+  {
    "id": "a-8e57e2346d416a",
    "source": "BBC News",
    "category": "world",
@@ -20,6 +30,16 @@
    "summary_my": "လစ်ဗာပูลအသင်းသည် ၎င်းတို့၏ ပရီးမီးယားလိဂ်ပြိုင်ဘက်များထက် ပြေးနှုန်းလျော့နည်းသော်လည်း အပြေးအလွှားပိုလုပ်နေကြသည်။ ၎င်းတို့သည် ပိုမိုထက်မြက်စွာ လုပ်ဆောင်နေကြခြင်းလော သို့မဟုတ် Andoni Iraola အနေဖြင့် အလျှော့ပေးနေရခြင်းလော။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no",
    "published": "2026-12-26T06:25:23Z"
+  },
+  {
+   "id": "a-d9b3091cf017a8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "17 people killed in landslides and floods in Ecuador",
+   "title_my": "အီကွေโดနိုင်ငံတွင် မြေပြိုမှုနှင့် ရေကြီးမှုများကြောင့် လူ ၁၇ ဦး သေဆုံး",
+   "summary_my": "ኤล နီညို ကြောင့် နိုင်ငံလုံးဆိုင်ရာ အရေးပေါ် အခြေအနေ ကြေညာထားသည့် အီကွေဒေါနိုင်ငံ မြောက်ပိုင်းတွင် အနည်းဆုံး လူ ၁၇ ဦး သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+   "published": "2026-12-26T06:13:54Z"
   },
   {
    "id": "a-c9330db8c64fe2",
@@ -2980,26 +3000,6 @@
    "summary_my": "စတီဖင် ကာရီသည် ပွဲပြန်ကစားချိန်၌ ရမှတ် 32 မှတ် ရယူနိုင်ခဲ့သော်လည်း ကလစ်ပါ့စ်အသင်းနှင့် ရှုံးနိမ့်ခဲ့သည့်ပွဲစဉ်တွင် လက်ဒဏ်ရာ ကြောင့် ခြေစွမ်းပြရန် ခက်ခဲခဲ့သည်။",
    "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
    "published": "2026-12-24T16:25:51Z"
-  },
-  {
-   "id": "a-b2e8b7ee4e17aa",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Márta Mészáros obituary",
-   "title_my": "ဟန်ဂေရီ ရုပ်ရှင်ဒါရိုက်တာ မာတာ မီဇာရို့စ် ကွယ်လွန်",
-   "summary_my": "အမျိုးသမီးများ၏ ဘဝနှင့် နိုင်ငံရေးသမိုင်းကြောင်းကို ရိုက်ကူးခဲ့သည့် နာမည်ကျော် ဟန်ဂေရီ ရုပ်ရှင်ဒါရိုက်တာ မာတာ မီဇာရို့စ်သည် အသက် 95 နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/24/marta-meszaros-obituary",
-   "published": "2026-12-24T16:23:22Z"
-  },
-  {
-   "id": "a-1e51289ef69443",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Charter Sues L.A. Lakers Over $200 Million Spectrum SportsNet Deal",
-   "title_my": "ဒေါ်လာ ၂၀၀ သန်း တန်ဖိုးရှိ Spectrum SportsNet စာချုပ်နှင့် ပတ်သက်၍ Charter က L.A. Lakers ကို တရားစွဲဆို",
-   "summary_my": "ကေဘယ်လ်ကုမ္ပဏီကြီး Charter Communications နှင့် Los Angeles Lakers အသင်းတို့အကြား အငြင်းပွားမှုသည် တရားရုံးအထိ ရောက်ရှိသွားခဲ့သည်။ Charter သည် လာကီအသင်း၏ ဒေသတွင်း ရုပ်သံစာချုပ်နှင့်ပတ်သက်၍ တာဝန်ဝတ္တရား သို့မဟုတ် တာဝန်ယူမှု လုံးဝမရှိကြောင်း အမိန့်ချမှတ်ပေးရန် ဒီဇင်ဘာ ၂၃ ရက်က ကယ်လီဖိုးနီးယားပြည်နယ် အလယ်ပိုင်းခရိုင် တရားရုံးတွင် တရားစွဲဆိုခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/charter-sues-la-lakers-sportsnet-tv-deal-1236984269/",
-   "published": "2026-12-24T16:19:54Z"
   }
  ]
 }
