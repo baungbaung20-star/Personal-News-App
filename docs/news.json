@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-26T08:01:48Z",
+ "updated": "2026-12-26T08:31:48Z",
  "articles": [
+  {
+   "id": "a-48580d86afaad9",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Why Donnarumma is struggling - and what Man City should do",
+   "title_my": "Donnarumma အဘယ်ကြောင့် ရုန်းကန်နေရသနည်း နှင့် Man City အသင်း ဘာလုပ်သင့်သနည်း",
+   "summary_my": "ဒီရာသီတွင် Manchester City အသင်း၏ ဂိုးသမား Gianluigi Donnarumma ပြုလုပ်နေသော အမှားများကို Tony Pulis က သူမည်ကဲ့သို့ ကိုင်တွယ်ဖြေရှင်းမည်ကို ရှင်းပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
+   "published": "2026-12-26T08:28:00Z"
+  },
+  {
+   "id": "a-f5276f28f8b247",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Thousands gather on beaches for Christmas Day swims",
+   "title_my": "ကြည့်ရှုရန် - ခရစ္စမတ်နေ့ ရေကူးရန် လူထောင်ပေါင်းများစွာ ကမ်းခြေတွင် စုဝေး",
+   "summary_my": "Suffolk ရှိ Felixstowe နှင့် Lowestoft တို့တွင် လူ ၇၅၀ ကျော် ရေထဲသို့ ဆင်းခဲ့ကြသည်ဟု ခန့်မှန်းရသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo",
+   "published": "2026-12-26T08:09:46Z"
+  },
+  {
+   "id": "a-ef3c0c2a7b6cce",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man arrested on suspicion of Christmas Day murder",
+   "title_my": "ခရစ္စမတ်နေ့ လူသတ်မှုသံသယဖြင့် အမျိုးသားတစ်ဦး ဖမ်းဆီးခံရ",
+   "summary_my": "အမျိုးသမီးမှာ ဖြစ်ပွားရာနေရာတွင်ပင် သေဆုံးသွားခဲ့ပြီး အသက် ၅၉ နှစ်အရွယ် အမျိုးသားတစ်ဦးကို စစ်ဆေးမေးမြန်းလျက်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c35yydj582kvo",
+   "published": "2026-12-26T08:08:05Z"
+  },
+  {
+   "id": "a-922c36e69a4159",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Year in wildlife – in pictures",
+   "title_my": "တောရိုင်းတိရစ္ဆာန် တစ်နှစ်တာ - ဓာတ်ပုံများဖြင့်",
+   "summary_my": "ကျွန်ုပ်တို့သည် တစ်နှစ်တာ တောရိုင်းတိရစ္ဆာန် ဓာတ်ပုံများကို ပြန်လည်ကြည့်ရှုပြီး ကမ္ဘာတစ်ဝှမ်းရှိ အံ့သြဖွယ်ကောင်းပြီး လှပသော သတ္တဝါများအတွက် ထိုက်တန်သော ဆုလာဘ်များကို ပေးအပ်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
+   "published": "2026-12-26T08:00:16Z"
+  },
+  {
+   "id": "a-dc260f6d60f3aa",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+   "title_my": "RSF မှတစ်ဆင့် အီသီယိုးပီးယား၏ ကျူးကျော်မှုသည် 'စစ်ကြေညာခြင်း' ဖြစ်သည်ဟု ဆူဒန်ဆို",
+   "summary_my": "ဆူဒန်နိုင်ငံခြားရေးဝန်ကြီးက ပိုမိုဆိုးရွားလာခြင်းမရှိစေရန် ချက်ချင်း နိုင်ငံတကာမှ ဝင်ရောက်စွက်ဖက်ရန် တောင်းဆိုလိုက်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+   "published": "2026-12-26T07:55:15Z"
+  },
   {
    "id": "a-2208b4c32ce1a5",
    "source": "BBC News",
@@ -10,6 +60,16 @@
    "summary_my": "F1 Academy ချန်ပီယံဆုကို ဆွတ်ခူးပြီးနောက် Alisha Palmowski သည် ငယ်စဥ်က ပရိသတ်တစ်ဦးအနေဖြင့် အားပေးခဲ့ဖူးသည့် Race of Champions ပြိုင်ပွဲတွင် ဝင်ရောက်ယှဉ်ပြိုင်ရန် ပြင်ဆင်နေသည်။",
    "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo",
    "published": "2026-12-26T07:54:39Z"
+  },
+  {
+   "id": "a-f831d0a2879ff8",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "From backstabbing to books - Rachel Duffy a year on from Traitors win",
+   "title_my": "ကျောဓားထိုးမှုမှ စာအုပ်များဆီသို့ - Traitors ပြိုင်ပွဲ အနိုင်ရပြီး တစ်နှစ်အကြာ Rachel Duffy",
+   "summary_my": "ကလေး သုံးယောက် မိခင်ဖြစ်သူက အခြားအမျိုးသမီးများကို အားပေးလိုပြီး ရည်မှန်းချက်နှင့် ဇွဲရှိပါက \"သင်လိုချင်တာမှန်သမျှကို ရယူနိုင်သည်\" ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo",
+   "published": "2026-12-26T07:43:55Z"
   },
   {
    "id": "a-29c34bf3d34629",
@@ -40,6 +100,66 @@
    "summary_my": "ဆန်တာကတ်တာရီနာပြည်နယ်ရှိ ဆေးရုံအသီးသီးသို့ ပို့ဆောင်ကုသလျက်ရှိပြီး အခြားလူ အနည်းဆုံး ၈ ဦး ထိခိုက်ဒဏ်ရာရရှိခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
    "published": "2026-12-26T07:30:35Z"
+  },
+  {
+   "id": "a-ec47eb3f84b979",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
+   "title_my": "NBA ၏ ပထမဆုံး ဖခင်နှင့် သား ထိပ်တိုက်ရင်ဆိုင်မှုတွင် Bronny က LeBron ကို ကာကွယ်နိုင်ခဲ့ပြီး ဖခင်ဖြစ်သူထက် အသာစီးရ",
+   "summary_my": "အကြီးတန်း James ၏ ပစ်ခတ်မှုကို အောင်မြင်စွာ တားဆီးနိုင်ခဲ့ပြီးနောက် Bronny James သည် NBA တွင် တစ်ဦးနှင့်တစ်ဦး ရင်ဆိုင်ကစားသည့် ပထမဆုံး ဖခင်နှင့် သားနှစ်ဦးအနက်မှ အသာစီးရရှိခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+   "published": "2026-12-26T07:27:48Z"
+  },
+  {
+   "id": "a-7e32c8787e8900",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
+   "title_my": "Rams အသင်း၏ ပလေးအော့ဖ် အခွင့်အလမ်းများ ကျဆင်းသွားပြီးနောက် QB sneak အမှားအတွက် McVay တာဝန်ယူ",
+   "summary_my": "စနေနေ့က Seahawks အသင်းကို ရှုံးနိမ့်ခဲ့သည့်ပွဲတွင် အဟုန်ပြောင်းသွားစေခဲ့သော စတုတ္ထအကြိမ်မြောက် ကစားကွက်ဖန်တီးမှုအတွက် Rams အသင်းနည်းပြ Sean McVay က တာဝန်ယူခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss",
+   "published": "2026-12-26T07:27:48Z"
+  },
+  {
+   "id": "a-4d51b55ab2bae9",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "JSN torches All-Pro McDuffie to keep pace for single-season receiving record",
+   "title_my": "ရာသီအလိုက် ဖမ်းယူနိုင်မှုစံချိန်တင်ရန် JSN က All-Pro ကစားသမား McDuffie ကို အသာစီးရယူ",
+   "summary_my": "Seahawks ကြယ်ပွင့် WR Jaxon Smith-Njigba သည် All-Pro CB Trent McDuffie ကို ကျော်ဖြတ်ကာ ၁၂၁ ကိုက်နှင့် အနိုင်ဂိုးရရှိခဲ့ပြီးနောက် သမိုင်းကြောင်းအသစ် ထပ်မံရေးထိုးခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+   "published": "2026-12-26T07:27:48Z"
+  },
+  {
+   "id": "a-1fac7a22a46f39",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Bills declare Christmas miracle after Moore returns from injury scare to catch pivotal TD",
+   "title_my": "အရေးပါသော အနိုင်ဂိုးကို ဖမ်းယူနိုင်ခဲ့သည့်အတွက် Bills အသင်း ခရစ္စမတ်အံ့ဖွယ်အဖြစ် ကြေညာ",
+   "summary_my": "DJ Moore သည် ဆိုးရွားသော ဒဏ်ရာရရှိမှုအဖြစ်မှ ပြန်လည်ကောင်းမွန်လာပြီး Josh Allen ၏ ၄၆ ကိုက်ပေးပို့မှုကို အနိုင်ဂိုးအဖြစ် ဖမ်းယူနိုင်ခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
+   "published": "2026-12-26T07:27:48Z"
+  },
+  {
+   "id": "a-1a782f696a6190",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Broncos' Bryant owns late fumble, Nix expresses faith in WR",
+   "title_my": "Broncos ကစားသမား Bryant သည် နောက်ကျခဲ့သည့် ဘောလုံးဆုံးရှုံးမှုကို ဝန်ခံပြီး Nix က WR ကို ယုံကြည်ကြောင်း ဖော်ပြ",
+   "summary_my": "Bills အသင်းကို ရှုံးနိမ့်သည့်ပွဲတွင် Pat Bryant ၏ ဘောလုံးဆုံးရှုံးမှုက Broncos အသင်း၏ နောက်ကျချေပမှုကို ရပ်တန့်စေခဲ့ပြီးနောက် သူသည် တာဝန်ယူကြောင်း ပြောကြားခဲ့သည်။ QB Bo Nix ကလည်း အရေးကြီးသည့်အချိန်တွင် Bryant ကို ဆက်လက်ယုံကြည်သွားမည်ဟု ဆိုသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
+   "published": "2026-12-26T07:27:48Z"
+  },
+  {
+   "id": "a-53802f1d4b4eba",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "LeBron gets mixed reception but reflects fondly on time in L.A.",
+   "title_my": "LeBron သည် ရောထွေးနေသော တုံ့ပြန်မှုများကို ရရှိခဲ့သော်လည်း L.A. တွင် ကုန်ဆုံးခဲ့သည့်အချိန်များကို လွမ်းဆွတ်အမှတ်ရနေ",
+   "summary_my": "LeBron James သည် ဖရီးအေဂျင်စီဖြင့် Philadelphia သို့ ပြောင်းရွှေ့သွားပြီးနောက် Lakers နှင့် ပထမဆုံးအကြိမ် ရင်ဆိုင်ကစားခဲ့ပြီး L.A. တွင် ကုန်ဆုံးခဲ့သည့်အချိန်များကို လွမ်းဆွတ်အမှတ်ရကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la",
+   "published": "2026-12-26T07:27:48Z"
   },
   {
    "id": "a-da48a7f046813e",
@@ -2482,6 +2602,16 @@
    "published": "2026-12-24T21:34:42Z"
   },
   {
+   "id": "a-1d34c77b11e05c",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
+   "title_my": "ခရစ္စမတ်အကြိုနေ့ ဂီတဖျော်ဖြေပွဲတွင် Glen Hansard အတွက် ဂီတပညာရှင်များ၏ စိတ်လှုပ်ရှားဖွယ် ဂါရဝပြုမှု",
+   "summary_my": "ဇူလိုင်လက ယာဉ်မတော်တဆမှုဖြင့် ကွယ်လွန်ခဲ့သည့် အိုင်ယာလန်အဆိုတော်နှင့် သရုပ်ဆောင်သည် နှစ်စဉ် ပရဟိတရန်ပုံငွေပွဲကို စီစဉ်ကျင်းပခဲ့သူဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo",
+   "published": "2026-12-24T21:31:04Z"
+  },
+  {
    "id": "a-8550b9a14bce66",
    "source": "Al Jazeera",
    "category": "world",
@@ -2870,136 +3000,6 @@
    "summary_my": "အသက် ၈၃ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သော ကျွန်ုပ်၏ဦးလေး ဒေးဗစ် ဖာမ်စတូនသည် အနုပညာဆရာနှင့် ဒေသန္တရအာဏာပိုင် အနုပညာအကြံပေးအဖြစ် နှစ်ပေါင်းများစွာ တာဝန်ထမ်းဆောင်ခဲ့သည်။ သူသည် အသက် ၅၀ ကျော်အရွယ်တွင် မိမိကိုယ်ပိုင်ဟန်ဖြင့် အလွန်ချီးကျူးခံရသော ပန်းချီဆရာတစ်ဦး ဖြစ်လာခဲ့သည်။",
    "url": "https://www.theguardian.com/artanddesign/2026/dec/24/david-firmstone-obituary",
    "published": "2026-12-24T17:54:36Z"
-  },
-  {
-   "id": "a-07f2b9994b1e8e",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Jerome Barkum, whose TD ended Jets' 11-year playoff drought, dies at 76",
-   "title_my": "Jets အသင်း၏ ၁၁ နှစ်ကြာ ပလေးအော့ဖ် မဝင်နိုင်မှုကို အဆုံးသတ်စေခဲ့သည့် TD ဂိုးကို သွင်းယူခဲ့သူ ဂျេរ៉ូម ဘာကမ် အသက် ၇၆ နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "ဂျက်စ်အသင်းတွင် ၁၂ နှစ်တာ ကစားသမားဘဝတစ်ခုလုံးကို ကုန်ဆုံးခဲ့ပြီး အသင်းသမိုင်းတွင် အမှတ်ရစရာအကောင်းဆုံး TD ဂိုးများထဲမှ တစ်ခုကို သွင်းယူပေးခဲ့သော ဂျេរ៉ូម ဘာကမ်သည် အသက် ၇၆ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50873889/jerome-barkum-td-ended-jets-playoff-drought-dies",
-   "published": "2026-12-24T17:53:10Z"
-  },
-  {
-   "id": "a-c81384a46674ed",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Sixers' Brown partners with ANTA to power his own brand",
-   "title_my": "သတင်းရင်းမြစ်များ - Sixers အသင်းမှ ဘရောင်းသည် ၎င်း၏ကိုယ်ပိုင်အမှတ်တံဆိပ်အတွက် ANTA နှင့် ပူးပေါင်း",
-   "summary_my": "Sixers အသင်း၏ ကြယ်ပွင့်ကစားသမား ဂျေလန် ဘရောင်းသည် ၎င်း၏ ကိုယ်ပိုင်ပိုင်ဆိုင်သည့် 741 Performance အမှတ်တံဆိပ်ကို ကမ္ဘာတစ်ဝန်းတွင် ချဲ့ထွင်ရန် တရုတ်ကုမ္ပဏီ ANTA နှင့် ပူးပေါင်းခဲ့ကြောင်း ESPN သတင်းရင်းမြစ်များက ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50874352/sources-76ers-jaylen-brown-partners-anta-power-741",
-   "published": "2026-12-24T17:53:10Z"
-  },
-  {
-   "id": "a-f81ad1e25c7c14",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
-   "title_my": "King ရုပ်ရှင်သုံးသပ်ချက် - ဘောလိဝုဒ်မင်းသား Shah Rukh Khan ၏ ဆွဲဆောင်မှုရှိပြီး ရယ်စရာကောင်းသည့် သရုပ်ဆောင်ချက်များ",
-   "summary_my": "၃ နာရီ မိနစ် ၂၀ ကြာမြင့်သည့် အဆိုပါ ခရစ္စမတ် அதிரዲဇာတ်ကားတွင် Shah Rukh Khan က သူ၏သမီးဖြစ်သူ Suhana နှင့်အတူ ပါဝင်သရုပ်ဆောင်ထားသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
-   "published": "2026-12-24T17:51:08Z"
-  },
-  {
-   "id": "a-b53e548bb7c3b2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Sharon Osbourne donation feeds hundreds at Christmas meal",
-   "title_my": "Sharon Osbourne ၏ လှူဒါန်းမှုဖြင့် ခရစ္စမတ်စားပွဲတွင် လူရာပေါင်းများစွာ အစားအသောက် ရရှိ",
-   "summary_my": "ဘာမင်ဂမ်မြို့ရှိ New Street Station တွင် လူ ၃၀၀ ကျော်အား အခမဲ့ ခရစ္စမတ်အကြိုနေ့ ညစာ ကျွေးမွေးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo",
-   "published": "2026-12-24T17:40:07Z"
-  },
-  {
-   "id": "a-c30ee9c7f252b7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Yemen’s children take on the burden of feeding families as war rages",
-   "title_my": "စစ်ပွဲဒဏ်ကြောင့် ယီမင်နိုင်ငံမှ ကလေးငယ်များ မိသားစုအတွက် စားဝတ်နေရေး တာဝန်ကို ထမ်းဆောင်နေရ",
-   "summary_my": "ယီမင်နိုင်ငံ၏ စစ်ပွဲနှင့် စီးပွားရေးအခက်အခဲများက ကလေးငယ်များကို အလုပ်သမားဈေးကွက်ထဲသို့ တွန်းပို့နေပြီး မိသားစုအတွက် တစ်ဲကူစရာ ဖြစ်လာစေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
-   "published": "2026-12-24T17:38:04Z"
-  },
-  {
-   "id": "a-585129d526d96b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-   "title_my": "ဩစတြေးလျတွင် ဖြစ်ပေါ်နေသည့် ရှားပါးခရစ္စမတ်နှင်းကျမှုများကို ပြည်သူများ ပျော်ရွှင်စွာ ပါဝင်ဆင်နွှဲ",
-   "summary_my": "ဩစတြေးလျနိုင်ငံသားများသည် နှင်းလျှောစီးအပန်းဖြေစခန်းများ တည်ရှိရာ Snowy Mountains တွင် နွေရာသီနှင်းကျသည့် ဗီဒီယိုဖိုင်များကို မျှဝေခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o",
-   "published": "2026-12-24T17:33:06Z"
-  },
-  {
-   "id": "a-8c33d4926290c5",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Ospreys and Scarlets aim to prove who is best in west",
-   "title_my": "Ospreys နှင့် Scarlets တို့ အနောက်ပိုင်းတွင် အကောင်းဆုံးဖြစ်ကြောင်း သက်သေပြရန် ရည်မှန်းနေ",
-   "summary_my": "ဒီဇင်ဘာ ၂۶ ရက်နေ့တွင် St Helen's ၌ Ospreys က Scarlets ကို အိမ်ကွင်းတွင် လက်ခံကစားမည့် ပွဲစဉ်သည် ၎င်းတို့၏ ဆွမ်ဆီးမြို့သစ်တွင် ပထမဆုံးအကြိမ် ကျင်းပမည့် Boxing Day ဒယ်ဘီပွဲ ဖြစ်လာမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o",
-   "published": "2026-12-24T17:22:42Z"
-  },
-  {
-   "id": "a-6b78fee1f539aa",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Why Dragons are hoping it's 24th time lucky",
-   "title_my": "Dragons အသင်းအနေဖြင့် ၂၄ ကြိမ်မြောက်တွင် အနိုင်ရရှိရန် အဘယ်ကြောင့် မျှော်လင့်နေကြသနည်း",
-   "summary_my": "Dragons အသင်းသည် ဒီဇင်ဘာ ၂၆ ရက်နေ့တွင် Cardiff အသင်းနှင့် Rodney Parade ၌ ရင်ဆိုင်ကစားမည်ဖြစ်ပြီး ယခင်က ရှုံးနိမ့်ခဲ့မှုများကို အဆုံးသတ်လိုနေသည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm2kkdg145w3o",
-   "published": "2026-12-24T17:22:30Z"
-  },
-  {
-   "id": "a-b3c8c962e8f8ce",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
-   "title_my": "မန်ချက်စတာယူနိုက်တက်သည် ဇန်နဝါရီ အပြောင်းအရွှေ့ကာလတွင် 'တိုက်ခိုက်ရေးသမားများ' လိုအပ်သည်ဟု ပိုချက်တီနို ပြောကြား",
-   "summary_my": "ပရီးမီးယားလိဂ် အောက်ခြေမှ တက်လှမ်းရန် ကြိုးပမ်းနေသည့် မန်ချက်စတာယူနိုက်တက်အတွက် ဇန်နဝါရီလတွင် ကစားသမားသစ် ခေါ်ယူမှုများ ပြုလုပ်ရန် အလွန်အရေးကြီးကြောင်း ၎င်းတို့၏ နည်းပြက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
-   "published": "2026-12-24T17:21:51Z"
-  },
-  {
-   "id": "a-646343febfd5a1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-   "title_my": "ကိုယ်ရေးလုံခြုံမှု စိုးရိမ်မှုများကြောင့် Meta ၏ စမတ်မျက်မှန်ရောင်းချမှုကို ရပ်ဆိုင်းရန် ဒတ်ချ်တရားရုံး အမိန့်ပေး",
-   "summary_my": "စမတ်မျက်မှန်များသည် ခိုးဝှက်ရိုက်ကူးမှုကို အထောက်အကူပြုကြောင်း တရားရုံးက တွေ့ရှိပြီးနောက် အယူခံဝင်မည်ဖြစ်ကြောင်း Meta က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-   "published": "2026-12-24T17:00:29Z"
-  },
-  {
-   "id": "a-79bb49440e1625",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Belgium's king uses Christmas message to call for end to political crisis",
-   "title_my": "နိုင်ငံရေး အကျပ်အတည်း အဆုံးသတ်ရန် ခရစ္စမတ်သတင်းစကားတွင် ဘယ်လ်ဂျီယံဘုရင် တိုက်တွန်း",
-   "summary_my": "ဝန်ကြီးချုပ် နုတ်ထွက်သွားပြီးနောက် ပြုလုပ်သော မိန့်ခွန်းတွင် ဘုရင် ဖိလစ်က 'ပါတီစွဲ အကျိုးစီးပွားများ' သည် 'ပြည်သူ့အကျိုးစီးပွား' ထက် လွှမ်းမိုးနေကြောင်း ဝေဖန်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
-   "published": "2026-12-24T16:58:08Z"
-  },
-  {
-   "id": "a-66e99d799b9590",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
-   "title_my": "နိုင်းမြစ် ရေအရင်းအမြစ် စီမံကိန်းများအတွက် အီဂျစ်က ဒေါ်လာ ၂۲.၅ ဘီလီယံ ပေးဆောင်ရန် အီသီယိုးပီးရှားက အဘယ်ကြောင့် တောင်းဆိုနေသနည်း",
-   "summary_my": "အာဖရိက၏ အကြီးဆုံး ရေအားလျှပ်စစ်စက်ရုံ အပါအဝင် ရေအရင်းအမြစ် စီမံကိန်းများအတွက် ရန်ပုံငွေရရှိမှုကို ကိုင်ရိုအစိုးရက ပိတ်ပင်ထားကြောင်း အဒစ်အဘားဘက်က စွပ်စွဲထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
-   "published": "2026-12-24T16:57:21Z"
-  },
-  {
-   "id": "a-8e04e3f313ab36",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Tube strike on New Year's Eve called off",
-   "title_my": "နှစ်သစ်ကူးညတွင် ပြုလုပ်ရန်ရှိသည့် မြေအောက်ရထား သပိတ်မှောက်မှုကို ဖျက်သိမ်း",
-   "summary_my": "TSSA သမဂ္ဂ၏ အလုပ်သမားများ ဆန္ဒပြမှုကြောင့် Piccadilly လိုင်းရှိ ဝန်ဆောင်မှုများ ထိခိုက်နိုင်ခြေ ရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo",
-   "published": "2026-12-24T16:51:34Z"
   }
  ]
 }
