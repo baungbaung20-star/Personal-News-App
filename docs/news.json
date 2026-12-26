@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-26T18:31:41Z",
+ "updated": "2026-12-26T18:40:56Z",
  "articles": [
+  {
+   "id": "a-520885a0bc899d",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Newcastle United v Manchester City: Premier League – live",
+   "title_my": "Newcastle United နှင့် Manchester City: Premier League တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "St James’ Park ကွင်း၌ မြန်မာစံတော်ချိန် ညဘက်တွင် စတင်မည့် ပွဲစဉ်အတွက် တိုက်ရိုက် သတင်းအချက်အလက်များ ဖော်ပြပေးနေပါသည်။ လက်ရှိ ရပ်တည်မှုများနှင့် ထိပ်တန်းဂိုးသွင်းရှင်များအကြောင်းကိုလည်း ကြည့်ရှုနိုင်ပါသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+   "published": "2026-12-26T18:30:28Z"
+  },
+  {
+   "id": "a-28c784b0fdbae4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "title_my": "ဘေရွတ်မြို့တွင် ခရစ္စမတ်အားလပ်ရက်အပြီး ဟစ်ဇ်ဘိုလာ ဆန္ဒပြမှုများကြောင့် လေဆိပ်သို့ သွားရာလမ်းများ ထပ်မံပိတ်ဆို့",
+   "summary_my": "ဟစ်ဇ်ဘိုလာအဖွဲ့နှင့် အစိုးရတို့ကြား နှစ်ပေါင်းများစွာအတွင်း အဆိုးရွားဆုံး ပဋိပက္ခဖြစ်ပွားနေပြီး လမ်းများပိတ်ဆို့ခံထားရသဖြင့် ခရီးသွားများမှာ ၎င်းတို့၏ ခရီးဆောင်အိတ်များကို ဆွဲငင်သွားလာနေရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+   "published": "2026-12-26T18:27:47Z"
+  },
   {
    "id": "a-a2c63a5590a1aa",
    "source": "TechCrunch",
@@ -2980,26 +3000,6 @@
    "summary_my": "ရုရှားသည် ခရစ္စမတ်အပစ်အခတ်ရပ်စဲရေး မလုပ်မီကီယက်နှင့် အခြားမြို့များကို ဦးတည်၍ ယူကရိန်းအပေါ် လေကြောင်းမှ အဓိကတိုက်ခိုက်မှုကြီးများ စတင်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
    "published": "2026-12-25T07:26:31Z"
-  },
-  {
-   "id": "a-33f25df02cc444",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-   "title_my": "ရီချာလီဆန်သည် Tottenham မှထွက်ခွာ၍ Trabzonspor သို့ပြောင်းရွှေ့ကာ Salah နှင့်အတူလက်တွဲမည်",
-   "summary_my": "Tottenham နှင့် စာချုပ်သက်တမ်း ၆ လသာကျန်ရှိတော့သော ရီချာလီဆန်သည် ပြီးခဲ့သည့်ရာသီက ကလပ်အသင်း၏ ဂိုးအများဆုံးသွင်းယူသူ ဖြစ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
-   "published": "2026-12-25T07:11:28Z"
-  },
-  {
-   "id": "a-5d729b90a91611",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Peru landslide death toll climbs to 64 as rescue operations continue",
-   "title_my": "ပီရူးနိုင်ငံ မြေပြိုမှုကြောင့် သေဆုံးသူ အရေအတွက် ၆၄ ဦးအထိ မြင့်တက်လာပြီး ကယ်ဆယ်ရေးလုပ်ငန်းများ ဆက်လက်လုပ်ဆောင်နေ",
-   "summary_my": "ယခုမြေပြိုမှုသည် El Nino ရာသီဥတုဖြစ်စဉ်နှင့် ဆက်စပ်နေသော မိုးသည်းထန်စွာရွာသွန်းမှုများကြောင့် ယခုကဲ့သို့ တစ်ပတ်အတွင်း ဒုတိယအကြိမ်မြောက် ဝင်ရောက်တိုက်ခိုက်ခြင်း ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-   "published": "2026-12-25T06:55:02Z"
   }
  ]
 }
