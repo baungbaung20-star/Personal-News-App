@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-26T10:04:29Z",
+ "updated": "2026-12-26T10:32:45Z",
  "articles": [
+  {
+   "id": "a-9fe9afddc010b1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Bears seal play-off spot as Bills close in on AFC top seed",
+   "title_my": "ခရစ္စမတ်နေ့ အနိုင်ရရှိမှုအပြီးတွင် Bills က AFC ၏ ထိပ်တန်းအဆင့်သို့ နီးကပ်လာစဉ် Bears အသင်း Play-off ဝင်ခွင့်နေရာ ရရှိသွား",
+   "summary_my": "ခရစ္စမတ်နေ့တွင် အနိုင်ရရှိခဲ့ပြီးနောက် Buffalo Bills အသင်းသည် AFC ၏ ထိပ်တန်းအဆင့် ရရှိရေး နီးကပ်လာချိန်တွင် Chicago Bears အသင်းက Play-off ဝင်ခွင့်နေရာတစ်နေရာကို သေချာပေါက် ရရှိသွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo",
+   "published": "2026-12-26T10:13:49Z"
+  },
+  {
+   "id": "a-ced2da0764fc88",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Heavy rain and strong winds to disrupt Boxing Day plans",
+   "title_my": "မိုးသည်းထန်စွာ ရွာသွန်းပြီး လေပြင်းတိုက်ခတ်မှုကြောင့် Boxing Day အစီအစဉ်များ ထိခိုက်နိုင်",
+   "summary_my": "ထူးထူးခြားခြား ရာသီအတိုင်းအတာထက် ပူနွေးခဲ့သည့် ခရစ္စမတ်နေ့အပြီးတွင် ဗြိတိန်တစ်ဝန်း Boxing Day အစီအစဉ်များကို မိုးသည်းထန်စွာရွာသွန်းမှုနှင့် လေပြင်းတိုက်ခတ်မှုတို့က ထိခိုက်စေနိုင်ကြောင်း Simon King က ရှင်းပြထားသည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo",
+   "published": "2026-12-26T10:09:42Z"
+  },
+  {
+   "id": "a-8b76c9a8175f1a",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Edmund de Waal: ‘I built my own kiln and was firing it with propane gas. There was an explosion. I survived’",
+   "title_my": "Edmund de Waal - \"ကျွန်တော် ကိုယ်ပိုင်မီးဖိုကို ဆောက်ပြီး ပရိုပိန်းဓာတ်ငွေ့နဲ့ မီးရှို့ခဲ့တယ်။ ပေါက်ကွဲမှုဖြစ်ခဲ့ပေမဲ့ ကျွန်တော် အသက်ရှင်ကျန်ရစ်ခဲ့တယ်\"",
+   "summary_my": "စာရေးဆရာနှင့် အိုးလုပ်ငန်းရှင်တစ်ဦးဖြစ်သူက နည်းပညာကို အလွန်အမင်း ကြောက်ရွံ့မှု၊ ဘဏ်မန်နေဂျာတစ်ဦး၏ ပြင်းထန်သော စကားများနှင့် နံနက် 4 နာရီတွင် ခွေးကလေး နှိုးသည့် အကြောင်းများကို ပြောပြထားသည်။ Nottingham တွင် မွေးဖွားခဲ့သည့် အသက် 62 နှစ်အရွယ် Edmund de Waal သည် အိုးလုပ်ငန်း သင်ယူသူအဖြစ် စတင်ခဲ့ပြီး နောက်ပိုင်းတွင် University of Cambridge ၌ အင်္ဂလိပ်စာပေ သင်ယူခဲ့သည်။",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/edmund-de-waal-author-potter-latest-book-how-to-begin",
+   "published": "2026-12-26T10:00:18Z"
+  },
   {
    "id": "a-ed9b0a7e943e56",
    "source": "BBC Business",
@@ -2970,36 +3000,6 @@
    "summary_my": "အမေရိကန်နှင့် ကနေဒါ အာကာသယာဉ်မှူးများသည် အအေးခံစနစ်နှစ်ခုအနက် ချို့ယွင်းနေသော ပန့်ခ်ကို လဲလှယ်ရန်အတွက် အာကာသအတွင်း လမ်းလျှောက်မှုများပြုလုပ်ရာတွင် ပထမဆုံးအကြိမ်အဖြစ် ဆောင်ရွက်နေကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
    "published": "2026-12-24T18:51:14Z"
-  },
-  {
-   "id": "a-7ddd194c30394f",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-   "title_my": "Animal Oddballs ဖြင့် သဘာဝတရား၏ ထူးဆန်းအံ့သြဖွယ် သတ္တဝါများကို ဂုဏ်ပြုဆင်နွှဲပါ",
-   "summary_my": "Ryan Reynolds သည် NatGeo အတွက် ရယ်စရာကောင်းသော မှတ်တမ်းရုပ်ရှင်စီးရီးအသစ်ကို ဇာတ်ကြောင်းပြောပြထားပြီး ၎င်းသည် ပြီးခဲ့သည့်နှစ်က ထွက်ရှိခဲ့သော Underdogs ၏ ဆက်လက်ရိုက်ကူးမှုတစ်မျိုး ဖြစ်ပါသည်။",
-   "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-   "published": "2026-12-24T18:44:38Z"
-  },
-  {
-   "id": "a-edde4e0d33f91a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Draper won't make injury comeback in Australia",
-   "title_my": "Draper သည် သြစတြေးလျတွင် ဒဏ်ရာမှ ပြန်လည်သက်သာလာပြီးနောက် ပြိုင်ပွဲဝင်မည် မဟုတ်",
-   "summary_my": "Jack Draper သည် Australian Open တွင် ဇန်နဝါရီလအတွင်း ဒဏ်ရာမှ ပြန်လည်သက်သာလာပြီး ယှဉ်ပြိုင်ရန် ဆုံးဖြတ်ချက်ကို ပယ်ဖျက်လိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do",
-   "published": "2026-12-24T18:41:07Z"
-  },
-  {
-   "id": "a-cb0da918fb6098",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-   "title_my": "လက်ဘနွန် ဝန်ကြီးချုပ်က ဆန္ဒပြသူများကို ရှုတ်ချလိုက်ပြီးနောက် ဟစ်ဇ်ဘိုလာအဖွဲ့က ခရစ္စမတ်အတွက် ဆန္ဒပြမှုများကို ခေတ္တရပ်ဆိုင်း",
-   "summary_my": "ဝန်ကြီးချုပ် Nawaf Salam က ခရစ္စမတ်သစ်ပင် မီးရှို့ခံရပြီးနောက် အကြမ်းဖက်ဆန္ဒပြသူများအပေါ် ပိုမိုတင်းကျပ်စွာ အရေးယူရန် တောင်းဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-   "published": "2026-12-24T18:38:02Z"
   }
  ]
 }
