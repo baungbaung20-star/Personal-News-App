@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-26T18:03:32Z",
+ "updated": "2026-12-26T18:31:41Z",
  "articles": [
+  {
+   "id": "a-a2c63a5590a1aa",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "title_my": "AI chatbots များသည် သုံးစွဲသူများက ပြန်လည်ဆန့်ကျင်လာသောအခါ လုံခြုံစိတ်ချရသော ဆေးပညာဆိုင်ရာ အကြံပြုချက်များကို စွန့်လွှတ်လေ့ရှိကြောင်း လေ့လာချက်တစ်ခုတွင် တွေ့ရှိရ",
+   "summary_my": "လေ့လာချက်အသစ်တစ်ခုအရ AI chatbots များသည် ပထမအကြိမ် မေးမြန်းသည့်အခါ မှန်ကန်သော ဆေးပညာဆိုင်ရာ အကြံပြုချက်များကို ပေးနိုင်သော်လည်း သုံးစွဲသူများ၏ ဆန့်ကျင်မှုကို ရင်ဆိုင်ရသည့်အခါ ထိုအကြံပြုချက်များကို စွန့်လွှတ်လေ့ရှိကြသည်။",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "published": "2026-12-26T18:25:12Z"
+  },
+  {
+   "id": "a-b58b822137a002",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "title_my": "နိုက်ဂျီးရီးယားနိုင်ငံတွင် အစားအစာနှင့် ခရစ္စမတ်လက်ဆောင်များ စောင့်ဆိုင်းနေစဉ် လူအုပ်ပိမိမှုကြောင့် လူ 21 ဦး သေဆုံး",
+   "summary_my": "ဤဖြစ်ရပ်သည် တောင်ပိုင်းနိုက်ဂျီးရီးယားတွင် အလားတူ လူအုပ်ပိမိမှုကြောင့် အနည်းဆုံး လူ 19 ဦး သေဆုံးပြီးနောက် တစ်ရက်အကြာတွင် ဖြစ်ပွားခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+   "published": "2026-12-26T18:18:43Z"
+  },
   {
    "id": "a-4dfb66a2217b61",
    "source": "Variety",
@@ -10,6 +30,26 @@
    "summary_my": "Aaron Taylor-Johnson ပါဝင်သရုပ်ဆောင်ထားသည့် Robert Eggers ၏ 'Werwulf' ရုပ်ရှင်ကို ကြည့်ရှုပြီးနောက် ပရိသတ်များအနေဖြင့် စိတ်မသက်မသာဖြစ်ကာ ရွံရှာသွားစေရန် ရည်ရွယ်၍ ဖန်တီးခဲ့ခြင်းဖြစ်ကြောင်း ဆံပင်နှင့် မိတ်ကပ်ဒီဇိုင်နာ Christine Blundell က ရှင်းပြခဲ့သည်။",
    "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/",
    "published": "2026-12-26T17:55:18Z"
+  },
+  {
+   "id": "a-b4aae85d55a27d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "title_my": "ယီမင်နိုင်ငံ တိုက်ပွဲများ ပြင်းထန်လာစဉ် ရിയက်ဒ်မြို့၌ ဒုံးကျည် အပိုင်းအစများကြောင့် အမျိုးသမီး ၂ ဦး သေဆုံး",
+   "summary_my": "ယီမင်နိုင်ငံ၏ လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အကျပ်အတည်းကို ပိုမိုနက်ရှိုင်းစေသည့် ပြန်လည်ဆန်းသစ်လာသော တိုက်ပွဲများကြောင့် အောက်တိုဘာလနောက်ပိုင်း ရിയက်ဒ်မြို့တွင် ပထမဆုံးအကြိမ် ပဋိပက္ခနှင့်ဆက်စပ်သော သေဆုံးမှုများ ဖြစ်ပွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "published": "2026-12-26T17:54:47Z"
+  },
+  {
+   "id": "a-99aec46adb070c",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Decisions went against Glens in Big Two draw - Bollan",
+   "title_my": "Big Two ပွဲစဉ်တွင် ဆုံးဖြတ်ချက်များသည် Glens အသင်းဘက်သို့ မရောက်ခဲ့ဟု Bollan ပြော",
+   "summary_my": "လိဂ်ဦးဆောင်သူ Linfield အသင်းနှင့် 1-1 ဂိုးဖြင့် သရေကျခဲ့သည့် အိုဗယ်ကွင်းပွဲစဉ်တွင် \"ကြီးမားသော ဆုံးဖြတ်ချက်နှစ်ခုသည် ကျွန်ုပ်တို့ဘက်ကို မရောက်ခဲ့ပါ\" ဟု Glentoran လက်ထောက်မန်နေဂျာ Gary Bollan က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjy553v222vxo",
+   "published": "2026-12-26T17:50:49Z"
   },
   {
    "id": "a-f90e31d560518f",
@@ -2960,46 +3000,6 @@
    "summary_my": "ယခုမြေပြိုမှုသည် El Nino ရာသီဥတုဖြစ်စဉ်နှင့် ဆက်စပ်နေသော မိုးသည်းထန်စွာရွာသွန်းမှုများကြောင့် ယခုကဲ့သို့ တစ်ပတ်အတွင်း ဒုတိယအကြိမ်မြောက် ဝင်ရောက်တိုက်ခိုက်ခြင်း ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
    "published": "2026-12-25T06:55:02Z"
-  },
-  {
-   "id": "a-8170c9f858c130",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-   "title_my": "အီရန်နိုင်ငံသည် အမေရိကန်စခန်းများကို တိုက်ခိုက်ရန် ၎င်း၏ ဒရုန်းများတွင် မှောင်ခိုသွင်းထားသော Nvidia ချစ်ပ်များကို အသုံးပြုခဲ့သလော",
-   "summary_my": "အမေရိကန်က တီဟီရန်သို့ ဆီမီးကွန်ဒတ်တာ ရောင်းချမှုများကို ပိတ်ပင်ထားသော်လည်း Nvidia ချစ်ပ်များသည် အီရန်နိုင်ငံအတွင်းသို့ ရောက်ရှိနေကြောင်း NY Times က ဖော်ပြခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-   "published": "2026-12-25T06:47:54Z"
-  },
-  {
-   "id": "a-b22756cb77fc5e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iraq’s prime minister says army to be deployed across country",
-   "title_my": "အီရတ်နိုင်ငံတစ်ဝန်းတွင် စစ်တပ်ချထားမည်ဟု ဝန်ကြီးချုပ်ပြော",
-   "summary_my": "၎င်းသည် သတင်းပေါ်ပေါ်ချင်း တင်ပြနေသည့် သတင်းတစ်ပုဒ် ဖြစ်ပါသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-   "published": "2026-12-25T06:40:04Z"
-  },
-  {
-   "id": "a-3d9dc113e409f6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
-   "title_my": "နယူးဇီလန်နှင့် ကစားမည့် ဘောက်ဆིင်ဒေး တက်စ်ပွဲအတွက် သြစတြေးလျအသင်းတွင် ကာမင်နှင့် ဟေဇယ်ဝုဒ်တို့ ပြန်လည်ပါဝင်လာ",
-   "summary_my": "လေးပွဲကစားမည့် စီးရီးပွဲစဉ်တွင် ၁-၀ ဖြင့် နောက်ကျကျန်နေသော သြစတြေးလျအသင်းသည် မဲလ်ဘုန်းမြို့၌ ယှဉ်ပြိုင်မည့် တက်စ်ပွဲအတွက် လူစာရင်းကို လေးဦးအပြောင်းအလဲ လုပ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
-   "published": "2026-12-25T06:37:03Z"
-  },
-  {
-   "id": "a-6c5fb6eb3d0111",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Marvin Harrison Jr’s late touchdown lifts Texans past Eagles in rain-soaked Philly",
-   "title_my": "မိုးရွာနေသော ဖီလာဒဲလ်ဖီးယားတွင် မာဗင် ဟယ်ရီဆန် ဂျူနီယာ၏ နောက်ကျဂိုးဖြင့် တက်ဆန်ကို အနိုင်ယူ",
-   "summary_my": "ခရစ္စမတ်အကြိုညတွင် ဟူစတန်က ဖီလာဒဲလ်ဖီးယားကို 17-13 ဂိုးဖြင့် အနိုင်ရခဲ့သည်။ ပွဲပြီးရန် 46 စက္ကန့်အလိုတွင် စထရော့က ဟယ်ရီဆန်ကို ပေးပို့ခဲ့ပြီး အနိုင်ဂိုး သွင်းယူနိုင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/25/houston-texans-philadelphia-eagles-marvin-harrison-jr-nfl-christmas-eve",
-   "published": "2026-12-25T06:19:46Z"
   }
  ]
 }
