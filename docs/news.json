@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-26T03:01:54Z",
+ "updated": "2026-12-26T03:31:39Z",
  "articles": [
+  {
+   "id": "a-9e32b106f9d1a7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+   "title_my": "ဖိလစ်ပိုင်နိုင်ငံတွင် မီးရှူးမီးပန်းများ ပေါက်ကွဲရာမှ စီးပွားရေးဆိုင်များ မီးလောင်ကျွမ်း",
+   "summary_my": "ဖိလစ်ပိုင်နိုင်ငံ Southern Leyte ပြည်နယ် Sogod မြို့တွင် ခရစ္စမတ်နေ့၌ စီးပွားရေးဆိုင်ခန်းများစွာ မီးလောင်ကျွမ်းခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+   "published": "2026-12-26T03:30:33Z"
+  },
+  {
+   "id": "a-2cc85b7f8e4bc2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Kyiv attacked by missiles as Christmas ceasefire ends",
+   "title_my": "ခရစ္စမတ် အပစ်အခတ်ရပ်စဲရေး ပြီးဆုံးချိန်တွင် ကျီဗ်မြို့ မစ်ဆိုင်းဒုံးကျည်များဖြင့် တိုက်ခိုက်ခံရ",
+   "summary_my": "ရုရှားနှင့် ယူကရိန်းတို့ကြား ၄၈ နာရီကြာ ခရစ္စမတ် အပစ်အခတ်ရပ်စဲရေး ပြီးဆုံးပြီးနောက် မကြာမီမှာပင် ကျီဗ်မြို့သည် မစ်ဆိုင်းဒုံးကျည်ဖြင့် တိုက်ခိုက်ခံခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+   "published": "2026-12-26T03:26:31Z"
+  },
   {
    "id": "a-e33d8f16b025dc",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "ဖန်တဆီဂိမ်းများတွင် အသုံးချရန် သို့မဟုတ် ရှောင်ရှားရန် ပွဲစဉ်များနှင့် လူစာရင်းရွေးချယ်မှုများအပြင် NFL ပွဲစဉ်အားလုံးအတွက် ခန့်မှန်းရမှတ်များကို सर्वစုံလင်စွာ တင်ပြထားပါသည်။",
    "url": "https://www.espn.com/fantasy/football/story/_/id/50857690/fantasy-playbook-projections-lineup-locks-week-16-shadow",
    "published": "2026-12-24T15:13:30Z"
-  },
-  {
-   "id": "a-c48e96415e708c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Start four players, sit four players: The moves you need to make in the semifinals",
-   "title_my": "ကစားသမားလေးဦးကို ပွဲထွက်ခိုင်းပြီး လေးဦးကို နားခိုင်းပါ - ဆီမီးဖိုင်နယ်တွင် ပြုလုပ်ရမည့် ဆုံးဖြတ်ချက်များ",
-   "summary_my": "ဖန်တဆီဘောလုံးပွဲများတွင် သစ္စာရှိစရာမလိုပါ။ ယခုသီတင်းပတ်တွင် အနိုင်ရရန် အကောင်းဆုံးအခွင့်အရေးကို ဖန်တီးပေးရန်သာ ဖြစ်ပါသည်။",
-   "url": "https://www.espn.com/fantasy/football/story/_/id/50868562/fantasy-football-playoffs-semifinal-start-sit-nfl-week-16",
-   "published": "2026-12-24T15:13:30Z"
-  },
-  {
-   "id": "a-c5deab7cabd1c1",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "What awaits Nick Sirianni after the most tumultuous season under his watch?",
-   "title_my": "Nick Sirianni ၏ တာဝန်ယူမှုကာလအတွင်း အရှုပ်အထွေးဆုံး ရာသီအပြီးတွင် သူစောင့်ဆိုင်းနေသည်မှာ အဘယ်နည်း",
-   "summary_my": "ကြာသပတေးနေ့တွင် Texans အသင်းနှင့် ယှဉ်ပြိုင်ရမည့်ပွဲကို Eagles အသင်းက 4-10 ရလဒ်ဖြင့် ရင်ဆိုင်နေရချိန်တွင် နည်းပြ၏အရေးသည် အဆုံးအဖြတ်ပေးရမည့် အနေအထားတွင် ရှိနေသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50857703/eagles-coach-nick-sirianni-most-tumultuous-season-2026",
-   "published": "2026-12-24T15:06:05Z"
   }
  ]
 }
