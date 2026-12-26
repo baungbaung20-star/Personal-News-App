@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-26T16:02:18Z",
+ "updated": "2026-12-26T16:31:40Z",
  "articles": [
+  {
+   "id": "a-9456f5b8357bce",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Hull City v Liverpool: Premier League – live",
+   "title_my": "Hull City နှင့် Liverpool: ပรีเมียร์ลีก - တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "ဂရင်းနစ်စံတော်ချိန် ညနေ 5:30 နာရီတွင် ယှဉ်ပြိုင်မည့် ဘောက်ဆིင်နေ့ ပွဲစဉ်မှ အချက်အလက်အသစ်များကို တင်ဆက်ပေးနေပါသည်။ တိုက်ရိုက်ဂိုးရလဒ်များနှင့် ပรีမียร์ลีก အဆင့်ယှဉ်ပြိုင်မှုများကို ကြည့်ရှုနိုင်ပါသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+   "published": "2026-12-26T16:22:58Z"
+  },
+  {
+   "id": "a-9e1a1a02dbb0ef",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "title_my": "ရှိတ်ခ်ဟာဆီနာ ပြန်လာရန် စီစဉ်ထားမှုကြောင့် ဘင်္ဂလားဒေ့ရှ် နယ်စပ်မြို့တွင် မတည်ငြိမ်မှုများ မြင့်တက်လာ",
+   "summary_my": "ဝန်ကြီးချုပ်ဟောင်း ပြန်လာရန် စီစဉ်ထားမှုကို ရဲတပ်ဖွဲ့က လုံခြုံရေး တိုးမြှင့်ထားစဉ် အာဝါမီလိဂ် တက်ကြွလှုပ်ရှားသူများက အတားအဆီးများ ပြုလုပ်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
+   "published": "2026-12-26T16:14:23Z"
+  },
+  {
+   "id": "a-16b95004f8ae39",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Temba Bavuma battles before England dismiss South Africa for 247",
+   "title_my": "အင်္ဂလန်က တောင်အာဖရိကကို ၂၄၇ မှတ်ဖြင့် အနိုင်ယူရန် တင်ပါဘဗူမာ ရုန်းကန်ခဲ့ရ",
+   "summary_my": "စန်တူရီယွန်ပက်ဂ်ကွင်း၌ ကျင်းပသည့် ဘောက်ဆིင်နေ့ တက်စ်ပွဲစဉ်၏ ပထမနေ့တွင် တောင်အာဖရိကအသင်းခေါင်းဆောင် တင်ပါဘဗူမာ၏ ကြိုးပမ်းမှုကြောင့် အင်္ဂလန်အသင်း အချိန်ဆွဲခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o",
+   "published": "2026-12-26T16:04:16Z"
+  },
   {
    "id": "a-66f30a4bb19ff8",
    "source": "TechCrunch",
@@ -10,6 +40,46 @@
    "summary_my": "TechCrunch ၏ Startup Battlefield ပြိုင်ပွဲသို့ လျှောက်လွှာတင်သူ သောင်းချီ ရှိသည်။ ဤတွင် မော်တော်ယာဉ်/သယ်ယူပို့ဆောင်ရေးနှင့် အာကာသ ကဏ္ဍတို့မှ ရွေးချယ်ခံရသူ ၂၀၀ ၏ စာရင်းအပြည့်အစုံ ဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
    "published": "2026-12-26T16:00:00Z"
+  },
+  {
+   "id": "a-f056c42970bbc7",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Lulamba becomes joint-youngest King George winner",
+   "title_my": "လူလမ်ဘာသည် ကင်းဂျော့ချ်ပြိုင်ပွဲတွင် အသက်အငယ်ဆုံး အနိုင်ရရှိသူများစာရင်းဝင်လာ",
+   "summary_my": "အသက် ၅ နှစ်အရွယ် လူလမ်ဘာသည် ကင်းဂျော့ချ် ဗတ္တမြား ချေ့စ်ပြိုင်ပွဲကို အနိုင်ရရှိသည့် ၇၆ နှစ်အတွင်း အသက်အငယ်ဆုံး မြင်းတစ်ကောင် ဖြစ်လာစေရန် အံ့မခန်း စွမ်းဆောင်နိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo",
+   "published": "2026-12-26T15:59:30Z"
+  },
+  {
+   "id": "a-1dd3842f6e8cd4",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Pochettino wants Man Utd players to ignore transfer rumours",
+   "title_my": "ကစားသမားများအနေဖြင့် အပြောင်းအရွှေ့ ကောလာဟလများကို မယုံကြည်ရန် ပိုချက်တီနို ပြောကြား",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက် အသင်းခေါင်းဆောင် မော်ရီစီယို ပိုချက်တီနိုက ကစားသမားများ၏ အနာဂတ်အတွက် စိုးရိမ်ပူပန်မှုများရှိပါက မိမိ၏ရုံးခန်းသည် အချိန်ပြည့်ဖွင့်ထားကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
+   "published": "2026-12-26T15:56:53Z"
+  },
+  {
+   "id": "a-0918874de83fd3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+   "title_my": "ပါကစ္စတန်က အစ္စလာမာဘတ်ရှိ ရုံးခွဲကို ပိတ်ပင်ခဲ့ခြင်းအပေါ် အယ်လ်ဂျာဇီးယား တုံ့ပြန်",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+   "published": "2026-12-26T15:46:05Z"
+  },
+  {
+   "id": "a-fc6dc6f16905e5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+   "title_my": "နိုက်ဂျီးရီးယားတွင် နှစ်ရက်အတွင်း ခရစ္စမတ် လူအုပ်ပိမိမှု ဒုတိယအကြိမ်ဖြစ်ပွားရာ အနည်းဆုံး ၂၀ သေဆုံး",
+   "summary_my": "ကာလာဘာမြို့တွင် လူ ၁၉ ဦး သေဆုံးခဲ့သည့် ဖြစ်စဉ်ဖြစ်ပွားပြီးနောက် တစ်ရက်အကြာတွင် ဘော်ချီပြည်နယ်ရှိ ပွဲလမ်းသဘင်တစ်ခု၌ လူအုပ်ကြီး တိုးဝှေ့ဝင်ရောက်ခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+   "published": "2026-12-26T15:43:43Z"
   },
   {
    "id": "a-344715b4369d49",
@@ -2930,76 +3000,6 @@
    "summary_my": "အသက် 28 နှစ်အရွယ် Milly Dunne သည် အန္တာတတိယတိုက်ရှိ Rothera သုတေသနစခန်းတွင် ခရစ္စမတ်ကို ကုန်ဆုံးနေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o",
    "published": "2026-12-25T02:05:23Z"
-  },
-  {
-   "id": "a-aef4e143884e1e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Royal Family to attend traditional Christmas service at Sandringham",
-   "title_my": "တော်ဝင်မိသားစုသည် Sandringham ရှိ သမားရိုးကျ ခရစ္စမတ်ဝတ်ပြုဆုတောင်းပွဲသို့ တက်ရောက်မည်",
-   "summary_my": "တော်ဝင်မိသားစုဝင်များသည် Norfolk စံအိမ်တော်တွင် နှစ်စဉ်ကျင်းပသည့် ဝတ်ပြုဆုတောင်းပွဲသို့ တက်ရောက်ရန် စုဝေးနေကြသော လူအုပ်ကြီးကို နှုတ်ဆက်မည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o",
-   "published": "2026-12-25T01:59:32Z"
-  },
-  {
-   "id": "a-9b372a61944f23",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Jake Paul’s Christmas Day knockout nightmare in Dubai – in pictures",
-   "title_my": "ဒူဘိုင်းမြို့တွင် ခရစ္စမတ်နေ့၌ ဂျိတ်ပေါလ် အလဲထိုးခံရမှု ပုံရိပ်များ",
-   "summary_my": "ဒူဘိုင်းမြို့၌ ခရစ္စမတ်နေ့ သန်းခေါင်ယံအချိန်က ပြုလုပ်သော ပွဲတွင် ပြင်သစ်နိုင်ငံသား စီဒริက် ဒွမ်ဘေးက ဂျိတ်ပေါလ်ကို ဆဋ္ဌမအချီတွင် အလဲထိုးခဲ့ပြီး ယူကျုဘာမှ လက်ဝှေ့သမားဘဝသို့ ကူးပြောင်းလာသူ၏ ဒုတိယမြောက် အသက်မွေးဝမ်းကျောင်းလမ်းကြောင်းမှာ အလှည့်အပြောင်းတွင် ရှိနေသည်။",
-   "url": "https://www.theguardian.com/sport/gallery/2026/dec/24/jake-paul-cedric-doumbe-christmas-day-knockout-dubai-boxing-in-pictures",
-   "published": "2026-12-25T01:48:16Z"
-  },
-  {
-   "id": "a-d913d33f98411c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
-   "title_my": "2026 ခုနှစ် နှစ်ပတ်လည် ပဟေဠိ အပိုင်း 1 - ဤလက်ဝှေ့သမားသည် ပွဲအတွင်း ဆံပင်များ အဘယ်ကြောင့် ကျွတ်ထွက်သွားခဲ့သနည်း။",
-   "summary_my": "2026 ခုနှစ် ဇန်နဝါရီလမှ မတ်လအတွင်း ကမ္ဘာပေါ်တွင် ဖြစ်ပျက်ခဲ့သည်များကို သင်မည်မျှအထိ သတိထားမိခဲ့သနည်း။",
-   "url": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o",
-   "published": "2026-12-25T01:25:04Z"
-  },
-  {
-   "id": "a-febdabda674579",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "title_my": "ခရစ္စမတ်အကြိုနေ့ မုန်တိုင်းများကြောင့် အမေရိကန်တွင် လေကြောင်းခရီးစဉ်များ ရှုပ်ထွေးပြီး ရေကြီးမည့်သတိပေးချက်များ ထွက်ပေါ်",
-   "summary_my": "ခရီးသွားလာမှုများ အနှောင့်အယှက်ဖြစ်ရခြင်းနှင့်အတူ ကွန်နက်တီကတ်ပြည်နယ် အချို့အပါအဝင် အမေရိကန်နှင့် ကနေဒါနိုင်ငံတို့၏ ကမ်းရိုးတန်းဒေသများတွင် ရေကြီးမည့်သတိပေးချက်များ ထုတ်ပြန်ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
-   "published": "2026-12-25T01:21:15Z"
-  },
-  {
-   "id": "a-5be98e705ed17d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Gaza’s Christians mark fourth Christmas amid genocide",
-   "title_my": "လူမျိုးတုံးသတ်ဖြတ်မှုကြားတွင် ဂါဇာကမ္ပည်းဝင် ခရစ်ယာန်များ စတုတ္ထအကြိမ်မြောက် ခရစ္စမတ်ပွဲတော်ကို ကျင်းပ",
-   "summary_my": "လေးနှစ်ကြာမြင့်နေပြီဖြစ်သော လူမျိုးတုံးသတ်ဖြတ်မှု ဆက်လက်ဖြစ်ပွားနေစဉ် ပါလက်စတိုင်းခရစ်ယာန်များသည် ငြိမ်းချမ်းရေးအတွက် ဆုတောင်းရင်း ခရစ္စမတ်အကြိုည တရားပွဲသို့ စုဝေးရောက်ရှိခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
-   "published": "2026-12-25T01:19:07Z"
-  },
-  {
-   "id": "a-529b1baafe1a7f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Follow live: Eagles host Texans on Thursday Night Football",
-   "title_my": "တိုက်ရိုက်ကြည့်ရှုရန် - Eagles အသင်းသည် Thursday Night Football တွင် Texans အသင်းကို အိမ်ကွင်း၌ လက်ခံကစားမည်",
-   "summary_my": "",
-   "url": "https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles",
-   "published": "2026-12-25T01:15:38Z"
-  },
-  {
-   "id": "a-9b27a1347a47d6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Libya reopens Tripoli International Airport after 12 years of closure",
-   "title_my": "လစ်ဗျားနိုင်ငံသည် 12 နှစ်ကြာ ပိတ်ထားခဲ့ရသည့် ထရီပိုလီအပြည်ပြည်ဆိုင်ရာလေဆိပ်ကို ပြန်လည်ဖွင့်လှစ်",
-   "summary_my": "ဝန်ကြီးချုပ် Dbeibah က တာမင်နယ် 1 သည် ခရီးသည်များအတွက် အဆင်သင့်ဖြစ်နေပြီဖြစ်ပြီး ဒုတိယတာမင်နယ်အတွက် ဆောက်လုပ်ရေးလုပ်ငန်းများ စတင်မည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-   "published": "2026-12-25T01:15:21Z"
   }
  ]
 }
