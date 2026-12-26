@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-26T12:02:15Z",
+ "updated": "2026-12-26T12:31:33Z",
  "articles": [
+  {
+   "id": "a-bd424c164970af",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "As the US threatens Cuba, what are the possible scenarios?",
+   "title_my": "အမေရိကန်က ကျူးဘားကို ခြိမ်းခြောက်နေချိန်တွင် ဖြစ်လာနိုင်ခြေရှိသော အခြေအနေများကား အဘယ်နည်း။",
+   "summary_my": "ကွန်မြူနစ်ဦးဆောင်သော နိုင်ငံအပေါ် အမေရိကန်၏ စစ်ရေးအရ အရေးယူမှုများ မကြာမီ ပြုလုပ်လာနိုင်ခြေမှာ အလွန်ပင် လက်တွေ့ကျကြောင်း လေ့လာသုံးသပ်သူများက ပြောသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+   "published": "2026-12-26T12:17:42Z"
+  },
+  {
+   "id": "a-588894669ce23a",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Europe finally builds world-class EVs — but will Americans pay the price?",
+   "title_my": "ဥရောပက ကမ္ဘာ့အဆင့်မီ လျှပ်စစ်ကားများကို နောက်ဆုံးတွင် တည်ဆောက်လိုက်ပြီ - သို့သော် အမေရိကန်များ ဈေးကြီးပေးကြရမည်လော။",
+   "summary_my": "သတိထားမောင်းနှင်ပါက 2027 BMW iX3 50 xDrive သည် လက်တွေ့တွင် တစ်ကြိမ်အားသွင်းရုံဖြင့် မိုင် 430 အထိ ခရီးဆက်နိုင်ပြီး Tesla Model Y Performance ထက် မိုင် 130 ခန့် ပိုမိုဝေးကွာကာ မြို့တွင်းသွားလာမှုများအတွက် အထူးအသုံးဝင်သည်။",
+   "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+   "published": "2026-12-26T12:00:00Z"
+  },
   {
    "id": "a-77fa5896b2cab7",
    "source": "Al Jazeera",
@@ -180,6 +200,16 @@
    "summary_my": "ဂွမ်တာနာမိုပင်လယ်ကွေ့ အနီးတွင် အမေရိကန်စစ်ရေးလေ့ကျင့်မှုများ ပြုလုပ်ခဲ့သည့် သတင်းများထွက်ပေါ်ပြီး ရက်ပိုင်းအကြာ၌ ကျူးဘားရေပြင်အနီးတွင် USS Hershel 'Woody' Williams စစ်သင်္ဘောကို တွေ့ရှိခဲ့ရသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
    "published": "2026-12-26T09:35:41Z"
+  },
+  {
+   "id": "a-334fd241f2e1ad",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Dad and son rescued from beach mud on Christmas Day",
+   "title_my": "ခရစ္စမတ်နေ့တွင် ကမ်းခြေရွှံ့နွံအတွင်းမှ ဖခင်နှင့် သားဖြစ်သူကို ကယ်တင်ခဲ့",
+   "summary_my": "ဒေါဆက်ရှိ Cains Folly ဒေသ Charmouth ကမ်းခြေအနီး နက်ရှိုင်းသော ရွှံ့နွံထဲတွင် ပိတ်မိနေကြသည့် ထိုဖבအကိုကို ရှာဖွေတွေ့ရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko",
+   "published": "2026-12-26T09:29:57Z"
   },
   {
    "id": "a-a6721244687522",
@@ -2970,36 +3000,6 @@
    "summary_my": "နိုင်ငံတစ်ဝန်း ကျယ်ပြန့်သော ဆောင်းရာသီမုန်တိုင်းကြီးကြောင့် အမေရိကန်၏ လျှပ်စစ်ဓာတ်အားစနစ် ထိခိုက်ခဲ့ပြီး လေကြောင်းခရီးစဉ်များ ရပ်ဆိုင်းကာ အားလပ်ရက် ခရီးသွားလာမှုများလည်း ရှုပ်ထွေးခဲ့ရသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
    "published": "2026-12-24T20:24:59Z"
-  },
-  {
-   "id": "a-0d28485636ec27",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-   "title_my": "ယာယီအပစ်အခတ်ရပ်စဲရေးသည် ယူကရိန်းတွင် ရေရှည်ငြိမ်းချမ်းရေးကို ဖြစ်ပေါ်စေနိုင်ပါသလား",
-   "summary_my": "ဇာလန်းစကီးနှင့် ယူရိုပါသမဂ္ဂတို့က ကာလတိုရပ်စဲမှုများကို ရေရှည်ငြိမ်းချမ်းရေးအဖြစ်သို့ ပြောင်းလဲရန် တိုက်တွန်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-   "published": "2026-12-24T20:19:29Z"
-  },
-  {
-   "id": "a-cac01bdfdba5d1",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Harry Potter’ Takes Over the HBO Max App With New Features, Profiles (EXCLUSIVE)",
-   "title_my": "Harry Potter သည် အသစ်ထည့်သွင်းထားသော အင်္ဂါရပ်များနှင့် ပရိုဖိုင်များဖြင့် HBO Max အက်ပ်ကို လွှမ်းမိုးထား",
-   "summary_my": "HBO ရဲ့ 200 သန်းတန် Harry Potter ဇာတ်လမ်းသစ် မထွက်ရှိမီမှာ မားကတ်တင်းအဖွဲ့က HBO Max စထရင်မင်းပလက်ဖောင်းကို မှော်ဆန်တဲ့ အပ်ဒိတ်တစ်ခု ပြုလုပ်ပေးခဲ့ပါတယ်။ နိုင်ငံပေါင်း 110 မှာ ရရှိနိုင်တဲ့ ဒီအက်ပ်က Potter ဆန်ဆန် အတွေ့အကြုံသစ်တစ်ခုအဖြစ် ပြောင်းလဲသွားခဲ့ပါတယ်။",
-   "url": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/",
-   "published": "2026-12-24T20:15:00Z"
-  },
-  {
-   "id": "a-1ec46897ab7113",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Robert Bell, the Blue Nile Bassist and Co-Founder, Dead at 74",
-   "title_my": "Blue Nile ဘေ့စ်သမားနှင့် ပူးတွဲတည်ထောင်သူ Robert Bell အသက် 74 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "ဆက္ကလန်အနုပညာပေါ့ပ်တီးဝိုင်းသည် နှစ် 40 အတွင်း အယ်လ်ဘမ် 4 ခုသာ ထွက်ရှိခဲ့သော်လည်း Annie Lennox၊ Peter Gabriel နှင့် Taylor Swift ကဲ့သို့သော ပရိသတ်များ၏ အားပေးမှုကို ရရှိခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/robert-bell-the-blue-nile-bassist-co-founder-dead-obit-1235683433/",
-   "published": "2026-12-24T20:11:08Z"
   }
  ]
 }
