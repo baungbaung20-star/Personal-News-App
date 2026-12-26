@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-26T04:31:52Z",
+ "updated": "2026-12-26T05:01:55Z",
  "articles": [
+  {
+   "id": "a-2407d3a7c6ba0f",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
+   "title_my": "ဒူဘေးအား အရှက်တကွဲ အရှုံးနိမ့်ခဲ့ရပြီးနောက် ဆက်လက်ထိုးသတ်သွားမည်ဟု ဂျိတ်ပေါလ် ကတိပြု",
+   "summary_my": "ပေါလ်သည် ခရစ္စမတ်ညတွင် ဆက်ဒရစ် ဒူဘေးကို အရှုံးပေးခဲ့ရပြီးနောက် ဦးနှောက်နှင့် ရင်ဘတ်ပိုင်းဆိုင်ရာ စစ်ဆေးမှုများ ခံယူလျက်ရှိသည်။ ၎င်း၏ ပြိုင်ဘက်ဟောင်း KSI က လက်ဝှေ့ကြိုးဝိုင်းအတွင်း စိန်ခေါ်ထားသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
+   "published": "2026-12-26T04:34:41Z"
+  },
+  {
+   "id": "a-d9a66e5772d0fe",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+   "title_my": "နယူးဇီလန်နိုင်ငံတွင် တောမီးလောင်ကျွမ်းမှုကြောင့် နေအိမ် ၁၆ လုံး ပျက်စီးပြီး လူရာပေါင်းများစွာ ဘေးလွတ်ရာသို့ ရွှေ့ပြောင်းရ",
+   "summary_my": "ခရစ္စမတ်နေ့တွင် လူပေါင်း ၆၀၀ ကျော် ဘေးလွတ်ရာသို့ ထွက်ပြေးတိမ်းရှောင်ခဲ့ရပြီး မီးငြှိမ်းသတ်ရန် မီးသတ်သမား ၁၀၀ နီးပါး စေလွှတ်ထားရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+   "published": "2026-12-26T04:19:01Z"
+  },
   {
    "id": "a-32eb052fabb7e1",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "အင်္ဂလန်နှင့် უဝေးလ် ခရစ်ကက်ဘုတ်အဖွဲ့ (ECB) ၏ ဆုံးဖြတ်ချက်ကို အယူခံဝင်ခဲ့သော်လည်း မိုအင်အလီနှင့် အဲလက်စ်ဟေးလ်တို့ ရှုံးနိမ့်ခဲ့သည်။ ၎င်းတို့သည် အာဖဂန်ပရီးမီးယားလိဂ် (APL) တွင် ကစားခွင့်အတွက် အေဂျင်စီများ၏ NOC ထောက်ခံချက်ကို ငြင်းပယ်ခံခဲ့ရသည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
    "published": "2026-12-24T15:37:11Z"
-  },
-  {
-   "id": "a-094467384b2e81",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "title_my": "ပါကစ္စတန်ဈာပနပွဲတွင် သတ်သေဗုံးခွဲတိုက်ခိုက်မှုကြောင့် အနည်းဆုံး ၁၉ ဦး သေဆုံး",
-   "summary_my": "Khyber Pakhtunkhwa ပြည်နယ်တွင် ဖြစ်ပွားခဲ့သော ပေါက်ကွဲမှုကြောင့် သေဆုံးသူစာရင်းမှာ ထပ်မံတက်လာနိုင်ကြောင်း ဒေသတွင်း မီဒီယာများက ဖော်ပြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
-   "published": "2026-12-24T15:31:12Z"
-  },
-  {
-   "id": "a-b543c165d02285",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-   "title_my": "Aqara ၏ လုပ်ဆောင်ချက်စုံလင်သော စမတ်သာမိုစတက်ကို ယနေ့တစ်ရက်တည်းသာ ၂၅ ရာခိုင်နှုန်း လျှော့စျေးဖြင့် ရောင်းချနေသည်",
-   "summary_my": "ဒီဆောင်းရာသီမှာ အပူပေးစရိတ်တွေ တက်လာနေတယ်ဆိုရင် စမတ်သာမိုစတက်က သက်တောင့်သက်သာရှိမှုကို မထိခိုက်စေဘဲ စွမ်းအင်ကုန်ကျစရိတ်ကို လျှော့ချပေးနိုင်တဲ့ နည်းလမ်းတစ်ခု ဖြစ်ပါတယ်။ Aqara ၏ Thermostat Hub W200 ဟာ အင်္ဂါရပ်စုံလင်တဲ့ ရွေးချယ်မှုတစ်ခုဖြစ်ပြီး ဒီဇင်ဘာ ၂၄ ရက် ယနေ့ကုန်ဆုံးသည်အထိ Amazon မှာ အမေရိကန်ဒေါ်လာ ၁၁၉.၉၉ ဒေါ်လာဖြင့် စံချိန်တင်စျေးအနိမ့်ဆုံးသို့ ရောက်ရှိနေပါတယ်။",
-   "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-   "published": "2026-12-24T15:30:00Z"
   }
  ]
 }
