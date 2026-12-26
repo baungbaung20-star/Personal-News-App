@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-26T21:02:06Z",
+ "updated": "2026-12-26T21:31:36Z",
  "articles": [
+  {
+   "id": "a-1088c21ad7967c",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "title_my": "မြောက်ကိုရီးယား၏ ခရစ်တို ဟက်ကာလုပ်ငန်းများသည် AI နှင့် လူမှုရေးအင်ဂျင်နီယာပညာရပ်များကို အသုံးပြုနေကြောင်း သတင်းရရှိ",
+   "summary_my": "ဘီလီယံ ၆.၃ ဒေါ်လာ ဟက်ခ်ခံရမှုကြောင့် Binance က ဤဆောင်းရာသီတွင် ငွေထုတ်ယူမှုများကို ရက်အနည်းငယ်ကြာ ရပ်ဆိုင်းခဲ့ရ ከመူလကပင် မြောက်ကိုရီးယား ဟက်ကာများသည် အဆိုပါ ခရစ်တို ငွေလဲလှယ်ရေးဌာနမှ ဝန်ထမ်းအနည်းငယ်၏ ကွန်ပျူတာများကို ဖောက်ထွင်းဝင်ရောက်ခဲ့ကြသည်။",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "published": "2026-12-26T21:30:32Z"
+  },
+  {
+   "id": "a-f540fec10f9acd",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "title_my": "စစ်ရေးလှုပ်ရှားမှုများ အာရုံစိုက်လာချိန်တွင် ਕਿਊบา အစိုးရသည် မတည်မငြိမ် ဖြစ်နေကြောင်း အမေရိကန်သံအမတ် ပြောကြား",
+   "summary_my": "ကုလသမဂ္ဂဆိုင်ရာ အမေရိကန်သံအမတ် Mike Waltz ၏ မှတ်ချက်များသည် ကာရစ်ဘီယံ အိမ်နီးချင်းနိုင်ငံအပေါ် အမေရိကန်က စစ်ရေးအရ အရေးယူရန် စဉ်းစားနေသည်ဟူသော ခန့်မှန်းချက်များ မြင့်တက်လာချိန်တွင် ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+   "published": "2026-12-26T21:21:45Z"
+  },
+  {
+   "id": "a-2896ac0d8ed181",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+   "title_my": "ဒိုင်လူကြီးသည် အမှားများကို ဆက်တိုက် ကျူးလွန်ခဲ့သည် - ဟားလ်ဂိုးကြောင့် လီဗာပူး စိတ်ပျက်",
+   "summary_my": "လီဗာပူးအသင်းနှင့် ဟားလ်အသင်းတို့ သရေကျစေသည့် ဂိုးမသွင်းမီ အချိန်အတွင်း ဒိုင်လူကြီး Darren England သည် အမှားများကို ဆက်တိုက် ကျူးလွန်ခဲ့ကြောင်း Andoni Iraola က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
+   "published": "2026-12-26T21:16:32Z"
+  },
   {
    "id": "a-dd7a0d337166cb",
    "source": "TechCrunch",
@@ -12,6 +42,16 @@
    "published": "2026-12-26T20:56:38Z"
   },
   {
+   "id": "a-f619a61ada3cb7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+   "title_my": "ပစိဖိတ်ကမ်းရိုးတန်းအနီးတွင် ကိုကင်း ၁.၂ တန် သိမ်းဆည်းရမိကြောင်း မက္ကဆီကို ကြေညာ",
+   "summary_my": "ထရမ့် အစိုးရအဖွဲ့က စစ်ရေးအရ ချဉ်းကပ်မှုကို တွန်းအားပေးနေစဉ် မက္ကဆီကိုအစိုးရသည် မူးယစ်ဆေးဝါး တိုက်ဖျက်ရေး လုပ်ငန်းများကို တိုးမြှင့်လုပ်ဆောင်လျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+   "published": "2026-12-26T20:47:28Z"
+  },
+  {
    "id": "a-66991de49d3e29",
    "source": "Rolling Stone",
    "category": "music",
@@ -20,6 +60,16 @@
    "summary_my": "ငါ့ရဲ့ mixtape ကို နှစ်သက်မယ်လို့ မျှော်လင့်ပါတယ်လို့ အဆိုတော်က စနေနေ့က ရေးသားခဲ့သည်။",
    "url": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
    "published": "2026-12-26T20:40:26Z"
+  },
+  {
+   "id": "a-b770b7b10bb249",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Landslide captured on CCTV in Indonesia",
+   "title_my": "ကြည့်ရှုရန် - ኢንဒိုနီးရှားတွင် CCTV ဖြင့် ရိုက်ကူးရမိခဲ့သော မြေပြိုမှု",
+   "summary_my": "မန်ဒေးဒေသတွင် ဖြစ်ပွားခဲ့သော မြေပြိုမှုကြောင့် လျှပ်စစ်မီးများ ပြတ်တောက်ခဲ့ပြီး လမ်းများနှင့် ယာဉ်များ ထိခိုက်ပျက်စီးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo",
+   "published": "2026-12-26T20:33:37Z"
   },
   {
    "id": "a-e7622979c9bca2",
@@ -2950,56 +3000,6 @@
    "summary_my": "ခရစ္စမတ်နေ့တွင် အနိုင်ရပါက Rams အသင်းသည် NFC ၏ နောက်ဆုံး wild card နေရာအတွက် Seattle နှင့် ရမှတ်တူညီသွားမည်ဖြစ်သည်။ ရှုံးနိမ့်ပါက ၎င်းတို့၏ ဆီမီးဖိုင်နယ်မျှော်လင့်ချက်များ ကုန်ဆုံးသွားမည်ဖြစ်သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
    "published": "2026-12-25T10:45:50Z"
-  },
-  {
-   "id": "a-db11e09ff6e03d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-   "title_my": "အစ္စရေး အရာရှိများက သတိလစ်နေသော ပါလက်စတိုင်းအမျိုးသမီးတစ်ဦးနှင့် ဆယ်လ်ဖီရိုက်ကူးခဲ့မှုအပေါ် ဒေါသထွက်နေကြ",
-   "summary_my": "အစ္စရေး နယ်စပ်ရဲအရာရှိများက မူးဝေလဲကျနေသော ပါလက်စတိုင်းအမျိုးသမီးတစ်ဦးနှင့် ရိုက်ကူးထားသည့် လူမှုကွန်ရက်ပေါ်တွင် ပျံ့နှံ့နေသော ဓာတ်ပုံတစ်ပုံက အလွဲသုံးစားလုပ်ထားသည့် ပို့စ်များကို ပြန်လည်စစ်ဆေးရန် ဖြစ်လာစေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-   "published": "2026-12-25T10:37:24Z"
-  },
-  {
-   "id": "a-c2e61fca4cdae4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-   "title_my": "အီသီယိုးပီးယားနယ်စပ်ကို ဖြတ်ကျော်လာသော RSF တိုက်ခိုက်ရေးသမားများနှင့် စူဒန်စစ်တပ်တို့ တိုက်ပွဲဖြစ်ပွားနေကြောင်း ဆို",
-   "summary_my": "အီသီယိုးပီးယားနယ်စပ်အနီးတွင် RSF ၏ နယ်စပ်ဖြတ်ကျော် တိုက်ခိုက်မှုကို ဟန့်တားနိုင်ခဲ့ကြောင်း စူဒန်စစ်တပ်က ပြောကြားခဲ့ပြီး ဒေသတွင်းတင်းမာမှုများ မြင့်တက်လာစေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-   "published": "2026-12-25T10:04:12Z"
-  },
-  {
-   "id": "a-e637b4dd2f5ff8",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery",
-   "title_my": "မျက်စိခွဲစိတ်ကုသမှု ခံယူခဲ့ရပြီးနောက် တောင်အာဖရိကနှင့် ကစားမည့် အင်္ဂလန်၏ ကျန်ရှိသော Test ပွဲစဉ်များကို လွဲချော်မည့် Asa Tribe",
-   "summary_my": "ကူးစက်တတ်သောရောဂါမဟုတ်သည့် ဖျားနာမှုကြောင့် ၎င်း၏မျက်စိကို ခွဲစိတ်ကုသခဲ့ရခြင်းဖြစ်ပြီး ဂျိုဟန်နက်စဘတ် ဆေးရုံတွင် ဆေးကုသမှုခံယူနေသည်။ ခရစ္စမတ်အကြိုနေ့က အောင်မြင်သော မျက်စိခွဲစိတ်ကုသမှု ခံယူခဲ့ရပြီးနောက် Asa Tribe သည် အင်္ဂလန်အသင်း၏ ကျန်ရှိသော Test ပွဲစဉ်များမှ လက်လွှတ်ရတော့မည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
-   "published": "2026-12-25T10:04:01Z"
-  },
-  {
-   "id": "a-64648387797f58",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "UK records its mildest Christmas Day morning on record",
-   "title_my": "ယူကေနိုင်ငံတွင် စံချိန်တင် အနွေးထွေးဆုံး ခရစ္စမတ်နေ့ မနက်ခင်းကို မှတ်တမ်းတင်နိုင်ခဲ့",
-   "summary_my": "မှတ်တမ်းတင်စဥ်ကတည်းက အနွေးထွေးဆုံး ခရစ္စမတ်မနက်ခင်းပြီးနောက် ခရစ္စမတ်နေ့တွင် အပူချိန်စံချိန်အသစ်များ ထပ်မံကြုံတွေ့ရနိုင်ခြေရှိကြောင်း Simon King က ရှင်းပြထားသည်။",
-   "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo",
-   "published": "2026-12-25T09:58:08Z"
-  },
-  {
-   "id": "a-7e3c3af9b21249",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli army probe finds it killed its own soldier in Gaza",
-   "title_my": "ဂါဇာတွင် ၎င်းတို့၏ စစ်သားတစ်ဦးကို မိမိတို့တပ်ဖွဲ့ကပင် ပစ်ခတ်သတ်မိခဲ့ကြောင်း အစ္စရေးစစ်တပ် စစ်ဆေးတွေ့ရှိ",
-   "summary_my": "ဆာဂျင့် Tamir Nimrodi သည် ၂၀၂၃ ခုနှစ် အောက်တိုဘာလ ၉ ရက်နေ့က အစ္စရေးတပ်ဖွဲ့များ၏ ဂါဇာကို ပစ်ခတ်တိုက်ခိုက်မှုအတွင်း သေဆုံးခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-   "published": "2026-12-25T09:54:06Z"
   }
  ]
 }
