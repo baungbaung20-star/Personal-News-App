@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-26T23:01:52Z",
+ "updated": "2026-12-26T23:31:54Z",
  "articles": [
+  {
+   "id": "a-30c0f82e4d476c",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Australian sport power couple Mary Fowler and Nathan Cleary announce engagement",
+   "title_my": "ဩစတြေးလျအားကစားလောက၏ ထင်ရှားသည့်စုံတွဲဖြစ်သော Mary Fowler နှင့် Nathan Cleary တို့ စေ့စပ်ကြောင်း ကြေညာ",
+   "summary_my": "မက်တီဒါစ်စတားက ဆိုရှယ်မီဒီယာတွင် ဆောင်းရာသီဓာတ်ပုံများနှင့်အတူ ၎င်းတို့၏ စေ့စပ်ကြောင်းလမ်းမှုကို ထုတ်ဖော်ပြသခဲ့သည်။ ဩစတြေးလျအားကစားလောကမှ ကျော်ကြားသည့် ယခုစုံတွဲသည် သုံးနှစ်ကျော်တွဲခဲ့ပြီးနောက် ယခုကဲ့သို့ စေ့စပ်ခဲ့ကြခြင်းဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/27/australian-sport-power-couple-mary-fowler-and-nathan-cleary-announce-engagement",
+   "published": "2026-12-26T23:20:56Z"
+  },
+  {
+   "id": "a-9bdf04de58def5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How Europe’s security organisation narrowly avoided a breakdown",
+   "title_my": "ဥရောပ၏ လုံခြုံရေးအဖွဲ့အစည်းသည် အကျပ်အတည်းမှ မည်သို့ ကပ်သီးကပ်သတ် လွတ်မြောက်ခဲ့ရသနည်း",
+   "summary_my": "ဗီယင်နာမြို့တွင် နောက်ဆုံးမိနစ်၌ သံတမန်ရေးရာအရ အပေးအယူလုပ်နိုင်ခဲ့မှုကြောင့် OSCE အဖွဲ့အစည်းသည် အပြည့်အဝရပ်ဆိုင်းသွားမည့်အရေးမှ သီသီလေး လွတ်မြောက်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+   "published": "2026-12-26T23:05:52Z"
+  },
+  {
+   "id": "a-02311e184a21a1",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'You have to think to change something' - Maresca on Donnarumma error",
+   "title_my": "ဒွန်နာရူမာ၏ အမှားနှင့်ပတ်သက်၍ Maresca က 'တစ်ခုခုကိုပြောင်းလဲဖို့ဆိုရင် စဉ်းစားရမယ်' ဟုဆို",
+   "summary_my": "နယူးကာဆယ်ယူနိုက်တက်ကို ၂-၁ ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည့် ပရီးမီးယားလိဂ်ပွဲစဉ်တွင် အီတလီဂိုးသမား Gianluigi Donnarumma က ဂိုးပေးရသည့်အမှားကို ထပ်မံကျူးလွန်ခဲ့ပြီးနောက် ၎င်း၏အနာဂတ်ကို စဉ်းစားသုံးသပ်နေကြောင်း Enzo Maresca က ဝန်ခံပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o",
+   "published": "2026-12-26T23:02:03Z"
+  },
   {
    "id": "a-34e8c84aca7bc0",
    "source": "The Guardian",
@@ -2970,36 +3000,6 @@
    "summary_my": "Bridgerton ပဉ္စမရာသီကို ၂၀၂၇ ခုနှစ် မေလ ၁၃ ရက်နေ့တွင် စတင်ပြသမည်ဖြစ်သည်။ Netflix တွင် ထွက်ရှိမည့် အဆိုပါရာသီအတွက် အပိုင်း ၈ ပပိုင်းစလုံးကို တစ်ပြိုင်နက်တည်း တင်ဆက်ပေးသွားမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
    "published": "2026-12-25T13:00:00Z"
-  },
-  {
-   "id": "a-eed303663640fe",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-   "title_my": "Adam Mosseri ၏ ဒေါ်လာ 300 တန် Negroni ကော့တေးကို ကျွန်ုပ် သောက်ကြည့်ခဲ့ရာ ကံမကောင်းစွာဖြင့် မတန်တဆ ကောင်းမွန်နေခဲ့သည်",
-   "summary_my": "ယခုနှစ်အစောပိုင်းက Instagram စတိုရီများကို ကြည့်ရှုစဉ် Negroni ကော့တေးဖျော်နည်းတစ်ခုကြောင့် ကျွန်ုပ် သတိထားမိခဲ့သည်။ ယင်းပိုစ့်မှာ Meta ၏ Instagram အကြီးအကဲ Adam Mosseri တင်ခဲ့ခြင်းဖြစ်ပြီး သူနှင့် သူငယ်ချင်းများ ပူးပေါင်းဖန်တီးထားသော Negroni ဖျော်နည်းဖြစ်ကာ Negroni မှာ နာမည်ကြီး ရိုးရှင်းသော ကော့တေးတစ်မျိုးဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-   "published": "2026-12-25T13:00:00Z"
-  },
-  {
-   "id": "a-6b2f2579070080",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "China threatens reprisals as Trump says he'll sign chip controls law",
-   "title_my": "ထရပ်ပ်က ချစ်ပ်ထိန်းချုပ်ရေး ဥပဒေကို လက်မှတ်ရေးထိုးမည်ဟု ပြောကြားပြီးနောက် တရုတ်နိုင်ငံက လက်တုံ့ပြန်မည်ဟု ခြိမ်းခြောက်",
-   "summary_my": "ယင်းဥပဒေသည် အတိုင်းအတာကြီးမားသော ကုန်သွယ်ရေးစစ်ပွဲနှင့် ဆိုးရွားသည့်အခြေအနေများကို ဖြစ်ပေါ်စေနိုင်သည်ဟု ထရပ်ပ်က ဝန်ခံထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-   "published": "2026-12-25T12:50:42Z"
-  },
-  {
-   "id": "a-c69e6aa8fcf4d9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-   "title_my": "အမေရိကန်တွင် မုန်တိုင်းနှင့် ရေကြီးမှုများကြောင့် ခရီးသွားလာမှုများ ထိခိုက်ပျက်ပြား",
-   "summary_my": "မိုးသည်းထန်စွာရွာသွန်းခြင်း၊ ဆီးနှင်းကျခြင်းနှင့် လေပြင်းတိုက်ခတ်ခြင်းတို့ကြောင့် အားလပ်ရက်ခရီးစဉ်များကို ခြိမ်းခြောက်လျက်ရှိပြီး လေယာဉ်ခရီးစဉ်များ ရပ်ဆိုင်းခြင်းနှင့် လမ်းများရေလွှမ်းမိုးခြင်းများ ဖြစ်ပေါ်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
-   "published": "2026-12-25T12:38:55Z"
   }
  ]
 }
