@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-26T22:31:48Z",
+ "updated": "2026-12-26T23:01:52Z",
  "articles": [
+  {
+   "id": "a-34e8c84aca7bc0",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Australia v New Zealand: third men’s Test, day two – live",
+   "title_my": "သမ္မတနှင့် နယူးဇီလန် တတိယအကြိမ် အမျိုးသား တက်စ်ပွဲ၊ ဒုတိယနေ့ - တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "MCG ကွင်းတွင် ကျင်းပသည့် ဘောက်ဆင်နေ့ တက်စ်ပွဲမှ နောက်ဆုံးရ အခြေအနေများ ဖြစ်သည်။ မယ်လ်ဘုန်းမြို့တွင် ဒေသစံတော်ချိန် နံနက် 10 နာရီ၌ စတင်မည် ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
+   "published": "2026-12-26T22:54:43Z"
+  },
+  {
+   "id": "a-1ea982725e203f",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+   "title_my": "နယူးကာဆယ်ကို အနိုင်ရရှိခဲ့သည့်ပွဲတွင် မန်စီးတီးအတွက် ဒိုကူက ဂိုးသွင်းယူပေး",
+   "summary_my": "ဂျီရန်လุยဂျီ ဒွန်နာရူမာ၏ အမှားကို ဂျယ်ရမီ ဒိုကူက အကောင်းဆုံး ချေပနိုင်ခဲ့ပြီး မန်ချက်စတာစီးတီးက နယူးကာဆယ်ယူနိုက်တက်ကို 2-1 ဖြင့် အနိုင်ရကာ ပရီးမီးယားလိဂ်တွင် အောက်တိုဘာလနောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် ဆက်တိုက်နိုင်ပွဲ ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo",
+   "published": "2026-12-26T22:37:47Z"
+  },
+  {
+   "id": "a-fad1830af95002",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Contentious Hull equaliser earns draw with Liverpool",
+   "title_my": "လီဗာပူးနှင့်ပွဲတွင် အငြင်းပွားဖွယ် ချေပဂိုးဖြင့် ဟားလ်အသင်း သရေကျအောင် စွမ်းဆောင်နိုင်",
+   "summary_my": "ဟားလ်စီးတီးက နောက်မှလိုက်ကစားရင်း လီဗာပူးအသင်းနှင့် 1-1 ဂိုးဖြင့် သရေကျအောင် စွမ်းဆောင်နိုင်ခဲ့ပြီး ဧည့်သည်အသင်းမှာ ဖาวလ်မိသည့် ကိစ္စကြောင့် လူ ၁၀ ဦးဖြင့်သာ ခံစစ်ဆင်ခဲ့ရချိန်တွင် ချေပဂိုး ပေးလိုက်ရခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo",
+   "published": "2026-12-26T22:37:30Z"
+  },
+  {
+   "id": "a-a620bad41324fb",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+   "title_my": "အစောပိုင်းသွင်းဂိုးကြောင့် ဘုန်းမောက်ကို အနိုင်ရရှိခဲ့သည့် စပါးအသင်း",
+   "summary_my": "ဂျိမ်းစ် မက်ဒီဆန်က ပွဲစဉ်နှစ်ပွဲဆက်တိုက် ဂိုးသွင်းယူခဲ့ပြီး တော့တင်ဟမ်အသင်းက ဘုန်းမောက်ကို ကျော်ဖြတ်ကာ ပရီးမီးယားလိဂ်အဆင့် 11 သို့ တက်လှမ်းနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o",
+   "published": "2026-12-26T22:37:25Z"
+  },
+  {
+   "id": "a-fdfc5367a81b95",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Ipswich end four-match losing streak with goalless draw against Brentford",
+   "title_my": "ဘရန့်ဖို့ဒ်နှင့် ဂိုးမရှိသရေကျကာ ရှုံးပွဲဆက်နေမှုကို ရပ်တန့်နိုင်ခဲ့သည့် အစ်ဝှစ်ချ်အသင်း",
+   "summary_my": "အစ်ဝှစ်ချ်တောင်းအသင်းသည် ဂယ်ရီ အိုနေးလ်မရှိတော့သည့်ဘဝကို စတင်လိုက်ပြီး ဘရန့်ဖို့ဒ်အသင်းနှင့် အိမ်ကွင်းတွင် 0-0 ဖြင့် သရေကျကာ ပရီးမီးယားလိဂ်၌ ဆက်တိုက်ရှုံးပွဲ 4 ပွဲ ဆက်တိုက် ရပ်တန့်နိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro",
+   "published": "2026-12-26T22:37:20Z"
+  },
+  {
+   "id": "a-e4c91cd23e323a",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Hinshelwood stars as Brighton dominate struggling Fulham",
+   "title_my": "ဖူလ်ဟမ်ကို အနိုင်ယူရာတွင် တောက်ပခဲ့သည့် ဟင်းရှယ်ဝုဒ်",
+   "summary_my": "ဂျက် ဟင်းရှယ်ဝုဒ်က နှစ်ဂိုးသွင်းယူပေးခဲ့ပြီး ဘရိုက်တန်အသင်းက ခရေဗင်ကော့တေ့ဝင်းတွင် ဖူလ်ဟမ်ကို 4-0 ဖြင့် အနိုင်ယူကာ ပရီးမီးယားလိဂ်အဆင့် 2 သို့ တက်လှမ်းနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo",
+   "published": "2026-12-26T22:37:14Z"
+  },
+  {
+   "id": "a-61aafd3900824e",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Sunderland win at Everton as pressure mounts on Moyes",
+   "title_my": "အဲဗာတန်ကို အနိုင်ရခဲ့ပြီး မွိုက်စ်အတွက် ဖိအားများ တိုးလာနေသည့် ဆန်းဒါလန်း",
+   "summary_my": "ဆန်းဒါလန်းအသင်းက အဲဗာတန်ကို အဝေးကွင်းတွင် 2-0 ဖြင့် အနိုင်ရကာ တန်းဆင်းဇုန်မှ 4 မှတ်အကွာသို့ တက်လှမ်းနိုင်ခဲ့ပြီး ဒေးဗစ် မွိုက်စ်၏ အသင်းမှာ ပရီးမီးယားလိဂ်တွင် သုံးပွဲဆက်တိုက် ရှုံးနိမ့်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo",
+   "published": "2026-12-26T22:37:09Z"
+  },
+  {
+   "id": "a-1a0fc3d0534490",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Gruev howler condemns Leeds to defeat at Villa",
+   "title_my": "ဗီလာကွင်းတွင် ရှုံးပွဲတွေ့ခဲ့ရသည့် လိဒ်စ်အသင်း",
+   "summary_my": "အီလီယာ ဂရူဗ်၏ ကိုယ့်ဂိုးကိုယ်သွင်းမိသည့် အမှားကြောင့် ဗီလာပန်းခြံကွင်းတွင် အက်စတွန်ဗီလာက လိဒ်စ်ယူနိုက်တက်ကို 2-0 ဖြင့် အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno",
+   "published": "2026-12-26T22:37:06Z"
+  },
+  {
+   "id": "a-440a846aa6ca85",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+   "title_my": "မိုက်ကယ် အာတီတာသည် ဖျော်ဖြေမှုကို လိုလားသော်လည်း အာဆင်နယ်အသင်းသည် ခံစစ်တွင် အလုံးစုံ ထိန်းချုပ်မှု လိုအပ်နေသည်",
+   "summary_my": "အာဆင်နယ်အသင်းသည် နိုဝင်ဘာလကတည်းက ပွဲမပြတ် ဂိုးမပေးရအောင် မစွမ်းဆောင်နိုင်ခဲ့ဘဲ တနင်္ဂနွေနေ့တွင် ခရစ္စတယ်ပဲလေ့စ်အသင်းထံ သွားရောက်ယှဉ်ပြိုင်ရမည်ဖြစ်သည်။ အာတီတာက ၎င်းအနေဖြင့် ၁-၀ ဂိုးဖြင့် နိုင်သည်ထက် ၃-၂ ဂိုးဖြင့် နိုင်သည်ကို ပိုကြိုက်ကြောင်း ပြောကြားခဲ့သော်လည်း ခံစစ်ပိုင်းကို တိုးတက်အောင် လုပ်ဆောင်ရမည်ဟု ဝန်ခံခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+   "published": "2026-12-26T22:30:33Z"
+  },
   {
    "id": "a-4bedab9ff36182",
    "source": "Variety",
@@ -10,6 +100,16 @@
    "summary_my": "ပရိသတ်အချို့က ဂျေမီဒေါ်နန်ကို 50 Shades ဇာတ်ကားများမှ ခရစ်ရှန်ဂရေး အဖြစ် အများဆုံးသိကြသော်လည်း ၎င်းက ဤဇာတ်ရုပ်ကြောင့် အံ့အားသင့်ခဲ့ရကြောင်းနှင့် အဆိုပါ ဘီလီယံနာဇာတ်ရုပ်ကို ဘာကြောင့် ရောဘတ်ပက်တင်ဆင်က မလုပ်ခဲ့သလဲဟု မေးခဲ့ကြောင်း ပြောပြခဲ့သည်။",
    "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/",
    "published": "2026-12-26T22:28:28Z"
+  },
+  {
+   "id": "a-f044fd528d02eb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Who are Manchester United’s top five January transfer window targets?",
+   "title_my": "မန်ချက်စတာယူနိုက်တက်အသင်း၏ ဇန်နဝါရီ အပြောင်းအရွှေ့ ထိပ်တန်းပစ်မှတ် ၅ ဦးမှာ မည်သူ들နည်း",
+   "summary_my": "မန်ယူအသင်းသည် ဂျင်းဖိလစ် မာတာတာနှင့် အီဗန် တိုနေးတို့နှင့် အပြင်းအထန် သတင်းထွက်နေပြီး လူးဝစ် ဟောကိုလည်း ရრძည်မှန်းထားသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+   "published": "2026-12-26T22:19:57Z"
   },
   {
    "id": "a-9ee4322b2615c7",
@@ -2900,106 +3000,6 @@
    "summary_my": "မိုးသည်းထန်စွာရွာသွန်းခြင်း၊ ဆီးနှင်းကျခြင်းနှင့် လေပြင်းတိုက်ခတ်ခြင်းတို့ကြောင့် အားလပ်ရက်ခရီးစဉ်များကို ခြိမ်းခြောက်လျက်ရှိပြီး လေယာဉ်ခရီးစဉ်များ ရပ်ဆိုင်းခြင်းနှင့် လမ်းများရေလွှမ်းမိုးခြင်းများ ဖြစ်ပေါ်နေသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
    "published": "2026-12-25T12:38:55Z"
-  },
-  {
-   "id": "a-c4a9f8cd90bcce",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Royals attend Christmas Day church service without Queen Camilla",
-   "title_my": "ဝင်ငွေဆုတောင်းပွဲ ချာ့ကျောင်းသို့ ဘုရင်မ ကာမီလာ မပါဝင်ဘဲ တော်ဝင်မိသားစု တက်ရောက်",
-   "summary_my": "တော်ဝင်မိသားစုဝင်များသည် ဆန်းဒရင်းဟမ်တွင် ပြုလုပ်သည့် ရိုးရာခရစ္စမတ်နေ့ ချာ့ကျောင်းဝတ်ပြုပွဲသို့ တက်ရောက်ခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c6wyyded9k8vo",
-   "published": "2026-12-25T12:35:46Z"
-  },
-  {
-   "id": "a-d784957a970882",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Murder arrest after man found stabbed in house",
-   "title_my": "အိမ်တစ်အိမ်အတွင်း အမျိုးသားတစ်ဦး ထိုးသွင်းဒဏ်ရာဖြင့် သေဆုံးနေသည်ကို တွေ့ရှိရပြီးနောက် လူသတ်မှုဖြင့် ဖမ်းဆီး",
-   "summary_my": "ခရစ္စမတ်အကြိုနေ့က စပริงဖီးလ်ဒေသရှိ အဆိုပါနေအိမ်တွင် బాధခံရသူမှာ သေဆုံးနေကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwm22l418qnno",
-   "published": "2026-12-25T12:23:23Z"
-  },
-  {
-   "id": "a-f5b36c84af84ba",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Hundreds brave wintery waters for Christmas Day dips",
-   "title_my": "ခရစ္စမတ်နေ့ ရေကူးပွဲများအတွက် လူရာပေါင်းများစွာက ဆောင်းရာသီ ရေပြင်စွန့်စားမှုကို ရဲရဲဝံ့ဝံ့ လုပ်ဆောင်",
-   "summary_my": "အင်္ဂလန်နိုင်ငံတွင် ခရစ္စမတ်နေ့ နံနက်ပိုင်းက နှစ်စဉ်ကျင်းပမြဲဖြစ်သော စုဝေးပွဲများတွင် ရေကူးသမားများသည် ရေထဲသို့ ဆင်းသက်ခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmy00nllz017o",
-   "published": "2026-12-25T12:21:04Z"
-  },
-  {
-   "id": "a-eab06b4fdaba35",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘Somali refugees can seek other relief options against deportation,’ says U",
-   "title_my": "ဆိုမာလီဒုက္ခသည်များသည် ပြည်နှင်ဒဏ်ပေးခြင်းမှ ကာကွယ်ရန် အခြားသော တရားဝင်ဖြေရှင်းချက်များကို ရှာဖွေနိုင်သည်ဟု အမေရိကန်က ပြောကြား",
-   "summary_my": "ဆိုမာလီဒုက္ခသည်များသည် အခြားသော တရားဝင်ကယ်ဆယ်ရေးနည်းလမ်းများကို ဆက်လက်ရှာဖွေနိုင်ဆဲဖြစ်ကြောင်း အမေရိကန် လူဝင်မှုကြီးကြပ်ရေးရှေ့နေ အာဖီယာ ယူနုစ်က အယ်လ်ဂျာဇီးယားသို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
-   "published": "2026-12-25T12:20:19Z"
-  },
-  {
-   "id": "a-bbc496092de3a0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-   "title_my": "ဂါဇာမှ မုဆိုးမများ- မိခင်ဘဝ၊ စိတ်ဒဏ်ရာနှင့် အဆုံးမရှိသော တာဝန်များကြားတွင်",
-   "summary_my": "သေစေလောက်သော အစ္စရေး၏ တိုက်ခိုက်မှုများကို လွတ်မြောက်လာခဲ့ကြသည့် ပါလက်စတိုင်းအမျိုးသမီးများသည် စိတ်ဒဏ်ရာများကို ရင်ဆိုင်ရင်း ကလေးများကို ကျွေးမွေးပြုစုရန် ရုန်းကန်နေကြရသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-   "published": "2026-12-25T12:05:58Z"
-  },
-  {
-   "id": "a-18b80cc2df61bb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Sudan accuses RSF of launching attacks from Ethiopia",
-   "title_my": "အီသီယိုးပီးရှားနိုင်ငံဘက်မှနေ၍ တိုက်ခိုက်မှုများ ပြုလုပ်နေကြောင်း RSF ကို ဆူဒန်စွပ်စွဲ",
-   "summary_my": "ဂါဒါရစ်တွင် တိုက်ခိုက်မှုများပြုလုပ်ရန် RSF တိုက်ခိုက်ရေးသမားများသည် အီသီယိုးပီးရှားနယ်မြေဘက်မှ ဖြတ်ကျော်လာခဲ့ကြကြောင်း ဆူဒန်စစ်တပ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
-   "published": "2026-12-25T12:05:27Z"
-  },
-  {
-   "id": "a-09673d4c18f12a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "When England's players held a Christmas panto",
-   "title_my": "အင်္ဂလန်လက်ရွေးစင် ကစားသမားများ ခရစ္စမတ် ပန်တိုဇာတ် நாတ် ကျင်းပခဲ့စဉ်က",
-   "summary_my": "အဲလ်တန်ဂျွန်၊ ဂျီဖရီ ဘွိုင်းကော့တို့ ကလေးငယ်အဖြစ် ဝတ်ဆင်ခဲ့ကြပုံနှင့် မိုက်ခ် ဂက်တင်၏ နှိုးစက်နာရီတို့သည် ခရစ္စမတ်ကာလ အင်္ဂလန်အသင်း၏ ခရီးစဉ်တွင် ပါဝင်ခဲ့ကြပုံကို ဖော်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o",
-   "published": "2026-12-25T12:04:29Z"
-  },
-  {
-   "id": "a-6ccec564bdc942",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "66 goals in 10 games - the most remarkable day in English football history?",
-   "title_my": "ပွဲစဉ် ၁၀ ပွဲတွင် ဂိုး ၆၀ ကျော် သွင်းယူခဲ့ခြင်း - အင်္ဂလန်ဘောလုံးသမိုင်းတွင် အထူးခြားဆုံးနေ့တစ်နေ့လား",
-   "summary_my": "ယခုလိုနှစ်အစပိုင်း လူမှုကွန်ရက်များတွင် ၁၉၆၃ ခုနှစ် ဘောက်ဆིင်ဒေး ဘောလုံးပွဲရလဒ်များ၏ ဖန်သားပြင်ဓာတ်ပုံကို ရှောင်ရှားရန်မှာ မဖြစ်နိုင်သလောက်ပင်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
-   "published": "2026-12-25T12:02:24Z"
-  },
-  {
-   "id": "a-df65121749a9cd",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
-   "title_my": "လစ်ဗာပူးအသင်း၏ ကွင်းလယ်တွင် ဆိုဘိုစလိုင်အတွက် နေရာရှိနေဆဲဖြစ်ကြောင်း အီရာအိုလာ အခိုင်အမာပြောကြား",
-   "summary_my": "ဟန်ဂေရီအသင်းခေါင်းဆောင်သည် စပါးအသင်းနှင့်ပွဲစဉ်တွင် နောက်တန်းညာခြမ်း၌ ဝင်ရောက်ကစားခဲ့သည်။ အသင်း၏နည်းပြက အသက် ၂၆ နှစ်အရွယ် ကစားသမား၏ ဘက်စုံကစားနိုင်စွမ်းကို နှစ်သက်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
-   "published": "2026-12-25T12:00:52Z"
-  },
-  {
-   "id": "a-c1091c55604d60",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Jensen Huang and the dark side of the founder myth",
-   "title_my": "ဂျန်ဆင် ဟွမ်နှင့် တည်ထောင်သူ ဒဏ္ဍာရီ၏ အမှောင်ဘက်ခြမ်း",
-   "summary_my": "ဂျန်ဆင် ဟွမ်ကို Nvidia ၏ တာဝန်သို့ ပြန်လည်ခန့်အပ်ခြင်းသည် အလွန်တရာမှ မိုက်မဲသည့်အစပြုမှုတစ်ခုဖြစ်ပြီး ဘုတ်အဖွဲ့က ယင်းသို့လုပ်ဆောင်ခဲ့ခြင်းအပေါ် အံ့အားသင့်မိသည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "published": "2026-12-25T12:00:00Z"
   }
  ]
 }
