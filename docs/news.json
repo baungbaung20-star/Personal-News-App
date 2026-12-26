@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-26T05:01:55Z",
+ "updated": "2026-12-26T05:31:53Z",
  "articles": [
+  {
+   "id": "a-145f76001269ce",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "title_my": "ဘရာဇิลနိုင်ငံတောင်ပိုင်းရှိ သက်ကြီးအိုစောင့်ရှောက်ရေးဂေဟာ မီးလောင်မှုကြောင့် အဘိုးအဘွား အနည်းဆုံး ၁၄ ဦး သေဆုံး",
+   "summary_my": "တောင်ပိုင်း ဆန်တာကက်ထရီနာပြည်နယ်ရှိ အဆိုပါစောင့်ရှောက်ရေးဂေဟာမှ လူအများအပြားကို ကယ်ထုတ်နိုင်ခဲ့ကြောင်း တာဝန်ရှိသူများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+   "published": "2026-12-26T05:23:39Z"
+  },
+  {
+   "id": "a-895bc756ad2dcc",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Japan's defence minister admits communication failures in soldier's death",
+   "title_my": "စစ်သားတစ်ဦး သေဆုံးမှုတွင် ဆက်သွယ်ရေးပိုင်းဆိုင်ရာ အားနည်းချက်များ ရှိခဲ့ကြောင်း ဂျပန်ကာကွယ်ရေးဝန်ကြီး ဝန်ခံ",
+   "summary_my": "လေ့ကျင့်ရေးအစီအစဉ်အတွင်း လူငယ်စစ်သားတစ်ဦး ရိုက်နှက်ခံရကာ သေဆုံးခဲ့ရသည်ဆိုသော ဖြစ်ရပ်သည် ဂျပန်နိုင်ငံကို တုန်လှုပ်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
+   "published": "2026-12-26T05:10:00Z"
+  },
+  {
+   "id": "a-614765f9d07192",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+   "title_my": "အယ်လ်ဂျာဇီးယား သီးသန့်အင်တာဗျူး - အစ္စရေးစစ်တပ်၏ အလွန်အကျွံပြုမူမှုကို ရင်ဖွင့်ပြောဆိုလာသည့် ပါလက်စတိုင်းအမျိုးသမီး",
+   "summary_my": "စီဟမ်တန်တက်ရှ်က သူမ၏နေအိမ်ကို ဝင်ရောက်စီးနင်းစဥ် အစ္စရေးစစ်သားများက ဓာတ်ပုံမရိုက်မီ သူမအား မည်ကဲ့သို့ ရိုက်နှက်စော်ကားခဲ့ကြောင်း ပြန်လည်ပြောပြခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+   "published": "2026-12-26T05:01:44Z"
+  },
+  {
+   "id": "a-bf10a6de565abf",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+   "title_my": "အတိုက်အခံခေါင်းဆောင် နေတန်ယာဟုအတွက် ပုံမှန်သတင်း briefing များ ပြန်လည်လုပ်ဆောင်ရန် အိုက်ဇင်ကော့ ဆုံးဖြတ်",
+   "summary_my": "ယခင် နေတန်ယာဟု လက်ထက်တွင် ရပ်ဆိုင်းသွားခဲ့သော အလေ့အထကို ပြန်လည်စတင်မည်ဖြစ်ကြောင်း အစ္စရေးဝန်ကြီးချုပ်က ပြောကြားခဲ့ပြီး နေတန်ယာဟုကမူ အစိုးရဆန့်ကျင်ရေး ဆန္ဒပြမှုများ ပိုမိုလုပ်ဆောင်ရန် တိုက်တွန်းနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+   "published": "2026-12-26T04:53:51Z"
+  },
   {
    "id": "a-2407d3a7c6ba0f",
    "source": "The Guardian",
@@ -2960,46 +3000,6 @@
    "summary_my": "Ashford မှ Lloyd Bass က \"ကျွန်တော်မှာ ကမ္ဘာပေါ်မှာ အကောင်းဆုံးအလုပ် ရှိမယ်ထင်တယ်\" ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/ck5yyx31z25do",
    "published": "2026-12-24T15:42:59Z"
-  },
-  {
-   "id": "a-b589a96a7ffd0d",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘Unfinished business’: Kyle Sinckler to join Saracens from Toulon on one-year deal",
-   "title_my": "Kyle Sinckler သည် Toulon အသင်းမှ Saracens သို့ တစ်နှစ်စာချုပ်ဖြင့် ပြောင်းရွှေ့မည်",
-   "summary_my": "အင်္ဂလန် ဝမ်းဥပုသ်ကစားသမား Kyle Sinckler သည် ၂၀၂၇-၂၈ ရာသီအတွက် ပြင်သစ်ကလပ် Toulon မှ Saracens သို့ တစ်နှစ်စာချုပ်ဖြင့် ပြောင်းရွှေ့မည်ဖြစ်ကြောင်း ကြေညာခဲ့သည်။ သူသည် အင်္ဂလန်အတွက် ၆၈ ပွဲ ပါဝင်ကစားထားပြီး ခြောက်နိုင်ငံပြိုင်ပွဲ ချန်ပီယံဆု နှစ်ကြိမ် ရရှိထားသူဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/24/kyle-sinckler-saracens-toulon-england-rugby-union",
-   "published": "2026-12-24T15:42:39Z"
-  },
-  {
-   "id": "a-42591994c18ee3",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Roblox to pay $75M to settle Texas child safety lawsuit",
-   "title_my": "တက္ကဆပ်ကလေးငယ်များ အကာအကွယ်ပေးရေး အမှုအတွက် Roblox သည် ဒေါ်လာ ၇၅ သန်း လျော်ကြေးပေးမည်",
-   "summary_my": "သဘောတူညီချက်အရ ကလေးငယ်များအား လိင်ပိုင်းဆိုင်ရာ အမြတ်ထုတ်သူများနှင့် မသင့်လျော်သော အကြောင်းအရာများမှ ကာကွယ်ရန် Roblox က ပြုပြင်ပြောင်းလဲမှုများ လုပ်ဆောင်ရမည်ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-   "published": "2026-12-24T15:40:17Z"
-  },
-  {
-   "id": "a-ea427b59414831",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
-   "title_my": "ချန်ပီယံရှစ် ပွဲစဉ်များ၏ တစ်ဝက်တစ်ပျက် သုံးသပ်ချက်",
-   "summary_my": "Final Score ဘောလုံးသုံးသပ်သူ ဆမ် ပါကင်က ယခုရာသီ ချန်ပီယံရှစ်ပြိုင်ပွဲတွင် ထူးချွန်ပြောင်မြောက်နေသည့် ကစားသမားများကို သုံးသပ်တင်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero",
-   "published": "2026-12-24T15:38:55Z"
-  },
-  {
-   "id": "a-30c9a881cf11af",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
-   "title_my": "အာဖဂန် T20 ሊግကို ECB က ပိတ်ပင်မှုကို မိုအင်အလီနှင့် အဲလက်စ်ဟေးလ်တို့၏ အယူခံ ပယ်ချခံရ",
-   "summary_my": "အင်္ဂလန်နှင့် უဝေးလ် ခရစ်ကက်ဘုတ်အဖွဲ့ (ECB) ၏ ဆုံးဖြတ်ချက်ကို အယူခံဝင်ခဲ့သော်လည်း မိုအင်အလီနှင့် အဲလက်စ်ဟေးလ်တို့ ရှုံးနိမ့်ခဲ့သည်။ ၎င်းတို့သည် အာဖဂန်ပရီးမီးယားလိဂ် (APL) တွင် ကစားခွင့်အတွက် အေဂျင်စီများ၏ NOC ထောက်ခံချက်ကို ငြင်းပယ်ခံခဲ့ရသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
-   "published": "2026-12-24T15:37:11Z"
   }
  ]
 }
