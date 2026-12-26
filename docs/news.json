@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-26T00:02:07Z",
+ "updated": "2026-12-26T00:31:38Z",
  "articles": [
+  {
+   "id": "a-c19c8191276f96",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "German voice actors who fear being dubbed out of existence by AI",
+   "title_my": "AI ကြောင့် နေရာဖယ်ရှားခံရမည်ကို စိုးရิมနေကြသော ဂျာမန် အသံသရုပ်ဆောင်များ",
+   "summary_my": "အသံသရုပ်ဆောင် ရာပေါင်းများစွာသည် နောင်တစ်ချိန်တွင် AI ဖြင့် အစားထိုးခံရနိုင်သည်ဟု စိုးရိမ်ရသည့် စာချုပ်ကို လပေါင်းများစွာ ကန့်ကွက်နေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+   "published": "2026-12-26T00:15:05Z"
+  },
+  {
+   "id": "a-76fb5aa322e815",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+   "title_my": "ဗြိတိန်နိုင်ငံသားတစ်ဦး EuroMillions ထီပေါက်ငွေ ပေါင် 44.8 သန်း ဆွတ်ခူးရရှိ",
+   "summary_my": "ယခုကံထူးရှင်သည် ယခုနှစ်အတွင်း EuroMillions ထီဆုကြီးကို ရရှိသည့် စတုတ္ထမြောက် ဗြိတိန်နိုင်ငံသား ဖြစ်လာသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo",
+   "published": "2026-12-26T00:07:34Z"
+  },
+  {
+   "id": "a-ecb61ca65d1003",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The ice swimmer who lost her tolerance to cold... and then found it again",
+   "title_my": "ရေအေးဒဏ် ခံနိုင်စွမ်း ပျောက်ဆုံးသွားပြီးနောက် ပြန်လည်ရရှိခဲ့သည့် ရေကူးသမား",
+   "summary_my": "အဲလစ် ဂုဒ်ရစ်ချ်၏ အသက်မွေးဝမ်းကျောင်းသည် ရေအေးတွင် ကူးခတ်ခြင်းအပေါ် အခြေခံသော်လည်း မိခင်တစ်ဦး ဖြစ်လာပြီးနောက် အခြေအနေများ ပြောင်းလဲသွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo",
+   "published": "2026-12-26T00:00:55Z"
+  },
+  {
+   "id": "a-5ab0c2c9a2eb8f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+   "title_my": "ညှစ်၍ရသော၊ ဆန့်၍ရသော၊ ဝယ်ယူရန် ခက်ခဲသော Squishy အရုပ်များ၏ နှစ်",
+   "summary_my": "Squishy အရုပ်များသည် ယခုနှစ်၏ လူကြိုက်အများဆုံး အရုပ်များထဲမှ တစ်ခုဖြစ်လာပြီး ကလေးများသာမက လူကြီးများကိုပါ စွဲဆောင်နိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o",
+   "published": "2026-12-26T00:00:32Z"
+  },
+  {
+   "id": "a-72e03970cb59b9",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+   "title_my": "၂၀၂၆ ခုနှစ်အတွက် ပဟေဠိပြိုင်ပွဲ (ဒုတိယပိုင်း): Met Gala တွင် မျက်နှာဖုံးစွပ်ထားသော အဆိုတော်မှာ မည်သူနည်း",
+   "summary_my": "မတ်လနှင့် ဇွန်လကြား ကမ္ဘာပေါ်တွင် ဖြစ်ပျက်ခဲ့သည့် အဖြစ်အပျက်များကို သင်မည်မျှ အာရုံစိုက်ခဲ့သနည်း။ ကျွန်ုပ်တို့၏ နှစ်ချုပ်ပဟေဠိပြိုင်ပွဲ၏ ဒုတိယပိုင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo",
+   "published": "2026-12-26T00:00:29Z"
+  },
+  {
+   "id": "a-b5c8d942cae83b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း: ယီမင်နိုင်ငံ Houthi ထိန်းချုပ်ထားသော Ras Isa ဆိပ်ကမ်းရှိ သင်္ဘောတစ်စီးကို လေကြောင်းမှ တိုက်ခိုက်",
+   "summary_my": "ဟော်မုဇ်ရေလက်ကြားအနီးတွင် မိုင်းပေါက်ကွဲမှုကြောင့် ရေနံတင်သင်္ဘောနှစ်စင်း မီးလောင်သွားကြောင်း အီရန်ရေတပ်က ပြောကြားလိုက်ပြီးနောက် ယီမင်နိုင်ငံရှိ Houthi ထိန်းချုပ်ထားသော လောင်စာဆိပ်ကမ်းတစ်ခု လေကြောင်း တိုက်ခိုက်ခံခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+   "published": "2026-12-26T00:00:00Z"
+  },
+  {
+   "id": "a-827300df60d8cf",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pro-unification parties agree to form Northern Cyprus government",
+   "title_my": "မြန်မာနိုင်ငံ သို့မဟုတ် တူရကီ - ပေါင်းစည်းရေးလိုလားသည့် ပါတီများ မြောက်ဆစ်ပရပ်စ် အစိုးရဖွဲ့ရန် သဘောတူ",
+   "summary_my": "၂၀၁၉ ခုနှစ်နောက်ပိုင်း ဤသည်မှာ ပထမဆုံးအကြိမ်အဖြစ် တူရကီလူမျိုးစုနယ်မြေ၏ သမ္မတနှင့် ဝန်ကြီးချုပ်တို့သည် ပြန်လည်ပေါင်းစည်းရေးအတွက် သဘောထားတူညီခဲ့ကြခြင်း ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+   "published": "2026-12-25T23:50:58Z"
+  },
   {
    "id": "a-40ff9197cae8b1",
    "source": "BBC News",
@@ -20,6 +90,16 @@
    "summary_my": "၂၀၂၆ ခုနှစ်တွင် ဥရောပ၌ ယူနီကွန် ကုမ္ပဏီသစ် ၅၇ ခု ပေါ်ထွက်ခဲ့ပြီး တစ်ပတ်လျှင် တစ်ခုထက် မက ရှိသည်။",
    "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
    "published": "2026-12-25T23:45:00Z"
+  },
+  {
+   "id": "a-cad7b98529b5dd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "AI Disaster Deadlines",
+   "title_my": "AI ဘေးဥပဒ် ကျရောက်မည့် နောက်ဆုံးရက်များ",
+   "summary_my": "ဩဇာတိက္ကမကြီးမားသူလေးဦးက AI ကြောင့် ဘေးဥပဒ်ကျရောက်မည့် ရက်အတိအကျကို သတ်မှတ်ခဲ့ကြပြီး အားလုံးမှာ နှစ်ပတ်အတွင်း ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+   "published": "2026-12-25T23:31:32Z"
   },
   {
    "id": "a-a8120882957d17",
@@ -2920,86 +3000,6 @@
    "summary_my": "အယ်လ်ဇာအီဒီ၏ အီရန်ဩဇာလွှမ်းမိုးမှုကို ကန့်သတ်ရန်နှင့် အမေရိကန်နှင့် ဆက်ဆံရေး တိုးမြှင့်ရန် ကြိုးပမ်းမှုသည် အီရတ်နိုင်ငံကို တိုက်ရိုက် စစ်မြေပြင်တစ်ခု ဖြစ်လာစေရန် တွန်းပို့နေကြောင်း ကျွမ်းကျင်သူများက ဆိုသည်။",
    "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
    "published": "2026-12-24T13:54:46Z"
-  },
-  {
-   "id": "a-5dee32518d8ed3",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Asa Tribe in isolation after missing training as illness fears hit England before Test",
-   "title_my": "အင်္ဂလန်အသင်း Test ပွဲမတိုင်မီ ရောဂါကူးစက်မည်ကို စိုးရိမ်နေရစဉ် Asa Tribe ကို သီးသန့်ခွဲထား",
-   "summary_my": "ခရစ္စမတ်အကြိုနေ့တွင် လေ့ကျင့်ခန်းဆင်းရန် ပျက်ကွက်ခဲ့ပြီးနောက် Asa Tribe ကို သီးသန့်ခွဲထားခဲ့ရပြီး အသင်းအတွင်း ရောဂါကူးစက်မည်ကို စိုးရိမ်နေကြသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-isolation-miss-training-illness-fears-england-south-africa-second-test-cricket",
-   "published": "2026-12-24T13:48:25Z"
-  },
-  {
-   "id": "a-1c454096287dff",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-   "title_my": "ပြည်သူ့လုံခြုံရေး ထိခိုက်နိုင်ခြေရှိခြင်းကြောင့် Meta ၏ မှန်ဘီူးတပ်ပစ္စည်းများ ရောင်းချမှုကို ဒတ်ခ်ျတရားရုံးက ပိတ်ပင်",
-   "summary_my": "အဓိက တိုင်ကြားချက်မှာ အင်တာနက်ချိတ်ဆက်ထားသော ဝတ်ဆင်နိုင်သည့် ကိရိယာများသည် အသံဖမ်းယူမှုမှ ကင်းလွတ်ခွင့် မပေးခြင်းဖြင့် လူတို့၏ ကိုယ်ရေးကိုယ်တာလုံခြုံမှုကို ချိုးဖောက်နေခြင်း ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-   "published": "2026-12-24T13:45:26Z"
-  },
-  {
-   "id": "a-b597b1bed16bfd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-   "title_my": "ခရစ္စမတ်အကြိုနေ့ အထိမ်းအမှတ်အဖြစ် ပါလက်စတိုင်း ရာပေါင်းများစွာ ဗက်သလီဟမ်မြို့တွင် စုဝေး",
-   "summary_my": "သန်းခေါင်ယံ တရားထိုင်ပွဲကို ဦးဆောင်ရန် ရောက်ရှိလာမည့် ကာဒီနယ် ပီယာဘာတစ်စတာ ပီဇာဘယ်လာ မရောက်ရှိမီ မြို့လယ်တွင် လူငယ်စကောက်များ ချီတက်ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
-   "published": "2026-12-24T13:35:54Z"
-  },
-  {
-   "id": "a-e307e50ef0af70",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Giant airship company goes into administration",
-   "title_my": "ဧရာမ လေယာဉ်ပျံ ကုမ္ပဏီ ရန်ပုံငွေကြပ်တည်းမှုနှင့် ရင်ဆိုင်နေရ",
-   "summary_my": "ထုတ်လုပ်မှုအဆင့်သို့ ကူးပြောင်းရန် လိုအပ်သော ရန်ပုံငွေကို မရရှိခဲ့ကြောင်း ကုမ္ပဏီက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo",
-   "published": "2026-12-24T13:34:28Z"
-  },
-  {
-   "id": "a-3e190cd2b6f4d3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
-   "title_my": "ဘော်လ်တီမို အီမာမ်တစ်ဦး သဘောတရားရေးရာ ဟောပြောပွဲတွင် သေနတ် ကိုင်ဆောင်ခဲ့ရခြင်း အကြောင်းရင်း",
-   "summary_my": "ဘော်လ်တီမိုတွင် တရားဟောစဥ် သေနတ်ကိုင်ဆောင်ထားမှုကြောင့် လူမှုကွန်ရက်တွင် ရေပန်းစားခဲ့သော အီမာမ်က အယ်လ်ဂျာဇီးယားကို ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
-   "published": "2026-12-24T13:24:29Z"
-  },
-  {
-   "id": "a-eb57eb9afdca08",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "UK could see one of its warmest Christmas Days on record",
-   "title_my": "ယူကေနိုင်ငံတွင် စံချိန်တင် အနွေးထွေးဆုံး ခရစ္စမတ်နေ့များထဲမှ တစ်ရက် ဖြစ်လာနိုင်",
-   "summary_my": "ပုံမှန်မဟုတ်ဘဲ နွေးထွေးသည့် ရာသီဥတုကြောင့် ယူကေနိုင်ငံ၏ ဒေသအချို့တွင် ခရစ္စမတ်အကြိုနေ့နှင့် ခရစ္စမတ်နေ့တို့၌ အပူချိန်စံချိန်များ ကျိုးသွားနိုင်ချေ ရှိသည်။",
-   "url": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo",
-   "published": "2026-12-24T13:22:02Z"
-  },
-  {
-   "id": "a-9ea395d485af39",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Huge fire rips through hundreds of homes in Cape Town",
-   "title_my": "ကိတ်တောင်းမြို့တွင် ကြီးမားသော မီးလောင်မှုကြောင့် နေအိမ်ရာပေါင်းများစွာ ပျက်စီး",
-   "summary_my": "တောင်အာဖရိကနိုင်ငံ၊ ကိတ်တောင်းမြို့ရှိ တရားမဝင် ရပ်ကွက်တစ်ခုတွင် ကြီးမားသည့် မီးလောင်မှုဖြစ်ပွားခဲ့ပြီး နေအိမ်ရာပေါင်းများစွာ မီးလောင်ပြာကျခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
-   "published": "2026-12-24T13:18:14Z"
-  },
-  {
-   "id": "a-96b7d1014f1247",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Saracens sign England and Lions prop Sinckler",
-   "title_my": "စာရာဆင်အသင်းသည် အင်္ဂလန်နှင့် လိုင်းစ်အသင်းတို့၏ ရှေ့တန်းလူ ဆင်ကလာကို ခေါ်ယူလိုက်",
-   "summary_my": "အင်္ဂလန်နှင့် ဗြိတိသျှနှင့် အိုင်ယာလိုင်းစ် ရှေ့တန်းလူ ကိုင်း ဆင်ကလာသည် စာရာဆင်အသင်းနှင့် တစ်နှစ်စာချုပ် ချုပ်ဆိုခဲ့ပြီးနောက် တတိယအကြိမ်မြောက် ကမ္ဘာ့ဖလားပြိုင်ပွဲအတွက် ပါဝင်ယှဉ်ပြိုင်ခွင့် ရရှိမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o",
-   "published": "2026-12-24T13:17:18Z"
   }
  ]
 }
