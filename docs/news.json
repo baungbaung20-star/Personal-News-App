@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-26T20:31:51Z",
+ "updated": "2026-12-26T21:02:06Z",
  "articles": [
+  {
+   "id": "a-dd7a0d337166cb",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "It’s a tough time for influencers",
+   "title_my": "ဩဇာလွှမ်းမိုးသူများအတွက် ခက်ခဲသောအချိန်အခါဖြစ်နေ",
+   "summary_my": "ဩဇာလွှမ်းမိုးသူအများစုအတွက် ငွေကြေးဆိုင်ရာ အလားအလာများ သိသိသာသာ ကျဆင်းလာခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+   "published": "2026-12-26T20:56:38Z"
+  },
+  {
+   "id": "a-66991de49d3e29",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
+   "title_my": "တေးသီချင်း ၂၀ ပါဝင်သည့် 'Girljunk Mixtape' ကို Doja Cat အံ့အားသင့်ဖွယ် ထုတ်ပြန်",
+   "summary_my": "ငါ့ရဲ့ mixtape ကို နှစ်သက်မယ်လို့ မျှော်လင့်ပါတယ်လို့ အဆိုတော်က စနေနေ့က ရေးသားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
+   "published": "2026-12-26T20:40:26Z"
+  },
+  {
+   "id": "a-e7622979c9bca2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+   "title_my": "အမေရိကန်သံရုံးကို ကာတိုက်ဟစ်ဇ်ဘိုလာ ခြိမ်းခြောက်ပြီးနောက် အီရတ်တွင် အထူးသတိအနေအထားဖြင့်နေ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+   "published": "2026-12-26T20:22:46Z"
+  },
   {
    "id": "a-466657391f66bc",
    "source": "BBC Sport",
@@ -10,6 +40,26 @@
    "summary_my": "လစ်ဗာပูลခံစစ်မှူး ဂျိုးဂိုးမက်ဇ် ဖาวလ်မိလို့ ပွဲခေတ္တရပ်လိုက်ရချိန်မှာ ကွင်းပြင်ထွက်ခိုင်းခဲ့တဲ့ ဒိုင်လူကြီး ဒါရန် အင်္ဂလန်ရဲ့ ဆုံးဖြတ်ချက်အပေါ် အန်ដိုနီ အီရာအိုလာက မကျေမနပ်ဖြစ်ကြောင်း ထုတ်ဖော်ပြောဆိုခဲ့ပါတယ်။ အဲဒီလိုလူလျော့သွားချိန်မှာ ဟัลလ်စီးတီးအသင်းက ချေပဂိုးသွင်းယူသွားခဲ့ပြီး MKM સ્ટેเดียมမှာ ၁ ဂိုးစီနဲ့ သရေကျခဲ့ပါတယ်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
    "published": "2026-12-26T20:22:07Z"
+  },
+  {
+   "id": "a-f2dc5cf4fb8ebe",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+   "title_my": "မန်ယူနှင့် ဘာစီလိုနာတို့ မာတီတာကို စောင့်ကြည့်နေ",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက်နှင့် ဘာစီလိုနာတို့သည် ခရစ္စတယ်ပဲလေ့စ်မှ ဂျင်း-ဖိလစ်ပီ မာတီတာကို စိတ်ဝင်စားနေပြီး ဘာစီလိုနာနောက်ခံလူ အာဟာရန်ဒရိုဘယ်ဒီက လီဗာပူးသို့ ပြောင်းရွှေ့လိုနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo",
+   "published": "2026-12-26T20:21:21Z"
+  },
+  {
+   "id": "a-81c32892d8a379",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Gomez unsure why he was asked to leave pitch",
+   "title_my": "ကွင်းထဲမှ ထွက်ခွာခိုင်းသည့်အပေါ် ဂိုးမက်ဇ် အံ့အားသင့်နေ",
+   "summary_my": "ဒဏ်ရာပြဿနာကြောင့် ကစားပွဲရပ်တန့်သွားစဉ် ကွင်းထဲမှ ထွက်ခွာရန် အဘယ်ကြောင့်ပြောခဲ့သည်ကို နားမလည်ကြောင်း ဂျိုးဂိုးမက်ဇ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo",
+   "published": "2026-12-26T20:19:36Z"
   },
   {
    "id": "a-3c5cdc7f195fb7",
@@ -2950,56 +3000,6 @@
    "summary_my": "ဆာဂျင့် Tamir Nimrodi သည် ၂၀၂၃ ခုနှစ် အောက်တိုဘာလ ၉ ရက်နေ့က အစ္စရေးတပ်ဖွဲ့များ၏ ဂါဇာကို ပစ်ခတ်တိုက်ခိုက်မှုအတွင်း သေဆုံးခဲ့ခြင်းဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
    "published": "2026-12-25T09:54:06Z"
-  },
-  {
-   "id": "a-4ea21b4821c3a2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Tribe out of tour after Christmas Eve eye surgery",
-   "title_my": "ခရစ္စမတ်အကြိုနေ့ မျက်စိခွဲစိတ်ကုသမှုကြောင့် ထရိုက် ခရီးစဉ်မှ ထွက်ခွာခဲ့ရ",
-   "summary_my": "ခရစ္စမတ်အကြိုနေ့တွင် မျက်စိခွဲစိတ်ကုသမှုခံယူခဲ့ရပြီးနောက် အာဆာ ထရိုက်သည် ဘောက်ဆིင်ဒေး တက်စ်ပွဲစဉ်နှင့် တောင်အာဖရိကသို့ အင်္ဂလန်အသင်း၏ ခရီးစဉ် ကျန်ရှိသည်များကို ဆက်လက်ယှဉ်ပြိုင်နိုင်တော့မည် မဟုတ်ပေ။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo",
-   "published": "2026-12-25T09:43:10Z"
-  },
-  {
-   "id": "a-170ecc3f8a3c09",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "The language of Jesus, on the lips of Syria’s children",
-   "title_my": "ဆီးရီးယားနိုင်ငံမှ ကလေးငယ်များ၏ နှုတ်ဖျားတွင် ရှိနေဆဲဖြစ်သော ယေရှုခရစ်တော်၏ ဘာသာစကား",
-   "summary_my": "ဆီးရီးယားနိုင်ငံ တောင်တန်းဒေသများတွင် ခရစ်ယာန်များနှင့် မွတ်ဆလင်များသည် ၎င်းတို့၏ ဘုံဘာသာစကားကို ဆက်လက်ရှင်သန်စေရန် ကြိုးပမ်းလျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-   "published": "2026-12-25T09:28:42Z"
-  },
-  {
-   "id": "a-9f8b21e5c6b391",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-   "title_my": "ခရစ္စမတ်ကျွန်းတွင် ကဏန်း သန်း ၁၀၀ နှင့်အတူ ခရစ္စမတ်နေ့ကို ကျွန်ုပ် ကုန်ဆုံးနေပါသည်",
-   "summary_my": "စကော့တလန်အခြေစိုက် သိပ္ပံပညာရှင်တစ်ဦးသည် အနီရောင်ကဏန်းများ နှစ်စဉ် ရွှေ့ပြောင်းနေထိုင်မှုကို လေ့လာရန် ခရစ္စမတ်ကျွန်း၌ အလုပ်လုပ်ရင်း ခရစ္စမတ်နေ့ကို ဖြတ်သန်းနေသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o",
-   "published": "2026-12-25T09:14:22Z"
-  },
-  {
-   "id": "a-6e504ce8af06f6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Syrians celebrate Christmas amid instability",
-   "title_my": "မတည်ငြိမ်မှုများကြားတွင် ဆီးရီးယားနိုင်ငံသားများ ခရစ္စမတ်ပွဲတော်ကို ကျင်းပ",
-   "summary_my": "ခရစ်ယာန်ဆီးရီးယားနိုင်ငံသားများသည် ငြိမ်းချမ်းရေးနှင့် တည်ငြိမ်ရေးကို မျှော်လင့်လျက် ဒမတ်စကတ်မြို့တွင် ခရစ္စမတ်ပွဲတော်ကို ကျင်းပကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-   "published": "2026-12-25T09:00:52Z"
-  },
-  {
-   "id": "a-9015c125637ec3",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
-   "title_my": "Viz Media က နိုင်ငံတကာ ထုတ်လွှင့်မှု အစီအစဉ်များကို ထုတ်ပြန်လိုက်ပြီးနောက် ‘One-Punch Man’ Season 3 ပိုင်း ၂ ကို Crunchyroll၊ Disney+၊ Hulu နှင့် Netflix တို့တွင် ကြည့်ရှုနိုင်မည်",
-   "summary_my": "တန်ပြန်ရန်သူတိုင်းကို လက်သီးတစ်ချက်တည်းဖြင့် အနိုင်ယူနိုင်သော သူရဲကောင်းအကြောင်း ရိုက်ကူးထားသည့် “One-Punch Man” အန်နီမေးရှင်း၏ တတိယရာသီ ပိုင်း ၂ ကို ဂျပန်နိုင်ငံတွင် ပွဲဦးထွက်ပြသမည့် ဇန်နဝါရီ 9 ရက်နေ့တွင်ပင် Crunchyroll၊ Disney+၊ Hulu နှင့် Netflix တို့တွင် စတင်ပြသတော့မည် ဖြစ်သည်။ ဤထုတ်လွှင့်မှုကို Viz Media က ကြေညာခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/",
-   "published": "2026-12-25T09:00:00Z"
   }
  ]
 }
