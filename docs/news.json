@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-26T22:02:02Z",
+ "updated": "2026-12-26T22:28:09Z",
  "articles": [
+  {
+   "id": "a-9ee4322b2615c7",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+   "title_my": "ဒွန်နာရွန်မာ၏ နောက်ထပ် အမှားကြောင့် နယူးကာဆယ်ကို မန်စီးတီး အနိုင်ရ",
+   "summary_my": "ဂျန်လူးဂျီ ဒွန်နာရွန်မာအတွက် တစ်ခုတည်းသော နှစ်သိမ့်စရာမှာ မန်စီးတီး အနိုင်ရသွားခြင်းဖြစ်ပြီး သူ၏ နောက်ဆုံးအမှားမှာ ပွဲအပေါ် သက်ရောက်မှု မရှိခဲ့ခြင်းပင် ဖြစ်သည်။ ပရီးမီးယားလိဂ်၏ ငွေကြေးစည်းမျဉ်း ချိုးဖောက်မှုများအတွက် အယူခံဝင်ထားသည့် အဆုံးအဖြတ်ကို စောင့်ဆိုင်းနေချိန်တွင် အီတလီဂိုးသမား၏ ပုံစံကောင်းနှင့် ယုံကြည်မှု ဆုံးရှုံးနေခြင်းမှာ စိတ်ဝင်စားစရာ အကြောင်းအရာတစ်ခု ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+   "published": "2026-12-26T22:11:36Z"
+  },
+  {
+   "id": "a-38d0210605a342",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+   "title_my": "အေးဆေးတည်ငြိမ်သည့် ဟာလန်းနှင့် ကံဆိုးသူ ဒွန်နာရွန်မာ - နယူးကာဆယ်နှင့် မန်စီးတီး ပွဲစဉ် ကစားသမား အမှတ်ပေးဇယား",
+   "summary_my": "ပရီးမီးယားလိဂ် ပွဲစဉ်အပြီးတွင် နယူးကာဆယ်နှင့် မန်စီးတီး ကစားသမားများ ရရှိခဲ့သည့် အမှတ်များ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
+   "published": "2026-12-26T22:00:02Z"
+  },
   {
    "id": "a-c7ac7279476b78",
    "source": "Variety",
@@ -12,6 +32,16 @@
    "published": "2026-12-26T21:47:25Z"
   },
   {
+   "id": "a-27d5609df9a737",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Halal butchery in France faces online Islamophobic attacks",
+   "title_my": "ပြင်သစ်ရှိ ဟာလာလ် သားသတ်ဆိုင် အွန်လိုင်းတွင် အစ္စလာမ်ဘာသာရေးကို ဆန့်ကျင်သည့် တိုက်ခိုက်မှုများနှင့် ရင်ဆိုင်နေရ",
+   "summary_my": "ပြင်သစ်နိုင်ငံ ဘော်ဒိုးမြို့ရှိ ဟာလာလ် သားသတ်ဆိုင်တစ်ဆိုင်သည် အွန်လိုင်းမှ မွတ်စလင် ဆန့်ကျင်ရေး တိုက်ခိုက်မှုများ၏ ပစ်မှတ် ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+   "published": "2026-12-26T21:44:53Z"
+  },
+  {
    "id": "a-e0673e17422fc8",
    "source": "BBC News",
    "category": "world",
@@ -20,6 +50,16 @@
    "summary_my": "၎င်းသည် ဤလအစောပိုင်းတွင် ဂါဒီ အီเซန်ကော့ ဝန်ကြီးချုပ်ဖြစ်လာပြီးနောက်ပိုင်း ဟစ်ဇ်ဘိုလာအပေါ် အစ္စရေး၏ အရေးအပါဆုံး တိုက်ခိုက်မှုတစ်ခု ဖြစ်လာသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
    "published": "2026-12-26T21:38:10Z"
+  },
+  {
+   "id": "a-02331915500522",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+   "title_my": "လက်ဘနွန်ရှိ ဟစ်ဇဘိုလာ၏ စစ်ဦးစီးချုပ်ကို ပစ်မှတ်ထား တိုက်ခိုက်ခဲ့ကြောင်း အစ္စရေး ပြော",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+   "published": "2026-12-26T21:37:24Z"
   },
   {
    "id": "a-1088c21ad7967c",
@@ -2960,46 +3000,6 @@
    "summary_my": "ဗိုလ်တိုဗင်အုပ်စုသည် လက်ရှိတွင် အကျပ်အတည်းနှင့် ရင်ဆိုင်နေရသည်။ ဂျာမန်မော်တော်ကားလုပ်ငန်းကြီးသည် ဒေါ်လာ ၆.၅ ဘီလီယံ ဆုံးရှုံးမှုနှင့်အတူ ငွေကြေးဖြင့်သာ ဖြေရှင်း၍မရနိုင်သော ကြီးမားသည့် ခြိမ်းခြောက်မှုကို ရင်ဆိုင်နေရသည်။",
    "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
    "published": "2026-12-25T12:00:00Z"
-  },
-  {
-   "id": "a-5216b8246fb33d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ignore talk of a divided country, Archbishop of Canterbury says",
-   "title_my": "နိုင်ငံကွဲပြားနေသည်ဟူသော ပြောဆိုချက်များကို လျစ်လျူရှုရန် ကန်တာဘာရီ ሊቀဘုန်းကြီး ပြောကြား",
-   "summary_my": "ဒိန်းဆာရာမူလာလေက ခရစ္စမတ်နေ့ တရားဒေသနာတွင် လူတို့အား မိမိတို့အကြောင်းကို ပိုမိုအားတက်စရာကောင်းသော ဇာတ်လမ်းတစ်ပုဒ် ပြောပြကြရန် တိုက်တွန်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crgjj73p2pvvo",
-   "published": "2026-12-25T11:58:57Z"
-  },
-  {
-   "id": "a-b911b1bf150946",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-   "title_my": "စစ်ပွဲရပ်တန့်ရန် ကျွန်ုပ်တို့ ဆုတောင်းကြသည်- ဂါဇာက ခရစ်ယာန်များ မသေချာမရေရာမှုများကြား ခရစ္စမတ်ကို ကျင်းပ",
-   "summary_my": "ဂါဇာရှိ ခရစ်ယာန်အသိုင်းအဝိုင်းငယ်လေးသည် အစ္စရေးတို့၏ တိုက်ခိုက်မှုများကြား Holy Family ဘုရားကျောင်းတွင် လူဒါဇင်နှင့်ချီ စုရုံးကာ ပုံမှန်ဘဝအတွက် ဆုတောင်းခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-   "published": "2026-12-25T11:32:57Z"
-  },
-  {
-   "id": "a-93ceaf3c49bede",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-   "title_my": "ဘင်္ဂလားဒေ့ရှ် နူကလီးယားဓာတ်အားပေးစက်ရုံတွင် ရုရှားအလုပ်သမားများ သေဆုံးရခြင်း၏ နောက်ကွယ်တွင် အဘယ်အရာရှိသနည်း",
-   "summary_my": "ဒေါ်လာ ၁၃ ဘီလီယံတန်ဖိုးရှိ Rooppur နူကလီးယားစီမံကိန်းနှင့် ဆက်စပ်နေသော ရုရှားနိုင်ငံသား ၅၁ ဦးသည် ၂၀၁၇ ခုနှစ်ကတည်းက သေဆုံးခဲ့ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့ပြီး ၎င်းတို့ထဲတွင် ယခုလက သေဆုံးသူ ၃ ဦးလည်း ပါဝင်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-   "published": "2026-12-25T11:17:31Z"
-  },
-  {
-   "id": "a-7598a28f1c87e2",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-   "title_my": "Stamford Bridge ဘောလုံးကွင်း ခရစ္စမတ်နေ့ မြူထူထဲတွင် Sam Bartram ပျောက်ဆုံးခဲ့ပုံ",
-   "summary_my": "၁၉৩৭ ခုနှစ်က Chelsea နှင့် Charlton တို့၏ ပွဲစဉ်တွင် ဂိုးသမားမှာ ပွဲရပ်ဆိုင်းသွားသည်ကိုပင် မသိဘဲ မြူထူထဲ၌ ကွင်းအတွင်း ကျန်ရစ်ခဲ့ခြင်းကို အမှတ်ရနေကြဆဲဖြစ်သည်။ ၁၉၃၇ ခုနှစ် ခရစ္စမတ်အကြိုနေ့တွင် The Guardian က စာဖတ်သူများအား အားလပ်ရက် ရာသီဥတုနှင့် ပတ်သက်၍ စိုးရိမ်ပူပန်မှုများကို နှစ်သိမ့်ပေးခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
-   "published": "2026-12-25T11:00:51Z"
   }
  ]
 }
