@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-26T08:31:48Z",
+ "updated": "2026-12-26T09:02:45Z",
  "articles": [
+  {
+   "id": "a-ad90b65f5a1a3f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+   "title_my": "လီဘรွန်နှင့် ဘရွန်နီတို့ ဖခင်နှင့်သား သမိုင်းဝင် မှတ်တိုင်စိုက်ထူ",
+   "summary_my": "လီဘรွန် ဂျိမ်းစ်နှင့် ဘရွန်နီ ဂျိမ်းစ်တို့သည် NBA ပွဲစဉ်တစ်ခုတွင် တစ်ဖက်နှင့်တစ်ဖက် ရင်ဆိုင်ကစားသည့် ပထမဆုံး ဖခင်နှင့်သား အတွဲအဖြစ် သမိုင်းတွင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o",
+   "published": "2026-12-26T08:53:15Z"
+  },
+  {
+   "id": "a-21f0408716a4a5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "title_my": "နိုင်ဂျာနယ်စပ်အနီး ဘိုကိုဟာရမ်တို့၏ တိုက်ခိုက်မှုကြောင့် ချဒ်စစ်သား ၅၆ ဦး သေဆုံးကြောင်း စစ်တပ်ပြော",
+   "summary_my": "ချဒ်အိုင်ဒေသအတွင်း ဖြစ်ပွားခဲ့သော ယခုတိုက်ခိုက်မှုသည် အနောက်အာဖရိကနိုင်ငံအချို့ကို သက်ရောက်နေသည့်ဂျီဟတ်အကြမ်းဖက်မှုများ ပြန်လည်မြင့်တက်လာချိန်တွင် ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+   "published": "2026-12-26T08:34:20Z"
+  },
   {
    "id": "a-48580d86afaad9",
    "source": "BBC Sport",
@@ -2980,26 +3000,6 @@
    "summary_my": "ဝေဖန်မှုများစွာ ခံခဲ့ရသော ဟာ့ဒ်ဝဲအတွက် 'ပြန်လည်မွေးဖွားခြင်း' ဟုခေါ်ဆိုသည့် ဆော့ဖ်ဝဲအသစ်ဖြင့် ဈေးကွက်အတွင်း ပထမဆုံး AI ကိရိယာများထဲမှ တစ်ခုဖြစ်သော Rabbit R1 ကို ကုမ္ပဏီက အပ်ဒိတ်လုပ်ခဲ့သည်။",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
    "published": "2026-12-24T18:00:00Z"
-  },
-  {
-   "id": "a-29cc3d9ba373c2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
-   "title_my": "သီရိလင်္ကာကို ၃၀ မှတ်ဖြင့် အနိုင်ယူကာ T20 စီးရီးကို ၂-၀ ဖြင့် အနိုင်ရရှိခဲ့သည့်ပွဲတွင် ਕਿሻန် က ၈၂ မှတ် သွင်းယူ",
-   "summary_my": "ဒုတိယအကြိမ် T20 ပွဲစဉ်တွင် အိန္ဒိယအသင်း၏ ၁၉၁-၈ မှတ်ကို လိုက်လံယှဉ်ပြိုင်ရာ၌ သီရိလင်္ကာအသင်း အမှားများ ကျူးလွန်ခဲ့ပြီး သာရင်ဒူနှင့် ကီရှန်တို့က အသီးသီး ငါးဆယ်မှတ်စီ သွင်းယူခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
-   "published": "2026-12-24T17:56:22Z"
-  },
-  {
-   "id": "a-c7a6763beb3381",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "David Firmstone obituary",
-   "title_my": "ዴวิด ဖာမ်စတូន ၏ ဝမ်းနည်းဖွယ် ကြေညာချက်",
-   "summary_my": "အသက် ၈၃ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သော ကျွန်ုပ်၏ဦးလေး ဒေးဗစ် ဖာမ်စတូនသည် အနုပညာဆရာနှင့် ဒေသန္တရအာဏာပိုင် အနုပညာအကြံပေးအဖြစ် နှစ်ပေါင်းများစွာ တာဝန်ထမ်းဆောင်ခဲ့သည်။ သူသည် အသက် ၅၀ ကျော်အရွယ်တွင် မိမိကိုယ်ပိုင်ဟန်ဖြင့် အလွန်ချီးကျူးခံရသော ပန်းချီဆရာတစ်ဦး ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.theguardian.com/artanddesign/2026/dec/24/david-firmstone-obituary",
-   "published": "2026-12-24T17:54:36Z"
   }
  ]
 }
