@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-26T05:31:53Z",
+ "updated": "2026-12-26T06:01:58Z",
  "articles": [
+  {
+   "id": "a-fcdb83dc5cdcd5",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Cowboys deny college team found their game plan for Sunday’s clash with Jaguars",
+   "title_my": "ဂျက်ကွားစ်အသင်းနှင့် တနင်္ဂနွေနေ့ ပွဲစဉ်အတွက် ၎င်းတို့၏ ပွဲထွက်ဗျူဟာကို ကောလိပ်အသင်းက တွေ့ရှိခဲ့သည်ဆိုသော သတင်းကို ကိုဘွိုင်းစ်အသင်း ငြင်းဆို",
+   "summary_my": "ကောလိပ်ဝန်ထမ်းများသည် NFL လေ့ကျင့်ရေးစခန်းတွင် ကစားကွက်များကို တွေ့ရှိခဲ့ကြောင်း သတင်းထွက်ပေါ်ခဲ့ပြီး ၎င်းတို့မှာ စကောက်အသင်း၏ ကတ်ပြားများသာဖြစ်ကြောင်း ရှော့တင်ဟိုင်းမားက ပြောကြားခဲ့သည်။ ဤကဲ့သို့ လုံးဝမဖြစ်သင့်ကြောင်း ကိုဘွိုင်းစ်အသင်း နည်းပြက ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/26/dallas-cowboys-game-plan-new-mexico-frisco-bowl-jaguars",
+   "published": "2026-12-26T05:33:57Z"
+  },
+  {
+   "id": "a-00a0ebe3e9f3f5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "North Korea’s leader attends opening of ski resort with daughter in tow",
+   "title_my": "မြောက်ကိုရီးယားခေါင်းဆောင်သည် သမီးဖြစ်သူနှင့်အတူ စကိတ်အပန်းဖြေစခန်း ဖွင့်ပွဲသို့ တက်ရောက်",
+   "summary_my": "သူ့၏ အရိုက်အရာကို ဆက်ခံမည့်သူအဖြစ် ကျယ်ကျယ်ပြန့်ပြန့် ယူဆခံထားရသော ကင်ဂျုံအွန်၏ သမီး ကင်ဂျူအေးကို သူနှင့်အတူ ပိုမို ხშირလေ့ရှိလာသည်ကို တွေ့ရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+   "published": "2026-12-26T05:32:04Z"
+  },
   {
    "id": "a-145f76001269ce",
    "source": "BBC News",
@@ -12,6 +32,16 @@
    "published": "2026-12-26T05:23:39Z"
   },
   {
+   "id": "a-3c8f55b030eb18",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US warship spotted near Cuba as military tensions escalate",
+   "title_my": "စစ်ရေးတင်းမာမှုများ မြင့်တက်လာချိန်တွင် ကျူးဘားကမ်းခြေအနီး၌ အမေရိကန်စစ်သင်္ဘောကို တွေ့ရှိရ",
+   "summary_my": "အမေရိကန်၏ တိုက်ခိုက်မှုများကို စိုးရိမ်နေကြသည့်ကြားမှ တင်းမာမှုများ မြင့်တက်လာချိန်တွင် ကျူးဘားကမ်းခြေအနီး၌ အမေရိကန်ရေတပ်စစ်သင်္ဘော Hershel \"Woody\" Williams ကို တွေ့ရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+   "published": "2026-12-26T05:16:38Z"
+  },
+  {
    "id": "a-895bc756ad2dcc",
    "source": "BBC News",
    "category": "world",
@@ -20,6 +50,16 @@
    "summary_my": "လေ့ကျင့်ရေးအစီအစဉ်အတွင်း လူငယ်စစ်သားတစ်ဦး ရိုက်နှက်ခံရကာ သေဆုံးခဲ့ရသည်ဆိုသော ဖြစ်ရပ်သည် ဂျပန်နိုင်ငံကို တုန်လှုပ်စေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
    "published": "2026-12-26T05:10:00Z"
+  },
+  {
+   "id": "a-acfaf643d0903a",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+   "title_my": "APODး ၂၀၂၆ ဒီဇင်ဘာ ၂၆ – ဂျင်းဖရန်ဆွာ မီလီ၏ ကြယ်ပြည့်သောည",
+   "summary_my": "စကြာဝဠာကို ရှာဖွေပါ။ စိတ်ဝင်စားစရာကောင်းသော ကျွန်ုပ်တို့၏ စကြာဝဠာဓာတ်ပုံများကို ပညာရှင် နက္ခတ္တဗေဒပညာရှင်၏ ရှင်းလင်းချက်အကျဉ်းနှင့်အတူ နေ့စဉ် ဖော်ပြပေးနေပါသည်။",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "published": "2026-12-26T05:05:00Z"
   },
   {
    "id": "a-614765f9d07192",
@@ -2960,46 +3000,6 @@
    "summary_my": "အစဉ်အလာမပျက် ကျင်းပသည့် အသားလေလေပွဲသို့ စျေးနှုန်းချိုသာစွာ ဝယ်ယူလိုသူ လူရာပေါင်းများစွာ နှစ်စဉ် လာရောက်ကြသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3x22lpx1v9do",
    "published": "2026-12-24T15:56:56Z"
-  },
-  {
-   "id": "a-4209e07a807102",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-   "title_my": "ဂျေရုဆလမ် ကာดินယ်က ခရစ္စမတ်အကြို ငြိမ်းချမ်းရေးသတင်းစကား ပါး",
-   "summary_my": "ဂျေရုဆလမ်မြို့၏ လက်တင် პاتရစ်ဖြစ်သော ကာดินယ် Pierbattista Pizzaballa က ခရစ္စမတ်ပွဲတော်များမတိုင်မီ ငြိမ်းချမ်းရေးအတွက် တိုက်တွန်းပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
-   "published": "2026-12-24T15:55:10Z"
-  },
-  {
-   "id": "a-ed67aee7dfdb6a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Is Barrett the biggest signing in Prem history?",
-   "title_my": "ဘားရက်သည် ပရီးမီးယားလိဂ်သမိုင်းတွင် အကြီးမားဆုံး ကစားသမားခေါ်ယူမှု ဟုတ်ပါသလား",
-   "summary_my": "ဘီဘီစီစပို့စ်က Beauden Barrett ၏ ဘရစ်စတိုလ်အသင်းသို့ ပြောင်းရွှေ့မှုကို သုံးသပ်ထားပြီး နှစ်ကာလအလိုက် အကြီးမားဆုံး ခေါ်ယူမှုများနှင့်ပတ်သက်၍ သင်၏အမြင်ကို ဖော်ပြနိုင်ပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro",
-   "published": "2026-12-24T15:50:15Z"
-  },
-  {
-   "id": "a-96fa5eee4eda05",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Council seeks to reassure people over bank details request",
-   "title_my": "ဘဏ်အကောင့်အချက်အလက် တောင်းခံမှုနှင့်ပတ်သက်၍ လူထုကို ကောင်စီက စိတ်အေးချမ်းစေရန် လုပ်ဆောင်နေ",
-   "summary_my": "Colchester မြို့တော်ကောင်စီသည် အိမ်ထောင်စုပေါင်း ၁၅,၀၀၀ ခန့်ထံသို့ ဘဏ်အကောင့်အချက်အလက်များနှင့် ပတ်သက်၍ ဆက်သွယ်လျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o",
-   "published": "2026-12-24T15:44:29Z"
-  },
-  {
-   "id": "a-0bd1c59af91a1f",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Hollywood stunt co-ordinator on his dream job",
-   "title_my": "ဟောလီးဝုဒ် စတန့်ညှိနှိုင်းရေးမှူး၏ အိပ်မက်အလုပ်",
-   "summary_my": "Ashford မှ Lloyd Bass က \"ကျွန်တော်မှာ ကမ္ဘာပေါ်မှာ အကောင်းဆုံးအလုပ် ရှိမယ်ထင်တယ်\" ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yyx31z25do",
-   "published": "2026-12-24T15:42:59Z"
   }
  ]
 }
