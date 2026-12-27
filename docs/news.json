@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-27T14:31:36Z",
+ "updated": "2026-12-27T15:01:43Z",
  "articles": [
+  {
+   "id": "a-acc866fd1788ce",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+   "title_my": "Disrupt Startup Battlefield မှ ထိပ်တန်း ဇီဝနည်းပညာ၊ ဆေးဝါး၊ ကျန်းမာရေးနှင့် သုခချမ်းသာဆိုင်ရာ စတားအပ် ၃၈ ခု",
+   "summary_my": "TechCrunch ၏ Startup Battlefield ပြိုင်ပွဲသို့ နှစ်စဉ် လျှောက်လွှာထောင်ပေါင်းများစွာ ဝင်ရောက်လာကြသည်။ ၎င်းတို့ထဲမှ ဇီဝနည်းပညာနှင့် ကျန်းမာရေးဆိုင်ရာ Startup Battlefield 200 ရွေးချယ်ခံရသူများစာရင်း အပြည့်အစုံနှင့် ထူးခြားချက်များကို ဖော်ပြထားပါသည်။",
+   "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+   "published": "2026-12-27T15:00:00Z"
+  },
+  {
+   "id": "a-93de41715b5ef9",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Kennedy 'sore but conscious' after Leopardstown fall",
+   "title_my": "Leopardstown မြင်းပြိုင်ပွဲတွင် လဲကျပြီးနောက် ဂျာကီ ကနေဒီ \"နာကျင်နေသော်လည်း သတိကောင်းနေ\"",
+   "summary_my": "အိုင်ယာလန်လူမျိုး မြင်းဇာတ်ဆရာ ဂျာကီ ကနေဒီသည် တနင်္ဂနွေနေ့က Leopardstown ပြိုင်ပွဲ၏ နောက်ဆုံးအကျော့တွင် ပြင်းထန်စွာ လဲကျခဲ့ပြီးနောက် \"အလွန်နာကျင်နေသော်လည်း သတိကောင်းနေဆဲ\" ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cv1jjgxwjzyno",
+   "published": "2026-12-27T14:47:32Z"
+  },
+  {
+   "id": "a-6b6548f045c054",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Troubadour Jesse Ahern Wants Other Artists to Stand With the Working Class",
+   "title_my": "အဆိုတော် ဂျက်စီ အာဟิร์ន က အခြားအနုပညာရှင်များကို အလုပ်သမားလူတန်းစားနှင့်အတူ ရပ်တည်စေလို",
+   "summary_my": "အချစ်၊ နှလုံးသားကွဲစရာ၊ အရက်သောက်ခြင်းနှင့် ရန်ဖြစ်ခြင်းတို့အကြောင်း သီချင်းများ ပြန်ရေးချင်သော်လည်း ယခုအချိန်တွင် ၎င်း၏ တာဝန်ဝတ္တရားမှာ ၎င်းမဟုတ်တော့ကြောင်း ဘော်စတန် ဆန္ဒပြသီချင်းဆိုသူက ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-features/jesse-ahern-protest-songs-dropkick-murphys-1235682800/",
+   "published": "2026-12-27T14:30:00Z"
+  },
   {
    "id": "a-663d7c88411706",
    "source": "Al Jazeera",
@@ -2872,6 +2902,16 @@
    "published": "2026-12-26T07:30:35Z"
   },
   {
+   "id": "a-b06bc8f31f7af0",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "From call centre to composing music for Minecraft",
+   "title_my": "ဖုန်းခေါ်ဆိုရေးစင်တာမှသည် Minecraft ဂိမ်းအတွက် တေးသီချင်းများ စပ်ဆိုခြင်းဆီသို့",
+   "summary_my": "ကမ္ဘာကျော်ဂိမ်းအတွက် တေးသီချင်းများ ရေးစပ်ရသည့် အတွေ့အကြုံမှာ \"အလွန်တရာ ရင်ခုန်လှုပ်ရှားဖွယ်ကောင်းသည်\" ဟု ဂျီချွန်းက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwm2jjzd2yyjo",
+   "published": "2026-12-26T07:27:51Z"
+  },
+  {
    "id": "a-ec47eb3f84b979",
    "source": "ESPN",
    "category": "sport",
@@ -2960,46 +3000,6 @@
    "summary_my": "ဤဒေသသည် ၎င်းတို့၏ ကိုယ်ကျိုးစီးပွားကိုသာ ဦးစားပေးသော အစိုးရများထက် ပြည်သူများကို ကာကွယ်ပေးသော နိုင်ငံများကို လိုအပ်နေသည်။",
    "url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
    "published": "2026-12-26T07:06:49Z"
-  },
-  {
-   "id": "a-3118295a8b86a1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Al Jazeera network banned from operating in Pakistan",
-   "title_my": "ပါကစ္စတန်နိုင်ငံတွင် Al Jazeera သတင်းဌာန လှုပ်ရှားခွင့် ပိတ်ပင်ခံရ",
-   "summary_my": "သူပုန်များ၏ တိုက်ခိုက်မှုသတင်းများကို ဖော်ပြမှုအပါအဝင် အကြောင်းရင်းအမျိုးမျိုးကြောင့် ဤသို့ပိတ်ပင်ခြင်းသည် သတင်းလွတ်လပ်ခွင့်ကို ထိခိုက်စေကြောင်း သတင်းဌာနက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
-   "published": "2026-12-26T07:05:51Z"
-  },
-  {
-   "id": "a-de1f4807c64adb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
-   "title_my": "LeBron နှင့် သားဖြစ်သူ Bronny တို့ NBA သမိုင်းတွင်ချိန်တွင် Wembanyama က Spurs အသင်းကို အနိုင်ရရှိအောင် စွမ်းဆောင်ပေး",
-   "summary_my": "San Antonio အသင်း၏ ရမှတ် ၉၃ မှတ်အနက် Wembanyama က ၄၁ မှတ်ရယူပေးခဲ့ပြီး James ဖအဖနှစ်ဦးမှာ NBA တွင် ပထမဆုံးအကြိမ် ဆန့်ကျင်ဘက်ယှဉ်ပြိုင်ခဲ့ကြသည့် ဖခင်နှင့်သား ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
-   "published": "2026-12-26T07:04:22Z"
-  },
-  {
-   "id": "a-0184db7e43bb64",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Humiliation is a pillar of Zionism",
-   "title_my": "လူမျိုးရေးခွဲခြားမှုနှင့် ဇီယွန်ဝါဒ",
-   "summary_my": "ပါလက်စတိုင်းများကို နှိမ့်ချဆက်ဆံခြင်းမှ ရရှိလာသော အကျိုးအမြတ်များသည် အစ္စရေး၏ ကိုလိုနီစနစ်ကို ဆက်လက်ရှင်သန်စေပြီး လူမျိုးရေးခွဲခြားမှုများကို ပိုမိုခိုင်မာစေသည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
-   "published": "2026-12-26T07:00:34Z"
-  },
-  {
-   "id": "a-a14e64511805f8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
-   "title_my": "Manchester United နှင့် Nottingham Forest တို့၏ ပရီးမီးယားလိဂ် ပွဲစဉ်- အသင်းများနှင့် ခန့်မှန်းချက်",
-   "summary_my": "Forest အသင်း လာရောက်ကစားမည့် ပွဲစဉ်သည် Manchester United အတွက် တန်းဆင်းရမည့်အရေးမှ လွတ်မြောက်ရန် ရုန်းကန်နေရချိန်တွင် အရေးပါသောပွဲစဉ်တစ်ခု ဖြစ်လာသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
-   "published": "2026-12-26T06:44:55Z"
   }
  ]
 }
