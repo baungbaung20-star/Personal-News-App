@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-27T00:31:41Z",
+ "updated": "2026-12-27T01:02:19Z",
  "articles": [
+  {
+   "id": "a-be2917922d1a89",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Big questions, takeaways off Saturday's NFL games: Did Bengals instill confidence with rout of Colts?",
+   "title_my": "စနေနေ့ NFL ပွဲစဉ်များအပြီး အဓိကမေးခွန်းများနှင့် သင်ခန်းစာများ - Bengals အသင်းသည် Colts အသင်းကို ဂိုးပြတ်အနိုင်ယူကာ ယုံကြည်မှုအပြည့် တည်ဆောက်နိုင်ခဲ့ပါသလား။",
+   "summary_my": "ကျွန်ုပ်တို့၏ NFL သတင်းထောက်များသည် စနေနေ့ပွဲစဉ်တစ်ခုချင်းစီမှ ထွက်ပေါ်လာသည့် အဓိကမေးခွန်းများကို ပြန်လည်ဖြေကြားပေးထားပါသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+   "published": "2026-12-27T00:51:52Z"
+  },
+  {
+   "id": "a-0a885a09847ece",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+   "title_my": "'ဟယ်ရီပေါ့တ်' ဇာတ်လမ်းတွဲသည် ဝေဖန်သူများကို နှစ်ခြမ်းကွဲစေခဲ့ပြီး HBO ၏ ဇာတ်လမ်းတွဲအသစ်သည် 'လက်ခံကျင့်သုံးသင့်သည့်' ပြန်လည်ဆန်းသစ်မှုတစ်ခုဖြစ်သလို 'ခံစားချက်ကင်းမဲ့ကာ အနုပညာတန်ဖိုးမရှိဘဲ' 'တည်ရှိရခြင်းအကြောင်းရင်းကို တစ်ကြိမ်တစ်ခါမျှ မပြသနိုင်သည့်' အရာတစ်ခုလည်း ဖြစ်နေသည်",
+   "summary_my": "ခရစ္စမတ်နေ့တွင် အားလုံး ஆவစောင့်မျှော်နေကြသည့် HBO ၏ 'ဟယ်ရီပေါ့တ်' ဇာတ်လမ်းတွဲ၏ ပထမဆုံးအပိုင်းနှစ်ပိုင်းကို ထုတ်ဖော်ပြသခဲ့ပြီး ရုပ်မြင်သံကြားဝေဖန်ရေးသမားများထံမှ ရောနှောပါဝင်နေသော အမြင်များ၊ သုံးသပ်ချက်များနှင့် ချီးကျူးမှုများကို ရရှိခဲ့သည်။ ဂျေကေ ရိုးလિંગ၏ စာအုပ်နှင့် ပိုမိုကိုက်ညီမည့် ဤဇာတ်လမ်းတွဲသည် တစ်ရာသီလျှင် စာအုပ်တစ်အုပ်နှုန်းဖြင့် ရိုက်ကူးသွားမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
+   "published": "2026-12-27T00:48:40Z"
+  },
+  {
+   "id": "a-5e43af68b5b561",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+   "title_my": "သတင်းစာများ - 'ပုပ်ရဟန်းမင်းကြီးလီယို၏ သမိုင်းဝင်ခရီးစဉ်ကို စီစဉ်နေ' နှင့် 'ရုရှားက ယူကေလေကြောင်းပျံသန်းမှုများ၏ GPS ကို ဟက်ခ်လုပ်ခဲ့'",
+   "summary_my": "တနင်္ဂနွေနေ့၏ ပထမစာမျက်နှာ သတင်းခေါင်းစဉ်များကို ဦးဆောင်နေသည့် အကြောင်းအရာများကို ဦးစွာကြည့်ရှုခြင်း ဖြစ်ပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo",
+   "published": "2026-12-27T00:30:37Z"
+  },
+  {
+   "id": "a-c4a364651d6f55",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
+   "title_my": "ဓာတ်ပုံတစ်ပုံအရ Broncos အသင်း ရှုံးနိမ့်ခဲ့သည့် အဆုံးအဖြတ်အရေးပါသော အနေအထားတွင် Bryant ၏ ဘယ်ဘက်ဒူး မြေကြီးပေါ်သို့ ရောက်ရှိနေသည်ကို ပြသနေ",
+   "summary_my": "The Denver Post သတင်းစာတွင် ဖော်ပြခဲ့သော ဓာတ်ပုံတစ်ပုံအရ Broncos အသင်း၏ ဝါရင့်ကစားသမား Pat Bryant သည် ဘတ်ဖလို ဘီလ်စ် အသင်းနှင့် သောကြာနေ့က ကစားခဲ့ပြီး 24-20 ဖြင့် ရှုံးနိမ့်ခဲ့သည့်ပွဲတွင် ဘတ်ဖလို ဘီလ်စ် လုံခြုံရေးကစားသမား Cole Bishop က သူ၏ ဘယ်ဘက်လက်မောင်းကို ဆွဲကိုင်ထားစဉ် ဘယ်ဘက်ဒူးမှာ မြေကြီးပေါ်သို့ ရောက်ရှိနေခဲ့ကြောင်း ပြသနေပါသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss",
+   "published": "2026-12-27T00:26:32Z"
+  },
+  {
+   "id": "a-fd2ef3110c12e9",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Family affair: Bielema gets mayo bath with wife, kids after Illinois wins Duke's Bowl",
+   "title_my": "မိသားစုအရေး - Illinois အသင်း Duke's Bowl တွင် အနိုင်ရပြီးနောက် Bielema သည် ဇနီးနှင့် သားသမီးများနှင့်အတူ မေယိုနိစ်ရေချိုးခံခဲ့ရ",
+   "summary_my": "Illinois အသင်းသည် Duke's Mayo Bowl တွင် မြောက်ကာရိုလိုင်းနားကို 35-14 ဖြင့် အနိုင်ရရှိခဲ့ပြီး ပွဲအပြီးတွင် အသင်း၏ နည်းပြချုပ် Bret Bielema နှင့် သူ၏မိသားစုတို့သည် ဤပြိုင်ပွဲ၏ ရိုးရာဓလေ့ဖြစ်သော မေယိုနိစ်ဆော့စ်ဖြင့် ရေချိုးခြင်းကို ခံခဲ့ရသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50887552/illinois-tops-unc-duke-bowl-bielema-family-get-mayo-bath",
+   "published": "2026-12-27T00:26:32Z"
+  },
+  {
+   "id": "a-bd05957ee25c14",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Pistons' Cunningham to miss at least two more weeks with knee injury",
+   "title_my": "Pistons အသင်းမှ Cunningham သည် ဒူးဒဏ်ရာကြောင့် အနည်းဆုံး နှစ်ပတ်ထပ်မံ အနားယူရမည်",
+   "summary_my": "Pistons အသင်း၏ ကြယ်ပွင့်ကစားသမား Cade Cunningham သည် ညာဘက်ဒူးဒဏ်ရာမှ ပြန်လည်သက်သာလာစေရန်အတွက် အနည်းဆုံး နှစ်ပတ်ထပ်မံ အနားယူရမည်ဖြစ်ကြောင်း အသင်းက စနေနေ့တွင် ကြေညာခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50886862/pistons-star-cade-cunningham-miss-least-two-more-weeks",
+   "published": "2026-12-27T00:26:32Z"
+  },
+  {
+   "id": "a-70bd995e19cd7a",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Short-handed Giants will be without Banks, Adebo against Lions on MNF",
+   "title_my": "ကစားသမား အင်အားနည်းပါးနေသည့် Giants အသင်းသည် MNF ပွဲစဉ်တွင် Lions အသင်းကို ရင်ဆိုင်ရာ၌ Banks နှင့် Adebo တို့ ပါဝင်နိုင်မည် မဟုတ်",
+   "summary_my": "NFC East ဖလားဆွတ်ခူးရန် နီးစပ်နေပြီဖြစ်သော နယူးယောက် ဂျိုင်းယန့်စ် အသင်းသည် တနင်္လာနေ့ညတွင် အားကောင်းသည့် ဒီထရွိုက် လိုင်းယွန် အသင်းနှင့် ရင်ဆိုင်ရမည့်ပွဲတွင် Deonte Banks နှင့် Paulson Adebo တို့ ဒဏ်ရာများကြောင့် ပါဝင်နိုင်မည် မဟုတ်တော့သဖြင့် အဓိကနောက်ခံလူသုံးဦးကို လက်လွှတ်ရတော့မည် ဖြစ်သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
+   "published": "2026-12-27T00:26:32Z"
+  },
+  {
+   "id": "a-f47ef16f5f8ed7",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Kearse rooting for Jets' Bailey to break his rookie sack record",
+   "title_my": "Kearse သည် ဂျက်စ်အသင်းမှ Bailey အား သူ၏ လူသစ်ဘက်ဆိုက်စံချိန်ကို ချိုးဖျက်နိုင်ရန် အားပေးနေ",
+   "summary_my": "Jevon Kearse သည် ရာသီတစ်ခုအတွင်း လူသစ်များအတွက် သူချမှတ်ခဲ့သော ဘက်ဆိုက်စံချိန်သည် 26 ရာသီတိုင်အောင် တည်မြဲနေခဲ့ခြင်းအပေါ် အံ့သဩနေပြီး ယခုအခါတွင် ၎င်းကို လွှဲပြောင်းပေးရန် အသင့်ဖြစ်နေပြီဖြစ်သည်။ ဂျက်စ်အသင်း၏ တိုက်စစ်ကစားသမား David Bailey ကို ပေးသည့်သူ၏ သတင်းစကားမှာ - လာယူလိုက်ပါ လူငယ် ဟူ၍ ဖြစ်သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record",
+   "published": "2026-12-27T00:26:32Z"
+  },
+  {
+   "id": "a-7bc7a86033ef3d",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Travel-weary Trent held scoreless in Blazers debut after being released by Bucks",
+   "title_my": "ဘပ်စ်အသင်းမှ ထွက်ခွာလာပြီးနောက် ထရန့်သည် ဘေဇာအသင်းအတွက် ပထမဆုံးပွဲတွင် အမှတ်မရခဲ့",
+   "summary_my": "ဂယ်ရီ ထရန့်ဂျူနီယာသည် ဘပ်စ်အသင်းမှ ထွက်ခွာလာပြီးနောက် စနေနေ့က ထရיילဘေဇာအသင်းအတွက် ပထမဆုံးကစားသည့်ပွဲတွင် အမှတ်မရရှိခဲ့ပေ။",
+   "url": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
+   "published": "2026-12-27T00:26:32Z"
+  },
   {
    "id": "a-03b63284f25be1",
    "source": "Al Jazeera",
@@ -2910,96 +3000,6 @@
    "summary_my": "ခရစ္စမတ်သီချင်းများမှသည် သခင်ယေရှုဖွားမြင်ခန်းအထိ ခရစ်ယာန်သင်္ကေတများကို နိုင်ငံရေးတံဆိပ်တစ်ခုသ့ེဝယ် အသုံးပြုလာကြသည်ဟု လေ့လာသူများက ပြောသည်။",
    "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
    "published": "2026-12-25T15:11:51Z"
-  },
-  {
-   "id": "a-7897cb31784bc3",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-   "title_my": "နည်းပညာသည် လူသားဆန်မှု အလင်းရောင်ကို ဘယ်သောအခါမှ မလွှမ်းမိုးသင့်ကြောင်း ခရစ္စမတ် ရုပ်သံမိန့်ခွန်းတွင် ဘုရင်မင်းမြတ် မိန့်ကြား",
-   "summary_my": "ယခုနှစ်၏ သမားရိုးကျ ခရစ္စမတ်သဝဏ်လွှာကို ဘုရင်မင်းမြတ်၏ ကိုယ်ပိုင်နေအိမ်တွင် မှတ်တမ်းတင်ခဲ့ခြင်းဖြစ်ရာ ပုဂ္ဂိုလ်ရေးဆန်သော ခံစားချက်ကို ပေးစွမ်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o",
-   "published": "2026-12-25T15:10:04Z"
-  },
-  {
-   "id": "a-6c2f429d71ce09",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: The King's Christmas message in full",
-   "title_my": "ဘုရင်မင်းမြတ်၏ ခရစ္စမတ်သဝဏ်လွှာ အပြည့်အစုံကို ကြည့်ရှုပါ",
-   "summary_my": "ဘုရင် ချာလ်စ် တတိယမြောက်သည် ဗြိတိန်နိုင်ငံနှင့် ဓနသဟာယနိုင်ငံများအတွက် နှစ်စဉ်ကျင်းပမြဲဖြစ်သော ခရစ္စမတ်နေ့ သဝဏ်လွှာကို ပေးပို့ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo",
-   "published": "2026-12-25T15:10:04Z"
-  },
-  {
-   "id": "a-ed31524a70ae3d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Finland says it likely shot down an armed Russian cruise missile",
-   "title_my": "လက်နက်တပ်ဆင်ထားသည့် ရုရှား ခရုစ်ဒုံးကျည်တစ်စင်းကို ဖင်လန်နိုင်ငံက ပစ်ချခဲ့ဖွယ်ရှိဟု ဆို",
-   "summary_my": "ဖင်လန်နိုင်ငံသည် ရုရှားသံအမတ်ကြီးကို ခေါ်ယူတွေ့ဆုံခဲ့ပြီး ၎င်းတို့နိုင်ငံအား တမင်သက်သက် ရည်ရွယ်တိုက်ခိုက်ခဲ့ခြင်းဖြစ်ကြောင်း အထောက်အထားမရှိကြောင်း သမ္မတက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-   "published": "2026-12-25T15:10:00Z"
-  },
-  {
-   "id": "a-dde3ef82a85761",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
-   "title_my": "Muscle Shoals နှင့် Elvis Presley တို့၏ ကျော်ကြားသော ဘေ့စ်ဂစ်တာသမား Norbert Putnam အသက် 84 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "အလာဘားမားပြည်နယ်တွင် မွေးဖွားခဲ့သော ဂီတပညာရှင်သည် Muscle Shoals မှ နက်ရှ်ဗီးလ်မြို့၏ ထိပ်တန်းအဆင့်သို့ ရောက်ရှိလာခဲ့ပြီး Willie Nelson၊ Joan Baez၊ Tony Joe White တို့နှင့်အတူ လုပ်ကိုင်ခဲ့ကာ Elvis Presley နှင့်လည်း အချိန်အကြာကြီး လက်တွဲခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/",
-   "published": "2026-12-25T15:04:04Z"
-  },
-  {
-   "id": "a-2d0ba32999aaea",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Supply chain ‘chaos’: China warns US against signing export bill",
-   "title_my": "ထောက်ပံ့ရေးကွင်းဆက် မငြိမ်မသက်ဖြစ်မှု - တရုတ်နိုင်ငံက အမေရိကန်အား ပို့ကုန်ဥပဒေကြမ်း လက်မှတ်မထိုးရန် သတိပေး",
-   "summary_my": "အမေရိကန်၏ ပို့ကုန်ထိန်းချုပ်ရေး ဥပဒေကြမ်းသည် နိုင်ငံတကာ စက်မှုလုပ်ငန်းနှင့် ထောက်ပံ့ရေးကွင်းဆက်များတွင် မငြိမ်မသက်ဖြစ်မှုများကို ဖြစ်ပေါ်စေနိုင်ခြေရှိကြောင်း ပေကျင်းက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-   "published": "2026-12-25T15:02:20Z"
-  },
-  {
-   "id": "a-d813414ff05bae",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Wham's Last Christmas makes history as the 75th Christmas number one",
-   "title_my": "Wham ၏ Last Christmas သီချင်းသည် သမိုင်းတွင် ပထမဆုံးအကြိမ် ခရစ္စမတ် နံပါတ် ၁ ဆုကို 75 ကြိမ်မြောက် ရရှိ",
-   "summary_my": "အဆိုတော် George Michael ကွယ်လွန်ခြင်း ၁၀ နှစ်မြောက် နှစ်ပတ်လည်နေ့တွင် ဤပွဲတော်လာ ဂန္ထဝင်သီချင်းသည် ဇယားထိပ်ဆုံးသို့ ရောက်ရှိလာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o",
-   "published": "2026-12-25T15:00:03Z"
-  },
-  {
-   "id": "a-e0d272d8185760",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Revenge game? No. 1 seed? Bills aren't feeding into hype ahead of Broncos matchup",
-   "title_my": "လက်စားချေမည့်ပွဲလား။ နံပါတ် ၁ နေရာလား။ ဘေလ်စ်အသင်းက ဘရွန်ကို့စ်နှင့်ပွဲစဉ်မတိုင်မီ ပွဲဆူနေမှုများကို ဂရုမစိုက်",
-   "summary_my": "ဒင်ဗာမြို့တွင် ခရစ္စမတ်နေ့၌ ယှဉ်ပြိုင်ရမည့်ပွဲစဉ် နီးကပ်လာချိန်တွင် ဘတ်ဖလိုအသင်းက Playoff မျှော်မှန်းချက်များစွာပါဝင်သည့် ယခုပွဲစဉ်ကို အလေးအနက်မထားဘဲ ပေါ့ပေါ့ပါးပါးပင် ဆက်ဆံနေသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50851504/bills-broncos-matchup-afc-no-1-seed",
-   "published": "2026-12-25T14:53:53Z"
-  },
-  {
-   "id": "a-6ea1f92e45a871",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "The NBA's most fearsome duo? It might be Wemby and the backboard",
-   "title_my": "NBA ၏ အကြောက်ရဆုံးအတွဲလား။ ဝမ်ဘီနှင့် နောက်ခံဘုတ်ပြား ဖြစ်နိုင်သည်",
-   "summary_my": "စန်အန်တိုနီယိုအသင်း၏ ၇ ပေ ၄ လက်မအမြင့်ရှိ စူပါစတားက NBA ခံစစ်များကို ဒုက္ခပေးရန် နည်းလမ်းသစ်တစ်ခု ရှာဖွေတွေ့ရှိခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop",
-   "published": "2026-12-25T14:30:28Z"
-  },
-  {
-   "id": "a-6ef23ac791b3a6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-   "title_my": "ခရစ္စမတ်နေ့ ဆုတောင်းမေတ္တာပို့သမှုတွင် ပုပ်ရဟန်းမင်းကြီးလီယိုက ဂါဇာ၊ ဆူဒန်နှင့် ယူကရိန်းတို့၏ ဒုက္ခရောက်မှုများကို ဝမ်းနည်းပူဆွေးပြ",
-   "summary_my": "ပုပ်ရဟန်းမင်းကြီးက အတူတကွ ပူးပေါင်းတည်ဆောက်ခြင်းမရှိဘဲ AI ၏ ခြိမ်းခြောက်မှုနှင့် လူတို့၏ 'အမြတ်အစွန်းနှင့် အောင်မြင်မှုအတွက် တပ်မက်မှု' တို့ကိုလည်း ပြစ်တင်ရှုတ်ချခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-   "published": "2026-12-25T14:29:32Z"
   }
  ]
 }
