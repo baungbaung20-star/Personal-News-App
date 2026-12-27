@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-27T15:34:42Z",
+ "updated": "2026-12-27T16:03:28Z",
  "articles": [
+  {
+   "id": "a-d34ef0e5210c3a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "title_my": "ဟိမဝန္တာဒေသတွင် စံချိန်တင် မိုးနှင့်နှင်း ကျဆင်းမှုကြောင့် ရေခဲပهနှင့် မြေပြိုမှုအန္တရာယ် စိုးရိမ်ရ",
+   "summary_my": "လွန်ခဲ့သော 48 နာရီအတွင်း အဆိုပါဒေသ၌ လူဦးရေ အနည်းဆုံး 12 ဦး သေဆုံးခဲ့ပြီး ကျွမ်းကျင်သူများက El Niño ရာသီဥတုနှင့် မိုးလေဝသ ပုံမှန်မဟုတ်ခြင်းတို့ကို ဆက်စပ်ပြောဆိုနေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+   "published": "2026-12-27T16:00:48Z"
+  },
+  {
+   "id": "a-4a7cab9a2cbcf6",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+   "title_my": "Disrupt Startup Battlefield မှ ထိပ်တန်း စားသုံးသူ၊ ပညာရေးနည်းပညာနှင့် လူမှုအကျိုးပြု startup 21 ခု",
+   "summary_my": "TechCrunch ၏ Startup Battlefield ပြိုင်ပွဲသို့ နှစ်စဉ် လျှောက်လွှာထောင်ပေါင်းများစွာ ဝင်ရောက်လာလေ့ရှိသည်။ ဤတွင် စားသုံးသူ၊ ပညာရေးနည်းပညာနှင့် လူမှုအကျိုးပြု ዘርፎችမှ ရွေးချယ်ခံရသည့် startup 200 စာရင်းအပြည့်အစုံနှင့် ၎င်းတို့၏ ထူးခြားချက်များကို ဖော်ပြထားသည်။",
+   "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+   "published": "2026-12-27T16:00:00Z"
+  },
+  {
+   "id": "a-c46089aa174499",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Atkinson keeps England alive in gripping Test",
+   "title_my": "အက်ကင်ဆန်၏ အလွန်အမင်း ရုန်းကန်မှုကြောင့် အင်္ဂလန်အသင်း ဆက်လက် အသက်ဆက်နိုင်",
+   "summary_my": "Centurion Park ကွင်းတွင် တောင်အာဖရိကအသင်းနှင့် ယှဉ်ပြိုင်ကစားနေသည့် ဒုတိယမြောက် Test ပွဲစဉ်၏ စိတ်လှုပ်ရှားဖွယ် ဒုတိယနေ့တွင် Gus Atkinson ၏ ပြန်လည်တိုက်စစ်ဆင်မှုက အင်္ဂလန်အသင်းကို ဆက်လက် အသက်ဆက်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo",
+   "published": "2026-12-27T15:54:26Z"
+  },
+  {
+   "id": "a-c55779c6e8fc58",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Ruth Jones vows Gavin and Stacey will not return to screens",
+   "title_my": "Gavin and Stacey ရုပ်သံအစီအစဉ် နောက်ထပ် ပြန်လည်လာတော့မည် မဟုတ်ဟု Ruth Jones ကတိပြု",
+   "summary_my": "သူမ၏ နာမည်ကြီး Gavin and Stacey အစီအစဉ်သည် TV ဖန်သားပြင်ပေါ်သို့ ပြန်လည်ရောက်ရှိလာတော့မည် မဟုတ်ကြောင်း Ruth Jones က The Times သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo",
+   "published": "2026-12-27T15:45:04Z"
+  },
+  {
+   "id": "a-73c54e41b6059b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+   "title_my": "El Niño ကြောင့် ဖြစ်ပေါ်လာသည့် ရေကြီးမှုများက ပါရာဂွေး၊ ဘရာဇီးနှင့် အီကွေဒอร์တို့တွင် ပျက်စီးဆုံးရှုံးမှုများ ဖြစ်ပွားစေ",
+   "summary_my": "El Niño ကြောင့် ဖြစ်ပွားသော ဆိုးရွားသည့် ရေကြီးမှုများကြောင့် ပါရာဂွေး၊ ဘရာဇီးနှင့် အီကွေဒอร์တို့ရှိ မိသားစုများသည် ၎င်းတို့၏ မြို့များကို စွန့်ခွာ တိမ်းရှောင်နေကြရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+   "published": "2026-12-27T15:23:21Z"
+  },
+  {
+   "id": "a-282bdd419118c5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘US pressure on Cuba is causing enormous mental health crisis’",
+   "title_my": "ကျူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ ဖိအားပေးမှုက စိတ်ကျန်းမာရေး အကျပ်အတည်းကြီးကို ဖြစ်ပေါ်စေနေသည်",
+   "summary_my": "အမေရိကန်၏ ဖိအားပေးမှုများ မြင့်တက်လာခြင်းသည် ဟာဗားနားမြို့ရှိ သာမန်ပြည်သူများအပေါ် သက်ရောက်မှု ရှိလာနေကြောင်း The Guardian ၏ သတင်းထောက်တစ်ဦးက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
+   "published": "2026-12-27T15:23:16Z"
+  },
+  {
+   "id": "a-63b46aa4783109",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+   "title_my": "ကင်မရูนနိုင်ငံတွင် র‍ပ်ပါ Tiakola ၏ ဖျော်ဖြေပွဲမတိုင်မီ လူအုပ်ပိမိမှုကြောင့် အနည်းဆုံး ၂၁ ဦး သေဆုံး",
+   "summary_my": "အိုင်ဗရီကို့စ်နိုင်ငံတွင် ရပ်ပါအဆိုတော်၏ ဖျော်ဖြေပွဲကို လူအုပ်ပوضမှုကြောင့် ရပ်ဆိုင်းခဲ့ရပြီး တစ်ပတ်အကြာတွင် အာဏာပိုင်များက သေဆုံးမှုများကို စုံစမ်းစစ်ဆေးလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+   "published": "2026-12-27T15:21:37Z"
+  },
   {
    "id": "a-64a71465a12738",
    "source": "BBC News",
@@ -2930,76 +3000,6 @@
    "summary_my": "ကျွန်ုပ်တို့သည် တစ်နှစ်တာ တောရိုင်းတိရစ္ဆာန် ဓာတ်ပုံများကို ပြန်လည်ကြည့်ရှုပြီး ကမ္ဘာတစ်ဝှမ်းရှိ အံ့သြဖွယ်ကောင်းပြီး လှပသော သတ္တဝါများအတွက် ထိုက်တန်သော ဆုလာဘ်များကို ပေးအပ်ခဲ့သည်။",
    "url": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
    "published": "2026-12-26T08:00:16Z"
-  },
-  {
-   "id": "a-dc260f6d60f3aa",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-   "title_my": "RSF မှတစ်ဆင့် အီသီယိုးပီးယား၏ ကျူးကျော်မှုသည် 'စစ်ကြေညာခြင်း' ဖြစ်သည်ဟု ဆူဒန်ဆို",
-   "summary_my": "ဆူဒန်နိုင်ငံခြားရေးဝန်ကြီးက ပိုမိုဆိုးရွားလာခြင်းမရှိစေရန် ချက်ချင်း နိုင်ငံတကာမှ ဝင်ရောက်စွက်ဖက်ရန် တောင်းဆိုလိုက်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-   "published": "2026-12-26T07:55:15Z"
-  },
-  {
-   "id": "a-2208b4c32ce1a5",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
-   "title_my": "ကာရာဗင်မှသည် လပ်စ်ဗီးဂတ်စ်အထိ - F1 Academy ချန်ပီယံဆုအတွက် Palmowski ၏ ခရီးလမ်း",
-   "summary_my": "F1 Academy ချန်ပီယံဆုကို ဆွတ်ခူးပြီးနောက် Alisha Palmowski သည် ငယ်စဥ်က ပရိသတ်တစ်ဦးအနေဖြင့် အားပေးခဲ့ဖူးသည့် Race of Champions ပြိုင်ပွဲတွင် ဝင်ရောက်ယှဉ်ပြိုင်ရန် ပြင်ဆင်နေသည်။",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo",
-   "published": "2026-12-26T07:54:39Z"
-  },
-  {
-   "id": "a-f831d0a2879ff8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "From backstabbing to books - Rachel Duffy a year on from Traitors win",
-   "title_my": "ကျောဓားထိုးမှုမှ စာအုပ်များဆီသို့ - Traitors ပြိုင်ပွဲ အနိုင်ရပြီး တစ်နှစ်အကြာ Rachel Duffy",
-   "summary_my": "ကလေး သုံးယောက် မိခင်ဖြစ်သူက အခြားအမျိုးသမီးများကို အားပေးလိုပြီး ရည်မှန်းချက်နှင့် ဇွဲရှိပါက \"သင်လိုချင်တာမှန်သမျှကို ရယူနိုင်သည်\" ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo",
-   "published": "2026-12-26T07:43:55Z"
-  },
-  {
-   "id": "a-29c34bf3d34629",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "South Africa v England: second men’s cricket Test, day one – live",
-   "title_my": "တောင်အာဖရိกနှင့် အင်္ဂလန် - အမျိုးသား ခရစ်ကက်ဒုတိယပွဲစဥ်၊ ပထမရက် - တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "စန်တူရီယန်မှ တစ်နာရီချင်း အပ်ဒိတ်များကို တင်ဆက်ပေးနေသည်။ Temba Bavuma က မဲနှိုက်ရာတွင် အနိုင်ရပြီး ပထမဆုံး ဘက်တင်ရန် ဆုံးဖြတ်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live",
-   "published": "2026-12-26T07:38:02Z"
-  },
-  {
-   "id": "a-ac0cd562afa61f",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Boxing Day buildup to Premier League, Championship and more – matchday live",
-   "title_my": "ပရီးမီးယားလိဂ်၊ ချန်ပီယံရှစ်နှင့် အခြားပွဲစဥ်များအတွက် Boxing Day အကြိုပြင်ဆင်မှုများ - ပွဲစဥ်တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "ပရီးမီးယားလိဂ်တွင် အစောဆုံးပွဲစဥ်အဖြစ် Aston Villa နှင့် Leeds တို့ ယှဉ်ပြိုင်ကစားမည်ဖြစ်သည်။ တစ်နေ့တာအတွင်း ပရီးမီးယားလိဂ်ပွဲစဥ် ခုနစ်ပွဲအထိ ရှိနေသည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
-   "published": "2026-12-26T07:37:23Z"
-  },
-  {
-   "id": "a-1ae576a57c6e4d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "At least 14 people killed in retirement home fire in southern Brazil",
-   "title_my": "ဘရာဇီးနိုင်ငံတောင်ပိုင်းရှိ သက်ကြီးရွယ်အိုစောင့်ရှောက်ရေးဂေဟာ မီးလောင်မှုကြောင့် အနည်းဆုံး ၁၄ ဦး သေဆုံး",
-   "summary_my": "ဆန်တာကတ်တာရီနာပြည်နယ်ရှိ ဆေးရုံအသီးသီးသို့ ပို့ဆောင်ကုသလျက်ရှိပြီး အခြားလူ အနည်းဆုံး ၈ ဦး ထိခိုက်ဒဏ်ရာရရှိခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-   "published": "2026-12-26T07:30:35Z"
-  },
-  {
-   "id": "a-b06bc8f31f7af0",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "From call centre to composing music for Minecraft",
-   "title_my": "ဖုန်းခေါ်ဆိုရေးစင်တာမှသည် Minecraft ဂိမ်းအတွက် တေးသီချင်းများ စပ်ဆိုခြင်းဆီသို့",
-   "summary_my": "ကမ္ဘာကျော်ဂိမ်းအတွက် တေးသီချင်းများ ရေးစပ်ရသည့် အတွေ့အကြုံမှာ \"အလွန်တရာ ရင်ခုန်လှုပ်ရှားဖွယ်ကောင်းသည်\" ဟု ဂျီချွန်းက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwm2jjzd2yyjo",
-   "published": "2026-12-26T07:27:51Z"
   }
  ]
 }
