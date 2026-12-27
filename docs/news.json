@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-27T06:31:38Z",
+ "updated": "2026-12-27T07:01:50Z",
  "articles": [
+  {
+   "id": "a-1b282d15fd83ff",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Can putting away digital screens make for a happier life?",
+   "title_my": "ဒစ်ဂျစ်တယ်စခရင်များကို ဖယ်ရှားခြင်းက ပို၍ပျော်ရွှင်စရာကောင်းသော ဘဝကို ရရှိစေနိုင်ပါသလား",
+   "summary_my": "ယူကေနိုင်ငံရှိ လူကြီးအများအပြားသည် တစ်နေ့လျှင် အွန်လိုင်းတွင် အချိန်လေးနာရီကျော် သုံးစွဲနေကြရာ ထိုအချိန်ကို အခြားအရာတစ်ခုခုဖြင့် လုပ်ဆောင်သင့်ပါသလား။",
+   "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo",
+   "published": "2026-12-27T06:38:24Z"
+  },
   {
    "id": "a-5867af6afc75fc",
    "source": "BBC News",
@@ -50,6 +60,16 @@
    "summary_my": "Illinois အသင်းသည် ၃၅-၁၄ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး နည်းပြ Bret Bielema က ပွဲအပြီးတွင် ရိုးရာမေယွန်နိစ် ရေချိုးမှုကို ခံယူခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/27/bill-belichick-north-carolina-illinois-dukes-mayo-bowl-college-football",
    "published": "2026-12-27T05:22:11Z"
+  },
+  {
+   "id": "a-ceb6a2011b988b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "People killed in crush at Cameroon stadium before Tiakola concert",
+   "title_my": "ကင်မရွန်းနိုင်ငံရှိ တီယာကိုလာ ဖျော်ဖြေပွဲမတိုင်မီ સ્ટેเดียมတွင် လူအုပ်ပိမိမှုကြောင့် လူများသေဆုံး",
+   "summary_my": "ယာအွန်ဒေးမြို့ရှိ સ્ટેเดียม ဖျော်ဖြေပွဲတစ်ခု မစတင်မီ လူအုပ်ပိမိမှုဖြစ်ပွားစဉ် လူအများအပြား သေဆုံးခဲ့ကြောင်း တာဝန်ရှိသူများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+   "published": "2026-12-27T05:20:03Z"
   },
   {
    "id": "a-1257f603da2eb5",
@@ -2979,26 +2999,6 @@
    "title_my": "အလဲထိုးဖြင့် ရှုံးနိမ့်ခဲ့ပြီးနောက် ပြန်လာမည်ဟု Jake Paul ကတိပြု",
    "summary_my": "Cédric Doumbé ကို ကြာသပတေးနေ့က အလဲထိုးဖြင့် ရှုံးနိမ့်ခဲ့ခြင်းသည် မိမိ၏ဘဝကို အဆုံးအဖြတ်ပေးမည်မဟုတ်ဘဲ ပိုမိုအားကောင်းလာကာ ပြန်လာမည်ဖြစ်ကြောင်း Jake Paul က ပြောကြားခဲ့သည်။",
    "url": "https://www.espn.com/boxing/story/_/id/50878595/jake-paul-cedric-doumbe-knockout",
-   "published": "2026-12-25T19:48:42Z"
-  },
-  {
-   "id": "a-ddf8633b5af165",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Bears rookie center Jones makes first NFL start, replacing struggling Bradbury",
-   "title_my": "Bears အသင်းမှ လူငယ်စင်တာ Jones သည် ရုန်းကန်နေရသည့် Bradbury နေရာတွင် ဝင်ရောက်၍ ပထမဆုံး NFL ပွဲဦးထွက် ကစား",
-   "summary_my": "Bears အသင်း၏ လူငယ်စင်တာ Logan Jones သည် သောကြာနေ့က Packers အသင်းနှင့် ကစားသည့်ပွဲတွင် သက်တမ်းရင့်ကစားသမား Garrett Bradbury ၏ နေရာကို အစားထိုးဝင်ရောက်ကာ ပထမဆုံး NFL ပွဲဦးထွက် ကစားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50879280/bears-center-jones-replaces-bradbury-makes-first-nfl-start",
-   "published": "2026-12-25T19:48:42Z"
-  },
-  {
-   "id": "a-1ed59cc2854d6a",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Packers' Parsons goes Grinch mode, stands firmly in anti-Santa camp",
-   "title_my": "Packers အသင်းမှ Parsons သည် Grinch မျက်နှာဖုံးစွပ်ကာ ဆန်တာကို ဆန့်ကျင်ကြောင်း ပြသ",
-   "summary_my": "Chicago Bears အသင်းနှင့် ခရစ္စမတ်နေ့တွင် ယှဉ်ပြိုင်ကစားရန် ရောက်ရှိလာစဉ် Packers အသင်းမှ Micah Parsons သည် Grinch မျက်နှာဖုံးကို စွပ်ကာ ဆန်တာကို ဆန့်ကျင်သည့်သဘောထားကို ထပ်လောင်းပြသခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa",
    "published": "2026-12-25T19:48:42Z"
   }
  ]
