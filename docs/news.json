@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-27T05:02:04Z",
+ "updated": "2026-12-27T05:33:05Z",
  "articles": [
+  {
+   "id": "a-1257f603da2eb5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "England faces more water restrictions this summer unless heavy rain falls",
+   "title_my": "မိုးသည်းထန်စွာ မရွာပါက ယခုနွေရာသီတွင် အင်္ဂလန်နိုင်ငံ၌ ရေအသုံးစရိတ် ကန့်သတ်ချက်များ ပိုမိုကြုံတွေ့ရနိုင်",
+   "summary_my": "အင်္ဂလန်နိုင်ငံ၏ အများစုမှာ ဆက်တိုက်ဆိုသလို ဒုတိယမြောက်နှစ်အဖြစ် ရေရှားပါးမှုဒဏ်ကို ခံနေရပြီး တောင်ပိုင်းရှိ ရေလှောင်ကန်အများစုမှာ ရေပမာဏ တစ်ဝက်အောက်သာ ရှိတော့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo",
+   "published": "2026-12-27T05:08:33Z"
+  },
+  {
+   "id": "a-7aad5fc336f90d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+   "title_my": "ကျူးဘားနိုင်ငံသည် ယခင်ကထက် 'အထီးကျန်ဆန်ဆုံး' အခြေအနေတွင် ရှိနေကြောင်း အမေရိကန်သံအမတ် ပြောကြား",
+   "summary_my": "ကုလသမဂ္ဂဆိုင်ရာ အမေရိကန်သံအမတ် Mike Waltz က ကျူးဘားနိုင်ငံသည် 'သံတမန်ရေးရာအရ ယခင်ကထက် အထီးကျန်ဆန်ဆုံး' အခြေအနေတွင် ရှိနေကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+   "published": "2026-12-27T05:06:12Z"
+  },
   {
    "id": "a-49709757522b74",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "ဒိုင်လူကြီးများနှင့် ပရိသတ်တို့က ယခင်က Strictly တွင် ပါဝင်ခဲ့ဖူးသော နာမည်ကျော်များပါဝင်သည့် အတွဲ ခြောက်တွဲကို မဲပေးရွေးချယ်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o",
    "published": "2026-12-25T18:38:38Z"
-  },
-  {
-   "id": "a-e29cc92f7b8e70",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
-   "title_my": "ခရစ္စမတ်အကြိုနေ့ ရုံတင်ဝင်ငွေ: Avengers: Doomsday က ဒေါ်လာ ၂၄ သန်းဖြင့် ဦးဆောင်နေပြီး Jumanji 3 က ကြိုတင်ပြသမှုတွင် ဒေါ်လာ ၅.၆ သန်း ရရှိ",
-   "summary_my": "Avengers: Doomsday ရုပ်ရှင်သည် ခရစ္စမတ်အကြိုနေ့တွင် ရုံတင်ဝင်ငွေ အများဆုံးရရှိခဲ့ပြီး မြောက်အမေရိက ရုပ်ရှင်ရုံ 4020 မှ ဒေါ်လာ 24.2 သန်း ရရှိခဲ့သည်။ ၎င်းသည် ဒုတိယအပတ်တွင် ဒေါ်လာ 115 သန်းမှ 130 သန်းအထိ ရရှိရန် ခန့်မှန်းထားသည်။",
-   "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
-   "published": "2026-12-25T18:37:40Z"
-  },
-  {
-   "id": "a-08e0df6ba0d3ff",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-   "title_my": "အစ္စလာမာဘတ်ရှိ ၎င်း၏ရုံးခန်းကို ပိတ်သိမ်းရန် ပါကစ္စတန်၏ လုပ်ဆောင်မှုကို Al Jazeera က ပြင်းထန်စွာ ရှုတ်ချ",
-   "summary_my": "၎င်းသည် နောက်ဆုံးရ သတင်းတစ်ပုဒ် ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
-   "published": "2026-12-25T18:23:08Z"
   }
  ]
 }
