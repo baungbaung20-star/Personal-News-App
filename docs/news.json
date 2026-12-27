@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-27T07:01:50Z",
+ "updated": "2026-12-27T07:31:52Z",
  "articles": [
+  {
+   "id": "a-5c61308f756197",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Rare Hobbit book found in Oxfam sells for £5,200",
+   "title_my": "ရှားပါးဟောဘစ်စာအုပ်ကို Oxfam တွင် တွေ့ရှိခဲ့ပြီး ပေါင် 5,200 ဖြင့် ရောင်းချခဲ့ရ",
+   "summary_my": "အနောက်လန်ဒန်ရှိ Portobello Road တွင်ရှိသော Oxfam စာအုပ်ဆိုင်သို့ လှူဒါန်းထားသည့် ပစ္စည်းများထဲမှ ဟောဘစ်စာအုပ်ကို တွေ့ရှိခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o",
+   "published": "2026-12-27T07:25:52Z"
+  },
+  {
+   "id": "a-e4a57a47cb0cd1",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "The woman who went from bankruptcy to helping others with money woes",
+   "title_my": "ဘဏ်တိုင်ကျခြင်းမှ ငွေကြေးအခက်အခဲရှိသူများကို ကူညီပေးသူဖြစ်လာသည့် အမျိုးသမီး",
+   "summary_my": "ဟာဒါ့စ်ဖီးလ်မှ ဂျွိုင်းအက်ဒဝပ်စ်က သူမ၏ ငွေကြေးအခက်အခဲများကို ကျော်ဖြတ်နိုင်ခဲ့ပြီးနောက် အခြားသူများကို ပြန်လည်ကူညီလိုသည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o",
+   "published": "2026-12-27T07:22:19Z"
+  },
+  {
+   "id": "a-dfc63e3faa1568",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "The parkour coach helping children find their courage",
+   "title_my": "ကလေးများ သတ္တိရှိလာစေရန် ကူညီပေးနေသည့် ပါကัวနည်းပြ",
+   "summary_my": "ဟီယာဖို့ဒ် အားလပ်ရက် အစီအစဉ်တစ်ခုက ကလေးများကို ပါကัวနှင့် ဘရိတ်ဒန့်စ်ကခုန်နည်းများကို စမ်းသပ်လုပ်ကိုင်ခွင့် ပေးထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o",
+   "published": "2026-12-27T07:20:53Z"
+  },
+  {
+   "id": "a-059113a1915d4f",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "New Manx scheme could pay landowners to help nature",
+   "title_my": "သဘာဝပတ်ဝန်းကျင်ကို ကူညီရန် မြေပိုင်ရှင်များကို ငွေကြေးပေးချေနိုင်မည့် မန်းစ် အစီအစဉ်သစ်",
+   "summary_my": "အဆိုပြုထားသော စည်းမျဉ်းများအရ ပြန်လည်ထူထောင်ရေး စီမံကိန်းများသည် စီးပွားရေးလုပ်ငန်းများကို ပြန်လည်ရောင်းချနိုင်မည့် ကာဗွန်ခရက်ဒစ်များကို ထਤုတ်ပေးနိုင်မည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko",
+   "published": "2026-12-27T07:17:44Z"
+  },
+  {
+   "id": "a-ef26e30e680fb7",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Beavers and their baby create new wetland habitat",
+   "title_my": "ဖျံများနှင့် ၎င်းတို့၏ သားငယ်တို့ကြောင့် စိုစွတ်သော ရေဝပ်ဒေသ အသစ်တစ်ခု ဖြစ်ပေါ်လာ",
+   "summary_my": "လင်ကွန်ရှိုင်းယားရှိ ထိုဖျံမိသားစုသည် ဒေသတွင်းကို ရေကြီးခြင်းနှင့် ရေရှားပါးခြင်းတို့မှ ကာကွယ်ပေးနိုင်မည်ဟု မျှော်လင့်ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo",
+   "published": "2026-12-27T07:14:48Z"
+  },
+  {
+   "id": "a-3cfe5c226f4330",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Rise in rare bird sightings part of climate change",
+   "title_my": "ရှားပါးငှက်များကို ပိုမိုမြင်တွေ့ရခြင်းမှာ ရာသီဥတု ဖောက်ပြန်ပြောင်းလဲမှု၏ တစ်စိတ်တစ်ပိုင်းဖြစ်",
+   "summary_my": "ယခုနှစ်အတွင်း မြောက်ပိုင်းအရှေ့ဘက်ဒေသတွင် ငှက်ဖြူကြီးများ၊ ဖယောင်းငှက်များနှင့် ဇောင်းလက်ဖဝါးငှက်များကို တွေ့ရှိခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo",
+   "published": "2026-12-27T07:08:19Z"
+  },
+  {
+   "id": "a-5b152d9292753e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump has not lost his power to shape US politics",
+   "title_my": "ထရမ့်သည် အမေရိကန်နိုင်ငံရေးကို ပုံဖော်နိုင်စွမ်းကို မဆုံးရှုံးသေး",
+   "summary_my": "သက်တမ်းကုန်ခါနီး သမ္မတတစ်ဦးအနေဖြင့်ပင် သူသည် ရီပတ်ဘလစ်ကန်ပါတီ၏ အနာဂတ်ကို ဆုံးဖြတ်နိုင်စွမ်း ရှိနေဆဲဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+   "published": "2026-12-27T07:04:44Z"
+  },
+  {
+   "id": "a-6fb8eee9613a7b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "One killed as two trains collide in northern Egypt",
+   "title_my": "မြောက်ပိုင်း အီဂျစ်တွင် ရထားနှစ်စင်း တိုက်မိမှုကြောင့် တစ်ဦး သေဆုံး",
+   "summary_my": "စနေနေ့က အီဂျစ်နိုင်ငံ ဒါကာလီယာပြည်နယ်တွင် ရထားနှစ်စင်း တိုက်မိခဲ့ရာ कम्नဆုံး လူတစ်ဦး သေဆုံးပြီး အခြားတစ်ဦး ဒဏ်ရာရရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+   "published": "2026-12-27T06:59:13Z"
+  },
+  {
+   "id": "a-2d6897c799d3c0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+   "title_my": "ဒေါက်တာ ဟူဆမ် အဘူ ဆာဖီယာသည် အစ္စရေး၏ ဆေးဘက်ဆိုင်ရာ ဖျက်ဆီးမှုများကြားမှ ရှင်သန်နေသော သင်္ကေတတစ်ရပ် ဖြစ်သည်",
+   "summary_my": "ဒေါက်တာ အဘူ ဆာဖီယာသည် ဖမ်းဆီးထိန်းသိမ်းခံရစဉ်အတွင်း အလွဲသုံးစားလုပ်ခံနေရပြီး အစ္စရေးက ဂါဇာ၏ ကျန်းမာရေးစောင့်ရှောက်မှုများကို ဆက်လက်ဖျက်ဆီးနေသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+   "published": "2026-12-27T06:58:06Z"
+  },
+  {
+   "id": "a-fef902d97f2520",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Cousins hears boos after late pick costs Vikings shot to clinch playoff berth",
+   "title_my": "ပလေးအော့ဖ်ဝင်ရောက်ခွင့် လက်လွှတ်ခဲ့ရပြီးနောက် ကိုဇင်ကို ပရိသတ်များက အူကြူးသံများဖြင့် ကန့်ကွက်ခဲ့ကြ",
+   "summary_my": "ဗိုက်ကင်းစ်အသင်းသည် ၁၇-၁၀ ဂိုးဖြင့် ရှုံးနိမ့်ခဲ့ပြီးနောက် ပလေးအော့ဖ်ဝင်ရောက်ခွင့်ကို ဒုတိယအကြိမ်မြောက် လက်လွှတ်ခဲ့ရသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth",
+   "published": "2026-12-27T06:53:57Z"
+  },
   {
    "id": "a-1b282d15fd83ff",
    "source": "BBC News",
@@ -2900,106 +3000,6 @@
    "summary_my": "UPI၊ Los Angeles Herald-Examiner နှင့် Los Angeles Times တို့တွင် တာဝန်ထမ်းဆောင်ခဲ့သော ရုပ်မြင်သံကြား ဝေဖန်ရေးဆရာနှင့် စာတမ်းရှင် Rick Du Brow သည် ကွယ်လွန်သွားပြီဖြစ်သည်။ သူသည် အသက် 94 နှစ်ရှိပြီဖြစ်ပြီး ဒီဇင်ဘာ 22 ရက်နေ့က မက္ကဆီကိုနိုင်ငံ Rosarito ရှိ သက်ကြီးရွယ်အိုစောင့်ရှောက်ရေးစခန်းတွင် ကွယ်လွန်ခဲ့ခြင်းဖြစ်သည်။",
    "url": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/",
    "published": "2026-12-25T21:20:43Z"
-  },
-  {
-   "id": "a-d641aa3fbebdb6",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-   "title_my": "ရုရှားနှင့် ယူကရိန်းတို့အကြား ခရစ္စမတ် အပစ်အခတ်ရပ်စဲရေး ကြီးမားသော တိုက်ခိုက်မှုသတင်း တစ်စုံတစ်ရာ မရှိဘဲ ပြီးဆုံး",
-   "summary_my": "ယခုကဲ့သို့ ကာလတို အပစ်အခတ်ရပ်စဲရေးသည် ခရစ္စမတ်၊ နှစ်သစ်ကူးနှင့် ခရစ်ယာန်သစ် အော်သိုဒေါ့ဇ် ခရစ္စမတ်တို့အတွက် ယခုလအစောပိုင်းက အမေရိကန်နိုင်ငံ၏ ကြားဝင်စေ့စပ်ပေးမှုဖြင့် ပြုလုပ်ခဲ့သော သုံးခုအနက် ပထမဆုံးအကြိမ် ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-   "published": "2026-12-25T21:14:34Z"
-  },
-  {
-   "id": "a-a03ae2823fe668",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Bruce Willis' wife calls for US dementia registry",
-   "title_my": "ဘရူးစ်ဝီလစ်၏ ဇနီးဖြစ်သူက အမေရိကန်တွင် မှတ်ဥာဏ်ချို့ယွင်းရောဂါ စာရင်းဇယား ပြုစုရန် တောင်းဆို",
-   "summary_my": "Emma Heming Willis က ၎င်း၏ခင်ပွန်းအား ကျော်ကြားသော ရုပ်ရှင်စကားစုကို ပြောဆိုနိုင်စွမ်း မရှိတော့စေရန် ဖန်တီးပေးခဲ့သည့် အဆိုပါရောဂါအခြေအနေနှင့် ပတ်သက်၍ သုတေသနပြုလုပ်မှုများကို ပိုမိုတိုးမြှင့်လုပ်ဆောင်နိုင်မည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
-   "published": "2026-12-25T21:01:04Z"
-  },
-  {
-   "id": "a-1d8d08c680a840",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery",
-   "title_my": "ဟယ်ရီပေါ်ကျာ မင်းသား နစ်ဖရော့စ်က ဟာဂရစ်ကို အသစ်ပြန်လည်ပုံဖော်ခြင်းနှင့် ၎င်း၏ ကိုယ်စားသရုပ်ဆောင်အကြောင်း ပြောကြား",
-   "summary_my": "HBO ၏ ဟယ်ရီပေါ်ကျာ စီးရီးအသစ်တွင် နစ်ဖရော့စ်က ဟာဂရစ်အဖြစ် ပါဝင်သရုပ်ဆောင်ထားသည်။ ယခုအခါ ၎င်းဇာတ်လမ်းတွဲများကို HBO Max တွင် ထုတ်လွှင့်ပြသနေပြီဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679/",
-   "published": "2026-12-25T21:00:00Z"
-  },
-  {
-   "id": "a-f04fc8ab6fe9d6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UK homeless remain on streets despite PM’s festive pledge",
-   "title_my": "ဗြိတိန်ဝန်ကြီးချုပ်၏ ပွဲတော်ကာလ ကတိကဝတ်များ ရှိသော်လည်း အိုးမဲ့အိမ်မဲ့များ လမ်းမပေါ်တွင် ဆက်လက်ရှိနေ",
-   "summary_my": "ခရစ္စမတ်နေ့မတိုင်မီ လမ်းမပေါ်မှ ထွက်ခွာနိုင်မည့် လမ်းကြောင်းတစ်ခုကို ရှာဖွေပေးမည်ဟူသော Andy Burnham ၏ ကတိကဝတ်ရှိသော်လည်း ဗြိတိန်နိုင်ငံတွင် လမ်းပေါ်၌ အိပ်စက်နေသူများ ဆက်လက်ရှိနေဆဲဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-   "published": "2026-12-25T20:56:10Z"
-  },
-  {
-   "id": "a-87f814e9dcba2a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-   "title_my": "ကွန်ဂိုဒီမိုကရက်တစ်သမ္မတနိုင်ငံရှိ အီဘိုလာ ရောဂါသည် ကလေးငယ်များအတွက် ခရစ္စမတ်လက်ဆောင်များက ပျော်ရွှင်မှုများ ယူဆောင်လာ",
-   "summary_my": "ကွန်ဂိုဒီမိုကရက်တစ်သမ္မတနိုင်ငံ အရှေ့ပိုင်းတွင် အီဘိုလာရောဂါ ကုသမှုခံယူနေသည့် ကလေးငယ်များအတွက် ခရစ္စမတ်လက်ဆောင်များက ပျော်ရွှင်မှုကို ဆောင်ကြဉ်းပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-   "published": "2026-12-25T20:51:52Z"
-  },
-  {
-   "id": "a-15ff652b47f269",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-   "title_my": "ခริစ္စမတ် အပစ်အခတ်ရပ်စဲရေး ပြီးဆုံးသွားခြင်းကြောင့် ယူကရိန်းနိုင်ငံသားများ တိုက်ခိုက်မှုအသစ်များ ထပ်မံဖြစ်ပွားမည်ကို စိုးရိမ်နေကြ",
-   "summary_my": "ခริစ္စမတ်ကာလအတွင်း ယူကရိန်း၏ မြို့ကြီးများတွင် အမေရိကန်၏ ကြားဝင်စေ့စပ်ပေးမှုဖြင့် တိုက်ပွဲများကို ခဏတာ ရပ်ဆိုင်းထားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-   "published": "2026-12-25T20:18:38Z"
-  },
-  {
-   "id": "a-f24a7744e4a771",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-   "title_my": "ထရမ့်က အီရန်ကို ထပ်မံ ခြိမ်းခြောက်လာချိန်တွင် ၂၀၂၇ ခုနှစ် စစ်ပွဲ၏ အလားအလာများမှာ မည်သို့ရှိသနည်း",
-   "summary_my": "သံတမန်ရေးရာတွင် အောင်မြင်မှုရရှိရန် ဖြစ်နိုင်ခြေရှိခြင်းနှင့် ကမ္ဘာ့စွမ်းအင်ကုန်သွယ်မှုအပေါ် အပျက်သဘောဆောင်သည့် သက်ရောက်မှုများ ပိုမိုဖြစ်ပေါ်လာနိုင်ခြင်းတို့မှာ ခန့်မှန်းချက်အချို့ ဖြစ်ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-   "published": "2026-12-25T20:12:52Z"
-  },
-  {
-   "id": "a-c0ffe8706b47a6",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Wembanyama pours in 41 as Spurs edge Knicks in Christmas Day NBA finals rematch",
-   "title_my": "ခရစ္စမတ်နေ့ NBA ဖိုင်နယ် ပြန်လည်ဆုံတွေ့မှုတွင် ဝမ်ဘန်ယာမာက ၄၁ မှတ်သွင်းကာ စပါးစ်အသင်း နစ်ခ်စ်အသင်းကို ကျဉ်းမြောင်းသော ရမှတ်ဖြင့် အနိုင်ယူ",
-   "summary_my": "စန်အန်တိုနီယိုအသင်းက နယူးယောက်အသင်းကို ၉၃ မှတ်၊ ၉၁ မှတ်ဖြင့် အနိုင်ရရှိခဲ့ပြီး ဝမ်ဘန်ယာမာက ပွဲချိန်အနောက်ပိုင်းတွင် ၄ မှတ်ပါဝင်သည့် ကစားကွက်ဖြင့် အနိုင်ပွဲကို ဖော်ဆောင်ပေးခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
-   "published": "2026-12-25T20:12:19Z"
-  },
-  {
-   "id": "a-5ac46e60af3cb4",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Cardinals RB Love to play, will be on play count vs. Saints",
-   "title_my": "Cardinals အသင်းမှ ရန်းနင်းဘတ် Jerome Love သည် Saints အသင်းနှင့်ပွဲတွင် ကစားမည်",
-   "summary_my": "Cardinals အသင်း၏ လူငယ်ရန်းနင်းဘတ် Jeremiyah Love ကို သောကြာနေ့တွင် အသင်းကြီးစာရင်းသို့ ထည့်သွင်းခဲ့ပြီး စိန့်စ်အသင်းနှင့် တနင်္ဂနွေနေ့တွင် ယှဉ်ပြိုင်ကစားရန် စီစဉ်ထားကြောင်း နည်းပြ Mike LaFleur က သောကြာနေ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50879364/cardinals-rb-jeremiyah-love-play-play-count",
-   "published": "2026-12-25T19:48:42Z"
-  },
-  {
-   "id": "a-b444f389d03431",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Jake Paul vows to return after knockout loss",
-   "title_my": "အလဲထိုးဖြင့် ရှုံးနိမ့်ခဲ့ပြီးနောက် ပြန်လာမည်ဟု Jake Paul ကတိပြု",
-   "summary_my": "Cédric Doumbé ကို ကြာသပတေးနေ့က အလဲထိုးဖြင့် ရှုံးနိမ့်ခဲ့ခြင်းသည် မိမိ၏ဘဝကို အဆုံးအဖြတ်ပေးမည်မဟုတ်ဘဲ ပိုမိုအားကောင်းလာကာ ပြန်လာမည်ဖြစ်ကြောင်း Jake Paul က ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/boxing/story/_/id/50878595/jake-paul-cedric-doumbe-knockout",
-   "published": "2026-12-25T19:48:42Z"
   }
  ]
 }
