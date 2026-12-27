@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-27T13:31:55Z",
+ "updated": "2026-12-27T14:01:48Z",
  "articles": [
+  {
+   "id": "a-7c3859b2ebca34",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+   "title_my": "နောက်ဆုံးထွက် Yoto Mini သည် ကျွန်ုပ်၏သားအကြိုက်ဆုံး (နှင့် တစ်ခုတည်းသော) ဂက်ဂျက်ဖြစ်သည်",
+   "summary_my": "Yoto Mini သည် ကျွန်ုပ်တွင် ကလေးမရှိသေးမီက စမ်းသပ်ကြည့်လိုခဲ့သည့် ကိရိယာတစ်ခုဖြစ်သည်။ ယခုအခါ သုံးနှစ်နီးပါးရှိပြီဖြစ်သော သားဖြစ်သူသည် ဤတေးဂီതဖွင့်စက်အသစ်နှင့်အတူ အချိန်များစွာ ကုန်ဆုံးနေသည်။",
+   "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+   "published": "2026-12-27T14:00:00Z"
+  },
+  {
+   "id": "a-ce042d73347634",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "title_my": "ဘိုလီးဗီးယားနိုင်ငံတွင် အယ်လ်နီညိုနှင့်ဆက်စပ်နေသော အပူလှိုင်းကြောင့် လူ 13 ဦး သေဆုံးကြောင်း သမ္မတပြောကြား",
+   "summary_my": "အပူချိန် 40 ဒီဂရီဆဲလ်ဆီးယက်စ်အထိ မြင့်တက်လာမှုကြောင့် လူသေဆုံးရခြင်းအတွက် သမ္မတ Rodrigo Paz က အလွန်အမင်း စိတ်မကောင်းဖြစ်ရကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
+   "published": "2026-12-27T13:34:38Z"
+  },
   {
    "id": "a-ac6091ee04cab7",
    "source": "ESPN",
@@ -12,6 +32,36 @@
    "published": "2026-12-27T13:20:36Z"
   },
   {
+   "id": "a-30e08324d10df0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli forces bombard several areas of southern Syria",
+   "title_my": "အစ္စရေးတပ်ဖွဲ့များ ဆီးရီးယားတောင်ပိုင်း ဒေသအများအပြားကို ဗုံးကြဲတိုက်ခိုက်",
+   "summary_my": "အစ္စရေး၏ လက်နက်ကြီးဖြင့် ပစ်ခတ်မှုကြောင့် လူ 15000 ကျော်အတွက် ရေပေးဝေနေသည့် ရေစုပ်စက်ရုံမှာ လုပ်ငန်းလည်ပတ်မှု ရပ်ဆိုင်းသွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+   "published": "2026-12-27T13:09:16Z"
+  },
+  {
+   "id": "a-c02386f180e753",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+   "title_my": "အီရတ်ဝန်ကြီးချုပ်သည် Kataib Hezbollah နှင့် တင်းမာမှုများ မြင့်တက်လာခြင်းကြောင့် ကြိုးပေါ်လျှောက်လှမ်းနေရသကဲ့သို့ ဖြစ်နေ",
+   "summary_my": "ဖမ်းဆီးမှုများနှင့် Kataib Hezbollah ၏ ခြိမ်းခြောက်မှုများကြောင့် အီရတ်ဝန်ကြီးချုပ်သည် လက်နက်ဖြုတ်သိမ်းရေးနှင့် ပဋိပက္ခကြားတွင် ကြိုးပေါ်လျှောက်လှမ်းနေရသကဲ့သို့ ဖြစ်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
+   "published": "2026-12-27T13:07:15Z"
+  },
+  {
+   "id": "a-e6e93b25293170",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+   "title_my": "ဟစ်ဇ်ဘိုလာ တပ်မှူးတစ်ဦး အသတ်ခံရမှုကြောင့် လဘနွန်နိုင်ငံသည် မသေချာမရေရာမှုအသစ်များအတွင်းသို့ ကျရောက်",
+   "summary_my": "ဆန္ဒပြမှုများနှင့် အစ္စရေး၏ တိုက်ခိုက်မှုများကြောင့် လဘနွန်နိုင်ငံသည် နောက်ဆက်တွဲ အခြေအနေများနှင့် ပတ်သက်၍ မသေချာမရေရာမှုများ ဖြစ်ပေါ်နေသည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+   "published": "2026-12-27T13:03:18Z"
+  },
+  {
    "id": "a-7a77d9598be86e",
    "source": "ESPN",
    "category": "sport",
@@ -20,6 +70,16 @@
    "summary_my": "ဒုတိယအဆင့် ရွေးချယ်ခံရသူသည် ၁၉၉၉ ခုနှစ်က Kearse ၏ ၁၄.၅ ကြိမ်မြောက် ဆက်ခ်မှတ်တမ်းကိုမီရန် ၃ ပွဲအတွင်း ဆက်ခ် ၂ ကြိမ် ထပ်မံလုပ်ဆောင်ရန် လိုအပ်နေသည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50876133/david-bailey-pursues-jevon-kearse-rookie-sack-record",
    "published": "2026-12-27T13:02:49Z"
+  },
+  {
+   "id": "a-c18c72016a2097",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Manchester United vs Nottingham Forest LIVE: Premier League",
+   "title_my": "မန်ချက်စတာယူနိုက်တက် နှင့် နော်တင်ဟမ်ဖောရက်စ် ပွဲစဉ် တိုက်ရိုက်ထုတ်လွှင့်မှု - ပရီးမီးယားလိဂ်",
+   "summary_my": "ဘရူနို ဖာနန်ဒက်စ် ဦးဆောင်မည့် ဤပွဲစဉ်အတွက် ကျွန်ုပ်တို့၏ တိုက်ရိုက် စာသားဝေဖန်သုံးသပ်မှုမှတစ်ဆင့် အပ်ဒိတ်သတင်းများနှင့် အသင်းအခြေအနေများကို ဆက်လက်စောင့်ကြည့်ပါ။",
+   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
+   "published": "2026-12-27T13:00:54Z"
   },
   {
    "id": "a-8ad8775ddf188b",
@@ -2940,66 +3000,6 @@
    "summary_my": "လစ်ဗာပูลအသင်းသည် ၎င်းတို့၏ ပရီးမီးယားလိဂ်ပြိုင်ဘက်များထက် ပြေးနှုန်းလျော့နည်းသော်လည်း အပြေးအလွှားပိုလုပ်နေကြသည်။ ၎င်းတို့သည် ပိုမိုထက်မြက်စွာ လုပ်ဆောင်နေကြခြင်းလော သို့မဟုတ် Andoni Iraola အနေဖြင့် အလျှော့ပေးနေရခြင်းလော။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no",
    "published": "2026-12-26T06:25:23Z"
-  },
-  {
-   "id": "a-d9b3091cf017a8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "17 people killed in landslides and floods in Ecuador",
-   "title_my": "အီကွေโดနိုင်ငံတွင် မြေပြိုမှုနှင့် ရေကြီးမှုများကြောင့် လူ ၁၇ ဦး သေဆုံး",
-   "summary_my": "ኤล နီညို ကြောင့် နိုင်ငံလုံးဆိုင်ရာ အရေးပေါ် အခြေအနေ ကြေညာထားသည့် အီကွေဒေါနိုင်ငံ မြောက်ပိုင်းတွင် အနည်းဆုံး လူ ၁၇ ဦး သေဆုံးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-   "published": "2026-12-26T06:13:54Z"
-  },
-  {
-   "id": "a-c9330db8c64fe2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Government versus Hezbollah: Can Lebanon’s political system change?",
-   "title_my": "အစိုးရနှင့် ဟစ်ဇိုလာ - လက်ဘနွန်၏ နိုင်ငံရေးစနစ် ပြောင်းလဲနိုင်ပါမည်လော",
-   "summary_my": "လက်ဘနွန်နိုင်ငံရေးစနစ်သည် အသွင်ကူးပြောင်းရေးကာလတစ်ခုအတွင်းသို့ တစ်ဖန်ပြန်လည်ရောက်ရှိသွားနိုင်ကြောင်း လေ့လာသုံးသပ်သူများက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-   "published": "2026-12-26T06:09:11Z"
-  },
-  {
-   "id": "a-63a4f0989c2589",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Unlicensed betting sponsors to be banned from Premier League",
-   "title_my": "ပရီးမီးယားလိဂ်တွင် လိုင်စင်မရှိသော လောင်းကစားစပွန်ဆာများကို တားမြစ်မည်",
-   "summary_my": "အစိုးရ၏ တင်းကျပ်မှုတစ်ရပ်အနေဖြင့် ဗြိတိန်နိုင်ငံတွင် လိုင်စင်မရှိသော လောင်းကစားကုမ္ပဏီများကို ပရီးမီးယားလိဂ်ကလပ်များအပါအဝင် အားကစားအသင်းများ၏ စပွန်ဆာပေးခြင်းမှ တားမြစ်သွားမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo",
-   "published": "2026-12-26T06:07:10Z"
-  },
-  {
-   "id": "a-0ef72751b31116",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "From Jumanji to The Traitors: your complete entertainment guide to the week ahead",
-   "title_my": "Jumanji မှ The Traitors အထိ- လာမည့်တစ်ပတ်အတွက် သင်၏ ဖျော်ဖြေရေးလမ်းညွှန်",
-   "summary_my": "ခန္ဓာကိုယ်ချင်း လဲလှယ်သည့် ဟာသဇာတ်ကားတွဲတွင် The Rock ပြန်လည်ပါဝင်လာပြီး Jumanji: Open World ရုပ်ရှင်ကိုလည်း ယခုအခါတွင် ကြည့်ရှုနိုင်ပြီဖြစ်သည်။",
-   "url": "https://www.theguardian.com/culture/2026/dec/26/jumanji-making-wallace-hokusai-gromit-your-complete-entertainment-guide-to-the-week-ahead",
-   "published": "2026-12-26T06:00:15Z"
-  },
-  {
-   "id": "a-fbe1831ed330f7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
-   "title_my": "တောင်အာဖရိက၏ အမျိုးသား မီတာ 200 အပြေးစံချိန်ရှင် ကလရင့်စ် မွန်ယာယီ အသက် 28 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "မွန်ယာယီသည် 2018 ခုနှစ် မတ်လက ਪ੍ਰီတိုရီးယားမြို့တွင် တောင်အာဖရိက မီတာ 200 စံချိန် 19.69 စက္ကန့်ကို တည်ဆောက်ခဲ့ပြီး ယခုတိုင် မည်သူမျှ မချိုးဖျက်နိုင်သေးပေ။",
-   "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
-   "published": "2026-12-26T05:47:52Z"
-  },
-  {
-   "id": "a-fcdb83dc5cdcd5",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Cowboys deny college team found their game plan for Sunday’s clash with Jaguars",
-   "title_my": "ဂျက်ကွားစ်အသင်းနှင့် တနင်္ဂနွေနေ့ ပွဲစဉ်အတွက် ၎င်းတို့၏ ပွဲထွက်ဗျူဟာကို ကောလိပ်အသင်းက တွေ့ရှိခဲ့သည်ဆိုသော သတင်းကို ကိုဘွိုင်းစ်အသင်း ငြင်းဆို",
-   "summary_my": "ကောလိပ်ဝန်ထမ်းများသည် NFL လေ့ကျင့်ရေးစခန်းတွင် ကစားကွက်များကို တွေ့ရှိခဲ့ကြောင်း သတင်းထွက်ပေါ်ခဲ့ပြီး ၎င်းတို့မှာ စကောက်အသင်း၏ ကတ်ပြားများသာဖြစ်ကြောင်း ရှော့တင်ဟိုင်းမားက ပြောကြားခဲ့သည်။ ဤကဲ့သို့ လုံးဝမဖြစ်သင့်ကြောင်း ကိုဘွိုင်းစ်အသင်း နည်းပြက ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/26/dallas-cowboys-game-plan-new-mexico-frisco-bowl-jaguars",
-   "published": "2026-12-26T05:33:57Z"
   }
  ]
 }
