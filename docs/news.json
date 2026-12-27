@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-27T09:31:56Z",
+ "updated": "2026-12-27T10:01:50Z",
  "articles": [
+  {
+   "id": "a-4fe1915883a521",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+   "title_my": "ယီမင်အစိုးရတပ်ဖွဲ့များက ပြည်နယ်အများအပြားရှိ ဟူသီပစ်မှတ်များကို လေကြောင်းမှ တိုက်ခိုက်",
+   "summary_my": "ဆော်ဒီဦးဆောင်သော မဟာမိတ်အဖွဲ့၏ ပံ့ပိုးကူညီမှုဖြင့် ယီမင်တပ်ဖွဲ့များသည် ဟူသီပစ်မှတ်များကို တိုက်ခိုက်မှုများ ပြုလုပ်ခဲ့ကြောင်း ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+   "published": "2026-12-27T09:41:08Z"
+  },
   {
    "id": "a-f910537ce3d30f",
    "source": "BBC News",
@@ -10,6 +20,16 @@
    "summary_my": "ဒေသခံလူထုက Kirkcudbright ရှိ မူလတန်းကျောင်းကို ဝယ်ယူခဲ့ပြီး ယခုအခါ ဂြိုလ်တုပြတိုက်၊ မြေထည်လုပ်ငန်းနှင့် အရက်ချက်စက်ရုံများ ဖွင့်လှစ်ထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo",
    "published": "2026-12-27T09:22:35Z"
+  },
+  {
+   "id": "a-f1c14383f34623",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+   "title_my": "ဟစ်ဇ်ဘိုလာ တပ်မှူးတစ်ဦးကို အစ္စရေး သတ်ဖြတ်ပြီး လဘနန်တွင် ဆန္ဒပြမှုများ ရပ်ဆိုင်းထား",
+   "summary_my": "ဘီလာ အဘူ အီဆာ သတ်ဖြတ်ခံရမှုသည် လဘနန်အစိုးရကို ဆန့်ကျင်သည့် အဆိုပါအဖွဲ့၏ ကျယ်ပြန့်သော ဆန္ဒပြမှုများကြားတွင် ဖြစ်ပွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+   "published": "2026-12-27T09:15:20Z"
   },
   {
    "id": "a-c95f5711f39948",
@@ -130,6 +150,16 @@
    "summary_my": "ဂျီအမ်တီစံတော်ချိန် နံနက် 8 နာရီမှစတင်၍ ဒုတိယမြောက် တက်စ်ပွဲစဉ်အလိုက် အပ်ဒိတ်များကို ဖော်ပြနေပါသည်။ ပထမနေ့တွင် တောင်အာဖရိกကို 247 မှတ်ဖြင့် အားလုံး আউটလုပ်နိုင်ခဲ့သဖြင့် အင်္ဂလန်တို့ အနေဖြင့် အနေအထားကောင်း တစ်ရပ်တွင် ရှိနေပါသည်။",
    "url": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
    "published": "2026-12-27T07:36:11Z"
+  },
+  {
+   "id": "a-5809dfdd92f420",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Deluxe albums are keeping us hooked - for better or worse",
+   "title_my": "ဒီလပ်စ် အယ်လ်ဘမ်များသည် ကျွန်ုပ်တို့ကို စွဲလမ်းစေဆဲဖြစ်သည်",
+   "summary_my": "အနုပညာရှင်များသည် နားဆင်သူများ ဆက်လက်နားဆင်စေရန် အယ်လ်ဘမ်အသစ်များကို ထပ်ဖြည့်နေကြသော်လည်း ဝေဖန်သူအချို့က တေးဂီတ၏ အရည်အသွေးကို မေးခွန်းထုတ်နေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o",
+   "published": "2026-12-27T07:36:04Z"
   },
   {
    "id": "a-5c61308f756197",
@@ -2970,36 +3000,6 @@
    "summary_my": "Squishy အရုပ်များသည် ယခုနှစ်၏ လူကြိုက်အများဆုံး အရုပ်များထဲမှ တစ်ခုဖြစ်လာပြီး ကလေးများသာမက လူကြီးများကိုပါ စွဲဆောင်နိုင်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o",
    "published": "2026-12-26T00:00:32Z"
-  },
-  {
-   "id": "a-72e03970cb59b9",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-   "title_my": "၂၀၂၆ ခုနှစ်အတွက် ပဟေဠိပြိုင်ပွဲ (ဒုတိယပိုင်း): Met Gala တွင် မျက်နှာဖုံးစွပ်ထားသော အဆိုတော်မှာ မည်သူနည်း",
-   "summary_my": "မတ်လနှင့် ဇွန်လကြား ကမ္ဘာပေါ်တွင် ဖြစ်ပျက်ခဲ့သည့် အဖြစ်အပျက်များကို သင်မည်မျှ အာရုံစိုက်ခဲ့သနည်း။ ကျွန်ုပ်တို့၏ နှစ်ချုပ်ပဟေဠိပြိုင်ပွဲ၏ ဒုတိယပိုင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo",
-   "published": "2026-12-26T00:00:29Z"
-  },
-  {
-   "id": "a-d4390fcab2fcf5",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-   "title_my": "Niagara Falls ကို မြောက်ပိုင်း Las Vegas ဖြစ်လာစေရန် ကနေဒါ၏ ကြိုးပမ်းမှုမှာ အခက်အခဲများစွာနှင့် ရင်ဆိုင်နေရ",
-   "summary_my": "ကနေဒါနိုင်ငံ Ontario ပြည်နယ်သည် ဇိမ်ခံကာစီနိုများဖြင့် Niagara Falls သို့ ခရီးသွားရောက်သူ အရေအတွက်ကို နှစ်ဆတိုးရန် ရည်ရွယ်ထားသော်လည်း အဆိုပါနေရာသည် လောင်းကစားသမားများကို ဆွဲဆောင်နိုင်ပါမည်လား။",
-   "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o",
-   "published": "2026-12-26T00:00:17Z"
-  },
-  {
-   "id": "a-b5c8d942cae83b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း: ယီမင်နိုင်ငံ Houthi ထိန်းချုပ်ထားသော Ras Isa ဆိပ်ကမ်းရှိ သင်္ဘောတစ်စီးကို လေကြောင်းမှ တိုက်ခိုက်",
-   "summary_my": "ဟော်မုဇ်ရေလက်ကြားအနီးတွင် မိုင်းပေါက်ကွဲမှုကြောင့် ရေနံတင်သင်္ဘောနှစ်စင်း မီးလောင်သွားကြောင်း အီရန်ရေတပ်က ပြောကြားလိုက်ပြီးနောက် ယီမင်နိုင်ငံရှိ Houthi ထိန်းချုပ်ထားသော လောင်စာဆိပ်ကမ်းတစ်ခု လေကြောင်း တိုက်ခိုက်ခံခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-   "published": "2026-12-26T00:00:00Z"
   }
  ]
 }
