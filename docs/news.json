@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-27T16:31:25Z",
+ "updated": "2026-12-27T17:02:03Z",
  "articles": [
+  {
+   "id": "a-27efa4f483e1f5",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Asia-Pacific ends 2026 on high cyber alert",
+   "title_my": "အာရှ-ပစိဖិค ဒေသသည် ၂၀၂၆ ခုနှစ်ကို ဆိုက်ဘာသတိပေးချက် မြင့်မားစွာဖြင့် အဆုံးသတ်",
+   "summary_my": "တရုတ်နိုင်ငံ၏ ငွေပေးချေမှုကဏ္ဍကို AI ဖြင့် လုပ်ဆောင်သည်ဟု ယူဆရသော တိုက်ခိုက်မှုတစ်ခု ဖြစ်ပွားခဲ့ပြီး ဒေသတွင်း သန်းပေါင်းများစွာသော လူတို့၏ ကိုယ်ရေးအချက်အလက်များ လုံခြုံရေး အန္တရာယ်နှင့် ရင်ဆိုင်နေရချိန်တွင် အာရှဒေသသည် ၂၀၂၆ ခုနှစ်ကို ဆိုက်ဘာသတိပေးချက် မြင့်မားစွာဖြင့် အဆုံးသတ်လိုက်သည်။",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "published": "2026-12-27T17:00:00Z"
+  },
+  {
+   "id": "a-5be4340be006a1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Dekker stuns Doets to set up potential Littler tie",
+   "title_my": "ဒက်ကာက ဒိုအက်စ်ကို အံ့အားသင့်ဖွယ် အနိုင်ယူပြီး လစ်တလာနှင့် ထိပ်တိုက်တွေ့ရန် အခွင့်အလမ်းဖန်တီး",
+   "summary_my": "နော်ဝေနိုင်ငံမှ ကော် ဒက်ကာသည် ကမ္ဘာ့ဒတ်စ်ပြိုင်ပွဲ၏ နောက်ဆုံး ၁၆ ဦးစာရင်းသို့ တက်ရောက်နိုင်ရန် အဆင့် ၁၇ ရှိ ကီဗင် ဒိုအက်စ်ကို အံ့အားသင့်ဖွယ် စွမ်းဆောင်ရည်ဖြင့် အနိုင်ယူခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo",
+   "published": "2026-12-27T16:48:58Z"
+  },
+  {
+   "id": "a-fd83130d6ceb44",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Bowl MVPs: Freshman QB Dane Eisenmenger sparks Illini past Tar Heels",
+   "title_my": "ဘိုးလ်ပွဲစဉ်များ၏ အကောင်းဆုံးကစားသမားများ - ပထမနှစ် ကျောင်းသား ကွတ်ဗက် ဒီန်း အီเซန်မင်ဂါက အီလီနိုင်းကို အနိုင်ပေး",
+   "summary_my": "ကျွန်ုပ်တို့၏ ကောလိပ်ဘောလုံးပညာရှင်များက ပလေးအော့ဖ်မဟုတ်သော ဘိုးလ်ပွဲစဉ် ၃၇ ခုစလုံးမှ အကောင်းဆုံးကစားသမားများကို ရွေးချယ်မည်ဖြစ်သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
+   "published": "2026-12-27T16:44:46Z"
+  },
+  {
+   "id": "a-67f5e32d7d666a",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sweater weather: Geno Smith headlines Week 16 NFL arrivals",
+   "title_my": "ဆောင်းရာသီ ဖက်ရှင် - ဂျီနို စမစ်က NFL အပတ်စဉ် ၁၆ ဝင်ရောက်လာမှုကို ဦးဆောင်",
+   "summary_my": "NFL ကစားသမားများသည် အပတ်စဉ် ၁၆ တွင် စတိုင်ကျကျဖြင့် ရောက်ရှိလာကြပြီး ဖက်ရှင်ကို ဦးဆောင်ခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+   "published": "2026-12-27T16:41:32Z"
+  },
+  {
+   "id": "a-256a8fa412747e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Captain's dream Atkinson a true all-rounder - Agnew",
+   "title_my": "အသင်းခေါင်းဆောင်၏ အိမ်မက် အက်ကင်ဆန်သည် စစ်မှန်သော အစွမ်းထက်ကစားသမားတစ်ဦးဖြစ်ကြောင်း အက်ဂ်နူး ရေးသား",
+   "summary_my": "ဂတ်စ် အက်ကင်ဆန်သည် တောင်အာဖရိကနှင့်ပွဲတွင် အင်္ဂလန်အသင်းကို ကယ်တင်ခဲ့ပြီး အက်ရှ်ပြိုင်ပွဲအတွက် သူ၏နေရာနှင့်ပတ်သက်သည့် သံသယများကို ဖယ်ရှားပေးခဲ့သည်ဟု ဂျိုနသန် အက်ဂ်နူးက ရေးသားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo",
+   "published": "2026-12-27T16:40:12Z"
+  },
+  {
+   "id": "a-49eca4351e375c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+   "title_my": "ခါကိဗ်မြို့၏ အပြင်ဘက် ရေခဲပြင်စကိတ်ကွင်းတွင် ဒရုန်းကာကွယ်ရေးសំណាញ់ တပ်ဆင်",
+   "summary_my": "ရုရှား၏ ဒရုန်းတိုက်ခိုက်မှုများမှ စကိတ်စီးသူများကို ကာကွယ်ရန် ရည်ရွယ်၍ ခါကိဗ်မြို့တွင် ဒရုန်းကာကွယ်ရေးសំណាញ់ကို တပ်ဆင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+   "published": "2026-12-27T16:36:01Z"
+  },
+  {
+   "id": "a-d2a18b676c4a9d",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "The 26 Best Live Performances of 2026",
+   "title_my": "၂၀၂၆ ခုနှစ်၏ အကောင်းဆုံး တိုက်ရိုက်ဖျော်ဖြေပွဲ ၂၆ ခု",
+   "summary_my": "ဖိုးဘီ ဘရစ်ဂျာ့စ်၏ ဖုန်းမသုံးရသည့် ဖျော်ဖြေပွဲမှသည် ဘရုစ် စပริงစတိန်း၏ ပြင်းထန်သော ဆန္ဒပြဖျော်ဖြေပွဲအထိ အကောင်းဆုံး တိုက်ရိုက်ဖျော်ဖြေပွဲများနှင့် ပွဲတော်များကို ဖော်ပြထားသည်။",
+   "url": "https://www.rollingstone.com/music/music-lists/best-live-performances-of-2026-1235677850/",
+   "published": "2026-12-27T16:35:36Z"
+  },
+  {
+   "id": "a-135d9442008db4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gaza’s displaced children share their wishes for 2027",
+   "title_my": "ဂါဇာမှ အိုးမဲ့အိမ်မဲ့ဖြစ်ရသော ကလေးငယ်များ၏ ၂၀၂၇ ခုနှစ်အတွက် ဆန္ဒပြုချက်များ",
+   "summary_my": "ဂါဇာက စစ်ဘေးရှောင် ပါလက်စတိုင်း ကလေးငယ်များသည် ისသီရိလ၏ လူမျိုးတုံးသတ်ဖြတ်ရေးစစ်ပွဲ ပြီးဆုံးရန် မျှော်လင့်လျက် ၂၀၂၇ ခုနှစ်အတွက် ၎င်းတို့၏ ဆန္ဒများကို ရေးသားခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+   "published": "2026-12-27T16:31:03Z"
+  },
+  {
+   "id": "a-72e809ec7e993c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russian attacks kill at least 12 across Ukraine",
+   "title_my": "ယူကရိန်းတစ်ဝန်း ရုရှား၏ တိုက်ခိုက်မှုများကြောင့် အနည်းဆုံး ၁၂ ဦး သေဆုံး",
+   "summary_my": "ယူကရိန်းက ရုရှား၏ ဒုံးကျည်အစိတ်အပိုင်းစက်ရုံကို တိုက်ခိုက်ခဲ့ကြောင်း ပြောကြားခဲ့ပြီးနောက် ရုရှားက ဒရုန်းနှင့် လေကြောင်းဗုံးကြဲတိုက်ခိုက်မှုများကို ဆက်လက်လုပ်ဆောင်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+   "published": "2026-12-27T16:30:35Z"
+  },
   {
    "id": "a-3e6dddab5927b6",
    "source": "Variety",
@@ -40,6 +130,16 @@
    "summary_my": "အစ္စရေးတို့၏ လေကြောင်းတိုက်ခိုက်မှုကြောင့် သေဆုံးသွားခဲ့သော စစ်ဘက်ဆိုင်ရာ စစ်ဦးစီးချုပ်အတွက် ဟဇ်ဘိုလာကို ထောက်ခံသူများ စုဝေးကာ သင်္ဂြိုဟ်ပွဲ ကျင်းပခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
    "published": "2026-12-27T16:17:30Z"
+  },
+  {
+   "id": "a-f18ae081277f19",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+   "title_my": "ဂျိုအို ပက်ဒရို ဟက်ထሪክသွင်းယူခဲ့သော်လည်း ချယ်ဆီးက ကွန်ဗန်ထရီကို အနိုင်ရချိန်တွင် ထပ်မံဒဏ်ရာရသွား",
+   "summary_my": "ချယ်ဆီးအသင်း၏ ပထမလူစာရင်းသို့ ပြန်လည်ရောက်ရှိလာချိန်တွင် ဟက်ထሪክသွင်းယူနိုင်ခဲ့ခြင်းမှာ ဂျိုအို ပက်ဒရိုအတွက် ဝမ်းသာစရာနှင့် စိုးရိမ်စရာ ဖြစ်စေခဲ့သည်။ သူ၏ တတိယမြောက်ဂိုး သွင်းယူပြီးနောက် မကြာမီမှာပင် ဒဏ်ရာကြောင့် လဲကျသွားခဲ့ပြီး ဆေးကုသမှု ခံယူခဲ့ရသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+   "published": "2026-12-27T16:07:39Z"
   },
   {
    "id": "a-d34ef0e5210c3a",
@@ -2900,106 +3000,6 @@
    "summary_my": "ကင်းလှည့်နေသော စစ်သားများကို တိုက်ခိုက်စဉ် ဘိုကိုဟာရမ် တိုက်ခိုက်ရေးသမား ၂၀၀ လည်း သေဆုံးခဲ့ကြောင်း စစ်တပ်က ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
    "published": "2026-12-26T09:08:28Z"
-  },
-  {
-   "id": "a-bbb405fc70e38e",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "ESPN ScoutCenter: Who could Liverpool sign to replace Salah? Is Pulisic the answer?",
-   "title_my": "ESPN ScoutCenter - Salah ကို အစားထိုးရန် Liverpool အသင်း မည်သူ့ကို ခေါ်ယူနိုင်မည်နည်း၊ Pulisic သည် အဖြေဖြစ်နိုင်ပါသလား",
-   "summary_my": "Liverpool အသင်းတွင် ဘယ်ဘက်တောင်ပံကစားသမား များပြားသော်လည်း ညာဘက်ခြမ်းရှိ Mohamed Salah ကို အသင်းအနေဖြင့် အစားထိုးနိုင်ပါမည်လော။ ၎င်းတို့အတွက် သင့်လျော်မည့်သူကို ရှာဖွေရန် အချက်အလက်များကို ကျွန်ုပ်တို့ လေ့လာကြည့်ကြပါမည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
-   "published": "2026-12-26T09:08:00Z"
-  },
-  {
-   "id": "a-dec8b74469f0f9",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Transfer rumors, news: Liverpool make move for Barcelona's Balde",
-   "title_my": "ကစားသမား အပြောင်းအရွှေ့ သတင်းများ - Barcelona မှ Balde ကို ခေါ်ယူရန် Liverpool ကြိုးပမ်းနေ",
-   "summary_my": "Liverpool အသင်းသည် ခံစစ်ပိုင်းကို အားဖြည့်ရန်အတွက် Barcelona အသင်းကို ထပ်မံပစ်မှတ်ထားနေပြီး ဘယ်နောက်ခံလူ Alejandro Balde မှာ ပစ်မှတ်အသစ် ဖြစ်လာသည်။ Transfer Talk တွင် နောက်ဆုံးရသတင်းများကို ဖော်ပြထားသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-   "published": "2026-12-26T09:07:46Z"
-  },
-  {
-   "id": "a-6c7c9d769820ed",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-   "title_my": "ပရီးမီးယားလိဂ် ကလပ်များကို ကာကွယ်ရန် တရားမဝင် လောင်းကစားကုမ္ပဏီများကို ပံ့ပိုးကူညီခွင့် ပိတ်ပင်မည်",
-   "summary_my": "တာဝန်ယူမှုမရှိသော လောင်းကစားလုပ်ငန်းများကို နှိမ်နင်းသည့်အနေဖြင့် ပရီးမီးယားလိဂ် ကလပ်အသင်းများကို ပံ့ပိုးကူညီခွင့်မှ တရားမဝင် လောင်းကစားကုမ္ပဏီများကို တားမြစ်သွားမည်ဖြစ်သည်။ ဤပိတ်ပင်ချက်သည် ၂၀၂၇ ခုနှစ် သြဂုတ်လတွင် စတင်အသက်ဝင်မည်ဖြစ်ပြီး အသင်းဝတ်စုံနှင့် ကွင်းတွဲကြော်ငြာများတွင် ပါဝင်ယှဉ်ပြိုင်ခွင့်ကို ကန့်သတ်သွားမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
-   "published": "2026-12-26T09:00:17Z"
-  },
-  {
-   "id": "a-007afbc9a999ab",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
-   "title_my": "အနားယူအပန်းဖြေရန်အတွက် အကောင်းဆုံး ရုပ်ရှင်နှင့် ရုပ်သံဇာတ်လမ်းတွဲ ၄၀ စာရင်း",
-   "summary_my": "ခရစ္စမတ်ကာလအတွင်း အိမ်တွင် အနားယူကြည့်ရှုရန်အတွက် နာမည်ကျော် ရုပ်ရှင်နှင့် ရုပ်သံဇာတ်လမ်းတွဲများကို စုစည်းဖော်ပြပေးလိုက်ပါသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
-   "published": "2026-12-26T09:00:17Z"
-  },
-  {
-   "id": "a-ad90b65f5a1a3f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-   "title_my": "လီဘรွန်နှင့် ဘရွန်နီတို့ ဖခင်နှင့်သား သမိုင်းဝင် မှတ်တိုင်စိုက်ထူ",
-   "summary_my": "လီဘรွန် ဂျိမ်းစ်နှင့် ဘရွန်နီ ဂျိမ်းစ်တို့သည် NBA ပွဲစဉ်တစ်ခုတွင် တစ်ဖက်နှင့်တစ်ဖက် ရင်ဆိုင်ကစားသည့် ပထမဆုံး ဖခင်နှင့်သား အတွဲအဖြစ် သမိုင်းတွင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o",
-   "published": "2026-12-26T08:53:15Z"
-  },
-  {
-   "id": "a-ec268503dd64b4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-   "title_my": "သီးသန့်လုံခြုံရေး စိုးရိမ်မှုများကြောင့် နယ်သာလန်တွင် Meta မျက်မှန်များ ရောင်းချမှုကို တားမြစ်",
-   "summary_my": "နယ်သာလန်နိုင်ငံရှိ တရားရုံးတစ်ရုံးက Meta ၏ စမတ်မျက်မှန်များ ရောင်းချမှုကို တားမြစ်လိုက်ပြီးနောက် ဆိုင်များတွင် ပြသရန် ပစ္စည်းပြတ်လပ်နေသည်ကို တွေ့ရှိခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-   "published": "2026-12-26T08:46:41Z"
-  },
-  {
-   "id": "a-21f0408716a4a5",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "title_my": "နိုင်ဂျာနယ်စပ်အနီး ဘိုကိုဟာရမ်တို့၏ တိုက်ခိုက်မှုကြောင့် ချဒ်စစ်သား ၅၆ ဦး သေဆုံးကြောင်း စစ်တပ်ပြော",
-   "summary_my": "ချဒ်အိုင်ဒေသအတွင်း ဖြစ်ပွားခဲ့သော ယခုတိုက်ခိုက်မှုသည် အနောက်အာဖရိကနိုင်ငံအချို့ကို သက်ရောက်နေသည့်ဂျီဟတ်အကြမ်းဖက်မှုများ ပြန်လည်မြင့်တက်လာချိန်တွင် ထွက်ပေါ်လာခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-   "published": "2026-12-26T08:34:20Z"
-  },
-  {
-   "id": "a-48580d86afaad9",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Why Donnarumma is struggling - and what Man City should do",
-   "title_my": "Donnarumma အဘယ်ကြောင့် ရုန်းကန်နေရသနည်း နှင့် Man City အသင်း ဘာလုပ်သင့်သနည်း",
-   "summary_my": "ဒီရာသီတွင် Manchester City အသင်း၏ ဂိုးသမား Gianluigi Donnarumma ပြုလုပ်နေသော အမှားများကို Tony Pulis က သူမည်ကဲ့သို့ ကိုင်တွယ်ဖြေရှင်းမည်ကို ရှင်းပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
-   "published": "2026-12-26T08:28:00Z"
-  },
-  {
-   "id": "a-f5276f28f8b247",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Thousands gather on beaches for Christmas Day swims",
-   "title_my": "ကြည့်ရှုရန် - ခရစ္စမတ်နေ့ ရေကူးရန် လူထောင်ပေါင်းများစွာ ကမ်းခြေတွင် စုဝေး",
-   "summary_my": "Suffolk ရှိ Felixstowe နှင့် Lowestoft တို့တွင် လူ ၇၅၀ ကျော် ရေထဲသို့ ဆင်းခဲ့ကြသည်ဟု ခန့်မှန်းရသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo",
-   "published": "2026-12-26T08:09:46Z"
-  },
-  {
-   "id": "a-ef3c0c2a7b6cce",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man arrested on suspicion of Christmas Day murder",
-   "title_my": "ခရစ္စမတ်နေ့ လူသတ်မှုသံသယဖြင့် အမျိုးသားတစ်ဦး ဖမ်းဆီးခံရ",
-   "summary_my": "အမျိုးသမီးမှာ ဖြစ်ပွားရာနေရာတွင်ပင် သေဆုံးသွားခဲ့ပြီး အသက် ၅၉ နှစ်အရွယ် အမျိုးသားတစ်ဦးကို စစ်ဆေးမေးမြန်းလျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c35yydj582kvo",
-   "published": "2026-12-26T08:08:05Z"
   }
  ]
 }
