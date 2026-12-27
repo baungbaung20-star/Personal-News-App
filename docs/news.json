@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-27T23:01:37Z",
+ "updated": "2026-12-27T23:31:51Z",
  "articles": [
+  {
+   "id": "a-9637c7acc424c5",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
+   "title_my": "တိုနီ ပိုပေါဗစ် ရာထူးမှ နုတ်ထွက်လိုက်သဖြင့် ဩစတြေးလျဘောလုံးအဖွဲ့ချုပ်တွင် နည်းပြသစ်ရှာဖွေရန် အကျပ်တွေ့နေ",
+   "summary_my": "နည်းပြ ပိုပေါဗစ်သည် ကလပ်အသင်းတွင် တာဝန်ထမ်းဆောင်ရန် နုတ်ထွက်သွားခဲ့ပြီး ဩစတြေးလျအသင်းမှာ လာမည့် မတ်လတွင် ထပ်မံကစားရမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
+   "published": "2026-12-27T23:24:49Z"
+  },
+  {
+   "id": "a-54a2cc72f4662f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Two wins and no clean sheets in nine - Arsenal keep giving title rivals hope",
+   "title_my": "ကိုးပွဲဆက် ဂိုးမပေးရအောင် မစွမ်းဆောင်နိုင်ခဲ့သည့် အာဆင်နယ်အသင်း ချန်ပီယံပြိုင်ဘက်များကို မျှော်လင့်ချက်ပေးနေ",
+   "summary_my": "အာဆင်နယ်အသင်းသည် პရီးမီးယားလိဂ် အမှတ်စာရင်းကို ဦးဆောင်နေဆဲဖြစ်သော်လည်း နောက်ဆုံး ကိုးပွဲဆက်တိုက် ဂိုးမပေးရအောင် မစွမ်းဆောင်နိုင်ခဲ့ခြင်းက ပြိုင်ဘက်များကို မျှော်လင့်ချက် ပေးနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
+   "published": "2026-12-27T23:21:56Z"
+  },
+  {
+   "id": "a-6b1ac180202aaf",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "How Rashford gave Man Utd something different in number nine role",
+   "title_my": "နံပါတ်ကိုးနေရာတွင် ရပ်ရှ်ဖို့ဒ်က မန်ယူအသင်းကို မည်သို့ ကွဲပြားခြားနားမှုများ ပေးစွမ်းခဲ့သနည်း",
+   "summary_my": "မာကတ် ရပ်ရှ်ဖို့ဒ်သည် မန်ချက်စတာယူနိုက်တက်အသင်းသို့ ပြန်လည်ရောက်ရှိလာပြီး ပထမဆုံးဂိုး သွင်းယူနိုင်ခဲ့ပုံကို ဒိုင်ယွန် ဒပ်ဘလင်က ဆွေးနွေးပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o",
+   "published": "2026-12-27T23:21:05Z"
+  },
+  {
+   "id": "a-aaa70b1bfe2e9f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+   "title_my": "ဒီဆာဆီ၏ နောက်ကျချေပဂိုးကြောင့် အာဆင်နယ်နှင့် တန်းဆင်းဇုန်မှ ခရစ်စတယ်ပဲလေ့စ်တို့ သရေကျ",
+   "summary_my": "ပရီးမီးယားလိဂ် အမှတ်စာရင်းကို ဦးဆောင်နေသည့် အာဆင်နယ်အသင်းသည် ခရစ်စတယ်ပဲလေ့စ်အသင်းနှင့်ပွဲစဉ်တွင် ကိုဟားဗက်ဇ်၏ ဦးဆောင်ဂိုးကို အဲဇယ် ဒီဆာဆီက နောက်ကျချေပဂိုးဖြင့် ပြန်လည်ချေပခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+   "published": "2026-12-27T23:03:37Z"
+  },
+  {
+   "id": "a-89c548a4b3167f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+   "title_my": "VAR တွင် ကင်မရာများ ပိုမိုလိုအပ်သည်ဟု ဖရန့် ပြောကြားပြီး ဟားဗက်ဇ်၏ဂိုးမှာ လက်ထိဘော ဟုတ်မဟုတ် မကျေမနပ်ဖြစ်နေ",
+   "summary_my": "ခရစ်စတယ်ပဲလေ့စ် မန်နေဂျာ သွန်မတ်စ် ဖရန့်က အာဆင်နယ်အသင်းနှင့်ပွဲစဉ်တွင် မိမိတို့အသင်း၏ ကစားပုံကို ချီးကျူးခဲ့သော်လည်း အာဆင်နယ်တို့၏ဂိုးမှာ လက်ထိဘောဖြင့် ပယ်ဖျက်သင့်သည်ဟု ခံစားရကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro",
+   "published": "2026-12-27T23:01:46Z"
+  },
+  {
+   "id": "a-7c1098e34ea8d6",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Should Arsenal's goal have been ruled out for handball?",
+   "title_my": "အာဆင်နယ်အသင်း၏ဂိုးမှာ လက်ထိဘောဖြင့် ပယ်ဖျက်သင့်ခဲ့ပါသလော",
+   "summary_my": "ခရစ်စတယ်ပဲလေ့စ်အသင်းနှင့်ပွဲစဉ်တွင် အာဆင်နယ်အတွက် ကိုဟားဗက်ဇ် သွင်းယူခဲ့သည့်ဂိုး မပေါ်ပေါက်မီ အငြင်းပွားဖွယ်ရာ အခြေအနေများကို Match of the Day မှ ကျွမ်းကျင်သူများက သုံးသပ်ဆွေးနွေးခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo",
+   "published": "2026-12-27T23:01:18Z"
+  },
   {
    "id": "a-3b24723bc8aa69",
    "source": "The Guardian",
@@ -2940,66 +3000,6 @@
    "summary_my": "လိဂ်ဦးဆောင်သူ Linfield အသင်းနှင့် 1-1 ဂိုးဖြင့် သရေကျခဲ့သည့် အိုဗယ်ကွင်းပွဲစဉ်တွင် \"ကြီးမားသော ဆုံးဖြတ်ချက်နှစ်ခုသည် ကျွန်ုပ်တို့ဘက်ကို မရောက်ခဲ့ပါ\" ဟု Glentoran လက်ထောက်မန်နေဂျာ Gary Bollan က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cjy553v222vxo",
    "published": "2026-12-26T17:50:49Z"
-  },
-  {
-   "id": "a-f90e31d560518f",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Charley Crockett Gifts New Song ‘Amarillo Slim’ on Christmas",
-   "title_my": "ခရစ္စမတ်နေ့တွင် အသစ်ထွက်ရှိလာသည့် Charley Crockett ၏ 'Amarillo Slim' သီချင်း",
-   "summary_my": "မွန်တားနားသို့ ပြောင်းရွှေ့ပြီးနောက် အဆိုတော်သည် ထုတ်လုပ်သူ Shooter Jennings နှင့်အတူ Raw Deal အမည်ရှိ አልဘမ်အသစ်ကို သွင်းယူခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-country/charley-crockett-new-song-amarillo-slim-christmas-1235683547/",
-   "published": "2026-12-26T17:43:37Z"
-  },
-  {
-   "id": "a-d93d36fdfbabcd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Peruvians fight on Christmas Day to settle disputes",
-   "title_my": "ပီရူးနိုင်ငံသားများသည် အငြင်းပွားမှုများကို ဖြေရှင်းရန် ခရစ္စမတ်နေ့တွင် လက်ဝှေ့ထိုး တိုက်ခိုက်ခဲ့ကြ",
-   "summary_my": "ပီရူးနိုင်ငံ Chumbivilcas အသိုင်းအဝိုင်းမှ လူများသည် အငြင်းပွားမှုများကို ဖြေရှင်းရန်အတွက် ခရစ္စမတ်နေ့တွင် Takanakuy ပွဲတော်ကို ဆင်နွှဲကာ အပြန်အလှန် ဆန္ဒအလျောက် ထိုးသတ်ခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-   "published": "2026-12-26T17:24:30Z"
-  },
-  {
-   "id": "a-1d2a83daa62623",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Managerless Ipswich frustrate Brentford with long-awaited clean sheet",
-   "title_my": "မန်နေဂျာမရှိတော့သည့် Ipswich အသင်းသည် ကြာမြင့်စွာစောင့်ဆိုင်းခဲ့ရသော ပွဲပြီးအနိုင်မပေးရသည့် ရလဒ်ဖြင့် Brentford ကို တားဆီးနိုင်ခဲ့",
-   "summary_my": "မန်နေဂျာမရှိတော့သော Ipswich အသင်းသည် Brentford နှင့် ရုန်းကန်ကစားခဲ့ရပြီး တန်ဖိုးရှိသည့် သရေတစ်မှတ်ကို ရယူနိုင်ခဲ့သည်။ ၎င်းသည် ပရီးမီးယားလိဂ်ပွဲစဉ် ၃၆ ပွဲအတွင်း အိမ်ကွင်း၌ ဂိုးမပေးရသည့် ပထမဆုံးအကြိမ်လည်း ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report",
-   "published": "2026-12-26T17:22:51Z"
-  },
-  {
-   "id": "a-b966cf19640a0e",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Six-try Bristol beat Newcastle to go top of Prem",
-   "title_my": "နယူးကာဆယ်ကို နိုင်ပြီး ပရီးမီးယားလိဂ်ထိပ်ဆုံးကို တက်လှမ်းနိုင်ခဲ့တဲ့ ဘရစ်စတိုလ်အသင်း",
-   "summary_my": "ဘရစ်စတိုလ်အသင်းဟာ နယူးကာဆယ် ရက်ဘူလ်ကို ၃၆-၁၄ နဲ့ အနိုင်ယူပြီး ပရီးမီးယားလိဂ်ဇယားထိပ်ဆုံးကို ရောက်ရှိသွားပါတယ်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o",
-   "published": "2026-12-26T17:20:21Z"
-  },
-  {
-   "id": "a-7260048d3b609b",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Scottish roundup: Donovan digs out Celtic to deny Motherwell historic win",
-   "title_my": "စကော့တလန်ဘောလုံးပွဲသုံးသပ်ချက် - Motherwell အသင်း၏ သမိုင်းဝင်အနိုင်ပွဲကို လက်လွတ်စေခဲ့သည့် Celtic ၏ Donovan",
-   "summary_my": "Celtic နှင့်ပွဲတွင် Motherwell အသင်းသည် အံ့အားသင့်ဖွယ် အနိုင်ရရှိတော့မည့်ဆဲဆဲအခြေအနေတွင် ရှိခဲ့သော်လည်း ပွဲပြီးနာကျင်အချိန်ပို၌ လူစားဝင်ကစားသမား Donovan က ချေပဂိုး သွင်းယူပေးခဲ့သည်။ ၎င်း၏ သွင်းဂိုးကြောင့် Celtic သည် အမှတ်ပေးဇယားထိပ်ဆုံးကို ဆက်လက်ဖိအားပေးနိုင်ရန် သရေတစ်မှတ် ရရှိခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
-   "published": "2026-12-26T17:19:19Z"
-  },
-  {
-   "id": "a-6792c949f8bd00",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Dragons end 22-game losing streak against Cardiff",
-   "title_my": "Cardiff ကို ၁၉ ပွဲဆက် ရှုံးနိမ့်ခဲ့မှု စံချိန်ဆိုးကို ချိုးဖျက်နိုင်ခဲ့သည့် Dragons အသင်း",
-   "summary_my": "United Rugby Championship ပြိုင်ပွဲအတွင်း Dragons အသင်းသည် Rodney Parade တွင် ပြိုင်ဘက် Cardiff နှင့်ပွဲ၌ ပွဲချိန်နောက်ပိုင်းတွင် အနိုင်ဂိုးသွင်းယူကာ ရှုံးပွဲဆက်နေသည့် ဆိုးရွားသောစံချိန်ကို အဆုံးသတ်နိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o",
-   "published": "2026-12-26T17:15:04Z"
   }
  ]
 }
