@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-27T14:01:48Z",
+ "updated": "2026-12-27T14:31:36Z",
  "articles": [
+  {
+   "id": "a-663d7c88411706",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Tracking the US warship spotted off Cuba",
+   "title_my": "ကျူးဘားကမ်းရိုးတန်းအနီးတွင် တွေ့ရှိရသော အမေရိကန်စစ်သင်္ဘောကို စောင့်ကြည့်လျက်ရှိ",
+   "summary_my": "ဒီဇင်ဘာ 24 ရက်နှင့် 25 ရက်တို့တွင် USS Hershel 'Woody' Williams စစ်သင်္ဘောသည် ကျူးဘားကမ်းရိုးတန်းသို့ ချဉ်းကပ်လာစဉ် အယ်လ်ဂျာဇီးယားက စောင့်ကြည့်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+   "published": "2026-12-27T14:02:39Z"
+  },
+  {
+   "id": "a-0936cea37f6aa6",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Australia’s electricity pylons are unpopular. Could a radical redesign change that?",
+   "title_my": "ဩစတြေးလျနိုင်ငံ၏ လျှပ်စစ်တာဝါတိုင်များကို လူကြိုက်မများဘဲ ဖြစ်နေပြီး ဒီဇိုင်းအသစ်ဖြင့် ပြောင်းလဲနိုင်မည်လော",
+   "summary_my": "ဩစတြေးလျ ကျေးလက်ဒေသများတွင် လျှပ်စစ်မန်းလိုင်းအသစ်များကို ကန့်ကွက်မှုများ မြင့်တက်လာခြင်းကြောင့် ဗိသုကာပညာရှင်အချို့က လျှပ်စစ်ဓာတ်အားလိုင်း၏ ပုံစံကို ပြန်လည်သုံးသပ်ရန် တိုက်တွန်းနေကြသည်။",
+   "url": "https://www.theguardian.com/environment/2026/dec/28/australias-electricity-pylons-are-unpopular-could-a-radical-redesign-change-that",
+   "published": "2026-12-27T14:00:55Z"
+  },
+  {
+   "id": "a-6b11749261b377",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Haunted by images of Vietnamese people as corpses, Ocean Vuong wanted to capture the vibrant living",
+   "title_my": "ဗီယက်နမ်လူမျိုးများကို အလောင်းများအဖြစ် မြင်တွေ့ရသည့် အမှတ်တရများကြောင့် အိုးရှင်းဗွောင်သည် ရှင်သန်နေထိုင်မှုများကို ဖော်ပြလိုခဲ့",
+   "summary_my": "နာမည်ကျော် ဝတ္ထုရေးဆရာသည် ၎င်း၏မိခင်၏ လက်သည်းအလှပြင်ဆိုင်တွင် တစ်နေ့တာအမှတ်တရများကို မှတ်တမ်းတင်ရန် မိသားစုကို ဓာတ်ပုံရိုက်ကူးခဲ့သည်။",
+   "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/28/haunted-by-images-of-death-ocean-vuong-captured-life",
+   "published": "2026-12-27T14:00:54Z"
+  },
   {
    "id": "a-7c3859b2ebca34",
    "source": "The Verge",
@@ -20,6 +50,16 @@
    "summary_my": "အပူချိန် 40 ဒီဂရီဆဲလ်ဆီးယက်စ်အထိ မြင့်တက်လာမှုကြောင့် လူသေဆုံးရခြင်းအတွက် သမ္မတ Rodrigo Paz က အလွန်အမင်း စိတ်မကောင်းဖြစ်ရကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
    "published": "2026-12-27T13:34:38Z"
+  },
+  {
+   "id": "a-111e84c937bfdc",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man in his 30s dies after Christmas Eve house fire",
+   "title_my": "ခရစ္စမတ်အကြိုနေ့က ဖြစ်ပွားခဲ့သော အိမ်မီးလောင်မှုကြောင့် အသက် 30 ကျော်အရွယ် အမျိုးသားတစ်ဦး သေဆုံး",
+   "summary_my": "ဒန်မူရီရှိ နေအိမ်တစ်လုံး မီးလောင်မှုမှ မီးသတ်သမားများက ထိုအမျိုးသားကို ကယ်ထုတ်ခဲ့သော်လည်း ဆေးရုံတွင် ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko",
+   "published": "2026-12-27T13:26:35Z"
   },
   {
    "id": "a-ac6091ee04cab7",
@@ -2960,46 +3000,6 @@
    "summary_my": "Forest အသင်း လာရောက်ကစားမည့် ပွဲစဉ်သည် Manchester United အတွက် တန်းဆင်းရမည့်အရေးမှ လွတ်မြောက်ရန် ရုန်းကန်နေရချိန်တွင် အရေးပါသောပွဲစဉ်တစ်ခု ဖြစ်လာသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
    "published": "2026-12-26T06:44:55Z"
-  },
-  {
-   "id": "a-1dd5090fe8dbea",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Australia stumble before rain halts New Zealand momentum in Boxing Day Test",
-   "title_my": "ဘောက်ဆင်မ်နေ့ အစမ်းခေတ်တွင် နယူးဇီလန်တို့၏ အရှိန်အဟုန်ကို မိုးမရပ်တန့်မီ သြစတြေးလျတို့ ချွတ်ချော်ခဲ့",
-   "summary_my": "သမိုင်းကြောင်းကို လိုက်လံရှာဖွေနေသော နယူးဇီလန်အသင်းသည် ဘောက်ဆင်မ်နေ့ အစမ်းခေတ် ပထမရက်တွင် သြစတြေးလျအသင်းအပေါ် လွှမ်းမိုးထားနိုင်ခဲ့သော်လည်း မိုးသည်းထန်စွာ ရွာသွန်းမှုကြောင့် ရပ်တန့်သွားခဲ့ရသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/26/australia-new-zealand-third-test-boxing-day-one-report",
-   "published": "2026-12-26T06:27:54Z"
-  },
-  {
-   "id": "a-bf19a4cb674379",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Who am I? Plus today's other quizzes",
-   "title_my": "ငါသည် မည်သူနည်း။ နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
-   "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser တို့ဖြင့် သင့် အားကစားဗဟုသုတကို စမ်းသပ်ပါ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o",
-   "published": "2026-12-26T06:27:25Z"
-  },
-  {
-   "id": "a-e5304bebb63e72",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "War and inflation define uncertain future prospects for Iranians",
-   "title_my": "စစ်ပွဲနှင့် ငွေကြေးဖောင်းပွမှုတို့က အီရန်နိုင်ငံသားများ၏ မသေချာသော အနာဂတ်အလားအလာများကို ဖော်ပြနေ",
-   "summary_my": "အလုပ်အကိုင် ဆုံးရှုံးမှုများ၊ စွမ်းအင် အကျပ်အတည်းများနှင့် အစားအသောက် ရှားပါးမှုတို့က စီးပွားရေး မတည်ငြိမ်မှု စက်ဝန်းအတွင်း မိနေသော အီရန်နိုင်ငံသားများ၏ အခက်အခဲများကို ပိုမိုဆိုးရွားစေသည်။",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-   "published": "2026-12-26T06:26:45Z"
-  },
-  {
-   "id": "a-8e57e2346d416a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The reasons behind Liverpool's curious running stats",
-   "title_my": "လစ်ဗာပูลအသင်း၏ ထူးဆန်းသော ပြေးလွှားမှုစာရင်းဇယားများနောက်ကွယ်မှ အကြောင်းရင်းများ",
-   "summary_my": "လစ်ဗာပูลအသင်းသည် ၎င်းတို့၏ ပရီးမီးယားလိဂ်ပြိုင်ဘက်များထက် ပြေးနှုန်းလျော့နည်းသော်လည်း အပြေးအလွှားပိုလုပ်နေကြသည်။ ၎င်းတို့သည် ပိုမိုထက်မြက်စွာ လုပ်ဆောင်နေကြခြင်းလော သို့မဟုတ် Andoni Iraola အနေဖြင့် အလျှော့ပေးနေရခြင်းလော။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no",
-   "published": "2026-12-26T06:25:23Z"
   }
  ]
 }
