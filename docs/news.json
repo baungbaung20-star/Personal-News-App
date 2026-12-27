@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-27T08:01:44Z",
+ "updated": "2026-12-27T08:26:08Z",
  "articles": [
+  {
+   "id": "a-97afc4995009b3",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Demonstrators clash with police at Tel Aviv protest",
+   "title_my": "သယ်လ်အဗစ်မြို့ ဆန္ဒပြပွဲတွင် ဆန္ဒပြသူများနှင့် ရဲတပ်ဖွဲ့တို့ ထိပ်တိုက်ရင်ဆိုင် ගැටුම්ဖြစ်ပွား",
+   "summary_my": "ဂါဒီအိုက်ဆန်ကော့၏ အစိုးရသစ်ကို ဖယ်ရှားသည်အထိ ဆန္ဒပြမှုများ ဆက်လက်ရှိနေမည်ဖြစ်ကြောင်း အစ္စရေးဝန်ကြီးချုပ်ဟောင်း ቤန်ဂျမင်နေတန်ယာဟုက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o",
+   "published": "2026-12-27T07:58:57Z"
+  },
   {
    "id": "a-c4ec84d78cc775",
    "source": "The Guardian",
@@ -2990,16 +3000,6 @@
    "summary_my": "Harry Potter ဖန်တီးရှင် J.K. Rowling သည် HBO ၏ မှော်ပညာရှင်လေးအကြောင်း ရိုက်ကူးထားသော ဇာတ်လမ်းတွဲအသစ်နှင့် ပတ်သက်၍ ခရစ္စမတ်နေ့က မှတ်ချက်ပေးရာတွင် သူမ၏စာအုပ်များကို အခြေခံထားသော လူကြိုက်များသည့် ရုပ်ရှင်ကားဟောင်းများကို သွယ်ဝိုက်၍ ဝေဖန်ခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
    "published": "2026-12-25T22:18:41Z"
-  },
-  {
-   "id": "a-1796e4ad86c8ed",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-   "title_my": "စစ်ပွဲများ ပြန်လည်စတင်ပါက အမေရိကန်၏ AI အခြေခံအဆောက်အအုံများကို တိုက်ခိုက်မည်ဟု အီရန် ခြိမ်းခြောက်",
-   "summary_my": "စစ်ရေးလှုပ်ရှားမှုများ ပြန်လည်စတင်ပါက ပင်လယ်ကွေ့အတွင်းရှိ အမေရိကန်နှင့် ဆက်နွှယ်နေသော AI အခြေခံအဆောက်အအုံများကို တိုက်ခိုက်မည်ဟု အီရန်၏ ပြောရေးဆိုခွင့်ရှိသူက သတိပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-   "published": "2026-12-25T22:13:39Z"
   }
  ]
 }
