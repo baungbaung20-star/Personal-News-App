@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-27T12:04:17Z",
+ "updated": "2026-12-27T12:32:38Z",
  "articles": [
+  {
+   "id": "a-1d74f9be9ab4f7",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Dragons end hoodoo and Davies under pressure",
+   "title_my": "ဒရီဂွန်အသင်းက ရှုံးပွဲဆက်နေမှုကို အဆုံးသတ်နိုင်ခဲ့ပြီး ဒေးဗီးစ်မှာ ဖိအားများနှင့် ရင်ဆိုင်နေရ",
+   "summary_my": "ပွဲဦးထွက် ခရစ္စမတ် URC უဝေလ် ဒါဘီပွဲစဉ်များတွင် ဒရီဂွန်နှင့် အော့စပရီ အသင်းတို့က ကာဒิဖ်နှင့် စကာလက်စ် အသင်းတို့ကို အနိုင်ရရှိခဲ့ကြစဉ် ဆွေးနွေးစရာ အချက်များ ထွက်ပေါ်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr44rv05yv1o",
+   "published": "2026-12-27T12:08:05Z"
+  },
+  {
+   "id": "a-9daec0d7d72394",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "title_my": "ရီယက်ဒ်မြို့တွင် ဟူသီဒုံးကျည် ပစ်ချခံရမှုကြောင့် ပြုတ်ကျလာသည့် အစအနများထိမှန်၍ အမျိုးသမီး ၂ ဦး သေဆုံးဟု တာဝန်ရှိသူများ ပြော",
+   "summary_my": "အဆိုပါ သေဆုံးမှုမှာ အောက်တိုဘာလကတည်းက အီရန်ကျောထောက်နောက်ခံပြု သူပုန်အုပ်စုနှင့် ဖြစ်ပွားနေသော တိုက်ပွဲများကြောင့် ဆော်ဒီမြို့တော်တွင် ပထမဆုံးအကြိမ် လူသေဆုံးမှု ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+   "published": "2026-12-27T12:01:12Z"
+  },
+  {
+   "id": "a-4a2db03f4ba2e8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Coventry City v Chelsea: Premier League – live",
+   "title_my": "ကိုဗင်ထရီစီးတီး နှင့် ချယ်လ်ဆီး - ပရီးမီးယားလိဂ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "ဂရင်းနစ်စံတော်ချိန် ညနေ 2 နာရီတွင် စတင်မည့် ပရီးမီးယားလိဂ် ပွဲစဉ်အသစ် အပ်ဒိတ်များ ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+   "published": "2026-12-27T12:00:52Z"
+  },
+  {
+   "id": "a-13d97235e4463c",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "How China’s EVs became an existential threat to the US",
+   "title_my": "တရုတ်နိုင်ငံ၏ လျှပ်စစ်ကားများ (EV) သည် အမေရိကန်အတွက် မည်သို့ ပြင်းထန်သော ခြိမ်းခြောက်မှု ဖြစ်လာခဲ့သနည်း",
+   "summary_my": "မိုက်ကယ်ဒန်းသည် ကမ္ဘာ့မော်တော်ကားလုပ်ငန်း အသွင်ကူးပြောင်းမှုကို အနီးကပ်ဆုံး စောင့်ကြည့်ခဲ့သူများထဲတွင် ပါဝင်သည်။",
+   "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+   "published": "2026-12-27T12:00:00Z"
+  },
   {
    "id": "a-24ff8de6db8277",
    "source": "Al Jazeera",
@@ -2960,46 +3000,6 @@
    "summary_my": "ဖလော်ရီဒါပြည်နယ် အုပ်ချုပ်ရေးမှူး ရွန် ဒီဆန်တစ်သည် မွတ်စလင် အခွင့်အရေး အုပ်စု CAIR ကို ပြည်တွင်း အကြမ်းဖက်အဖွဲ့အဖြစ် သတ်မှတ်ရန် ထောက်ခံအားပေးခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
    "published": "2026-12-26T03:39:42Z"
-  },
-  {
-   "id": "a-29f125940e3f9f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "17 dead in Ecuador after El Nino-linked floods and landslides",
-   "title_my": "အယ်လ်နီညိုနှင့် ဆက်စပ်သော ရေကြီးမြေပြိုမှုများကြောင့် အီကွေဒော်တွင် လူ ၁၇ ဦး သေဆုံး",
-   "summary_my": "အစ္စမရယ်ဒတ်စ် ပြည်နယ်ရှိ မြို့နယ် ၂ ခုတွင် သေဆုံးမှုများ ဖြစ်ပွားခဲ့ကြောင်း အီကွေဒော် ဝန်ကြီးက ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
-   "published": "2026-12-26T03:31:11Z"
-  },
-  {
-   "id": "a-9e32b106f9d1a7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Fire engulfs commercial stores in the Philippines as fireworks explode",
-   "title_my": "ဖိလစ်ပိုင်နိုင်ငံတွင် မီးရှူးမီးပန်းများ ပေါက်ကွဲရာမှ စီးပွားရေးဆိုင်များ မီးလောင်ကျွမ်း",
-   "summary_my": "ဖိလစ်ပိုင်နိုင်ငံ Southern Leyte ပြည်နယ် Sogod မြို့တွင် ခရစ္စမတ်နေ့၌ စီးပွားရေးဆိုင်ခန်းများစွာ မီးလောင်ကျွမ်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
-   "published": "2026-12-26T03:30:33Z"
-  },
-  {
-   "id": "a-2cc85b7f8e4bc2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Kyiv attacked by missiles as Christmas ceasefire ends",
-   "title_my": "ခရစ္စမတ် အပစ်အခတ်ရပ်စဲရေး ပြီးဆုံးချိန်တွင် ကျီဗ်မြို့ မစ်ဆိုင်းဒုံးကျည်များဖြင့် တိုက်ခိုက်ခံရ",
-   "summary_my": "ရုရှားနှင့် ယူကရိန်းတို့ကြား ၄၈ နာရီကြာ ခရစ္စမတ် အပစ်အခတ်ရပ်စဲရေး ပြီးဆုံးပြီးနောက် မကြာမီမှာပင် ကျီဗ်မြို့သည် မစ်ဆိုင်းဒုံးကျည်ဖြင့် တိုက်ခိုက်ခံခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-   "published": "2026-12-26T03:26:31Z"
-  },
-  {
-   "id": "a-6fbdd09f40dd57",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Tribeca Loyal leads Sydney to Hobart yacht race out of heads as wild weather passes",
-   "title_my": "ဆိုးရွားသော ရာသီဥတုများ ကျော်လွန်သွားပြီးနောက် Sydney to Hobart ရွက်လှေပြိုင်ပွဲကို Tribeca Loyal ဦးဆောင်",
-   "summary_my": "ဘောက်ဆင်ဒေးတွင် စတင်ခဲ့သည့် ၂၀၂٦ ခုနှစ် Sydney to Hobart ပြိုင်ပွဲ၌ Tribeca Loyal အသင်းက ဦးဆောင်နေသည်။ ပြင်းထန်သော ရာသီဥတုအခြေအနေကြောင့် Melbourne to Hobart ပြိုင်ပွဲကို ပထမဆုံးအကြိမ်အဖြစ် ဖျက်သိမ်းခဲ့ရသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/26/sydney-to-hobart-yacht-race-tribeca-loyal-wild-thing-infotrack",
-   "published": "2026-12-26T03:25:14Z"
   }
  ]
 }
