@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-27T19:01:43Z",
+ "updated": "2026-12-27T19:31:33Z",
  "articles": [
+  {
+   "id": "a-b6e9c58fef6658",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+   "title_my": "ဆားဘီးယားနိုင်ငံတွင် သမ္မตသစ်ရွေးကောက်ပွဲအတွက် မဲရုံများပိတ်သိမ်း",
+   "summary_my": "ယခုလအစောပိုင်းက စက်ရုံတစ်ရုံ၌ ပေါက်ကွဲမှုဖြစ်ပွားပြီး လူ 20 သေဆုံးကာ 1,800 ဒဏ်ရာရရှိခဲ့ခြင်းကြောင့် မဲဆွယ်စည်းရုံးရေးကာလမှာ အရိပ်မိုးခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+   "published": "2026-12-27T19:30:03Z"
+  },
+  {
+   "id": "a-d8e4c2a45f9025",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Pochettino 'so happy' with win over Forest",
+   "title_my": "Forest အသင်းကို အနိုင်ရရှိခဲ့သည့်အတွက် ပိုเชติโน အလွန်ပျော်ရွှင်နေ",
+   "summary_my": "Old Trafford ကွင်းတွင် Nottingham Forest အသင်းကို 2-0 ဖြင့် အနိုင်ရရှိခဲ့ပြီးနောက် အသင်းသည် တစ်လှမ်းတိုးတက်လာခဲ့ခြင်းကြောင့် အလွန်ပျော်ရွှင်ရကြောင်း Manchester United အသင်း၏ နည်းပြချုပ် Mauricio Pochettino က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
+   "published": "2026-12-27T19:14:52Z"
+  },
+  {
+   "id": "a-4841b1a69028d8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+   "title_my": "အေဒင်မာ့ခ်ရမ်၏ လင်းနို့တံဖြင့် ပရိသတ်ကို ထိမှန်ခဲ့သည့် မတော်တဆဖြစ်ရပ်အတွက် တောင်အာဖရိက တောင်းပန်",
+   "summary_my": "SuperSport Park ကွင်းတွင် ဒုတိယမြောက်နေ့၌ Aiden Markram ထွက်သွားရပြီးနောက် အင်္ဂလိပ်ပရိသတ်တစ်ဦးကို လင်းနို့တံဖြင့် မတော်တဆ ထိမှန်ခဲ့သည့်အတွက် Cricket South Africa က တောင်းပန်ခဲ့သည်။ စိတ်ပျက်လက်ပျက်ဖြင့် Markram လွှင့်ပစ်လိုက်သော လင်းနို့တံသည် အပြင်ဘက်ရှိ ကာရံကို လွင့်စင်သွားခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+   "published": "2026-12-27T19:10:43Z"
+  },
+  {
+   "id": "a-7e8f88edd602fb",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+   "title_my": "အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်း (ISS) ရှိ ချို့ယွင်းနေသော စုပ်စက်ကို ပြုပြင်ရန် အာကာသယာဉ်မှူးများက ခြောက်နာရီကြာ အာကာသတွင်း လမ်းလျှောက်မှုကို ပြီးမြောက်",
+   "summary_my": "Anil Menon နှင့် Joshua Kutryk တို့သည် အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်းရှိ ချို့ယွင်းနေသော စုပ်စက်ကို ပြုပြင်ရန် နာရီပေါင်းများစွာ ကြိုးပမ်းခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
+   "published": "2026-12-27T19:07:14Z"
+  },
+  {
+   "id": "a-c57dc94e028c57",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+   "title_my": "တန်းဆင်းဇုန်မှ လွတ်မြောက်ရန် Nottingham Forest ကို 2-0 ဖြင့် အနိုင်ယူခဲ့သည့် Manchester United",
+   "summary_my": "Youri Tielemans နှင့် Marcus Rashfordတို့၏ သွင်းဂိုးများက United အသင်းကို ပရီးမီးယားလိဂ် အောက်ဆုံးမှ တက်လာစေရန် ကူညီပေးခဲ့ပြီး Chelsea က Coventry ကို အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+   "published": "2026-12-27T19:04:23Z"
+  },
+  {
+   "id": "a-6931c4df3f2a79",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+   "title_my": "ဘင်္ဂလားဒေ့ရှ်နိုင်ငံတွင် Hasina ၏ ပြန်လာမည့်အစီအစဉ်အပေါ် ဆန့်ကျင်ဆန္ဒပြမှုများ ဖြစ်ပွား",
+   "summary_my": "အိန္ဒိယနိုင်ငံမှ ဒုက္ခသည်ဘဝဖြင့် ပြန်လာရန် Sheikh Hasina က စီစဉ်နေစဉ် ဘင်္ဂလားဒေ့ရှ်နိုင်ငံ၌ ဆန့်ကျင်ဆန္ဒပြသူများ စုဝေးခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+   "published": "2026-12-27T18:46:51Z"
+  },
   {
    "id": "a-b201d11238d0d8",
    "source": "The Guardian",
@@ -2940,66 +3000,6 @@
    "summary_my": "နယူးယောက်ဂျိုင်းအသင်း၏ ကစားသမားဟောင်း ဂျွန်တပ်ဂဲလ်၏ အကြောင်းကို ရိုက်ကူးထားသည့် ရုပ်ရှင်အသစ်ကို ခရစ္စမတ်နေ့တွင် တစ်နိုင်ငံလုံးရှိ ရုပ်ရှင်ရုံများ၌ ပြသလျက်ရှိသည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie",
    "published": "2026-12-26T13:03:15Z"
-  },
-  {
-   "id": "a-6b765e4417a6bd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What to expect as Serbia heads to key presidential election?",
-   "title_my": "ဆားဘီးယားနိုင်ငံ သမ္မတရွေးကောက်ပွဲကြီးသို့ ဦးတည်နေချိန်တွင် အဘယ်အရာများကို မျှော်လင့်နိုင်သနည်း။",
-   "summary_my": "ကျောင်းသားများ ဦးဆောင်သော ညွန့်ပေါင်းအဖွဲ့သစ်တစ်ခုသည် အောက်တိုဘာလတွင် လွှတ်တော်အများစုကို အနိုင်ရရှိခဲ့ပြီး အစိုးရပါတီ၏ လွှမ်းမိုးမှုကို အဆုံးသတ်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
-   "published": "2026-12-26T13:00:57Z"
-  },
-  {
-   "id": "a-b53fef626f0302",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "One company says Congress just gave it a green light for deep-sea mining",
-   "title_my": "ကွန်ဂรสက ၎င်းအား ပင်လယ်နက်ကြမ်းပြင် သတ္တုတူးဖော်ရန် လုပ်ပိုင်ခွင့်ပေးလိုက်ကြောင်း ကုမ္ပဏီတစ်ခုက ဆို",
-   "summary_my": "ထရပ်မ်အစိုးရသည် ပင်လယ်နက်ကြမ်းပြင် သတ္တုတူးဖော်ရန် ကုမ္ပဏီတစ်ခု၏ အစီအစဉ်များကို အတည်ပြုပေးခဲ့ပြီး ၎င်းမှာ အဆိုပါလုပ်ငန်းကို မည်သည့်စည်းမျဉ်းများဖြင့် ထိန်းချုပ်မည်ဟူသော အငြင်းပွားဖွယ်ရာ အဖြစ်အပျက်၏ နောက်ဆုံးအဆင့် ဖြစ်သည်။ နိုင်ငံတကာ ဆွေးနွေးပွဲများ ဆက်လက်လုပ်ဆောင်နေဆဲအချိန်၌ သတ္တုတူးဖော်ရေးကုမ္ပဏီများ ပင်လယ်ကြမ်းပြင်ကို တစ်ဖက်သတ် တူးဖော်ခွင့်ပြုရန် ကြိုးပမ်းမှုအတွက် ထရပ်မ်အစိုးရကို ဒီမိုကရက်တစ်များနှင့် အခြားနိုင်ငံများမှ ဥပဒေပြုအမတ်များက ဝေဖန်ခဲ့ကြသည်။",
-   "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-   "published": "2026-12-26T13:00:00Z"
-  },
-  {
-   "id": "a-7a7303e4221ea1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Police investigating double murderer Simon Levy over new sexual assault reports",
-   "title_my": "လူသတ်မှုနှစ်မှု ကျူးလွန်သူ Simon Levy ကို ရဲတပ်ဖွဲ့က လိင်ပိုင်းဆိုင်ရာ မုဒိမ်းမှုအသစ်များဖြင့် စစ်ဆေးနေ",
-   "summary_my": "အခြားပြစ်မှုများဖြင့် အာမခံဖြင့် လွတ်မြောက်နေစဉ် အမျိုးသမီးနှစ်ဦးကို သတ်ဖြတ်ပြီး တတိယအမျိုးသမီးတစ်ဦးကို မုဒိမ်းကျင့်ခဲ့သည့် Levy ကို သြဂုတ်လတွင် တစ်သက်တစ်ကျွန်း ထောင်ဒဏ် ချမှတ်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po",
-   "published": "2026-12-26T12:54:42Z"
-  },
-  {
-   "id": "a-cc452220385a80",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
-   "title_my": "အမေရိကန်သံရုံးအနီးသို့ မသွားကြရန် Kataib Hezbollah က သတိပေးပြီးနောက် အီရတ်က လုံခြုံရေးကို တင်းကျပ်လိုက်",
-   "summary_my": "အီရန်ကျောထောက်နောက်ခံပြု လက်နက်ကိုင်အဖွဲ့က ဒေသခံများအား အဆိုပါနေရာနှင့် ဝေးဝေးနေရန် သတိပေးပြီးနောက် လုံခြုံရေးတပ်ဖွဲ့များ ဖြန့်ကြက်ချထားရန် ပြည်ထဲရေးဝန်ကြီးက အမိန့်ပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-   "published": "2026-12-26T12:38:46Z"
-  },
-  {
-   "id": "a-1de8f4489d61cb",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "We predicted the score of every game, including the CFP",
-   "title_my": "CFP အပါအဝင် ပွဲစဉ်တိုင်း၏ ရလဒ်များကို ကျွန်ုပ်တို့ ကြိုတင်ခန့်မှန်းခဲ့သည်",
-   "summary_my": "ဘိုဝูลပွဲစဉ်ဇယားများ ထွက်ပေါ်လာပြီဖြစ်ရာ Playoff အပြည့်အစုံ အပါအဝင် ပွဲစဉ်တိုင်း မည်သို့ထွက်ပေါ်လာမည်ကို ကျွန်ုပ်တို့ ဖော်ပြထားပါသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-   "published": "2026-12-26T12:30:17Z"
-  },
-  {
-   "id": "a-bd424c164970af",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "As the US threatens Cuba, what are the possible scenarios?",
-   "title_my": "အမေရိကန်က ကျူးဘားကို ခြိမ်းခြောက်နေချိန်တွင် ဖြစ်လာနိုင်ခြေရှိသော အခြေအနေများကား အဘယ်နည်း။",
-   "summary_my": "ကွန်မြူနစ်ဦးဆောင်သော နိုင်ငံအပေါ် အမေရိကန်၏ စစ်ရေးအရ အရေးယူမှုများ မကြာမီ ပြုလုပ်လာနိုင်ခြေမှာ အလွန်ပင် လက်တွေ့ကျကြောင်း လေ့လာသုံးသပ်သူများက ပြောသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-   "published": "2026-12-26T12:17:42Z"
   }
  ]
 }
