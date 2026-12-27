@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-27T05:33:05Z",
+ "updated": "2026-12-27T06:01:53Z",
  "articles": [
+  {
+   "id": "a-e5da2df4c9f342",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Bill Belichick spared five-gallon mayonnaise bath as Illinois rout UNC in Mayo Bowl",
+   "title_my": "Mayo Bowl ပြိုင်ပွဲတွင် Illinois အသင်းက UNC အသင်းကို အနိုင်ယူ",
+   "summary_my": "Illinois အသင်းသည် ၃၅-၁၄ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီး နည်းပြ Bret Bielema က ပွဲအပြီးတွင် ရိုးရာမေယွန်နိစ် ရေချိုးမှုကို ခံယူခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/27/bill-belichick-north-carolina-illinois-dukes-mayo-bowl-college-football",
+   "published": "2026-12-27T05:22:11Z"
+  },
   {
    "id": "a-1257f603da2eb5",
    "source": "BBC News",
@@ -20,6 +30,16 @@
    "summary_my": "ကုလသမဂ္ဂဆိုင်ရာ အမေရိကန်သံအမတ် Mike Waltz က ကျူးဘားနိုင်ငံသည် 'သံတမန်ရေးရာအရ ယခင်ကထက် အထီးကျန်ဆန်ဆုံး' အခြေအနေတွင် ရှိနေကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
    "published": "2026-12-27T05:06:12Z"
+  },
+  {
+   "id": "a-961650fe6aaa44",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+   "title_my": "APOD: ၂၀၂၆ ဒီဇင်ဘာ ၂၇ - Mangyu ရေတံခွန်ပေါ်မှ Geminid ကြယ်ကြွေများ",
+   "summary_my": "နာမည်ကျော် နက္ခတ္တဗေဒ ဝက်ဘ်ဆိုက်တွင် ၂၀၂၆ ဒီဇင်ဘာ ၂၇ ရက်နေ့အတွက် ရိုက်ကူးထားသော ရုပ်ပုံနှင့် ရှင်းလင်းချက်ကို ဖော်ပြထားသည်။",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+   "published": "2026-12-27T05:05:00Z"
   },
   {
    "id": "a-49709757522b74",
@@ -2980,26 +3000,6 @@
    "summary_my": "အမေရိကန်သမ္မတသည် ရာဇဝတ်မှုနှင့် ပြည်နှင်ဒဏ်ပေးရေးဆိုင်ရာ ၎င်း၏အစိုးရ၏ မှတ်တမ်းများကို ချီးကျူးခဲ့ပြီး ရီပတ်ဘလစ်ကန်တို့၏ ကြားဖြတ်ရွေးကောက်ပွဲ ရှုံးနိမ့်မှုများကို လျှော့ချပြောဆိုခဲ့သည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
    "published": "2026-12-25T19:12:43Z"
-  },
-  {
-   "id": "a-2e401887303cc1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-   "title_my": "ဂျေရုဆလင်နေ့စဉ်သတင်းစာ - အစ္စရေးစစ်စခန်းတွင် အသက် 74 နှစ်အရွယ် ပါလက်စတိုင်းအမျိုးသမီးတစ်ဦး တိုက်ခိုက်ခံရ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-   "published": "2026-12-25T18:45:31Z"
-  },
-  {
-   "id": "a-8291ff34c02a3a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Strictly Come Dancing crowns its Christmas champions",
-   "title_my": "Strictly Come Dancing အစီအစဉ်၏ ခရစ္စမတ်ချန်ပီယံများကို သရဖူဆောင်းပေး",
-   "summary_my": "ဒိုင်လူကြီးများနှင့် ပရိသတ်တို့က ယခင်က Strictly တွင် ပါဝင်ခဲ့ဖူးသော နာမည်ကျော်များပါဝင်သည့် အတွဲ ခြောက်တွဲကို မဲပေးရွေးချယ်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o",
-   "published": "2026-12-25T18:38:38Z"
   }
  ]
 }
