@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-27T11:01:50Z",
+ "updated": "2026-12-27T11:31:30Z",
  "articles": [
+  {
+   "id": "a-ce1e7845168428",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Rail passengers urged not to travel as 'extremely busy' services expected",
+   "title_my": "ရထားခရီးစဉ်များ အလွန်အမင်း စည်ကားမည်ဖြစ်သဖြင့် ခရီးမထွက်ကြရန် မီးရထားခရီးသည်များကို တိုက်တွန်း",
+   "summary_my": "ရထားဝန်ဆောင်မှုများသည် အလွန်အမင်း စည်ကားမည်ဟု ခန့်မှန်းထားကြောင်း မီးရထားအာဏာပိုင်များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+   "published": "2026-12-27T11:17:00Z"
+  },
+  {
+   "id": "a-249fd04e76e417",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+   "title_my": "အခြေအနေများ ပိုမိုဆိုးရွားလာမည်ဟု ယူဆရခြင်း - အီရန်နိုင်ငံသားများ၏ မငြိမ်မသက်ဖြစ်နေသော နှစ်တစ်နှစ်",
+   "summary_my": "ဆန္ဒပြပွဲများ၊ စစ်ပွဲများနှင့် အင်တာနက်ဖြတ်တောက်မှုများကြောင့် ၂၀၂၆ ခုနှစ်ကို ဖြတ်သန်းခဲ့ရပြီးနောက် နယ်ပယ်အသီးသီးမှ အီရန်နိုင်ငံသားများသည် ခက်ခဲမည့်နှစ်သစ်ကို စိုးရိမ်နေကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+   "published": "2026-12-27T11:11:06Z"
+  },
+  {
+   "id": "a-0f5d9331a96dcb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+   "title_my": "ဂါဇာဆရာဝန် အဘူ ဆာဖီယာ အစ္စราအယ် ထိန်းသိမ်းခံရမှု ၂ နှစ်ပြည့်မြောက် - သိသင့်သမျှ",
+   "summary_my": "အသက် ၅၃ နှစ်အရွယ် ဆရာဝန်သည် အကြိမ်ကြိမ် လွှတ်ပေးရန် တောင်းဆိုမှုများရှိသော်လည်း စွဲချက်တင်ခြင်းမရှိဘဲ ဖမ်းဆီးထိန်းသိမ်းခံထားရကာ ညှဉ်းပန်းနှိပ်စက်မှုများနှင့်လည်း ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
+   "published": "2026-12-27T11:09:07Z"
+  },
   {
    "id": "a-479620f3b097e5",
    "source": "BBC Sport",
@@ -92,6 +122,16 @@
    "published": "2026-12-27T09:15:20Z"
   },
   {
+   "id": "a-9cc2c500a50651",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
+   "title_my": "ဂျိုဒီ ဝှစ်တကာ၏ စိတ်ရင်းမှန်ဖြင့် ရွေးချယ်ထားသော တေးသီချင်းများစာရင်း",
+   "summary_my": "သရုပ်ဆောင်ဟောင်း ဂျိုဒီ ဝှစ်တကာသည် East 17 ၏ သီချင်းများကို ကြိုက်နှစ်သက်ပြီး ကာရာအိုကေတွင် ရီဟာနား၏ သီချင်းများကို သီဆိုလေ့ရှိသည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+   "published": "2026-12-27T09:00:46Z"
+  },
+  {
    "id": "a-c95f5711f39948",
    "source": "Al Jazeera",
    "category": "world",
@@ -180,6 +220,26 @@
    "summary_my": "ပွဲစဉ်များ မစတင်မီ နောက်ဆုံးရ သတင်းများနှင့် အင်တာဗิวများကို ဖော်ပြထားသည်။ Premier League ဇယားနှင့် ဂိုးသွင်းအများဆုံး ကစားသမားများကို ကြည့်ရှုနိုင်ပါသည်။",
    "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
    "published": "2026-12-27T08:19:53Z"
+  },
+  {
+   "id": "a-2fcaab167cf971",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+   "title_my": "သစ်ပင်ပုံစံ ဖန်တီးခဲ့သည် - လန်ဒန်၏ လျှို့ဝှက်အသံလွှင့်စက်များကို ကယ်တင်ရန် ပင်လယ်ဓားပြ ရေဒီယိုဝါသနာရှင်များ တောင်းဆို",
+   "summary_my": "လန်ဒန်မြို့၏ တရားမဝင် ရေဒီယိုအသံလွှင့်လုပ်ငန်းများတွင် အသုံးပြုခဲ့သည့် သမိုင်းဝင်ပစ္စည်းများကို ထိန်းသိမ်းရန် ဝါသနာရှင်များက တိုက်တွန်းထားသည်။",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+   "published": "2026-12-27T08:00:47Z"
+  },
+  {
+   "id": "a-d97cc7d1787e4a",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+   "title_my": "ဗိုင်းနိုင်းဓာတ်ပြားများ ပြန်လည်ခေတ်စားလာခြင်း - ဗြိတိန်တွင် ယခုနှစ်၌ တေးသီချင်းရောင်းအား ၁၀ ရာခိုင်နှုန်းအထိ တက်လာနိုင်ဖွယ်ရှိ",
+   "summary_my": "ဆယ်စုနှစ် နှစ်ခုနီးပါး ကြီးထွားလာပြီးနောက် လာမည့်နှစ်တွင် ဗိုင်းနိုင်းဓာတ်ပြားများသည် စီဒီပြားများကို ကျော်လွန်ကာ ရောင်းအားအကောင်းဆုံး တေးသီချင်းပုံစံ ဖြစ်လာနိုင်ခြေရှိသည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+   "published": "2026-12-27T08:00:45Z"
   },
   {
    "id": "a-97afc4995009b3",
@@ -540,6 +600,16 @@
    "summary_my": "ဟစ်ဇ်ဘိုလာကို ထောက်ခံသူများက ဘေရွတ်လေဆိပ်သို့ ဝင်ရောက်သည့်လမ်းများကို ပိတ်ဆို့ထားသဖြင့် လက်ဘနွန်နိုင်ငံပိုင် လေကြောင်းလိုင်းက ခရီးစဉ် ၃၆ ခုကို ဖျက်သိမ်းလိုက်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
    "published": "2026-12-27T01:53:44Z"
+  },
+  {
+   "id": "a-06f0cb3b0d12ee",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "Greg Roberts, drummer from Big Audio Dynamite, dies aged 70",
+   "title_my": "Big Audio Dynamite အဖွဲ့မှ ከበሮတီးသူ ဂရက် ရောဘတ်စ် အသက် ၇၀ တွင် ကွယ်လွန်",
+   "summary_my": "ရက်အနည်းငယ် ဖျားနာပြီးနောက် ဒီဇင်ဘာ ၂၄ ရက်တွင် ရုတ်တရက် ကွယ်လွန်သွားခဲ့ကြောင်း ၎င်း၏ Dreadzone အဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/culture/2026/dec/27/greg-roberts-big-audio-dynamite-drummer-dead-aged-70",
+   "published": "2026-12-27T01:46:40Z"
   },
   {
    "id": "a-7ee653da6f2d88",
@@ -2930,76 +3000,6 @@
    "summary_my": "",
    "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
    "published": "2026-12-26T01:18:55Z"
-  },
-  {
-   "id": "a-df7019150dd354",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Trent to sign with Blazers after being released by Bucks, sources say",
-   "title_my": "ဘက်ခ်စ်အသင်းမှ ထွက်ခွာခဲ့ရပြီးနောက် ထရင့်သည် ဘလေဇာစ်အသင်းနှင့် စာချုပ်ချုပ်ဆိုမည်ဟု သတင်းရင်းမြစ်များကဆို",
-   "summary_my": "ဘက်ခ်စ်အသင်းက ဂယ်ရီ ထရင့်ဂျူနီယာကို သောကြာနေ့က လက်လွှတ်ခဲ့ပြီးနောက် ထရင့်သည် ထיילဘလေဇာစ်အသင်းနှင့် အနည်းဆုံးသက်တမ်းရှိ ကစားသမားစာချုပ် ချုပ်ဆိုရန် ရည်ရွယ်ထားကြောင်း ESPN သတင်းရင်းမြစ်များက ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
-   "published": "2026-12-26T01:17:56Z"
-  },
-  {
-   "id": "a-6a0b233c675b4e",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Schottenheimer: Cowboys' scout team cards found, not game plan",
-   "title_my": "ကိုင်းဘွိုင်းစ်အသင်း၏ ကစားကွက်မဟုတ်ဘဲ လေ့ကျင့်ရေးကတ်ပြားများကိုသာ တွေ့ရှိခဲ့ကြောင်း ရှော့တင်ဟိုင်းမား ပြောကြား",
-   "summary_my": "ကိုင်းဘွိုင်းစ်အသင်းနည်းပြ ဘရိုင်ယန် ရှော့တင်ဟိုင်းမားက အသင်း၏ ပွဲထွက်ကစားကွက် မဟုတ်ဘဲ လေ့ကျင့်ရေးကတ်ပြားပါသည့် အထုပ်တစ်ထုပ်ကိုသာ Ford Field အတွင်း၌ ချန်ရစ်ခဲ့ခြင်းဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
-   "published": "2026-12-26T01:17:56Z"
-  },
-  {
-   "id": "a-74d9083b26c395",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Packers' Franklin adamant he did not try to injure Bears RB Monangai",
-   "title_my": "ဘားစ်အသင်း တိုက်စစ်ကစားသမား မိုနာဂိုင်းကို ထိခိုက်စေရန် မရည်ရွယ်ခဲ့ကြောင်း ပက်ကာစ်အသင်းမှ ဖရန်ကလင် အခိုင်အမာပြောကြား",
-   "summary_my": "ဘားစ်အသင်း ကစားသမားများစွာက မသန့်ရှင်းသည့်ကစားပုံဟု ဝေဖန်ခဲ့ကြပြီး ဒူးဒဏ်ရာရရှိစေခဲ့သည့် အဖြစ်အပျက်တွင် တိုက်စစ်ကစားသမား ကייל မိုနာဂိုင်း၏ ခြေထောက်ကို လိမ်ချိုးခဲ့ခြင်း မရှိကြောင်း ပက်ကာစ်အသင်း နောက်ခံလူ ဇာယား ဖရန်ကလင်က အခိုင်အမာ ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
-   "published": "2026-12-26T01:17:56Z"
-  },
-  {
-   "id": "a-eebde77d36392c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Seahawks RB Mixon to play for first time in 23 months vs. Rams",
-   "title_my": "ဆီးဟော့ခ်အသင်း တိုက်စစ်ကစားသမား မိက်ဆင် ၂၃ လအတွင်း ပထမဆုံးအကြိမ်အဖြစ် ရမ်စ်နှင့်ပွဲတွင် ပါဝင်ကစားမည်",
-   "summary_my": "ဆီးဟော့ခ်အသင်းသည် တိုက်စစ်ကစားသမား ဂျိုး မိက်ဆင်ကို လေ့ကျင့်ရေးအသင်းမှ လူစာရင်းထည့်သွင်းခဲ့ပြီး သောကြာနေ့ညက ရမ်စ်အသင်းနှင့်ပွဲတွင် ပွဲထွက်ကစားရန် ရှိနေသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
-   "published": "2026-12-26T01:17:56Z"
-  },
-  {
-   "id": "a-99ab73160a8fed",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "KAT 'surprised' by timing of Knicks' extension, happy to stay with 'brother' Brunson",
-   "title_my": "နစ်ခ်စ်အသင်း၏ စာချုပ်သက်တမ်းတိုးချိန်ကို အံ့အားသင့်မိပြီး 'ညီအစ်ကို' ဘရန်ဆန်နှင့် ဆက်ရှိရသည့်အတွက် ပျော်ရွှင်မိကြောင်း KAT ပြော",
-   "summary_my": "နစ်ခ်စ်အသင်းသည် ညှိနှိုင်းဆွေးနွေးမှုများကို ရပ်ဆိုင်းလိုက်ပြီဖြစ်ကြောင်း အောက်တိုဘာလက ကြေညာခဲ့ပြီးနောက် ၄ နှစ်စာချုပ် ဒေါ်လာ ၂၂၀ သန်းဖြင့် သက်တမ်းတိုးခဲ့သည့် အချိန်ကို အံ့အားသင့်မိကြောင်း ကားလ်-အန်သိုနီ တောင်းစ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
-   "published": "2026-12-26T01:17:56Z"
-  },
-  {
-   "id": "a-15bab6bfe8ee04",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli military officer tells class to shoot four-year-old children",
-   "title_my": "လေးနှစ်အရွယ် ကလေးငယ်များကို ပစ်ခတ်ရန် အစ္စရေးစစ်တပ်အရာရှိက အတန်းထဲတွင် ညွှန်ကြား",
-   "summary_my": "အစ္စရေးစစ်ဘက် အရန်အရာရှိတစ်ဦးသည် အသက် ၄ နှစ်အရွယ် ကလေးငယ်များကိုပင် ပစ်ခတ်ရန် အသင့်ဖြစ်နေရမည်ဟု အတန်းထဲတွင် ပြောကြားနေသည့် ဗီဒီယိုဖိုင် ထွက်ပေါ်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
-   "published": "2026-12-26T01:08:32Z"
-  },
-  {
-   "id": "a-80912da7a0c91c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iranians mark Christmas amid war and economic hardship",
-   "title_my": "အီရန်နိုင်ငံသားများ စစ်ပွဲနှင့် စီးပွားရေးအခက်အခဲများကြားတွင် ခရစ္စမတ်ပွဲတော်ကို ကျင်းပ",
-   "summary_my": "တီဟီရန်မြို့ရှိ အီရန်နိုင်ငံသားများသည် ငြိမ်းချမ်းရေးနှင့် ပိုမိုကောင်းမွန်သော နှစ်သစ်ကို မျှော်လင့်ကြောင်း ဖော်ပြလျက် ခရစ္စမတ်ရာသီကို ကျင်းပခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-   "published": "2026-12-26T01:01:03Z"
   }
  ]
 }
