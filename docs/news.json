@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-27T15:01:43Z",
+ "updated": "2026-12-27T15:33:02Z",
  "articles": [
+  {
+   "id": "a-64a71465a12738",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man charged with murder of teen stabbed in Eltham",
+   "title_my": "အဲလ်သမ်မြို့တွင် ဆယ်ကျော်သက် လူသတ်မှုဖြင့် အမျိုးသားတစ်ဦးကို တရားစွဲဆို",
+   "summary_my": "အာချီကရက်စတန်ကို သတ်မှုဖြင့် အဒမ်ဆာလာသည် တနင်္လာနေ့တွင် တရားရုံးသို့ ရင်ဆိုင်သွားမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o",
+   "published": "2026-12-27T15:14:10Z"
+  },
+  {
+   "id": "a-90f2ed0635787c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Two police motorcyclists seriously injured in M40 crash",
+   "title_my": "M40 လမ်းပေါ်တွင် မော်တော်ဆိုင်ကယ် ရဲတပ်သားနှစ်ဦး ပြင်းထန်စွာ ဒဏ်ရာရ",
+   "summary_my": "လမ်းမပေါ်တွင် ဖြစ်ပွားခဲ့သော ယာဉ်တိုက်မှုကြောင့် ၎င်းတို့၏ ဆိုင်ကယ်ရဲတပ်သား နှစ်ဦး ပြင်းထန်စွာ ဒဏ်ရာရရှိခဲ့ကြောင်း ထိမ်းဗယ်လီရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo",
+   "published": "2026-12-27T15:07:08Z"
+  },
+  {
+   "id": "a-3cd09a5a7aae04",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "To Ally Pally and beyond: Buzz Lightyear joins costume capers at the darts",
+   "title_my": "ဘတ်ဇ်လိုက်နှစ်သည် လန်ဒန်ဒတ်စ်ပြိုင်ပွဲ ဝတ်စုံပြိုင်ပွဲတွင် ပါဝင်",
+   "summary_my": "ခရစ်စမတ်ရာသီ အစဉ်အလာတစ်ခုအနေဖြင့် ပံ့ပိုးကူညီသူများသည် လန်ဒန်မြို့တွင် ကျင်းပသည့် ကမ္ဘာ့ချန်ပီယံရှစ်ပြိုင်ပွဲအတွက် ဝတ်စုံများ ဝတ်ဆင်လာကြသည်။",
+   "url": "https://www.theguardian.com/sport/gallery/2026/dec/27/costumes-world-darts-championship-alexandra-palace-london",
+   "published": "2026-12-27T15:06:53Z"
+  },
+  {
+   "id": "a-89d465f948175e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+   "title_my": "ဟော်မုဇ်ရေလက်ကြားတွင် စစ်ပွဲဖြစ်ပွားနေစဉ် သင်္ဘောသားများ သေဆုံးပြီး ရေနံယိုစိမ့်မှုများ မြင့်တက်လာ",
+   "summary_my": "သင်္ဘောများ တိုက်ခိုက်ခံရမှုနှင့်အတူ ဟော်မုဇ်ရေလက်ကြားအတွင်းရှိ လှေတစ်စင်းပေါ်မှနေ၍ အယ်လ်ဂျာဇီးယား သတင်းထောက် မာလစ်ထရိနားက သတင်းပေးပို့ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+   "published": "2026-12-27T15:06:02Z"
+  },
+  {
+   "id": "a-55c9790fcbb7ab",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Manchester United v Nottingham Forest: Premier League – live",
+   "title_my": "မန်ချက်စတာယူနိုက်တက် နှင့် နော်တင်ဟမ်ဖောရက်စ် ပရီးမီးယားလိဂ်ပွဲစဉ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "ဂရင်းနစ်စံတော်ချိန် 4:30 နာရီတွင် စတင်မည့် ပရီးမီးယားလိဂ်ပွဲစဉ် အပ်ဒိတ်များဖြစ်သည်။ ၎င်းတို့အနေဖြင့် အနိုင်ရရှိရန် အလွန်အမင်း လိုအပ်နေသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
+   "published": "2026-12-27T15:00:54Z"
+  },
+  {
+   "id": "a-01c93329820355",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+   "title_my": "ဂျေရုဆလမ်နေ့စဉ်သတင်း - တဲလ်အဗစ်မြို့တွင် ဆန္ဒပြမှုများရှိနေစဉ် இஸ்ரவேல்က ဟဇ်ဘိုလာခေါင်းဆောင်တစ်ဦးကို လုပ်ကြံသတ်ဖြတ်",
+   "summary_my": "အစ္စရေးသည် လက်ဘနွန်နိုင်ငံရှိ ဟဇ်ဘိုလာ တပ်မှူးတစ်ဦးနှင့် ဂါဇာရှိ ဟားမတ်စ် အရာရှိတစ်ဦးကို သတ်ဖြတ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+   "published": "2026-12-27T15:00:43Z"
+  },
   {
    "id": "a-acc866fd1788ce",
    "source": "TechCrunch",
@@ -12,6 +72,26 @@
    "published": "2026-12-27T15:00:00Z"
   },
   {
+   "id": "a-98c27c9a23287a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+   "title_my": "“ပထမဆုံးဆန္ဒကတော့ လုံခြုံတယ်လို့ ခံစားရဖို့ပါပဲ” - ဂါဇာလူငယ်များ၏ ၂၀၂၇ ခုနှစ်အတွက် မျှော်မှန်းချက်များ",
+   "summary_my": "စစ်ပွဲနှင့် အိုးအိမ်စွန့်ခွာရမှုများစွာကို နှစ်ပေါင်းများစွာ ဖြတ်သန်းခဲ့ရပြီးနောက် ပါလက်စတိုင်းလူငယ်များသည် လာမည့်နှစ်အတွက် ရည်မှန်းချက်များကို တဖြည်းဖြည်း ပြန်လည်ဖော်ဆောင်နေကြသည်။",
+   "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
+   "published": "2026-12-27T14:54:31Z"
+  },
+  {
+   "id": "a-19d46ec234a736",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+   "title_my": "ပြင်သစ် ရက်ပ်ပါ တီယာကိုလာ၏ ကင်မရូនပွဲတော်တွင် လူနင်းခံရမှုကြောင့် ပွဲကြည့်ပရိသတ်များ သေဆုံး",
+   "summary_my": "ကင်မရូនနိုင်ငံတွင် လူအုပ်ပိတ်မိ နင်းခံရမှုကြောင့် ပွဲကြည့်ပရိသတ် အနည်းဆုံး ကိုးဦး သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+   "published": "2026-12-27T14:50:32Z"
+  },
+  {
    "id": "a-93de41715b5ef9",
    "source": "BBC Sport",
    "category": "sport",
@@ -20,6 +100,16 @@
    "summary_my": "အိုင်ယာလန်လူမျိုး မြင်းဇာတ်ဆရာ ဂျာကီ ကနေဒီသည် တနင်္ဂနွေနေ့က Leopardstown ပြိုင်ပွဲ၏ နောက်ဆုံးအကျော့တွင် ပြင်းထန်စွာ လဲကျခဲ့ပြီးနောက် \"အလွန်နာကျင်နေသော်လည်း သတိကောင်းနေဆဲ\" ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cv1jjgxwjzyno",
    "published": "2026-12-27T14:47:32Z"
+  },
+  {
+   "id": "a-a067c715208b68",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+   "title_my": "ဟိန္ဒူအမျိုးသားရေးဝါဒီများ၏ ကန့်ကွက်မှုကြောင့် ဘောလီးဝုဒ်ဇာတ်ကားမှ ရုပ်ရှင်ခန်းတစ်ခုကို ဖြတ်တောက်",
+   "summary_my": "ရှားရုခ်ခန် ပါဝင်သရုပ်ဆောင်ထားသော King ရုပ်ရှင်ဇာတ်ကားတွင် ဟိန္ဒူဘုရားမ ဒူဂါအဖြစ် ဝတ်ဆင်ထားသည့် အမျိုးသမီးများပါဝင်သော တိုက်ခိုက်ခန်းကို ဖယ်ရှားခဲ့သည်။ ညာစွန်းရောက် ဟိန္ဒူအဖွဲ့အစည်းများ၏ ကန့်ကွက်မှုများကြောင့် ထိုကဲ့သို့ ဖြတ်တောက်ခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+   "published": "2026-12-27T14:46:18Z"
   },
   {
    "id": "a-6b6548f045c054",
@@ -2910,96 +3000,6 @@
    "summary_my": "ကမ္ဘာကျော်ဂိမ်းအတွက် တေးသီချင်းများ ရေးစပ်ရသည့် အတွေ့အကြုံမှာ \"အလွန်တရာ ရင်ခုန်လှုပ်ရှားဖွယ်ကောင်းသည်\" ဟု ဂျီချွန်းက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cwm2jjzd2yyjo",
    "published": "2026-12-26T07:27:51Z"
-  },
-  {
-   "id": "a-ec47eb3f84b979",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
-   "title_my": "NBA ၏ ပထမဆုံး ဖခင်နှင့် သား ထိပ်တိုက်ရင်ဆိုင်မှုတွင် Bronny က LeBron ကို ကာကွယ်နိုင်ခဲ့ပြီး ဖခင်ဖြစ်သူထက် အသာစီးရ",
-   "summary_my": "အကြီးတန်း James ၏ ပစ်ခတ်မှုကို အောင်မြင်စွာ တားဆီးနိုင်ခဲ့ပြီးနောက် Bronny James သည် NBA တွင် တစ်ဦးနှင့်တစ်ဦး ရင်ဆိုင်ကစားသည့် ပထမဆုံး ဖခင်နှင့် သားနှစ်ဦးအနက်မှ အသာစီးရရှိခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
-   "published": "2026-12-26T07:27:48Z"
-  },
-  {
-   "id": "a-7e32c8787e8900",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
-   "title_my": "Rams အသင်း၏ ပလေးအော့ဖ် အခွင့်အလမ်းများ ကျဆင်းသွားပြီးနောက် QB sneak အမှားအတွက် McVay တာဝန်ယူ",
-   "summary_my": "စနေနေ့က Seahawks အသင်းကို ရှုံးနိမ့်ခဲ့သည့်ပွဲတွင် အဟုန်ပြောင်းသွားစေခဲ့သော စတုတ္ထအကြိမ်မြောက် ကစားကွက်ဖန်တီးမှုအတွက် Rams အသင်းနည်းပြ Sean McVay က တာဝန်ယူခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss",
-   "published": "2026-12-26T07:27:48Z"
-  },
-  {
-   "id": "a-4d51b55ab2bae9",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "JSN torches All-Pro McDuffie to keep pace for single-season receiving record",
-   "title_my": "ရာသီအလိုက် ဖမ်းယူနိုင်မှုစံချိန်တင်ရန် JSN က All-Pro ကစားသမား McDuffie ကို အသာစီးရယူ",
-   "summary_my": "Seahawks ကြယ်ပွင့် WR Jaxon Smith-Njigba သည် All-Pro CB Trent McDuffie ကို ကျော်ဖြတ်ကာ ၁၂၁ ကိုက်နှင့် အနိုင်ဂိုးရရှိခဲ့ပြီးနောက် သမိုင်းကြောင်းအသစ် ထပ်မံရေးထိုးခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
-   "published": "2026-12-26T07:27:48Z"
-  },
-  {
-   "id": "a-1fac7a22a46f39",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Bills declare Christmas miracle after Moore returns from injury scare to catch pivotal TD",
-   "title_my": "အရေးပါသော အနိုင်ဂိုးကို ဖမ်းယူနိုင်ခဲ့သည့်အတွက် Bills အသင်း ခရစ္စမတ်အံ့ဖွယ်အဖြစ် ကြေညာ",
-   "summary_my": "DJ Moore သည် ဆိုးရွားသော ဒဏ်ရာရရှိမှုအဖြစ်မှ ပြန်လည်ကောင်းမွန်လာပြီး Josh Allen ၏ ၄၆ ကိုက်ပေးပို့မှုကို အနိုင်ဂိုးအဖြစ် ဖမ်းယူနိုင်ခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
-   "published": "2026-12-26T07:27:48Z"
-  },
-  {
-   "id": "a-1a782f696a6190",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Broncos' Bryant owns late fumble, Nix expresses faith in WR",
-   "title_my": "Broncos ကစားသမား Bryant သည် နောက်ကျခဲ့သည့် ဘောလုံးဆုံးရှုံးမှုကို ဝန်ခံပြီး Nix က WR ကို ယုံကြည်ကြောင်း ဖော်ပြ",
-   "summary_my": "Bills အသင်းကို ရှုံးနိမ့်သည့်ပွဲတွင် Pat Bryant ၏ ဘောလုံးဆုံးရှုံးမှုက Broncos အသင်း၏ နောက်ကျချေပမှုကို ရပ်တန့်စေခဲ့ပြီးနောက် သူသည် တာဝန်ယူကြောင်း ပြောကြားခဲ့သည်။ QB Bo Nix ကလည်း အရေးကြီးသည့်အချိန်တွင် Bryant ကို ဆက်လက်ယုံကြည်သွားမည်ဟု ဆိုသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
-   "published": "2026-12-26T07:27:48Z"
-  },
-  {
-   "id": "a-53802f1d4b4eba",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "LeBron gets mixed reception but reflects fondly on time in L.A.",
-   "title_my": "LeBron သည် ရောထွေးနေသော တုံ့ပြန်မှုများကို ရရှိခဲ့သော်လည်း L.A. တွင် ကုန်ဆုံးခဲ့သည့်အချိန်များကို လွမ်းဆွတ်အမှတ်ရနေ",
-   "summary_my": "LeBron James သည် ဖရီးအေဂျင်စီဖြင့် Philadelphia သို့ ပြောင်းရွှေ့သွားပြီးနောက် Lakers နှင့် ပထမဆုံးအကြိမ် ရင်ဆိုင်ကစားခဲ့ပြီး L.A. တွင် ကုန်ဆုံးခဲ့သည့်အချိန်များကို လွမ်းဆွတ်အမှတ်ရကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la",
-   "published": "2026-12-26T07:27:48Z"
-  },
-  {
-   "id": "a-da48a7f046813e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-   "title_my": "ဘေရွတ်မြို့တွင် ခရစ္စမတ်ပြီးနောက် ဟစ်ဇ်ဘိုလာထောက်ခံသူများနှင့် လုံခြုံရေးတပ်ဖွဲ့ဝင်များ ထိပ်တိုက်ရင်ဆိုင် ගැටුම්ဖြစ်ပွား",
-   "summary_my": "ဘေရွတ်မြို့ရှိ အစိုးရရုံးချုပ်အနီးတွင် ဟစ်ဇ်ဘိုလာထောက်ခံသူများသည် လက်ဘနွန်လုံခြုံရေးတပ်ဖွဲ့ဝင်များနှင့် ထိပ်တိုက်ရင်ဆိုင် ගැටුම්ဖြစ်ပွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-   "published": "2026-12-26T07:22:36Z"
-  },
-  {
-   "id": "a-107d9f59d0d9b3",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Are influencers changing the way we see car boot sales?",
-   "title_my": "செல்ဖီ များကို ကားပြပွဲများနှင့် ချိတ်ဆက်ပြသခြင်းများ ပြုလုပ်လျက်ရှိ",
-   "summary_my": "လူငယ်ဝယ်ယူသူများ ဒုတိယလက်စွဲပစ္စည်းများကို အဘယ်ကြောင့် စိတ်ဝင်စားလာကြသည်ကို ကျွမ်းကျင်သူ ၃ ဦးက ရှင်းပြထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo",
-   "published": "2026-12-26T07:11:56Z"
-  },
-  {
-   "id": "a-a64a39d65e773d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What the Middle East needs in 2027",
-   "title_my": "၂၀၂၇ ခုနှစ်တွင် အရှေ့အလယ်ပိုင်း ဒေသအတွက် မည်သည်တို့ လိုအပ်နေသနည်း",
-   "summary_my": "ဤဒေသသည် ၎င်းတို့၏ ကိုယ်ကျိုးစီးပွားကိုသာ ဦးစားပေးသော အစိုးရများထက် ပြည်သူများကို ကာကွယ်ပေးသော နိုင်ငံများကို လိုအပ်နေသည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
-   "published": "2026-12-26T07:06:49Z"
   }
  ]
 }
