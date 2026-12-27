@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-27T10:01:50Z",
+ "updated": "2026-12-27T10:31:43Z",
  "articles": [
+  {
+   "id": "a-800037130abb18",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+   "title_my": "လိင်၊ မူးယစ်ဆေးဝါးနှင့် သန်းနှင့်ချီသော စာချုပ်များ - ဤသည်မှာ LGBTQ+ ရုပ်ရှင်လောကအတွက် အကြီးမားဆုံးနှစ် ဖြစ်လာမည်လော။",
+   "summary_my": "La Bola Negra၊ Elsinore နှင့် Club Kid တို့သည် စီးပွားရေးအရရော ဝေဖန်ရေးအရပါ အောင်မြင်မှုများ ရရှိလာခြင်းကြောင့် အော်စကာဆုပေးပွဲသမိုင်းတွင် လိင်ပိုင်းဆိုင်ရာမတူကွဲပြားမှုများကို အထင်ရှားဆုံး ပြသနိုင်မည့်နှစ် ဖြစ်လာဖွယ်ရှိသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+   "published": "2026-12-27T10:00:48Z"
+  },
+  {
+   "id": "a-98e67bb810987a",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "‘I’d rather go to prison than let anyone buy my art’: the stubborn genius of Theodore Major, England’s forgotten master",
+   "title_my": "“ဘယ်သူ့ကိုမှ ကျုပ်ရဲ့အနုပညာကို ဝယ်ခွင့်ပေးမယ့်အစား ထောင်ထဲပဲ သွားမယ်” - အင်္ဂလန်၏ မေ့ပျောက်ခံထားရသော ပန်းချီဆရာကြီး Theodore Major ၏ စိတ်ဓာတ်မာကျောမှု",
+   "summary_my": "Major ကို John Berger က အသိအမှတ်ပြုခဲ့ပြီး LS Lowry ကိုယ်တိုင်ကပင် သူသည် Lowry ထက် ပိုကောင်းသည်ဟု ယူဆခဲ့သည်။ သို့သော် ဝီဂန်မြို့တွင် မွေးဖွားခဲ့သော ထိုပန်းချီဆရာသည် ဆင်းရဲမွဲတေစွာဖြင့် လူသိနည်းပါးစွာ ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+   "published": "2026-12-27T10:00:47Z"
+  },
   {
    "id": "a-4fe1915883a521",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "ယခုကံထူးရှင်သည် ယခုနှစ်အတွင်း EuroMillions ထီဆုကြီးကို ရရှိသည့် စတုတ္ထမြောက် ဗြိတိန်နိုင်ငံသား ဖြစ်လာသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo",
    "published": "2026-12-26T00:07:34Z"
-  },
-  {
-   "id": "a-ecb61ca65d1003",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The ice swimmer who lost her tolerance to cold... and then found it again",
-   "title_my": "ရေအေးဒဏ် ခံနိုင်စွမ်း ပျောက်ဆုံးသွားပြီးနောက် ပြန်လည်ရရှိခဲ့သည့် ရေကူးသမား",
-   "summary_my": "အဲလစ် ဂုဒ်ရစ်ချ်၏ အသက်မွေးဝမ်းကျောင်းသည် ရေအေးတွင် ကူးခတ်ခြင်းအပေါ် အခြေခံသော်လည်း မိခင်တစ်ဦး ဖြစ်လာပြီးနောက် အခြေအနေများ ပြောင်းလဲသွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo",
-   "published": "2026-12-26T00:00:55Z"
-  },
-  {
-   "id": "a-5ab0c2c9a2eb8f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
-   "title_my": "ညှစ်၍ရသော၊ ဆန့်၍ရသော၊ ဝယ်ယူရန် ခက်ခဲသော Squishy အရုပ်များ၏ နှစ်",
-   "summary_my": "Squishy အရုပ်များသည် ယခုနှစ်၏ လူကြိုက်အများဆုံး အရုပ်များထဲမှ တစ်ခုဖြစ်လာပြီး ကလေးများသာမက လူကြီးများကိုပါ စွဲဆောင်နိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o",
-   "published": "2026-12-26T00:00:32Z"
   }
  ]
 }
