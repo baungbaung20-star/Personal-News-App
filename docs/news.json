@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-28T06:31:32Z",
+ "updated": "2026-12-28T07:02:15Z",
  "articles": [
+  {
+   "id": "a-adc25000fbece0",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Reaves sheds fever, authors 'gutsy performance' in Lakers' win over Grizzlies",
+   "title_my": "Grizzlies အသင်းကို အနိုင်ရခဲ့သည့်ပွဲတွင် ဂျားဖာဖျားနာမှုကို ကျော်ဖြတ်ကာ Los Angeles Lakers အတွက် အကောင်းဆုံးကစားပြခဲ့သည့် Reaves",
+   "summary_my": "ခရစ္စမတ်နေ့က ရာသီ၏ အဆိုးရွားဆုံး ရှုံးနိမ့်မှုကို ကြုံတွေ့ခဲ့ရပြီးနောက် Austin Reaves သည် ဖျားနာမှုကြောင့် ညဘက်အိပ်မရဖြစ်ခဲ့သော်လည်း တနင်္ဂနွေနေ့က Memphis Grizzlies ကို 110-98 ဖြင့် အနိုင်ရရှိရန် အသင်းအား ကူညီပေးနိုင်ခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50898420/austin-reaves-sheds-fever-sparks-lakers-win-grizzlies",
+   "published": "2026-12-28T06:41:21Z"
+  },
+  {
+   "id": "a-1ee1004626131d",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Draymond admits 'awful' play, but urges updated discourse 'when I fix it'",
+   "title_my": "သူ့၏ကစားပုံ ဆိုးရွားနေကြောင်း ဝန်ခံခဲ့ပြီး အမှားပြင်ဆင်ပြီးချိန်တွင် သုံးသပ်ချက်အသစ်ပြုလုပ်ပေးရန် Draymond မေတ္တာရပ်ခံ",
+   "summary_my": "Warriors အသင်းဖော် Draymond Green သည် မကြာသေးမီက သူ၏ကစားပုံ ဆိုးရွားနေကြောင်း နှစ်ကြိမ်တိုင်တိုင် ဝန်ခံခဲ့ပြီး အသင်း၏ရာသီမပျက်စီးမီ ပိုမိုကြီးမားသော အကျိုးသက်ရောက်မှုများ ဖန်တီးနိုင်ရန် အချိန်မီပြင်ဆင်သွားမည်ဟု ကတိပြုခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50898395/warriors-draymond-green-admits-awful-play-urges-updated-discourse-fix-it",
+   "published": "2026-12-28T06:41:21Z"
+  },
+  {
+   "id": "a-777e395e9a8f6e",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "title_my": "ငါဟာ ဘယ်သူလဲ။ နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
+   "summary_my": "ယနေ့ခေတ် Who Am I?၊ Five in Five နှင့် Brainteaser တို့နှင့်အတူ သင်၏ဘောလုံးဗဟုသုတကို စမ်းသပ်လိုက်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o",
+   "published": "2026-12-28T06:38:24Z"
+  },
   {
    "id": "a-44e7045f2ce490",
    "source": "Variety",
@@ -90,6 +120,16 @@
    "summary_my": "ယူတားနှင့် ဝိုင်ယိုးမင်းနယ်စပ်တစ်လျှောက်ရှိ Bear River တောင်ကြားသည် ကွေ့ကောက်ကာ ရေစီးကြောင်းများနှင့် ပေါင်းဆုံလျက် \"4\" ဂဏန်းပုံစံ ဖြစ်ပေါ်နေသည်။",
    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
    "published": "2026-12-28T05:01:00Z"
+  },
+  {
+   "id": "a-8ebbd63d06c1cf",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "How bowling pins are helping Jenkins' Olympic dream",
+   "title_my": "ဘိုလင်းပင်များက Jenkins ၏ အိုလံပစ်အိပ်မက်ကို မည်သို့ကူညီပေးနေသနည်း",
+   "summary_my": "ကမ္ဘာ့စံချိန်တင် Mike Jenkins သည် အိုလံပစ်အားကစားပြိုင်ပွဲတွင် ပါဝင်ယှဉ်ပြိုင်သည့် ပထမဆုံး ဗြိတိသျှ ပါရာအားကစားသမား ဖြစ်လာရန် ရည်မှန်းထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo",
+   "published": "2026-12-28T04:39:29Z"
   },
   {
    "id": "a-999bac68cfa7dc",
@@ -2960,46 +3000,6 @@
    "summary_my": "ဂျီရန်လุยဂျီ ဒွန်နာရူမာ၏ အမှားကို ဂျယ်ရမီ ဒိုကူက အကောင်းဆုံး ချေပနိုင်ခဲ့ပြီး မန်ချက်စတာစီးတီးက နယူးကာဆယ်ယူနိုက်တက်ကို 2-1 ဖြင့် အနိုင်ရကာ ပရီးမီးယားလိဂ်တွင် အောက်တိုဘာလနောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် ဆက်တိုက်နိုင်ပွဲ ရရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo",
    "published": "2026-12-26T22:37:47Z"
-  },
-  {
-   "id": "a-fad1830af95002",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Contentious Hull equaliser earns draw with Liverpool",
-   "title_my": "လီဗာပူးနှင့်ပွဲတွင် အငြင်းပွားဖွယ် ချေပဂိုးဖြင့် ဟားလ်အသင်း သရေကျအောင် စွမ်းဆောင်နိုင်",
-   "summary_my": "ဟားလ်စီးတီးက နောက်မှလိုက်ကစားရင်း လီဗာပူးအသင်းနှင့် 1-1 ဂိုးဖြင့် သရေကျအောင် စွမ်းဆောင်နိုင်ခဲ့ပြီး ဧည့်သည်အသင်းမှာ ဖาวလ်မိသည့် ကိစ္စကြောင့် လူ ၁၀ ဦးဖြင့်သာ ခံစစ်ဆင်ခဲ့ရချိန်တွင် ချေပဂိုး ပေးလိုက်ရခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo",
-   "published": "2026-12-26T22:37:30Z"
-  },
-  {
-   "id": "a-a620bad41324fb",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-   "title_my": "အစောပိုင်းသွင်းဂိုးကြောင့် ဘုန်းမောက်ကို အနိုင်ရရှိခဲ့သည့် စပါးအသင်း",
-   "summary_my": "ဂျိမ်းစ် မက်ဒီဆန်က ပွဲစဉ်နှစ်ပွဲဆက်တိုက် ဂိုးသွင်းယူခဲ့ပြီး တော့တင်ဟမ်အသင်းက ဘုန်းမောက်ကို ကျော်ဖြတ်ကာ ပရီးမီးယားလိဂ်အဆင့် 11 သို့ တက်လှမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o",
-   "published": "2026-12-26T22:37:25Z"
-  },
-  {
-   "id": "a-fdfc5367a81b95",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Ipswich end four-match losing streak with goalless draw against Brentford",
-   "title_my": "ဘရန့်ဖို့ဒ်နှင့် ဂိုးမရှိသရေကျကာ ရှုံးပွဲဆက်နေမှုကို ရပ်တန့်နိုင်ခဲ့သည့် အစ်ဝှစ်ချ်အသင်း",
-   "summary_my": "အစ်ဝှစ်ချ်တောင်းအသင်းသည် ဂယ်ရီ အိုနေးလ်မရှိတော့သည့်ဘဝကို စတင်လိုက်ပြီး ဘရန့်ဖို့ဒ်အသင်းနှင့် အိမ်ကွင်းတွင် 0-0 ဖြင့် သရေကျကာ ပရီးမီးယားလိဂ်၌ ဆက်တိုက်ရှုံးပွဲ 4 ပွဲ ဆက်တိုက် ရပ်တန့်နိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro",
-   "published": "2026-12-26T22:37:20Z"
-  },
-  {
-   "id": "a-e4c91cd23e323a",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Hinshelwood stars as Brighton dominate struggling Fulham",
-   "title_my": "ဖူလ်ဟမ်ကို အနိုင်ယူရာတွင် တောက်ပခဲ့သည့် ဟင်းရှယ်ဝုဒ်",
-   "summary_my": "ဂျက် ဟင်းရှယ်ဝုဒ်က နှစ်ဂိုးသွင်းယူပေးခဲ့ပြီး ဘရိုက်တန်အသင်းက ခရေဗင်ကော့တေ့ဝင်းတွင် ဖူလ်ဟမ်ကို 4-0 ဖြင့် အနိုင်ယူကာ ပရီးမီးယားလိဂ်အဆင့် 2 သို့ တက်လှမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo",
-   "published": "2026-12-26T22:37:14Z"
   }
  ]
 }
