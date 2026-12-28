@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-28T18:03:45Z",
+ "updated": "2026-12-28T18:33:05Z",
  "articles": [
+  {
+   "id": "a-fbc7d74aa7d7e0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+   "title_my": "ထိုင်းနိုင်ငံအပေါ် ကန့်သတ်တိုက်ခိုက်မှုပြုလုပ်ရန် ထမ့်ပ် ရွေးချယ်ခဲ့သော်လည်း နောက်ဆက်တွဲအခြေအနေမှာ မသေချာသေးပါ",
+   "summary_my": "အမေရိကန်သမ္မတ၏ တိုက်ခိုက်ရသည့် အကြောင်းရင်းကို လာမည့်အပတ်များတွင် စမ်းသပ်ခံရမည်ဖြစ်ကြောင်း ဝါရှင်တန်သတင်းထောက် ဒန်နီရယ်ဘတ်ရှ်က ရေးသားထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo",
+   "published": "2026-12-28T18:15:46Z"
+  },
+  {
+   "id": "a-a7da1be3121cf4",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
+   "title_my": "တောင်အਫ਼ရိକနှင့်ပွဲတွင် အင်္ဂလန်အသင်းအတွက် အထူးခြားဆုံးကို လုပ်ဆောင်နိုင်မည်ဟု ထရက်စသစ် ယုံကြည်နေ",
+   "summary_my": "ဒုတိယ Test ပွဲစဉ်တွင် တောင်အਫ਼ရိକအသင်းကို အနိုင်ယူရန် ဧရာမရန်းအရေအတွက်ကို လိုက်လံရယူရမည်ဖြစ်သည်။ အင်္ဂလန်အသင်းသည် ထူးခြားသည့် အောင်ပွဲကို ရယူနိုင်လိမ့်မည်ဟု မားကပ်စ်ထရက်စသစ်က ယုံကြည်နေသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
+   "published": "2026-12-28T18:05:30Z"
+  },
+  {
+   "id": "a-b72b0bd18fd7a1",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
+   "title_my": "အမေရိကန်နိုင်ငံတွင် 2026 ကမ္ဘာ့ဖလားသည် အချိန်ကာလတစ်ခုမျှသာ ဖြစ်လာနေပြီ",
+   "summary_my": "အမှတ်တရများနှင့် အထိမ်းအမှတ်ပစ္စည်းများကို ကျွန်တော်တန်ဖိုးထားပြီး ဘောလုံးဝါသနာရှင်အသစ်များ ပေါ်ထွက်လာလိမ့်မည်ဟု ယုံကြည်သည်။ သို့သော် နိုင်ငံအတွင်း ဘောလုံးကစားနည်းအပေါ် သက်ရောက်မှုကို ယခုထိ ရှင်းလင်းစွာ မတွေ့ရသေးပေ။",
+   "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+   "published": "2026-12-28T18:00:26Z"
+  },
   {
    "id": "a-a200527a316271",
    "source": "Variety",
@@ -10,6 +40,16 @@
    "summary_my": "Peacock သည် အေမီ ပိုလာ၏ “Dig” ဟာသဇာတ်လမ်းတွဲကို ဒုတိယရာသီအတွက် ထပ်မံထုတ်လုပ်မည်ဟု ကြေညာခဲ့သည်။ ဤဇာတ်လမ်းတွဲတွင် ပိုလာနှင့် ဟျူး လော်ရီတို့ ပါဝင်သရုပ်ဆောင်ထားသည်။",
    "url": "https://variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914/",
    "published": "2026-12-28T18:00:00Z"
+  },
+  {
+   "id": "a-4ef0ebe4bd8cb7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump: Cuba was ‘a direct threat to our homeland’",
+   "title_my": "ထမ့်ပ် - ကျူးဘားနိုင်ငံသည် ကျွန်ုပ်တို့၏ပြည်တွင်းအတွက် တိုက်ရိုက်ခြိမ်းခြောက်မှုတစ်ခုဖြစ်သည်",
+   "summary_my": "ကျူးဘား၏ လက်နက်အစီအစဉ်သည် အမေရိကန်လုံခြုံရေးကို ခြိမ်းခြောက်နေကြောင်း အမေရိကန်သမ္မတ ဒေါ်နယ်ထမ့်ပ်က ပြောကြားခဲ့ပြီး ကျူးဘားက ယင်းစွပ်စွဲချက်ကို ငြင်းဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+   "published": "2026-12-28T17:52:55Z"
   },
   {
    "id": "a-5d181a70048171",
@@ -40,6 +80,16 @@
    "summary_my": "အသက် ၁၇ နှစ်အရွယ် ဆဲလ်သည် တတိယအဆင့်အထိ တက်လှမ်းနိုင်ခဲ့သော်လည်း အန်ဒရူး ဂီးလ်ဒင်းကို ၄-၂ ဂိုးဖြင့် ရှုံးနိမ့်ကာ ပြိုင်ပွဲမှ ထွက်ခွာခဲ့ရသည်။ ဂီးလ်ဒင်းက ဖျားနာနေမှုကို ကျော်ဖြတ်ကာ နောက်ဆုံး ၁၆ ဦးစာရင်းသို့ ပထမဆုံးအကြိမ် တက်လှမ်းနိုင်ခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
    "published": "2026-12-28T17:40:01Z"
+  },
+  {
+   "id": "a-7aced9b9ada74a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Building in Istanbul collapses onto highway during demolition",
+   "title_my": "အစ္စတန်ဘူလ်မြို့တွင် ပြိုကျပျက်စီးရေးလုပ်ဆောင်နေစဉ် အဆောက်အအုံတစ်ခု အဝေးပြေးလမ်းမပေါ်သို့ ပြိုကျကျဆင်း",
+   "summary_my": "အစ္စတန်ဘူလ်မြို့တွင် ထိန်းချုပ်ဖြိုဖျက်နေသည့် 11 ထပ်အဆောက်အအုံတစ်ခုသည် အဝေးပြေးလမ်းမပေါ်သို့ ပြိုကျကျဆင်းခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
+   "published": "2026-12-28T17:37:18Z"
   },
   {
    "id": "a-9c997a45ca119d",
@@ -2950,56 +3000,6 @@
    "summary_my": "ဂရင်းနစ်စံတော်ချိန် ညနေ ၆ နာရီမှစတင်သည့် တနင်္ဂနွေနေ့ပွဲစဉ်များမှ အပ်ဒိတ်များ။",
    "url": "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live",
    "published": "2026-12-27T17:48:25Z"
-  },
-  {
-   "id": "a-7cdaceba2a26d0",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "US northeast braces for another powerful winter storm",
-   "title_my": "အမေရိကန်အရှေ့မြောက်ပိုင်းတွင် အခြားသော အားကောင်းသည့် ဆောင်းရာသီမုန်တိုင်းအတွက် ကြိုတင်ပြင်ဆင်",
-   "summary_my": "နယူးယောက်၊ ဖီလာဒဲလ်ဖီးယားနှင့် ဝါရှင်တန် အပါအဝင် အဓိကမြို့ကြီးများသည် ဤဒေသကို ဖြတ်သန်းရန် ခန့်မှန်းထားသော အားကောင်းသည့် ဆောင်းမုန်တိုင်းမတိုင်မီ ရေကြီးမှုသတိပေးချက်အောက်တွင် ရှိနေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo",
-   "published": "2026-12-27T17:48:06Z"
-  },
-  {
-   "id": "a-31a0af5c27b34c",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Crystal Palace v Arsenal: Premier League – live",
-   "title_my": "ခရစ္စတယ်ပဲလေ့နှင့် အာဆင်နယ်: ပရီးမီးယားလိဂ် - တိုက်ရိုက်",
-   "summary_my": "ဂရင်းနစ်စံတော်ချိန် ည ၇ နာရီ ပွဲစတင်ချိန်မှစ၍ ပရီးမီးယားလိဂ် အပ်ဒိတ်များ။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
-   "published": "2026-12-27T17:46:13Z"
-  },
-  {
-   "id": "a-da35bd5af58a6c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center of Whiskey Brand Scandal",
-   "title_my": "ဝီစကီအမှတ်တံဆိပ် အရှုပ်တော်ပုံ၏ ဗဟိုချက်ရှိ စုံတွဲအား ရာဇဝတ်မှုဖြင့် တရားစွဲဆိုမှုကြောင့် ဖျော်ဖြေရေးလုပ်ငန်း ရင်းနှီးမြှုပ်နှံသူများ အံ့အားသင့်",
-   "summary_my": "ဒီဇင်ဘာလ ၇ ရက်နေ့တွင် ဖက်ဒရယ် တရားစွဲဆိုမှုနှင့် ဖမ်းဆီးမှုသတင်းများ ထွက်ပေါ်လာချိန်တွင် ဟောလိဝုဒ်နှင့် ရင်းနှီးမြှုပ်နှံမှုစက်ဝိုင်းများအတွင်း အလွန်အမင်း အံ့အားသင့်ခဲ့ကြသည်။ လွန်ခဲ့သည့် ဆယ်စုနှစ်အတွင်း အအောင်မြင်ဆုံး စတင်တည်ထောင်ခဲ့သည့် လုပ်ငန်းတစ်ခုဖြစ်သော Uncle Nearest Premium Whiskey ၏ နောက်ကွယ်မှ စွမ်းအားစုဖြစ်သည့် Fawn Weaver သည် ၎င်းမတိုင်မီ သုံးရက်ကပင် သတင်းဖြစ်လာခဲ့သည်။",
-   "url": "https://variety.com/2026/biz/news/uncle-nearest-fawn-keith-weaver-charges-fraud-shock-1236984661/",
-   "published": "2026-12-27T17:30:00Z"
-  },
-  {
-   "id": "a-740459231b1672",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Vodafone says cyberattack affected ‘limited information about some customers’",
-   "title_my": "ဗိုဒាហ្វုန်း ဆက်သွယ်ရေးကုမ္ပဏီကို ဆိုက်ဘာတိုက်ခိုက်မှုကြောင့် ဖောက်သည်အချို့၏ အချက်အလက်အချို့ ထိခိုက်ခဲ့သည်ဟု ဆို",
-   "summary_my": "မိုဘိုင်းဖုန်း အော်ပရေတာ ဗိုဒាហ្វုန်းက ဒီဇင်ဘာလ ၂၂ ရက်နေ့တွင် ဖြစ်ပွားခဲ့သော ဆိုက်ဘာတိုက်ခိုက်မှုကြောင့် ဖောက်သည်အချို့၏ ကန့်သတ်ထားသော အချက်အလက်များ ထိခိုက်ခဲ့ကြောင်း ကြေညာခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-   "published": "2026-12-27T17:18:49Z"
-  },
-  {
-   "id": "a-950b93bcdfe5cb",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Glasgow edge tight 1872 Cup tussle to go top of URC",
-   "title_my": "ယူအာစီ (URC) ဇယားထိပ်သို့ တက်လှမ်းရန် ဂလက်စကိုအသင်းက ၁၈၇၂ ဖလား ရုန်းကန်ပွဲတွင် အနိုင်ရ",
-   "summary_my": "ဂလက်စကို ဝယ်ရီယာ့စ်အသင်းသည် Murrayfield တွင် အချိန်နှောင်းပိုင်း သွင်းဂိုးတစ်ဂိုးဖြင့် အဒင်ဘာ့ဂ်အသင်းကို ကျဉ်းမြောင်းသော ရလဒ်ဖြင့် အနိုင်ယူကာ United Rugby Championship တွင် ပြိုင်ဘက် စကော့တလန်အသင်းကို ကျော်ဖြတ်ပြီး ထိပ်ဆုံးသို့ ရောက်ရှိသွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo",
-   "published": "2026-12-27T17:16:53Z"
   }
  ]
 }
