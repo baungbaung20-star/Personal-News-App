@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-28T09:01:53Z",
+ "updated": "2026-12-28T09:31:49Z",
  "articles": [
+  {
+   "id": "a-9aec9796a8e0e0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Why has the US struck Cuba and what do we know so far?",
+   "title_my": "အမေရိကန်က ကျူးဘားကို ဘာကြောင့် တိုက်ခိုက်ခဲ့သလဲ၊ လက်ရှိသိရှိထားသမျှမှာ ဘာတွေပါဝင်သလဲ",
+   "summary_my": "စစ်ရေးအရ အရေးယူမှုများ လုပ်ဆောင်လာနိုင်သည်ဟူသော ခန့်မှန်းချက်များ ထွက်ပေါ်နေပြီးနောက် ဟာဗားနားရှိ ရေတပ်စခန်းတစ်ခုကို အမေရိကန်က တိုက်ခိုက်ခဲ့ကြောင်း ထရမ့်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "published": "2026-12-28T09:26:40Z"
+  },
+  {
+   "id": "a-aac79d767fb145",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale",
+   "title_my": "Chiefs အသင်းသည် Kyle Shanahan နှင့် 49ers တို့အတွက် ဆက်လက်၍ အိပ်မက်ဆိုးတစ်ခု ဖြစ်နေဆဲ",
+   "summary_my": "San Francisco 49ers အသင်းသည် တနင်္ဂနွေနေ့ပွဲစဉ်မတိုင်မီ NFL ၏ အကောင်းဆုံးအသင်းအဖြစ် ရပ်တည်နေခဲ့သော်လည်း ၎င်းတို့၏ အားနည်းချက်များကို ရင်းနှီးပြီးသား ပြိုင်ဘက်က ဖော်ထုတ်ပြသခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/28/kyle-shanahan-san-francisco-49ers-kansas-city-chiefs",
+   "published": "2026-12-28T09:13:33Z"
+  },
+  {
+   "id": "a-574d1101d31c6b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+   "title_my": "ထိုင်ဝမ်သည် တရုတ်နိုင်ငံ၏ အစိတ်အပိုင်းဖြစ်ကြောင်း ထရမ့်၏ ပြောဆိုချက်ကို ပယ်ချ",
+   "summary_my": "ထိုင်ဝမ်၏ ပင်ကိုယ်လက္ခဏာသည် တရုတ်နှင့် သီးခြားဖြစ်ကြောင်းနှင့် 'Made in Taiwan ဆိုသည်မှာ Made in Taiwan သာဖြစ်သည်' ဟု နိုင်ငံခြားရေးဝန်ကြီးဌာနက အလေးပေးပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+   "published": "2026-12-28T09:06:26Z"
+  },
+  {
+   "id": "a-41335406e2289c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "England call up spinner Leach for third Test",
+   "title_my": "အင်္ဂလန်အသင်း တတိယမြောက် Test ပွဲစဉ်အတွက် ဘောလုံးလှည့်သူ Leach ကို ခေါ်ယူ",
+   "summary_my": "အင်္ဂလန်အသင်းသည် တောင်အာဖရိကနှင့် ကစားမည့် တတိယမြောက် Test ပွဲစဉ်အတွက် Jack Leach ကို အသင်းလူစာရင်းတွင် ထည့်သွင်းလိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o",
+   "published": "2026-12-28T09:00:58Z"
+  },
+  {
+   "id": "a-3eeaa4614f699e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+   "title_my": "နယ်စပ်တင်းမာမှုများ မြင့်တက်လာသဖြင့် ဆူဒန်က အီသီယိုးပီးယားဆိုင်ရာ သံအမတ်ကို ပြန်လည်ခေါ်ယူ",
+   "summary_my": "လုံခြုံရေးဆိုင်ရာ စိုးရိမ်မှုများကြောင့် Gallabat-Metema နယ်စပ်ဂိတ်ကို ပိတ်ပစ်ရန် စီစဉ်နေကြောင်း ဆူဒန်နိုင်ငံခြားရေးဝန်ကြီးက ကြေညာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+   "published": "2026-12-28T08:55:21Z"
+  },
   {
    "id": "a-b95ed6cb538ef9",
    "source": "BBC News",
@@ -230,6 +280,16 @@
    "summary_my": "ဟိန္ဒီဘာသာစကား လူသတ်မှုစုံစမ်းရေးဇာတ်လမ်း ‘Baawri’ ရုပ်ရှင်၏ နောက်ခံဇာတ်ဝင်ကြောကို Variety က သီးသန့်ဖော်ပြခဲ့သည်။ အဆိုပါဇာတ်ကားကို ဇန်နဝါရီ 8 ရက်နေ့တွင် Prime Video တွင် စတင်ပြသမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/tv/news/taapsee-pannu-boss-mother-in-law-sakshi-tanwar-baawri-1236984743/",
    "published": "2026-12-28T06:24:00Z"
+  },
+  {
+   "id": "a-2abdabea7cbc68",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "I was love-bombed and stalked on Snapchat",
+   "title_my": "ကျွန်မ Snapchat ပေါ်မှာ အချစ်စကားတွေနဲ့ အနှောင့်အယှက်ပေးခံခဲ့ရတယ်",
+   "summary_my": "Gaia Rose Cawley က သူမသည် အနိုင်ကျင့်ခံနေရကြောင်း သိရှိရန် တက္ကသိုလ်ဝန်ထမ်းများနှင့် ဆွေးနွေးမှုပြုလုပ်ခဲ့ရသည်ဟု ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqd01k5xle15o",
+   "published": "2026-12-28T06:18:58Z"
   },
   {
    "id": "a-c901cfd99ab205",
@@ -2940,66 +3000,6 @@
    "summary_my": "ဆန္ဒပြသူ ရာနှင့်ချီကာ သယ်လ်အဗစ်မြို့၏ ပင်မအမြန်လမ်းမပေါ်ရှိ အတားအဆီးများကို ဖောက်ထွက်ဝင်ရောက်ခဲ့ရာ လူစုခွဲရေးရဲများက အသံတိတ်ဗုံးများ အသုံးပြုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
    "published": "2026-12-27T00:40:13Z"
-  },
-  {
-   "id": "a-5e43af68b5b561",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
-   "title_my": "သတင်းစာများ - 'ပုပ်ရဟန်းမင်းကြီးလီယို၏ သမိုင်းဝင်ခရီးစဉ်ကို စီစဉ်နေ' နှင့် 'ရုရှားက ယူကေလေကြောင်းပျံသန်းမှုများ၏ GPS ကို ဟက်ခ်လုပ်ခဲ့'",
-   "summary_my": "တနင်္ဂနွေနေ့၏ ပထမစာမျက်နှာ သတင်းခေါင်းစဉ်များကို ဦးဆောင်နေသည့် အကြောင်းအရာများကို ဦးစွာကြည့်ရှုခြင်း ဖြစ်ပါသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo",
-   "published": "2026-12-27T00:30:37Z"
-  },
-  {
-   "id": "a-b38ccb50623546",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Demonstrators clash with police at Tel Aviv protest",
-   "title_my": "တယ်လ်အဗီฟ ဆန္ဒပြပွဲတွင် လူထုနှင့် ရဲတပ်ဖွဲ့တို့ ထိပ်တိုက်ရင်ဆိုင် ගැටුම්ဖြစ်ပွား",
-   "summary_my": "",
-   "url": "https://www.bbc.co.uk/programmes/p0pw863m",
-   "published": "2026-12-27T00:26:59Z"
-  },
-  {
-   "id": "a-c4a364651d6f55",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
-   "title_my": "ဓာတ်ပုံတစ်ပုံအရ Broncos အသင်း ရှုံးနိမ့်ခဲ့သည့် အဆုံးအဖြတ်အရေးပါသော အနေအထားတွင် Bryant ၏ ဘယ်ဘက်ဒူး မြေကြီးပေါ်သို့ ရောက်ရှိနေသည်ကို ပြသနေ",
-   "summary_my": "The Denver Post သတင်းစာတွင် ဖော်ပြခဲ့သော ဓာတ်ပုံတစ်ပုံအရ Broncos အသင်း၏ ဝါရင့်ကစားသမား Pat Bryant သည် ဘတ်ဖလို ဘီလ်စ် အသင်းနှင့် သောကြာနေ့က ကစားခဲ့ပြီး 24-20 ဖြင့် ရှုံးနိမ့်ခဲ့သည့်ပွဲတွင် ဘတ်ဖလို ဘီလ်စ် လုံခြုံရေးကစားသမား Cole Bishop က သူ၏ ဘယ်ဘက်လက်မောင်းကို ဆွဲကိုင်ထားစဉ် ဘယ်ဘက်ဒူးမှာ မြေကြီးပေါ်သို့ ရောက်ရှိနေခဲ့ကြောင်း ပြသနေပါသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss",
-   "published": "2026-12-27T00:26:32Z"
-  },
-  {
-   "id": "a-fd2ef3110c12e9",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Family affair: Bielema gets mayo bath with wife, kids after Illinois wins Duke's Bowl",
-   "title_my": "မိသားစုအရေး - Illinois အသင်း Duke's Bowl တွင် အနိုင်ရပြီးနောက် Bielema သည် ဇနီးနှင့် သားသမီးများနှင့်အတူ မေယိုနိစ်ရေချိုးခံခဲ့ရ",
-   "summary_my": "Illinois အသင်းသည် Duke's Mayo Bowl တွင် မြောက်ကာရိုလိုင်းနားကို 35-14 ဖြင့် အနိုင်ရရှိခဲ့ပြီး ပွဲအပြီးတွင် အသင်း၏ နည်းပြချုပ် Bret Bielema နှင့် သူ၏မိသားစုတို့သည် ဤပြိုင်ပွဲ၏ ရိုးရာဓလေ့ဖြစ်သော မေယိုနိစ်ဆော့စ်ဖြင့် ရေချိုးခြင်းကို ခံခဲ့ရသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50887552/illinois-tops-unc-duke-bowl-bielema-family-get-mayo-bath",
-   "published": "2026-12-27T00:26:32Z"
-  },
-  {
-   "id": "a-bd05957ee25c14",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Pistons' Cunningham to miss at least two more weeks with knee injury",
-   "title_my": "Pistons အသင်းမှ Cunningham သည် ဒူးဒဏ်ရာကြောင့် အနည်းဆုံး နှစ်ပတ်ထပ်မံ အနားယူရမည်",
-   "summary_my": "Pistons အသင်း၏ ကြယ်ပွင့်ကစားသမား Cade Cunningham သည် ညာဘက်ဒူးဒဏ်ရာမှ ပြန်လည်သက်သာလာစေရန်အတွက် အနည်းဆုံး နှစ်ပတ်ထပ်မံ အနားယူရမည်ဖြစ်ကြောင်း အသင်းက စနေနေ့တွင် ကြေညာခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50886862/pistons-star-cade-cunningham-miss-least-two-more-weeks",
-   "published": "2026-12-27T00:26:32Z"
-  },
-  {
-   "id": "a-70bd995e19cd7a",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Short-handed Giants will be without Banks, Adebo against Lions on MNF",
-   "title_my": "ကစားသမား အင်အားနည်းပါးနေသည့် Giants အသင်းသည် MNF ပွဲစဉ်တွင် Lions အသင်းကို ရင်ဆိုင်ရာ၌ Banks နှင့် Adebo တို့ ပါဝင်နိုင်မည် မဟုတ်",
-   "summary_my": "NFC East ဖလားဆွတ်ခူးရန် နီးစပ်နေပြီဖြစ်သော နယူးယောက် ဂျိုင်းယန့်စ် အသင်းသည် တနင်္လာနေ့ညတွင် အားကောင်းသည့် ဒီထရွိုက် လိုင်းယွန် အသင်းနှင့် ရင်ဆိုင်ရမည့်ပွဲတွင် Deonte Banks နှင့် Paulson Adebo တို့ ဒဏ်ရာများကြောင့် ပါဝင်နိုင်မည် မဟုတ်တော့သဖြင့် အဓိကနောက်ခံလူသုံးဦးကို လက်လွှတ်ရတော့မည် ဖြစ်သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
-   "published": "2026-12-27T00:26:32Z"
   }
  ]
 }
