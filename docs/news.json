@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-28T19:01:57Z",
+ "updated": "2026-12-28T19:32:15Z",
  "articles": [
+  {
+   "id": "a-35720a7ce99fe2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Everton owners at heart of crisis - but Moyes must also take blame",
+   "title_my": "အဗာတန်ပိုင်ရှင်များသည် အကျပ်အတည်း၏ အဓိကတရားခံဖြစ်သော်လည်း မိုယက်စ်လည်း တာဝန်ရှိသည်",
+   "summary_my": "အဗာတန်အသင်း၏ ပိုင်ရှင်များသည် နောက်ဆုံးပေါ် အကျပ်အတည်း၏ အဓိကအကြောင်းရင်းဖြစ်သော်လည်း မန်နေဂျာ ဒေးဗິດ မိုယက်စ်လည်း တာဝန်မှ ရှောင်လွှဲ၍မရကြောင်း ဘောလုံးဆောင်းပါးရှင် ဖီးလ်မက်နယ်တီက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
+   "published": "2026-12-28T19:25:37Z"
+  },
+  {
+   "id": "a-672342baa9c2da",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "The 50 Best Latin Songs of 2026",
+   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး လက်တင်သီချင်း 50 ပုဒ်",
+   "summary_my": "ကာရိုလ်ဂျီနှင့် ရှာကီရာတို့၏ လူကြိုက်များသော သီချင်းများအပြင် ဘတ်ဘန်းနီနှင့် မီလိုဂျေတို့၏ ဖန်တီးမှုများဖြင့် ပြည့်နှက်နေသော ယခုနှစ်တွင် လက်တင်တေးဂီတ၏ တီထွင်ဖန်တီးနိုင်စွမ်းကို ထင်ရှားစေခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-latin-lists/best-latin-songs-of-2026-1235677767/",
+   "published": "2026-12-28T19:15:11Z"
+  },
+  {
+   "id": "a-ca73ce1ce6e155",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "McParland hat-trick helps Northampton past Quins",
+   "title_my": "နော်သမ်တန်အသင်းကို အနိုင်ရရှိစေခဲ့သော မက်ပါ်လန်း၏ ဟက်ထริက်ဂိုးများ",
+   "summary_my": "ပရီးမီးယားလိဂ်ချန်ပီယံ နော်သမ်တန်စိန့်စ်အသင်းသည် အလွန်အမင်း တိုက်စစ်ဆင်ကစားခဲ့သော ဟာလီကွင်းစ်အသင်းကို အလီယန်ဇာစတเดียมတွင် အနိုင်ယူခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo",
+   "published": "2026-12-28T19:09:33Z"
+  },
+  {
+   "id": "a-0f71c03a31909c",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "How Hinge is courting an AI-wary Gen Z",
+   "title_my": "AI ကို သံသယဖြစ်နေသည့် Gen Z များကို Hinge က မည်သို့ ဆွဲဆောင်နေသနည်း",
+   "summary_my": "ချိန်းတွေ့သည့် အပ်ပလီကေးရှင်းလုပ်ငန်းများ အခက်အခဲကြုံနေရချိန်တွင် Hinge သည် ဆက်လက်ကြီးထွားနေဆဲဖြစ်ပြီး အသုံးပြုသူများ လိုချင်သည့်အရာအပေါ် အဓိကထားလုပ်ဆောင်နေခြင်းကြောင့်ဖြစ်ကြောင်း စီအီးအို ဂျက်ကီ ဂျန်တို့စ်က ပြောကြားခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+   "published": "2026-12-28T19:08:14Z"
+  },
+  {
+   "id": "a-823fa4e56040d1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Stokesian Sonny shows he can handle the heat",
+   "title_my": "ပူပြင်းမှုကို ခံနိုင်ရည်ရှိကြောင်း ပြသခဲ့သည့် စတုတ်ရှန်း ဆွန်နီ",
+   "summary_my": "တောင်အဖရိကအသင်းနှင့် ကစားသည့် ဒုတိယစမ်းသပ်ပွဲ တတိယနေ့တွင် အင်္ဂလန်အသင်း ရုန်းကန်နေရချိန်၌ ဆိုနီ ဘေကာသည် ပူပြင်းမှုကို ခံနိုင်ရည်ရှိကြောင်း ပြသခဲ့သည်ဟု စတီဖန် ရှီမီလ်က ရေးသားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo",
+   "published": "2026-12-28T19:06:37Z"
+  },
   {
    "id": "a-a025402cb87073",
    "source": "Variety",
@@ -10,6 +60,26 @@
    "summary_my": "ပြီးခဲ့သည့်တစ်ပတ်က ရာသီဥတုအလိုက် သီချင်းများကို ပိုမိုကြားနေရသည်မှာ သင်ထင်ယောင်ထင်မှား ဖြစ်နေခြင်းမဟုတ်ပါ။ Billboard Hot 100 ၏ ထိပ်တန်း သီချင်း ၅၀ ထဲတွင် စံချိန်တင် သီချင်း ၄၉ ပုဒ်မှာ ရာသီဥတုအလိုက် သီချင်းများဖြစ်ပြီး မာရီယာ ကယ်ရီ၏ နံပါတ် ၁ နေရာတွင် အကြိမ် ၂၀ ကျော် ရပ်တည်ခဲ့သည့် All I Want for Christmas Is You သီချင်းက ဦးဆောင်နေသည်။",
    "url": "https://variety.com/2026/music/news/mariah-carey-record-billboard-hot-100-holiday-songs-1236985211/",
    "published": "2026-12-28T18:50:12Z"
+  },
+  {
+   "id": "a-7ca1a42eb68143",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+   "title_my": "မဲခိုးမှုစွပ်စွဲချက်ဖြင့် ထိုင်းနိုင်ငံတော်တရားရုံးချုပ်က အထက်လွှတ်တော်အမတ် 25 ဦးကို ရပ်ဆိုင်းလိုက်",
+   "summary_my": "ရွေးကောက်ပွဲကော်မရှင်က 2024 ခုနှစ် အထက်လွှတ်တော်ရွေးကောက်ပွဲတွင် မဲခိုးရန်ကြံစည်ခဲ့ကြသည်ဟု လူ 77 ဦးကို စွဲချက်တင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+   "published": "2026-12-28T18:41:07Z"
+  },
+  {
+   "id": "a-ceadba1977c915",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+   "title_my": "သစ္စာဖောက် တိုက်ခိုက်မှုဟုဆိုကာ ကျူးဘားက အမေရိကန်နှင့် သံတမန်အဆက်အသွယ် ဖြတ်တောက်",
+   "summary_my": "အမေရိကန်၏ လေကြောင်းတိုက်ခိုက်မှုနောက်တွင် နိုင်ငံ၏ခေါင်းဆောင်များသည် ကျူးဘားကျွန်းမှ ထွက်ခွာမည်မဟုတ်ကြောင်း ကျူးဘားနိုင်ငံခြားရေးဝန်ကြီး ဘရူနို ရိုဒ្រីဂက်ဇ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+   "published": "2026-12-28T18:40:56Z"
   },
   {
    "id": "a-2a67843aea7e87",
@@ -2930,76 +3000,6 @@
    "summary_my": "အိုင်ယာလန်အစိုးရအနေဖြင့် နှစ်သစ်တွင် ပေါင်းစည်းရေးအတွက် စီမံချက်များကို ပိုမိုတိုးမြှင့်လုပ်ဆောင်သွားမည်ဖြစ်ကြောင်း ဆိုင်မွန် ဟားရစ်က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o",
    "published": "2026-12-27T18:22:24Z"
-  },
-  {
-   "id": "a-a067c715208b68",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-   "title_my": "ဟိန္ဒူအမျိုးသားရေးဝါဒီများ၏ ကန့်ကွက်မှုများကြောင့် ဘောလိုးဝုဒ်ဇာတ်ကားကြီးမှ ရုပ်ရှင်ဇာတ်ကွက်ကို ဖြတ်တောက်",
-   "summary_my": "ရှားရုခ်ခန်း ပါဝင်သရုပ်ဆောင်ထားသည့် King ဇာတ်ကားတွင် ဟိန္ဒူနတ်ဘုရားမ Durga ကဲ့သို့ ဝတ်ဆင်ထားသည့် အမျိုးသမီးများ၏ တိုက်ခိုက်ခန်းကို ဖယ်ရှားခဲ့သည်။ ဟိန္ဒူလက်ယာစွန်းအဖွဲ့များ၏ ကန့်ကွက်မှုများကြောင့် ဇာတ်ကားထုတ်လုပ်သူများက ယခုကဲ့သို့ ဆုံးဖြတ်ခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-   "published": "2026-12-27T18:09:21Z"
-  },
-  {
-   "id": "a-3402c1baac9548",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-   "title_my": "ဂျိုအို ပက်ဒရို အံ့အားသင့်ဖွယ် ပြန်လည်ပါဝင်လာပြီး ဂိုးသွင်းယူ",
-   "summary_my": "နှစ်လနီးပါး အနားယူခဲ့ရပြီးနောက် ချယ်ဆီးအသင်းဆီသို့ ပြန်လည်ရောက်ရှိလာသည့် ဂျိုအို ပက်ဒရိုသည် ပထမဆုံးပွဲမှာပင် ဂိုးသွင်းယူနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo",
-   "published": "2026-12-27T18:07:23Z"
-  },
-  {
-   "id": "a-33c7c6815726b1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-   "title_my": "RSF တပ်ဖွဲ့များသည် အီသီယိုးပီးယားနယ်မြေမှ တိုက်ခိုက်မှုစတင်ခဲ့ခြင်း မဟုတ်ကြောင်း အီသီယိုးပီးယား အစိုးရ တုံ့ပြန်",
-   "summary_my": "အရှေ့အာဖရိကရေးရာဆိုင်ရာ အီသီယိုးပီးယား ဝန်ကြီး၏ အကြံပေးပုဂ္ဂိုလ်က RSF တပ်ဖွဲ့များသည် အီသီယိုးပီးယားနယ်မြေမှနေ၍ တိုက်ခိုက်မှုများ ပြုလုပ်ခဲ့ခြင်း မရှိကြောင်း ငြင်းဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-   "published": "2026-12-27T18:04:36Z"
-  },
-  {
-   "id": "a-06e7932c5a51bf",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Ebola cases soar to 14,000 in DR Congo",
-   "title_my": "ကွန်ဂိုဒီမိုကရက်တစ်သမ္မတနိုင်ငံတွင် အီဘိုလာ ရောဂါကူးစက်သူ ၁၄၀၀၀ အထိ မြင့်တက်လာ",
-   "summary_my": "ယခင်ရက်က စာရင်းများနှင့်နှိုင်းယှဉ်ပါက ရောဂါကူးစက်သူ အရေအတွက် သိသိသာသာ မြင့်တက်လာခဲ့ပြီး နိုင်ငံအတွင်း အမြန်ဆုံးပြန့်နှံ့နေသည့် အီဘိုလာရောဂါ ဖြစ်ပွားမှုလည်း ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-   "published": "2026-12-27T18:01:45Z"
-  },
-  {
-   "id": "a-5c61308f756197",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Rare The Hobbit book found in Oxfam sells for £5,200",
-   "title_my": "Oxfam စာအုပ်ဆိုင်တွင် တွေ့ရှိရသည့် ရှားပါး The Hobbit စာအုပ် ပေါင် 5,200 ဖြင့် ရောင်းချရ",
-   "summary_my": "The Hobbit စာအုပ်ကို လန်ဒန်အနောက်ပိုင်း Portobello Road ရှိ Oxfam စာအုပ်ဆိုင်သို့ လှူဒါန်းထားသည့် ပစ္စည်းများထဲတွင် တွေ့ရှိခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o",
-   "published": "2026-12-27T18:01:34Z"
-  },
-  {
-   "id": "a-93c4d5ec1fb5e0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Helicopter crash in Nepal kills all four on board",
-   "title_my": "နီပေါနိုင်ငံတွင် ရဟတ်ယာဉ်ပျက်ကျမှုကြောင့် လိုက်ပါလာသူ ၄ ဦးစလုံး သေဆုံး",
-   "summary_my": "ယင်းလေယာဉ်သည် ရေအားလျှပ်စစ်စီမံကိန်းတစ်ခုအတွက် အလုပ်သမားများနှင့် ဆောက်လုပ်ရေးပစ္စည်းများကို တင်ဆောင်လာခြင်း ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-   "published": "2026-12-27T17:59:10Z"
-  },
-  {
-   "id": "a-7a69b2816812a5",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Exeter seal dramatic win over Saracens in Prem",
-   "title_my": "ပရီးမီးယားလိဂ်တွင် ဆာရာဆင်ကို အနိုင်ယူပြီး အက်ဆက်တာ အနိုင်ရရှိ",
-   "summary_my": "အက်ဆက်တာအသင်းသည် ဆာရာဆင်ကိုအသင်းကို ၂၀-၁၉ ဂိုးဖြင့် အနိုင်ရရှိခဲ့ပြီးနောက် ပွဲပြီးခါနီးတွင် ပင်နယ်တီဖြင့် အနိုင်ကို ထိန်းသိမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o",
-   "published": "2026-12-27T17:58:20Z"
   }
  ]
 }
