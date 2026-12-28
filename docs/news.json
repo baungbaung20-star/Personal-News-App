@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-28T20:31:42Z",
+ "updated": "2026-12-28T21:02:13Z",
  "articles": [
+  {
+   "id": "a-42832f019f9f5f",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Monday Night Club",
+   "title_my": "တနင်္လာနေ့ည ကလပ်အသင်း",
+   "summary_my": "မာ့က်ချပ်မန်နှင့်အတူ ခရစ်ဆัตတန်၊ စတီဖင်ဝါနော့ခ်နှင့် အဒမ်က్రాဖ်တန်တို့ ပါဝင်လာကြသည်။",
+   "url": "https://www.bbc.co.uk/sounds/play/m0035wcg",
+   "published": "2026-12-28T21:00:00Z"
+  },
+  {
+   "id": "a-b2aa08584b6656",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+   "title_my": "ဇန်နဝါရီလ၏ ထိပ်တန်းကစားသမားခေါ်ယူရေး ပစ်မှတ် ၁၀ ဦးမှာ မည်သူတို့နည်း။ ဗီနီစီးယက်စ်၊ နူဆာ၊ ရက်ရှ်ဖို့ဒ်တို့လား။",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်းသည် ကစားသမားခေါ်ယူရေးကာလကို လွှမ်းမိုးထားရန် မျှော်လင့်ထားသော်လည်း ရီးရဲလ်မက်ဒရစ်၊ ဘာစီလိုနာနှင့် အာဆင်နယ်တို့လည်း လှုပ်ရှားလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+   "published": "2026-12-28T20:42:01Z"
+  },
+  {
+   "id": "a-c7432ebaf23457",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "title_my": "OpenAI က သင်၏ လုပ်ငန်းလမ်းညွှန်ကို ထုတ်ပြန်သည့်အခါ - ၂၀၂၇ ခုနှစ်အတွက် AI တည်ထောင်သူများအတွက် သင်ခန်းစာ ၅ ရပ်",
+   "summary_my": "OpenAI နှင့် Anthropic တို့သည် ဈေးကွက်အသစ်များသို့ တိုးချဲ့ဝင်ရောက်လာစဉ် ဗင်ချာရင်းနှီးမြှုပ်နှံသူတစ်ဦးနှင့် နည်းပညာအကြီးအကဲနှစ်ဦးက ၂၀၂၇ ခုနှစ်တွင် ယှဉ်ပြိုင်နိုင်စွမ်းရှိပြီး အောင်မြင်ရန် ကြိုးပမ်းနေကြသော AI စတပ်အပ်တည်ထောင်သူများအတွက် သင်ခန်းစာ ၅ ရပ်ကို မျှဝေထားသည်။",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "published": "2026-12-28T20:33:01Z"
+  },
+  {
+   "id": "a-0c4f98ab960111",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+   "title_my": "ကယ်လီဖိုးနီးယားပြည်နယ်ရှိ ဆิกခ်ဘုရားကျောင်းတွင် ပစ်မှတ်ထားတိုက်ခိုက်မှုကြောင့် လူ ၆ ဦး ဒဏ်ရာရ",
+   "summary_my": "ဖรန့်ချ်ကမ့်မှ အာဏာပိုင်များက အဆိုပါပစ်ခတ်မှုမှာ သီးသန့်ဖြစ်ရပ်တစ်ခုဖြစ်ပြီး ပြည်သူ့လုံခြုံရေးအတွက် ဆက်လက်ခြိမ်းခြောက်မှု မရှိတော့ကြောင်း ဖော်ပြခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+   "published": "2026-12-28T20:28:00Z"
+  },
+  {
+   "id": "a-76127b905d5058",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Yemeni army commander leading troops against Houthis killed in Taiz",
+   "title_my": "တိုက် ၁ စစ်ဆင်ရေးတွင် ဟူသီများကို တိုက်ခိုက်နေသည့် ယီမင်စစ်တပ်မှ တပ်မှူးတစ်ဦး သေဆုံး",
+   "summary_my": "ဗိုလ်ချုပ်ကြီး ဟမ်ဒီရှုခရီသည် ယီမင်သမ္မတရုံး၏ ဖော်ပြချက်အရ တိုက် ၁ ဝန်းရံမှုကို ချိုးဖျက်ရေးတိုက်ပွဲကို ဦးဆောင်နေသူ ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+   "published": "2026-12-28T20:23:58Z"
+  },
   {
    "id": "a-66ab0d3ef913c0",
    "source": "Variety",
@@ -1672,6 +1722,16 @@
    "published": "2026-12-28T08:55:21Z"
   },
   {
+   "id": "a-89a3a6fec92336",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Can a word-guessing game keep AI under control?",
+   "title_my": "စကားလုံးခန့်မှန်းသည့် ဂိမ်းတစ်ခုက AI ကို ထိန်းချုပ်ထားနိုင်မည်လော။",
+   "summary_my": "Perplexity က ခေတ်မီ AI မော်ဒယ်များ၏ စွမ်းဆောင်ရည်များကို တိကျစွာတိုင်းတာနိုင်သည့် နည်းလမ်းကို ပေးစွမ်းသော်လည်း ၎င်းသည် ထင်သလောက် မရိုးရှင်းပေ။",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "published": "2026-12-28T08:55:00Z"
+  },
+  {
    "id": "a-b95ed6cb538ef9",
    "source": "BBC News",
    "category": "world",
@@ -2940,66 +3000,6 @@
    "summary_my": "Leicester အသင်းသည် အနားယူချိန်မတိုင်မီ Try ရမှတ်လေးကြိမ်ဖြင့် Bath ကို အနိုင်ယူကာ The Rec ကွင်းတွင် ရမှတ်ကောင်းဖြင့် အနိုင်ရရှိပြီး Premier League ထိပ်ဆုံးနေရာသို့ ပြန်လည်ရောက်ရှိလာခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo",
    "published": "2026-12-27T19:43:58Z"
-  },
-  {
-   "id": "a-4909f13086234e",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-   "title_my": "လွတ်လပ်မှုနှင့် ဆန္ဒ- မန်ချက်စတာယူနိုက်တက် တိုက်စစ်ပိုင်းတွင် ယုံကြည်ချက်အသစ်များ သွင်းပေးနေသည့် Pochettino",
-   "summary_my": "နော်တင်ဟမ်ဖောရက်စ်အသင်းကို အနိုင်ရရှိခဲ့သည့်ပွဲတွင် ဖာနန်เดสနှင့် ရပ်ရှ်ဖို့ဒ်တို့က တန်းဆင်းဇုန်တိုက်ပွဲအတွက် အသင့်ရှိနေကြောင်း ပြသခဲ့ကြသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
-   "published": "2026-12-27T19:37:18Z"
-  },
-  {
-   "id": "a-6e6d32574a793c",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Ulster beat Connacht in festive derby to extend run",
-   "title_my": "ပွဲဆက်တိုက်နိုင်ပွဲကို ဆက်ထိန်းနိုင်ရန် Connacht ကို အနိုင်ယူလိုက်သော Ulster",
-   "summary_my": "Ulster အသင်းသည် ပွဲကောင်းတစ်ပွဲတွင် Connacht အသင်းကို နောက်မှလိုက်ကစားကာ အနိုင်ရမှတ်ဖြင့် အနိုင်ယူခဲ့ပြီး ၎င်းတို့၏ အနိုင်ပွဲဆက်မှုကို ဆက်လက်ထိန်းသိမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o",
-   "published": "2026-12-27T19:35:56Z"
-  },
-  {
-   "id": "a-8e170930ce66db",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "title_my": "Gemini ၏ ကုဒ်ဝှက်စနစ်ကို အားနည်းစေခြင်းမှ ကာကွယ်ရန် အကာအကွယ်များ ထည့်သွင်းနေကြောင်း Google ပြောကြား",
-   "summary_my": "လုံခြုံရေးအတွက် AI မော်ဒယ်၏ စွမ်းဆောင်ရည်များကို ကန့်သတ်ခြင်းသည် နည်းပညာကုမ္ပဏီများအတွက် ခက်ခဲသော ဆုံးဖြတ်ချက်တစ်ခု ဖြစ်လာနိုင်သည်။",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-   "published": "2026-12-27T19:32:22Z"
-  },
-  {
-   "id": "a-53e8730650c33e",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "LSU to ‘I do’: Livvy Dunne and MLB star Paul Skenes announce engagement",
-   "title_my": "Livvy Dunne နှင့် MLB ကြယ်ပွင့် Paul Skenesတို့ စေ့စပ်ကြောင်း ကြေညာ",
-   "summary_my": "အသက် 24 နှစ်အရွယ် ကိုယ်ကာယအလှပြကစားသမား Livvy Dunne နှင့် ပစ်ချာပေါလ် Skenesတို့သည် နယူးယောက်မြို့တွင် ပြီးခဲ့သည့်အပတ်က စေ့စပ်ခဲ့ကြသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
-   "published": "2026-12-27T19:31:43Z"
-  },
-  {
-   "id": "a-b6e9c58fef6658",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-   "title_my": "ဆားဘီးယားနိုင်ငံတွင် သမ္မตသစ်ရွေးကောက်ပွဲအတွက် မဲရုံများပိတ်သိမ်း",
-   "summary_my": "ယခုလအစောပိုင်းက စက်ရုံတစ်ရုံ၌ ပေါက်ကွဲမှုဖြစ်ပွားပြီး လူ 20 သေဆုံးကာ 1,800 ဒဏ်ရာရရှိခဲ့ခြင်းကြောင့် မဲဆွယ်စည်းရုံးရေးကာလမှာ အရိပ်မိုးခံခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
-   "published": "2026-12-27T19:30:03Z"
-  },
-  {
-   "id": "a-dc9dd96a73ede1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Tributes to men killed in Christmas Day house fire",
-   "title_my": "ခရစ္စမတ်နေ့ အိမ်မီးလောင်မှုတွင် သေဆုံးသွားသူများအတွက် ဝမ်းနည်းဂုဏ်ပြုစကားများ",
-   "summary_my": "ဂိန်းစ်ဘရိုးမြို့ရှိ မီးလောင်မှုနှင့် ပတ်သက်၍ လူသုံးဦးကို ဖမ်းဆီးထားကြောင်း လင်ကွန်းရှိုင်းယား ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o",
-   "published": "2026-12-27T19:27:49Z"
   }
  ]
 }
