@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-28T02:31:26Z",
+ "updated": "2026-12-28T03:01:39Z",
  "articles": [
+  {
+   "id": "a-01a804c278f9d4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "title_my": "Nvidia ချစ်ပ် အရှုပ်တော်ပုံတွင် Megaspeed ကို ပထမဆုံး အရေးယူသည့် နိုင်ငံအဖြစ် စင်ကာပူ ရပ်တည်",
+   "summary_my": "ချစ်ပ် မှောင်ခိုကူးမှု စွပ်စွဲချက်များနှင့် အမှုဆောင်ဟောင်းတစ်ဦးနှင့် Jensen Huang တို့၏ အရေးကိစ္စကြောင့် အဆိုပါ ကုမ္ပဏီသည် စစ်ဆေးခံနေရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+   "published": "2026-12-28T02:47:31Z"
+  },
+  {
+   "id": "a-e200992e17d49d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Surprise sisters and epic adventures - five remarkable stories we heard this year",
+   "title_my": "အံ့အားသင့်ဖွယ် ညီအစ်မများနှင့် စွန့်စားခန်းများ - ယခုနှစ်တွင် ကျွန်ုပ်တို့ ကြားခဲ့ရသော ထူးခြားသည့် ပုံပြင် ၅ ပုဒ်",
+   "summary_my": "ယခုနှစ် BBC ပေါ့တ်ကာစ်များတွင် ကျွန်ုပ်တို့ ကြားခဲ့ရသော အောင်မြင်မှုနှင့် ပျော်ရွှင်စရာ ဇာတ်လမ်းအချို့ကို ပြန်လည် ဆင်ခြင်သုံးသပ်ထားပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro",
+   "published": "2026-12-28T02:36:18Z"
+  },
   {
    "id": "a-b4b013de13b6f6",
    "source": "Al Jazeera",
@@ -50,6 +70,16 @@
    "summary_my": "နိုင်ဂျီးရီးယားနိုင်ငံတွင် ခရစ္စမတ် விடுရက်ကာလအတွင်း လူအုပ်ပိမိမှု ၃ ကြိမ်ဖြစ်ပွားခဲ့ခြင်းကြောင့် လူဒါဇင်နှင့်ချီ၍ သေဆုံးခဲ့ရသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
    "published": "2026-12-28T01:29:16Z"
+  },
+  {
+   "id": "a-f132077d9dbff6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?",
+   "title_my": "၂၀၂၆ ခုနှစ်၏ နှစ်ပတ်လည် ဉာဏ်စမ်းပွဲ အပိုင်း ၄ - အိမ်ဖြူတော် သတင်းပြန်ကြားရေး အတွင်းရေးမှူးအဖြစ် Katie Zacharia သည် မည်မျှကြာကြာ တာဝန်ထမ်းဆောင်ခဲ့သနည်း။",
+   "summary_my": "၂၀၂၆ ခုနှစ်၏ နောက်ဆုံး ၃ လအတွင်း ကမ္ဘာပေါ်တွင် ဖြစ်ပျက်ခဲ့သည်များကို သင် မည်မျှအာရုံစိုက်ခဲ့သနည်း။",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo",
+   "published": "2026-12-28T01:01:56Z"
   },
   {
    "id": "a-f7f4b9080e5a72",
@@ -2970,36 +3000,6 @@
    "summary_my": "ထရမ့် အစိုးရအဖွဲ့က စစ်ရေးအရ ချဉ်းကပ်မှုကို တွန်းအားပေးနေစဉ် မက္ကဆီကိုအစိုးရသည် မူးယစ်ဆေးဝါး တိုက်ဖျက်ရေး လုပ်ငန်းများကို တိုးမြှင့်လုပ်ဆောင်လျက်ရှိသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
    "published": "2026-12-26T20:47:28Z"
-  },
-  {
-   "id": "a-66991de49d3e29",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
-   "title_my": "တေးသီချင်း ၂၀ ပါဝင်သည့် 'Girljunk Mixtape' ကို Doja Cat အံ့အားသင့်ဖွယ် ထုတ်ပြန်",
-   "summary_my": "ငါ့ရဲ့ mixtape ကို နှစ်သက်မယ်လို့ မျှော်လင့်ပါတယ်လို့ အဆိုတော်က စနေနေ့က ရေးသားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
-   "published": "2026-12-26T20:40:26Z"
-  },
-  {
-   "id": "a-b770b7b10bb249",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Watch: Landslide captured on CCTV in Indonesia",
-   "title_my": "ကြည့်ရှုရန် - ኢንဒိုနီးရှားတွင် CCTV ဖြင့် ရိုက်ကူးရမိခဲ့သော မြေပြိုမှု",
-   "summary_my": "မန်ဒေးဒေသတွင် ဖြစ်ပွားခဲ့သော မြေပြိုမှုကြောင့် လျှပ်စစ်မီးများ ပြတ်တောက်ခဲ့ပြီး လမ်းများနှင့် ယာဉ်များ ထိခိုက်ပျက်စီးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo",
-   "published": "2026-12-26T20:33:37Z"
-  },
-  {
-   "id": "a-e7622979c9bca2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-   "title_my": "အမေရိကန်သံရုံးကို ကာတိုက်ဟစ်ဇ်ဘိုလာ ခြိမ်းခြောက်ပြီးနောက် အီရတ်တွင် အထူးသတိအနေအထားဖြင့်နေ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-   "published": "2026-12-26T20:22:46Z"
   }
  ]
 }
