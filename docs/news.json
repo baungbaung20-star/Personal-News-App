@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-28T00:32:04Z",
+ "updated": "2026-12-28T01:01:42Z",
  "articles": [
+  {
+   "id": "a-572b72a983efa0",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "You don't need a receipt - your rights to return Christmas presents",
+   "title_my": "ခရစ္စမတ်လက်ဆောင်များ ပြန်လဲရန် ရာသီဥတုပြေလည်စေရန် ပြေစာ မလိုပါ - သင်၏အခွင့်အရေးများ",
+   "summary_my": "စားသုံးသူများသည် ပစ္စည်းပြန်အပ်ခြင်း၊ လဲလှယ်ခြင်း သို့မဟုတ် ငွေပြန်အမ်းခြင်းအတွက် အမျိုးမျိုးသော အခွင့်အရေးများရှိသည်။ သို့သော် ဆိုင်များသည် ယခုလိုနှစ်ကုန်ပိုင်းတွင် ပိုမိုလုပ်ဆောင်ပေးလေ့ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
+   "published": "2026-12-28T00:45:30Z"
+  },
+  {
+   "id": "a-adc3795ba039f8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Serbia’s Saicic set to win presidential vote",
+   "title_my": "ဆားဘီးယားနိုင်ငံမှ ဆိုင်စစ် သမ္မတရွေးကောက်ပွဲတွင် အနိုင်ရရန် သေချာနေ",
+   "summary_my": "ဆားဘီးယားနိုင်ငံ၏ ကျောင်းသားများဦးဆောင်သော ဆန္ဒပြလှုပ်ရှားမှုမှ ထောက်ခံအားပေးထားသည့် တက္ကသိုလ်ပါမောက္ခ ရာဒိုမီယာ ဆိုင်စစ်က အနိုင်ရရှိကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+   "published": "2026-12-28T00:37:14Z"
+  },
+  {
+   "id": "a-d35ddd442c2e1f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "After France, who will shape the Sahel?",
+   "title_my": "ပြင်သစ်ပြီးနောက် ဆာဟယ်ဒေသကို မည်သူက ပုံဖော်မည်နည်း",
+   "summary_my": "မာလီ၊ ဘာကီနာဖာဆိုနှင့် နိုက်ဂျာတို့သည် ပိုမိုလွတ်လပ်ရေးကို ရှာဖွေနေကြသော်လည်း ပြည်ပအင်အားစုများကို ဆက်လက်မှီခိုနေရဆဲဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+   "published": "2026-12-28T00:33:07Z"
+  },
   {
    "id": "a-fc8c7522ef02f9",
    "source": "Rolling Stone",
@@ -42,6 +72,16 @@
    "published": "2026-12-28T00:19:28Z"
   },
   {
+   "id": "a-af53d24f441ac1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+   "title_my": "ထမ့်၏ လောင်စာဆီ ပိတ်ဆို့မှုသည် ကျူးဘား၏ ကျန်းမာရေးစောင့်ရှောက်မှုကို မည်သို့ ထိခိုက်စေသနည်း",
+   "summary_my": "အမေရိကန်၏ ပိတ်ဆို့အရေးယူမှုများအောက်တွင် နက်ရှိုင်းလာသော ကျန်းမာရေးစောင့်ရှောက်မှု အကျပ်အတည်းက ကျူးဘားကို မကြာသေးမီကသမိုင်းတွင် အခက်ခဲဆုံးနှစ်ဆီသို့ တွန်းပို့ခဲ့ကြောင်း ကုလသမဂ္ဂက သတိပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+   "published": "2026-12-28T00:17:14Z"
+  },
+  {
    "id": "a-bee3ad8f14a1a0",
    "source": "ESPN",
    "category": "sport",
@@ -60,6 +100,26 @@
    "summary_my": "ဖန်တီးမှုဘောလုံးပွဲစဉ် ၁၆ ပတ်အတွက် အများဆုံး သွင်းယူနိုင်ခဲ့ကြသူများ။",
    "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
    "published": "2026-12-28T00:14:24Z"
+  },
+  {
+   "id": "a-642a36e8967e43",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+   "title_my": "တရုတ်နိုင်ငံသို့ ချစ်ပ်ပြားရောင်းချမှုကို ကန့်သတ်ရန် အမေရိကန်ကွန်ဂရက်၏ ကြိုးပမ်းမှုကို လက်မှတ်ရေးထိုးရန် ထမ့် ငြင်းဆို",
+   "summary_my": "၂၀၂၆ ခုနှစ် ပို့ကုန်ထိန်းချုပ်မှု ခေတ်မီဆန်းသစ်ရေး အက်ဥပဒေသည် တရုတ်နိုင်ငံနှင့် အမေရိကန်၏ ဆက်ဆံရေးကို ထိခိုက်စေသည်ဟု သမ္မတက ਦੋષတင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+   "published": "2026-12-28T00:09:28Z"
+  },
+  {
+   "id": "a-803ad72eb8de28",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း: တီဟီရန်သည် ကာကွယ်ရေးအသုံးစရိတ်ကို တိုးမြှင့်မည်ဖြစ်ပြီး အမေရိကန် ဒရုန်းကို ပစ်ချခဲ့ကြောင်း ဆို",
+   "summary_my": "အမေရိကန် ဒရုန်းတစ်စင်းကို ပစ်ချခဲ့ကြောင်းနှင့် ဟော်မုဇ်ရေလက်ကြားတွင် ရေအောက်မိုင်းများကို ထိမိပြီးနောက် ရေနံတင်သင်္ဘော နှစ်စင်း မီးလောင်ခဲ့ကြောင်း အီရန်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+   "published": "2026-12-28T00:00:00Z"
   },
   {
    "id": "a-d06bd40e7dc2e3",
@@ -2940,66 +3000,6 @@
    "summary_my": "ဤတေးသီချင်းပရောဂျက်သည် အမည်၊ ထွက်မည့်ရက်နှင့် အမျိုးအစားများ ပြောင်းလဲခဲ့သော်လည်း သူမ၏ နောက်ထပ်ထွက်ရှိမည့် တေးစီးရီးမှာ ပြီးစီးသွားပြီဖြစ်ကြောင်း အဆိုတော်က ဆိုသည်။",
    "url": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/",
    "published": "2026-12-26T19:45:55Z"
-  },
-  {
-   "id": "a-53c59d8dac2ccb",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Liverpool left fuming as John Egan earns Hull point with controversial equaliser",
-   "title_my": "အငြင်းပွားဖွယ် ချေပဂိုးကြောင့် ဟားလ်အသင်းနှင့် သရေကျကာ လီဗာပူးလ်အသင်း စိတ်ပျက်လက်ပျက်ဖြစ်ရ",
-   "summary_my": "ယော့ခ်ရှိုင်းယားသို့ လာရောက်ကစားခဲ့သော လီဗာပူးလ်အသင်းသည် ဂျွန်အီဂန်၏ ချေပဂိုးကြောင့် ပရီးမီးယားလိဂ်နိုင်ပွဲနှင့် လွဲချော်ခဲ့ရသည်။ အက်လက်စ် මැခ်အယ်လစ်စတာ၏ ခေါင်းတိုက်ဂိုးဖြင့် အသာစီးရခဲ့သော်လည်း လီဗာပူးလ်တို့ အခွင့်အရေးများကို အသုံးမချနိုင်ခဲ့ပေ။",
-   "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
-   "published": "2026-12-26T19:41:09Z"
-  },
-  {
-   "id": "a-69115c6dc32abf",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Parry hat-trick inspires Ospreys win against Scarlets",
-   "title_my": "ပါရီ၏ ဟက်ထริက်ဂိုးများကြောင့် စကာလက်စ်အသင်းကို အော့စပရီးစ်အသင်း အနိုင်ရ",
-   "summary_my": "ဆွမ်ဆီးမြို့တွင် ယှဉ်ပြိုင်ကစားခဲ့သော ယူနိုက်တက် ရပ်ဘီချန်ပီယံရှစ် ဒါဘီပွဲစဉ်၌ အော့စပရီးစ်အသင်း ခေါင်းဆောင်ဖက်စပ် ဆမ်ပါရီက သုံးဂိုးဆက် သွင်းယူကာ အသင်းကို အနိုင်ရရှိစေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo",
-   "published": "2026-12-26T19:35:10Z"
-  },
-  {
-   "id": "a-4d0a47bb510715",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-   "title_my": "ဟားလ်နှင့် လီဗာပူးလ် ပွဲစဉ်အတွက် ကစားသမားများ၏ ခြေစွမ်းအကဲဖြတ်ချက်",
-   "summary_my": "ပရီးမီးယားလိဂ်ပွဲစဉ်တွင် ၁ ဂိုးစီ သရေကျခဲ့ပြီးနောက် ဟားလ်နှင့် လီဗာပူးလ် ကစားသမားများ၏ ခြေစွမ်းအဆင့်သတ်မှတ်ချက်များ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
-   "published": "2026-12-26T19:34:43Z"
-  },
-  {
-   "id": "a-2afc317a85c4a6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-   "title_my": "မျှော်မှန်းထားသော အယ်လ်နီညို ရေကြီးမှုမတိုင်မီ မြို့တစ်မြို့ကို ရွှေ့ပြောင်းရန် ပါရာဂွေး ကြေညာ",
-   "summary_my": "လက်တင်အမေရိကတစ်ဝန်းတွင် အစွန်းရောက်ရာသီဥတုနှင့် ရေကြီးမှုများကို ဆက်လက်ဖြစ်ပေါ်စေသည့် အယ်လ်နီညိုကြောင့် ယခုကဲ့သို့ မိမိဆန္ဒအလျောက် ရွှေ့ပြောင်းမှုများ ပြုလုပ်နေခြင်းဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-   "published": "2026-12-26T19:31:34Z"
-  },
-  {
-   "id": "a-ac91f8e4c956fa",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Rotherham apologise after music played as fan treated",
-   "title_my": "ပရိသတ်တစ်ဦး ဆေးကုသမှုခံယူနေစဉ် တေးဂီတဖွင့်မိခဲ့ခြင်းအတွက် ရိုသာဟမ်အသင်း တောင်းပန်",
-   "summary_my": "ဘောက်ဆင်ဒေးပွဲစဉ်တွင် ရိုချယ်လ်အသင်းကို ရှုံးနိမ့်ခဲ့ပြီး ဆေးဘက်ဆိုင်ရာ အရေးပေါ်အခြေအနေ ဖြစ်ပေါ်နေစဉ် ကျယ်လောင်စပီကာမှ ခရစ္စမတ်တေးဂီတများ ဖွင့်မိခဲ့ခြင်းအတွက် ရိုသာဟမ်အသင်းက တောင်းပန်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo",
-   "published": "2026-12-26T19:27:08Z"
-  },
-  {
-   "id": "a-6f5ad9d7c410a0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-   "title_my": "ဒေးဗစ်မয়েစ်အပေါ် ဝေဖန်မှုများသည် မတရားဟု ဝေးနီက ဆိုသော်လည်း နောက်ဆုံးဆိုးရွားနေသည့် ရလဒ်များမှ သူလွတ်မြောက်နိုင်မည်လော",
-   "summary_my": "အဲဗာတန်အသင်းသည် ဆန်းဒါးလန်းအသင်းကို ရှုံးနိမ့်ခဲ့ပြီးနောက် ပွဲစဉ် ၇ ပွဲဆက်တိုက် အနိုင်မရရှိခဲ့ကာ ပရိသတ်များ၏ ကန့်ကွက်သံများနှင့် ရင်ဆိုင်ခဲ့ရသည်။ သို့သော် ဒေးဗစ်မয়েစ်အနေဖြင့် အခြေအနေများကို ပြန်လည်လှည့်ဖျားနိုင်မည်လော။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo",
-   "published": "2026-12-26T19:22:15Z"
   }
  ]
 }
