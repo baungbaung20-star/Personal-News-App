@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-28T19:32:15Z",
+ "updated": "2026-12-28T20:01:58Z",
  "articles": [
+  {
+   "id": "a-4e0be504ca3b71",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The US and Cuba: How we got here",
+   "title_my": "အမေရိကန်နှင့် ကျူးဘား - ဤအခြေအနေသို့ မည်သို့ ရောက်ရှိလာခဲ့ကြသနည်း",
+   "summary_my": "အမေရိကန်၏ ကျူးဘားအပေါ် တိုက်ခိုက်မှုတစ်ခုနောက်ပိုင်းတွင် ဤနိုင်ငံနှစ်ခု မိတ်ဆွေပျက်ဖြစ်လာရခြင်း၏ အဓိက အချက် ၇ ချက်ကို ပြန်လည် သုံးသပ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o",
+   "published": "2026-12-28T19:52:02Z"
+  },
+  {
+   "id": "a-2b84cdcda1772b",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+   "title_my": "စမတ်လက်စွပ်တစ်ကွင်းကို သုံးမလား၊ နှစ်သစ်အတွက် အသံသွင်းစက်ပစ္စည်း ၆ ခု",
+   "summary_my": "အသံသွင်းစက်ပစ္စည်းများသည် လက်စွပ်များ၊ ကီးပတ်များနှင့် နားကြပ်များစသည့် ပုံစံအမျိုးမျိုးဖြင့် ထွက်ပေါ်လာနေသည်။",
+   "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+   "published": "2026-12-28T19:41:10Z"
+  },
+  {
+   "id": "a-41f7b00d6c571b",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "SANTOS BRAVOS Are the New Kings of Latin Pop",
+   "title_my": "SANTOS BRAVOS သည် လက်တင်ပေါ့ပ်တေးဂီတ၏ ဘုရင်အသစ်များ ဖြစ်လာသည်",
+   "summary_my": "အဆိုတော်အဖွဲ့သည် ၎င်းတို့၏ ACRUX အီးပီသစ်၊ 2027 ခုနှစ်အတွက် ရည်မှန်းချက်ကြီးသော ဖျော်ဖြေပွဲများနှင့် အာရှ၏ ထိပ်တန်းစတားများနှင့် ပူးပေါင်းဆောင်ရွက်မှုများအကြောင်းကို ဆွေးနွေးခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-latin/santos-bravos-new-ep-interview-1235682188/",
+   "published": "2026-12-28T19:39:40Z"
+  },
+  {
+   "id": "a-e8592df635a006",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Scientists turned fish cells into lasers",
+   "title_my": "သိပ္ပံပညာရှင်များက ငါးဆဲလ်များကို လေဆာအလင်းတန်းများအဖြစ်သို့ ပြောင်းလဲခဲ့",
+   "summary_my": "လေဆာမထိုးမီ သို့မဟုတ် ထိုးပြီးနောက်ပိုင်းတွင် ငါးများသည် စိတ်တိုတတ်ခြင်း ရှိမရှိ ဆိုသည်ကိုမူ တရားဝင် ဖော်ပြထားခြင်း မရှိပေ။",
+   "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+   "published": "2026-12-28T19:35:02Z"
+  },
+  {
+   "id": "a-14f17eec897774",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement",
+   "title_my": "မူပိုင်ခွင့်ချိုးဖောက်မှုကြောင့် ဒီမွန်စလေးယား AI ပရိသတ်ဖန်တီးသည့် ရုပ်ရှင်ကို ဆိုနီ ကုမ္ပဏီ ဖြုတ်ချ",
+   "summary_my": "ဆိုနီမြူစလ်အင်တာတိန်းမန့်ဂျပန်က နာမည်ကြီးဒီမွန်စလေးယားရုပ်ရှင်၏ AI ဗားရှင်း ၁၀၃ မိနစ်စာ ဗီဒီယိုကို ဖြုတ်ချခဲ့သည်။ ၎င်းကို ဖန်တီးသူက ရက်ပေါင်း ၅ ရက်နှင့် ခန့်မှန်းခြေ ဒေါ်လာ ၂၀၀၀ ဖိုး ခရက်ဒစ် သုံးခဲ့ရသည်ဟု ဆိုသည်။",
+   "url": "https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/",
+   "published": "2026-12-28T19:34:01Z"
+  },
   {
    "id": "a-35720a7ce99fe2",
    "source": "BBC News",
@@ -2950,56 +3000,6 @@
    "summary_my": "အိန္ဒိယနိုင်ငံမှ ဒုက္ခသည်ဘဝဖြင့် ပြန်လာရန် Sheikh Hasina က စီစဉ်နေစဉ် ဘင်္ဂလားဒေ့ရှ်နိုင်ငံ၌ ဆန့်ကျင်ဆန္ဒပြသူများ စုဝေးခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
    "published": "2026-12-27T18:46:51Z"
-  },
-  {
-   "id": "a-b201d11238d0d8",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
-   "title_my": "Tielemans နှင့် Rashford တို့၏ သွင်းဂولများကြောင့် Nottingham Forest ကို အနိုင်ရကာ မန်ချက်စတာယူနိုက်တက် အဆင့်ဇယားအောက်ဆုံးမှ လွတ်မြောက်",
-   "summary_my": "မာကတ်စ် ရက်ရှ်ဖို့ဒ်၏ နှစ်နှစ်ကျော်အတွင်း ပထမဆုံးသွင်းဂولက မန်ချက်စတာယူနိုက်တက်ကို ယခုရာသီ တတိယမြောက်လိဂ်ပွဲအနိုင်ရရှိစေခဲ့ပြီး အသင်းကို အဆင့်ဇယားအောက်ဆုံးမှ ဆွဲထုတ်နိုင်ခဲ့သည်။ ၎င်းသည် 2024 ဒီဇင်ဘာ 1 ရက်နေ့က အ এဗာတန်ကို အနိုင်ရခဲ့သည့်ပွဲစဉ်နောက်ပိုင်း ပထမဆုံးသွင်းယူနိုင်ခြင်းဖြစ်သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
-   "published": "2026-12-27T18:40:31Z"
-  },
-  {
-   "id": "a-c5c4d38c5fd0b6",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
-   "title_my": "Harry Potter ရုပ်သံစီးရီးအသစ် ထွက်ရှိချိန်တွင် အေမာဝပ်ဆင်က အောက်စဖို့ဒ်တက္ကသိုလ်မှ မဟာဘွဲ့ရရှိ",
-   "summary_my": "အေမာဝပ်ဆင်သည် သူမ၏ ကိုယ်ရေးအချက်အလက်တွင် ဘွဲ့တစ်ခု ထပ်မံဖြည့်စွက်နိုင်ခဲ့ပြီဖြစ်သည်။ ဟယ်ရီပေါ်တာ မင်းသမီးလေးသည် အောက်စဖို့ဒ်တက္ကသိုလ်မှ ဖန်တီးမှုစာပေမဟာဘွဲ့ကို ကြာသပတေးနေ့က ရရှိခဲ့ကြောင်း အင်စတာဂရမ်တွင် ကြေညာခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
-   "published": "2026-12-27T18:40:07Z"
-  },
-  {
-   "id": "a-7938bcfebc8b2b",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "PDC World Darts third round: Beau Greaves and Luke Littler in action – live",
-   "title_my": "PDC ကမ္ဘာ့ဒါ့တ်စ်ပြိုင်ပွဲ တတိယအဆင့် - Beau Greaves နှင့် Luke Littler တို့ ယှဉ်ပြိုင်မည်",
-   "summary_my": "အလက်ဇန္ဒြားနန်းတော်တွင် ကျင်းပမည့် ဤဒါ့တ်စ်ပြိုင်ပွဲကြီးတွင် စိတ်လှုပ်ရှားဖွယ်ပွဲစဉ်များစွာ ပါဝင်နေသည်။ ကမ္ဘာ့အဆင့် 1 ကစားသမားသည် နောက်ဆုံးအစီအစဉ်တွင် ဝီလျံနှင့် ရင်ဆိုင်ယှဉ်ပြိုင်ရမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
-   "published": "2026-12-27T18:30:00Z"
-  },
-  {
-   "id": "a-f2357704094f54",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
-   "title_my": "မန်ယူအသင်း အနိုင်ရသည့်ပွဲတွင် ဂိုးသွင်းနိုင်ခဲ့သည့် ရက်ရှ်ဖို့ဒ်နှင့် အိုးလ်ထက်ဖိုဒ်ပွဲစဉ် ကစားသမားမှတ်ချက်များ",
-   "summary_my": "နော်တင်ဟမ်ဖောရက်စ်ကို အနိုင်ရခဲ့သောပွဲစဉ်တွင် ယူရီ တီလီမန်းစ်နှင့် မာကတ်စ် ရက်ရှ်ဖို့ဒ်တို့ ဂိုးသွင်းယူနိုင်ခဲ့ပြီး အိုးလ်ထက်ဖိုဒ်ကွင်းရှိ ကစားသမားများ၏ အကဲဖြတ်ချက်များကို ဖော်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo",
-   "published": "2026-12-27T18:24:04Z"
-  },
-  {
-   "id": "a-870b58579d2d2a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-   "title_my": "နယ်စပ်ဒေသ ဆန္ဒခံယူပွဲအတွက် အခြေခံအကြောင်းရင်း မရှိသေးကြောင်း UK တာဝန်ရှိသူများ ထပ်လောင်းပြောကြားပြီး အိုင်ယာလန် ဒုတိယဝန်ကြီးချုပ်က စီမံချက်များ ဆက်လက်လုပ်ဆောင်နေကြောင်း ဆို",
-   "summary_my": "အိုင်ယာလန်အစိုးရအနေဖြင့် နှစ်သစ်တွင် ပေါင်းစည်းရေးအတွက် စီမံချက်များကို ပိုမိုတိုးမြှင့်လုပ်ဆောင်သွားမည်ဖြစ်ကြောင်း ဆိုင်မွန် ဟားရစ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o",
-   "published": "2026-12-27T18:22:24Z"
   }
  ]
 }
