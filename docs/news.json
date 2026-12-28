@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-28T17:03:35Z",
+ "updated": "2026-12-28T17:33:25Z",
  "articles": [
+  {
+   "id": "a-7e007e72e21819",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "The Killers’ Dave Keuning to Undergo Heart Surgery After Surviving Stroke",
+   "title_my": "လေဖြတ်ခြင်းမှ သက်သာလာပြီးနောက် The Killers အဖွဲ့ဝင် Dave Keuning နှလုံးခွဲစိတ်ကုသမှု ခံယူမည်",
+   "summary_my": "ကြမ်းတမ်းသော ဝင်ရောက်စီးနူးခံရမှု အပါအဝင် ခက်ခဲပင်ပန်းခဲ့သော တစ်နှစ်တာကို ပြန်လည်သုံးသပ်ရင်း ဂီတသမား၏ ဇနီးဖြစ်သူက အဆိုပါသတင်းကို ဖော်ပြခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/the-killers-dave-keuning-heart-surgery-after-stroke-1235684071/",
+   "published": "2026-12-28T17:18:21Z"
+  },
+  {
+   "id": "a-ffca1c17f5011f",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+   "title_my": "Apple Watch Series 12 သည် နှစ်သစ်ကူးမတိုင်မီ ဈေးနှုန်းအကောင်းဆုံးသို့ ပြန်လည်ရောက်ရှိလာ",
+   "summary_my": "ယခုအခါ Amazon၊ Best Buy နှင့် Target တို့တွင် 42mm GPS ပါရှိသော Apple Watch Series 12 ကို ဒေါ်လာ 299 ဖြင့် ပြန်လည်ရောင်းချနေပြီဖြစ်သည်။",
+   "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+   "published": "2026-12-28T17:16:06Z"
+  },
+  {
+   "id": "a-c6a0162ff3b810",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Major airlines halt flights to Cuba after US air strikes",
+   "title_my": "အမေရိကန်၏ လေကြောင်းတိုက်ခိုက်မှုများနောက်ပိုင်း အဓိကလေကြောင်းလိုင်းများ ကျူးဘားသို့ ပျံသန်းမှုများ ရပ်ဆိုင်း",
+   "summary_my": "အမေရိကန် တိုက်ခိုက်မှုအပြီးတွင် FAA က လေကြောင်းပိုင်နက် ကန့်သတ်ချက်များကို တိုးမြှင့်ခဲ့ပြီး လေကြောင်းလိုင်းများက ကျူးဘားလေကြောင်းပိုင်နက်ကို ရှောင်ရှားရန် လမ်းကြောင်းပြောင်းခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+   "published": "2026-12-28T17:12:17Z"
+  },
+  {
+   "id": "a-9ed5d6de86f487",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Macron and UN say US strikes on Cuba violated international law",
+   "title_my": "အမေရိကန်၏ ကျူးဘားတိုက်ခိုက်မှုသည် နိုင်ငံတကာဥပဒေကို ချိုးဖောက်ကြောင်း မက်ခရွန်နှင့် ကုလသမဂ္ဂ ပြောကြား",
+   "summary_my": "ဂျာမနီ၊ ဗြိတိန်နှင့် ကနေဒါ အပါအဝင် နိုင်ငံများကလည်း ဟာဗားနားရှိ စစ်စခန်းတစ်ခုကို အမေရိကန်က တိုက်ခိုက်ခဲ့ပြီးနောက် စိုးရိမ်ပူပန်မှုများကို ထုတ်ဖော်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o",
+   "published": "2026-12-28T17:05:14Z"
+  },
+  {
+   "id": "a-3050ecd79738a1",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Why zombie-ant corpses linger longer",
+   "title_my": "တို့ဖတ်ပုရွက်ဆိတ် အသောင်းအေနများ အဘယ်ကြောင့် ကြာရှည်ခံသနည်း",
+   "summary_my": "ကူးစက်ခံထားရသော ပုရွက်ဆိတ်အလောင်းများသည် အခြားသော ကူးစက်ခံ ရေနေသတ္တဝါ သို့မဟုတ် အင်းဆက် အကြွင်းအကျန်များထက် လပေါင်းများစွာ ပိုမိုခံနိုင်ရည်ရှိသည်။",
+   "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+   "published": "2026-12-28T17:05:07Z"
+  },
+  {
+   "id": "a-9b8d8a445bab42",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Jones has never ‘felt stronger’ about making changes amid wreckage of Cowboys’ season",
+   "title_my": "Cowboys အသင်း၏ ရာသီပျက်စီးမှုကြားတွင် အပြောင်းအလဲလုပ်ရန် ဂျုန်းစ် ယုံကြည်ချက်အရှိဆုံးဖြစ်နေ",
+   "summary_my": "ဒယ်လက်စ်အသင်း ပိုင်ရှင်က ရာသီအပြောင်းအလဲတွင် ပြုပြင်ပြောင်းလဲမှုများ ပြုလုပ်မည်ဖြစ်ကြောင်း ကတိပြုခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/28/jones-has-never-felt-stronger-about-making-changes-amid-wreckage-of-cowboys-season",
+   "published": "2026-12-28T17:03:04Z"
+  },
   {
    "id": "a-a7188843ce3284",
    "source": "Rolling Stone",
@@ -10,6 +70,26 @@
    "summary_my": "Dolly Parton၊ Bob Weir၊ Glen Hansard နှင့် Sonny Rollins တို့သည် လွန်ခဲ့သည့်နှစ်အတွင်း ကွယ်လွန်ခဲ့ကြသည့် ထင်ရှားသော ဂီတသင်္ကေတ အနုပညာရှင်အချို့ ဖြစ်ကြသည်။",
    "url": "https://www.rollingstone.com/music/music-lists/musicians-singers-who-died-in-2026-1235680622/",
    "published": "2026-12-28T17:00:00Z"
+  },
+  {
+   "id": "a-198bbf582cf9b5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+   "title_my": "ဂရိနိုင်ငံ၏ နယ်စပ်ကို ကာကွယ်ခြင်းအတွက် ဂရိလူဝင်မှုကြီးကြပ်ရေးဝန်ကြီး တောင်းပန်ရန် ငြင်းဆို",
+   "summary_my": "ဂရိနိုင်ငံ၏ လူဝင်မှုကြီးကြပ်ရေးဝန်ကြီးက ခိုလှုံခွင့်တောင်းခံသူများနှင့် တရားမဝင် ရွှေ့ပြောင်းနေထိုင်သူများကို ဖိနှိပ်တိုက်ဖျက်သည့် နိုင်ငံ၏ မူဝါဒကို ကာကွယ်ပြောဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+   "published": "2026-12-28T17:00:00Z"
+  },
+  {
+   "id": "a-334723abe02253",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+   "title_my": "ဒါဖူးမှ နေရပ်စွန့်ခွာလာရသော မိခင်များ မိသားစုလိုအပ်ချက်အတွက် ကလေးများ၏ အစားအစာငါးပိကို ရောင်းချ",
+   "summary_my": "ဆူဒန်နိုင်ငံရှိ ဒုက္ခသည်စခန်းတစ်ခုတွင် ဆင်းရဲနွမ်းပါးသော မိခင်များသည် အခြေခံပစ္စည်းများ ဝယ်ယူရန်အတွက် အာဟာရချို့တဲ့သူများအတွက် သတ်မှတ်ထားသော အစားအစာများကို ခွဲဝေရောင်းချနေကြသည်။",
+   "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
+   "published": "2026-12-28T16:58:49Z"
   },
   {
    "id": "a-d8f96270d5fb6b",
@@ -2920,86 +3000,6 @@
    "summary_my": "ဖိုးဘီ ဘရစ်ဂျာ့စ်၏ ဖုန်းမသုံးရသည့် ဖျော်ဖြေပွဲမှသည် ဘရုစ် စပริงစတိန်း၏ ပြင်းထန်သော ဆန္ဒပြဖျော်ဖြေပွဲအထိ အကောင်းဆုံး တိုက်ရိုက်ဖျော်ဖြေပွဲများနှင့် ပွဲတော်များကို ဖော်ပြထားသည်။",
    "url": "https://www.rollingstone.com/music/music-lists/best-live-performances-of-2026-1235677850/",
    "published": "2026-12-27T16:35:36Z"
-  },
-  {
-   "id": "a-135d9442008db4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Gaza’s displaced children share their wishes for 2027",
-   "title_my": "ဂါဇာမှ အိုးမဲ့အိမ်မဲ့ဖြစ်ရသော ကလေးငယ်များ၏ ၂၀၂၇ ခုနှစ်အတွက် ဆန္ဒပြုချက်များ",
-   "summary_my": "ဂါဇာက စစ်ဘေးရှောင် ပါလက်စတိုင်း ကလေးငယ်များသည် ისသီရိလ၏ လူမျိုးတုံးသတ်ဖြတ်ရေးစစ်ပွဲ ပြီးဆုံးရန် မျှော်လင့်လျက် ၂၀၂၇ ခုနှစ်အတွက် ၎င်းတို့၏ ဆန္ဒများကို ရေးသားခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-   "published": "2026-12-27T16:31:03Z"
-  },
-  {
-   "id": "a-72e809ec7e993c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russian attacks kill at least 12 across Ukraine",
-   "title_my": "ယူကရိန်းတစ်ဝန်း ရုရှား၏ တိုက်ခိုက်မှုများကြောင့် အနည်းဆုံး ၁၂ ဦး သေဆုံး",
-   "summary_my": "ယူကရိန်းက ရုရှား၏ ဒုံးကျည်အစိတ်အပိုင်းစက်ရုံကို တိုက်ခိုက်ခဲ့ကြောင်း ပြောကြားခဲ့ပြီးနောက် ရုရှားက ဒရုန်းနှင့် လေကြောင်းဗုံးကြဲတိုက်ခိုက်မှုများကို ဆက်လက်လုပ်ဆောင်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-   "published": "2026-12-27T16:30:35Z"
-  },
-  {
-   "id": "a-3e6dddab5927b6",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
-   "title_my": "ရုံတင်ရုပ်ရှင်ဝင်ငွေ: ခရစ္စမတ်သီတင်းပတ်တွင် ဒေါ်လာ ၁၁၈ သန်းဖြင့် ဦးဆောင်နေသော 'Avengers: Doomsday' နှင့် ဒေါ်လာ ၅၆ သန်းဖြင့် စတင်ပြသသည့် 'Jumanji: Open World'",
-   "summary_my": "ဒစ္စနေး၏ မာဗယ် ရုပ်ရှင်ဆက် 'Avengers: Doomsday' သည် မြောက်အမေရိက ရုပ်ရှင်ရုံ ၄,၀၂၀ မှ ဒေါ်လာ ၁၁၈ သန်းဖြင့် ခရစ္စမတ်သီတင်းပတ် ရုံတင်ဝင်ငွေကို ဦးဆောင်ခဲ့သည်။ ကာတွန်းစာအုပ် အခြေပြု ရုပ်ရှင်ကြီးနှင့်အတူ ဆိုနီ၏ 'Jumanji: Open World' အစရှိသည့် အသစ်ထွက်ရှိလာသော ရုပ်ရှင်အချို့လည်း ထွက်ရှိလာခဲ့သည်။",
-   "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
-   "published": "2026-12-27T16:26:13Z"
-  },
-  {
-   "id": "a-ee393716d9c74c",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Hearts find away amid derby bedlam as Hibs' troubles laid bare",
-   "title_my": "အီဒင်ဘာ့ဂ် ဒါဘီပွဲစဉ်အတွင်း ရုန်းရင်းဆန်ခတ်မှုများကြားမှ အနိုင်ရသွားသော ဟတ်စ်နှင့် အခက်အခဲကြုံနေရသည့် ဟစ်ဘီယန်",
-   "summary_my": "အယ်လ်တီနာ၏ ထူးခြားသည့် အခိုက်အတန့်က အီဒင်ဘာ့ဂ် ဒါဘီပွဲစဉ်တွင် ဟတ်စ်နှင့် ဟစ်ဘီယန်တို့အကြား ကွာဟချက်ကို မီးမောင်းထိုးပြနေကြောင်း တမ် အင်္ဂလိပ်က ရေးသားထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo",
-   "published": "2026-12-27T16:20:12Z"
-  },
-  {
-   "id": "a-5f31dca3bda61c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
-   "title_my": "ဖရန့် အိုရှန်းသည် ၎င်း၏ ၇ နှစ်နီးပါးအတွင်း ပထမဆုံး သီချင်းအသစ်ကို ရုတ်တရက် ထွက်ရှိ",
-   "summary_my": "ကျယ်ကျယ်ပြန့်ပြန့် ကောလာဟလ ထွက်ပေါ်ခဲ့သည့်အတိုင်း ခရစ္စမတ်နေ့တွင် အပြည့်အစုံပါဝင်သည့် အခွေနှင့် ရုပ်ရှင် ထွက်မလာခဲ့သော်လည်း ဖရန့် အိုရှန်းသည် အားလပ်ရက် သီတင်းပတ်၏ သန်းခေါင်ယံအချိန်တွင် ခြောက်နှစ်အတွင်း ပထမဆုံး သီချင်းအသစ်ကို ထွက်ရှိခဲ့သည်။ ၎င်း၏ 'Blonded' ဆိုရှယ်မီဒီယာ အကောင့်များတွင် တင်ထားသော အဆိုပါသီချင်း မတိုင်မီ ပြောကြားချက်များ ပါဝင်သည်။",
-   "url": "https://variety.com/2026/music/news/frank-ocean-surprise-drop-new-song-1236981690/",
-   "published": "2026-12-27T16:18:21Z"
-  },
-  {
-   "id": "a-3c48e3649227a0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah holds funeral for commander killed in Israeli strike",
-   "title_my": "အစ္စရေးတို့၏ လေကြောင်းတိုက်ခိုက်မှုကြောင့် သေဆုံးခဲ့ရသည့် စစ်ဘက် တပ်မှူးအတွက် ဟဇ်ဘိုလာအဖွဲ့ သင်္ဂြိုဟ်ပွဲ ကျင်းပ",
-   "summary_my": "အစ္စရေးတို့၏ လေကြောင်းတိုက်ခိုက်မှုကြောင့် သေဆုံးသွားခဲ့သော စစ်ဘက်ဆိုင်ရာ စစ်ဦးစီးချုပ်အတွက် ဟဇ်ဘိုလာကို ထောက်ခံသူများ စုဝေးကာ သင်္ဂြိုဟ်ပွဲ ကျင်းပခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-   "published": "2026-12-27T16:17:30Z"
-  },
-  {
-   "id": "a-38bd4ba9527803",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Historic Paris BHV department store closes after 170 years",
-   "title_my": "သမိုင်းဝင် ပဲရစ်မြို့ရှိ BHV ကုန်တိုက်ကြီးသည် နှစ်ပေါင်း ၁၇၀ ကြာမြင့်ပြီးနောက် ပိတ်သိမ်း",
-   "summary_my": "၁၈၅၆ ခုနှစ်တွင် ဖွင့်လှစ်ခဲ့သော ကျော်ကြားသည့် အဆိုပါကုန်တိုက် ပိတ်သိမ်းရခြင်းမှာ နှစ်ပေါင်းများစွာ ကြုံတွေ့ခဲ့ရသော အခက်အခဲများနှင့် မကြာသေးမီက ဝယ်ယူရန် ကြိုးပမ်းမှုများ မအောင်မြင်ခဲ့ခြင်းတို့ကြောင့် ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
-   "published": "2026-12-27T16:09:39Z"
-  },
-  {
-   "id": "a-f18ae081277f19",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-   "title_my": "ဂျိုအို ပက်ဒရို ဟက်ထሪክသွင်းယူခဲ့သော်လည်း ချယ်ဆီးက ကွန်ဗန်ထရီကို အနိုင်ရချိန်တွင် ထပ်မံဒဏ်ရာရသွား",
-   "summary_my": "ချယ်ဆီးအသင်း၏ ပထမလူစာရင်းသို့ ပြန်လည်ရောက်ရှိလာချိန်တွင် ဟက်ထሪክသွင်းယူနိုင်ခဲ့ခြင်းမှာ ဂျိုအို ပက်ဒရိုအတွက် ဝမ်းသာစရာနှင့် စိုးရိမ်စရာ ဖြစ်စေခဲ့သည်။ သူ၏ တတိယမြောက်ဂိုး သွင်းယူပြီးနောက် မကြာမီမှာပင် ဒဏ်ရာကြောင့် လဲကျသွားခဲ့ပြီး ဆေးကုသမှု ခံယူခဲ့ရသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
-   "published": "2026-12-27T16:07:39Z"
   }
  ]
 }
