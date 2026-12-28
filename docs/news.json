@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-28T16:32:18Z",
+ "updated": "2026-12-28T17:03:35Z",
  "articles": [
+  {
+   "id": "a-a7188843ce3284",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "The Musicians We Lost in 2026",
+   "title_my": "2026 ခုနှစ်အတွင်း ကျွန်ုပ်တို့ ဆုံးရှုံးခဲ့ရသည့် ဂီတပညာရှင်များ",
+   "summary_my": "Dolly Parton၊ Bob Weir၊ Glen Hansard နှင့် Sonny Rollins တို့သည် လွန်ခဲ့သည့်နှစ်အတွင်း ကွယ်လွန်ခဲ့ကြသည့် ထင်ရှားသော ဂီတသင်္ကေတ အနုပညာရှင်အချို့ ဖြစ်ကြသည်။",
+   "url": "https://www.rollingstone.com/music/music-lists/musicians-singers-who-died-in-2026-1235680622/",
+   "published": "2026-12-28T17:00:00Z"
+  },
+  {
+   "id": "a-d8f96270d5fb6b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'It's bombs, not thunder': Cubans at home and abroad react to US attack",
+   "title_my": "'ဒါ မိုးခြိမ်းသံ မဟုတ်ဘူး၊ ဗုံးသံ ခေါ်တယ်' - အမေရိကန်၏ တိုက်ခိုက်မှုအပေါ် ပြည်တွင်းပြည်ပရှိ ကျူးဘားပြည်သူများ တုံ့ပြန်",
+   "summary_my": "ကျူးဘားအစိုးရသည် အမေရိကန်၏ တိုက်ခိုက်မှု ဖြစ်လာနိုင်ခြေအတွက် ပြင်ဆင်ထားကြရန် ၎င်း၏ နိုင်ငံသားများကို နှစ်ပေါင်းများစွာ ပြောကြားခဲ့သော်လည်း အမှန်တကယ် ဖြစ်ပွားလာချိန်တွင် တရားဝင် တုံ့ပြန်မှုမှာ နှေးကွေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o",
+   "published": "2026-12-28T16:53:59Z"
+  },
+  {
+   "id": "a-48a20701a6c9cb",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’",
+   "title_my": "'Secret Wars' သည် 'လုံးဝ ထင်မှတ်မထားသည်များ ဖြစ်လာမည်' ကို ရှင်းလင်းစေရန် 'Avengers: Doomsday' ဒါရိုက်တာများက Post-Credits အခန်းတွင် 'ဒိုင်နိုဆောများ' ထည့်သွင်းခဲ့",
+   "summary_my": "'Avengers: Doomsday' ပူးတွဲဒါရိုက်တာ Joe Russo က MCU အတွင်း ဒိုင်နိုဆောများ မထင်မှတ်ဘဲ ပေါ်ထွက်လာသည့် တုန်လှုပ်ဖွယ်ရာ post-credits အခန်းအကြောင်း ရှင်းပြထားသည်။ Red Hulk သည် ကြောက်မက်ဖွယ်ကောင်းသော ဒိုင်နိုဆောတစ်ကောင်ပေါ်တွင် စီးနင်းထားပြီး ၎င်းနောက်ကွယ်တွင် အခြား Hulk စီးနင်းသူအဖွဲ့ ပါဝင်သည်။",
+   "url": "https://variety.com/2026/film/news/avengers-doomsday-dinosaurs-post-credits-scene-1236985128/",
+   "published": "2026-12-28T16:34:33Z"
+  },
+  {
+   "id": "a-764d1d0b2914a4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Horner in the running to be Ferrari team boss",
+   "title_my": "Ferrari အသင်းခေါင်းဆောင် ဖြစ်လာရန် Horner ရေပန်းစားနေ",
+   "summary_my": "Ferrari သည် ၎င်းတို့၏ လစ်လပ်နေသော ရာထူးအတွက် Red Bull Racing အသင်း၏ အကြီးအကဲဟောင်း Christian Horner ကို ကမ်းလှမ်းဆွေးနွေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo",
+   "published": "2026-12-28T16:25:32Z"
+  },
   {
    "id": "a-8389d98f202275",
    "source": "BBC News",
@@ -10,6 +50,16 @@
    "summary_my": "PDC ကမ္ဘာ့ချန်ပီယံရှော့ပွဲတွင် ဆယ်န်းသီး လူငယ်ကစားသမား အာချီဆယ်ဖ်သည် အန်ဒရူး ဂီးလ်ဒင်းကို 4-2 ဂိုးဖြင့် ရှုံးနိမ့်ကာ ထွက်ခွာခဲ့ရသော်လည်း ဂယ်ရီ အန်ဒါဆန်ကမူ ဆက်လက်တက်လှမ်းနိုင်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o",
    "published": "2026-12-28T16:22:33Z"
+  },
+  {
+   "id": "a-18e55a2fbe2b77",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Sutton's predictions v superstar DJ Paul Oakenfold",
+   "title_my": "Sutton ၏ ခန့်မှန်းချက်များနှင့် စူပါစတား DJ Paul Oakenfold တို့၏ ပြိုင်ဆိုင်မှု",
+   "summary_my": "BBC Sport ဘောလုံးကျွမ်းကျင်သူ Chris Sutton သည် သီတင်းပတ်လယ် Premier League ပွဲစဉ်များအတွက် ၎င်း၏ ခန့်မှန်းချက်များဖြင့် စူပါစတား DJ Paul Oakenfold၊ BBC စာဖတ်သူများနှင့် AI တို့နှင့် ယှဉ်ပြိုင်ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
+   "published": "2026-12-28T16:21:26Z"
   },
   {
    "id": "a-77b3c7a3b620bc",
@@ -2950,56 +3000,6 @@
    "summary_my": "ချယ်ဆီးအသင်း၏ ပထမလူစာရင်းသို့ ပြန်လည်ရောက်ရှိလာချိန်တွင် ဟက်ထሪክသွင်းယူနိုင်ခဲ့ခြင်းမှာ ဂျိုအို ပက်ဒရိုအတွက် ဝမ်းသာစရာနှင့် စိုးရိမ်စရာ ဖြစ်စေခဲ့သည်။ သူ၏ တတိယမြောက်ဂိုး သွင်းယူပြီးနောက် မကြာမီမှာပင် ဒဏ်ရာကြောင့် လဲကျသွားခဲ့ပြီး ဆေးကုသမှု ခံယူခဲ့ရသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
    "published": "2026-12-27T16:07:39Z"
-  },
-  {
-   "id": "a-d34ef0e5210c3a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "title_my": "ဟိမဝန္တာဒေသတွင် စံချိန်တင် မိုးနှင့်နှင်း ကျဆင်းမှုကြောင့် ရေခဲပهနှင့် မြေပြိုမှုအန္တရာယ် စိုးရိမ်ရ",
-   "summary_my": "လွန်ခဲ့သော 48 နာရီအတွင်း အဆိုပါဒေသ၌ လူဦးရေ အနည်းဆုံး 12 ဦး သေဆုံးခဲ့ပြီး ကျွမ်းကျင်သူများက El Niño ရာသီဥတုနှင့် မိုးလေဝသ ပုံမှန်မဟုတ်ခြင်းတို့ကို ဆက်စပ်ပြောဆိုနေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
-   "published": "2026-12-27T16:00:48Z"
-  },
-  {
-   "id": "a-4a7cab9a2cbcf6",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-   "title_my": "Disrupt Startup Battlefield မှ ထိပ်တန်း စားသုံးသူ၊ ပညာရေးနည်းပညာနှင့် လူမှုအကျိုးပြု startup 21 ခု",
-   "summary_my": "TechCrunch ၏ Startup Battlefield ပြိုင်ပွဲသို့ နှစ်စဉ် လျှောက်လွှာထောင်ပေါင်းများစွာ ဝင်ရောက်လာလေ့ရှိသည်။ ဤတွင် စားသုံးသူ၊ ပညာရေးနည်းပညာနှင့် လူမှုအကျိုးပြု ዘርፎችမှ ရွေးချယ်ခံရသည့် startup 200 စာရင်းအပြည့်အစုံနှင့် ၎င်းတို့၏ ထူးခြားချက်များကို ဖော်ပြထားသည်။",
-   "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-   "published": "2026-12-27T16:00:00Z"
-  },
-  {
-   "id": "a-c46089aa174499",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Atkinson keeps England alive in gripping Test",
-   "title_my": "အက်ကင်ဆန်၏ အလွန်အမင်း ရုန်းကန်မှုကြောင့် အင်္ဂလန်အသင်း ဆက်လက် အသက်ဆက်နိုင်",
-   "summary_my": "Centurion Park ကွင်းတွင် တောင်အာဖရိကအသင်းနှင့် ယှဉ်ပြိုင်ကစားနေသည့် ဒုတိယမြောက် Test ပွဲစဉ်၏ စိတ်လှုပ်ရှားဖွယ် ဒုတိယနေ့တွင် Gus Atkinson ၏ ပြန်လည်တိုက်စစ်ဆင်မှုက အင်္ဂလန်အသင်းကို ဆက်လက် အသက်ဆက်စေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo",
-   "published": "2026-12-27T15:54:26Z"
-  },
-  {
-   "id": "a-c55779c6e8fc58",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ruth Jones vows Gavin and Stacey will not return to screens",
-   "title_my": "Gavin and Stacey ရုပ်သံအစီအစဉ် နောက်ထပ် ပြန်လည်လာတော့မည် မဟုတ်ဟု Ruth Jones ကတိပြု",
-   "summary_my": "သူမ၏ နာမည်ကြီး Gavin and Stacey အစီအစဉ်သည် TV ဖန်သားပြင်ပေါ်သို့ ပြန်လည်ရောက်ရှိလာတော့မည် မဟုတ်ကြောင်း Ruth Jones က The Times သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo",
-   "published": "2026-12-27T15:45:04Z"
-  },
-  {
-   "id": "a-73c54e41b6059b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-   "title_my": "El Niño ကြောင့် ဖြစ်ပေါ်လာသည့် ရေကြီးမှုများက ပါရာဂွေး၊ ဘရာဇီးနှင့် အီကွေဒอร์တို့တွင် ပျက်စီးဆုံးရှုံးမှုများ ဖြစ်ပွားစေ",
-   "summary_my": "El Niño ကြောင့် ဖြစ်ပွားသော ဆိုးရွားသည့် ရေကြီးမှုများကြောင့် ပါရာဂွေး၊ ဘရာဇီးနှင့် အီကွေဒอร์တို့ရှိ မိသားစုများသည် ၎င်းတို့၏ မြို့များကို စွန့်ခွာ တိမ်းရှောင်နေကြရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-   "published": "2026-12-27T15:23:21Z"
   }
  ]
 }
