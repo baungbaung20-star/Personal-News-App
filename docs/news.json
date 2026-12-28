@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-28T12:34:45Z",
+ "updated": "2026-12-28T13:02:40Z",
  "articles": [
+  {
+   "id": "a-4f078d6dacb708",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US strikes Cuba: What we know so far",
+   "title_my": "အမေရိကန်က ကျူးဘားကို တိုက်ခိုက်မှု - ကျွန်ုပ်တို့ သိရှိထားသမျှ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
+   "published": "2026-12-28T12:30:11Z"
+  },
   {
    "id": "a-ceb80ababb200f",
    "source": "The Verge",
@@ -1932,6 +1942,16 @@
    "published": "2026-12-27T18:01:45Z"
   },
   {
+   "id": "a-5c61308f756197",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Rare The Hobbit book found in Oxfam sells for £5,200",
+   "title_my": "Oxfam စာအုပ်ဆိုင်တွင် တွေ့ရှိရသည့် ရှားပါး The Hobbit စာအုပ် ပေါင် 5,200 ဖြင့် ရောင်းချရ",
+   "summary_my": "The Hobbit စာအုပ်ကို လန်ဒန်အနောက်ပိုင်း Portobello Road ရှိ Oxfam စာအုပ်ဆိုင်သို့ လှူဒါန်းထားသည့် ပစ္စည်းများထဲတွင် တွေ့ရှိခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o",
+   "published": "2026-12-27T18:01:34Z"
+  },
+  {
    "id": "a-93c4d5ec1fb5e0",
    "source": "Al Jazeera",
    "category": "world",
@@ -2980,26 +3000,6 @@
    "summary_my": "ဂါဒီအိုက်ဆန်ကော့၏ အစိုးရသစ်ကို ဖယ်ရှားသည်အထိ ဆန္ဒပြမှုများ ဆက်လက်ရှိနေမည်ဖြစ်ကြောင်း အစ္စရေးဝန်ကြီးချုပ်ဟောင်း ቤန်ဂျမင်နေတန်ယာဟုက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o",
    "published": "2026-12-27T07:58:57Z"
-  },
-  {
-   "id": "a-9137fc60464eb8",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Rookie Styles sparks 2 red zone takeaways as Commanders stay alive in NFC East",
-   "title_my": "ရုက္ကီကစားသမား Styles ၏ အရေးပါသော ဘောလုံးဖြတ်တောက်မှုများကြောင့် Commanders အသင်း NFC East တွင် ဆက်လက်ရှင်သန်",
-   "summary_my": "သုံးပတ်အတွင်း ဒုတိယအကြိမ်မြောက်အဖြစ် Washington လိုင်းဘက်ကာ Sonny Styles သည် Minnesota Vikings ကို 17-10 ဖြင့် အနိုင်ရရှိစေရန် အဓိက စွမ်းဆောင်ပေးခဲ့ပြီး 7-7-1 ရလဒ်ရှိသည့် Commanders အသင်း၏ ပလေးအောက်မျှော်လင့်ချက်ကို ဆက်လက်ရှင်သန်စေခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50889784/commanders-laud-sonny-styles-fueling-upset-vikings",
-   "published": "2026-12-27T07:55:49Z"
-  },
-  {
-   "id": "a-c4ec84d78cc775",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "South Africa v England: second Test, day two – live",
-   "title_my": "တောင်အာဖရိกနှင့် အင်္ဂလန် ဒုတိယမြောက် တက်စ်ပွဲ၊ ဒုတိယနေ့ - တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "ဂျီအမ်တီစံတော်ချိန် နံနက် 8 နာရီမှစတင်၍ ဒုတိယမြောက် တက်စ်ပွဲစဉ်အလိုက် အပ်ဒိတ်များကို ဖော်ပြနေပါသည်။ ပထမနေ့တွင် တောင်အာဖရိกကို 247 မှတ်ဖြင့် အားလုံး আউটလုပ်နိုင်ခဲ့သဖြင့် အင်္ဂလန်တို့ အနေဖြင့် အနေအထားကောင်း တစ်ရပ်တွင် ရှိနေပါသည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/27/south-africa-v-england-second-test-day-two-live",
-   "published": "2026-12-27T07:36:11Z"
   }
  ]
 }
