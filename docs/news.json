@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-28T13:02:40Z",
+ "updated": "2026-12-28T13:31:46Z",
  "articles": [
+  {
+   "id": "a-2fabe3dead1cf3",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+   "title_my": "Frank Ocean ၏ ခြောက်နှစ်အတွင်း ပထမဆုံးသီချင်းက ခရစ္စမတ်ရင်နာစရာနှင့် နှစ်သစ်ကူးသډ္ဓိဋ္ဌာန်ကို ထင်ဟပ်စေ",
+   "summary_my": "Instagram တွင် ကိုယ်တိုင်ထုတ်ဝေခဲ့သော ဤခေါင်းစဉ်မဲ့သီချင်းသည် 2020 ခုနှစ်က သူရပ်တန့်ခဲ့သည့် ဂန္ထဝင်သီချင်းများနှင့် တူညီနေသည်။ သို့သော် ခရစ္စမတ်နှင့် နှစ်သစ်ကူးကာလများသည် လူအချို့အတွက် စိတ်ဆင်းရဲစရာလည်း ဖြစ်စေနိုင်သည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+   "published": "2026-12-28T13:14:58Z"
+  },
+  {
+   "id": "a-92c2d6b3dd159b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cuba warns it will respond forcefully to any further US attacks",
+   "title_my": "အမေရိကန်၏ နောက်ထပ်တိုက်ခိုက်မှုများကို ပြင်းထန်စွာ တုံ့ပြန်သွားမည်ဟု ကျူးဘား သတိပေး",
+   "summary_my": "ဟားဗားနားမြို့ရှိ အမေရိကန်၏ လုံးဝအကြောင်းပြချက်မရှိသော တိုက်ခိုက်မှုကြောင့် လူတစ်ဦး ဒဏ်ရာရရှိခဲ့ကြောင်း ကျူးဘားသမ္မတ Miguel Diaz-Canel က ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss",
+   "published": "2026-12-28T13:03:58Z"
+  },
+  {
+   "id": "a-825f361fdedfc3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "The slow death of media freedom in Pakistan",
+   "title_my": "ပါကစ္စတန်တွင် မီဒီယာလွတ်လပ်ခွင့် တဖြည်းဖြည်း သေဆုံးလာနေမှု",
+   "summary_my": "ဆင်ဆာဖြတ်တောက်မှုများ မြင့်တက်လာခြင်းက ပါကစ္စတန်၏ မီဒီယာလွတ်လပ်ခွင့်ကို ပိတ်ပင်တားဆီးနေပြီး ဒီမိုကရေစီကို ထိခိုက်စေနေသည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/28/the-slow-death-of-media-freedom-in-pakistan?traffic_source=rss",
+   "published": "2026-12-28T13:01:22Z"
+  },
+  {
+   "id": "a-11c3f79a98c7b6",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "title_my": "ဇန်နဝါရီ 1 ရက်တွင် ကနေဒားမော်တော်ယာဉ်များနှင့် မော်တော်ယာဉ်ပိုစ့်ပစ္စည်းများအပေါ် အခွန်နှုန်းထားကို 50% အထိ Trump တိုးမြှင့်နိုင်",
+   "summary_my": "နိုင်ငံနှစ်ခုကြား ကုန်သွယ်ရေးဆွေးနွေးပွဲများ တိုးတက်မှုမရှိခြင်းကြောင့် ဇန်နဝါရီ 1 ရက် နောက်ဆုံးသတ်မှတ်ရက်ကို သမ္မတ Donald Trump က Truth Social ပို့စ်တွင် ကြေညာခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "published": "2026-12-28T13:00:41Z"
+  },
+  {
+   "id": "a-535832d7115bdf",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "2026 was the year that AI changed security forever",
+   "title_my": "2026 ခုနှစ်သည် AI က လုံခြုံရေးကို ထာဝစဉ် ပြောင်းလဲပစ်ခဲ့သည့် နှစ်ဖြစ်သည်",
+   "summary_my": "ယနေ့ခေတ် လုံခြုံရေးစနစ်များတွင် AI ၏ အခန်းကဏ္ဍတွင် ကောင်းကျိုး၊ ဆိုးကျိုးနှင့် လွန်ကဲစွာ ကြော်ငြာမှုများ ပါဝင်နေသည်။",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "published": "2026-12-28T13:00:38Z"
+  },
+  {
+   "id": "a-b4646091198159",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+   "title_my": "အာဆင်နယ်၏ ချန်ပီယံကာကွယ်ရေးအတွက် နောက်ဆုံးရိုက်ချက်ပြီးနောက် ဂျီမီလိဂ်က ပိုခက်ခဲလာသည်ဟု David Raya ခံစားရ",
+   "summary_my": "ယခင်နှစ်က အာဆင်နယ်၏ ပရီးမီးယားလိဂ် ချန်ပီယံဆုက ယခုနှစ်တွင် အလုပ်မဖြစ်တော့ဘဲ အသင်းအနေဖြင့် ပိုမိုခက်ခဲလာသည့် ပြိုင်ပွဲနှင့် လိုက်လျောညီထွေဖြစ်အောင် လုပ်ဆောင်ရမည်ဟု ၎င်းက ဆိုသည်။ ဂိုးသမား David Raya သည် တနင်္ဂနွေနေ့က Crystal Palace နှင့်ပွဲတွင် ပွဲချိန် 80 မိနစ်၌ ဂိုးပေးလိုက်ရသည့်အတွက် စိတ်ပျက်နေခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+   "published": "2026-12-28T13:00:20Z"
+  },
+  {
+   "id": "a-a3c8aaea9a04bd",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "U.S. closes Cuba airspace to commercial flights after attack",
+   "title_my": "တိုက်ခိုက်မှုဖြစ်ပွားပြီးနောက် ကျူးဘားလေပိုင်နက်ကို စီးပွားဖြစ်လေကြောင်းလိုင်းများအတွက် အမေရိကန် ပိတ်ပင်",
+   "summary_my": "American Airlines သည် အမေရိကန်နှင့် ကျူးဘားကြားတွင် အခြားသော အမေရိကန်လေကြောင်းလိုင်းများထက် ပိုမိုပျံသនနေသည်။",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "published": "2026-12-28T13:00:02Z"
+  },
+  {
+   "id": "a-a996544897333d",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "I’m ready to hand my inbox over to AI",
+   "title_my": "ကျွန်ုပ်၏ အီးမေးလ်ပုံးကို AI ထံ လွှဲပြောင်းပေးရန် အဆင်သင့်ဖြစ်နေပါပြီ",
+   "summary_my": "ကျွန်ုပ်၏ အီးမေးလ်ပုံးကို ဘယ်တော့မှ ထပ်မကြည့်ချင်တော့ပါ။ အီးမေးလ်များကို ဖျက်လိုက်သော်လည်း နောက်တစ်ရက်တွင် ပြန်ရောက်လာတတ်သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "published": "2026-12-28T13:00:00Z"
+  },
+  {
+   "id": "a-05f31c0d739274",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+   "title_my": "အစ်ပဆဝစ်အသင်းသည် နည်းပြချုပ်ခန့်အပ်ရန် ကားလို့စ် ကော်ဘီရန်နှင့် ဆွေးနွေးမှုများ ပြုလုပ်နေ",
+   "summary_my": "ပရီးမီးယားလိဂ်တွင် ဆက်လက်ရပ်တည်နိုင်ရေးအတွက် ကြိုးပမ်းရန် လက်ရှိတွင် ကားလို့စ် ကော်ဘီရန်နှင့် အဆင့်မြင့်ဆွေးနွေးမှုများ လုပ်ဆောင်နေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+   "published": "2026-12-28T12:53:56Z"
+  },
   {
    "id": "a-4f078d6dacb708",
    "source": "Al Jazeera",
@@ -2910,96 +3000,6 @@
    "summary_my": "နကမူရာ ယူအီချီ၊ ဆာကူရာ အယာနေနှင့် အီရှီကာဝါ ယူအီတို့သည် 2027 ခုနှစ် ဧပြီလတွင် ပြသရန်ရှိသည့် ဂျပန်နိုင်ငံ၏ နာမည်ကြီး ရိုဘော့ဇာတ်လမ်းတွဲသစ်တွင် အသံသွင်းသရုပ်ဆောင်ရန် ပါဝင်လာကြသည်။",
    "url": "https://variety.com/2026/tv/news/gundam-rg-xarx-zero-trailer-adds-cast-con-stages-stream-live-1236984719/",
    "published": "2026-12-27T08:49:28Z"
-  },
-  {
-   "id": "a-373d5f6dcaa477",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
-   "title_my": "နိုင်ဂျီးရီးယားနိုင်ငံတွင် ခရစ္စမတ် ပရဟိတပွဲများ၌ လူအုပ်ပိမိမှုကြောင့် လူဒါဇင်နှင့်ချီ သေဆုံး",
-   "summary_my": "နိုင်ဂျီးရီးယားနိုင်ငံရှိ ခရစ္စမတ် ပရဟိတပွဲများတွင် လူအုပ်ပိမိမှုကြောင့် နှစ်ရက်အတွင်း လူပေါင်း कम् कम 39 ဦး သေဆုံးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-   "published": "2026-12-27T08:36:45Z"
-  },
-  {
-   "id": "a-6e4e8899f4d865",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man charged with murdering woman on Christmas Day",
-   "title_my": "ခရစ္စမတ်နေ့တွင် အမျိုးသမီးတစ်ဦးကို သတ်ဖြတ်မှုဖြင့် အမျိုးသားတစ်ဦးအား တရားစွဲဆို",
-   "summary_my": "တီဆိုက်ဒ်၊ ဟတ်ထ်လီပูลရှိ နေအိမ်တစ်หลังတွင် အမျိုးသမီးတစ်ဦး သေဆုံးသွားကြောင်း အတည်ပြုပြီးနောက် ယခုကဲ့သို့ တရားစွဲဆိုခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckj00r3050rro",
-   "published": "2026-12-27T08:36:39Z"
-  },
-  {
-   "id": "a-258c71cb302f73",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Five WSL players we should all know about for 2027",
-   "title_my": "2027 ခုနှစ်အတွက် ကျွန်ုပ်တို့ အားလုံး သိထားသင့်သည့် WSL ကစားသမား 5 ဦး",
-   "summary_my": "ဘီဘီစီ စပို့စ်က အမျိုးသမီး စူပါလိဂ်မှ လူသိနည်းသော ကစားသမား 5 ဦးကို သုံးသပ်ဖော်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o",
-   "published": "2026-12-27T08:35:14Z"
-  },
-  {
-   "id": "a-7599b10f2e152d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-   "title_my": "အီသီယိုးပီးယား နယ်စပ်အနီး စစ်တပ်နှင့် RSF တို့ တိုက်ပွဲဖြစ်ပွားနေစဉ် လူသောင်းနှင့်ချီ၍ ဆူဒန်နိုင်ငံ၏ ဂါလာဘတ်မှ ထွက်ပြေး",
-   "summary_my": "ကုလသမဂ္ဂ ရွှေ့ပြောင်းသွားလာရေး အေဂျင်စီက လူပေါင်း 5,000 သည် တစ်ရက်တည်းအတွင်း အဆိုပါမြို့မှ ထွက်ပြေးခဲ့ကြသည်ဟု ဆိုသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
-   "published": "2026-12-27T08:23:42Z"
-  },
-  {
-   "id": "a-9611ec9e3662a1",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
-   "title_my": "Manchester United နှင့် Nottingham Forest ပွဲကြိုအခြေအနေများနှင့် Palace အသင်းက Arsenal ကို လက်ခံကစားမည်",
-   "summary_my": "ပွဲစဉ်များ မစတင်မီ နောက်ဆုံးရ သတင်းများနှင့် အင်တာဗิวများကို ဖော်ပြထားသည်။ Premier League ဇယားနှင့် ဂိုးသွင်းအများဆုံး ကစားသမားများကို ကြည့်ရှုနိုင်ပါသည်။",
-   "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
-   "published": "2026-12-27T08:19:53Z"
-  },
-  {
-   "id": "a-eb6f57a7c273f2",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Record rush to court before no-fault evictions ended",
-   "title_my": "အပြစ်မဲ့ အိမ်ငှားထုတ်ပယ်ခြင်းများ မရပ်ဆိုင်းမီ တရားရုံးသို့ စံချိန်တင် အစုလိုက်အပြုံလိုက် အပြေးအလွှား ရောက်ရှိလာကြ",
-   "summary_my": "အပြစ်မဲ့ အိမ်ငှားထုတ်ပယ်ခြင်းများကို မေလတွင် ဖျက်သိမ်းခဲ့သော်လည်း သတိပေးချက်ထုတ်ထားပြီးသော အိမ်ရှင်များသည် တရားရုံးတွင် တရားစွဲဆိုမှုများ စတင်ရန် ဇူလိုင် 31 ရက်အထိ အချိန်ရခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo",
-   "published": "2026-12-27T08:03:38Z"
-  },
-  {
-   "id": "a-2fcaab167cf971",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
-   "title_my": "သစ်ပင်ပုံစံ ဖန်တီးခဲ့သည် - လန်ဒန်၏ လျှို့ဝှက်အသံလွှင့်စက်များကို ကယ်တင်ရန် ပင်လယ်ဓားပြ ရေဒီယိုဝါသနာရှင်များ တောင်းဆို",
-   "summary_my": "လန်ဒန်မြို့၏ တရားမဝင် ရေဒီယိုအသံလွှင့်လုပ်ငန်းများတွင် အသုံးပြုခဲ့သည့် သမိုင်းဝင်ပစ္စည်းများကို ထိန်းသိမ်းရန် ဝါသနာရှင်များက တိုက်တွန်းထားသည်။",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
-   "published": "2026-12-27T08:00:47Z"
-  },
-  {
-   "id": "a-d97cc7d1787e4a",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-   "title_my": "ဗိုင်းနိုင်းဓာတ်ပြားများ ပြန်လည်ခေတ်စားလာခြင်း - ဗြိတိန်တွင် ယခုနှစ်၌ တေးသီချင်းရောင်းအား ၁၀ ရာခိုင်နှုန်းအထိ တက်လာနိုင်ဖွယ်ရှိ",
-   "summary_my": "ဆယ်စုနှစ် နှစ်ခုနီးပါး ကြီးထွားလာပြီးနောက် လာမည့်နှစ်တွင် ဗိုင်းနိုင်းဓာတ်ပြားများသည် စီဒီပြားများကို ကျော်လွန်ကာ ရောင်းအားအကောင်းဆုံး တေးသီချင်းပုံစံ ဖြစ်လာနိုင်ခြေရှိသည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
-   "published": "2026-12-27T08:00:45Z"
-  },
-  {
-   "id": "a-97afc4995009b3",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Demonstrators clash with police at Tel Aviv protest",
-   "title_my": "သယ်လ်အဗစ်မြို့ ဆန္ဒပြပွဲတွင် ဆန္ဒပြသူများနှင့် ရဲတပ်ဖွဲ့တို့ ထိပ်တိုက်ရင်ဆိုင် ගැටුම්ဖြစ်ပွား",
-   "summary_my": "ဂါဒီအိုက်ဆန်ကော့၏ အစိုးရသစ်ကို ဖယ်ရှားသည်အထိ ဆန္ဒပြမှုများ ဆက်လက်ရှိနေမည်ဖြစ်ကြောင်း အစ္စရေးဝန်ကြီးချုပ်ဟောင်း ቤန်ဂျမင်နေတန်ယာဟုက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o",
-   "published": "2026-12-27T07:58:57Z"
   }
  ]
 }
