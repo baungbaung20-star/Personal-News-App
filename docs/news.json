@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-28T21:02:13Z",
+ "updated": "2026-12-28T21:31:37Z",
  "articles": [
+  {
+   "id": "a-4aeca8392534d1",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Megaspeed now faces criminal charges in Singapore",
+   "title_my": "မက်ဂါစပိ ကုမ္ပဏီ စင်ကာပူတွင် ရာဇဝတ်မှုဆိုင်ရာ စွဲချက်များ ရင်ဆိုင်နေရ",
+   "summary_my": "Nvidia ရှုပ်ထွေးမှုနှင့် ပတ်သက်နေသော မက်ဂါစပိ ကုမ္ပဏီကို Nvidia ချစ်ပ်များပါဝင်သည့် ဒေါ်လာ ၁၆၂ သန်းခန့် တရားမဝင် လွှဲပြောင်းခဲ့သည်ဆိုသော စွဲချက်ဖြင့် စင်ကာပူနိုင်ငံက တရားစွဲဆိုလိုက်သည်။ ဤအမှုသည် အမေရိကန်၏ ပို့ကုန်စုံစမ်းစစ်ဆေးမှုနှင့် သီးခြားဖြစ်ပြီး ကုမ္ပဏီသည် ဖေဖော်ဝါရီလနှောင်းပိုင်းတွင် ရုံးချိန်းရှိသည်။",
+   "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+   "published": "2026-12-28T21:24:37Z"
+  },
+  {
+   "id": "a-bfb957330555be",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+   "title_my": "ကျူးဘား၏ ဒရုန်းနှင့် လက်နက်များသည် ခြိမ်းခြောက်မှုတစ်ခုဖြစ်ကြောင်း ထရပ်ဖ် ပြော - လေ့လာသုံးသပ်သူများက မည်သို့ယုံကြည်ကြသနည်း",
+   "summary_my": "ကျူးဘားစစ်တပ်တွင် အမေရိကန်ပြည်မကြီးကို ခြိမ်းခြောက်နိုင်သည့် နည်းပညာပိုင်းဆိုင်ရာ စွမ်းဆောင်ရည် ရှိမရှိကို ကျွမ်းကျင်သူအချို့က သံသယရှိနေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
+   "published": "2026-12-28T21:15:46Z"
+  },
+  {
+   "id": "a-c1e338e4e327d6",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Trump's attempts to prop up coal aren't working",
+   "title_my": "ကျောက်မီးသွေးကို ထောက်ပံ့ကူညီရန် ထရပ်ဖ်၏ ကြိုးပမ်းမှုများ အလုပ်မဖြစ်",
+   "summary_my": "လေအားနှင့် နေရောင်ခြည်စွမ်းအင်တို့ ဆက်လက် ကျယ်ပြန့်လာနေချိန်တွင် ကျောက်မီးသွေးသုံးစွဲမှုမှာ လွန်ခဲ့သောတစ်နှစ်ကထက် ၆ ရာခိုင်နှုန်းကျော် ကျဆင်းသွားခဲ့သည်။",
+   "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+   "published": "2026-12-28T21:06:04Z"
+  },
+  {
+   "id": "a-a6d1116ca16038",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
+   "title_my": "စပိန်အသင်းမှ လူးဝစ် ဒီ လာ ဖူအန်တေး - ကံတရားကို မယုံကြည်ပါ၊ ၎င်းသည် အစွမ်းအစမရှိသူများ သုံးသည့် စကားလုံးဖြစ်သည်",
+   "summary_my": "၂၀၁၃ ခုနှစ်က သေးငယ်သော သတင်းစာကြော်ငြာတစ်ခုက အလုပ်လက်မဲ့ဖြစ်နေသော နည်းပြအား ၂၀၂૬ ကမ္ဘာ့ဖလားတွင် အောင်မြင်မှုရရှိစေမည့် လမ်းကြောင်းပေါ်သို့ ရောက်ရှိစေခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+   "published": "2026-12-28T21:00:29Z"
+  },
   {
    "id": "a-42832f019f9f5f",
    "source": "BBC Sport",
@@ -10,6 +50,16 @@
    "summary_my": "မာ့က်ချပ်မန်နှင့်အတူ ခရစ်ဆัตတန်၊ စတီဖင်ဝါနော့ခ်နှင့် အဒမ်က్రాဖ်တန်တို့ ပါဝင်လာကြသည်။",
    "url": "https://www.bbc.co.uk/sounds/play/m0035wcg",
    "published": "2026-12-28T21:00:00Z"
+  },
+  {
+   "id": "a-7a31939b71a370",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "title_my": "နာဆာနှင့် Artemis Accords ပါတနာများ လကမ္ဘာစူးစမ်းလေ့လာရေးအတွက် အရှိန်အဟုန်မြှင့်တင်",
+   "summary_my": "နာဆာသည် ပွင့်လင်းမြင်သာပြီး ငြိမ်းချမ်းသော အာကာသစူးစမ်းလေ့လာမှုကို မြှင့်တင်ရန် Artemis Accords ဖြင့် အေဂျင်စီနှင့် ပူးပေါင်းဆောင်ရွက်နေသော ကမ္ဘာ့နိုင်ငံများ၏ ၄၀ ရာခိုင်နှုန်းဖြင့် ၂၀၂၇ ခုနှစ်သို့ ဦးတည်သွားမည်ဖြစ်သည်။ ဤတိုးတက်မှုနှင့်အတူ ၁၉၆၇ ခုနှစ် အပြင်ဘက်အာကာသဆိုင်ရာ စာချုပ်တွင် ပါဝင်သည့် နိုင်ငံများ၏ သုံးပုံနှစ်ပုံခန့်သည်လည်း Artemis Accords ကို လက်မှတ်ရေးထိုးခဲ့ကြပြီဖြစ်သည်။",
+   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "published": "2026-12-28T20:58:44Z"
   },
   {
    "id": "a-b2aa08584b6656",
@@ -30,6 +80,16 @@
    "summary_my": "OpenAI နှင့် Anthropic တို့သည် ဈေးကွက်အသစ်များသို့ တိုးချဲ့ဝင်ရောက်လာစဉ် ဗင်ချာရင်းနှီးမြှုပ်နှံသူတစ်ဦးနှင့် နည်းပညာအကြီးအကဲနှစ်ဦးက ၂၀၂၇ ခုနှစ်တွင် ယှဉ်ပြိုင်နိုင်စွမ်းရှိပြီး အောင်မြင်ရန် ကြိုးပမ်းနေကြသော AI စတပ်အပ်တည်ထောင်သူများအတွက် သင်ခန်းစာ ၅ ရပ်ကို မျှဝေထားသည်။",
    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
    "published": "2026-12-28T20:33:01Z"
+  },
+  {
+   "id": "a-0918727ddd1930",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+   "title_my": "ရှိတ် ဟာစီနာသည် ဘင်္ဂလားဒေ့ရှ်နှင့် အိန္ဒိယအတွက် မည်သည့်အခက်အခဲများကို ဖြစ်စေသနည်း",
+   "summary_my": "ာထူးမှ ဖယ်ရှားခံခဲ့ရသော ဝန်ကြီးချုပ်ဟောင်းသည် သူမ၏နိုင်ငံတွင် သေဒဏ်ပေးခံရရန် ရှိနေသော်လည်း ပြန်လာရန် ကြိုးပမ်းနေသည်။",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+   "published": "2026-12-28T20:28:14Z"
   },
   {
    "id": "a-0c4f98ab960111",
@@ -2940,66 +3000,6 @@
    "summary_my": "Corey Batoon က Stanford အသင်း၏ ခံစစ်နည်းပြချုပ်ရာထူးကို လက်ခံခဲ့ပြီးနောက် Mark Stoops က Missouri အသင်း၏ ခံစစ်နည်းပြချုပ်အသစ် ဖြစ်လာရန် သဘောတူညီမှု ရရှိခဲ့ကြောင်း သတင်းရင်းမြစ်များက ပြောကြားခဲ့သည်။",
    "url": "https://www.espn.com/college-football/story/_/id/50893297/mark-stoops-missouri-dc-corey-batoon-stanford",
    "published": "2026-12-27T20:36:37Z"
-  },
-  {
-   "id": "a-68fe68f1a256fe",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Rashford's first Man United goal in over 2 years helps team out of drop zone",
-   "title_my": "2 နှစ်ကျော်အတွင်း မန်ယူအတွက် Rashford ၏ ပထမဆုံးဂိုးက အသင်းအား တန်းဆင်းဇုန်မှ လွတ်မြောက်စေခဲ့",
-   "summary_my": "Marcus Rashford သည် 2 နှစ်ကျော်အတွင်း မန်ချက်စတာယူနိုက်တက်အတွက် ပထမဆုံးအကြိမ် ဂိုးသွင်းယူပေးခဲ့ပြီး အသင်းအား ရမှတ် 14 မှတ်အထိ ရရှိစေကာ တန်းဆင်းဇုန်မှ လွတ်မြောက်အောင် ကူညီပေးခဲ့သည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
-   "published": "2026-12-27T20:36:37Z"
-  },
-  {
-   "id": "a-29dc4bff9be6cc",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
-   "title_my": "Bayern အသင်း စိတ်ဝင်စားနေသော်လည်း Rashford အား မန်ယူတွင် ဆက်ရှိစေချင်ဟု Pochettino ပြောကြား",
-   "summary_my": "မော်ရီစီယို ပိုချက်တီနိုက မားကပ်စ် ရက်ရှ်ဖို့ဒ်အား \"ထူးခြားသော ကစားသမား\" အဖြစ် တင်စားခဲ့ပြီး လာမည့်လ အပြောင်းအရွှေ့ကာလတွင် အင်္ဂလန်တိုက်စစ်မှူးအား ခေါ်ယူရန် ဘိုင်ယန်မြူးနစ်၏ စိတ်ဝင်စားမှုသတင်းများ ထွက်ပေါ်နေသော်လည်း မန်ယူတွင် ဆက်လက်ရှိနေမည်ဟု မျှော်လင့်ကြောင်း ပြောကြားခဲ့သည်။ နော့တင်ဟမ်ဖောရက်စ်ကို 2-0 ဂိုးဖြင့် အနိုင်ရသည့်ပွဲတွင် ရက်ရှ်ဖို့ဒ်၏ 51 မိနစ်၌ သွင်းယူခဲ့သော ဂိုးက မန်ယူအား ဇယားအောက်ခြေမှ ရုန်းထွက်နိုင်စေခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
-   "published": "2026-12-27T20:35:27Z"
-  },
-  {
-   "id": "a-2419a47f3a62ba",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-   "title_my": "'ဒီနေ့တော့ ကိုယ့်ကိုကိုယ် ရွံတယ်' - မန်ယူနိုက်တက် ဂိုးတွေအတွက် ဂလက်စနာ စိတ်ပျက်နေ",
-   "summary_my": "အိုးထက်ဖို့ဒ်ကွင်းတွင် တနင်္ဂနွေနေ့က 2-0 ဖြင့် ရှုံးနိမ့်ခဲ့သည့်ပွဲ၌ မန်ယူနိုက်တက် သွင်းယူခဲ့သော ဂိုးများအတွက် သူ့မှာ တာဝန်ရှိကြောင်း Nottingham Forest နည်းပြ Oliver Glasner က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo",
-   "published": "2026-12-27T20:11:58Z"
-  },
-  {
-   "id": "a-70fd5d7da18740",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
-   "title_my": "Making the Band ပြိုင်ပွဲဝင်နှင့် နောက်ခံအကမယ် Denosh Bennett သည် အသက် 50 အရွယ်တွင် ကွယ်လွန်",
-   "summary_my": "Making the Band ပြိုင်ပွဲတွင် ယှဉ်ပြိုင်ခဲ့သော အဆိုတော်နှင့် အကမယ် Denosh Bennett သည် ကင်ဆာရောဂါဖြင့် ခြောက်နှစ်ကြာ တိုက်យှဉ်နေရပြီးနောက် သောကြာနေ့တွင် ကွယ်လွန်သွားခဲ့သည်။ သူမတွင် အသက် 50 ရှိပြီဖြစ်သည်။",
-   "url": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/",
-   "published": "2026-12-27T19:55:03Z"
-  },
-  {
-   "id": "a-20e93059a9b724",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Can Iraq’s PM bring armed factions under government control?",
-   "title_my": "အီရတ်ဝန်ကြီးချုပ်သည် လက်နက်ကိုင်အုပ်စုများကို အစိုးရ၏ ထိန်းချုပ်မှုအောက်သို့ ခေါ်ဆောင်လာနိုင်မည်လော။",
-   "summary_my": "သူ့အနေဖြင့် ၎င်းတို့၏ လုပ်ဆောင်ချက်များကို ခြောက်လအတွင်း အဆုံးသတ်မည်ဟု ကတိပြုထားသည်။",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-   "published": "2026-12-27T19:53:49Z"
-  },
-  {
-   "id": "a-4b167e136a308a",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Tigers ransack Bath to storm back to top of Prem",
-   "title_my": "Bath ကို အနိုင်ယူပြီး Premier League ထိပ်ဆုံးသို့ ပြန်လည်ရောက်ရှိလာသော Tigers",
-   "summary_my": "Leicester အသင်းသည် အနားယူချိန်မတိုင်မီ Try ရမှတ်လေးကြိမ်ဖြင့် Bath ကို အနိုင်ယူကာ The Rec ကွင်းတွင် ရမှတ်ကောင်းဖြင့် အနိုင်ရရှိပြီး Premier League ထိပ်ဆုံးနေရာသို့ ပြန်လည်ရောက်ရှိလာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo",
-   "published": "2026-12-27T19:43:58Z"
   }
  ]
 }
