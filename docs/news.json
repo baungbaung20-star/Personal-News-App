@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-28T15:35:26Z",
+ "updated": "2026-12-28T15:53:37Z",
  "articles": [
+  {
+   "id": "a-64c11c067fd039",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Springer Nature’s websites have been offline for days after a cyberattack",
+   "title_my": "ဆိုက်ဘာတိုက်ခိုက်ခံရပြီးနောက် Springer Nature ၏ ဝဘ်ဆိုက်များ ရက်ပေါင်းများစွာ လိုင်းကျနေ",
+   "summary_my": "ထုတ်ဝေသူ Springer Nature သည် 12 လပိုင်း 24 ရက်နေ့တွင် ဆိုက်ဘာတိုက်ခိုက်မှုတစ်ခုကို တွေ့ရှိခဲ့ပြီးနောက် Nature၊ BioMed Central နှင့် အခြားသော ဝဘ်ဆိုက်များကို 3 ရက်ကြာ ဝင်ရောက်ကြည့်ရှု၍ မရနိုင်ဘဲ ဖြစ်ခဲ့ကြောင်း Bleeping Computer က ဖော်ပြခဲ့သည်။ Springer Nature က ၎င်းတို့အနေဖြင့် ဆိုက်ဘာလုံခြုံရေး ဖြစ်စဉ်ကို စုံစမ်းစစ်ဆေးနေစဉ်အတွင်း စနစ်အချို့ကို ကြိုတင်ရပ်ဆိုင်းထားခဲ့ကြောင်း သောကြာနေ့က LinkedIn ပို့စ်တစ်ခုတွင် ပြောကြားခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+   "published": "2026-12-28T15:46:39Z"
+  },
+  {
+   "id": "a-7dafeb29cc54ba",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Brilliant Bedingham leaves England needing history",
+   "title_my": "ခြေစွမ်းပြခဲ့သည့် Bedingham ကြောင့် အင်္ဂလန်အသင်း သမိုင်းသစ်ရေးထိုးရန် လိုအပ်နေ",
+   "summary_my": "Centurion Park တွင် ပြုလုပ်သည့် 3 ရက်မြောက်နေ့၌ David Bedingham က 182 မှတ်ရယူကာ ခြေစွမ်းပြခဲ့ပြီးနောက် တောင်အာဖရိကကို အနိုင်ရရန် အင်္ဂလန်အသင်းအနေဖြင့် သမိုင်းသစ်ရေးထိုးရန် လိုအပ်သည့် အခြေအနေနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o",
+   "published": "2026-12-28T15:43:53Z"
+  },
+  {
+   "id": "a-44c089adb18c76",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Scotland's Brown and McBeth poised to exit Glasgow in summer",
+   "title_my": "စကော့တလန် ကစားသမားများဖြစ်သည့် Brown နှင့် McBeth တို့ နွေရာသီတွင် Glasgow မှ ထွက်ခွာဖွယ်ရှိ",
+   "summary_my": "Gregor Brown နှင့် Nathan McBeth တို့သည် ရာသီကုန်တွင် Glasgow Warriors မှ ထွက်ခွာမည့် နောက်ဆုံးပေါ် စကော့တလန် လက်ရွေးစင် ကစားသမားများ ဖြစ်လာဖွယ်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo",
+   "published": "2026-12-28T15:42:36Z"
+  },
+  {
+   "id": "a-74c4d096c05a82",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Final Demand tears up the script in Savills Chase",
+   "title_my": "Final Demand က Savills Chase ပြိုင်ပွဲတွင် မျှော်လင့်မထားသည်များကို လုပ်ဆောင်ပြခဲ့",
+   "summary_my": "Final Demand သည် Leopardstown ခရစ္စမတ် ပွဲတော်၏ 3 ရက်မြောက်နေ့တွင် မျှော်လင့်မထားသည့် ရလဒ် ထွက်ပေါ်စေခဲ့ပြီး Savills Chase ဆုကို ဆွတ်ခူးသွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6700qp8rw1po",
+   "published": "2026-12-28T15:37:18Z"
+  },
+  {
+   "id": "a-20e4d7c71335ac",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Kit Harington Calls Out James Bond Casting Search as ‘Shockingly White’ but Says Robert Pattinson Is the ‘Right Fit’: ‘There Were a Lot of White Actors on That List’",
+   "title_my": "Kit Harington က James Bond သရုပ်ဆောင် ရွေးချယ်မှုကို 'အဖြူရောင်စုံလွန်းသည်' ဟု ဝေဖန်ခဲ့သော်လည်း Robert Pattinson သည် 'သင့်တော်သူ' ဟု ဆို",
+   "summary_my": "“Game of Thrones” သရုပ်ဆောင် Kit Harington က ၎င်းသည် နောက်ထပ် James Bond ဖြစ်လာရန် စာရင်းတွင် မပါဝင်ခဲ့ကြောင်း The Independent နှင့် အင်တာဗျူးသစ်တွင် အတည်ပြုခဲ့သော်လည်း ရွေးချယ်မှု တစ်ခုလုံးတွင် မျိုးနွယ်စု စုံလင်မှု မရှိဟု မြင်တွေ့ခဲ့ရသည်။ ဒါရိုက်တာ Denis Villeneuve ၏ ထွက်ရှိလာမည့် ရုပ်ရှင်တွင် 007 အဖြစ် ပါဝင်ရန် Robert Pattinson ကို နောက်ဆုံး၌ ရွေးချယ်ခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/kit-harington-james-bond-search-white-robert-pattinson-1236985132/",
+   "published": "2026-12-28T15:32:42Z"
+  },
+  {
+   "id": "a-1eb52eb4718ab2",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
+   "title_my": "ယခုရာသီ ပရီးမီးယားလိဂ်သည် အဘယ်ကြောင့် ရှုပ်ထွေးပွေလီနေသည်ဟု ခံစားရသနည်း | Jonathan Wilson",
+   "summary_my": "ထိပ်တန်းလိဂ်သည် မန်ချက်စတာစီးတီး အရေးအခင်း၏ အရိပ်မိုးမှုအောက်တွင် ရှိနေသဖြင့် စိတ်ဝင်စားဖွယ် ဇာတ်လမ်းကြောင်းများ နည်းပါးနေပုံရသည်။ လွန်ခဲ့သည့် လအနည်းငယ်အတွင်း မည်သည့်အသင်းမဆို မည်သည့်အသင်းကိုမဆို အနိုင်ရနိုင်သည့် လိဂ်မျိုး ဖြစ်ပေါ်လာခဲ့သော်လည်း ထိပ်သီးနှင့် အောက်ခြေအသင်းများအကြား ကွာခြားချက်ကြီးမားမှုကို ကျင့်ယူထားသူများအတွက် ရှုပ်ထွေးမှုများ ဖြစ်ပေါ်စေခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
+   "published": "2026-12-28T15:32:15Z"
+  },
+  {
+   "id": "a-f6ef32e2f623ba",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Shock Welsh Grand National win for 33-1 shot Fishery Lane",
+   "title_my": "33-1 ရေပန်းစားမှုမရှိသော Fishery Lane ၏ မမျှော်လင့်ထားသည့် Welsh Grand National အနိုင်ရရှိမှု",
+   "summary_my": "ရေပန်းမစားသည့် Fishery Lane သည် Chepstow တွင် ကျင်းပသော 2027 Welsh Grand National မြင်းပြိုင်ပွဲတွင် အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo",
+   "published": "2026-12-28T15:31:23Z"
+  },
+  {
+   "id": "a-61aab827b09f32",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Hibs hit with double stand closure over pyro displays",
+   "title_my": "မီးရှူးမီးပန်း ပြသမှုများကြောင့် Hibs အသင်း ပွဲကြည့်စင် နှစ်ခု ပိတ်သိမ်းခံရ",
+   "summary_my": "Hibernian အသင်းသည် ပရိသတ်များ၏ နောက်ဆုံး မီးရှူးမီးပန်း ဖောက်ဖျက်မှုများကြောင့် St Mirren နှင့် Motherwell တို့ကို ယှဉ်ပြိုင်မည့် စကော့တလန် ပရီးမီးယားရှစ် ပွဲစဉ်များအတွက် ၎င်းတို့၏ မြောက်ဘက် ပွဲကြည့်စင် အစိတ်အပိုင်းကို ပိတ်ထားရမည် ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o",
+   "published": "2026-12-28T15:30:19Z"
+  },
   {
    "id": "a-26256b0084f265",
    "source": "Al Jazeera",
@@ -2920,86 +3000,6 @@
    "summary_my": "TechCrunch ၏ Startup Battlefield ပြိုင်ပွဲသို့ နှစ်စဉ် လျှောက်လွှာထောင်ပေါင်းများစွာ ဝင်ရောက်လာကြသည်။ ၎င်းတို့ထဲမှ ဇီဝနည်းပညာနှင့် ကျန်းမာရေးဆိုင်ရာ Startup Battlefield 200 ရွေးချယ်ခံရသူများစာရင်း အပြည့်အစုံနှင့် ထူးခြားချက်များကို ဖော်ပြထားပါသည်။",
    "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
    "published": "2026-12-27T15:00:00Z"
-  },
-  {
-   "id": "a-98c27c9a23287a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
-   "title_my": "“ပထမဆုံးဆန္ဒကတော့ လုံခြုံတယ်လို့ ခံစားရဖို့ပါပဲ” - ဂါဇာလူငယ်များ၏ ၂၀၂၇ ခုနှစ်အတွက် မျှော်မှန်းချက်များ",
-   "summary_my": "စစ်ပွဲနှင့် အိုးအိမ်စွန့်ခွာရမှုများစွာကို နှစ်ပေါင်းများစွာ ဖြတ်သန်းခဲ့ရပြီးနောက် ပါလက်စတိုင်းလူငယ်များသည် လာမည့်နှစ်အတွက် ရည်မှန်းချက်များကို တဖြည်းဖြည်း ပြန်လည်ဖော်ဆောင်နေကြသည်။",
-   "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
-   "published": "2026-12-27T14:54:31Z"
-  },
-  {
-   "id": "a-19d46ec234a736",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
-   "title_my": "ပြင်သစ် ရက်ပ်ပါ တီယာကိုလာ၏ ကင်မရូនပွဲတော်တွင် လူနင်းခံရမှုကြောင့် ပွဲကြည့်ပရိသတ်များ သေဆုံး",
-   "summary_my": "ကင်မရូនနိုင်ငံတွင် လူအုပ်ပိတ်မိ နင်းခံရမှုကြောင့် ပွဲကြည့်ပရိသတ် အနည်းဆုံး ကိုးဦး သေဆုံးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
-   "published": "2026-12-27T14:50:32Z"
-  },
-  {
-   "id": "a-93de41715b5ef9",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Kennedy 'sore but conscious' after Leopardstown fall",
-   "title_my": "Leopardstown မြင်းပြိုင်ပွဲတွင် လဲကျပြီးနောက် ဂျာကီ ကနေဒီ \"နာကျင်နေသော်လည်း သတိကောင်းနေ\"",
-   "summary_my": "အိုင်ယာလန်လူမျိုး မြင်းဇာတ်ဆရာ ဂျာကီ ကနေဒီသည် တနင်္ဂနွေနေ့က Leopardstown ပြိုင်ပွဲ၏ နောက်ဆုံးအကျော့တွင် ပြင်းထန်စွာ လဲကျခဲ့ပြီးနောက် \"အလွန်နာကျင်နေသော်လည်း သတိကောင်းနေဆဲ\" ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cv1jjgxwjzyno",
-   "published": "2026-12-27T14:47:32Z"
-  },
-  {
-   "id": "a-a067c715208b68",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
-   "title_my": "ဟိန္ဒူအမျိုးသားရေးဝါဒီများ၏ ကန့်ကွက်မှုကြောင့် ဘောလီးဝုဒ်ဇာတ်ကားမှ ရုပ်ရှင်ခန်းတစ်ခုကို ဖြတ်တောက်",
-   "summary_my": "ရှားရုခ်ခန် ပါဝင်သရုပ်ဆောင်ထားသော King ရုပ်ရှင်ဇာတ်ကားတွင် ဟိန္ဒူဘုရားမ ဒူဂါအဖြစ် ဝတ်ဆင်ထားသည့် အမျိုးသမီးများပါဝင်သော တိုက်ခိုက်ခန်းကို ဖယ်ရှားခဲ့သည်။ ညာစွန်းရောက် ဟိန္ဒူအဖွဲ့အစည်းများ၏ ကန့်ကွက်မှုများကြောင့် ထိုကဲ့သို့ ဖြတ်တောက်ခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-   "published": "2026-12-27T14:46:18Z"
-  },
-  {
-   "id": "a-6b6548f045c054",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Troubadour Jesse Ahern Wants Other Artists to Stand With the Working Class",
-   "title_my": "အဆိုတော် ဂျက်စီ အာဟิร์ន က အခြားအနုပညာရှင်များကို အလုပ်သမားလူတန်းစားနှင့်အတူ ရပ်တည်စေလို",
-   "summary_my": "အချစ်၊ နှလုံးသားကွဲစရာ၊ အရက်သောက်ခြင်းနှင့် ရန်ဖြစ်ခြင်းတို့အကြောင်း သီချင်းများ ပြန်ရေးချင်သော်လည်း ယခုအချိန်တွင် ၎င်း၏ တာဝန်ဝတ္တရားမှာ ၎င်းမဟုတ်တော့ကြောင်း ဘော်စတန် ဆန္ဒပြသီချင်းဆိုသူက ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-features/jesse-ahern-protest-songs-dropkick-murphys-1235682800/",
-   "published": "2026-12-27T14:30:00Z"
-  },
-  {
-   "id": "a-663d7c88411706",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Tracking the US warship spotted off Cuba",
-   "title_my": "ကျူးဘားကမ်းရိုးတန်းအနီးတွင် တွေ့ရှိရသော အမေရိကန်စစ်သင်္ဘောကို စောင့်ကြည့်လျက်ရှိ",
-   "summary_my": "ဒီဇင်ဘာ 24 ရက်နှင့် 25 ရက်တို့တွင် USS Hershel 'Woody' Williams စစ်သင်္ဘောသည် ကျူးဘားကမ်းရိုးတန်းသို့ ချဉ်းကပ်လာစဉ် အယ်လ်ဂျာဇီးယားက စောင့်ကြည့်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
-   "published": "2026-12-27T14:02:39Z"
-  },
-  {
-   "id": "a-0936cea37f6aa6",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Australia’s electricity pylons are unpopular. Could a radical redesign change that?",
-   "title_my": "ဩစတြေးလျနိုင်ငံ၏ လျှပ်စစ်တာဝါတိုင်များကို လူကြိုက်မများဘဲ ဖြစ်နေပြီး ဒီဇိုင်းအသစ်ဖြင့် ပြောင်းလဲနိုင်မည်လော",
-   "summary_my": "ဩစတြေးလျ ကျေးလက်ဒေသများတွင် လျှပ်စစ်မန်းလိုင်းအသစ်များကို ကန့်ကွက်မှုများ မြင့်တက်လာခြင်းကြောင့် ဗိသုကာပညာရှင်အချို့က လျှပ်စစ်ဓာတ်အားလိုင်း၏ ပုံစံကို ပြန်လည်သုံးသပ်ရန် တိုက်တွန်းနေကြသည်။",
-   "url": "https://www.theguardian.com/environment/2026/dec/28/australias-electricity-pylons-are-unpopular-could-a-radical-redesign-change-that",
-   "published": "2026-12-27T14:00:55Z"
-  },
-  {
-   "id": "a-6b11749261b377",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Haunted by images of Vietnamese people as corpses, Ocean Vuong wanted to capture the vibrant living",
-   "title_my": "ဗီယက်နမ်လူမျိုးများကို အလောင်းများအဖြစ် မြင်တွေ့ရသည့် အမှတ်တရများကြောင့် အိုးရှင်းဗွောင်သည် ရှင်သန်နေထိုင်မှုများကို ဖော်ပြလိုခဲ့",
-   "summary_my": "နာမည်ကျော် ဝတ္ထုရေးဆရာသည် ၎င်း၏မိခင်၏ လက်သည်းအလှပြင်ဆိုင်တွင် တစ်နေ့တာအမှတ်တရများကို မှတ်တမ်းတင်ရန် မိသားစုကို ဓာတ်ပုံရိုက်ကူးခဲ့သည်။",
-   "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/28/haunted-by-images-of-death-ocean-vuong-captured-life",
-   "published": "2026-12-27T14:00:54Z"
   }
  ]
 }
