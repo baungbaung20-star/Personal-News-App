@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-28T01:01:42Z",
+ "updated": "2026-12-28T01:31:39Z",
  "articles": [
+  {
+   "id": "a-f7f4b9080e5a72",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
+   "title_my": "သတင်းစာများ - ညဘက်တွင် အန္တရာယ်နှင့် ရင်ဆိုင်နေရသော မိခင်များနှင့် စစ်စခန်းများတွင် အစောင့်များ လျှော့ချမှု",
+   "summary_my": "တနင်္လာနေ့ သတင်းစာမျက်နှာဖုံးများတွင် အဓိကပါရှိသည့် အကြောင်းအရာများကို ဦးစွာတင်ပြခြင်း ဖြစ်ပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo",
+   "published": "2026-12-28T00:53:17Z"
+  },
+  {
+   "id": "a-c029070d1d141a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Key Malaysian political coalition heeds king, agrees to stay in government",
+   "title_my": "မလေးရှားနိုင်ငံရေး ညွန့်ပေါင်းအဖွဲ့ကြီးက ဘုရင်၏ဆန္ဒကိုနာခံပြီး အစိုးရအဖွဲ့တွင် ဆက်လက်ရှိရန် သဘောတူ",
+   "summary_my": "နိုင်ငံတည်ငြိမ်မှုရှိစေရန်အတွက် Barisan Nasional ညွန့်ပေါင်းအဖွဲ့မှ ဝန်ကြီးများကို ရုံးတွင် ဆက်လက်တာဝန်ထမ်းဆောင်ရန် ဘုရင်က အမိန့်ပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+   "published": "2026-12-28T00:52:59Z"
+  },
   {
    "id": "a-572b72a983efa0",
    "source": "BBC Business",
@@ -2980,26 +3000,6 @@
    "summary_my": "ပေါ့ပ်အဆိုတော် Doja Cat သည် စနေနေ့က တေးသီချင်းအသစ်များကို အွန်လိုင်းတွင် ရုတ်တရက် ဖြန့်ချိခဲ့သည်။ သူမက ၎င်း၏တေးစီးရီးအသစ်ကို ပရိသတ်များ နှစ်သက်ကြလိမ့်မည်ဟု မျှော်လင့်ကြောင်း လူမှုကွန်ရက်တွင် ရေးသားခဲ့သည်။",
    "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
    "published": "2026-12-26T19:55:51Z"
-  },
-  {
-   "id": "a-81d3da700fa17d",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "What do Boxing Day results mean for title race?",
-   "title_my": "ဘောက်ဆင်ဒေး ရလဒ်များသည် ချန်ပီယံပြိုင်ပွဲအတွက် မည်သို့ အဓိပ္ပာယ်သက်ရောက်သနည်း",
-   "summary_my": "BBC Sport NI က အိုင်ယာလန် ပရီးမီးယားလိဂ် ပွဲစဉ်များမှ ရရှိခဲ့သော သင်ခန်းစာများနှင့် Gibson Cup ဖလားပြိုင်ပွဲအပေါ် သက်ရောက်မှုများကို လေ့လာတင်ပြထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckn99g435n4xo",
-   "published": "2026-12-26T19:49:23Z"
-  },
-  {
-   "id": "a-a33f022a00061a",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Everything We Know About Lana Del Rey’s Tenth Album",
-   "title_my": "Lana Del Rey ၏ ဒသမမြောက် တေးစီးရီးအကြောင်း ကျွန်ုပ်တို့ သိရှိထားသမျှ",
-   "summary_my": "ဤတေးသီချင်းပရောဂျက်သည် အမည်၊ ထွက်မည့်ရက်နှင့် အမျိုးအစားများ ပြောင်းလဲခဲ့သော်လည်း သူမ၏ နောက်ထပ်ထွက်ရှိမည့် တေးစီးရီးမှာ ပြီးစီးသွားပြီဖြစ်ကြောင်း အဆိုတော်က ဆိုသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/",
-   "published": "2026-12-26T19:45:55Z"
   }
  ]
 }
