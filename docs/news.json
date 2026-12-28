@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-28T22:01:57Z",
+ "updated": "2026-12-28T22:31:46Z",
  "articles": [
+  {
+   "id": "a-a5afb46d3620af",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "title_my": "2027 ခုနှစ်တွင် AI ကြောင့် အလုပ်သမားများအတွက် ပြင်ဆင်ရမည့် လုံခြုံရေးအပေါက်များ ပိုမိုများပြားလာနိုင်သည်",
+   "summary_my": "AI သည် အလုပ်အကိုင်များကို ကြီးမားစွာ မဖျက်ဆီးသေးသော်လည်း जुनिယာ ပရိုဂရမ်မာများကို ကျပ်တည်းစေပြီး ဆိုက်ဘာခြိမ်းခြောက်မှုများကို ခုခံကာကွယ်ရန် လူ့စွမ်းအားလိုအပ်ချက်ကို ပိုမိုဖန်တီးပေးနေသည်။",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "published": "2026-12-28T22:30:28Z"
+  },
+  {
+   "id": "a-f8871035395411",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+   "title_my": "ဂါဇာတွင် இஸ்ရာଏလ်၏ စစ်ပွဲကြောင့် ပါလက်စတိုင်း 75,000 သေဆုံး",
+   "summary_my": "အန်ဝါ အဘူ ရာယာလာ သေဆုံးမှုကြောင့် 2023 ခုနှစ် အောက်တိုဘာလမှစတင်ကာ ဂါဇာစစ်ပွဲအတွင်း သေဆုံးသူ ပါလက်စတိုင်း အရေအတွက် 75,000 အထိ ရောက်ရှိလာသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+   "published": "2026-12-28T21:59:32Z"
+  },
+  {
+   "id": "a-aafe55b719107a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+   "title_my": "ကျူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများနှင့်ပတ်သက်၍ ဒေါ်နယ်ထရမ့်၏ မိန့်ခွန်းမှ အဓိကအချက် 5 ချက်",
+   "summary_my": "ထရမ့်သည် မွန်ရိုးဝါဒကို ကိုးကားပြောဆိုခဲ့ပြီး ဒေသတွင်း စိုးမိုးမှုကို အခိုင်အမာပြသခဲ့ကာ ပြည်တွင်းလုံခြုံရေးအတွက် ကျူးဘားတိုက်ခိုက်မှုများကို ကာကွယ်ပြောဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+   "published": "2026-12-28T21:57:04Z"
+  },
   {
    "id": "a-c4689ad9e6fb45",
    "source": "Variety",
@@ -10,6 +40,16 @@
    "summary_my": "Harlem တွင် ပြုလုပ်ခဲ့သည့် ဓာတ်ပုံရိုက်ကူးမှုကို အမျိုးသမီးတစ်ဦးက ရဲခေါ်မည်ဟု ခြိမ်းခြောက်ကာ အနှောင့်အယှက်ပေးခဲ့ခြင်းမှာ စိတ်ပျက်စရာကောင်းကြောင်း သရုပ်ဆောင် Julito McCullum က ပြောကြားခဲ့သည်။ ၎င်းတို့အနေဖြင့် ဤဖြစ်ရပ်၏ သရော်ချက်ကို ကောင်းစွာနားလည်ကြောင်းလည်း ၎င်းက ဆိုသည်။",
    "url": "https://variety.com/2026/tv/news/the-wire-cast-white-woman-calls-cops-photoshoot-1236985169/",
    "published": "2026-12-28T21:56:15Z"
+  },
+  {
+   "id": "a-a53a8f53d8f2c0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "World reacts to US strikes on Cuba",
+   "title_my": "ကျူးဘားအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများကို ကမ္ဘာ့နိုင်ငံများ တုံ့ပြန်",
+   "summary_my": "ကျူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများနောက်ပိုင်း ကမ္ဘာတစ်ဝန်းတွင် ကန့်ကွက်ဆန္ဒပြမှုများ ဖြစ်ပွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+   "published": "2026-12-28T21:54:37Z"
   },
   {
    "id": "a-06b0ef3713531a",
@@ -2960,46 +3000,6 @@
    "summary_my": "ဆိုမာလီ ရွှေ့ပြောင်းနေထိုင်သူများသည် ခိုးယူထားသော လူမှုဖူလုံရေး ရန်ပုံငွေများကို မိခင်နိုင်ငံရှိ လက်နက်ကိုင် အဖွဲ့များထံ ပေးပို့နေသည်ဟု သမ္မတက အထောက်အထား မပြဘဲ စွပ်စွဲထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
    "published": "2026-12-27T20:45:19Z"
-  },
-  {
-   "id": "a-6c783cdc58165c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-   "title_my": "ဟူသီများက ယီမင်နိုင်ငံ Taiz သို့ ပဲ့ထိန်းဒုံးကျည် 14 စင်းနှင့် ဒရုန်းများ ပစ်ခတ်",
-   "summary_my": "ပိတ်ဆို့ခံထားရသော မြို့တွင် တိုက်ပွဲများ ဆက်လက်ပြင်းထန်နေပြီး တာဝန်ရှိသူများက ပိုမိုတင်းကျပ်သော ကာကွယ်မှုများ ပြုလုပ်ရန် တောင်းဆိုထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-   "published": "2026-12-27T20:37:26Z"
-  },
-  {
-   "id": "a-d73984193bc1bc",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Jets QB Smith screams at Pats' defense after he injures knee on low hit",
-   "title_my": "Jets အသင်း ကွာတာဘက် Smith သည် အောက်ပိုင်း အရိုက်ခံရ၍ ဒူးဒဏ်ရာရပြီးနောက် Pats အသင်း ခံစစ်ကို အော်ဟစ်",
-   "summary_my": "Jets ကွာတာဘက် Geno Smith သည် Patriots နှင့် ပွဲစဉ်၏ ပထမပိုင်း အပြီးတွင် အောက်ပိုင်း အရိုက်ခံရ၍ ဘယ်ဘက်ဒူး ဒဏ်ရာရရှိခဲ့ပြီး ဒုတိယပိုင်းတွင် ပါဝင်နိုင်ခြင်း မရှိတော့ပေ။",
-   "url": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out",
-   "published": "2026-12-27T20:36:37Z"
-  },
-  {
-   "id": "a-9348717581e6b8",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Source: Ole Miss' Thomas changes mind, won't be taking UNC GM job",
-   "title_my": "သတင်းရင်းမြစ်: Ole Miss ၏ Thomas စိတ်ပြောင်းသွားပြီး UNC ဂျေနရယ်မန်နေဂျာ ရာထူးကို လက်ခံမည်မဟုတ်",
-   "summary_my": "Ole Miss ဂျေနရယ်မန်နေဂျာ Austin Thomas သည် စိတ်ပြောင်းသွားခဲ့ပြီး North Carolina အမေရိကန်ဘောလုံးအသင်း၏ ဂျေနရယ်မန်နေဂျာ ရာထူးကို လက်မခံရန် ဆုံးဖြတ်လိုက်ကြောင်း သတင်းရင်းမြစ်တစ်ခုက ESPN သို့ အတည်ပြုခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50893710/ole-miss-austin-thomas-taking-unc-gm-job",
-   "published": "2026-12-27T20:36:37Z"
-  },
-  {
-   "id": "a-0fa34940fa8fc0",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Spurs holding out Wembanyama due to sprained ankle",
-   "title_my": "ခြေကျင်းဝတ် လည်သွားခြင်းကြောင့် Spurs အသင်း Wembanyama ကို ပွဲမထုတ်ဘဲ နားခိုင်းထား",
-   "summary_my": "Knicks အသင်းနှင့် ခရစ္စမတ်နေ့ ပွဲစဉ်တွင် ဘယ်ဘက်ခြေကျင်းဝတ် လည်သွားခဲ့သော ဒဏ်ရာကြောင့် Hawks အသင်းနှင့် ပွဲစဉ်တွင် Victor Wembanyama ပါဝင်နိုင်မည်မဟုတ်ကြောင်း Spurs အသင်းက ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50892707/spurs-holding-victor-wembanyama-due-sprained-ankle",
-   "published": "2026-12-27T20:36:37Z"
   }
  ]
 }
