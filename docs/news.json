@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-28T14:03:42Z",
+ "updated": "2026-12-28T14:35:29Z",
  "articles": [
+  {
+   "id": "a-52f20613ff27b3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sikh temple shooting in California leaves multiple injured",
+   "title_my": "ကာလီဖိုးနီးယားရှိ ဆစ်ခ်ဘုရားကျောင်း ပစ်ခတ်မှုတွင် လူအများအပြား ဒဏ်ရာရရှိ",
+   "summary_my": "ကာလီဖိုးနီးယားပြည်နယ်၊ ဆန်ဟိုအားကင်း ခရိုင်ရှိ ဆစ်ခ် ဘုရားကျောင်းတစ်ခုတွင် ပစ်ခတ်မှုဖြစ်ပွားခဲ့ပြီးနောက် လူ 6 ဦး ဒဏ်ရာရရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
+   "published": "2026-12-28T14:19:38Z"
+  },
+  {
+   "id": "a-4f670e624c5c44",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Fireball' meteor shower to end the year and start 2027",
+   "title_my": "နှစ်ကုန်နှင့် 2027 ခုနှစ်အစကို အလှဆင်မည့် 'မီးလုံး' ဥက္ကာပျံမိုး",
+   "summary_my": "Quadrantid ဥက္ကာပျံမိုးသည် 2027 ခုနှစ် ဇန်နဝါရီ 12 ရက်နေ့အထိ လှုပ်ရှားနေမည်ဖြစ်ပြီး ဇန်နဝါရီ 3 ရက်နှင့် 4 ရက်နေ့ကြားတွင် အများဆုံး မြင်တွေ့ရဖွယ်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo",
+   "published": "2026-12-28T14:16:14Z"
+  },
+  {
+   "id": "a-2cc1124f011f13",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina",
+   "title_my": "ရာထူးမှ ဖယ်ရှားခံခဲ့ရသည့် ဘင်္ဂလားဒေ့ရှ် ဝန်ကြီးချုပ် ရှိခ်ဟာစီနာ၏ ပါတီရုံးကို ဆန္ဒပြသူများ ဖြိုဖျက်",
+   "summary_my": "ဆန္ဒပြသူများသည် ဘင်္ဂလားဒေ့ရှ်မြို့တော် ဒါကာရှိ အဝါမီလိဂ် ပါတီရုံးကို မြေတူးစက်ဖြင့် ဖြိုဖျက်ခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
+   "published": "2026-12-28T14:11:25Z"
+  },
+  {
+   "id": "a-44d79dd1c81c25",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+   "title_my": "2024 ခုနှစ် ပြည်ပထွက်ပြေးရပြီးနောက် ပထမဆုံးအကြိမ် ဘင်္ဂလားဒေ့ရှ်သို့ ပြန်ဝင်ရန် ကြိုးပမ်းသည့် ရှိခ်ဟာစီနာ ပြည်ဝင်ခွင့် ငြင်းပယ်ခံရ",
+   "summary_my": "ဘင်္ဂလားဒေ့ရှ်သို့ ဝင်ရောက်ခွင့် ငြင်းပယ်ခံခဲ့ရပြီးနောက် သေဒဏ်ချမှတ်ခြင်းခံထားရသည့် ရာထူးမှ ဖယ်ရှားခံခေါင်းဆောင်က 'နောက်လတွင် ထပ်မံကြိုးစားမည်' ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
+   "published": "2026-12-28T14:06:41Z"
+  },
+  {
+   "id": "a-2f3cdb65c801c5",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Energy storage had a big 2026. Its future looks even brighter.",
+   "title_my": "2026 ခုနှစ်သည် စွမ်းအင်သိုလှောင်မှုအတွက် ကြီးမားသောနှစ် ဖြစ်ခဲ့ပြီး အနာဂတ်သည် ပိုမိုတောက်ပလျက်ရှိ",
+   "summary_my": "လီသီယမ်အိုင်ယွန်း ဘက်ထရီများသည် ဓာတ်အားလိုင်း စည်းမျဉ်းများကို အသစ်ပြန်လည် ရေးဆွဲခဲ့သော်လည်း နည်းပညာသစ်များ ပေါ်ထွက်လာခြင်းက ထိုအပြောင်းအလဲများကို ပိုမိုတိုးတက်စေနိုင်သည်။",
+   "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+   "published": "2026-12-28T14:04:00Z"
+  },
+  {
+   "id": "a-cc5cae8d482ab3",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+   "title_my": "မိုကပ် ကိရိယာ တပ်ဆင်ထားသည့် ခိုများက သားရဲဘေးအန္တရာယ် သတိပေးချက်များ မည်သို့ ပျံ့နှံ့သည်ကို ပြသနေ",
+   "summary_my": "သားရဲဘေးအန္တရာယ်ကို သတိပြုမိမှုသည် အကြည့်ကွန်ရက်များမှတစ်ဆင့် ကူးစက်ရောဂါကဲ့သို့ ပျံ့နှံ့သွားပုံရသည်။",
+   "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+   "published": "2026-12-28T14:00:34Z"
+  },
+  {
+   "id": "a-95f21e347a5053",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "The 13 rules of being a good football captain: stay calm, keep learning and never skip karaoke",
+   "title_my": "ဘောလုံးအသင်း ခေါင်းဆောင်ကောင်းတစ်ဦး ဖြစ်လာစေမည့် နည်းလမ်း 13 ချက်- တည်ငြိမ်ပါ၊ ဆက်လက်သင်ယူပါ၊ ကာရာအိုကေ ဆိုခြင်းကို ဘယ်တော့မှ မကျော်ပါနှင့်",
+   "summary_my": "Barry Smith သည် Dundee အသင်းအား ဆယ်စုနှစ်တစ်ခုကျော်ကြာ အသင်းခေါင်းဆောင်အဖြစ် ထူးချွန်စွာ တာဝန်ယူခဲ့ပြီး ထိုအရည်အချင်းများကို အသင်း၏ နည်းပြပိုင်းဆိုင်ရာတွင် အသုံးပြုခဲ့သည်။ ဤသည်မှာ သူ၏ ခေါင်းဆောင်မှုဆိုင်ရာ လမ်းညွှန်ချက် ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/28/13-rules-of-being-good-captain-barry-smith-dundee",
+   "published": "2026-12-28T14:00:24Z"
+  },
+  {
+   "id": "a-a32f0e965ba9ac",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Socceroos lose their man as timing of Tony Popovic’s exit heralds uncertain times for FA | Joey Lynch",
+   "title_my": "Tony Popovic ထွက်ခွာမည့် အချိန်အခါကြောင့် FA အတွက် မရေရာသော အချိန်များကို ညွှန်ပြနေစဉ် သြစတြေးလျအသင်း နည်းပြ ဆုံးရှုံးခဲ့ရ",
+   "summary_my": "နည်းပြဖြစ်သူ ကလပ်အသင်းသို့ ပြန်လည်ရောက်ရှိတော့မည်ဟု မျှော်လင့်ရခြင်းကြောင့် ဘောလုံးအဖွဲ့ချုပ် (FA) အနေဖြင့် ပြည်တွင်းဖြစ် အစားထိုးနည်းပြတစ်ဦးကို ရှာဖွေရာတွင် ပြတ်သားရန် လိုအပ်နေသည်။ နိုဝင်ဘာ နိုင်ငံတကာပွဲစဉ်များအပြီးတွင် အမျိုးသားအသင်း နည်းပြအဖြစ် သူ၏ အနာဂတ်နှင့် ပတ်သက်၍ မရေမရာ ဖြစ်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
+   "published": "2026-12-28T14:00:21Z"
+  },
   {
    "id": "a-f209a8fe6d0d6f",
    "source": "The Verge",
@@ -20,6 +100,16 @@
    "summary_my": "မူလက အပြည့်အစုံ ရိုက်ကူးရန် စဉ်းစားထားခဲ့သော်လည်း နောက်ဆုံးတွင် အတိုချုံးခဲ့ရပြီး၊ ယခုအခါ လူမှုကွန်ရက်ပေါ်တွင် ရေပန်းစား လူကြိုက်များသော အစိတ်အပိုင်းတစ်ခု ဖြစ်လာခဲ့သည်။",
    "url": "https://www.rollingstone.com/music/music-features/key-and-peele-phish-skit-1235681793/",
    "published": "2026-12-28T14:00:00Z"
+  },
+  {
+   "id": "a-5a2ee63d61fe02",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man in court accused of Christmas Day murder",
+   "title_my": "ခရစ္စမတ်နေ့တွင် လူသတ်မှုကျူးလွန်သည်ဟု စွပ်စွဲခံထားရသူ တရားရုံးထုတ်",
+   "summary_my": "Hartlepool မြို့တွင် အသက် 41 နှစ်အရွယ် အမျိုးသမီးတစ်ဦးကို သတ်ဖြတ်မှုဖြင့် Philip Quinn ကို တရားရုံးတွင် စွဲချက်တင်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo",
+   "published": "2026-12-28T13:59:20Z"
   },
   {
    "id": "a-d5a61e8793a10c",
@@ -2910,96 +3000,6 @@
    "summary_my": "အိန္ဒိယ အသင်းခေါင်းဆောင်ဟောင်းက ၎င်း၏မိသားစု ကားထဲတွင် ရှိနေစဉ် ပရိသတ်များက ကားကို တားဆီးခြင်း၊ မှန်များကို ရိုက်နှက်ခြင်းနှင့် ယာဉ်ပေါ်သို့ တွယ်ကပ်ခြင်းများ ပြုလုပ်ခဲ့ကြသည်ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
    "published": "2026-12-27T11:29:28Z"
-  },
-  {
-   "id": "a-17b670dd278cda",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-   "title_my": "Hezbollah ထိပ်တန်းတပ်မှူးကို သုတ်သင်ပြီးနောက် အစ္စရေးက လေဘနွန်၏ Bekaa ကို ဗုံးကြဲတိုက်ခိုက်",
-   "summary_my": "သမ္မတ Joseph Aoun က ယင်းတိုက်ခိုက်မှုများကို 'အန္တရာယ်ရှိသော ပဋိပက္ခမြင့်တက်မှုနှင့် လေဘနွန်၏ အချုပ်အခြာအာဏာကို ပြောင်ပြောင်တင်းတင်း ချိုးဖောက်မှု' အဖြစ် ပြစ်တင်ရှုတ်ချခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-   "published": "2026-12-27T11:24:35Z"
-  },
-  {
-   "id": "a-b5898990d332d8",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'Tough as teak' - injured Carey helps keep Australia in third Test v NZ",
-   "title_my": "လက်ညှိုးဒဏ်ရာဖြင့် နယူးဇီလန်နှင့် တတိယအကြိမ်မြောက် တက်စ်ပွဲစဉ်တွင် ဩစတြေးလျကို ဆက်လက်ဦးဆောင်ကစားနေသည့် Carey",
-   "summary_my": "ဩစတြေးလျ လက်အိတ်ကိုင်ကစားသမား Alex Carey သည် လက်ညှိုးကျိုးနေလျက်ပင် ဘောလုံးဖမ်းယူမှု ၃ ကြိမ် ပြုလုပ်ခဲ့ပြီး နယူးဇီလန်နှင့် တတိယအကြိမ်မြောက် တက်စ်ပွဲစဉ်တွင် အသင်းကို ဆက်လက်ထိန်းသိမ်းထားနိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o",
-   "published": "2026-12-27T11:22:46Z"
-  },
-  {
-   "id": "a-ce1e7845168428",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Rail passengers urged not to travel as 'extremely busy' services expected",
-   "title_my": "ရထားခရီးစဉ်များ အလွန်အမင်း စည်ကားမည်ဖြစ်သဖြင့် ခရီးမထွက်ကြရန် မီးရထားခရီးသည်များကို တိုက်တွန်း",
-   "summary_my": "ရထားဝန်ဆောင်မှုများသည် အလွန်အမင်း စည်ကားမည်ဟု ခန့်မှန်းထားကြောင်း မီးရထားအာဏာပိုင်များက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
-   "published": "2026-12-27T11:17:00Z"
-  },
-  {
-   "id": "a-f35f95b48e117d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-   "title_my": "အရှေ့ပိုင်း လေဘနွန်၏ Bekaa Valley ကို အစ္စရေးက အလှည့်ကျ တိုက်ခိုက်မှုများ ပြုလုပ်",
-   "summary_my": "အရှေ့ပိုင်း လေဘနွန်ရှိ Nabi Chit ရွာမှ အဆောက်အအုံတစ်ခုကို အစ္စရေး၏ လေကြောင်းတိုက်ခိုက်မှု ထိမှန်ခဲ့သည့် စက္ကန့်ပိုင်း ရုပ်သံဗီဒီယို ရိုက်ကူးမိခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
-   "published": "2026-12-27T11:16:44Z"
-  },
-  {
-   "id": "a-249fd04e76e417",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-   "title_my": "အခြေအနေများ ပိုမိုဆိုးရွားလာမည်ဟု ယူဆရခြင်း - အီရန်နိုင်ငံသားများ၏ မငြိမ်မသက်ဖြစ်နေသော နှစ်တစ်နှစ်",
-   "summary_my": "ဆန္ဒပြပွဲများ၊ စစ်ပွဲများနှင့် အင်တာနက်ဖြတ်တောက်မှုများကြောင့် ၂၀၂၆ ခုနှစ်ကို ဖြတ်သန်းခဲ့ရပြီးနောက် နယ်ပယ်အသီးသီးမှ အီရန်နိုင်ငံသားများသည် ခက်ခဲမည့်နှစ်သစ်ကို စိုးရိမ်နေကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
-   "published": "2026-12-27T11:11:06Z"
-  },
-  {
-   "id": "a-0f5d9331a96dcb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-   "title_my": "ဂါဇာဆရာဝန် အဘူ ဆာဖီယာ အစ္စราအယ် ထိန်းသိမ်းခံရမှု ၂ နှစ်ပြည့်မြောက် - သိသင့်သမျှ",
-   "summary_my": "အသက် ၅၃ နှစ်အရွယ် ဆရာဝန်သည် အကြိမ်ကြိမ် လွှတ်ပေးရန် တောင်းဆိုမှုများရှိသော်လည်း စွဲချက်တင်ခြင်းမရှိဘဲ ဖမ်းဆီးထိန်းသိမ်းခံထားရကာ ညှဉ်းပန်းနှိပ်စက်မှုများနှင့်လည်း ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
-   "published": "2026-12-27T11:09:07Z"
-  },
-  {
-   "id": "a-479620f3b097e5",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Will 2027 finally see Ireland end hoodoo on biggest stage?",
-   "title_my": "၂၀၂၇ ခုနှစ်တွင် အိုင်ယာလန်အသင်းသည် အဓိကပြိုင်ပွဲကြီးများ၏ ကံဆိုးမှုကို ဖယ်ရှားနိုင်မည်လော။",
-   "summary_my": "ဩစတြေးလျနိုင်ငံရှိ ကမ္ဘာ့ဖလားနှင့် Lions ခရီးစဉ်များမှသည် Aviva સ્ટેડિયမ်ရှိ ကြီးမားသော Six Nations ပွဲစဉ်များအထိ ၂၀၂၇ ခုနှစ်တွင် အိုင်ယာလန် ရပ်ဘီအတွက် မျှော်လင့်စရာများစွာ ရှိနေပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o",
-   "published": "2026-12-27T10:42:51Z"
-  },
-  {
-   "id": "a-b286c986a5bc30",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-   "title_my": "ဘရာဇီးနိုင်ငံရှိ သက်ကြီးရွယ်အိုစောင့်ရှောက်ရေးဂေဟာ၌ မီးလောင်ကျွမ်းမှုဖြစ်ပွားပြီး အနည်းဆုံး လူတစ်ဒါဇင်ကျော် သေဆုံး",
-   "summary_my": "ခရစ္စမတ်နေ့တွင် ဘရာဇီးနိုင်ငံတောင်ပိုင်းရှိ သက်ကြီးရွယ်အိုစောင့်ရှောက်ရေးဂေဟာ၌ မီးလောင်ကျွမ်းမှုဖြစ်ပွားခဲ့ရာ လူ ၁၄ ဦးထက်မနည်း သေဆုံးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
-   "published": "2026-12-27T10:33:45Z"
-  },
-  {
-   "id": "a-b3e46531c2a2ba",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
-   "title_my": "ဘုရင့်ရေတပ်သင်္ဘော HMS Glasgow တွင် ရေဝင်ရောက်ခဲ့မှုနှင့်ပတ်သက်၍ စုံစမ်းစစ်ဆေးမှု စတင်",
-   "summary_my": "Scotstoun ရှိ ၎င်းတို့၏ သင်္ဘောကျင်းတွင် မီးသတ်ဌာနနှင့် ပူးပေါင်းဆောင်ရွက်ခဲ့ပြီး ရေအားလုံးကို စုပ်ထုတ်ပြီးဖြစ်ကြောင်း BAE Systems က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o",
-   "published": "2026-12-27T10:29:17Z"
   }
  ]
 }
