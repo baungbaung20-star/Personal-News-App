@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-28T02:01:51Z",
+ "updated": "2026-12-28T02:31:26Z",
  "articles": [
+  {
+   "id": "a-b4b013de13b6f6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Three explosions in Beirut’s southern suburbs",
+   "title_my": "ဘေרות်မြို့ တောင်ပိုင်းဆင်ခြေဖုံးတွင် ပေါက်ကွဲမှု ၃ ကြိမ်ဖြစ်ပွား",
+   "summary_my": "ဟစ်ဇ်ဘိုလာတို့၏ အမာခံနယ်မြေဖြစ်သော ဘေרות်မြို့ တောင်ပိုင်းဆင်ခြေဖုံးတွင် ပေါက်ကွဲမှု ၃ ကြိမ် ဖြစ်ပွားခဲ့ကြောင်း သတင်းရရှိသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+   "published": "2026-12-28T02:16:37Z"
+  },
+  {
+   "id": "a-56bcb54e01dac1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+   "title_my": "တရုတ်နိုင်ငံ၏ စီးပွားရေးသည် ၂၀၂۷ ခုနှစ်သို့ ဝင်ရောက်လာချိန်တွင် သုံးစွဲသူများ ငွေမသုံးစွဲတော့ခြင်းကြောင့် ဝန်ထုပ်ဝန်ပိုးဖြစ်နေ",
+   "summary_my": "ကမ္ဘာ့ဒုတိယအကြီးဆုံး စီးပွားရေးသည် ပို့ကုန်အပေါ် ပိုမိုမှီခိုနေရပြီး ကြီးထွားလာသော ကာကွယ်ရေးဝါဒဒဏ်ကို ပိုမိုခံရလွယ်စေသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+   "published": "2026-12-28T02:04:35Z"
+  },
+  {
+   "id": "a-c86ede704bdf9d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှု - ရှိတ်ဟာဆီနာ အိန္ဒိယနိုင်ငံမှ ပြန်လာနိုင်ဖွယ်ရှိနေသဖြင့် ဘင်္ဂလားဒေ့ရှ်နိုင်ငံ တင်းမာနေ",
+   "summary_my": "သေဒဏ်ချမှတ်ခံထားရသော ရာထူးမှဖယ်ရှားခံရသည့် ဝန်ကြီးချုပ်သည် ပြန်လာပါက ချက်ချင်းဖမ်းဆီးခံရမည်ဟု အာဏာပိုင်များက ပြောသည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+   "published": "2026-12-28T02:00:39Z"
+  },
+  {
+   "id": "a-62a2a8640f1d56",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+   "title_my": "လက်ဘနွန်နိုင်ငံ ဘေרות်မြို့ဆင်ခြေဖုံးရှိ အဆောက်အအုံများကို ပေါက်ကွဲမှု ၃ ခုက ဖျက်ဆီးပစ်",
+   "summary_my": "လက်ဘနွန်နှင့် အစ္စရေး လုံခြုံရေးသတင်းရင်းမြစ်များက ကွဲပြားခြားနားသော သတင်းပေးပို့ချက်များ ထွက်ပေါ်နေသဖြင့် ဟစ်ဇ်ဘိုလာ အမာခံနယ်မြေရှိ ပေါက်ကွဲမှု၏ အရင်းအမြစ်မှာ ရှင်းလင်းစွာ မသိရသေးပေ။",
+   "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+   "published": "2026-12-28T01:52:16Z"
+  },
   {
    "id": "a-94daf26f6769ad",
    "source": "Al Jazeera",
@@ -2960,46 +3000,6 @@
    "summary_my": "",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
    "published": "2026-12-26T20:22:46Z"
-  },
-  {
-   "id": "a-466657391f66bc",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "The referee 'panicked' - Iraola criticical over Hull equaliser",
-   "title_my": "ဒိုင်လူကြီးက ထိတ်လန့်သွားခဲ့တယ် - ဟัลလ်အသင်းနဲ့ သရေကျတဲ့ပွဲမှာ အီရာအိုလာ ဝေဖန်",
-   "summary_my": "လစ်ဗာပูลခံစစ်မှူး ဂျိုးဂိုးမက်ဇ် ဖาวလ်မိလို့ ပွဲခေတ္တရပ်လိုက်ရချိန်မှာ ကွင်းပြင်ထွက်ခိုင်းခဲ့တဲ့ ဒိုင်လူကြီး ဒါရန် အင်္ဂလန်ရဲ့ ဆုံးဖြတ်ချက်အပေါ် အန်ដိုနီ အီရာအိုလာက မကျေမနပ်ဖြစ်ကြောင်း ထုတ်ဖော်ပြောဆိုခဲ့ပါတယ်။ အဲဒီလိုလူလျော့သွားချိန်မှာ ဟัลလ်စီးတီးအသင်းက ချေပဂိုးသွင်းယူသွားခဲ့ပြီး MKM સ્ટેเดียมမှာ ၁ ဂိုးစီနဲ့ သရေကျခဲ့ပါတယ်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
-   "published": "2026-12-26T20:22:07Z"
-  },
-  {
-   "id": "a-f2dc5cf4fb8ebe",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-   "title_my": "မန်ယူနှင့် ဘာစီလိုနာတို့ မာတီတာကို စောင့်ကြည့်နေ",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက်နှင့် ဘာစီလိုနာတို့သည် ခရစ္စတယ်ပဲလေ့စ်မှ ဂျင်း-ဖိလစ်ပီ မာတီတာကို စိတ်ဝင်စားနေပြီး ဘာစီလိုနာနောက်ခံလူ အာဟာရန်ဒရိုဘယ်ဒီက လီဗာပူးသို့ ပြောင်းရွှေ့လိုနေသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo",
-   "published": "2026-12-26T20:21:21Z"
-  },
-  {
-   "id": "a-81c32892d8a379",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Gomez unsure why he was asked to leave pitch",
-   "title_my": "ကွင်းထဲမှ ထွက်ခွာခိုင်းသည့်အပေါ် ဂိုးမက်ဇ် အံ့အားသင့်နေ",
-   "summary_my": "ဒဏ်ရာပြဿနာကြောင့် ကစားပွဲရပ်တန့်သွားစဉ် ကွင်းထဲမှ ထွက်ခွာရန် အဘယ်ကြောင့်ပြောခဲ့သည်ကို နားမလည်ကြောင်း ဂျိုးဂိုးမက်ဇ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo",
-   "published": "2026-12-26T20:19:36Z"
-  },
-  {
-   "id": "a-3c5cdc7f195fb7",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Gloucester go third after edging to win at Sale",
-   "title_my": "ဆေလ်အသင်းကို အနိုင်ယူပြီး တတိယနေရာကို တက်လှမ်းလာတဲ့ ဂלוစစတာ",
-   "summary_my": "ဂלוစစတာအသင်းသည် ဆေလ်အသင်းကို အနိုင်ယူခဲ့ပြီး ၂၀၁၉ ခုနှစ် အောက်တိုဘာလနောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် အဝေးကွင်းမှာ ရှာ့ခ်စ်အသင်းကို အနိုင်ရရှိခဲ့ပါတယ်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw20x3xljnx8o",
-   "published": "2026-12-26T19:57:59Z"
   }
  ]
 }
