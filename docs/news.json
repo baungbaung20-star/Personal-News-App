@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-28T04:31:32Z",
+ "updated": "2026-12-28T05:01:44Z",
  "articles": [
+  {
+   "id": "a-999bac68cfa7dc",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Public sector workers can't afford pay cuts, TUC leader warns",
+   "title_my": "အများပိုင်ကဏ္ဍ ဝန်ထမ်းများသည် လစာလျှော့ချမှုကို မခံနိုင်ကြောင်း TUC ခေါင်းဆောင် သတိပေး",
+   "summary_my": "ဝန်ထမ်းများ၏ အိတ်ကပ်ထဲသို့ ငွေကြေးပိုမို မထည့်ပေးနိုင်ပါက ဝန်ကြီးချုပ်က ကတိပေးထားသော သက်သာခွင့်ကို ပေးအပ်နိုင်မည် မဟုတ်ကြောင်း Paul Nowak က BBC သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o",
+   "published": "2026-12-28T04:29:56Z"
+  },
+  {
+   "id": "a-fcd0734059a60e",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Welsh rugby's reasons to be optimistic in 2027",
+   "title_my": "ဝေလနိုင်ငံ ရက်ဘီအတွက် ၂၀၂၇ ခုနှစ်တွင် အကောင်းမြင်စရာ အကြောင်းရင်းများ",
+   "summary_my": "ဝေလနိုင်ငံ ရက်ဘီက ကျွန်ုပ်တို့အား တစ်စုံတစ်ရာ သင်ကြားပေးခဲ့ပါက အကောင်းမြင်မှုသည် အမြဲတမ်း ဆုလာဘ်မရရှိနိုင်ကြောင်း Gareth Rhys Owen က ရေးသားထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmgqq8d7y5glo",
+   "published": "2026-12-28T04:28:56Z"
+  },
   {
    "id": "a-ba2a2124df2035",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "၎င်းသည် ဤလအစောပိုင်းတွင် ဂါဒီ အီเซန်ကော့ ဝန်ကြီးချုပ်ဖြစ်လာပြီးနောက်ပိုင်း ဟစ်ဇ်ဘိုလာအပေါ် အစ္စရေး၏ အရေးအပါဆုံး တိုက်ခိုက်မှုတစ်ခု ဖြစ်လာသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
    "published": "2026-12-26T21:38:10Z"
-  },
-  {
-   "id": "a-02331915500522",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-   "title_my": "လက်ဘနွန်ရှိ ဟစ်ဇဘိုလာ၏ စစ်ဦးစီးချုပ်ကို ပစ်မှတ်ထား တိုက်ခိုက်ခဲ့ကြောင်း အစ္စရေး ပြော",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-   "published": "2026-12-26T21:37:24Z"
-  },
-  {
-   "id": "a-1088c21ad7967c",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "title_my": "မြောက်ကိုရီးယား၏ ခရစ်တို ဟက်ကာလုပ်ငန်းများသည် AI နှင့် လူမှုရေးအင်ဂျင်နီယာပညာရပ်များကို အသုံးပြုနေကြောင်း သတင်းရရှိ",
-   "summary_my": "ဘီလီယံ ၆.၃ ဒေါ်လာ ဟက်ခ်ခံရမှုကြောင့် Binance က ဤဆောင်းရာသီတွင် ငွေထုတ်ယူမှုများကို ရက်အနည်းငယ်ကြာ ရပ်ဆိုင်းခဲ့ရ ከመူလကပင် မြောက်ကိုရီးယား ဟက်ကာများသည် အဆိုပါ ခရစ်တို ငွေလဲလှယ်ရေးဌာနမှ ဝန်ထမ်းအနည်းငယ်၏ ကွန်ပျူတာများကို ဖောက်ထွင်းဝင်ရောက်ခဲ့ကြသည်။",
-   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "published": "2026-12-26T21:30:32Z"
   }
  ]
 }
