@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-28T05:31:42Z",
+ "updated": "2026-12-28T05:52:11Z",
  "articles": [
+  {
+   "id": "a-c901cfd99ab205",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+   "title_my": "အင်္ဂလန်နိုင်ငံတွင် အသက် 60 ကျော်များ၌ အရက်နှင့်ဆိုင်သော အသည်းရောဂါများ မြင့်တက်လာပြီး ဆေးရုံကုသမှုများ ပိုမိုလိုအပ်နေ",
+   "summary_my": "NHS ၏ အသစ်စက်စက် သုံးသပ်ချက်အရ အဆိုပါ အသက်အုပ်စုအတွက် ကုသမှုများသည် ကပ်ရောဂါမတိုင်မီကထက် သုံးပုံတစ်ပုံကျော် မြင့်တက်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o",
+   "published": "2026-12-28T05:25:21Z"
+  },
+  {
+   "id": "a-17afab96b08fd1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Red rebellion: Fans protest as United climb off bottom of table",
+   "title_my": "အနီရောင် သူပုန်ထမှု - ယူနိုက်တက် ပွဲဇယားအောက်ဆုံးမှ တက်လာချိန်တွင် ပရိသတ်များ ဆန္ဒပြ",
+   "summary_my": "Manchester United ပရိသတ်များသည် ကလပ်အသင်းကို ပိုင်ဆိုင်ထားသော Glazer မိသားစုကို ဆန့်ကျင်ကာ ဆန္ဒပြခဲ့သည်မှာ နှစ် 20 ကျော် ရှိပြီဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+   "published": "2026-12-28T05:19:36Z"
+  },
+  {
+   "id": "a-62357fdc248bcf",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Warriors star Curry to have MRI on hyperextended knee",
+   "title_my": "Warriors ကြယ်ပွင့် Curry သည် ဒူးဆစ်လွန်ကဲစွာ ဆန့်ထွက်ခြင်းအတွက် MRI ရိုက်မည်",
+   "summary_my": "Warriors ကြယ်ပွင့် Stephen Curry သည် ညာဘက်ဒူးဆစ်လွန်ကဲစွာ ဆန့်ထွက်ခြင်းအတွက် MRI ရိုက်မည်ဖြစ်ပြီး တနင်္လာနေ့ Phoenix တွင် ကစားမည့်ပွဲကို အနည်းဆုံး လွဲချော်မည်ဖြစ်သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee",
+   "published": "2026-12-28T05:17:59Z"
+  },
+  {
+   "id": "a-23286ef4b6e051",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Struggling Maple Leafs fire Hiller after 40 games, name Gallant interim coach",
+   "title_my": "ရုန်းကန်နေရသော Maple Leafs သည် ပွဲ 40 အပြီးတွင် Hiller ကို ထုတ်ပယ်ခဲ့ပြီး Gallant ကို ယာယီနည်းပြအဖြစ် ခန့်အပ်",
+   "summary_my": "Toronto Maple Leafs သည် တနင်္ဂနွေးနေ့တွင် အသက် 57 နှစ်ရှိ Jim Hiller ကို နည်းပြအဖြစ် ပွဲ 40 သာ ကိုင်တွယ်ခဲ့ရပြီးနောက် ထုတ်ပယ်ခဲ့ပြီး 2023 ခုနှစ်က New York Rangers တွင် တာဝန်ထမ်းဆောင်ခဲ့သော အသက် 63 နှစ်ရှိ Jack Adams ဆုရှင် Gerard Gallant ကို ယာယီနည်းပြအဖြစ် ခန့်အပ်ခဲ့သည်။",
+   "url": "https://www.espn.com/nhl/story/_/id/50898048/toronto-maple-leafs-fire-jim-hiller-40-games-coach",
+   "published": "2026-12-28T05:17:59Z"
+  },
+  {
+   "id": "a-b7ef3778ca4ec0",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Steelers to start QB Allar in Week 17 after Howard throws 4 INTs in debut",
+   "title_my": "Howard က ပွဲဦးထွက်တွင် interception 4 ကြိမ် ပေးခဲ့ရပြီးနောက် Steelers သည် အပတ် 17 တွင် QB Allar ကို ပွဲထုတ်မည်",
+   "summary_my": "နည်းပြ Mike McCarthy က တနင်္ဂနွေးနေ့တွင် ကစားမည့် Titans အသင်းနှင့်ပွဲ၌ လူငယ်ကစားသမား Drew Allar ကို quarterback အဖြစ် စတင်ပွဲထုတ်ရန် ပြင်ဆင်သွားမည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+   "published": "2026-12-28T05:17:59Z"
+  },
+  {
+   "id": "a-fa092693b614ee",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "49ers frustrated by sloppy play, missed opportunities as woes vs. Chiefs continue",
+   "title_my": "Chiefs နှင့်ပွဲများတွင် ဆက်လက်ဆိုးရွားနေပြီး အမှားများ၊ လွဲချော်မှုများကြောင့် 49ers စိတ်ပျက်နေ",
+   "summary_my": "နည်းပြ Kyle Shanahan 2017 ခုနှစ်တွင် တာဝန်ယူခဲ့ချိန်မှစ၍ 49ers သည် Chiefs နှင့် တွေ့ဆုံမှု ခြိမ်ကြိမ်စလုံး ရှုံးနိမ့်ထားသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50897502/49ers-woes-continue-6th-straight-loss-chiefs-shanahan",
+   "published": "2026-12-28T05:17:59Z"
+  },
   {
    "id": "a-999bac68cfa7dc",
    "source": "BBC News",
@@ -2940,66 +3000,6 @@
    "summary_my": "ပရိသတ်အချို့က ဂျေမီဒေါ်နန်ကို 50 Shades ဇာတ်ကားများမှ ခရစ်ရှန်ဂရေး အဖြစ် အများဆုံးသိကြသော်လည်း ၎င်းက ဤဇာတ်ရုပ်ကြောင့် အံ့အားသင့်ခဲ့ရကြောင်းနှင့် အဆိုပါ ဘီလီယံနာဇာတ်ရုပ်ကို ဘာကြောင့် ရောဘတ်ပက်တင်ဆင်က မလုပ်ခဲ့သလဲဟု မေးခဲ့ကြောင်း ပြောပြခဲ့သည်။",
    "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/",
    "published": "2026-12-26T22:28:28Z"
-  },
-  {
-   "id": "a-f044fd528d02eb",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Who are Manchester United’s top five January transfer window targets?",
-   "title_my": "မန်ချက်စတာယူနိုက်တက်အသင်း၏ ဇန်နဝါရီ အပြောင်းအရွှေ့ ထိပ်တန်းပစ်မှတ် ၅ ဦးမှာ မည်သူ들နည်း",
-   "summary_my": "မန်ယူအသင်းသည် ဂျင်းဖိလစ် မာတာတာနှင့် အီဗန် တိုနေးတို့နှင့် အပြင်းအထန် သတင်းထွက်နေပြီး လူးဝစ် ဟောကိုလည်း ရრძည်မှန်းထားသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
-   "published": "2026-12-26T22:19:57Z"
-  },
-  {
-   "id": "a-9ee4322b2615c7",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-   "title_my": "ဒွန်နာရွန်မာ၏ နောက်ထပ် အမှားကြောင့် နယူးကာဆယ်ကို မန်စီးတီး အနိုင်ရ",
-   "summary_my": "ဂျန်လူးဂျီ ဒွန်နာရွန်မာအတွက် တစ်ခုတည်းသော နှစ်သိမ့်စရာမှာ မန်စီးတီး အနိုင်ရသွားခြင်းဖြစ်ပြီး သူ၏ နောက်ဆုံးအမှားမှာ ပွဲအပေါ် သက်ရောက်မှု မရှိခဲ့ခြင်းပင် ဖြစ်သည်။ ပရီးမီးယားလိဂ်၏ ငွေကြေးစည်းမျဉ်း ချိုးဖောက်မှုများအတွက် အယူခံဝင်ထားသည့် အဆုံးအဖြတ်ကို စောင့်ဆိုင်းနေချိန်တွင် အီတလီဂိုးသမား၏ ပုံစံကောင်းနှင့် ယုံကြည်မှု ဆုံးရှုံးနေခြင်းမှာ စိတ်ဝင်စားစရာ အကြောင်းအရာတစ်ခု ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
-   "published": "2026-12-26T22:11:36Z"
-  },
-  {
-   "id": "a-38d0210605a342",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-   "title_my": "အေးဆေးတည်ငြိမ်သည့် ဟာလန်းနှင့် ကံဆိုးသူ ဒွန်နာရွန်မာ - နယူးကာဆယ်နှင့် မန်စီးတီး ပွဲစဉ် ကစားသမား အမှတ်ပေးဇယား",
-   "summary_my": "ပရီးမီးယားလိဂ် ပွဲစဉ်အပြီးတွင် နယူးကာဆယ်နှင့် မန်စီးတီး ကစားသမားများ ရရှိခဲ့သည့် အမှတ်များ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
-   "published": "2026-12-26T22:00:02Z"
-  },
-  {
-   "id": "a-c7ac7279476b78",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
-   "title_my": "ဘရတ်ပစ်ကို ပါးရိုက်ခဲ့ခြင်း၊ ကိုယ်တိုင်ဖန်တီးခဲ့သည့် NSFW အခန်းနှင့် ၁၉၇၀ ပြည့်လွန်နှစ်များက ရုပ်ရှင်ဇာတ်ကောင်များအကြောင်း အဲလစ်ဇဘက် ဒေဘစ်ကီ ပြောကြား",
-   "summary_my": "ဒေးဗစ် ဖင်ချာ၏ ရုပ်ရှင်ဇာတ်ကားတွင် Variety မဂ္ဂဇင်းက ပါဝင်သရုပ်ဆောင်ထားသည်။ အဲလစ်ဇဘက် ဒေဘစ်ကီသည် ရုပ်ရှင်ဝေဖန်ရေးသမားမှ အေးဂျင့်တစ်ဦးအဖြစ် ပြောင်းလဲသရုပ်ဆောင်ထားပြီး ရုပ်ရှင်ပွဲဦးထွက်သို့ တက်ရောက်ခဲ့သည်။",
-   "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
-   "published": "2026-12-26T21:47:25Z"
-  },
-  {
-   "id": "a-27d5609df9a737",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Halal butchery in France faces online Islamophobic attacks",
-   "title_my": "ပြင်သစ်ရှိ ဟာလာလ် သားသတ်ဆိုင် အွန်လိုင်းတွင် အစ္စလာမ်ဘာသာရေးကို ဆန့်ကျင်သည့် တိုက်ခိုက်မှုများနှင့် ရင်ဆိုင်နေရ",
-   "summary_my": "ပြင်သစ်နိုင်ငံ ဘော်ဒိုးမြို့ရှိ ဟာလာလ် သားသတ်ဆိုင်တစ်ဆိုင်သည် အွန်လိုင်းမှ မွတ်စလင် ဆန့်ကျင်ရေး တိုက်ခိုက်မှုများ၏ ပစ်မှတ် ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-   "published": "2026-12-26T21:44:53Z"
-  },
-  {
-   "id": "a-e0673e17422fc8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "title_my": "ဟစ်ဇ်ဘိုလာအဖွဲ့၏ ထိပ်တန်းစစ်ဘက်ဆိုင်ရာ တပ်မှူးကို လေကြောင်းမှ တိုက်ခိုက်ခဲ့ကြောင်း အစ္စရေး ပြောကြား",
-   "summary_my": "၎င်းသည် ဤလအစောပိုင်းတွင် ဂါဒီ အီเซန်ကော့ ဝန်ကြီးချုပ်ဖြစ်လာပြီးနောက်ပိုင်း ဟစ်ဇ်ဘိုလာအပေါ် အစ္စရေး၏ အရေးအပါဆုံး တိုက်ခိုက်မှုတစ်ခု ဖြစ်လာသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-   "published": "2026-12-26T21:38:10Z"
   }
  ]
 }
