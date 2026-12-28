@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-27T23:57:08Z",
+ "updated": "2026-12-28T00:01:48Z",
  "articles": [
+  {
+   "id": "a-d09c82d274526e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Who has made Troy's Premier League team of the week?",
+   "title_my": "Troy ၏ ပรีเมียร์ลีก အကောင်းဆုံး လူစာရင်းတွင် မည်သူများ ပါဝင်လာသနည်း",
+   "summary_my": "ဒီရာသီ ပรีเมียร์ลีก ပွဲစဉ်တိုင်း ပြီးဆုံးတိုင်း Troy Deeney က သူရွေးချယ်တဲ့ အကောင်းဆုံး လူစာရင်းကို ဖော်ပြပေးပါတယ်။ သူ့ရဲ့ ရွေးချယ်မှုတွေကို သင် သဘောတူပါသလား။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko",
+   "published": "2026-12-27T23:56:04Z"
+  },
   {
    "id": "a-d968a133e439b5",
    "source": "Variety",
@@ -2990,16 +3000,6 @@
    "summary_my": "လေ့လာချက်အသစ်တစ်ခုအရ AI chatbots များသည် ပထမအကြိမ် မေးမြန်းသည့်အခါ မှန်ကန်သော ဆေးပညာဆိုင်ရာ အကြံပြုချက်များကို ပေးနိုင်သော်လည်း သုံးစွဲသူများ၏ ဆန့်ကျင်မှုကို ရင်ဆိုင်ရသည့်အခါ ထိုအကြံပြုချက်များကို စွန့်လွှတ်လေ့ရှိကြသည်။",
    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
    "published": "2026-12-26T18:25:12Z"
-  },
-  {
-   "id": "a-b58b822137a002",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "title_my": "နိုက်ဂျီးရီးယားနိုင်ငံတွင် အစားအစာနှင့် ခရစ္စမတ်လက်ဆောင်များ စောင့်ဆိုင်းနေစဉ် လူအုပ်ပိမိမှုကြောင့် လူ 21 ဦး သေဆုံး",
-   "summary_my": "ဤဖြစ်ရပ်သည် တောင်ပိုင်းနိုက်ဂျီးရီးယားတွင် အလားတူ လူအုပ်ပိမိမှုကြောင့် အနည်းဆုံး လူ 19 ဦး သေဆုံးပြီးနောက် တစ်ရက်အကြာတွင် ဖြစ်ပွားခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
-   "published": "2026-12-26T18:18:43Z"
   }
  ]
 }
