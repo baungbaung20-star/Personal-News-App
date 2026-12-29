@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-29T01:02:06Z",
+ "updated": "2026-12-29T01:31:36Z",
  "articles": [
+  {
+   "id": "a-6fb29fd9a880a2",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
+   "title_my": "Neon မှ Jeff Deutchman သည် ဆယ်စုနှစ်တစ်ခုနီးပါးအကြာတွင် စတူဒီယိုမှ ထွက်ခွာမည်",
+   "summary_my": "စတူဒီယိုတွင် ဆယ်စုနှစ်တစ်ခုနီးပါး လုပ်ကိုင်ခဲ့ပြီးနောက် Neon ၏ ဝယ်ယူရေး၊ ထုတ်လုပ်ရေးနှင့် ဖွံ့ဖြိုးတိုးတက်ရေး ဥက္ကဋ္ဌ Jeff Deutchman သည် ယခုနှစ်ကုန်တွင် ရာထူးမှ ဆင်းတော့မည်ဖြစ်ကြောင်း Variety က အတည်ပြုခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/",
+   "published": "2026-12-29T01:18:31Z"
+  },
   {
    "id": "a-898e11fb85d376",
    "source": "Variety",
@@ -10,6 +20,16 @@
    "summary_my": "ဂလမ်-ရော့ခ် တီးဝိုင်းတစ်ခုအကြောင်း ရိုက်ကူးထားသည့် ပေါ်တူဂี ဟာသဇာတ်ကား 'Hell's Ravine' ကို ဟောင်ကောင်အခြေစိုက် Cappu Films က နိုင်ငံတကာ ဖြန့်ချိရေးအတွက် ရယူလိုက်သည်။",
    "url": "https://variety.com/2026/film/news/portuguese-glam-rock-comedy-hells-ravine-cappu-films-1236984922/",
    "published": "2026-12-29T01:00:00Z"
+  },
+  {
+   "id": "a-52e5775be2839e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+   "title_my": "ဩစတြေးလျတောင်ပိုင်းတွင် 'ဘေးအန္တရာယ်ကြီးမားသော' တောမီးအန္တရာယ်ရှိကြောင်း သတိပေး",
+   "summary_my": "အပူချိန်နှင့် လေပြင်းတိုက်ခတ်မှုတို့ကြောင့် မီးလောင်ကျွမ်းနိုင်ခြေ မြင့်တက်လာခြင်းနှင့်အတူ ဗစ်တိုးရီးယားနှင့် တောင်ဩစတြေးလျပြည်နယ် အချို့နေရာများတွင် မီးလောင်ကျွမ်းမှုဆိုင်ရာ ပိတ်ပင်တားမြစ်ချက်များ ထုတ်ပြန်ထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+   "published": "2026-12-29T00:56:13Z"
   },
   {
    "id": "a-2ca7c1d84ad39e",
@@ -220,6 +240,16 @@
    "summary_my": "အဆိုပါ တေးသံရှင်နှင့် လက်ဝတ်ရတနာ ဒီဇိုင်နာတို့သည် မေလအတွင်းက ဂရိနိုင်ငံတွင် လက်ထပ်ခဲ့ကြခြင်းဖြစ်သည်။",
    "url": "https://www.rollingstone.com/music/music-country/zac-brown-kendra-scott-break-up-1235684238/",
    "published": "2026-12-28T21:39:45Z"
+  },
+  {
+   "id": "a-d47cfe1da99960",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "I travelled six hours a day to watch my husband die",
+   "title_my": "ခင်ပွန်းဖြစ်သူ သေဆုံးသည်ကို သွားရောက်ကြည့်ရှုရန် တစ်နေ့လျှင် ၆ နာရီကြာ ခရီးသွားခဲ့ရ",
+   "summary_my": "ገጠርဒေသများတွင် သေဆုံးခါနီး လူနာများအတွက် ဆေးရုံစောင့်ရှောက်မှု အားနည်းခြင်းကြောင့် ခင်ပွန်းဖြစ်သူနှင့် အတူရှိရမည့် အချိန်များကို ဆုံးရှုံးခဲ့ရသည်ဟု Eileen Jones က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o",
+   "published": "2026-12-28T21:34:45Z"
   },
   {
    "id": "a-38ae1235985327",
@@ -2970,36 +3000,6 @@
    "summary_my": "ပွဲဝင်ပေါက်တွင် လူများ တွန်းတိုးကြရင်း အချို့လဲကျသွားကာ နင်းမိကြခြင်းကြောင့် ယခုကဲ့သို့ ဖြစ်ပွားခဲ့ကြောင်း သက်သေများက ဆိုသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
    "published": "2026-12-27T21:55:31Z"
-  },
-  {
-   "id": "a-8a07478a3d111c",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Arsenal goal was handball - Frank",
-   "title_my": "အာဆင်နယ်ရဲ့ ဂိုးက လက်နဲ့ပုတ်ခဲ့တာပါ - ဖရန့်",
-   "summary_my": "គ្រីစတယ်ပဲလေ့စ် နည်းပြချုပ် သောမတ်စ် ဖရန့်က အာဆင်နယ်ရဲ့ဂိုးဟာ လက်နဲ့ပုတ်ခဲ့တာ သေချာပေါက် ဖြစ်တယ်လို့ ပြောကြားခဲ့ပြီး ဆဲလ်ဟတ်စ်ပါ့ကွင်းမှာ သရေကျအောင် ရုန်းကန်နိုင်ခဲ့တဲ့ သူ့အသင်းအတွက် ကျေနပ်နေပါတယ်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o",
-   "published": "2026-12-27T21:50:12Z"
-  },
-  {
-   "id": "a-7206bc1ff88525",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Arteta unhappy with 'messy' Arsenal performance",
-   "title_my": "အာဆင်နယ်အသင်းရဲ့ အူကြောင်ကြောင် ကစားပုံကို အာတီတာ မကျေမနပ်ဖြစ်နေ",
-   "summary_my": "အာဆင်နယ်နည်းပြချုပ် မီခေးလ် အာတီတာက ဆဲလ်ဟတ်စ်ပါ့ကွင်းမှာ ခရစ္စတယ်ပဲလေ့စ်နဲ့ ၁ ဂိုးစီ သရေကျခဲ့တဲ့ပွဲစဉ်မှာ သူ့အသင်းရဲ့ အူကြောင်ကြောင် ကစားပုံကို မကျေနပ်ကြောင်း ပြောကြားခဲ့ပါတယ်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo",
-   "published": "2026-12-27T21:50:09Z"
-  },
-  {
-   "id": "a-b47b9d8bfb9091",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Follow live: 49ers, Chiefs face off at Arrowhead Stadium",
-   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှု- Arrowhead ကွင်းတွင် 49ers နှင့် Chiefs တို့ ရင်ဆိုင်နေ",
-   "summary_my": "",
-   "url": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs",
-   "published": "2026-12-27T21:47:30Z"
   }
  ]
 }
