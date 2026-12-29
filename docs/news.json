@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-29T04:31:46Z",
+ "updated": "2026-12-29T05:02:29Z",
  "articles": [
+  {
+   "id": "a-7be11f26178613",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Samantha Morton says being in The Odyssey 'has changed my life'",
+   "title_my": "The Odyssey တွင် ပါဝင်ခွင့်ရခြင်းက ကျွန်မဘဝကို ပြောင်းလဲစေခဲ့သည်ဟု Samantha Morton ပြော",
+   "summary_my": "ယခုဇာတ်ရုပ်ကြောင့် Golden Globe ဆန်ကာတင်စာရင်းတွင် ပါဝင်လာသည့် ယင်းမင်းသမီးက သူသည် အလွန်တရာ ကံကောင်းသူတစ်ဦးဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo",
+   "published": "2026-12-29T04:56:34Z"
+  },
+  {
+   "id": "a-da2ce1ab785d07",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "The Welshman trying to improve world's second-worst team",
+   "title_my": "ကမ္ဘာ့အဆိုးဆုံးအသင်း ဒုတိယမြောက်ကို တိုးတက်စေရန် ကြိုးပမ်းနေသည့် უဝေလ်လူမျိုး",
+   "summary_my": "ယူကေရှိ ဘောလုံးအကယ်ဒမီများစွာတွင် လုပ်ကိုင်ခဲ့ပြီးနောက် အသက် 30 အရွယ် Ewan Gunter သည် ကာရစ်ဘီယံကျွန်းဖြစ်သော အန်ဂွီလာတွင် ဘောလုံးအားကစား ဖွံ့ဖြိုးတိုးတက်အောင် ကြိုးပမ်းနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo",
+   "published": "2026-12-29T04:45:25Z"
+  },
+  {
+   "id": "a-8e7d8604e7ff64",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Jahmyr Gibbs scores twice as Lions hold off Giants to book NFC North showdown",
+   "title_my": "Giants အသင်းကို အနိုင်ယူပြီး NFC North ဗိုလ်လုပွဲအတွက် လမ်းကြောင်းပေါ်ရောက်လာသည့် Lions အသင်းအတွက် နှစ်ဂိုး သွင်းယူပေးခဲ့သော Jahmyr Gibbs",
+   "summary_my": "Detroit အသင်းသည် အိမ်ကွင်းတွင် 17-10 ဖြင့် အနိုင်ရကာ စုစုပေါင်း ၄ ပွဲဆက်တိုက် အနိုင်ရရှိခဲ့သည်။ Jahmyr Gibbs က 94 ကိုက် ပြေးလွှားခဲ့ပြီး Touchdown နှစ်ကြိမ် ရယူပေးခဲ့ခြင်းဖြင့် Detroit Lions အသင်း New York Giants အသင်းကို 17-10 ဖြင့် အနိုင်ရစေရန် ကူညီပေးခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football",
+   "published": "2026-12-29T04:43:08Z"
+  },
+  {
+   "id": "a-607519341bab39",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+   "title_my": "အမေရိကန်အရှေ့ပိုင်းကမ်းရိုးတန်းတွင် မုန်တိုင်းကြောင့် အနည်းဆုံး လူ ၃ ဦးသေဆုံးပြီး ယာဉ်မောင်းများ နှင်းမုန်တိုင်းဒဏ် မိနေ",
+   "summary_my": "မုန်တိုင်းကြောင့် သစ်ပင်များနှင့် လျှပ်စစ်မီးကြိုးများ ပြိုကျခဲ့ပြီး ဗာဂျီးနီးယားပြည်နယ်တွင် လူ ၂ ဦးနှင့် နယူးယောက်တွင် လူ ၁ ဦး သစ်ပင်ပိ၍ သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+   "published": "2026-12-29T04:38:17Z"
+  },
   {
    "id": "a-987842a331b75f",
    "source": "Rolling Stone",
@@ -150,6 +190,16 @@
    "summary_my": "စတူဒီယိုတွင် ဆယ်စုနှစ်တစ်ခုနီးပါး လုပ်ကိုင်ခဲ့ပြီးနောက် Neon ၏ ဝယ်ယူရေး၊ ထုတ်လုပ်ရေးနှင့် ဖွံ့ဖြိုးတိုးတက်ရေး ဥက္ကဋ္ဌ Jeff Deutchman သည် ယခုနှစ်ကုန်တွင် ရာထူးမှ ဆင်းတော့မည်ဖြစ်ကြောင်း Variety က အတည်ပြုခဲ့သည်။",
    "url": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/",
    "published": "2026-12-29T01:18:31Z"
+  },
+  {
+   "id": "a-eed1caffdd0021",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Bombs and severed ties: What's next after US strikes on Cuba?",
+   "title_my": "ဗုံးကြဲတိုက်ခိုက်မှုများနှင့် ဆက်ဆံရေးပြတ်တောက်ခြင်း - အမေရိကန်၏ ကျူးဘားအပေါ် တိုက်ခိုက်မှုများအပြီး နောက်ဆက်တွဲ အခြေအနေများ",
+   "summary_my": "တနင်္လာနေ့ နံနက်အစောပိုင်းတွင် အမေရိကန်က ကျူးဘားစစ်အခြေစိုက်စခန်းတစ်ခုကို တိုက်ခိုက်ခဲ့ပြီးနောက် ဖြစ်ပေါ်လာမည့် အခြေအနေများကို BBC မှ Tom Bateman က ရှင်းပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o",
+   "published": "2026-12-29T01:01:47Z"
   },
   {
    "id": "a-898e11fb85d376",
@@ -2950,56 +3000,6 @@
    "summary_my": "မာကတ် ရပ်ရှ်ဖို့ဒ်သည် မန်ချက်စတာယူနိုက်တက်အသင်းသို့ ပြန်လည်ရောက်ရှိလာပြီး ပထမဆုံးဂိုး သွင်းယူနိုင်ခဲ့ပုံကို ဒိုင်ယွန် ဒပ်ဘလင်က ဆွေးနွေးပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o",
    "published": "2026-12-27T23:21:05Z"
-  },
-  {
-   "id": "a-1f792099a1103b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-   "title_my": "အယ်လ်နီညို မုန်တိုင်းများကြောင့် အီကွေဒော်နိုင်ငံတွင် လှေတိမ်းမှောက်မှုကြောင့် အနည်းဆုံး လူခြောက်ဦး သေဆုံး",
-   "summary_my": "အက်စမယ်ရဒတ်စ်ပြည်နယ်တွင် လှေတိမ်းမှောက်မှု ဖြစ်ပွားကြောင်း သတင်းရရှိပြီးနောက် ဆယ်ကျော်သက်အရွယ် လူငယ်တစ်ဦးအပါအဝင် လူသုံးဦး ပျောက်ဆုံးနေဆဲဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
-   "published": "2026-12-27T23:11:19Z"
-  },
-  {
-   "id": "a-b6a0d45a729f43",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-   "title_my": "ယူကရိန်း၏ ကိုယ်ပိုင်ထုတ်လုပ်သည့် ပစ်ခတ်ရေးဒုံးကျس်များဖြင့် ရုရှားကို တိုက်ခိုက်နိုင်ခဲ့မှုကို ဇယ်လန်းစက္က ချီးကျူး",
-   "summary_my": "ယူကရိန်းခေါင်းဆောင်က နိုင်ငံတွင်းထုတ်လုပ်သည့် ပစ်ခတ်ရေးဒုံးကျس်များကို နှစ်ကုန်ဆုံးမီ စစ်ရေးအရ အသုံးပြုနိုင်ရေး ရည်မှန်းချက် အောင်မြင်ခဲ့ပြီဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
-   "published": "2026-12-27T23:05:52Z"
-  },
-  {
-   "id": "a-aaa70b1bfe2e9f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
-   "title_my": "ဒီဆာဆီ၏ နောက်ကျချေပဂိုးကြောင့် အာဆင်နယ်နှင့် တန်းဆင်းဇုန်မှ ခရစ်စတယ်ပဲလေ့စ်တို့ သရေကျ",
-   "summary_my": "ပရီးမီးယားလိဂ် အမှတ်စာရင်းကို ဦးဆောင်နေသည့် အာဆင်နယ်အသင်းသည် ခရစ်စတယ်ပဲလေ့စ်အသင်းနှင့်ပွဲစဉ်တွင် ကိုဟားဗက်ဇ်၏ ဦးဆောင်ဂိုးကို အဲဇယ် ဒီဆာဆီက နောက်ကျချေပဂိုးဖြင့် ပြန်လည်ချေပခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
-   "published": "2026-12-27T23:03:37Z"
-  },
-  {
-   "id": "a-89c548a4b3167f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-   "title_my": "VAR တွင် ကင်မရာများ ပိုမိုလိုအပ်သည်ဟု ဖရန့် ပြောကြားပြီး ဟားဗက်ဇ်၏ဂိုးမှာ လက်ထိဘော ဟုတ်မဟုတ် မကျေမနပ်ဖြစ်နေ",
-   "summary_my": "ခရစ်စတယ်ပဲလေ့စ် မန်နေဂျာ သွန်မတ်စ် ဖရန့်က အာဆင်နယ်အသင်းနှင့်ပွဲစဉ်တွင် မိမိတို့အသင်း၏ ကစားပုံကို ချီးကျူးခဲ့သော်လည်း အာဆင်နယ်တို့၏ဂိုးမှာ လက်ထိဘောဖြင့် ပယ်ဖျက်သင့်သည်ဟု ခံစားရကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro",
-   "published": "2026-12-27T23:01:46Z"
-  },
-  {
-   "id": "a-7c1098e34ea8d6",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Should Arsenal's goal have been ruled out for handball?",
-   "title_my": "အာဆင်နယ်အသင်း၏ဂိုးမှာ လက်ထိဘောဖြင့် ပယ်ဖျက်သင့်ခဲ့ပါသလော",
-   "summary_my": "ခရစ်စတယ်ပဲလေ့စ်အသင်းနှင့်ပွဲစဉ်တွင် အာဆင်နယ်အတွက် ကိုဟားဗက်ဇ် သွင်းယူခဲ့သည့်ဂိုး မပေါ်ပေါက်မီ အငြင်းပွားဖွယ်ရာ အခြေအနေများကို Match of the Day မှ ကျွမ်းကျင်သူများက သုံးသပ်ဆွေးနွေးခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo",
-   "published": "2026-12-27T23:01:18Z"
   }
  ]
 }
