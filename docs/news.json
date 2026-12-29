@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-29T20:02:06Z",
+ "updated": "2026-12-29T20:32:39Z",
  "articles": [
+  {
+   "id": "a-5d94bc59e3e6a8",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Emily in Paris’ Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut",
+   "title_my": "‘Emily in Paris’ ကြည့်ရှုမှုနှုန်းများ- နောက်ဆုံးရာသီသည် ခရစ္စမတ်သီတင်းပတ် ပွဲထွက်မှုတွင် Netflix Top 10 ကို လွှမ်းမိုးထား",
+   "summary_my": "လူကြိုက်များသော “Emily in Paris” ဇာတ်လမ်းတွဲ၏ အပိုင်း 6 (နောက်ဆုံးရာသီ) သည် Netflix Top 10 တွင် အားကောင်းစွာ ပွဲထွက်လာခဲ့သည်။ ယင်းဇာတ်လမ်းတွဲ၏ အပိုင်း 6 သည် Dec 21 သီတင်းပတ်အတွက် အင်္ဂလိပ်ဘာသာ ရုပ်သံဇာတ်လမ်းတွဲ ဇယားတွင် ကြည့်ရှုမှု 12.7 သန်းဖြင့် အဆင့် 1 နေရာကို ရရှိခဲ့သည်။",
+   "url": "https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597/",
+   "published": "2026-12-29T20:15:10Z"
+  },
+  {
+   "id": "a-9228559bb9654a",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "title_my": "လူတူရိုဘော့များသည် ကားများထက် ပိုမိုအမြတ်ထွက်လာနိုင်ကြောင်း XPeng စီအီးအို ပြောကြား",
+   "summary_my": "XPeng ပူးတွဲတည်ထောင်သူနှင့် စီအီးအို ဖြစ်သူ Xiaopeng He က ၎င်း၏ ကုမ္ပဏီအနေဖြင့် 3 နှစ်မှ 4 နှစ်အတွင်း လူတူရိုဘော့ လုပ်ငန်းမှ ကားထုတ်လုပ်မှုလုပ်ငန်းထက် အမြတ်ငွေ ပိုမိုရရှိလာမည်ဟု မျှော်လင့်ကြောင်း TechCrunch သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "published": "2026-12-29T20:15:00Z"
+  },
+  {
+   "id": "a-c50909832cec7f",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Mazzy Star’s Suki Ewers Dead at 66",
+   "title_my": "Mazzy Star အဖွဲ့ဝင် Suki Ewers အသက် 66 နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "တူရိယာမျိုးစုံ တီးခတ်နိုင်သူ Ewers သည် နောက်ပိုင်းတွင် \"Fade Into You\" သီချင်းဖြင့် ကျော်ကြားခဲ့သော ဂီတအဖွဲ့ဖြစ်လာသည့် Opal အဖွဲ့၏ အဖွဲ့ဝင်ဟောင်းတစ်ဦး ဖြစ်သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/mazzy-star-suki-ewers-dead-obituary-1235684727/",
+   "published": "2026-12-29T20:13:59Z"
+  },
+  {
+   "id": "a-07891adcca9a8d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+   "title_my": "ရင်းနှီးမြှုပ်နှံသူများကို နိုင်ငံသားခွင့်ပြုသည့် ‘ရွှေရောင်ပတ်စပို့’ ဈေးနှုန်းကို အာဂျင်တီးနား တိုးမြှင့်",
+   "summary_my": "အဆိုပါအစီအစဉ်သည် ဈေးနှုန်းကို ဒေါ်လာ 350,000 မှ ဒေါ်လာ 500,000 သို့ တိုးမြှင့်လိုက်ပြီး နိုင်ငံအတွင်း နေထိုင်ခွင့်ဆိုင်ရာ သတ်မှတ်ချက်အသစ်များကိုလည်း ထည့်သွင်းထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+   "published": "2026-12-29T20:10:37Z"
+  },
+  {
+   "id": "a-861c9b90532de5",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘Hands off Cuba’: Protests continue over US air strikes",
+   "title_my": "‘ကျူးဘားကို လက်ရှောင်ပါ’- အမေရိကန်၏ လေကြောင်းတိုက်ခိုက်မှုများအပေါ် ဆန္ဒပြမှုများ ဆက်လက်ဖြစ်ပွား",
+   "summary_my": "ဂျပန်မှ ကနေဒါနိုင်ငံအထိ ဆန္ဒပြသူများသည် ကျူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ လေကြောင်းတိုက်ခိုက်မှုများကို ဆန့်ကျင်ဆန္ဒပြခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+   "published": "2026-12-29T20:01:36Z"
+  },
+  {
+   "id": "a-f76e93c3eb2db6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "MSF suspends South Sudan clinics after staff attacks",
+   "title_my": "ဝန်ထမ်းများ တိုက်ခိုက်ခံရပြီးနောက် ဆူဒန်တောင်ပိုင်းရှိ ဆေးခန်းများကို MSF ဆိုင်းငံ့",
+   "summary_my": "ဝန်ထမ်းများ လက်နက်ကိုင် ခြိမ်းခြောက်မှုနှင့် နှောင့်ယှက်မှုများ ကြုံတွေ့ခဲ့ရပြီးနောက် ဆူဒန်တောင်ပိုင်းရှိ ဆေးခန်း 2 ခုတွင် လုပ်ငန်းဆောင်ရွက်မှုများကို MSF က ဆိုင်းငံ့လိုက်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+   "published": "2026-12-29T20:01:23Z"
+  },
+  {
+   "id": "a-f1ba8e641b2321",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Man City's Donnarumma dropped for Everton game",
+   "title_my": "အဲဗာတန်နှင့် ပွဲစဉ်အတွက် မန်စီးတီး ဂိုးသမား ဒွန်နာရုမ္မာ ချန်လှပ်ခံရ",
+   "summary_my": "မန်ချက်စတာစီးတီး ဂိုးသမား Gianluigi Donnarumma သည် အမှားများစွာ ကျူးလွန်ခဲ့ပြီးနောက် အင်္ဂါနေ့တွင် အဲဗာတန်နှင့် ကစားရမည့် ပရီးမီးယားလိဂ်ပွဲစဉ်မှ ချန်လှပ်ခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo",
+   "published": "2026-12-29T20:00:14Z"
+  },
+  {
+   "id": "a-519e518a2229ac",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "title_my": "ကုလသမဂ္ဂ အရေးပေါ်အစည်းအဝေးတွင် တရုတ်နှင့် ရုရှား၏ ပြင်းထန်သော ဝေဖန်မှုများထွက်ပေါ်အပြီး အမေရိကန်က ကျူးဘားအပေါ် တိုက်ခိုက်မှုကို ကာကွယ်ပြောဆို",
+   "summary_my": "ကုလသမဂ္ဂ အထွေထွေအတွင်းရေးမှူးချုပ် António Guterres က အဆိုပါ တိုက်ခိုက်မှုဖြင့် အမေရိကန်သည် နိုင်ငံတကာဥပဒေကို ချိုးဖောက်ခဲ့ကြောင်း စွပ်စွဲခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+   "published": "2026-12-29T19:53:33Z"
+  },
   {
    "id": "a-7696fc38019c5a",
    "source": "Variety",
@@ -2920,86 +3000,6 @@
    "summary_my": "အယ်လ်ပေါ့ပ် အဆိုတော်က အင်တာနက်ပေါ်တွင် ပျံ့နှံ့နေသော လာနာ ဒီယ် ရေး၏ သီချင်းဟု ယူဆရသည့်အရာနှင့် ပတ်သက်၍ မှတ်ချက်အချို့ ပေးခဲ့သည်။",
    "url": "https://www.rollingstone.com/music/music-news/ethel-cain-lana-del-rey-leaked-song-drama-1235684046/",
    "published": "2026-12-28T17:44:33Z"
-  },
-  {
-   "id": "a-d3a396a87d2746",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
-   "title_my": "ဂိုး ၁၀၀၀ သွင်းယူနိုင်ခြင်းသည် ဘလွန်းဒီအို ရရှိခြင်းထက် ပိုအရေးကြီးသည်ဟု ရိုနယ်ဒို ပြော",
-   "summary_my": "ခရစ်စတီယာနို ရိုနယ်ဒိုက ပြိုင်ပွဲစုံတွင် ဂိုး ၁၀၀၀ သွင်းယူနိုင်ခြင်းသည် ချန်ပီယံလိဂ် သို့မဟုတ် ဘလွန်းဒီအို ဆုရရှိခြင်းထက် ပိုမိုကြီးမားသော အောင်မြင်မှုဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do",
-   "published": "2026-12-28T17:40:29Z"
-  },
-  {
-   "id": "a-e4c8c8eafd9f42",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Dream run ends for debutant Self as Anderson progresses in world championship",
-   "title_my": "ကမ္ဘာ့ချန်ပီယံရှစ်ပြိုင်ပွဲတွင် လူငယ်ကစားသမား ဆဲလ်၏ အိမ်မက်ခရီးဆုံးဆုံး",
-   "summary_my": "အသက် ၁၇ နှစ်အရွယ် ဆဲလ်သည် တတိယအဆင့်အထိ တက်လှမ်းနိုင်ခဲ့သော်လည်း အန်ဒရူး ဂီးလ်ဒင်းကို ၄-၂ ဂိုးဖြင့် ရှုံးနိမ့်ကာ ပြိုင်ပွဲမှ ထွက်ခွာခဲ့ရသည်။ ဂီးလ်ဒင်းက ဖျားနာနေမှုကို ကျော်ဖြတ်ကာ နောက်ဆုံး ၁၆ ဦးစာရင်းသို့ ပထမဆုံးအကြိမ် တက်လှမ်းနိုင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
-   "published": "2026-12-28T17:40:01Z"
-  },
-  {
-   "id": "a-7aced9b9ada74a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Building in Istanbul collapses onto highway during demolition",
-   "title_my": "အစ္စတန်ဘူလ်မြို့တွင် ပြိုကျပျက်စီးရေးလုပ်ဆောင်နေစဉ် အဆောက်အအုံတစ်ခု အဝေးပြေးလမ်းမပေါ်သို့ ပြိုကျကျဆင်း",
-   "summary_my": "အစ္စတန်ဘူလ်မြို့တွင် ထိန်းချုပ်ဖြိုဖျက်နေသည့် 11 ထပ်အဆောက်အအုံတစ်ခုသည် အဝေးပြေးလမ်းမပေါ်သို့ ပြိုကျကျဆင်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
-   "published": "2026-12-28T17:37:18Z"
-  },
-  {
-   "id": "a-9c997a45ca119d",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Man Utd transfer stance could open door to Amad exit",
-   "title_my": "မန်ယူ၏ ကစားသမားခေါ်ယူရေး ရပ်တည်ချက်ကြောင့် အာမက် ထွက်ခွာဖွယ်ရှိ",
-   "summary_my": "မန်ချက်စတာ ယူနိုက်တက်အသင်းသည် မော်ရီစီယို ပိုချက်တီနို၏ အသင်းကို အင်အားဖြည့်တင်းရန် ရန်ပုံငွေရရှိပါက လာမည့်လတွင် အာမက် ဒိုင်ယာလိုကို ရောင်းချရန် စဉ်းစားဖွယ်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo",
-   "published": "2026-12-28T17:25:57Z"
-  },
-  {
-   "id": "a-7e007e72e21819",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "The Killers’ Dave Keuning to Undergo Heart Surgery After Surviving Stroke",
-   "title_my": "လေဖြတ်ခြင်းမှ သက်သာလာပြီးနောက် The Killers အဖွဲ့ဝင် Dave Keuning နှလုံးခွဲစိတ်ကုသမှု ခံယူမည်",
-   "summary_my": "ကြမ်းတမ်းသော ဝင်ရောက်စီးနူးခံရမှု အပါအဝင် ခက်ခဲပင်ပန်းခဲ့သော တစ်နှစ်တာကို ပြန်လည်သုံးသပ်ရင်း ဂီတသမား၏ ဇနီးဖြစ်သူက အဆိုပါသတင်းကို ဖော်ပြခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/the-killers-dave-keuning-heart-surgery-after-stroke-1235684071/",
-   "published": "2026-12-28T17:18:21Z"
-  },
-  {
-   "id": "a-ffca1c17f5011f",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-   "title_my": "Apple Watch Series 12 သည် နှစ်သစ်ကူးမတိုင်မီ ဈေးနှုန်းအကောင်းဆုံးသို့ ပြန်လည်ရောက်ရှိလာ",
-   "summary_my": "ယခုအခါ Amazon၊ Best Buy နှင့် Target တို့တွင် 42mm GPS ပါရှိသော Apple Watch Series 12 ကို ဒေါ်လာ 299 ဖြင့် ပြန်လည်ရောင်းချနေပြီဖြစ်သည်။",
-   "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-   "published": "2026-12-28T17:16:06Z"
-  },
-  {
-   "id": "a-c6a0162ff3b810",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Major airlines halt flights to Cuba after US air strikes",
-   "title_my": "အမေရိကန်၏ လေကြောင်းတိုက်ခိုက်မှုများနောက်ပိုင်း အဓိကလေကြောင်းလိုင်းများ ကျူးဘားသို့ ပျံသန်းမှုများ ရပ်ဆိုင်း",
-   "summary_my": "အမေရိကန် တိုက်ခိုက်မှုအပြီးတွင် FAA က လေကြောင်းပိုင်နက် ကန့်သတ်ချက်များကို တိုးမြှင့်ခဲ့ပြီး လေကြောင်းလိုင်းများက ကျူးဘားလေကြောင်းပိုင်နက်ကို ရှောင်ရှားရန် လမ်းကြောင်းပြောင်းခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
-   "published": "2026-12-28T17:12:17Z"
-  },
-  {
-   "id": "a-9ed5d6de86f487",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Macron and UN say US strikes on Cuba violated international law",
-   "title_my": "အမေရိကန်၏ ကျူးဘားတိုက်ခိုက်မှုသည် နိုင်ငံတကာဥပဒေကို ချိုးဖောက်ကြောင်း မက်ခရွန်နှင့် ကုလသမဂ္ဂ ပြောကြား",
-   "summary_my": "ဂျာမနီ၊ ဗြိတိန်နှင့် ကနေဒါ အပါအဝင် နိုင်ငံများကလည်း ဟာဗားနားရှိ စစ်စခန်းတစ်ခုကို အမေရိကန်က တိုက်ခိုက်ခဲ့ပြီးနောက် စိုးရိမ်ပူပန်မှုများကို ထုတ်ဖော်ခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o",
-   "published": "2026-12-28T17:05:14Z"
   }
  ]
 }
