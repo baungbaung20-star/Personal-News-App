@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-29T23:02:15Z",
+ "updated": "2026-12-29T23:31:45Z",
  "articles": [
+  {
+   "id": "a-5138f338ef8177",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+   "title_my": "ကิวบาနိုင်ငံအပေါ် Trump ၏ တိုက်ခိုက်မှုများကြောင့် အဓိကစွမ်းအင်သယ်ယူပို့ဆောင်ရေး လမ်းကြောင်းများ အန္တရာယ်ကျရောက်",
+   "summary_my": "ယခုသီတင်းပတ်အတွင်း ကิวบาစစ်ဘက်ဆိုင်ရာ အဆောက်အအုံများကို Trump အစိုးရအဖွဲ့ တိုက်ခိုက်ခဲ့မှုကြောင့် အဓိကရေနံနှင့် သဘာဝဓာတ်ငွေ့ သယ်ယူပို့ဆောင်ရေး လမ်းကြောင်းများ၏ လုံခြုံရေးကို ရုတ်တရက် မေးခွန်းထုတ်စရာ ဖြစ်လာစေခဲ့သည်။ အမေရိကန်သည် လျှပ်စစ်မီးနှင့် အပူပေးစနစ်အတွက် အသုံးပြုသည့် အရည်ပျော်သဘာဝဓာတ်ငွေ့ (LNG) တင်ပို့မှုတွင် ကမ္ဘာ့အကြီးဆုံးဖြစ်ပြီး ၎င်းတို့အများစုသည် ဂတ်ဖ်ကမ်းရိုးတန်းမှထွက်ခွာကာ ကิวบาအနီးမှ ဖြတ်သန်းသွားကြသည်။",
+   "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+   "published": "2026-12-29T23:24:45Z"
+  },
+  {
+   "id": "a-64ebc72ed8fedc",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "title_my": "ကြိုးပမ်းရှာဖွေခဲ့ကြသည့် 2026 ခုနှစ်၏ အကြိုက်ဆုံး သတင်းထူးများ",
+   "summary_my": "အောက်ပါတို့မှာ ဆိုက်ဘာလုံခြုံရေး၊ ကာကွယ်ရေး၊ AI၊ လျှပ်စစ်ကားများနှင့် ကိုယ်ပိုင်မောင်းနှင်သည့် ယာဉ်များ၊ ဗင်ချာရင်းနှီးမြှုပ်နှံမှုနှင့် ရာသီဥတုနည်းပညာတို့ကို လွှမ်းခြုံထားသည့် ကျွန်ုပ်တို့၏ အကြိုက်ဆုံးစာရင်းအချို့ ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "published": "2026-12-29T23:23:56Z"
+  },
+  {
+   "id": "a-f8ab695301aeab",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+   "title_my": "စပါးအသင်း တက်လှမ်းနေသော်လည်း De Zerbi သည် ထင်ရှားနေသော တိုက်စစ်မှူးအားနည်းချက်ကို ပြုပြင်ရမည်",
+   "summary_my": "Roberto de Zerbi လက်အောက်တွင် Tottenham Hotspur အသင်း သိသိသာသာ တိုးတက်လာသော်လည်း ဇန်နဝါရီလတွင် အရည်အချင်းရှိသော တိုက်စစ်မှူးတစ်ဦးကို မခေါ်ယူနိုင်ပါက တိုးတက်မှု ရပ်တန့်သွားနိုင်ခြေရှိကြောင်း ဘောလုံးဆိုင်ရာ အဓိကစာရေးဆရာ Phil McNulty က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o",
+   "published": "2026-12-29T23:23:18Z"
+  },
+  {
+   "id": "a-b3d70a34cf20e4",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Cardiff confident of keeping 19-goal midfielder Moylan",
+   "title_my": "ဂိုး 19 ဂိုးသွင်းယူထားသော ကွင်းလယ်လူ Moylan ကို ဆက်လက်ထိန်းသိမ်းထားနိုင်မည်ဟု Cardiff ယုံကြည်နေ",
+   "summary_my": "အိုင်ယာလန်သမ္မတနိုင်ငံ လက်ရွေးစင်ကစားသမားသည် ဒုတိယတန်း၏ ထိပ်တန်းဂိုးသွင်းရှင်အဖြစ် 2026 ခုနှစ်ကို အဆုံးသတ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm8xx47jwk7ro",
+   "published": "2026-12-29T23:23:05Z"
+  },
+  {
+   "id": "a-3273dec4884ab6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Leeds in dreamland as Farke 'inspired' by 'massive club'",
+   "title_my": "ကြီးမားသောကလပ်အသင်းကြောင့် Farke စိတ်အားထက်သန်နေပြီး Leeds အိပ်မက်ကမ္ဘာထဲ ရောက်ရှိနေ",
+   "summary_my": "Leeds United အသင်းသည် ပရီးမီးယားလိဂ်အဆင့် 4 နေရာသို့ တက်လှမ်းလာခဲ့ပြီး 2002 ခုနှစ်နောက်ပိုင်း ရာသီအဆင့်တစ်ခု၏ ဤအချိန်တွင် အကောင်းဆုံး ရပ်တည်မှုတစ်ခု ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo",
+   "published": "2026-12-29T23:12:26Z"
+  },
+  {
+   "id": "a-f5a1a28ba4651a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Palestinian-American father held in Israel’s Ofer prison without charge",
+   "title_my": "ပါလက်စတိုင်း-အမေရိကန်လူမျိုး ဖခင်တစ်ဦး စွဲချက်တင်ခြင်းမရှိဘဲ இஸ்ரேல்၏ Ofer အကျဉ်းထောင်တွင် ဖမ်းဆီးခံထားရ",
+   "summary_my": "အစ္စရေးတပ်ဖွဲ့များသည် ပါလက်စတိုင်း-အမေရိကန်လူမျိုး Hatem Mohtaseb ကို ယေรูဆလင်ရှိ မိသားစုထံ သွားရောက်လည်ပတ်ပြီးနောက် ဖမ်းဆီးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+   "published": "2026-12-29T23:12:08Z"
+  },
+  {
+   "id": "a-5a8a051431f052",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Title race finely poised after 'not vintage' stalemate",
+   "title_my": "ထိပ်တန်းနေရာအတွက် တိုက်ပွဲတွင် ပွဲပြီးလဒ်ထွက်ပေါ်ပြီးနောက် ချန်ပီယံပြိုင်ပွဲ ဆက်လက်ပြင်းထန်နေ",
+   "summary_my": "2027 ခုနှစ်သို့ ဦးတည်နေသည့် ထိပ်တန်းနေရာအတွက် တိုက်ပွဲတွင် Linfield နှင့် Coleraine တို့သည် Windsor Park ၌ ဂိုးမရှိသရေကျခဲ့ရာ ပရိသတ်များ မျှော်လင့်ထားသည့် ပွဲကောင်းတစ်ပွဲ ဖြစ်လာခဲ့မည်မဟုတ်ပေ။",
+   "url": "https://www.bbc.co.uk/sport/articles/c65yyxpgpv7vo",
+   "published": "2026-12-29T23:03:41Z"
+  },
   {
    "id": "a-181a8109f553ae",
    "source": "BBC Sport",
@@ -2930,76 +3000,6 @@
    "summary_my": "မာ့က်ချပ်မန်နှင့်အတူ ခရစ်ဆัตတန်၊ စတီဖင်ဝါနော့ခ်နှင့် အဒမ်က్రాဖ်တန်တို့ ပါဝင်လာကြသည်။",
    "url": "https://www.bbc.co.uk/sounds/play/m0035wcg",
    "published": "2026-12-28T21:00:00Z"
-  },
-  {
-   "id": "a-7a31939b71a370",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-   "title_my": "နာဆာနှင့် Artemis Accords ပါတနာများ လကမ္ဘာစူးစမ်းလေ့လာရေးအတွက် အရှိန်အဟုန်မြှင့်တင်",
-   "summary_my": "နာဆာသည် ပွင့်လင်းမြင်သာပြီး ငြိမ်းချမ်းသော အာကာသစူးစမ်းလေ့လာမှုကို မြှင့်တင်ရန် Artemis Accords ဖြင့် အေဂျင်စီနှင့် ပူးပေါင်းဆောင်ရွက်နေသော ကမ္ဘာ့နိုင်ငံများ၏ ၄၀ ရာခိုင်နှုန်းဖြင့် ၂၀၂၇ ခုနှစ်သို့ ဦးတည်သွားမည်ဖြစ်သည်။ ဤတိုးတက်မှုနှင့်အတူ ၁၉၆၇ ခုနှစ် အပြင်ဘက်အာကာသဆိုင်ရာ စာချုပ်တွင် ပါဝင်သည့် နိုင်ငံများ၏ သုံးပုံနှစ်ပုံခန့်သည်လည်း Artemis Accords ကို လက်မှတ်ရေးထိုးခဲ့ကြပြီဖြစ်သည်။",
-   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-   "published": "2026-12-28T20:58:44Z"
-  },
-  {
-   "id": "a-b2aa08584b6656",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
-   "title_my": "ဇန်နဝါရီလ၏ ထိပ်တန်းကစားသမားခေါ်ယူရေး ပစ်မှတ် ၁၀ ဦးမှာ မည်သူတို့နည်း။ ဗီနီစီးယက်စ်၊ နူဆာ၊ ရက်ရှ်ဖို့ဒ်တို့လား။",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်းသည် ကစားသမားခေါ်ယူရေးကာလကို လွှမ်းမိုးထားရန် မျှော်လင့်ထားသော်လည်း ရီးရဲလ်မက်ဒရစ်၊ ဘာစီလိုနာနှင့် အာဆင်နယ်တို့လည်း လှုပ်ရှားလျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
-   "published": "2026-12-28T20:42:01Z"
-  },
-  {
-   "id": "a-c7432ebaf23457",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "title_my": "OpenAI က သင်၏ လုပ်ငန်းလမ်းညွှန်ကို ထုတ်ပြန်သည့်အခါ - ၂၀၂၇ ခုနှစ်အတွက် AI တည်ထောင်သူများအတွက် သင်ခန်းစာ ၅ ရပ်",
-   "summary_my": "OpenAI နှင့် Anthropic တို့သည် ဈေးကွက်အသစ်များသို့ တိုးချဲ့ဝင်ရောက်လာစဉ် ဗင်ချာရင်းနှီးမြှုပ်နှံသူတစ်ဦးနှင့် နည်းပညာအကြီးအကဲနှစ်ဦးက ၂၀၂၇ ခုနှစ်တွင် ယှဉ်ပြိုင်နိုင်စွမ်းရှိပြီး အောင်မြင်ရန် ကြိုးပမ်းနေကြသော AI စတပ်အပ်တည်ထောင်သူများအတွက် သင်ခန်းစာ ၅ ရပ်ကို မျှဝေထားသည်။",
-   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-   "published": "2026-12-28T20:33:01Z"
-  },
-  {
-   "id": "a-0918727ddd1930",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-   "title_my": "ရှိတ် ဟာစီနာသည် ဘင်္ဂလားဒေ့ရှ်နှင့် အိန္ဒိယအတွက် မည်သည့်အခက်အခဲများကို ဖြစ်စေသနည်း",
-   "summary_my": "ာထူးမှ ဖယ်ရှားခံခဲ့ရသော ဝန်ကြီးချုပ်ဟောင်းသည် သူမ၏နိုင်ငံတွင် သေဒဏ်ပေးခံရရန် ရှိနေသော်လည်း ပြန်လာရန် ကြိုးပမ်းနေသည်။",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
-   "published": "2026-12-28T20:28:14Z"
-  },
-  {
-   "id": "a-0c4f98ab960111",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Six injured in ‘targeted’ attack at a Sikh temple in California",
-   "title_my": "ကယ်လီဖိုးနီးယားပြည်နယ်ရှိ ဆิกခ်ဘုရားကျောင်းတွင် ပစ်မှတ်ထားတိုက်ခိုက်မှုကြောင့် လူ ၆ ဦး ဒဏ်ရာရ",
-   "summary_my": "ဖรန့်ချ်ကမ့်မှ အာဏာပိုင်များက အဆိုပါပစ်ခတ်မှုမှာ သီးသန့်ဖြစ်ရပ်တစ်ခုဖြစ်ပြီး ပြည်သူ့လုံခြုံရေးအတွက် ဆက်လက်ခြိမ်းခြောက်မှု မရှိတော့ကြောင်း ဖော်ပြခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
-   "published": "2026-12-28T20:28:00Z"
-  },
-  {
-   "id": "a-76127b905d5058",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Yemeni army commander leading troops against Houthis killed in Taiz",
-   "title_my": "တိုက် ၁ စစ်ဆင်ရေးတွင် ဟူသီများကို တိုက်ခိုက်နေသည့် ယီမင်စစ်တပ်မှ တပ်မှူးတစ်ဦး သေဆုံး",
-   "summary_my": "ဗိုလ်ချုပ်ကြီး ဟမ်ဒီရှုခရီသည် ယီမင်သမ္မတရုံး၏ ဖော်ပြချက်အရ တိုက် ၁ ဝန်းရံမှုကို ချိုးဖျက်ရေးတိုက်ပွဲကို ဦးဆောင်နေသူ ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
-   "published": "2026-12-28T20:23:58Z"
-  },
-  {
-   "id": "a-66ab0d3ef913c0",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101",
-   "title_my": "The Great Mouse Detective ဇာတ်ကားတွင် အသံသရုပ်ဆောင်ခဲ့သည့် အီဗ်ဘရန်နာ အသက် ၁၀၁ နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "Star Trek: Voyager ဇာတ်လမ်းတွဲများတွင်ပါဝင်ခဲ့ပြီး The Great Mouse Detective ဇာတ်ကား၌ မောက်စ်ဘုရင်မအဖြစ် အသံသရုပ်ဆောင်ခဲ့သည့် မင်းသမီး အီဗ်ဘရန်နာသည် ဒီဇင်ဘာ ၁၃ ရက်က ကယ်လီဖိုးနီးယားပြည်နယ် Simi Valley တွင် ကွယ်လွန်သွားပြီဖြစ်ကြောင်း Interact Theatre Company က ဆိုရှယ်မီဒီယာတွင် အတည်ပြုခဲ့သည်။ သူမသည် ကွယ်လွန်ချိန်တွင် အသက် ၁၀၁ နှစ်ရှိပြီဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227/",
-   "published": "2026-12-28T20:15:10Z"
   }
  ]
 }
