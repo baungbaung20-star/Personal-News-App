@@ -1,6 +1,176 @@
 {
- "updated": "2026-12-29T14:06:12Z",
+ "updated": "2026-12-29T14:32:50Z",
  "articles": [
+  {
+   "id": "a-3410b659105437",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Phish Phashion: Meet the Guy Obsessed With What Trey Anastasio Wears Onstage",
+   "title_my": "Phish Phashion- Trey Anastasio စင်ပေါ်တွင် ဝတ်ဆင်သည့် ဝတ်စုံများကို စွဲလန်းသူတစ်ဦးနှင့် မိတ်ဆက်ပေးခြင်း",
+   "summary_my": "Alex Johnson သည် 2021 ခုနှစ်တွင် Phish အဖွဲ့၏ စင်ပေါ်ဝတ်စုံများကို မှတ်တမ်းတင်သည့် Instagram အကောင့်တစ်ခုကို စတင်ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-features/phish-phashion-instagram-alex-johnson-1235684026/",
+   "published": "2026-12-29T14:30:00Z"
+  },
+  {
+   "id": "a-56840946dbc2af",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release",
+   "title_my": "စံချိန်တင် ရုံတင်ပြသခဲ့သည့် 'Spider-Man: Brand New Day' Extended Cut ကို Netflix တွင် စတင်ပြသနေပြီဖြစ်",
+   "summary_my": "နွေရာသီ ရုံတင်ချိန်အတွင်း ကမ္ဘာတစ်ဝန်း ဒေါ်လာ 2.54 ဘီလီယံနှင့် အမေရိကန်နှင့် ကနေဒါတွင် ဒေါ်လာ 968 သန်း စံချိန်တင် ရုံတင်ဝင်ငွေ ရရှိခဲ့သည့် 'Spider-Man: Brand New Day' ရုပ်ရှင်သည် 12 လပိုင်း 29 ရက်နေ့မှစ၍ Netflix တွင် တရားဝင် စတင်ပြသနေပြီဖြစ်သည်။ ယင်းရုပ်ရှင်သည် သမိုင်းတွင် တတိယမြောက် ဝင်ငွေအကောင်းဆုံး ရုပ်ရှင်လည်း ဖြစ်လာခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598/",
+   "published": "2026-12-29T14:16:32Z"
+  },
+  {
+   "id": "a-98b99f24b25f1c",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "McInnes warns of Dundee threat to Premiership leaders",
+   "title_my": "Premiership ထိပ်သီးအသင်းကို Dundee အသင်း၏ ခြိမ်းခြောက်မှုဆိုင်ရာ McInnes သတိပေး",
+   "summary_my": "Derek McInnes က 10 လပိုင်းတုန်းက Dens Park တွင် 2-2 ဂိုးဖြင့် သရေကျခဲ့မှုကြောင့် ဗုဒ္ဓဟူးနေ့တွင် Dundee အသင်း လာရောက်ယှဉ်ပြိုင်သည့်အခါ Rangers ကစားသမားများအနေဖြင့် အနိုင်ရလဒ်ကို ပေါ့ပေါ့ဆဆ သဘောမထားသင့်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no",
+   "published": "2026-12-29T14:03:29Z"
+  },
+  {
+   "id": "a-868ea78186af52",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Starbucks to test new food items in 2027 as turnaround gains steam",
+   "title_my": "Starbucks သည် လုပ်ငန်းပြန်လည်ဦးမော့လာစဉ် 2027 ခုနှစ်တွင် အစားအစာသစ်များကို စမ်းသပ်ရန် စီစဉ်",
+   "summary_my": "Starbucks သည် 2027 ခုနှစ်တွင် အစားအစာအသစ်များကို စမ်းသပ်ရန် စီစဉ်နေပြီး ထိုစာရင်းတွင် ပီဇာပုံစံ အဆာပြေစာများ၊ မုန့်ဖုတ်အစားအစာများနှင့် နံနက်စာ ဆန်းဒ်ဝစ် အသစ်များ ပါဝင်သည်။",
+   "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+   "published": "2026-12-29T14:03:05Z"
+  },
+  {
+   "id": "a-08e711f8d63d62",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+   "title_my": "Premier League သတင်း- Pochettino က အမှတ်ပေးဇယားကြည့်ခြင်းကို ရှောင်ရှားရန် ကြိုးပမ်းနေပြီး Iraola က ပိုမိုကောင်းမွန်သည့် ဂိုးသွင်းယူမှုများကို လိုလားနေ",
+   "summary_my": "Manchester United အသင်းမန်နေဂျာက တိုးတက်အောင် လုပ်ဆောင်စရာများစွာ ရှိသေးကြောင်း ပြောကြားခဲ့ပြီး Liverpool မန်နေဂျာက ဂိုးသွင်းယူမှုဆိုင်ရာ သင်ခန်းစာများ ပေးရန် စီစဉ်နေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+   "published": "2026-12-29T14:00:55Z"
+  },
+  {
+   "id": "a-6ef987f1ec5391",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Ten careers, two decades: how ‘stability stacking’ helped me be an artist",
+   "title_my": "ဆယ်စုနှစ် နှစ်ခုအတွင်း အလုပ်အကိုင် 10 မျိုး- 'တည်ငြိမ်မှု စုဆောင်းခြင်း' က အနုပညာရှင်တစ်ဦး ဖြစ်လာစေရန် ကူညီပေးခဲ့ပုံ",
+   "summary_my": "ထောင်ထဲတွင် အင်္ဂလိပ်စာ သင်ကြားပေးခြင်းမှ ကြွေပြားခင်းခြင်းအထိ အနုပညာရှင်တစ်ဦး ဖြစ်လာရေးအတွက် ဘေးတွဲအလုပ်များစွာကို ကျွန်မ လုပ်ကိုင်ခဲ့ရသည်။ အသက် 18 နှစ်အရွယ်တွင် စာရေးဆရာ သို့မဟုတ် အမြင်အာရုံဆိုင်ရာ အနုပညာရှင်ဖြစ်ရန် အနုပညာမဟုတ်သည့် အလုပ်များကို ရုန်းကန်လုပ်ကိုင်ရမည်ဟု ယုံကြည်ကာ မွေးရပ်မြေမှ ထွက်ခွာခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.theguardian.com/wellness/2026/dec/29/stability-stacking-jobs-artists",
+   "published": "2026-12-29T14:00:55Z"
+  },
+  {
+   "id": "a-27c6c96a8ca549",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Balogun World Cup ban row backfired on USA - Pochettino",
+   "title_my": "Balogun ၏ ကမ္ဘာ့ဖလား ပွဲပယ်ပြစ်ဒဏ် အငြင်းပွားမှုသည် အမေရိကန်အသင်းအပေါ် အကျိုးဆက်ဆိုးများ ဖြစ်ပေါ်စေခဲ့ဟု Pochettino ပြောကြား",
+   "summary_my": "Folarin Balogun ၏ ကမ္ဘာ့ဖလား ပွဲပယ်ပြစ်ဒဏ်ကို ပယ်ဖျက်စေခဲ့သည့် အငြင်းပွားမှုသည် မိမိတို့အသင်း ပြိုင်ပွဲမှ ထွက်ခွာခဲ့ရမှုအပေါ် အဓိက သက်ရောက်မှုရှိခဲ့ကြောင်း အမေရိကန် နည်းပြဟောင်း Mauricio Pochettino က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o",
+   "published": "2026-12-29T14:00:33Z"
+  },
+  {
+   "id": "a-d51189b95f3e00",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The Aeon Pro is an elite controller for the gamer who has everything else",
+   "title_my": "Aeon Pro သည် အရာအားလုံး ပိုင်ဆိုင်ထားပြီးသား ဂိမ်းကစားသူများအတွက် ထိပ်တန်း Controller ဖြစ်သည်",
+   "summary_my": "SteelSeries သည် လွန်ခဲ့သည့် နှစ်အနည်းငယ်က ထိပ်တန်း Gaming audio များကိုသာ အဓိကထား လုပ်ဆောင်ခဲ့သဖြင့် 9 လပိုင်းတွင် ထွက်ရှိခဲ့သည့် Aeon Pro Controller သည် အံ့အားသင့်စရာ ဖြစ်ခဲ့သည်။ သို့သော် ထို Controller သည် အခြေခံ လိုအပ်ချက်များကို ကောင်းမွန်စွာ ဖြည့်ဆည်းပေးထားပြီး ခလုတ်များ၊ Joystick များနှင့် Trigger များမှာ အလွန်ကောင်းမွန်ပါသည်။",
+   "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+   "published": "2026-12-29T14:00:00Z"
+  },
+  {
+   "id": "a-28ab2c2be65d73",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "A new app tries to redefine your relationship with phone calls",
+   "title_my": "ဖုန်းခေါ်ဆိုမှုများနှင့် ပတ်သက်သည့် အတွေ့အကြုံသစ်ကို ဖန်တီးပေးမည့် App အသစ်",
+   "summary_my": "Catch ဟုခေါ်သည့် ဤဖုန်းခေါ်ဆိုမှု App သည် သင်အလေးထားရသူများနှင့် စကားပြောဆိုရန် အချိန်ပိုမိုရရှိစေရန် ရည်ရွယ်၍ ဖန်တီးထားခြင်းဖြစ်သည်။ ၎င်းကို Clicks တည်ထောင်သူများထဲမှ တစ်ဦးက ဖန်တီးထားခြင်းဖြစ်သည်။",
+   "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+   "published": "2026-12-29T14:00:00Z"
+  },
+  {
+   "id": "a-b49c79a88706bf",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "The 25 Best Country and Americana Songs of 2026",
+   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး Country နှင့် Americana သီချင်း 25 ပုဒ်",
+   "summary_my": "Lainey Wilson ၏ သီချင်း၊ War and Treaty ၏ ရော့ခ်သီချင်းနှင့် Brandy Clark ၏ သီချင်းများအပါအဝင် ထူးခြားသည့် သီချင်းများစွာ ပါဝင်သည်။",
+   "url": "https://www.rollingstone.com/music/music-country-lists/best-country-songs-of-2026-1235673043/",
+   "published": "2026-12-29T14:00:00Z"
+  },
+  {
+   "id": "a-5f9620af2bed8a",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory",
+   "title_my": "သြစတြီးယားတွင်ကျင်းပသည့် Slalom ပြိုင်ပွဲ၌ Mikaela Shiffrin ပထမရရှိပြီး ကမ္ဘာ့ဖလား 111 ကြိမ်မြောက် အောင်ပွဲဆင်",
+   "summary_my": "အမေရိကန်သူ Mikaela Shiffrin သည် ၎င်း၏ 74 ကြိမ်မြောက် Slalom အောင်ပွဲကို ရယူနိုင်ခဲ့ပြီး ကမ္ဘာ့ဖလားတွင် စုစုပေါင်း 111 ကြိမ်မြောက် အောင်ပွဲဆင်နိုင်ခဲ့သည်။ ၎င်း၏ လုပ်ဖော်ကိုင်ဖက် Paula Moltzan က 0.66 စက္ကန့်အကွာဖြင့် ဒုတိယနေရာတွင် ရပ်တည်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
+   "published": "2026-12-29T13:59:07Z"
+  },
+  {
+   "id": "a-b780139d06ff17",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+   "title_my": "အင်္ဂလန်ခရစ်ကက်လောကမှ ထင်ရှားသူတစ်ဦး အဆိပ်ခတ်မှုနှင့် လိင်ပိုင်းဆိုင်ရာ စော်ကားမှုစွပ်စွဲချက်များဖြင့် ဆက်စပ်နေ",
+   "summary_my": "အင်္ဂလန်ခရစ်ကက်လောကမှ ထင်ရှားသူတစ်ဦးကို အဆိပ်ခတ်မှုနှင့် လိင်ပိုင်းဆိုင်ရာ စော်ကားမှုစွပ်စွဲချက်များဖြင့် ရဲတပ်ဖွဲ့က စုံစမ်းစစ်ဆေးနေပြီး အထောက်အထားများကို CPS ထံ ပေးပို့ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo",
+   "published": "2026-12-29T13:57:24Z"
+  },
+  {
+   "id": "a-91e4d69ff76f25",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "PlayStation has been training AI on your personal data for months",
+   "title_my": "PlayStation သည် သုံးစွဲသူများ၏ ကိုယ်ရေးအချက်အလက်များကို အသုံးပြု၍ AI လေ့ကျင့်ပေးနေသည်မှာ လအတော်ကြာပြီဖြစ်",
+   "summary_my": "Sony သည် PlayStation အကောင့်များမှ အလိုအလျောက်ရယူထားသော ကိုယ်ရေးအချက်အလက်များကို AI စနစ်လေ့ကျင့်ရန်အတွက် လွန်ခဲ့သည့်လအနည်းငယ်ကတည်းက အသုံးပြုနေခြင်းဖြစ်သည်။ ပြီးခဲ့သည့်သီတင်းပတ်မှသာ သုံးစွဲသူများကို အသိပေးခဲ့ပြီး ကိုယ်ရေးအချက်အလက်မူဝါဒကိုလည်း ပြင်ဆင်ထားသည်။",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "published": "2026-12-29T13:57:14Z"
+  },
+  {
+   "id": "a-bac021b2e7ad71",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+   "title_my": "ထိုင်ဝမ်ကို တရုတ်၏ အစိတ်အပိုင်းဟု ပြောဆိုပြီး AI ချစ်ပ်ကန့်သတ်ချက်များကို Trump ငြင်းပယ် - အကြောင်းရင်းမှာ အဘယ်နည်း",
+   "summary_my": "အမေရိကန်၏ ချစ်ပ်ပြားဆိုင်ရာ စည်းမျဉ်းသစ်များ ဇန်နဝါရီ 1 ရက်တွင် စတင်သက်ရောက်တော့မည်ဖြစ်ရာ တရုတ်က လက်တုံ့ပြန်မည်ဟု သတိပေးထားပြီး ထိုင်ဝမ်ကလည်း ပြန်လည်တုံ့ပြန်ထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
+   "published": "2026-12-29T13:49:17Z"
+  },
+  {
+   "id": "a-4ad82bb4e8d09f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Aston Villa vs Liverpool: Premier League – Predictions, teams and form",
+   "title_my": "Aston Villa နှင့် Liverpool ပွဲစဉ် - ပရီးမီးယားလိဂ် ခန့်မှန်းချက်များနှင့် အသင်းအခြေအနေ",
+   "summary_my": "2026 ခုနှစ်၏ နောက်ဆုံးပရီးမီးယားလိဂ်ပွဲစဉ်တွင် Aston Villa သည် Liverpool အသင်းကို အိမ်ကွင်း၌ လက်ခံကစားမည်ဖြစ်သည်။ အသင်းနှစ်သင်းကြား ရမှတ်ကွာဟချက်မှာ နှစ်မှတ်သာ ရှိသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/29/aston-villa-liverpool-premier-league-predictions-teams-form?traffic_source=rss",
+   "published": "2026-12-29T13:49:13Z"
+  },
+  {
+   "id": "a-3073d864901859",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "US strike on Havana in maps and images",
+   "title_my": "ဟာဗားနားကို အမေရိကန် တိုက်ခိုက်မှု - မြေပုံများနှင့် ဓာတ်ပုံများ",
+   "summary_my": "ဂြိုဟ်တုဓာတ်ပုံများအရ အဆောက်အအုံအနည်းဆုံးတစ်ခုမှာ လုံးဝနီးပါး ပျက်စီးသွားသည်ကို တွေ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+   "published": "2026-12-29T13:34:52Z"
+  },
+  {
+   "id": "a-5ed56cc19a6439",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+   "title_my": "အင်တာဗျူးကြောင့် ပရိသတ်များ၏ ဝေဖန်မှုခံခဲ့ရသည့် Wesley Fofana တောင်းပန်",
+   "summary_my": "Chelsea အသင်းနောက်ခံလူ Wesley Fofana သည် Liverpool နှင့်ပွဲစဉ်တွင် ပင်နယ်တီလွဲချော်ခဲ့ခြင်းအပေါ် နောက်ပြောင်ပြောဆိုခဲ့သည့် အင်တာဗျူးတစ်ခုကြောင့် ပရိသတ်များထံမှ ဝေဖန်မှုများခံခဲ့ရပြီးနောက် တောင်းပန်စကားဆိုခဲ့သည်။ ၎င်းသည် ကလပ်အသင်း၏ ခွင့်ပြုချက်မရှိဘဲ ပြုလုပ်ခဲ့သည့် အဆိုပါအင်တာဗျူးအတွက် နောင်တရကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+   "published": "2026-12-29T13:30:54Z"
+  },
   {
    "id": "a-f417a828bbe70e",
    "source": "BBC News",
@@ -1522,6 +1692,16 @@
    "published": "2026-12-28T21:24:37Z"
   },
   {
+   "id": "a-135bf351509f49",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Explosions in Beirut, a Romanian ‘bear’ and snow in Seoul: photos of the day – Monday",
+   "title_my": "Beirut မြို့မှ ပေါက်ကွဲမှုများ၊ ရိုမေးနီးယားမှ ဝက်ဝံနှင့် ဆိုးလ်မြို့မှ ဆီးနှင်းများ - တနင်္လာနေ့အတွက် ဓာတ်ပုံများ",
+   "summary_my": "The Guardian ၏ ဓာတ်ပုံအယ်ဒီတာများက ကမ္ဘာတစ်ဝန်းမှ ထူးခြားသည့် ဓာတ်ပုံများကို ရွေးချယ်ဖော်ပြပေးထားသည်။",
+   "url": "https://www.theguardian.com/news/gallery/2026/dec/28/explosions-in-beirut-a-romanian-bear-and-snow-in-seoul-photos-of-the-day-tuesday",
+   "published": "2026-12-28T21:16:07Z"
+  },
+  {
    "id": "a-bfb957330555be",
    "source": "BBC News",
    "category": "world",
@@ -2820,186 +3000,6 @@
    "summary_my": "ပရီးမီးယားလိဂ်တွင် ဆက်လက်ရပ်တည်နိုင်ရေးအတွက် ကြိုးပမ်းရန် လက်ရှိတွင် ကားလို့စ် ကော်ဘီရန်နှင့် အဆင့်မြင့်ဆွေးနွေးမှုများ လုပ်ဆောင်နေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
    "published": "2026-12-28T12:53:56Z"
-  },
-  {
-   "id": "a-4f078d6dacb708",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US strikes Cuba: What we know so far",
-   "title_my": "အမေရိကန်က ကျူးဘားကို တိုက်ခိုက်မှု - ကျွန်ုပ်တို့ သိရှိထားသမျှ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
-   "published": "2026-12-28T12:30:11Z"
-  },
-  {
-   "id": "a-ceb80ababb200f",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The year AI broke our faith in the written world",
-   "title_my": "AI က စာပေလောကအပေါ် ကျွန်ုပ်တို့၏ ယုံကြည်မှုကို ဖျက်ဆီးခဲ့သော နှစ်",
-   "summary_my": "AI ဖြင့် ရေးသားထားသော စာများမှာ ပရိသတ်ရေးသားသည့် ဝတ္ထုဝက်ဘ်ဆိုက်များ၊ သတင်းစာကြီးများ၏ အမြင်ဆောင်းပါးများနှင့် မဂ္ဂဇင်းများတွင် နေရာအနှံ့၌ ပျံ့နှံ့နေသည်။ ထင်ရှားသော စာအုပ်ထုတ်ဝေသူများသည် AI ကို အသုံးပြုသည်ဟု စွပ်စွဲခံထားရသော စာရေးဆရာများ၏ စာအုပ်များကို ပြန်လည်သိမ်းဆည်းနေကြသည်။",
-   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-   "published": "2026-12-28T12:30:00Z"
-  },
-  {
-   "id": "a-e01619d6891140",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
-   "title_my": "‘The Eye’ မှ သရုပ်ဆောင် Lee Sinje နှင့် ‘American Girl’ မှ Caitlin Fang တို့ မလေးရှားနိုင်ငံတွင် ရိုက်ကူးနေသည့် ‘The Daughter’ ခန္ဓာကိုယ်ကြောက်မက်ဖွယ် ရုပ်ရှင်ကားအတွက် ပြန်လည်ဆုံတွေ့",
-   "summary_my": "မလေးရှားသရုပ်ဆောင် Lee Sinje နှင့် တိုင်වාန်မှ Caitlin Fang တို့သည် မလေးရှားနိုင်ငံ Perak တွင် ရိုက်ကူးနေသည့် တရုတ်ဘာသာစကားဖြင့် ရိုက်ကူးထားသော “The Daughter” ရုပ်ရှင်တွင် မိခင်နှင့် သားသမီးအဖြစ် ပါဝင်သရုပ်ဆောင်နေကြသည်။ ၎င်းသည် ဒါရိုက်တာ Guan Tian ၏ ပထမဆုံးသော ရုပ်ရှင်ဇာတ်ကားကြီး ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/the-eye-lee-sinje-caitlin-fang-body-horror-the-daughter-1236984954/",
-   "published": "2026-12-28T12:28:17Z"
-  },
-  {
-   "id": "a-8bb72e8add1b72",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "One-handed grab among best plays from NFL Sunday",
-   "title_my": "NFL တနင်္ဂနွေပွဲစဉ်များတွင် တစ်ဖက်တည်းဖြင့် ဘောလုံးဖမ်းယူမှု အကောင်းဆုံးကစားကွက်များတွင် ပါဝင်",
-   "summary_my": "Baltimore Raven အသင်းမှ Ja'Kobi Lane သည် တနင်္ဂနွေနေ့က ယှဉ်ပြိုင်ခဲ့သော NFL ပွဲစဉ်တွင် အကောင်းဆုံးကစားကွက်တစ်ခုအဖြစ် ပါဝင်သည့် အံ့မခန်းတစ်ဖက်တည်းဖြင့် ဘောလုံးဖမ်းယူမှုကို ပြုလုပ်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo",
-   "published": "2026-12-28T12:23:48Z"
-  },
-  {
-   "id": "a-961e5adacc0506",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Murphy pleased as in-form Ulster show 'ruthless' side",
-   "title_my": "ဖောင်ပုံစံကောင်းပြသနေသည့် Ulster အသင်း၏ ရက်စက်ကြမ်းကြုတ်သော ခြေစွမ်းအပေါ် မာဖီ ကျေနပ်အားရ",
-   "summary_my": "Ulster အသင်း၏ နည်းပြချုပ် Richie Murphy က Connacht အသင်းအပေါ် အမှတ်ပြည့်ဖြင့် အနိုင်ရရှိခဲ့ခြင်းက ၎င်းတို့၏အသင်းသည် မှန်ကန်သောလမ်းကြောင်းပေါ်တွင် ရှိနေကြောင်း ပြသနေသည်ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmy00pjykg82o",
-   "published": "2026-12-28T12:10:24Z"
-  },
-  {
-   "id": "a-61a1adef94b00c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Hamilton’ China and Hong Kong Tour Dates Canceled After Approvals Fall Through",
-   "title_my": "ခွင့်ပြုချက်မရရှိတော့သဖြင့် ‘Hamilton’ ၏ တရုတ်နှင့် ဟောင်ကောင် ဖျော်ဖြေပွဲများ ဖျက်သိမ်း",
-   "summary_my": "ထုတ်လုပ်သူ Jeffrey Seller ၏ ပြောကြားချက်အရ Broadway ဂီတဖျော်ဖြေပွဲဖြစ်သော “Hamilton” ကို ဒေသတွင်းလုပ်ဖော်ကိုင်ဖက်များက လိုအပ်သောခွင့်ပြုချက်များ မရရှိတော့ကြောင်း ပြောကြားခဲ့ပြီးနောက် 2027 ခုနှစ်တွင် တရုတ် သို့မဟုတ် ဟောင်ကောင်၌ ပြသမည်မဟုတ်ပေ။ ဤနှောင့်နှေးကြန့်ကြာမှုကြောင့် အဆိုပါရှိုးပွဲ၏ ကမ္ဘာလှည့်ခရီးစဉ်မှ မြို့ကြီး 3 မြို့ လျော့နည်းသွားခဲ့သည်။",
-   "url": "https://variety.com/2026/theater/news/hamilton-china-hong-kong-tour-dates-canceled-approvals-1236984948/",
-   "published": "2026-12-28T12:10:23Z"
-  },
-  {
-   "id": "a-c93fa7f13348d7",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Marlins mourn ‘heartbreaking loss’ after death of 19-year-old pitcher Pedro Montero",
-   "title_my": "အသက် 19 နှစ်အရွယ် ပစ်ခတ်သူ Pedro Montero ကွယ်လွန်သွားခြင်းအတွက် Marlins အသင်း ဝမ်းနည်းကြေကွဲ",
-   "summary_my": "ဒိုမီနီကန်သမ္မတနိုင်ငံ၌ ယာဉ်တိုက်မှုတစ်ခုကြောင့် ဆယ်ကျော်သက်လူငယ် သေဆုံးသွားခဲ့သည်။ မိုင်ယာမီမာလင်စ်အသင်းသည် တနင်္ဂနွေနေ့က ကွယ်လွန်သွားခဲ့သော အသက် 19 နှစ်အရွယ် လူငယ်လေး Pedro Montero အတွက် နှမြောတသ ဝမ်းနည်းကြေကွဲလျက် ရှိသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/28/pedro-montero-marlins-pitcher-dies-mlb",
-   "published": "2026-12-28T12:02:57Z"
-  },
-  {
-   "id": "a-e63a048f9a4d4b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "McNulty's Premier League half-term report: How have teams fared so far?",
-   "title_my": "မက်နူလ်တီ၏ ပရီးမီးယားလိဂ် တစ်ဝက်တစ်ပျက် အစီရင်ခံစာ - အသင်းများ ယခုအချိန်အထိ မည်သို့ ရပ်တည်နေကြသနည်း",
-   "summary_my": "BBC Sport ၏ ဘောလုံးဆိုင်ရာ အကြီးတန်းစာရေးဆရာ Phil McNulty က ယခုရာသီ ပရီးမီးယားလိဂ်အသင်းတိုင်း၏ လက်ရှိအခြေအနေအပေါ် ၎င်း၏သုံးသပ်ချက်ကို ပေးအပ်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo",
-   "published": "2026-12-28T12:02:20Z"
-  },
-  {
-   "id": "a-79a68d5a9b0d8f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man accused of teen's murder appears in court",
-   "title_my": "ဆယ်ကျော်သက်လူငယ် သတ်မှုဖြင့် စွပ်စွဲခံထားရသူ တရားရုံးသို့ ရောက်ရှိလာ",
-   "summary_my": "အသက် 19 နှစ်အရွယ် Adam Salah သည် အသက် 17 နှစ်အရွယ် Archie Cruxton ကို သတ်မှုဖြင့် စွဲချက်တင်ခံထားရပြီး Bromley Magistrates တရားရုံးသို့ ရောက်ရှိလာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c94gg365ge5eo",
-   "published": "2026-12-28T12:02:11Z"
-  },
-  {
-   "id": "a-8aba1db52581ef",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Paul Bracq obituary",
-   "title_my": "ပေါလ် ဘရက်ခ် ၏ ဝမ်းနည်းဖွယ် မှတ်တမ်း",
-   "summary_my": "၁၉၆၀ ပြည့်လွန်နှစ်များက မာစီဒီးဇီးစ် ယာဉ်ဒီဇိုင်းများကို ဖန်တီးခဲ့ပြီး BMW တွင် နာမည်ကျော်ကြားခဲ့သော ပြင်သစ်ကားဒီဇိုင်နာ ပေါလ် ဘရက်ခ် ကွယ်လွန်သွားပြီဖြစ်သည်။ သူသည် နာမည်ကြီး Pagoda အားကစားကား အပါအဝင် အလှပဆုံးနှင့် ရောင်းအားအကောင်းဆုံး ကားဒီဇိုင်းများစွာကို ဖန်တီးခဲ့သူဖြစ်သည်။",
-   "url": "https://www.theguardian.com/business/2026/dec/28/paul-bracq-obituary",
-   "published": "2026-12-28T12:00:26Z"
-  },
-  {
-   "id": "a-01f2f92089c9eb",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Rashford raising United from the depths would be a fine redemption arc",
-   "title_my": "ယူနိုက်တက်အသင်းကို ရုန်းကန်ရမှုမှ ကယ်တင်မည့် ရက်ရှ်ဖို့ဒ်၏ ပြန်လည်လမ်းကြောင်း",
-   "summary_my": "မော်ရီစီယို ပိုချက်တီနို လက်ထက်တွင် ရှေ့လူ မားကပ်စ် ရက်ရှ်ဖို့ဒ်မှာ ပုံစံကောင်းရလာခဲ့ပြီး အသင်း တန်းဆင်းဇုန်မှ လွတ်မြောက်ရေးအတွက် အဓိကကျလာနိုင်ခြေရှိသည်။ သူသည် အီဗာတန်နှင့်ပွဲတွင် သွင်းဂိုးပြန်လည်ရရှိခဲ့ပြီး အသင်းအတွက် အရေးပါသော အခန်းကဏ္ဍတွင် ပြန်လည်ရောက်ရှိလာခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
-   "published": "2026-12-28T12:00:20Z"
-  },
-  {
-   "id": "a-45395bbec73651",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "TV Technica: Our picks for best 2026 shows",
-   "title_my": "တီဗီ ဂျူနီကာ- ၂၀၂၆ ခုနှစ်အတွက် အကောင်းဆုံး တီဗီပြကွက်များ",
-   "summary_my": "နက်ဖလစ်နှင့် ပရိုင်းဗီဒီယိုတို့က ယခုနှစ် ရွေးချယ်မှုများကို ဦးဆောင်လျက်ရှိပြီး စထရိမ်းမင်း ရုပ်သံလွှင့်လုပ်ငန်းများက ဆက်လက်လွှမ်းမိုးနေဆဲဖြစ်သည်။",
-   "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-   "published": "2026-12-28T12:00:05Z"
-  },
-  {
-   "id": "a-b7a640fb26e669",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Pixel Tag is almost the best Android tracker around",
-   "title_my": "အန်းဒရွိုက်အတွက် အကောင်းဆုံး ပစ်ဇယ် တက်ဂ် ထွက်ရှိလာခြင်း",
-   "summary_my": "ဂူဂဲလ်သည် စမတ်ပစ္စည်း ခြေရာခံကိရိယာဈေးကွက်သို့ အတန်ငယ်နောက်ကျမှ ဝင်ရောက်လာခဲ့ပြီး ယခုအခါ ပစ်ဇယ် တက်ဂ် ဟာ့ဒ်ဝဲကို မိတ်ဆက်ခဲ့သည်။",
-   "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-   "published": "2026-12-28T12:00:00Z"
-  },
-  {
-   "id": "a-24aa254149a068",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The AI race to where?",
-   "title_my": "AI ပြိုင်ပွဲက ဘယ်ကို ဦးတည်နေသလဲ",
-   "summary_my": "AI ဖြင့် ကျွန်ုပ်တို့ ဘာကို ရည်မှန်းနေသည်ဖြစ်စေ လုံလောက်သော အမြန်နှုန်းဖြင့် လုပ်ဆောင်နိုင်ခြင်း မရှိသေးဟု ခံစားရသည်။ ကြီးမားသော ငွေကြေးသုံးစွဲမှုများနှင့် လုံခြုံရေးစံနှုန်းများကို လျှော့ချခြင်းတို့အကြောင်း AI ပြိုင်ပွဲနှင့် ပတ်သက်၍ အမြဲကြားနေရသည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-   "published": "2026-12-28T12:00:00Z"
-  },
-  {
-   "id": "a-c9a771a1d374e9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli attacks on Gaza kill one person as hospital generators fail",
-   "title_my": "ဂါဇာရှိ ဆေးရုံမီးစက်များ ရပ်တန့်သွားပြီး ისရေးယား၏ တိုက်ခိုက်မှုကြောင့် လူတစ်ဦး သေဆုံး",
-   "summary_my": "လောင်စာဆီ ပြတ်လပ်မှုကြောင့် ဂါဇာကမ်းမြောင်ရှိ အဓိကဆေးရုံကြီးနှစ်ခု၏ မီးစက်များ ရပ်တန့်သွားခဲ့ပြီး လူနာများ အသက်အန္တရာယ်နှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
-   "published": "2026-12-28T11:53:44Z"
-  },
-  {
-   "id": "a-d9174d62160d54",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "World reacts to US military attack on Cuba",
-   "title_my": "ကျူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ စစ်ရေးအရ တိုက်ခိုက်မှုအပေါ် ကမ္ဘာ့နိုင်ငံများ တုံ့ပြန်",
-   "summary_my": "အမေရိကန်၏ တိုက်ခိုက်မှုများသည် နိုင်ငံတကာ ဥပဒေကို ချိုးဖောက်ခြင်းနှင့် ကျူးဘား၏ အချုပ်အခြာအာဏာကို ကျူးလွန်ခြင်းဖြစ်ကြောင်း ရှုတ်ချလိုက်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
-   "published": "2026-12-28T11:43:04Z"
-  },
-  {
-   "id": "a-7bcc4ba380646d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Who is Radomir Saicic, Serbia’s new president?",
-   "title_my": "ဆားဘီးယားနိုင်ငံ၏ သမ္မတသစ် ရာဒိုမီယာ ဆာဆစ် ဆိုသည်မှာ မည်သူနည်း",
-   "summary_my": "ဓာတုဗေဒ ပါမောက္ခတစ်ဦး၏ ပထမအကျော့ မဲခွဲမှုတွင် အပြတ်အသတ် အနိုင်ရရှိမှုက ဆားဘီးယား၏ အာဏာပြောင်းလဲမှုကို အဆုံးသတ်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
-   "published": "2026-12-28T11:40:55Z"
-  },
-  {
-   "id": "a-e03f7aef82ac6e",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Welsh Grand National and Leopardstown latest: horse racing – live",
-   "title_my": "ဝေလဂရാൻഡ്နေရှင်နယ်နှင့် လီပါ့စတောင်း ပြိုင်ပွဲနောက်ဆုံးရများ - မြင်းပြိုင်ပွဲ တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "ချပ်စတိုး မြင်းပြိုင်ကွင်းမှ တိုက်ရိုက်သတင်းများနှင့် ဝေလနိုင်ငံ၏ အကြီးမားဆုံး မြင်းပြိုင်ပွဲနေ့ အခြေအနေများကို တင်ဆက်နေသည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/28/welsh-grand-national-chepstow-leopardstown-latest-horse-racing-live",
-   "published": "2026-12-28T11:24:30Z"
   }
  ]
 }
