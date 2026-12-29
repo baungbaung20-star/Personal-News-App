@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-29T15:06:37Z",
+ "updated": "2026-12-29T15:32:21Z",
  "articles": [
+  {
+   "id": "a-5e235b6dda3af8",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Roger Waters, Tom Morello, Garbage’s Shirley Manson Criticize U.S.’s Cuba Strikes",
+   "title_my": "ရိုဂျာဝါတာ့စ်၊ တမ်မိုရယ်လိုနှင့် Garbage အဖွဲ့မှ ရှာလီမန်ဆန်တို့ အမေရိကန်၏ ကျူးဘားနိုင်ငံအပေါ် တိုက်ခိုက်မှုကို ဝေဖန်",
+   "summary_my": "အမေရိကန်သည် လူသတ်မှုကျူးလွန်သည့် ရာဇဝတ်ကောင်နှင့် အကြမ်းဖက်နိုင်ငံတစ်ခုဖြစ်ကြောင်း Rage Against the Machine အဖွဲ့ဟောင်း၏ ဂစ်တာပညာရှင် တမ်မိုရယ်လိုက ရေးသားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/roger-waters-tom-morello-shirley-manson-us-cuba-strikes-1235684592/",
+   "published": "2026-12-29T15:12:58Z"
+  },
+  {
+   "id": "a-f136b25a7de0b5",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "South Africa's Markram fined after bat hits fan",
+   "title_my": "ပရိသတ်ကို လင်းနို့တံဖြင့် ထိမိခဲ့သည့် တောင်အာဖရိကကစားသမား မာ့ခ်ရမ် ဒဏ်ငွေရိုက်ခံရ",
+   "summary_my": "တောင်အာဖရိကအဖွင့်ဘက်စမန် အေဒင် မာ့ခ်ရမ်သည် လင်းနို့တံကို ပစ်ချလိုက်ရာမှ ကာဗွန်မှန်ထွက်ကာ အင်္ဂလန်ပရိသတ်တစ်ဦးကို ထိမိခဲ့သဖြင့် ပွဲစရိတ်၏ ၂၀ ရာခိုင်နှုန်း ဒဏ်ငွေရိုက်ခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go",
+   "published": "2026-12-29T15:11:28Z"
+  },
+  {
+   "id": "a-8556520072da2a",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "New Lucius Malfoy Actor Johnny Flynn Got ‘Approval’ From Jason Isaacs: ‘There’s Not a Sense of Taking Over… This Is its Own World’",
+   "title_my": "လုရှက်စ်မာလ်ဖွိုင်း မင်းသားသစ် ჯွန်နီဖလင်းသည် ဂျေဆန်အီဇက်ထံမှ ထောက်ခံမှုကို ရရှိခဲ့",
+   "summary_my": "ဝေဇယန္တာကမ္ဘာသစ်၏ လုရှက်စ်မာလ်ဖွိုင်း မင်းသားသစ်သည် ယခင်သရုပ်ဆောင်ထံမှ ထောက်ခံချက်ရရှိခဲ့ကြောင်း ဖော်ပြခဲ့သည်။ HBO ၏ ဟယ်ရီပေါ်တာ စီးရီးအသစ်တွင် မာလ်ဖွိုင်းအကြီးစားအဖြစ် ပထမဆုံးအကြိမ် ပါဝင်လာသူ ဂျွန်နီဖလင်းက မူလဇာတ်ကောင်ကို သရုပ်ဆောင်ခဲ့သူ ဂျေဆန်အီဇက်နှင့်ပတ်သက်၍ ပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/tv/global/johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter-1236985490/",
+   "published": "2026-12-29T15:09:19Z"
+  },
+  {
+   "id": "a-3311ca1895482b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Protests erupt across US against attack on Cuba",
+   "title_my": "ကျူးဘားအပေါ် တိုက်ခိုက်မှုကို ဆန့်ကျင်သည့် ဆန္ဒပြပွဲများ အမေရိကန်တစ်ဝှမ်းတွင် ဖြစ်ပွား",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
+   "published": "2026-12-29T15:07:20Z"
+  },
+  {
+   "id": "a-62ec733fb3aaaa",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "How Americans feel about Cuba strikes",
+   "title_my": "ကျူးဘားတိုက်ခိုက်မှုအပေါ် အမေရိကန်ပြည်သူများ၏ ခံစားချက်များ",
+   "summary_my": "အမေရိကန်ပြည်သူအချို့က စစ်ရေးအရ အရေးယူမှုကို ကြိုဆိုကြသော်လည်း အခြားသူများကမူ အခြားပဋိပက္ခတစ်ခုအတွင်းသို့ ထပ်မံပါဝင်လာရမည်ကို စိုးရိမ်နေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo",
+   "published": "2026-12-29T15:03:20Z"
+  },
+  {
+   "id": "a-f72a43ab266437",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "How the rivalry between the US and Cuba began",
+   "title_my": "အမေရိကန်နှင့် ကျူးဘားတို့ကြား ရန်ငြိုးဖွဲ့မှု မည်သို့စတင်ခဲ့သနည်း",
+   "summary_my": "ဟာဗားနားမြို့အပေါ် အမေရိကန်၏ တိကျသော တိုက်ခိုက်မှုသည် ဆယ်စုနှစ် ၆ ခုကျော်ကြာမြင့်ခဲ့သည့် ရန်ငြိုးဖွဲ့မှုတွင် အဆင့်မြှင့်တင်မှုအသစ်တစ်ခုကို ပြသနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
+   "published": "2026-12-29T15:02:48Z"
+  },
   {
    "id": "a-fde804898d229b",
    "source": "TechCrunch",
@@ -10,6 +70,36 @@
    "summary_my": "TechCrunch ၏ နှစ်စဉ် ပစ်ချ်ပြိုင်ပွဲတွင် စတาร์တပ် တစ်ခုသာ အနိုင်ရရှိခဲ့သော်လည်း Startup Battlefield ဝင်ပြိုင်သည့် အခြားစတาร์တပ် ၂၀၀ ထဲမှ ထင်ရှားသည်များကိုပါ ရွေးချယ်ဖော်ပြထားပါသည်။ ၎င်းတို့ထဲမှ လုပ်ငန်းသုံးနှင့် HR နယ်ပယ်မှ ထိပ်တန်းရွေးချယ်ခံရသူ ၃၁ ခုနှင့် ၎င်းတို့၏ ထူးခြားချက်များကို ဖော်ပြထားပါသည်။",
    "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
    "published": "2026-12-29T15:00:00Z"
+  },
+  {
+   "id": "a-9e969a13ed990b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+   "title_my": "ကျူးဘားအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုကို ကြိုးကိုင်သူ မာကိုရူဘီယိုကို မည်သည့်အရာက တွန်းအားပေးနေသနည်း",
+   "summary_my": "အမေရိကန်နိုင်ငံခြားရေးဝန်ကြီး၏ ကျူးဘားသွေးရင်းမှ ပေါက်ဖွားလာသော ကွန်မြူနစ်ဆန့်ကျင်ရေး ရပ်တည်ချက်က ဟာဗားနားအပေါ် သူ၏တင်းမာသော မဟာဗျူဟာကို အားဖြည့်ပေးနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
+   "published": "2026-12-29T14:41:51Z"
+  },
+  {
+   "id": "a-075d5709e37b6a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "South Africa beat England by 191 runs in second Test to level the series",
+   "title_my": "ဒုတိယပွဲစဉ်တွင် အင်္ဂလန်ကို ၁၉၁ ရုံးဖြင့် အနိုင်ယူကာ စီးရီးကို သရေကျစေခဲ့သည့် တောင်အာဖရိကအသင်း",
+   "summary_my": "တောင်အာဖရိက၏ အမြန်ဘိုးလင်းကစားသမားများဖြစ်သော အန်ရစ်နော့ကျနှင့် ကာဂီဆိုရာဘာဒါတို့က ဆန်ကျူရီယွန်တွင် တောင်အာဖရိကအသင်း အနိုင်ရရှိရေးအတွက် ဦးဆောင်ပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
+   "published": "2026-12-29T14:39:27Z"
+  },
+  {
+   "id": "a-5049896f421224",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Fleming 'learning a lot' from 'different' Brook",
+   "title_my": "မတူညီသည့် ဟယ်ရီဘရတ်ထံမှ အများကြီးသင်ယူနေရကြောင်း စတီဖင်ဖလန်းမင်း ပြောကြား",
+   "summary_my": "စန်တူရီယွန်တွင် ဒုတိယတင်းနစ်ပွဲစဉ်၌ ၁၉၁ မှတ်ဖြင့် ရှုံးနိမ့်သွားပြီးနောက် အင်္ဂလန်အသင်း၏ အဓိကနည်းပြ စတီဖင်ဖလန်းမင်းက ဟယ်ရီဘရတ်၏ ဘက်တင်ထိုးစစ်ပုံစံကို ပြန်လည်သုံးသပ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo",
+   "published": "2026-12-29T14:35:57Z"
   },
   {
    "id": "a-3410b659105437",
@@ -490,6 +580,16 @@
    "summary_my": "ခြောက်လသားအရွယ် ခွေးပေါက်စလေးသည် လက်ဆောင်အဖြစ် ပေးအပ်ခံရပြီးနောက် ပုပ်ရဟန်းမင်းကြီး လီယိုနှင့်အတူ ခရီးသွားလာနေသည်ကို တွေ့ရှိခဲ့ရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
    "published": "2026-12-29T11:19:52Z"
+  },
+  {
+   "id": "a-a3c8aaea9a04bd",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "title_my": "အမေရိကန်လေကြောင်းလိုင်းက FAA ၏ တိုက်ခိုက်မှုအပြီး ပိတ်ပင်မှုကြောင့် ကျူးဘားသို့ ပျံသန်းသည့်ခရီးစဉ်များကို ဇန်နဝါရီ 2 ရက်အထိ ရပ်ဆိုင်းထား",
+   "summary_my": "အမေရိကန်လေကြောင်းလိုင်းသည် အမေရိကန်နှင့် ကျူးဘားကြားတွင် အခြားမည်သည့် အမေရိကန်လေကြောင်းလိုင်းထက်မဆို ပိုမိုပျံသန်းလျက်ရှိသည်။",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "published": "2026-12-29T11:19:30Z"
   },
   {
    "id": "a-080c477ac40ba0",
@@ -2900,106 +3000,6 @@
    "summary_my": "စွမ်းဆီစီးတီးအသင်းသည် စိတ်ပျက်စရာ သရေပွဲများကို အဖိုးတန် အနိုင်ပွဲများအဖြစ် ပြောင်းလဲနိုင်ရန်အတွက် ဂိုးပေါက်နှစ်ဖက်စလုံးတွင် ပိုမိုကောင်းမွန်လာရမည်ဟု ရော့စ် စတူးဝර්တ်က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/c69qqjyp353xo",
    "published": "2026-12-28T13:54:40Z"
-  },
-  {
-   "id": "a-d627d1faa21c62",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Best available in the portal: Malik Washington cracks top 10 among QBs",
-   "title_my": "ပေါ်တယ်တွင် ရနိုင်သည့် အကောင်းဆုံးများ: မာလစ် ဝါရှင်တန် ကျူဘီများ၏ ထိပ်တန်း ၁၀ ဦးစာရင်းဝင်",
-   "summary_my": "ကစားသမားပြောင်းရွှေ့သည့် ပေါ်တယ်သည် မကြာမီ ဖွင့်လှစ်တော့မည်ဖြစ်သည်။ မိမိတို့၏ အစီအစဉ်များကို ကြေညာထားသူများကို ကျွန်ုပ်တို့ စောင့်ကြည့်နေပါသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
-   "published": "2026-12-28T13:47:13Z"
-  },
-  {
-   "id": "a-fe1b17dccb33f3",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "How the Protect College Sports Act affects the transfer portal",
-   "title_my": "ကောလိပ်အားကစား ကာကွယ်ရေးဥပဒေ (PCSA) က ပြောင်းရွှေ့ရေးပေါ်တယ်အပေါ် မည်သို့ သက်ရောက်မှုရှိသလဲ",
-   "summary_my": "ပြောင်းရွှေ့ရေးပေါ်တယ်ကို ဇန်နဝါရီ ၄ ရက်တွင် ဖွင့်လှစ်မည်ဖြစ်ပြီး PCSA ဥပဒေက အပြောင်းအလဲများကို ဖြစ်ပေါ်စေမည်ဖြစ်သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50896663/transfer-portal-protect-college-sports-act-affects",
-   "published": "2026-12-28T13:47:02Z"
-  },
-  {
-   "id": "a-54b71255bdfb4d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
-   "title_my": "အာဖရိက ဖလား ပြင်ဆင်မှု အခြေအနေများကြောင့် CAF ဥက္ကဋ္ဌ မော့ဆယ်ပီ ကိုယ်တိုင် သွားရောက်စစ်ဆေးမည်",
-   "summary_my": "အသင်း ၂၄ သင်း ပါဝင်မည့် အာဖရိက နိုင်ငံများ ဖလားပြိုင်ပွဲကို ဇွန်လတွင် ကျင်းပရန် စီစဉ်ထားပြီး ကင်ညာ၊ တန်ဇန်းနီးယားနှင့် ယူဂန်းဒီးယားနိုင်ငံတို့တွင် ပွဲစဉ်များကို လက်ခံကျင်းပမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
-   "published": "2026-12-28T13:33:10Z"
-  },
-  {
-   "id": "a-be2917922d1a89",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "What did we learn in NFL Week 16? Our big takeaways and looming questions off every game this weekend",
-   "title_my": "NFL သီတင်းပတ် 16 ကနေ ဘာတွေ သင်ယူခဲ့ရသလဲ။ ဒီသီတင်းပတ်ကုန် ပွဲစဉ်တိုင်းက အဓိက လေ့လာတွေ့ရှိချက်များနှင့် မေးခွန်းများ",
-   "summary_my": "ကျွန်ုပ်တို့၏ NFL Nation သတင်းထောက်များသည် ယခုသီတင်းပတ်ကုန် ပွဲစဉ်များမှ ထွက်ပေါ်လာသည့် အကြီးမားဆုံး မေးခွန်းများကို ဖြေကြားရင်း ပွဲစဉ်လှုပ်ရှားမှုအားလုံးအပေါ် တုံ့ပြန်သုံးသပ်ထားကြသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
-   "published": "2026-12-28T13:32:05Z"
-  },
-  {
-   "id": "a-2fabe3dead1cf3",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
-   "title_my": "Frank Ocean ၏ ခြောက်နှစ်အတွင်း ပထမဆုံးသီချင်းက ခရစ္စမတ်ရင်နာစရာနှင့် နှစ်သစ်ကူးသډ္ဓိဋ္ဌာန်ကို ထင်ဟပ်စေ",
-   "summary_my": "Instagram တွင် ကိုယ်တိုင်ထုတ်ဝေခဲ့သော ဤခေါင်းစဉ်မဲ့သီချင်းသည် 2020 ခုနှစ်က သူရပ်တန့်ခဲ့သည့် ဂန္ထဝင်သီချင်းများနှင့် တူညီနေသည်။ သို့သော် ခရစ္စမတ်နှင့် နှစ်သစ်ကူးကာလများသည် လူအချို့အတွက် စိတ်ဆင်းရဲစရာလည်း ဖြစ်စေနိုင်သည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
-   "published": "2026-12-28T13:14:58Z"
-  },
-  {
-   "id": "a-de1fcff62f937b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
-   "title_my": "သြစတြေးလျနိုင်ငံ Sydney-Hobart ရွက်လှေပြိုင်ပွဲတွင် Tribeca Loyal က ပထမဆုံး ပန်းဝင်ဆု ရရှိ",
-   "summary_my": "အိုလံပစ်ချန်ပီယံ Tom Slingsby သည် ကမ္ဘာ့အခက်ခဲဆုံး သမုဒ္ဒရာ ရွက်လှေပြိုင်ပွဲတစ်ခုတွင် Tribeca Loyal ပထမဆုံး ပန်းဝင်နိုင်ရန် ကူညီပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss",
-   "published": "2026-12-28T13:12:47Z"
-  },
-  {
-   "id": "a-5344325e3ebce1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "China warns of countermeasures over proposed US AI chip restrictions",
-   "title_my": "အမေရိကန်၏ AI chip ကန့်သတ်ချက် အဆိုပြုချက်အပေါ် တရုတ်က တုံ့ပြန်အရေးယူမည်ဟု သတိပေး",
-   "summary_my": "အမေရိကန်က AI chip ပို့ကုန် ကန့်သတ်ချက် အဆိုပြုချက်များကို အကောင်အထည်ဖော်ပါက ပြတ်ပြတ်သားသား တုံ့ပြန်အရေးယူမှုများ ပြုလုပ်မည်ဟု တရုတ်နိုင်ငံက သတိပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
-   "published": "2026-12-28T13:11:35Z"
-  },
-  {
-   "id": "a-92c2d6b3dd159b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cuba warns it will respond forcefully to any further US attacks",
-   "title_my": "အမေရိကန်၏ နောက်ထပ်တိုက်ခိုက်မှုများကို ပြင်းထန်စွာ တုံ့ပြန်သွားမည်ဟု ကျူးဘား သတိပေး",
-   "summary_my": "ဟားဗားနားမြို့ရှိ အမေရိကန်၏ လုံးဝအကြောင်းပြချက်မရှိသော တိုက်ခိုက်မှုကြောင့် လူတစ်ဦး ဒဏ်ရာရရှိခဲ့ကြောင်း ကျူးဘားသမ္မတ Miguel Diaz-Canel က ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss",
-   "published": "2026-12-28T13:03:58Z"
-  },
-  {
-   "id": "a-825f361fdedfc3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "The slow death of media freedom in Pakistan",
-   "title_my": "ပါကစ္စတန်တွင် မီဒီယာလွတ်လပ်ခွင့် တဖြည်းဖြည်း သေဆုံးလာနေမှု",
-   "summary_my": "ဆင်ဆာဖြတ်တောက်မှုများ မြင့်တက်လာခြင်းက ပါကစ္စတန်၏ မီဒီယာလွတ်လပ်ခွင့်ကို ပိတ်ပင်တားဆီးနေပြီး ဒီမိုကရေစီကို ထိခိုက်စေနေသည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/28/the-slow-death-of-media-freedom-in-pakistan?traffic_source=rss",
-   "published": "2026-12-28T13:01:22Z"
-  },
-  {
-   "id": "a-11c3f79a98c7b6",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-   "title_my": "ဇန်နဝါရီ 1 ရက်တွင် ကနေဒားမော်တော်ယာဉ်များနှင့် မော်တော်ယာဉ်ပိုစ့်ပစ္စည်းများအပေါ် အခွန်နှုန်းထားကို 50% အထိ Trump တိုးမြှင့်နိုင်",
-   "summary_my": "နိုင်ငံနှစ်ခုကြား ကုန်သွယ်ရေးဆွေးနွေးပွဲများ တိုးတက်မှုမရှိခြင်းကြောင့် ဇန်နဝါရီ 1 ရက် နောက်ဆုံးသတ်မှတ်ရက်ကို သမ္မတ Donald Trump က Truth Social ပို့စ်တွင် ကြေညာခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-   "published": "2026-12-28T13:00:41Z"
   }
  ]
 }
