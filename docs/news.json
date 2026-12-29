@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-29T09:01:55Z",
+ "updated": "2026-12-29T09:33:06Z",
  "articles": [
+  {
+   "id": "a-14403d322694c4",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "How life changed for the people behind some of 2026's biggest online trends",
+   "title_my": "2026 ခုနှစ်၏ အကြီးမားဆုံး အွန်လိုင်းရေပန်းစားမှုနောက်ကွယ်မှ လူတို့၏ဘဝ မည်သို့ပြောင်းလဲသွားသနည်း",
+   "summary_my": "ဘားဆိုင်မှ ကာရာအိုကေမှသည် TikTok အကများအထိ ယခုနှစ်တွင် အမျှဝေခံရဆုံး အခိုက်အတໍ့်အချို့နောက်ကွယ်မှ လူများနှင့် ကျွန်ုပ်တို့ တွေ့ဆုံမေးမြန်းထားပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm3wg23glz7do",
+   "published": "2026-12-29T09:13:35Z"
+  },
+  {
+   "id": "a-cc90059e6706d3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+   "title_my": "ကမ္ဘာ့ငြိမ်းချမ်းရေးအတွက် ခရစ်စတီယာနို ရိုနယ်ဒို မေတ္တာရပ်ခံ - 'စစ်ပွဲများကို ရပ်တန့်ကြပါ'",
+   "summary_my": "အားကစားဂုဏ်ဆောင် ရိုနယ်ဒိုက လူသားများ အထူးသဖြင့် လူငယ်မျိုးဆက်သစ်များ စိုးရိမ်ပူပန်မှုကင်းစင်စွာ ရှင်သန်နိုင်ရန် ကမ္ဘာကြီးတွင် ငြိမ်းချမ်းရေး လိုအပ်နေကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+   "published": "2026-12-29T09:08:44Z"
+  },
+  {
+   "id": "a-ac9bc39fb4434d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+   "title_my": "တောင်ဆူဒန်သမ္မတရွေးကောက်ပွဲတွင် ၁၅ နှစ်ကြာ အာဏာသက်တမ်းကို ဆልဗာကီယာ ဆက်လက်တိုးချဲ့ရန် ကြိုးပမ်း",
+   "summary_my": "တောင်ဆူဒန်သမ္မတ ဆልဗာကီယာသည် အာဏာရရှိထားသည်မှာ ၁၅ နှစ်ကျော်ကြာမြင့်ပြီးနောက် သက်တမ်းတစ်ဆက်အတွက် ရွေးကောက်ပွဲကမ်ပိန်ကို စတင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+   "published": "2026-12-29T09:05:38Z"
+  },
+  {
+   "id": "a-7bca116ac89145",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
+   "title_my": "အိပ်မက်ဆန်ဆန် ပွဲဦးထွက်မှသည် လတ်ဗီးဂတ်စ်မြို့၏ စိတ်မချမ်းမြรစရာအထိ - လင်ဘလက်၏ ပထမဆုံး F1 ရာသီ",
+   "summary_my": "အာဗစ် လင်ဘလက်သည် မယ်လ်ဘုန်းမြို့ရှိ စိတ်လှုပ်ရှားဖွယ် ပထမဆုံးပြိုင်ပွဲမှသည် လတ်ဗီးဂတ်စ်မြို့ရှိ နောင်တရစရာ အမှားတစ်ခုအထိ သူ၏ ပထမဆုံး ဖော်မြူလာဝမ်း (Formula 1) ရာသီ၏ အကောင်းအဆိုးများကို ပြန်လည်သုံးသပ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo",
+   "published": "2026-12-29T08:59:30Z"
+  },
   {
    "id": "a-637901feec1bb7",
    "source": "BBC News",
@@ -2960,46 +3000,6 @@
    "summary_my": "ပါရာဂွေးမြစ်သည် ၎င်း၏ အမြင့်ဆုံးစံချိန်တင် ရေချိန်ကို ကျော်လွန်သွားပြီးနောက် အဆွန်စီယွန်မြို့ရှိ ဒေသခံများသည် ရေမြုပ်နေသော နေအိမ်များမှ ထွက်ပြေးတိမ်းရှောင်နေကြရသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
    "published": "2026-12-28T06:31:39Z"
-  },
-  {
-   "id": "a-44e7045f2ce490",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Taapsee Pannu Plays Boss to Mother-in-Law Sakshi Tanwar in Trailer for Prime Video Murder Mystery ‘Baawri’ (EXCLUSIVE)",
-   "title_my": "Prime Video ၏ လူသတ်မှုစုံစမ်းရေးဇာတ်လမ်း ‘Baawri’ တွင် တာ့ပစီ ပါနူ သည် ယောက္ခမ ဆက်ရှီ တန်ဝါ ၏ အထက်လူကြီးအဖြစ် ပါဝင်သရုပ်ဆောင်ထားသည်",
-   "summary_my": "ဟိန္ဒီဘာသာစကား လူသတ်မှုစုံစမ်းရေးဇာတ်လမ်း ‘Baawri’ ရုပ်ရှင်၏ နောက်ခံဇာတ်ဝင်ကြောကို Variety က သီးသန့်ဖော်ပြခဲ့သည်။ အဆိုပါဇာတ်ကားကို ဇန်နဝါရီ 8 ရက်နေ့တွင် Prime Video တွင် စတင်ပြသမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/taapsee-pannu-boss-mother-in-law-sakshi-tanwar-baawri-1236984743/",
-   "published": "2026-12-28T06:24:00Z"
-  },
-  {
-   "id": "a-2abdabea7cbc68",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "I was love-bombed and stalked on Snapchat",
-   "title_my": "ကျွန်မ Snapchat ပေါ်မှာ အချစ်စကားတွေနဲ့ အနှောင့်အယှက်ပေးခံခဲ့ရတယ်",
-   "summary_my": "Gaia Rose Cawley က သူမသည် အနိုင်ကျင့်ခံနေရကြောင်း သိရှိရန် တက္ကသိုလ်ဝန်ထမ်းများနှင့် ဆွေးနွေးမှုပြုလုပ်ခဲ့ရသည်ဟု ဆိုသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqd01k5xle15o",
-   "published": "2026-12-28T06:18:58Z"
-  },
-  {
-   "id": "a-c901cfd99ab205",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-   "title_my": "အင်္ဂလန်နိုင်ငံတွင် အသက် 60 ကျော်များ၌ အရက်နှင့်ဆိုင်သော အသည်းရောဂါများ မြင့်တက်လာပြီး ဆေးရုံကုသမှုများ ပိုမိုလိုအပ်နေ",
-   "summary_my": "NHS ၏ အသစ်စက်စက် သုံးသပ်ချက်အရ အဆိုပါ အသက်အုပ်စုအတွက် ကုသမှုများသည် ကပ်ရောဂါမတိုင်မီကထက် သုံးပုံတစ်ပုံကျော် မြင့်တက်လာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o",
-   "published": "2026-12-28T05:25:21Z"
-  },
-  {
-   "id": "a-17afab96b08fd1",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Red rebellion: Fans protest as United climb off bottom of table",
-   "title_my": "အနီရောင် သူပုန်ထမှု - ယူနိုက်တက် ပွဲဇယားအောက်ဆုံးမှ တက်လာချိန်တွင် ပရိသတ်များ ဆန္ဒပြ",
-   "summary_my": "Manchester United ပရိသတ်များသည် ကလပ်အသင်းကို ပိုင်ဆိုင်ထားသော Glazer မိသားစုကို ဆန့်ကျင်ကာ ဆန္ဒပြခဲ့သည်မှာ နှစ် 20 ကျော် ရှိပြီဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
-   "published": "2026-12-28T05:19:36Z"
   }
  ]
 }
