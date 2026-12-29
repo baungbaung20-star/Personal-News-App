@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-29T20:32:39Z",
+ "updated": "2026-12-29T21:02:03Z",
  "articles": [
+  {
+   "id": "a-ecf976f494ec64",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "PJ Harvey Closes Out the Year With Two-Hour Playlist Featuring Kim Gordon, Fontaines D.C.",
+   "title_my": "ပီဂျေဟာဗေးသည် Kim Gordon နှင့် Fontaines D.C. တို့ပါဝင်သော နှစ်နာရီကြာသီချင်းဇယားဖြင့် ယခုနှစ်ကိုအဆုံးသတ်",
+   "summary_my": "ယခုနှစ်တွင် သူမ၏စာအုပ်သစ်နှင့် တေးစီးရီးအသစ်တို့အတွက် ဖန်တီးနေစဉ်အတွင်း စိတ်ကူးစိတ်သန်းရစေခဲ့သည်ဟုဆိုသော သီချင်း ၃၅ ပုဒ်ကို အဆိုတော်နှင့် တေးရေးဆရာမက ရွေးချယ်ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/pj-harvey-2026-playlist-1235684807/",
+   "published": "2026-12-29T20:48:44Z"
+  },
+  {
+   "id": "a-9097b8cb494093",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why has Trump attacked Cuba now?",
+   "title_my": "ထရမ့်သည် ကျူးဘားနိုင်ငံကို အဘယ်ကြောင့် ယခုကဲ့သို့ တိုက်ခိုက်ခဲ့သနည်း",
+   "summary_my": "အမေရိကန်၏ တိုက်ခိုက်မှုသည် နိုင်ငံတကာဥပဒေကို ချိုးဖောက်နေကြောင်း အနောက်နိုင်ငံမဟာမိတ်များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+   "published": "2026-12-29T20:42:46Z"
+  },
+  {
+   "id": "a-1fd12c35b2cf32",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Politics overrules personal experience: partisanship and antidepressants",
+   "title_my": "နိုင်ငံရေးက ကိုယ်ပိုင်အတွေ့အကြုံထက် သာလွန်နေသည် - ပါတီစွဲနှင့် စိတ်ကျရောဂါပျောက်ဆေးများ",
+   "summary_my": "RFK Jr. ၏ ထုတ်ပြန်ချက်များနှင့်ပတ်သက်၍ လူများကို ဖတ်ပြခြင်းက ရှိနှင့်ပြီးသား ကွဲပြားခြားနားမှုများကို ပိုမိုဆိုးရွားစေသည်။",
+   "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+   "published": "2026-12-29T20:41:40Z"
+  },
+  {
+   "id": "a-3bc5d93c4c3ff5",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Tech Life",
+   "title_my": "နည်းပညာဘဝ",
+   "summary_my": "အလုပ်များပြီး ခက်ခဲလှသည့် နည်းပညာနှစ်တစ်နှစ် ကုန်ဆုံးသွားသည်နှင့်အမျှ ကျွန်ုပ်တို့၏ အကြိုက်ဆုံး Tech Life အခိုက်အတໍ့်အချို့ကို ရွေးချယ်ထားပါသည်။",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2",
+   "published": "2026-12-29T20:30:00Z"
+  },
   {
    "id": "a-5d94bc59e3e6a8",
    "source": "Variety",
@@ -380,6 +420,16 @@
    "summary_my": "ရုရှားနှင့် တရုတ်တို့က ၎င်းတို့၏ မဟာမိတ် ဟာဗားနားဘက်တွင် အခိုင်အမာရပ်တည်နေချိန်တွင် ဘာแนမ်က အမေရိကန်၏ တိုက်ခိုက်မှုကို တရားမျှတကြောင်း ပြသသည့် အထောက်အထားများကို မေးခွန်းထုတ်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
    "published": "2026-12-29T17:43:02Z"
+  },
+  {
+   "id": "a-c036e46d8c31ac",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Why did clubs fail to vote through youth football changes in 2026?",
+   "title_my": "၂၀၂၆ ခုနှစ်တွင် လူငယ်ဘောလုံးပြောင်းလဲမှုများကို ကလပ်အသင်းများက အဘယ်ကြောင့် မဲခွဲဆုံးဖြတ်ရန် ပျက်ကွက်ခဲ့ကြသနည်း",
+   "summary_my": "ပြည်တွင်းမှ ထူးချွန်သူများကို မွေးထုတ်ရန် ရည်ရွယ်သည့် အစီအစဉ်များရှိရာ အဓိက အဟန့်အတားများမှာ အဘယ်နည်း။",
+   "url": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o",
+   "published": "2026-12-29T17:30:56Z"
   },
   {
    "id": "a-dad7de4d6fda6d",
@@ -2950,56 +3000,6 @@
    "summary_my": "အမေရိကန်သမ္မတ၏ တိုက်ခိုက်ရသည့် အကြောင်းရင်းကို လာမည့်အပတ်များတွင် စမ်းသပ်ခံရမည်ဖြစ်ကြောင်း ဝါရှင်တန်သတင်းထောက် ဒန်နီရယ်ဘတ်ရှ်က ရေးသားထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo",
    "published": "2026-12-28T18:15:46Z"
-  },
-  {
-   "id": "a-a7da1be3121cf4",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
-   "title_my": "တောင်အਫ਼ရိକနှင့်ပွဲတွင် အင်္ဂလန်အသင်းအတွက် အထူးခြားဆုံးကို လုပ်ဆောင်နိုင်မည်ဟု ထရက်စသစ် ယုံကြည်နေ",
-   "summary_my": "ဒုတိယ Test ပွဲစဉ်တွင် တောင်အਫ਼ရိକအသင်းကို အနိုင်ယူရန် ဧရာမရန်းအရေအတွက်ကို လိုက်လံရယူရမည်ဖြစ်သည်။ အင်္ဂလန်အသင်းသည် ထူးခြားသည့် အောင်ပွဲကို ရယူနိုင်လိမ့်မည်ဟု မားကပ်စ်ထရက်စသစ်က ယုံကြည်နေသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
-   "published": "2026-12-28T18:05:30Z"
-  },
-  {
-   "id": "a-b72b0bd18fd7a1",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
-   "title_my": "အမေရိကန်နိုင်ငံတွင် 2026 ကမ္ဘာ့ဖလားသည် အချိန်ကာလတစ်ခုမျှသာ ဖြစ်လာနေပြီ",
-   "summary_my": "အမှတ်တရများနှင့် အထိမ်းအမှတ်ပစ္စည်းများကို ကျွန်တော်တန်ဖိုးထားပြီး ဘောလုံးဝါသနာရှင်အသစ်များ ပေါ်ထွက်လာလိမ့်မည်ဟု ယုံကြည်သည်။ သို့သော် နိုင်ငံအတွင်း ဘောလုံးကစားနည်းအပေါ် သက်ရောက်မှုကို ယခုထိ ရှင်းလင်းစွာ မတွေ့ရသေးပေ။",
-   "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
-   "published": "2026-12-28T18:00:26Z"
-  },
-  {
-   "id": "a-a200527a316271",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Amy Poehler’s Peacock Comedy ‘Dig’ Renewed for Season 2",
-   "title_my": "အေမီ ပိုလာ၏ Peacock ဟာသဇာတ်လမ်းတွဲ “Dig” သည် ဒုတိယရာသီအတွက် ထပ်မံထုတ်လုပ်ရန် သက်တမ်းတိုးခံရ",
-   "summary_my": "Peacock သည် အေမီ ပိုလာ၏ “Dig” ဟာသဇာတ်လမ်းတွဲကို ဒုတိယရာသီအတွက် ထပ်မံထုတ်လုပ်မည်ဟု ကြေညာခဲ့သည်။ ဤဇာတ်လမ်းတွဲတွင် ပိုလာနှင့် ဟျူး လော်ရီတို့ ပါဝင်သရုပ်ဆောင်ထားသည်။",
-   "url": "https://variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914/",
-   "published": "2026-12-28T18:00:00Z"
-  },
-  {
-   "id": "a-4ef0ebe4bd8cb7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump: Cuba was ‘a direct threat to our homeland’",
-   "title_my": "ထမ့်ပ် - ကျူးဘားနိုင်ငံသည် ကျွန်ုပ်တို့၏ပြည်တွင်းအတွက် တိုက်ရိုက်ခြိမ်းခြောက်မှုတစ်ခုဖြစ်သည်",
-   "summary_my": "ကျူးဘား၏ လက်နက်အစီအစဉ်သည် အမေရိကန်လုံခြုံရေးကို ခြိမ်းခြောက်နေကြောင်း အမေရိကန်သမ္မတ ဒေါ်နယ်ထမ့်ပ်က ပြောကြားခဲ့ပြီး ကျူးဘားက ယင်းစွပ်စွဲချက်ကို ငြင်းဆိုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
-   "published": "2026-12-28T17:52:55Z"
-  },
-  {
-   "id": "a-5d181a70048171",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Ethel Cain Claps Back at Alleged Lana Del Rey Diss Track: ‘I Will Now Live Forever in Your Discography’",
-   "title_my": "အယ်သယ် ကိန်းက လာနာ ဒီယ် ရေး၏ သီချင်းအသစ်ဟု ယူဆရသည့်အပေါ် တုံ့ပြန်ပြောဆို",
-   "summary_my": "အယ်လ်ပေါ့ပ် အဆိုတော်က အင်တာနက်ပေါ်တွင် ပျံ့နှံ့နေသော လာနာ ဒီယ် ရေး၏ သီချင်းဟု ယူဆရသည့်အရာနှင့် ပတ်သက်၍ မှတ်ချက်အချို့ ပေးခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/ethel-cain-lana-del-rey-leaked-song-drama-1235684046/",
-   "published": "2026-12-28T17:44:33Z"
   }
  ]
 }
