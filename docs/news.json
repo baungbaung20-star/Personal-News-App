@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-29T02:34:02Z",
+ "updated": "2026-12-29T03:02:07Z",
  "articles": [
+  {
+   "id": "a-71c09a7bdde39c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+   "title_my": "ကျူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများကို လျစ်လျူရှุုလျက် အာရှစတော့ရှယ်ယာဈေးကွက်များ မြင့်တက်",
+   "summary_my": "ရင်းနှီးမြှုပ်နှံသူများက တိုက်ခိုက်မှုများ၏ နောက်ဆက်တွဲရလဒ်များကို ဂရုမစိုက်ကြတော့ဘဲ ဂျပန်၊ တောင်ကိုရီးယား၊ ထိုင်ဝမ်နှင့် ဟောင်ကောင်တို့တွင် ရှယ်ယာဈေးများ မြင့်တက်လာသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+   "published": "2026-12-29T02:30:44Z"
+  },
   {
    "id": "a-e59c5846d146cf",
    "source": "Al Jazeera",
@@ -2990,16 +3000,6 @@
    "summary_my": "သမ္မတ Donald Trump ၏ကိုယ်စား ပေးပို့ခဲ့သည့် သတင်းစကားတစ်ခုတွင် ကွန်ဂရက်လွှတ်တော်မှ ရီပப்လිකန်များကို ချစ်ပ်တင်ပို့မှု ထိန်းချုပ်ရေးအသစ်များသည် \"တကယ်တမ်းတွင် တတိယကမ္ဘာစစ်ဆီသို့ ဦးတည်သွားစေနိုင်သည်\" ဟု သတိပေးခဲ့ကြောင်း သတင်းရရှိပါသည်။",
    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
    "published": "2026-12-27T22:15:00Z"
-  },
-  {
-   "id": "a-93e9c341a76116",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "title_my": "AI ချစ်ပ်တင်ပို့မှုအပေါ် တင်းကျပ်သော ကန့်သတ်ချက်များချမှတ်သည့် ဥပဒေကြမ်းကို လက်မှတ်ရေးထိုးမည်မဟုတ်ဟု Trump ပြော",
-   "summary_my": "Truth Social တွင် ရေးသားချက်တစ်ခု၌ Donald Trump က ကွန်ဂရက်လွှတ်တော်မှ တစ်ညီတစ်ညွတ်တည်း အတည်ပြုခဲ့သော ထိုဥပဒေကြမ်းသည် တရုတ်နိုင်ငံနှင့် အမေရိကန်၏ ဆက်ဆံရေးကို ထိခိုက်စေမည်ဖြစ်ပြီး \"မလိုအပ်ပါ\" ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "published": "2026-12-27T22:12:03Z"
   }
  ]
 }
