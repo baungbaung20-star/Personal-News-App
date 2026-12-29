@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-29T12:34:40Z",
+ "updated": "2026-12-29T13:02:06Z",
  "articles": [
+  {
+   "id": "a-6577ca1e06b83e",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Claude’s office suite is a logical step toward workplace slopification",
+   "title_my": "Claude ၏ ရုံးသုံးဆော့ဖ်ဝဲအစုံအလင်သည် လုပ်ငန်းခွင်ကို အရည်အသွေးညံ့သော အကြောင်းအရာများဖြင့် ပြည့်နှက်စေမည့် အဆင့်တစ်ရပ် ဖြစ်လာသည်",
+   "summary_my": "Claude ၏ Google Docs ကဲ့သို့သော ဝန်ဆောင်မှုသည် အလုပ်ချိန်အတွင်း ၎င်းနှင့်အတူ အချိန်ကုန်ဆုံးနေသူများအတွက် အသုံးဝင်သည်။ သို့သော် ၎င်းကို စတင်အသုံးပြုကြည့်ချိန်တွင် ထူးဆန်းသော သံသယအချို့ ဖြစ်ပေါ်လာခဲ့သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "published": "2026-12-29T13:00:00Z"
+  },
+  {
+   "id": "a-0c742d8bacd1e9",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "A guide to Congress’ big plans for Big Tech",
+   "title_my": "ကွန်ဂရက်လွှတ်တော်၏ နည်းပညာကုမ္ပဏီကြီးများဆိုင်ရာ ကြီးမားသည့် အစီအစဉ်များအတွက် လမ်းညွှန်ချက်",
+   "summary_my": "၂၀၂૬ ခုနှစ် ကြားဖြတ်ရွေးကောက်ပွဲများတွင် ဒီမိုကရက်တစ်ပါတီဝင်များသည် နည်းပညာကုမ္ပဏီကြီးများနှင့် AI ထိန်းညှိမှုတို့နှင့် ပတ်သက်၍ ကျယ်ကျယ်ပြန့်ပြန့် ပြောဆိုခဲ့ကြသည်။ ဇန်နဝါရီ ၃ ရက်တွင် ၎င်းတို့၏ အစီအစဉ်များကို လက်တွေ့အကောင်အထည်ဖော်ရန် အခွင့်အရေး ရရှိတော့မည်ဖြစ်သည်။",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "published": "2026-12-29T13:00:00Z"
+  },
+  {
+   "id": "a-61fe757c0bd387",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What ties does Cuba have to Russia and China, and could they act?",
+   "title_my": "ကျူးဘားနိုင်ငံသည် ရုရှားနှင့် တရုတ်တို့နှင့် မည်သို့သော ဆက်ဆံရေးရှိပြီး ၎င်းတို့အနေဖြင့် အရေးယူဆောင်ရွက်နိုင်ပါသလား",
+   "summary_my": "မော်စကိုနှင့် ပေကျင်းတို့သည် ၎င်းတို့၏ ရေရှည်မဟာမိတ်အပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများကို ဆွေးနွေးရန် ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီ၏ အရေးပေါ်အစည်းအဝေးကို တောင်းဆိုခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+   "published": "2026-12-29T12:46:45Z"
+  },
+  {
+   "id": "a-4a1f1a3e9cb387",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Michael Sirow and Tennyson Crowe Join Russell Crowe and Priyanka Chopra Jonas in Sci-Fi Action Thriller ‘Bluefly’ (EXCLUSIVE)",
+   "title_my": "မိုက်ကယ်ဆီရော့နှင့် တန်နီဆန်ခရိုးတို့သည် Russell Crowe နှင့် Priyanka Chopra Jonas တို့နှင့်အတူ 'Bluefly' သိပ္ပံဇာတ်လမ်းစုံစွန့်စားခန်း ရုပ်ရှင်တွင် ပါဝင်မည်",
+   "summary_my": "မိုက်ကယ်ဆီရော့နှင့် တန်နီဆန်ခရိုးတို့သည် လာမည့်သိပ္ပံဇာတ်လမ်းစုံစွန့်စားခန်း ရုပ်ရှင် 'Bluefly' တွင် ပါဝင်ရန် သဘောတူညီခဲ့ကြသည်။ ၎င်းတို့သည် အော်စကာဆုရှင် Russell Crowe နှင့် Priyanka Chopra Jonas တို့ ဦးဆောင်ပါဝင်မည့် သရုပ်ဆောင်အဖွဲ့နှင့်အတူ ပူးပေါင်းမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/",
+   "published": "2026-12-29T12:39:58Z"
+  },
+  {
+   "id": "a-cf4eba12e2f7ca",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Horse racing: updates from Newbury, Leopardstown and more – live",
+   "title_my": "မြင်းပြိုင်ပွဲ - Newbury, Leopardstown နှင့် အခြားပွဲများမှ နောက်ဆုံးအခြေအနေများ",
+   "summary_my": "ဒီဇင်ဘာပြိုင်ပွဲအစီအစဉ်၏ နောက်ဆုံးနေ့အဖြစ် Newbury တွင် ကျင်းပမည့် Challow Hurdle ပြိုင်ပွဲက အဓိကနေရာမှ ပါဝင်နေသည်။",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/29/horse-racing-updates-newbury-leopardstown-latest-news",
+   "published": "2026-12-29T12:12:05Z"
+  },
+  {
+   "id": "a-4ee088e20c922e",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Quiz: Test your knowledge of 2026 in rugby league",
+   "title_my": "ပဟေဠိ - ၂၀၂၆ ခုနှစ် ရပ်ဘီလိဂ်နှင့် ပတ်သက်သည့် သင့်အသိပညာကို စမ်းသပ်ပါ",
+   "summary_my": "ကျွန်ုပ်တို့၏ နှစ်ကုန်ပိုင်း ပဟေဠိအစီအစဉ်ဖြင့် ၂၀၂၆ ခုနှစ် ရပ်ဘီလိဂ်ရာသီအကြောင်း သင့်သိနားလည်မှုကို စမ်းသပ်လိုက်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/rugby-league/articles/c6174477kzgjo",
+   "published": "2026-12-29T12:08:30Z"
+  },
+  {
+   "id": "a-9f4744ed84892a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+   "title_my": "ဘင်္ဂလားဒေ့ရှ်သို့ ပြန်လာရန် မအောင်မြင်သည့် ကြိုးပမ်းမှုဖြင့် Sheikh Hasina သည် မည်သည်တို့ကို ရရှိခဲ့သနည်း",
+   "summary_my": "သူမ၏ အဆုံးသတ်မအောင်မြင်ခဲ့သော ပြည်ဝင်ရောက်မှုသည် တွက်ချက်ထားသော လောင်းကြေးတစ်ခုလား၊ ဒေလီနှင့် ဒါကာအကြား ဆက်ဆံရေးအက်ကွဲကြောင်းကို ပိုမိုနက်ရှိုင်းစေခဲ့သလားဆိုသည့် မေးခွန်းများ ထွက်ပေါ်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+   "published": "2026-12-29T12:07:57Z"
+  },
+  {
+   "id": "a-5a9f6d12c25650",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Film Technica: Our top picks for the best films of 2026",
+   "title_my": "Film Technica - ၂၀၂၆ ခုနှစ်အတွက် အကောင်းဆုံးရုပ်ရှင်များအဖြစ် ကျွန်ုပ်တို့ ရွေးချယ်ထားချက်များ",
+   "summary_my": "ဟာသ၊ ဒရာမာ၊ အချစ်ဟာသ၊ အတ္ထုပ္ပတ္တိ၊ မှတ်တမ်းတင်၊ သိပ္ပံဇာတ်လမ်းနှင့် သည်းထိတ်ရင်ဖို ရုပ်ရှင်များစွာကို ၂၀၂၆ ခုနှစ်က ပံ့ပိုးပေးခဲ့သည်။",
+   "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+   "published": "2026-12-29T12:00:15Z"
+  },
+  {
+   "id": "a-be538502a6f0ba",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "The movies we couldn’t stop talking about in 2026",
+   "title_my": "2026 ခုနှစ်တွင် လူပြောအများဆုံး ရုပ်ရှင်များ",
+   "summary_my": "2026 ခုနှစ်သည် ရုပ်ရှင်ရုံများသို့ သွားရောက်မှုကို အဓိပ္ပာယ်သစ်တစ်ရပ် ဆောင်ကြဉ်းပေးခဲ့သည်။ လူတိုင်းကြိုက်နှစ်သက်မည့် ရုပ်ရှင်အပြင် မျှော်လင့်မထားသော ရုပ်ရှင်များကိုလည်း ပရိသတ်များ အစုလိုက်အပြုံလိုက် အားပေးခဲ့ကြသည်။",
+   "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+   "published": "2026-12-29T12:00:00Z"
+  },
   {
    "id": "a-7c9089d4ac7bf7",
    "source": "BBC News",
@@ -10,6 +100,16 @@
    "summary_my": "ပိုင်ရှင်အသစ်ရှာဖွေရန် ကြိုးပမ်းနေစဉ်အတွင်း ယင်းကုမ္ပဏီသည် ငွေတောင်းခံရမည့်သူများထံမှ လုပ်ငန်းလုပ်ကိုင်ရန်အတွက် ရက်ပေါင်း 10 ရက် အချိန်ရရှိထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
    "published": "2026-12-29T11:59:19Z"
+  },
+  {
+   "id": "a-5baa042eb042d7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+   "title_my": "ဆူဒန်စစ်တပ်က အီသီယိုးပီးယားကို သူပုန် RSF အားပေးကူညီနေသည်ဟု အဘယ်ကြောင့် စွပ်စွဲသနည်း",
+   "summary_my": "RSF လက်နက်ကိုင်အဖွဲ့သည် အီသီယိုးပီးယားနယ်စပ်တွင် တိုက်ခိုက်ရေးသမားများနှင့် လက်နက်များကို စုဆောင်းထားကြောင်း သက်သေအထောက်အထားများရှိသည်ဟု ဆူဒန်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+   "published": "2026-12-29T11:55:12Z"
   },
   {
    "id": "a-a412d3fb3e3edc",
@@ -220,6 +320,16 @@
    "summary_my": "ယခုနှစ်အတွင်း ထွက်ရှိသည့် ရုပ်ရှင်များသည် ဂိမ်းကစားရသကဲ့သို့ ခံစားရစေခဲ့ပြီး Zelda နှင့် Elden Ring ဇာတ်ကားများဖြင့် ဤလမ်းကြောင်းကို ဆက်လက်သယ်ဆောင်သွားမည် ဖြစ်သည်။",
    "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
    "published": "2026-12-29T10:00:47Z"
+  },
+  {
+   "id": "a-c148e05d9fc93f",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+   "title_my": "အမျိုးသမီး ကမ္ဘာ့ဖလားတွင် ပွဲဦးထွက်ရန်ရှိနေသည့် အကောင်းဆုံး လူငယ်ကစားသမားများ",
+   "summary_my": "2027 ခုနှစ် လက်ခံကျင်းပမည့် ဘရာဇิลနိုင်ငံတွင် ထူးချွန်သည့် လူငယ်ကစားသမားအချို့ ပွဲဦးထွက်ပြသရန် ရှိနေသည်။ ဤဆောင်းပါးတွင် လာမည့်ပြိုင်ပွဲ၌ ပွဲဦးထွက်ရန် အသင့်ဖြစ်နေသော လူငယ်များကို ဖော်ပြထားသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+   "published": "2026-12-29T10:00:46Z"
   },
   {
    "id": "a-1f26799dc804bc",
@@ -2890,116 +3000,6 @@
    "summary_my": "ဖီဒယ်ကက်စထရို ဦးဆောင်သည့် ၁၉၅၉ ခုနှစ် ကွန်မြူနစ်တော်လှန်ရေးဖြင့် အမေရိကန်ကျောထောက်နောက်ခံပြု အာဏာရှင်ကို ဖြုတ်ချပြီးနောက် အမေရိကန်-ကျူးဘား ဆက်ဆံရေး ပြတ်တောက်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
    "published": "2026-12-28T10:44:34Z"
-  },
-  {
-   "id": "a-86eddc06312b94",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Trump Attacks Cuba: First Reactions",
-   "title_my": "ထရမ့်၏ ကျူးဘားအပေါ် တိုက်ခိုက်မှုအပေါ် ကမ္ဘာ့နိုင်ငံများ၏ တုံ့ပြန်မှုများ",
-   "summary_my": "ဟာဗားနားရှိ စစ်ဘက်ဆိုင်ရာ အဆောက်အအုံကို တိကျစွာ တိုက်ခိုက်ခဲ့ကြောင်း ထရမ့်၏ ပြောဆိုမှုအပေါ် ကမ္ဘာတစ်ဝန်းမှ စတင်တုံ့ပြန်နေကြသည်။ ကျူးဘားအစိုးရကလည်း ၎င်းတို့၏ အချုပ်အခြာအာဏာကို လေးစားရန် အမေရိကန်ကို တောင်းဆိုထားသည်။",
-   "url": "https://variety.com/2026/politics/global/trump-attacks-cuba-first-reactions-analysis-1236984927/",
-   "published": "2026-12-28T10:38:40Z"
-  },
-  {
-   "id": "a-4964422394f8d2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Indian-administered Kashmir sees heaviest snowfall in a decade",
-   "title_my": "အိန္ဒိယထိန်းချုပ်ရာ ကက်ရှ်မီးယားတွင် ဆယ်စုနှစ်အတွင်း အပြင်းထန်ဆုံး နှင်းကျ",
-   "summary_my": "အိန္ဒိယထိန်းချုပ်ရာ ကက်ရှ်မီးယားတွင် နှင်းကျမှုသည် လွန်ခဲ့သော ဆယ်စုနှစ်အတွင်း ဆောင်းရာသီတိုင်းတွင် မှတ်တမ်းတင်ထားသမျှထက် ပိုမိုများပြားခဲ့ကြောင်း မိုးလေဝសဌာနက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko",
-   "published": "2026-12-28T10:32:44Z"
-  },
-  {
-   "id": "a-237317d881d9b4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
-   "title_my": "Kansas City Chiefs အသင်း San Francisco 49ers ကို အနိုင်ရရှိ",
-   "summary_my": "NFL သမိုင်းတွင် ပထမဆုံးအကြိမ်အဖြစ် ခရစ္စမတ်ကာလအတွင်း ငါးရက်ဆက်တိုက် ပွဲစဉ်များ ကျင်းပလျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
-   "published": "2026-12-28T10:29:51Z"
-  },
-  {
-   "id": "a-704da69c51b077",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
-   "title_my": "ကျူးဘား၏ ကာတာဆိုင်ရာသံအမတ်ကြီး အမေရိကန်၏ တိုက်ခိုက်မှုကို ပြင်းထန်စွာ ရှုတ်ချ",
-   "summary_my": "အမေရိကန်၏ စစ်ရေးအရ တိုက်ခိုက်မှုသည် ရာဇဝတ်မှုမြောက်ကြောင်း ကျူးဘား၏ ကာတာဆိုင်ရာသံအမတ်ကြီးက Al Jazeera သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
-   "published": "2026-12-28T10:29:32Z"
-  },
-  {
-   "id": "a-1e003f5ca31f75",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "The Hotspot | Community cathedrals: The transformative potential hiding in our towns and cities",
-   "title_my": "မြို့ပြများတွင် ပုန်းကွယ်နေသော အသွင်ကူးပြောင်းရေး အလားအလာများ",
-   "summary_my": "အားကစားကွင်းများသည် သန့်ရှင်းသော စွမ်းအင်များကို ထਤုလုပ်ပေးနိုင်ပြီး အလုပ်အကိုင်များနှင့် ပြည်သူ့ကျန်းမာရေးကို မြှင့်တင်ပေးနိုင်စွမ်း ရှိကြောင်း ဖော်ပြထားသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/28/stadiums-clean-renewable-energy-community-green-building-the-hotspot-newsletter",
-   "published": "2026-12-28T10:29:28Z"
-  },
-  {
-   "id": "a-025c25e50b6ae5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-   "title_my": "ယီမင်စစ်ပွဲ ပြင်းထန်လာမှုကြောင့် စားသုံးသူများ အသုံးစရိတ်လျှော့ချနေရပြီး စီးပွားရေးလုပ်ငန်းများ ထိခိုက်",
-   "summary_my": "စစ်ပွဲနှင့် စီးပွားရေးအခက်အခဲများကြောင့် ယီမင်နိုင်ငံတွင် ဝယ်ယူနိုင်စွမ်း ကျဆင်းလာပြီး အခြေခံကုန်ပစ္စည်းများကိုပင် ဝယ်ယူရန် ခက်ခဲလာသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-   "published": "2026-12-28T10:15:52Z"
-  },
-  {
-   "id": "a-af9b249b11e60a",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "What can road racing fans expect from 2027 season?",
-   "title_my": "2027 ရာသီ လမ်းမပေါ်မော်တော်ဆိုင်ကယ်ပြိုင်ပွဲများမှ ပရိသတ်များ အဘယ်အရာ မျှော်လင့်နိုင်သနည်း",
-   "summary_my": "BBC Sport NI က 2027 မော်တော်ဆိုင်ကယ် လမ်းမပေါ်ပြိုင်ပွဲ ရာသီအတွက် အလားအလာများကို ဆန်းစစ်သုံးသပ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/motorsport/articles/cm5y175yqe4wo",
-   "published": "2026-12-28T10:02:41Z"
-  },
-  {
-   "id": "a-a64c6084b30992",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Sundance Competition Film ‘Thirstygirl,’ Executive Produced by Chloé Zhao, Boarded by Paradise City Sales (EXCLUSIVE)",
-   "title_my": "အော်စကာဆုရှင် Chloé Zhao အမှုဆောင်ထုတ်လုပ်သူအဖြစ် ပါဝင်သည့် Sundance ပြိုင်ပွဲဝင် “Thirstygirl” ရုပ်ရှင်ကို Paradise City Sales က နိုင်ငံတကာ ဖြန့်ချိရေးအတွက် ရယူ",
-   "summary_my": "ပြင်သစ်-ဖိလစ်ပိုင်-တရုတ် လူမျိုး ရုပ်ရှင်ဖန်တီးသူ Alexandra Qin ၏ ပထမဆုံးဇာတ်ကားဖြစ်ပြီး Brenda Song၊ Shirley Chen နှင့် Ed Harrisတို့ ပါဝင်သရုပ်ဆောင်ထားသည့် “Thirstygirl” ရုပ်ရှင်၏ နိုင်ငံတကာ ဖြန့်ချိရေးကို Paradise City Sales က ရယူလိုက်သည်။ အော်စကာဆုရှင် ရုပ်ရှင်ဖန်တီးသူ Chloé Zhao က အမှုဆောင်ထုတ်လုပ်သူအဖြစ် ပါဝင်သည့် ယင်းဇာတ်ကားကို Sundance ရုပ်ရှင်ပွဲတော်၏ အမေရိကန် ဒရာမာပြိုင်ပွဲတွင် ကမ္ဘာ့ဦးဆုံး ပြသမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/sundance-film-thirstygirl-chloe-zhao-paradise-city-sales-1236984907/",
-   "published": "2026-12-28T10:01:00Z"
-  },
-  {
-   "id": "a-910b1603612fc5",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
-   "title_my": "2027 ဇန်နဝါရီ အမျိုးသားကစားသမား အပြောင်းအရွှေ့ကာလ - ဥရောပ ထိပ်သီးငါးခုလိဂ်မှ အပြောင်းအရွှေ့အားလုံး",
-   "summary_my": "ပရီးမီးယားလိဂ်၊ လာလီဂါ၊ ဘွန်ဒက်လီဂါ၊ လီဂူး 1 နှင့် စီးရီးအေ တို့မှ နောက်ဆုံးရ အပြောင်းအရွှေ့များ အားလုံးနှင့် ကလပ်အသင်းအလိုက် လမ်းညွှန်ကို ဆက်လက်ဖတ်ရှုပါ။",
-   "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
-   "published": "2026-12-28T10:00:19Z"
-  },
-  {
-   "id": "a-9d9c76d457ff54",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
-   "title_my": "လမ်းပျောက်နေပြီလို့ ခံစားရတဲ့အခါတိုင်း - Kiki’s Delivery Service က ကျွန်မကို စိတ်ချမ်းမြေ့စေသည့် ရုပ်ရှင် ဘာကြောင့်ဖြစ်ရသနည်း",
-   "summary_my": "စာရေးဆရာများ၏ အကြိုက်ဆုံး ပြန်လည်ကြည့်ရှုသည့် ရုပ်ရှင်များအကြောင်း ဆောင်းပါးစီးရီးမှ နောက်ဆုံးဆောင်းပါးသည် Hayao Miyazaki ၏ စိတ်ကူးယဉ် ရုပ်ရှင်ကို ဂုဏ်ပြုထားခြင်းဖြစ်သည်။ Studio Ghibli ၏ 1989 ခုနှစ် အန်နီမေးရှင်းရုပ်ရှင်သည် အသက် 13 နှစ်အရွယ် စုန်းမလေး Kiki ၏ ခရီးစဉ်အကြောင်းကို ရိုက်ကူးထားခြင်းဖြစ်သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
-   "published": "2026-12-28T10:00:18Z"
-  },
-  {
-   "id": "a-d7af992bca92ad",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Politics, prayers and pin-ups: a celebration of Nigeria’s vibrant truck art",
-   "title_my": "နိုင်ငံရေး၊ ဆုတောင်းပတ္ထနာများနှင့် ရုပ်ပုံများ - နိုက်ဂျီးရီးယား၏ သက်ဝင်လှပသော ကုန်ကားအနုပညာ ဂုဏ်ပြုပွဲ",
-   "summary_my": "Commuter’s Canvas သည် နိုက်ဂျီးရီးယားနိုင်ငံရှိ မျိုးဆက်အလိုက် လူနေမှုဘဝကို ရောင်ပြန်ဟပ်နေသော ကုန်ကား၊ ဘတ်စ်ကားနှင့် သုံးဘီးကားများ၏ အလှဆင်မှုများကို မှတ်တမ်းတင်ထားသည့် ဆိုရှယ်မီဒီယာ ပရောဂျက်တစ်ခုဖြစ်သည်။ Ifeoluwa Adegbie သည် ဆေးခြယ်ထားသော ကုန်ကားဓာတ်ပုံများကို စုဆောင်းစဉ် ယင်းပုံများသည် သာမန် အလှဆင်အနုပညာထက် ပိုလွန်ကြောင်း သဘောပေါက်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/global-development/2026/dec/28/vehicle-art-nigeria-streets-commuters-canvas-decoration-trucks-buses-tricycles-nigerian-life",
-   "published": "2026-12-28T10:00:17Z"
   }
  ]
 }
