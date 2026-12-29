@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-29T11:03:51Z",
+ "updated": "2026-12-29T11:31:53Z",
  "articles": [
+  {
+   "id": "a-69f275e657c5a1",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Lions hold off late Giants surge for 17-10 victory",
+   "title_my": "Giants အသင်း၏ နောက်ဆုံးအချိန် တိုက်စစ်ကို ဟန့်တားနိုင်ခဲ့ပြီး Lions အသင်း ၁၇-၁၀ ဖြင့် အနိုင်ရ",
+   "summary_my": "NFL ရာသီ၏ အပတ်စဉ် ၁၆ တွင် Detroit Lions အသင်းသည် New York Giants အသင်းကို ၁၇-၁၀ ဂိုးဖြင့် အနိုင်ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/american-football/videos/cw2334g7y0xko",
+   "published": "2026-12-29T11:23:14Z"
+  },
+  {
+   "id": "a-080c477ac40ba0",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
+   "title_my": "ဂါဇာတွင် ရိုက်ကူးမည့် Song of the Birds သိပ္ပံရုပ်ရှင်အတွက် Hiam Abbass နှင့် Sofia Asir တို့ ပြန်လည်ပူးပေါင်း",
+   "summary_my": "Succession ဇာတ်လမ်းတွဲမှ Hiam Abbass နှင့် Moonknight မှ Sofia Asir တို့သည် BAFTA ဆန်ခါတင် ဗြိတိန်-လက်ဘနွန် ဒါရိုက်တာ Naaman Azhari ၏ Song of the Birds ရုပ်ရှင်တွင် ပြန်လည်ပူးပေါင်းကြမည်ဖြစ်သည်။ ၂၀၄၈ ခုနှစ် ဂါဇာကို နောက်ခံထားသည့် အဆိုပါ သိပ္ပံရုပ်ရှင်တိုတွင် ၎င်းတို့နှစ်ဦး ပါဝင်သရုပ်ဆောင်မည်ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458/",
+   "published": "2026-12-29T11:11:49Z"
+  },
+  {
+   "id": "a-e0b994dbbe14e8",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Can NI and Republic of Ireland book Euros returns in 2027?",
+   "title_my": "မြောက်အိုင်ယာလန်နှင့် အိုင်ယာလန်သမ္မတနိုင်ငံတို့ ၂၀၂၇ ယူရိုပြိုင်ပွဲသို့ ပြန်လည်ဝင်ရောက်နိုင်မလား",
+   "summary_my": "BBC Sport NI သည် ၂၀၂၇ ခုနှစ်တွင် မြောက်အိုင်ယာလန်နှင့် အိုင်ယာလန်သမ္မတနိုင်ငံတို့အတွက် ရှေ့ဆက်ရမည့် အခြေအနေများကို သုံးသပ်တင်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/articles/cqgm30kymzvro",
+   "published": "2026-12-29T11:11:31Z"
+  },
+  {
+   "id": "a-711573dcb6334a",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Anthropic removes Claude feature that silently scanned your devices",
+   "title_my": "အသုံးပြုသူများ၏ စက်ပစ္စည်းများကို လျှို့ဝှက်စစ်ဆေးသည့် Claude ၏ လုပ်ဆောင်ချက်ကို Anthropic ဖယ်ရှား",
+   "summary_my": "Claude Desktop အက်ပ်တွင် အသုံးပြုသူများ၏ စက်ပစ္စည်းအချက်အလက်များကို လျှို့ဝှက်စုဆောင်းသည့် လုပ်ဆောင်ချက်ကို spyware ဟု ဝေဖန်မှုများ ထွက်ပေါ်လာပြီးနောက် Anthropic က ဖယ်ရှားလိုက်သည်။ အဆိုပါ Umber Finch ဟုခေါ်သည့် လုပ်ဆောင်ချက်ကို တရုတ်ဆော့ဖ်ဝဲရေးသားသူတစ်ဦးက တွေ့ရှိခဲ့ခြင်းဖြစ်သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "published": "2026-12-29T11:11:29Z"
+  },
+  {
+   "id": "a-aab53d1e6ba6fb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+   "title_my": "ဂါဇာတွင် မုန်တိုင်းကြောင့် ရေကြီးမှုဖြစ်ပွားပြီး အလွန်အန္တရာယ်ရှိကြောင်း တာဝန်ရှိသူများ သတိပေး",
+   "summary_my": "မုန်တိုင်းကြောင့် မိုးသည်းထန်စွာ ရွာသွန်းနေသဖြင့် မိသားစုပေါင်း ၂၃၀,၀၀၀ ခန့် ရေကြီးရေလျှံမှု အန္တရာယ်နှင့် ကြုံတွေ့နေရကြောင်း ဂါဇာ၏ ဆောင်းရာသီ အရေးပေါ်ကော်မတီက သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+   "published": "2026-12-29T10:59:24Z"
+  },
+  {
+   "id": "a-ae69b6295407e6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "The Cuba attack: A desperate attempt to distract",
+   "title_my": "ကျူးဘားကို တိုက်ခိုက်ခြင်း - အာရုံလွှဲရန် အသည်းအသန် ကြိုးပမ်းမှု",
+   "summary_my": "ပိတ်ဆို့မှုများ ချမှတ်ထားသည့် ကျူးဘားကျွန်းကို တိုက်ခိုက်ရုံဖြင့် အစိုးရ၏ ကျဆင်းနေသော ထောက်ခံမှုများ၊ အီရန်အရေးနှင့် Epstein ဖိုင်တွဲများကိစ္စကို ဖုံးကွယ်နိုင်မည်မဟုတ်ပေ။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
+   "published": "2026-12-29T10:53:42Z"
+  },
+  {
+   "id": "a-59e17193ab1cb2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+   "title_my": "တိုက်ခိုက်မလား၊ လက်နက်ချမလား သို့မဟုတ် တော်လှန်မလား - အမေရိကန်၏ တိုက်ခိုက်မှုအပြီး ကျူးဘား၏ ရွေးချယ်စရာများ",
+   "summary_my": "ဟားဗားနားသည် ဝါရှင်တန်နှင့် ဆက်ဆံရေးဖြတ်တောက်လိုက်သော်လည်း ၎င်းတို့၏ အချုပ်အခြာအာဏာကို လေးစားပါက သဘောတူညီမှု ရရှိနိုင်သေးကြောင်း လေ့လာသူများက သုံးသပ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+   "published": "2026-12-29T10:41:31Z"
+  },
   {
    "id": "a-436fbde9806f7a",
    "source": "BBC News",
@@ -2930,76 +3000,6 @@
    "summary_my": "ထိုင်ဝမ်၏ ပင်ကိုယ်လက္ခဏာသည် တရုတ်နှင့် သီးခြားဖြစ်ကြောင်းနှင့် 'Made in Taiwan ဆိုသည်မှာ Made in Taiwan သာဖြစ်သည်' ဟု နိုင်ငံခြားရေးဝန်ကြီးဌာနက အလေးပေးပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
    "published": "2026-12-28T09:06:26Z"
-  },
-  {
-   "id": "a-41335406e2289c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "England call up spinner Leach for third Test",
-   "title_my": "အင်္ဂလန်အသင်း တတိယမြောက် Test ပွဲစဉ်အတွက် ဘောလုံးလှည့်သူ Leach ကို ခေါ်ယူ",
-   "summary_my": "အင်္ဂလန်အသင်းသည် တောင်အာဖရိကနှင့် ကစားမည့် တတိယမြောက် Test ပွဲစဉ်အတွက် Jack Leach ကို အသင်းလူစာရင်းတွင် ထည့်သွင်းလိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o",
-   "published": "2026-12-28T09:00:58Z"
-  },
-  {
-   "id": "a-3eeaa4614f699e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
-   "title_my": "နယ်စပ်တင်းမာမှုများ မြင့်တက်လာသဖြင့် ဆူဒန်က အီသီယိုးပီးယားဆိုင်ရာ သံအမတ်ကို ပြန်လည်ခေါ်ယူ",
-   "summary_my": "လုံခြုံရေးဆိုင်ရာ စိုးရိမ်မှုများကြောင့် Gallabat-Metema နယ်စပ်ဂိတ်ကို ပိတ်ပစ်ရန် စီစဉ်နေကြောင်း ဆူဒန်နိုင်ငံခြားရေးဝန်ကြီးက ကြေညာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
-   "published": "2026-12-28T08:55:21Z"
-  },
-  {
-   "id": "a-89a3a6fec92336",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Can a word-guessing game keep AI under control?",
-   "title_my": "စကားလုံးခန့်မှန်းသည့် ဂိမ်းတစ်ခုက AI ကို ထိန်းချုပ်ထားနိုင်မည်လော။",
-   "summary_my": "Perplexity က ခေတ်မီ AI မော်ဒယ်များ၏ စွမ်းဆောင်ရည်များကို တိကျစွာတိုင်းတာနိုင်သည့် နည်းလမ်းကို ပေးစွမ်းသော်လည်း ၎င်းသည် ထင်သလောက် မရိုးရှင်းပေ။",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "published": "2026-12-28T08:55:00Z"
-  },
-  {
-   "id": "a-b95ed6cb538ef9",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Player farming' and loyalty bonuses - inside football's loan market",
-   "title_my": "ကစားသမား မွေးမြူခြင်းနှင့် သစ္စာရှိမှု ဆုကြေးငွေများ - ဘောလုံးလောก် ငှားရမ်းမှု ဈေးကွက်အတွင်းပိုင်း",
-   "summary_my": "ပရီးမီးယားလိဂ် ကလပ်အသင်းများအတွက် ကစားသမား ငှားရမ်းခြင်းသည် ကြီးမားသော စီးပွားရေးလုပ်ငန်းတစ်ခု ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo",
-   "published": "2026-12-28T08:46:22Z"
-  },
-  {
-   "id": "a-56ce11e9a82c48",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Smoke rises and explosions heard above Cuba after US strikes",
-   "title_my": "ယူအက်စ် တိုက်ခိုက်မှုများအပြီး ਕਿଉਬਾ (Cuba) ပေါ်တွင် မီးခိုးများထွက်နေပြီး ပေါက်ကွဲသံများ ကြားရ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
-   "published": "2026-12-28T08:35:44Z"
-  },
-  {
-   "id": "a-93e9c341a76116",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "title_my": "AI ချစ်ပ်ပြားတင်ပို့မှုကို တင်းကျပ်စွာကန့်သတ်မည့် ဥပဒေကြမ်းကို လက်မှတ်ရေးထိုးမည်မဟုတ်ကြောင်း Trump ပြော",
-   "summary_my": "ယင်းဥပဒေကြမ်းသည် တရုတ်နိုင်ငံနှင့် အမေရိကန်၏ ဆက်ဆံရေးကို ထိခိုက်စေမည်ဖြစ်သော်လည်း သူ၏လက်မှတ်မပါဘဲ ဆက်လက်လုပ်ဆောင်ခွင့်ပြုမည်ဟု Donald Trump က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "published": "2026-12-28T08:29:23Z"
-  },
-  {
-   "id": "a-071c56031dcea6",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံးသွင်းဂိုးများ- ဆန်းကြယ်သော ဒရစ်ဘယ်လ်များ၊ ကမ္ဘာ့ဖလား အံ့ဖွယ်ဂိုးများနှင့် 75 ကိုက်အကွာမှ သွင်းယူသည့် ဂိုး",
-   "summary_my": "ကမ္ဘာ့ဖလားပြိုင်ပွဲမှ အံ့အားသင့်ဖွယ်သွင်းဂိုးများနှင့် အခြားထူးခြားသည့် နှစ်တစ်နှစ်၏ အကောင်းဆုံးသွင်းဂိုးများကို ခံစားကြည့်ရှုလိုက်ပါ။",
-   "url": "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
-   "published": "2026-12-28T08:00:14Z"
   }
  ]
 }
