@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-29T06:01:55Z",
+ "updated": "2026-12-29T06:31:48Z",
  "articles": [
+  {
+   "id": "a-657d590ef0a844",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Cost of living increases raise debt concerns",
+   "title_my": "ကုန်ကျစရိတ် မြင့်တက်လာခြင်းက အကြွေးနှင့်ပတ်သက်၍ စိုးရိမ်မှုများကို မြင့်တက်စေ",
+   "summary_my": "ကူညီစောင့်ရှောက်ရေး ပရဟိတအဖွဲ့တစ်ခုက အကူအညီတောင်းခံရန် စာရင်းပေးသွင်းမည့်သူ အရေအတွက် စံချိန်တင် များပြားလာမည်ဟု မျှော်လင့်ထားကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo",
+   "published": "2026-12-29T06:28:44Z"
+  },
+  {
+   "id": "a-ae50c91a2375dd",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+   "title_my": "တိုက်ပွဲဝင် မိစ္ဆာများ၊ နည်းပညာလုပ်ငန်းရှင်များနှင့် ဆိုးရွားသော ဖမ်းဆီးမှုများ - ၂၀၂၇ ခုနှစ်တွင် စောင့်မျှော်ကြည့်ရှုရမည့် ရုပ်ရှင် ၃၀",
+   "summary_my": "ဂေါ့ဇီလာနှင့် ကွန်တို့ တိုက်ခိုက်ကြမည်ဖြစ်ပြီး OpenAI သည် The Social Network ကဲ့သို့သော ရုပ်ရှင်ပုံစံမျိုး ရရှိမည်ဖြစ်သည်။ လာမည့် ခြောက်လအတွင်း UK ရုပ်ရှင်ရုံများတွင် ပြသရန်ရှိသည့် အကောင်းဆုံးရုပ်ရှင်များကို ကျွန်ုပ်တို့ ရွေးချယ်ဖော်ပြထားပါသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+   "published": "2026-12-29T06:00:44Z"
+  },
+  {
+   "id": "a-04d5bd85269cc6",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of Spain’s post-Franco underground",
+   "title_my": "‘မက်ဒရစ်၊ မင်းက ငါ့ကို အလွန်ပျင်းရိစေတယ်’၊ စပိန်နိုင်ငံ၏ ဖရန်ကိုအလွန် မြေအောက်ယဉ်ကျေးမှု၏ ထူးဆန်းပြီး ခမ်းနားသော တေးသံစဉ်များ",
+   "summary_my": "၁၉၈၀ ပြည့်လွန်နှစ်များက ပို့စ်ပန့်ခ်၊ სင်းသ်ပေါ့ပ်နှင့် စမ်းသပ်ဆန်းသစ်မှု အစုအဝေးအသစ်တစ်ခုက စပိန်နိုင်ငံ အာဏာရှင်စနစ်မှ လွတ်မြောက်လာချိန်တွင် ထွက်ပေါ်လာခဲ့သော သူပုန်ဆန်သည့် အသံများကို ဖော်ထုတ်ပြသထားသည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
+   "published": "2026-12-29T06:00:43Z"
+  },
+  {
+   "id": "a-45c654f3fd04bb",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Elsinore, and the problem with biopics that sugarcoat the truth beyond recognition",
+   "title_my": "ኤလ်စင်နอร์ နှင့် အမှန်တရားကို အလွန်အကျွံ ဖုံးကွယ်ထားသော အတ္ထုပ္ပတ္တိ ရုပ်ရှင်များ၏ ပြဿနာ",
+   "summary_my": "အဓိက သရုပ်ဆောင်၏ ကောင်းမွန်သော သရုပ်ဆောင်ချက်နှင့် စေတနာကောင်းများက HIV ရောဂါနှင့်ပတ်သက်၍ လူသိရှင်ကြား ထုတ်ဖော်ပြောဆိုမှုအပေါ် အမြင်ကွဲပြားကြသည့် အိုင်ယန် ချားလ်ဆန်နှင့် ဒီရက် ဂျာမန်တို့၏ အကြောင်းအရာကို တင်ပြရာတွင် အားနည်းချက်များကို မဖုံးကွယ်နိုင်ပေ။",
+   "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+   "published": "2026-12-29T06:00:40Z"
+  },
   {
    "id": "a-ca2480858acf65",
    "source": "BBC News",
@@ -20,6 +60,16 @@
    "summary_my": "Netflix ဇာတ်လမ်းတွဲ 'XO, Kitty' သည် ရာသီ 3 ခုအပြီးတွင် ရပ်ဆိုင်းခံရခြင်းအပေါ် သရုပ်ဆောင် Anna Cathcart က တုံ့ပြန်ပြောကြားခဲ့သည်။ သူမသည် တနင်္ဂနွေနေ့က ဆိုရှယ်မီဒီယာတွင် ဇာတ်လမ်းတွဲအတွက် ရင်တွင်းစကားများကို မျှဝေခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/",
    "published": "2026-12-29T05:48:43Z"
+  },
+  {
+   "id": "a-d06b94d951a773",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း - အရာ့ချ်ချီက အမေရိကန်ကို ကမ္ဘာ့ငြိမ်းချမ်းရေးအတွက် ခြိမ်းခြောက်မှုတစ်ခုဟု ခေါ်ဆိုပြီး ဟོርမုဇ် ရေလက်ကြားရှိ သင်္ဘောများ တိုက်ခိုက်ခံရ",
+   "summary_my": "အီရန်နိုင်ငံခြားရေးဝန်ကြီး အဘက်စ် အရာ့ချ်ချီက အမေရိကန်သည် ကမ္ဘာ့ငြိမ်းချမ်းရေးအတွက် 'အရေးပါပြီး အရေးပေါ် ခြိမ်းခြောက်မှုတစ်ခု' ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+   "published": "2026-12-29T05:45:00Z"
   },
   {
    "id": "a-da83fb12d5b656",
@@ -52,6 +102,16 @@
    "published": "2026-12-29T05:11:42Z"
   },
   {
+   "id": "a-3035d8a7440540",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+   "title_my": "APOD - ၂၀၂၆ ဒီဇင်ဘာ ၂၉ – ယူရေးနပ်စ်ဂြိုဟ်၏ ကွင်းများနှင့် ဂြိုဟ်ရံလများ",
+   "summary_my": "စကြဝဠာကို ဖော်ထုတ်လေ့လာကြပါစို့။ စိတ်ဝင်စားဖွယ်ကောင်းသော ကျွန်ုပ်တို့၏ စကြဝဠာနှင့်ပတ်သက်သည့် ရုပ်ပုံ သို့မဟုတ် ဓာတ်ပုံအသစ်များကို ပညာရှင် နက္ခတ္တဗေဒပညာရှင်တစ်ဦး ရေးသားထားသော အကျဉ်းချုပ် ရှင်းလင်းချက်များနှင့်အတူ နေ့စဉ် ဖော်ပြပေးနေပါသည်။",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "published": "2026-12-29T05:05:00Z"
+  },
+  {
    "id": "a-c9e1a85404ced8",
    "source": "The Guardian",
    "category": "sport",
@@ -60,6 +120,16 @@
    "summary_my": "ယခုနှစ် အားကစားလောကတွင် ထူးချွန်သည့် အခိုက်အတໍဲများစွာ ရှိခဲ့သော်လည်း အခြားနိုင်ငံများကို ရန်သူ သို့မဟုတ် ကြိုးဆွဲခံ အရုပ်များအဖြစ် မြင်လာသည့် လက္ခဏာများလည်း ရှိနေသည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/29/us-sports-2026",
    "published": "2026-12-29T05:00:40Z"
+  },
+  {
+   "id": "a-9dbf9ecb5c632f",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Counting Down to 2027: Three",
+   "title_my": "၂၀၂၇ ခုနှစ်ဆီသို့ ရေတွက်ခြင်း - သုံး",
+   "summary_my": "အိုက်စလန်နိုင်ငံရှိ ဗတ်နာဂျိုကူ ရေခဲပြင်အစွန်းသည် ၂၀၁၄ ခုနှစ်နှင့် ၂၀၁၅ ခုနှစ်တို့တွင် ပေါက်ကွဲခဲ့သော မီးတောင် λάβα (လာဗာ) ဘေးတွင် ဂဏန်း “၃” ပုံစံ ကွေးညွှတ်နေသည်။",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+   "published": "2026-12-29T05:00:00Z"
   },
   {
    "id": "a-7be11f26178613",
@@ -2930,76 +3000,6 @@
    "summary_my": "နိုင်ငံတည်ငြိမ်မှုရှိစေရန်အတွက် Barisan Nasional ညွန့်ပေါင်းအဖွဲ့မှ ဝန်ကြီးများကို ရုံးတွင် ဆက်လက်တာဝန်ထမ်းဆောင်ရန် ဘုရင်က အမိန့်ပေးခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
    "published": "2026-12-28T00:52:59Z"
-  },
-  {
-   "id": "a-572b72a983efa0",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "You don't need a receipt - your rights to return Christmas presents",
-   "title_my": "ခရစ္စမတ်လက်ဆောင်များ ပြန်လဲရန် ရာသီဥတုပြေလည်စေရန် ပြေစာ မလိုပါ - သင်၏အခွင့်အရေးများ",
-   "summary_my": "စားသုံးသူများသည် ပစ္စည်းပြန်အပ်ခြင်း၊ လဲလှယ်ခြင်း သို့မဟုတ် ငွေပြန်အမ်းခြင်းအတွက် အမျိုးမျိုးသော အခွင့်အရေးများရှိသည်။ သို့သော် ဆိုင်များသည် ယခုလိုနှစ်ကုန်ပိုင်းတွင် ပိုမိုလုပ်ဆောင်ပေးလေ့ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
-   "published": "2026-12-28T00:45:30Z"
-  },
-  {
-   "id": "a-adc3795ba039f8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Serbia’s Saicic set to win presidential vote",
-   "title_my": "ဆားဘီးယားနိုင်ငံမှ ဆိုင်စစ် သမ္မတရွေးကောက်ပွဲတွင် အနိုင်ရရန် သေချာနေ",
-   "summary_my": "ဆားဘီးယားနိုင်ငံ၏ ကျောင်းသားများဦးဆောင်သော ဆန္ဒပြလှုပ်ရှားမှုမှ ထောက်ခံအားပေးထားသည့် တက္ကသိုလ်ပါမောက္ခ ရာဒိုမီယာ ဆိုင်စစ်က အနိုင်ရရှိကြောင်း ကြေညာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-   "published": "2026-12-28T00:37:14Z"
-  },
-  {
-   "id": "a-d35ddd442c2e1f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "After France, who will shape the Sahel?",
-   "title_my": "ပြင်သစ်ပြီးနောက် ဆာဟယ်ဒေသကို မည်သူက ပုံဖော်မည်နည်း",
-   "summary_my": "မာလီ၊ ဘာကီနာဖာဆိုနှင့် နိုက်ဂျာတို့သည် ပိုမိုလွတ်လပ်ရေးကို ရှာဖွေနေကြသော်လည်း ပြည်ပအင်အားစုများကို ဆက်လက်မှီခိုနေရဆဲဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
-   "published": "2026-12-28T00:33:07Z"
-  },
-  {
-   "id": "a-fc8c7522ef02f9",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "At Least 21 Killed in Deadly Stampede Ahead of Rapper Tiakola’s Concert in Cameroon",
-   "title_my": "ကင်မရูนနိုင်ငံတွင် ရက်ပါ Tiakola ၏ ဖျော်ဖြေပွဲမတိုင်မီ နင်းမိကြိတ်မိမှုကြောင့် အနည်းဆုံး ၂၁ ဦး သေဆုံး",
-   "summary_my": "အဆိုပါဖြစ်ရပ်ကြောင့် ရက်ပါသည် သူ၏ အာဖရိက ဖျော်ဖြေပွဲခရီးစဉ်၏ ကျန်ရှိနေသေးသည်များကို ဖျက်သိမ်းခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/rapper-tiakola-cameroon-21-killed-stampede-1235683939/",
-   "published": "2026-12-28T00:24:50Z"
-  },
-  {
-   "id": "a-054034d381fd02",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Indian courts have more than 50 million pending cases - can AI help?",
-   "title_my": "အိန္ဒိယတရားရုံးများတွင် ဆိုင်းငံ့ထားသည့် အမှုပေါင်း သန်း ၅၀ ကျော်ရှိနေပြီး AI က ကူညီနိုင်မည်လော",
-   "summary_my": "Adalat AI နှင့် Nyaay AI တို့သည် အိန္ဒိယတရားရုံးများ၏ အမှုကြပ်တည်းမှုကို ဖြေရှင်းပေးပြီး တရားမျှတမှုကို ပိုမိုမြန်ဆန်စွာ ဆောင်ကြဉ်းပေးနိုင်မည်လော။",
-   "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
-   "published": "2026-12-28T00:20:31Z"
-  },
-  {
-   "id": "a-6ad58d253a2c9e",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Harry Potter’ Actor Kit Harington Declines to Discuss J.K. Rowling Controversy Because ‘It’s a Subject’ That Requires ‘Nuance’: ‘People Have Very Strong Feelings… I Have My Own’",
-   "title_my": "Harry Potter သရုပ်ဆောင် Kit Harington သည် J.K. Rowling ၏ အငြင်းပွားဖွယ်ရာ ကိစ္စနှင့်ပတ်သက်၍ ထင်မြင်ချက်ပေးရန် ငြင်းဆို",
-   "summary_my": "HBO ၏ Harry Potter ရုပ်သံစီးရီး ဒုတိယပိုင်းတွင် Gilderoy Lockhart အဖြစ် ပါဝင်မည့် Kit Harington က အဆိုပါကိစ္စကို အင်တာဗျူးများတွင် ဆွေးနွေးမည်မဟုတ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/",
-   "published": "2026-12-28T00:19:48Z"
-  },
-  {
-   "id": "a-d6909f7eb9dee3",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Big defensive plays help Chiefs take down 49ers at Arrowhead Stadium",
-   "title_my": "အကောင်းဆုံး ခံစစ်ကစားပုံများက Arrowhead స్టేడిယမ်တွင် Chiefs အသင်း 49ers အသင်းကို အနိုင်ယူရန် ကူညီပေးခဲ့",
-   "summary_my": "",
-   "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
-   "published": "2026-12-28T00:19:28Z"
   }
  ]
 }
