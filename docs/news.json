@@ -1,13 +1,33 @@
 {
- "updated": "2026-12-29T00:31:08Z",
+ "updated": "2026-12-29T00:31:47Z",
  "articles": [
+  {
+   "id": "a-d0bb4917e4c256",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Morocco’s Israel ties face public opposition over Gaza war",
+   "title_my": "ဂါဇာစစ်ပွဲကြောင့် မော်ရိုကို-အစ္စရေး ဆက်ဆံရေးအပေါ် ပြည်သူများ ကန့်ကွက်ဆန္ဒပြ",
+   "summary_my": "မော်ရိုကို၏ ပထမဆုံး အစ္စရေးသံအဖြစ် Zineb Bentahila ခန့်အပ်ခံရမှုသည် ဂါဇာစစ်ပွဲအတွင်း ပုံမှန်ဆက်ဆံရေး ပြန်လည်ထူထောင်မှုကို ကန့်ကွက်မှုများကို ပြန်လည်ပေါ်ပေါက်စေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+   "published": "2026-12-29T00:11:14Z"
+  },
+  {
+   "id": "a-f2806cd9776982",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why did the US attack Cuba?",
+   "title_my": "အမေရိကန်က ကျူးဘားကို ဘာကြောင့် တိုက်ခိုက်ခဲ့တာလဲ",
+   "summary_my": "အမေရိကန်သည် ကျူးဘားကို အဘယ်ကြောင့် ယခုကဲ့သို့ တိုက်ခိုက်ခဲ့ရသည်ကို အယ်လ်ဂျာဇီးယားမှ Hala Al Shami က ရှင်းပြထားသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+   "published": "2026-12-29T00:09:28Z"
+  },
   {
    "id": "a-9c866bab24876b",
    "source": "Variety",
    "category": "entertainment",
    "title_en": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’",
-   "title_my": "Netflix တွင် ပြသနေသည့် The Further Mis-Adventures of Cliff Booth ရုပ်ရှင်မှ လူဆိုးဇာတ်ကောင် မတ်ဂရုဗ်က Brad Pitt နှင့် ၃ ပတ်ကြာ ရိုက်ကူးခဲ့ရသည့် ၎င်းတို့၏ ရန်ပွဲအကြောင်း ပြောပြ",
-   "summary_my": "စပိုလာသတိပေးချက်။ ဤဆောင်းပါးတွင် Netflix တွင် ယခုပြသနေသည့် The Further Mis-Adventures of Cliff Booth ရုပ်ရှင်အတွက် အဓိကစပိုလာများ ပါဝင်သည်။",
+   "title_my": "Brad Pitt နှင့် ၃ ပတ်ကြာ ရိုက်ကူးခဲ့ရသည့် တိုက်ခိုက်ခန်းအကြောင်း ပြောပြလာသည့် ‘The Further Mis-Adventures of Cliff Booth’ ရုပ်ရှင်မှ လူဆိုးသရုပ်ဆောင် Matt Groove",
+   "summary_my": "ဤဆောင်းပါးတွင် Netflix တွင် ပြသနေသော ရုပ်ရှင်ဇာတ်ကားအတွက် အဓိကဇာတ်ကွက်များ ပါဝင်သည်။",
    "url": "https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317/",
    "published": "2026-12-29T00:09:01Z"
   },
@@ -16,10 +36,20 @@
    "source": "BBC News",
    "category": "world",
    "title_en": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-   "title_my": "ဟာသီနာ၏ အမိန့်နာခံကာ ပြန်လာရန် ကြိုးပမ်းမှုပျက်ကွက်ခြင်းက ဘင်္ဂလားဒေ့ရှ်အပေါ် အိန္ဒိယ၏ လောင်းကြေးကို စမ်းသပ်နေ",
-   "summary_my": "ဟာသီနာ၏ ပြန်လာရန် ပျက်ကွက်ခဲ့မှုက အဝါမီလိဂ်ပါတီအပေါ် အိန္ဒိယ၏ အန္တရာယ်ရှိသော လောင်းကြေးကို ဖော်ပြနေပြီး ဒါကာနှင့် ဆက်ဆံရေးကို တင်းမာစေခဲ့သည်။",
+   "title_my": "ဟာဆီနာ၏ အောင်မြင်မှုမရှိခဲ့သော ပြည်တော်ပြန်ခရီးက ဘင်္ဂလားဒေ့ရှ်အပေါ် အိန္ဒိယ၏ လောင်းကြေးကို စမ်းသပ်နေ",
+   "summary_my": "ဟာဆီနာ၏ ပြည်တော်ပြန်ရန် ကြိုးပမ်းမှု မအောင်မြင်ခြင်းက အဝါမီလိဂ်အပေါ် အိန္ဒိယ၏ အန္တရာယ်များသော လောင်းကြေးကို ဖော်ပြနေပြီး ဒါကာနှင့် ဆက်ဆံရေးကို တင်းမာစေခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
    "published": "2026-12-29T00:02:30Z"
+  },
+  {
+   "id": "a-ec304b4d68d85c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US strikes Cuba live: Havana slams ‘imperial aggression’, vows to prevail",
+   "title_my": "အမေရိကန်၏ ကျူးဘားတိုက်ခိုက်မှု တိုက်ရိုက်ထုတ်လွှင့်မှု - အင်ပါယာ၏ ကျူးကျော်မှုကို ဟာဗားနား ရှုတ်ချပြီး အနိုင်ယူမည်ဟု ကတိပြု",
+   "summary_my": "သမ္မတ Miguel Diaz-Canel က ဖိအားများရှိသော်လည်း အစိုးရအနေဖြင့် အလျှော့ပေးမည်မဟုတ်ကြောင်း ပြောကြားပြီးနောက် ကျူးဘားသည် အမေရိကန်နှင့် ဆက်ဆံရေး ဖြတ်တောက်လိုက်သည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+   "published": "2026-12-29T00:00:00Z"
   },
   {
    "id": "a-9c600592cb2e03",
@@ -2970,36 +3000,6 @@
    "summary_my": "မန်စတာအသင်းသည် Thomond Park ကွင်းတွင် ပြင်းထန်ပြီး တစ်ခါတစ်ရံ ရန်ပွဲဖြစ်ပွားလုနီးပါး ဖြစ်ခဲ့သော ယူနိုက်တက် ရပ်ဘီချန်ပီယံရှစ် ပွဲစဉ်တွင် လင်စတာကို အနိုင်ရရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmp33we756kpo",
    "published": "2026-12-27T21:45:36Z"
-  },
-  {
-   "id": "a-72655720edfbc0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Trump says he plans to ban US cash transfers to Somalia",
-   "title_my": "ဆိုမာလီနိုင်ငံသို့ အမေရိကန်ငွေလွှဲမှုများကို ပိတ်ပင်ရန် စီစဉ်နေကြောင်း ထရမ့် ပြော",
-   "summary_my": "အမေရိကန်သမ္မတက ဆိုမာလီနိုင်ငံသို့ ငွေလွှဲပေးပို့မှုများကို တားမြစ်ရန် အမိန့်စာတစ်ရပ်ကို တနင်္ဂနွေနေ့တွင် လက်မှတ်ရေးထိုးမည်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။ ထိုနိုင်ငံသည် ပြည်ပရောက် နိုင်ငံသားများထံမှ နှစ်စဉ် ပြည်ပငွေလွှဲပို့မှု အမေရိကန်ဒေါ်လာ ၂ ဘီလီယံခန့် ရရှိနေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o",
-   "published": "2026-12-27T21:44:15Z"
-  },
-  {
-   "id": "a-19066feb521fcd",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-   "title_my": "အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်းရှိ ချို့ယွင်းနေသော စက်ပូមကို ပြုပြင်ရန် အာကာသယာဉ်မှူးများက ခြောက်နာရီကြာ အာကာသတွင်း လမ်းလျှောက်မှုကို ပြီးမြောက်",
-   "summary_my": "အနေးလ် မီနွန်နှင့် ဂျိုရှူး ကူထရစ်တို့သည် အပြည်ပြည်ဆိုင်ရာ အာကာသစခန်းရှိ ချို့ယွင်းနေသော စက်ပုန်းကို ပြုပြင်ရန် နာရီပေါင်းများစွာ ကြိုးပမ်းခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo",
-   "published": "2026-12-27T21:44:10Z"
-  },
-  {
-   "id": "a-7ac25344536095",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Disasi header earns Palace deserved draw against Arsenal",
-   "title_my": "ဒီဆာစီ၏ ခေါင်းတိုက်ဂိုးကြောင့် ပယ်လက်စ်အသင်း အာဆင်နယ်နှင့် သရေကျခဲ့",
-   "summary_my": "ဆဲလ်ဟတ်ပါ့ ကွင်းတွင် ရုန်းကန်နေရသော ခရစ္စတယ်ပယ်လက်စ်က အာဆင်နယ်ကို သရေကျစေခဲ့ပြီး ပရီးမီးယားလိဂ် အမှတ်စာရင်းထိပ်ဆုံးမှ ဦးဆောင်မှုကို ၄ မှတ်အထိ လျော့ကျသွားစေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
-   "published": "2026-12-27T21:32:28Z"
   }
  ]
 }
