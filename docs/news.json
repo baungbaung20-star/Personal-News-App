@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-29T03:02:07Z",
+ "updated": "2026-12-29T03:31:46Z",
  "articles": [
+  {
+   "id": "a-a3ea9fbccebc7f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Be vigilant for end-of-year heart attack spike, NHS warns",
+   "title_my": "နှစ်ကုန်ပိုင်းတွင် နှလုံးရောဂါဖောက်ပြန်မှု တိုးလာနိုင်သဖြင့် သတိထားကြရန် NHS သတိပေး",
+   "summary_my": "ပွဲတော်ကာလသည် အန္တရာယ်ကို ပိုမိုတိုးပွားစေနိုင်ကြောင်း NHS က သတိပေးထားပြီး သတိထားရမည့် လက္ခဏာများကို ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo",
+   "published": "2026-12-29T03:21:17Z"
+  },
+  {
+   "id": "a-249392dfe4d1b8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "At least two dead, several missing in western Germany building collapse",
+   "title_my": "အနောက်ဂျာမနီတွင် အဆောက်အအုံ ပြိုကျမှုကြောင့် အနည်းဆုံး နှစ်ဦးသေဆုံးပြီး အများအပြား ပျောက်ဆုံးနေ",
+   "summary_my": "တနင်္လာနေ့နံနက်ပိုင်းက အဆောက်အအုံပြိုကျစဉ် လူ ၁၆ ဦးခန့် ရှိနေခဲ့သည်ဟု လီဗာကူဆန် မီးသတ်ဌာနက ယုံကြည်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+   "published": "2026-12-29T03:20:50Z"
+  },
+  {
+   "id": "a-17b2667fb8fac7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Special educational needs reform rollout 'patchy', minister says",
+   "title_my": "အထူးပညာရေး လိုအပ်ချက်များ ပြုပြင်ပြောင်းလဲမှုမှာ မညီညာသေးကြောင်း ဝန်ကြီးပြော",
+   "summary_my": "စကားပြောနှင့် ဘာသာစကားကုထုံးပညာရှင်များ အလွန်အမင်း နည်းပါးနေခြင်းက အဆိုပါအစီအစဉ်များကို ထိခိုက်စေနိုင်သည်ဟု ကောင်စီများက ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo",
+   "published": "2026-12-29T03:11:34Z"
+  },
   {
    "id": "a-71c09a7bdde39c",
    "source": "Al Jazeera",
@@ -2142,6 +2172,16 @@
    "published": "2026-12-28T08:35:44Z"
   },
   {
+   "id": "a-93e9c341a76116",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "title_my": "AI ချစ်ပ်ပြားတင်ပို့မှုကို တင်းကျပ်စွာကန့်သတ်မည့် ဥပဒေကြမ်းကို လက်မှတ်ရေးထိုးမည်မဟုတ်ကြောင်း Trump ပြော",
+   "summary_my": "ယင်းဥပဒေကြမ်းသည် တရုတ်နိုင်ငံနှင့် အမေရိကန်၏ ဆက်ဆံရေးကို ထိခိုက်စေမည်ဖြစ်သော်လည်း သူ၏လက်မှတ်မပါဘဲ ဆက်လက်လုပ်ဆောင်ခွင့်ပြုမည်ဟု Donald Trump က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+   "published": "2026-12-28T08:29:23Z"
+  },
+  {
    "id": "a-071c56031dcea6",
    "source": "The Guardian",
    "category": "sport",
@@ -2960,46 +3000,6 @@
    "summary_my": "၎င်းသည် Kawhi နှင့် မည်သို့ကွာခြားသနည်း။ ကျွန်ုပ်တို့၏ အတွင်းသိသတင်းပေးများက Gary Trent Jr နှင့် Bucks အကြောင်း မေးခွန်းကြီးများကို ဖြေကြားပေးထားပါသည်။",
    "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
    "published": "2026-12-27T22:19:27Z"
-  },
-  {
-   "id": "a-de61e561d09bbf",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "NBA buzz: Latest news, updates and intel for the season",
-   "title_my": "NBA သတင်းများ - ရာသီအတွက် နောက်ဆုံးရ သတင်းများနှင့် အချက်အလက်များ",
-   "summary_my": "ဖေဖော်ဝါရီ 11 ရက် နောက်ဆုံးရက်အထိ နေ့စဉ် အပ်ဒိတ်များနှင့်အတူ ESPN ၏ အတွင်းသိများထံမှ နောက်ဆုံးရ NBA ကစားသမားအပြောင်းအရွှေ့ သတင်းများနှင့် သုံးသပ်ချက်များ ပါရှိပါသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-   "published": "2026-12-27T22:19:27Z"
-  },
-  {
-   "id": "a-c255d4461d66c1",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Transfer rumors, news: Man United's Rashford to join Kane at Bayern?",
-   "title_my": "အပြောင်းအရွှေ့ သတင်းများနှင့် ကောလာဟလများ - Man United မှ Rashford သည် Bayern တွင် Kane နှင့် သွားရောက်ပူးပေါင်းမည်လား",
-   "summary_my": "Manchester United တိုက်စစ်မှူး Marcus Rashford ကို ဇန်နဝါရီလတွင် ခေါ်ယူရန် Bayern က စောင့်ကြည့်နေသည်။ Transfer Talk တွင် နောက်ဆုံးရသတင်းများ ပါရှိပါသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-   "published": "2026-12-27T22:18:31Z"
-  },
-  {
-   "id": "a-bbb405fc70e38e",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "ESPN ScoutCenter: Who could Liverpool sign to replace Salah? Is Pulisic the answer?",
-   "title_my": "ESPN ScoutCenter - Salah နေရာတွင် အစားထိုးရန် Liverpool မည်သူ့ကို ခေါ်ယူနိုင်သနည်း။ Pulisic က အဖြေဖြစ်နိုင်ပါသလား",
-   "summary_my": "Liverpool တွင် ဘယ်တောင်ပံကစားသမား အများအပြားရှိသော်လည်း ညာဘက်ခြမ်းတွင် Mohamed Salah ၏နေရာကို အသင်းက အစားထိုးနိုင်မည်လား။ ၎င်းတို့အစားထိုးရန်အတွက် မှန်ကန်သောရွေးချယ်မှုကို ရှာဖွေရန် အချက်အလက်များကို ကျွန်ုပ်တို့ လေ့လာထားပါသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
-   "published": "2026-12-27T22:18:31Z"
-  },
-  {
-   "id": "a-9c96e181c4914d",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "title_my": "ချစ်ပ်တင်ပို့မှုဆိုင်ရာ ဥပဒေကြမ်းက တိုင်ဝါးကို တိုက်ခိုက်မှု ဖြစ်လာစေရန် 'ရှောင်လွှဲ၍မရအောင်' ဖန်တီးပေးလိမ့်မည်ဟု ရီပப்လිකန်များကို Trump သတိပေး",
-   "summary_my": "သမ္မတ Donald Trump ၏ကိုယ်စား ပေးပို့ခဲ့သည့် သတင်းစကားတစ်ခုတွင် ကွန်ဂရက်လွှတ်တော်မှ ရီပப்လිකန်များကို ချစ်ပ်တင်ပို့မှု ထိန်းချုပ်ရေးအသစ်များသည် \"တကယ်တမ်းတွင် တတိယကမ္ဘာစစ်ဆီသို့ ဦးတည်သွားစေနိုင်သည်\" ဟု သတိပေးခဲ့ကြောင်း သတင်းရရှိပါသည်။",
-   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "published": "2026-12-27T22:15:00Z"
   }
  ]
 }
