@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-29T10:33:35Z",
+ "updated": "2026-12-29T11:03:51Z",
  "articles": [
+  {
+   "id": "a-436fbde9806f7a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points",
+   "title_my": "ပရီးမီးယားလိဂ် ဘောလုံးပွဲများ၏ ထူးခြားချက်များနှင့် ဆွေးနွေးစရာ အချက်များ",
+   "summary_my": "ပွဲကျပ်ကာလ ဘောလုံးပွဲစဉ်များတွင် ပရိသတ်များစွာ ပါဝင်ခဲ့ပြီး ထိပ်သီးလေးသاط အဆင့်နေရာများလည်း အပြောင်းအလဲ ရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o",
+   "published": "2026-12-29T10:34:07Z"
+  },
+  {
+   "id": "a-db5b9013e37e06",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "World Rugby has taken its prize asset and butchered it. What could possibly go wrong?",
+   "title_my": "World Rugby ၏ စီမံခန့်ခွဲမှု အမှားများနှင့် အားကစားကို ထိခိုက်စေနိုင်သည့် အခြေအနေများ",
+   "summary_my": "ရက်ဂ်ဘီ ကမ္ဘာ့ဖလားသည် အားကစားကို ဆက်လက် ရပ်တည်စေသော်လည်း ၂၀၂၇ Australia ပွဲစဉ်နှင့် Nations Championship ပြိုင်ပွဲတို့အတွက် ချို့ယွင်းချက်များ ရှိနေသည်။ ကမ္ဘာ့ရက်ဂ်ဘီ အဖွဲ့ချုပ်၏ လုပ်ငန်းပုံစံမှာ သုံးနှစ်လျှင် ဆုံးရှုံးမှုများနှင့် ရင်ဆိုင်ရလေ့ ရှိသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/29/world-rugby-butchered-rugby-world-cup-format-australia-2027",
+   "published": "2026-12-29T10:30:46Z"
+  },
   {
    "id": "a-176b3fc285d43c",
    "source": "Variety",
@@ -10,6 +30,16 @@
    "summary_my": "၂၀၂٣ ခုနှစ် ဒီဇင်ဘာလက ပြုလုပ်ခဲ့သော မက်ကာလေး ကာလ်ကင်၏ Walk of Fame ဂုဏ်ပြုပွဲတွင် ကက်သရင်း အိုဟားရာက ၎င်း၏ ငယ်ဘဝဇာတ်ကားဖော်အတွက် စိတ်လှုပ်ရှားဖွယ် မိန့်ခွန်းပြောကြားခဲ့သည်။ ယခုအခါ ကာလ်ကင်က ၎င်းတို့နှစ်ဦး အတူတကွ လက်တွဲလုပ်ကိုင်ရန် ဆွေးနွေးနေကြပြီဖြစ်ကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
    "url": "https://variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450/",
    "published": "2026-12-29T10:20:20Z"
+  },
+  {
+   "id": "a-9cfe0189adc039",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cubans describe shrapnel falling on homes during US attack",
+   "title_my": "အမေရိကန်တို့၏ တိုက်ခိုက်မှုကြောင့် နေအိမ်များပေါ်သို့ ဗုံးစများ ကျရောက်ခဲ့ကြောင်း ကျူးဘားနိုင်ငံသားများ ပြောကြား",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
+   "published": "2026-12-29T10:18:34Z"
   },
   {
    "id": "a-e4df85020c0d30",
@@ -152,6 +182,16 @@
    "published": "2026-12-29T08:59:30Z"
   },
   {
+   "id": "a-f115a6ec6b73b6",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+   "title_my": "NFL သီတင်းပတ် ၁၆ ပွဲစဉ်များတွင် 49ers အသင်းကို Chiefs အသင်း ပြန်လည် အနိုင်ယူပြီး Jags က Cowboys ကို အနိုင်ရ",
+   "summary_my": "Kansas City Chiefs အသင်းက NFL ပြိုင်ပွဲတွင် ၎င်းတို့၏ စွမ်းဆောင်ရည်ကို အချိန်ကိုက် ပြန်လည် ပြသခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo",
+   "published": "2026-12-29T08:53:28Z"
+  },
+  {
    "id": "a-637901feec1bb7",
    "source": "BBC News",
    "category": "world",
@@ -199,6 +239,16 @@
    "title_my": "ဒွန်နာရွန်မာ၏ အမှားများကြောင့် မာရက်စကာတွင် အခြားရွေးချယ်စရာ မရှိတော့ဘဲ လုပ်ဆောင်ရန် ဖိအားရှိလာ | ဂျွန် ဘရူးဝင်း",
    "summary_my": "သူ၏ ဂိုးသမားကို ကနဦးတွင် ကာကွယ်ပေးခဲ့သော်လည်း Manchester City မန်နေဂျာအနေဖြင့် အမှားများပြုလုပ်နေသော လက်စွမ်းကို ဆက်လက်ခွင့်မပြုနိုင်တော့ပါ။ ဂီယန်လุยဂျီ ဒွန်နာရွန်မာ၏ ဂိုးသမားအရည်အချင်း ကျဆင်းမှုက မေးခွန်းထုတ်စရာများစွာကို ဖြစ်ပေါ်စေခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+   "published": "2026-12-29T08:00:43Z"
+  },
+  {
+   "id": "a-1bf067b793f47e",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Tom Jenkins’s best sport photographs of 2026",
+   "title_my": "Tom Jenkins ၏ ၂၀၂૬ ခုနှစ်အတွက် အကောင်းဆုံး အားကစား ဓာတ်ပုံများ",
+   "summary_my": "The Guardian ၏ အားကစား ဓာတ်ပုံဆရာက ယခုနှစ်အတွင်း သူရိုက်ကူးခဲ့သော အကြိုက်ဆုံး ပုံများကို ရွေးချယ်ဖော်ပြထားသည်။",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/29/tom-jenkinss-best-sport-photographs-of-2026",
    "published": "2026-12-29T08:00:43Z"
   },
   {
@@ -290,6 +340,16 @@
    "summary_my": "စန်တူရီယွန်မြို့မှ ပွဲစဉ်အခြေအနေများကို အချိန်နှင့်တစ်ပြေးညီ တင်ဆက်ပေးနေပါသည်။ ဒေးဗစ် ဘက်ဒင်ဟမ်၏ ရုန်းကန်အားကောင်းသော အမှတ်ပေးမှုများကြောင့် တောင်အာဖရိကအသင်းက ဦးဆောင်မှုရယူထားသည်။",
    "url": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live",
    "published": "2026-12-29T07:27:34Z"
+  },
+  {
+   "id": "a-783c2adad0a853",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Beau Greaves buzz inspiring new darts players, clubs say",
+   "title_my": "Beau Greaves ၏ အောင်မြင်မှုက ဒတ်ဖ်စ် အားကစားသမား အသစ်များကို စိတ်အားထက်သန်စေကြောင်း ကလပ်များ ပြော",
+   "summary_my": "Doncaster မှ ကြယ်ပွင့်ကစားသမားသည် ကမ္ဘာ့ဒတ်ဖ်စ် ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ နောက်ဆုံး ၁၆ ဦးစာရင်းသို့ ပထမဆုံးအကြိမ် ရောက်ရှိလာသည့် အမျိုးသမီး ဖြစ်လာသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3n001v128ero",
+   "published": "2026-12-29T07:21:06Z"
   },
   {
    "id": "a-92c96cacd00b54",
@@ -2940,66 +3000,6 @@
    "summary_my": "ကမ္ဘာ့ဖလားပြိုင်ပွဲမှ အံ့အားသင့်ဖွယ်သွင်းဂိုးများနှင့် အခြားထူးခြားသည့် နှစ်တစ်နှစ်၏ အကောင်းဆုံးသွင်းဂိုးများကို ခံစားကြည့်ရှုလိုက်ပါ။",
    "url": "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
    "published": "2026-12-28T08:00:14Z"
-  },
-  {
-   "id": "a-759aae37fb916c",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "South Africa v England: second men’s cricket Test, day three – live",
-   "title_my": "တောင်အာဖရိကနှင့် အင်္ဂလန် အမျိုးသား ခရစ်ကက် ဒုတိယစမ်းသပ်ပွဲ တတိယနေ့ - တိုက်ရိုက်ထုတ်လွှင့်မှု",
-   "summary_my": "စင်ကျူရီယမ်မှ အသေးစိတ် တိုက်ရိုက်သတင်းပေးပို့မှုများကို ဖတ်ရှုပါ။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
-   "published": "2026-12-28T07:55:58Z"
-  },
-  {
-   "id": "a-7e54c5f253701a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Political earthquake: Serbia elects student-backed professor as president",
-   "title_my": "နိုင်ငံရေး მიწעיမ်းလှုပ်မှု- ဆားဘီးယားနိုင်ငံက ကျောင်းသားများ ထደခံအားပေးထားသည့် ပါမောက္ခကို သမ္မတအဖြစ် ရွေးချယ်တင်မြှောက်",
-   "summary_my": "အကျင့်ပျက်ခြစားမှု တိုက်ဖျက်ရေး ကိုယ်စားလှယ်လောင်း ရာဒိုမီယာ ဆာအီဆစ်သည် ဆားဘီးယားသမ္မတအဖြစ် ရွေးချယ်ခံခဲ့ရပြီး အလက်ဇန်းဒါး ဗူဆစ်၏ ရာထူးသက်တမ်း ရှည်ကြာမှုကို အဆုံးသတ်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-   "published": "2026-12-28T07:51:47Z"
-  },
-  {
-   "id": "a-5cf3de0a715b52",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises",
-   "title_my": "ကိုရီးယား ရုံဝင်ငွေစာရင်း - 'Dune: Part Three' တက်လာချိန်တွင် ခရစ္စမတ်စနေထုတ်ပိတ်ရက်၌ 'Avengers: Doomsday' က ဦးဆောင်မှုကို ဆက်လက်ထိန်းသိမ်းထား",
-   "summary_my": "Marvel Studios ၏ 'Avengers: Doomsday' ရုပ်ရှင်သည် ဒီဇင်ဘာ ၂၅ ရက်မှ ၂၇ ရက်အထိ ခရစ္စမတ်စနေပိတ်ရက်တွင် တောင်ကိုရီးယား ရုံဝင်ငွေစာရင်း၏ ထိပ်ဆုံးနေရာ၌ ဆက်လက်ရပ်တည်ခဲ့သည်။ ဒုတိယအပတ်တွင် နိုင်ငံတစ်ဝန်း လက်မှတ်ရောင်းချရငွေ၏ 58.47% ကို ရရှိခဲ့သည်။",
-   "url": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/",
-   "published": "2026-12-28T07:37:24Z"
-  },
-  {
-   "id": "a-159c26405e8cd5",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Cowboys' Jerry Jones says changes to come in 2027, but mum on names, details",
-   "title_my": "2027 ခုနှစ်တွင် အပြောင်းအလဲများ ရှိလာမည်ဟု ကောင်းဘွိုင်းစ်အသင်းပိုင်ရှင် ဂျယ်ရီ ဂျုံးစ် ပြောကြားသော်လည်း အသေးစိတ်အချက်အလက်များကိုမူ တိတ်ဆိတ်နေဆဲ",
-   "summary_my": "ဂျာဂွာစ်အသင်းကို 30-24 ဂိုးဖြင့် ရှုံးနိမ့်ခဲ့ပြီးနောက် ကောင်းဘွိုင်းစ်အသင်း ပိုင်ရှင်နှင့် အထွေထွေမန်နေဂျာ ဂျယ်ရီ ဂျုံးစ်က 2027 ခုနှစ်တွင် အပြောင်းအလဲများ ရှိလာမည်ဖြစ်ကြောင်း အတည်ပြုခဲ့သော်လည်း မည်သူ၊ မည်သို့နှင့် မည်သည့်အချိန်ဆိုသည်ကိုမူ ပြောကြားခဲ့ခြင်း မရှိပေ။",
-   "url": "https://www.espn.com/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details",
-   "published": "2026-12-28T07:30:59Z"
-  },
-  {
-   "id": "a-20aa23e6268c12",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why Netanyahu needs chaos",
-   "title_my": "နေတန်ယာဟု အဘယ်ကြောင့် ဖရိုဖရဲဖြစ်မှုကို လိုအပ်နေသနည်း",
-   "summary_my": "ရည်မှန်းချက်မှာ အစိုးရအသစ်ကို ဖြုတ်ချရန်ဖြစ်ပြီး ရွေးကောက်ပွဲအသစ် ကျင်းပရန် မဟုတ်ပေ။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
-   "published": "2026-12-28T07:21:08Z"
-  },
-  {
-   "id": "a-d4df80c19e0607",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
-   "title_my": "ဘေရွတ်မြို့ ဖိနပ်စက်ရုံ ပေါက်ကွဲမှုသည် ဓာတုပစ္စည်း မီးလောင်မှုကြောင့်ဖြစ်ကြောင်း ဟဇ်ဘိုလာ လွှတ်တော်အမတ် ပြောကြား",
-   "summary_my": "ဘေရွတ်မြို့ Dahiyeh ရှိ ဖိနပ်စက်ရုံတစ်ခုတွင် ဓာတုဗေဒဆိုင်ရာ ဖြစ်စဉ်ကြောင့် ပေါက်ကွဲမှု သုံးကြိမ် ဖြစ်ပွားခဲ့ကြောင်း ဟဇ်ဘိုလာ လွှတ်တော်အမတ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
-   "published": "2026-12-28T07:20:59Z"
   }
  ]
 }
