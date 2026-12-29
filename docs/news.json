@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-29T15:32:21Z",
+ "updated": "2026-12-29T16:00:50Z",
  "articles": [
+  {
+   "id": "a-3356ee0b1b6c0d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "UK 'can't support' US strikes on Cuba, says Burnham",
+   "title_my": "ယူကေအနေဖြင့် ကျူးဘားအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုကို မထောက်ခံနိုင်ကြောင်း ဘန်းဟမ်းက ပြော",
+   "summary_my": "အမေရိကန်၏ စစ်ရေးအရ အရေးယူမှုကို အကြောင်းပြချက်ခိုင်လုံစေမည့် အထောက်အထားများကို ယူကေအစိုးရက မတွေ့ရှိရသေးကြောင်း ဝန်ကြီးချုပ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o",
+   "published": "2026-12-29T15:51:58Z"
+  },
+  {
+   "id": "a-bb7cf6f444d239",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "AI will get cheaper to use, and pricier to build, in 2027",
+   "title_my": "၂၀27 ခုနှစ်တွင် AI သုံးစွဲစရိတ် သက်သာလာမည်ဖြစ်ပြီး တည်ဆောက်စရိတ်မှာမူ ပိုမိုကြီးမြင့်လာမည်",
+   "summary_my": "၂၀27 ခုနှစ်တွင် ဉာဏ်ရည်တုသုံးစွဲမှုစရိတ် သက်သာလာမည်ဖြစ်ပြီး အခြေခံအဆောက်အအုံများ စုစည်းလာကာ ထိပ်တန်းဓာတ်ခွဲခန်းများအပေါ် စျေးနှုန်းပိုင်းဆိုင်ရာ ဖိအားများ ကျရောက်လာမည်ဟု AI ရင်းနှီးမြှုပ်နှံသူများနှင့် တည်ထောင်သူများက ခန့်မှန်းထားကြသည်။",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "published": "2026-12-29T15:45:00Z"
+  },
+  {
+   "id": "a-3ce54f376712ac",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+   "title_my": "ပြည်သူ့စစ်များကို ထိန်းချုပ်ရေးနှင့်ပတ်သက်၍ ဘაღဒက်နှင့် နားလည်မှုလွဲမှားမှုများ ရှိနေကြောင်း အီရန် ပြော",
+   "summary_my": "ကတ္တဘ် ဟစ်ဇ်ဘိုလာ အပါအဝင် အီရန်က ကျောထောက်နောက်ခံပေးထားသည့် အင်အားကြီး လက်နက်ကိုင်အုပ်စုများကို ဖျက်သိမ်းရန် အီရတ်က ကြိုးပမ်းလာသဖြင့် တင်းမာမှုများ မြင့်တက်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+   "published": "2026-12-29T15:32:13Z"
+  },
+  {
+   "id": "a-7f944f5ff2eb0f",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Dramatic, Colorful Scene in Orion A",
+   "title_my": "ඔရီယွန် အေ ၏ ရောင်စုံရင်သပ်ရှုမောဖွယ် မြင်ကွင်း",
+   "summary_my": "ဧရာမ ကြယ်တာရာကြားခံ ဓာတ်ငွေ့နှင့် ဖုန်မှုန့်တိမ်တိုက်တစ်ခုဖြစ်သော Orion A ကို ၂၀26 ခုနှစ် ဒီဇင်ဘာလ 16 ရက်နေ့က ထုတ်ပြန်ခဲ့သည့် ဤဓာတ်ပုံတွင် ဖော်ပြထားသည်။ ဤကဲ့သို့သော တိမ်တိုက်များသည် ကြယ်အသစ်များ ဖြစ်ပေါ်ရန်အတွက် အကောင်းဆုံးနေရာများ ဖြစ်ကြသည်။",
+   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "published": "2026-12-29T15:23:02Z"
+  },
+  {
+   "id": "a-0d29facb2a15b7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Co-op ram-raid gang sentenced for shop attacks",
+   "title_my": "Co-op ဆိုင်များကို ဝင်ရောက်တိုက်ခိုက်ခဲ့သည့် ဓားပြအဖွဲ့ ပြစ်ဒဏ်ချမှတ်ခံရ",
+   "summary_my": "၂၀25 ခုနှစ် ဇန်နဝါရီလနှင့် မတ်လကြားတွင် ဆိုင်အမျိုးမျိုးမှ ပေါင် 50000 ကျော် ခိုးယူခံခဲ့ရကြောင်း တရားရုံးတွင် ထွက်ဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o",
+   "published": "2026-12-29T15:14:44Z"
+  },
   {
    "id": "a-5e235b6dda3af8",
    "source": "Rolling Stone",
@@ -2950,56 +3000,6 @@
    "summary_my": "အမေဇုံ၏ Echo Show 16 အသစ်သည် မီးဖိုချောင်သုံး မိသားစုကွန်ပျူတာတစ်လုံးဖြင့် သင်ဘာတွေလုပ်နိုင်သည်ကို ပြသနေပါသည်။ ၎င်းသည် မိသားစုကို စနစ်တကျစီစဉ်ပေးခြင်း၊ စမတ်အိမ်သုံး ထိန်းချုပ်မှုpanel အဖြစ် လုပ်ဆောင်ခြင်းနှင့် အခြားအသုံးဝင်မှုများကို ပေးစွမ်းနိုင်ပါသည်။",
    "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
    "published": "2026-12-28T14:00:00Z"
-  },
-  {
-   "id": "a-e86d9c64389e4a",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "‘They Don’t Come Back’: Why the Phish Skit on ‘Key & Peele’ Lives On",
-   "title_my": "‘ပြန်မလာကြတော့ဘူး’ - Key & Peele ရှိ Phish အခန်းဆက် ဘာကြောင့် ဆက်လက်ရှင်သန်နေဆဲလဲ",
-   "summary_my": "မူလက အပြည့်အစုံ ရိုက်ကူးရန် စဉ်းစားထားခဲ့သော်လည်း နောက်ဆုံးတွင် အတိုချုံးခဲ့ရပြီး၊ ယခုအခါ လူမှုကွန်ရက်ပေါ်တွင် ရေပန်းစား လူကြိုက်များသော အစိတ်အပိုင်းတစ်ခု ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-features/key-and-peele-phish-skit-1235681793/",
-   "published": "2026-12-28T14:00:00Z"
-  },
-  {
-   "id": "a-5a2ee63d61fe02",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man in court accused of Christmas Day murder",
-   "title_my": "ခရစ္စမတ်နေ့တွင် လူသတ်မှုကျူးလွန်သည်ဟု စွပ်စွဲခံထားရသူ တရားရုံးထုတ်",
-   "summary_my": "Hartlepool မြို့တွင် အသက် 41 နှစ်အရွယ် အမျိုးသမီးတစ်ဦးကို သတ်ဖြတ်မှုဖြင့် Philip Quinn ကို တရားရုံးတွင် စွဲချက်တင်ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo",
-   "published": "2026-12-28T13:59:20Z"
-  },
-  {
-   "id": "a-d5a61e8793a10c",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "How Minnesota pressure led to J.J. McCarthy's New York shine",
-   "title_my": "မင်နီဆိုတာ၏ ဖိအားက ဂျေဂျေ မကာသီကို နယူးယောက်တွင် ဘယ်လိုထွန်းတောက်စေခဲ့သလဲ",
-   "summary_my": "မင်နီဆိုတာတွင် ဖြစ်ပျက်ခဲ့သမျှသည် မကာသီကို ခံနိုင်ရည်ရှိလာစေပြီး နယူးယောက်တွင် ရင်ဆိုင်ရမည့် စိန်ခေါ်မှုများအတွက် အဆင်သင့်ဖြစ်စေခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50891970/giants-jj-mccarthy-takes-new-york-vikings-mnf",
-   "published": "2026-12-28T13:54:42Z"
-  },
-  {
-   "id": "a-06c34a75a5cbbe",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Oral history (and highlights) of Jahmyr Gibbs' 8-TD, 420-yard high school game",
-   "title_my": "ဂျာဟ်မိုင်ယာ ဂิဘ်စ်၏ တို့ချ်ဒေါင်း ၈ ကြိမ်နှင့် ၄၂၀ ကိုက်ပါ အထက်တန်းကျောင်း ပွဲစဉ်အကြောင်း",
-   "summary_my": "ဂิဘ်စ်သည် NFL တွင် ထူးခြားသော တို့ချ်ဒေါင်းစံချိန်များကို တင်နေသူဖြစ်သည်။ ၂၀၁၉ ခုနှစ် သြဂုတ်လ ၂၃ ရက်နေ့က ဂျော်ဂျီယာပြည်နယ်ရှိ Dalton High School ပရိသတ်များသည် ၎င်း၏ အစပျိုးမှုကို တွေ့မြင်ခဲ့ကြရသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50869080/jahmyr-gibbs-lions-touchdown-record-dalton-high-school",
-   "published": "2026-12-28T13:54:42Z"
-  },
-  {
-   "id": "a-0697b4f322fcf8",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Swans must become more ruthless - Stewart",
-   "title_my": "ဆွမ်းနစ်အသင်းသည် ပို၍ ရက်စက်ပြတ်သားလာရမည်ဟု စတူးဝර්တ် ပြော",
-   "summary_my": "စွမ်းဆီစီးတီးအသင်းသည် စိတ်ပျက်စရာ သရေပွဲများကို အဖိုးတန် အနိုင်ပွဲများအဖြစ် ပြောင်းလဲနိုင်ရန်အတွက် ဂိုးပေါက်နှစ်ဖက်စလုံးတွင် ပိုမိုကောင်းမွန်လာရမည်ဟု ရော့စ် စတူးဝර්တ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c69qqjyp353xo",
-   "published": "2026-12-28T13:54:40Z"
   }
  ]
 }
