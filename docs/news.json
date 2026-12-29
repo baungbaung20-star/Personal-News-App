@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-29T03:31:46Z",
+ "updated": "2026-12-29T04:02:32Z",
  "articles": [
+  {
+   "id": "a-21740cd3c4154a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: Trump's 'Cuban missile crisis' condemned",
+   "title_my": "သတင်းစာများ - ထရမ့်၏ 'ကျူးဘားဒုံးကျည်အကျပ်အတည်း' ကို ပြစ်တင်ရှုတ်ချ",
+   "summary_my": "အင်္ဂါနေ့ထုတ်သတင်းစာများတွင် ဒေါ်နယ်ထရမ့်၏ ကျူးဘားနိုင်ငံအပေါ် လေကြောင်းတိုက်ခိုက်မှုများနှင့် နောက်ထပ်လုပ်ဆောင်မှုများ ရှိလာနိုင်ကြောင်း ၎င်း၏သတိပေးချက်များက လွှမ်းမိုးထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c62334k5g27yo",
+   "published": "2026-12-29T03:46:53Z"
+  },
   {
    "id": "a-a3ea9fbccebc7f",
    "source": "BBC News",
@@ -160,6 +170,16 @@
    "summary_my": "ဤဆောင်းပါးတွင် Netflix တွင် ပြသနေသော ရုပ်ရှင်ဇာတ်ကားအတွက် အဓိကဇာတ်ကွက်များ ပါဝင်သည်။",
    "url": "https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317/",
    "published": "2026-12-29T00:09:01Z"
+  },
+  {
+   "id": "a-59a0c26dce3d92",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "How Canada is turning its cultural hits into a soft power play",
+   "title_my": "ကနေဒါနိုင်ငံသည် ၎င်း၏ ယဉ်ကျေးမှုဆိုင်ရာ အောင်မြင်မှုများကို မည်သို့ 'Soft Power' အဖြစ် ပြောင်းလဲအသုံးပြုနေသနည်း",
+   "summary_my": "Heated Rivalry နှင့် You Can See Everything အစရှိသည့် လက်ရာများဖြင့် ကနေဒါဇာတ်လမ်းပြောပြသူများသည် 2026 ခုနှစ်တွင် ထိပ်ဆုံးမှ ရပ်တည်ခဲ့ပြီး နိုင်ငံ၏ အချုပ်အခြာအာဏာကို ပြသရန် ယဉ်ကျေးမှုကို အသုံးချခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo",
+   "published": "2026-12-29T00:08:40Z"
   },
   {
    "id": "a-4ee68949cba658",
@@ -2980,26 +3000,6 @@
    "summary_my": "ဒေါက်တာ ဟူဆမ် အဘူ ဆာဖီယာသည် တရားစွဲဆိုခြင်း သို့မဟုတ် တရားရုံးတင်စစ်ဆေးခြင်းမရှိဘဲ အစ္စရေး၏ ဖမ်းဆီးထိန်းသိမ်းမှုအောက်တွင် တတိယနှစ်သို့ ရောက်ရှိလာခဲ့ပြီဖြစ်သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
    "published": "2026-12-27T22:41:07Z"
-  },
-  {
-   "id": "a-1de8f4489d61cb",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "We predicted the score of every game, including the CFP",
-   "title_my": "CFP အပါအဝင် ပွဲစဉ်တိုင်း၏ ရလဒ်များကို ကျွန်ုပ်တို့ ခန့်မှန်းခဲ့သည်",
-   "summary_my": "ဘိုပွဲစဉ်ဇယားများ ထွက်ပေါ်လာပြီဖြစ်ရာ ပလေးအော့ဖ်အပါအဝင် ပွဲစဉ်တိုင်းမည်သို့ထွက်ပေါ်လာမည်ကို ဖော်ပြပေးထားပါသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-   "published": "2026-12-27T22:20:42Z"
-  },
-  {
-   "id": "a-9a997a7827b986",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Two lost picks, a $15M fine and the GM suspended: Why the NBA was hard on the Bucks",
-   "title_my": "ဆုံးရှုံးခဲ့ရသည့် ရွေးချယ်မှုနှစ်ခု၊ USD 15 million ဒဏ်ငွေနှင့် GM ကို ဆိုင်းငံ့ခြင်း - NBA က ဘာကြောင့် Bucks အပေါ် တင်းကျပ်ခဲ့သနည်း",
-   "summary_my": "၎င်းသည် Kawhi နှင့် မည်သို့ကွာခြားသနည်း။ ကျွန်ုပ်တို့၏ အတွင်းသိသတင်းပေးများက Gary Trent Jr နှင့် Bucks အကြောင်း မေးခွန်းကြီးများကို ဖြေကြားပေးထားပါသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
-   "published": "2026-12-27T22:19:27Z"
   }
  ]
 }
