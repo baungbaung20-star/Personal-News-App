@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-29T21:31:37Z",
+ "updated": "2026-12-29T22:01:55Z",
  "articles": [
+  {
+   "id": "a-7b9bc3e3f49552",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+   "title_my": "ဟာဗားနားသည် ကျူးဘား၏ 'တစ်မျိုးသားလုံး စစ်ပွဲ' ဝါဒကို ကျင့်သုံးနိုင်မည်လား။",
+   "summary_my": "ဟာဗားနားရှိ အမေရိကန်၏ တိုက်ခိုက်မှုများအပြီးတွင် နိုင်ငံသားတိုင်းကို ခုခံကာကွယ်သူအဖြစ် သတ်မှတ်သည့် ဝါဒတစ်ခုသည် ကျူးဘားနိုင်ငံ၏ မူဝါဒဗဟိုချက်သို့ ပြန်လည်ရောက်ရှိလာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+   "published": "2026-12-29T21:44:57Z"
+  },
+  {
+   "id": "a-c4bbca72739369",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+   "title_my": "တော့တင်ဟမ်နှင့်ပွဲတွင် ဘရိုက်တန်အတွက် ကိုစတူလပ်စ်က အမှတ်ရအောင် စွမ်းဆောင်ပေးခဲ့",
+   "summary_my": "အစောပိုင်းတွင် ဦးဆောင်ဂိုးရခဲ့သော်လည်း ဘရိုက်တန်အသင်းမှ လူငယ်ကစားသမား ကိုစတူလပ်စ်၏ သွင်းဂိုးကြောင့် တော့တင်ဟမ်အသင်း သရေကျသွားခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+   "published": "2026-12-29T21:42:01Z"
+  },
+  {
+   "id": "a-fd4159123c3ba0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah supporters block Beirut roads over push to disarm group",
+   "title_my": "ဟစ်ဇ်ဘိုလာကို လက်နက်စွန့်ခွိုင်းရန် ကြိုးပမ်းမှုကို ဆန့်ကျင်သည့်အနေဖြင့် ထောက်ခံသူများ ဘေရွတ်လမ်းများကို ပိတ်ဆို့",
+   "summary_my": "ဟစ်ဇ်ဘိုလာ ထောက်ခံသူများသည် တာယာများကို မီးရှို့ကာ ဘေရွတ်မြို့၏ လမ်းများကို ပိတ်ဆို့ခဲ့ကြပြီး အနီးနားတွင်လည်း ဆန္ဒပြနှိမ်နင်းရေး တပ်ဖွဲ့ဝင်များ ချထားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+   "published": "2026-12-29T21:39:58Z"
+  },
+  {
+   "id": "a-cabf52a2d33f4b",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+   "title_my": "ဟားလ်စီးတီး၏ အိမ်ကွင်းရှုံးပွဲမရှိ စံချိန်ကို ချိုးဖျက်ကာ စတုတ္ထနေရာသို့ တက်လှမ်းလာသည့် လိဒ်စ်",
+   "summary_my": "လိဒ်စ်အသင်းသည် ဟားလ်စီးတီးကို အနိုင်ယူကာ အမှတ်ပေးဇယား စတုတ္ထနေရာသို့ တက်လှမ်းနိုင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+   "published": "2026-12-29T21:37:02Z"
+  },
+  {
+   "id": "a-200f4dbad7c579",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’",
+   "title_my": "ဆတ်သ် ရိုဂျင်၏ မိခင်က စာရေးဆရာမ ဂျွိုင်းစ် ကားရိုလ် အိုးကို ပြင်းထန်စွာ ဝေဖန်",
+   "summary_my": "စာရေးဆရာမ ဂျွိုင်းစ် ကားရိုလ် အိုး၏ ရုပ်ရှင်ဝေဖန်မှုကြောင့် ဆတ်သ် ရိုဂျင်၏ မိခင်က သူမအား လူမှုကွန်ရက်တွင် ပြန်လည် တုံ့ပြန်ခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/seth-rogen-mom-slams-joyce-carol-oates-unattractive-1236985654/",
+   "published": "2026-12-29T21:32:34Z"
+  },
+  {
+   "id": "a-602a3e8fe1b480",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Driver rescued alive after four days buried under snow in Kashmir",
+   "title_my": "ကက်ရှ်မီးယားတွင် နှင်းအောက်၌ ၄ ရက်ကြာ ပိတ်မိနေခဲ့သော ယာဉ်မောင်းကို အသက်ရှင်လျက် ကယ်တင်နိုင်ခဲ့",
+   "summary_my": "အိန္ဒိယထိန်းချုပ်ရာ ဒရပ်စ်ဒေသတွင် နှင်းကျပိတ်မိနေခဲ့သည့် ယာဉ်မောင်းတစ်ဦးကို ၄ ရက်ကြာ Υနောက်တွင် အသက်ရှင်လျက် ကယ်ထုတ်နိုင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+   "published": "2026-12-29T21:17:55Z"
+  },
   {
    "id": "a-8d3d01cb277a3b",
    "source": "Variety",
@@ -20,6 +80,16 @@
    "summary_my": "အတ္တလန္တိတ်သမုဒ္ဒရာကို ဖြတ်ကူးခြင်းသည် ကမ္ဘာပေါ်တွင် အသေအပျောက်အများဆုံး ရွှေ့ပြောင်းသွားလာရာ လမ်းကြောင်းများထဲတွင် ပါဝင်နေသည်မှာ ကြာပြီဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
    "published": "2026-12-29T21:06:31Z"
+  },
+  {
+   "id": "a-563251f0e3fa89",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA Awards Program Analysis, Support Services Contract",
+   "title_my": "နာဆာက ပရိုဂရမ် ခွဲခြမ်းစိတ်ဖြာမှုနှင့် ပံ့ပိုးကူညီရေး ဝန်ဆောင်မှု စာချုပ်ကို ချီးမြှင့်",
+   "summary_my": "နာဆာသည် PAAC VI ဝန်ဆောင်မှု စာချုပ်အတွက် X3M Systems ကုမ္ပဏီကို ရွေးချယ်ခဲ့သည်။",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "published": "2026-12-29T21:05:59Z"
   },
   {
    "id": "a-ecf976f494ec64",
@@ -2930,76 +3000,6 @@
    "summary_my": "ဆိုနီမြူစလ်အင်တာတိန်းမန့်ဂျပန်က နာမည်ကြီးဒီမွန်စလေးယားရုပ်ရှင်၏ AI ဗားရှင်း ၁၀၃ မိနစ်စာ ဗီဒီယိုကို ဖြုတ်ချခဲ့သည်။ ၎င်းကို ဖန်တီးသူက ရက်ပေါင်း ၅ ရက်နှင့် ခန့်မှန်းခြေ ဒေါ်လာ ၂၀၀၀ ဖိုး ခရက်ဒစ် သုံးခဲ့ရသည်ဟု ဆိုသည်။",
    "url": "https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/",
    "published": "2026-12-28T19:34:01Z"
-  },
-  {
-   "id": "a-35720a7ce99fe2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Everton owners at heart of crisis - but Moyes must also take blame",
-   "title_my": "အဗာတန်ပိုင်ရှင်များသည် အကျပ်အတည်း၏ အဓိကတရားခံဖြစ်သော်လည်း မိုယက်စ်လည်း တာဝန်ရှိသည်",
-   "summary_my": "အဗာတန်အသင်း၏ ပိုင်ရှင်များသည် နောက်ဆုံးပေါ် အကျပ်အတည်း၏ အဓိကအကြောင်းရင်းဖြစ်သော်လည်း မန်နေဂျာ ဒေးဗິດ မိုယက်စ်လည်း တာဝန်မှ ရှောင်လွှဲ၍မရကြောင်း ဘောလုံးဆောင်းပါးရှင် ဖီးလ်မက်နယ်တီက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
-   "published": "2026-12-28T19:25:37Z"
-  },
-  {
-   "id": "a-672342baa9c2da",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "The 50 Best Latin Songs of 2026",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး လက်တင်သီချင်း 50 ပုဒ်",
-   "summary_my": "ကာရိုလ်ဂျီနှင့် ရှာကီရာတို့၏ လူကြိုက်များသော သီချင်းများအပြင် ဘတ်ဘန်းနီနှင့် မီလိုဂျေတို့၏ ဖန်တီးမှုများဖြင့် ပြည့်နှက်နေသော ယခုနှစ်တွင် လက်တင်တေးဂီတ၏ တီထွင်ဖန်တီးနိုင်စွမ်းကို ထင်ရှားစေခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-latin-lists/best-latin-songs-of-2026-1235677767/",
-   "published": "2026-12-28T19:15:11Z"
-  },
-  {
-   "id": "a-ca73ce1ce6e155",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "McParland hat-trick helps Northampton past Quins",
-   "title_my": "နော်သမ်တန်အသင်းကို အနိုင်ရရှိစေခဲ့သော မက်ပါ်လန်း၏ ဟက်ထริက်ဂိုးများ",
-   "summary_my": "ပရီးမီးယားလိဂ်ချန်ပီယံ နော်သမ်တန်စိန့်စ်အသင်းသည် အလွန်အမင်း တိုက်စစ်ဆင်ကစားခဲ့သော ဟာလီကွင်းစ်အသင်းကို အလီယန်ဇာစတเดียมတွင် အနိုင်ယူခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo",
-   "published": "2026-12-28T19:09:33Z"
-  },
-  {
-   "id": "a-0f71c03a31909c",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "How Hinge is courting an AI-wary Gen Z",
-   "title_my": "AI ကို သံသယဖြစ်နေသည့် Gen Z များကို Hinge က မည်သို့ ဆွဲဆောင်နေသနည်း",
-   "summary_my": "ချိန်းတွေ့သည့် အပ်ပလီကေးရှင်းလုပ်ငန်းများ အခက်အခဲကြုံနေရချိန်တွင် Hinge သည် ဆက်လက်ကြီးထွားနေဆဲဖြစ်ပြီး အသုံးပြုသူများ လိုချင်သည့်အရာအပေါ် အဓိကထားလုပ်ဆောင်နေခြင်းကြောင့်ဖြစ်ကြောင်း စီအီးအို ဂျက်ကီ ဂျန်တို့စ်က ပြောကြားခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-   "published": "2026-12-28T19:08:14Z"
-  },
-  {
-   "id": "a-823fa4e56040d1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Stokesian Sonny shows he can handle the heat",
-   "title_my": "ပူပြင်းမှုကို ခံနိုင်ရည်ရှိကြောင်း ပြသခဲ့သည့် စတုတ်ရှန်း ဆွန်နီ",
-   "summary_my": "တောင်အဖရိကအသင်းနှင့် ကစားသည့် ဒုတိယစမ်းသပ်ပွဲ တတိယနေ့တွင် အင်္ဂလန်အသင်း ရုန်းကန်နေရချိန်၌ ဆိုနီ ဘေကာသည် ပူပြင်းမှုကို ခံနိုင်ရည်ရှိကြောင်း ပြသခဲ့သည်ဟု စတီဖန် ရှီမီလ်က ရေးသားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo",
-   "published": "2026-12-28T19:06:37Z"
-  },
-  {
-   "id": "a-a025402cb87073",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50",
-   "title_my": "မာရီယာ ကယ်ရီ၏ All I Want for Christmas သီချင်း Billboard Hot 100 ထိပ်တန်း ၅၀ စာရင်းတွင် စံချိန်တင် ရာသီဥတုအလိုက် သီချင်း ၄၉ ပုဒ်ကို ဦးဆောင်နေ",
-   "summary_my": "ပြီးခဲ့သည့်တစ်ပတ်က ရာသီဥတုအလိုက် သီချင်းများကို ပိုမိုကြားနေရသည်မှာ သင်ထင်ယောင်ထင်မှား ဖြစ်နေခြင်းမဟုတ်ပါ။ Billboard Hot 100 ၏ ထိပ်တန်း သီချင်း ၅၀ ထဲတွင် စံချိန်တင် သီချင်း ၄၉ ပုဒ်မှာ ရာသီဥတုအလိုက် သီချင်းများဖြစ်ပြီး မာရီယာ ကယ်ရီ၏ နံပါတ် ၁ နေရာတွင် အကြိမ် ၂၀ ကျော် ရပ်တည်ခဲ့သည့် All I Want for Christmas Is You သီချင်းက ဦးဆောင်နေသည်။",
-   "url": "https://variety.com/2026/music/news/mariah-carey-record-billboard-hot-100-holiday-songs-1236985211/",
-   "published": "2026-12-28T18:50:12Z"
-  },
-  {
-   "id": "a-7ca1a42eb68143",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
-   "title_my": "မဲခိုးမှုစွပ်စွဲချက်ဖြင့် ထိုင်းနိုင်ငံတော်တရားရုံးချုပ်က အထက်လွှတ်တော်အမတ် 25 ဦးကို ရပ်ဆိုင်းလိုက်",
-   "summary_my": "ရွေးကောက်ပွဲကော်မရှင်က 2024 ခုနှစ် အထက်လွှတ်တော်ရွေးကောက်ပွဲတွင် မဲခိုးရန်ကြံစည်ခဲ့ကြသည်ဟု လူ 77 ဦးကို စွဲချက်တင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-   "published": "2026-12-28T18:41:07Z"
   }
  ]
 }
