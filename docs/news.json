@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-30T18:03:41Z",
+ "updated": "2026-12-30T18:34:12Z",
  "articles": [
+  {
+   "id": "a-bc25b8d465142e",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Trump signs ban on prediction market gambling involving war and death",
+   "title_my": "စစ်ပွဲနှင့် သေဆုံးမှုဆိုင်ရာ ခန့်မှန်းချက် လောင်းကစားများကို ဒေါ်နယ်ထရမ့် တားမြစ်လိုက်",
+   "summary_my": "အင်္ဂါနေ့ညက အိမ်ဖြူတော်က ထုတ်ပြန်ရာတွင် သမ္မတသည် Kalshi နှင့် Polymarket ကဲ့သို့သော ဈေးကွက်များတွင် စစ်ပွဲနှင့် သေဆုံးမှုဆိုင်ရာ စာချုပ်များ လောင်းကစားမှုကို တားမြစ်သည့် ဥပဒေသစ်ကို လက်မှတ်ရေးထိုးခဲ့ကြောင်း သိရသည်။",
+   "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+   "published": "2026-12-30T18:25:25Z"
+  },
+  {
+   "id": "a-edde895c024f07",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Sidney Kimmel, Film Financier, Fashion Mogul and Major Philanthropist, Dies at 98",
+   "title_my": "ရုပ်ရှင် ရန်ပုံငွေရှာဖွေသူနှင့် ဖက်ရှင်လုပ်ငန်းရှင်ကြီး Sidney Kimmel အသက် 98 နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "ဖက်ရှင်လုပ်ငန်းဖြင့် ချမ်းသာကြွယ်ဝလာပြီးနောက် ရုပ်ရှင်ဇာတ်ကား 75 ကားကို ငွေကြေးထောက်ပံ့ခဲ့ကာ ဆေးပညာနှင့် အနုပညာနယ်ပယ်များသို့ ဒေါ်လာ 1 ဘီလီယံကျော် လှူဒါန်းခဲ့သူ Sidney Kimmel သည် အင်္ဂါနေ့က Beverly Hills တွင် ကွယ်လွန်သွားပြီဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/news/sidney-kimmel-dead-crazy-rich-asians-1236986168/",
+   "published": "2026-12-30T18:20:50Z"
+  },
+  {
+   "id": "a-68643a3024d6fe",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
+   "title_my": "မန်ချက်စတာယူနိုက်တက်နှင့် ဆန်းဒါးလန်း၊ ဖူလ်ဟမ်နှင့် အာဆင်နယ် ပရီးမီးယားလိဂ် တိုက်ရိုက်ပွဲစဉ်များ",
+   "summary_my": "ဂျုဒ်ဘယ်လင်ဂမ်သည် ရီးရဲလ်မက်ဒရစ်အသင်းတွင် 2032 ခုနှစ်အထိ ဆက်လက်ကစားရန် စာချုပ်သက်တမ်းတိုးမြှင့်လိုက်ပြီဖြစ်ကြောင်း သတင်းများက ဆိုသည်။",
+   "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
+   "published": "2026-12-30T18:12:45Z"
+  },
+  {
+   "id": "a-3135d8fe8a55b4",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "California reels from another winter storm as New Year's parade faces uncertainty",
+   "title_my": "နှစ်သစ်ကူး ချီတက်ပွဲ အတိအကျ မသေချာတော့ချိန်တွင် ကယ်လီဖိုးနီးယားတွင် ဆောင်းရာသီ မုန်တိုင်းဒဏ် ခံနေရ",
+   "summary_my": "တောင်ပိုင်း ကယ်လီဖိုးနီးယား၏ ဒေသအများစုတွင် မိုးသည်းထန်စွာရွာသွန်းပြီး လေပြင်းများ တိုက်ခတ်နိုင်ချေရှိသဖြင့် ရေကြီးနိုင်ခြေ သတိပေးချက်များ ထုတ်ပြန်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+   "published": "2026-12-30T18:09:22Z"
+  },
+  {
+   "id": "a-051afcecfbdcb2",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Devine 'just couldn't give anymore' at Glens",
+   "title_my": "Glens အသင်းတွင် ဆက်လက်မလုပ်ကိုင်နိုင်တော့ကြောင်း Devine ပြောကြား",
+   "summary_my": "Glentoran အသင်း၏ မန်နေဂျာဟောင်း Declan Devine က ဘယ်ဖတ်စ်မြို့ရှိ အသင်းမှ မထွက်ခွာမီ ကိုယ်ခန္ဓာပိုင်းဆိုင်ရာ ပင်ပန်းနွမ်းနယ်မှုများကို မခံနိုင်တော့ဘဲ အကြပ်အတည်းနှင့် ရင်ဆိုင်ခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cj200xrx0rxgo",
+   "published": "2026-12-30T18:04:42Z"
+  },
   {
    "id": "a-83b0cb32ca806b",
    "source": "Variety",
@@ -2950,56 +3000,6 @@
    "summary_my": "ဆူဒန်နိုင်ငံ ဒါဖာဒေသရှိ လူဦးရေထူထပ်သော အကျဉ်းထောင်တစ်ခုတွင် ရောဂါများ ပျံ့နှံ့နေသဖြင့် သေဆုံးသူများ ပိုမိုများပြားလာနိုင်ကြောင်း ဆူဒန်ဆရာဝန်များကွန်ရက်က သတိပေးထားသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
    "published": "2026-12-29T18:43:30Z"
-  },
-  {
-   "id": "a-f6ef3579f7b7f1",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
-   "title_my": "Warriors အသင်း Draymond Green ကို Wizards ထံမှ Anthony Davis နှင့် လဲလှယ်ရန် သဘောတူညီမှုရရှိ",
-   "summary_my": "Golden State Warriors အသင်းသည် NBA All-Star ကစားသမား Anthony Davis ကို ခေါ်ယူရန်အတွက် Draymond Green အပါအဝင် ကစားသမားအချို့နှင့် လဲလှယ်ရန် သဘောတူညီခဲ့ကြောင်း ESPN က ဖော်ပြသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
-   "published": "2026-12-29T18:40:51Z"
-  },
-  {
-   "id": "a-0ba968d71605aa",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Why US strike on Cuba won't play out like its attack on Venezuela",
-   "title_my": "ကျူးဘားကို အမေရိကန်တိုက်ခိုက်မှုသည် ဗင်နီဇွဲလားကို တိုက်ခိုက်ခဲ့သည့်ပုံစံမျိုး ဖြစ်မလာနိုင်သည့် အကြောင်းရင်း",
-   "summary_my": "ဟားဗားနားမြို့တွင် အမေရိကန်စစ်တပ်၏ စစ်ဆင်ရေးသည် ဗင်နီဇွဲလားခေါင်းဆောင် Nicolás Maduro ကို ဖမ်းဆီးပြီး တစ်နှစ်နီးပါးအကြာတွင် ဖြစ်ပွားလာခြင်းဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo",
-   "published": "2026-12-29T18:35:25Z"
-  },
-  {
-   "id": "a-d7533ee9588ee1",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Former England cricketer could face charges over sexual assault and drink spiking allegations",
-   "title_my": "အင်္ဂလန်ခရစ်ကက်ကစားသမားဟောင်းတစ်ဦး လိင်ပိုင်းဆိုင်ရာစော်ကားမှုနှင့် အဖျော်ယမကာထဲ ဆေးခတ်မှုစွပ်စွဲချက်များဖြင့် တရားစွဲဆိုခံရနိုင်",
-   "summary_my": "လန်ဒန်မြို့ရှိ အရက်ဆိုင်တစ်ခုတွင် ၂၀၂၅ ခုနှစ် မေလက ဖြစ်ပွားခဲ့သည်ဟု စွပ်စွဲခံထားရသည့် အမှုအတွက် ရဲတပ်ဖွဲ့က အထောက်အထားများကို တရားလိုပြရှေ့နေရုံးထံ ပေးပို့ထားသည်။ အဆိုပါ အမျိုးသားကို လွန်ခဲ့သည့် ၁၈ လကတည်းက စစ်ဆေးမေးမြန်းမှုများ ပြုလုပ်ခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/29/former-england-cricketer-could-face-charges-over-sexual-assault-and-drink-spiking-allegations",
-   "published": "2026-12-29T18:32:37Z"
-  },
-  {
-   "id": "a-3659a817341bcc",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’",
-   "title_my": "ဖရန့်ချက်စကာ အီးဝုဒ် က ဖခင်ဖြစ်သူ ကလင့် အီးဝုဒ် မကွယ်လွန်မီ ရိုက်ကူးခဲ့သည့် နောက်ဆုံးဓာတ်ပုံကို မျှဝေခဲ့ပြီး 'ကျွန်မတို့ နှုတ်ဆက်မသွားခဲ့ပါဘူး၊ နောက်မှပြန်ဆုံကြတာပေါ့လို့ပဲ ပြောခဲ့တာပါ' ဟု ဆို",
-   "summary_my": "ကလင့် အီးဝုဒ် နှင့် ဖရန့်စစ် ဖစ်ရှာ တို့၏ သမီးဖြစ်သူ ဖရန့်ချက်စကာ အီးဝုဒ် သည် ဖခင်ဖြစ်သူ မကွယ်လွန်မီ ရိုက်ကူးခဲ့သည့် ဟောလိဝုဒ် ရုပ်ရှင်မင်းသားကြီး၏ နောက်ဆုံးဓာတ်ပုံတစ်ပုံကို Instagram တွင် မျှဝေခဲ့သည်။ ကလင့် အီးဝုဒ် သည် ဒီဇင်ဘာ 22 ရက်နေ့တွင် အသက် 96 နှစ်အရွယ်၌ သဘာဝအတိုင်း ကွယ်လွန်သွားခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/",
-   "published": "2026-12-29T18:20:46Z"
-  },
-  {
-   "id": "a-ce0014053d3704",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Flooding and power outages as storms hit US coasts",
-   "title_my": "မုန်တိုင်းများ အမေရိကန် ကမ်းရိုးတန်းများကို တိုက်ခတ်သဖြင့် ရေကြီးမှုနှင့် လျှပ်စစ်ဓာတ်အားပြတ်တောက်မှုများ ဖြစ်ပွား",
-   "summary_my": "ပြင်းထန်သော မုန်တိုင်းများသည် အမေရိကန် ကမ်းရိုးတန်းများကို တိုက်ခတ်ခဲ့သဖြင့် သစ်ပင်များနှင့် ဓာတ်တိုင်များ လဲပြိုခဲ့ပြီး မိုးသည်းထန်စွာ ရွာသွန်းကာ ခရီးသွားလာမှုများကို အနှောင့်အယှက် ဖြစ်စေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o",
-   "published": "2026-12-29T18:15:14Z"
   }
  ]
 }
