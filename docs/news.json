@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-30T08:03:02Z",
+ "updated": "2026-12-30T08:32:36Z",
  "articles": [
+  {
+   "id": "a-befbf6e250585d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
+   "title_my": "တင်းနစ်ကြယ်ပွင့်များ ပင်ပန်းနွမ်းနယ်မှုနှင့် ငွေကြေးအကြား ဟန်ချက်ညီစေရန် ကြိုးပမ်းနေချိန် တောင်ကိုရီးယားတွင် အန်ဒရီဗာ အနိုင်ရ",
+   "summary_my": "ထိပ်တန်းအမျိုးသမီးတင်းနစ်ကစားသမားများသည် 2027 ရာသီကိုပုံဖော်မည့် ဖိအားများနှင့် ပြိုင်ဆိုင်မှုများအကြောင်းကို အယ်လ်ဂျာဇီးယားသို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
+   "published": "2026-12-30T08:23:15Z"
+  },
+  {
+   "id": "a-f14c4856a6b132",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "In 2026, everyone could block and no one could build",
+   "title_my": "2026 ခုနှစ်တွင် အားလုံးက ပိတ်ပင်နိုင်ခဲ့ပြီး မည်သူမျှ တည်ဆောက်နိုင်ခြင်း မရှိခဲ့",
+   "summary_my": "ယခုနှစ်၏ စစ်ပွဲများနှင့် ဗီတိုအာဏာသုံးမှုများသည် ဘက်စုံကမ္ဘာ့အစီအစဉ်ကို မဖော်ဆောင်နိုင်ခဲ့ဘဲ ပျက်ကွက်မှုနှင့် ရပ်တန့်နေမှုကိုသာ ဖြစ်ပေါ်စေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
+   "published": "2026-12-30T08:09:45Z"
+  },
+  {
+   "id": "a-636bb6f14e58b0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Dune to show in China after premiere cancelled over Dalai Lama row",
+   "title_my": "ဒလိုင်းလားမား အငြင်းပွားမှုကြောင့် ပွဲဦးထွက်ပြသမှုကို ဖျက်သိမ်းခဲ့ရပြီးနောက် Dune ရုပ်ရှင်ကို တရုတ်နိုင်ငံတွင် ပြသမည်",
+   "summary_my": "ယင်းရုပ်ရှင်၏ ဝတ်စုံဒီဇိုင်နာက ဝတ်စုံတစ်စုံသည် ဒလိုင်းလားမားကို အတုယူဖန်တီးထားကြောင်း ပြောကြားခဲ့ပြီးနောက် တရုတ်နိုင်ငံတွင် ပွဲဦးထွက်ပြသမှုကို ဖျက်သိမ်းခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+   "published": "2026-12-30T08:07:37Z"
+  },
+  {
+   "id": "a-be3edb511dbb81",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Turkiye says Russian-made S-400 missile systems leave the country",
+   "title_my": "ရုရှားလုပ် S-400 ဒုံးကျည်စနစ်များ နိုင်ငံမှ ထွက်ခွာသွားပြီဖြစ်ကြောင်း တူရကီပြော",
+   "summary_my": "အန်ကာရာသည် အမေရိကန်ထံမှ F-35 တိုက်လေယာဉ်များ ဝယ်ယူရန် စီစဉ်နေသဖြင့် ရုရှား S-400 ကာကွယ်ရေးစနစ်ပိုင်ဆိုင်မှုကို လွှဲပြောင်းပေးနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+   "published": "2026-12-30T08:06:36Z"
+  },
+  {
+   "id": "a-580eb8e789975d",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "The best sports photos of 2026 and the stories behind them",
+   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး အားကစားဓာတ်ပုံများနှင့် ၎င်းတို့နောက်ကွယ်မှ ဖြစ်ရပ်များ",
+   "summary_my": "အာလင်း ဟားလန်းက ပြိုင်ဘက်ကို မျက်နှာတွင် ရိုက်နှက်ခြင်းမှသည် လက်ဝှေ့သမားတစ်ဦး၏ ဆံပင်တု ပျောက်ဆုံးသွားခြင်းအထိ ဓာတ်ပုံဆရာများ၏ မှတ်ချက်များနှင့်အတူ တစ်နှစ်တာအကောင်းဆုံး ပုံရိပ်များကို စုစည်းဖော်ပြထားပါသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
+   "published": "2026-12-30T08:00:15Z"
+  },
   {
    "id": "a-04d23d51b7d3c5",
    "source": "Variety",
@@ -10,6 +60,26 @@
    "summary_my": "ကောင်းမွန်သော သုံးသပ်ချက်များ ရရှိထားသည့် မှတ်တမ်းတင်ဇာတ်ကား သုံးကားသည် ဂါတိုဘာ့ဂ်ပွဲတော်၏ ပထမဆုံး အပြည်ပြည်ဆိုင်ရာ မှတ်တမ်းတင်ဇာတ်ကားပြိုင်ပွဲတွင် ရွေးချယ်ခံခဲ့ရသည်။ ကမ္ဘာတစ်ဝှမ်းမှ ရုပ်ရှင်များကို ထည့်သွင်းနိုင်ရန်အတွက် ၎င်းပွဲတော်၏ ယခင်နိုဒစ်မှတ်တမ်းတင်ဇာတ်ကားပြိုင်ပွဲကို တိုးချဲ့ကျင်းပခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://variety.com/2026/film/global/goteborg-festival-international-documentary-competition-1236985937/",
    "published": "2026-12-30T08:00:03Z"
+  },
+  {
+   "id": "a-291c3c067172e9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel considers 427 new settlement homes in occupied West Bank",
+   "title_my": "သိမ်းပိုက်ထားသော West Bank တွင် အစ္စရေးက အိမ်ခြေ 427 လုံးပါဝင်မည့် အခြေချနေထိုင်ရာအသစ်ကို စဉ်းစားနေ",
+   "summary_my": "Peace Now အဖွဲ့၏အဆိုအရ ဤအစီအစဉ်များသည် Beit Sahour အနီးရှိ စခန်းငယ်တစ်ခုကို တရားဝင်ဖြစ်စေမည်ဖြစ်ပြီး Bruchin အခြေချနေထိုင်ရာတွင် အိမ်ခြေ 400 နီးပါး ထည့်သွင်းမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+   "published": "2026-12-30T07:59:31Z"
+  },
+  {
+   "id": "a-6450c312f9c19b",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+   "title_my": "ဘာစီလိုနာနှင့် ချယ်လ်ဆီးတို့တွင် အခက်အခဲကြုံပြီးနောက် အောင်မြင်လာသည့် 'ဗန်ဒိုက်သစ်'",
+   "summary_my": "ဇာဗီယာ မဘူယမ်ဘာသည် ဘာစီလိုနာနှင့် ချယ်လ်ဆီးတို့တွင် အခက်အခဲများကို ကျော်ဖြတ်ပြီးနောက် LASK အသင်းနှင့်အတူ သူ၏ဘောလုံးသမားဘဝကို ပြန်လည်တည်ဆောက်နေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno",
+   "published": "2026-12-30T07:43:30Z"
   },
   {
    "id": "a-cd9ad6b454f8aa",
@@ -2930,76 +3000,6 @@
    "summary_my": "လာမည့်လနှင့် နောင်လာမည့် ကစားသမားခေါ်ယူခွင့်ကာလများတွင် အာဆင်နယ်အသင်း၏ ဆုံးဖြတ်ချက်များကို လွှမ်းမိုးလာနိုင်သည့် အခြေအနေများကို BBC Sport က သုံးသပ်ထားသည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o",
    "published": "2026-12-29T06:53:11Z"
-  },
-  {
-   "id": "a-83c8e2b288fb6d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "They left the UK for a better life abroad – how did it work out?",
-   "title_my": "ကောင်းမွန်သော ဘဝသစ်တစ်ခုအတွက် ယူကေနိုင်ငံမှ ထွက်ခွာခဲ့ကြသူများ - ၎င်းတို့၏ အခြေအနေမှာ မည်သို့ရှိသနည်း",
-   "summary_my": "နိုင်ငံရပ်ခြားသို့ ပြောင်းရွှေ့ခဲ့ရသည့်အတွက် အဘယ်ကြောင့် ပျော်ရွှင်ရသည်ကို ဗြိတိန်လူငယ် ၃ ဦးက ရှင်းပြထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo",
-   "published": "2026-12-29T06:43:38Z"
-  },
-  {
-   "id": "a-703d2d83c961ae",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-   "title_my": "ဟော်မုဇ်ရေလက်ကြားတွင် ကာတာနိုင်ငံပိုင် သဘာဝဓာတ်ငွေ့သယ်သင်္ဘော အမည်မသိပစ္စည်းများဖြင့် တိုက်ခိုက်ခံရ",
-   "summary_my": "Bu Samra သဘာဝဓာတ်ငွေ့သယ်သင်္ဘောသည် ဟော်မုဇ်ရေလက်ကြားတွင် တိုက်ခိုက်ခံရပြီးနောက် သင်္ဘောသားများ ထိခိုက်ဒဏ်ရာရရှိမှု မရှိကြောင်း Nakilat ကုမ္ပဏီက သတင်းထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-   "published": "2026-12-29T06:37:58Z"
-  },
-  {
-   "id": "a-cd9b22a9098d22",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Chinese trail runner stripped of 100km title over missing cable",
-   "title_my": "ကေဘယ်ကြိုးပျောက်ဆုံးမှုကြောင့် တရုတ်အပြေးသမား ချန်လင် ဆုတံဆိပ် ရုပ်သိມခံရ",
-   "summary_my": "ချန်လင်သည် ပြိုင်ပွဲအတွင်း ပစ္စည်းစစ်ဆေးမှုအားလုံးကို ဖြတ်သန်းခဲ့သည်ဟု ဆိုကာ အရည်အချင်းမပြည့်မီဟု သတ်မှတ်ခံရမှုကို ငြင်းဆိုနေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo",
-   "published": "2026-12-29T06:36:14Z"
-  },
-  {
-   "id": "a-b640fc76c6f137",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Who am I? Plus today's other quizzes",
-   "title_my": "ကျွန်ုပ်မည်သူနည်း။ နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
-   "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser ပဟေဠိများတွင် သင်၏ အားကစားဗဟုသုတကို စမ်းသပ်ပါ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro",
-   "published": "2026-12-29T06:35:48Z"
-  },
-  {
-   "id": "a-b5d7bd5da95228",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-   "title_my": "တရုတ်နိုင်ငံခြားရေးဝန်ကြီး Wang က ကျူးဘားအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုကို ဝေဖန်သော်လည်း အမေရိကန်ဆက်ဆံရေးတွင် 'သမိုင်းဝင်' နှစ်တစ်နှစ်ဖြစ်ကြောင်း ချီးကျူး",
-   "summary_my": "အမေရိကန်-တရုတ် ဆက်ဆံရေးနှင့်ပတ်သက်ပြီး တစ်နှစ်တာအဆုံးသတ် မိန့်ခွန်းတွင် ကျူးဘားအပေါ် အမေရိကန်၏ 'ဆហရိဒ္' တိုက်ခိုက်မှုကို ဝေဖန်ချက်များ ပါဝင်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-   "published": "2026-12-29T06:31:25Z"
-  },
-  {
-   "id": "a-657d590ef0a844",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Cost of living increases raise debt concerns",
-   "title_my": "ကုန်ကျစရိတ် မြင့်တက်လာခြင်းက အကြွေးနှင့်ပတ်သက်၍ စိုးရိမ်မှုများကို မြင့်တက်စေ",
-   "summary_my": "ကူညီစောင့်ရှောက်ရေး ပရဟိတအဖွဲ့တစ်ခုက အကူအညီတောင်းခံရန် စာရင်းပေးသွင်းမည့်သူ အရေအတွက် စံချိန်တင် များပြားလာမည်ဟု မျှော်လင့်ထားကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo",
-   "published": "2026-12-29T06:28:44Z"
-  },
-  {
-   "id": "a-8deae5b76d3589",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-   "title_my": "၂၀၂၆ ခုနှစ်အတွင်း ဖြစ်ပွားခဲ့သော ပြင်းထန်သည့် ရာသီဥတု ဖြစ်စဉ် ၂၄ ခုအနက် ၁၉ ခုမှာ ရာသီဥတု ဖောက်ပြန်မှုနှင့် သက်ဆိုင်နေကြောင်း အစီရင်ခံစာဖော်ပြ",
-   "summary_my": "အသစ်ထွက်ရှိသော ရာသီဥတု အစီရင်ခံစာအရ တိုက်ကြီး ခြောက်တိုက်တွင် အပူလှိုင်းများ၊ မီးလောင်မှုများနှင့် ရေကြီးမှုများ ဖြစ်ပွားခဲ့ပြီး El Nino မှာ အကြောင်းရင်း၏ တစ်စိတ်တစ်ပိုင်းသာ ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
-   "published": "2026-12-29T06:25:22Z"
   }
  ]
 }
