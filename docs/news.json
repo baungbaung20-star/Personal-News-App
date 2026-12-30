@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-30T23:02:30Z",
+ "updated": "2026-12-30T23:31:45Z",
  "articles": [
+  {
+   "id": "a-7eb0843e63ac36",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Tinashe Unveils Mini Documentary on the Making of ‘Popstar’: ‘I Like to Prove People Wrong’",
+   "title_my": "Tinashe သည် ‘Popstar’ တေးစီးရီးဖန်တီးမှုအကြောင်း Mini Documentary ကို ပြသ",
+   "summary_my": "အဆိုတော်သည် ပရိသတ်များကို သူမ၏ သတ္တမမြောက် စတူဒီယို တေးစီးရီးနောက်ကွယ်မှ အကြောင်းအရာများဆီသို့ ခေါ်ဆောင်သွားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/tinashe-popstar-documentary-1235685587/",
+   "published": "2026-12-30T23:20:55Z"
+  },
+  {
+   "id": "a-1059a2b9897a40",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'I was furious' - Jaissle criticises fourth official over Burn red card",
+   "title_my": "Burn အထုတ်ခံရခြင်းအပေါ် စတုတ္ထဒိုင်ကို Jaissle ပြင်းထန်စွာ ဝေဖန်",
+   "summary_my": "Newcastle United နည်းပြ Matthias Jaissle က ပွဲချိန်ပြီးဆုံးခါနီးတွင် Dan Burn အထုတ်ခံရခြင်းမတိုင်မီ ဘေးစည်းဘောလုံးလွှဲပြောင်းပေးမှု မှားယွင်းခဲ့သည်ဟု ယုံကြည်နေသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo",
+   "published": "2026-12-30T23:15:21Z"
+  },
+  {
+   "id": "a-01ffc268f6a652",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Liverpool score five as they fight back to beat 10-man Villa",
+   "title_my": "Villa ကို ၅ ဂိုးဖြင့် ပြန်လည်အနိုင်ယူခဲ့သည့် Liverpool",
+   "summary_my": "Aston Villa ကို ၂ ဂိုး ဂိုးမရှိဖြင့် ရှုံးနိမ့်နေရာမှ ၅ ဂိုး ၂ ဂိုးဖြင့် ပြန်လည်အနိုင်ယူခဲ့ပြီး Premier League ထိပ်ဆုံး ၄ သင်းစာရင်းထဲသို့ ပြန်လည်ဝင်ရောက်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o",
+   "published": "2026-12-30T23:10:31Z"
+  },
+  {
+   "id": "a-e4ba4f83d68201",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+   "title_my": "Sunderland ကို အနိုင်ရပြီးနောက် Man Utd ကို Pochettino ချီးကျူး",
+   "summary_my": "Mauricio Pochettino က Sunderland ကို ၂ ဂိုး ဂိုးမရှိဖြင့် အနိုင်ရရှိခဲ့ပြီးနောက် Premier League တွင် ဆက်တိုက်အနိုင်ရရှိခဲ့သည့် Manchester United အသင်းကို ကျေနပ်အားရကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo",
+   "published": "2026-12-30T23:08:07Z"
+  },
+  {
+   "id": "a-ff36859f101029",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+   "title_my": "Susan Boyle - 'လုပ်စရာတွေ အများကြီး ကျန်သေးတယ်၊ James Bond ဇာတ်ဝင်သီချင်းကို သီဆိုချင်တယ်'",
+   "summary_my": "စကော့တလန်အဆိုတော်၏ လေဖြတ်ရောဂါမှ ထူးကဲစွာ ပြန်လည်သက်သာလာမှုက သူမအား ဘဝသစ်နှင့် ကြီးမားသော ရည်မှန်းချက်များကို ပေးစွမ်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o",
+   "published": "2026-12-30T23:00:43Z"
+  },
   {
    "id": "a-96841d53f4b5f3",
    "source": "The Verge",
@@ -30,6 +80,16 @@
    "summary_my": "Coventry City မန်နေဂျာ Frank Lampard က Brentford အသင်းအား Kevin Schade ကို Matt Grimes က ဆွဲကိုင်မှုအတွက် ပင်နယ်တီ ပေးအပ်ခဲ့သည့် ဆုံးဖြတ်ချက်ကို ဝေဖန်ခဲ့ပြီး VAR သည် \"ကောင်းမွန်သည့် အရာတစ်ခု ဖြစ်နိုင်သော်လည်း\" \"ယင်း၏ လူသားဘက်ဆိုင်ရာ အပိုင်းမှာ မှန်ကန်စွာ အလုပ်မလုပ်တော့ပါ\" ဟု ပြောကြားခဲ့သည်။ ၎င်းတို့၏ အသင်းမှာ ပရီးမီးယားလိဂ် အိမ်ကွင်းပွဲစဉ်တွင် 3-1 ဂိုးဖြင့် ရှုံးနိမ့်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o",
    "published": "2026-12-30T22:54:06Z"
+  },
+  {
+   "id": "a-3aba36718c50e4",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Musetti beats Djokovic for £5.65m Six Kings win",
+   "title_my": "ပေါင် ၅.၆၅ သန်း ဆုကြေးရရှိသည့် Six Kings ပြိုင်ပွဲတွင် Djokovic ကို Musetti အနိုင်ရ",
+   "summary_my": "အီတလီနိုင်ငံသား Lorenzo Musetti သည် ရියාဒ်မြို့တွင် ကျင်းပသည့် Six Kings Slam ဖိတ်ခေါ်ပြိုင်ပွဲ၌ ဝါရင့်ကစားသမား Novak Djokovic ကို အနိုင်ရရှိကာ ပေါင် ၅.၆၅ သန်း ဆုကြေးကို ရရှိခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o",
+   "published": "2026-12-30T22:49:42Z"
   },
   {
    "id": "a-57266011a4038f",
@@ -2940,66 +3000,6 @@
    "summary_my": "မေရ်မြစ်ပေါ်တွင် တနင်္လာနေ့က ဖြစ်ပွားခဲ့သော ရေယာဉ်မတော်တဆမှုကြောင့် ကွယ်လွန်သွားခဲ့သည့် AFL ကစားသမား ဂျာမန် အင်ပီအတွက် ဟော့သုန်းအသင်းနည်းပြ ဆမ် မစ်ချယ်နှင့် ပရိသတ်များက ဝမ်းနည်းကြောင်း ဂါရဝပြုခဲ့ကြသည်။ မစ်ချယ်က ၎င်းသည် နွေးထွေးဖော်ရွေပြီး ချစ်စရာကောင်းသူတစ်ဦးဖြစ်ကြောင်း ချီးကျူးပြောကြားခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/video/2026/dec/30/hawthorn-coach-and-fans-pay-tribute-to-afl-player-jarman-impey-video",
    "published": "2026-12-30T00:19:46Z"
-  },
-  {
-   "id": "a-f185d532368ada",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
-   "title_my": "Meta ၏ အဓိက AI အရာရှိက ပုဂ္ဂလိက အစည်းအဝေးတစ်ခုတွင် ရုန့်ရင်းကြမ်းတမ်းသော စကားလုံး သုံးမိသည့်အတွက် တောင်းပန်: 'လုံးဝကို အဓိပ္ပာယ်မရှိဘဲ မှားယွင်းခဲ့ပါတယ်'",
-   "summary_my": "နယူးယောက်တိုင်းမ်စ် သတင်းစာ၏ ဖော်ပြချက်အရ Meta ၏ အဓိက AI အရာရှိ အလက်ဇန္ဒား ဝမ် (Alexandr Wang) သည် လူသားများကို စော်ကားသည့် စကားလုံးများ သုံးခဲ့သည်ဟု ဆိုကာ X တွင် တောင်းပန်ချက် ထုတ်ပြန်ခဲ့သည်။ ၎င်းက ယခင်နှစ် နွေရာသီက ပြုလုပ်ခဲ့သည့် ပုဂ္ဂလိကပွဲတစ်ခုတွင် သုံးမိခဲ့သည့် စကားအတွက် ဝန်ချတောင်းပန်ကြောင်း ရေးသားခဲ့သည်။",
-   "url": "https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838/",
-   "published": "2026-12-30T00:15:18Z"
-  },
-  {
-   "id": "a-fe00794231f422",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-   "title_my": "Meta သည် AI နှင့်ပတ်သက်၍ လှပကောင်းမွန်သော ပုံပြင်များကို ပြောကြားနေသော်လည်း အတွင်းပိုင်းတွင်မူ ၎င်း၏ အဓိက AI အရာရှိက အခြားပုံစံတစ်မျိုးဖြင့် မြင်တွေ့နေ",
-   "summary_my": "ယခုအခါ လျှို့ဝှက်ချက်ဟူ၍ မရှိတော့ကြောင်း သင်ထင်ပါက အလက်ဇန္ဒား ဝမ်၏ အခြေအနေကို မေးမြန်းကြည့်ပါ။",
-   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-   "published": "2026-12-30T00:02:26Z"
-  },
-  {
-   "id": "a-659e362149676d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-   "title_my": "နိုင်ဂျာမှ ထွက်ပြေးလာကြသည့် မာဟာမစ် အာရပ်များကြောင့် နိုင်ဂျီးရီးယား နယ်စပ်တွင် တင်းမာမှုများ မြင့်တက်လာ",
-   "summary_my": "နယ်စပ်ဒေသတွင် နေထိုင်သူများသည် လုံခြုံရေးဆိုင်ရာ စိုးရိမ်မှုများနှင့် မိသားစုအချင်းချင်း ဆက်နွှယ်မှုများကို ချိန်ဆနေကြရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
-   "published": "2026-12-30T00:01:08Z"
-  },
-  {
-   "id": "a-0bc867c4b2f8a0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း: တီဟီရန်သည် သဘောတူညီချက်ရရှိရန် 'အသည်းအသန်' ဖြစ်နေသည်ဟု ထရမ့်ပြော၊ ယီမင်တွင် တိုက်ပွဲများ ပြင်းထန်နေ",
-   "summary_my": "ဇန်နဝါရီ 3 ရက်နေ့တွင် ဒီမိုကရက်တစ်ပါတီက ကွန်ဂရက်လွှတ်တော်ကို ထိန်းချုပ်လိုက်သည်နှင့် လက်တုံ့ပြန်မည်ဟူသော ခြိမ်းခြောက်မှုများကြောင့် အီရန်က သဘောတူညီချက်ကို ဆိုင်းငံ့ထားသည်ဟု အမေရိကန်သမ္မတက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-   "published": "2026-12-30T00:00:00Z"
-  },
-  {
-   "id": "a-3ad0e3679b5700",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Astronauts complete spacewalk to repair ISS cooling system",
-   "title_my": "အကာအကွယ်မဲ့ အာကာသထဲတွင် အာကာသယာဉ်မှူးများက ISS အအေးပေးစနစ်ကို ပြုပြင်ရန် အာကာသထွက်ခွာမှု အောင်မြင်စွာ လုပ်ဆောင်",
-   "summary_my": "နာဆာနှင့် ကနေဒါ အာကာသအေဂျင်စီတို့မှ အာကာသယာဉ်မှူးများဖြစ်ကြသော အာနေး မီနွန်နှင့် ဂျိုရှူး ကူထရစ်တို့သည် ချို့ယွင်းနေသော အအေးပေးပန့်ကို ပြုပြင်ရန်အတွက် ခြောက်နာရီကြာ အာကာသထဲသို့ ထွက်ခွာခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
-   "published": "2026-12-29T23:58:34Z"
-  },
-  {
-   "id": "a-fe28365f7d1b98",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'Be careful what you wish for' - Moyes warns fans",
-   "title_my": "မိုယက်စ်က ပရိသတ်များကို သတိပေး",
-   "summary_my": "အဲဗာတန်နည်းပြ ဒေးဗิดမိုယက်စ်က ကလပ်အသင်း၏ မကြာသေးမီက ရလဒ်ဆိုးများအပေါ် ပရိသတ်များ မကျေမနပ်ဖြစ်မှုကို ဖော်ပြပြီးနောက် သတိထားကြရန် သတိပေးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o",
-   "published": "2026-12-29T23:54:57Z"
   }
  ]
 }
