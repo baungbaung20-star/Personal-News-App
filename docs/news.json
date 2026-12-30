@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-30T02:01:57Z",
+ "updated": "2026-12-30T02:33:03Z",
  "articles": [
+  {
+   "id": "a-912271d63d64f7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Will shops open on New Year's Day and are trains running? Your festive guide",
+   "title_my": "နှစ်သစ်ကူးနေ့တွင် ဆိုင်များဖွင့်မည်လောနှင့် ရထားများပြေးဆွဲနေမည်လော - သင်၏ ပွဲတော်ကာလ လမ်းညွှန်",
+   "summary_my": "ရထားများနှင့် စူပါမားကတ်များမှသည် ဆရာဝန်များနှင့် သွားဆရာဝန်များအထိ နှစ်သစ်ကူးကာလအကြောင်း သိသင့်သမျှကို ဤတွင် ဖော်ပြထားပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no",
+   "published": "2026-12-30T02:22:06Z"
+  },
+  {
+   "id": "a-29519e78334bfd",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "India's biggest corporate feuds that went public in 2026",
+   "title_my": "၂၀၂၆ ခုနှစ်တွင် လူသိရှင်ကြားဖြစ်ပွားခဲ့သော အိန္ဒိယ၏ အကြီးဆုံး ကော်ပိုရိတ် အငြင်းပွားမှုများ",
+   "summary_my": "အိန္ဒိယနိုင်ငံ၏ အလေးစားရဆုံး စီးပွားရေးလုပ်ငန်းစုကြီး နှစ်ခုဖြစ်သော Tata နှင့် TVS အုပ်စုတို့သည် လူသိများထင်ရှားသည့် ရုံးခန်းတွင်း အငြင်းပွားမှုများကို ရင်ဆိုင်နေရပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+   "published": "2026-12-30T01:40:10Z"
+  },
   {
    "id": "a-5766f4c12a78ce",
    "source": "BBC News",
@@ -2980,26 +3000,6 @@
    "summary_my": "အမေရိကန်သမ္မတ ඩונალด์ ทรัมป์ က ကျူးဘားနိုင်ငံသည် မင်နီဆိုတာပြည်နယ်အတွင်းရှိ Black Lives Matter ဆန္ဒပြပွဲများနှင့် မငြိမ်မသက်မှုများကို ငွေကြေးထောက်ပံ့ခဲ့ကြောင်း စွပ်စွဲပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
    "published": "2026-12-29T00:18:06Z"
-  },
-  {
-   "id": "a-d0bb4917e4c256",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Morocco’s Israel ties face public opposition over Gaza war",
-   "title_my": "ဂါဇာစစ်ပွဲကြောင့် မော်ရိုကို-အစ္စရေး ဆက်ဆံရေးအပေါ် ပြည်သူများ ကန့်ကွက်ဆန္ဒပြ",
-   "summary_my": "မော်ရိုကို၏ ပထမဆုံး အစ္စရေးသံအဖြစ် Zineb Bentahila ခန့်အပ်ခံရမှုသည် ဂါဇာစစ်ပွဲအတွင်း ပုံမှန်ဆက်ဆံရေး ပြန်လည်ထူထောင်မှုကို ကန့်ကွက်မှုများကို ပြန်လည်ပေါ်ပေါက်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-   "published": "2026-12-29T00:11:14Z"
-  },
-  {
-   "id": "a-f2806cd9776982",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why did the US attack Cuba?",
-   "title_my": "အမေရိကန်က ကျူးဘားကို ဘာကြောင့် တိုက်ခိုက်ခဲ့တာလဲ",
-   "summary_my": "အမေရိကန်သည် ကျူးဘားကို အဘယ်ကြောင့် ယခုကဲ့သို့ တိုက်ခိုက်ခဲ့ရသည်ကို အယ်လ်ဂျာဇီးယားမှ Hala Al Shami က ရှင်းပြထားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
-   "published": "2026-12-29T00:09:28Z"
   }
  ]
 }
