@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-30T12:32:10Z",
+ "updated": "2026-12-30T13:02:30Z",
  "articles": [
+  {
+   "id": "a-14b2d5809146ca",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "title_my": "Nvidia သည် AI ကုမ္ပဏီများ၏ ပေါက်ကွဲမှုကို ရန်ပုံငွေထောက်ပံ့ခဲ့သော်လည်း ယခုအခါ ၎င်းတို့ကို တစ်ယောက်တည်း ထားခဲ့နိုင်သည်",
+   "summary_my": "AI မော်ဒယ်များကို တည်ဆောက်ပြီး အသုံးပြုနေသည့် ကုမ္ပဏီများထံသို့ ကွန်ပြူတာစွမ်းအားကို ငှားရမ်းပေးသော Neoclouds ကုမ္ပဏီများသည် ၂၀২৭ ခုနှစ်တွင် ခက်ခဲသော အခြေအနေများနှင့် ရင်ဆိုင်ရဖွယ်ရှိသည်။ ဤစက်မှုလုပ်ငန်းသည် Nvidia ၏ ကြီးမားသော ထောက်ပံ့ကူညီမှုဖြင့် တည်ဆောက်ခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "published": "2026-12-30T13:00:00Z"
+  },
+  {
+   "id": "a-7e368f1c6fada2",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Women Accounted for 12% of Directors Working on 2026’s 250 Top-Grossing Movies, Down 6% From 2022",
+   "title_my": "၂၀၂၆ ခုနှစ်၏ ဝင်ငွေအကောင်းဆုံး ရုပ်ရှင် ၂၅၀ တွင် ဒါရိုက်တာ အမျိုးသမီး ၁၂ ရာခိုင်နှုန်းသာ ပါဝင်ပြီး ၂၀၂၂ ခုနှစ်ထက် ၆ ရာခိုင်နှုန်း လျော့ကျသွားသည်",
+   "summary_my": "San Diego State University ရှိ Center for the Study of Women in Television and Film ၏ အစီရင်ခံစာအရ ၂၀၂၆ ခုနှစ်အတွင်း ဝင်ငွေအကောင်းဆုံး ပြည်တွင်းရုပ်ရှင် ၂၅၀ တွင် ပါဝင်သည့် ဒါရိုက်တာများအနက် အမျိုးသမီး ၁၂ ရာခိုင်နှုန်းသာ ရှိသည်။ ဤနှုန်းထားသည် ၂၀၂၅ ခုနှစ်တွင် ၁၃ ရာခိုင်နှုန်းနှင့် ၂၀၂၂ ခုနှစ်တွင် ၁၈ ရာခိုင်နှုန်း ရှိခဲ့ရာမှ လျော့ကျသွားခြင်း ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/news/women-directors-2026-study-celluloid-ceiling-1236985855/",
+   "published": "2026-12-30T13:00:00Z"
+  },
+  {
+   "id": "a-d3eb8bf621479b",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "New Dune film to be released in China despite cancellation of premiere",
+   "title_my": "ပွဲဦးထွက်ပြသမှုကို ဖျက်သိမ်းခဲ့သော်လည်း Dune ရုပ်ရှင်အသစ်ကို တရုတ်နိုင်ငံတွင် ရုံတင်ပြသမည်",
+   "summary_my": "ဝတ်စုံဒီဇိုင်နာက ဝတ်စုံတစ်ခုသည် ပြည်နှင်ဒဏ်ခံရသော တိဘက်ခေါင်းဆောင် ဒါလိုင်းလားမားကို အစွဲပြု၍ ဖန်တီးထားခြင်းဖြစ်ကြောင်း ပြောကြားပြီးနောက် ပွဲဦးထွက်ပြသမှုကို ဖျက်သိမ်းခဲ့သည်ဟု သတင်းထွက်ပေါ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo",
+   "published": "2026-12-30T12:51:21Z"
+  },
+  {
+   "id": "a-ce9200d939d6a9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "German police suspect Leverkusen explosion that killed eight was deliberate",
+   "title_my": "လူ ၈ ဦး သေဆုံးခဲ့ရသော လေဗာကူဆင် ပေါက်ကွဲမှုသည် ရည်ရွယ်ချက်ရှိရှိ လုပ်ဆောင်ခဲ့ခြင်းဖြစ်ကြောင်း ဂျာမနီရဲတပ်ဖွဲ့က သံသיהရှိ",
+   "summary_my": "အဆိုပါ ဖြစ်ရပ်အတွင်း အသက် ၅၆ နှစ်အရွယ် သံသယရှိသူတစ်ဦး ပြင်းထန်စွာ ဒဏ်ရာရရှိခဲ့ပြီး ယခုအချိန်အထိ စိုးရိမ်ရသည့် အခြေအနေတွင် ရှိနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
+   "published": "2026-12-30T12:49:36Z"
+  },
+  {
+   "id": "a-b5e77eb0183a32",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Janet McTeer, Who Plays Professor McGonagall in ‘Harry Potter’ Series, Says She ‘Can’t Out-Maggie’ Maggie Smith, Who Played Her in Films",
+   "title_my": "Harry Potter စီးရီးတွင် ပါဝင်သည့် မက်ဂ်နာဂယ် ပါမောက္ခနေရာမှ သရုပ်ဆောင်မည့် ဂျာနက် မက်တီယာက ရုပ်ရှင်တွင် ထိုနေရာမှ သရုပ်ဆောင်ခဲ့သော မက်ဂ်ဂီ စမစ်ကို မကျော်ဖြတ်နိုင်ကြောင်း ပြောကြား",
+   "summary_my": "HBO ၏ Harry Potter တီဗီစီးရီးအသစ်တွင် ပါမောက္ခ မီနာဗာ မက်ဂ်နာဂယ်အဖြစ် သရုပ်ဆောင်မည့် ဂျာနက် မက်တီယာက ကွယ်လွန်သွားပြီဖြစ်သော ဂရိတ်ဖင်ဒေါ ကျောင်းအုပ်ကြီး မက်ဂ်ဂီ စမစ်၏ နေရာကို ဆက်ခံရသည့် စိန်ခေါ်မှုနှင့် ပတ်သက်၍ ပွင့်လင်းစွာ ပြောကြားခဲ့သည်။ မက်တီယာက \"ကျွန်မအနေနဲ့ မက်ဂ်ဂီလို မလုပ်နိုင်ပါဘူး၊ ဂျာနက်လိုပဲ လုပ်နိုင်ပါတယ်\" ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/film/global/janet-mcteer-mcgonagall-hbo-harry-potter-maggie-smith-1236985970/",
+   "published": "2026-12-30T12:46:15Z"
+  },
+  {
+   "id": "a-6221eface51773",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Santos goalkeeper Diogenes missing after speedboat accident in Brazil",
+   "title_my": "ဘရာဇီးနိုင်ငံရှိ အမြန်ရေယာဉ် မတော်တဆမှုတစ်ခုပြီးနောက် ဆန်းတို့စ် ဂိုးသမား ဒီယိုဂျီးနက်စ် ပျောက်ဆုံးနေ",
+   "summary_my": "အသက် ၂၅ နှစ်အရွယ် ဒီယိုဂျီးနက်စ်၏ အခြေအနေကို မသိရသေးဘဲ အင်္ဂါနေ့က ဖြစ်ပွားခဲ့သော အမြန်ရေယာဉ် မတော်တဆမှုကြောင့် လူ ၃ ဦး သေဆုံးခဲ့ကြောင်း အာဏာပိုင်များက အတည်ပြုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
+   "published": "2026-12-30T12:42:22Z"
+  },
   {
    "id": "a-e202a3e64d1f86",
    "source": "BBC Sport",
@@ -10,6 +70,16 @@
    "summary_my": "စကော့တလန်အသင်း၏ ကမ္ဘာ့ဖလားပြိုင်ပွဲသို့ ပြန်လည်ရောက်ရှိခြင်းမှသည် ဂလက်စကိုမြို့ရှိ ဓနသဟာယအားကစားပြိုင်ပွဲအထိ ၂၀၂၆ ခုနှစ် စကော့တလန် အားကစားသမိုင်းကြောင်းကို ပြောပြနေသည့် ပုံရိပ်များဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/sport/articles/c8qlqq9wk60eo",
    "published": "2026-12-30T12:27:57Z"
+  },
+  {
+   "id": "a-44143347341661",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+   "title_my": "ကလေးသူငယ် ၂၁,၀၀၀ ကို သတ်ဖြတ်ခဲ့သော်လည်း အစ္စရေးသည် UNICEF ၏ ဘုတ်အဖွဲ့သို့ အဘယ်ကြောင့် ဝင်ရောက်လာသနည်း",
+   "summary_my": "အစ္စရေးသည် ကုလသမဂ္ဂ ကလေးသူငယ်များဆိုင်ရာ ဌာန၏ အလုပ်အမှုဆောင်ဘုတ်အဖွဲ့သို့ ဝင်ရောက်လာခဲ့ရာ ဂါဇာကမ်းမြောင်ဒေသရှိ ကလေးသူငယ်များအပေါ် ကျူးလွန်သည့် ပြင်းထန်သော ချိုးဖောက်မှုများအတွက် အမျက်ဒေါသထွက်မှုများ ဖြစ်ပေါ်စေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
+   "published": "2026-12-30T12:23:20Z"
   },
   {
    "id": "a-0d41c5d5b0fb88",
@@ -90,6 +160,16 @@
    "summary_my": "ပြင်းထန်သော မုန်တိုင်းတိုက်ခတ်စဉ် ကိုဒိုဘာမြို့သို့ ကြီးမားသည့် မိုးသီးများ ကျရောက်ခဲ့ပြီး မိနစ် 35 အတွင်း မိုးရေချိန် 43 မီလီမီတာ ရွာသွန်းခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
    "published": "2026-12-30T11:59:18Z"
+  },
+  {
+   "id": "a-4b11ea14a046ac",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+   "title_my": "ဖျော်ဖြေပွဲသို့ မလာရောက်ခဲ့ခြင်းကြောင့် လူသေဆုံးသည်အထိ အဓိကရုဏ်းဖြစ်ပွားစေခဲ့သည့်အတွက် နိုက်ဂျီးရီးယား အဆိုတော် ဆေယီ ဗီဘက်ז ကို ရဲတပ်ဖွဲ့က ရှာဖွေနေ",
+   "summary_my": "နိုက်ဂျီးရီးယားနိုင်ငံတွင် ပွဲတော်ရာသီအတွင်း လူအစုအဝေးနှင့်ပတ်သက်သော လူသေဆုံးမှု ဖြစ်ရပ်များစွာ ဖြစ်ပွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+   "published": "2026-12-30T11:56:25Z"
   },
   {
    "id": "a-91ec6761d508d2",
@@ -2342,6 +2422,16 @@
    "published": "2026-12-29T16:19:05Z"
   },
   {
+   "id": "a-7c9089d4ac7bf7",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Discount retailer Poundstretcher on brink of administration",
+   "title_my": "ဈေးနှုန်းချိုသာစွာ ရောင်းချသည့် Poundstretcher ကုမ္ပဏီသည် ငွေကြေးစီမံခန့်ခွဲမှုအကျပ်အတည်းနှင့် ရင်ဆိုင်နေရ",
+   "summary_my": "ပိုင်ရှင်သစ်ရှာဖွေရန် ကြိုးပမ်းနေစဉ်အတွင်း အဆိုပါကုမ္ပဏီသည် အကြွေးရှင်များထံမှ စီးပွားရေးလုပ်ငန်းလုပ်ကိုင်ရန်အတွက် လုပ်ငန်းရက် ၁၀ ရက် အချိန်ဆွဲခွင့် ရရှိထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
+   "published": "2026-12-29T16:18:28Z"
+  },
+  {
    "id": "a-7499833cc40e0b",
    "source": "TechCrunch",
    "category": "tech",
@@ -2910,96 +3000,6 @@
    "summary_my": "Rene Moawad နိုင်ငံတကာလေဆိပ် ဖွင့်လှစ်ခြင်းသည် ဖွံ့ဖြိုးမှုနည်းပါးသော ဒေသကို ကူညီပေးနိုင်လိမ့်မည်ဟု ဒေသခံများက အလွန်မျှော်လင့်နေကြသည်။",
    "url": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
    "published": "2026-12-29T13:00:27Z"
-  },
-  {
-   "id": "a-5d6ba2c1d2eeda",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-   "title_my": "RFK Jr. နှင့် ခက်ခဲသော နှစ်တစ်နှစ် ကုန်ဆုံးပြီးနောက် 2027 တွင် စောင့်ကြည့်ရမည့် ကျန်းမာရေးသတင်းများ",
-   "summary_my": "RFK Jr. ၏ ကာကွယ်ဆေးဆန့်ကျင်ရေး အစီအစဉ်များ ရှိနေသော်လည်း မျှော်လင့်စရာများစွာ ကျန်ရှိနေသေးသည်။",
-   "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-   "published": "2026-12-29T13:00:18Z"
-  },
-  {
-   "id": "a-6577ca1e06b83e",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Claude’s office suite is a logical step toward workplace slopification",
-   "title_my": "Claude ၏ ရုံးသုံးဆော့ဖ်ဝဲအစုံအလင်သည် လုပ်ငန်းခွင်ကို အရည်အသွေးညံ့သော အကြောင်းအရာများဖြင့် ပြည့်နှက်စေမည့် အဆင့်တစ်ရပ် ဖြစ်လာသည်",
-   "summary_my": "Claude ၏ Google Docs ကဲ့သို့သော ဝန်ဆောင်မှုသည် အလုပ်ချိန်အတွင်း ၎င်းနှင့်အတူ အချိန်ကုန်ဆုံးနေသူများအတွက် အသုံးဝင်သည်။ သို့သော် ၎င်းကို စတင်အသုံးပြုကြည့်ချိန်တွင် ထူးဆန်းသော သံသယအချို့ ဖြစ်ပေါ်လာခဲ့သည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-   "published": "2026-12-29T13:00:00Z"
-  },
-  {
-   "id": "a-0c742d8bacd1e9",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "A guide to Congress’ big plans for Big Tech",
-   "title_my": "ကွန်ဂရက်လွှတ်တော်၏ နည်းပညာကုမ္ပဏီကြီးများဆိုင်ရာ ကြီးမားသည့် အစီအစဉ်များအတွက် လမ်းညွှန်ချက်",
-   "summary_my": "၂၀၂૬ ခုနှစ် ကြားဖြတ်ရွေးကောက်ပွဲများတွင် ဒီမိုကရက်တစ်ပါတီဝင်များသည် နည်းပညာကုမ္ပဏီကြီးများနှင့် AI ထိန်းညှိမှုတို့နှင့် ပတ်သက်၍ ကျယ်ကျယ်ပြန့်ပြန့် ပြောဆိုခဲ့ကြသည်။ ဇန်နဝါရီ ၃ ရက်တွင် ၎င်းတို့၏ အစီအစဉ်များကို လက်တွေ့အကောင်အထည်ဖော်ရန် အခွင့်အရေး ရရှိတော့မည်ဖြစ်သည်။",
-   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-   "published": "2026-12-29T13:00:00Z"
-  },
-  {
-   "id": "a-271f0d0f75856c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Police appeal over alleged Canary Wharf assaults",
-   "title_my": "Canary Wharf ၌ ကျူးလွန်ခဲ့သည့် စော်ကားမှုများနှင့် ပတ်သက်၍ ရဲတပ်ဖွဲ့ အကူအညီတောင်းခံ",
-   "summary_my": "12 လပိုင်း 1 ရက်နေ့ ဖြစ်စဉ်များအပြီးတွင် ရဲတပ်ဖွဲ့သည် အမျိုးသမီး 4 ဦးကို ရှာဖွေလိုနေပြီး အမျိုးသားတစ်ဦးကိုမူ ဖမ်းဆီးထားကာ အာမခံပေးထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o",
-   "published": "2026-12-29T12:49:24Z"
-  },
-  {
-   "id": "a-61fe757c0bd387",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What ties does Cuba have to Russia and China, and could they act?",
-   "title_my": "ကျူးဘားနိုင်ငံသည် ရုရှားနှင့် တရုတ်တို့နှင့် မည်သို့သော ဆက်ဆံရေးရှိပြီး ၎င်းတို့အနေဖြင့် အရေးယူဆောင်ရွက်နိုင်ပါသလား",
-   "summary_my": "မော်စကိုနှင့် ပေကျင်းတို့သည် ၎င်းတို့၏ ရေရှည်မဟာမိတ်အပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများကို ဆွေးနွေးရန် ကုလသမဂ္ဂ လုံခြုံရေးကောင်စီ၏ အရေးပေါ်အစည်းအဝေးကို တောင်းဆိုခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
-   "published": "2026-12-29T12:46:45Z"
-  },
-  {
-   "id": "a-4a1f1a3e9cb387",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Michael Sirow and Tennyson Crowe Join Russell Crowe and Priyanka Chopra Jonas in Sci-Fi Action Thriller ‘Bluefly’ (EXCLUSIVE)",
-   "title_my": "မိုက်ကယ်ဆီရော့နှင့် တန်နီဆန်ခရိုးတို့သည် Russell Crowe နှင့် Priyanka Chopra Jonas တို့နှင့်အတူ 'Bluefly' သိပ္ပံဇာတ်လမ်းစုံစွန့်စားခန်း ရုပ်ရှင်တွင် ပါဝင်မည်",
-   "summary_my": "မိုက်ကယ်ဆီရော့နှင့် တန်နီဆန်ခရိုးတို့သည် လာမည့်သိပ္ပံဇာတ်လမ်းစုံစွန့်စားခန်း ရုပ်ရှင် 'Bluefly' တွင် ပါဝင်ရန် သဘောတူညီခဲ့ကြသည်။ ၎င်းတို့သည် အော်စကာဆုရှင် Russell Crowe နှင့် Priyanka Chopra Jonas တို့ ဦးဆောင်ပါဝင်မည့် သရုပ်ဆောင်အဖွဲ့နှင့်အတူ ပူးပေါင်းမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/",
-   "published": "2026-12-29T12:39:58Z"
-  },
-  {
-   "id": "a-cf4eba12e2f7ca",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Horse racing: updates from Newbury, Leopardstown and more – live",
-   "title_my": "မြင်းပြိုင်ပွဲ - Newbury, Leopardstown နှင့် အခြားပွဲများမှ နောက်ဆုံးအခြေအနေများ",
-   "summary_my": "ဒီဇင်ဘာပြိုင်ပွဲအစီအစဉ်၏ နောက်ဆုံးနေ့အဖြစ် Newbury တွင် ကျင်းပမည့် Challow Hurdle ပြိုင်ပွဲက အဓိကနေရာမှ ပါဝင်နေသည်။",
-   "url": "https://www.theguardian.com/sport/live/2026/dec/29/horse-racing-updates-newbury-leopardstown-latest-news",
-   "published": "2026-12-29T12:12:05Z"
-  },
-  {
-   "id": "a-4ee088e20c922e",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Quiz: Test your knowledge of 2026 in rugby league",
-   "title_my": "ပဟေဠိ - ၂၀၂၆ ခုနှစ် ရပ်ဘီလိဂ်နှင့် ပတ်သက်သည့် သင့်အသိပညာကို စမ်းသပ်ပါ",
-   "summary_my": "ကျွန်ုပ်တို့၏ နှစ်ကုန်ပိုင်း ပဟေဠိအစီအစဉ်ဖြင့် ၂၀၂၆ ခုနှစ် ရပ်ဘီလိဂ်ရာသီအကြောင်း သင့်သိနားလည်မှုကို စမ်းသပ်လိုက်ပါ။",
-   "url": "https://www.bbc.co.uk/sport/rugby-league/articles/c6174477kzgjo",
-   "published": "2026-12-29T12:08:30Z"
-  },
-  {
-   "id": "a-9f4744ed84892a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-   "title_my": "ဘင်္ဂလားဒေ့ရှ်သို့ ပြန်လာရန် မအောင်မြင်သည့် ကြိုးပမ်းမှုဖြင့် Sheikh Hasina သည် မည်သည်တို့ကို ရရှိခဲ့သနည်း",
-   "summary_my": "သူမ၏ အဆုံးသတ်မအောင်မြင်ခဲ့သော ပြည်ဝင်ရောက်မှုသည် တွက်ချက်ထားသော လောင်းကြေးတစ်ခုလား၊ ဒေလီနှင့် ဒါကာအကြား ဆက်ဆံရေးအက်ကွဲကြောင်းကို ပိုမိုနက်ရှိုင်းစေခဲ့သလားဆိုသည့် မေးခွန်းများ ထွက်ပေါ်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
-   "published": "2026-12-29T12:07:57Z"
   }
  ]
 }
