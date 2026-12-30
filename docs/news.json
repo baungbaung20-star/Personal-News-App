@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-30T20:02:00Z",
+ "updated": "2026-12-30T20:31:49Z",
  "articles": [
+  {
+   "id": "a-cb5f06b929e0c2",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "The Trump Administration doesn't have a science policy; it has four",
+   "title_my": "ထမ့်ပ်အစိုးရတွင် သိပ္ပံမူဝါဒတစ်ခုတည်းမရှိဘဲ လေးခုရှိနေသည်",
+   "summary_my": "သိပ္ပံပညာအပေါ် အစိုးရ၏ချဉ်းကပ်ပုံမှာ လိုအပ်သည်ထက် ပို၍ရှုပ်ထွေးနေသည်။",
+   "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+   "published": "2026-12-30T20:12:33Z"
+  },
+  {
+   "id": "a-3b770f04b51e7c",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Neil Young Plotting Return to Road With Canadian Tour",
+   "title_my": "ကနေဒါခရီးစဉ်ဖြင့် ဖျော်ဖြေပွဲများသို့ ပြန်လည်လာရန် နီးလ်ယောင်း စီစဉ်နေ",
+   "summary_my": "၂၀၂၆ ခုနှစ် ဖျော်ဖြေပွဲ အစီအစဉ်အားလုံးကို ဖျက်သိမ်းပြီးနောက် နွေရာသီ သို့မဟုတ် ၂၀၂၈ ခုနှစ်တွင် ကနေဒါခရီးစဉ် စတင်နိုင်ဖွယ်ရှိကြောင်း နီးလ်ယောင်းက ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/neil-young-planning-2027-canada-tour-1235685430/",
+   "published": "2026-12-30T20:09:25Z"
+  },
   {
    "id": "a-1ebc1ec4bbaa57",
    "source": "Variety",
@@ -10,6 +30,16 @@
    "summary_my": "‘Pendulum’ ရုပ်ရှင်သည် လူ့အသိုင်းအဝိုင်း၏ စိတ်ပိုင်းဆိုင်ရာ ရူးသွပ်မှုများကို ပုံဖော်ထားသည်။ အဓိကအားဖြင့် ကြောက်လန့်ဖွယ်ကောင်းအောင် ရိုက်ကူးထားပြီး ထိုသို့ဖြစ်စေနိုင်ခဲ့သည်။",
    "url": "https://variety.com/2026/film/reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynover-1236985892/",
    "published": "2026-12-30T20:00:00Z"
+  },
+  {
+   "id": "a-1adfc26dff0978",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "In Lebanon’s capital, one crisis bleeds into the next",
+   "title_my": "လက်ဘနွန်နိုင်ငံ၏ မြို့တော်တွင် အကျပ်အတည်းတစ်ခုပြီးတစ်ခု ဖြစ်ပွားနေ",
+   "summary_my": "အလီ ဟာရှမ်သည် တိတ်ဆိတ်အေးချမ်းသော ညချမ်းကို မျှော်လင့်နေခဲ့သည်။ ဖြစ်ပေါ်လာသော ရှုပ်ထွေးမှုများက လက်ဘနွန်နိုင်ငံ ရောက်ရှိနေသည့် အနေအထားကို ပေါ်လွင်စေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+   "published": "2026-12-30T19:59:29Z"
   },
   {
    "id": "a-d75f8752e0d943",
@@ -2970,36 +3000,6 @@
    "summary_my": "အလုပ်များပြီး ခက်ခဲလှသည့် နည်းပညာနှစ်တစ်နှစ် ကုန်ဆုံးသွားသည်နှင့်အမျှ ကျွန်ုပ်တို့၏ အကြိုက်ဆုံး Tech Life အခိုက်အတໍ့်အချို့ကို ရွေးချယ်ထားပါသည်။",
    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2",
    "published": "2026-12-29T20:30:00Z"
-  },
-  {
-   "id": "a-845ef86cc9add4",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Tech Life",
-   "title_my": "နည်းပညာဘဝ",
-   "summary_my": "အလုပ်များပြီး ရပ်တန့်မနေသော နည်းပညာနှစ်တစ်နှစ် ကုန်ဆုံးသွားသည်နှင့်အမျှ ကျွန်ုပ်တို့ အကြိုက်ဆုံး နည်းပညာဘဝ အခိုက်အတန့်အချို့ကို ရွေးချယ်ဖော်ပြလိုက်ပါသည်။",
-   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
-   "published": "2026-12-29T20:30:00Z"
-  },
-  {
-   "id": "a-360ade214ae700",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Tech Life",
-   "title_my": "နည်းပညာဘဝ",
-   "summary_my": "အလုပ်များလှသော နක්ෂပညာနှစ်တစ်နှစ် ကုန်ဆုံးသွားသည်နှင့်အမျှ ကျွန်ုပ်တို့၏ အကြိုက်ဆုံး Tech Life အခိုက်အတန့်အချို့ကို ရွေးချယ်ဖော်ပြလိုက်ပါသည်။",
-   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
-   "published": "2026-12-29T20:30:00Z"
-  },
-  {
-   "id": "a-5d94bc59e3e6a8",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Emily in Paris’ Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut",
-   "title_my": "‘Emily in Paris’ ကြည့်ရှုမှုနှုန်းများ- နောက်ဆုံးရာသီသည် ခရစ္စမတ်သီတင်းပတ် ပွဲထွက်မှုတွင် Netflix Top 10 ကို လွှမ်းမိုးထား",
-   "summary_my": "လူကြိုက်များသော “Emily in Paris” ဇာတ်လမ်းတွဲ၏ အပိုင်း 6 (နောက်ဆုံးရာသီ) သည် Netflix Top 10 တွင် အားကောင်းစွာ ပွဲထွက်လာခဲ့သည်။ ယင်းဇာတ်လမ်းတွဲ၏ အပိုင်း 6 သည် Dec 21 သီတင်းပတ်အတွက် အင်္ဂလိပ်ဘာသာ ရုပ်သံဇာတ်လမ်းတွဲ ဇယားတွင် ကြည့်ရှုမှု 12.7 သန်းဖြင့် အဆင့် 1 နေရာကို ရရှိခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597/",
-   "published": "2026-12-29T20:15:10Z"
   }
  ]
 }
