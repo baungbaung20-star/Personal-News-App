@@ -1,23 +1,83 @@
 {
- "updated": "2026-12-30T17:34:04Z",
+ "updated": "2026-12-30T17:36:09Z",
  "articles": [
+  {
+   "id": "a-321b6df4b7b813",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Breaking down all 16 Big 12 teams by March Madness potential",
+   "title_my": "March Madness သို့ တက်ရောက်နိုင်ချေရှိသည့် Big 12 အသင်း 16 သင်းစလုံးအား သုံးသပ်ခြင်း",
+   "summary_my": "Big 12 အဖွဲ့ချုပ်သည် ထိပ်သီးနှင့် အလယ်အလတ်အသင်းများ အားကောင်းသောကြောင့် NCAA ပြိုင်ပွဲဝင်ခွင့် နေရာ 10 ခုထက်မနည်း ရရှိရန် အလားအလာရှိနေသည်။",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50913665/big-12-preview-march-madness-prediction-tiers",
+   "published": "2026-12-30T17:24:28Z"
+  },
+  {
+   "id": "a-8a95b58533f0ea",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Bracketology: Texas and the SEC-sized hurdle standing in its way",
+   "title_my": "Bracketology - တက်ဆပ်စ်အသင်းနှင့် ယင်း၏လမ်းကြောင်းတွင် အတားအဆီးဖြစ်နေသော SEC ပြိုင်ပွဲစဉ်များ",
+   "summary_my": "Longhorns အသင်းသည် လျှစ်လျူရှုခံထားရဆဲဖြစ်သော်လည်း ခက်ခဲသော SEC ပြိုင်ပွဲများကို ကျော်ဖြတ်နိုင်ပါက ယင်းအခြေအနေကို နောက်ဆုံးတွင် ပြောင်းလဲနိုင်ဖွယ်ရှိသည်။",
+   "url": "https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions",
+   "published": "2026-12-30T17:24:28Z"
+  },
   {
    "id": "a-d8717930df0e86",
    "source": "BBC Sport",
    "category": "sport",
    "title_en": "I expected more from Scarlets squad - boss Davies",
-   "title_my": "စကားလက်စ်အသင်းထံမှ ပိုမိုမျှော်လင့်ထားကြောင်း နည်းပြ ဒေးဗစ် ပြော",
-   "summary_my": "ယူနိုက်တက်ရಗ್ဘီချန်ပီယံရှစ် (URC) ပြိုင်ပွဲတွင် ရုန်းကန်နေရသော အနောက်ဝေးလ်စ်ဒေသခံအသင်း၏ အခြေအနေများကို ပြန်လည်ဦးမော့လာစေနိုင်မည်ဟု စကားလက်စ်အသင်း၏ နည်းပြ နိုက်ဂျယ် ဒေးဗစ်က ယုံကြည်နေသည်။",
+   "title_my": "Scarlets အသင်းထံမှ ဒီထက်မက မျှော်လင့်ထားခဲ့ဟု နည်းပြချုပ် Davies ပြောကြား",
+   "summary_my": "Scarlets နည်းပြချုပ် Nigel Davies သည် ရလဒ်ဆိုးရွားနေသော ဝေးလ်အနောက်ပိုင်းအသင်းအနေဖြင့် United Rugby Championship (URC) တွင် ၎င်းတို့၏ ရလဒ်များကို ပြန်လည်ကောင်းမွန်အောင် လုပ်ဆောင်နိုင်မည်ဟု ယုံကြည်မှုရှိနေသည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cxr55d4j9vnno",
    "published": "2026-12-30T17:22:50Z"
+  },
+  {
+   "id": "a-1e539bf331cb09",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "'They ain't you!': Inside Georgia coach Kirby Smart's intense pregame speeches",
+   "title_my": "'သူတို့က မင်းတို့ မဟုတ်ဘူး' - ဂျော်ဂျီယာ နည်းပြ Kirby Smart ၏ ပွဲမစမီ ပြင်းထန်သော တိုက်တွန်းစကားများ",
+   "summary_my": "Smart သည် ၎င်း၏ ကစားသမားများကို စိတ်ဓာတ်တက်ကြွအောင် မည်သို့လုပ်ဆောင်ရမည်ကို သိရှိသော်လည်း စတင်ချိန်တွင်မူ အသင်းအား စကားပြောရန် စိုးရိမ်ခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50910456/georgia-kirby-smart-pregame-speeches",
+   "published": "2026-12-30T17:22:22Z"
+  },
+  {
+   "id": "a-8242662274e0ef",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Connelly’s CFP preview: Breaking down all four quarterfinals",
+   "title_my": "Connelly ၏ CFP သုံးသပ်ချက် - ကွာတားဖိုင်နယ် ပွဲစဉ် 4 ပွဲစလုံးကို ခွဲခြမ်းစိတ်ဖြာခြင်း",
+   "summary_my": "အနိုင်ရရန် အခွင့်အရေးနည်းသော အသင်း 2 သင်း၊ Heisman ဆန်ခါတင် 2 ဦးနှင့် မိုးရွာသွန်းသော Rose Bowl ပြိုင်ပွဲတို့ ပါဝင်သည်။ နောက်ဆုံး 8 သင်းနှင့်အတူ စိတ်ဝင်စားဖွယ်ရာများစွာ ကြည့်ရှုရမည်ဖြစ်သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
+   "published": "2026-12-30T17:22:22Z"
+  },
+  {
+   "id": "a-1ccf8477c63067",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Latest Week 17 buzz: What we're hearing on the Steelers' issues, coaching carousel, playoff races",
+   "title_my": "အပတ်စဉ် 17 နောက်ဆုံးရ သတင်းများ - Steelers ၏ ပြဿနာများ၊ နည်းပြ အပြောင်းအလဲများနှင့် ပလေးအော့ဖ် လုပွဲစဉ်များ",
+   "summary_my": "Pittsburgh တွင် အခြေအနေများ ပိုမိုရှုပ်ထွေးလာပါသလား။ ဤရာသီဝက်နားချိန်တွင် နည်းပြနှင့် QB1 အပြောင်းအလဲ မည်မျှမြင်တွေ့ရမည်နည်း။ ပလေးအော့ဖ် လုပွဲစဉ်များတွင် အံ့အားသင့်ဖွယ်ရာများ မြင်တွေ့ရမည်လား။",
+   "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
+   "published": "2026-12-30T17:22:04Z"
+  },
+  {
+   "id": "a-2c0a5b66dcc00b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Updated Power Rankings: How all 32 teams stack up with two weeks left in the season",
+   "title_my": "နောက်ဆုံးရ Power Rankings - ရာသီပြီးစီးရန် 2 ပတ်အလိုတွင် အသင်း 32 သင်းစလုံး၏ အဆင့်ရပ်တည်မှု",
+   "summary_my": "ကျွန်ုပ်တို့သည် 1 မှ 32 အထိ အဆင့်သတ်မှတ်ခဲ့ပြီး ဤရာသီ၏ အသင်းတစ်သင်းစီမှ အကောင်းဆုံး တက်သစ်စကစားသမားကို ရွေးချယ်ခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies",
+   "published": "2026-12-30T17:22:04Z"
   },
   {
    "id": "a-6954292c422ef7",
    "source": "BBC News",
    "category": "world",
    "title_en": "Ruthless Anderson books spot in 11th quarter-final",
-   "title_my": "၁၁ ကြိမ်မြောက် ကွာတားဖိုင်နယ်သို့ အန်ဒါဆန် တက်ရောက်",
-   "summary_my": "နှစ်ကြိမ်ချန်ပီယံ ဂယ်ရီ အန်ဒါဆန်သည် ဒါရီလ် ဂါနီကို အနိုင်ယူကာ PDC ကမ္ဘာ့ဒတ်စ်ချန်ပီယံရှစ်၏ ၁၁ ကြိမ်မြောက် ကွာတားဖိုင်နယ်သို့ အလွယ်တကူ တက်ရောက်သွားခဲ့သည်။",
+   "title_my": "ပြတ်သားသော Anderson က 11 ကြိမ်မြောက် ကွာတားဖိုင်နယ်သို့ တက်ရောက်",
+   "summary_my": "နှစ်ကြိမ်တိုင် ချန်ပီယံ ဖြစ်ခဲ့သူ Gary Anderson သည် Daryl Gurney ကို လွယ်ကူစွာ အနိုင်ရရှိပြီး 11 ကြိမ်မြောက် PDC World Darts Championship ကွာတားဖိုင်နယ်သို့ တက်ရောက်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o",
    "published": "2026-12-30T17:08:28Z"
   },
@@ -26,8 +86,8 @@
    "source": "TechCrunch",
    "category": "tech",
    "title_en": "The worst hacks, breaches, and cyberattacks of 2026",
-   "title_my": "၂၀၂၆ ခုနှစ်အတွင်း ဖြစ်ပွားခဲ့သော အဆိုးရွားဆုံး ဆိုက်ဘာတိုက်ခိုက်မှုများနှင့် အချက်အလက်ပေါက်ကြားမှုများ",
-   "summary_my": "ကြီးမားသော DOGE ဒေတာပေါက်ကြားမှု၊ အရေးပါသော အခြေခံအဆောက်အအုံများ ထိခိုက်ပျက်စီးမှုနှင့် ဖယ်ဒရယ်အေဂျင်စီများ ဟက်ခ်ခံရမှုတို့အပါအဝင် ၂၀၂၆ ခုနှစ်အတွင်း လုံခြုံရေးအတွက် အထိနာဆုံးဖြစ်ရပ်များကို ဖော်ပြထားသည်။",
+   "title_my": "2026 ခုနှစ်အတွင်း ဖြစ်ပွားခဲ့သည့် အဆိုးရွားဆုံး ဟက်ကာတိုက်ခိုက်မှုများနှင့် ဒေတာပေါက်ကြားမှုများ",
+   "summary_my": "DOGE ဒေတာပေါက်ကြားမှုအပါအဝင် အရေးပါသည့် အခြေခံအဆောက်အအုံများနှင့် ဖက်ဒရယ်အေဂျင်စီများအပေါ် တိုက်ခိုက်ခဲ့သည့် 2026 ခုနှစ်အတွင်း အထိခိုက်ဆုံး လုံခြုံရေးဆိုင်ရာဖြစ်ရပ်များကို ဖော်ပြထားသည်။",
    "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
    "published": "2026-12-30T17:05:00Z"
   },
@@ -36,18 +96,28 @@
    "source": "BBC News",
    "category": "world",
    "title_en": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-   "title_my": "အမေရိကန် ကလေးသူငယ်လုံခြုံရေး အညှိအနှိုင်းအတွက် ဒေါ်လာ သန်း ၅၀၀ အထိ ပေးချေရန် Snapchat ပိုင်ရှင် သဘောတူ",
-   "summary_my": "အမေရိကန်ပြည်နယ်အချို့ရှိ ဆယ်ကျော်သက်များအတွက် နေ့စဉ်ဖန်သားပြင်ကြည့်ရှုချိန် ကန့်သတ်ချက်များကဲ့သို့သော လုပ်ဆောင်ချက်အသစ်များကို ထည့်သွင်းပေးသွားမည်ဖြစ်ကြောင်း အဆိုပါကုမ္ပဏီက ပြောကြားခဲ့သည်။",
+   "title_my": "Snapchat ပိုင်ရှင်က အမေရိကန်တွင် ကလေးသူငယ်လုံခြုံရေးဆိုင်ရာ အမှုအတွက် ဒေါ်လာသန်း 500 အထိ လျော်ကြေးပေးရန် သဘောတူ",
+   "summary_my": "အမေရိကန်ပြည်နယ်အချို့ရှိ ဆယ်ကျော်သက်များအတွက် နေ့စဉ်ဖုန်းသုံးစွဲချိန် ကန့်သတ်ချက်များကဲ့သို့သော လုပ်ဆောင်ချက်များကို ထည့်သွင်းပေးသွားမည်ဟု ကုမ္ပဏီက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
    "published": "2026-12-30T17:04:41Z"
+  },
+  {
+   "id": "a-4f1edb42b443d7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Bristol City appoint Oxford's Ramsey as head coach",
+   "title_my": "Bristol City အသင်းက Oxford နည်းပြ Ramsey ကို အသင်း၏ နည်းပြချုပ်အဖြစ် ခန့်အပ်",
+   "summary_my": "Bristol City အသင်းသည် Oxford United အသင်း၏ နည်းပြ Aaron Ramsey ကို နည်းပြချုပ်အသစ်အဖြစ် ခန့်အပ်လိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo",
+   "published": "2026-12-30T17:00:58Z"
   },
   {
    "id": "a-bdf48ebe5c2c0b",
    "source": "The Guardian",
    "category": "sport",
    "title_en": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
-   "title_my": "တန်းဆင်းရန် ရုန်းကန်နေရသည့် ဘရစ္စတိုစီးတီးအသင်း၏ အဓိကနည်းပြအဖြစ် အာရွန် ရမ်ဆေးအား အတည်ပြုခန့်အပ်",
-   "summary_my": "အာဆင်နယ်ကွင်းလယ်လူဟောင်း အာရွန် ရမ်ဆေးသည် သုံးနှစ်ခွဲစာချုပ်ဖြင့် ဘရစ္စတိုစီးတီးအသင်း၏ နည်းပြချုပ်အဖြစ် တာဝန်ယူကာ အသင်း၏ ချန်ပီယံရှစ်အဆင့်အတန်းကို ဆက်လက်ထိန်းသိမ်းပေးရန် တာဝန်ရှိလာသည်။ ၎င်း၏ ပထမဆုံးပွဲစဉ်အဖြစ် သောကြာနေ့တွင် ဝက်စ်ဟမ်းအသင်းနှင့် အိမ်ကွင်း၌ ကစားရမည်ဖြစ်သည်။",
+   "title_my": "တန်းဆင်းဇုန်တွင် ရုန်းကန်နေရသည့် Bristol City အသင်း၏ နည်းပြချုပ်အဖြစ် Aaron Ramsey ကို အတည်ပြု",
+   "summary_my": "Aaron Ramsey သည် Bristol City အသင်းကို တန်းမဆင်းရအောင် ကယ်တင်ရန်အတွက် 3 နှစ်ခွဲစာချုပ်ဖြင့် နည်းပြချုပ်အဖြစ် တာဝန်ယူလိုက်ရသည်။ အသင်းသည် နောက်ဆုံး 11 ပွဲဆက်တိုက် နိုင်ပွဲပျောက်ဆုံးနေပြီး လက်ရှိတွင် အမှတ်ပေးဇယား၏ 23 နေရာတွင် ရောက်ရှိနေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
    "published": "2026-12-30T17:00:26Z"
   },
@@ -66,18 +136,28 @@
    "source": "Al Jazeera",
    "category": "world",
    "title_en": "Record crises, eroding rules: Is the world becoming more unstable?",
-   "title_my": "စံချိန်တင် အကျပ်အတည်းများနှင့် ပြိုလဲလာသော စည်းမျဉ်းများ - ကမ္ဘာကြီးသည် ပိုမိုမတည်မငြိမ် ဖြစ်လာနေပြီလား",
-   "summary_my": "စံချိန်တင် လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အကျပ်အတည်းများ ကျော်လွန်လာပြီးနောက် ကျွမ်းကျင်သူများသည် ငြိမ်းချမ်းရေး၊ နိုင်ငံရေးနှင့် စစ်ရေးဥပဒေများကို ဆွေးနွေးခဲ့ကြသည်။",
+   "title_my": "စံချိန်တင် အကျပ်အတည်းများနှင့် ပျက်ပြားလာသည့် စည်းမျဉ်းများ - ကမ္ဘာကြီး ပိုမိုမတည်မငြိမ် ဖြစ်လာနေသလား",
+   "summary_my": "စံချိန်တင် လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အကျပ်အတည်းများ ဖြစ်ပွားခဲ့သည့် တစ်နှစ်တာအပြီးတွင် ကျွမ်းကျင်သူများက ငြိမ်းချမ်းရေး၊ နိုင်ငံရေးနှင့် စစ်ပွဲဆိုင်ရာ ဥပဒေများအကြောင်း ဆွေးနွေးခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
    "published": "2026-12-30T17:00:00Z"
+  },
+  {
+   "id": "a-683d88de867597",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sources: QB Raiola has yet to inform Oregon coaches his intention to transfer",
+   "title_my": "QB Raiola သည် Oregon နည်းပြများထံ ပြောင်းရွှေ့လိုကြောင်း အကြောင်းကြားခြင်း မရှိသေးဟု သတင်းရင်းမြစ်များဆို",
+   "summary_my": "Dylan Raiola သည် အသင်းပြောင်းရွှေ့ရန် ပြင်ဆင်နေသည်ဟု သတင်းများထွက်ပေါ်နေသော်လည်း ၎င်း၏ အနာဂတ်ကို ဆက်လက်စဉ်းစားနေဆဲဖြစ်ပြီး Oregon နည်းပြများထံ အကြောင်းကြားခြင်း မရှိသေးကြောင်း ESPN သို့ သတင်းရင်းမြစ်များက ပြောသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50920639/sources-raiola-informed-oregon-intention-transfer",
+   "published": "2026-12-30T16:59:58Z"
   },
   {
    "id": "a-beb192c277603b",
    "source": "Al Jazeera",
    "category": "world",
    "title_en": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-   "title_my": "ဒရုန်းခြိမ်းခြောက်မှုဆိုင်ရာ အမေရိကန်၏ စွပ်စွဲချက်များမှာ လုံးဝ ရယ်စရာကောင်းသည်ဟု ကျူးဘားသမ္မတ ပြော",
-   "summary_my": "ဝါရှင်တန်က ပစ်မှတ်ထားခဲ့သည်ဆိုသော ဒရုန်းများ၏ ပုံရိပ်များသည် ကြီးမားသော တိုက်ခိုက်ရေးစွမ်းရည်များ မရှိကြောင်း ကျွမ်းကျင်သူများက ပြောကြားခဲ့သည်။",
+   "title_my": "အမေရိကန်၏ ဒရုန်းခြိမ်းခြောက်မှုဆိုင်ရာ စွပ်စွဲချက်များသည် လုံးဝအဓိပ္ပာယ်မရှိဟု ကျူးဘားသမ္မတ ပြောကြား",
+   "summary_my": "ဝါရှင်တန်က ပစ်မှတ်ထားခဲ့သည့် ဒရုန်းများ၏ ပုံရိပ်များသည် အဓိက တိုက်ခိုက်နိုင်စွမ်း မရှိကြောင်း ကျွမ်းကျင်သူများက ဆိုသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
    "published": "2026-12-30T16:57:55Z"
   },
@@ -96,8 +176,8 @@
    "source": "Al Jazeera",
    "category": "world",
    "title_en": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-   "title_my": "ဥရောပ၏ ဝေဖန်မှုများ မြင့်တက်လာစဉ် အမေရိကန်-ကျူးဘား အကျပ်အတည်းကို ညှိနှိုင်းပေးရန် ဆဗ်ဇာလန် ကမ်းလှမ်း",
-   "summary_my": "ဆဗ်ဇာလန်နိုင်ငံသည် လုပ်ပိုင်ခွင့်အာဏာအောက်တွင် ဝါရှင်တန်နှင့် ဟာဗားနားတို့အကြား သံတမန်ရေးရာ ကြားဝင်ညှိနှိုင်းပေးသူအဖြစ် ဆောင်ရွက်ခဲ့သည့် ကာလရှည် သမိုင်းကြောင်းရှိသည်။",
+   "title_my": "ဥရောပနိုင်ငံများ၏ ဝေဖန်မှုများ မြင့်တက်လာချိန်တွင် အမေရိကန်-ကျူးဘား အကျပ်အတည်းကို ဖြေရှင်းပေးရန် ဆွစ်ဇာလန်က ကမ်းလှမ်း",
+   "summary_my": "ဆွစ်ဇာလန်နိုင်ငံသည် ဝါရှင်တန်နှင့် ဟာဗားနားတို့ကြား သံတမန်ရေးရာ ကြားဝင်စေ့စပ်ပေးသူအဖြစ် တာဝန်ယူခဲ့သည့် ရှည်လျားသော သမိုင်းကြောင်းရှိသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
    "published": "2026-12-30T16:51:37Z"
   },
@@ -2920,86 +3000,6 @@
    "summary_my": "ဒလိုင်းလားမားက ၂၀၂၃ ခုနှစ်တွင် အဆိုပါကလေးငယ်အား Bogd မျိုးဆက်သစ်အဖြစ် လူသိရှင်ကြား အသိအမှတ်ပြုခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
    "published": "2026-12-29T17:54:00Z"
-  },
-  {
-   "id": "a-59ea02a3f24a48",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Micha Bar-Am obituary",
-   "title_my": "Micha Bar-Am ၏ ဝမ်းနည်းဖွယ်မှတ်တမ်း",
-   "summary_my": "၁၉၅၀ ပြည့်နှစ်များမှ ၉၀ ပြည့်နှစ်များအထိ အစ္စရေးနိုင်ငံ၏ သိုင်းဝိုင်းသမိုင်းကြောင်းကို မှတ်တမ်းတင်ခဲ့သည့် ထင်ရှားသောဓာတ်ပုံဆရာ Micha Bar-Am ကွယ်လွန်သွားပြီဖြစ်သည်။",
-   "url": "https://www.theguardian.com/artanddesign/2026/dec/29/micha-bar-am-obituary",
-   "published": "2026-12-29T17:46:45Z"
-  },
-  {
-   "id": "a-3d024155e1eb8c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Diddy’s Prison Release Date Moves Up to First Week of 2028",
-   "title_my": "Diddy ၏ ထောင်မှလွတ်မည့်ရက် ၂၀၂၈ ခုနှစ် ပထမပတ်သို့ ရောက်ရှိလာ",
-   "summary_my": "ထောင်ဒဏ် ၅၀ လ ကျခံနေရသည့် အသက် ၅၇ နှစ်အရွယ် Sean Diddy Combs သည် ၂၀၂၈ ခုနှစ် ဇန်နဝါရီလ ၇ ရက်နေ့တွင် ထောင်မှလွတ်မြောက်လာမည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/music/news/diddy-prison-release-date-moves-to-first-week-2028-1236985536/",
-   "published": "2026-12-29T17:46:34Z"
-  },
-  {
-   "id": "a-f87369e0c66baa",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-   "title_my": "ဗြိတိန်ဝန်ကြီးချုပ်က ကျူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုကို 'မထောက်ခံနိုင်' ဟုဆိုသော်လည်း ပြစ်တင်ရှုတ်ချခြင်း ရှောင်ရှား",
-   "summary_my": "ရုရှားနှင့် တရုတ်တို့က ၎င်းတို့၏ မဟာမိတ် ဟာဗားနားဘက်တွင် အခိုင်အမာရပ်တည်နေချိန်တွင် ဘာแนမ်က အမေရိကန်၏ တိုက်ခိုက်မှုကို တရားမျှတကြောင်း ပြသသည့် အထောက်အထားများကို မေးခွန်းထုတ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
-   "published": "2026-12-29T17:43:02Z"
-  },
-  {
-   "id": "a-c036e46d8c31ac",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Why did clubs fail to vote through youth football changes in 2026?",
-   "title_my": "၂၀၂၆ ခုနှစ်တွင် လူငယ်ဘောလုံးပြောင်းလဲမှုများကို ကလပ်အသင်းများက အဘယ်ကြောင့် မဲခွဲဆုံးဖြတ်ရန် ပျက်ကွက်ခဲ့ကြသနည်း",
-   "summary_my": "ပြည်တွင်းမှ ထူးချွန်သူများကို မွေးထုတ်ရန် ရည်ရွယ်သည့် အစီအစဉ်များရှိရာ အဓိက အဟန့်အတားများမှာ အဘယ်နည်း။",
-   "url": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o",
-   "published": "2026-12-29T17:30:56Z"
-  },
-  {
-   "id": "a-dad7de4d6fda6d",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "The Necessary Foundation Opens Applications for Inaugural LGBTQ+ Filmmaker Grants (EXCLUSIVE)",
-   "title_my": "The Necessary Foundation မှ ပထမဆုံးအကြိမ် LGBTQ+ ရုပ်ရှင်ရိုက်ကူးသူများအတွက် ထောက်ပံ့ကြေး လျှောက်လွှာများကို စတင်ဖွင့်လှစ်",
-   "summary_my": "Variety ၏ ဖော်ပြချက်အရ The Necessary Foundation သည် ပထမဆုံးအကြိမ် ကွီးရ် ရုပ်ရှင်ရိုက်ကူးသူများကို ပံ့ပိုးကူညီရန် ထောက်ပံ့ကြေးအစီအစဉ်ကို စတင်ဖွင့်လှစ်ခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/necessary-foundation-applications-lgbtq-filmmaker-grants-1236985316/",
-   "published": "2026-12-29T17:30:00Z"
-  },
-  {
-   "id": "a-953517439443ea",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Yellowstone’ Actor Marlin ‘Boots’ Southerland’s Cause of Death Revealed",
-   "title_my": "Yellowstone ရုပ်ရှင်သရုပ်ဆောင် Marlin 'Boots' Southerland ၏ သေဆုံးရသည့်အကြောင်းရင်း ထွက်ပေါ်လာ",
-   "summary_my": "ခရစ္စမတ်နေ့တွင် အသက် ၈၀ အရွယ်ဖြင့် ကွယ်လွန်ခဲ့သည့် Yellowstone ရုပ်ရှင်သရုပ်ဆောင် Marlin Boots Southerland ၏ သေဆုံးရသည့်အကြောင်းရင်းမှာ အစာအိမ်ကင်ဆာကြောင့်ဖြစ်ကြောင်း သိရသည်။",
-   "url": "https://variety.com/2026/tv/news/marlin-boots-southerland-cause-of-death-yellowstone-1236985533/",
-   "published": "2026-12-29T17:26:34Z"
-  },
-  {
-   "id": "a-87fa016caa9f23",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "JJ McCarthy to miss time for broken thumb with Giants locked in tight playoff race",
-   "title_my": "Giants အသင်း ခြေစမ်းပွဲများတွင် ရုန်းကန်နေရစဉ် လက်မကျိုးသွားသည့် JJ McCarthy အချိန်အတော်ကြာ အနားယူရမည်",
-   "summary_my": "New York Giants အသင်း၏ ကွာတားဘက် JJ McCarthy သည် ညာဘက်လက်မ ကျိုးသွားခြင်းကြောင့် အနည်းဆုံး လာမည့် တနင်္ဂနွေနေ့ ပွဲစဉ်ကို လွဲချော်မည်ဖြစ်ပြီး ခွဲစိတ်မှု ပြုလုပ်ရဖွယ်ရှိသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/29/jj-mccarthy-thumb-injury-status-new-york-giants",
-   "published": "2026-12-29T17:15:56Z"
-  },
-  {
-   "id": "a-cc49136c7c5dc7",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-   "title_my": "အမေရိကန် အရှေ့မြောက်ပိုင်းတွင် မုန်တိုင်းတိုက်ခတ်မှုကြောင့် လူ ၃ ဦး သေဆုံးပြီး အနောက်ဘက်ကမ်းရိုးတန်းတွင်လည်း ဆိုးရွားသော ရာသီဥတုကို ဆက်လက်ရင်ဆိုင်နေရ",
-   "summary_my": "ပြီးခဲ့သည့် အပတ်က ဆိုးရွားသော မုန်တိုင်းဒဏ်ကို ခံခဲ့ရပြီးနောက် အမေရိကန် အရှေ့ပိုင်းဒေသအချို့သည် လျှပ်စစ်မီးပြတ်တောက်မှုများနှင့် ရေလွှမ်းမိုးထားသည့် လမ်းများကို ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-   "published": "2026-12-29T17:09:57Z"
   }
  ]
 }
