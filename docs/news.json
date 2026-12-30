@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-30T05:01:59Z",
+ "updated": "2026-12-30T05:31:58Z",
  "articles": [
+  {
+   "id": "a-b169dba35971ea",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93",
+   "title_my": "အော်စကာဆန်ခါတင် ရုပ်ရှင်ကားအတွက် စိတ်ကူးရစေခဲ့သော သားဖြစ်သူကို အနှစ် ၅၀ လုံးလုံး ရှာဖွေခဲ့သူ ဖီလိုမီနာ လီ အသက် ၉၃ နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "မွေးစားရန် စွန့်လွှတ်ခဲ့ရသည့် သားဖြစ်သူအား သူမ၏ နှစ်ရှည်လများ ရှာဖွေမှုသည် အော်စကာဆန်ခါတင် Philomena ရုပ်ရှင်အတွက် စိတ်ကူးရစေခဲ့ပြီး လက်တွေ့တွင်လည်း အပြောင်းအလဲများ ဖြစ်ပေါ်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+   "published": "2026-12-30T05:07:00Z"
+  },
+  {
+   "id": "a-a0ffbe62a8ef3a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+   "title_my": "သမီးဖြစ်သူ၏ ခေါင်းကို ပုတ်ခဲ့သည့် သက်ကြီးစတိုးဆိုင်ပိုင်ရှင်အား ရိုက်နှက်ခဲ့သူကို စင်ကာပူတွင် တရားစွဲဆို",
+   "summary_my": "သြဂုတ်လအတွင်းက ဖြစ်ပွားခဲ့သည်ဟု ယူဆရသော အဆိုပါ ရိုက်နှက်မှု ဗီဒီယိုဖိုင်မှာ လူမှုကွန်ရက်တွင် ပျံ့နှံ့ခဲ့ပြီး သက်ကြီးရွယ်အို ခေါက်ဆွဲဆိုင်ပိုင်ရှင်အတွက် သနားကြင်နာမှုများ ဖြစ်ပေါ်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo",
+   "published": "2026-12-30T05:02:01Z"
+  },
+  {
+   "id": "a-f9dcf878381790",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+   "title_my": "မြောက်ကိုရီးယားသည် ၂၀၂၆ ခုနှစ်တွင် စံချိန်တင် ခရစ်တိုငွေကြေး အမေရိကန်ဒေါ်လာ ၇ ဘီလီယံ ခိုးယူခဲ့ကြောင်း ဆိုးလ်စပိုင်အေဂျင်စီ ပြောကြား",
+   "summary_my": "ယခုကဲ့သို့ စံချိန်တင် ခိုးယူမှုတွင် အောက်တိုဘာလက Binance ငွေပေးချေမှုစနစ် ဖောက်ထွင်းခံရမှုလည်း ပါဝင်ပြီး တောင်ကိုရီးယား၏ ထောက်လှမ်းရေးအေဂျင်စီက နောင်လာမည့်နှစ်တွင် AI ဖြင့် တိုက်ခိုက်မှုများ ပြုလုပ်လာနိုင်ကြောင်း သတိပေးထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+   "published": "2026-12-30T04:59:25Z"
+  },
   {
    "id": "a-49fba2b785853a",
    "source": "Rolling Stone",
@@ -739,6 +769,16 @@
    "title_my": "နည်းပညာဘဝ",
    "summary_my": "အလုပ်များပြီး ရပ်တန့်မနေသော နည်းပညာနှစ်တစ်နှစ် ကုန်ဆုံးသွားသည်နှင့်အမျှ ကျွန်ုပ်တို့ အကြိုက်ဆုံး နည်းပညာဘဝ အခိုက်အတန့်အချို့ကို ရွေးချယ်ဖော်ပြလိုက်ပါသည်။",
    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
+   "published": "2026-12-29T20:30:00Z"
+  },
+  {
+   "id": "a-360ade214ae700",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Tech Life",
+   "title_my": "နည်းပညာဘဝ",
+   "summary_my": "အလုပ်များလှသော နක්ෂပညာနှစ်တစ်နှစ် ကုန်ဆုံးသွားသည်နှင့်အမျှ ကျွန်ုပ်တို့၏ အကြိုက်ဆုံး Tech Life အခိုက်အတန့်အချို့ကို ရွေးချယ်ဖော်ပြလိုက်ပါသည်။",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
    "published": "2026-12-29T20:30:00Z"
   },
   {
@@ -2960,46 +3000,6 @@
    "summary_my": "ပွဲတော်ကာလသည် အန္တရာယ်ကို ပိုမိုတိုးပွားစေနိုင်ကြောင်း NHS က သတိပေးထားပြီး သတိထားရမည့် လက္ခဏာများကို ဖော်ပြထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo",
    "published": "2026-12-29T03:21:17Z"
-  },
-  {
-   "id": "a-249392dfe4d1b8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "At least two dead, several missing in western Germany building collapse",
-   "title_my": "အနောက်ဂျာမနီတွင် အဆောက်အအုံ ပြိုကျမှုကြောင့် အနည်းဆုံး နှစ်ဦးသေဆုံးပြီး အများအပြား ပျောက်ဆုံးနေ",
-   "summary_my": "တနင်္လာနေ့နံနက်ပိုင်းက အဆောက်အအုံပြိုကျစဉ် လူ ၁၆ ဦးခန့် ရှိနေခဲ့သည်ဟု လီဗာကူဆန် မီးသတ်ဌာနက ယုံကြည်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-   "published": "2026-12-29T03:20:50Z"
-  },
-  {
-   "id": "a-17b2667fb8fac7",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Special educational needs reform rollout 'patchy', minister says",
-   "title_my": "အထူးပညာရေး လိုအပ်ချက်များ ပြုပြင်ပြောင်းလဲမှုမှာ မညီညာသေးကြောင်း ဝန်ကြီးပြော",
-   "summary_my": "စကားပြောနှင့် ဘာသာစကားကုထုံးပညာရှင်များ အလွန်အမင်း နည်းပါးနေခြင်းက အဆိုပါအစီအစဉ်များကို ထိခိုက်စေနိုင်သည်ဟု ကောင်စီများက ဆိုသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo",
-   "published": "2026-12-29T03:11:34Z"
-  },
-  {
-   "id": "a-71c09a7bdde39c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-   "title_my": "ကျူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများကို လျစ်လျူရှุုလျက် အာရှစတော့ရှယ်ယာဈေးကွက်များ မြင့်တက်",
-   "summary_my": "ရင်းနှီးမြှုပ်နှံသူများက တိုက်ခိုက်မှုများ၏ နောက်ဆက်တွဲရလဒ်များကို ဂရုမစိုက်ကြတော့ဘဲ ဂျပန်၊ တောင်ကိုရီးယား၊ ထိုင်ဝမ်နှင့် ဟောင်ကောင်တို့တွင် ရှယ်ယာဈေးများ မြင့်တက်လာသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
-   "published": "2026-12-29T02:30:44Z"
-  },
-  {
-   "id": "a-e59c5846d146cf",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-   "title_my": "အီသီယိုးပီးယား တင်းမာမှုများ မြင့်တက်လာခြင်းနှင့်အတူ ސူဒန်နယ်စပ် တိုက်ပွဲများကြောင့် ထောင်နှင့်ချီ ထွက်ပြေးတိမ်းရှောင်နေကြရ",
-   "summary_my": "စူဒန်၊ အီသီယိုးပီးယားနှင့် ဒေသတွင်း အင်အားကြီးနိုင်ငံများအနေဖြင့် ရန်လိုမှုများကို အဆုံးမသတ်နိုင်ပါက ဆိုးဝါးပြင်းထန်သည့် အကျိုးဆက်များ ကြုံတွေ့ရနိုင်ကြောင်း ကုလသမဂ္ဂ အကြီးအကဲက သတိပေးလိုက်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
-   "published": "2026-12-29T02:11:39Z"
   }
  ]
 }
