@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-30T14:02:42Z",
+ "updated": "2026-12-30T14:32:24Z",
  "articles": [
+  {
+   "id": "a-dec84be320f66f",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Butterfly numbers booming in an 'unlikely spot'",
+   "title_my": "မမျှော်လင့်ထားသောနေရာတစ်ခုတွင် လိပ်ပြာကောင်ရေ သိသိသာသာ များပြားလာ",
+   "summary_my": "၁၉၇၆ ခုနှစ်ကတည်းက စေတနာ့ဝန်ထမ်းများ စောင့်ကြည့်ခဲ့သည့် ဒေသတစ်ခုတွင် လိပ်ပြာကောင်ရေ ၆၀ ရာခိုင်နှုန်း မြင့်တက်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o",
+   "published": "2026-12-30T14:14:11Z"
+  },
+  {
+   "id": "a-10e6e16dd80772",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Tourist bypasses security and parachutes from Tower of Pisa",
+   "title_my": "ခရီးသွားတစ်ဦး လုံခြုံရေးကို ကျော်ဖြတ်ကာ ပီဆာမျှော်စင်ပေါ်မှ လေထီးဖြင့် ခုန်ဆင်း",
+   "summary_my": "အမျိုးသားတစ်ဦးသည် ပီဆာစောင်းမျှော်စင်သို့ ဝင်ရောက်ရန် ပုံမှန်ဝင်ကြေးလက်မှတ်ကို အသုံးပြုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
+   "published": "2026-12-30T14:05:55Z"
+  },
+  {
+   "id": "a-55698d87fd2a05",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Which countries support US aggression towards Cuba, and why?",
+   "title_my": "කියူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ ကျူးကျော်မှုကို မည်သည့်နိုင်ငံများက ထောက်ခံပြီး အဘယ်ကြောင့်နည်း",
+   "summary_my": "ထမ့်၏ කියူးဘားအပေါ် တိုက်ခိုက်မှုကို လက်တင်အမေရိကနိုင်ငံများက ထောက်ခံခြင်းမှာ အပြန်အလှန် အကျိုးစီးပွားကြောင့်ဖြစ်သည်ဟု လေ့လာသူများက ဆိုသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
+   "published": "2026-12-30T14:02:56Z"
+  },
   {
    "id": "a-cefe7bf109d6bd",
    "source": "The Verge",
@@ -10,6 +40,26 @@
    "summary_my": "ကျွန်တော်သည် အရောင်စုံ E Ink မျက်နှာပြင်များကို ဘယ်တုန်းကမှ သဘောမကျခဲ့ပါ။ သို့သော် SwitchBot ၏ ဒုတိယမျိုးဆက် Art Frame ကို အသုံးပြုကြည့်ပြီးနောက်တွင် စိတ်ပြောင်းလာခဲ့သည်။",
    "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
    "published": "2026-12-30T14:00:00Z"
+  },
+  {
+   "id": "a-82c6786ba3381f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
+   "title_my": "Knesset ကလေးသူငယ် အခွင့်အရေး ကော်မတီ प्रमुख အဖြစ် Ben-Gvir ခန့်အပ်ခံရမှု ဝေဖန်မှုများနှင့် ရင်ဆိုင်နေရ",
+   "summary_my": "ဒီမိုကရက်ပါတီ လွှတ်တော်ကိုယ်စားလှယ် Yair Fink က 'ပြစ်ဒဏ်ကျခံခဲ့ရသော အကြမ်းဖက်သမား' တစ်ဦးကို ကော်မတီဥက္ကဋ္ဌအဖြစ် ခန့်အပ်ခြင်းသည် 'လုံးဝအဓိပ္ပာယ်မရှိ' ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss",
+   "published": "2026-12-30T13:59:10Z"
+  },
+  {
+   "id": "a-491d8a8231f0f0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel joining UNICEF board despite killing more than 20,000 children",
+   "title_my": "ကလေးသူငယ် ၂၀,၀၀၀ ကျော်ကို သတ်ဖြတ်ခဲ့သော်လည်း UNICEF ဘုတ်အဖွဲ့သို့ အစ္စရေး ဝင်ရောက်မည်",
+   "summary_my": "ပါလက်စတိုင်း ကလေးငယ် ၂၂,၀၀၀ နီးပါး သတ်ဖြတ်ခံခဲ့ရသော်လည်း အစ္စရေးနိုင်ငံသည် ဇန်နဝါရီ ၁ ရက်မှစတင်၍ UNICEF ၏ အנ execução ဘုတ်အဖွဲ့သို့ ဝင်ရောက်မည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
+   "published": "2026-12-30T13:56:46Z"
   },
   {
    "id": "a-529084b7202d4b",
@@ -2950,56 +3000,6 @@
    "summary_my": "Manchester United အသင်းမန်နေဂျာက တိုးတက်အောင် လုပ်ဆောင်စရာများစွာ ရှိသေးကြောင်း ပြောကြားခဲ့ပြီး Liverpool မန်နေဂျာက ဂိုးသွင်းယူမှုဆိုင်ရာ သင်ခန်းစာများ ပေးရန် စီစဉ်နေသည်။",
    "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
    "published": "2026-12-29T14:00:55Z"
-  },
-  {
-   "id": "a-6ef987f1ec5391",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Ten careers, two decades: how ‘stability stacking’ helped me be an artist",
-   "title_my": "ဆယ်စုနှစ် နှစ်ခုအတွင်း အလုပ်အကိုင် 10 မျိုး- 'တည်ငြိမ်မှု စုဆောင်းခြင်း' က အနုပညာရှင်တစ်ဦး ဖြစ်လာစေရန် ကူညီပေးခဲ့ပုံ",
-   "summary_my": "ထောင်ထဲတွင် အင်္ဂလိပ်စာ သင်ကြားပေးခြင်းမှ ကြွေပြားခင်းခြင်းအထိ အနုပညာရှင်တစ်ဦး ဖြစ်လာရေးအတွက် ဘေးတွဲအလုပ်များစွာကို ကျွန်မ လုပ်ကိုင်ခဲ့ရသည်။ အသက် 18 နှစ်အရွယ်တွင် စာရေးဆရာ သို့မဟုတ် အမြင်အာရုံဆိုင်ရာ အနုပညာရှင်ဖြစ်ရန် အနုပညာမဟုတ်သည့် အလုပ်များကို ရုန်းကန်လုပ်ကိုင်ရမည်ဟု ယုံကြည်ကာ မွေးရပ်မြေမှ ထွက်ခွာခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.theguardian.com/wellness/2026/dec/29/stability-stacking-jobs-artists",
-   "published": "2026-12-29T14:00:55Z"
-  },
-  {
-   "id": "a-27c6c96a8ca549",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Balogun World Cup ban row backfired on USA - Pochettino",
-   "title_my": "Balogun ၏ ကမ္ဘာ့ဖလား ပွဲပယ်ပြစ်ဒဏ် အငြင်းပွားမှုသည် အမေရိကန်အသင်းအပေါ် အကျိုးဆက်ဆိုးများ ဖြစ်ပေါ်စေခဲ့ဟု Pochettino ပြောကြား",
-   "summary_my": "Folarin Balogun ၏ ကမ္ဘာ့ဖလား ပွဲပယ်ပြစ်ဒဏ်ကို ပယ်ဖျက်စေခဲ့သည့် အငြင်းပွားမှုသည် မိမိတို့အသင်း ပြိုင်ပွဲမှ ထွက်ခွာခဲ့ရမှုအပေါ် အဓိက သက်ရောက်မှုရှိခဲ့ကြောင်း အမေရိကန် နည်းပြဟောင်း Mauricio Pochettino က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o",
-   "published": "2026-12-29T14:00:33Z"
-  },
-  {
-   "id": "a-d51189b95f3e00",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Aeon Pro is an elite controller for the gamer who has everything else",
-   "title_my": "Aeon Pro သည် အရာအားလုံး ပိုင်ဆိုင်ထားပြီးသား ဂိမ်းကစားသူများအတွက် ထိပ်တန်း Controller ဖြစ်သည်",
-   "summary_my": "SteelSeries သည် လွန်ခဲ့သည့် နှစ်အနည်းငယ်က ထိပ်တန်း Gaming audio များကိုသာ အဓိကထား လုပ်ဆောင်ခဲ့သဖြင့် 9 လပိုင်းတွင် ထွက်ရှိခဲ့သည့် Aeon Pro Controller သည် အံ့အားသင့်စရာ ဖြစ်ခဲ့သည်။ သို့သော် ထို Controller သည် အခြေခံ လိုအပ်ချက်များကို ကောင်းမွန်စွာ ဖြည့်ဆည်းပေးထားပြီး ခလုတ်များ၊ Joystick များနှင့် Trigger များမှာ အလွန်ကောင်းမွန်ပါသည်။",
-   "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-   "published": "2026-12-29T14:00:00Z"
-  },
-  {
-   "id": "a-28ab2c2be65d73",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "A new app tries to redefine your relationship with phone calls",
-   "title_my": "ဖုန်းခေါ်ဆိုမှုများနှင့် ပတ်သက်သည့် အတွေ့အကြုံသစ်ကို ဖန်တီးပေးမည့် App အသစ်",
-   "summary_my": "Catch ဟုခေါ်သည့် ဤဖုန်းခေါ်ဆိုမှု App သည် သင်အလေးထားရသူများနှင့် စကားပြောဆိုရန် အချိန်ပိုမိုရရှိစေရန် ရည်ရွယ်၍ ဖန်တီးထားခြင်းဖြစ်သည်။ ၎င်းကို Clicks တည်ထောင်သူများထဲမှ တစ်ဦးက ဖန်တီးထားခြင်းဖြစ်သည်။",
-   "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-   "published": "2026-12-29T14:00:00Z"
-  },
-  {
-   "id": "a-b49c79a88706bf",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "The 25 Best Country and Americana Songs of 2026",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး Country နှင့် Americana သီချင်း 25 ပုဒ်",
-   "summary_my": "Lainey Wilson ၏ သီချင်း၊ War and Treaty ၏ ရော့ခ်သီချင်းနှင့် Brandy Clark ၏ သီချင်းများအပါအဝင် ထူးခြားသည့် သီချင်းများစွာ ပါဝင်သည်။",
-   "url": "https://www.rollingstone.com/music/music-country-lists/best-country-songs-of-2026-1235673043/",
-   "published": "2026-12-29T14:00:00Z"
   }
  ]
 }
