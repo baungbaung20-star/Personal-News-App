@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-30T13:32:57Z",
+ "updated": "2026-12-30T14:02:42Z",
  "articles": [
+  {
+   "id": "a-cefe7bf109d6bd",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+   "title_my": "SwitchBot ၏ AI Art Frame အသစ်က အရောင်စုံ E Ink ကို ကျွန်တော် ပြန်တွေးတောမိစေသည်",
+   "summary_my": "ကျွန်တော်သည် အရောင်စုံ E Ink မျက်နှာပြင်များကို ဘယ်တုန်းကမှ သဘောမကျခဲ့ပါ။ သို့သော် SwitchBot ၏ ဒုတိယမျိုးဆက် Art Frame ကို အသုံးပြုကြည့်ပြီးနောက်တွင် စိတ်ပြောင်းလာခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+   "published": "2026-12-30T14:00:00Z"
+  },
+  {
+   "id": "a-529084b7202d4b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+   "title_my": "'ကယ်ရီဘီယံ၏ ဟူသီများ': အမေရိကန်ပြောဆိုသကဲ့သို့ ကျူးဘားသည် ရေကြောင်းပို့ဆောင်ရေးကို ခြိမ်းခြောက်နိုင်ပါသလား",
+   "summary_my": "ကျူးဘားနိုင်ငံသည် ရေကြောင်းလမ်းကြောင်းများကို နှောင့်ယှက်နိုင်စွမ်းအချို့ ရှိကောင်းရှိနိုင်သော်လည်း ထိုသို့ပြုလုပ်လိုစိတ် မရှိကြောင်း ကျွမ်းကျင်သူများက ဆိုသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
+   "published": "2026-12-30T13:51:50Z"
+  },
+  {
+   "id": "a-14255bb9817697",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'It seems to be turning' - trailblazer Greaves inspiring both boys and girls",
+   "title_my": "'အခြေအနေတွေ ပြောင်းလဲလာပုံရသည်' - စံချိန်တင်သူ Greaves သည် မိန်းကလေးများနှင့် ယောကျ်ားလေးများကိုပါ စိတ်ဓာတ်ခွန်အားပေးနေ",
+   "summary_my": "အသက် 22 နှစ်အရွယ် Beau Greaves သည် PDC ကမ္ဘာ့ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ စတုတ္ထအဆင့်သို့ တက်လှမ်းကာ သိုင်းသမိုင်းတွင် မှတ်တိုင်သစ်စိုက်ထူခဲ့ပြီး လူငယ်များအတွက် စံနမူနာပြဖြစ်နေသည်။",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo",
+   "published": "2026-12-30T13:36:29Z"
+  },
+  {
+   "id": "a-28ac236ff53e61",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+   "title_my": "အင်္ဂလန်နှင့် ဝေလနယ်တို့တွင် နှစ်သစ်ကူးနေ့၌ နှင်းကျနိုင်ချေရှိသည့် Storm Eric မုန်တိုင်း",
+   "summary_my": "လာမည့်ရပိုင်းအတွင်း စကော့တလန်နှင့် အင်္ဂလန်နိုင်ငံအချို့တွင် ရေခဲနှင့် နှင်းကျနိုင်ခြေရှိကာ UK နိုင်ငံသို့ အအေးဓာတ်များ ပြန်လည်ရောက်ရှိလာမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o",
+   "published": "2026-12-30T13:29:04Z"
+  },
   {
    "id": "a-92639ef865f6a1",
    "source": "BBC News",
@@ -10,6 +50,16 @@
    "summary_my": "ထိုပြောဆိုချက်များသည် ဆွေးနွေးမှု၏ အနှစ်သာရ သို့မဟုတ် စိတ်ဓာတ်ကို ထင်ဟပ်ခြင်းမရှိကြောင်း Kering က မီဒီယာများကို ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
    "published": "2026-12-30T13:27:36Z"
+  },
+  {
+   "id": "a-93d1b29f628624",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Train crashes into SUV stuck on railway tracks in New York",
+   "title_my": "နူးယောက်မြို့တွင် ရေရိုလမ်းပေါ် ပိတ်မိနေသော SUV ကားကို ရထားတိုက်မိ",
+   "summary_my": "နူးယောက်မြို့ရှိ မီးရထားလမ်းပေါ်တွင် ပိတ်မိနေသော SUV ကားတစ်စီးကို ရထားက ဝင်တိုက်မိသည့် အချိန်ကို ဗီဒီယိုဖိုင်တွင် တွေ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
+   "published": "2026-12-30T13:13:07Z"
   },
   {
    "id": "a-73996926f804e9",
@@ -22,6 +72,16 @@
    "published": "2026-12-30T13:04:08Z"
   },
   {
+   "id": "a-8817f6c2d3c6ee",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+   "title_my": "ကြည့်ရှုရန် - ကိယက်ဗ်မြို့ ရှေ့တန်းစစ်မျက်နှာနှင့် ဘဲလေး ကပွဲနောက်ကွယ်မှ ဘဝများကို ပေါင်းစပ်ထားခြင်း",
+   "summary_my": "Oleh Tokar သည် ၎င်း၏ အချိန်များကို ကပွဲနောက်ကွယ်တွင် အလုပ်လုပ်ခြင်းနှင့် မြို့တော်ဆီသို့ ဦးတည်လာသော ရုရှားဒရုန်းများကို လိုက်လံပစ်ခတ်ခြင်းတို့ဖြင့် ခွဲဝေဖြတ်သန်းနေသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o",
+   "published": "2026-12-30T13:02:34Z"
+  },
+  {
    "id": "a-5b91923a499a73",
    "source": "Ars Technica",
    "category": "tech",
@@ -30,6 +90,16 @@
    "summary_my": "သုံးသပ်ချက် - ရေခဲသေတ္တာတစ်လုံးသည် နောက်ဆုံးပေါ်ဆော့ဖ်ဝဲမပါဘဲပင် အစားအစာများကို အေးမြစေသင့်သည်။",
    "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
    "published": "2026-12-30T13:00:27Z"
+  },
+  {
+   "id": "a-522bb42574d3ad",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+   "title_my": "ဗြိတိန် ရုပ်ရှင်ရုံဝင်ငွေ ပေါင် ၁ ဘီလီယံ ကျော်လွန်ရန် ရှိနေသော်လည်း တကယ်ရော ပြန်လည် နိုးထလာပါပြီလား",
+   "summary_my": "ရုပ်ရှင်ရုံဝင်ငွေ မြင့်တက်လာမှုကို လုပ်ငန်းရှင်များက ချီးကျူးကြသော်လည်း လူနေမှုစရိတ် ကြီးမားလာမှုကြောင့် ရုပ်ရှင်လာရောက်ကြည့်ရှုသူ ကျဆင်းသွားမည်ကို စိုးရိမ်နေကြသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+   "published": "2026-12-30T13:00:22Z"
   },
   {
    "id": "a-14b2d5809146ca",
@@ -100,6 +170,16 @@
    "summary_my": "HBO ၏ Harry Potter တီဗီစီးရီးအသစ်တွင် ပါမောက္ခ မီနာဗာ မက်ဂ်နာဂယ်အဖြစ် သရုပ်ဆောင်မည့် ဂျာနက် မက်တီယာက ကွယ်လွန်သွားပြီဖြစ်သော ဂရိတ်ဖင်ဒေါ ကျောင်းအုပ်ကြီး မက်ဂ်ဂီ စမစ်၏ နေရာကို ဆက်ခံရသည့် စိန်ခေါ်မှုနှင့် ပတ်သက်၍ ပွင့်လင်းစွာ ပြောကြားခဲ့သည်။ မက်တီယာက \"ကျွန်မအနေနဲ့ မက်ဂ်ဂီလို မလုပ်နိုင်ပါဘူး၊ ဂျာနက်လိုပဲ လုပ်နိုင်ပါတယ်\" ဟု ပြောကြားခဲ့သည်။",
    "url": "https://variety.com/2026/film/global/janet-mcteer-mcgonagall-hbo-harry-potter-maggie-smith-1236985970/",
    "published": "2026-12-30T12:46:15Z"
+  },
+  {
+   "id": "a-40711d4d4a2e48",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Deportation review hearing for mother of Henry Nowak killer",
+   "title_my": "Henry Nowak ၏ လူသတ်သမား၏ မိခင်အတွက် နိုင်ငံမှ ပြည်နှင်ဒဏ်ပေးခြင်းဆိုင်ရာ ပြန်လည်သုံးသပ်သည့် ကြားနာပွဲ",
+   "summary_my": "Henry Nowak ၏ လူသတ်သမား၏ မိခင်အတွက် ပြန်လည်သုံးသပ်မည့် ကြားနာပွဲကို လာမည့်အပတ်တွင် ပြုလုပ်ရန် စီစဉ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko",
+   "published": "2026-12-30T12:45:14Z"
   },
   {
    "id": "a-6221eface51773",
@@ -2920,86 +3000,6 @@
    "summary_my": "Lainey Wilson ၏ သီချင်း၊ War and Treaty ၏ ရော့ခ်သီချင်းနှင့် Brandy Clark ၏ သီချင်းများအပါအဝင် ထူးခြားသည့် သီချင်းများစွာ ပါဝင်သည်။",
    "url": "https://www.rollingstone.com/music/music-country-lists/best-country-songs-of-2026-1235673043/",
    "published": "2026-12-29T14:00:00Z"
-  },
-  {
-   "id": "a-5f9620af2bed8a",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Mikaela Shiffrin leads US one-two in Austrian slalom for 111th World Cup victory",
-   "title_my": "သြစတြီးယားတွင်ကျင်းပသည့် Slalom ပြိုင်ပွဲ၌ Mikaela Shiffrin ပထမရရှိပြီး ကမ္ဘာ့ဖလား 111 ကြိမ်မြောက် အောင်ပွဲဆင်",
-   "summary_my": "အမေရိကန်သူ Mikaela Shiffrin သည် ၎င်း၏ 74 ကြိမ်မြောက် Slalom အောင်ပွဲကို ရယူနိုင်ခဲ့ပြီး ကမ္ဘာ့ဖလားတွင် စုစုပေါင်း 111 ကြိမ်မြောက် အောင်ပွဲဆင်နိုင်ခဲ့သည်။ ၎င်း၏ လုပ်ဖော်ကိုင်ဖက် Paula Moltzan က 0.66 စက္ကန့်အကွာဖြင့် ဒုတိယနေရာတွင် ရပ်တည်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/29/mikaela-shiffrin-111th-world-cup-win-slalom-paula-moltzan-austria",
-   "published": "2026-12-29T13:59:07Z"
-  },
-  {
-   "id": "a-b780139d06ff17",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Well-known English cricket figure linked to spiking and sexual assault allegations",
-   "title_my": "အင်္ဂလန်ခရစ်ကက်လောကမှ ထင်ရှားသူတစ်ဦး အဆိပ်ခတ်မှုနှင့် လိင်ပိုင်းဆိုင်ရာ စော်ကားမှုစွပ်စွဲချက်များဖြင့် ဆက်စပ်နေ",
-   "summary_my": "အင်္ဂလန်ခရစ်ကက်လောကမှ ထင်ရှားသူတစ်ဦးကို အဆိပ်ခတ်မှုနှင့် လိင်ပိုင်းဆိုင်ရာ စော်ကားမှုစွပ်စွဲချက်များဖြင့် ရဲတပ်ဖွဲ့က စုံစမ်းစစ်ဆေးနေပြီး အထောက်အထားများကို CPS ထံ ပေးပို့ထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo",
-   "published": "2026-12-29T13:57:24Z"
-  },
-  {
-   "id": "a-91e4d69ff76f25",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "PlayStation has been training AI on your personal data for months",
-   "title_my": "PlayStation သည် သုံးစွဲသူများ၏ ကိုယ်ရေးအချက်အလက်များကို အသုံးပြု၍ AI လေ့ကျင့်ပေးနေသည်မှာ လအတော်ကြာပြီဖြစ်",
-   "summary_my": "Sony သည် PlayStation အကောင့်များမှ အလိုအလျောက်ရယူထားသော ကိုယ်ရေးအချက်အလက်များကို AI စနစ်လေ့ကျင့်ရန်အတွက် လွန်ခဲ့သည့်လအနည်းငယ်ကတည်းက အသုံးပြုနေခြင်းဖြစ်သည်။ ပြီးခဲ့သည့်သီတင်းပတ်မှသာ သုံးစွဲသူများကို အသိပေးခဲ့ပြီး ကိုယ်ရေးအချက်အလက်မူဝါဒကိုလည်း ပြင်ဆင်ထားသည်။",
-   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-   "published": "2026-12-29T13:57:14Z"
-  },
-  {
-   "id": "a-1605228a383bb9",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Guy Ritchie estate investigated over bird flu rule",
-   "title_my": "Guy Ritchie ၏ အိမ်ခြံမြေတွင် ငှက်ဖျားရောဂါဆိုင်ရာ စည်းမျဉ်းချိုးဖောက်မှုဖြင့် စုံစမ်းစစ်ဆေး",
-   "summary_my": "မြေပြင်ပေါ်တွင် အစာများဖြန့်ကျဲထားမှုကြောင့် Guy Ritchie ၏ အမဲလိုက်ခြံသည် ငှက်ဖျားရောဂါဆိုင်ရာ စည်းမျဉ်းများကို ချိုးဖောက်သည်ဟူသော စွပ်စွဲချက်များနှင့် ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6lyyjnxj509o",
-   "published": "2026-12-29T13:51:11Z"
-  },
-  {
-   "id": "a-bac021b2e7ad71",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-   "title_my": "ထိုင်ဝမ်ကို တရုတ်၏ အစိတ်အပိုင်းဟု ပြောဆိုပြီး AI ချစ်ပ်ကန့်သတ်ချက်များကို Trump ငြင်းပယ် - အကြောင်းရင်းမှာ အဘယ်နည်း",
-   "summary_my": "အမေရိကန်၏ ချစ်ပ်ပြားဆိုင်ရာ စည်းမျဉ်းသစ်များ ဇန်နဝါရီ 1 ရက်တွင် စတင်သက်ရောက်တော့မည်ဖြစ်ရာ တရုတ်က လက်တုံ့ပြန်မည်ဟု သတိပေးထားပြီး ထိုင်ဝမ်ကလည်း ပြန်လည်တုံ့ပြန်ထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-   "published": "2026-12-29T13:49:17Z"
-  },
-  {
-   "id": "a-4ad82bb4e8d09f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Aston Villa vs Liverpool: Premier League – Predictions, teams and form",
-   "title_my": "Aston Villa နှင့် Liverpool ပွဲစဉ် - ပရီးမီးယားလိဂ် ခန့်မှန်းချက်များနှင့် အသင်းအခြေအနေ",
-   "summary_my": "2026 ခုနှစ်၏ နောက်ဆုံးပရီးမီးယားလိဂ်ပွဲစဉ်တွင် Aston Villa သည် Liverpool အသင်းကို အိမ်ကွင်း၌ လက်ခံကစားမည်ဖြစ်သည်။ အသင်းနှစ်သင်းကြား ရမှတ်ကွာဟချက်မှာ နှစ်မှတ်သာ ရှိသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/29/aston-villa-liverpool-premier-league-predictions-teams-form?traffic_source=rss",
-   "published": "2026-12-29T13:49:13Z"
-  },
-  {
-   "id": "a-e9c4d75ece52d4",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Man arrested after woman found dead in Dulwich",
-   "title_my": "Dulwich ဒေသတွင် အမျိုးသမီးတစ်ဦး သေဆုံးနေသည်ကို တွေ့ရှိရပြီးနောက် အမျိုးသားတစ်ဦး ဖမ်းဆီးခံရ",
-   "summary_my": "လန်ဒန်တောင်ပိုင်းတွင် အသက် 60 ကျော်အရွယ် အမျိုးသမီးတစ်ဦး သေဆုံးနေသည်ကို တွေ့ရှိရပြီးနောက် လူသတ်မှု သံသယဖြင့် အသက် 43 နှစ်အရွယ် အမျိုးသားတစ်ဦးကို ဖမ်းဆီးလိုက်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o",
-   "published": "2026-12-29T13:46:13Z"
-  },
-  {
-   "id": "a-3073d864901859",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "US strike on Havana in maps and images",
-   "title_my": "ဟာဗားနားကို အမေရိကန် တိုက်ခိုက်မှု - မြေပုံများနှင့် ဓာတ်ပုံများ",
-   "summary_my": "ဂြိုဟ်တုဓာတ်ပုံများအရ အဆောက်အအုံအနည်းဆုံးတစ်ခုမှာ လုံးဝနီးပါး ပျက်စီးသွားသည်ကို တွေ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
-   "published": "2026-12-29T13:34:52Z"
   }
  ]
 }
