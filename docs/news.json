@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-30T11:03:50Z",
+ "updated": "2026-12-30T11:34:59Z",
  "articles": [
+  {
+   "id": "a-2c9df32c03f1a4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+   "title_my": "အယ်လ်ဇိုင်ဒီ၏ အီရန်လိုလားသော လက်နက်ကိုင်အဖွဲ့နှင့် ဆွေးနွေးမှုများတွင် တိုးတက်မှုရှိကြောင်း အီရတ်ပြောကြား",
+   "summary_my": "ဘဂ္ဂဒက်၏ ဇွန် 30 ရက် သတ်မှတ်ရက်နီးကပ်လာချိန်တွင် ကာတိုက်ဇက်ဘိုလာအဖွဲ့က အကောင်းဘက်ဦးတည်သည့် ရလဒ်များရှိကြောင်း အစီရင်ခံသော်လည်း လက်နက်စွန့်ရန် သဘောတူညီခြင်း မရှိသေးပေ။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
+   "published": "2026-12-30T11:28:25Z"
+  },
+  {
+   "id": "a-315e87ab635ffe",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Mackay leaves Hibs amid recruitment restructure",
+   "title_my": "ကစားသမားခေါ်ယူမှုစနစ် ပြန်လည်ဖွဲ့စည်းမှုကြောင့် မက်ကေး Hibs အသင်းမှ ထွက်ခွာ",
+   "summary_my": "ဟစ်ဘေးနီးယန်း အားကစားဒါရိုက်တာ Malky Mackay သည် ရာထူးမှ ထွက်ခွာသွားခဲ့ပြီး ပရိသတ်များ၏ မကျေနပ်ချက်များကို ဖြေရှင်းရန် တာဝန်ရှိကြောင်း ဥက္ကဋ္ဌ Ian Gordon က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o",
+   "published": "2026-12-30T11:22:04Z"
+  },
+  {
+   "id": "a-bfe1974862a87f",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Cardiff's Moylan living the dream amid transfer talk",
+   "title_my": "အပြောင်းအရွှေ့သတင်းများကြားမှ အိပ်မက်များကို ဖြတ်သန်းနေသည့် Cardiff မှ Moylan",
+   "summary_my": "ပရီးမီးယားလိဂ်ကလပ်များ၏ ခေါ်ယူလိုသည့် စိတ်ဝင်စားမှုကို ရရှိဖွယ်ရှိသည့် သတင်းများထွက်ပေါ်နေချိန်တွင် Cardiff City ၌ ကစားနေရခြင်းသည် အိပ်မက်ကို အကောင်အထည်ဖော်နေရခြင်းဖြစ်ကြောင်း Jack Moylan က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o",
+   "published": "2026-12-30T11:15:08Z"
+  },
+  {
+   "id": "a-cc8ab7b257df9c",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Golf saved my life, now I'm playing for England - amputee Browne",
+   "title_my": "ဂေါ့ဖ်ကစားနည်းက ကျွန်တော့်အသက်ကို ကယ်တင်ခဲ့ပြီး ယခုအခါ အင်္ဂလန်အတွက် ကစားနေပြီဖြစ်ကြောင်း ခြေလက်အင်္ဂါဆုံးရှုံးခဲ့သူ Browne ပြောကြား",
+   "summary_my": "စစ်မှုထောက်စဉ်က မတော်တဆမှုတစ်ခုဖြစ်ပွားပြီးနောက် ဂေါ့ဖ်ကစားနည်းက သူ၏အသက်ကို မည်သို့ကယ်တင်ခဲ့ကြောင်းနှင့် အင်္ဂလန်အသင်းအတွက် ရွေးချယ်ခံခဲ့ရပုံကို ခြေလက်အင်္ဂါဆုံးရှုံးခဲ့ရသည့် ဂေါ့ဖ်ကစားသမား Mike Browne က ပြောပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/golf/articles/ckqx5n7epne9o",
+   "published": "2026-12-30T11:12:33Z"
+  },
+  {
+   "id": "a-45d2bf6efa521c",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+   "title_my": "သရုပ်ဆောင် Seth Rogen ၏ မိခင်အား 'လုံးဝဆွဲဆောင်မှုမရှိသူ' ဟု ခေါ်ဆိုခဲ့သည့်အတွက် Joyce Carol Oates တောင်းပန်",
+   "summary_my": "Rogen ၏ မိခင်က သူမအား သဘောကောင်းသူမဟုတ်ဟု ခေါ်ဆိုပြီးနောက် နာမည်ကြီးဝတ္ထုရေးဆရာမ Oates က ၎င်း၏ မှတ်ချက်အတွက် ပြန်လည်တောင်းပန်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+   "published": "2026-12-30T11:04:31Z"
+  },
   {
    "id": "a-b0383381971fbc",
    "source": "The Verge",
@@ -10,6 +60,16 @@
    "summary_my": "အတိတ်နှစ်က Pixel 10 တွင် စတင်မိတ်ဆက်ခဲ့ပြီးနောက် ပုံကောင်းများရိုက်ကူးရန် ကူညီပေးသည့် Camera Coach လုပ်ဆောင်ချက်ကို Google က ဖယ်ရှားလိုက်ပြီဖြစ်သည်။ အသုံးပြုသူများထံ ပေးပို့သည့် အီးမေးလ်အရ Camera Coach ကို ဇန်နဝါရီ 31 ရက်နေ့တွင် Pixel 10 နှင့် Pixel 11 စက်ပစ္စည်းများမှ ကင်မရာအက်ပ်အတွင်းမှ အလိုအလျောက် ဖယ်ရှားသွားမည်ဖြစ်ကြောင်း သိရသည်။",
    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
    "published": "2026-12-30T11:00:48Z"
+  },
+  {
+   "id": "a-05da5490bbdd22",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Stolen Christmas presents tracked down by police and returned within two hours",
+   "title_my": "ခိုးယူခံရသော ခရစ္စမတ်လက်ဆောင်များကို ရဲတပ်ဖွဲ့က လိုက်လံရှာဖွေတွေ့ရှိပြီး နှစ်နာရီအတွင်း ပြန်လည်ပေးအပ်",
+   "summary_my": "ဒါရမ်ရဲတပ်ဖွဲ့၏ အဆိုအရ Bishop Auckland မိသားစု၏ ပစ္စည်းများကို ခရစ္စမတ်နေ့တွင် ပြန်လည်ပေးအပ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm79982l7r3yo",
+   "published": "2026-12-30T10:54:22Z"
   },
   {
    "id": "a-3acdb7c42d7278",
@@ -2940,66 +3000,6 @@
    "summary_my": "ပွဲကျပ်ကာလ ဘောလုံးပွဲစဉ်များတွင် ပရိသတ်များစွာ ပါဝင်ခဲ့ပြီး ထိပ်သီးလေးသاط အဆင့်နေရာများလည်း အပြောင်းအလဲ ရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o",
    "published": "2026-12-29T10:34:07Z"
-  },
-  {
-   "id": "a-db5b9013e37e06",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "World Rugby has taken its prize asset and butchered it. What could possibly go wrong?",
-   "title_my": "World Rugby ၏ စီမံခန့်ခွဲမှု အမှားများနှင့် အားကစားကို ထိခိုက်စေနိုင်သည့် အခြေအနေများ",
-   "summary_my": "ရက်ဂ်ဘီ ကမ္ဘာ့ဖလားသည် အားကစားကို ဆက်လက် ရပ်တည်စေသော်လည်း ၂၀၂၇ Australia ပွဲစဉ်နှင့် Nations Championship ပြိုင်ပွဲတို့အတွက် ချို့ယွင်းချက်များ ရှိနေသည်။ ကမ္ဘာ့ရက်ဂ်ဘီ အဖွဲ့ချုပ်၏ လုပ်ငန်းပုံစံမှာ သုံးနှစ်လျှင် ဆုံးရှုံးမှုများနှင့် ရင်ဆိုင်ရလေ့ ရှိသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/29/world-rugby-butchered-rugby-world-cup-format-australia-2027",
-   "published": "2026-12-29T10:30:46Z"
-  },
-  {
-   "id": "a-176b3fc285d43c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Macaulay Culkin Says He and Catherine O’Hara Had ‘Lost Track’ of Each Other Before His Walk of Fame Ceremony, But They Began ‘Talking About Doing Some Stuff Together’",
-   "title_my": "မက်ကာလေး ကာလ်ကင်၏ ဂုဏ်ပြုကြယ်ပွင့် အခမ်းအနားမတိုင်မီ ကက်သရင်း အိုဟားရာနှင့် အဆက်အသွယ်ပြတ်တောက်သွားခဲ့သော်လည်း အတူတကွ ပူးပေါင်းလုပ်ဆောင်ရန် ဆွေးနွေးနေကြပြီဖြစ်ကြောင်း ပြောကြား",
-   "summary_my": "၂၀၂٣ ခုနှစ် ဒီဇင်ဘာလက ပြုလုပ်ခဲ့သော မက်ကာလေး ကာလ်ကင်၏ Walk of Fame ဂုဏ်ပြုပွဲတွင် ကက်သရင်း အိုဟားရာက ၎င်း၏ ငယ်ဘဝဇာတ်ကားဖော်အတွက် စိတ်လှုပ်ရှားဖွယ် မိန့်ခွန်းပြောကြားခဲ့သည်။ ယခုအခါ ကာလ်ကင်က ၎င်းတို့နှစ်ဦး အတူတကွ လက်တွဲလုပ်ကိုင်ရန် ဆွေးနွေးနေကြပြီဖြစ်ကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450/",
-   "published": "2026-12-29T10:20:20Z"
-  },
-  {
-   "id": "a-9cfe0189adc039",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cubans describe shrapnel falling on homes during US attack",
-   "title_my": "အမေရိကန်တို့၏ တိုက်ခိုက်မှုကြောင့် နေအိမ်များပေါ်သို့ ဗုံးစများ ကျရောက်ခဲ့ကြောင်း ကျူးဘားနိုင်ငံသားများ ပြောကြား",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
-   "published": "2026-12-29T10:18:34Z"
-  },
-  {
-   "id": "a-e4df85020c0d30",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Konate on Liverpool exit and wanting to become best in the world",
-   "title_my": "လီဗာပူးအသင်းမှ ထွက်ခွာခြင်းနှင့် ကမ္ဘာ့အကောင်းဆုံး ကစားသမားဖြစ်လိုခြင်းအကြောင်း ကိုနာတေး ပြောကြား",
-   "summary_my": "ရီးရဲလ်မက်ဒရစ်အသင်းတွင် ကမ္ဘာ့အကောင်းဆုံး ဗဟိုနောက်ခံလူ ဖြစ်လာရန် ရည်မှန်းထားကြောင်းနှင့် လီဗာပူးအသင်းမှ ထွက်ခွာရခြင်းမှာ ပရိသတ်များ ထင်ကြေးပေးနေသကဲ့သို့ မဟုတ်ကြောင်း ኢဘရာဟီမာ ကိုနာတေးက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o",
-   "published": "2026-12-29T10:11:39Z"
-  },
-  {
-   "id": "a-b2fcc793a918b2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Africa’s cocoa farmers should not foot Europe’s green bill",
-   "title_my": "အာဖရိက ကိုကိုးစိုက်တောင်သူများသည် ဥရောပ၏ ပတ်ဝန်းကျင်ဆိုင်ရာ စည်းမျဉ်းများအတွက် ကုန်ကျစရိတ်ကို မခံသင့်",
-   "summary_my": "ဥရောပသမဂ္ဂ၏ စည်းမျဉ်းအသစ်များအရ ကိုကိုးမည်သည့်နေရာတွင် စိုက်ပျိုးသည်ကို သက်သေပြရန် တောင်းဆိုထားသော်လည်း တောင်သူများအား ထိုအတွက် လျော်ကြေးပေးရန် မတောင်းဆိုထားပေ။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
-   "published": "2026-12-29T10:03:12Z"
-  },
-  {
-   "id": "a-feaf296e3c483e",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Why 2026 was the best year for gamer cinema yet",
-   "title_my": "ဂိမ်းအခြေပြု ရုပ်ရှင်များအတွက် ၂၀၂٦ ခုနှစ်သည် အကောင်းဆုံးနှစ်ဖြစ်ရခြင်း အကြောင်းရင်း",
-   "summary_my": "ယခုနှစ်အတွင်း ထွက်ရှိသည့် ရုပ်ရှင်များသည် ဂိမ်းကစားရသကဲ့သို့ ခံစားရစေခဲ့ပြီး Zelda နှင့် Elden Ring ဇာတ်ကားများဖြင့် ဤလမ်းကြောင်းကို ဆက်လက်သယ်ဆောင်သွားမည် ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/29/why-2026-was-the-best-year-for-gamer-cinema-yet",
-   "published": "2026-12-29T10:00:47Z"
   }
  ]
 }
