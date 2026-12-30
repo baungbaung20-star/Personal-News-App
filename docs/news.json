@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-30T01:01:43Z",
+ "updated": "2026-12-30T01:31:30Z",
  "articles": [
+  {
+   "id": "a-5766f4c12a78ce",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Google says cutting-edge AI code stolen in Christmas hack",
+   "title_my": "ခရစ္စမတ်ကာလ ဟက်ကာတိုက်ခိုက်မှုတစ်ခုတွင် ခေတ်မီဆန်းသစ်သော AI ကုဒ်များ ခိုးယူခံခဲ့ရကြောင်း Google ပြောကြား",
+   "summary_my": "ယခုကဲ့သို့ ဖောက်ထွင်းခံရမှုသည် တိုးတက်လာသော AI စနစ်အသစ်များနှင့် ဆက်စပ်နေသည့် ဆိုက်ဘာတိုက်ခိုက်မှုများကို ပိုမိုများပြားလာစေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+   "published": "2026-12-30T01:21:01Z"
+  },
+  {
+   "id": "a-fba7125b2db318",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+   "title_my": "ဗင်နီဇွဲလားသမ္မတ Nicolas Maduro နှင့် ဆက်စပ်သည်ဟုစွပ်စွဲခံရသူ စီးပွားရေးလုပ်ငန်းရှင်တစ်ဦးကို အမေရိကန်ဖမ်းဆီး",
+   "summary_my": "Maduro ၏ သမ္မတသက်တမ်းကာလအတွင်း စာချုပ်များရရှိရန်အတွက် လာဘ်ပေးလာဘ်ယူမှုပြုလုပ်ခဲ့သည်ဟု Walid Badih El Hage ကို အမေရိကန်တရားရေးဌာနက စွပ်စွဲထားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+   "published": "2026-12-30T01:13:25Z"
+  },
   {
    "id": "a-fc9e43dd714f6d",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "ဤဆောင်းပါးတွင် Netflix တွင် ပြသနေသော ရုပ်ရှင်ဇာတ်ကားအတွက် အဓိကဇာတ်ကွက်များ ပါဝင်သည်။",
    "url": "https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317/",
    "published": "2026-12-29T00:09:01Z"
-  },
-  {
-   "id": "a-59a0c26dce3d92",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "How Canada is turning its cultural hits into a soft power play",
-   "title_my": "ကနေဒါနိုင်ငံသည် ၎င်း၏ ယဉ်ကျေးမှုဆိုင်ရာ အောင်မြင်မှုများကို မည်သို့ 'Soft Power' အဖြစ် ပြောင်းလဲအသုံးပြုနေသနည်း",
-   "summary_my": "Heated Rivalry နှင့် You Can See Everything အစရှိသည့် လက်ရာများဖြင့် ကနေဒါဇာတ်လမ်းပြောပြသူများသည် 2026 ခုနှစ်တွင် ထိပ်ဆုံးမှ ရပ်တည်ခဲ့ပြီး နိုင်ငံ၏ အချုပ်အခြာအာဏာကို ပြသရန် ယဉ်ကျေးမှုကို အသုံးချခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo",
-   "published": "2026-12-29T00:08:40Z"
-  },
-  {
-   "id": "a-4ee68949cba658",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-   "title_my": "ဟာဆီနာ၏ အောင်မြင်မှုမရှိခဲ့သော ပြည်တော်ပြန်ခရီးက ဘင်္ဂလားဒေ့ရှ်အပေါ် အိန္ဒိယ၏ လောင်းကြေးကို စမ်းသပ်နေ",
-   "summary_my": "ဟာဆီနာ၏ ပြည်တော်ပြန်ရန် ကြိုးပမ်းမှု မအောင်မြင်ခြင်းက အဝါမီလိဂ်အပေါ် အိန္ဒိယ၏ အန္တရာယ်များသော လောင်းကြေးကို ဖော်ပြနေပြီး ဒါကာနှင့် ဆက်ဆံရေးကို တင်းမာစေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
-   "published": "2026-12-29T00:02:30Z"
   }
  ]
 }
