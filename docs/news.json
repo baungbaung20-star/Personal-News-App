@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-30T07:02:07Z",
+ "updated": "2026-12-30T07:33:12Z",
  "articles": [
+  {
+   "id": "a-39f5731ce1a02c",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "How raising cows taught city school kids about their food",
+   "title_my": "နွားမွေးမြူခြင်းက မြို့ပြကျောင်းသားလေးတွေကို အစားအစာအကြောင်း ဘယ်လိုသင်ပေးခဲ့သလဲ",
+   "summary_my": "မြို့ပြကျောင်းသားလေးဦးသည် နွားငယ်များကို မွေးမြူခဲ့ပြီးနောက် သားသတ်ရုံသို့ ပို့ဆောင်ခဲ့ပုံအကြောင်းဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo",
+   "published": "2026-12-30T07:25:07Z"
+  },
+  {
+   "id": "a-e9c029719f129f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+   "title_my": "ဆုရသြစတြေးလျစာရေးဆရာ၏ AI အသုံးပြုမှု စွပ်စွဲချက်ကြောင့် မဂ္ဂဇင်းက ဝတ္ထုများကို ဖယ်ရှား",
+   "summary_my": "Kailum Graves ၏ ဝတ္ထုများသည် AI ဖြင့် ရေးသားထားခြင်းဖြစ်သည်ဟူသော စိုးရိမ်ဖွယ်ရာ စွပ်စွဲချက်များကြောင့် ၎င်းတို့ကို ဖယ်ရှားလိုက်ရကြောင်း မဂ္ဂဇင်းက ပြောကြားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
+   "published": "2026-12-30T07:09:20Z"
+  },
+  {
+   "id": "a-9ea8d5bed53d9d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "New Zealand denied historic Test series win over Australia by rain",
+   "title_my": "မိုးရွာသွန်းမှုကြောင့် သြစတြေးလျကို အနိုင်ယူမည့် နယူးဇီလန်၏ သမိုင်းဝင် Test စီးရီး အခွင့်အရေး လက်လွတ်",
+   "summary_my": "Adelaide တွင် အနိုင်ရပြီးနောက် ၄ ပွဲကစားရမည့် စီးရီးတွင် ၁-၀ ဖြင့် ဦးဆောင်နေသော နယူးဇီလန်အသင်းသည် ၁၉၈၅-၈၆ ခုနှစ်နောက်ပိုင်း သြစတြေးလျတွင် စီးရီးတစ်ခုမျှ အနိုင်မရရှိသေးပေ။",
+   "url": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
+   "published": "2026-12-30T06:56:51Z"
+  },
   {
    "id": "a-756ab0c16a71d2",
    "source": "BBC Business",
@@ -160,6 +190,16 @@
    "summary_my": "ကျူးဘားက အမေရိကန်နှင့် ဆွေးနွေးပွဲများ မပြုလုပ်ခဲ့ကြောင်း ငြင်းဆိုခဲ့ပြီး ၎င်းတို့အနေဖြင့် တိုက်ခိုက်ရေး လက်နက်များကို တည်ဆောက်နေသည်ဆိုသော ထရမ့်၏ ပြောဆိုချက်မှာ မှားယွင်းကြောင်း ပယ်ချခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
    "published": "2026-12-30T05:30:00Z"
+  },
+  {
+   "id": "a-735bdb3b1b1a36",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Where are Banksy's Spraycation artworks five years on?",
+   "title_my": "Banksy ၏ Spraycation အနုပညာလက်ရာများ ၅ နှစ်အကြာတွင် မည်သည့်နေရာသို့ ရောက်ရှိနေသနည်း",
+   "summary_my": "အနုပညာရှင်တစ်ဦးက East Anglian ကမ်းရိုးတန်းသို့ ခရီးသွားစဉ် ဖန်တီးခဲ့သော လက်ရာအချို့ကို ယခုတိုင် မြင်တွေ့နိုင်သေးသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cx5y1z5rdg3do",
+   "published": "2026-12-30T05:22:45Z"
   },
   {
    "id": "a-b169dba35971ea",
@@ -1992,6 +2032,16 @@
    "published": "2026-12-29T13:57:14Z"
   },
   {
+   "id": "a-1605228a383bb9",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Guy Ritchie estate investigated over bird flu rule",
+   "title_my": "Guy Ritchie ၏ အိမ်ခြံမြေတွင် ငှက်ဖျားရောဂါဆိုင်ရာ စည်းမျဉ်းချိုးဖောက်မှုဖြင့် စုံစမ်းစစ်ဆေး",
+   "summary_my": "မြေပြင်ပေါ်တွင် အစာများဖြန့်ကျဲထားမှုကြောင့် Guy Ritchie ၏ အမဲလိုက်ခြံသည် ငှက်ဖျားရောဂါဆိုင်ရာ စည်းမျဉ်းများကို ချိုးဖောက်သည်ဟူသော စွပ်စွဲချက်များနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6lyyjnxj509o",
+   "published": "2026-12-29T13:51:11Z"
+  },
+  {
    "id": "a-bac021b2e7ad71",
    "source": "Al Jazeera",
    "category": "world",
@@ -2950,56 +3000,6 @@
    "summary_my": "အီရန်နိုင်ငံခြားရေးဝန်ကြီး အဘက်စ် အရာ့ချ်ချီက အမေရိကန်သည် ကမ္ဘာ့ငြိမ်းချမ်းရေးအတွက် 'အရေးပါပြီး အရေးပေါ် ခြိမ်းခြောက်မှုတစ်ခု' ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
    "published": "2026-12-29T05:45:00Z"
-  },
-  {
-   "id": "a-da83fb12d5b656",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Play allowed to continue despite temperatures soaring above 40C at MCG",
-   "title_my": "MCG တွင် အပူချိန် 40C ကျော်လွန်နေသော်လည်း ပွဲစဉ်ကို ဆက်လက်ယှဉ်ပြိုင်ခွင့်ပြု",
-   "summary_my": "တတိယမြောက် Test ပွဲစဉ်၏ စတုတ္ထမြောက်နေ့တွင် အလွန်အမင်း အပူချိန်မြင့်တက်မှုနှင့် ကြုံတွေ့ခဲ့ရသော်လည်း ပွဲကို ဆက်လက်ကစားခဲ့သည်။ အထူးရေသောက်ချိန်များ ပံ့ပိုးပေးခဲ့သော်လည်း ပွဲရပ်တန့်မည့် သတ်မှတ်ချက် မရှိခဲ့ပေ။",
-   "url": "https://www.theguardian.com/sport/2026/dec/29/play-allowed-to-continue-despite-temperatures-soaring-above-40c-at-mcg",
-   "published": "2026-12-29T05:43:10Z"
-  },
-  {
-   "id": "a-a421c5e84861f9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Thousands march in Havana to condemn US military strikes",
-   "title_my": "အမေရိကန်၏ စစ်ရေးအရ တိုက်ခိုက်မှုများကို ရှုတ်ချရန် ဟافားနားမြို့တွင် လူထောင်ပေါင်းများစွာ ချီတက်ဆန္ဒပြ",
-   "summary_my": "ကျူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများကို ရှုတ်ချရန်အတွက် သမ္မတ မီဂွယ် ဒီယက်ဇ်-ကာနယ်နှင့်အတူ ကျူးဘားလူမျိုး ထောင်ပေါင်းများစွာ ဟာဗားနားမြို့တွင် ချီတက်ဆန္ဒပြခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
-   "published": "2026-12-29T05:22:18Z"
-  },
-  {
-   "id": "a-79473af1716789",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "title_my": "နယ်စပ်ဖြတ်ကျော် ပဋိပက္ခအတွက် စိုးရိမ်မှုများ မြင့်တက်လာချိန်တွင် ဆူဒန်မှ စိုးရိမ်ဖွယ်ရာ သတင်းများကို ကုလသမဂ္ဂ သတိပေး",
-   "summary_my": "အီသီယိုးပီးယားနယ်စပ်အနီး တိုက်ပွဲများကြောင့် လူသေဆုံးမှုများနှင့် လူထောင်ပေါင်းများစွာ ထွက်ပြေးတိမ်းရှောင်နေရမှုအပေါ် ကုလသမဂ္ဂ လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အကြီးအကဲက စိုးရိမ်ကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
-   "published": "2026-12-29T05:11:42Z"
-  },
-  {
-   "id": "a-3035d8a7440540",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-   "title_my": "APOD - ၂၀၂၆ ဒီဇင်ဘာ ၂၉ – ယူရေးနပ်စ်ဂြိုဟ်၏ ကွင်းများနှင့် ဂြိုဟ်ရံလများ",
-   "summary_my": "စကြဝဠာကို ဖော်ထုတ်လေ့လာကြပါစို့။ စိတ်ဝင်စားဖွယ်ကောင်းသော ကျွန်ုပ်တို့၏ စကြဝဠာနှင့်ပတ်သက်သည့် ရုပ်ပုံ သို့မဟုတ် ဓာတ်ပုံအသစ်များကို ပညာရှင် နက္ခတ္တဗေဒပညာရှင်တစ်ဦး ရေးသားထားသော အကျဉ်းချုပ် ရှင်းလင်းချက်များနှင့်အတူ နေ့စဉ် ဖော်ပြပေးနေပါသည်။",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-   "published": "2026-12-29T05:05:00Z"
-  },
-  {
-   "id": "a-c9e1a85404ced8",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "US sports in 2026 showcased on-field magic … and a creeping fear of the outside world",
-   "title_my": "၂၀၂၆ ခုနှစ် အမေရိကန် အားကစားလောကတွင် အံ့သြဖွယ်ရာများနှင့် ပြင်ပကမ္ဘာကို ကြောက်ရွံ့မှုများ ထင်ဟပ်လာ",
-   "summary_my": "ယခုနှစ် အားကစားလောကတွင် ထူးချွန်သည့် အခိုက်အတໍဲများစွာ ရှိခဲ့သော်လည်း အခြားနိုင်ငံများကို ရန်သူ သို့မဟုတ် ကြိုးဆွဲခံ အရုပ်များအဖြစ် မြင်လာသည့် လက္ခဏာများလည်း ရှိနေသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/29/us-sports-2026",
-   "published": "2026-12-29T05:00:40Z"
   }
  ]
 }
