@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-30T15:03:35Z",
+ "updated": "2026-12-30T15:33:50Z",
  "articles": [
+  {
+   "id": "a-d790ec403df2c2",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "How to get the AI pop-ups in your Google Docs to go away",
+   "title_my": "Google Docs တွင် ပေါ်လာသည့် AI pop-up များကို မပေါ်အောင် လုပ်ဆောင်နည်း",
+   "summary_my": "စိတ်အနှောင့်အယှက်ဖြစ်စေသော \"write with Gemini\" pop-up များကို ပိတ်ထားရန် သင်လုပ်ဆောင်ရမည့်အချက်များဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "published": "2026-12-30T15:27:00Z"
+  },
+  {
+   "id": "a-41f4a66d4985f9",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+   "title_my": "Snapchat သည် ကလေးသူငယ်များအတွက် နေ့စဉ်အသုံးပြုချိန် မိနစ် ၉၀ သတ်မှတ်မည်",
+   "summary_my": "Snapchat သည် အမေရိကန်ပြည်နယ်များ၏ ကလေးသူငယ်လုံခြုံရေးဆိုင်ရာ သဘောတူညီချက်အရ ဆယ်ကျော်သက်များအတွက် နေ့စဉ်အသုံးပြုချိန် မိနစ် ၉၀ သတ်မှတ်ခြင်းနှင့် ညဘက်တွင် ကန့်သတ်ချက်များ ပြုလုပ်သွားမည်ဖြစ်သည်။ ထို့အပြင် အမေရိကန်ပြည်နယ်နှင့် နယ်မြေပေါင်း ၃၉ ခုသို့ ဒေါ်လာ ၃၅၀ သန်း လျော်ကြေးပေးသွားမည်ဟု ဗုဒ္ဓဟူးနေ့က ကြေညာခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+   "published": "2026-12-30T15:23:46Z"
+  },
+  {
+   "id": "a-4b0c7073aea3d7",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’",
+   "title_my": "Zach Bryan နှင့် ဇနီးဖြစ်သူတို့ ပထမဆုံးရင်သွေးရတော့မည်",
+   "summary_my": "အဆိုတော် Zach Bryan သည် ပြီးခဲ့သည့် ဒီဇင်ဘာလက စပိန်နိုင်ငံ၊ ဆန်ဆီဘက်စတီယန်မြို့တွင် ဇနီးဖြစ်သူ Samantha Leonard နှင့် လျှို့ဝှက်စွာ လက်ထပ်ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/zach-bryan-expecting-first-child-1235685043/",
+   "published": "2026-12-30T15:13:35Z"
+  },
+  {
+   "id": "a-3b925770f9356f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+   "title_my": "ဘဏ္ဍာရေးအခက်အခဲကြောင့် အိန္ဒိယလေကြောင်းလိုင်း SpiceJet လေကြောင်းခရီးစဉ်များ ဆက်လက်ရပ်နား",
+   "summary_my": "SpiceJet သည် ဒီဇင်ဘာ ၅ ရက်မှ ဇန်နဝါရီ ၂၁ ရက်အထိ လေကြောင်းခရီးစဉ်အားလုံးကို ဖျက်သိမ်းလိုက်သော်လည်း ကုမ္ပဏီကို ကယ်တင်ရန် ဆွေးနွေးမှုများ ဆက်လက်လုပ်ဆောင်နေကြောင်း ပူးတွဲတည်ထောင်သူက ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
+   "published": "2026-12-30T15:08:04Z"
+  },
+  {
+   "id": "a-75a2146c9c5039",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Who Voted for the 100 Best Phish Songs",
+   "title_my": "Phish တီးဝိုင်း၏ အကောင်းဆုံးသီချင်း ၁၀၀ ကို မည်သူတို့ ရွေးချယ်ခဲ့သနည်း",
+   "summary_my": "Phish တီးဝိုင်း၏ အကောင်းဆုံးသီချင်းများကို အဆင့်သတ်မှတ်ပေးရန် ကျွမ်းကျင်သူပရိသတ်အုပ်စုတစ်စုကို ကျွန်ုပ်တို့ မေးမြန်းခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-features/voters-best-phish-songs-1235684658/",
+   "published": "2026-12-30T15:03:54Z"
+  },
+  {
+   "id": "a-6398e1d109b471",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Germany questions legality of US strikes on Cuba",
+   "title_my": "ကျူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများသည် ဥပဒေနှင့်ညီညွတ်မှုရှိမရှိ ဂျာမနီမေးခွန်းထုတ်",
+   "summary_my": "ကျူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများသည် နိုင်ငံတကာဥပဒေအရ အခြေခံမရှိကြောင်း ဂျာမနီက ပြောကြားသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+   "published": "2026-12-30T15:02:12Z"
+  },
+  {
+   "id": "a-a51bfd52842614",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "The 100 Best Phish Songs",
+   "title_my": "Phish တီးဝိုင်း၏ အကောင်းဆုံးသီချင်း ၁၀၀",
+   "summary_my": "အဆိုပါတီးဝိုင်း၏ ထူးခြားသောတေးဂီတများ၊ စာသားများနှင့် အကောင်းဆုံးဖျော်ဖြေမှုများကို စုစည်းဖော်ပြထားသည်။",
+   "url": "https://www.rollingstone.com/music/music-lists/best-phish-songs-1235674633/",
+   "published": "2026-12-30T15:01:51Z"
+  },
   {
    "id": "a-c2ca126710bc40",
    "source": "Variety",
@@ -10,6 +80,16 @@
    "summary_my": "Clint Eastwood ၏ သားသမီးများထဲတွင် အကြီးဆုံးဖြစ်ပြီး မွေးစက အစားစားခံခဲ့ရကာ နောက်ပိုင်းတွင် ရုပ်ရှင်မင်းသားဖခင်နှင့် ပြန်လည်ဆုံတွေ့ခဲ့ရသော Laurie Murray သည် အသက် 96 နှစ်အရွယ် ဖခင်ဖြစ်သူ ကွယ်လွန်ပြီး တစ်ပတ်အကြာတွင် ၎င်းတို့နှစ်ဦး၏ ဓာတ်ပုံများကို မျှဝေခဲ့သည်။ Murray ကို 1954 ခုနှစ် ဖေဖော်ဝါရီလ 11 ရက်နေ့တွင် မွေးဖွားခဲ့ပြီး Eastwood နှင့် လမ်းခွဲခဲ့ကြပြီးနောက် ၎င်း၏မိခင်က Eastwood ကို အသိမပေးဘဲ မွေးစားရန် ပေးအပ်ခဲ့ခြင်းဖြစ်သည်။",
    "url": "https://variety.com/2026/film/news/clint-eastwood-daughter-adopted-photos-death-1236986007/",
    "published": "2026-12-30T15:00:42Z"
+  },
+  {
+   "id": "a-471aa77f32f981",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+   "title_my": "Virginie Efira ၏ သရုပ်ဆောင်ဘဝနှင့် အတွေ့အကြုံများ",
+   "summary_my": "ပြင်သစ် Pop Idol အစီအစဉ်တင်ဆက်သူဟောင်းမှ ဆုရသရုပ်ဆောင်တစ်ဦးဖြစ်လာသည့် Virginie Efira သည် သူမ၏ အောင်မြင်မှုများကို ဒါရိုက်တာများ၏ ကျေးဇူးဟု ဆိုသည်။ သူမသည် ငယ်စဉ်ကတည်းက သရုပ်ဆောင်ဖြစ်ချင်ခဲ့သော်လည်း ယုံကြည်မှုအားနည်းခြင်းကြောင့် ရုပ်သံတင်ဆက်သူအဖြစ် လုပ်ကိုင်ခဲ့ရသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+   "published": "2026-12-30T15:00:23Z"
   },
   {
    "id": "a-4a2a24b3eddfa3",
@@ -29,6 +109,16 @@
    "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး တေးဂီတများ - ဝန်ထမ်းများ၏ ရွေးချယ်မှု",
    "summary_my": "Rolling Stone ဝန်ထမ်းများသည် ယခုနှစ်တွင် မည်သည့်သီချင်းများကို နားထောင်ခဲ့ကြသနည်း။ အဖြေများသည် သင့်ကို အံ့သြစေလိမ့်မည်။",
    "url": "https://www.rollingstone.com/music/music-features/best-music-2026-rolling-stone-staff-albums-1235680196/",
+   "published": "2026-12-30T15:00:00Z"
+  },
+  {
+   "id": "a-220a06dd19022d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
+   "title_my": "Chernobyl သို့ ခရီးစဉ် - Exclusion Zone အတွင်းသို့ ယဉ်ကျေးမှုဆိုင်ရာ ခရီးတစ်ခု",
+   "summary_my": "နျူကလီးယားဘေးအန္တရာယ်ဖြစ်ပွားပြီး နှစ် ၄၀ အကြာတွင် လူတစ်ဦးသည် စစ်ပွဲကြားမှ ပျောက်ကွယ်လုနီးပါးဖြစ်နေသော ယဉ်ကျေးမှုများကို ထိန်းသိမ်းရန် Exclusion Zone သို့ ပြန်လည်သွားရောက်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
    "published": "2026-12-30T15:00:00Z"
   },
   {
@@ -2910,96 +3000,6 @@
    "summary_my": "ချီလီနိုင်ငံ၏ ပတ်ဝန်းကျင်ထိန်းသိမ်းရေးဆိုင်ရာ ကြီးကြပ်သူများသည် ဇန်နဝါရီ 15 ရက်အထိ အဆိုပါနေရာတွင် လုပ်ငန်းလည်ပတ်မှုများကို ရပ်ဆိုင်းထားရန် ထပ်မံအတည်ပြုခဲ့သည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
    "published": "2026-12-29T15:52:50Z"
-  },
-  {
-   "id": "a-3356ee0b1b6c0d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "UK 'can't support' US strikes on Cuba, says Burnham",
-   "title_my": "ယူကေအနေဖြင့် ကျူးဘားအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုကို မထောက်ခံနိုင်ကြောင်း ဘန်းဟမ်းက ပြော",
-   "summary_my": "အမေရိကန်၏ စစ်ရေးအရ အရေးယူမှုကို အကြောင်းပြချက်ခိုင်လုံစေမည့် အထောက်အထားများကို ယူကေအစိုးရက မတွေ့ရှိရသေးကြောင်း ဝန်ကြီးချုပ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o",
-   "published": "2026-12-29T15:51:58Z"
-  },
-  {
-   "id": "a-75cbfe3ce26fb4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Gaza photographer: Wedding photos become reminders of life cut short",
-   "title_my": "ဂါဇာဓာတ်ပုံဆရာ၏ မင်္ဂလာဆောင်ဓာတ်ပုံများမှာ တိုတောင်းသွားသော ဘဝများ၏ အမှတ်တရဖြစ်လာ",
-   "summary_my": "ဂါဇာဓာတ်ပုံဆရာ Lina al-Agha ၏ မင်္ဂလာဆောင်ဓာတ်ပုံများသည် စောစီးစွာဆုံးပါးသွားရသူများ၏ အမှတ်တရများအဖြစ် ပြောင်းလဲသွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-   "published": "2026-12-29T15:50:54Z"
-  },
-  {
-   "id": "a-bb7cf6f444d239",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "AI will get cheaper to use, and pricier to build, in 2027",
-   "title_my": "၂၀27 ခုနှစ်တွင် AI သုံးစွဲစရိတ် သက်သာလာမည်ဖြစ်ပြီး တည်ဆောက်စရိတ်မှာမူ ပိုမိုကြီးမြင့်လာမည်",
-   "summary_my": "၂၀27 ခုနှစ်တွင် ဉာဏ်ရည်တုသုံးစွဲမှုစရိတ် သက်သာလာမည်ဖြစ်ပြီး အခြေခံအဆောက်အအုံများ စုစည်းလာကာ ထိပ်တန်းဓာတ်ခွဲခန်းများအပေါ် စျေးနှုန်းပိုင်းဆိုင်ရာ ဖိအားများ ကျရောက်လာမည်ဟု AI ရင်းနှီးမြှုပ်နှံသူများနှင့် တည်ထောင်သူများက ခန့်မှန်းထားကြသည်။",
-   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-   "published": "2026-12-29T15:45:00Z"
-  },
-  {
-   "id": "a-3ce54f376712ac",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-   "title_my": "ပြည်သူ့စစ်များကို ထိန်းချုပ်ရေးနှင့်ပတ်သက်၍ ဘაღဒက်နှင့် နားလည်မှုလွဲမှားမှုများ ရှိနေကြောင်း အီရန် ပြော",
-   "summary_my": "ကတ္တဘ် ဟစ်ဇ်ဘိုလာ အပါအဝင် အီရန်က ကျောထောက်နောက်ခံပေးထားသည့် အင်အားကြီး လက်နက်ကိုင်အုပ်စုများကို ဖျက်သိမ်းရန် အီရတ်က ကြိုးပမ်းလာသဖြင့် တင်းမာမှုများ မြင့်တက်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
-   "published": "2026-12-29T15:32:13Z"
-  },
-  {
-   "id": "a-7f944f5ff2eb0f",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Dramatic, Colorful Scene in Orion A",
-   "title_my": "ඔရီယွန် အေ ၏ ရောင်စုံရင်သပ်ရှုမောဖွယ် မြင်ကွင်း",
-   "summary_my": "ဧရာမ ကြယ်တာရာကြားခံ ဓာတ်ငွေ့နှင့် ဖုန်မှုန့်တိမ်တိုက်တစ်ခုဖြစ်သော Orion A ကို ၂၀26 ခုနှစ် ဒီဇင်ဘာလ 16 ရက်နေ့က ထုတ်ပြန်ခဲ့သည့် ဤဓာတ်ပုံတွင် ဖော်ပြထားသည်။ ဤကဲ့သို့သော တိမ်တိုက်များသည် ကြယ်အသစ်များ ဖြစ်ပေါ်ရန်အတွက် အကောင်းဆုံးနေရာများ ဖြစ်ကြသည်။",
-   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-   "published": "2026-12-29T15:23:02Z"
-  },
-  {
-   "id": "a-6e594f5635eed9",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Cardiff recall Wilde from Ospreys ahead of Welsh derby",
-   "title_my": "ဝေလဒါဘီပွဲမတိုင်မီ Ospreys မှ Wilde ကို Cardiff ပြန်လည်ခေါ်ယူ",
-   "summary_my": "ဂျာရော့ အီဗန်စ် ဒဏ်ရာရရှိသွားပြီးနောက် Cardiff Rugby အသင်းသည် ဖြတ်သန်းကစားသမား ဟာရီ ဝိုင်းကို Ospreys အသင်းမှ ပြန်လည်ခေါ်ယူခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3y005vkxr2lo",
-   "published": "2026-12-29T15:18:01Z"
-  },
-  {
-   "id": "a-0d29facb2a15b7",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Co-op ram-raid gang sentenced for shop attacks",
-   "title_my": "Co-op ဆိုင်များကို ဝင်ရောက်တိုက်ခိုက်ခဲ့သည့် ဓားပြအဖွဲ့ ပြစ်ဒဏ်ချမှတ်ခံရ",
-   "summary_my": "၂၀25 ခုနှစ် ဇန်နဝါရီလနှင့် မတ်လကြားတွင် ဆိုင်အမျိုးမျိုးမှ ပေါင် 50000 ကျော် ခိုးယူခံခဲ့ရကြောင်း တရားရုံးတွင် ထွက်ဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o",
-   "published": "2026-12-29T15:14:44Z"
-  },
-  {
-   "id": "a-5e235b6dda3af8",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Roger Waters, Tom Morello, Garbage’s Shirley Manson Criticize U.S.’s Cuba Strikes",
-   "title_my": "ရိုဂျာဝါတာ့စ်၊ တမ်မိုရယ်လိုနှင့် Garbage အဖွဲ့မှ ရှာလီမန်ဆန်တို့ အမေရိကန်၏ ကျူးဘားနိုင်ငံအပေါ် တိုက်ခိုက်မှုကို ဝေဖန်",
-   "summary_my": "အမေရိကန်သည် လူသတ်မှုကျူးလွန်သည့် ရာဇဝတ်ကောင်နှင့် အကြမ်းဖက်နိုင်ငံတစ်ခုဖြစ်ကြောင်း Rage Against the Machine အဖွဲ့ဟောင်း၏ ဂစ်တာပညာရှင် တမ်မိုရယ်လိုက ရေးသားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/roger-waters-tom-morello-shirley-manson-us-cuba-strikes-1235684592/",
-   "published": "2026-12-29T15:12:58Z"
-  },
-  {
-   "id": "a-f136b25a7de0b5",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "South Africa's Markram fined after bat hits fan",
-   "title_my": "ပရိသတ်ကို လင်းနို့တံဖြင့် ထိမိခဲ့သည့် တောင်အာဖရိကကစားသမား မာ့ခ်ရမ် ဒဏ်ငွေရိုက်ခံရ",
-   "summary_my": "တောင်အာဖရိကအဖွင့်ဘက်စမန် အေဒင် မာ့ခ်ရမ်သည် လင်းနို့တံကို ပစ်ချလိုက်ရာမှ ကာဗွန်မှန်ထွက်ကာ အင်္ဂလန်ပရိသတ်တစ်ဦးကို ထိမိခဲ့သဖြင့် ပွဲစရိတ်၏ ၂၀ ရာခိုင်နှုန်း ဒဏ်ငွေရိုက်ခံခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go",
-   "published": "2026-12-29T15:11:28Z"
   }
  ]
 }
