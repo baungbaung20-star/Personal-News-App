@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-30T16:03:28Z",
+ "updated": "2026-12-30T16:33:26Z",
  "articles": [
+  {
+   "id": "a-5de84ffff17fbf",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+   "title_my": "ကျوباသည် အင်ပါယာရှေ့တွင် ဒူးထောက်မည်မဟုတ်ကြောင်း သမ္မတ Díaz-Canel ပြောကြား",
+   "summary_my": "အမေရိကန်စစ်တပ်က ကျوباရေယာဉ်ကျင်းတစ်ခုကို တိုက်ခိုက်ပြီး နှစ်ရက်အကြာတွင် ကျوباသမ္မတက တုံ့ပြန်ပြောဆိုခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+   "published": "2026-12-30T16:12:12Z"
+  },
+  {
+   "id": "a-ded40ec5b0d45c",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘La Bola Negra’ Becomes the Second Highest-Grossing Spanish Movie of All Time in Spain",
+   "title_my": "“La Bola Negra” သည် စပိန်နိုင်ငံ၏ အချိန်နှင့်တစ်ပြေးညီ ဝင်ငွေအများဆုံး စပိန်ရုပ်ရှင် ဒုတိယမြောက် ဖြစ်လာ",
+   "summary_my": "အော်စကာ၊ ဂိုးလ်ဒนဝှိစ့်နှင့် Goya ဆုပေးပွဲများ၏ အရှိန်အဟုန်ကြောင့် Javier Calvo နှင့် Javier Ambrossi တို့၏ “La Bola Negra” ရုပ်ရှင်သည် ဝင်ငွေအများဆုံး ဒေသတွင်းရုပ်ရှင်စာရင်းဝင် ဖြစ်လာခဲ့သည်။",
+   "url": "https://variety.com/2026/film/global/la-bola-negra-second-biggest-spanish-hit-ever-in-spain-1236986018/",
+   "published": "2026-12-30T16:11:06Z"
+  },
+  {
+   "id": "a-909fa2b9a78679",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
+   "title_my": "ပင်လယ်ပြင်ညစ်ညမ်းမှုကို မီးမောင်းထိုးပြရန် ကမ်းတင်ခဲ့သော ဝေလငါးများကို အသုံးပြုသည့် ရုပ်လုံးဖော်ပြပွဲ ကျင်းပ",
+   "summary_my": "စကော့တလန်ကမ်းရိုးတန်းတွင် ကမ်းတင်ခဲ့သော ဝေလငါးအရိုးများကို အသုံးပြုထားသော အနုပညာလက်ရာများက ရေအောက်ဆူညံသံများ၏ သက်ရောက်မှုကို ဖော်ပြနေသည်။",
+   "url": "https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans",
+   "published": "2026-12-30T16:00:24Z"
+  },
+  {
+   "id": "a-0776528c15a7e4",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+   "title_my": "အီရန်ကျောထောက်နောက်ခံပြု Kataib Hezbollah အပေါ် အီရတ်နိုင်ငံက မည်မျှအထိ ထိန်းချုပ်နိုင်ပြီနည်း",
+   "summary_my": "ဘაღဒါတ်မြို့နှင့် Kataib Hezbollah တို့သည် လက်နက်ဖြုတ်သွေိးရေး ဆွေးနွေးပွဲများ ဆက်လက်လုပ်ဆောင်နေပြီး ပြည်သူ့စစ်များကို နိုင်ငံတော်၏ ထိန်းချုပ်မှုအောက်သို့ ယူဆောင်လာရန် ကြိုးပမ်းနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+   "published": "2026-12-30T15:56:32Z"
+  },
+  {
+   "id": "a-b9e720525159ee",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+   "title_my": "အားလပ်ရက်များအပြီး ကိုယ့်ကိုယ်ကိုယ် ဆုချမလား။ Oura Ring 5 နှင့် RingConn Gen 3 တို့ကို နှိုင်းယှဉ်ချက်",
+   "summary_my": "နှစ်ခုစလုံးတွင် အားသာချက်များစွာ ရှိသော်လည်း သင့်အတွက် ပိုမိုသင့်လျော်စေမည့် ကွာခြားချက်များ ရှိနေသည်။",
+   "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+   "published": "2026-12-30T15:43:18Z"
+  },
+  {
+   "id": "a-2ac99febce1d77",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Harry Potter’ Series Is Prioritizing ‘Kindness and Anti-Bullying’ Messages for ‘Obvious Reasons,’ Producer Says Amid J.K. Rowling Controversy",
+   "title_my": "‘Harry Potter’ ဇာတ်လမ်းတွဲသည် ထင်ရှားသော အကြောင်းပြချက်များကြောင့် ‘ကြင်နာမှုနှင့် အနိုင်ကျင့်မှုကို ဆန့်ကျင်သည့်’ မက်ဆေ့ဂျ်များကို ဦးစားပေးနေကြောင်းထုတ်လုပ်သူ ပြောကြား",
+   "summary_my": "ထုတ်လုပ်သူတစ်ဦး၏ ပြောကြားချက်အရ ဖန်တီးမှုအဖွဲ့သည် အဓိကတန်ဖိုး နှစ်ခုကို ဖรန်ချိုင်းဇာတ်လမ်းတွဲဆီသို့ ပြန်လည်ယူဆောင်လာရန် မျှော်လင့်နေကြောင်း သိရသည်။",
+   "url": "https://variety.com/2026/tv/news/harry-potter-anti-bullying-j-k-rowling-series-1236986002/",
+   "published": "2026-12-30T15:41:42Z"
+  },
+  {
+   "id": "a-b9d0741103a691",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Aldershot Town sack player after second red card in a month for wild tackles",
+   "title_my": "Aldershot Town အသင်းသည် တစ်လအတွင်း ကြမ်းတမ်းသည့် တိုက်စစ်ကြောင့် အနီကាតနှစ်ကြိမ်ပြခံရသည့် ကစားသမားကို အသင်းမှ ထုတ်ပယ်",
+   "summary_my": "ဂျမေရိကန်နောက်ခံလူ Tyrese Dyce သည် Worthing အသင်းနှင့်ပွဲစဉ်တွင် ကြမ်းတမ်းစွာ ဝင်ရောက်ဖျက်ထုတ်ခဲ့ပြီးနောက် အသင်းမှ ထုတ်ပယ်ခံခဲ့ရသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/30/aldershot-town-sack-tyrese-dyce-second-red-card-in-month",
+   "published": "2026-12-30T15:41:34Z"
+  },
+  {
+   "id": "a-341cedabf9709d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Bishop says more than 30 Christians beheaded in Mozambique",
+   "title_my": "မိုဇမ်ဘစ်တွင် ခရစ်ယာန်ဘာသာဝင် ၃၀ ကျော် ခေါင်းဖြတ်သတ်ခံရကြောင်း ეპစ်စကိုပယ် ဘုန်းတော်ကြီး ပြောကြား",
+   "summary_my": "နောက်ဆုံးဖြစ်ပွားခဲ့သော တိုက်ခိုက်မှုများသည် ကမ္ဘာတစ်ဝန်းမှ နိုင်ငံများ၏ ရှုတ်ချမှုကို ခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+   "published": "2026-12-30T15:35:16Z"
+  },
+  {
+   "id": "a-85eeceff8185f1",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Bloodhounds’ Star Rain Under Pressure to Scrap Myanmar New Year’s Eve Concert Over Organizer’s Alleged Military Ties",
+   "title_my": "မြန်မာ့နှစ်သစ်ကူးပွဲတော်တွင် သီဆိုဖျော်ဖြေရန် စီစဉ်ထားသော K-pop အဆိုတော် Rain အပေါ် စစ်ကောင်စီနှင့် ဆက်စပ်သည့် စွပ်စွဲချက်များကြောင့် ဖျက်သိမ်းရန် ဖိအားပေးမှုများရှိနေ",
+   "summary_my": "၂၀၂၁ ခုနှစ် စစ်တပ်အာဏာသိမ်းပြီးနောက်ပိုင်း ပြည်တွင်းစစ်ဖြစ်ပွားနေသော ရန်ကုန်မြို့တွင် ပြုလုပ်မည့် နှစ်သစ်ကူးပွဲတော်မှ နုတ်ထွက်ရန် ကုလသမဂ္ဂ လူ့အခွင့်အရေး ကျွမ်းကျင်သူနှင့် မြန်မာ့ဒီမိုကရေစီ အရေးလှုပ်ရှားသူများက K-pop အဆိုတော် Rain အား ဖိအားပေးလျက်ရှိသည်။ ကုလသမဂ္ဂ လူ့အခွင့်အရေးဆိုင်ရာ အထူးကိုယ်စားလှယ် Kelley Currie က အဆိုပါ ဖျော်ဖြေပွဲနှင့် ပတ်သက်၍ သတိပေးပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/music/news/bloodhounds-star-rain-under-pressure-scrap-myanmar-concert-1236986016/",
+   "published": "2026-12-30T15:33:32Z"
+  },
+  {
+   "id": "a-cdf7ddde83f1a5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
+   "title_my": "Meta ၏ အဓိက AI အရာရှိသည် လူမျိုးရေးအသုံးအနှုန်းကို သုံးစွဲမိခြင်းနှင့် လူသားများကို 'မိုက်မဲသည်' ဟု ခေါ်ဆိုခဲ့ခြင်းအတွက် တောင်းပန်",
+   "summary_my": "Alexandr Wang သည် သူ၏ အသုံးအနှုန်းအတွက် တောင်းပန်ခဲ့ပြီး သူ၏ မှတ်ချက်များမှာ \"အခြေအနေနှင့် ဆက်စပ်မှုမရှိဘဲ လွဲမှားနေသည်\" ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+   "published": "2026-12-30T15:32:19Z"
+  },
+  {
+   "id": "a-4bf6fb45a1cc87",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+   "title_my": "ရုရှားသည် နှစ်သစ်ကူး အပစ်အခတ်ရပ်စဲရေး မတိုင်မီ કียฟ မြို့ကို တိုက်ခိုက်ခဲ့ရာ မူလတန်းကျောင်း ထိခိုက်ပျက်စီး",
+   "summary_my": "ရုရှား၏ တိုက်ခိုက်မှုများကြောင့် ကียฟ မြို့ရှိ လူနေတိုက်မြင့် အနည်းဆုံး ၃ လုံးနှင့် မူလတန်းကျောင်းတစ်ကျောင်း ထိခိုက်ပျက်စီးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+   "published": "2026-12-30T15:31:35Z"
+  },
   {
    "id": "a-d790ec403df2c2",
    "source": "TechCrunch",
@@ -10,6 +120,16 @@
    "summary_my": "စိတ်အနှောင့်အယှက်ဖြစ်စေသော \"write with Gemini\" pop-up များကို ပိတ်ထားရန် သင်လုပ်ဆောင်ရမည့်အချက်များဖြစ်သည်။",
    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
    "published": "2026-12-30T15:27:00Z"
+  },
+  {
+   "id": "a-9f3e87d9ab2c96",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+   "title_my": "ဆူဒန်နိုင်ငံခြားရေးဝန်ကြီးက အီသီယိုးပီးຍားသည် သူတို့၏နယ်မြေကို သူပုန်အုပ်စုများ အသုံးပြုခွင့်ပေးခဲ့သည်ဟု ပြောကြား",
+   "summary_my": "ဆူဒန်နိုင်ငံခြားရေးဝန်ကြီးက အီသီယိုးပီးຍားနှင့် နယ်စပ်ကို တိုက်ခိုက်ခဲ့သော အုပ်စုကို 'ချေမှုန်း' ခဲ့ပြီးဖြစ်ကြောင်း Al Jazeera သို့ ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+   "published": "2026-12-30T15:25:56Z"
   },
   {
    "id": "a-41f4a66d4985f9",
@@ -570,6 +690,16 @@
    "summary_my": "ဟစ်ဇ်ဘိုလာ ထောက်ခံသူများ၏ ဆန္ဒပြမှုအသစ်များ ဖြစ်ပွားပြီးနောက် ဘေရွတ်မြို့ရှိ အဓိကလမ်းမကြီးများကို ပြန်လည်ဖွင့်လှစ်ပေးခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
    "published": "2026-12-30T12:18:53Z"
+  },
+  {
+   "id": "a-fbceb188496ed1",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Quiz: How well do you remember the Championship in 2026?",
+   "title_my": "ဉာဏ်စမ်းပဟေဠိ - ၂၀၂၆ ခုနှစ် ချန်ပီယံရှစ်ပြိုင်ပွဲကို ဘယ်လောက်အထိ မှတ်မိနေသလဲ",
+   "summary_my": "မလိုလားအပ်သော EFL စံချိန်များမှသည် ကမ္ဘာ့ဖလားတွင် ပါဝင်ယှဉ်ပြိုင်ခဲ့ကြသော ချန်ပီယံရှစ် ကစားသမားများအထိ ၂၀၂၆ ခုနှစ်သည် မှတ်တိုင်များစွာရှိခဲ့ရာ သင်မည်မျှအထိ မှတ်မိနေသနည်း။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o",
+   "published": "2026-12-30T12:18:13Z"
   },
   {
    "id": "a-d65128c22ce173",
@@ -2870,136 +3000,6 @@
    "summary_my": "ဂါဇာမြောက်ပိုင်းတွင် အသက် 10 နှစ်အရွယ် ပါလက်စတိုင်းမိန်းကလေး Rawan al-Marnakh သည် အစ္စရေးတို့၏ ပစ်ခတ်မှုကြောင့် သေဆုံးသွားခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
    "published": "2026-12-29T16:39:01Z"
-  },
-  {
-   "id": "a-82d1f36800bd95",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-   "title_my": "Beats Powerbeats Pro 2 ကို $80 လျှော့ဈေးဖြင့် စံချိန်တင် ဈေးနှုန်းအနိမ့်ဆုံး ရောင်းချပေးနေ",
-   "summary_my": "နှစ်သစ်ကူး အဓိဋ္ဌာန်တွင် လေ့ကျင့်ခန်း ပိုမိုလုပ်ဆောင်ရန် ပါဝင်ပါက လူကြိုက်များသော Beats Powerbeats Pro 2 နားကြပ်များသည် စံချိန်တင် ဈေးနှုန်းအနိမ့်ဆုံးသို့ ကျဆင်းသွားပြီဖြစ်သည်။ ဒီဇင်ဘာ 31 ရက်အထိ Best Buy တွင် အနက်နှင့် ခိုးရောင်မော်ဒယ်ကို $169.99 ($80 လျှော့ဈေး) ဖြင့် ဝယ်ယူနိုင်သည်။",
-   "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-   "published": "2026-12-29T16:30:00Z"
-  },
-  {
-   "id": "a-a4a20a56ad2b12",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Mum killed at Christmas was kind friend, say family",
-   "title_my": "ခရစ်စမတ်နေ့တွင် သတ်ဖြတ်ခံခဲ့ရသည့် မိခင်သည် ကြင်နာတတ်သော မိတ်ဆွေကောင်းတစ်ဦးဖြစ်ကြောင်း မိသားစုဝင်များ ပြောကြား",
-   "summary_my": "Claire Harvey ၏ မိသားစုဝင်များက သူမ ခရစ်စမတ်နေ့တွင် သေဆုံးသွားခဲ့ပြီးနောက် ၎င်းတို့ \"နှလုံးကြေကွဲ\" ရကြောင်း ပြောကြားခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cv8ee76r02g9o",
-   "published": "2026-12-29T16:19:05Z"
-  },
-  {
-   "id": "a-7c9089d4ac7bf7",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Discount retailer Poundstretcher on brink of administration",
-   "title_my": "ဈေးနှုန်းချိုသာစွာ ရောင်းချသည့် Poundstretcher ကုမ္ပဏီသည် ငွေကြေးစီမံခန့်ခွဲမှုအကျပ်အတည်းနှင့် ရင်ဆိုင်နေရ",
-   "summary_my": "ပိုင်ရှင်သစ်ရှာဖွေရန် ကြိုးပမ်းနေစဉ်အတွင်း အဆိုပါကုမ္ပဏီသည် အကြွေးရှင်များထံမှ စီးပွားရေးလုပ်ငန်းလုပ်ကိုင်ရန်အတွက် လုပ်ငန်းရက် ၁၀ ရက် အချိန်ဆွဲခွင့် ရရှိထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
-   "published": "2026-12-29T16:18:28Z"
-  },
-  {
-   "id": "a-7499833cc40e0b",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Why nuclear startups are supersizing their small modular reactors",
-   "title_my": "နျူကလီးယား စတက်အပ် ကုမ္ပဏီများသည် ၎င်းတို့၏ သေးငယ်သော မော်ဂျူးလာ ဓာတ်ပေါင်းိုများကို အဘယ်ကြောင့် အရွယ်အစား ပိုမိုကြီးမားအောင် ပြုလုပ်နေကြသနည်း",
-   "summary_my": "သေးငယ်သော မော်ဂျူးလာ ဓာတ်ပေါင်းိုများက ကုန်ကျစရိတ်များကို လျှော့ချပေးနိုင်မည်ဟု နျူကလီးယား စတက်အပ် ကုမ္ပဏီများက မျှော်လင့်နေကြသော်လည်း ယင်းနည်းလမ်းသည် ရိုးရာ နျူကလီးယား ဓာတ်အားပေးစက်ရုံများထက် သိသာထင်ရှားသော ကုန်ကျစရိတ် သာလွန်မှုမျိုး ပေးနိုင်မည်လားဆိုသည်မှာ မရေရာသေးပေ။",
-   "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-   "published": "2026-12-29T16:17:00Z"
-  },
-  {
-   "id": "a-63375f5bca07e2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Rival leaders manoeuvre for power as Libya unity talks falter",
-   "title_my": "လိဗျား ညီညွတ်ရေး ဆွေးနွေးပွဲများ အဆင်မပြေဖြစ်နေချိန်တွင် ပြိုင်ဘက် ခေါင်းဆောင်များ အာဏာရရှိရေး ကြိုးပမ်းနေကြ",
-   "summary_my": "ဝန်ကြီးချုပ် Dbeibah နှင့် အရှေ့ပိုင်း စစ်ဘက်ဆိုင်ရာ အကြီးအကဲ Saddam Haftar တို့သည် မိမိတို့၏ အာဏာကို ခိုင်မာစေရန် ဆောင်ရွက်နေကြသည်ဟု လေ့လာဆန်းစစ်သူများက ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
-   "published": "2026-12-29T16:15:34Z"
-  },
-  {
-   "id": "a-cb1b04a936d349",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Snow and ice warnings for parts of UK as colder weather set to arrive",
-   "title_my": "အေးစက်သော ရာသီဥတု ရောက်ရှိလာတော့မည်ဖြစ်၍ UK နိုင်ငံ၏ အချို့ဒေသများအတွက် ဆီးနှင်းနှင့် ရေခဲသတိပေးချက်များ ထုတ်ပြန်",
-   "summary_my": "UK နိုင်ငံသို့ အေးစက်သော ရာသီဥတု ပြန်လည်ရောက်ရှိလာပြီး စကော့တလန်နှင့် အင်္ဂလန်နိုင်ငံ အချို့ဒေသများတွင် လာမည့် ရက်အနည်းငယ်အတွင်း နှစ်သစ်ကူးအကြိုညအထိ ဆီးနှင်းနှင့် ရေခဲကျဆင်းနိုင်သည့် အန္တရာယ်ရှိနေသည်။",
-   "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o",
-   "published": "2026-12-29T16:09:29Z"
-  },
-  {
-   "id": "a-9a7ed7aa06145e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Tribute to dad stabbed outside home on Christmas Day",
-   "title_my": "ခရစ်စမတ်နေ့တွင် နေအိမ်ပြင်ပ၌ ဓားထိုးခံခဲ့ရသူ ဖခင်ဖြစ်သူအား ဂုဏ်ပြုနှုတ်ဆက်",
-   "summary_my": "Eddie ဟု သိကြသည့် David Edwards သည် ၎င်း၏ နေအိမ်ပြင်ပ၌ ဖြစ်ပွားခဲ့သော ရုန်းရင်းဆန်ခတ်မှုကို ဝင်ရောက်ဖြေရှင်းရန် ကြိုးပမ်းခဲ့ခြင်းဖြစ်ကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crd6653ew5eno",
-   "published": "2026-12-29T16:06:35Z"
-  },
-  {
-   "id": "a-7bb400675315a8",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "title_my": "AI ဓာတ်ခွဲခန်းများမှသည် စက်ရုပ်များအထိ 2023 ခုနှစ်နောက်ပိုင်း Nvidia ၏ အကြီးမားဆုံး စတက်အပ် ရင်းနှီးမြှုပ်နှံမှုများ",
-   "summary_my": "လွန်ခဲ့သည့် နှစ်အနည်းငယ်အတွင်း Nvidia သည် ၎င်း၏ တိုးတက်လာသော ကြွယ်ဝမှုများကို အသုံးပြု၍ AI စတက်အပ် ကုမ္ပဏီ 100 ထက်မကတွင် ရင်းနှီးမြှုပ်နှံခဲ့သည်။ ဤသည်မှာ အဆိုပါ ဆီမီကွန်ဒက်တာ ကုမ္ပဏီကြီး၏ အကြီးမားဆုံး ရင်းနှီးမြှုပ်နှံမှုများ ဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-   "published": "2026-12-29T16:05:00Z"
-  },
-  {
-   "id": "a-9b6ce95c127bad",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-   "title_my": "Wooting ၏ နောက်ထပ် ဖူးဆိုက် ကီးဘုတ် 100HE သည် 2027 ခုနှစ်တွင် ထွက်ရှိမည်",
-   "summary_my": "Wooting သည် လွန်ခဲ့သော 6 နှစ်နီးပါးက မိတ်ဆက်ခဲ့သည့် Wooting Two HE ၏ နောက်ဆက်တွဲ 100HE ဖြင့် ဖူးဆိုက် ကီးဘုတ်များထံ ပြန်လည်ရောက်ရှိလာပြီဖြစ်သည်။ 100HE ကို 2027 ခုနှစ် Q3 တွင် မိတ်ဆက်ရန် စီစဉ်ထားသော်လည်း ဈေးနှုန်းကို Wooting က ကြေညာခြင်း မရှိသေးပေ။",
-   "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-   "published": "2026-12-29T16:04:50Z"
-  },
-  {
-   "id": "a-37aada70485af2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Cannes Wish List: 17 Films We Hope to See, From Martin Scorsese and Ang Lee to Justine Triet, Damien Chazelle, Frank Ocean, Todd Haynes, Bradley Cooper and Bong Joon Ho",
-   "title_my": "ကိန်း ရုပ်ရှင်ပွဲတော် မျှော်လင့်ချက်စာရင်း - Martin Scorsese နှင့် Ang Lee မှသည် Justine Triet၊ Damien Chazelle၊ Frank Ocean၊ Todd Haynes၊ Bradley Cooper နှင့် Bong Joon Ho တို့အထိ ကျွန်ုပ်တို့ ကြည့်ရှုလိုသည့် ရုပ်ရှင် 17 ကား",
-   "summary_my": "စတင်ခြင်းပင် မရှိသေးသော ဘာလင် ရုပ်ရှင်ပွဲတော်ကို အားနာသော်လည်း ကျွန်ုပ်တို့သည် နောက်ထပ် ကိန်း ရုပ်ရှင်ပွဲတော်အတွက် ရင်ခုန်နေကြပြီ ဖြစ်သည်။ ကိန်း ဥက္ကဋ္ဌ Thierry Frémaux သည် ပွဲတော်၏ နှစ် 80 ပြည့် နှစ်ပတ်လည်အတွက် ပြင်ဆင်နေပြီး ယင်းသည် 2026 ပွဲတော်အပြီးတွင် ဟောလိဝုဒ်၏ ကြီးမားသော ပြန်လည်ရောက်ရှိမှုကို အမှတ်သညာပြုနိုင်ပေသည်။",
-   "url": "https://variety.com/lists/cannes-2027-wish-list/",
-   "published": "2026-12-29T16:03:41Z"
-  },
-  {
-   "id": "a-e4bf54512965d4",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Clint Eastwood’s Daughter Shares Emotional Home Videos and Photos of the Icon After His Death: ‘Couldn’t Have Asked for a Better Childhood’",
-   "title_my": "Clint Eastwood ကွယ်လွန်ပြီးနောက် သမီးဖြစ်သူက ဖခင်၏ အမှတ်တရ ဗီဒီယိုနှင့် ဓာတ်ပုံများကို မျှဝေ",
-   "summary_my": "ဒီဇင်ဘာ 22 ရက်တွင် အသက် 96 နှစ်အရွယ်ဖြင့် ကွယ်လွန်သွားခဲ့သော ဟောလိဝုဒ်ကြယ်ပွင့် Clint Eastwood အား သမီးဖြစ်သူ Morgan က Instagram တွင် အမှတ်တရ ဗီဒီယိုနှင့် ဓာတ်ပုံများဖြင့် ဂုဏ်ပြုခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/clint-eastwood-morgan-home-videos-photos-death-1236985498/",
-   "published": "2026-12-29T16:02:13Z"
-  },
-  {
-   "id": "a-7a0259484ca0b0",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-   "title_my": "Disrupt Startup Battlefield မှ ထိပ်တန်း ထောက်ပံ့ပို့ဆောင်ရေးနှင့် စက်မှုလုပ်ငန်းဆိုင်ရာ Startup 18 ခု",
-   "summary_my": "TechCrunch ၏ Startup Battlefield ပြိုင်ပွဲတွင် ရွေးချယ်ခံရသည့် ထောက်ပံ့ပို့ဆောင်ရေးနှင့် စက်မှုလုပ်ငန်းဆိုင်ရာ Startup 18 ခု၏ စာရင်းနှင့် ၎င်းတို့၏ ထူးခြားချက်များကို ဖော်ပြထားသည်။",
-   "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-   "published": "2026-12-29T16:00:00Z"
-  },
-  {
-   "id": "a-9cc1a6013c4fca",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Finland boosts air defences after shooting down Russian missile",
-   "title_my": "ရုရှားဒုံးကျည်ကို ပစ်ချပြီးနောက် ဖင်လန်နိုင်ငံက လေကြောင်းရန်ကာကွယ်ရေးစနစ်ကို မြှင့်တင်",
-   "summary_my": "နေတိုးအဖွဲ့ဝင် ဖင်လန်နိုင်ငံသည် ရုရှားဒုံးကျည်ကို ကြားဖြတ်ပစ်ချနိုင်ခဲ့ပြီးနောက် အမေရိကန်ဒေါ်လာ 85 သန်းတန်ဖိုးရှိ ခေတ်မီဒရုန်းထောက်လှမ်းရေး ရေဒါစနစ်ကို ဝယ်ယူခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-   "published": "2026-12-29T15:53:32Z"
   }
  ]
 }
