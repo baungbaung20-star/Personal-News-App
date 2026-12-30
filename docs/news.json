@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-30T06:32:01Z",
+ "updated": "2026-12-30T07:02:07Z",
  "articles": [
+  {
+   "id": "a-756ab0c16a71d2",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Young people have 'important part' in politics",
+   "title_my": "နိုင်ငံရေးတွင် လူငယ်များတွင် အရေးကြီးသောကဏ္ဍရှိသည်",
+   "summary_my": "Channel Islands တစ်ဝန်းရှိ လူငယ်နိုင်ငံရေးသမားများက နိုင်ငံရေးလောကထဲသို့ လူငယ်တို့၏အသံကို ပိုမိုပါဝင်လာစေလိုကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko",
+   "published": "2026-12-30T06:38:21Z"
+  },
+  {
+   "id": "a-811d79cece39c2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+   "title_my": "Bryson DeChambeau သည် ရုန်းကန်နေရသော LIV Golf အပေါ် ဒေဝါလီခံမှုဆိုင်ရာ တောင်းဆိုချက်များကို စွန့်လွှတ်လိုက်သည်",
+   "summary_my": "PIF ၏ ငွေကြေးအားဖြင့် စတင်ခဲ့သော LIV Golf သည် စက်တင်ဘာလအတွင်းက နယူးဂျာစီပြည်နယ်တွင် ဒေဝါလီခံမှုမှ အကာအကွယ်ရယူရန် လျှောက်ထားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
+   "published": "2026-12-30T06:28:42Z"
+  },
   {
    "id": "a-19b810cd72f14d",
    "source": "BBC Sport",
@@ -2980,26 +3000,6 @@
    "summary_my": "ယခုနှစ် အားကစားလောကတွင် ထူးချွန်သည့် အခိုက်အတໍဲများစွာ ရှိခဲ့သော်လည်း အခြားနိုင်ငံများကို ရန်သူ သို့မဟုတ် ကြိုးဆွဲခံ အရုပ်များအဖြစ် မြင်လာသည့် လက္ခဏာများလည်း ရှိနေသည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/29/us-sports-2026",
    "published": "2026-12-29T05:00:40Z"
-  },
-  {
-   "id": "a-9dbf9ecb5c632f",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Counting Down to 2027: Three",
-   "title_my": "၂၀၂၇ ခုနှစ်ဆီသို့ ရေတွက်ခြင်း - သုံး",
-   "summary_my": "အိုက်စလန်နိုင်ငံရှိ ဗတ်နာဂျိုကူ ရေခဲပြင်အစွန်းသည် ၂၀၁၄ ခုနှစ်နှင့် ၂၀၁၅ ခုနှစ်တို့တွင် ပေါက်ကွဲခဲ့သော မီးတောင် λάβα (လာဗာ) ဘေးတွင် ဂဏန်း “၃” ပုံစံ ကွေးညွှတ်နေသည်။",
-   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-   "published": "2026-12-29T05:00:00Z"
-  },
-  {
-   "id": "a-7be11f26178613",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Samantha Morton says being in The Odyssey 'has changed my life'",
-   "title_my": "The Odyssey တွင် ပါဝင်ခွင့်ရခြင်းက ကျွန်မဘဝကို ပြောင်းလဲစေခဲ့သည်ဟု Samantha Morton ပြော",
-   "summary_my": "ယခုဇာတ်ရုပ်ကြောင့် Golden Globe ဆန်ကာတင်စာရင်းတွင် ပါဝင်လာသည့် ယင်းမင်းသမီးက သူသည် အလွန်တရာ ကံကောင်းသူတစ်ဦးဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo",
-   "published": "2026-12-29T04:56:34Z"
   }
  ]
 }
