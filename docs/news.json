@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-30T13:02:30Z",
+ "updated": "2026-12-30T13:32:57Z",
  "articles": [
+  {
+   "id": "a-92639ef865f6a1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+   "title_my": "Gucci ပိုင်ရှင်ကုမ္ပဏီ၏ အကြီးအကဲက ငွေကြေးသုံးစွဲသူများကို နွားများကဲ့သို့ နို့ညှစ်သည်ဟု ပြောကြားပြီးနောက် ရှယ်ယာဈေး ကျဆင်းသွားသည်",
+   "summary_my": "ထိုပြောဆိုချက်များသည် ဆွေးနွေးမှု၏ အနှစ်သာရ သို့မဟုတ် စိတ်ဓာတ်ကို ထင်ဟပ်ခြင်းမရှိကြောင်း Kering က မီဒီယာများကို ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+   "published": "2026-12-30T13:27:36Z"
+  },
+  {
+   "id": "a-73996926f804e9",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
+   "title_my": "ဥရောပ၏ လိုအပ်နေသော ကစားသမားများ - ဇန်နဝါရီဈေးကွက်တွင် စောင့်ကြည့်ရမည့် ကစားသမား ၁ ယောက်",
+   "summary_my": "ယခုရာသီတွင် ဂိုး ၃၀ သွင်းယူထားသည့် ရှေ့တلاعبနှင့် Feyenoord ၏ အငယ်ဆုံး ကפטန်တို့သည် ကျွန်ုပ်တို့၏စာရင်းတွင် ပါဝင်နေသည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
+   "published": "2026-12-30T13:04:08Z"
+  },
+  {
+   "id": "a-5b91923a499a73",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+   "title_my": "ဖောက်သည်များသည် 2026 ခုနှစ်တွင် စမတ်ပစ္စည်းကုမ္ပဏီများ၏ အခက်အခဲများအတွက် တန်ဖိုးပေးခဲ့ရသည်",
+   "summary_my": "သုံးသပ်ချက် - ရေခဲသေတ္တာတစ်လုံးသည် နောက်ဆုံးပေါ်ဆော့ဖ်ဝဲမပါဘဲပင် အစားအစာများကို အေးမြစေသင့်သည်။",
+   "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+   "published": "2026-12-30T13:00:27Z"
+  },
   {
    "id": "a-14b2d5809146ca",
    "source": "The Verge",
@@ -20,6 +50,26 @@
    "summary_my": "San Diego State University ရှိ Center for the Study of Women in Television and Film ၏ အစီရင်ခံစာအရ ၂၀၂၆ ခုနှစ်အတွင်း ဝင်ငွေအကောင်းဆုံး ပြည်တွင်းရုပ်ရှင် ၂၅၀ တွင် ပါဝင်သည့် ဒါရိုက်တာများအနက် အမျိုးသမီး ၁၂ ရာခိုင်နှုန်းသာ ရှိသည်။ ဤနှုန်းထားသည် ၂၀၂၅ ခုနှစ်တွင် ၁၃ ရာခိုင်နှုန်းနှင့် ၂၀၂၂ ခုနှစ်တွင် ၁၈ ရာခိုင်နှုန်း ရှိခဲ့ရာမှ လျော့ကျသွားခြင်း ဖြစ်သည်။",
    "url": "https://variety.com/2026/film/news/women-directors-2026-study-celluloid-ceiling-1236985855/",
    "published": "2026-12-30T13:00:00Z"
+  },
+  {
+   "id": "a-902dce53a7b4af",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Sale flanker Ben Curry extends contract",
+   "title_my": "Sale အသင်း၏ တိုက်စစ်ကစားသမား Ben Curry စာချုပ်သက်တမ်းတိုး",
+   "summary_my": "Sale Sharks အသင်း၏ တိုက်စစ်ကစားသမား Ben Curry သည် 2028-29 ရာသီကုန်အထိ စာချုပ်သက်တမ်းတိုးလိုက်သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm200l02y96zo",
+   "published": "2026-12-30T12:55:13Z"
+  },
+  {
+   "id": "a-fd86ad8301a2c0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
+   "title_my": "2027 ခုနှစ်သည် ဗြိတိန်နိုင်ငံသားများအတွက် အလုပ်အကိုင်နည်းပါးကာ စက်ယន្តများ၏နှစ် ဖြစ်လာမည့်ပုံ",
+   "summary_my": "ကုန်ကျစရိတ်များ မြင့်တက်လာခြင်း၊ ငွေကြေးဖောင်းပွမှုနှင့် AI တိုးတက်လာမှုတို့က 2027 ခုနှစ်ကို UK အိမ်ထောင်စုများနှင့် အလုပ်သမားများအတွက် စိန်ခေါ်မှုများပြည့်နှက်နေသည့် နှစ်တစ်နှစ်ဖြစ်စေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
+   "published": "2026-12-30T12:53:38Z"
   },
   {
    "id": "a-d3eb8bf621479b",
@@ -62,6 +112,16 @@
    "published": "2026-12-30T12:42:22Z"
   },
   {
+   "id": "a-583376eb68d712",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
+   "title_my": "Midwest emo၊ jazz manouche နှင့် metal တေးဂီတများ - 2026 ခုနှစ်တွင် ကျွန်ုပ်တို့ တွေ့ရှိခဲ့သည့် အကောင်းဆုံး ရှေးဟောင်းတေးဂီတများ",
+   "summary_my": "နှစ်ကုန်စာရင်းများသည် တေးဂီတအသစ်များအကြောင်းသာဖြစ်သော်လည်း ယခုနှစ်အတွင်း ကျွန်ုပ်တို့၏ စာရေးဆရာများကို ဆွဲဆောင်နိုင်ခဲ့သည့် ရှေးဟောင်းခွေများကိုရော မည်သို့လုပ်ရမည်နည်း။",
+   "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+   "published": "2026-12-30T12:30:20Z"
+  },
+  {
    "id": "a-e202a3e64d1f86",
    "source": "BBC Sport",
    "category": "sport",
@@ -90,6 +150,16 @@
    "summary_my": "ဒေးဗစ်ပါ့ခ်စ်သည် ၎င်း၏ဇနီးနှင့် သားတို့နှင့်အတူ ဒွန်ကာစတာမြို့တွင် ခွေး ၈၄ ကောင်ကို အခြေအနေဆိုးရွားစွာဖြင့် ထိန်းသိမ်းခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o",
    "published": "2026-12-30T12:22:57Z"
+  },
+  {
+   "id": "a-d2a6fa090cbc31",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
+   "title_my": "Flydubai တွဲဖက်လေယာဉ်မှူးသည် ယူအေအီးနိုင်ငံတွင် လေယာဉ်ပြန်ပေးဆွဲမှုနှင့် အကြမ်းဖက်မှုစွဲချက်များဖြင့် တရားရင်ဆိုင်ရမည်",
+   "summary_my": "အစ္စရေးနိုင်ငံသို့ ခရီးသည် ၁၇၀ ကျော်ဖြင့် ပျံသန်းနေသည့် လေယာဉ်ကို ပျက်ကျစေရန် ကြံစည်ခဲ့သည်ဟု တွဲဖက်လေယာဉ်မှူးကို စွဲချက်တင်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo",
+   "published": "2026-12-30T12:21:22Z"
   },
   {
    "id": "a-4124c071cd84c2",
@@ -160,6 +230,16 @@
    "summary_my": "ပြင်းထန်သော မုန်တိုင်းတိုက်ခတ်စဉ် ကိုဒိုဘာမြို့သို့ ကြီးမားသည့် မိုးသီးများ ကျရောက်ခဲ့ပြီး မိနစ် 35 အတွင်း မိုးရေချိန် 43 မီလီမီတာ ရွာသွန်းခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
    "published": "2026-12-30T11:59:18Z"
+  },
+  {
+   "id": "a-59a4e4ac5a5fe1",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Emma Watson completes Oxford Uni master's degree",
+   "title_my": "Emma Watson သည် အောက်စဖို့ဒ်တက္ကသိုလ် မဟာဘွဲ့ကို ပြီးမြောက်ခဲ့",
+   "summary_my": "အောက်စဖို့ဒ်တွင် ကြီးပြင်းခဲ့သည့် ယင်းမင်းသမီးသည် 2023 ခုနှစ်ကတည်းက အဆိုပါတက္ကသိုလ်တွင် ပညာသင်ကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck9884z04z56o",
+   "published": "2026-12-30T11:57:34Z"
   },
   {
    "id": "a-4b11ea14a046ac",
@@ -2920,86 +3000,6 @@
    "summary_my": "ဂြိုဟ်တုဓာတ်ပုံများအရ အဆောက်အအုံအနည်းဆုံးတစ်ခုမှာ လုံးဝနီးပါး ပျက်စီးသွားသည်ကို တွေ့ရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
    "published": "2026-12-29T13:34:52Z"
-  },
-  {
-   "id": "a-5ed56cc19a6439",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
-   "title_my": "အင်တာဗျူးကြောင့် ပရိသတ်များ၏ ဝေဖန်မှုခံခဲ့ရသည့် Wesley Fofana တောင်းပန်",
-   "summary_my": "Chelsea အသင်းနောက်ခံလူ Wesley Fofana သည် Liverpool နှင့်ပွဲစဉ်တွင် ပင်နယ်တီလွဲချော်ခဲ့ခြင်းအပေါ် နောက်ပြောင်ပြောဆိုခဲ့သည့် အင်တာဗျူးတစ်ခုကြောင့် ပရိသတ်များထံမှ ဝေဖန်မှုများခံခဲ့ရပြီးနောက် တောင်းပန်စကားဆိုခဲ့သည်။ ၎င်းသည် ကလပ်အသင်း၏ ခွင့်ပြုချက်မရှိဘဲ ပြုလုပ်ခဲ့သည့် အဆိုပါအင်တာဗျူးအတွက် နောင်တရကြောင်း ထုတ်ဖော်ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
-   "published": "2026-12-29T13:30:54Z"
-  },
-  {
-   "id": "a-f417a828bbe70e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "England crumble to huge defeat in second Test",
-   "title_my": "ဒုတိယမြောက် တက်စ်ပွဲစဉ်တွင် အင်္ဂလန်အသင်း အရှုံးကြီး ရှုံးနိမ့်",
-   "summary_my": "Centurion Park ၌ တောင်အာဖရိကအသင်း၏ ဖိနှိပ်ကစားမှုကို အင်္ဂလန် ထိပ်တန်းရိုက်ဓါတ်သမားများ ခံခဲ့ရပြီးနောက် ဒုတိယမြောက် တက်စ်ပွဲစဉ်တွင် အင်္ဂလန်အသင်း အပြတ်အသတ် ရှုံးနိမ့်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o",
-   "published": "2026-12-29T13:15:53Z"
-  },
-  {
-   "id": "a-1e0611ec0ac5ae",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
-   "title_my": "သုံ့ပန်းလဲလှယ်မှု မပြုလုပ်မီ ယူကရိန်း၏ Zaporizhzhia တွင် ရုရှား၏ တိုက်ခိုက်မှုများကြောင့် 3 ဦး သေဆုံး",
-   "summary_my": "နှစ်သစ်ကူး အပစ်အခတ်ရပ်စဲရေး မတိုင်မီ နောက်ထပ် အဓိက တိုက်ခိုက်မှုတစ်ကြိမ် ဖြစ်ပွားနိုင်ကြောင်း ယူကရိန်းက သတိပေးထားချိန်တွင် ကိယက်ဗ်နှင့် မော်စကိုတို့သည် သုံ့ပန်း 700 စီ လဲလှယ်ရန် စီစဉ်နေကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
-   "published": "2026-12-29T13:11:16Z"
-  },
-  {
-   "id": "a-f9b2645899a53d",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "A collective top-order disappointment - SA-England player ratings",
-   "title_my": "ထိပ်တန်းရိုက်ဓါတ်သမားများ အစုလိုက်အပြုံလိုက် စိတ်ပျက်ဖွယ် ဖြစ်ခဲ့ရပုံ - တောင်အာဖရိကနှင့် အင်္ဂလန် ကစားသမားများ၏ အဆင့်သတ်မှတ်ချက်များ",
-   "summary_my": "Centurion Park ၌ တောင်အာဖရိကအသင်း၏ ပြတ်သားသော အနိုင်ရရှိမှုက နှစ်သစ်တွင် စီးရီးအနိုင်အရှုံး အဆုံးအဖြတ်ပွဲစဉ်ကို ဖြစ်ပေါ်စေခဲ့ပြီးနောက် ဒုတိယမြောက် တက်စ်ပွဲစဉ်မှ ကစားသမား အဆင့်သတ်မှတ်ချက်များ ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o",
-   "published": "2026-12-29T13:06:40Z"
-  },
-  {
-   "id": "a-bf994c2a98d27e",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
-   "title_my": "RECLab ဆုများ - ‘Mother of Sugar’၊ ‘Off-Season’ နှင့် ‘La Unión’ တို့သည် 2027 တွင် စောင့်ကြည့်ရမည့် စပိန်ရုပ်ရှင်များအဖြစ် ထင်ရှားနေ",
-   "summary_my": "\"Mother of Sugar\"၊ Marta Font ၏ \"Off-Season\"၊ Cordelia Alegre ၏ \"La Unión\" နှင့် Lluís Segura ၏ \"Electronica\" ရုပ်ရှင်တို့သည် ယခုနှစ် RECLab Primer Test တွင် အကြီးမားဆုံးဆုများကို ရရှိခဲ့ကြသည်။ ၎င်းသည် ရုပ်ရှင်ပွဲတော်များသို့ တင်ဆက်ရန် ပြင်ဆင်နေသည့် စပိန်ရုပ်ရှင်များအတွက် ထင်ရှားသော ပလက်ဖောင်းတစ်ခုဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/reclab-prizes-mother-of-sugar-off-season-la-union-1236985464/",
-   "published": "2026-12-29T13:03:28Z"
-  },
-  {
-   "id": "a-27fa0b29cfdfa6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
-   "title_my": "ကာတာနိုင်ငံအား 'ရန်သူ့နိုင်ငံ' အဖြစ် သတ်မှတ်ရန် အစ္စရေး ဝန်ကြီးချုပ်ဟောင်း Bennett ဥပဒေကြမ်း တင်သွင်း",
-   "summary_my": "Naftali Bennett က ကာတာသည် အစ္စရေးကို ဆန့်ကျင်သည့် ကမ္ဘာလုံးဆိုင်ရာ ဝါဒဖြန့်မှုများ လုပ်ဆောင်နေသည်ဟု အထောက်အထား မပြဘဲ စွပ်စွဲထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
-   "published": "2026-12-29T13:03:00Z"
-  },
-  {
-   "id": "a-b8e522e5589e13",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Avalanche kills four soldiers in Indian-administered Kashmir",
-   "title_my": "အိန္ဒိယထိန်းချုပ်ထားသော ကက်ရှ်မီးရ်တွင် ဆီးနှင်းပြိုကျမှုကြောင့် စစ်သည် 4 ဦး သေဆုံး",
-   "summary_my": "တနင်္လာနေ့က Kupwara ခရိုင်တွင် တာဝန်ထမ်းဆောင်နေစဉ် အဆိုပါ စစ်သည်များ သေဆုံးခဲ့ခြင်းဖြစ်ကြောင်း အိန္ဒိယတပ်မတော်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss",
-   "published": "2026-12-29T13:01:13Z"
-  },
-  {
-   "id": "a-cda57d3cb79db0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lebanon’s second airport brings optimism over potential economic boost",
-   "title_my": "လေဘနွန်၏ ဒုတိယမြောက် လေဆိပ်က စီးပွားရေး မြှင့်တင်နိုင်မည့် အလားအလာအပေါ် မျှော်လင့်ချက်များ ဆောင်ကြဉ်းပေး",
-   "summary_my": "Rene Moawad နိုင်ငံတကာလေဆိပ် ဖွင့်လှစ်ခြင်းသည် ဖွံ့ဖြိုးမှုနည်းပါးသော ဒေသကို ကူညီပေးနိုင်လိမ့်မည်ဟု ဒေသခံများက အလွန်မျှော်လင့်နေကြသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
-   "published": "2026-12-29T13:00:27Z"
   }
  ]
 }
