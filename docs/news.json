@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-30T19:32:03Z",
+ "updated": "2026-12-30T20:02:00Z",
  "articles": [
+  {
+   "id": "a-1ebc1ec4bbaa57",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Pendulum’ Review: Joseph Gordon-Levitt and Phoebe Dynevor Go on a New Age Retreat in a Sinister Cult Thriller",
+   "title_my": "‘Pendulum’ ရုပ်ရှင်သုံးသပ်ချက်: ဂျိုးဇက် ဂေါ်ဒွန်-လက်ဗစ်နှင့် ဖိုးဘီ ဒိုင်နီဗာတို့ ကာကွယ်ရေးခေါင်းစဉ်ပါသည့် ယုံကြည်မှုလွန်ကဲသော အသင်းအဖွဲ့ သည်းထိတ်ရင်ဖိုဇာတ်လမ်းတွင် ပါဝင်သရုပ်ဆောင်ထား",
+   "summary_my": "‘Pendulum’ ရုပ်ရှင်သည် လူ့အသိုင်းအဝိုင်း၏ စိတ်ပိုင်းဆိုင်ရာ ရူးသွပ်မှုများကို ပုံဖော်ထားသည်။ အဓိကအားဖြင့် ကြောက်လန့်ဖွယ်ကောင်းအောင် ရိုက်ကူးထားပြီး ထိုသို့ဖြစ်စေနိုင်ခဲ့သည်။",
+   "url": "https://variety.com/2026/film/reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynover-1236985892/",
+   "published": "2026-12-30T20:00:00Z"
+  },
+  {
+   "id": "a-d75f8752e0d943",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+   "title_my": "ဂျေရုဆလင်နေ့စဉ်သတင်း: ဂါဇာတွင် ကလေးငယ်များကို သတ်ဖြတ်ပြီးနောက် အစ္စရေးနိုင်ငံ UNICEF သို့ ဝင်ရောက်",
+   "summary_my": "အစ္စရေးစစ်တပ်က ပါလက်စတိုင်းကလေးငယ် ၂၀,၀၀၀ ကျော်ကို သတ်ဖြတ်ခဲ့သော်လည်း အစ္စရေးနိုင်ငံသည် UNICEF ၏ အנိုအစဥ်ကော်မတီသို့ ဝင်ရောက်ရန် ရှိနေသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+   "published": "2026-12-30T19:32:35Z"
+  },
   {
    "id": "a-75421979817db3",
    "source": "Al Jazeera",
@@ -30,6 +50,16 @@
    "summary_my": "Artemis III မစ်ရှင်က NASA အာကာသယာဉ်မှူးများနှင့် အခြားအဖွဲ့ဝင်များကို ကမ္ဘာပတ်လမ်းနိမ့်တွင် စမ်းသပ်မှုများ လုပ်ဆောင်ရန် မလွှတ်မီ ဖလော်ရီဒါပြည်နယ်ရှိ Kennedy အာကာသစခန်းမှ လွှတ်တင်ရေးအဖွဲ့က ပြင်ဆင်လျက်ရှိသည်။",
    "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
    "published": "2026-12-30T19:21:39Z"
+  },
+  {
+   "id": "a-673a3daa93919f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+   "title_my": "Bite Club တွင် ဆက်ဆံရေးတည်ဆောက်ခြင်း: သင်ဘယ်တော့မှ မပါဝင်လိုသည့် ငါးမန်းကိုက်ခံရသူများအသင်း",
+   "summary_my": "ဒေ့ဗ် ပီယာဆင်သည် ၎င်း၏ကြုံတွေ့ခဲ့ရသော အတွေ့အကြုံကို ရင်ဆိုင်ဖြေရှင်းရန် ခက်ခဲခဲ့ပြီးနောက် လွန်ခဲ့သော ၁၅ နှစ်က ဤထူးခြားသောကလပ်ကို တည်ထောင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
+   "published": "2026-12-30T19:17:46Z"
   },
   {
    "id": "a-b723fcaf6a878a",
@@ -2970,36 +3000,6 @@
    "summary_my": "လူကြိုက်များသော “Emily in Paris” ဇာတ်လမ်းတွဲ၏ အပိုင်း 6 (နောက်ဆုံးရာသီ) သည် Netflix Top 10 တွင် အားကောင်းစွာ ပွဲထွက်လာခဲ့သည်။ ယင်းဇာတ်လမ်းတွဲ၏ အပိုင်း 6 သည် Dec 21 သီတင်းပတ်အတွက် အင်္ဂလိပ်ဘာသာ ရုပ်သံဇာတ်လမ်းတွဲ ဇယားတွင် ကြည့်ရှုမှု 12.7 သန်းဖြင့် အဆင့် 1 နေရာကို ရရှိခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597/",
    "published": "2026-12-29T20:15:10Z"
-  },
-  {
-   "id": "a-9228559bb9654a",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "title_my": "လူတူရိုဘော့များသည် ကားများထက် ပိုမိုအမြတ်ထွက်လာနိုင်ကြောင်း XPeng စီအီးအို ပြောကြား",
-   "summary_my": "XPeng ပူးတွဲတည်ထောင်သူနှင့် စီအီးအို ဖြစ်သူ Xiaopeng He က ၎င်း၏ ကုမ္ပဏီအနေဖြင့် 3 နှစ်မှ 4 နှစ်အတွင်း လူတူရိုဘော့ လုပ်ငန်းမှ ကားထုတ်လုပ်မှုလုပ်ငန်းထက် အမြတ်ငွေ ပိုမိုရရှိလာမည်ဟု မျှော်လင့်ကြောင်း TechCrunch သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-   "published": "2026-12-29T20:15:00Z"
-  },
-  {
-   "id": "a-c50909832cec7f",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Mazzy Star’s Suki Ewers Dead at 66",
-   "title_my": "Mazzy Star အဖွဲ့ဝင် Suki Ewers အသက် 66 နှစ်တွင် ကွယ်လွန်",
-   "summary_my": "တူရိယာမျိုးစုံ တီးခတ်နိုင်သူ Ewers သည် နောက်ပိုင်းတွင် \"Fade Into You\" သီချင်းဖြင့် ကျော်ကြားခဲ့သော ဂီတအဖွဲ့ဖြစ်လာသည့် Opal အဖွဲ့၏ အဖွဲ့ဝင်ဟောင်းတစ်ဦး ဖြစ်သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/mazzy-star-suki-ewers-dead-obituary-1235684727/",
-   "published": "2026-12-29T20:13:59Z"
-  },
-  {
-   "id": "a-07891adcca9a8d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-   "title_my": "ရင်းနှီးမြှုပ်နှံသူများကို နိုင်ငံသားခွင့်ပြုသည့် ‘ရွှေရောင်ပတ်စပို့’ ဈေးနှုန်းကို အာဂျင်တီးနား တိုးမြှင့်",
-   "summary_my": "အဆိုပါအစီအစဉ်သည် ဈေးနှုန်းကို ဒေါ်လာ 350,000 မှ ဒေါ်လာ 500,000 သို့ တိုးမြှင့်လိုက်ပြီး နိုင်ငံအတွင်း နေထိုင်ခွင့်ဆိုင်ရာ သတ်မှတ်ချက်အသစ်များကိုလည်း ထည့်သွင်းထားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-   "published": "2026-12-29T20:10:37Z"
   }
  ]
 }
