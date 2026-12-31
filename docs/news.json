@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-31T00:33:47Z",
+ "updated": "2026-12-31T01:03:03Z",
  "articles": [
+  {
+   "id": "a-53dccf81a96798",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "A sliding doors moment - so will the real Liverpool now stand up?",
+   "title_my": "အလှည့်အပြောင်းအချိန် - အစစ်အမှန် Liverpool အသင်းက ဘယ်လိုရပ်တည်မလဲ",
+   "summary_my": "Tyrone Mings ၏ အနီက cartão (အနီကတ်) ကြောင့် Aston Villa ကို 5-2 ဖြင့် မထင်မှတ်ဘဲ အနိုင်ရခဲ့သော်လည်း အားနည်းချက်များအတွက် စိုးရိမ်စရာများ ကျန်ရှိနေဆဲဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo",
+   "published": "2026-12-31T00:58:09Z"
+  },
+  {
+   "id": "a-72fd1c6b0d427b",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Follow live: Miami strikes first on Jordan Lyle's 7-yard TD run",
+   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှု - Jordan Lyle ၏ ၇ ကိုက် မြေပြင်မှပေးပို့မှုဖြင့် Miami အသင်းက ဦးဆောင်",
+   "summary_my": "",
+   "url": "https://www.espn.com/college-football/story/_/id/50911590/cfp-quarterfinals-live",
+   "published": "2026-12-31T00:54:20Z"
+  },
+  {
+   "id": "a-9b1c1b541cdb50",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Rose Parade postponed in historic first; Wake-Texas CFP quarterfinal remains on",
+   "title_my": "သမိုင်းတစ်လျှောက် ပထမဆုံးအကြိမ်အဖြစ် Rose Parade ကို ရွှေ့ဆိုင်းခဲ့ပြီး Wake နှင့် Texas CFP ကွာတားဖိုင်နယ်ပွဲစဉ် ဆက်လက်ရှိနေဆဲ",
+   "summary_my": "နှစ်သစ်ကူးနေ့တွင် ကျင်းပရန် စီစဉ်ထားသော Pasadena ရှိ Rose Parade ကို ရွှေ့ဆိုင်းခဲ့သော်လည်း Wake Forest နှင့် Texas အတို့၏ Rose Bowl ပွဲစဉ်ကိုမူ အစီအစဉ်အတိုင်း ဆက်လက်ယှဉ်ပြိုင်မည်ဖြစ်ကြောင်း စီစဉ်သူများက ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
+   "published": "2026-12-31T00:47:37Z"
+  },
+  {
+   "id": "a-af792b8a28641d",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Lions RB Gibbs (hip) on track to face Bears with NFC North title on line",
+   "title_my": "NFC North ချန်ပီယံဆုအတွက် Bears နှင့် ရင်ဆိုင်ရန် လမ်းကြောင်းပေါ်တွင်ရှိနေသည့် Lions အသင်း၏ RB Gibbs (တင်ပါးဒဏ်ရာ)",
+   "summary_my": "သူ့တင်ပါးတွင် အရိုးသေးသေးထိခိုက်ဒဏ်ရာ ရရှိထားသည်ဟု ပြောကြားခဲ့သော Lions အသင်း၏ RB Jahmyr Gibbs သည် တနင်္ဂနွေနေ့တွင် Bears အသင်းနှင့် ယှဉ်ပြိုင်မည့် NFC North ချန်ပီယံဆုပွဲစဉ်တွင် ပါဝင်ကစားရန် ရှိနေသည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
+   "published": "2026-12-31T00:47:37Z"
+  },
+  {
+   "id": "a-8794a4496316d8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "California hit with record breaking storm, impacting millions",
+   "title_my": "စံချိန်တင်မိုးလေဝសဆိုးရွားမှုဒဏ်ကြောင့် လူသန်းပေါင်းများစွာ ထိခိုက်ခံစားနေရသော ကယ်လီဖိုးနီးယား",
+   "summary_my": "အစွမ်းထက်သော ဆောင်းရာသီ မုန်တိုင်းတစ်ခုသည် ကယ်လီဖိုးနီးယားကို ဝင်ရောက်တိုက်ခတ်နေပြီး နှင်းမုန်တိုင်းများနှင့် ရုတ်တရက် ရေကြီးမှုများကို ဖြစ်ပေါ်စေလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+   "published": "2026-12-31T00:30:02Z"
+  },
   {
    "id": "a-143c0eda83aee6",
    "source": "BBC News",
@@ -102,6 +152,16 @@
    "published": "2026-12-31T00:00:00Z"
   },
   {
+   "id": "a-e0e1eca908b37c",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+   "title_my": "Villa ကိုအနိုင်ရရှိခဲ့သည့် Liverpool ၏ ပြန်လည်လာနိုင်မှုကို Alisson နှင့် Nyoni တို့က မည်သို့လှုံ့ဆော်ပေးခဲ့သနည်း",
+   "summary_my": "ပရီးမီးယားလိဂ်ပွဲစဉ်တွင် Villa Park ၌ Aston Villa ကို ၂ ဂိုးအောက်မှ ၅-၂ ဂိုးဖြင့် အနိုင်ရရှိစေရန် Liverpool အသင်းအား လှုံ့ဆော်ပေးခဲ့ကြသော အယ်လီဆန်၏ စွန့်လွှတ်အရှုံးမပေးလိုသည့် စိတ်ဓာတ်နှင့် ထရီနီယိုနီ၏ လက်တွေ့လုပ်ဆောင်ရင်း သင်ယူနိုင်စွမ်းတို့ကို Match of the Day မှသုံးသပ်သူများဖြစ်သည့် ဂျိုးဟာ့တ်နှင့် ස්တီဖင်ဝါနော့တို့က ချီးကျူးခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o",
+   "published": "2026-12-30T23:59:26Z"
+  },
+  {
    "id": "a-a973fe67c0ba99",
    "source": "BBC Sport",
    "category": "sport",
@@ -139,6 +199,16 @@
    "title_my": "ပြင်းထန်သော မုန်တိုင်းများကြောင့် Rose Parade နှင့် Rose Bowl Game တို့ကို တစ်ရက် ရွှေ့ဆိုင်း",
    "summary_my": "နှစ်သစ်ကူးညတွင် Pasadena သို့ ဝင်ရောက်လာမည့် မိုးမုန်တိုင်းများ အလွန်ပြင်းထန်ခြင်းကြောင့် နှစ်စဉ်ကျင်းပမြဲဖြစ်သော Rose Parade နှင့် Rose Bowl Game တို့ကို တစ်ရက် ရွှေ့ဆိုင်းလိုက်သည်။",
    "url": "https://variety.com/2026/tv/news/rose-parade-game-postponed-rain-pasadena-1236986155/",
+   "published": "2026-12-30T23:54:56Z"
+  },
+  {
+   "id": "a-e0aa9960809e60",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Rose Parade Postponed Due to Severe Incoming Storms",
+   "title_my": "ပြင်းထန်လာမည့် မုန်တိုင်းများကြောင့် Rose Parade ကို ရွှေ့ဆိုင်းခဲ့",
+   "summary_my": "နှစ်သစ်ကူးအကြိုနေ့နှင့် နှစ်သစ်ကူးနေ့တို့တွင် Pasadena သို့ တိုက်ရိုက်ဦးတည်လာနေသည့် ပုံမှန်မဟုတ်သော ပြင်းထန်သည့် မိုးမုန်တိုင်းများကြောင့် နှစ်စဉ်ကျင်းပမြဲဖြစ်သော Rose Parade ကို ဇန်နဝါရီ ၂ ရက်သို့ ရွှေ့ဆိုင်းရန် မျှော်လင့်ထားသည်။",
+   "url": "https://variety.com/2026/tv/news/rose-parade-postponed-rain-pasadena-1236986155/",
    "published": "2026-12-30T23:54:56Z"
   },
   {
@@ -1100,6 +1170,16 @@
    "summary_my": "အစ္စတန်ဘူလ့်မြို့၌ ကျင်းပသည့် အမျိုးသမီးကမ္ဘာ့ပြိုင်ပွဲတွင် အသက် 11 နှစ်အရွယ် Bodhana Sivanandan သည် ငွေတံဆိပ်ဆွတ်ခူးကာ မှတ်တမ်းသစ်တင်နိုင်ခဲ့သည်။",
    "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
    "published": "2026-12-30T17:57:24Z"
+  },
+  {
+   "id": "a-b169dba35971ea",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+   "title_my": "ထူးကဲသော မွေးစားခွင့်လှုပ်ရှားသူ Philomena Lee ကို ဂုဏ်ပြုစကားဆိုလိုက်သော Judi Dench",
+   "summary_my": "မွေးစားရန် စွန့်လွှတ်ခဲ့ရသော သူမ၏သားကို ရှာဖွေမှုသည် အော်စကာဆန်ခါတင်စာရင်းဝင် Philomena ရုပ်ရှင်အတွက် လှုံ့ဆော်မှုဖြစ်စေခဲ့ပြီး လက်တွေ့ဘဝတွင်ပါ ပြောင်းလဲမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+   "published": "2026-12-30T17:50:01Z"
   },
   {
    "id": "a-21f7e03fe5b962",
@@ -2920,86 +3000,6 @@
    "summary_my": "လူကာ ပါမီတာနိုသည် ၂၀၂၇ ခုနှစ်တွင် ပြုလုပ်မည့် Nasa ၏ နောက်ထပ် Artemis အလွှတ်တင်မှုအတွက် လေယာဉ်မှူးအဖြစ် လေ့ကျင့်နေသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
    "published": "2026-12-30T06:05:25Z"
-  },
-  {
-   "id": "a-03f196bc7995e5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Google says hackers stole code from Gemini AI models",
-   "title_my": "ဟက်ကာများသည် Gemini AI မော်ဒယ်များမှ ကုဒ်များကို ခိုးယူသွားကြောင်း Google ပြောကြား",
-   "summary_my": "နည်းပညာကုမ္ပဏီကြီး၏ ကြေညာချက်ကြောင့် ဖောက်ဖက်ခံရမှု၏ သဘောသဘာဝကို ပိုမိုရှင်းလင်းစွာ သိရှိလိုသည့် တောင်းဆိုမှုများ ဖြစ်ပေါ်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
-   "published": "2026-12-30T06:03:52Z"
-  },
-  {
-   "id": "a-36833101db0130",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Pacific island ‘pocket rocket’ storms home against odds to win overall Sydney to Hobart crown",
-   "title_my": "ပစိဖိတ်ကျွန်းစုမှ ရေယာဉ်ငယ်လေးသည် မမျှော်လင့်ဘဲ Sydney to Hobart ရွက်လှေပြိုင်ပွဲတွင် ချန်ပီယံဆု ရရှိသွား",
-   "summary_my": "နယူး ကယ်လီဒိုးနီးယားမှ BCI Origami ရွက်လှေသည် အစားအသောက်ပြတ်လပ်သည်အထိ အခက်အခဲများကြားမှ Sydney to Hobart ရွက်လှေပြိုင်ပွဲတွင် အနိုင်ရရှိခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/30/bci-origami-sydney-to-hobart-overall-crown",
-   "published": "2026-12-30T06:02:45Z"
-  },
-  {
-   "id": "a-3a390624db23de",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
-   "title_my": "2026 ခုနှစ်၏ အခြားသော အားကစားဆုများ - ပြောစကားများ၊ အမှားများနှင့် တိရစ္ဆာန်များ",
-   "summary_my": "Manchester City ၏ ဘတ်ဂျက်၊ အနီကတ် 53 ကတ်နှင့် သမ္မတနှင့် တွေ့ဆုံခဲ့သော ဘဲတစ်ကောင်အပါအဝင် 2026 ခုနှစ်၏ အကောင်းဆုံးနှင့် အဆိုးဆုံးများဖြစ်သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
-   "published": "2026-12-30T06:00:14Z"
-  },
-  {
-   "id": "a-500619b9c95865",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Modern Monet, radical Rembrandt and burnished Bauhaus: the best art shows and architecture in 2027",
-   "title_my": "ခေတ်သစ် Monet၊ တော်လှန်သော Rembrandt နှင့် Bauhaus - 2027 ခုနှစ်၏ အကောင်းဆုံး အနုပညာပြပွဲများနှင့် ဗိသုကာလက်ရာများ",
-   "summary_my": "လာမည့်နှစ်တွင် လက်လွတ်မခံသင့်သော ပွဲများတွင် ဒတ်ခ်ျမာစတာ၏ ပုံနှိပ်လက်ရာများ၊ ဂျာမန်အနုပညာနှင့် ဒီဇိုင်းလှုပ်ရှားမှု၏ မော်ကွန်းတိုက်အသစ်နှင့် ရေပန်းပွင့်များကို ကျော်လွန်သည့် Tate ပြပွဲတို့ ပါဝင်သည်။",
-   "url": "https://www.theguardian.com/artanddesign/2026/dec/30/the-best-art-shows-and-architecture-in-2027",
-   "published": "2026-12-30T06:00:12Z"
-  },
-  {
-   "id": "a-a90c8a3fc0bc5a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-   "title_my": "ဂဏန်းများဖြင့် မြင်တွေ့ရသော ဆူဒန်၏ စစ်ပွဲတစ်နှစ်တာ - ဒရုန်းများ၊ နေရပ်စွန့်ခွာမှုများနှင့် ဆာလောင်မွတ်သိပ်မှု",
-   "summary_my": "၂၀၂၆ ခုနှစ်တွင် ဒရုန်းတိုက်ခိုက်မှုများကြောင့် အရပ်သား သေဆုံးမှု အများဆုံးဖြစ်ခဲ့ပြီး စားသောက်ကုန် ဈေးနှုန်းများမှာ လေးဆနီးပါး မြင့်တက်လာကာ လူဦးရေ ၃၃.၇ သန်းမှာ အကူအညီများ လိုအပ်နေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
-   "published": "2026-12-30T05:46:39Z"
-  },
-  {
-   "id": "a-d079126f549d8e",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Pose’ Star Angelica Ross Slams Gay ‘Harry Potter’ Fans Supporting J.K. Rowling: They ‘Proudly Stand on Necks and Shoulders of Trans People’",
-   "title_my": "Pose ဇာတ်လမ်းတွဲ မင်းသမီး Angelica Ross က J.K. Rowling ကို ထောက်ခံနေကြသည့် ဂေး Harry Potter ပရိသတ်များကို ပြင်းထန်စွာ ဝေဖန်",
-   "summary_my": "Pose ဇာတ်လမ်းတွဲ မင်းသမီး Angelica Ross သည် HBO ၏ ဇာတ်လမ်းတွဲသစ်ကို ကြည့်ရှုနေကြသည့် ဂေး Harry Potter ပရိသတ်များကို ရှုတ်ချရန် အင်္ဂါနေ့က ဆိုရှယ်မီဒီယာကို အသုံးပြုခဲ့သည်။ ရော့စ်က အိမ်ထောင်ရေး တန်းတူညီမျှမှုမျှဖြင့်သာ တက်ကြွလှုပ်ရှားမှု ရပ်တန့်သွားကြသည့် ဂေးများအနေဖြင့် ტ્રાန်းဂျန်းဒား လူမျိုးများ၏ ရပ်တည်မှုကို နင်းခြေနေကြကြောင်း ရေးသားခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/angelica-ross-slams-gay-harry-potter-fans-supporting-series-1236985911/",
-   "published": "2026-12-30T05:45:43Z"
-  },
-  {
-   "id": "a-3ca9187e2eb9d3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
-   "title_my": "Anthony Davis သည် Wizards အသင်းနှင့် အဓိက ကုန်သွယ်မှုပြုလုပ်ပြီး Warriors အသင်းသို့ ပြောင်းရွှေ့မည်ဟု သတင်းများထွက်ပေါ်",
-   "summary_my": "အသက် 33 နှစ်ရှိပြီဖြစ်သော Wizards အသင်း၏ ကြယ်ပွင့်ကစားသမား Davis သည် All-NBA လူစာရင်းတွင် ငါးကြိမ်တိုင် ရွေးချယ်ခံထားရပြီး အားကစားလောက၏ အကောင်းဆုံးနှင့် အင်အားအကောင်းဆုံး ကစားသမားကြီး တစ်ဦးဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
-   "published": "2026-12-30T05:31:31Z"
-  },
-  {
-   "id": "a-aadc004d606350",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-   "title_my": "အမေရိကန်က ကျူးဘားကို တိုက်ခိုက်မှု တိုက်ရိုက်ထုတ်လွှင့်ချက် - ကျူးဘားခေါင်းဆောင်များနှင့် ရူဘီယို ဆွေးနွေးလျက်ရှိသည်ဟု ထရမ့်ပြောကြား",
-   "summary_my": "ကျူးဘားက အမေရိကန်နှင့် ဆွေးနွေးပွဲများ မပြုလုပ်ခဲ့ကြောင်း ငြင်းဆိုခဲ့ပြီး ၎င်းတို့အနေဖြင့် တိုက်ခိုက်ရေး လက်နက်များကို တည်ဆောက်နေသည်ဆိုသော ထရမ့်၏ ပြောဆိုချက်မှာ မှားယွင်းကြောင်း ပယ်ချခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-   "published": "2026-12-30T05:30:00Z"
   }
  ]
 }
