@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-31T08:31:34Z",
+ "updated": "2026-12-31T09:01:58Z",
  "articles": [
+  {
+   "id": "a-07c35b44f1c17b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Dozens feared dead after avalanche buries Kashmir village",
+   "title_my": "ကשမီးယားကျေးရွာတွင် နှင်းကျပိတ်ဆို့မှုကြောင့် လူဒါဇင်ပေါင်းများစွာ သေဆုံးနိုင်သည်ဟု စိုးရိမ်ရ",
+   "summary_my": "ကယ်ဆယ်ရေးလုပ်ငန်းများ ဆက်လက်လုပ်ဆောင်နေဆဲဖြစ်ပြီး သေဆုံးစာရင်းကို အတည်မပြုရသေးပါ။",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+   "published": "2026-12-31T08:48:16Z"
+  },
+  {
+   "id": "a-c950076526d0dc",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "title_my": "အီရန်နိုင်ငံအပေါ် တိုက်ခိုက်မှုအသစ်များ လုပ်ဆောင်ရန် ထရမ့်က စဉ်းစားနေကြောင်း သတင်းများထွက်ပေါ်ပြီးနောက် ရေနံဈေးနှုန်းများ မြင့်တက်လာ",
+   "summary_my": "ထရမ့်အစိုးရအဖွဲ့က အဓိကတိုက်ခိုက်ရေးလုပ်ငန်းများကို ပြန်လည်စတင်နိုင်ခြေရှိကြောင်း သတင်းများထွက်ပေါ်လာပြီးနောက် ဘရင့်စည်ပိုင်း ရေနံဈေးနှုန်း ၄ ရာခိုင်နှုန်းကျော် မြင့်တက်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "published": "2026-12-31T08:39:21Z"
+  },
+  {
+   "id": "a-962243214704dc",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
+   "title_my": "ရောဘတ် အက်ဂါ့စ်၏ Werwulf ရုပ်ရှင်ကို အိန္ဒိယတွင် ပြသခွင့်ပိတ်ပင်ထားကြောင်း ဆင်ဆာအဖွဲ့ခေါင်းဆောင် အတည်ပြု",
+   "summary_my": "ရောဘတ် အက်ဂါ့စ်၏ ရုပ်ရှင်ကို ဆင်ဆာစည်းမျဉ်းစည်းကမ်းများစွာ ချိုးဖောက်မှုကြောင့် အိန္ဒိယနိုင်ငံ၏ ဗဟိုဆင်ဆာဘုတ်အဖွဲ့က လက်မှတ်ထုတ်ပေးရန် ငြင်းဆိုခဲ့သည်။ ၎င်းကြောင့် ဇန်နဝါရီ ၁ ရက်တွင် ရုပ်ရှင်ရုံတင်ရန် စီစဉ်ထားမှုကို တားဆီးခံခဲ့ရသည်။",
+   "url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/",
+   "published": "2026-12-31T08:37:07Z"
+  },
+  {
+   "id": "a-d703e32334df0c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah protesters block roads near Lebanon’s central bank",
+   "title_my": "လက်ဘနွန်နိုင်ငံ ဗဟိုဘဏ်အနီးတွင် ဟစ်ဇ်ဘိုလာ ဆန္ဒပြသူများ လမ်းပိတ်ဆို့",
+   "summary_my": "လက်ဘနွန်နိုင်ငံ ဗဟိုဘဏ်သည် ဟစ်ဇ်ဘိုလာအဖွဲ့နှင့် အစိုးရအကြား ဖြစ်ပွားနေသော အငြင်းပွားမှု၏ ဗဟိုချက်ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+   "published": "2026-12-31T08:36:54Z"
+  },
+  {
+   "id": "a-c6437b9e2df513",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+   "title_my": "ဘဝများ တိုးတက်ကောင်းမွန်လာရန် မျှော်လင့်နေကြသော်လည်း အမေရိကန်၏ တိုက်ခိုက်မှုများသည် အထောက်အကူဖြစ်မည်ကို သံသယရှိနေကြသည့် ပင်ပန်းနွမ်းနယ်နေသော ကျူးဘားပြည်သူများ",
+   "summary_my": "ကျူးဘားနိုင်ငံပေါ်ရှိ အမေရိကန်၏ လေကြောင်းမှ တိုက်ခိုက်မှုများအပြီးတွင် ကျွန်းပေါ်ရှိပြည်သူများသည် ရှေ့ဆက်ဘာတွေဖြစ်လာမည်ကို စိုးရိမ်ပူပန်နေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+   "published": "2026-12-31T08:35:33Z"
+  },
+  {
+   "id": "a-1a6f6e0b5e6ee3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Dozens killed after tour bus plunges down slope in Turkiye",
+   "title_my": "တူရကီနိုင်ငံတွင် ခရီးသည်တင်ဘတ်စ်ကား ချောက်ထဲသို့ထိုးကျပြီး လူဒါဇင်နှင့်ချီ သေဆုံး",
+   "summary_my": "ရေခဲဖုံးလွှမ်းနေသော တောင်ပေါ်လမ်းမှ ချော်ထွက်သွားပြီး ချောက်ထဲသို့ထိုးကျသွားခဲ့သော ခရီးသည်တင်ဘတ်စ်ကားတစ်စီးကြောင့် လူ ၂၃ ဦး သေဆုံးကာ ၂၅ ဦး ဒဏ်ရာရရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+   "published": "2026-12-31T08:30:17Z"
+  },
   {
    "id": "a-8bd85bdd88e39b",
    "source": "BBC News",
@@ -52,6 +112,16 @@
    "published": "2026-12-31T08:00:46Z"
   },
   {
+   "id": "a-8a804c1fe3251f",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
+   "title_my": "ဖိလစ်ဂလပ်စ်၏ တေးဂီတကို နှစ်သက်မြတ်နိုးရင်း ကျွန်ုပ်၏ဘဝ အပိုင်းအခြားတစ်ခုကို ကုန်ဆုံးခဲ့သည်",
+   "summary_my": "အနိမ့်ဆုံးဝါဒကို ကျင့်သုံးသူ မာစတာသည် လာမည့်နှစ်တွင် အသက် ၉၀ ပြည့်မည်ဖြစ်သည်။ ရှုပ်ထွေးလှသော ကမ္ဘာကြီးတွင် သူ၏ တေးဂီတများသည် အဘယ်ကြောင့် နှလုံးသားကို နှစ်သိမ့်မှုပေးနိုင်သည်ကို သစ္စာရှိပရိသတ်တစ်ဦးက ရှင်းပြထားသည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+   "published": "2026-12-31T08:00:44Z"
+  },
+  {
    "id": "a-723497f6da444b",
    "source": "BBC News",
    "category": "world",
@@ -70,6 +140,16 @@
    "summary_my": "AI စစ်ဆေးသည့်ကိရိယာများသည် ဝတ္ထုတိုများနှင့် ကဗျာများစွာကို ဖော်ထုတ်နေပြီး စာပေအသိုင်းအဝိုင်းအတွင်း သဘောထားကွဲလွဲမှုများကို ဖြစ်ပေါ်စေလျက်ရှိသည်။",
    "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
    "published": "2026-12-31T07:55:36Z"
+  },
+  {
+   "id": "a-1d54f63a0fcc6e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+   "title_my": "အိန္ဒိယထိန်းချုပ်ရာ ကשမီးယားကျေးရွာတွင် နှင်းကျပိတ်ဆို့မှုကြောင့် လူဒါဇင်ပေါင်းများစွာ သေဆုံးနိုင်သည်ဟု စိုးရိမ်ရ",
+   "summary_my": "ဆယ်စုနှစ်များအတွင်း အပြင်းထန်ဆုံး နှင်းမုန်တိုင်း တိုက်ခတ်မှုကြောင့် လူအယောက် ၆၀ ထက်မနည်း နှင်းအောက်တွင် ပိတ်မိနေကြောင်း އိုမာ အဗ္ဗဒူလာက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+   "published": "2026-12-31T07:46:48Z"
   },
   {
    "id": "a-72934873181932",
@@ -202,6 +282,26 @@
    "published": "2026-12-31T07:00:46Z"
   },
   {
+   "id": "a-f7c2854d7fbee7",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Best of 2026: the year in film, TV, music and pop culture | The Close Up",
+   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံးများ - ရုပ်ရှင်၊ ရုပ်သံ၊ ဂီတနှင့် ပေါ့ပ်ယဉ်ကျေးမှု",
+   "summary_my": "နှစ်ကုန်ပိုင်းသို့ ရောက်ရှိလာချိန်တွင် 2026 ခုနှစ်၏ ထူးခြားချက်များနှင့် အနုပညာရှင်များ၏ ဖြစ်ရပ်များကို ပြန်လည်သုံးသပ်ထားသည်။ Guardian ၏ ဝေဖန်ရေးဆရာများနှင့် အယ်ဒီတာများက ၎င်းတို့နှစ်သက်သည့် အခိုက်အတໍများကို မျှဝေထားကြသည်။",
+   "url": "https://www.theguardian.com/culture/video/2026/dec/23/best-of-2026-the-year-in-film-tv-music-and-pop-culture-the-close-up",
+   "published": "2026-12-31T07:00:45Z"
+  },
+  {
+   "id": "a-7af3c8f6ea6ef1",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "The Shame by Makenna Goodman review – a profound portrait of a woman’s inner life",
+   "title_my": "Makenna Goodman ၏ The Shame ဝတ္ထုသုံးသပ်ချက် - အမျိုးသမီးတစ်ဦး၏ အတွင်းစိတ်ဘဝကို နက်နက်နဲနဲ ပုံဖော်ထားခြင်း",
+   "summary_my": "Booker ဆန်ခါတင်စာရင်းဝင် စာရေးဆရာမ၏ ဤထူးခြားသည့် ပထမဆုံးလက်ရာတွင် ဇာတ်ကောင်သည် စိတ်ကူးယဉ်ပုံပြင်ဆန်သော သူမ၏ဘဝမှ ထွက်ခွာသွားခဲ့သည်။",
+   "url": "https://www.theguardian.com/books/2026/dec/31/the-shame-by-makenna-goodman-review-a-profound-portrait-of-a-womans-inner-life",
+   "published": "2026-12-31T07:00:44Z"
+  },
+  {
    "id": "a-f13af7b9f2a00f",
    "source": "Al Jazeera",
    "category": "world",
@@ -250,6 +350,16 @@
    "summary_my": "အစ္စရေးလူ့အခွင့်အရေးအဖွဲ့က ပါလက်စတိုင်း သေဆုံးသူ ၁,၅၃၅ ဦးကို မှတ်တမ်းတင်ခဲ့ပြီး သိမ်းပိုက်ထားသော West Bank တွင် အိမ်ရာဖျက်ဆီးမှုများမှာ နှစ် ၂၀ အတွင်း အမြင့်ဆုံးသို့ ရောက်ရှိခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
    "published": "2026-12-31T06:48:30Z"
+  },
+  {
+   "id": "a-7e4127b442b1ac",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Three memories of cricket in 2026: Robinson’s roll, Razaullah’s smile and relentless heat",
+   "title_my": "2026 ခုနှစ် ခရစ်ကက်အားကစား အမှတ်တရသုံးခု - ရော်ဘင်ဆန်၏ လှိမ့်ချက်၊ ရာဇာလ္လာ၏ အပြုံးနှင့် ပြင်းထန်သော အပူချိန်",
+   "summary_my": "ယခင်နှစ်များ၏ သုံးသပ်ချက်များအပြီးတွင် ခံစားစရာ အခိုက်အတໍအချို့ကို ဆက်လက်ဖော်ပြထားသည်။ ဤဆောင်းပါးသည် The 99.94 Cricket Blog မှ ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/99-94-cricket-blog/2026/dec/31/memories-cricket-2026-robinson-razaullah-relentess-heat",
+   "published": "2026-12-31T06:45:43Z"
   },
   {
    "id": "a-3963456e5ef4cb",
@@ -310,6 +420,16 @@
    "summary_my": "အင်္ဂလန်လက်ရွေးစင် ဘက်သမား အာဆာ ထရိုက်က ခရစ္စမတ် Eve နေ့တွင် အရေးပေါ်ခွဲစိတ်ကုသမှု မခံယူခဲ့ပါက ညာဘက်မျက်စိ အမြင်အာရုံ တစ်စိတ်တစ်ပိုင်း ဆုံးရှုံးသွားနိုင်ကြောင်း ထჟ်ပြခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo",
    "published": "2026-12-31T06:23:35Z"
+  },
+  {
+   "id": "a-fdebd3b4a7ce56",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "New Year’s Eve TV: which party will you bring in 2027 with?",
+   "title_my": "နှစ်သစ်ကူးအကြို ရုပ်သံအစီအစဉ်များ - 2027 ခုနှစ်ကို မည်သည့်ပါတီပွဲဖြင့် ကြိုဆိုမည်နည်း",
+   "summary_my": "Jools Holland၊ Steps၊ Blue နှင့် အခြားအနုပညာရှင်များက စိတ်လှုပ်ရှားစရာ အစီအစဉ်များဖြင့် လက်ခံကျင်းပမည်ဖြစ်သည်။ ထို့အပြင် Graham Norton က Andrew Scott နှင့် Claire Foy တို့ကို တွေ့ဆုံမေးမြန်းထားသည်။",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/new-years-eve-tv-which-party-will-you-bring-in-2027-with",
+   "published": "2026-12-31T06:15:42Z"
   },
   {
    "id": "a-57fe0ed7d23c24",
@@ -1550,6 +1670,16 @@
    "summary_my": "အလီ ဟာရှမ်သည် တိတ်ဆိတ်အေးချမ်းသော ညချမ်းကို မျှော်လင့်နေခဲ့သည်။ ဖြစ်ပေါ်လာသော ရှုပ်ထွေးမှုများက လက်ဘနွန်နိုင်ငံ ရောက်ရှိနေသည့် အနေအထားကို ပေါ်လွင်စေခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
    "published": "2026-12-30T19:59:29Z"
+  },
+  {
+   "id": "a-b16215362f6bad",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+   "title_my": "ဒီဂျေ Russ Winstanley ကွယ်လွန်ပြီးနောက် စာဖတ်သူများက မြောက်ပိုင်းဆိုးလ်ဂီတကို ပြန်ပြောင်းအောက်မေ့နေကြသည်",
+   "summary_my": "အသက် 74 နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သော နာမည်ကျော် ဒီဂျေ Russ Winstanley သည် နိုင်ငံ၏ အရေးအပါဆုံး ဂီတအမွေအနှစ်များကို ချန်ရစ်ခဲ့သည်။ သူသည် 1973 ခုနှစ်တွင် Wigan Casino ပွဲများကို စတင်တည်ထောင်ခဲ့ပြီး ဂီတချစ်ပရိသတ်များ လာရောက်အားပေးခဲ့ကြသည်။",
+   "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
+   "published": "2026-12-30T19:44:31Z"
   },
   {
    "id": "a-a633c666f934b5",
@@ -2870,136 +3000,6 @@
    "summary_my": "ပြင်းထန်သော မုန်တိုင်းတိုက်ခတ်စဉ် ကိုဒိုဘာမြို့သို့ ကြီးမားသည့် မိုးသီးများ ကျရောက်ခဲ့ပြီး မိနစ် 35 အတွင်း မိုးရေချိန် 43 မီလီမီတာ ရွာသွန်းခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
    "published": "2026-12-30T11:59:18Z"
-  },
-  {
-   "id": "a-59a4e4ac5a5fe1",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Emma Watson completes Oxford Uni master's degree",
-   "title_my": "Emma Watson သည် အောက်စဖို့ဒ်တက္ကသိုလ် မဟာဘွဲ့ကို ပြီးမြောက်ခဲ့",
-   "summary_my": "အောက်စဖို့ဒ်တွင် ကြီးပြင်းခဲ့သည့် ယင်းမင်းသမီးသည် 2023 ခုနှစ်ကတည်းက အဆိုပါတက္ကသိုလ်တွင် ပညာသင်ကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ck9884z04z56o",
-   "published": "2026-12-30T11:57:34Z"
-  },
-  {
-   "id": "a-e318ea30f6724a",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
-   "title_my": "နာမည်ကျော် ဆိုလ် တေးဂီတ ဒီဂျေ Russ Winstanley သည် အသက် ၇၄ နှစ်အရွယ်တွင် ကွယ်လွန်",
-   "summary_my": "Mr Wigan Casino ဟု လူသိများသည့် ၎င်းသည် ညကလပ်ကို လည်ပတ်ခဲ့ပြီး ဧည့်သည် ၄ သန်းကျော်ကို ဆွဲဆောင်နိုင်ခဲ့ကာ နာမည်ကျော် ဆိုလ် တေးဂီတ ဒီဂျေတစ်ဦး ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
-   "published": "2026-12-30T11:56:43Z"
-  },
-  {
-   "id": "a-4b11ea14a046ac",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-   "title_my": "ဖျော်ဖြေပွဲသို့ မလာရောက်ခဲ့ခြင်းကြောင့် လူသေဆုံးသည်အထိ အဓိကရုဏ်းဖြစ်ပွားစေခဲ့သည့်အတွက် နိုက်ဂျီးရီးယား အဆိုတော် ဆေယီ ဗီဘက်ז ကို ရဲတပ်ဖွဲ့က ရှာဖွေနေ",
-   "summary_my": "နိုက်ဂျီးရီးယားနိုင်ငံတွင် ပွဲတော်ရာသီအတွင်း လူအစုအဝေးနှင့်ပတ်သက်သော လူသေဆုံးမှု ဖြစ်ရပ်များစွာ ဖြစ်ပွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
-   "published": "2026-12-30T11:56:25Z"
-  },
-  {
-   "id": "a-91ec6761d508d2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Vikings lead thousands in torchlight procession through Edinburgh",
-   "title_my": "အဒင်ဗာရာမြို့တွင် မီးရှူးမီးပန်းများ ကိုင်ဆောင်ကာ ချီတက်ပွဲပြုလုပ်သည့် ဗိုက်ကင်းများ",
-   "summary_my": "အဒင်ဗာရာမြို့၏ ဟော့ဂ်မနေပွဲတော်ကို မီးရှူးမီးပန်း ကိုင်ဆောင်သူ 15,000 ဖြင့် မြို့တွင်း၌ မီးမြစ်ကြီးသဖွယ် ချီတက်ပွဲစတင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c60rrzk1dlkno",
-   "published": "2026-12-30T11:54:15Z"
-  },
-  {
-   "id": "a-3ca2d481a695df",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-   "title_my": "ယူအေအီးက flydubai ဒုတိယလေယာဉ်မှူးကို လူသတ်ရန်ကြိုးပမ်းမှုနှင့် လေယာဉ်ကို အတင်းအကျပ်သိမ်းပိုက်ရန် ကြိုးပမ်းမှုတို့ဖြင့် တရားစွဲဆိုရန် အမိန့်ထုတ်",
-   "summary_my": "အယ်ကိုင်းဒါးကို ထောက်ပံ့ရန် ရည်ရွယ်၍ အဆိုပါအမျိုးသား ဖန်တီးထားသော ဗီဒီယိုပစ္စည်းများကို ရှေ့နေများက တွေ့ရှိခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
-   "published": "2026-12-30T11:51:06Z"
-  },
-  {
-   "id": "a-2d48d6267d19b3",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Corsican crime figure shot dead in French Riviera",
-   "title_my": "ပြင်သစ် ရစ်ဗီယာတွင် ကိုဆာကာ ရာဇဝတ်မှုခေါင်းဆောင် အသတ်ခံရ",
-   "summary_my": "ကန်းနင်းမြို့ရှိ နာမည်ကျော် Promenade de la Croisette အနီးတွင် Joseph Menconi သည် သူ၏ကားအတွင်း ချုံခိုတိုက်ခိုက်ခံခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo",
-   "published": "2026-12-30T11:50:23Z"
-  },
-  {
-   "id": "a-34fc6d58dcb835",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Sporting director Freedman leaves role amid Premier League return links",
-   "title_my": "ပရီးမီးယားလိဂ်သို့ ပြန်လာမည့် သတင်းများထွက်ပေါ်နေစဉ် ဒါရိုက်တာ Freedman ရာထူးမှထွက်ခွာ",
-   "summary_my": "ပရီးမီးယားလိဂ်သို့ ပြန်လည်ပြောင်းရွှေ့မည်ဟူသော သတင်းများထွက်ပေါ်နေချိန်တွင် Dougie Freedman သည် ဆော်ဒီအာရေဗျကလပ် Diriyah မှ ရာထူးမှထွက်ခွာသွားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o",
-   "published": "2026-12-30T11:47:56Z"
-  },
-  {
-   "id": "a-9aec9796a8e0e0",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "What reasons are US leaders giving for Cuba strike?",
-   "title_my": "ကျူးဘားအား တိုက်ခိုက်မှုအတွက် အမေရိကန်ခေါင်းဆောင်များက မည်သည့်အကြောင်းပြချက်များ ပေးနေသနည်း",
-   "summary_my": "စစ်ရေးအရ အရေးယူဆောင်ရွက်မှုများ ရှိလာနိုင်ကြောင်း ရက်ပေါင်းများစွာ ခန့်မှန်းပြောဆိုနေကြပြီးနောက် ဟာဗားနားရှိ ရေတပ်စခန်းတစ်ခုကို အမေရိကန်က တိုက်ခိုက်ခဲ့ကြောင်း Trump က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-   "published": "2026-12-30T11:43:44Z"
-  },
-  {
-   "id": "a-da9fc1a42d3079",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Fan violence halts football game in Mogadishu",
-   "title_my": "မိုဂါဒစ်ရှူးမြို့တွင် ပရိသတ်များ အကြမ်းဖက်မှုကြောင့် ဘောလုံးပွဲ ရပ်ဆိုင်းခဲ့ရ",
-   "summary_my": "ဒေသတွင်း မီဒီယာသတင်းများအရ ဆိုမာလီဘောလုံးသမား လူငယ် အာမက် ဇာကာရီယာသည် ဘောလုံးပွဲတစ်ပွဲတွင် ပရိသတ်များ အကြမ်းဖက်မှုကြောင့် သေဆုံးသွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
-   "published": "2026-12-30T11:33:35Z"
-  },
-  {
-   "id": "a-248bb00196c240",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Resident investigated after eight killed in German building collapse",
-   "title_my": "ဂျာမနီတွင် အဆောက်အအုံပြိုကျမှုကြောင့် လူ 8 ဦးသေဆုံးပြီးနောက် ဒေသခံတစ်ဦး စစ်ဆေးခံနေရ",
-   "summary_my": "သေဆုံးသူများထဲတွင် အသက် 7 နှစ်အရွယ် မိန်းကလေးငယ်တစ်ဦးလည်း ပါဝင်သည်။ ဖြစ်ရပ်မဖြစ်ပွားမီ အဆောက်အအုံအတွင်း အလင်းရောင်တစ်ခုထွက်နေသည်ကို ပြသနေပုံရသည့် ဗီဒီယိုဖိုင်ကို ရဲတပ်ဖွဲ့က စစ်ဆေးနေကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
-   "published": "2026-12-30T11:30:30Z"
-  },
-  {
-   "id": "a-bea7d6216f2b83",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "title_my": "နှစ်သစ်ကူး အပစ်အခတ်ရပ်စဲရေး မတိုင်မီ ရုရှားနှင့် ယူကရိန်းတို့ အပြန်အလှန် သေဆုံးမှုများရှိသော တိုက်ခိုက်မှုများ လုပ်ဆောင်",
-   "summary_my": "မော်စကိုနှင့် ကိယက်ဗ်တို့အကြား အကျဉ်းသား အမြောက်အမြား လဲလှယ်ရန် စီစဉ်ထားချိန်တွင် ယခုတိုက်ခိုက်မှုများ ဖြစ်ပွားခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
-   "published": "2026-12-30T11:29:11Z"
-  },
-  {
-   "id": "a-2c9df32c03f1a4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
-   "title_my": "အယ်လ်ဇိုင်ဒီ၏ အီရန်လိုလားသော လက်နက်ကိုင်အဖွဲ့နှင့် ဆွေးနွေးမှုများတွင် တိုးတက်မှုရှိကြောင်း အီရတ်ပြောကြား",
-   "summary_my": "ဘဂ္ဂဒက်၏ ဇွန် 30 ရက် သတ်မှတ်ရက်နီးကပ်လာချိန်တွင် ကာတိုက်ဇက်ဘိုလာအဖွဲ့က အကောင်းဘက်ဦးတည်သည့် ရလဒ်များရှိကြောင်း အစီရင်ခံသော်လည်း လက်နက်စွန့်ရန် သဘောတူညီခြင်း မရှိသေးပေ။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
-   "published": "2026-12-30T11:28:25Z"
-  },
-  {
-   "id": "a-315e87ab635ffe",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Mackay leaves Hibs amid recruitment restructure",
-   "title_my": "ကစားသမားခေါ်ယူမှုစနစ် ပြန်လည်ဖွဲ့စည်းမှုကြောင့် မက်ကေး Hibs အသင်းမှ ထွက်ခွာ",
-   "summary_my": "ဟစ်ဘေးနီးယန်း အားကစားဒါရိုက်တာ Malky Mackay သည် ရာထူးမှ ထွက်ခွာသွားခဲ့ပြီး ပရိသတ်များ၏ မကျေနပ်ချက်များကို ဖြေရှင်းရန် တာဝန်ရှိကြောင်း ဥက္ကဋ္ဌ Ian Gordon က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o",
-   "published": "2026-12-30T11:22:04Z"
   }
  ]
 }
