@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-31T21:01:49Z",
+ "updated": "2026-12-31T21:31:33Z",
  "articles": [
+  {
+   "id": "a-3685c28fa197bd",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "How to Watch New Year’s Eve Times Square Ball Drop Live Online for Free",
+   "title_my": "အင်တာနက်မှ အခမဲ့ တိုက်ရိုက်ကြည့်ရှုနိုင်မည့် New Year’s Eve Times Square Ball Drop",
+   "summary_my": "နယူးယောက်မြို့၊ Times Square တွင် ကျင်းပမည့် နှစ်သစ်ကူးပွဲတော်ကို အင်တာနက်မှ အခမဲ့ တိုက်ရိုက်ကြည့်ရှုနိုင်မည့် လမ်းညွှန်ချက်ဖြစ်ပါသည်။ ကျော်ကြားလှသော ဘောလုံးကျဆင်းသည့် အခမ်းအနားနှင့် တေးဂီတဖျော်ဖြေပွဲများကို ကြည့်ရှုနိုင်မည်ဖြစ်ပါသည်။",
+   "url": "https://variety.com/2026/tv/news/watch-new-years-eve-ball-drop-live-online-1236985519/",
+   "published": "2026-12-31T21:30:00Z"
+  },
+  {
+   "id": "a-87350b338230b1",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+   "title_my": "AI ကုမ္ပဏီ Air Space Intelligence တွင် ရှယ်ယာပါဝင်ရန် FAA သဘောတူညီချက်ရရှိ",
+   "summary_my": "လေကြောင်းခရီးသွားလာမှုကို တိုးတက်ကောင်းမွန်စေရန်နှင့် လက်ရှိအဆောက်အအုံများကို ခေတ်မီအောင်ပြုလုပ်ရန် လေကြောင်း AI ကုမ္ပဏီတစ်ခုနှင့် သဘောတူညီချက်ရရှိခဲ့ကြောင်း FAA က ကြေညာခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+   "published": "2026-12-31T21:18:13Z"
+  },
+  {
+   "id": "a-09a05b91faa1de",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+   "title_my": "ဆူဒန်နိုင်ငံတွင် Al Jazeera ရိုက်ကူးရေးပညာရှင် သေဆုံးခဲ့သည့် ဒရုန်းတိုက်ခိုက်မှုကို ကုလသမဂ္ဂ ရှုတ်ချ",
+   "summary_my": "ဆူဒန်နိုင်ငံရှိ ဟိုတယ်တစ်ခုကို ဒရုန်းဖြင့် တိုက်ခိုက်ခဲ့မှုကြောင့် Al Jazeera ရိုက်ကူးရေးပညာရှင် သေဆုံးခဲ့ရခြင်းအပေါ် ကုလသမဂ္ဂ ပြောရေးဆိုခွင့်ရှိသူ Stephane Dujarric က ရှုတ်ချခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+   "published": "2026-12-31T21:17:56Z"
+  },
+  {
+   "id": "a-54df4d532318a3",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'Ronnie O'Sullivan of racing' Loughnane caps record year with five-timer",
+   "title_my": "မြင်းစီးပြိုင်ပွဲ၏ Ronnie O'Sullivan ဟု တင်စားခံရသော Loughnane သည် တစ်နေ့တည်း ၅ ပွဲနိုင်ဖြင့် စံချိန်တင်နှစ်ကို အဆုံးသတ်",
+   "summary_my": "ဂျော်ကီ Billy Loughnane သည် Lingfield ပြိုင်ပွဲတွင် အံ့မခန်း ၅ ပွဲနိုင်ဖြင့် ၂၀၂૬ ခုနှစ်ကို အောင်မြင်စွာ အဆုံးသတ်ခဲ့ပြီး တစ်နှစ်တာအတွက် အနိုင်ရရှိမှု ၃၁၂ ပွဲအထိ ရှိလာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo",
+   "published": "2026-12-31T21:02:04Z"
+  },
+  {
+   "id": "a-1f0a31a2cbc066",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
+   "title_my": "Espanyol မှ ရိုဘာတို ဖာနန်ဒက်စ်အတွက် ပေါင် ၂၉ သန်းဖြင့် အဲဗာတန်အသင်း ကမ်းလှမ်း",
+   "summary_my": "စပိန်တိုက်စစ်မှူး ရိုဘာတို ဖာနန်ဒက်စ်နှင့် ဆွေးနွေးခွင့်ရရှိထားပြီး အဲဗာတန်အသင်းသည် ၎င်း၏ စာချုပ်ဖျက်သိမ်းကြေးကို ပေးချေခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+   "published": "2026-12-31T21:00:19Z"
+  },
   {
    "id": "a-1dfee72cf89aa2",
    "source": "Variety",
@@ -10,6 +60,36 @@
    "summary_my": "Anderson Cooper နှင့် Andy Cohen တို့သည် ကြာသပတေးနေ့ညတွင် Times Square မှနေ၍ CNN ၏ နှစ်စဉ်နှစ်သစ်ကူးထုတ်လွှင့်မှုကို ၁၀ နှစ်ဆက်တိုက် အတူတကွ တင်ဆက်ကြမည်ဖြစ်သည်။ ယင်းအစီအစဉ်ကို ဒီဇင်ဘာ ၃၁ ရက် ကြာသပတေးနေ့ညပိုင်းတွင် CNN ၌ ထုတ်လွှင့်မည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/shopping/news/andy-cohen-anderson-cooper-new-years-special-stream-live-1236987191/",
    "published": "2026-12-31T21:00:00Z"
+  },
+  {
+   "id": "a-845ef86cc9add4",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "BBC Inside Science",
+   "title_my": "ဘီဘီစီ၏ အင်စိုက် ဆိုင်းယင့်စ်",
+   "summary_my": "၂၀၂၇ ခုနှစ်တွင် သိပ္ပံပညာလောက၌ မည်သို့သော အပြောင်းအလဲများ ဖြစ်လာမည်နည်း။",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
+   "published": "2026-12-31T21:00:00Z"
+  },
+  {
+   "id": "a-1906333cda6767",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Lula excludes former environment minister from new cabinet",
+   "title_my": "လူးလာ၏ ဝန်ကြီးအဖွဲ့အသစ်မှ သဘာဝပတ်ဝန်းကျင် ဝန်ကြီးဟောင်း ဖယ်ရှားခံရ",
+   "summary_my": "ဘရာဇီးသမ္မတက သဘာဝပတ်ဝန်းကျင် ထိန်းသိမ်းရေးသမား မာရီနာ ဆิลဗာမှာ ပင်ပန်းနေပြီဖြစ်ကြောင်း ပြောကြားခဲ့သော်လည်း ၎င်းက ယင်းကို ငြင်းဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+   "published": "2026-12-31T20:56:00Z"
+  },
+  {
+   "id": "a-10912b6190cfe9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+   "title_my": "ပြည်နယ် ၂ ခုတွင် စစ်သား ၂၃ ဦးနှင့် တိုက်ခိုက်ရေးသမား ၄၅ ဦး သေဆုံးကြောင်း ပါကစ္စတန်ဆို",
+   "summary_my": "အာဖဂန်နယ်စပ်အနီး ဘာလိုချစ္စတန်ရှိ လုံခြုံရေးကင်းစခန်းတစ်ခု ဒရုန်းဖြင့် တိုက်ခိုက်ခံရမှုကြောင့် စစ်သား ၁၈ ဦး သေဆုံးခဲ့ကြောင်း စစ်တပ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+   "published": "2026-12-31T20:46:16Z"
   },
   {
    "id": "a-b3b25492f462f0",
@@ -2920,86 +3000,6 @@
    "summary_my": "Aston Villa ကို ၂ ဂိုး ဂိုးမရှိဖြင့် ရှုံးနိမ့်နေရာမှ ၅ ဂိုး ၂ ဂိုးဖြင့် ပြန်လည်အနိုင်ယူခဲ့ပြီး Premier League ထိပ်ဆုံး ၄ သင်းစာရင်းထဲသို့ ပြန်လည်ဝင်ရောက်လာခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o",
    "published": "2026-12-30T23:10:31Z"
-  },
-  {
-   "id": "a-e4ba4f83d68201",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
-   "title_my": "Sunderland ကို အနိုင်ရပြီးနောက် Man Utd ကို Pochettino ချီးကျူး",
-   "summary_my": "Mauricio Pochettino က Sunderland ကို ၂ ဂိုး ဂိုးမရှိဖြင့် အနိုင်ရရှိခဲ့ပြီးနောက် Premier League တွင် ဆက်တိုက်အနိုင်ရရှိခဲ့သည့် Manchester United အသင်းကို ကျေနပ်အားရကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo",
-   "published": "2026-12-30T23:08:07Z"
-  },
-  {
-   "id": "a-ff36859f101029",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
-   "title_my": "Susan Boyle - 'လုပ်စရာတွေ အများကြီး ကျန်သေးတယ်၊ James Bond ဇာတ်ဝင်သီချင်းကို သီဆိုချင်တယ်'",
-   "summary_my": "စကော့တလန်အဆိုတော်၏ လေဖြတ်ရောဂါမှ ထူးကဲစွာ ပြန်လည်သက်သာလာမှုက သူမအား ဘဝသစ်နှင့် ကြီးမားသော ရည်မှန်းချက်များကို ပေးစွမ်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o",
-   "published": "2026-12-30T23:00:43Z"
-  },
-  {
-   "id": "a-96841d53f4b5f3",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "The EPA won’t pull the plug on its online archive just yet",
-   "title_my": "EPA သည် ၎င်း၏ အွန်လိုင်း မှတ်တမ်းတိုက်ကို ချက်ချင်းပိတ်သိမ်းတော့မည် မဟုတ်",
-   "summary_my": "ရှာဖွေနိုင်သည့် ဝဘ်မှတ်တမ်းတိုက်ကို ဒီဇင်ဘာ 31 ရက်နေ့တွင် ပိတ်သိမ်းရန် မူလက သတ်မှတ်ခဲ့ပြီးနောက် ပတ်ဝန်းကျင်ထိန်းသိမ်းရေး အေဂျင်စီ (EPA) က သမိုင်းဝင် မှတ်တမ်း သောင်းနှင့်ချီပါရှိသော ယင်းမှတ်တမ်းတိုက်ကို ဆက်လက်ထားရှိမည်ဟု ယခုအခါ ပြောကြားလိုက်သည်။ သိပ္ပံပညာရှင်များနှင့် ထောက်ခံအားပေးသူများ မှီခိုအားထားနေရသည့် ယင်းမှတ်တမ်းတိုက်ကို ပိတ်သိမ်းမည့် အစီအစဉ်ကို ကျန်းမာရေးနှင့် ပတ်ဝန်းကျင်ဆိုင်ရာ အဖွဲ့အစည်း ဒါဇင်နှင့်ချီက ကန့်ကွက်ခဲ့ကြသည်။",
-   "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-   "published": "2026-12-30T22:59:07Z"
-  },
-  {
-   "id": "a-255a20394a23ea",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Cricket coach honoured after 30 years of service",
-   "title_my": "နှစ် ၃၀ ကြာ တာဝန်ထမ်းဆောင်ခဲ့မှုအတွက် ခရစ်ကတ်နည်းပြ ဂုဏ်ပြုခံရ",
-   "summary_my": "ဘာရတ် ပတေလ်က မိမိသည် ခရစ်ကတ်ကို နာရီနှင့်ချီ၍ သင်ကြားပေးနိုင်ကြောင်းနှင့် ၎င်းမှာ မိမိ၏ ဝါသနာဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cjx2254y40yzo",
-   "published": "2026-12-30T22:54:13Z"
-  },
-  {
-   "id": "a-a57c73c671d9ce",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "VAR is being ruined by the 'human' element - Lampard",
-   "title_my": "VAR သည် 'လူသား' ပါဝင်မှုကြောင့် ပျက်စီးနေရသည်ဟု Lampard ပြော",
-   "summary_my": "Coventry City မန်နေဂျာ Frank Lampard က Brentford အသင်းအား Kevin Schade ကို Matt Grimes က ဆွဲကိုင်မှုအတွက် ပင်နယ်တီ ပေးအပ်ခဲ့သည့် ဆုံးဖြတ်ချက်ကို ဝေဖန်ခဲ့ပြီး VAR သည် \"ကောင်းမွန်သည့် အရာတစ်ခု ဖြစ်နိုင်သော်လည်း\" \"ယင်း၏ လူသားဘက်ဆိုင်ရာ အပိုင်းမှာ မှန်ကန်စွာ အလုပ်မလုပ်တော့ပါ\" ဟု ပြောကြားခဲ့သည်။ ၎င်းတို့၏ အသင်းမှာ ပရီးမီးယားလိဂ် အိမ်ကွင်းပွဲစဉ်တွင် 3-1 ဂိုးဖြင့် ရှုံးနိမ့်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o",
-   "published": "2026-12-30T22:54:06Z"
-  },
-  {
-   "id": "a-3aba36718c50e4",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Musetti beats Djokovic for £5.65m Six Kings win",
-   "title_my": "ပေါင် ၅.၆၅ သန်း ဆုကြေးရရှိသည့် Six Kings ပြိုင်ပွဲတွင် Djokovic ကို Musetti အနိုင်ရ",
-   "summary_my": "အီတလီနိုင်ငံသား Lorenzo Musetti သည် ရියාဒ်မြို့တွင် ကျင်းပသည့် Six Kings Slam ဖိတ်ခေါ်ပြိုင်ပွဲ၌ ဝါရင့်ကစားသမား Novak Djokovic ကို အနိုင်ရရှိကာ ပေါင် ၅.၆၅ သန်း ဆုကြေးကို ရရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o",
-   "published": "2026-12-30T22:49:42Z"
-  },
-  {
-   "id": "a-57266011a4038f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
-   "title_my": "Aston Villa အသင်းကို 10 ယောက်တည်းဖြင့် ကစားချိန်တွင် လီဗာပูลက 5-2 ဂိုးဖြင့် အနိုင်ယူ",
-   "summary_my": "လီဗာပูลအသင်းသည် ဗီလာပါ့က့်ကွင်းတွင် 26 မိနစ်အတွင်း 2-0 ဂိုးဖြင့် နောက်ကျကျန်နေခဲ့သော်လည်း ပထမပိုင်းပြီးခါနီးတွင် Mings ထုတ်ပယ်ခံရပြီးနောက် ပြန်လည်စွမ်းဆောင်နိုင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
-   "published": "2026-12-30T22:46:57Z"
-  },
-  {
-   "id": "a-46d9ca4c130cae",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Cycling coach, 20, recognised in New Year Honours",
-   "title_my": "အသက် ၂၀ အရွယ် စက်ဘီးစီးနည်းပြ နှစ်သစ်ကူးဂုဏ်ပြုဆု ရရှိ",
-   "summary_my": "ကိတ်လင်း ဘာ့ဒ်စမိုးက ဗြိတိသျှ အင်ပါယာဆုတံဆိပ် (BEM) ရရှိမည်ကို သူမ၏ မွေးနေ့တွင် သိရှိခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmd9929jkljjo",
-   "published": "2026-12-30T22:45:32Z"
   }
  ]
 }
