@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-31T13:31:24Z",
+ "updated": "2026-12-31T14:01:46Z",
  "articles": [
+  {
+   "id": "a-6518716a7f79e8",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Lindsay Lou Had One Goal for Her New Album: Give Women in Bluegrass Their Due",
+   "title_my": "လင်ဆေးလူ၏ တေးអាဘမ်သစ် ရည်မှန်းချက်- ဘလူးဂရပ်စ်တေးဂီတလောကရှိ အမျိုးသမီးများ၏ အခန်းကဏ္ဍကို ဖော်ထုတ်ရန်",
+   "summary_my": "ဘလူးဂရပ်စ်တေးဂီတကို စတင်လေ့လာစဉ်က အမျိုးသားများကိုသာ အဓိကနားထောင်ခဲ့ရပြီး အမျိုးသမီးဆိုလို့ မိမိတစ်ဦးတည်းသာ ရှိတတ်သည်ဟု ဂရမ်မီဆန်ကာတင် စာရင်းဝင် Bluegrass Women ပရောဂျက်ကို ဖန်တီးသူ လူ က ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-features/lindsay-lou-bluegrass-women-interview-1235682869/",
+   "published": "2026-12-31T14:00:00Z"
+  },
+  {
+   "id": "a-243f3fe786660a",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Pegasus 3’ Leads 2026 China Box Office as Market Falls by a Third Without a ‘Ne Zha 2’-Sized Hit",
+   "title_my": "နာမည်ကြီးဇာတ်ကား ထွက်ရှိမှု မရှိခြင်းကြောင့် ၂၀၂૬ ခုနှစ် တရုတ်နိုင်ငံ ရုပ်ရှင်လက်မှတ် ဝင်ငွေ သုံးပုံတစ်ပုံခန့် ကျဆင်းကာ 'Pegasus 3' ဇာတ်ကား ဝင်ငွေအများဆုံးဖြင့် ဦးဆောင်နေ",
+   "summary_my": "၂၀၂၅ ခုနှစ်ကဲ့သို့ ဝင်ငွေကောင်းမွန်သည့် ဇာတ်ကားမျိုး မရှိခဲ့ခြင်းကြောင့် ၂၀၂၆ ခုနှစ်တွင် တရုတ်နိုင်ငံ၏ ရုပ်ရှင်လက်မှတ် ဝင်ငွေမှာ သုံးပုံတစ်ပုံခန့် ကျဆင်းသွားခဲ့သည်။ Artisan Gateway ၏ စာရင်းများအရ ဒီဇင်ဘာ ၂၇ ရက်အထိ တရုတ်ပြည်မကြီး၏ လက်မှတ်ရောင်းရငွေမှာ ၅.၀၅ ဘီလီယံ အမေရိကန်ဒေါ်လာသာ ရှိခဲ့ပြီး ၂၀၂၅ ခုနှစ် ကာလတူထက် ၃၄.၂ ရာခိုင်နှုန်း ကျဆင်းသွားခဲ့သည်။",
+   "url": "https://variety.com/2026/film/box-office/china-box-office-2026-pegasus-3-tops-chart-market-falls-34-percent-1236986860/",
+   "published": "2026-12-31T13:54:56Z"
+  },
+  {
+   "id": "a-0fe143c7181eb2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+   "title_my": "အီရတ်မှ ဆူဒန်အထိ ၁၉၉၆ ခုနှစ်ကတည်းက သတ်ဖြတ်ခံခဲ့ရသည့် အယ်လ်ဂျာဇီးယား သတင်းထောက် ၂၇ ဦး ရှိ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+   "published": "2026-12-31T13:48:53Z"
+  },
+  {
+   "id": "a-a794d30b137dbf",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+   "title_my": "ထရမ့်က ကျူးဘားကို တိုက်ခိုက်မှုများ ပြုလုပ်ကြောင်း ကြေညာချိန်တွင် ဂျေဒီ ဗန့်စ် အဘယ်ကြောင့် မရှိခဲ့သနည်း",
+   "summary_my": "ထရမ့်၊ ရူဘီယိုနှင့် ဟက်ဂ်ဆက်တို့က တနင်္လာနေ့က ပြုလုပ်ခဲ့သော တိုက်ခိုက်မှုကို ခုခံပြောဆိုခဲ့ကြသော်လည်း ဒုသမ္မတမှာမူ လူမြင်ကွင်းတွင် ထွက်ပေါ်လာခြင်း မရှိသေးပေ။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
+   "published": "2026-12-31T13:42:20Z"
+  },
+  {
+   "id": "a-80bf2ca4520062",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+   "title_my": "Azteca မှ AI အထိ - ၂၀၂६ ခုနှစ်တွင် ဘောလုံးလောကက တစ်ဖန် ရပ်တည်ပြနိုင်ခဲ့သည် | မက်စ် ရပ်ရှ်ဒင်",
+   "summary_my": "အင်္ဂလန်အသင်းက မက္ကဆီကိုကို နိုင်ခဲ့သော်လည်း အာဂျင်တီးနားကို ရှုံးနိမ့်ခဲ့ပြီး ကိန်းဘရစ်ချ်အသင်း တန်းတက်နိုင်ခဲ့ကာ ආဆင်နယ်အသင်းက ပရီးမီးယားလိဂ် ချန်ပီယံဆု ရရှိခဲ့သည်။ ယနေ့သည် နှစ်သစ်ကူးညဖြစ်ပြီး လွန်ခဲ့သော နှစ် ၃၀ က ကျွန်တော့်အတွက် ပို၍အဓိပ္ပာယ်ရှိခဲ့သည့် နေ့တစ်နေ့ ဖြစ်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+   "published": "2026-12-31T13:38:59Z"
+  },
+  {
+   "id": "a-c2774e20d121e6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Dozens killed after avalanche buries village in Kashmir",
+   "title_my": "ကက်ရှ်မီးယားရှိ ရွာတစ်ရွာကို နှင်းတောင်ပြိုကျမှု ဖုံးလွှမ်းသွားခဲ့ပြီး လူဒါဇင်နှင့်ချီ သေဆုံး",
+   "summary_my": "ကက်ရှ်မီးယားဒေသ ဂူရက် ရေဝေရေလဲဒေသရှိ လူသူအရောက်အပေါက်နည်းပါးသော ကျေးရွာတစ်ရွာကို နှင်းတောင်ပြိုကျမှု ဖုံးလွှမ်းသွားခဲ့ခြင်းကြောင့် အနည်းဆုံး လူ ၆၅ ဦး သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+   "published": "2026-12-31T13:28:38Z"
+  },
+  {
+   "id": "a-2e86033ab1c85e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Protests rock Indian city over ‘AI-generated exam paper’",
+   "title_my": "AI ဖြင့် ထုတ်လုပ်ထားသော စာမေးပွဲမေးခွန်းကြောင့် အိန္ဒိယမြို့တွင် ကန့်ကွက်ဆန္ဒပြမှုများ ဖြစ်ပွား",
+   "summary_my": "အိန္ဒိယနိုင်ငံ၊ ပရာယဂ်ရာဂျ်မြို့တွင် အေအိုင် (AI) ဖြင့် ထုတ်လုပ်ထားသည်ဆိုသော စာမေးပွဲမေးခွန်းစာရွက်များကြောင့် ဆရာဖြစ်လိုသူ ရာပေါင်းများစွာ ဆန္ဒပြလျက် ရှိကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
+   "published": "2026-12-31T13:28:29Z"
+  },
   {
    "id": "a-28858f802e7914",
    "source": "Al Jazeera",
@@ -502,6 +572,16 @@
    "published": "2026-12-31T10:02:13Z"
   },
   {
+   "id": "a-2393ab8b235b61",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
+   "title_my": "၂၀၂၇ ခုနှစ်တွင် သင်သိထားရမည့် ဂီတပညာရှင်များ - အိပ်ခန်းထဲမှ ထွက်ပေါ်လာသည့် 'soft sapphic soul' ကြယ်ပွင့် ဒီလီဆာ",
+   "summary_my": "အတ္တလန္တာမြို့ကို အခြေစိုက်သည့် အသက် ၂၂ နှစ်အရွယ် အဆိုတော်မိန်းကလေးသည် လူကိုယ်တိုင်တွေ့ဆုံရာတွင် ရှက်တတ်သော်လည်း ကင်မရာရှေ့တွင်မူ သူမ၏ ဆွဲဆောင်မှုရှိသော ကိုယ်ပိုင်ဟန်ဖြင့် ပေါ်ထွက်လာတတ်သည်။",
+   "url": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
+   "published": "2026-12-31T10:00:47Z"
+  },
+  {
    "id": "a-71a6bc4fbf0e35",
    "source": "Al Jazeera",
    "category": "world",
@@ -619,6 +699,16 @@
    "title_my": "၂၀၂၆ ခုနှစ်၏ ဗြိတိန်နိုင်ငံရေး ဓာတ်ပုံများ",
    "summary_my": "Press Association ၏ အဓိကနိုင်ငံရေးဓာတ်ပုံဆရာ စတီဖန် ရူဆိုးက ယခုနှစ်အတွင်း သူအကြိုက်ဆုံး အခိုက်အတန့်များကို ရွေးချယ်ပြသထားသည်။",
    "url": "https://www.theguardian.com/politics/gallery/2026/dec/31/uk-political-photographs-of-2026-in-pictures",
+   "published": "2026-12-31T09:00:47Z"
+  },
+  {
+   "id": "a-9ae6e44c04da25",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Books to look out for in 2027 – fiction",
+   "title_my": "2027 ခုနှစ်တွင် စောင့်ဖတ်သင့်သော ဝတ္ထုစာအုပ်များ",
+   "summary_my": "Kazuo Ishiguro၊ Ottessa Moshfegh နှင့် Percival Everett တို့၏ ဝတ္ထုအသစ်များသည် လာမည့်နှစ်အတွက် ထင်ရှားသည့် စာအုပ်များတွင် ပါဝင်သည်။",
+   "url": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction",
    "published": "2026-12-31T09:00:47Z"
   },
   {
@@ -2910,96 +3000,6 @@
    "summary_my": "ဤသဘောတူညီချက်အရ Naver အား တည်ငြိမ်ဒင်္ဂါးပြားများ (stablecoins) ထုတ်ဝေခြင်း၊ ဖြန့်ဖြူးခြင်းနှင့် ငွေပေးချေခြင်းတို့အပေါ် ထိန်းချုပ်ခွင့် ပေးလိုက်မည်ဖြစ်ကြောင်း စည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့က ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
    "published": "2026-12-30T16:23:27Z"
-  },
-  {
-   "id": "a-5de84ffff17fbf",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "title_my": "ကျوباသည် အင်ပါယာရှေ့တွင် ဒူးထောက်မည်မဟုတ်ကြောင်း သမ္မတ Díaz-Canel ပြောကြား",
-   "summary_my": "အမေရိကန်စစ်တပ်က ကျوباရေယာဉ်ကျင်းတစ်ခုကို တိုက်ခိုက်ပြီး နှစ်ရက်အကြာတွင် ကျوباသမ္မတက တုံ့ပြန်ပြောဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
-   "published": "2026-12-30T16:12:12Z"
-  },
-  {
-   "id": "a-ded40ec5b0d45c",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘La Bola Negra’ Becomes the Second Highest-Grossing Spanish Movie of All Time in Spain",
-   "title_my": "“La Bola Negra” သည် စပိန်နိုင်ငံ၏ အချိန်နှင့်တစ်ပြေးညီ ဝင်ငွေအများဆုံး စပိန်ရုပ်ရှင် ဒုတိယမြောက် ဖြစ်လာ",
-   "summary_my": "အော်စကာ၊ ဂိုးလ်ဒนဝှိစ့်နှင့် Goya ဆုပေးပွဲများ၏ အရှိန်အဟုန်ကြောင့် Javier Calvo နှင့် Javier Ambrossi တို့၏ “La Bola Negra” ရုပ်ရှင်သည် ဝင်ငွေအများဆုံး ဒေသတွင်းရုပ်ရှင်စာရင်းဝင် ဖြစ်လာခဲ့သည်။",
-   "url": "https://variety.com/2026/film/global/la-bola-negra-second-biggest-spanish-hit-ever-in-spain-1236986018/",
-   "published": "2026-12-30T16:11:06Z"
-  },
-  {
-   "id": "a-909fa2b9a78679",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
-   "title_my": "ပင်လယ်ပြင်ညစ်ညမ်းမှုကို မီးမောင်းထိုးပြရန် ကမ်းတင်ခဲ့သော ဝေလငါးများကို အသုံးပြုသည့် ရုပ်လုံးဖော်ပြပွဲ ကျင်းပ",
-   "summary_my": "စကော့တလန်ကမ်းရိုးတန်းတွင် ကမ်းတင်ခဲ့သော ဝေလငါးအရိုးများကို အသုံးပြုထားသော အနုပညာလက်ရာများက ရေအောက်ဆူညံသံများ၏ သက်ရောက်မှုကို ဖော်ပြနေသည်။",
-   "url": "https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans",
-   "published": "2026-12-30T16:00:24Z"
-  },
-  {
-   "id": "a-0776528c15a7e4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-   "title_my": "အီရန်ကျောထောက်နောက်ခံပြု Kataib Hezbollah အပေါ် အီရတ်နိုင်ငံက မည်မျှအထိ ထိန်းချုပ်နိုင်ပြီနည်း",
-   "summary_my": "ဘაღဒါတ်မြို့နှင့် Kataib Hezbollah တို့သည် လက်နက်ဖြုတ်သွေိးရေး ဆွေးနွေးပွဲများ ဆက်လက်လုပ်ဆောင်နေပြီး ပြည်သူ့စစ်များကို နိုင်ငံတော်၏ ထိန်းချုပ်မှုအောက်သို့ ယူဆောင်လာရန် ကြိုးပမ်းနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-   "published": "2026-12-30T15:56:32Z"
-  },
-  {
-   "id": "a-b9e720525159ee",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-   "title_my": "အားလပ်ရက်များအပြီး ကိုယ့်ကိုယ်ကိုယ် ဆုချမလား။ Oura Ring 5 နှင့် RingConn Gen 3 တို့ကို နှိုင်းယှဉ်ချက်",
-   "summary_my": "နှစ်ခုစလုံးတွင် အားသာချက်များစွာ ရှိသော်လည်း သင့်အတွက် ပိုမိုသင့်လျော်စေမည့် ကွာခြားချက်များ ရှိနေသည်။",
-   "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-   "published": "2026-12-30T15:43:18Z"
-  },
-  {
-   "id": "a-2ac99febce1d77",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Harry Potter’ Series Is Prioritizing ‘Kindness and Anti-Bullying’ Messages for ‘Obvious Reasons,’ Producer Says Amid J.K. Rowling Controversy",
-   "title_my": "‘Harry Potter’ ဇာတ်လမ်းတွဲသည် ထင်ရှားသော အကြောင်းပြချက်များကြောင့် ‘ကြင်နာမှုနှင့် အနိုင်ကျင့်မှုကို ဆန့်ကျင်သည့်’ မက်ဆေ့ဂျ်များကို ဦးစားပေးနေကြောင်းထုတ်လုပ်သူ ပြောကြား",
-   "summary_my": "ထုတ်လုပ်သူတစ်ဦး၏ ပြောကြားချက်အရ ဖန်တီးမှုအဖွဲ့သည် အဓိကတန်ဖိုး နှစ်ခုကို ဖรန်ချိုင်းဇာတ်လမ်းတွဲဆီသို့ ပြန်လည်ယူဆောင်လာရန် မျှော်လင့်နေကြောင်း သိရသည်။",
-   "url": "https://variety.com/2026/tv/news/harry-potter-anti-bullying-j-k-rowling-series-1236986002/",
-   "published": "2026-12-30T15:41:42Z"
-  },
-  {
-   "id": "a-b9d0741103a691",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Aldershot Town sack player after second red card in a month for wild tackles",
-   "title_my": "Aldershot Town အသင်းသည် တစ်လအတွင်း ကြမ်းတမ်းသည့် တိုက်စစ်ကြောင့် အနီကាតနှစ်ကြိမ်ပြခံရသည့် ကစားသမားကို အသင်းမှ ထုတ်ပယ်",
-   "summary_my": "ဂျမေရိကန်နောက်ခံလူ Tyrese Dyce သည် Worthing အသင်းနှင့်ပွဲစဉ်တွင် ကြမ်းတမ်းစွာ ဝင်ရောက်ဖျက်ထုတ်ခဲ့ပြီးနောက် အသင်းမှ ထုတ်ပယ်ခံခဲ့ရသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/30/aldershot-town-sack-tyrese-dyce-second-red-card-in-month",
-   "published": "2026-12-30T15:41:34Z"
-  },
-  {
-   "id": "a-341cedabf9709d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "title_my": "မိုဇမ်ဘစ်တွင် ခရစ်ယာန်ဘာသာဝင် ၃၀ ကျော် ခေါင်းဖြတ်သတ်ခံရကြောင်း ეპစ်စကိုပယ် ဘုန်းတော်ကြီး ပြောကြား",
-   "summary_my": "နောက်ဆုံးဖြစ်ပွားခဲ့သော တိုက်ခိုက်မှုများသည် ကမ္ဘာတစ်ဝန်းမှ နိုင်ငံများ၏ ရှုတ်ချမှုကို ခံခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
-   "published": "2026-12-30T15:35:16Z"
-  },
-  {
-   "id": "a-85eeceff8185f1",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Bloodhounds’ Star Rain Under Pressure to Scrap Myanmar New Year’s Eve Concert Over Organizer’s Alleged Military Ties",
-   "title_my": "မြန်မာ့နှစ်သစ်ကူးပွဲတော်တွင် သီဆိုဖျော်ဖြေရန် စီစဉ်ထားသော K-pop အဆိုတော် Rain အပေါ် စစ်ကောင်စီနှင့် ဆက်စပ်သည့် စွပ်စွဲချက်များကြောင့် ဖျက်သိမ်းရန် ဖိအားပေးမှုများရှိနေ",
-   "summary_my": "၂၀၂၁ ခုနှစ် စစ်တပ်အာဏာသိမ်းပြီးနောက်ပိုင်း ပြည်တွင်းစစ်ဖြစ်ပွားနေသော ရန်ကုန်မြို့တွင် ပြုလုပ်မည့် နှစ်သစ်ကူးပွဲတော်မှ နုတ်ထွက်ရန် ကုလသမဂ္ဂ လူ့အခွင့်အရေး ကျွမ်းကျင်သူနှင့် မြန်မာ့ဒီမိုကရေစီ အရေးလှုပ်ရှားသူများက K-pop အဆိုတော် Rain အား ဖိအားပေးလျက်ရှိသည်။ ကုလသမဂ္ဂ လူ့အခွင့်အရေးဆိုင်ရာ အထူးကိုယ်စားလှယ် Kelley Currie က အဆိုပါ ဖျော်ဖြေပွဲနှင့် ပတ်သက်၍ သတိပေးပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/music/news/bloodhounds-star-rain-under-pressure-scrap-myanmar-concert-1236986016/",
-   "published": "2026-12-30T15:33:32Z"
   }
  ]
 }
