@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-31T01:03:03Z",
+ "updated": "2026-12-31T01:32:05Z",
  "articles": [
+  {
+   "id": "a-6e27b596d04b50",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Adéla Pens Candid 2026 Recap on the Good, the Bad, and the Fame",
+   "title_my": "2026 ခုနှစ်၏ အကောင်းအဆိုးနှင့် ကျော်ကြားမှုအကြောင်း Adéla ၏ ရင်ဖွင့်ချက်",
+   "summary_my": "အဆိုတော် Adéla သည် Prima သီချင်း၏ ကြီးမားသောအောင်မြင်မှု၊ မိမိကိုယ်ကို ယုံကြည်မှုရှိရှိ ဆုံးဖြတ်ချက်ချခြင်းနှင့် ပေါ့ပ်ကြယ်ပွင့်တစ်ဦးဖြစ်လာခြင်း၏ နောက်ဆက်တွဲအကျိုးဆက်များအကြောင်း ပြန်လည်သုံးသပ်ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/adela-2026-recap-prima-1235685605/",
+   "published": "2026-12-31T01:19:21Z"
+  },
+  {
+   "id": "a-c8f2451e28edfa",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Can the food we eat boost our mood?",
+   "title_my": "ကျွန်ုပ်တို့စားသုံးသည့် အစားအစာများသည် စိတ်ခံစားချက်ကို မြှင့်တင်ပေးနိုင်ပါသလား။",
+   "summary_my": "လူတို့၏ စိတ်နှင့် အစာခြေစနစ်အကြား နက်ရှိုင်းသော ဆက်စပ်မှုရှိနေသဖြင့် မှန်ကန်သော အစားအစာများကို စားသုံးခြင်းက စိတ်ကျန်းမာရေးကို မြှင့်တင်ပေးနိုင်ပါသလား။",
+   "url": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo",
+   "published": "2026-12-31T01:18:06Z"
+  },
   {
    "id": "a-53dccf81a96798",
    "source": "BBC News",
@@ -40,6 +60,26 @@
    "summary_my": "သူ့တင်ပါးတွင် အရိုးသေးသေးထိခိုက်ဒဏ်ရာ ရရှိထားသည်ဟု ပြောကြားခဲ့သော Lions အသင်း၏ RB Jahmyr Gibbs သည် တနင်္ဂနွေနေ့တွင် Bears အသင်းနှင့် ယှဉ်ပြိုင်မည့် NFC North ချန်ပီယံဆုပွဲစဉ်တွင် ပါဝင်ကစားရန် ရှိနေသည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
    "published": "2026-12-31T00:47:37Z"
+  },
+  {
+   "id": "a-dffe61157d4a5e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+   "title_my": "လက်ဘနွန်မြောက်ပိုင်းတွင် ဆီးရီးယားခရီးသည်တင်ဘတ်စ်ကားကို အစ္စရေးဒရုန်းဖြင့် တိုက်ခိုက်",
+   "summary_my": "လက်ဘနွန်မြောက်ပိုင်းတွင် ဟစ်ဇ်ဘိုလာအဖွဲ့အတွက် ရည်ရွယ်သည့် လက်နက်များ တင်ဆောင်လာသည်ဟု ယူဆရသော ဆီးရီးယားခရီးသည်တင်ဘတ်စ်ကားတစ်စီးကို အစ္စရေးဒရုန်းက တိုက်ခိုက်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+   "published": "2026-12-31T00:45:45Z"
+  },
+  {
+   "id": "a-d82ed01335235d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+   "title_my": "ဆူဒန်အရှေ့ပိုင်းရှိ ဟိုတယ်တစ်ခုကို ဒရုန်းဖြင့်တိုက်ခိုက်မှုကြောင့် Al Jazeera ကင်မရာသမား သေဆုံး",
+   "summary_my": "ဤသည်မှာ နောက်ဆုံးရသတင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+   "published": "2026-12-31T00:40:46Z"
   },
   {
    "id": "a-8794a4496316d8",
@@ -2960,46 +3000,6 @@
    "summary_my": "ဘီဗာကောင်များကို ပြန်လည်လွှတ်တင်ခြင်းအပါအဝင် အောင်မြင်မှုဇာတ်လမ်းများစွာကို အနောက်နိုင်ငံများတွင် ယခုနှစ်က ရရှိခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o",
    "published": "2026-12-30T06:20:43Z"
-  },
-  {
-   "id": "a-87a8f4543b140f",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Who am I? Plus today's other quizzes",
-   "title_my": "ကျွန်ုပ်သည် မည်သူနည်း နှင့် ယနေ့အတွက် အခြားသော ပဟေဠိများ",
-   "summary_my": "ယနေ့၏ Who Am I၊ Five in Five နှင့် Brainteaser ပဟေဠိများဖြင့် သင်၏ အားကစားဗဟုသုတကို စမ်းသပ်ပါ။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o",
-   "published": "2026-12-30T06:15:54Z"
-  },
-  {
-   "id": "a-63628974198733",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-   "title_my": "ကျူးဘားတွင် မည်သည့်နည်းနှင့်မဆို ဒီမိုကရေစီ ရှိသင့်သည်ဟု ဖီဒယ် ကက်စထရို၏ ပြည်နှင်ဒဏ်ခံ သမီးဖြစ်သူက BBC သို့ ပြောကြား",
-   "summary_my": "အမေရိကန်တွင် နေထိုင်သည့် အလီနာ ဖာနန်ဒက်ဇ်က ကျူးဘားအပေါ် စစ်ရေးအရ အရေးယူမှုသည် ၎င်း၏ မွေးရပ်မြေတွင် နိုင်ငံရေး အပြောင်းအလဲဖြစ်လာစေရန် အထောက်အကူဖြစ်စေမည်ဟု မျှော်လင့်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo",
-   "published": "2026-12-30T06:10:02Z"
-  },
-  {
-   "id": "a-e4d25162a52ed3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
-   "title_my": "ကုန်စည်ကန့်သတ်ချက်များကြောင့် ဆိုင်စင်များ ကုန်ခမ်းသွားသဖြင့် အိန္ဒိယနိုင်ငံ၏ လက်ရှာဒီဗ် ဒေသခံများ ကန့်ကွက်ဆန္ဒပြ",
-   "summary_my": "BJP က ခန့်အပ်ထားသော အုပ်ချုပ်ရေးမှူးက ကျွန်းများဆီသို့ ကုန်စည်များသယ်ဆောင်လာသည့် ရေယာဉ်များအတွက် ထပ်ဆောင်းခွင့်ပြုချက် ရယူရန် စည်းမျဉ်းများ ထုတ်ပြန်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
-   "published": "2026-12-30T06:05:55Z"
-  },
-  {
-   "id": "a-d217b363114779",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'The space mission that's kept me awake at night'",
-   "title_my": "ကျွန်ုပ်ကို ညဘက်အိပ်မပျော်စေခဲ့သော အာကာသ မစ်ရှင်",
-   "summary_my": "လူကာ ပါမီတာနိုသည် ၂၀၂၇ ခုနှစ်တွင် ပြုလုပ်မည့် Nasa ၏ နောက်ထပ် Artemis အလွှတ်တင်မှုအတွက် လေယာဉ်မှူးအဖြစ် လေ့ကျင့်နေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
-   "published": "2026-12-30T06:05:25Z"
   }
  ]
 }
