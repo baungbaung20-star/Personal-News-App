@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-31T18:31:52Z",
+ "updated": "2026-12-31T19:02:08Z",
  "articles": [
+  {
+   "id": "a-9c4c4ffea532f6",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences",
+   "title_my": "ကလစ်ဘွတ်သည် ၎င်း၏ အန္တရာယ်များမှ အသက်ရှင်လွတ်မြောက်နိုင်ပါသလား၊ ကွန်တင်းတရန်တီနိုက ၎င်း၏စာအုပ်တွင် မည်သို့အဖြေပေးထားသနည်း",
+   "summary_my": "ဇာတ်လမ်း၏ ဇာတ်ကောင်သည် ဇာတ်သိမ်းပိုင်းတွင် အသက်ရှင်နေသေးသလား သို့မဟုတ် သေဆုံးသွားပြီလားဟု ပရိသတ်များစွာက မေးခွန်းထုတ်နေကြသည်။",
+   "url": "https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100/",
+   "published": "2026-12-31T18:58:30Z"
+  },
+  {
+   "id": "a-52e1a2a2910673",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Falcons cut former first-round pick James Pearce Jr after reported fight left teammate injured",
+   "title_my": "ဖယ်ကွန်အသင်းသည် လေ့ကျင့်ရေးတွင် အချင်းများခဲ့သော ဂျိမ်းစ်ပီးစ်ဂျူနီယာကို အသင်းမှ ထုတ်ပယ်လိုက်သည်",
+   "summary_my": "အတ္တလန္တာဖယ်ကွန်အသင်းသည် ကြာသပတေးနေ့က ဂျိမ်းစ်ပီးစ်ဂျူနီယာကို အသင်းမှ လွှတ်ပေးခဲ့သည်။ အသင်းဖော် ဇာဒရီယပ်စ်စမစ်နှင့် ရန်ဖြစ်ခဲ့မှုကြောင့် ယခုကဲ့သို့ ထုတ်ပယ်ခဲ့ခြင်းဖြစ်ကြောင်း သတင်းများက ဖော်ပြသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith",
+   "published": "2026-12-31T18:38:36Z"
+  },
   {
    "id": "a-787488f77b6ecc",
    "source": "TechCrunch",
@@ -2980,26 +3000,6 @@
    "summary_my": "သမ္မတ ဗလာဒီမာ ပူတင်သည် သမ္မတ ထရမ့်ထံ ဖုန်းခေါ်ဆိုခဲ့ပြီး အပစ်အခတ် ရပ်စဲရုံမျှသာမဟုတ်ဘဲ ပြည့်စုံသော ငြိမ်းချမ်းရေး အဖြေရှာလိုကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
    "published": "2026-12-30T20:26:15Z"
-  },
-  {
-   "id": "a-d136d3510a059f",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "2026 NASA Engineering & Safety Center Honor Awards",
-   "title_my": "၂၀၂၆ ခုနှစ် NASA အင်ဂျင်နီယာနှင့် ဘေးကင်းလုံခြုံရေးစင်တာ၏ ဂုဏ်ပြုဆုများ",
-   "summary_my": "အေဂျင်စီများအကြား ပူးပေါင်းဆောင်ရွက်မှုနှင့် ဆုံးဖြတ်ချက်ချမှတ်မှုများကို မြှင့်တင်ရန် ဓာတုဗေဒ၊ ပစ္စည်းများနှင့် အပူပိုင်းဆိုင်ရာ အကဲဖြတ်မှုများကို ဦးဆောင်ရာတွင် ထူးချွန်သော နည်းပညာဆိုင်ရာ ဦးဆောင်မှုကို အသိအမှတ်ပြုခြင်း ဖြစ်သည်။",
-   "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-   "published": "2026-12-30T20:20:27Z"
-  },
-  {
-   "id": "a-cb5f06b929e0c2",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "The Trump Administration doesn't have a science policy; it has four",
-   "title_my": "ထမ့်ပ်အစိုးရတွင် သိပ္ပံမူဝါဒတစ်ခုတည်းမရှိဘဲ လေးခုရှိနေသည်",
-   "summary_my": "သိပ္ပံပညာအပေါ် အစိုးရ၏ချဉ်းကပ်ပုံမှာ လိုအပ်သည်ထက် ပို၍ရှုပ်ထွေးနေသည်။",
-   "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
-   "published": "2026-12-30T20:12:33Z"
   }
  ]
 }
