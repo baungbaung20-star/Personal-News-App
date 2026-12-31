@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-31T22:01:55Z",
+ "updated": "2026-12-31T22:31:28Z",
  "articles": [
+  {
+   "id": "a-3f80d90e558951",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Suspect Arrested After Argument About Talking in Movie Theater Escalates Into Stabbing",
+   "title_my": "ရုပ်ရှင်ရုံအတွင်း စကားပြောဆိုမှုမှ စကားများရန်ဖြစ်ရာမှ ထိုးခုတ်မှုဖြစ်ပွားပြီးနောက် သံသယရှိသူကို ဖမ်းဆီး",
+   "summary_my": "ကိုလိုရာဒိုပြည်နယ်၊ ဝက်စ်မင်စတာမြို့ရှိ Alamo Drafthouse တွင် ခရစ္စမတ်ဖိုးညဥ့်၌ ရုပ်ရှင်ကြည့်နေစဉ် ကျယ်လောင်စွာစကားပြောဆိုမှုကြောင့် စကားများရန်ဖြစ်ရာမှ လူသတ်ရန်ကြိုးပမ်းမှုဖြင့် အမျိုးသားတစ်ဦးကို ဖမ်းဆီးလိုက်သည်။",
+   "url": "https://variety.com/2026/film/news/suspect-arrested-stabbing-argument-talking-alamo-drafthouse-1236987214/",
+   "published": "2026-12-31T22:25:51Z"
+  },
+  {
+   "id": "a-d00c7b826c81f4",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+   "title_my": "ဘောလုံးနှင့်မဆိုင်သော ဖြစ်ရပ်ကြောင့် Fleetwood Town က Harrison Neal ၏ စာချုပ်ကို ဖျက်သိမ်း",
+   "summary_my": "ကြေးစားကစားသမားကြီးလေးသော အကျင့်ပျက်ခြစားမှုဖြင့် ကွင်းလယ်လူကို စာချုပ်မှ လွှတ်ပေးခဲ့ပြီး Neal မှာ ဒီဇင်ဘာလအစောပိုင်းကတည်းက ဆိုင်းငံ့ခံထားရသူဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+   "published": "2026-12-31T22:14:30Z"
+  },
+  {
+   "id": "a-1232e95a7b85f2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+   "title_my": "ကြည့်ရှုရန်- ကမ္ဘာတစ်ဝန်း နှစ်သစ်ကူးပွဲတော်များတွင် မီးရှူးမီးပန်းများ၊ ဒရုန်းများနှင့် ခေါင်းလောင်းထိုးသံများဖြင့် ကျင်းပ",
+   "summary_my": "အာရပ်စော်ဘွားများပြည်ထောင်စု (UAE) အပါအဝင် အာရှနှင့် အရှေ့အလယ်ပိုင်း ဒေသအများအပြားသည် 2027 ခုနှစ်ကို ကြိုဆိုခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
+   "published": "2026-12-31T22:01:34Z"
+  },
   {
    "id": "a-e42726011e9855",
    "source": "ESPN",
@@ -149,6 +179,16 @@
    "title_my": "ဘီဘီစီ၏ အင်စိုက် ဆိုင်းယင့်စ်",
    "summary_my": "၂၀၂၇ ခုနှစ်တွင် သိပ္ပံပညာလောက၌ မည်သို့သော အပြောင်းအလဲများ ဖြစ်လာမည်နည်း။",
    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
+   "published": "2026-12-31T21:00:00Z"
+  },
+  {
+   "id": "a-68e934dffccc0c",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "BBC Inside Science",
+   "title_my": "ဘီဘီစီ အင်ဆိုက် ဆိုင်းယင့်စ်",
+   "summary_my": "2027 ခုနှစ်အတွက် သိပ္ပံပညာတွင် မည်သို့သော အရာများ စောင့်ကြိုနေသနည်း။",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct978t",
    "published": "2026-12-31T21:00:00Z"
   },
   {
@@ -2959,46 +2999,6 @@
    "title_my": "သင့်လျော်သော ကစားသမားလဲလှယ်မှု အဆင်မပြေမချင်း Lightning အသင်းက Kucherov ကို လစာမပေးဘဲ ဆိုင်းငံ့",
    "summary_my": "စိတ်ပျက်နေသော တောင်ပံကစားသမား Nikita Kucherov အတွက် သင့်လျော်သော ကစားသမားလဲလှယ်မှု မပြုလုပ်နိုင်မချင်း ဗုဒ္ဓဟူးနေ့တွင် အသင်းက လစာမပေးဘဲ ဆိုင်းငံ့လိုက်ကြောင်း ကြေညာခဲ့သည်။",
    "url": "https://www.espn.com/nhl/story/_/id/50922850/lightning-suspend-kucherov-suitable-trade-made",
-   "published": "2026-12-30T23:52:35Z"
-  },
-  {
-   "id": "a-c3f0a6f5c20984",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Cowboys WR Pickens fined $100K for violating NFL's media policy",
-   "title_my": "NFL ၏ မီဒီယာမူဝါဒကို ဖောက်ဖျက်သဖြင့် Cowboys WR Pickens ကို USD 100,000 ဒဏ်ငွေရိုက်",
-   "summary_my": "လိဂ်၏ မီဒီယာမူဝါဒကို လိုက်နာရန် ပျက်ကွက်ခဲ့သော Cowboys အသင်း၏ Wide Receiver George Pickens ကို NFL က USD 100,000 ဒဏ်ငွေ ရိုက်လိုက်သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50922942/cowboys-wr-pickens-fined-100k-violating-nfl-media-policy",
-   "published": "2026-12-30T23:52:35Z"
-  },
-  {
-   "id": "a-e77e713bb2531d",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Ertz: Disappointed not to set Eagles record at home, but me, Sirianni all good",
-   "title_my": "Ertz: အိမ်ကွင်းတွင် Eagles စံချိန်သစ် မတင်နိုင်ခဲ့၍ စိတ်ပျက်မိသော်လည်း Sirianni နှင့် အားလုံး အဆင်ပြေပါသည်",
-   "summary_my": "တင်းတိုက်ကစားသမား Zach Ertz သည် ပြီးခဲ့သည့်အပတ်က အိမ်ကွင်းတွင် Eagles အသင်း၏ ဘောလုံးဖမ်းယူမှုစံချိန်ကို ချိုးဖျက်ရန် အခွင့်အရေး မရခဲ့သည့်အတွက် ဗုဒ္ဓဟူးနေ့တွင် စိတ်ပျက်မိကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50923870/zach-ertz-disappointed-not-set-eagles-record-home",
-   "published": "2026-12-30T23:52:35Z"
-  },
-  {
-   "id": "a-26ca6714c585e9",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "FBS receiving yards leader Legree plans to transfer after re-upping with Beavers",
-   "title_my": "FBS ဘောလုံးဖမ်းယူမှုအများဆုံးကစားသမား Legree သည် Beavers နှင့် စာချုပ်သက်တမ်းတိုးပြီးနောက် အသင်းပြောင်းရန် စီစဉ်နေ",
-   "summary_my": "FBS တွင် ဘောလုံးဖမ်းယူမှု ကိုယ်စားပြုကိုင်တွယ်ခဲ့ပြီး 1,573 Yards ဖြင့် ဦးဆောင်ခဲ့သော Oregon State မှ Jesse Legree သည် NCAA သို့ ပြောင်းရွှေ့ရန် စီစဉ်နေကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50921723/oregon-state-wr-jesse-legree-plans-enter-transfer-portal",
-   "published": "2026-12-30T23:52:35Z"
-  },
-  {
-   "id": "a-52e642fc585f58",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Miffed Jets QB Smith: 'No place' in NFL for hit by Patriots DT Williams",
-   "title_my": "မကျေမလည်ဖြစ်နေသော Jets QB Smith: Patriots DT Williams ၏ ဝင်တိုက်ပုံမှာ NFL တွင် လုံးဝမရှိသင့်ပါ",
-   "summary_my": "Jets အသင်း၏ ကွာတားဘက် Geno Smith သည် ဒူးဒဏ်ရာရစေခဲ့သော Patriots အသင်း၏ Defensive Tackle Milton Williams ၏ ဝင်တိုက်ပုံကို ယခုတိုင် မကျေမလည် ဖြစ်နေဆဲဖြစ်သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50921863/jets-qb-smith-no-place-nfl-hit-patriots-dt-williams",
    "published": "2026-12-30T23:52:35Z"
   }
  ]
