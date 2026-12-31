@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-31T05:01:41Z",
+ "updated": "2026-12-31T05:31:35Z",
  "articles": [
+  {
+   "id": "a-36342a12f1a753",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Inside the US exit from UNESCO and the $757m left unpaid",
+   "title_my": "ယူအက်စ်နိုင်ငံယူနက်စကိုမှထွက်ခွာခြင်းနှင့် ပေးချေရန်ကျန်ရှိနေသော ဒေါ်လာ ၇၅၇ သန်း",
+   "summary_my": "ဝါရှင်တန်၏ထွက်ခွာမှုသည် တရုတ်နိုင်ငံ၏လွှမ်းမိုးမှုကိုတန်ပြန်ရန် ကုလသမဂ္ဂအေဂျင်စီသို့ ပြန်လည်ဝင်ရောက်ပြီး သုံးနှစ်အကြာတွင် ဖြစ်လာခြင်းဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
+   "published": "2026-12-31T05:07:34Z"
+  },
+  {
+   "id": "a-07f34b85bdd79e",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+   "title_my": "‘AI ရဲ့အပျက်အစီးတွေကြားမှာ ရင်းနှီးမှုအပေါ် ကျွန်ုပ်တို့ရဲ့နက်နဲတဲ့ဝိညာဉ်ရေးရာလိုအပ်ချက်တွေ မြှုပ်နှံခံနေရပါတယ်’ - Cults, daddies နဲ့ doomsday တို့အကြောင်းကို ပြောပြတဲ့ အန်ဒရူးဂါဖီး",
+   "summary_my": "ဂါဖီးသည် နည်းပညာလုပ်ငန်းစုကြီး၏ အာဏာရှင်အဖြစ်သို့ရောက်ရှိလာပုံကို ရေးသားထားသော Simon Rich ၏ Artificial ဇာတ်လမ်းတွင် OpenAI အကြီးအကဲ Sam Altman အဖြစ် သရုပ်ဆောင်ထားသည်။ ၎င်းတို့သည် ဗန်ပိုင်းယားဝါဒ၊ ဟင်းချက်နည်းများနှင့် AI ကပ်ဘေးအပေါ် သတိပြုမိမှုနှေးကွေးခြင်းတို့အကြောင်း ဆွေးနွေးခဲ့ကြသည်။",
+   "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+   "published": "2026-12-31T05:00:44Z"
+  },
   {
    "id": "a-d89e4f81cfc268",
    "source": "Variety",
@@ -10,6 +30,16 @@
    "summary_my": "နာ့ဖ်လစ်ဇ် (Netflix) သည် တရုတ်သိပ္ပံစိတ်ကူးယဉ်ဇာတ်လမ်းတွဲကို တရုတ်နိုင်ငံတွင် ယုခူမှ ပထမဆုံးပြသသည့်နေ့၌ပင် ကမ္ဘာတစ်ဝန်း စတင်ထုတ်လွှင့်ခဲ့သည်။ အပိုင်း ၁၂ ပိုင်းပါဝင်သည့် ယင်းဇာတ်လမ်းတွဲကို ဒီဇင်ဘာ ၃၁ ရက်တွင် နာ့ဖ်လစ်ဇ်၊ ယုခူနှင့် ဗီကီ (Viki) တို့တွင် စတင်ပြသခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991/",
    "published": "2026-12-31T05:00:00Z"
+  },
+  {
+   "id": "a-f72bce026c281c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Antonio Guterres bids farewell as the UN Secretary-General",
+   "title_my": "ကုလသမဂ္ဂအထွေထွေအတွင်းရေးမှူးချုပ်အဖြစ်မှ အန်တိုနီယို ဂူတာရက်စ် နှုတ်ဆက်ထွက်ခွာ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
+   "published": "2026-12-31T04:54:22Z"
   },
   {
    "id": "a-46611c26af5e4e",
@@ -2970,36 +3000,6 @@
    "summary_my": "ယင်းရုပ်ရှင်၏ ဝတ်စုံဒီဇိုင်နာက ဝတ်စုံတစ်စုံသည် ဒလိုင်းလားမားကို အတုယူဖန်တီးထားကြောင်း ပြောကြားခဲ့ပြီးနောက် တရုတ်နိုင်ငံတွင် ပွဲဦးထွက်ပြသမှုကို ဖျက်သိမ်းခဲ့ရသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
    "published": "2026-12-30T08:07:37Z"
-  },
-  {
-   "id": "a-be3edb511dbb81",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Turkiye says Russian-made S-400 missile systems leave the country",
-   "title_my": "ရုရှားလုပ် S-400 ဒုံးကျည်စနစ်များ နိုင်ငံမှ ထွက်ခွာသွားပြီဖြစ်ကြောင်း တူရကီပြော",
-   "summary_my": "အန်ကာရာသည် အမေရိကန်ထံမှ F-35 တိုက်လေယာဉ်များ ဝယ်ယူရန် စီစဉ်နေသဖြင့် ရုရှား S-400 ကာကွယ်ရေးစနစ်ပိုင်ဆိုင်မှုကို လွှဲပြောင်းပေးနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-   "published": "2026-12-30T08:06:36Z"
-  },
-  {
-   "id": "a-580eb8e789975d",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "The best sports photos of 2026 and the stories behind them",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး အားကစားဓာတ်ပုံများနှင့် ၎င်းတို့နောက်ကွယ်မှ ဖြစ်ရပ်များ",
-   "summary_my": "အာလင်း ဟားလန်းက ပြိုင်ဘက်ကို မျက်နှာတွင် ရိုက်နှက်ခြင်းမှသည် လက်ဝှေ့သမားတစ်ဦး၏ ဆံပင်တု ပျောက်ဆုံးသွားခြင်းအထိ ဓာတ်ပုံဆရာများ၏ မှတ်ချက်များနှင့်အတူ တစ်နှစ်တာအကောင်းဆုံး ပုံရိပ်များကို စုစည်းဖော်ပြထားပါသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
-   "published": "2026-12-30T08:00:15Z"
-  },
-  {
-   "id": "a-04d23d51b7d3c5",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Göteborg Festival Unveils First International Documentary Competition, Featuring ‘Hazara Town,’ ‘Father’s House,’ ‘Ashland’",
-   "title_my": "ဂါတိုဘာ့ဂ်ပွဲတော်က 'Hazara Town'၊ 'Father's House' နှင့် 'Ashland' တို့ပါဝင်သည့် ပထမဆုံး အပြည်ပြည်ဆိုင်ရာ မှတ်တမ်းတင်ဇာတ်ကားပြိုင်ပွဲကို ထုတ်ဖော်ပြသ",
-   "summary_my": "ကောင်းမွန်သော သုံးသပ်ချက်များ ရရှိထားသည့် မှတ်တမ်းတင်ဇာတ်ကား သုံးကားသည် ဂါတိုဘာ့ဂ်ပွဲတော်၏ ပထမဆုံး အပြည်ပြည်ဆိုင်ရာ မှတ်တမ်းတင်ဇာတ်ကားပြိုင်ပွဲတွင် ရွေးချယ်ခံခဲ့ရသည်။ ကမ္ဘာတစ်ဝှမ်းမှ ရုပ်ရှင်များကို ထည့်သွင်းနိုင်ရန်အတွက် ၎င်းပွဲတော်၏ ယခင်နိုဒစ်မှတ်တမ်းတင်ဇာတ်ကားပြိုင်ပွဲကို တိုးချဲ့ကျင်းပခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/global/goteborg-festival-international-documentary-competition-1236985937/",
-   "published": "2026-12-30T08:00:03Z"
   }
  ]
 }
