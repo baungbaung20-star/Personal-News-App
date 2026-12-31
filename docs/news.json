@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-31T18:02:09Z",
+ "updated": "2026-12-31T18:31:52Z",
  "articles": [
+  {
+   "id": "a-787488f77b6ecc",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "title_my": "AI သင်္ချိုင်း - အောင်မြင်မှုမရှိခဲ့သည့် ပရောဂျက်များနှင့် စတင်လုပ်ကိုင်သည့် ကုမ္ပဏီများစာရင်း",
+   "summary_my": "Apple ၏ အကြိမ်ကြိမ်ကြန့်ကြာခဲ့သော Siri AI မှသည် OpenAI ၏ ရှုပ်ထွေးသော super app လွှင့်တင်မှုအထိ ပိတ်သိမ်းခဲ့ရ သို့မဟုတ် မျှော်လင့်ချက်နှင့် မကိုက်ညီခဲ့သော AI ပရောဂျက်များကို ဖော်ပြထားပါသည်။",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "published": "2026-12-31T18:30:00Z"
+  },
+  {
+   "id": "a-21c0bd26d438a3",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Underscores Enters the End Zone in ‘Innuendo (I Get U)’ Video",
+   "title_my": "Innuendo (I Get U) ဗီဒီယိုတွင် ပါဝင်လာသည့် Underscores",
+   "summary_my": "Innuendo (I Get U) သီချင်းသည် March လတွင်ထွက်ရှိခဲ့ပြီး Rolling Stone ၏ 2026 ခုနှစ်အတွက် အကောင်းဆုံး ალဘမ် 100 စာရင်းတွင် ပါဝင်ခဲ့သော Underscores ၏ တတိယမြောက် ალဘမ် U တွင် ပါဝင်ပါသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/underscores-innuendo-i-get-u-music-video-1235685489/",
+   "published": "2026-12-31T18:22:59Z"
+  },
+  {
+   "id": "a-25980d20115ca0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump signs law targeting Chinese vehicle technology over US security fears",
+   "title_my": "အမေရိကန်၏ လုံခြုံရေးစိုးရိမ်မှုများကြောင့် တရုတ်မော်တော်ယာဉ် နည်းပညာကို ပစ်မှတ်ထားသည့် ဥပဒေသစ်ကို Trump လက်မှတ်ရေးထိုး",
+   "summary_my": "ဥပဒေသစ်သည် အမေရိကန် မော်တော်ယာဉ်လုပ်ငန်းတွင် နိုင်ငံခြားသားများ ပါဝင်ပတ်သက်မှုကို ကန့်သတ်ချက်များ ပိုမိုတိုးမြှင့်လိုက်ပြီး ပေကျင်း၏ ဝေဖန်မှုကို ခံနေရသည်။",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+   "published": "2026-12-31T18:20:35Z"
+  },
+  {
+   "id": "a-e6705c51dd2c47",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cuba deploys military vehicle in Havana after US strike",
+   "title_my": "အမေရိကန်၏ တိုက်ခိုက်မှုအပြီး ဟာဗားနားတွင် ကျူးဘားက စစ်ယာဉ်များကို ဖြန့်ကြက်ချထား",
+   "summary_my": "အမေရိကန်က ရေတပ်သင်္ဘောကျင်းတစ်ခုကို တိုက်ခိုက်ခဲ့ပြီးနောက် ကျူးဘားစစ်သားများနှင့် သံချပ်ကာယာဉ်တစ်စီးကို ဟာဗားနားမြို့ရှိ တော်လှန်ရေးရင်ပြင်တွင် တွေ့ရှိခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+   "published": "2026-12-31T18:16:35Z"
+  },
+  {
+   "id": "a-1988623706f064",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+   "title_my": "ဟစ်ဇ်ဘိုလာကို ရင်ဆိုင်ရန်နှင့် ပြည်တွင်းငြိမ်းချမ်းရေးကို ထိန်းသိမ်းရန် လက်ဘနွန်စစ်တပ်အပေါ် ဖိအားများ မြင့်တက်လာ",
+   "summary_my": "လက်ဘနွန်စစ်တပ် (LAF) အနေဖြင့် ဟစ်ဇ်ဘိုလာကို ရင်ဆိုင်ရန် အမေရိကန်နှင့် အစ္စရေးတို့၏ ဖိအားများအပြင် လက်ဘနွန်နိုင်ငံအတွင်းပိုင်းမှ တောင်းဆိုမှုများလည်း တိုးလာနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+   "published": "2026-12-31T18:13:52Z"
+  },
+  {
+   "id": "a-5f9823284ac34b",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+   "title_my": "ပြစ်ဒဏ်ချမှတ်ခံရမှုကို ဆက်လက်တိုက်ပွဲဝင်လျက် 2027 ခုနှစ်သို့ ရောက်ရှိလာသည့် Elizabeth Holmes",
+   "summary_my": "Elizabeth Holmes က အမှုပြန်လည်စစ်ဆေးပေးရန် လိုလားနေသော်လည်း ယင်းသို့ဖြစ်လာမည့်အရေးကို နှစ်သစ်အထိ စောင့်ဆိုင်းရဦးမည်ဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+   "published": "2026-12-31T18:13:23Z"
+  },
+  {
+   "id": "a-bd90c46b563a61",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Lana Del Rey Announces Two Albums, ‘Stove’ and ‘You’ve Got a Friend,’ Both Due This Spring",
+   "title_my": "ဒီရေစပရင်းတွင် ထွက်ရှိမည့် Stove နှင့် You’ve Got a Friend ဟူ၍ အਲဘမ်နှစ်ခု ထုတ်လုပ်မည်ဟု Lana Del Rey ကြေညာ",
+   "summary_my": "Lana Del Rey သည် 2027 ခုနှစ် April လ 16 ရက်နေ့တွင် ထွက်ရှိမည့် Stove နှင့် You’ve Got a Friend အမည်ရှိ အਲဘမ်နှစ်ခုကို သူမ၏ ဝဘ်ဆိုက်တွင် ကြေညာခဲ့သည်။",
+   "url": "https://variety.com/2026/music/news/lana-del-rey-announces-two-albums-stove-youve-got-a-friend-1236985328/",
+   "published": "2026-12-31T18:11:13Z"
+  },
+  {
+   "id": "a-5d77c1a7436877",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+   "title_my": "ကမ္ဘာတစ်ဝန်း မီးရှူးမီးပန်းများ၊ တေးဂီတများနှင့် မိရိုးဖလာ အခမ်းအနားများဖြင့် 2027 ခုနှစ်ကို ကြိုဆို",
+   "summary_my": "ស៊ីဒနီဆိပ်ကမ်းမှသည် နယူးယောက်မြို့၏ Times Square အထိ အချိန်ဇုန်အသီးသီးကို ဖြတ်ကျော်၍ အထိမ်းအမှတ်ပွဲများ ကျင်းပရာတွင် ကီရီဘာတီက ဦးဆောင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+   "published": "2026-12-31T18:01:29Z"
+  },
   {
    "id": "a-8b311c7adef584",
    "source": "Rolling Stone",
@@ -2920,86 +3000,6 @@
    "summary_my": "သိပ္ပံပညာအပေါ် အစိုးရ၏ချဉ်းကပ်ပုံမှာ လိုအပ်သည်ထက် ပို၍ရှုပ်ထွေးနေသည်။",
    "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
    "published": "2026-12-30T20:12:33Z"
-  },
-  {
-   "id": "a-3b770f04b51e7c",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Neil Young Plotting Return to Road With Canadian Tour",
-   "title_my": "ကနေဒါခရီးစဉ်ဖြင့် ဖျော်ဖြေပွဲများသို့ ပြန်လည်လာရန် နီးလ်ယောင်း စီစဉ်နေ",
-   "summary_my": "၂၀၂၆ ခုနှစ် ဖျော်ဖြေပွဲ အစီအစဉ်အားလုံးကို ဖျက်သိမ်းပြီးနောက် နွေရာသီ သို့မဟုတ် ၂၀၂၈ ခုနှစ်တွင် ကနေဒါခရီးစဉ် စတင်နိုင်ဖွယ်ရှိကြောင်း နီးလ်ယောင်းက ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/neil-young-planning-2027-canada-tour-1235685430/",
-   "published": "2026-12-30T20:09:25Z"
-  },
-  {
-   "id": "a-af043d09ab5df3",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
-   "title_my": "Welbeck နှင့် Estevao တို့၏ ရှေ့မှ ရွေးချယ်ခံရသော ချယ်လ်ဆီးဆယ်ကျော်သက် Ezenwata သည် မည်သူနည်း",
-   "summary_my": "အစ်ဆဝစ်နှင့်ပွဲစဉ်တွင် Joao Pedro က လူစာရင်းထိုင်ခုံတွင်သာ ပါဝင်နိုင်ခဲ့ချိန်တွင် ချယ်လ်ဆီးနည်းပြ Xabi Alonso ယုံကြည်အားကိုးခဲ့သည့် အသက် ၁၈ နှစ်အရွယ် Chizaram Ezenwata က မည်သူနည်း။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o",
-   "published": "2026-12-30T20:08:01Z"
-  },
-  {
-   "id": "a-1ebc1ec4bbaa57",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Pendulum’ Review: Joseph Gordon-Levitt and Phoebe Dynevor Go on a New Age Retreat in a Sinister Cult Thriller",
-   "title_my": "‘Pendulum’ ရုပ်ရှင်သုံးသပ်ချက်: ဂျိုးဇက် ဂေါ်ဒွန်-လက်ဗစ်နှင့် ဖိုးဘီ ဒိုင်နီဗာတို့ ကာကွယ်ရေးခေါင်းစဉ်ပါသည့် ယုံကြည်မှုလွန်ကဲသော အသင်းအဖွဲ့ သည်းထိတ်ရင်ဖိုဇာတ်လမ်းတွင် ပါဝင်သရုပ်ဆောင်ထား",
-   "summary_my": "‘Pendulum’ ရုပ်ရှင်သည် လူ့အသိုင်းအဝိုင်း၏ စိတ်ပိုင်းဆိုင်ရာ ရူးသွပ်မှုများကို ပုံဖော်ထားသည်။ အဓိကအားဖြင့် ကြောက်လန့်ဖွယ်ကောင်းအောင် ရိုက်ကူးထားပြီး ထိုသို့ဖြစ်စေနိုင်ခဲ့သည်။",
-   "url": "https://variety.com/2026/film/reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynover-1236985892/",
-   "published": "2026-12-30T20:00:00Z"
-  },
-  {
-   "id": "a-1adfc26dff0978",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "In Lebanon’s capital, one crisis bleeds into the next",
-   "title_my": "လက်ဘနွန်နိုင်ငံ၏ မြို့တော်တွင် အကျပ်အတည်းတစ်ခုပြီးတစ်ခု ဖြစ်ပွားနေ",
-   "summary_my": "အလီ ဟာရှမ်သည် တိတ်ဆိတ်အေးချမ်းသော ညချမ်းကို မျှော်လင့်နေခဲ့သည်။ ဖြစ်ပေါ်လာသော ရှုပ်ထွေးမှုများက လက်ဘနွန်နိုင်ငံ ရောက်ရှိနေသည့် အနေအထားကို ပေါ်လွင်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
-   "published": "2026-12-30T19:59:29Z"
-  },
-  {
-   "id": "a-b16215362f6bad",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
-   "title_my": "ဒီဂျေ Russ Winstanley ကွယ်လွန်ပြီးနောက် စာဖတ်သူများက မြောက်ပိုင်းဆိုးလ်ဂီတကို ပြန်ပြောင်းအောက်မေ့နေကြသည်",
-   "summary_my": "အသက် 74 နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သော နာမည်ကျော် ဒီဂျေ Russ Winstanley သည် နိုင်ငံ၏ အရေးအပါဆုံး ဂီတအမွေအနှစ်များကို ချန်ရစ်ခဲ့သည်။ သူသည် 1973 ခုနှစ်တွင် Wigan Casino ပွဲများကို စတင်တည်ထောင်ခဲ့ပြီး ဂီတချစ်ပရိသတ်များ လာရောက်အားပေးခဲ့ကြသည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
-   "published": "2026-12-30T19:44:31Z"
-  },
-  {
-   "id": "a-a633c666f934b5",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "'Giant of Northern Soul' Russ Winstanley dies",
-   "title_my": "'Northern Soul ၏ ဘီလူးကြီး' ဟု တင်စားခံရသူ Russ Winstanley ကွယ်လွန်",
-   "summary_my": "Russ Winstanley သည် 1973 ခုနှစ်တွင် ကျော်ကြားသော Wigan Casino တစ်ညလုံးကပွဲများကို စတင်တည်ထောင်ခဲ့သူဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo",
-   "published": "2026-12-30T19:39:41Z"
-  },
-  {
-   "id": "a-d75f8752e0d943",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-   "title_my": "ဂျေရုဆလင်နေ့စဉ်သတင်း: ဂါဇာတွင် ကလေးငယ်များကို သတ်ဖြတ်ပြီးနောက် အစ္စရေးနိုင်ငံ UNICEF သို့ ဝင်ရောက်",
-   "summary_my": "အစ္စရေးစစ်တပ်က ပါလက်စတိုင်းကလေးငယ် ၂၀,၀၀၀ ကျော်ကို သတ်ဖြတ်ခဲ့သော်လည်း အစ္စရေးနိုင်ငံသည် UNICEF ၏ အנိုအစဥ်ကော်မတီသို့ ဝင်ရောက်ရန် ရှိနေသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
-   "published": "2026-12-30T19:32:35Z"
-  },
-  {
-   "id": "a-75421979817db3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-   "title_my": "ထမ့်၏ ဆိုမာလီယာ ငွေကြေးလွှဲပြောင်းမှု တားမြစ်ရန် အဆိုပြုချက်သည် အရေးပါသော အသက်ဆက်လမ်းကို ခြိမ်းခြောက်နေ",
-   "summary_my": "ဆိုမာလီယာနိုင်ငံသည် 2025 ခုနှစ်တွင် ငွေလွှဲပို့ငွေ အမေရိကန်ဒေါ်လာ 3.13 ဘီလီယံ လက်ခံရရှိခဲ့ပြီး ဆယ်စုနှစ်များစွာ ကြာမြင့်ခဲ့ပြီဖြစ်သော ပဋိပକ୍ଷများကြားတွင် မိသားစုများကို အထောက်အကူပြုလျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-   "published": "2026-12-30T19:21:54Z"
   }
  ]
 }
