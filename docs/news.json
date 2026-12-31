@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-31T21:31:33Z",
+ "updated": "2026-12-31T22:01:55Z",
  "articles": [
+  {
+   "id": "a-e42726011e9855",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Falcons release Pearce after 2 fights with teammate Smith",
+   "title_my": "အသင်းဖော် Smith နှင့် နှစ်ကြိမ်ရန်ဖြစ်ခဲ့ပြီးနောက် Falcons အသင်း Pearce ကို စာချုပ်ဖျက်သိမ်း",
+   "summary_my": "Falcons အသင်းသည် အသင်းလေ့ကျင့်ရေးကွင်းတွင် Za'Darius Smith နှင့် နှစ်ကြိမ်တိုင်တိုင် ရန်ဖြစ်ခဲ့သည့် ခံစစ်ကစားသမား James Pearce Jr. ကို အသင်းမှ ထုတ်ပယ်လိုက်သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
+   "published": "2026-12-31T21:53:39Z"
+  },
+  {
+   "id": "a-effbf8106face5",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Vikings waive QB Wentz; Murray, Brosmer to back up Cousins",
+   "title_my": "Vikings အသင်း QB Wentz ကို စာချုပ်ဖျက်သိမ်း၊ Cousins ကို အရန်အဖြစ် Murray နှင့် Brosmer က ကူညီမည်",
+   "summary_my": "Vikings အသင်းသည် အသင်း၏ 53 ဦးပါ လူစာရင်းတွင် ရပ်တည်မှုများပြားနေမှုကို ဖြေရှင်းရန်အတွက် ဝါရင့် quarterback Carson Wentz ကို အသင်းမှ လွှတ်ပေးခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50931510/vikings-glut-qbs-waive-veteran-carson-wentz",
+   "published": "2026-12-31T21:53:39Z"
+  },
+  {
+   "id": "a-b41f5aecad5ac8",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Pickens applauds support from Dak, Jones but mum on Schottenheimer relationship",
+   "title_my": "Dak နှင့် Jones တို့၏ အားပေးမှုကို Pickens ကျေးဇူးတင်သော်လည်း Schottenheimer နှင့် ပတ်သက်၍ မှတ်ချက်မပေး",
+   "summary_my": "George Pickens သည် Dak Prescott နှင့် Jerry Jones တို့၏ အားပေးမှုကို ကျေးဇူးတင်ရှိခဲ့သည်။ သို့သော် Brian Schottenheimer နှင့် သူ၏ဆက်ဆံရေးအကြောင်း မေးမြန်းသည့်အခါတွင်မူ \"နောက်မေးခွန်းတစ်ခုပါ\" ဟုသာ ဖြေကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys",
+   "published": "2026-12-31T21:53:39Z"
+  },
+  {
+   "id": "a-25f7dbfcc2090e",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sources: Kushner, Iger sign Lakers purchase agreement for full $12.5 billion",
+   "title_my": "Kushner နှင့် Iger တို့ ဒေါ်လာ 12.5 ဘီလီယံဖြင့် Lakers အသင်းကို ဝယ်ယူရန် သဘောတူညီချက် လက်မှတ်ရေးထိုး",
+   "summary_my": "စီးပွားရေးလုပ်ငန်းရှင်များဖြစ်ကြသော Josh Kushner နှင့် Bob Iger တို့သည် ထွက်ခွာတော့မည့် ပိုင်ရှင် Mark Walter ထံမှ Lakers အသင်းကို အပြီးအပြတ်ဝယ်ယူရန် သဘောတူညီချက်ကို လက်မှတ်ရေးထိုးခဲ့ကြကြောင်း ESPN သတင်းရင်းမြစ်များက ဆိုသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
+   "published": "2026-12-31T21:53:39Z"
+  },
+  {
+   "id": "a-ece210ddde81aa",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Cornhuskers rally in 4th quarter, top Gators in ReliaQuest Bowl",
+   "title_my": "ReliaQuest Bowl ပြိုင်ပွဲတွင် 4 ပိုင်းမြောက်၌ အနိုင်ယူကာ Cornhuskers အသင်း အနိုင်ရရှိ",
+   "summary_my": "ReliaQuest Bowl ပြိုင်ပွဲတွင် Nebraska အသင်းက Florida ကို 22-18 ဖြင့် အနိုင်ရရှိခဲ့ပြီး ပွဲပြီးရန် 1 မိနစ်နှင့် 16 စက္ကန့်အလိုတွင် Anthony Colandrea က Quinn Clark ထံသို့ 35 Yards အကွာအဝေးမှ Touchdown ဘောလုံးပေးပို့နိုင်ခဲ့သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50932218/cornhuskers-rally-late-top-gators-reliaquest-bowl",
+   "published": "2026-12-31T21:53:39Z"
+  },
+  {
+   "id": "a-1e69ff4d14f155",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Sixers' Maxey defends response to flagrant foul against teammate",
+   "title_my": "အသင်းဖော်အပေါ် ကြမ်းတမ်းစွာဖาวကျူးလွန်မှုကို တုံ့ပြန်ပုံနှင့်ပတ်သက်၍ Sixers မှ Maxey ခုခံပြောကြား",
+   "summary_my": "Sixers အသင်း၏ ဂတ်စ်ကစားသမား Tyrese Maxey သည် Devin Booker ၏ VJ Edgecombe အပေါ် ကြမ်းတမ်းစွာဖาวကျူးမှုအပေါ် လုံလောက်စွာ မတုံ့ပြန်ခဲ့ခြင်းအတွက် ဝေဖန်မှုများနှင့် ရင်ဆိုင်ရပြီးနောက် ဆိုရှယ်မီဒီယာတွင် သူ့ကိုယ်သူ ခုခံပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50931878/sixers-tyrese-maxey-defends-response-devin-booker-foul",
+   "published": "2026-12-31T21:53:39Z"
+  },
+  {
+   "id": "a-261da8544337c7",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Lana Del Rey Details New ‘You’ve Got a Friend’ Single and Why It’s Her ‘Personal Favorite’",
+   "title_my": "Lana Del Rey ၏ 'You've Got a Friend' သီချင်းအသစ်နှင့် ၎င်း၏ 'အကြိုက်ဆုံး' ဖြစ်ရသည့် အကြောင်းရင်း",
+   "summary_my": "Stove ၏ တွဲဖက်အယ်လ်ဘမ်ပါ အဓိကသီချင်းကို ဇန်နဝါရီ 14 ရက်နေ့တွင် ထွက်ရှိမည်ဖြစ်သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-details-youve-got-a-friend-single-1235685943/",
+   "published": "2026-12-31T21:34:24Z"
+  },
   {
    "id": "a-3685c28fa197bd",
    "source": "Variety",
@@ -10,6 +80,16 @@
    "summary_my": "နယူးယောက်မြို့၊ Times Square တွင် ကျင်းပမည့် နှစ်သစ်ကူးပွဲတော်ကို အင်တာနက်မှ အခမဲ့ တိုက်ရိုက်ကြည့်ရှုနိုင်မည့် လမ်းညွှန်ချက်ဖြစ်ပါသည်။ ကျော်ကြားလှသော ဘောလုံးကျဆင်းသည့် အခမ်းအနားနှင့် တေးဂီတဖျော်ဖြေပွဲများကို ကြည့်ရှုနိုင်မည်ဖြစ်ပါသည်။",
    "url": "https://variety.com/2026/tv/news/watch-new-years-eve-ball-drop-live-online-1236985519/",
    "published": "2026-12-31T21:30:00Z"
+  },
+  {
+   "id": "a-117c7cf34344a5",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Tony Popovic named head coach of South Korean club after Socceroos exit",
+   "title_my": "Socceroos အသင်းမှ ထွက်ခွာပြီးနောက် တောင်ကိုရီးယားကလပ်အသင်း၏ နည်းပြချုပ်အဖြစ် Tony Popovic ခန့်အပ်ခံရ",
+   "summary_my": "Popovic သည် ယူဇာကွန်ဖရင့်နှင့် ကမ္ဘာ့ဖလားပြိုင်ပွဲများတွင် ဩစတြေးလျအသင်းကို ကိုင်တွယ်ခဲ့ပြီးနောက် တောင်ကိုရီးယားကလပ် Ulsan HD အသင်း၏ နည်းပြချုပ်အဖြစ် ခန့်အပ်ခံခဲ့ရသည်။",
+   "url": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
+   "published": "2026-12-31T21:28:55Z"
   },
   {
    "id": "a-87350b338230b1",
@@ -2332,6 +2412,16 @@
    "published": "2026-12-31T06:09:41Z"
   },
   {
+   "id": "a-ff36859f101029",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+   "title_my": "ဆူဇန်ဘွိုင်းလ်- 'ဆက်လက်လုပ်ဆောင်စရာတွေ ရှိပါသေးတယ် - ဂျိမ်းစ်ဘွန်း သီချင်းကို ဆိုချင်ပါတယ်'",
+   "summary_my": "စကော့တလန် အဆိုတော်တစ်ဦး လေဖြတ်ခြင်းမှ ထူးထူးခြားခြား ပြန်လည်သက်သာလာခြင်းက သူမအား ဘဝသစ်တစ်ခုနှင့် ကြီးမားသော မျှော်မှန်းချက်များကို ရရှိစေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o",
+   "published": "2026-12-31T06:03:37Z"
+  },
+  {
    "id": "a-7d679721b22e1f",
    "source": "Al Jazeera",
    "category": "world",
@@ -2910,96 +3000,6 @@
    "summary_my": "Jets အသင်း၏ ကွာတားဘက် Geno Smith သည် ဒူးဒဏ်ရာရစေခဲ့သော Patriots အသင်း၏ Defensive Tackle Milton Williams ၏ ဝင်တိုက်ပုံကို ယခုတိုင် မကျေမလည် ဖြစ်နေဆဲဖြစ်သည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50921863/jets-qb-smith-no-place-nfl-hit-patriots-dt-williams",
    "published": "2026-12-30T23:52:35Z"
-  },
-  {
-   "id": "a-bb35d4bdd597fb",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Pochettino: Man United still need signings despite easing relegation fears",
-   "title_my": "Pochettino: တန်းဆင်းရမည့်ဘေးမှ လွတ်မြောက်လာသော်လည်း Man United အသင်းတွင် ကစားသမားသစ်များ ထပ်မံခေါ်ယူရန် လိုအပ်ဆဲဖြစ်သည်",
-   "summary_my": "Mauricio Pochettino က နှစ်ကုန်ပိုင်းတွင် ပွဲဆက်အနိုင်ရရှိခဲ့သော်လည်း ဇန်နဝါရီလ အပြောင်းအရွှေ့ကာလတွင် Manchester United အသင်းအတွက် ကစားသမားသစ်များ ဆက်လက်ခေါ်ယူရန် လိုအပ်နေဆဲဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
-   "published": "2026-12-30T23:52:35Z"
-  },
-  {
-   "id": "a-ea0fafdb2ffbcb",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
-   "title_my": "“သူက ကျွန်တော် သဘောကျတဲ့ ကစားသမားပါ” - Lewis-Skelly ကို ခေါ်ယူဖို့ အစီအစဉ်မရှိကြောင်း Arteta ငြင်းဆို",
-   "summary_my": "Myles Lewis-Skelly ကို Arsenal အသင်းရဲ့ ပွဲစဉ်လူစာရင်းကနေ ချန်လှပ်ထားရတာဟာ အလွန်စိတ်မကောင်းစရာဖြစ်ပေမဲ့ သူဟာ မိမိအလွန်သဘောကျတဲ့ ကစားသမားတစ်ဦးဖြစ်ကြောင်း Mikel Arteta က ပြောကြားခဲ့ပါတယ်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo",
-   "published": "2026-12-30T23:45:38Z"
-  },
-  {
-   "id": "a-967b6fba9f5cda",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List",
-   "title_my": "‘Wallace & Gromit’ ဖန်တီးရှင် Nick Park ဗြိတိန်၏ နှစ်သစ်ကူး ဂုဏ်ထူးဆောင်ဘွဲ့ ရရှိ",
-   "summary_my": "နာမည်ကျော် Wallace & Gromit ရုပ်သံဇာတ်ကောင်များကို ဖန်တီးခဲ့သူ အော်စကာဆုရှင် အန်နီမေးရှင်းပညာရှင် Nick Park သည် ဘုရင် Charles ၏ 2027 ခုနှစ် နှစ်သစ်ကူး ဂုဏ်ထူးဆောင်စာရင်းတွင် သူကောင်းပြုခြင်းခံခဲ့ရသည်။",
-   "url": "https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/",
-   "published": "2026-12-30T23:42:12Z"
-  },
-  {
-   "id": "a-1ef13d918f636b",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Variety’s 10 Directors to Watch for 2027: Curry Barker, Stephanie Ahn, Sophy Romvari, Kane Parsons Among Honorees",
-   "title_my": "2027 ခုနှစ်အတွက် Variety ၏ စောင့်ကြည့်ရမည့် ဒါရိုက်တာ ၁၀ ဦးစာရင်းတွင် Curry Barker၊ Stephanie Ahn၊ Sophy Romvari နှင့် Kane Parsons တို့ ပါဝင်",
-   "summary_my": "လူငယ်ပရိသတ်များကြား ရုပ်ရှင်ကြည့်ရှုမှု မြင့်တက်လာခြင်းကြောင့် ရုပ်ရှင်ဒါရိုက်တာများသည် ယခုအခါ ထပ်မံ၍ ကြယ်ပွင့်များကဲ့သို့ အရေးပါလာခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/variety-10-directors-to-watch-curry-barker-sophy-romvari-27-1236986550/",
-   "published": "2026-12-30T23:37:30Z"
-  },
-  {
-   "id": "a-c79761376da3df",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Law Roach Hasn’t Charged Zendaya in 10 Years, Thinks Studios Should Pay Him Because He Can ‘Convert Red Carpet Dress Into Ticket Sales’",
-   "title_my": "Law Roach သည် Zendaya ထံမှ ဝန်ဆောင်ခမယူသည်မှာ ၁၀ နှစ်ရှိပြီဖြစ်ပြီး ရုပ်ရှင်စတူဒီယိုများကသာ မိမိကို ပေးချေသင့်ဟု ဆို",
-   "summary_my": "နာမည်ကျော် စတိုင်လ်ပညာရှင် Law Roach သည် Zendaya အတွက် ဝန်ဆောင်မှုပေးရာတွင် ၁၀ နှစ်ခန့်ကြာ ငွေတောင်းခံခြင်းမရှိခဲ့ကြောင်း Complex နှင့် အင်တာဗျူးတွင် ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/film/fashion/law-roach-zendaya-studios-should-pay-red-carpet-ticket-sales-1236986559/",
-   "published": "2026-12-30T23:35:51Z"
-  },
-  {
-   "id": "a-0848bfa2700ebd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli president condemns racism after attacks on Palestinian citizens",
-   "title_my": "ပါလက်စတိုင်းနိုင်ငံသားများ တိုက်ခိုက်ခံရမှုအပေါ် အစ္စရေးသမ္မတ ရှုတ်ချ",
-   "summary_my": "မည်သည့်ပုံစံမျိုးဖြင့်မဆို လူမျိုးရေးခွဲခြားမှုကို လုံးဝသည်းခံမည်မဟုတ်ကြောင်း ပါလက်စတိုင်းနွယ်ဖွား အစ္စရေးနိုင်ငံသားများကို Herzog က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-   "published": "2026-12-30T23:29:19Z"
-  },
-  {
-   "id": "a-7eb0843e63ac36",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Tinashe Unveils Mini Documentary on the Making of ‘Popstar’: ‘I Like to Prove People Wrong’",
-   "title_my": "Tinashe သည် ‘Popstar’ တေးစီးရီးဖန်တီးမှုအကြောင်း Mini Documentary ကို ပြသ",
-   "summary_my": "အဆိုတော်သည် ပရိသတ်များကို သူမ၏ သတ္တမမြောက် စတူဒီယို တေးစီးရီးနောက်ကွယ်မှ အကြောင်းအရာများဆီသို့ ခေါ်ဆောင်သွားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/tinashe-popstar-documentary-1235685587/",
-   "published": "2026-12-30T23:20:55Z"
-  },
-  {
-   "id": "a-1059a2b9897a40",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'I was furious' - Jaissle criticises fourth official over Burn red card",
-   "title_my": "Burn အထုတ်ခံရခြင်းအပေါ် စတုတ္ထဒိုင်ကို Jaissle ပြင်းထန်စွာ ဝေဖန်",
-   "summary_my": "Newcastle United နည်းပြ Matthias Jaissle က ပွဲချိန်ပြီးဆုံးခါနီးတွင် Dan Burn အထုတ်ခံရခြင်းမတိုင်မီ ဘေးစည်းဘောလုံးလွှဲပြောင်းပေးမှု မှားယွင်းခဲ့သည်ဟု ယုံကြည်နေသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo",
-   "published": "2026-12-30T23:15:21Z"
-  },
-  {
-   "id": "a-01ffc268f6a652",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Liverpool score five as they fight back to beat 10-man Villa",
-   "title_my": "Villa ကို ၅ ဂိုးဖြင့် ပြန်လည်အနိုင်ယူခဲ့သည့် Liverpool",
-   "summary_my": "Aston Villa ကို ၂ ဂိုး ဂိုးမရှိဖြင့် ရှုံးနိမ့်နေရာမှ ၅ ဂိုး ၂ ဂိုးဖြင့် ပြန်လည်အနိုင်ယူခဲ့ပြီး Premier League ထိပ်ဆုံး ၄ သင်းစာရင်းထဲသို့ ပြန်လည်ဝင်ရောက်လာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o",
-   "published": "2026-12-30T23:10:31Z"
   }
  ]
 }
