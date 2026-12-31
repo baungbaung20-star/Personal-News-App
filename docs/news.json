@@ -1,6 +1,136 @@
 {
- "updated": "2026-12-31T19:02:59Z",
+ "updated": "2026-12-31T19:32:05Z",
  "articles": [
+  {
+   "id": "a-a1e8725328a24e",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "AI is coming up with math that even experts find strange",
+   "title_my": "ကျွမ်းကျင်သူများပင် အံ့သြရသည့် သင်္ချာပုံစံအသစ်များကို AI ဖန်တီးလာ",
+   "summary_my": "AI သည် ထူးဆန်းသော သင်္ချာပုံစံအသစ်များ အပါအဝင် ၎င်း၏ ကိုယ်ပိုင် အယူအဆများကို စတင်ဖန်တီးလာနိုင်ဖွယ်ရှိသည်။",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "published": "2026-12-31T19:27:58Z"
+  },
+  {
+   "id": "a-0cb1bc3a7bb958",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "What made California storms bad enough to postpone the Rose Parade",
+   "title_my": "ကော်လီဖိုးနီးယား မုန်တိုင်းများကြောင့် ရို့စ်ပွဲတော်ကို ရွှေ့ဆိုင်းခဲ့ရ",
+   "summary_my": "ကော်လီဖိုးနီးယားပြည်နယ်တွင် နှစ်သစ်ကူးနေ့အထိ မိုးသည်းထန်စွာ ရွာသွန်းမှုများ ဆက်လက်ဖြစ်ပေါ်နေသည်။ မိုးလေဝသနှင့် ဇလဗေဒဌာန (NWS) ၏ ခန့်မှန်းချက်အရ ပြင်းထန်သော မိုးရေချိန်များကြောင့် အသက်အန္တရာယ်ရှိသည့် ရေကြီးရေလျှံမှုများ ဖြစ်ပေါ်လာနိုင်သဖြင့် တာဝန်ရှိသူများက နှစ်စဉ်ကျင်းပမြဲဖြစ်သော ရို့စ်ပွဲတော်ကို ရွှေ့ဆိုင်းခဲ့သည်။",
+   "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+   "published": "2026-12-31T19:24:54Z"
+  },
+  {
+   "id": "a-e9f3368c856873",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Nirvana Bassist Krist Novoselic Calls Socialism a ‘Hipster Thing’",
+   "title_my": "Nirvana တီးဝိုင်းမှ ဘေ့စ်ဂီတပညာရှင် Krist Novoselic က ဆိုရှယ်လစ်စနစ်ကို 'Hipster' လူငယ်ဆန်ဆန် အရာတစ်ခုဟု ဝေဖန်",
+   "summary_my": "ယူးဂိုးဆ្លပ်ဗားီးယား လူမျိုးရွှေ့ပြောင်းနေထိုင်သူများ၏ သားဖြစ်သူ Novoselic က ပြန်လည်ပေါ်ပေါက်လာသည့် နိုင်ငံရေးလှုပ်ရှားမှုများနှင့် ပတ်သက်၍ ၎င်းတို့သည် ဆိုဗီယက်ပြည်ထောင်စုကို မမှတ်မိကြတော့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/nirvana-bassist-krist-novoselic-socialism-hipster-thing-1235685870/",
+   "published": "2026-12-31T19:11:30Z"
+  },
+  {
+   "id": "a-84dd4053487c69",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+   "title_my": "ကြည့်ရှုရန် - ရာသီဥတုဆိုးရွားမှုကြောင့် သမိုင်းဝင် ရွှေ့ဆိုင်းရမှုအပေါ် ရို့စ်ပွဲတော်စေတနာ့ဝန်ထမ်းများ၏ တုံ့ပြန်မှု",
+   "summary_my": "တာဝန်ရှိသူများသည် အမေရိကန်နိုင်ငံသား သန်းပေါင်းများစွာ နှစ်သစ်ကူးနေ့တွင် ကြည့်ရှုကြသည့် ကော်လီဖိုးနီးယားပြည်နယ်မှ နိုင်ငံလုံးဆိုင်ရာ ရုပ်သံလွှင့်ပွဲဖြစ်သော ရို့စ်ပွဲတော်ကို ၎င်း၏ သက်တမ်း 137 နှစ်အတွင်း ပထမဆုံးအကြိမ်အဖြစ် ရွှေ့ဆိုင်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o",
+   "published": "2026-12-31T19:11:20Z"
+  },
+  {
+   "id": "a-17599366982623",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "The Warriors just went all-in for another title: Why they traded for AD",
+   "title_my": "Warriors အသင်း ချန်ပီယံဆုအတွက် အစွမ်းကုန်ကြိုးပမ်းလာ - AD ကို ဘာကြောင့် ခေါ်ယူခဲ့သလဲ",
+   "summary_my": "Warriors အသင်း အမှန်တကယ် တိုးတက်ကောင်းမွန်လာပါသလား။ ကျွန်ုပ်တို့၏ ကျွမ်းကျင်သူများက သုံးသပ်ထားသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond",
+   "published": "2026-12-31T19:09:40Z"
+  },
+  {
+   "id": "a-2f0c8aa4098dbf",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Grading the Anthony Davis-Draymond Green blockbuster",
+   "title_my": "Anthony Davis နှင့် Draymond Green တို့၏ ကစားသမားလဲလှယ်မှုကို အကဲဖြတ်ခြင်း",
+   "summary_my": "Anthony Davis ကို Warriors အသင်းဆီသို့ ပို့ဆောင်ပြီး Draymond Green၊ Kristaps Porzingis၊ Moses Moody နှင့် 2032 ပထမအကျော့ ရွေးချယ်ခွင့်တို့ကို လဲလှယ်ခဲ့သည့် အံ့အားသင့်ဖွယ် အရောင်းအဝယ်ကို ဖော်ပြထားသည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50911348/nba-trade-grades-warriors-wizards-davis-green-porzingis",
+   "published": "2026-12-31T19:09:40Z"
+  },
+  {
+   "id": "a-36ebf6e722a3eb",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The men's footballers who could be on the move in January",
+   "title_my": "ဇန်နဝါရီလအတွင်း အသင်းပြောင်းရွှေ့ဖွယ်ရှိသည့် အမျိုးသားဘောလုံးသမားများ",
+   "summary_my": "BBC Sport က ဆောင်းရာသီ ကစားသမား အပြောင်းအရွှေ့ကာလတွင် အသင်းပြောင်းရွှေ့ဖွယ်ရှိသည့် ထင်ရှားသော အမျိုးသားဘောလုံးသမားအချို့ကို တင်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no",
+   "published": "2026-12-31T19:07:30Z"
+  },
+  {
+   "id": "a-16cf91f6a8cf1f",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Watch guide: 10 must-see games in January",
+   "title_my": "ကြည့်ရှုရန် လမ်းညွှန် - ဇန်နဝါရီလအတွင်း လက်လွှတ်မခံသင့်သည့် ပွဲစဉ် 10 ခု",
+   "summary_my": "ဇန်နဝါရီ 3 ရက်နေ့ South Carolina နှင့် Texas ပွဲစဉ်မှသည် ဇန်နဝါရီ 30 ရက်နေ့ Michigan နှင့် USC ပွဲစဉ်အထိ ဤပွဲစဉ်များသည် မတ်လအပေါ် သက်ရောက်မှုရှိလာနိုင်ချေရှိသည်။",
+   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50924957/top-games-guide-january-sec-big-ten-acc-big-east-big-12",
+   "published": "2026-12-31T19:06:19Z"
+  },
+  {
+   "id": "a-303c85444eb889",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "How UConn looks to bounce back after 10-5 start",
+   "title_my": "၁၀-၅ ရလဒ်ဖြင့် စတင်ခဲ့ပြီးနောက် UConn အသင်း မည်သို့ ပြန်လည်ရုန်းကန်ရန် ကြိုးပမ်းနေသနည်း",
+   "summary_my": "ခက်ခဲသော ပွဲစဉ်များကို ကျော်ဖြတ်နိုင်ခဲ့ပြီဖြစ်၍ Huskies အသင်းအနေဖြင့် သင်ခန်းစာများကို အသုံးချကာ မတ်လတွင် အနိုင်ရရှိရန် မျှော်လင့်နေသည်။",
+   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50914723/uconn-huskies-10-5-start-bounce-back-sarah-strong",
+   "published": "2026-12-31T19:06:19Z"
+  },
+  {
+   "id": "a-bdec11bf4c4d62",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Media Stocks 2026 Winners & Losers: Netflix and Skydance Stumble, Disney Climbs, Lionsgate Soars and More",
+   "title_my": "၂၀၂၆ မီဒီယာရှယ်ယာများ၏ အနိုင်နှင့်အရှုံး - Netflix နှင့် Skydance ကျဆင်းပြီး Disney မြင့်တက်ကာ Lionsgate အလွန်အမင်း တက်လာ",
+   "summary_my": "စထရိမ်းမင်း တော်လှန်ရေး အရှိန်အဟုန်ကောင်းလာခြင်း၊ AI ကြောင့် အနှောင့်အယှက်ဖြစ်မည်ကို စိုးရิมမှုအသစ်များ ပေါ်ပေါက်လာခြင်းနှင့် အဓိက ကုမ္ပဏီပူးပေါင်းဝယ်ယူမှုများ ရှိလာခြင်းတို့ကြောင့် ယခုနှစ် ဟောလိဝုဒ်ရှယ်ယာဈေးကွက်မှာ ရောနှောလျက်ရှိသည်။ ဒီဇင်ဘာ ၃၀ ရက်ဈေးကွက်ပိတ်ချိန်အထိ အကြီးမားဆုံး ရှုံးနိမ့်သူမှာ Netflix ဖြစ်ပြီး တစ်နှစ်တာအတွက် ၃၃.၆ ရာခိုင်နှုန်း ကျဆင်းခဲ့သည်။",
+   "url": "https://variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996/",
+   "published": "2026-12-31T19:03:32Z"
+  },
+  {
+   "id": "a-7cb68ddd078fc9",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Caroline Thompson, ‘Nightmare Before Christmas’ and ‘Edward Scissorhands’ Screenwriter, Dies at 70",
+   "title_my": "‘Nightmare Before Christmas’ နှင့် ‘Edward Scissorhands’ ရုပ်ရှင်ဇာတ်ညွှန်းရေးဆရာမ Caroline Thompson အသက် ၇၀ တွင် ကွယ်လွန်",
+   "summary_my": "တီမ်ဘာတန်၏ ‘Edward Scissorhands’ နှင့် ‘The Nightmare Before Christmas’ ဇာတ်ကားများကို ရေးသားခဲ့သည့် ဇာတ်ညွှန်းဆရာမ Caroline Thompson သည် ဒီဇင်ဘာ ၂၉ ရက်နေ့က ကယ်လီဖိုးနီးယားပြည်နယ် Santa Ynez ရှိ သူမ၏ မွေးမြူရေးခြံတွင် ALS ရောဂါဖြင့် ကွယ်လွန်သွားခဲ့သည်။ သူမသည် အသက် ၇၀ ရှိပြီဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/people-news/caroline-thompson-dead-nightmare-before-christmas-1236987097/",
+   "published": "2026-12-31T19:03:17Z"
+  },
+  {
+   "id": "a-6c14125f1ba6ec",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Nikita Kucherov matchmaker: Eight possible trades for the reigning NHL MVP",
+   "title_my": "Nikita Kucherov အတွက် နေရာချပေးမည့်သူ - လက်ရှိ NHL MVP အတွက် ဖြစ်နိုင်ချေရှိသော ကစားသမားလဲလှယ်မှု ၈ ခု",
+   "summary_my": "တန်ပါအသင်းသည် ၎င်း၏ ကြယ်ပွင့်တောင်ပံကစားသမားကို အခြားအသင်းသို့ မလွှဲပြောင်းနိုင်မီအထိ ဆိုင်းငံ့ထားလိုက်သည်။ ထိပ်တန်းအသင်းများအတွက် ကစားသမားလဲလှယ်မှု မည်သို့ရှိလာနိုင်သည်ကို ဖော်ပြထားသည်။",
+   "url": "https://www.espn.com/nhl/story/_/id/50928947/nhl-2026-27-nikita-kucherov-trade-teams-lightning-prospects-draft-picks-rumors-buzz",
+   "published": "2026-12-31T18:58:58Z"
+  },
+  {
+   "id": "a-8d13507af49f77",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Wysh List: How Coyotes fans feel about the Mammoth in the Winter Classic",
+   "title_my": "Wysh List - Winter Classic ပွဲစဉ်တွင် Mammoth အသင်းအပေါ် Coyotes ပရိသတ်များ ခံစားရပုံ",
+   "summary_my": "အရီဇိုးနားအသင်းသည် ဖရန်ချိုက်စ်အသင်းအဖြစ်သို့ မပြောင်းလဲမီက ပြင်ပကွင်းပြင်ပွဲစဉ်များတွင် တစ်ကြိမ်မျှ ပါဝင်ကစားခဲ့ဖူးခြင်း မရှိပေ။",
+   "url": "https://www.espn.com/nhl/story/_/id/50922545/nhl-2026-27-winter-classic-utah-mammoth-arizona-coyotes-fans-relocation-wyshynski",
+   "published": "2026-12-31T18:58:58Z"
+  },
   {
    "id": "a-9c4c4ffea532f6",
    "source": "Variety",
@@ -10,6 +140,16 @@
    "summary_my": "ဇာတ်လမ်း၏ ဇာတ်ကောင်သည် ဇာတ်သိမ်းပိုင်းတွင် အသက်ရှင်နေသေးသလား သို့မဟုတ် သေဆုံးသွားပြီလားဟု ပရိသတ်များစွာက မေးခွန်းထုတ်နေကြသည်။",
    "url": "https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100/",
    "published": "2026-12-31T18:58:30Z"
+  },
+  {
+   "id": "a-758208ba221cd8",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "A head coach gone, a CFP game to play: What comes next for Wake Forest?",
+   "title_my": "ပင်မနည်းပြ ထွက်ခွာသွားပြီးနောက် CFP ပွဲစဉ် ကစားရန်ရှိနေသည့် Wake Forest အသင်းအတွက် နောက်ဆက်တွဲ အခြေအနေ",
+   "summary_my": "CFP ပွဲစဉ်အတွက် ပြင်ဆင်နေချိန်တွင် ဂျိတ်ဒီကာ့တ် ထွက်ခွာသွားခြင်းက Wake Forest အသင်းအပေါ် ကြီးမားသော သက်ရောက်မှု ရှိနေဆဲဖြစ်သည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50873591/playoff-wake-forest-whats-next-dickert",
+   "published": "2026-12-31T18:56:41Z"
   },
   {
    "id": "a-52e1a2a2910673",
@@ -100,6 +240,16 @@
    "summary_my": "ស៊ីဒနီဆိပ်ကမ်းမှသည် နယူးယောက်မြို့၏ Times Square အထိ အချိန်ဇုန်အသီးသီးကို ဖြတ်ကျော်၍ အထိမ်းအမှတ်ပွဲများ ကျင်းပရာတွင် ကီရီဘာတီက ဦးဆောင်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
    "published": "2026-12-31T18:01:29Z"
+  },
+  {
+   "id": "a-f4e4d3223c3a27",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'This is no way to live': Cubans call for change after US strikes",
+   "title_my": "'ဒီလိုတော့ ရှင်သန်လို့မရဘူး' - အမေရိကန်၏ တိုက်ခိုက်မှုများအပြီး အပြောင်းအလဲအတွက် တောင်းဆိုလာကြသည့် ကျူးဘားနိုင်ငံသားများ",
+   "summary_my": "ဟားဗားနားမြို့ရှိ ကျူးဘားနိုင်ငံသားများသည် ၎င်းတို့၏နိုင်ငံတွင် မည်ကဲ့သို့သော အပြောင်းအလဲကို မြင်တွေ့လိုကြသည်ကို BBC သို့ ပြောပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo",
+   "published": "2026-12-31T17:51:20Z"
   },
   {
    "id": "a-8b311c7adef584",
@@ -2850,156 +3000,6 @@
    "summary_my": "Magnolia Pictures သည် ပက်တီ စမစ်၏ ၁၉၇၅ ခုနှစ် အယ်လ်ဘမ်ကို မှတ်တမ်းတင်ထားသည့် အဆိုပါရုပ်ရှင်၏ အခွင့်အရေးကို ဝယ်ယူခဲ့သည်။ ဤရုပ်ရှင်သည် ဖေဖော်ဝါရီ ၁၂ ရက်တွင် ရုပ်ရှင်ရုံများ၌ ပြသမည်ဖြစ်သည်။",
    "url": "https://variety.com/2026/film/news/film-news-in-brief-dec-31-2026-1236986329/",
    "published": "2026-12-30T21:33:56Z"
-  },
-  {
-   "id": "a-fdb522b03506f6",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Powerful storm pummels California, flooding streets and submerging vehicles",
-   "title_my": "ကယ်လီဖိုးနီးယားကို အားကောင်းသော မုန်တိုင်း တိုက်ခတ်ပြီး လမ်းများ ရေလွှမ်းမိုးကာ ယာဉ်များ ရေနစ်မြုပ်",
-   "summary_my": "မိုးလေဝသ ပညာရှင်များက မိုးသည်းထန်ခြင်း၊ လေပြင်းတိုက်ခတ်ခြင်းနှင့် တောင်ပေါ်ဒေသများတွင် မိုးနှင်းကျခြင်းတို့သည် နှစ်သစ်ကူးအထိ ဆက်လက်ဖြစ်ပေါ်နိုင်ပြီး ခရီးသွားလာမှုနှင့် ပွဲလမ်းသဘင်များကို ထိခိုက်စေနိုင်ကြောင်း သတိပေးထားသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo",
-   "published": "2026-12-30T21:31:57Z"
-  },
-  {
-   "id": "a-b4608afa6c56f3",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Aaron Carter’s Son to Seek $20 Million From Xanax-Prescribing Dentist as Trial Pushed to April",
-   "title_my": "Aaron Carter ၏ သားဖြစ်သူသည် Xanax ဆေးညွှန်းပေးခဲ့သော သွားဆရာဝန်ကို ဒေါ်လာ သန်း 20 တောင်းဆိုမည်",
-   "summary_my": "အဆိုပါ ကလေးငယ်၏ ရှေ့နေက Rolling Stone သို့ ပြောကြားရာတွင် အဆိုတော် ဆေးလွန်၍ သေဆုံးခြင်းမရှိခဲ့ပါက ဖခင်ဖြစ်သူ၏ ဝင်ငွေမှ ဒေါ်လာ သန်း 20 ရရှိမည်ဖြစ်ကြောင်း အထောက်အထားများက ပြသမည်ဟု မျှော်လင့်ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/aaron-carter-son-xanax-prescribing-dentist-trial-delayed-1235685391/",
-   "published": "2026-12-30T21:23:03Z"
-  },
-  {
-   "id": "a-94bb679db670a6",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-   "title_my": "ဒရမ်တီးသူများသည် သေဆုံးနိုင်ခြေ ပိုများပါသလား။ Spinal Tap ကျိန်စာကို သုံးသပ်ခြင်း",
-   "summary_my": "လူ ဒါဇင်ပေါင်းများစွာသည် နှစ်စဉ် အလိုအလျောက် မီးလောင်ကျွမ်းကြသော်လည်း ကျယ်ကျယ်ပြန့်ပြန့် သတင်းမပေါက်ကြပါ။",
-   "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-   "published": "2026-12-30T21:07:58Z"
-  },
-  {
-   "id": "a-3d7a537499796d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "title_my": "ယူကရိန်းနှင့် ရုရှားတို့အကြား ဒုတိယအကြိမ် 48 နာရီ အပစ်အခတ်ရပ်စဲရေး စတင်သက်ရောက်",
-   "summary_my": "ဇန်နဝါရီ 1 ရက် ညနေပိုင်းအထိ ရှိမည့် နှစ်သစ်ကူး အပစ်အခတ်ရပ်စဲရေးသည် နှစ်ဖက်စလုံး၏ သေစေလောက်သော တိုက်ခိုက်မှုများနောက်ပိုင်းတွင် ဖြစ်ပေါ်လာခြင်း ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-   "published": "2026-12-30T21:03:27Z"
-  },
-  {
-   "id": "a-d65aaba50897a3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-   "title_my": "'ဝမ်းနည်းစရာနှင့် ရွံရှာစရာ ဟာသတစ်ခု': Schumer က အစ္စရေးလိုလားသူ Fetterman ကို ထိပ်တန်း سෙනိတ် ကော်မတီသို့ ရွေးချယ်",
-   "summary_my": "ဒီမိုကရက်တစ်အမတ်၏ နိုင်ငံခြားဆက်ဆံရေးကော်မတီသို့ ခန့်အပ်မှုသည် အစ္စရေးနှင့် ဂါဇာကိစ္စရပ်အပေါ် ပါတီတွင်း ကွဲပြားမှုများကို မီးမောင်းထိုးပြနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-   "published": "2026-12-30T21:02:50Z"
-  },
-  {
-   "id": "a-3b12a288e2e2be",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Woody Allen Rejects Idea He Married His Daughter, Explains His ‘Nastiness’ in Wild Interview: ‘I Have No Excuse Except That I’m a Rotten Human Being’",
-   "title_my": "Woody Allen က သူ၏ သမီးဖြစ်သူကို လက်ထပ်ခဲ့သည်ဟူသော အယူအဆကို ပယ်ချပြီး ရူးသွပ်ဖွယ် အင်တာဗူးတစ်ခုတွင် သူ၏ 'ဆိုးသွမ်းမှု' ကို ရှင်းပြ",
-   "summary_my": "Woody Allen သည် \"The Moynihan Report\" နှင့် ပြုလုပ်ခဲ့သော ရှားပါးပြီး တစ်နာရီကြာ အင်တာဗူးတွင် သူ၏ သမီးကို လက်ထပ်ခဲ့သည်ဟူသော အယူအဆကို ပယ်ချခဲ့ပြီး သူ၏ အပြုအမူဆိုင်ရာ ဆိုးသွမ်းမှုများကို တွေးတောပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/woody-allen-rejects-married-his-daughter-soon-yi-previn-1236986476/",
-   "published": "2026-12-30T21:01:46Z"
-  },
-  {
-   "id": "a-34893d48fa1f33",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Future Accused of Sexual Assault and Battery in Domestic Violence Lawsuit",
-   "title_my": "အိမ်တွင်းအကြမ်းဖက်မှုနှင့် လိင်ပိုင်းဆိုင်ရာ စော်ကားမှုတို့ဖြင့် အဆိုတော် Future တရားစွဲဆိုခံရ",
-   "summary_my": "အဆိုတော် Future သည် ၎င်း၏ ရေရှည်ချစ်သူဟောင်းတစ်ဦး၏ တရားစွဲဆိုမှုကို ခံခဲ့ရပြီး လိင်ပိုင်းဆိုင်ရာ စော်ကားမှုနှင့် အိမ်တွင်းအကြမ်းဖက်မှုများ ကျူးလွန်ခဲ့သည်ဟု စွပ်စွဲခံထားရသည်။",
-   "url": "https://variety.com/2026/music/news/future-accused-sexual-assault-battery-violence-lawsuit-1236986480/",
-   "published": "2026-12-30T21:01:23Z"
-  },
-  {
-   "id": "a-2375b4607ffb4d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-   "title_my": "කියူးဘားအပေါ် US ၏ တိုက်ခိုက်မှုသည် ထိုင်ဝမ်အပေါ် တရုတ်၏ တောင်းဆိုမှုကို အားကောင်းစေမည်လား။",
-   "summary_my": "Trump သည် အဆိုပါကိစ္စနှင့် ပတ်သက်၍ ဘေဂျင်းဘက်မှ ရပ်တည်ခဲ့ပုံရသည်။",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-   "published": "2026-12-30T21:00:10Z"
-  },
-  {
-   "id": "a-8f1b3a90320784",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Strength, grace and rage: the best photos from the Guardian US in 2026",
-   "title_my": "ခွန်အား၊ ယဉ်ကျေးမှုနှင့် ဒေါသ - Guardian US ၏ 2026 ခုနှစ်အတွက် အကောင်းဆုံး ဓာတ်ပုံများ",
-   "summary_my": "ICE ဝင်ရောက်စီးနူးမှုများနှင့် ကမ္ဘာ့ဖလားမှသည် အိမ်ရာဖယ်ရှားရေး တရားရုံးများနှင့် ကြားဖြတ်ရွေးကောက်ပွဲများအထိ ဤဓာတ်ပုံများသည် ပြီးခဲ့သည့်နှစ်၏ ဖြစ်ရပ်များကို ဖမ်းယူထားသည်။",
-   "url": "https://www.theguardian.com/artanddesign/2026/dec/30/guardian-us-best-photos",
-   "published": "2026-12-30T20:58:34Z"
-  },
-  {
-   "id": "a-818158b9392e2c",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "The Sky Ferreira-Charli XCX Demo Accusations: A Complete Timeline",
-   "title_my": "Sky Ferreira နှင့် Charli XCX တို့၏ သီချင်းသရုပ်ဖော် စွပ်စွဲချက်များအကြောင်း အပြည့်အစုံ",
-   "summary_my": "Wuthering Heights ရုပ်ရှင်ဇာတ်ဝင်တေး ခရက်ဒစ်အတွက် အဆိုတော်နှစ်ဦးအကြား အပြန်အလှန် ပြောဆိုခဲ့ကြသမျှကို ဤနေရာတွင် ဖော်ပြထားပါသည်။",
-   "url": "https://www.rollingstone.com/music/music-features/charli-xcx-sky-ferreira-wuthering-heights-what-happened-1235684661/",
-   "published": "2026-12-30T20:56:15Z"
-  },
-  {
-   "id": "a-213457b2a5c3d4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-   "title_my": "ပါလက်စတိုင်း-အမေရိကန် နိုင်ငံသား ဟာတမ် မိုဟ်တာဆက်ဘ်ကို ပြန်လွှတ်ပေးရန် အမတ်များ တောင်းဆို",
-   "summary_my": "မိသားစုထံ သွားရောက်လည်ပတ်စဉ် စွဲချက်တင်ခြင်းမရှိဘဲ ဖမ်းဆီးခံထားရသည့် အမေရိကန်နိုင်ငံသားကို இஸ்raelက ပြန်လွှတ်ပေးရမည်ဟု ဒီမိုကရက်တစ် အမတ်များက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
-   "published": "2026-12-30T20:55:39Z"
-  },
-  {
-   "id": "a-0a6749b8cfa526",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-   "title_my": "သူပုန်အုပ်စု၏ ဒရုန်းဖြင့် တိုက်ခိုက်မှုကြောင့် ကိုလံဘီယာစစ်သား ၃ ဦး သေဆုံး",
-   "summary_my": "သမ္မတ Abelardo de la Espriella က တိုက်ခိုက်မှုများနောက်ကွယ်တွင် ရှိသည်ဟု စွပ်စွဲခံထားရသော အုပ်စုများကို ကျောထောက်နောက်ခံပြုပေးနေခြင်းအတွက် ကျူးဘားနိုင်ငံကို အပြစ်တင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-   "published": "2026-12-30T20:41:40Z"
-  },
-  {
-   "id": "a-482d4e76cea955",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-   "title_my": "ထရီပိုလီမြို့ရှိ အစ္စရေး၏ လေကြောင်းတိုက်ခိုက်မှုသည် ဇွန်လနောက်ပိုင်း မြောက်ပိုင်းလီဘနွန်တွင် ပထမဆုံးအကြိမ် တိုက်ခိုက်မှုဖြစ်",
-   "summary_my": "ဟစ်ဇ်ဘိုလာအတွက် လက်နက်တင်ဆောင်လာမှုကို ပစ်မှတ်ထားတိုက်ခိုက်ခဲ့ကြောင်း အစ္စရေးစစ်တပ်က ပြောကြားခဲ့သော်လည်း လက်နက်တစ်စုံတစ်ရာ မတွေ့ရှိရကြောင်း လีဘနွန်စစ်တပ်က ဆိုသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-   "published": "2026-12-30T20:40:36Z"
-  },
-  {
-   "id": "a-87d9c6503ffdad",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Greece to enforce social media ban for under-15s from January 1",
-   "title_my": "ဂရိနိုင်ငံတွင် အသက် ၁၅ နှစ်အောက် ကလေးငယ်များအတွက် ဆိုရှယ်မီဒီယာသုံးစွဲခွင့်ကို ဇန်နဝါရီ ၁ ရက်မှစတင်၍ တားမြစ်မည်",
-   "summary_my": "ဩစတြေးလျ၊ ဗြိတိန်၊ အီတလီ၊ ፈረန်သ်နှင့် နော်ဝေ အစရှိသည့် နိုင်ငံများသည် ဆိုရှယ်မီဒီယာတားမြစ်ချက်များကို ချမှတ်ခဲ့ပြီး သို့မဟုတ် ကြေညာခဲ့ပြီးဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
-   "published": "2026-12-30T20:35:04Z"
-  },
-  {
-   "id": "a-c6bcadcfaaa72b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "New Ukraine peace talks possible in January, Kremlin says",
-   "title_my": "ယူကရိန်းငြိမ်းချမ်းရေး ဆွေးနွေးပွဲအသစ်များကို ဇန်နဝါရီလတွင် ပြုလုပ်ရန် ဖြစ်နိုင်သည်ဟု ခရက်လင်နန်းတော် ပြောကြား",
-   "summary_my": "သမ္မတ ဗလာဒီမာ ပူတင်သည် သမ္မတ ထရမ့်ထံ ဖုန်းခေါ်ဆိုခဲ့ပြီး အပစ်အခတ် ရပ်စဲရုံမျှသာမဟုတ်ဘဲ ပြည့်စုံသော ငြိမ်းချမ်းရေး အဖြေရှာလိုကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-   "published": "2026-12-30T20:26:15Z"
   }
  ]
 }
