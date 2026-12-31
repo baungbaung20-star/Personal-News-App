@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-31T16:04:32Z",
+ "updated": "2026-12-31T16:32:45Z",
  "articles": [
+  {
+   "id": "a-f35c05b1f8c0ba",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Real Madrid agree to sign Gabriel on three-year deal",
+   "title_my": "ဂါဘရီရယ်ကို သုံးနှစ်စာချုပ်ဖြင့် ခေါ်ယူရန် ရီးရဲလ်မက်ဒရิด သဘောတူညီ",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက်အသင်း၏ တိုက်စစ်မှူး ဂျေဂျေ ဂါဘရီရယ်ကို သုံးနှစ်စာချုပ်ဖြင့် ခေါ်ယူရန် ရီးရဲလ်မက်ဒရิดအသင်း သဘောတူညီခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+   "published": "2026-12-31T16:28:02Z"
+  },
+  {
+   "id": "a-9ea9f280dbfb77",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Wildcats breed in England for first time in a century",
+   "title_my": "အင်္ဂလန်နိုင်ငံတွင် ရာစုနှစ်တစ်ခုအတွင်း ပထမဆုံးအကြိမ် တောကြောင်များ မွေးဖွား",
+   "summary_my": "မျိုးသုဉ်းရန် အလွန်နီးစပ်နေသော ယင်းတိရစ္ဆာန်မျိုးစိတ်ကို 2025 ခုနှစ်တွင် Somerset တွင် လွှတ်ပေးခဲ့ပြီးနောက် ယခုအခါ တွေ့ရှိရပြီဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo",
+   "published": "2026-12-31T16:24:32Z"
+  },
+  {
+   "id": "a-7b9ad0ea3679c0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+   "title_my": "ဆူဒန်နိုင်ငံ ဒရုန်းတိုက်ခိုက်မှုတွင် သေဆုံးသွားသော လုပ်ဖော်ကိုင်ဖက်အတွက် Al Jazeera ဝန်ထမ်းများ ဂုဏ်ပြု",
+   "summary_my": "Gedaref ရှိ ဟိုတယ်တစ်ခုအပေါ် ဒရုန်းဖြင့် တိုက်ခိုက်ခံရမှုကြောင့် သေဆုံးသွားခဲ့သော ရိုက်ကူးရေးသမား Eltayib Hassan အတွက် Al Jazeera ဝန်ထမ်းများက ဂုဏ်ပြုလေးစားခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+   "published": "2026-12-31T16:12:15Z"
+  },
+  {
+   "id": "a-6afc0a07b99030",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "The next wave of fusion power startups promise to do it cheaper and faster",
+   "title_my": "နျူကလီးယား ပေါင်းစပ်စွမ်းအင် Startup အသစ်များသည် ပိုမိုစျေးသက်သာပြီး ပိုမိုမြန်ဆန်စွာ လုပ်ဆောင်မည်ဟု ကတိပြု",
+   "summary_my": "စီးပွားဖြစ်စွမ်းအင်ပေးစက်ရုံများ တည်ဆောက်ရေး အစီအစဉ်များတွင် လျင်မြန်စွာ တိုးတက်မှုရှိစေရန် AI က အထောက်အကူပြုမည်ဟု မျှော်လင့်ရသည်။",
+   "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+   "published": "2026-12-31T16:10:00Z"
+  },
+  {
+   "id": "a-fd6efd7998f271",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+   "title_my": "ရုရှားနှင့် ယူကရိန်းတို့ အပစ်အခတ်ရပ်စဲရေး ဖောက်ဖက်သည်ဟု အပြန်အလှန်စွပ်စွဲပြီး အကျဉ်းသား 700 လဲလှယ်",
+   "summary_my": "စစ်မြေပြင်တစ်လျှောက် တိုက်ပွဲများ လျော့ကျသွားကြောင်း ရုရှားက သတင်းထုတ်ပြန်ခဲ့သော်လည်း စစ်ပွဲကို အဆုံးသတ်ရန် ကြိုးပမ်းမှုများမှာမူ တုံ့ဆိုင်းနေဆဲ ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+   "published": "2026-12-31T16:05:31Z"
+  },
+  {
+   "id": "a-2c1593c82207e6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+   "title_my": "2026 ခုနှစ်၏ နောက်ဆုံးအကြိမ် ရုရှား-ယူကရိန်း အကျဉ်းသားလဲလှယ်မှုတွင် အကျဉ်းသား 700 ပြန်လွတ်မြောက်",
+   "summary_my": "ရုရှားနှင့် ယူကရိန်းတို့သည် စစ်သုံ့ပန်းလဲလှယ်မှုကို အဓိကထား လုပ်ဆောင်ခဲ့ပြီး နှစ်ရက်အတွင်း စစ်သည်တော် 700 ကို ပြန်လွှတ်ပေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+   "published": "2026-12-31T16:03:24Z"
+  },
   {
    "id": "a-2e54891968f121",
    "source": "TechCrunch",
@@ -9,6 +69,16 @@
    "title_my": "2026 ခုနှစ်တွင် ယူနီကွန်း စတာ့အပ်အသစ် 190 နီးပါး ပေါ်ထွက်လာခဲ့ - ယင်းတို့မှာ အောက်ပါအတိုင်း ဖြစ်သည်",
    "summary_my": "2026 ခုနှစ်တွင် AI ကြောင့် ရင်းနှီးမြှုပ်နှံသူများကြား စိတ်အားထက်သန်မှု မြင့်တက်ခဲ့ပြီး လစဉ် စတာ့အပ်ကုမ္ပဏီ အမြောက်အမြား ယူနီကွန်းအဆင့်သို့ ရောက်ရှိခဲ့သည်။ ယခုနှစ်အတွင်း ယူနီကွန်းအဖြစ် စာရင်းဝင်ခဲ့သည့် စတာ့အပ်များ၏ စာရင်းအပြည့်အစုံကို ဖော်ပြပေးထားပါသည်။",
    "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+   "published": "2026-12-31T16:00:00Z"
+  },
+  {
+   "id": "a-c0da21534d95f8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Aston Villa launch appeal against Tyrone Mings’s red card in Liverpool game",
+   "title_my": "လီဗာပူးနှင့်ပွဲတွင် ထုတ်ပယ်ခံခဲ့ရသော တိုင်ရွန်မင်းစ်၏ အနီကတ်အတွက် အက်စတွန်ဗီလာ အယူခံဝင်",
+   "summary_my": "ဗီလာအသင်းသည် ၎င်းတို့၏နောက်ခံလူ တိုင်ရွန်မင်းစ်အား ဒိုင်လူကြီးက အနီကတ်ပြ ထုတ်ပယ်ခဲ့ခြင်းအပေါ် ဘောလုံးအသင်းချုပ်ထံ အယူခံဝင်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
    "published": "2026-12-31T16:00:00Z"
   },
   {
@@ -30,6 +100,16 @@
    "summary_my": "Hatem Mohtaseb ၏ မိသားစုသည် တနင်္ဂနွေနေ့ကတည်းက သူနှင့် အဆက်အသွယ်မရရှိတော့ဘဲ မည်သည့်အချက်အလက်မှ မသိရှိရဘဲ ဖြစ်နေရသည်ဟု ပြောဆိုကြသည်။",
    "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
    "published": "2026-12-31T15:44:30Z"
+  },
+  {
+   "id": "a-c26b22c7229c24",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Celebrities Who Have Died in 2026",
+   "title_my": "2026 ခုနှစ်အတွင်း ကွယ်လွန်သွားကြသော နာမည်ကျော်များ",
+   "summary_my": "ယခုနှစ်သည် ဟောလိဝုဒ်အတွက် ဆုံးရှုံးမှုများပြားခဲ့သည့် နှစ်တစ်နှစ်ဖြစ်ပြီး ပရိသတ်များက ရုပ်ရှင်၊ ရုပ်မြင်သံကြားနှင့် ဂီတလောကမှ ချစ်ခင်ရသူများစွာကို နှုတ်ဆက်ခဲ့ကြရသည်။",
+   "url": "https://variety.com/gallery/celebrities-who-died-2026/",
+   "published": "2026-12-31T15:40:36Z"
   },
   {
    "id": "a-5b424e8697cd17",
@@ -2920,86 +3000,6 @@
    "summary_my": "တောင်ပိုင်း ကယ်လီဖိုးနီးယား၏ ဒေသအများစုတွင် မိုးသည်းထန်စွာရွာသွန်းပြီး လေပြင်းများ တိုက်ခတ်နိုင်ချေရှိသဖြင့် ရေကြီးနိုင်ခြေ သတိပေးချက်များ ထုတ်ပြန်ထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
    "published": "2026-12-30T18:09:22Z"
-  },
-  {
-   "id": "a-051afcecfbdcb2",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Devine 'just couldn't give anymore' at Glens",
-   "title_my": "Glens အသင်းတွင် ဆက်လက်မလုပ်ကိုင်နိုင်တော့ကြောင်း Devine ပြောကြား",
-   "summary_my": "Glentoran အသင်း၏ မန်နေဂျာဟောင်း Declan Devine က ဘယ်ဖတ်စ်မြို့ရှိ အသင်းမှ မထွက်ခွာမီ ကိုယ်ခန္ဓာပိုင်းဆိုင်ရာ ပင်ပန်းနွမ်းနယ်မှုများကို မခံနိုင်တော့ဘဲ အကြပ်အတည်းနှင့် ရင်ဆိုင်ခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cj200xrx0rxgo",
-   "published": "2026-12-30T18:04:42Z"
-  },
-  {
-   "id": "a-dd701e58f1a0b8",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-   "title_my": "Snapchat ပိုင်ရှင်က အမေရိကန် ကလေးသူငယ် လုံခြုံရေး အთანအထိုက်ဖြေရှင်းမှုအတွက် ဒေါ်လာ သန်း 500 အထိ ပေးချေရန် သဘောတူ",
-   "summary_my": "အမေရိကန်ပြည်နယ်အချို့ရှိ ဆယ်ကျော်သက်များအတွက် နေ့စဥ် ဖန်သားပြင်ကြည့်ချိန် ကန့်သတ်ချက်များကဲ့သို့သော လုပ်ဆောင်ချက်များကို မိတ်ဆက်ပေးမည်ဖြစ်ကြောင်း ကုမ္ပဏီက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
-   "published": "2026-12-30T18:02:06Z"
-  },
-  {
-   "id": "a-83b0cb32ca806b",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "NYC Gay Bar Receives Death Threats After Airing ‘Harry Potter’ Series: ‘The Outrage Was Not Something We Were Equipped to Fully Handle’",
-   "title_my": "နယူးယောက် လိင်တူချစ်သူများဘားတွင် ဟယ်ရီပေါ်တာ ဇာတ်လမ်းတွဲ ပြသအပြီး သေဒဏ်ပေးမည်ဟု ခြိမ်းခြောက်ခံရ",
-   "summary_my": "မန်ဟက်တန်ရှိ Phoenix Bar တွင် HBO ၏ ဟယ်ရီပေါ်တာ ဇာတ်လမ်းတွဲကို ပြသခဲ့ပြီးနောက် ဝန်ထမ်းများနှင့် ပိုင်ရှင်များက အများပြည်သူကို တောင်းပန်ခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/new-york-gay-bar-harry-potter-death-threats-1236986157/",
-   "published": "2026-12-30T17:59:25Z"
-  },
-  {
-   "id": "a-341b85dcad848e",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "British chess prodigy Bodhana Sivanandan breaks new ground at world final",
-   "title_my": "ဗြိတိန် စစ်တုရင်လူငယ်ကြယ်ပွင့် Bodhana Sivanandan ကမ္ဘာ့ဗိုလ်လုပွဲတွင် မှတ်တမ်းသစ်တင်",
-   "summary_my": "အစ္စတန်ဘူလ့်မြို့၌ ကျင်းပသည့် အမျိုးသမီးကမ္ဘာ့ပြိုင်ပွဲတွင် အသက် 11 နှစ်အရွယ် Bodhana Sivanandan သည် ငွေတံဆိပ်ဆွတ်ခူးကာ မှတ်တမ်းသစ်တင်နိုင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
-   "published": "2026-12-30T17:57:24Z"
-  },
-  {
-   "id": "a-b169dba35971ea",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-   "title_my": "ထူးကဲသော မွေးစားခွင့်လှုပ်ရှားသူ Philomena Lee ကို ဂုဏ်ပြုစကားဆိုလိုက်သော Judi Dench",
-   "summary_my": "မွေးစားရန် စွန့်လွှတ်ခဲ့ရသော သူမ၏သားကို ရှာဖွေမှုသည် အော်စကာဆန်ခါတင်စာရင်းဝင် Philomena ရုပ်ရှင်အတွက် လှုံ့ဆော်မှုဖြစ်စေခဲ့ပြီး လက်တွေ့ဘဝတွင်ပါ ပြောင်းလဲမှုများကို ဖြစ်ပေါ်စေခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
-   "published": "2026-12-30T17:50:01Z"
-  },
-  {
-   "id": "a-21f7e03fe5b962",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Santos GK Diógenes dies after boating accident that killed 3 others",
-   "title_my": "လှေတိမ်းမှောက်မှုကြောင့် မိခင်ဖြစ်သူနှင့် သားငယ်အပါအဝင် လူ 4 ဦးသေဆုံးခဲ့ပြီး Santos အသင်း ဂိုးသမား Diógenes သေဆုံး",
-   "summary_my": "အင်္ဂါနေ့က ဖြစ်ပွားခဲ့သော လှေတိမ်းမှောက်မှုတွင် ပျောက်ဆုံးနေသည့် Santos အသင်း ဂိုးသမား Diógenes ၏ ရုပ်အလောင်းကို ကယ်ဆယ်ရေးအဖွဲ့များက ရှာဖွေတွေ့ရှိခဲ့သည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50919389/santos-diogenes-dies-boating-accident-killed-3-others",
-   "published": "2026-12-30T17:47:19Z"
-  },
-  {
-   "id": "a-d11646af377d4d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Loughnane beats McCoy's calendar year record",
-   "title_my": "AP McCoy ၏ စံချိန်ကို ကျော်ဖြတ်နိုင်ခဲ့သည့် ဂျော်ကီ Loughnane",
-   "summary_my": "တီပါရာရီတွင် မွေးဖွားခဲ့သော ဂျော်ကီ Billy Loughnane သည် ဗြိတိန်နိုင်ငံ၌ တစ်နှစ်တာအတွင်း အနိုင်ရရှိမှုအတွက် AP McCoy ၏ 24 နှစ်ကြာ စံချိန်ကို ကျော်ဖြတ်နိုင်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo",
-   "published": "2026-12-30T17:43:41Z"
-  },
-  {
-   "id": "a-42ab27308befdc",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
-   "title_my": "စပိန်ဘုရင်က လွှတ်တော်ဝန်ကြီးချုပ် မဲခွဲဆုံးဖြတ်ရန်အတွက် လက်ယာစွန်းခေါင်းဆောင်ကို အမည်စာရင်းတင်သွင်း",
-   "summary_my": "အစွန်းရောက် Vox ပါတီ၏ ခေါင်းဆောင်က လက်ယာစွန်း People's Party ၏ ကိုယ်စားလှယ်လောင်းကို အပြည့်အဝ ထောက်ခံသွားမည်ဟု ကတိပြုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
-   "published": "2026-12-30T17:42:11Z"
   }
  ]
 }
