@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-31T06:01:48Z",
+ "updated": "2026-12-31T06:31:56Z",
  "articles": [
+  {
+   "id": "a-c74071aca5d6f6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+   "title_my": "ကျူးဘား၏ ဒရုန်းအစီအစဉ်နှင့် ပတ်သက်သည့် အမေရိကန်၏ စွပ်စွဲချက်များကို ဘရာဇီးသမ္မတ ငြင်းပယ်",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+   "published": "2026-12-31T06:24:18Z"
+  },
+  {
+   "id": "a-f78f739ac9335f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Tribe could have lost some sight in right eye without Christmas operation",
+   "title_my": "ခရစ္စမတ်နေ့ ခွဲစိတ်ကုသမှု မရှိခဲ့ပါက မျိုးနွယ်စုဝင်တစ်ဦးသည် ညာဘက်မျက်စိ အမြင်အာရုံ ဆုံးရှုံးသွားနိုင်ခြေရှိ",
+   "summary_my": "အင်္ဂလန်လက်ရွေးစင် ဘက်သမား အာဆာ ထရိုက်က ခရစ္စမတ် Eve နေ့တွင် အရေးပေါ်ခွဲစိတ်ကုသမှု မခံယူခဲ့ပါက ညာဘက်မျက်စိ အမြင်အာရုံ တစ်စိတ်တစ်ပိုင်း ဆုံးရှုံးသွားနိုင်ကြောင်း ထჟ်ပြခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo",
+   "published": "2026-12-31T06:23:35Z"
+  },
+  {
+   "id": "a-57fe0ed7d23c24",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Astronaut wants to inspire more girls into space",
+   "title_my": "အာကာသယာဉ်မှူးက မိန်းကလေးငယ်များ အာကာသထဲသို့ ရောက်ရှိလာစေရန် စိတ်ဓာတ်မြှင့်တင်လို",
+   "summary_my": "ဘရိုက်တန်မြို့တွင် ကြီးပြင်းခဲ့သူ ဒေါက်တာ ရို့ဇ်မာရီ ကိုဂန်သည် 2030 ခုနှစ်တွင် အာကာသယဉ်ကျေးမှု မစ်ရှင်တစ်ခု သွားရောက်ရန် စီစဉ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo",
+   "published": "2026-12-31T06:14:43Z"
+  },
+  {
+   "id": "a-abe04bb9b57016",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "What hit the headlines in Sussex this year?",
+   "title_my": "ယခုနှစ်အတွင်း Sussex တွင် မည်သည့်သတင်းများ ထင်ရှားခဲ့သနည်း",
+   "summary_my": "ယခုနှစ်အတွင်း ဖြစ်ပျက်ခဲ့သည်များကို မေ့သွားကြပြီလား။ ဤနေရာတွင် 2026 ခုနှစ်၏ Sussex ၏ အကြီးမားဆုံး သတင်းအချို့ကို ဖော်ပြထားပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo",
+   "published": "2026-12-31T06:13:34Z"
+  },
+  {
+   "id": "a-38c60890cae6da",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Why could more hot weather hurt our fish?",
+   "title_my": "ပူပြင်းသော ရာသီဥတုက ငါးများကို အဘယ်ကြောင့် ထိခိုက်စေနိုင်သနည်း",
+   "summary_my": "ငါးသေဆုံးမှု ဖြစ်ရပ်များ၏ ထက်ဝက်ကျော်သည် နွေရာသီတွင် ဖြစ်ပွားလေ့ရှိရာ ပိုမိုပူပြင်းလာခြင်းက ၎င်းတို့အတွက် ဘာကို ဆိုလိုသနည်း။",
+   "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo",
+   "published": "2026-12-31T06:10:39Z"
+  },
+  {
+   "id": "a-6eb2efe83018a1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "title_my": "တူရကီနိုင်ငံတွင် ခရီးသည်တင်ဘတ်စ်ကား တိမ်းမှောက်မှုကြောင့် လူ 23 ဦး သေဆုံးပြီး 25 ဦး ဒဏ်ရာရ",
+   "summary_my": "တူရကီနိုင်ငံ အရှေ့ပိုင်း တောင်တំបន់တစ်ခုတွင် ဘတ်စ်ကားမှာ အမြင့် မီတာ 50 မှ ပြုတ်ကျခဲ့ကြောင်း အစိုးရက ပြောကြားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+   "published": "2026-12-31T06:09:41Z"
+  },
+  {
+   "id": "a-7d679721b22e1f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+   "title_my": "ဗြိတိန်၏ နှစ်သစ်ကူး ဂုဏ်ပြုဆုစာရင်းတွင် လန်ဒို နောရစ်နှင့် အိုလံပစ် ချန်ပီယံများ ပါဝင်",
+   "summary_my": "2025 ခုနှစ်တွင် McLaren နှင့်အတူ ပထမဆုံး F1 ချန်ပီယံဆု ရရှိခဲ့သော နောရစ်သည် မော်တော်ဆိုင်ကယ်အားကစားနှင့် ပရဟိတလုပ်ငန်းများအတွက် MBE ဆု ချီးမြှင့်ခံခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+   "published": "2026-12-31T06:01:34Z"
+  },
+  {
+   "id": "a-60681a4a72ba65",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "AI in 2027: What experts and investment banks predict",
+   "title_my": "2027 ခုနှစ်တွင် AI: ကျွမ်းကျင်သူများနှင့် ရင်းနှီးမြှုပ်နှံမှု ဘဏ်များ၏ ခန့်မှန်းချက်များ",
+   "summary_my": "2027 ခုနှစ်တွင် AI သုံးစွဲမှုများ ဆက်လက် မြင့်တက်လာမည်ဖြစ်ပြီး လုပ်ငန်းခွင်အတွင်း AI အေးဂျင့်များ ပိုမိုပါဝင်လာကာ လုံခြုံရေးခြိမ်းခြောက်မှုများလည်း ကြီးမားလာမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+   "published": "2026-12-31T05:52:50Z"
+  },
   {
    "id": "a-e3a405086ccaaf",
    "source": "Al Jazeera",
@@ -22,6 +102,16 @@
    "published": "2026-12-31T05:07:34Z"
   },
   {
+   "id": "a-8337508a83b9e4",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "APOD: 2026 December 31 – A Year of Launches",
+   "title_my": "APOD: ၂၀၂၆ ဒီဇင်ဘာ ၃၁ - အာကာသလွှတ်တင်မှုများပြည့်နှက်နေသည့် တစ်နှစ်တာ",
+   "summary_my": "ယနေ့အတွက် အာကာသဓာတ်ပုံ (APOD) တွင် စကြဝဠာ၏ လှပသောပုံရိပ်များနှင့် နက္ခတ္တဗေဒပညာရှင်များ၏ ရှင်းလင်းချက်များကို နေ့စဉ်ဖော်ပြပေးနေပါသည်။",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "published": "2026-12-31T05:05:00Z"
+  },
+  {
    "id": "a-07f34b85bdd79e",
    "source": "The Guardian",
    "category": "entertainment",
@@ -39,6 +129,16 @@
    "title_my": "နာ့ဖ်လစ်ဇ် (Netflix) သည် တရုတ်သိပ္ပံစိတ်ကူးယဉ်ဇာတ်လမ်းတွဲ ‘ဝီလစ်ဗ်အင်နန်ကျင်း’ (We Live in Nanjing) ကို ယုခူ (Youku) ရုပ်သံလွှင့်ချိန်နှင့် တရက်တည်း တင်ဆက်",
    "summary_my": "နာ့ဖ်လစ်ဇ် (Netflix) သည် တရုတ်သိပ္ပံစိတ်ကူးယဉ်ဇာတ်လမ်းတွဲကို တရုတ်နိုင်ငံတွင် ယုခူမှ ပထမဆုံးပြသသည့်နေ့၌ပင် ကမ္ဘာတစ်ဝန်း စတင်ထုတ်လွှင့်ခဲ့သည်။ အပိုင်း ၁၂ ပိုင်းပါဝင်သည့် ယင်းဇာတ်လမ်းတွဲကို ဒီဇင်ဘာ ၃၁ ရက်တွင် နာ့ဖ်လစ်ဇ်၊ ယုခူနှင့် ဗီကီ (Viki) တို့တွင် စတင်ပြသခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991/",
+   "published": "2026-12-31T05:00:00Z"
+  },
+  {
+   "id": "a-ffa7db68679011",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "Counting Down to 2027: One",
+   "title_my": "၂၀၂၇ ခုနှစ်သို့ ရေတွက်ခြင်း- တစ်",
+   "summary_my": "နယူးဇီလန်နိုင်ငံ တောင်ပိုင်းကျွန်းပေါ်တွင် ဖြစ်ပေါ်နေသည့် ရှည်လျားသော မှန်ဘီလူးပုံစံ မိုးတိမ်တိုက်ကြီးသည် \"1\" ဂဏန်းပုံစံ ဖြစ်ပေါ်နေသည်။",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
    "published": "2026-12-31T05:00:00Z"
   },
   {
@@ -2900,106 +3000,6 @@
    "summary_my": "မဲလ်ဘုန်းမြို့တွင် မိုးရွာသွန်းမှုကြောင့် တတိယမြောက် စမ်းသပ်ပွဲ (Test match) ၏ ပဉ္စမမြောက်နေ့တွင် သြစတြေးလျနှင့်ပွဲ၌ စီးရီးအနိုင်ရရှိမည့် အခွင့်အရေးကို နယူးဇီလန် လက်လွတ်ခဲ့ရသည်။",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o",
    "published": "2026-12-30T08:47:32Z"
-  },
-  {
-   "id": "a-00fa9241f04ca8",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Transfer rumors, news: PSG step up interest in Amad Diallo",
-   "title_my": "အပြောင်းအရွှေ့ သတင်းများ၊ ကောလာဟလများ - အာမက် ဒီယာလိုကို ခေါ်ယူရန် ပီအက်စ်ဂျီ တိုးမြှင့်လုပ်ဆောင်",
-   "summary_my": "မန်ချက်စတာယူနိုက်တက် တောင်ပံကစားသမား အာမက် ဒီယာလိုကို ဇန်နဝါရီလတွင် ထွက်ခွာခွင့်ပြုမည်ဖြစ်ပြီး ပารီစိန်းဇာဘားမန်းသို့ ပြောင်းရွှေ့လာနိုင်ချေရှိသည်။ ၎င်းနှင့်ပတ်သက်၍ နောက်ဆုံးရ သတင်းများကို ဖော်ပြထားသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-   "published": "2026-12-30T08:45:09Z"
-  },
-  {
-   "id": "a-d73b27e8fc6b40",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Which summer free agents should top clubs look to sign in January?",
-   "title_my": "ဇန်နဝါရီလတွင် ထိပ်တန်းကလပ်များ အလွတ်ပြောင်းရွှေ့ကြေးဖြင့် မည်သူများကို ခေါ်ယူသင့်သနည်း။",
-   "summary_my": "စာချုပ်ကုန်ဆုံးတော့မည့် ကြယ်ပွင့်ကစားသမားများသည် မည်သူများဖြစ်ကြပြီး မည်သည့်အသင်းများနှင့် အကိုက်ညီဆုံးဖြစ်မည်နည်း။",
-   "url": "https://www.espn.com/soccer/story/_/id/50894487/summer-free-agents-january-transfer-window",
-   "published": "2026-12-30T08:45:09Z"
-  },
-  {
-   "id": "a-17f7793c12d593",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Emma Raducanu confident in body before latest comeback at United Cup",
-   "title_my": "ယူနိုက်တက်ကပ်ပြိုင်ပွဲတွင် ပြန်လည်ပါဝင်ရန် အီးမရာ ရက်ဒူကန်နု ယုံကြည်မှုရှိနေ",
-   "summary_my": "ဗြိတိန်တင်းနစ်မယ် ရက်ဒူကန်နုသည် ခြေထောက်ဒဏ်ရာကြောင့် ခြောက်လကျော် အနားယူခဲ့ရပြီးနောက် ယူနိုက်တက်ကပ်ပြိုင်ပွဲတွင် ပြန်လည်ယှဉ်ပြိုင်ရန် အသင့်ဖြစ်နေပြီဟု ဆိုသည်။ ၎င်း၏ ခန္ဓာကိုယ်ကြံ့ခိုင်မှုအပေါ် ယုံကြည်မှုအပြည့်ရှိကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
-   "published": "2026-12-30T08:45:05Z"
-  },
-  {
-   "id": "a-42470be7ceef23",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Two fighter jets collide on airport runway",
-   "title_my": "လေဆိပ်ပြေးလမ်းပေါ်တွင် တိုက်လေယာဉ် နှစ်စင်း တိုက်မိ",
-   "summary_my": "အရီဇိုးနားပြည်နယ်ရှိ Tucson နိုင်ငံတကာလေဆိပ်တွင် F-16 တိုက်လေယာဉ် နှစ်စင်းသည် လေဆိပ်ပြေးလမ်းပေါ်တွင် သွားလာနေစဉ် တိုက်မိခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
-   "published": "2026-12-30T08:43:10Z"
-  },
-  {
-   "id": "a-43dd0918651e90",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
-   "title_my": "ဒလိုင်းလားမား အငြင်းပွားမှုကြားမှ Dune: Part Three ကို တရုတ်နိုင်ငံတွင် စာရင်းအတိုင်း ရုံတင်ပြသမည်",
-   "summary_my": "Dune: Part Three ရုပ်ရှင်ကို ဒီဇင်ဘာလ 31 ရက်နေ့တွင် တရုတ်ပြည်မကြီး၌ စာရင်းအတိုင်း ရုံတင်ပြသမည်ဖြစ်ကြောင်း တရားဝင် အတည်ပြုထုတ်ပြန်ခဲ့သည်။ ဝတ်စုံဒီဇိုင်နာ၏ ပြောဆိုမှုများနှင့်ပတ်သက်၍ အငြင်းပွားမှုများ ဖြစ်ပေါ်ခဲ့ပြီးနောက် ယခုကဲ့သို့ အတည်ပြုခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
-   "published": "2026-12-30T08:32:28Z"
-  },
-  {
-   "id": "a-3488f87152c000",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Santos goalkeeper Diógenes missing after boat accident at Brazilian resort",
-   "title_my": "ဘရာဇီး အပန်းဖြေစခန်း၌ ရေယာဉ်မတော်တဆမှု ဖြစ်ပွားပြီးနောက် ဆန်တို့ ဂိုးသမား ဒီယိုဂျီးနက်စ် ပျောက်ဆုံးနေ",
-   "summary_my": "ဘရာဇီးနိုင်ငံ ရီယိုဒီဂျေးနီးရိုးပြည်နယ်ရှိ Búzios အပန်းဖြေစခန်းတွင် ရေယာဉ်မတော်တဆမှု ဖြစ်ပွားခဲ့ရာ လူ ၃ ဦး သေဆုံးခဲ့ပြီး ဆန်တို့အသင်း ဂိုးသမား ဒီယိုဂျီးနက်စ်မှာ ပျောက်ဆုံးနေဆဲဖြစ်သည်။ နေမာက ၎င်း၏အသင်းဖော်ကို ရှာဖွေတွေ့ရှိရေးအတွက် စိတ်မကောင်းစွာဖြင့် မေတ္တာရပ်ခံခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-   "published": "2026-12-30T08:32:24Z"
-  },
-  {
-   "id": "a-0a54a4b3d11fd4",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "New UK-funded French task force to target small boat crossings from remote spots",
-   "title_my": "ဝေးလံသောနေရာများမှ လှေငယ်များဖြင့် နယ်စပ်ဖြတ်ကျော်မှုကို တားဆီးရန် ယူကေငွေကြေးထောက်ပံ့မှုဖြင့် ပြင်သစ်အထူးအဖွဲ့သစ် ဖွဲ့စည်း",
-   "summary_my": "ရာဇဝတ်ဂိုဏ်းများက နယ်မြေအသစ်များမှတစ်ဆင့် လှေငယ်များဖြင့် လူကုန်ကူးမှုကို လုပ်ဆောင်လာမည်ကို စိုးရိမ်သဖြင့် ယခုအဖွဲ့ကို ဖွဲ့စည်းခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cky887z36686o",
-   "published": "2026-12-30T08:27:38Z"
-  },
-  {
-   "id": "a-31e97edcba187d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-   "title_my": "တောင်ကိုရီးယားနိုင်ငံတွင် နှစ် ၇၀ အတွင်း ပထမဆုံးအကြိမ်အဖြစ် နိုင်ငံခြားသို့ ကလေးမွေးစားမှုများ လုံးဝရပ်တန့်တော့မည်",
-   "summary_my": "၁၉၅၀ ပြည့်လွန်နှစ်များကတည်းက တောင်ကိုရီးယားနိုင်ငံသည် ကလေးငယ်နှင့် ရင်သွေးငယ်ပေါင်း ၁၇၀,၀၀၀ ခန့်ကို နိုင်ငံခြားသို့ မွေးစားရန် ပို့ဆောင်ပေးခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
-   "published": "2026-12-30T08:25:19Z"
-  },
-  {
-   "id": "a-befbf6e250585d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
-   "title_my": "တင်းနစ်ကြယ်ပွင့်များ ပင်ပန်းနွမ်းနယ်မှုနှင့် ငွေကြေးအကြား ဟန်ချက်ညီစေရန် ကြိုးပမ်းနေချိန် တောင်ကိုရီးယားတွင် အန်ဒရီဗာ အနိုင်ရ",
-   "summary_my": "ထိပ်တန်းအမျိုးသမီးတင်းနစ်ကစားသမားများသည် 2027 ရာသီကိုပုံဖော်မည့် ဖိအားများနှင့် ပြိုင်ဆိုင်မှုများအကြောင်းကို အယ်လ်ဂျာဇီးယားသို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
-   "published": "2026-12-30T08:23:15Z"
-  },
-  {
-   "id": "a-1f12bbb80992bc",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Santos' Diogenes missing after fatal boat accident",
-   "title_my": "သေဆုံးမှုများဖြစ်ပွားခဲ့သော ရေယာဉ်မတော်တဆမှုအပြီး ဆန်တို့အသင်း ဂိုးသမား ဒီယိုဂျီးနက်စ် ပျောက်ဆုံးနေ",
-   "summary_my": "ရီယိုဒီဂျေးနီးရိုးမြို့ အရှေ့ဘက်တွင် ဖြစ်ပွားခဲ့သော ရေယာဉ်မတော်တဆမှုကြောင့် လူ ၃ ဦး သေဆုံးခဲ့ပြီး ဆန်တို့ ဂိုးသမား ဒီယိုဂျီးနက်စ် ဗင်နီရှုစ် ဒါ ဆီလ်ဗာ ပျောက်ဆုံးနေသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego",
-   "published": "2026-12-30T08:23:09Z"
   }
  ]
 }
