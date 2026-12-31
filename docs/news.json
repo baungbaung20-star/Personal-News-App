@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-31T04:31:28Z",
+ "updated": "2026-12-31T05:01:41Z",
  "articles": [
+  {
+   "id": "a-d89e4f81cfc268",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Netflix Launches Chinese Sci-Fi Drama ‘We Live in Nanjing’ Day-and-Date With Youku Premiere",
+   "title_my": "နာ့ဖ်လစ်ဇ် (Netflix) သည် တရုတ်သိပ္ပံစိတ်ကူးယဉ်ဇာတ်လမ်းတွဲ ‘ဝီလစ်ဗ်အင်နန်ကျင်း’ (We Live in Nanjing) ကို ယုခူ (Youku) ရုပ်သံလွှင့်ချိန်နှင့် တရက်တည်း တင်ဆက်",
+   "summary_my": "နာ့ဖ်လစ်ဇ် (Netflix) သည် တရုတ်သိပ္ပံစိတ်ကူးယဉ်ဇာတ်လမ်းတွဲကို တရုတ်နိုင်ငံတွင် ယုခူမှ ပထမဆုံးပြသသည့်နေ့၌ပင် ကမ္ဘာတစ်ဝန်း စတင်ထုတ်လွှင့်ခဲ့သည်။ အပိုင်း ၁၂ ပိုင်းပါဝင်သည့် ယင်းဇာတ်လမ်းတွဲကို ဒီဇင်ဘာ ၃၁ ရက်တွင် နာ့ဖ်လစ်ဇ်၊ ယုခူနှင့် ဗီကီ (Viki) တို့တွင် စတင်ပြသခဲ့သည်။",
+   "url": "https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991/",
+   "published": "2026-12-31T05:00:00Z"
+  },
+  {
+   "id": "a-46611c26af5e4e",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
+   "title_my": "အိန္ဒိယခရီးစဉ်အတွက် နာသန် လိုင်ယန် ပါဝင်လာနိုင်ပြီး နည်းပြက စမစ်ကို ဆက်ကစားရန် တိုက်တွန်း",
+   "summary_my": "ဩစတြေးလျအသင်းသည် လာမည့်လတွင် စတင်မည့် အိန္ဒိယခရီးစဉ်အတွက် ဝါရင့် ಸ್ပင်းဘိုးလား နာသန် လိုင်ယန်ကို အသင်းတွင် ပြန်လည်ထည့်သွင်းရန် စီစဉ်နေသည်။",
+   "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+   "published": "2026-12-31T04:37:39Z"
+  },
   {
    "id": "a-ac0bc466c3b7f2",
    "source": "BBC News",
@@ -10,6 +30,16 @@
    "summary_my": "ယခုအစီအမံသည် ဆယ်စုနှစ်များအတွင်း ဝါရှင်တန်ဒီစီ၏ မော်တော်ကားလုပ်ငန်းဆိုင်ရာ အရေးအပါဆုံး လုပ်ဆောင်ချက်များထဲမှ တစ်ခုဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
    "published": "2026-12-31T04:30:42Z"
+  },
+  {
+   "id": "a-d6e45ab42898ef",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+   "title_my": "ဘာမှမရှိရာမှ စတင်ခြင်း- ယီမင်နိုင်ငံမှ အိုးအိမ်စွန့်ခွာရသူများ ဘဝကို မည်သို့ ပြန်လည်ထူထောင်နေကြသနည်း",
+   "summary_my": "ယီမင်နိုင်ငံ၏ ပဋိပက္ခဒဏ်ကြောင့် ထွက်ပြေးလာကြသူများကို ကူညီရန် အိမ်ရှင်အသိုင်းအဝိုင်းများတွင် အရင်းအမြစ် နည်းပါးနေသဖြင့် အိုးအိမ်စွန့်ခွာရမှု အကျပ်အတည်း ပိုမိုဆိုးရွားလာနေသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
+   "published": "2026-12-31T04:28:35Z"
   },
   {
    "id": "a-7fe85bdb4b9e5c",
@@ -2970,36 +3000,6 @@
    "summary_my": "ကောင်းမွန်သော သုံးသပ်ချက်များ ရရှိထားသည့် မှတ်တမ်းတင်ဇာတ်ကား သုံးကားသည် ဂါတိုဘာ့ဂ်ပွဲတော်၏ ပထမဆုံး အပြည်ပြည်ဆိုင်ရာ မှတ်တမ်းတင်ဇာတ်ကားပြိုင်ပွဲတွင် ရွေးချယ်ခံခဲ့ရသည်။ ကမ္ဘာတစ်ဝှမ်းမှ ရုပ်ရှင်များကို ထည့်သွင်းနိုင်ရန်အတွက် ၎င်းပွဲတော်၏ ယခင်နိုဒစ်မှတ်တမ်းတင်ဇာတ်ကားပြိုင်ပွဲကို တိုးချဲ့ကျင်းပခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://variety.com/2026/film/global/goteborg-festival-international-documentary-competition-1236985937/",
    "published": "2026-12-30T08:00:03Z"
-  },
-  {
-   "id": "a-291c3c067172e9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israel considers 427 new settlement homes in occupied West Bank",
-   "title_my": "သိမ်းပိုက်ထားသော West Bank တွင် အစ္စရေးက အိမ်ခြေ 427 လုံးပါဝင်မည့် အခြေချနေထိုင်ရာအသစ်ကို စဉ်းစားနေ",
-   "summary_my": "Peace Now အဖွဲ့၏အဆိုအရ ဤအစီအစဉ်များသည် Beit Sahour အနီးရှိ စခန်းငယ်တစ်ခုကို တရားဝင်ဖြစ်စေမည်ဖြစ်ပြီး Bruchin အခြေချနေထိုင်ရာတွင် အိမ်ခြေ 400 နီးပါး ထည့်သွင်းမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
-   "published": "2026-12-30T07:59:31Z"
-  },
-  {
-   "id": "a-ed5261bef727ae",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Flagg injures arm, then uses it to cap 39-point triple-double in Mavs' win",
-   "title_my": "ဖလက်ဂ်သည် လက်ဒဏ်ရာရရှိခဲ့ပြီးနောက် Mavs အသင်း အနိုင်ရရှိသည့်ပွဲတွင် ၃၉ မှတ်ဖြင့် ထရီပယ်ဒဘယ်လ် ရယူနိုင်ခဲ့",
-   "summary_my": "Mavs အသင်း အနိုင်ရရှိသည့်ပွဲ၌ ဒဏ်ရာရထားသော ညာဘက်လက်ကို အသုံးပြုကာ ၃ မှတ် ၁ ကြိမ် ဖန်တီးပေးခဲ့ပြီး ၃၉ မှတ်ပါဝင်သည့် ထရီပယ်ဒဘယ်လ်ကို ရယူနိုင်ခဲ့သည့်အတွက် Cooper Flagg သည် Heat အသင်းနည်းပြ Erik Spoelstra ၏ ချီးကျူးမှုကို ခံခဲ့ရသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-   "published": "2026-12-30T07:54:53Z"
-  },
-  {
-   "id": "a-d42b702e21e1d4",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Feds: Ex-NBA player Jones sought to replace Billups as 'face' of poker scheme",
-   "title_my": "အန်ဘီအေ ကစားသမားဟောင်း ဂျုံးစ်သည် ဖဲချပ်လိမ်လည်မှု၏ ပုံရိပ်ကိုယ်စားပြုသူအဖြစ် ဘီလပ်စ်နေရာတွင် အစားထိုးဝင်ရောက်ရန် ကြိုးပမ်းခဲ့ဟု ဖက်ဒရယ်အစိုးရ ပြောကြား",
-   "summary_my": "ဖက်ဒရယ်ပြစ်ဒဏ်ချမှတ်ရေး မှတ်တမ်းတစ်ခုအရ Damon Jones သည် ချမ်းသာသည့် ကစားသမားများကို လိမ်လည်ထားသော ဖဲဝိုင်းများဆီသို့ ဆွဲဆောင်ရန်အတွက် နာမည်ကျော် ပုံရိပ်ကိုယ်စားပြုသူအဖြစ် Chauncey Billups ၏နေရာတွင် အစားထိုးဝင်ရောက်ရန် ကမ်းလှမ်းခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50914629/prosecutors-damon-jones-sought-chauncey-billups-role-poker-scheme",
-   "published": "2026-12-30T07:54:53Z"
   }
  ]
 }
