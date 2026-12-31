@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-31T01:32:05Z",
+ "updated": "2026-12-31T02:01:57Z",
  "articles": [
+  {
+   "id": "a-2781fd6d88cd7e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
+   "title_my": "သာမန်လူများနှင့် နာမည်ကျော် Traitors ကစားသမားများအကြား 'လုံးဝကွဲပြားခြားနားမှု' ရှိကြောင်း ကလောင်ဒီယာ ဝင့်ကယ်မန် ပြောကြား",
+   "summary_my": "တီဗီရှိုးတွင် ဆုငွေရရှိရေးအတွက် သာမန်ပါဝင်သူများ၏ ဇွဲလုံ့လသည် ၎င်းတို့၏ ကစားပုံအပေါ် သက်ရောက်မှုရှိကြောင်း အစီအစဉ် တင်ဆက်သူက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo",
+   "published": "2026-12-31T01:57:48Z"
+  },
+  {
+   "id": "a-959c4f03e1231c",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "title_my": "ဆိုက်ဘာတိုက်ခိုက်မှုကြောင့် ဒေါ်လာ 647 သန်း ဆုံးရှုံးခဲ့ရဟု ဩစတြေးလျ စူပါမားကတ် ကုမ္ပဏီကြီး Woolworths ပြောကြား",
+   "summary_my": "ဟက်ကာများသည် ၎င်း၏ စနစ်များအတွင်းသို့ ဝင်ရောက်နိုင်ခဲ့ပြီးနောက် အဆိုပါ လက်လီရောင်းချရေး ကုမ္ပဏီသည် ဤလအစောပိုင်းတွင် ၎င်း၏ ဝက်ဘ်ဆိုက်ကို ပိတ်ထားခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+   "published": "2026-12-31T01:52:39Z"
+  },
+  {
+   "id": "a-817c8f80fdea7d",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
+   "title_my": "‘Avengers: Doomsday’ ရုပ်ရှင်နောက်ပိုင်း Black Widow ဂုဏ်ပြုဗီဒီယိုကို Marvel ထုတ်လွှင့်ခဲ့ပြီး Scarlett Johansson ကို ပြန်ခေါ်ပေးရန် ပရိသတ်များ တောင်းဆိုနေကြ",
+   "summary_my": "MCU တွင် Scarlett Johansson ၏ Black Widow သေဆုံးသွားခဲ့သော်လည်း ‘Avengers: Doomsday’ တွင် ပြသခဲ့သည့်အတိုင်း သူမ၏ အမှတ်တရများမှာ ဆက်လက်ရှင်သန်နေဆဲ ဖြစ်သည်။",
+   "url": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/",
+   "published": "2026-12-31T01:35:00Z"
+  },
+  {
+   "id": "a-b8fff77c40aa3d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+   "title_my": "ကျူးဘား အတိုက်အခံခေါင်းဆောင် ဖမ်းဆီးထိန်းသိမ်းခံရမှုနှင့် ပတ်သက်၍ 'အရေးပေါ် အစီအမံများ' လုပ်ဆောင်ရန် ကုလသမဂ္ဂ တောင်းဆို",
+   "summary_my": "အမေရိကန်၏ တိုက်ခိုက်မှုများနောက်ပိုင်း ကျူးဘားအစိုးရ၏ လက်အောက်တွင် အတိုက်အခံများ ဖမ်းဆီးခံရမှုနှင့် စောင့်ကြည့်ခံရမှုများ မြင့်တက်လာကြောင်း လူ့အခွင့်အရေး အဖွဲ့များက တင်ပြကြသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+   "published": "2026-12-31T01:25:51Z"
+  },
   {
    "id": "a-6e27b596d04b50",
    "source": "Rolling Stone",
@@ -2960,46 +3000,6 @@
    "summary_my": "Adelaide တွင် အနိုင်ရပြီးနောက် ၄ ပွဲကစားရမည့် စီးရီးတွင် ၁-၀ ဖြင့် ဦးဆောင်နေသော နယူးဇီလန်အသင်းသည် ၁၉၈၅-၈၆ ခုနှစ်နောက်ပိုင်း သြစတြေးလျတွင် စီးရီးတစ်ခုမျှ အနိုင်မရရှိသေးပေ။",
    "url": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
    "published": "2026-12-30T06:56:51Z"
-  },
-  {
-   "id": "a-756ab0c16a71d2",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Young people have 'important part' in politics",
-   "title_my": "နိုင်ငံရေးတွင် လူငယ်များတွင် အရေးကြီးသောကဏ္ဍရှိသည်",
-   "summary_my": "Channel Islands တစ်ဝန်းရှိ လူငယ်နိုင်ငံရေးသမားများက နိုင်ငံရေးလောကထဲသို့ လူငယ်တို့၏အသံကို ပိုမိုပါဝင်လာစေလိုကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko",
-   "published": "2026-12-30T06:38:21Z"
-  },
-  {
-   "id": "a-811d79cece39c2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
-   "title_my": "Bryson DeChambeau သည် ရုန်းကန်နေရသော LIV Golf အပေါ် ဒေဝါလီခံမှုဆိုင်ရာ တောင်းဆိုချက်များကို စွန့်လွှတ်လိုက်သည်",
-   "summary_my": "PIF ၏ ငွေကြေးအားဖြင့် စတင်ခဲ့သော LIV Golf သည် စက်တင်ဘာလအတွင်းက နယူးဂျာစီပြည်နယ်တွင် ဒေဝါလီခံမှုမှ အကာအကွယ်ရယူရန် လျှောက်ထားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
-   "published": "2026-12-30T06:28:42Z"
-  },
-  {
-   "id": "a-19b810cd72f14d",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Welsh sport photos of the year 2026",
-   "title_my": "၂၀၂၆ ခုနှစ် ဝေလနိုင်ငံ၏ အကောင်းဆုံး အားကစားဓာတ်ပုံများ",
-   "summary_my": "ဝေလနိုင်ငံ၏ စိတ်လှုပ်ရှားဖွယ်ရာ အားကစားနှစ်တစ်နှစ်ကို ဖမ်းယူနိုင်ခဲ့သည့် ရုပ်ပုံများကို BBC Sport က ပြန်လည်ကြည့်ရှုတင်ဆက်ထားပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/cmjeqe3l3x8jo",
-   "published": "2026-12-30T06:25:41Z"
-  },
-  {
-   "id": "a-7b094c5e3eae82",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "What is the state of wildlife and nature in the West?",
-   "title_my": "အနောက်နိုင်ငံများတွင် တောရိုင်းတိရစ္ဆာန်နှင့် သဘာဝပတ်ဝန်းကျင် အခြေအနေ မည်သို့ရှိသနည်း",
-   "summary_my": "ဘီဗာကောင်များကို ပြန်လည်လွှတ်တင်ခြင်းအပါအဝင် အောင်မြင်မှုဇာတ်လမ်းများစွာကို အနောက်နိုင်ငံများတွင် ယခုနှစ်က ရရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o",
-   "published": "2026-12-30T06:20:43Z"
   }
  ]
 }
