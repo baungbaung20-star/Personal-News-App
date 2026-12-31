@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-31T11:01:52Z",
+ "updated": "2026-12-31T11:31:36Z",
  "articles": [
+  {
+   "id": "a-67797e8ff04089",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Yellow weather warning for icy surfaces across NI on NYE",
+   "title_my": "နှစ်သစ်ကူးညတွင် မြောက်အိုင်ယာလန်တစ်ဝှမ်း ရေခဲပြင်များအတွက် အဝါရောင် မိုးလေဝသသတိပေးချက် ထုတ်ပြန်",
+   "summary_my": "အဆိုပါသတိပေးချက်သည် ကြာသပတေးနေ့ ဂျီအမ်တီ (GMT) စံတော်ချိန် ညနေ ၁၈:၀၀ နာရီတွင် စတင်သက်ရောက်မည်ဖြစ်ပြီး သောကြာနေ့ နံနက် ၁၁:၀၀ နာရီအထိ အတည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo",
+   "published": "2026-12-31T11:20:21Z"
+  },
+  {
+   "id": "a-5d0ddcdf960d77",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Spanish Box Office Soars 35% in 2026, Led by ‘La Bola Negra’ but Also Thanks to a Broad Range of Hits",
+   "title_my": "‘La Bola Negra’ ရုပ်ရှင်နှင့် လူကြိုက်များသော ဇာတ်ကားများကြောင့် ၂၀၂೬ ခုနှစ်တွင် စပိန်ရုပ်ရှင်ရုံ လက်မှတ်အရောင်းမြှင့်တင်မှု ၃၅ ရာခိုင်နှုန်း မြင့်တက်",
+   "summary_my": "Rentrak Spain ၏ ကြေညာချက်အရ စပိန်နိုင်ငံ၏ ရုပ်ရှင်လက်မှတ်အရောင်းသည် ၂၀၂၅ ခုနှစ်နှင့် နှိုင်းယှဉ်ပါက ယူရို ၆၁၃ သန်း (အမေရိကန်ဒေါ်လာ ၆၆၂.၀ သန်း) သို့မဟုတ် ၃၅ ရာခိုင်နှုန်းအထိ သိသိသာသာ မြင့်တက်လာခဲ့သည်။ စုစုပေါင်း ရုပ်ရှင်လာရောက်ကြည့်ရှုသူ အရေအတွက်မှာလည်း ၈၅.၅ သန်းအထိ ခုန်တက်သွားခဲ့ပြီး ၂၀၂၅ ခုနှစ်ထက် ၃၁ ရာခိုင်နှုန်း ပိုများလာသည်။",
+   "url": "https://variety.com/2026/film/global/spanish-box-office-2026-la-bola-negra-1236986832/",
+   "published": "2026-12-31T11:14:07Z"
+  },
+  {
+   "id": "a-2b455607f0551b",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "From ‘Midnight in Paris’ to ‘Emily in Paris,’ How Production Designer Anne Seibel Helped Create Hollywood’s Fantasy of the French Capital",
+   "title_my": "‘Midnight in Paris’ မှသည် ‘Emily in Paris’ အထိ၊ ထုတ်လုပ်ရေး ဒီဇိုင်နာ Anne Seibel က ပြင်သစ်မြို့တော်၏ ဟောလိဝုဒ် အိပ်မက်ဆန်မှုကို ဖန်တီးပေးခဲ့ပုံ",
+   "summary_my": "ဟောလိဝုဒ် ရုပ်ရှင် သို့မဟုတ် ရုပ်သံအစီအစဉ်ကို ကြည့်ပြီး ပဲရစ်မြို့သို့ ချက်ချင်းပြောင်းရွှေ့ချင်စိတ် ပေါ်လာဖူးသူတိုင်း Anne Seibel ကို အပြစ်တင်ရပေလိမ့်မည်။ ပြင်သစ်ထုတ်လုပ်ရေး ဒီဇိုင်နာတစ်ဦးဖြစ်သူ သူမသည် အဆိုပါမြို့ကို အိပ်မက်မက်နေကြသော အမေရိကန် ရုပ်ရှင်ဖန်တီးသူများအတွက် နတ်သမီးမိခင်တစ်ဦးသဖွယ် ဖြစ်နေသည်။",
+   "url": "https://variety.com/2026/tv/global/emily-in-paris-production-designer-anne-seibel-darren-star-1236985276/",
+   "published": "2026-12-31T11:04:18Z"
+  },
+  {
+   "id": "a-94841e86a474b8",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "What were the most-read Scottish sport stories of 2026?",
+   "title_my": "၂၀၂၆ ခုနှစ်တွင် အများဆုံးဖတ်ရှုခံရသော စကော့တလန် အားကစားသတင်းများက အဘယ်နည်း",
+   "summary_my": "စကော့တလန် အားကစားအတွက် အလုပ်များလှသော တစ်နှစ်တာ ကုန်ဆုံးသွားပြီဖြစ်ရာ ဘီဘီစီ စကော့တလန် (BBC Scotland) က ၂၀၂၆ ခုနှစ်အတွင်း အများဆုံးဖတ်ရှုခံရသော သတင်းများကို ပြန်လည်ဆန်းစစ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o",
+   "published": "2026-12-31T11:04:13Z"
+  },
   {
    "id": "a-e87850edd5d871",
    "source": "BBC Sport",
@@ -30,6 +70,26 @@
    "summary_my": "၂၀၂၆ ခုနှစ်တွင် အီတလီရုပ်ရှင်ရုံများသို့ လာရောက်ကြည့်ရှုသူ စုစုပေါင်း ၈၅.၅ သန်းကျော်ရှိခဲ့ပြီး ယူရို ၆၅၈ သန်း (အမေရိကန်ဒေါ်လာ ၆၉၆ သန်း) ခန့် ဝင်ငွေရရှိခဲ့ကာ ကပ်ရောဂါမဖြစ်ပွားမီ အခြေအနေသို့ ပြန်လည်ရောက်ရှိလာခဲ့သည်။ ရုပ်ရှင်လက်မှတ်ရောင်းအားသည် ၂၀၂૫ ခုနှစ်ထက် ၂၅ ရာခိုင်နှုန်းခန့် တိုးလာခဲ့ပြီး ၂၀၁၈ ခုနှစ် လူဦးရေတက်ရောက်မှု ရလဒ်များနှင့် အတူတူပင် ဖြစ်ပါသည်။",
    "url": "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/",
    "published": "2026-12-31T10:40:56Z"
+  },
+  {
+   "id": "a-95d2cbd54fe977",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Photos: New Year 2027 celebrations around the world",
+   "title_my": "ဓာတ်ပုံများ - ကမ္ဘာတစ်ဝှမ်းမှ ၂၀၂၇ နှစ်သစ်ကူး အထိမ်းအမှတ်ပွဲများ",
+   "summary_my": "ကမ္ဘာတစ်ဝှမ်းရှိ မြို့ကြီးများသည် ရင်သပ်ရှုမောဖွယ် မီးရှူးမီးပန်းများ၊ လှပတင့်တယ်သော မီးရောင်ပြပွဲများနှင့် လမ်းပေါ်ပွဲတော်များဖြင့် ၂၀၂၇ ခုနှစ်ကို ကြိုဆိုခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+   "published": "2026-12-31T10:38:07Z"
+  },
+  {
+   "id": "a-a01619abe43b1e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+   "title_my": "ဆူဒန်နိုင်ငံတွင် အယ်လ်ဂျာဇီးယား သတင်းထောက် သတ်ဖြတ်ခံရမှု - ကျဆုံးသွားခဲ့သော လုပ်ဖော်ကိုင်ဖက် ၂၅ ဦးကို အမှတ်ရနေဆဲ",
+   "summary_my": "အယ်လ်ဂျာဇီးယားသည် ၁၉၉၆ ခုနှစ်တွင် စတင်ထုတ်လွှင့်ခဲ့ချိန်မှစ၍ တာဝန်ထမ်းဆောင်ရင်း ကျဆုံးသွားခဲ့ရသည့် လုပ်ဖော်ကိုင်ဖက် ၂၅ ဦး ဆုံးရှုံးခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+   "published": "2026-12-31T10:37:01Z"
   },
   {
    "id": "a-9e81b54172e932",
@@ -2940,66 +3000,6 @@
    "summary_my": "Oleh Tokar သည် ၎င်း၏ အချိန်များကို ကပွဲနောက်ကွယ်တွင် အလုပ်လုပ်ခြင်းနှင့် မြို့တော်ဆီသို့ ဦးတည်လာသော ရုရှားဒရုန်းများကို လိုက်လံပစ်ခတ်ခြင်းတို့ဖြင့် ခွဲဝေဖြတ်သန်းနေသည်။",
    "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o",
    "published": "2026-12-30T13:02:34Z"
-  },
-  {
-   "id": "a-5b91923a499a73",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-   "title_my": "ဖောက်သည်များသည် 2026 ခုနှစ်တွင် စမတ်ပစ္စည်းကုမ္ပဏီများ၏ အခက်အခဲများအတွက် တန်ဖိုးပေးခဲ့ရသည်",
-   "summary_my": "သုံးသပ်ချက် - ရေခဲသေတ္တာတစ်လုံးသည် နောက်ဆုံးပေါ်ဆော့ဖ်ဝဲမပါဘဲပင် အစားအစာများကို အေးမြစေသင့်သည်။",
-   "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-   "published": "2026-12-30T13:00:27Z"
-  },
-  {
-   "id": "a-522bb42574d3ad",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
-   "title_my": "ဗြိတိန် ရုပ်ရှင်ရုံဝင်ငွေ ပေါင် ၁ ဘီလီယံ ကျော်လွန်ရန် ရှိနေသော်လည်း တကယ်ရော ပြန်လည် နိုးထလာပါပြီလား",
-   "summary_my": "ရုပ်ရှင်ရုံဝင်ငွေ မြင့်တက်လာမှုကို လုပ်ငန်းရှင်များက ချီးကျူးကြသော်လည်း လူနေမှုစရိတ် ကြီးမားလာမှုကြောင့် ရုပ်ရှင်လာရောက်ကြည့်ရှုသူ ကျဆင်းသွားမည်ကို စိုးရိမ်နေကြသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
-   "published": "2026-12-30T13:00:22Z"
-  },
-  {
-   "id": "a-14b2d5809146ca",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-   "title_my": "Nvidia သည် AI ကုမ္ပဏီများ၏ ပေါက်ကွဲမှုကို ရန်ပုံငွေထောက်ပံ့ခဲ့သော်လည်း ယခုအခါ ၎င်းတို့ကို တစ်ယောက်တည်း ထားခဲ့နိုင်သည်",
-   "summary_my": "AI မော်ဒယ်များကို တည်ဆောက်ပြီး အသုံးပြုနေသည့် ကုမ္ပဏီများထံသို့ ကွန်ပြူတာစွမ်းအားကို ငှားရမ်းပေးသော Neoclouds ကုမ္ပဏီများသည် ၂၀২৭ ခုနှစ်တွင် ခက်ခဲသော အခြေအနေများနှင့် ရင်ဆိုင်ရဖွယ်ရှိသည်။ ဤစက်မှုလုပ်ငန်းသည် Nvidia ၏ ကြီးမားသော ထောက်ပံ့ကူညီမှုဖြင့် တည်ဆောက်ခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-   "published": "2026-12-30T13:00:00Z"
-  },
-  {
-   "id": "a-7e368f1c6fada2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Women Accounted for 12% of Directors Working on 2026’s 250 Top-Grossing Movies, Down 6% From 2022",
-   "title_my": "၂၀၂၆ ခုနှစ်၏ ဝင်ငွေအကောင်းဆုံး ရုပ်ရှင် ၂၅၀ တွင် ဒါရိုက်တာ အမျိုးသမီး ၁၂ ရာခိုင်နှုန်းသာ ပါဝင်ပြီး ၂၀၂၂ ခုနှစ်ထက် ၆ ရာခိုင်နှုန်း လျော့ကျသွားသည်",
-   "summary_my": "San Diego State University ရှိ Center for the Study of Women in Television and Film ၏ အစီရင်ခံစာအရ ၂၀၂၆ ခုနှစ်အတွင်း ဝင်ငွေအကောင်းဆုံး ပြည်တွင်းရုပ်ရှင် ၂၅၀ တွင် ပါဝင်သည့် ဒါရိုက်တာများအနက် အမျိုးသမီး ၁၂ ရာခိုင်နှုန်းသာ ရှိသည်။ ဤနှုန်းထားသည် ၂၀၂၅ ခုနှစ်တွင် ၁၃ ရာခိုင်နှုန်းနှင့် ၂၀၂၂ ခုနှစ်တွင် ၁၈ ရာခိုင်နှုန်း ရှိခဲ့ရာမှ လျော့ကျသွားခြင်း ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/women-directors-2026-study-celluloid-ceiling-1236985855/",
-   "published": "2026-12-30T13:00:00Z"
-  },
-  {
-   "id": "a-902dce53a7b4af",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Sale flanker Ben Curry extends contract",
-   "title_my": "Sale အသင်း၏ တိုက်စစ်ကစားသမား Ben Curry စာချုပ်သက်တမ်းတိုး",
-   "summary_my": "Sale Sharks အသင်း၏ တိုက်စစ်ကစားသမား Ben Curry သည် 2028-29 ရာသီကုန်အထိ စာချုပ်သက်တမ်းတိုးလိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm200l02y96zo",
-   "published": "2026-12-30T12:55:13Z"
-  },
-  {
-   "id": "a-fd86ad8301a2c0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-   "title_my": "2027 ခုနှစ်သည် ဗြိတိန်နိုင်ငံသားများအတွက် အလုပ်အကိုင်နည်းပါးကာ စက်ယន្តများ၏နှစ် ဖြစ်လာမည့်ပုံ",
-   "summary_my": "ကုန်ကျစရိတ်များ မြင့်တက်လာခြင်း၊ ငွေကြေးဖောင်းပွမှုနှင့် AI တိုးတက်လာမှုတို့က 2027 ခုနှစ်ကို UK အိမ်ထောင်စုများနှင့် အလုပ်သမားများအတွက် စိန်ခေါ်မှုများပြည့်နှက်နေသည့် နှစ်တစ်နှစ်ဖြစ်စေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
-   "published": "2026-12-30T12:53:38Z"
   }
  ]
 }
