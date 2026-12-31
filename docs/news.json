@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-31T10:05:46Z",
+ "updated": "2026-12-31T10:31:32Z",
  "articles": [
+  {
+   "id": "a-d2b470348b1f2b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "title_my": "ယူကေအမျိုးသမီးတစ်ဦး နယူးမက္ซิကိုရှိ အပ်စတိုင်း၏ခြံသို့ လူကုန်ကူးခံခဲ့ရကြောင်း စုံစမ်းစစ်ဆေးမှုများအရ သိရ",
+   "summary_my": "ငွေကြေးရှင် ခန်းလွန်သူ ဂျက်ဖရီ အပ်စတိုင်း၏ နယူးမက္ซิကိုရှိခြံအကြောင်း အစီရင်ခံစာအသစ်တွင် အန်ဒရူး မောက်ဘက်တန် ဝင်းဆာ သွားရောက်ခဲ့သည်ဟု စွပ်စွဲထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
+   "published": "2026-12-31T10:11:44Z"
+  },
+  {
+   "id": "a-78dba40001a71f",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Maguire penalty award at Arsenal was incorrect - panel",
+   "title_my": "အာဆင်နယ်နှင့်ပွဲတွင် မက်ဂွဲယားကို ပင်နယ်တီပေးခဲ့ခြင်းမှာ မှားယွင်းကြောင်း ဆုံးဖြတ်ချက်အဖွဲ့ ပြော",
+   "summary_my": "ဒီဇင်ဘာ ၂ ရက်က အာဆင်နယ်ကို 3-2 ဖြင့် ရှုံးနိမ့်ခဲ့သည့်ပွဲတွင် မန်ချက်စတာယူနိုက်တက် ပင်နယ်တီရရှိခဲ့ခြင်း မရှိသင့်ကြောင်း ပရီးမီးယားလိဂ်၏ အဓိကပွဲစဉ်ဖြစ်ရပ်များဆိုင်ရာ ကော်မတီက ဆုံးဖြတ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo",
+   "published": "2026-12-31T10:02:13Z"
+  },
+  {
+   "id": "a-71a6bc4fbf0e35",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+   "title_my": "နှစ်သစ်ကူး ပါလက်စတိုင်း ချီတက်ပွဲမတိုင်မီ အစ္စတန်ဘူလ်မြို့တွင် ဟန်ဒါလာ ပုံစံပူဖောင်း ထောင်ထား",
+   "summary_my": "ပါလက်စတိုင်းအတွက် နှစ်သစ်ကူးချီတက်ပွဲမတိုင်မီ အစ္စတန်ဘူလ်မြို့တွင် ၁၈ မီတာအမြင့်ရှိ ဟန်ဒါလာ ပူဖောင်းတစ်လုံးကို ထောင်ထားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+   "published": "2026-12-31T09:56:24Z"
+  },
+  {
+   "id": "a-b5c05be538b621",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What’s next for the global economy in 2027?",
+   "title_my": "၂၀27 ခုနှစ်အတွက် ကမ္ဘာ့စီးပွားရေး၏ ရှေ့ဆက်သွားမည့်အခြေအနေ",
+   "summary_my": "သမိုင်းဝင် ရေနံဈေးကွက်တုန်လှုပ်မှုနှင့် AI လုပ်ငန်းတိုးတက်မှုတို့က ၂၀26 ခုနှစ်ကို ပုံဖော်ပေးခဲ့ပြီး ကုန်ဈေးနှုန်းမြင့်တက်လာမှုနှင့် အကြွေးများပြားလာမှုတို့က ၂၀27 ခုနှစ်၏ အလားအလာကို ညှိုးမှိန်စေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+   "published": "2026-12-31T09:56:11Z"
+  },
+  {
+   "id": "a-8044a5b2f932f0",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Susan Boyle Says She Wants to Sing James Bond Theme",
+   "title_my": "ဂျိမ်းဘွန်း ရုပ်ရှင်ဇာတ်ဝင်သီချင်းကို သီဆိုချင်ကြောင်း ဆူဇန်ဘွိုင်း ပြော",
+   "summary_my": "ဒူယာ လစ်ပါ၊ ရေနှင့် အိုလဗီးယား ဒီန်းတို့က လက်ရှိ ရေပန်းစားနေသော်လည်း ဆူဇန်ဘွိုင်းကမူ နောက်လာမည့် ဂျိမ်းဘွန်းဇာတ်ဝင်သီချင်း သီဆိုရန် ပြိုင်ပွဲဝင်မည်ဟု ထုတ်ဖော်ပြောကြားခဲ့သည်။",
+   "url": "https://variety.com/2026/film/global/susan-boyle-wants-to-sing-james-bond-theme-1236986798/",
+   "published": "2026-12-31T09:53:14Z"
+  },
+  {
+   "id": "a-77b0856d9e2f5f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+   "title_my": "အစ္စရေး၏ စစ်ပွဲကာလများစွာပြီးနောက် ပါလက်စတိုင်းများ ငြိမ်းချမ်းရေးကို မျှော်လင့်နေ",
+   "summary_my": "ဂါဇာကမ်းမြောင်အပေါ် အစ္စရေး၏ လူမျိုးတုံးစစ်ပွဲ ၃ နှစ်ကျော်ကြာပြီးနောက် ၂၀27 ခုနှစ်တွင် ငြိမ်းချမ်းရေးနှင့် လုံခြုံရေး ရရှိလာမည်ဟု ပါလက်စတိုင်းများက မျှော်လင့်နေကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+   "published": "2026-12-31T09:51:41Z"
+  },
+  {
+   "id": "a-a90c4e8a5f42f6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+   "title_my": "၂၀26 ခုနှစ်အတွင်း ပင်လယ်ပြင်၌ လူပေါင်း အနည်းဆုံး ၄,၄၀၀ သေဆုံး သို့မဟုတ် ပျောက်ဆုံးခဲ့ကြောင်း ကုလသမဂ္ဂ ဒုက္ခသည်များဆိုင်ရာ မဟာမSequentialGroup ထုတ်ပြန်",
+   "summary_my": "မြေထဲပင်လယ်လမ်းကြောင်းများတွင် သေဆုံး သို့မဟုတ် ပျောက်ဆုံးသူဦးရေ ၁၅ ရာခိုင်နှုန်း တိုးလာကာ ၂,၂၃၃ ဦးအထိ ရှိလာကြောင်း ကုလသမဂ္ဂ အချက်အလက်များက ဖော်ပြခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+   "published": "2026-12-31T09:50:37Z"
+  },
+  {
+   "id": "a-e83fc25086f2d0",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+   "title_my": "ချန်ပီယံဆုအတွက် တိုက်ပွဲဝင်နေသည့် စတုတ်စီးတီးက သူဌေးကြီး၏လက်အောက်တွင် WSL2 သို့ တန်းတက်ရန် အစီအစဉ်မရှိကြောင်း ငြင်းဆို",
+   "summary_my": "ကွင်းများ၊ လေ့ကျင့်ရေးကွင်းများနှင့် ဝန်ထမ်းအင်အား အဆမတန် မြင့်တက်လာမှုများအပါအဝင် အကြောင်းရင်းများစွာကြောင့် အမျိုးသမီးအသင်းအတွက် တန်းတက်ခွင့်လျှောက်ထားမည်မဟုတ်ကြောင်း စတုတ်စီးတီးက ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+   "published": "2026-12-31T09:24:54Z"
+  },
   {
    "id": "a-dfd73a9dd658b2",
    "source": "Variety",
@@ -10,6 +90,16 @@
    "summary_my": "ဘောလဝုဒ်မင်းသား ရှာရုခ်ခန်း၏ 'King' ရုပ်ရှင်တွင် ဟိန္ဒူပွဲတော်ကာလ ရန်ပွဲမြင်ကွင်းပါဝင်မှုအပေါ် ဝေဖန်မှုများထွက်ပေါ်ခဲ့ပြီးနောက် ထုတ်လုပ်သူများက လူထုကို တောင်းပန်ခဲ့သည်။",
    "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-makers-apologize-durga-puja-fight-scene-1236986792/",
    "published": "2026-12-31T09:16:24Z"
+  },
+  {
+   "id": "a-c9b6a98dc12d4b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Guatemala receives final US deportees as 73,000 return in 2026",
+   "title_my": "၂၀၂၆ ခုနှစ်တွင် လူ ၇၃,၀၀၀ ပြန်လည်ရောက်ရှိလာပြီးနောက် ဂွာတီမာလာနိုင်ငံသည် အမေရိကန်နိုင်ငံ၏ နောက်ဆုံးပြည်နှင်ဒဏ်ခံရသူများကို လက်ခံရရှိ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
+   "published": "2026-12-31T09:14:17Z"
   },
   {
    "id": "a-d760c371cf62cf",
@@ -2910,96 +3000,6 @@
    "summary_my": "Henry Nowak ၏ လူသတ်သမား၏ မိခင်အတွက် ပြန်လည်သုံးသပ်မည့် ကြားနာပွဲကို လာမည့်အပတ်တွင် ပြုလုပ်ရန် စီစဉ်ထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko",
    "published": "2026-12-30T12:45:14Z"
-  },
-  {
-   "id": "a-6221eface51773",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Santos goalkeeper Diogenes missing after speedboat accident in Brazil",
-   "title_my": "ဘရာဇီးနိုင်ငံရှိ အမြန်ရေယာဉ် မတော်တဆမှုတစ်ခုပြီးနောက် ဆန်းတို့စ် ဂိုးသမား ဒီယိုဂျီးနက်စ် ပျောက်ဆုံးနေ",
-   "summary_my": "အသက် ၂၅ နှစ်အရွယ် ဒီယိုဂျီးနက်စ်၏ အခြေအနေကို မသိရသေးဘဲ အင်္ဂါနေ့က ဖြစ်ပွားခဲ့သော အမြန်ရေယာဉ် မတော်တဆမှုကြောင့် လူ ၃ ဦး သေဆုံးခဲ့ကြောင်း အာဏာပိုင်များက အတည်ပြုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
-   "published": "2026-12-30T12:42:22Z"
-  },
-  {
-   "id": "a-583376eb68d712",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
-   "title_my": "Midwest emo၊ jazz manouche နှင့် metal တေးဂီတများ - 2026 ခုနှစ်တွင် ကျွန်ုပ်တို့ တွေ့ရှိခဲ့သည့် အကောင်းဆုံး ရှေးဟောင်းတေးဂီတများ",
-   "summary_my": "နှစ်ကုန်စာရင်းများသည် တေးဂီတအသစ်များအကြောင်းသာဖြစ်သော်လည်း ယခုနှစ်အတွင်း ကျွန်ုပ်တို့၏ စာရေးဆရာများကို ဆွဲဆောင်နိုင်ခဲ့သည့် ရှေးဟောင်းခွေများကိုရော မည်သို့လုပ်ရမည်နည်း။",
-   "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
-   "published": "2026-12-30T12:30:20Z"
-  },
-  {
-   "id": "a-e202a3e64d1f86",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Highs, lows & controversy - Scottish sport 2026 in pictures",
-   "title_my": "၂၀၂၆ စကော့တလန် အားကစားလောක၏ အကောင်းအဆိုးနှင့် အငြင်းပွားဖွယ်ရာ ပုံရိပ်များ",
-   "summary_my": "စကော့တလန်အသင်း၏ ကမ္ဘာ့ဖလားပြိုင်ပွဲသို့ ပြန်လည်ရောက်ရှိခြင်းမှသည် ဂလက်စကိုမြို့ရှိ ဓနသဟာယအားကစားပြိုင်ပွဲအထိ ၂၀၂၆ ခုနှစ် စကော့တလန် အားကစားသမိုင်းကြောင်းကို ပြောပြနေသည့် ပုံရိပ်များဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/c8qlqq9wk60eo",
-   "published": "2026-12-30T12:27:57Z"
-  },
-  {
-   "id": "a-44143347341661",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
-   "title_my": "ကလေးသူငယ် ၂၁,၀၀၀ ကို သတ်ဖြတ်ခဲ့သော်လည်း အစ္စရေးသည် UNICEF ၏ ဘုတ်အဖွဲ့သို့ အဘယ်ကြောင့် ဝင်ရောက်လာသနည်း",
-   "summary_my": "အစ္စရေးသည် ကုလသမဂ္ဂ ကလေးသူငယ်များဆိုင်ရာ ဌာန၏ အလုပ်အမှုဆောင်ဘုတ်အဖွဲ့သို့ ဝင်ရောက်လာခဲ့ရာ ဂါဇာကမ်းမြောင်ဒေသရှိ ကလေးသူငယ်များအပေါ် ကျူးလွန်သည့် ပြင်းထန်သော ချိုးဖောက်မှုများအတွက် အမျက်ဒေါသထွက်မှုများ ဖြစ်ပေါ်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
-   "published": "2026-12-30T12:23:20Z"
-  },
-  {
-   "id": "a-0d41c5d5b0fb88",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Family sentenced for keeping 84 dogs in squalor",
-   "title_my": "ခွေး ၈၄ ကောင်ကို ညစ်ပတ်ဆိုးရွားစွာ ထိန်းသိမ်းခဲ့သည့် မိသားစု ထောင်ဒဏ်ချမှတ်ခံရ",
-   "summary_my": "ဒေးဗစ်ပါ့ခ်စ်သည် ၎င်း၏ဇနီးနှင့် သားတို့နှင့်အတူ ဒွန်ကာစတာမြို့တွင် ခွေး ၈၄ ကောင်ကို အခြေအနေဆိုးရွားစွာဖြင့် ထိန်းသိမ်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o",
-   "published": "2026-12-30T12:22:57Z"
-  },
-  {
-   "id": "a-d2a6fa090cbc31",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
-   "title_my": "Flydubai တွဲဖက်လေယာဉ်မှူးသည် ယူအေအီးနိုင်ငံတွင် လေယာဉ်ပြန်ပေးဆွဲမှုနှင့် အကြမ်းဖက်မှုစွဲချက်များဖြင့် တရားရင်ဆိုင်ရမည်",
-   "summary_my": "အစ္စရေးနိုင်ငံသို့ ခရီးသည် ၁၇၀ ကျော်ဖြင့် ပျံသန်းနေသည့် လေယာဉ်ကို ပျက်ကျစေရန် ကြံစည်ခဲ့သည်ဟု တွဲဖက်လေယာဉ်မှူးကို စွဲချက်တင်ထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo",
-   "published": "2026-12-30T12:21:22Z"
-  },
-  {
-   "id": "a-4124c071cd84c2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Jumanji: Open World’ Tops U.K., Ireland Holiday Box Office",
-   "title_my": "ယူကေနှင့် အိုင်ယာလန်၏ ခရစ္စမတ်ရုံတင်ဇာတ်ကား စာရင်းထိပ်ဆုံးတွင် 'Jumanji: Open World' ရပ်တည်",
-   "summary_my": "စိုနီ၏ အက်ရှင်ဇာတ်ကားသစ်သည် ခရစ္စမတ်ကာလအတွင်း ယူကေနှင့် အိုင်ယာလန် ရုံတင်ဝင်ငွေစာရင်း၏ ထိပ်ဆုံးတွင် ရပ်တည်ခဲ့သည်။",
-   "url": "https://variety.com/2026/film/box-office/jumanji-open-world-uk-ireland-holiday-box-office-1236985976/",
-   "published": "2026-12-30T12:19:27Z"
-  },
-  {
-   "id": "a-95d2b9882cddb7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-   "title_my": "ဟစ်ဇ်ဘိုလာကို ထောက်ခံသူများက အဓိကလမ်းများကို ပိတ်ဆို့ခဲ့ခြင်းကြောင့် ဘေရွတ်မြို့တွင် တင်းမာမှုများ မြင့်တက်",
-   "summary_my": "ဟစ်ဇ်ဘိုလာ ထောက်ခံသူများ၏ ဆန္ဒပြမှုအသစ်များ ဖြစ်ပွားပြီးနောက် ဘေရွတ်မြို့ရှိ အဓိကလမ်းမကြီးများကို ပြန်လည်ဖွင့်လှစ်ပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
-   "published": "2026-12-30T12:18:53Z"
-  },
-  {
-   "id": "a-fbceb188496ed1",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Quiz: How well do you remember the Championship in 2026?",
-   "title_my": "ဉာဏ်စမ်းပဟေဠိ - ၂၀၂၆ ခုနှစ် ချန်ပီယံရှစ်ပြိုင်ပွဲကို ဘယ်လောက်အထိ မှတ်မိနေသလဲ",
-   "summary_my": "မလိုလားအပ်သော EFL စံချိန်များမှသည် ကမ္ဘာ့ဖလားတွင် ပါဝင်ယှဉ်ပြိုင်ခဲ့ကြသော ချန်ပီယံရှစ် ကစားသမားများအထိ ၂၀၂၆ ခုနှစ်သည် မှတ်တိုင်များစွာရှိခဲ့ရာ သင်မည်မျှအထိ မှတ်မိနေသနည်း။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o",
-   "published": "2026-12-30T12:18:13Z"
   }
  ]
 }
