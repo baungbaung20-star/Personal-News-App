@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-31T15:03:40Z",
+ "updated": "2026-12-31T15:31:54Z",
  "articles": [
+  {
+   "id": "a-f65e2483944df9",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Remembering Celebrities Who Died in 2026",
+   "title_my": "2026 ခုနှစ်တွင် ကွယ်လွန်ခဲ့ကြသော ကျော်ကြားသူများကို အမှတ်ရခြင်း",
+   "summary_my": "ဇန်နဝါရီလမှ Bob Weir နှင့် ဒီဇင်ဘာလ 22 ရက်နေ့မှ Clint Eastwood အထိ ရုပ်ရှင်၊ ရုပ်မြင်သံကြားနှင့် ဂီတလောကမှ ထင်ရှားသူအချို့နှင့် လမ်းခွဲခဲ့ရသည့် ဝမ်းနည်းဖွယ်နှစ်တစ်နှစ် ဖြစ်ခဲ့သည်။",
+   "url": "https://variety.com/2026/film/news/celebrity-deaths-2026-clint-eastwood-dolly-parton-1236985394/",
+   "published": "2026-12-31T15:30:00Z"
+  },
+  {
+   "id": "a-4fdcf4788ea943",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Why has the US banned Chinese cars?",
+   "title_my": "အမေရိကန်က တရုတ်ကားများကို အဘယ်ကြောင့် တားမြစ်ခဲ့သနည်း",
+   "summary_my": "တရုတ်ကားများသည် အမေရိကန်လုပ် ကားများထက် ပိုမိုအဆင့်မြင့်သလော သို့မဟုတ် နိုင်ငံတော်၏ ထောက်ပံ့ကြေးများကြောင့် ဈေးပိုချိုနေသလော။",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+   "published": "2026-12-31T15:16:36Z"
+  },
   {
    "id": "a-634a1a149e52e2",
    "source": "Rolling Stone",
@@ -20,6 +40,16 @@
    "summary_my": "လွန်ခဲ့သော ဆယ်စုနှစ်တစ်ခုကျော်က ပရိသတ်များကို အကောင်းဆုံးသီချင်းများ အဆင့်သတ်မှတ်ခိုင်းစဉ်က အချိန်အတန်ကြာ အနားယူသွားခဲ့သော Lushington သည် မမျှော်လင့်ဘဲ နံပါတ်တစ်နေရာသို့ မည်သို့ရောက်ရှိလာခဲ့ပုံကို ဖော်ပြထားသည်။",
    "url": "https://www.rollingstone.com/music/music-features/phish-best-songs-readers-poll-rigged-1235685311/",
    "published": "2026-12-31T14:30:00Z"
+  },
+  {
+   "id": "a-8025d18b592b53",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Family pay tribute to 'fearless' mother found dead in Dulwich home",
+   "title_my": "Dulwich ရှိ နေအိမ်တွင် သေဆုံးနေတွေ့ရသည့် သတ္တိရှိသော မိခင်အတွက် မိသားစုဝင်များ ဂါရဝပြု",
+   "summary_my": "တနင်္လာနေ့တွင် ကွယ်လွန်သွားခဲ့သော Melanie Carew ၏ မိသားစုဝင်များက သူမသည် လူတို့၏ ကောင်းကွက်များကို အမြဲယုံကြည်သူဖြစ်သည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o",
+   "published": "2026-12-31T14:29:45Z"
   },
   {
    "id": "a-02462505ae8185",
@@ -370,6 +400,16 @@
    "summary_my": "ဘန်ဂယ်လ်အသင်းသည် ရေဗင််းအသင်းကို အနိုင်ယူပြီး ဇုန်ဗိုလ်လုပွဲကို ဆွတ်ခူးရန်အတွက် 10.5 မှတ်ဖြင့် အသာစီးရထားပြီး၊ ယင်းမှာ ၎င်းတို့၏ ပထမဆုံး ပန်းတိုင်ဖြစ်သည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50922447/bengals-afc-north-clinch-ravens",
    "published": "2026-12-31T12:20:19Z"
+  },
+  {
+   "id": "a-6a3f4c0704dd94",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Crowd cheers as off-duty officer detains suspect",
+   "title_my": "တာဝန်ချိန်မဟုတ်သည့် ရဲအရာရှိက သံသယရှိသူကို ဖမ်းဆီးစဥ် လူအုပ်ကြီးက အားပေးချီးကျူး",
+   "summary_my": "ထိုဆယ်ကျော်သက်လူငယ်သည် စက်ဘီးစီးကင်းလှည့်ရဲတစ်ဦး၏ လိုက်လံဖမ်းဆီးခြင်းကို ခံနေရကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cky99v47yz55o",
+   "published": "2026-12-31T12:18:39Z"
   },
   {
    "id": "a-6a18511867ed77",
@@ -2822,6 +2862,16 @@
    "published": "2026-12-30T18:04:42Z"
   },
   {
+   "id": "a-dd701e58f1a0b8",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+   "title_my": "Snapchat ပိုင်ရှင်က အမေရိကန် ကလေးသူငယ် လုံခြုံရေး အთანအထိုက်ဖြေရှင်းမှုအတွက် ဒေါ်လာ သန်း 500 အထိ ပေးချေရန် သဘောတူ",
+   "summary_my": "အမေရိကန်ပြည်နယ်အချို့ရှိ ဆယ်ကျော်သက်များအတွက် နေ့စဥ် ဖန်သားပြင်ကြည့်ချိန် ကန့်သတ်ချက်များကဲ့သို့သော လုပ်ဆောင်ချက်များကို မိတ်ဆက်ပေးမည်ဖြစ်ကြောင်း ကုမ္ပဏီက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+   "published": "2026-12-30T18:02:06Z"
+  },
+  {
    "id": "a-83b0cb32ca806b",
    "source": "Variety",
    "category": "entertainment",
@@ -2950,56 +3000,6 @@
    "summary_my": "အနိုင်ရရန် အခွင့်အရေးနည်းသော အသင်း 2 သင်း၊ Heisman ဆန်ခါတင် 2 ဦးနှင့် မိုးရွာသွန်းသော Rose Bowl ပြိုင်ပွဲတို့ ပါဝင်သည်။ နောက်ဆုံး 8 သင်းနှင့်အတူ စိတ်ဝင်စားဖွယ်ရာများစွာ ကြည့်ရှုရမည်ဖြစ်သည်။",
    "url": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
    "published": "2026-12-30T17:22:22Z"
-  },
-  {
-   "id": "a-1ccf8477c63067",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Latest Week 17 buzz: What we're hearing on the Steelers' issues, coaching carousel, playoff races",
-   "title_my": "အပတ်စဉ် 17 နောက်ဆုံးရ သတင်းများ - Steelers ၏ ပြဿနာများ၊ နည်းပြ အပြောင်းအလဲများနှင့် ပလေးအော့ဖ် လုပွဲစဉ်များ",
-   "summary_my": "Pittsburgh တွင် အခြေအနေများ ပိုမိုရှုပ်ထွေးလာပါသလား။ ဤရာသီဝက်နားချိန်တွင် နည်းပြနှင့် QB1 အပြောင်းအလဲ မည်မျှမြင်တွေ့ရမည်နည်း။ ပလေးအော့ဖ် လုပွဲစဉ်များတွင် အံ့အားသင့်ဖွယ်ရာများ မြင်တွေ့ရမည်လား။",
-   "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
-   "published": "2026-12-30T17:22:04Z"
-  },
-  {
-   "id": "a-2c0a5b66dcc00b",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Updated Power Rankings: How all 32 teams stack up with two weeks left in the season",
-   "title_my": "နောက်ဆုံးရ Power Rankings - ရာသီပြီးစီးရန် 2 ပတ်အလိုတွင် အသင်း 32 သင်းစလုံး၏ အဆင့်ရပ်တည်မှု",
-   "summary_my": "ကျွန်ုပ်တို့သည် 1 မှ 32 အထိ အဆင့်သတ်မှတ်ခဲ့ပြီး ဤရာသီ၏ အသင်းတစ်သင်းစီမှ အကောင်းဆုံး တက်သစ်စကစားသမားကို ရွေးချယ်ခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies",
-   "published": "2026-12-30T17:22:04Z"
-  },
-  {
-   "id": "a-5170d6606da2a5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Aston Villa vs Liverpool LIVE: Premier League",
-   "title_my": "အက်စတန်ဗီလာ နှင့် လီဗာပူး ပွဲစဉ် တိုက်ရိုက်ထုတ်လွှင့်မှု - ပရီးမီးယားလိဂ်",
-   "summary_my": "ပရီးမီးယားလိဂ် ပွဲစဉ်အတွက် ကြိုတင်ပြင်ဆင်မှုများ၊ သုံးသပ်ချက်များနှင့် တိုက်ရိုက်စာသားဝေဖန်ချက်များကို ဆက်လက်ဖတ်ရှုနိုင်ပါသည်။",
-   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
-   "published": "2026-12-30T17:15:00Z"
-  },
-  {
-   "id": "a-6954292c422ef7",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Ruthless Anderson books spot in 11th quarter-final",
-   "title_my": "ပြတ်သားသော Anderson က 11 ကြိမ်မြောက် ကွာတားဖိုင်နယ်သို့ တက်ရောက်",
-   "summary_my": "နှစ်ကြိမ်တိုင် ချန်ပီယံ ဖြစ်ခဲ့သူ Gary Anderson သည် Daryl Gurney ကို လွယ်ကူစွာ အနိုင်ရရှိပြီး 11 ကြိမ်မြောက် PDC World Darts Championship ကွာတားဖိုင်နယ်သို့ တက်ရောက်ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o",
-   "published": "2026-12-30T17:08:28Z"
-  },
-  {
-   "id": "a-b5201e0bef00d5",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "The worst hacks, breaches, and cyberattacks of 2026",
-   "title_my": "2026 ခုနှစ်အတွင်း ဖြစ်ပွားခဲ့သည့် အဆိုးရွားဆုံး ဟက်ကာတိုက်ခိုက်မှုများနှင့် ဒေတာပေါက်ကြားမှုများ",
-   "summary_my": "DOGE ဒေတာပေါက်ကြားမှုအပါအဝင် အရေးပါသည့် အခြေခံအဆောက်အအုံများနှင့် ဖက်ဒရယ်အေဂျင်စီများအပေါ် တိုက်ခိုက်ခဲ့သည့် 2026 ခုနှစ်အတွင်း အထိခိုက်ဆုံး လုံခြုံရေးဆိုင်ရာဖြစ်ရပ်များကို ဖော်ပြထားသည်။",
-   "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-   "published": "2026-12-30T17:05:00Z"
   }
  ]
 }
