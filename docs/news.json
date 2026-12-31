@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-31T06:31:56Z",
+ "updated": "2026-12-31T07:01:53Z",
  "articles": [
+  {
+   "id": "a-68c4022f83fb71",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump signs order banning money transfers to Somalia from or through US",
+   "title_my": "အမေရိကန်မှ သို့မဟုတ် အမေရိကန်ကိုဖြတ်၍ ဆိုမာလီယာသို့ ငွေလွှဲခြင်းကို ပိတ်ပင်သည့် အမိန့်ကို Trump လက်မှတ်ရေးထိုး",
+   "summary_my": "ဆိုမာလီယာနိုင်ငံတွင် ငွေလွှဲပို့မှုများသည် နိုင်ငံ၏ දိုဂျီဒီပီ၏ လေးပုံတစ်ပုံနီးပါး ရှိသောကြောင့် Trump က ငွေလွှဲခြင်းကို ပိတ်ပင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+   "published": "2026-12-31T06:53:03Z"
+  },
+  {
+   "id": "a-a4596e44aa19eb",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Record rainfall and summer heatwaves, Northern Ireland's weather in 2026",
+   "title_my": "စံချိန်တင် မိုးသည်းထန်မှုနှင့် နွေရာသီ အပူလှိုင်းများ၊ ၂၀၂၆ ခုနှစ် နော်ဒန်အိုင်ယာလန်၏ ရာသီဥတု",
+   "summary_my": "လွန်ခဲ့သော နှစ် ၁၅၀ နီးပါးအတွင်း အစိုစွတ်ဆုံး ဇန်နဝါရီလမှစ၍ နွေရာသီ အပူလှိုင်းလေးကြိမ်အထိ ၂၀၂၆ ခုနှစ်သည် နော်ဒန်အိုင်ယာလန်တစ်ဝှမ်း ဆန့်ကျင်ဘက်ရာသီဥတုများ ဖြစ်ပေါ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o",
+   "published": "2026-12-31T06:52:41Z"
+  },
+  {
+   "id": "a-ef9f4ac83fe9e7",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Former Liberia vice-president ordered back to prison over drug charges",
+   "title_my": "မူးယစ်ဆေးဝါးစွဲချက်များဖြင့် လိုက်ဘေးရီးယား ဒုသမ္ဟတဟောင်းကို အကျဉ်းထောင်သို့ ပြန်လည်ပို့ဆောင်ရန် အမိန့်ချ",
+   "summary_my": "လိုက်ဘေးရီးယားနိုင်ငံသည် ၂၀၂၆ ခုနှစ်တွင် အဓိက ကိုကင်းဖမ်းဆီးမှုများ ဖြစ်ပွားခဲ့ပြီးနောက် ကိုကင်းမှောင်ခိုကူးမှုကို နှိမ်နင်းမှုကို တိုးမြှင့်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo",
+   "published": "2026-12-31T06:48:52Z"
+  },
+  {
+   "id": "a-9e7193202d97cc",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+   "title_my": "၂၀၂၆ ခုနှစ်တွင် အစ္စရေးသည် ပါလက်စတိုင်းလူမျိုး တစ်ဦးကို ခြောက်နာရီတစ်ကြိမ် သတ်ဖြတ်ခဲ့သည်ဟု B'Tselem ပြော",
+   "summary_my": "အစ္စရေးလူ့အခွင့်အရေးအဖွဲ့က ပါလက်စတိုင်း သေဆုံးသူ ၁,၅၃၅ ဦးကို မှတ်တမ်းတင်ခဲ့ပြီး သိမ်းပိုက်ထားသော West Bank တွင် အိမ်ရာဖျက်ဆီးမှုများမှာ နှစ် ၂၀ အတွင်း အမြင့်ဆုံးသို့ ရောက်ရှိခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
+   "published": "2026-12-31T06:48:30Z"
+  },
+  {
+   "id": "a-3963456e5ef4cb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why is Palestine uniting football’s fiercest rivals?",
+   "title_my": "ပါလက်စတိုင်းသည် ဘောလုံး၏ ပြင်းထန်သော ရန်သူများကို အဘယ်ကြောင့် စည်းလုံးစေသနည်း။",
+   "summary_my": "အစ္စတန်ဘူလ်မှ ဆန်တီယာဂိုအထိ ပါလက်စတိုင်းသည် ဘောလုံးလောက၏ ပြင်းထန်သော ရန်သူများကို စည်းလုံးစေလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
+   "published": "2026-12-31T06:44:51Z"
+  },
+  {
+   "id": "a-01c23240da1302",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "I study war for a living. Here’s why I’m hopeful about 2027",
+   "title_my": "ကျွန်ုပ်သည် စစ်ပွဲများကို လေ့လာသူဖြစ်ပြီး ၂၀၂၇ ခုနှစ်အတွက် ကျွန်ုပ် အဘယ်ကြောင့် မျှော်လင့်ချက်ရှိသနည်း။",
+   "summary_my": "ကမ္ဘာကြီးသည် စစ်ဖြစ်နေသည်။ သို့သော် ၎င်းသည် အရာရာတိုင်း မဟုတ်ပေ။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
+   "published": "2026-12-31T06:35:08Z"
+  },
+  {
+   "id": "a-8fc4439765f25d",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "title_my": "ငါ့ကို သိရဲ့လား။ နှင့် ယနေ့၏ အခြားသော ပဟေဠိများ",
+   "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser တို့နှင့်အတူ သင်၏ ဘောလုံးဗဟုသုတကို စမ်းသပ်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o",
+   "published": "2026-12-31T06:29:03Z"
+  },
+  {
+   "id": "a-08256bd1fe4159",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cuba is no Venezuela",
+   "title_my": "ကျူးဘားသည် ဗင်နီဇွဲလား မဟုတ်ပါ",
+   "summary_my": "ဟားဗားနားတွင် ဗင်နီဇွဲလား ပုံစံအတိုင်း ပြန်လုပ်ရန် Trump အစိုးရအတွက် ခက်ခဲလိမ့်မည်။",
+   "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
+   "published": "2026-12-31T06:28:33Z"
+  },
   {
    "id": "a-c74071aca5d6f6",
    "source": "Al Jazeera",
@@ -2920,86 +3000,6 @@
    "summary_my": "ဒဏ်ရာကြောင့် ၇ လကြာ အနားယူခဲ့ရပြီးနောက် ပြန်လည်ကစားရန် ပြင်ဆင်နေသည့် အီမာ ရာဒူကနူက သူမ၏ ခန္ဓာကိုယ်အပေါ် ယုံကြည်မှုရှိသော်လည်း ရှေ့ဆက်ရာတွင် အခက်အခဲအချို့ ကြုံရနိုင်သည်ဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do",
    "published": "2026-12-30T09:34:42Z"
-  },
-  {
-   "id": "a-6e690363608462",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-   "title_my": "တဲများ ရေနစ်မြုပ်မှု ဒုတိယမြောက်နေ့တွင် မိုးသည်းထန်စွာရွာသွန်းမှုက ဂါဇာကပ်ဘေးကို ပိုဆိုးစေကြောင်း ကုလသမဂ္ဂ သတိပေး",
-   "summary_my": "စက်ယန္တရားများနှင့် လောင်စာဆီ ရှားပါးမှုနှင့် ရင်ဆိုင်နေရချိန်တွင် ဒုက္ခသည်စခန်း ၁၆ ခု ရေနစ်မြုပ်ခဲ့မှုကြောင့် လူပေါင်း ၃,၁၀၀ ကျော် ထိခိုက်ခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-   "published": "2026-12-30T09:16:55Z"
-  },
-  {
-   "id": "a-f223ace9aaaae0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russian attacks on Ukraine kill at least one, trap miners underground",
-   "title_my": "ယူကရိန်းနိုင်ငံအပေါ် ရုရှား၏ တိုက်ခိုက်မှုများကြောင့် အနည်းဆုံး လူတစ်ဦး သေဆုံးပြီး မိုင်းတွင်းလုပ်သားများ ပိတ်မိနေ",
-   "summary_my": "ရုရှားတို့၏ တိုက်ခိုက်မှုများကြောင့် နှစ်သစ်ကူး အပစ်အခတ်ရပ်စဲရေး စတင်ရန် နာရီပိုင်းအလိုတွင် ကိယက်ฟ်မြို့နှင့် အခြား ဒေသ ၉ ခုတွင် လျှပ်စစ်မီးများ ပြတ်တောက်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-   "published": "2026-12-30T09:10:03Z"
-  },
-  {
-   "id": "a-7e7c57f5ddbe23",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Mongolia names 11-year-old boy as its highest Buddhist leader",
-   "title_my": "မွန်ဂိုလီးးယားနိုင်ငံက အသက် ၁၁ နှစ်အရွယ် ကောင်လေးတစ်ဦးအား ၎င်း၏ အမြင့်ဆုံး ဗုဒ္ဓဘာသာခေါင်းဆောင်အဖြစ် ခန့်အပ်",
-   "summary_my": "အသက် ၁၁ နှစ်အရွယ် ကောင်လေးတစ်ဦးကို မွန်ဂိုလီးယားနိုင်ငံ၏ အကြီးတန်းအကျဆုံး ဗုဒ္ဓဘာသာခေါင်းဆောင်အဖြစ် နန်းတင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
-   "published": "2026-12-30T09:00:49Z"
-  },
-  {
-   "id": "a-7032691ba806ab",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Who is to blame for the Cowboys’ disastrous season? All roads lead to Jerry Jones",
-   "title_my": "Cowboys အသင်း၏ ဆိုးရွားသော ရာသီအတွက် မည်သူ့တွင် တာဝန်ရှိသနည်း။ လမ်းကြောင်းအားလုံးသည် Jerry Jones ထံသို့ ဦးတည်နေသည်",
-   "summary_my": "အမေရိကန်အသင်းဟု လူသိများသော အဆိုပါ ဖรန့်ချိုက်စ် အသင်းသည် ပွဲစဉ် ၅ ပွဲသာ အနိုင်ရရှိထားပြီး ပြန်လည်ဦးမော့လာရန် လက္ခဏာများ မပြပါ။",
-   "url": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott",
-   "published": "2026-12-30T09:00:17Z"
-  },
-  {
-   "id": "a-bd60546382fc23",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Revellers, guerillas, bathers and a bobsleigh: the Guardian’s best photographs of 2026",
-   "title_my": "ပျော်ပွဲစားများ၊ ပြောက်ကျားများ၊ ရေချိုးသူများနှင့် ဘော့စလေး - ၂၀၂၆ ခုနှစ်အတွက် Guardian ၏ အကောင်းဆုံး ဓာတ်ပုံများ",
-   "summary_my": "Guardian ဓာတ်ပုံဆရာများသည် ယခုနှစ်အတွင်း ကျွန်ုပ်တို့၏ အကြိုက်ဆုံး တာဝန်ပေးရိုက်ကူးထားသော အလုပ်အချို့ဖြင့် ကမ္ဘာတစ်ဝန်းရှိ ဘဝများကို မှတ်တမ်းတင်ထားသည်။",
-   "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/30/revellers-guerillas-bathers-bobsleigh-the-guardian-best-photographs-2026",
-   "published": "2026-12-30T09:00:16Z"
-  },
-  {
-   "id": "a-c07193a07af58f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "From Saddam to Khamenei, the US has learned little about regime change",
-   "title_my": "ဆာဒမ်မှသည် ခါမေနီအထိ၊ အမေရိကန်သည် အစိုးရအပြောင်းအလဲနှင့် ပတ်သက်၍ အနည်းငယ်သာ သင်ခန်းစာယူခဲ့သည်",
-   "summary_my": "ဆာဒမ် ကွပ်မျက်ခံရပြီး နှစ် ၂၀ အကြာတွင် ဝါရှင်တန်သည် ခေါင်းဆောင်များကို ဖယ်ရှားခြင်း၏ နောက်ဆက်တွဲဆိုးကျိုးများကို ကြိုတင်ခန့်မှန်းရန် ဆက်လက် ပျက်ကွက်နေဆဲဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
-   "published": "2026-12-30T09:00:00Z"
-  },
-  {
-   "id": "a-3a42250761b93e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-   "title_my": "ဓာတ်ပုံများ - အေးခဲသောမိုးနှင့် မိလ္လာစနစ်တို့က ဂါဇာ၏ စစ်ဘေးရှောင်စခန်း အကျပ်အတည်းကို ပိုမိုဆိုးရွားစေ",
-   "summary_my": "ယာယီခိုလှုံရာစခန်းများ ပျက်စီးပြီး ရောဂါများ ခြိမ်းခြောက်နေချိန်တွင် ဂါဇာတွင် အိုးအိမ်စွန့်ခွာထွက်ပြေးရသူ ၁.၄ သန်းကျော်သည် အေးခဲသော ဆောင်းရာသီ မုန်တိုင်းများကို ခံစားနေကြရသည်။",
-   "url": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-   "published": "2026-12-30T08:56:02Z"
-  },
-  {
-   "id": "a-b07f852ef15460",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Rain denies New Zealand chance of victory against Australia",
-   "title_my": "မိုးရွာသွန်းမှုကြောင့် သြစတြေးလျနှင့်ပွဲတွင် နယူးဇီလန်အတွက် အနိုင်ရရှိမည့် အခွင့်အရေး လက်လွတ်ခဲ့ရ",
-   "summary_my": "မဲလ်ဘုန်းမြို့တွင် မိုးရွာသွန်းမှုကြောင့် တတိယမြောက် စမ်းသပ်ပွဲ (Test match) ၏ ပဉ္စမမြောက်နေ့တွင် သြစတြေးလျနှင့်ပွဲ၌ စီးရီးအနိုင်ရရှိမည့် အခွင့်အရေးကို နယူးဇီလန် လက်လွတ်ခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o",
-   "published": "2026-12-30T08:47:32Z"
   }
  ]
 }
