@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T02:01:57Z",
+ "updated": "2026-12-31T02:31:41Z",
  "articles": [
+  {
+   "id": "a-ac55f5b04cf1e1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+   "title_my": "ယနေ့ည အရက်သောက်မည်ဆိုပါက ဗိုက်ထဲတွင် ဘာခံစားသင့်သနည်း - ဟန်းဂိုးပညာရှင်တစ်ဦး၏ အကြံပြုချက်",
+   "summary_my": "Alcohol Hangover Research Group ၏ အဖွဲ့ဝင် ဒေါက်တာ Andrew Scholey က အရက်ပြင်းပြင်း သောက်ပြီးနောက် မနက်ခင်းတွင် ဘာတွေစားသင့်ကြောင်း အကြံပြုထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo",
+   "published": "2026-12-31T02:10:25Z"
+  },
   {
    "id": "a-2781fd6d88cd7e",
    "source": "BBC News",
@@ -20,6 +30,16 @@
    "summary_my": "ဟက်ကာများသည် ၎င်း၏ စနစ်များအတွင်းသို့ ဝင်ရောက်နိုင်ခဲ့ပြီးနောက် အဆိုပါ လက်လီရောင်းချရေး ကုမ္ပဏီသည် ဤလအစောပိုင်းတွင် ၎င်း၏ ဝက်ဘ်ဆိုက်ကို ပိတ်ထားခဲ့ရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
    "published": "2026-12-31T01:52:39Z"
+  },
+  {
+   "id": "a-03f6ed59b78b13",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
+   "title_my": "အနုပညာအတွက် 'Tinder': မွန်ထရီရယ် ဂလဲရီတစ်ခုက စုဆောင်းသူများနှင့် အနုပညာရှင်များကို ချိတ်ဆက်ရန် ဆွတ်ပွတ်သည့်စနစ်ကို မည်သို့အသုံးပြုနေသနည်း",
+   "summary_my": "ဤကိရိယာသည် အနုပညာလက်ရာများ ဝယ်ယူခြင်းနှင့် ပုံစံတူမှာယူခြင်းတို့ကို ပိုမိုလွယ်ကူစေရန် ရည်ရွယ်ပြီး အနုပညာရှင်များအနေဖြင့် ပရိသတ်အသစ်များနှင့် ထိတွေ့နိုင်ရန် ကူညီပေးသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/crpddqddle68o",
+   "published": "2026-12-31T01:42:07Z"
   },
   {
    "id": "a-817c8f80fdea7d",
@@ -2980,26 +3000,6 @@
    "summary_my": "မြို့တွင်းလမ်းမများပေါ်တွင် မီးရှူးမီးပန်း ကိုင်ဆောင်သူ ၁၅,၀၀၀ ခန့် ချီတက်မှုကို ကြည့်ရှုရန် လူထောင်ပေါင်းများစွာ အက်ဒင်ဘတ်မြို့တွင် စုဝေးခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
    "published": "2026-12-30T07:19:56Z"
-  },
-  {
-   "id": "a-e9c029719f129f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-   "title_my": "ဆုရသြစတြေးလျစာရေးဆရာ၏ AI အသုံးပြုမှု စွပ်စွဲချက်ကြောင့် မဂ္ဂဇင်းက ဝတ္ထုများကို ဖယ်ရှား",
-   "summary_my": "Kailum Graves ၏ ဝတ္ထုများသည် AI ဖြင့် ရေးသားထားခြင်းဖြစ်သည်ဟူသော စိုးရိမ်ဖွယ်ရာ စွပ်စွဲချက်များကြောင့် ၎င်းတို့ကို ဖယ်ရှားလိုက်ရကြောင်း မဂ္ဂဇင်းက ပြောကြားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
-   "published": "2026-12-30T07:09:20Z"
-  },
-  {
-   "id": "a-9ea8d5bed53d9d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "New Zealand denied historic Test series win over Australia by rain",
-   "title_my": "မိုးရွာသွန်းမှုကြောင့် သြစတြေးလျကို အနိုင်ယူမည့် နယူးဇီလန်၏ သမိုင်းဝင် Test စီးရီး အခွင့်အရေး လက်လွတ်",
-   "summary_my": "Adelaide တွင် အနိုင်ရပြီးနောက် ၄ ပွဲကစားရမည့် စီးရီးတွင် ၁-၀ ဖြင့် ဦးဆောင်နေသော နယူးဇီလန်အသင်းသည် ၁၉၈၅-၈၆ ခုနှစ်နောက်ပိုင်း သြစတြေးလျတွင် စီးရီးတစ်ခုမျှ အနိုင်မရရှိသေးပေ။",
-   "url": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
-   "published": "2026-12-30T06:56:51Z"
   }
  ]
 }
