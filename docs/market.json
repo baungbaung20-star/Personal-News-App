@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:01:44Z",
+ "updated": "2026-12-31T00:31:23Z",
  "note": "ငွေလဲနှုန်းများသည် နိုင်ငံတကာ ရည်ညွှန်းနှုန်း (MMK အတွက် တရားဝင်နှုန်း) ဖြစ်ပြီး ပြည်တွင်း ဈေးကွက်ဈေးနှင့် ကွာနိုင်သည်။ ရွှေဈေးမှာ ကမ္ဘာ့ဈေး (USD) ဖြစ်ပြီး ပြည်တွင်းရွှေဈေး မဟုတ်ပါ။",
  "groups": [
   {
@@ -12,110 +12,110 @@
      "label": "အမေရိကန် ဒေါ်လာ",
      "symbol": "USD",
      "unit": "MMK",
-     "value": 2099.388363,
+     "value": 2100.692551,
      "decimals": 0,
      "day": "2026-12-31",
      "prev": 2099.388363,
-     "change_pct": 0.0
+     "change_pct": 0.06
     },
     {
      "id": "EUR",
      "label": "ယူရို",
      "symbol": "EUR",
      "unit": "MMK",
-     "value": 2236.0370597984,
+     "value": 2227.4169855594328,
      "decimals": 0,
      "day": "2026-12-31",
      "prev": 2236.0370597984,
-     "change_pct": 0.0
+     "change_pct": -0.39
     },
     {
      "id": "GBP",
      "label": "ဗြိတိသျှ ပေါင်",
      "symbol": "GBP",
      "unit": "MMK",
-     "value": 2678.836845758676,
+     "value": 2669.671663661099,
      "decimals": 0,
      "day": "2026-12-31",
      "prev": 2678.836845758676,
-     "change_pct": 0.0
+     "change_pct": -0.34
     },
     {
      "id": "SGD",
      "label": "စင်္ကာပူ ဒေါ်လာ",
      "symbol": "SGD",
      "unit": "MMK",
-     "value": 1614.3577928529246,
+     "value": 1613.241847366982,
      "decimals": 0,
      "day": "2026-12-31",
      "prev": 1614.3577928529246,
-     "change_pct": 0.0
+     "change_pct": -0.07
     },
     {
      "id": "THB",
      "label": "ထိုင်း ဘတ်",
      "symbol": "THB",
      "unit": "MMK",
-     "value": 61.773224539589194,
+     "value": 61.795016757107696,
      "decimals": 1,
      "day": "2026-12-31",
      "prev": 61.773224539589194,
-     "change_pct": 0.0
+     "change_pct": 0.04
     },
     {
      "id": "CNY",
      "label": "တရုတ် ယွမ်",
      "symbol": "CNY",
      "unit": "MMK",
-     "value": 314.17641191608266,
+     "value": 314.69144803820114,
      "decimals": 1,
      "day": "2026-12-31",
      "prev": 314.17641191608266,
-     "change_pct": 0.0
+     "change_pct": 0.16
     },
     {
      "id": "JPY",
      "label": "ဂျပန် ယန်း",
      "symbol": "JPY",
      "unit": "MMK",
-     "value": 12.905058750215279,
+     "value": 12.930434520338547,
      "decimals": 1,
      "day": "2026-12-31",
      "prev": 12.905058750215279,
-     "change_pct": 0.0
+     "change_pct": 0.2
     },
     {
      "id": "INR",
      "label": "အိန္ဒိယ ရူပီး",
      "symbol": "INR",
      "unit": "MMK",
-     "value": 22.42194181265583,
+     "value": 22.40340860426824,
      "decimals": 1,
      "day": "2026-12-31",
      "prev": 22.42194181265583,
-     "change_pct": 0.0
+     "change_pct": -0.08
     },
     {
      "id": "KRW",
      "label": "ကိုရီးယား ဝမ်",
      "symbol": "KRW",
      "unit": "MMK",
-     "value": 1.5768966642688826,
+     "value": 1.5748681422784423,
      "decimals": 2,
      "day": "2026-12-31",
      "prev": 1.5768966642688826,
-     "change_pct": 0.0
+     "change_pct": -0.13
     },
     {
      "id": "MYR",
      "label": "မလေးရှား ရင်းဂစ်",
      "symbol": "MYR",
      "unit": "MMK",
-     "value": 504.76659236421494,
+     "value": 504.1232206117462,
      "decimals": 1,
      "day": "2026-12-31",
      "prev": 504.76659236421494,
-     "change_pct": 0.0
+     "change_pct": -0.13
     }
    ]
   },
@@ -129,33 +129,33 @@
      "label": "ရွှေ (တစ်အောင်စ)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 3521.300049,
+     "value": 3519.72998,
      "decimals": 2,
      "day": "2026-12-31",
      "prev": 3523.540039,
-     "change_pct": -0.06
+     "change_pct": -0.11
     },
     {
      "id": "XAU-G",
      "label": "ရွှေ (တစ်ဂရမ်)",
      "symbol": "XAU",
      "unit": "USD",
-     "value": 113.21242546749629,
+     "value": 113.16194657698203,
      "decimals": 2,
      "day": "2026-12-31",
      "prev": 113.28444281830255,
-     "change_pct": -0.06
+     "change_pct": -0.11
     },
     {
      "id": "XAG",
      "label": "ငွေ (တစ်အောင်စ)",
      "symbol": "XAG",
      "unit": "USD",
-     "value": 40.432999,
+     "value": 40.4095,
      "decimals": 2,
      "day": "2026-12-31",
      "prev": 40.438499,
-     "change_pct": -0.01
+     "change_pct": -0.07
     },
     {
      "id": "HG",
@@ -180,22 +180,22 @@
      "label": "Bitcoin",
      "symbol": "BTC",
      "unit": "USD",
-     "value": 49922.929688,
+     "value": 50831.019531,
      "decimals": 0,
      "day": "2026-12-31",
      "prev": 49774.070312,
-     "change_pct": 0.3
+     "change_pct": 2.12
     },
     {
      "id": "ETH",
      "label": "Ethereum",
      "symbol": "ETH",
      "unit": "USD",
-     "value": 1595.01001,
+     "value": 1616.849976,
      "decimals": 0,
      "day": "2026-12-31",
      "prev": 1581.530029,
-     "change_pct": 0.85
+     "change_pct": 2.23
     }
    ]
   }
