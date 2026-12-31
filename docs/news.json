@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-31T12:31:42Z",
+ "updated": "2026-12-31T13:01:51Z",
  "articles": [
+  {
+   "id": "a-df54759295f015",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "2026: a year in art on The Verge",
+   "title_my": "2026: The Verge ၏ အနုပညာနှစ်တစ်နှစ်",
+   "summary_my": "2026 ခုနှစ်သည် ကြီးမားသော အချက်အလက်အချက်အခြာဌာနများအပေါ် ကန့်ကွက်မှုများ၊ Apple ၏ နှစ် 50 ပြည့် အထိမ်းအမှတ်နှင့် နေ့စဉ် AI အပြောင်းအလဲများ ပြည့်နှက်နေသည့် နှစ်တစ်နှစ် ဖြစ်ခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+   "published": "2026-12-31T13:00:00Z"
+  },
+  {
+   "id": "a-5171f03cc624f5",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'Make or break' - Championship transfer window preview",
+   "title_my": "ဆုံးဖြတ်ချက်ချရမည့်အချိန် - Championship ဘောလုံးအပြောင်းအရွှေ့ဈေးကွက် သုံးသပ်ချက်",
+   "summary_my": "Championship ရှိ ကလပ် 24 ခုစလုံးကို တာဝန်ယူဖော်ပြနေသော BBC Sport သတင်းထောက်များသည် ဇန်နဝါရီလ အပြောင်းအရွှေ့ဈေးကွက်မတိုင်မီ ၎င်းတို့၏ မျှော်လင့်ချက်များနှင့် စိုးရိမ်မှုများကို ဆွေးနွေးထားကြသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o",
+   "published": "2026-12-31T12:49:00Z"
+  },
+  {
+   "id": "a-4e8f4915c72ed8",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘The King’s Warden,’ ‘The Odyssey’ Lead 2026 Korea Box Office Rebound",
+   "title_my": "‘The King’s Warden’ နှင့် ‘The Odyssey’ ရုပ်ရှင်တို့ 2026 ကိုရီးယား ရုပ်ရှင်ဘောက်စ်အိုဖစ် ပြန်လည်နာလန်ထူမှုကို ဦးဆောင်",
+   "summary_my": "တောင်ကိုရီးယား၏ ရုပ်ရှင်ဈေးကွက်သည် 2026 ခုနှစ်တွင် အကြီးအကျယ် ပြန်လည်ဦးမော့လာခဲ့ပြီး ဝင်ငွေအကောင်းဆုံး ရုပ်ရှင်များနှင့် ဒေသတွင်း လူကြိုက်များသည့် ရုပ်ရှင်များကြောင့် ကြည့်ရှုသူဦးရေ 118.6 သန်းအထိ ရောက်ရှိခဲ့သည်။",
+   "url": "https://variety.com/2026/film/box-office/the-kings-warden-the-odyssey-2026-korea-box-office-rebound-1236986853/",
+   "published": "2026-12-31T12:44:25Z"
+  },
+  {
+   "id": "a-31d5823e014c1b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+   "title_my": "ယူကေနိုင်ငံ၏ ဒေသအချို့တွင် သတိပေးချက်များထုတ်ပြန်ထားပြီး နှစ်သစ်တွင် Eric မုန်တိုင်းကြောင့် နှင်းများနှင့် လေပြင်းများ တိုက်ခတ်နိုင်",
+   "summary_my": "လူတို့ နှစ်သစ်ကူးပွဲတော်များကို ဆင်နွှဲရန် ပြင်ဆင်နေကြစဉ် နှင်းကျခြင်း၊ ရေခဲခြင်းနှင့် လေပြင်းတိုက်ခတ်ခြင်းတို့ ဖြစ်ပေါ်နိုင်ကြောင်း ခန့်မှန်းထားသည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+   "published": "2026-12-31T12:34:04Z"
+  },
+  {
+   "id": "a-9619b3356de811",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "title_my": "အမေရိကန်က အဓိကတိုက်ခိုက်မှုများကို စဉ်းစားနေသည်ဆိုသော သတင်းများထွက်ပေါ်လာချိန်တွင် အီရန်က အသင့်ဖြစ်နေပြီဟု သတိပေး",
+   "summary_my": "ဗုဒ္ဓဟူးနေ့က ပြုလုပ်ခဲ့သော အစည်းအဝေးတစ်ခုတွင် အမေရိကန်သမ္မတက စစ်ရေးတိုက်ခိုက်မှုများကို ပြန်လည်စတင်ရန် ဆွေးနွေးခဲ့သည်ဟူသော သတင်းများကြောင့် ရေနံဈေးနှုန်း 6 ရာခိုင်နှုန်းကျော် မြင့်တက်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+   "published": "2026-12-31T12:33:17Z"
+  },
+  {
+   "id": "a-1448d8ae42c38b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+   "title_my": "အစ္စတန်ဘူလ်မြို့တွင် ကျင်းပမည့် ဂါဇာအတွက် နှစ်သစ်ကူး ချီတက်ပွဲတွင် တူရကီဘောလုံးပရိသတ်များ ပါဝင်လာမည်",
+   "summary_my": "အစ္စရေး၏ ဂါဇာစစ်ပွဲကြောင့် ပါလက်စတိုင်းကို ထောက်ခံသည့် အလံများနှင့် ဆိုင်းဘုတ်များသည် တူရကီဘောလုံးကွင်းများတွင် သာမန်မြင်ကွင်းတစ်ခု ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+   "published": "2026-12-31T12:29:02Z"
+  },
   {
    "id": "a-894879331d7c66",
    "source": "ESPN",
@@ -30,6 +90,16 @@
    "summary_my": "2026 ခုနှစ် ကုန်ဆုံးတော့မည်ဖြစ်ရာ သီတင်းပတ် 16 အထိ NFL ရာသီ၏ အဓိကကျလှသော အခိုက်အတໍဲများကို ကျေးဇူးတုံ့ပြန်ပွဲများဖြင့် စတင်ပြီး ပြန်လည်ရေတွက်ကြပါစို့။",
    "url": "https://www.espn.com/nfl/story/_/id/50915240/ranking-top-2026-season-most-important-moments-barnwell",
    "published": "2026-12-31T12:22:14Z"
+  },
+  {
+   "id": "a-c4771f69ad17c0",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Snow in California and New Year’s Eve in Sydney: photos of the day – Thursday",
+   "title_my": "ကယ်လီဖိုးနီးယားတွင် နှင်းကျခြင်းနှင့် ဆစ်ဒနီမြို့၏ နှစ်သစ်ကူးကြိုဆိုပွဲ - ကြာသပတေးနေ့၏ ထင်ရှားသည့် ဓာတ်ပုံများ",
+   "summary_my": "The Guardian ၏ ဓာတ်ပုံအယ်ဒီတာများသည် တစ်နေ့တာလုံး အပ်ဒိတ်လုပ်ထားသည့် ကမ္ဘာတစ်ဝန်းမှ ဓာတ်ပုံများကို ရွေးချယ်တင်ဆက်ထားသည်။",
+   "url": "https://www.theguardian.com/news/gallery/2026/dec/31/new-years-eve-photos-of-the-day-thursday",
+   "published": "2026-12-31T12:20:42Z"
   },
   {
    "id": "a-868df95e6f6f4a",
@@ -160,6 +230,16 @@
    "summary_my": "ပြိုင်ပွဲပေါင်းစုံကို ချိန်ခွင်လျှာညှိနေပြီး ဇန်နဝါရီ အပြောင်းအရွှေ့ကာလက အသင်းကို အနှောင့်အယှက် ဖြစ်စေနိုင်သည်ကို သတိပြုမိနေသော ဂျာမန်နည်းပြအတွက် အဆင့် ၁၀ နေရာသည် ထိုက်တန်သော ဆုလာဘ်တစ်ခု ဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
    "published": "2026-12-31T11:38:47Z"
+  },
+  {
+   "id": "a-d3404a8a1d9dfa",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
+   "title_my": "ဝါရှင်တန်ဒီစီကို ပုံစံပြောင်းလဲရန် ထရပ်ဖ်၏ နောက်ဆုံးပေါ် အစီအစဉ်များအတွက် အရေးပါသည့် နှစ်သစ်ကူးအကြို မဲခွဲဆုံးဖြတ်မှုနှင့် ရင်ဆိုင်ရ",
+   "summary_my": "ဝါရှင်တန်မြို့ခံများသည် ဂေါ့ဖ်ကွင်းကို ပြုပြင်မွမ်းမံမှုကို ကန့်ကွက်နေကြပြီး အစည်းအဝေးကို ရပ်တန့်ရန် တရားစွဲဆိုမှုများ ပြုလုပ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo",
+   "published": "2026-12-31T11:37:27Z"
   },
   {
    "id": "a-abf38fdbd11aed",
@@ -2522,6 +2602,16 @@
    "published": "2026-12-30T17:42:11Z"
   },
   {
+   "id": "a-a1addab6e67b3c",
+   "source": "CNBC",
+   "category": "business",
+   "title_en": "Restaurant bankruptcies hit record high in 2026",
+   "title_my": "2026 ခုနှစ်တွင် စားသောက်ဆိုင်များ ဒေဝါလီခံမှု စံချိန်တင် မြင့်တက်လာ",
+   "summary_my": "BankruptcyData ၏ အဆိုအရ 2026 ခုနှစ်တွင် စားသောက်ဆိုင် ဒေဝါလီခံမှု အနည်းဆုံး 790 ခုအထိ ရှိလာကာ စံချိန်တင် မြင့်တက်ခဲ့သည်။",
+   "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+   "published": "2026-12-30T17:39:28Z"
+  },
+  {
    "id": "a-a882937a3df682",
    "source": "BBC News",
    "category": "world",
@@ -2910,96 +3000,6 @@
    "summary_my": "Snapchat သည် အမေရိကန်ပြည်နယ်များ၏ ကလေးသူငယ်လုံခြုံရေးဆိုင်ရာ သဘောတူညီချက်အရ ဆယ်ကျော်သက်များအတွက် နေ့စဉ်အသုံးပြုချိန် မိနစ် ၉၀ သတ်မှတ်ခြင်းနှင့် ညဘက်တွင် ကန့်သတ်ချက်များ ပြုလုပ်သွားမည်ဖြစ်သည်။ ထို့အပြင် အမေရိကန်ပြည်နယ်နှင့် နယ်မြေပေါင်း ၃၉ ခုသို့ ဒေါ်လာ ၃၅၀ သန်း လျော်ကြေးပေးသွားမည်ဟု ဗုဒ္ဓဟူးနေ့က ကြေညာခဲ့သည်။",
    "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
    "published": "2026-12-30T15:23:46Z"
-  },
-  {
-   "id": "a-4b0c7073aea3d7",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’",
-   "title_my": "Zach Bryan နှင့် ဇနီးဖြစ်သူတို့ ပထမဆုံးရင်သွေးရတော့မည်",
-   "summary_my": "အဆိုတော် Zach Bryan သည် ပြီးခဲ့သည့် ဒီဇင်ဘာလက စပိန်နိုင်ငံ၊ ဆန်ဆီဘက်စတီယန်မြို့တွင် ဇနီးဖြစ်သူ Samantha Leonard နှင့် လျှို့ဝှက်စွာ လက်ထပ်ခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/zach-bryan-expecting-first-child-1235685043/",
-   "published": "2026-12-30T15:13:35Z"
-  },
-  {
-   "id": "a-3b925770f9356f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
-   "title_my": "ဘဏ္ဍာရေးအခက်အခဲကြောင့် အိန္ဒိယလေကြောင်းလိုင်း SpiceJet လေကြောင်းခရီးစဉ်များ ဆက်လက်ရပ်နား",
-   "summary_my": "SpiceJet သည် ဒီဇင်ဘာ ၅ ရက်မှ ဇန်နဝါရီ ၂၁ ရက်အထိ လေကြောင်းခရီးစဉ်အားလုံးကို ဖျက်သိမ်းလိုက်သော်လည်း ကုမ္ပဏီကို ကယ်တင်ရန် ဆွေးနွေးမှုများ ဆက်လက်လုပ်ဆောင်နေကြောင်း ပူးတွဲတည်ထောင်သူက ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
-   "published": "2026-12-30T15:08:04Z"
-  },
-  {
-   "id": "a-75a2146c9c5039",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Who Voted for the 100 Best Phish Songs",
-   "title_my": "Phish တီးဝိုင်း၏ အကောင်းဆုံးသီချင်း ၁၀၀ ကို မည်သူတို့ ရွေးချယ်ခဲ့သနည်း",
-   "summary_my": "Phish တီးဝိုင်း၏ အကောင်းဆုံးသီချင်းများကို အဆင့်သတ်မှတ်ပေးရန် ကျွမ်းကျင်သူပရိသတ်အုပ်စုတစ်စုကို ကျွန်ုပ်တို့ မေးမြန်းခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-features/voters-best-phish-songs-1235684658/",
-   "published": "2026-12-30T15:03:54Z"
-  },
-  {
-   "id": "a-6398e1d109b471",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Germany questions legality of US strikes on Cuba",
-   "title_my": "ကျူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများသည် ဥပဒေနှင့်ညီညွတ်မှုရှိမရှိ ဂျာမနီမေးခွန်းထုတ်",
-   "summary_my": "ကျူးဘားနိုင်ငံအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများသည် နိုင်ငံတကာဥပဒေအရ အခြေခံမရှိကြောင်း ဂျာမနီက ပြောကြားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-   "published": "2026-12-30T15:02:12Z"
-  },
-  {
-   "id": "a-a51bfd52842614",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "The 100 Best Phish Songs",
-   "title_my": "Phish တီးဝိုင်း၏ အကောင်းဆုံးသီချင်း ၁၀၀",
-   "summary_my": "အဆိုပါတီးဝိုင်း၏ ထူးခြားသောတေးဂီတများ၊ စာသားများနှင့် အကောင်းဆုံးဖျော်ဖြေမှုများကို စုစည်းဖော်ပြထားသည်။",
-   "url": "https://www.rollingstone.com/music/music-lists/best-phish-songs-1235674633/",
-   "published": "2026-12-30T15:01:51Z"
-  },
-  {
-   "id": "a-c2ca126710bc40",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Clint Eastwood’s Oldest Daughter, Who Was Adopted at Birth, Shares Photos After His Death: ‘Lucky to Be Loved by a Wonderful Father’",
-   "title_my": "မွေးစတွင် အစားစားခံခဲ့ရသော Clint Eastwood ၏ သမီးအကြီးဆုံးက သူ၏ဖခင်ကွယ်လွန်ပြီးနောက် ဓာတ်ပုံများမျှဝေကာ 'အံ့သြဖွယ်ကောင်းသော ဖခင်တစ်ဦး၏ ချစ်ခင်မှုကို ခံရသည့်အတွက် ကံကောင်းသည်' ဟု ဖော်ပြ",
-   "summary_my": "Clint Eastwood ၏ သားသမီးများထဲတွင် အကြီးဆုံးဖြစ်ပြီး မွေးစက အစားစားခံခဲ့ရကာ နောက်ပိုင်းတွင် ရုပ်ရှင်မင်းသားဖခင်နှင့် ပြန်လည်ဆုံတွေ့ခဲ့ရသော Laurie Murray သည် အသက် 96 နှစ်အရွယ် ဖခင်ဖြစ်သူ ကွယ်လွန်ပြီး တစ်ပတ်အကြာတွင် ၎င်းတို့နှစ်ဦး၏ ဓာတ်ပုံများကို မျှဝေခဲ့သည်။ Murray ကို 1954 ခုနှစ် ဖေဖော်ဝါရီလ 11 ရက်နေ့တွင် မွေးဖွားခဲ့ပြီး Eastwood နှင့် လမ်းခွဲခဲ့ကြပြီးနောက် ၎င်း၏မိခင်က Eastwood ကို အသိမပေးဘဲ မွေးစားရန် ပေးအပ်ခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/clint-eastwood-daughter-adopted-photos-death-1236986007/",
-   "published": "2026-12-30T15:00:42Z"
-  },
-  {
-   "id": "a-471aa77f32f981",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
-   "title_my": "Virginie Efira ၏ သရုပ်ဆောင်ဘဝနှင့် အတွေ့အကြုံများ",
-   "summary_my": "ပြင်သစ် Pop Idol အစီအစဉ်တင်ဆက်သူဟောင်းမှ ဆုရသရုပ်ဆောင်တစ်ဦးဖြစ်လာသည့် Virginie Efira သည် သူမ၏ အောင်မြင်မှုများကို ဒါရိုက်တာများ၏ ကျေးဇူးဟု ဆိုသည်။ သူမသည် ငယ်စဉ်ကတည်းက သရုပ်ဆောင်ဖြစ်ချင်ခဲ့သော်လည်း ယုံကြည်မှုအားနည်းခြင်းကြောင့် ရုပ်သံတင်ဆက်သူအဖြစ် လုပ်ကိုင်ခဲ့ရသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
-   "published": "2026-12-30T15:00:23Z"
-  },
-  {
-   "id": "a-4a2a24b3eddfa3",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-   "title_my": "Disrupt Startup Battlefield မှ ထိပ်တန်း fintech၊ proptech နှင့် smart cities startup 21 ခု",
-   "summary_my": "နှစ်စဉ်နှစ်တိုင်း TechCrunch ၏ Startup Battlefield ပြိုင်ပွဲသို့ လျှောက်လွှာတင်သူ သောင်းနှင့်ချီ ရှိသည်။ ဤတွင် fintech၊ proptech နှင့် smart cities Startup Battlefield 200 တွင် ရွေးချယ်ခံရသူ 21 ဦး၏ စာရင်းအပြည့်အစုံနှင့် ၎င်းတို့၏ ထူးခြားချက်များကို ဖော်ပြထားသည်။",
-   "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
-   "published": "2026-12-30T15:00:00Z"
-  },
-  {
-   "id": "a-5a83675e097c99",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Best Music of 2026: Staff Picks",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံး တေးဂီတများ - ဝန်ထမ်းများ၏ ရွေးချယ်မှု",
-   "summary_my": "Rolling Stone ဝန်ထမ်းများသည် ယခုနှစ်တွင် မည်သည့်သီချင်းများကို နားထောင်ခဲ့ကြသနည်း။ အဖြေများသည် သင့်ကို အံ့သြစေလိမ့်မည်။",
-   "url": "https://www.rollingstone.com/music/music-features/best-music-2026-rolling-stone-staff-albums-1235680196/",
-   "published": "2026-12-30T15:00:00Z"
   }
  ]
 }
