@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31T23:01:49Z",
+ "updated": "2026-12-31T23:31:23Z",
  "articles": [
+  {
+   "id": "a-37fccb05a123ed",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
+   "title_my": "သတင်းစာများ - 'ကြောက်မက်ဖွယ်အဲရစ်' နှင့် 'ኑထိုင်မှုစရိတ် ၁,၁၀၀ ပေါင် မြင့်တက်လာခြင်း'",
+   "summary_my": "နှစ်သစ်ကူးနေ့ သတင်းစာမျက်နှာဖုံးများတွင် ဆောင်းတွင်းအအေးလှိုင်းဒဏ်နှင့် မိသားစုစရိတ်များ မြင့်တက်လာမှုတို့ ပါဝင်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do",
+   "published": "2026-12-31T23:12:11Z"
+  },
   {
    "id": "a-b1ff2501edfc2a",
    "source": "Al Jazeera",
@@ -2990,16 +3000,6 @@
    "summary_my": "စတီဖင် ဝါနော့ခ်က အာဆင်နယ်အသင်း ယခုရာသီတွင် အနိုင်ရရန် အဘယ်ကြောင့် ခက်ခဲနေစေသည်ကို Match of the Day တွင် သုံးသပ်ဖော်ပြခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo",
    "published": "2026-12-30T23:55:58Z"
-  },
-  {
-   "id": "a-1f753acdae68a8",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Rose Parade and Rose Bowl Game Postponed by One Day Due to Severe Incoming Storms",
-   "title_my": "ပြင်းထန်သော မုန်တိုင်းများကြောင့် Rose Parade နှင့် Rose Bowl Game တို့ကို တစ်ရက် ရွှေ့ဆိုင်း",
-   "summary_my": "နှစ်သစ်ကူးညတွင် Pasadena သို့ ဝင်ရောက်လာမည့် မိုးမုန်တိုင်းများ အလွန်ပြင်းထန်ခြင်းကြောင့် နှစ်စဉ်ကျင်းပမြဲဖြစ်သော Rose Parade နှင့် Rose Bowl Game တို့ကို တစ်ရက် ရွှေ့ဆိုင်းလိုက်သည်။",
-   "url": "https://variety.com/2026/tv/news/rose-parade-game-postponed-rain-pasadena-1236986155/",
-   "published": "2026-12-30T23:54:56Z"
   }
  ]
 }
