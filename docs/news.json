@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-31T02:31:41Z",
+ "updated": "2026-12-31T03:02:19Z",
  "articles": [
+  {
+   "id": "a-1497b9879a6f12",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+   "title_my": "ဘရာဇီးတရားရုံးချုပ် တရားသူကြီးက μπολσονάρο ၏ ပြစ်ဒဏ်လျှော့ပေါ့ပေးရန် တောင်းဆိုမှုကို ပယ်ချ",
+   "summary_my": "တရားသူကြီး Alexandre de Moraes က ဥပဒေအသစ်အရ ပြစ်ဒဏ်ကို ၂၇ နှစ်မှ ၂၂ နှစ်သို့ လျှော့ချပေးရန် တောင်းဆိုမှုကို ပယ်ချခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+   "published": "2026-12-31T02:27:02Z"
+  },
+  {
+   "id": "a-bcb2dd2adc8eb9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+   "title_my": "နယူးမက္ကဆီကိုရှိ Zorro Ranch တွင် Epstein ၏ အလွဲသုံးစားလုပ်မှုများကို ဖော်ပြသည့် အစီရင်ခံစာသစ် ထွက်ပေါ်လာ",
+   "summary_my": "New Mexico Survivors Truth Commission က Epstein စစ်ဆေးမှုမှ လွတ်မြောက်စေရန် အကူအညီဖြစ်စေခဲ့သော တရားဥပဒေစိုးမိုးရေး၏ ပျက်ကွက်မှုများကို ပြင်းပြင်းထန်ထန် ဝေဖန်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+   "published": "2026-12-31T02:26:07Z"
+  },
+  {
+   "id": "a-84dd989fa8a57b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+   "title_my": "အကျဉ်းသားလဲလှယ်ပြီးနောက် ရုရှား-ယူကရိန်း အပစ်အခတ်ရပ်စဲရေး သက်ရောက်လာ",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+   "published": "2026-12-31T02:25:41Z"
+  },
   {
    "id": "a-ac55f5b04cf1e1",
    "source": "BBC News",
@@ -2970,36 +3000,6 @@
    "summary_my": "မြို့ပြကျောင်းသားလေးဦးသည် နွားငယ်များကို မွေးမြူခဲ့ပြီးနောက် သားသတ်ရုံသို့ ပို့ဆောင်ခဲ့ပုံအကြောင်းဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo",
    "published": "2026-12-30T07:25:07Z"
-  },
-  {
-   "id": "a-5423ff9ecde054",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-   "title_my": "ဘလူးဘယ်ရီသီးများနှင့် 'အပစ်အခတ်ရပ်စဲရေး' ကြား- ဂါဇာတွင် ဘဝအတွက် ရုန်းကန်နေရသည့် တစ်နှစ်တာ",
-   "summary_my": "ဂါဇာဒေသဆိုင်ရာ သတင်းထောက် မာရမ် ဟူမက်က လက်တွေ့ဘဝမှာ လုံးဝမတူညီတော့သည့်တိုင်အောင် ဂါဇာတွင် ပုံမှန်ဘဝသို့ ပြန်လည်ရောက်ရှိရန် ကြိုးပမ်းနေမှုအကြောင်း ရေးသားထားသည်။",
-   "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-   "published": "2026-12-30T07:24:08Z"
-  },
-  {
-   "id": "a-3dadd08e78043c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Peru deploys helicopters to rescue people amid record El Nino rains",
-   "title_my": "စံချိန်တင် အယ်လ်နီညို မိုးသည်းထန်မှုကြောင့် ပီရူးနိုင်ငံက လူများကို ကယ်ဆယ်ရန် ရဟတ်ယာဉ်များ စေလွှတ်",
-   "summary_my": "ပီရူးနိုင်ငံတွင် အယ်လ်နီညိုနှင့် ဆက်စပ်နေသည့် ရက်သတ္တပတ်များစွာကြာ မိုးသည်းထန်စွာရွာသွန်းမှုနှင့် ရေကြီးမှုတို့ကြောင့် ပိတ်မိနေသူများကို ကယ်ဆယ်ရန် ရဟတ်ယာဉ်များ စေလွှတ်ထားသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss",
-   "published": "2026-12-30T07:20:31Z"
-  },
-  {
-   "id": "a-a7bef601b3c0e3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Vikings lead traditional torchlight procession in Scotland",
-   "title_my": "စကော့တလန်နိုင်ငံတွင် ဗိုက်ကင်းစစ်သည်များ၏ ရိုးရာမီးရှူးမီးပန်း ချီတက်ပွဲ ကျင်းပ",
-   "summary_my": "မြို့တွင်းလမ်းမများပေါ်တွင် မီးရှူးမီးပန်း ကိုင်ဆောင်သူ ၁၅,၀၀၀ ခန့် ချီတက်မှုကို ကြည့်ရှုရန် လူထောင်ပေါင်းများစွာ အက်ဒင်ဘတ်မြို့တွင် စုဝေးခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
-   "published": "2026-12-30T07:19:56Z"
   }
  ]
 }
