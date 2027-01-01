@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-01T09:33:14Z",
+ "updated": "2027-01-01T10:01:42Z",
  "articles": [
+  {
+   "id": "a-43b969d5cc7465",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Cheltenham left to count cost after sell-out New Year’s Day meeting abandoned",
+   "title_my": "Cheltenham ပြclပွဲကို ရေကြီးမှုကြောင့် ဖျက်သိမ်းခဲ့ရပြီးနောက် ငွေကြေးဆုံးရှုံးမှုများကို တွက်ချက်နေရ",
+   "summary_my": "နှစ်သစ်ကူးနေ့ နံနက် ၅ နာရီနောက်ပိုင်းတွင် မိုးရေချိန် ၂၅ မီလီမီတာခန့် ရွာသွန်းခဲ့သည်။ မြေပြင်တွင် ရေဝပ်နေခြင်းကြောင့် နှစ်သစ်ကူးနေ့ ပြိုင်ပွဲများကို ဖျက်သိမ်းခဲ့ရသည်။",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/cheltenham-horse-racing-abandonment",
+   "published": "2027-01-01T09:50:43Z"
+  },
+  {
+   "id": "a-2183caeaccb179",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Europe's overperformers - who will last the pace?",
+   "title_my": "ဥရောပ၏ မျှော်မှန်းချက်ထက် ပိုမိုစွမ်းဆောင်နိုင်သူများ - မည်သူတွေက ဆက်လက်ရပ်တည်နိုင်မည်နည်း",
+   "summary_my": "Lazio၊ Paris FC၊ Bayer Leverkusen နှင့် Sevilla တို့သည် ချန်ပီယံဆု သို့မဟုတ် ချန်ပီယံလိဂ်နေရာများကို လိုက်လံရှာဖွေနေကြသည်။ ၎င်းတို့အနေဖြင့် ၂၀2၇ ခုနှစ်အထိ ဤစွမ်းဆောင်ရည်ကို ဆက်လက်ထိန်းသိမ်းထားနိုင်မည်လား။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o",
+   "published": "2027-01-01T09:50:10Z"
+  },
+  {
+   "id": "a-23e0e31f7032c9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+   "title_my": "ဗြိတိန်တွင် မီးခိုးငွေ့ကင်းစင်သော မျိုးဆက်သစ်တစ်ရပ်ကို ဖန်တီးမည့် တော်လှန်သည့် ဥပဒေ စတင်အသက်ဝင်",
+   "summary_my": "ယခုအခါ ဗြိတိန်နိုင်ငံတွင် ၂ဝဝ၉ ခုနှစ် ဇန်နဝါရီလ ၁ ရက်နေ့ သို့မဟုတ် ထိုနောက်ပိုင်းတွင် မွေးဖွားသူည်သူ့ကိုမဆို ထבקပစ္စည်းများ ရောင်းချခြင်းသည် တရားမဝင်တော့ပေ။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+   "published": "2027-01-01T09:41:06Z"
+  },
+  {
+   "id": "a-ea8023bc748005",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Who to return with first album in nearly eight years in 2027",
+   "title_my": "The Who တီးဝိုင်းသည် ၂၀2၇ ခုနှစ်တွင် သက်တမ်း ၈ နှစ်နီးပါးအတွင်း ပထမဆုံး အခွေသစ်ဖြင့် ပြန်လည်ရောက်ရှိလာမည်",
+   "summary_my": "ဂစ်တာပညာရှင် Pete Townshend က ရော့ခ်တီးဝိုင်းသည် နွေဦးရာသီတွင် အခွေသစ်တစ်ခွေ ထုတ်လုပ်ရန် စာချုပ်ချုပ်ဆိုခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo",
+   "published": "2027-01-01T09:40:46Z"
+  },
+  {
+   "id": "a-96fcc24196d820",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Davis joins Warriors as Green moves to Wizards in blockbuster deal",
+   "title_my": "အံ့အားသင့်ဖွယ် ကုန်သွယ်မှုသဘောတူညီချက်အရ Davis သည် Warriors သို့ ပြောင်းရွှေ့ပြီး Green မှာ Wizards သို့ ရောက်ရှိ",
+   "summary_my": "ဆယ်ကြိမ်တိုင်တိုင် NBA All-Star ဖြစ်ခဲ့ဖူးသော Anthony Davis သည် NBA ချန်ပီယံလေးကြိမ်ဆုရှင် Draymond Green လည်းပါဝင်သည့် ကစားသမားလဲလှယ်မှု အစီအစဉ်အရ Washington Wizards မှ Golden State Warriors သို့ ပြောင်းရွှေ့သွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo",
+   "published": "2027-01-01T09:32:49Z"
+  },
   {
    "id": "a-0b39a4c2540769",
    "source": "The Guardian",
@@ -70,6 +120,16 @@
    "summary_my": "မာရသွန်ပြိုင်ပွဲဝင်ကြေးများ မြင့်တက်လာနေသည်။ ဤပြိုင်ပွဲများတွင် ပါဝင်သူများသည် 'အခမဲ့ အားကစား' ဟု လူအများယူဆကြသော အရာမှ စျေးနှုန်းကြီးမြင့်မှုကြောင့် ဖယ်ထုတ်ခံနေရခြင်း ရှိမရှိကို BBC Sport က လေ့လာဆန်းစစ်ထားသည်။",
    "url": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo",
    "published": "2027-01-01T08:45:41Z"
+  },
+  {
+   "id": "a-14ebb02ef7239d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+   "title_my": "‘နှင်းသင်္ချိုင်းများ’ - ကက်ရှ်မီးယားတွင် ပြင်းထန်သော နှင်းပွင့်မုန်တိုင်းကြောင့် သေဆုံးသွားသော ဆွေမျိုးသားချင်းများအတွက် မိသားစုများ ဝမ်းနည်းကြေကွဲနေကြ",
+   "summary_my": "ကယ်ဆယ်ရေးလုပ်ငန်းများ ဆက်လက်လုပ်ဆောင်နေစဉ် ဒေသခံများက အစိုးရအနေဖြင့် တုံ့ပြန်မှုနှေးကွေးပြီး အလှမ်းကွာဝေးသော ဒေသများရှိ လူများကို စွန့်ပစ်ထားသည်ဟု စွပ်စွဲပြောဆိုနေကြသည်။",
+   "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+   "published": "2027-01-01T08:43:39Z"
   },
   {
    "id": "a-c0d55c4f25e922",
@@ -2842,6 +2902,16 @@
    "published": "2026-12-31T10:29:16Z"
   },
   {
+   "id": "a-4b11ea14a046ac",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+   "title_my": "နိုက်ဂျီးရီးယား အဆိုတော်သည် ဖျော်ဖြေပွဲသို့ မလာရောက်ခဲ့ခြင်းကြောင့် အကြမ်းဖက်မှုများ ဖြစ်ပွားပြီးနောက် ရဲတပ်ထံ အလင်းဝင်ရောက်",
+   "summary_my": "နိုက်ဂျီးရီးယားနိုင်ငံတွင် ပွဲတော်ကာလအတွင်း လူအုပ်နှင့်ပတ်သက်သော အသက်သေဆုံးမှု ဖြစ်ရပ်များစွာ ဖြစ်ပွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+   "published": "2026-12-31T10:26:02Z"
+  },
+  {
    "id": "a-d2b470348b1f2b",
    "source": "BBC News",
    "category": "world",
@@ -2930,76 +3000,6 @@
    "summary_my": "ဂါဇာကမ်းမြောင်အပေါ် အစ္စရေး၏ လူမျိုးတုံးစစ်ပွဲ ၃ နှစ်ကျော်ကြာပြီးနောက် ၂၀27 ခုနှစ်တွင် ငြိမ်းချမ်းရေးနှင့် လုံခြုံရေး ရရှိလာမည်ဟု ပါလက်စတိုင်းများက မျှော်လင့်နေကြသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
    "published": "2026-12-31T09:51:41Z"
-  },
-  {
-   "id": "a-a90c4e8a5f42f6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
-   "title_my": "၂၀26 ခုနှစ်အတွင်း ပင်လယ်ပြင်၌ လူပေါင်း အနည်းဆုံး ၄,၄၀၀ သေဆုံး သို့မဟုတ် ပျောက်ဆုံးခဲ့ကြောင်း ကုလသမဂ္ဂ ဒုက္ခသည်များဆိုင်ရာ မဟာမSequentialGroup ထုတ်ပြန်",
-   "summary_my": "မြေထဲပင်လယ်လမ်းကြောင်းများတွင် သေဆုံး သို့မဟုတ် ပျောက်ဆုံးသူဦးရေ ၁၅ ရာခိုင်နှုန်း တိုးလာကာ ၂,၂၃၃ ဦးအထိ ရှိလာကြောင်း ကုလသမဂ္ဂ အချက်အလက်များက ဖော်ပြခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
-   "published": "2026-12-31T09:50:37Z"
-  },
-  {
-   "id": "a-e83fc25086f2d0",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
-   "title_my": "ချန်ပီယံဆုအတွက် တိုက်ပွဲဝင်နေသည့် စတုတ်စီးတီးက သူဌေးကြီး၏လက်အောက်တွင် WSL2 သို့ တန်းတက်ရန် အစီအစဉ်မရှိကြောင်း ငြင်းဆို",
-   "summary_my": "ကွင်းများ၊ လေ့ကျင့်ရေးကွင်းများနှင့် ဝန်ထမ်းအင်အား အဆမတန် မြင့်တက်လာမှုများအပါအဝင် အကြောင်းရင်းများစွာကြောင့် အမျိုးသမီးအသင်းအတွက် တန်းတက်ခွင့်လျှောက်ထားမည်မဟုတ်ကြောင်း စတုတ်စီးတီးက ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
-   "published": "2026-12-31T09:24:54Z"
-  },
-  {
-   "id": "a-dfd73a9dd658b2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Shah Rukh Khan’s ‘King’ Producers Apologize Over Durga Puja Fight Scene: ‘There Was Never Any Intention’ to Hurt Religious Belief",
-   "title_my": "ရှာရုခ်ခန်း၏ 'King' ရုပ်ရှင်ထုတ်လုပ်သူများက ဒူဂါပူဂျာ ရန်ပွဲမြင်ကွင်းအတွက် တောင်းပန်",
-   "summary_my": "ဘောလဝုဒ်မင်းသား ရှာရုခ်ခန်း၏ 'King' ရုပ်ရှင်တွင် ဟိန္ဒူပွဲတော်ကာလ ရန်ပွဲမြင်ကွင်းပါဝင်မှုအပေါ် ဝေဖန်မှုများထွက်ပေါ်ခဲ့ပြီးနောက် ထုတ်လုပ်သူများက လူထုကို တောင်းပန်ခဲ့သည်။",
-   "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-makers-apologize-durga-puja-fight-scene-1236986792/",
-   "published": "2026-12-31T09:16:24Z"
-  },
-  {
-   "id": "a-c9b6a98dc12d4b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Guatemala receives final US deportees as 73,000 return in 2026",
-   "title_my": "၂၀၂၆ ခုနှစ်တွင် လူ ၇၃,၀၀၀ ပြန်လည်ရောက်ရှိလာပြီးနောက် ဂွာတီမာလာနိုင်ငံသည် အမေရိကန်နိုင်ငံ၏ နောက်ဆုံးပြည်နှင်ဒဏ်ခံရသူများကို လက်ခံရရှိ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
-   "published": "2026-12-31T09:14:17Z"
-  },
-  {
-   "id": "a-d760c371cf62cf",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
-   "title_my": "တိုက်ရိုက်ထုတ်လွှင့်မှု - အိန္ဒိယထိန်းချုပ်ရာ ကက်ရှ်မီးယားတွင် နှင်းပြိုကျမှုကြောင့် လူ ၆၀ ခန့် သေဆုံးနိုင်ချေရှိ",
-   "summary_my": "အငြင်းပွားဖွယ် ဟိမဝန္တာဒေသရှိ ဂူရက်ဇ်ရွာတွင် နှင်းပြိုကျမှုကြောင့် လူ ၆၀ ခန့် သေဆုံးခဲ့ရဖွယ်ရှိသည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-   "published": "2026-12-31T09:03:59Z"
-  },
-  {
-   "id": "a-06c7ff05f886c6",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "UK political photographs of 2026 – in pictures",
-   "title_my": "၂၀၂၆ ခုနှစ်၏ ဗြိတိန်နိုင်ငံရေး ဓာတ်ပုံများ",
-   "summary_my": "Press Association ၏ အဓိကနိုင်ငံရေးဓာတ်ပုံဆရာ စတီဖန် ရူဆိုးက ယခုနှစ်အတွင်း သူအကြိုက်ဆုံး အခိုက်အတန့်များကို ရွေးချယ်ပြသထားသည်။",
-   "url": "https://www.theguardian.com/politics/gallery/2026/dec/31/uk-political-photographs-of-2026-in-pictures",
-   "published": "2026-12-31T09:00:47Z"
-  },
-  {
-   "id": "a-9ae6e44c04da25",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Books to look out for in 2027 – fiction",
-   "title_my": "2027 ခုနှစ်တွင် စောင့်ဖတ်သင့်သော ဝတ္ထုစာအုပ်များ",
-   "summary_my": "Kazuo Ishiguro၊ Ottessa Moshfegh နှင့် Percival Everett တို့၏ ဝတ္ထုအသစ်များသည် လာမည့်နှစ်အတွက် ထင်ရှားသည့် စာအုပ်များတွင် ပါဝင်သည်။",
-   "url": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction",
-   "published": "2026-12-31T09:00:47Z"
   }
  ]
 }
