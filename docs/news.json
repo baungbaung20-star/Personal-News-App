@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-01T13:03:30Z",
+ "updated": "2027-01-01T13:31:30Z",
  "articles": [
+  {
+   "id": "a-f97526023dfecb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran to host meeting with five regional countries: Why it matters",
+   "title_my": "အီရန်နိုင်ငံသည် ဒေသတွင်းနိုင်ငံ ၅ နိုင်ငံနှင့် အစည်းအဝေး ကျင်းပမည် - အဘယ်ကြောင့် အရေးပါသနည်း",
+   "summary_my": "အီရန်အပေါ် ထပ်မံတိုက်ခိုက်မှုများ ပြုလုပ်ခြင်းနှင့်ပတ်သက်၍ ဝါရှင်တန်ဒီစီက ကွဲပြားခြားနားသော သတင်းစကားများ ပေးပို့နေချိန်တွင် ကာตားနိုင်ငံ၏ အမီယာသည် ကြာသပတေးနေ့က Trump နှင့် ဖုန်းဖြင့် ဆွေးနွေးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+   "published": "2027-01-01T13:20:02Z"
+  },
+  {
+   "id": "a-51d10f0e9c2a0f",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
+   "title_my": "ပရီးမီးယားလိဂ် သတင်းများ - မာရက်စကာ ဂိုးသမားနှင့်ပတ်သက်၍ နောက်ဆုံးအချိန်မှ ဆုံးဖြတ်မည်၊ အလွန်ဆို ဖန်းတက်စီ ဘောလုံးပွဲ ပိတ်ပင်မှုအကြောင်း ပြော",
+   "summary_my": "စနေနေ့ လေ့ကျင့်ခန်းအပြီးတွင် Donnarumma ကို ပြန်လည်ခေါ်ယူသင့်မသင့် ဆုံးဖြတ်မည်ဟု Manchester City ၏ နည်းပြချုပ်က ပြောကြားသည်။",
+   "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+   "published": "2027-01-01T13:00:19Z"
+  },
   {
    "id": "a-c6fd94d5401c2a",
    "source": "The Verge",
@@ -29,6 +49,16 @@
    "title_my": "ဟေတီနိုင်ငံတွင် ရိုက်ကူးခဲ့သည့် Tribeca ရုပ်ရှင် ‘The Tropic Sun and His Eyes’ တွင် Wyclef Jean နှင့် Madeline Nelson တို့ အမှုဆောင်ထုတ်လုပ်သူများအဖြစ် ပါဝင်",
    "summary_my": "Fugees ပူးတွဲတည်ထောင်သူ Wyclef Jean နှင့် ဂီတအမှုဆောင်အရာရှိ Madeline Nelson တို့သည် 2026 Tribeca Festival တွင် ပြသခဲ့သော ဟေတီနိုင်ငံတွင် ရိုက်ကူးသည့် ရုပ်ရှင်တွင် အမှုဆောင်ထုတ်လုပ်သူများအဖြစ် ပါဝင်လာကြသည်။ ဤရုပ်ရှင်သည် ဟေတီ-အမေရိကန် ရုပ်ရှင်ထုတ်လုပ်သူ Elisee Junior St Preux ၏ ပထမဆုံး ဒါရိုက်တာအဖြစ် ရိုက်ကူးသည့်ဇာတ်ကားဖြစ်သည်။",
    "url": "https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827/",
+   "published": "2027-01-01T13:00:00Z"
+  },
+  {
+   "id": "a-a50bf715e48b6c",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Strange prehistoric squid was the chunkiest of its kind",
+   "title_my": "ចနဲ ဖြစ်သော ရှေးဦးခေတ် ပြည်ကြီးငါးသည် ၎င်း၏ အမျိုးအစားတွင် အထူဆုံး ဖြစ်ခဲ့",
+   "summary_my": "ပြည်ကြီးငါး မိသားစုဝင် ဆက်နွှယ်မှုတစ်ခုသည် ပတ်ဝန်းကျင်အသစ်တွင် ပိုမိုကြီးမားလာခဲ့သည်။",
+   "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
    "published": "2027-01-01T13:00:00Z"
   },
   {
@@ -2970,36 +3000,6 @@
    "summary_my": "ဘန်ဂယ်လ်အသင်းသည် ရေဗင််းအသင်းကို အနိုင်ယူပြီး ဇုန်ဗိုလ်လုပွဲကို ဆွတ်ခူးရန်အတွက် 10.5 မှတ်ဖြင့် အသာစီးရထားပြီး၊ ယင်းမှာ ၎င်းတို့၏ ပထမဆုံး ပန်းတိုင်ဖြစ်သည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50922447/bengals-afc-north-clinch-ravens",
    "published": "2026-12-31T12:20:19Z"
-  },
-  {
-   "id": "a-6a3f4c0704dd94",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Crowd cheers as off-duty officer detains suspect",
-   "title_my": "တာဝန်ချိန်မဟုတ်သည့် ရဲအရာရှိက သံသယရှိသူကို ဖမ်းဆီးစဥ် လူအုပ်ကြီးက အားပေးချီးကျူး",
-   "summary_my": "ထိုဆယ်ကျော်သက်လူငယ်သည် စက်ဘီးစီးကင်းလှည့်ရဲတစ်ဦး၏ လိုက်လံဖမ်းဆီးခြင်းကို ခံနေရကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cky99v47yz55o",
-   "published": "2026-12-31T12:18:39Z"
-  },
-  {
-   "id": "a-6a18511867ed77",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Giants explored reunion with QB Jones, who opted to stay in Atlanta",
-   "title_my": "သတင်းရင်းမြစ်များအဆိုအရ ဂျိုင်းယန့်စ်အသင်းသည် အတ္တလန္တားတွင် ဆက်နေရန် ဆုံးဖြတ်ခဲ့သော ကွာတားဘတ် ဂျုန်းစ်နှင့် ပြန်လည်ပေါင်းစည်းရန် ကြိုးပမ်းခဲ့",
-   "summary_my": "ဂျိုင်းယန့်စ်အသင်းသည် ယခုသီတင်းပတ်အစောပိုင်းတွင် ဒန်နီရယ် ဂျုန်းစ်နှင့် ပြန်လည်ပူးပေါင်းရန် ကြိုးပမ်းခဲ့ပြီး အတွေ့အကြုံရှိ ကွာတားဘတ်မှာ အသင်းပြောင်းရန် နီးစပ်ခဲ့သော်လည်း ဖယ်ကွန်ဇ်အသင်းတွင်သာ ဆက်လက်နေထိုင်ရန် ဆုံးဖြတ်ခဲ့ကြောင်း NFL နက်ဝิร์က သတင်းရင်းမြစ်များက ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50928261/sources-giants-explored-reunion-former-qb-daniel-jones",
-   "published": "2026-12-31T12:16:04Z"
-  },
-  {
-   "id": "a-026ab7ddcd9e4c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
-   "title_my": "သိပ္ပံပညာရှင်များ လုပ်ကြံသတ်ဖြတ်ခံရကြောင်း تهران က ဆို - အစ္စရေး၏ အီရန်နိုင်ငံတွင်း လုပ်ကြံသတ်ဖြတ်မှုသမိုင်း",
-   "summary_my": "လုပ်ကြံသတ်ဖြတ်မှုများသည် ပွင့်လင်းသော ပဋိပက္ခများနှင့်အတူ အစ္စရေး၏ လျှို့ဝှက်လုပ်ဆောင်ချက်များ ဆက်လက်ရှိနေမှုကို ဖော်ပြနေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
-   "published": "2026-12-31T12:12:55Z"
   }
  ]
 }
