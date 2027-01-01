@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-01T21:31:56Z",
+ "updated": "2027-01-01T22:01:36Z",
  "articles": [
+  {
+   "id": "a-55ae9ebb33ded6",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Ross Smith, Ryan Joyce and Luke Humphries book PDC world darts semi-final spots",
+   "title_my": "ရောစ့် စမစ်၊ ရိုင်ယန် ဂျွိုင်းနှင့် လု ဟမ်ဖရီးစ်တို့ PDC ကမ္ဘာ့ဒတ်စ်ပြိုင်ပွဲ ဆီမီးဖိုင်နယ်သို့ တက်လှမ်း",
+   "summary_my": "စမစ်နှင့် ဂျွိုင်းတို့သည် ပထမဆုံးအကြိမ်အဖြစ် နောက်ဆုံး ၄ ဦးစာရင်းသို့ တက်လှမ်းနိုင်ခဲ့ပြီး ဟမ်ဖရီးစ်က ဂิลဒင်းကို အနိုင်ယူကာ ဖြစ်နိုင်ချေရှိသော လစ်လာနှင့် ပွဲစဉ်ကို ဖန်တီးခဲ့သည်။ စမစ်သည် လွန်ခဲ့သော ၄ လအတွင်း အဓိကပြိုင်ပွဲကြီး ၂ ခုတွင် အနိုင်ရရှိခဲ့ပြီး ၎င်း၏ အောင်မြင်မှုကို ရရှိလာခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
+   "published": "2027-01-01T21:32:25Z"
+  },
+  {
+   "id": "a-f8233e434cb95d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "French police investigate new year explosion that injured dozens",
+   "title_my": "နှစ်သစ်ကူး ပေါက်ကွဲမှုကြောင့် လူဒါဇင်နှင့်ချီ ဒဏ်ရာရမှုကို ပြင်သစ်ရဲတပ်ဖွဲ့ စုံစမ်းစစ်ဆေး",
+   "summary_my": "ပြင်သစ်နိုင်ငံမြောက်ပိုင်းတွင် နှစ်သစ်ကူးကြိုဆိုသည့်ညက ပေါက်ကွဲမှုတစ်ခုဖြစ်ပွားခဲ့ပြီး လူ ၃၆ ဦး ဒဏ်ရာရရှိခဲ့ကာ ပြင်သစ်ရဲတပ်ဖွဲ့က အပျက်အစီးများကို စစ်ဆေးနေသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+   "published": "2027-01-01T21:27:54Z"
+  },
   {
    "id": "a-72fd1c6b0d427b",
    "source": "ESPN",
@@ -2980,26 +3000,6 @@
    "summary_my": "ခါတွမ်နှင့် အဒစ်စအာဘားအကြား တင်းမာမှုများ မြင့်တက်လာနေသည်။",
    "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
    "published": "2026-12-31T19:24:50Z"
-  },
-  {
-   "id": "a-34c030b3d1b9d5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "In rare move, Trump administration continues TPS legal status for Ukraine",
-   "title_my": "ရှားပါးသော လုပ်ရပ်တစ်ခုအနေဖြင့် ထမ့်အစိုးရက ယူကရိန်းအတွက် TPS ဥပဒေအရ အနေအထားကို ဆက်လက်ထားရှိ",
-   "summary_my": "အမေရိကန်ပြည်ထောင်စုသည် အငြင်းပွားဖွယ်ရာ လူဝင်မှုကြီးကြပ်ရေးဥပဒေစိုးမိုးရေး အစပျိုးမှုတစ်ခုအနေဖြင့် နိုင်ငံပေါင်း 15 နိုင်ငံအတွက် ယာယီကာကွယ်ထားသည့် အနေအထား (TPS) ကို အဆုံးသတ်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-   "published": "2026-12-31T19:18:22Z"
-  },
-  {
-   "id": "a-e9f3368c856873",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Nirvana Bassist Krist Novoselic Calls Socialism a ‘Hipster Thing’",
-   "title_my": "Nirvana တီးဝိုင်းမှ ဘေ့စ်ဂီတပညာရှင် Krist Novoselic က ဆိုရှယ်လစ်စနစ်ကို 'Hipster' လူငယ်ဆန်ဆန် အရာတစ်ခုဟု ဝေဖန်",
-   "summary_my": "ယူးဂိုးဆ្លပ်ဗားီးယား လူမျိုးရွှေ့ပြောင်းနေထိုင်သူများ၏ သားဖြစ်သူ Novoselic က ပြန်လည်ပေါ်ပေါက်လာသည့် နိုင်ငံရေးလှုပ်ရှားမှုများနှင့် ပတ်သက်၍ ၎င်းတို့သည် ဆိုဗီယက်ပြည်ထောင်စုကို မမှတ်မိကြတော့ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/nirvana-bassist-krist-novoselic-socialism-hipster-thing-1235685870/",
-   "published": "2026-12-31T19:11:30Z"
   }
  ]
 }
