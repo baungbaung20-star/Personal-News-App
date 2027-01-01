@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-01T22:16:17Z",
+ "updated": "2027-01-01T22:31:48Z",
  "articles": [
+  {
+   "id": "a-19c9dcd23f1fce",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+   "title_my": "နှင်းမုန်တိုင်းကြောင့် ပိတ်မိနေသော ခရီးသွားများအတွက် ဒေသခံများက အသက်ဆက်ရာဖြစ်လာ",
+   "summary_my": "အိန္ဒိယနိုင်ငံထိန်းချုပ်ရာ ကက်ရှ်မီးယားတွင် ပြင်းထန်သောနှင်းမုန်တိုင်းကြောင့် ပိတ်မိနေကြသည့် ခရီးသွားများသည် ဒေသခံများထံမှ ကြင်နာမှုနှင့် အကူအညီများကို ရရှိခဲ့ကြသည်ဟု ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
+   "published": "2027-01-01T22:23:24Z"
+  },
+  {
+   "id": "a-523bd96978f1c6",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Knight shines as Gloucester beat Bristol in snow",
+   "title_my": "ဘရစ္စတိုကို နှင်းထဲတွင် အနိုင်ယူခဲ့သည့် ግလောက်စတာပွဲစဉ်၌ တောက်ပခဲ့သော နိုက်",
+   "summary_my": "ဝီလ်နိုက်၏ ခြေစွမ်းပြမှုသည် ဆက်လက်တည်ရှိနေပြီး ဂလောက်စတာအတွက် တစ်ဦးတည်း အမှတ် ၄ မှတ်ရယူကာ ဘရစ္စတိုကို ၃၄-၅ ဖြင့် ဂိုးပြတ်အနိုင်ယူရာတွင် အဓိကပါဝင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o",
+   "published": "2027-01-01T22:15:47Z"
+  },
   {
    "id": "a-4bac879d6b1901",
    "source": "Variety",
@@ -10,6 +30,56 @@
    "summary_my": "နှစ်သစ်ကူးကာလ စထရီးမင်းလောကတွင် ရောဘတ်ပက်တင်ဆင်၏ ရုပ်ရှင်များဖြင့် စတင်လာသည်။ HBO Max တွင် ပက်တင်ဆင်ပါဝင်သည့် Primetime ရုပ်ရှင်ကို ကြည့်ရှုနိုင်မည်ဖြစ်သည်။",
    "url": "https://variety.com/lists/best-movies-streaming-january-2027/",
    "published": "2027-01-01T22:10:00Z"
+  },
+  {
+   "id": "a-126d76a59058c8",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+   "title_my": "အဲဗာတန်ကို အနိုင်ယူပြီး လိဒ်စ်အသင်း အဆင့် ၄ သို့ တက်လှမ်းကာ ဥရောပဝင်ခွင့်အတွက် မျှော်လင့်ချက် မြင့်တက်လာ",
+   "summary_my": "လိဒ်စ်အသင်းသည် ဥရောပဝင်ခွင့်အတွက် ဆက်လက်တိုက်ပွဲဝင်နေပြီး အဲဗာတန်အသင်းကို အနိုင်ယူကာ နှစ်သစ်ကို အကောင်းဆုံး စတင်နိုင်ခဲ့သည်။ အဲဗာတန်အသင်းမှာမူ လိဂ်ပွဲစဉ်များတွင် နိုင်ပွဲပျောက်ဆုံးနေသည်မှာ ၉ ပွဲဆက်ရှိလာခဲ့ပြီဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+   "published": "2027-01-01T22:03:05Z"
+  },
+  {
+   "id": "a-9bd8722e787fb7",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Connelly: Breaking down how every CFP quarterfinal was won",
+   "title_my": "ကွန်နယ်လ် - CFP ကွာတားဖိုင်နယ် ပွဲစဉ်တိုင်း မည်သို့ အနိုင်ရသွားသည်ကို သုံးသပ်ခြင်း",
+   "summary_my": "ကွာတားဖိုင်နယ်ပွဲစဉ်များတွင် အသင်းငယ်များ၊ ကစားဟန်အမျိုးမျိုးနှင့် ကြယ်ပွင့် QB များ ပါဝင်လာကြသည်။ ၎င်းတို့ မည်သို့ ယှဉ်ပြိုင်နေကြသည်ကို ဤနေရာတွင် ဖော်ပြထားပါသည်။",
+   "url": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
+   "published": "2027-01-01T21:57:46Z"
+  },
+  {
+   "id": "a-3c08e5b2caf8cb",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Giants end QB hunt, awarded waiver claim on veteran Wentz after Vikings exit",
+   "title_my": "ဗိုက်ကင်းစ်မှ ထွက်ခွာလာပြီးနောက် ဝင့်ဇ်ကို ခေါ်ယူကာ QB ရှာဖွေမှုကို အဆုံးသတ်လိုက်သည့် ဂျိုင်းယန့်စ်အသင်း",
+   "summary_my": "ဂျိုင်းယန့်စ်အသင်းသည် သောကြာနေ့တွင် ကွာတားဘက် ကာဆန်ဝင့်ဇ်ကို ခေါ်ယူခဲ့ပြီး ဂျေဂျေ မက်ကာသီကို ဒဏ်ရာစာရင်းသို့ ပို့ဆောင်ခဲ့သဖြင့် ၎င်းအနေဖြင့် အနည်းဆုံး ပွဲစဉ် ၄ ပွဲ လွဲချော်မည်ဖြစ်သည်။",
+   "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
+   "published": "2027-01-01T21:54:09Z"
+  },
+  {
+   "id": "a-ec51f91eb7b3c1",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Dunleavy: Porzingis' no-show was 'low-brow move,' put Warriors in tough spot",
+   "title_my": "ဒန်လေဗီ - ပေါဇင်းဂစ် မပေါ်လာခြင်းသည် ရုပ်ဆိုးအရှက်ကွဲစရာဖြစ်ပြီး ဝာရီယာစ်အသင်းကို အခက်တွေ့စေခဲ့သည်",
+   "summary_my": "ဝာရီယာစ်အသင်း၏ အထွေထွေမန်နေဂျာ မိုက်ဒန်လေဗီက စင်တာ ကယ်ဗင် ပေါဇင်းဂစ်၏ ရာသီကြိုပွဲစဉ်များမှ ပျက်ကွက်ခဲ့မှုသည် အသင်းကို အခက်တွေ့စေခဲ့သော ရုပ်ဆိုးသည့်လုပ်ရပ်ဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
+   "published": "2027-01-01T21:54:09Z"
+  },
+  {
+   "id": "a-7bbaf432e605b8",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Penguins' Malkin won't dress vs. Wild after missed meeting",
+   "title_my": "အစည်းအဝေးလွတ်သွားသဖြင့် ဝိုင်းလ်နှင့်ပွဲတွင် ပင်းကွင်းစ်တိုက်စစ်မှူး မာလ်ကင် ပါဝင်မည်မဟုတ်",
+   "summary_my": "ပစ်ဆတ်ဘတ် ပင်းကွင်းစ်အသင်း၏ တိုက်စစ်မှူး အက်ဗ်ဂျီနီ မာလ်ကင်သည် နံနက်ပိုင်းအသင်းအစည်းအဝေးသို့ မတက်ရောက်နိုင်ခဲ့သဖြင့် သောကြာနေ့တွင် မင်နီဆိုးတားနှင့် ယှဉ်ပြိုင်မည့်ပွဲ၌ လူစာရင်းတွင် ပါဝင်မည်မဟုတ်ပေ။",
+   "url": "https://www.espn.com/nhl/story/_/id/50940498/evgeni-malkin-dress-vs-wild-missed-meeting",
+   "published": "2027-01-01T21:54:09Z"
   },
   {
    "id": "a-812e4b17031c89",
@@ -2930,76 +3000,6 @@
    "summary_my": "ထိုင်းနိုင်ငံရှိ ဝပ်တาคီယန် ဘုန်းကြီးကျောင်းတွင် ကိုးကွယ်သူများ စုဝေးရောက်ရှိလာကြပြီး ဗုဒ္ဓဘာသာ နှစ်သစ်ကူး ရိုးရာဓလေ့အရ ခေါင်းတိုများအတွင်း လဲလျောင်းခဲ့ကြသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
    "published": "2026-12-31T19:53:38Z"
-  },
-  {
-   "id": "a-b8e968e50122ec",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Lana Del Rey Finally Announces Sister Albums ‘Stove’ and ‘You’ve Got a Friend’",
-   "title_my": "လာနာဒယ်ရေးက 'Stove' နှင့် 'You’ve Got a Friend' အမည်ရှိ အယ်လ်ဘမ်နှစ်ခုကို နောက်ဆုံးတွင် ကြေညာလိုက်ပြီ",
-   "summary_my": "ယင်းပေါ့ပ်စတားသည် သူမ၏ အလွန်မျှော်လင့်ထားကြသော အယ်လ်ဘမ်နှစ်ချပ်တွဲကို ကြာရှည်စွာစောင့်ဆိုင်းခဲ့ရပြီးနောက် တရားဝင်ကြေညာချက်ထုတ်ပြန်ကာ နှစ်သစ်ကို ကြိုဆိုလိုက်သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-youve-got-friend-album-track-list-1235685876/",
-   "published": "2026-12-31T19:49:58Z"
-  },
-  {
-   "id": "a-84d667f77366c7",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Black football pioneer Stacey dies aged 82",
-   "title_my": "အသားအရောင်ခွဲခြားမှု ဆန့်ကျင်ရေး ဘောလုံးရှေ့ဆောင် စတေစီ အသက် ၈၂ နှစ်အရွယ်တွင် ကွယ်လွန်",
-   "summary_my": "စတೀವ် စတေစီသည် ၁၉၆૬ ခုနှစ်တွင် Wrexham အသင်းအတွက် ပါဝင်ကစားခဲ့ပြီး အင်္ဂလိပ်ဘောလုံးလိဂ်တွင် ပါဝင်ကစားသည့် ပထမဆုံး အာဖရိက-အမေရိကန် သွေးပါသော ဘောလုံးသမား ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo",
-   "published": "2026-12-31T19:48:17Z"
-  },
-  {
-   "id": "a-bb9be8ab905f5c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Child killer Mary Bell has died, BBC understands",
-   "title_my": "ကလေးသူငယ်များကို သတ်ဖြត់ခဲ့သူ မယ်ရီဘဲလ် ကွယ်လွန်သွားပြီဖြစ်ကြောင်း BBC က နားလည်သိရှိရ",
-   "summary_my": "ဘဲလ်သည် 1968 ခုနှစ်က နယူးကာဆယ်အွန်တိုင်းမြို့တွင် အသက် 4 အရွယ် မာတင်ဘရောက်နှင့် အသက် 3 အရွယ် ဘရိုင်ယန်ဟောင်းတို့ ကလေးငယ်နှစ်ဦးကို သတ်ဖြត់ခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo",
-   "published": "2026-12-31T19:47:56Z"
-  },
-  {
-   "id": "a-1e657b8e0bbba1",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Pete Townshend Says the Who Are Working on a New Album Due in 2027",
-   "title_my": "The Who အဖွဲ့သည် 2027 ခုနှစ်တွင် ထွက်ရှိမည့် အယ်လ်ဘမ်အသစ်တစ်ခုကို လုပ်ဆောင်နေကြောင်း ပိတ်တောင်းရှန်းက ပြောကြား",
-   "summary_my": "\"မနေ့ကတော့ ရော့ဂျာ ငြင်းပယ်ဖို့အတွက် ဖြစ်နိုင်ချေရှိတဲ့ သီချင်းတွေအတွက် ဘလူးစ်တီးခတ်ဖို့နဲ့ ဒီမိုတေးသွားတွေ စတင်ဖန်တီးဖို့ ကျွန်တော့်စတူဒီယိုမှာ ပထမဆုံးနေ့ပါပဲ (ဟားဟား)\" ဟု ဂီတပညာရှင်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/the-who-new-album-2027-pete-townshend-1235685908/",
-   "published": "2026-12-31T19:43:37Z"
-  },
-  {
-   "id": "a-03d054c8497b2a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cuba opposition leader released after 57-hour detention, NGO says",
-   "title_my": "ကျူးဘား အတိုက်အခံခေါင်းဆောင် ၅၇ နာရီကြာ ထိန်းသိမ်းခံရပြီးနောက် ပြန်လည်လွတ်မြောက်လာကြောင်း NGO ပြော",
-   "summary_my": "ကျူးဘားအာဏာပိုင်များသည် အစိုးရကိုဆန့်ကျင်သူ คွესตา โมรูอา အား ထိန်းသိမ်းထားရာမှ အကန့်အသတ်မရှိ အိမ်အကျယ်ချုပ်သို့ ပြောင်းရွှေ့လိုက်ကြောင်း အစိုးရမဟုတ်သော အဖွဲ့အစည်းတစ်ခုက ဆိုသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
-   "published": "2026-12-31T19:42:42Z"
-  },
-  {
-   "id": "a-6eda923c9e03e2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Peter Walker, Marlboro Man and ‘Somerset’ Actor, Dies at 99",
-   "title_my": "Marlboro Man နှင့် 'Somerset' ရုပ်ရှင်သရုပ်ဆောင် ပီတာဝေါ်ကာ အသက် 99 နှစ်အရွယ်တွင် ကွယ်လွန်",
-   "summary_my": "1950 ခုနှစ်များက \"Marlboro Man\" ကြော်ငြာ၏ မျက်နှာဖုံးနှင့် သရုပ်ဆောင်ဖြစ်သူ ပီတာဝေါ်ကာသည် ဒီဇင်ဘာ 12 ရက်နေ့က ကွန်နက်တီကတ်ပြည်နယ်ရှိ West Haven VA ဆေးရုံတွင် ကွယ်လွန်သွားခဲ့သည်။ သူသည် ကွယ်လွန်ချိန်တွင် အသက် 99 နှစ် ရှိပြီဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749/",
-   "published": "2026-12-31T19:40:45Z"
-  },
-  {
-   "id": "a-a1e8725328a24e",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "AI is coming up with math that even experts find strange",
-   "title_my": "ကျွမ်းကျင်သူများပင် အံ့သြရသည့် သင်္ချာပုံစံအသစ်များကို AI ဖန်တီးလာ",
-   "summary_my": "AI သည် ထူးဆန်းသော သင်္ချာပုံစံအသစ်များ အပါအဝင် ၎င်း၏ ကိုယ်ပိုင် အယူအဆများကို စတင်ဖန်တီးလာနိုင်ဖွယ်ရှိသည်။",
-   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-   "published": "2026-12-31T19:27:58Z"
   }
  ]
 }
