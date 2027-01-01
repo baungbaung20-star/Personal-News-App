@@ -1,6 +1,16 @@
 {
- "updated": "2027-01-01T02:31:44Z",
+ "updated": "2027-01-01T03:02:08Z",
  "articles": [
+  {
+   "id": "a-616f10f1997986",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Tornado hits LA as powerful storm upends California New Year celebrations",
+   "title_my": "ကယ်လီဖိုးနီးယားတွင် အပြင်းအထန် မုန်တိုင်းတိုက်ခတ်ပြီး နှစ်သစ်ကူးပွဲတော်များကို ထိခိုက်စေကာ LA ကို ဆိုင်ကလုန်းမုန်တိုင်း ဝင်ရောက်",
+   "summary_my": "တောင်ပိုင်းကယ်လီဖိုးနီးယားပြည်နယ်သည် ဆက်လက်ဖြစ်ပေါ်နေသော မိုးသည်းထန်စွာရွာသွန်းမှု၊ လေပြင်းတိုက်ခတ်မှုနှင့် ဖြစ်နိုင်ချေရှိသော ရေကြီးရေလျှံမှုများကို ကြိုတင်ပြင်ဆင်လျက်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+   "published": "2027-01-01T02:52:11Z"
+  },
   {
    "id": "a-bbe633368a7694",
    "source": "Variety",
@@ -12,6 +22,26 @@
    "published": "2027-01-01T02:30:00Z"
   },
   {
+   "id": "a-4a15f3a295d89a",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Mitchell Starc drops fitness hint ahead of must-win Sydney Test against New Zealand",
+   "title_my": "နယူးဇီလန်နှင့် ကစားမည့် ဆစ်ဒနီ တက်စ်ပွဲစဉ်မတိုင်မီ မစ်ချယ်စတาร์့ ကြံ့ခိုင်မှုအခြေအနေ အရိပ်အမြွက်ပြ",
+   "summary_my": "စတาร์့သည် ဟမ်စတริงဒဏ်ရာကြောင့် MCG တက်စ်ပွဲစဉ်ကို လွဲချော်ခဲ့သော်လည်း SCG ပွဲစဉ်အတွက် ပြန်လည်ပါဝင်လာနိုင်ဖွယ်ရှိသည်။",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/mitchell-starc-drops-fitness-hint-ahead-of-must-win-sydney-test-against-new-zealand",
+   "published": "2027-01-01T02:27:02Z"
+  },
+  {
+   "id": "a-51592bf72dd0aa",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+   "title_my": "ဂျာမန် အမ်ပေး၏ ရေယာဉ်မတော်တဆမှုကြောင့် သေဆုံးမှုကို ဗစ်တိုးရီးယား ရဲတပ်ဖွဲ့၏ ရေကြောင်း စုံစမ်းစစ်ဆေးရေး ယူနစ်က စစ်ဆေးမည်",
+   "summary_my": "အသက် 31 နှစ်အရွယ် ဟောသုန်းကြယ်ပွင့်သည် မာရေးမြစ်ပေါ်တွင် အမြန်ရေယာဉ် တိမ်းမှောက်မှုကြောင့် ယခုသီတင်းပတ်အတွင်း ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+   "published": "2027-01-01T02:26:31Z"
+  },
+  {
    "id": "a-94fda271b25050",
    "source": "ESPN",
    "category": "sport",
@@ -20,6 +50,16 @@
    "summary_my": "",
    "url": "https://www.espn.com/nfl/story/_/id/50931762/nfl-thursday-night-football-ravens-bengals-week-17",
    "published": "2027-01-01T02:19:15Z"
+  },
+  {
+   "id": "a-7719453b97bd91",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+   "title_my": "ကျူးဘားနှင့် ဆက်ဆံရေးကို ပစ်မှတ်ထားရန် အေးစက်စက်စစ်ပွဲခေတ် ကွန်မြူနစ်ဆန့်ကျင်ရေး ဥပဒေကို ထရမ့် အသက်သွင်း",
+   "summary_my": "1954 ခုနှစ် ကွန်မြူနစ် ထိန်းချုပ်ရေးအက်ဥပဒေအား မည်သို့ ကျင့်သုံးရမည်ကို အမေရိကန် ရှေ့နေချုပ်က ဆုံးဖြတ်မည်ဖြစ်ကြောင်း သမ္မတ၏ မှတ်စုတိုတွင် ဖော်ပြထားသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+   "published": "2027-01-01T02:18:25Z"
   },
   {
    "id": "a-7a0dd46b608287",
@@ -2642,6 +2682,16 @@
    "published": "2026-12-31T07:24:23Z"
   },
   {
+   "id": "a-ac0bc466c3b7f2",
+   "source": "BBC News",
+   "category": "tech",
+   "title_en": "Trump signs legislation to ban Chinese cars from US market",
+   "title_my": "အမေရိကန်ဈေးကွက်အတွင်း တရုတ်ကားများကို တားမြစ်သည့် ဥပဒေကြမ်းကို ထရမ့် လက်မှတ်ရေးထိုး",
+   "summary_my": "ယခုလုပ်ရပ်သည် အမျိုးသားလုံခြုံရေးနှင့် အလုပ်အကိုင်ဆိုင်ရာ စိုးရိမ်ပူပန်မှုများကြောင့် ဆယ်စုနှစ်များစွာအတွင်း ဝါရှင်တန်၏ အကြီးမားဆုံး မော်တော်ယာဉ်လုပ်ငန်းဆိုင်ရာ ဆောင်ရွက်ချက်များထဲမှ တစ်ခုဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+   "published": "2026-12-31T07:20:23Z"
+  },
+  {
    "id": "a-82a69608fc22fa",
    "source": "Al Jazeera",
    "category": "world",
@@ -2950,56 +3000,6 @@
    "summary_my": "ယနေ့အတွက် အာကာသဓာတ်ပုံ (APOD) တွင် စကြဝဠာ၏ လှပသောပုံရိပ်များနှင့် နက္ခတ္တဗေဒပညာရှင်များ၏ ရှင်းလင်းချက်များကို နေ့စဉ်ဖော်ပြပေးနေပါသည်။",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
    "published": "2026-12-31T05:05:00Z"
-  },
-  {
-   "id": "a-07f34b85bdd79e",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
-   "title_my": "‘AI ရဲ့အပျက်အစီးတွေကြားမှာ ရင်းနှီးမှုအပေါ် ကျွန်ုပ်တို့ရဲ့နက်နဲတဲ့ဝိညာဉ်ရေးရာလိုအပ်ချက်တွေ မြှုပ်နှံခံနေရပါတယ်’ - Cults, daddies နဲ့ doomsday တို့အကြောင်းကို ပြောပြတဲ့ အန်ဒရူးဂါဖီး",
-   "summary_my": "ဂါဖီးသည် နည်းပညာလုပ်ငန်းစုကြီး၏ အာဏာရှင်အဖြစ်သို့ရောက်ရှိလာပုံကို ရေးသားထားသော Simon Rich ၏ Artificial ဇာတ်လမ်းတွင် OpenAI အကြီးအကဲ Sam Altman အဖြစ် သရုပ်ဆောင်ထားသည်။ ၎င်းတို့သည် ဗန်ပိုင်းယားဝါဒ၊ ဟင်းချက်နည်းများနှင့် AI ကပ်ဘေးအပေါ် သတိပြုမိမှုနှေးကွေးခြင်းတို့အကြောင်း ဆွေးနွေးခဲ့ကြသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
-   "published": "2026-12-31T05:00:44Z"
-  },
-  {
-   "id": "a-d89e4f81cfc268",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Netflix Launches Chinese Sci-Fi Drama ‘We Live in Nanjing’ Day-and-Date With Youku Premiere",
-   "title_my": "နာ့ဖ်လစ်ဇ် (Netflix) သည် တရုတ်သိပ္ပံစိတ်ကူးယဉ်ဇာတ်လမ်းတွဲ ‘ဝီလစ်ဗ်အင်နန်ကျင်း’ (We Live in Nanjing) ကို ယုခူ (Youku) ရုပ်သံလွှင့်ချိန်နှင့် တရက်တည်း တင်ဆက်",
-   "summary_my": "နာ့ဖ်လစ်ဇ် (Netflix) သည် တရုတ်သိပ္ပံစိတ်ကူးယဉ်ဇာတ်လမ်းတွဲကို တရုတ်နိုင်ငံတွင် ယုခူမှ ပထမဆုံးပြသသည့်နေ့၌ပင် ကမ္ဘာတစ်ဝန်း စတင်ထုတ်လွှင့်ခဲ့သည်။ အပိုင်း ၁၂ ပိုင်းပါဝင်သည့် ယင်းဇာတ်လမ်းတွဲကို ဒီဇင်ဘာ ၃၁ ရက်တွင် နာ့ဖ်လစ်ဇ်၊ ယုခူနှင့် ဗီကီ (Viki) တို့တွင် စတင်ပြသခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991/",
-   "published": "2026-12-31T05:00:00Z"
-  },
-  {
-   "id": "a-ffa7db68679011",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Counting Down to 2027: One",
-   "title_my": "၂၀၂၇ ခုနှစ်သို့ ရေတွက်ခြင်း- တစ်",
-   "summary_my": "နယူးဇီလန်နိုင်ငံ တောင်ပိုင်းကျွန်းပေါ်တွင် ဖြစ်ပေါ်နေသည့် ရှည်လျားသော မှန်ဘီလူးပုံစံ မိုးတိမ်တိုက်ကြီးသည် \"1\" ဂဏန်းပုံစံ ဖြစ်ပေါ်နေသည်။",
-   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
-   "published": "2026-12-31T05:00:00Z"
-  },
-  {
-   "id": "a-f72bce026c281c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Antonio Guterres bids farewell as the UN Secretary-General",
-   "title_my": "ကုလသမဂ္ဂအထွေထွေအတွင်းရေးမှူးချုပ်အဖြစ်မှ အန်တိုနီယို ဂူတာရက်စ် နှုတ်ဆက်ထွက်ခွာ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
-   "published": "2026-12-31T04:54:22Z"
-  },
-  {
-   "id": "a-46611c26af5e4e",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
-   "title_my": "အိန္ဒိယခရီးစဉ်အတွက် နာသန် လိုင်ယန် ပါဝင်လာနိုင်ပြီး နည်းပြက စမစ်ကို ဆက်ကစားရန် တိုက်တွန်း",
-   "summary_my": "ဩစတြေးလျအသင်းသည် လာမည့်လတွင် စတင်မည့် အိန္ဒိယခရီးစဉ်အတွက် ဝါရင့် ಸ್ပင်းဘိုးလား နာသန် လိုင်ယန်ကို အသင်းတွင် ပြန်လည်ထည့်သွင်းရန် စီစဉ်နေသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
-   "published": "2026-12-31T04:37:39Z"
   }
  ]
 }
