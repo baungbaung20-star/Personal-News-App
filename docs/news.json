@@ -1,6 +1,36 @@
 {
- "updated": "2027-01-01T23:02:01Z",
+ "updated": "2027-01-01T23:31:21Z",
  "articles": [
+  {
+   "id": "a-a1ae068b7b15f4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
+   "title_my": "သတင်းစာများ - 'နိုင်ဂျယ် လျှို့ဝှက်လက်ထပ်' နှင့် 'ရေနံအတွက် အာဏာလုပွဲ'",
+   "summary_my": "နိုက်ဂျယ် ဖာရေ့ဂ်၏ လက်ထပ်ပွဲနှင့် စွမ်းအင်ကဏ္ဍအပေါ် စိုးရိမ်ပူပန်မှုများသည် သတင်းစာမျက်နှာဖုံးများစွာတွင် ပါဝင်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw4ggk8534dxo",
+   "published": "2027-01-01T23:21:41Z"
+  },
+  {
+   "id": "a-1f5b9184053b8e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+   "title_my": "အဓိကကစားသမား ရိုက်စ်သည် အာဆင်နယ်အသင်း၏ 'သာမိုစတက်' ဖြစ်သည်ဟု အာတီတာ ပြော",
+   "summary_my": "အာဆင်နယ်နည်းပြ မီเกယ် အာတီတာက ကွင်းလယ်လူ ဒီကလန် ရိုက်စ်သည် အသင်း၏ 'သာမိုစတက်' (ထိန်းညှိပေးသူ) ဖြစ်သည်ဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo",
+   "published": "2027-01-01T23:17:56Z"
+  },
+  {
+   "id": "a-0e73b417719db2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+   "title_my": "တီဟီရန်၊ မက်ရှက်နှင့် အီရန်မြို့ကြီးများတွင် ပေါက်ကွဲသماများ ကြားရ",
+   "summary_my": "အစ္စရေး၏ တိုက်လေယာဉ် ဒါဇင်ပေါင်းများစွာသည် အစ္စရေးမြောက်ပိုင်းရှိ ၎င်းတို့၏ စခန်းများမှ ပျံသန်းထွက်ခွာသွားပြီဖြစ်ကြောင်း ਅልဂျာဇီးယား သတင်းထောက်များက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+   "published": "2027-01-01T23:14:56Z"
+  },
   {
    "id": "a-b8e1f1fd3c57c4",
    "source": "BBC News",
@@ -2970,36 +3000,6 @@
    "summary_my": "အာဖဂန်နယ်စပ်အနီး ဘာလိုချစ္စတန်ရှိ လုံခြုံရေးကင်းစခန်းတစ်ခု ဒရုန်းဖြင့် တိုက်ခိုက်ခံရမှုကြောင့် စစ်သား ၁၈ ဦး သေဆုံးခဲ့ကြောင်း စစ်တပ်က ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
    "published": "2026-12-31T20:46:16Z"
-  },
-  {
-   "id": "a-b3b25492f462f0",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Arsenal to rival Chelsea for Scott - Friday's gossip",
-   "title_my": "Scott ကိုခေါ်ယူရန် Chelsea နှင့် အပြိုင်ကြိုးပမ်းမည့် Arsenal - သောကြာနေ့ သတင်းများ",
-   "summary_my": "Alex Scott ကိုခေါ်ယူရန် Chelsea နှင့် Arsenal တို့ အပြိုင်ကြိုးပမ်းနေကြပြီး RB Leipzig က Antonio Nusa ၏ တန်ဖိုးကို တိုးမြှင့်သတ်မှတ်လိုက်ကာ Bayern Munich ကလည်း Rio Ngumoha ကို စိတ်ဝင်စားကြောင်း Liverpool သို့ တရားဝင် အကြောင်းကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o",
-   "published": "2026-12-31T20:39:11Z"
-  },
-  {
-   "id": "a-b87586cefccdab",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-   "title_my": "ဒရုန်းဖြင့် တိုက်ခိုက်မှုအသစ်ဖြစ်ပွားပြီးနောက် စစ်ဆင်ရေးများ ပိုမိုပြင်းထန်လာမည်ဟု ကိုလံဘီယာ သမ္မတ သတိပေး",
-   "summary_my": "FARC ခွဲထွက်အုပ်စုနှင့် ဆက်နွှယ်နေသည့် လက်နက်ကိုင်အဖွဲ့တစ်ဖွဲ့၏ တိုက်ခိုက်မှုကြောင့် စစ်သား ၂ ဦး သေဆုံးခဲ့ကြောင်း သမ္မတ Abelardo de la Espriella က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-   "published": "2026-12-31T20:34:16Z"
-  },
-  {
-   "id": "a-f58aa5c8e53a9a",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Gurez avalanche in Kashmir region reported days after it struck",
-   "title_my": "ကက်ရှ်မီးယားဒေသ Gurez တွင် နှင်းကျပိတ်ဆို့မှုဖြစ်ပွားပြီး ရက်အနည်းငယ်အကြာမှ သတင်းထုတ်ပြန်",
-   "summary_my": "ဒီဇင်ဘာ ၂၇ ရက်က နှင်းကျပိတ်ဆို့မှုများ ဖြစ်ပွားခဲ့ပြီးနောက် အိန္ဒိယထိန်းချုပ်ရာ ကက်ရှ်မီးယားရှိ Gurez တောင်ကြားတွင် ကယ်ဆယ်ရေးလုပ်ငန်းများ ဆက်လက်လုပ်ဆောင်နေသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-   "published": "2026-12-31T20:28:53Z"
   }
  ]
 }
