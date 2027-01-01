@@ -1,6 +1,76 @@
 {
- "updated": "2027-01-01T14:01:42Z",
+ "updated": "2027-01-01T14:31:30Z",
  "articles": [
+  {
+   "id": "a-105b8fe6a2c24a",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Raye Closes Out the Year With Plenty of ‘Joy’ on ‘Dick Clark’s New Year’s Rockin’ Eve’",
+   "title_my": "Dick Clark’s New Year’s Rockin’ Eve ပွဲတွင် Raye သည် 'Joy' သီချင်းဖြင့် နှစ်သစ်ကို အဆုံးသတ်ခဲ့",
+   "summary_my": "အကောင်းမြင်စိတ်အပြည့်ရှိသော This Music May Contain Hope တစ်ကိုယ်တော်သီချင်းကို ဖျော်ဖြေရန် အဆိုတော်၏ ညီအစ်မများဖြစ်ကြသော Amma နှင့် Absolutely တို့ ပါဝင်လာခဲ့ကြသည်။",
+   "url": "https://www.rollingstone.com/music/music-news/raye-performs-joy-new-years-rockin-eve-1235685270/",
+   "published": "2027-01-01T14:26:36Z"
+  },
+  {
+   "id": "a-7cf60a69c91b72",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+   "title_my": "နှစ်သစ်ကူး အပစ်အခတ်ရပ်စဲရေးကာလအတွင်း ရုရှား၏ တိုက်ခိုက်မှုများကြောင့် ယူကရိန်းတွင် လူ ၆ ဦး သေဆုံးကြောင်း ကိယက်ဗ်က ဆို",
+   "summary_my": "ဗုဒ္ဓဟူးနေ့ ညနေပိုင်းက ၄၈ နာရီကြာ အပစ်အခတ်ရပ်စဲရေး စတင်ခဲ့ချိန်မှစ၍ အရပ်သား ၆ ဦး သေဆုံးခဲ့ကြောင်း ယူကရိန်းစစ်တပ်က ပြောကြားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o",
+   "published": "2027-01-01T14:22:43Z"
+  },
+  {
+   "id": "a-f9a914f6df5bcf",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+   "title_my": "ကနေဒါကားများအပေါ် အခွန်တိုးမြှင့်ကောက်ခံသည့် ထရမ့်: ကုန်သွယ်ရေးစစ်ပွဲ မည်သို့ အရှိန်မြင့်လာရခြင်း ဖြစ်သနည်း",
+   "summary_my": "ကုန်သွယ်ရေးသဘောတူညီချက်အရ ကာကွယ်ပေးထားခဲ့သော အစိတ်အပိုင်းများကို ယခုအခါ အခွန်ကောက်ခံတော့မည်ဖြစ်ရာ အခက်အခဲကြုံနေရသော ကနေဒါ၏ ကားစက်ရုံများအပေါ် ဖိအားပိုမိုသက်ရောက်လာစေသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+   "published": "2027-01-01T14:16:47Z"
+  },
+  {
+   "id": "a-a4dcfac6ca89d9",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Watch Carly Rae Jepsen Perform ‘GTA 6’ Hit ‘Run Away With Me’ for ‘New Year’s Rockin’ Eve’",
+   "title_my": "New Year’s Rockin’ Eve ပွဲတွင် GTA 6 ၏ နာမည်ကြီး 'Run Away With Me' သီချင်းကို Carly Rae Jepsen ဖျော်ဖြေမှုကို ကြည့်ရှုပါ",
+   "summary_my": "အဆိုတော်သည် Day and Night အသစ်ထွက်ရှိထားသော ალဘမ်နှင့်အတူ အောင်မြင်သောနှစ်တစ်နှစ်ကို အဆုံးသတ်ခဲ့ပြီး ရှေးဟောင်းသီချင်းတစ်ပုဒ်မှာလည်း စာရင်းထိပ်ဆုံးသို့ ပြန်လည်ရောက်ရှိလာခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/carly-rae-jepsen-performs-run-away-with-me-new-years-eve-1235685289/",
+   "published": "2027-01-01T14:11:52Z"
+  },
+  {
+   "id": "a-2a237d265509a3",
+   "source": "Ars Technica",
+   "category": "tech",
+   "title_en": "Disney rings in the new year with full trailer for Ahsoka S2",
+   "title_my": "Ahsoka ရာသီ ၂ ၏ နောက်ခံဇာတ်ဝင်ကြေညာချက်အပြည့်အစုံဖြင့် Disney က နှစ်သစ်ကို ကြိုဆို",
+   "summary_my": "\"ကျွန်မမှာ အမြင်အာရုံတစ်ခု ရှိခဲ့တယ်။ ဘုရားသတွေ၊ စစ်ပွဲတွေနဲ့ မှောင်မိုက်တဲ့ဘက်ခြမ်းကို ကျွန်မ မြင်ခဲ့ရတယ်။\"",
+   "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+   "published": "2027-01-01T14:11:07Z"
+  },
+  {
+   "id": "a-6e0b3c8f86a362",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+   "title_my": "Shaw နှင့် Maguire တို့၏ စာချုပ်ဆွေးနွေးပွဲများအတွက် ယခုအချိန်သည် မသင့်လျော်သေးကြောင်း Pochettino ပြော",
+   "summary_my": "မန်ချက်စတာယူနိုက်တက်နည်းပြ မော်ရီစီယို ပိုချက်တီနိုက ဟယ်ရီ မက်ဂွဲယားနှင့် លូក ရှော တို့ကို ချီးကျူးခဲ့သော်လည်း စာချုပ်ဆွေးနွေးမှုများကို လက်ရှိတွင် ဦးစားပေးလုပ်ဆောင်နေခြင်း မရှိဟု ဆိုသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo",
+   "published": "2027-01-01T14:09:28Z"
+  },
+  {
+   "id": "a-2059a0741880d5",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Pochettino thanks Pogba for defence of Manchester United squad from pundit barbs",
+   "title_my": "မန်ယူနိုက်တက်အသင်းကို ဝေဖန်သူများထံမှ ကာကွယ်ပေးခဲ့သည့်အတွက် ပေါ့ဘာကို Pochettino ကျေးဇူးတင်ရှိ",
+   "summary_my": "ယူနိုက်တက်အသင်း၏ ကစားသမားဟောင်းများက အသင်းကို ဖျက်ဆီးနေသည်ဟု ပြင်သစ်လူမျိုး နည်းပြက ပြောကြားခဲ့ပြီး ပိုချက်တီနိုက အသင်းကို ထደုချပေးခဲ့သည့် ပေါ့ဘာကို ကျေးဇူးတင်ရှိကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2027/jan/01/pochettino-thanks-pogba-for-defence-of-manchester-united-squad-from-pundit-barbs",
+   "published": "2027-01-01T14:00:21Z"
+  },
   {
    "id": "a-27581d0d6130af",
    "source": "Rolling Stone",
@@ -9,6 +79,16 @@
    "title_my": "လွန်ခဲ့သော နှစ် ၅၀ က - Genesis အဖွဲ့ 'Wind & Wuthering' ခရီးစဉ်ကို စတင်ပြီး ဒရမ်သမားအသစ်ကို မိတ်ဆက်",
    "summary_my": "လန်ဒန်မြို့ Rainbow Theatre တွင် ပြုလုပ်သော ဂီတပွဲသည် Frank Zappa နှင့် Weather Report တို့နှင့် လက်တွဲခဲ့ဖူးသည့် Chester Thompson ကို Genesis ပရိသတ်များထံ မိတ်ဆက်ပေးခဲ့သည်။",
    "url": "https://www.rollingstone.com/music/music-features/50-years-ago-genesis-wind-wuthering-tour-1235678488/",
+   "published": "2027-01-01T14:00:00Z"
+  },
+  {
+   "id": "a-8ae0750b5fdb10",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+   "title_my": "Bela Lugosi ၏ Dracula နှင့် Boris Karloff ၏ Frankenstein တို့ ယခုအခါ အများပြည်သူဆိုင်ရာ ပိုင်ဆိုင်မှုများ ဖြစ်လာ",
+   "summary_my": "နှစ်သစ်သည် သင့်အတွက်သာမက မူပိုင်ခွင့်သက်တမ်းကုန်ဆုံးသွားသော လက်ရာများအတွက်ပါ အစသစ်တစ်ခုကို ဖော်ဆောင်ပေးနေပါသည်။ ယခုနှစ်တွင် ၁၉၃၁ ခုနှစ်မှ ထင်ရှားသော ရုပ်ရှင်များ၊ စာအုပ်များ၊ သီချင်းများနှင့် အနုပညာလက်ရာများအပြင် ၁၉၂၆ ခုနှစ်မှ အသံသွင်းမှုများကို အမေရိကန်နိုင်ငံတွင် အလွတ်လပ်လော့ ပြန်လည်အသုံးပြုနိုင်ပြီ ဖြစ်သည်။",
+   "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
    "published": "2027-01-01T14:00:00Z"
   },
   {
@@ -590,6 +670,16 @@
    "summary_my": "ဂျိုး ဘာရိုး ဦးဆောင်သော စင်ဆီနာတီ ဘင်္ဂတီးလ်စ် အသင်းသည် ဘော်တီမိုး ရေဗင်စ် အသင်းကို အချိန်ပိုတွင် အနိုင်ယူကာ NFL ပလေးအောဖ့် နေရာကို ရယူနိုင်ခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o",
    "published": "2027-01-01T09:14:52Z"
+  },
+  {
+   "id": "a-31d5823e014c1b",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+   "title_my": "အריקမုန်တိုင်းကြောင့် ဗြိတိန်နိုင်ငံ၏ အချို့ဒေသများတွင် နှစ်သစ်ကူးနေ့အတွက် မိုးကြိုးနှင့် နှင်းကျမည့် သတိပေးချက်များ ထွက်ပေါ်",
+   "summary_my": "နှစ်သစ်ကူးပွဲတော်များကို ဆင်နွှဲနေကြစဉ် နှင်း၊ ရေခဲနှင့် လေပြင်းတိုက်ခတ်မှုများ ဖြစ်ပေါ်မည်ဟု ခန့်မှန်းထားသည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+   "published": "2027-01-01T09:03:55Z"
   },
   {
    "id": "a-022ec2f8403bcc",
@@ -2910,96 +3000,6 @@
    "summary_my": "အင်္ဂလန်အသင်းက မက္ကဆီကိုကို နိုင်ခဲ့သော်လည်း အာဂျင်တီးနားကို ရှုံးနိမ့်ခဲ့ပြီး ကိန်းဘရစ်ချ်အသင်း တန်းတက်နိုင်ခဲ့ကာ ආဆင်နယ်အသင်းက ပရီးမီးယားလိဂ် ချန်ပီယံဆု ရရှိခဲ့သည်။ ယနေ့သည် နှစ်သစ်ကူးညဖြစ်ပြီး လွန်ခဲ့သော နှစ် ၃၀ က ကျွန်တော့်အတွက် ပို၍အဓိပ္ပာယ်ရှိခဲ့သည့် နေ့တစ်နေ့ ဖြစ်ခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
    "published": "2026-12-31T13:38:59Z"
-  },
-  {
-   "id": "a-c2774e20d121e6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Dozens killed after avalanche buries village in Kashmir",
-   "title_my": "ကက်ရှ်မီးယားရှိ ရွာတစ်ရွာကို နှင်းတောင်ပြိုကျမှု ဖုံးလွှမ်းသွားခဲ့ပြီး လူဒါဇင်နှင့်ချီ သေဆုံး",
-   "summary_my": "ကက်ရှ်မီးယားဒေသ ဂူရက် ရေဝေရေလဲဒေသရှိ လူသူအရောက်အပေါက်နည်းပါးသော ကျေးရွာတစ်ရွာကို နှင်းတောင်ပြိုကျမှု ဖုံးလွှမ်းသွားခဲ့ခြင်းကြောင့် အနည်းဆုံး လူ ၆၅ ဦး သေဆုံးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-   "published": "2026-12-31T13:28:38Z"
-  },
-  {
-   "id": "a-2e86033ab1c85e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Protests rock Indian city over ‘AI-generated exam paper’",
-   "title_my": "AI ဖြင့် ထုတ်လုပ်ထားသော စာမေးပွဲမေးခွန်းကြောင့် အိန္ဒိယမြို့တွင် ကန့်ကွက်ဆန္ဒပြမှုများ ဖြစ်ပွား",
-   "summary_my": "အိန္ဒိယနိုင်ငံ၊ ပရာယဂ်ရာဂျ်မြို့တွင် အေအိုင် (AI) ဖြင့် ထုတ်လုပ်ထားသည်ဆိုသော စာမေးပွဲမေးခွန်းစာရွက်များကြောင့် ဆရာဖြစ်လိုသူ ရာပေါင်းများစွာ ဆန္ဒပြလျက် ရှိကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
-   "published": "2026-12-31T13:28:29Z"
-  },
-  {
-   "id": "a-28858f802e7914",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
-   "title_my": "“ကျွန်တော် အဲဒါ ပြီးဆုံးသွားချင်ပါပြီ”: ဟာဗားနားရှိ အမေရိကန် တိုက်ခိုက်မှုများကို ကျူးဘားနိုင်ငံသားများ ပြောကြား",
-   "summary_my": "ဟာဗားနားမြို့ ကာဆာဘလန်ကာ ရပ်ကွက်ရှိ ဒေသခံများက တနင်္လာနေ့က အနီးအနားတွင် ဖြစ်ပွားခဲ့သော အမေရိကန်၏ ဗုံးကြဲတိုက်ခိုက်မှုကြောင့် အလွန်အမင်း စိုးရိမ်ထိတ်လန့်ခဲ့ရကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
-   "published": "2026-12-31T13:19:06Z"
-  },
-  {
-   "id": "a-e05c678208a929",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
-   "title_my": "මැက်စ် ဒေါ့မန်သည် ၂၀၂၉ ခုနှစ်အထိ အာဆင်နယ်နှင့် စာချုပ်ချုပ်ဆိုခဲ့ပြီး ရူးသွပ်ဖွယ်ရာ အစပြုမှုကို တည်ဆောက်ရန် ရည်မှန်းထား",
-   "summary_my": "ဒေါ့မန်သည် ၎င်း၏ ၁၇ နှစ်ပြည့် မွေးနေ့တွင် ပထမဆုံး ပရော်ဖက်ရှင်နယ် စာချုပ်ကို ချုပ်ဆိုခဲ့ပြီး အသင်းနှင့်အတူ သိုင်းသမိုင်းမှတ်တိုင်သစ်များ စိုက်ထူရန် ရည်မှန်းထားကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
-   "published": "2026-12-31T13:13:57Z"
-  },
-  {
-   "id": "a-32b8cd412efef1",
-   "source": "Ars Technica",
-   "category": "tech",
-   "title_en": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-   "title_my": "မှိုဟု ယူဆထားကြသော Amazon ၏ ရှေးဦးလူသားများ၏ ပေါင်မုန့်များသည် တကယ်တမ်းတွင် ပေါင်မုန့်များသာ ဖြစ်နေ",
-   "summary_my": "မှိုတစ်မျိုးဟု မှားယွင်းယူဆခဲ့ကြသော်လည်း လူသားများသည် ၎င်းတို့ကို ပြင်ဆင်၍ မြေကြီးထဲတွင် သိုလှောင်ထားခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-   "published": "2026-12-31T13:00:55Z"
-  },
-  {
-   "id": "a-df54759295f015",
-   "source": "The Verge",
-   "category": "tech",
-   "title_en": "2026: a year in art on The Verge",
-   "title_my": "2026: The Verge ၏ အနုပညာနှစ်တစ်နှစ်",
-   "summary_my": "2026 ခုနှစ်သည် ကြီးမားသော အချက်အလက်အချက်အခြာဌာနများအပေါ် ကန့်ကွက်မှုများ၊ Apple ၏ နှစ် 50 ပြည့် အထိမ်းအမှတ်နှင့် နေ့စဉ် AI အပြောင်းအလဲများ ပြည့်နှက်နေသည့် နှစ်တစ်နှစ် ဖြစ်ခဲ့သည်။",
-   "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-   "published": "2026-12-31T13:00:00Z"
-  },
-  {
-   "id": "a-8a2a7ea265703d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-   "title_my": "တာ့ဇ်မြို့တွင် ဟူသီတို့၏ တိုက်ခိုက်မှုကြောင့် လူ ၂ ဦး သေဆုံးပြီးနောက် ယီမင်ပါတီများက ကုလသမဂ္ဂကို အရေးယူဆောင်ရွက်ရန် တောင်းဆို",
-   "summary_my": "နိုင်ငံရေးအုပ်စုက ဝိုင်းရံထားသည့် တာ့ဇ်မြို့ရှိ လူနေရပ်ကွက်များကို ဟူသီတို့က တိုက်ခိုက်ခဲ့ရာ လူ ၂ ဦး သေဆုံးပြီး အနည်းဆုံး ၄၇ ဦး ဒဏ်ရာရရှိခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-   "published": "2026-12-31T12:59:41Z"
-  },
-  {
-   "id": "a-5171f03cc624f5",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'Make or break' - Championship transfer window preview",
-   "title_my": "ဆုံးဖြတ်ချက်ချရမည့်အချိန် - Championship ဘောလုံးအပြောင်းအရွှေ့ဈေးကွက် သုံးသပ်ချက်",
-   "summary_my": "Championship ရှိ ကလပ် 24 ခုစလုံးကို တာဝန်ယူဖော်ပြနေသော BBC Sport သတင်းထောက်များသည် ဇန်နဝါရီလ အပြောင်းအရွှေ့ဈေးကွက်မတိုင်မီ ၎င်းတို့၏ မျှော်လင့်ချက်များနှင့် စိုးရိမ်မှုများကို ဆွေးနွေးထားကြသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o",
-   "published": "2026-12-31T12:49:00Z"
-  },
-  {
-   "id": "a-4e8f4915c72ed8",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘The King’s Warden,’ ‘The Odyssey’ Lead 2026 Korea Box Office Rebound",
-   "title_my": "‘The King’s Warden’ နှင့် ‘The Odyssey’ ရုပ်ရှင်တို့ 2026 ကိုရီးယား ရုပ်ရှင်ဘောက်စ်အိုဖစ် ပြန်လည်နာလန်ထူမှုကို ဦးဆောင်",
-   "summary_my": "တောင်ကိုရီးယား၏ ရုပ်ရှင်ဈေးကွက်သည် 2026 ခုနှစ်တွင် အကြီးအကျယ် ပြန်လည်ဦးမော့လာခဲ့ပြီး ဝင်ငွေအကောင်းဆုံး ရုပ်ရှင်များနှင့် ဒေသတွင်း လူကြိုက်များသည့် ရုပ်ရှင်များကြောင့် ကြည့်ရှုသူဦးရေ 118.6 သန်းအထိ ရောက်ရှိခဲ့သည်။",
-   "url": "https://variety.com/2026/film/box-office/the-kings-warden-the-odyssey-2026-korea-box-office-rebound-1236986853/",
-   "published": "2026-12-31T12:44:25Z"
   }
  ]
 }
