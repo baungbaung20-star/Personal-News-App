@@ -1,6 +1,36 @@
 {
- "updated": "2027-01-01T17:31:32Z",
+ "updated": "2027-01-01T18:01:43Z",
  "articles": [
+  {
+   "id": "a-141e9de5728617",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "How to regain control of your feed if you’re sticking with social media",
+   "title_my": "ဆိုရှယ်မီဒီယာကို ဆက်သုံးနေဆဲဖြစ်ပြီး သင့်ဖိဒ်ကို ပြန်လည်ထိန်းချုပ်နည်း",
+   "summary_my": "ဆိုရှယ်မီဒီယာကို စွန့်လွှတ်ရန် မလွယ်ကူသော်လည်း ဖိဒ်များကို ငြီးငွေ့နေပြီး လုံးဝမစွန့်လွှတ်လိုပါက သင့်အတွက် အသုံးဝင်စေရန် နည်းလမ်းများ ရှိပါသည်။",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "published": "2027-01-01T18:00:00Z"
+  },
+  {
+   "id": "a-a97fed93f81705",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Cuba relying on China to develop drones, US intel assessment claims: Report",
+   "title_my": "ကျူးဘားနိုင်ငံသည် ဒရုန်းများထုတ်လုပ်ရန် တရုတ်ကို အားကိုးနေကြောင်း အမေရိကန် ထောက်လှမ်းရေး အကဲဖြတ်ချက်က ဖော်ပြ",
+   "summary_my": "အမေရိကန်၏ တိုက်ခိုက်မှုအပေါ် မေးခွန်းထုတ်မှုများ မြင့်တက်နေချိန်တွင် ဘီကျင်းနှင့် ဟာဗားနားတို့၏ စစ်ရေးဆက်ဆံရေး တိုးတက်လာကြောင်း အစီရင်ခံစာအသစ်က ဖော်ပြသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+   "published": "2027-01-01T17:42:13Z"
+  },
+  {
+   "id": "a-6fcca62ff033e1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+   "title_my": "အိန္ဒိယထိန်းချုပ်ရာ ကက်ရှ်မီးယားတွင် ရေခဲနှင်းပحမှုကြောင့် ၇၂ ဦးသေဆုံးပြီး ကယ်ဆယ်ရေးလုပ်ငန်းများ ဆက်လက်လုပ်ဆောင်နေ",
+   "summary_my": "ဂွန်ဂူရှိတ်နှင့် အဗ္ဗဒူလာဟန် ကျေးရွာများကို ဆက်သွယ်ရေး ဖြတ်တောက်ခံရစေသည့် ရေခဲနှင်းပحမှုကြောင့် လူများစွာ ပျောက်ဆုံးနေဆဲ ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+   "published": "2027-01-01T17:33:51Z"
+  },
   {
    "id": "a-7087a46152eccb",
    "source": "Variety",
@@ -10,6 +40,16 @@
    "summary_my": "ကုလသမဂ္ဂ လူ့အခွင့်အရေး ကျွမ်းကျင်သူနှင့် ဒီမိုကရေစီလိုလားသူများ၏ မေတ္တာရပ်ခံချက်များကို ဆန့်ကျင်လျက် K-pop အဆိုတော် Rain သည် ရန်ကုန်မြို့၌ နှစ်သစ်ကူးည ဖျော်ဖြေပွဲကို ဆက်လက်လုပ်ဆောင်ခဲ့ပြီး အဆိုပါ ဖျော်ဖြေပွဲတွင် နိုင်ငံရေး ရည်ရွယ်ချက် လုံးဝမရှိကြောင်း ၎င်း၏ အေဂျင်စီက သောကြာနေ့တွင် ပြောကြားခဲ့သည်။",
    "url": "https://variety.com/2027/music/news/kpop-star-rain-plays-myanmar-show-un-expert-plea-1236987520/",
    "published": "2027-01-01T17:28:30Z"
+  },
+  {
+   "id": "a-14d50aa2344bb1",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Brazilian footballer dies after suffering head injury in training",
+   "title_my": "လေ့ကျင့်ခန်းလုပ်နေစဉ် ဦးခေါင်းတွင် ဒဏ်ရာရရှိခဲ့သော ဘရာဇီးဘောလုံးသမား ကွယ်လွန်",
+   "summary_my": "ဘရာဇီးတိုက်စစ်မှူး အာသာ ဆေးလ်စ်သည် ပြီးခဲ့သည့်လက လေ့ကျင့်ခန်းလုပ်နေစဉ် ဦးခေါင်းတွင် ပြင်းထန်သော ဒဏ်ရာရရှိခဲ့ပြီးနောက် အသက် ၂၄ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
+   "published": "2027-01-01T17:25:08Z"
   },
   {
    "id": "a-a1272972168b9a",
@@ -32,6 +72,26 @@
    "published": "2027-01-01T17:12:38Z"
   },
   {
+   "id": "a-713a43538bb577",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "New Year floods and landslides hit Indonesia",
+   "title_my": "အင်ဒိုနီးရှားတွင် နှစ်သစ်ကူး ရေကြီးခြင်းနှင့် မြေပြိုခြင်းများ ဖြစ်ပွား",
+   "summary_my": "အင်ဒိုနီးရှားနိုင်ငံတွင် ပြည်နယ်အနည်းဆုံး ခြောက်ခု၌ ရေကြီးခြင်းနှင့် မြေပြိုခြင်းများ ဖြစ်ပေါ်ခဲ့ပြီး အနည်းဆုံး လူ ಐဦး သေဆုံးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+   "published": "2027-01-01T17:11:11Z"
+  },
+  {
+   "id": "a-6c299f2ff94a13",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+   "title_my": "အာရွန် ရမ်ဆေး၏ ဘရစ္စတိုစီးတီး နည်းပြဘဝ ပွဲဦးထွက်ကို ဝက်စ်ဟမ်းကို နောက်ကျဂိုးဖြင့် ရှုံးနိမ့်ကာ စတင်",
+   "summary_my": "ရမ်ဆေး၏ တာဝန်ယူမှုဖြင့် ပထမဆုံးပွဲစဉ်တွင် ရာထူးတက်ခွင့်အတွက် ရုန်းကန်နေရသည့် အသင်းသည် ရှုံးနိမ့်မှုနှင့် ရင်ဆိုင်ခဲ့ရသည်။",
+   "url": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+   "published": "2027-01-01T17:10:35Z"
+  },
+  {
    "id": "a-b96e8fb567f854",
    "source": "The Guardian",
    "category": "sport",
@@ -40,6 +100,16 @@
    "summary_my": "အာဆင်နယ်အသင်းက အစ်ဝှစ်ချ်အသင်းကို လက်ခံကစားမည့် ပွဲစဉ်တွင် ထိပ်သီးနှင့် အောက်ခြေအသင်းတို့ ရင်ဆိုင်ရမည်ဖြစ်ပြီး မန်ချက်စတာယူနိုက်တက်ကလည်း ប្រိတ်တန်အသင်းနှင့် ပွဲစဉ်တွင် သုံးပွဲဆက်အနိုင်ရရန် ကြိုးပမ်းနေသည်။",
    "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action",
    "published": "2027-01-01T17:06:44Z"
+  },
+  {
+   "id": "a-c72b7d12c142e2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Two Palestinian children injured during Israeli settler attack in West Bank",
+   "title_my": "ဝက်ဘတ်တွင် အစ္စရေးအခြေချနေထိုင်သူများ၏ တိုက်ခိုက်မှုကြောင့် ပါလက်စတိုင်း ကလေးငယ်နှစ်ဦး ဒဏ်ရာရ",
+   "summary_my": "အစ္စရေး အခြေချနေထိုင်သူများ၏ ငရုတ်ကောင်းမှုန့် စပရေးဖြင့် ပက်ခံရခြင်းကြောင့် ငယ်ရွယ်သော ကလေးငယ်များ ဒဏ်ရာရရှိခဲ့ကြောင်း ပါလက်စတိုင်း လခြမ်းနီအသင်းက ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+   "published": "2027-01-01T17:06:40Z"
   },
   {
    "id": "a-c963a1607a6f1a",
@@ -2930,76 +3000,6 @@
    "summary_my": "Maoyan လက်မှတ် အရောင်းပလက်ဖောင်း၏ အချက်အလက်များအရ တရုတ်ပြည်မကြီးတွင် ဒီဇင်ဘာ ၃၁ ရက်က ရုံတင်ပြသခဲ့သည့် Dune: Part Three ရုပ်ရှင်သည် ဖွင့်ပွဲနေ့တွင် ယွမ် ၃၀.၉ သန်း (အမေရိကန်ဒေါ်လာ ၄.၆ သန်း) ကျော် ရရှိခဲ့သည်။ ဝတ်စုံဒီဇိုင်နာ Jacqueline West ၏ မှတ်ချက်များနှင့် ပတ်သက်၍ အငြင်းပွားမှုများ ဖြစ်ပေါ်ခဲ့ပြီးနောက် နှစ်ပတ်နီးပါးအကြာတွင် ၎င်းကို ရုံတင်ပြသနိုင်ခဲ့ခြင်း ဖြစ်သည်။",
    "url": "https://variety.com/2026/film/box-office/dune-part-three-opens-third-china-leads-new-years-day-presales-1236987020/",
    "published": "2026-12-31T17:00:52Z"
-  },
-  {
-   "id": "a-4811db8ae0177f",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "What’s Up: January 2027 Skywatching Tips from NASA",
-   "title_my": "NASA ၏ ၂၀၂၇ ခုနှစ် ဇန်နဝါရီလအတွက် ကောင်းကင်ကြည့်ရှုမှုဆိုင်ရာ အကြံပြုချက်များ",
-   "summary_my": "ဇန်နဝါရီလတွင် Supermoon၊ ကြယ်ကြွေခြင်းနှင့် Encke ကြယ်တံခွန်တို့ကို မြင်တွေ့နိုင်မည်ဖြစ်သည်။ ထို့အပြင် လ၏မျက်နှာပြင်ရှိ မီးတောင်ဝနှစ်ခုကိုလည်း လေ့လာနိုင်မည်ဖြစ်သည်။",
-   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
-   "published": "2026-12-31T17:00:05Z"
-  },
-  {
-   "id": "a-acf2b583ce22d9",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "BBC Inside Science",
-   "title_my": "BBC Inside Science အစီအစဉ်",
-   "summary_my": "2027 ခုနှစ်သည် သိပ္ပံပညာအတွက် ဘာတွေ ဆောင်ကြဉ်းလာမည်နည်း။",
-   "url": "https://www.bbc.co.uk/sounds/play/m0035v13",
-   "published": "2026-12-31T17:00:00Z"
-  },
-  {
-   "id": "a-4f88a98238ab95",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-   "title_my": "ပနားမားသမ္မတဟောင်း မာတင်နယ်လီ ငွေကြေးခဝါချမှုဖြင့် ထောင်ဒဏ် ၁၀ နှစ် ချမှတ်ခံရ",
-   "summary_my": "၂၀၀၉ ခုနှစ်မှ ၂၀၁၄ ခုနှစ်အထိ သမ္မတတာဝန်ထမ်းဆောင်စဉ် ဘရာဇီးဆောက်လုပ်ရေးလုပ်ငန်းကြီး Odebrecht ထံမှ လာဘ်ငွေရယူခဲ့မှုဖြင့် အဆိုပါခေါင်းဆောင်ဟောင်းကို ထောင်ဒဏ်ချမှတ်ခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-   "published": "2026-12-31T16:58:52Z"
-  },
-  {
-   "id": "a-00d689d05a7af6",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "The 2027 Pro Bowl rosters: Which players made it, and which teams were best represented?",
-   "title_my": "၂၀၂၇ Pro Bowl ကစားသမားစာရင်းများ - မည်သည့်ကစားသမားများ ရွေးချယ်ခံရပြီး မည်သည့်အသင်းများက အများဆုံး ပါဝင်သနည်း",
-   "summary_my": "တစ်သင်းလျှင် ကစားသမား ၁၀ ဦးအထိ ရွေးချယ်ခံခဲ့ရပြီး ၇ သင်းမှာမူ မည်သည့်ကစားသမားမှ ပါဝင်ခြင်း မရှိပေ။ ဤတွင် လူသစ်တစ်ဦးအပါအဝင် ရွေးချယ်ခံရသူများနှင့် အသင်းတစ်သင်းချင်းစီအတွက် စိတ်ဝင်စားဖွယ် အချက်အလက်များကို ဖော်ပြထားပါသည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50912722/2027-nfl-pro-bowl-rosters-afc-nfc-top-players",
-   "published": "2026-12-31T16:54:08Z"
-  },
-  {
-   "id": "a-71907c25350e6f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Did Dak get robbed? Let's pick the 16 biggest Pro Bowl snubs for the AFC and NFC rosters",
-   "title_my": "Dak အလိမ်ခံခဲ့ရသလော - AFC နှင့် NFC စာရင်းများမှ အဓိက Pro Bowl လွတ်ွကပ်သွားသူ ၁၆ ဦးကို ရွေးချယ်ခြင်း",
-   "summary_my": "Dak သည် Pro Bowler တစ်ဦး ဖြစ်သင့်ပါသလော။ Styles၊ Shakir နှင့် Hubbard တို့တွင် အခွင့်အလမ်း ရှိပါသလော။ ကျွန်ုပ်တို့သည် အယ်လ်စတာပွဲမှ လွတ်ွကပ်သွားသူများကို ရွေးချယ်ခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50915524/2027-nfl-pro-bowl-roster-snubs-misses-prescott-styles-hubbard",
-   "published": "2026-12-31T16:54:08Z"
-  },
-  {
-   "id": "a-ee0ee40be286c8",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "🎊 Best of 2026: Taylor and Travis' wedding, LeBron's hole-in-one and more",
-   "title_my": "🎊 ၂၀၂၆ ခုနှစ်၏ အကောင်းဆုံး - Taylor နှင့် Travis တို့၏ မင်္ဂလာပွဲ၊ LeBron ၏ ဂေါ့ဖ်ဘောလုံး အပေါက်ဝင်ခြင်းနှင့် အခြားအရာများ",
-   "summary_my": "၂၀၂၆ ခုနှစ်အတွင်း အားကစားလောကတွင် ရေပန်းစားခဲ့သော အချိန်အခါများ၊ မှတ်တိုင်များနှင့် ခေတ်ရေစီးကြောင်းများကို ကျွန်ုပ်တို့ ပြန်လည်ဆန်းစစ်နေပါသည်။",
-   "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics",
-   "published": "2026-12-31T16:51:07Z"
-  },
-  {
-   "id": "a-d0fa8bc3a0f958",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Source: Lightning's Kucherov willing to miss rest of season amid impasse",
-   "title_my": "သတင်းရင်းမြစ် - အကျပ်အတည်းများကြားတွင် Lightning အသင်းမှ Kucherov သည် ရာသီကုန်အထိ လွဲချော်ရန် ဆန္ဒရှိနေ",
-   "summary_my": "ဆိုင်းငံ့ခံထားရသော Lightning အသင်း၏ တောင်ပံကစားသမား Nikita Kucherov သည် လိုအပ်ပါက ရာသီကုန်အထိ အနားယူရန် အဆင်သင့်ဖြစ်နေသည်ဟု လက်ရှိ NHL MVP နှင့် နီးစပ်သော သတင်းရင်းမြစ်တစ်ခုက ESPN သို့ ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nhl/story/_/id/50930019/source-mvp-nikita-kucherov-willing-miss-rest-season",
-   "published": "2026-12-31T16:51:06Z"
   }
  ]
 }
