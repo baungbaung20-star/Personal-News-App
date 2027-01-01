@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-01T20:01:54Z",
+ "updated": "2027-01-01T20:33:32Z",
  "articles": [
+  {
+   "id": "a-f5ee8ceec1f4cc",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Adéla, Myke Towers, Stillz, and All the Songs You Need to Know This Week",
+   "title_my": "ဒီတစ်ပတ် သိထားသင့်သည့် အက်ဒယ်လာ၊ မိုက်ခ်တဝါးစ်၊ စတီးလ်ဇ်နှင့် သီချင်းကောင်းများ",
+   "summary_my": "ဒီတစ်ပတ်အတွက် အကောင်းဆုံး တေးသီချင်းအသစ်များကို ရှာဖွေနေပါသလား။ ကျွန်ုပ်တို့၏ Songs You Need to Know သီချင်းစာရင်းကို ကြည့်ရှုလိုက်ပါ။",
+   "url": "https://www.rollingstone.com/music/music-features/adela-myke-towers-songs-you-need-to-know-1235687413/",
+   "published": "2027-01-01T20:30:32Z"
+  },
+  {
+   "id": "a-bff73eec801992",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+   "title_my": "ကုလသမဂ္ဂ ငြိမ်းချမ်းရေးထိန်းသိမ်းမှု လုပ်ပိုင်ခွင့် ကုန်ဆုံးပြီးနောက် လေဗနွန်မှ စတင်ဆုတ်ခွာ",
+   "summary_my": "၁၉၇၈ ခုနှစ်ကတည်းက UNIFIL ငြိမ်းချမ်းရေးတပ်ဖွဲ့ဝင်များသည် အစ္စရေးနှင့် လေဗနွန်ကြား ကြားခံအဖြစ် ဆောင်ရွက်ခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+   "published": "2027-01-01T20:18:34Z"
+  },
+  {
+   "id": "a-271e063be79f9c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Thousands take part in Dutch new year dive into sea",
+   "title_my": "ဒတ်ခ်ျနှစ်သစ်ကူး ပင်လယ်ရေငုပ်ပွဲတွင် လူသောင်းနှင့်ချီ ပါဝင်ဆင်နွှဲ",
+   "summary_my": "နှစ်စဉ်ကျင်းပမြဲဖြစ်သော အစဉ်အလာအရ လူပေါင်း ၁၀,၀၀၀ ကျော်သည် မြောက်ပင်လယ်ထဲသို့ ရေငုပ်ဆင်းကာ နှစ်သစ်ကို ကြိုဆိုခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+   "published": "2027-01-01T20:00:43Z"
+  },
+  {
+   "id": "a-83ff28f5888903",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+   "title_my": "ဆူဒန်စစ်ပွဲကို အခွင့်ကောင်းယူနေသည်ဟု အမည်မဖော်လိုသော ပြင်ပအင်အားစုများကို အီသီโอပီးယားဝန်ကြီးချုပ် စွပ်စွဲ",
+   "summary_my": "ခါတွမ်မြို့ကမူ RSF نیمစစ်ရေးအဖွဲ့မှတစ်ဆင့် ဆူဒန်ကို တိုက်ခိုက်နေသည်ဟု အီသီယိုးပီးယားကို စွပ်စွဲထားပြီး အဒစ်စအာဘဘာက ယင်းစွပ်စွဲချက်ကို ငြင်းပယ်ထားသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+   "published": "2027-01-01T19:59:05Z"
+  },
+  {
+   "id": "a-b59717ae45f8ec",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Luciana Arrighi obituary",
+   "title_my": "လူစီယာနာ အာရီဂီ၏ ဝမ်းနည်းဖွယ် မှတ်တမ်း",
+   "summary_my": "အသက် ၈၅ နှစ်အရွယ်တွင် ကွယ်လွန်သွားခဲ့သော ရုပ်ရှင်ထုတ်လုပ်ရေး ဒီဇိုင်နာ လူစီယာနာ အာရီဂီသည် ရုပ်ရှင်နှင့် ရုပ်မြင်သံကြား ထုတ်လုပ်ရေးများတွင် ဆယ်စုနှစ် တစ်ဝက်ကျော် လုပ်ကိုင်ခဲ့ပြီး ၁၉၉२ ခုနှစ်ထွက် Howards End ရုပ်ရှင်ဖြင့် အော်စကာဆု ရရှိခဲ့သူဖြစ်သည်။",
+   "url": "https://www.theguardian.com/film/2027/jan/01/luciana-arrighi-obituary",
+   "published": "2027-01-01T19:58:29Z"
+  },
   {
    "id": "a-a5aa793c540e84",
    "source": "BBC News",
@@ -2950,56 +3000,6 @@
    "summary_my": "အရီဇိုးနားအသင်းသည် ဖရန်ချိုက်စ်အသင်းအဖြစ်သို့ မပြောင်းလဲမီက ပြင်ပကွင်းပြင်ပွဲစဉ်များတွင် တစ်ကြိမ်မျှ ပါဝင်ကစားခဲ့ဖူးခြင်း မရှိပေ။",
    "url": "https://www.espn.com/nhl/story/_/id/50922545/nhl-2026-27-winter-classic-utah-mammoth-arizona-coyotes-fans-relocation-wyshynski",
    "published": "2026-12-31T18:58:58Z"
-  },
-  {
-   "id": "a-9c4c4ffea532f6",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences",
-   "title_my": "ကလစ်ဘွတ်သည် ၎င်း၏ အန္တရာယ်များမှ အသက်ရှင်လွတ်မြောက်နိုင်ပါသလား၊ ကွန်တင်းတရန်တီနိုက ၎င်း၏စာအုပ်တွင် မည်သို့အဖြေပေးထားသနည်း",
-   "summary_my": "ဇာတ်လမ်း၏ ဇာတ်ကောင်သည် ဇာတ်သိမ်းပိုင်းတွင် အသက်ရှင်နေသေးသလား သို့မဟုတ် သေဆုံးသွားပြီလားဟု ပရိသတ်များစွာက မေးခွန်းထုတ်နေကြသည်။",
-   "url": "https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100/",
-   "published": "2026-12-31T18:58:30Z"
-  },
-  {
-   "id": "a-758208ba221cd8",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "A head coach gone, a CFP game to play: What comes next for Wake Forest?",
-   "title_my": "ပင်မနည်းပြ ထွက်ခွာသွားပြီးနောက် CFP ပွဲစဉ် ကစားရန်ရှိနေသည့် Wake Forest အသင်းအတွက် နောက်ဆက်တွဲ အခြေအနေ",
-   "summary_my": "CFP ပွဲစဉ်အတွက် ပြင်ဆင်နေချိန်တွင် ဂျိတ်ဒီကာ့တ် ထွက်ခွာသွားခြင်းက Wake Forest အသင်းအပေါ် ကြီးမားသော သက်ရောက်မှု ရှိနေဆဲဖြစ်သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50873591/playoff-wake-forest-whats-next-dickert",
-   "published": "2026-12-31T18:56:41Z"
-  },
-  {
-   "id": "a-52e1a2a2910673",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Falcons cut former first-round pick James Pearce Jr after reported fight left teammate injured",
-   "title_my": "ဖယ်ကွန်အသင်းသည် လေ့ကျင့်ရေးတွင် အချင်းများခဲ့သော ဂျိမ်းစ်ပီးစ်ဂျူနီယာကို အသင်းမှ ထုတ်ပယ်လိုက်သည်",
-   "summary_my": "အတ္တလန္တာဖယ်ကွန်အသင်းသည် ကြာသပတေးနေ့က ဂျိမ်းစ်ပီးစ်ဂျူနီယာကို အသင်းမှ လွှတ်ပေးခဲ့သည်။ အသင်းဖော် ဇာဒရီယပ်စ်စမစ်နှင့် ရန်ဖြစ်ခဲ့မှုကြောင့် ယခုကဲ့သို့ ထုတ်ပယ်ခဲ့ခြင်းဖြစ်ကြောင်း သတင်းများက ဖော်ပြသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith",
-   "published": "2026-12-31T18:38:36Z"
-  },
-  {
-   "id": "a-787488f77b6ecc",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "title_my": "AI သင်္ချိုင်း - အောင်မြင်မှုမရှိခဲ့သည့် ပရောဂျက်များနှင့် စတင်လုပ်ကိုင်သည့် ကုမ္ပဏီများစာရင်း",
-   "summary_my": "Apple ၏ အကြိမ်ကြိမ်ကြန့်ကြာခဲ့သော Siri AI မှသည် OpenAI ၏ ရှုပ်ထွေးသော super app လွှင့်တင်မှုအထိ ပိတ်သိမ်းခဲ့ရ သို့မဟုတ် မျှော်လင့်ချက်နှင့် မကိုက်ညီခဲ့သော AI ပရောဂျက်များကို ဖော်ပြထားပါသည်။",
-   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "published": "2026-12-31T18:30:00Z"
-  },
-  {
-   "id": "a-21c0bd26d438a3",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Underscores Enters the End Zone in ‘Innuendo (I Get U)’ Video",
-   "title_my": "Innuendo (I Get U) ဗီဒီယိုတွင် ပါဝင်လာသည့် Underscores",
-   "summary_my": "Innuendo (I Get U) သီချင်းသည် March လတွင်ထွက်ရှိခဲ့ပြီး Rolling Stone ၏ 2026 ခုနှစ်အတွက် အကောင်းဆုံး ალဘမ် 100 စာရင်းတွင် ပါဝင်ခဲ့သော Underscores ၏ တတိယမြောက် ალဘမ် U တွင် ပါဝင်ပါသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/underscores-innuendo-i-get-u-music-video-1235685489/",
-   "published": "2026-12-31T18:22:59Z"
   }
  ]
 }
