@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-01T06:01:50Z",
+ "updated": "2027-01-01T06:31:24Z",
  "articles": [
+  {
+   "id": "a-4838e8e1b047d2",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Could you be entitled to a £100 energy payment?",
+   "title_my": "Energy 100 ပေါင် ထောက်ပံ့ကြေးကို သင် ရရှိနိုင်ပါသလား။",
+   "summary_my": "အင်္ဂလန်နိုင်ငံရှိ အိမ်ထောင်စု သန်း ၂၀ ခန့်သည် ဤလအတွင်း စွမ်းအင်ဘေလ်များအတွက် ထောက်ပံ့ငွေ ၁၀၀ ပေါင် ရရှိမည်ဖြစ်သည်။ ဇန်နဝါရီလမှစတင်၍ သာမန်စွမ်းအင်ဘေလ်မှာ ၂၆ ရာခိုင်နှုန်း တိုးလာမည်ဖြစ်သောကြောင့် လူအများစုမှာ ထောက်ပံ့ငွေရရှိသော်လည်း ငွေကြေးကျပ်တည်းမှုကို ဆက်လက်ခံစားကြရဦးမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo",
+   "published": "2027-01-01T06:18:08Z"
+  },
+  {
+   "id": "a-0e8207069b4a4e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Two arrested after man dies in Slough triple stabbing",
+   "title_my": "Slough မြို့တွင် လူသုံးဦး ဓားဖြင့်ထိုးခံရမှုကြောင့် အမျိုးသားတစ်ဦး သေဆုံးပြီး လူနှစ်ဦး ဖမ်းဆီးခံရ",
+   "summary_my": "ရဲတပ်ဖွဲ့၏ ထုတ်ပြန်ချက်အရ အခြားအမျိုးသားတစ်ဦးမှာ ဆေးရုံတွင် အခြေအနေ ဆိုးရွားလျက်ရှိပြီး အမျိုးသားတစ်ဦးမှာ လက်တွင် ဒဏ်ရာများ ရရှိခဲ့သည်ဟု သိရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o",
+   "published": "2027-01-01T06:07:09Z"
+  },
+  {
+   "id": "a-938bc3343cac03",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+   "title_my": "အသက် ၁၆ နှစ်အရွယ် လူငယ်စတား JJ Gabriel သည် Man United မှ ထွက်ခွာပြီးနောက် Real Madrid သို့ ပြောင်းရွှေ့",
+   "summary_my": "အနာဂတ် စူပါစတားတစ်ဦးဖြစ်လာမည်ဟု မျှော်လင့်ရသူ Gabriel သည် တတိယတန်းတွင် ကစားနေသည့် Real Madrid ၏ အရန်အသင်းသို့ ဝင်ရောက်ရန် ရှိနေသည်။",
+   "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+   "published": "2027-01-01T06:02:08Z"
+  },
+  {
+   "id": "a-250edab489e496",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Putin hails war effort as Russians wish for peace",
+   "title_my": "ရုရှားနိုင်ငံသားများ ငြိမ်းချမ်းရေးကို လိုလားနေချိန်တွင် ပူတင်က စစ်ရေးကြိုးပမ်းမှုကို ချီးကျူး",
+   "summary_my": "ရုရှားသမ္မတ ဗလာဒီမာပူတင်က ယူကရိန်းစစ်ပွဲကို ထောက်ပံ့ပေးနေသည့် ပြည်သူများကို ကျေးဇူးတင်ရှိကြောင်း ပြောကြားခဲ့ပြီး အနိုင်ရရှိမည်ဟု ကတိပြုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "published": "2027-01-01T06:01:15Z"
+  },
+  {
+   "id": "a-382e4f1702ccd2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Photos: World welcomes 2027 with fireworks, music and tradition",
+   "title_my": "ဓာတ်ပုံများ - ကမ္ဘာတစ်ဝန်းတွင် မီးရှူးမီးပန်းများ၊ တေးဂီတများနှင့် အစဉ်အလာများဖြင့် ၂၀၂၇ ခုနှစ်ကို ကြိုဆို",
+   "summary_my": "အော့ကလန်နှင့် ဆစ်ဒနီမှစတင်ကာ ဟောင်ကောင်၊ အစ္စတန်ဘူလ်၊ ဘာလင်၊ လန်ဒန်နှင့် နယူးယောက်မြို့များအထိ လူတို့သည် မီးရှူးမီးပန်းများဖြင့် ၂၀၂၇ ခုနှစ်ကို ကြိုဆိုနေကြသည်။",
+   "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+   "published": "2027-01-01T05:59:38Z"
+  },
   {
    "id": "a-72275ea4143a8f",
    "source": "Variety",
@@ -10,6 +60,16 @@
    "summary_my": "ဒီဇင်ဘာ 31 ရက်နေ့က CNN ၏ New Year’s Eve Live အစီအစဉ်တွင် အန်ဒီ ကိုဟင်နှင့် အန်ဒါဆန် കൂပါတို့ကဟာသပညာရှင် ဒေ့ဗ် ချာပယ်လ်ကို အင်တာဗျူးနေစဉ် ချာပယ်လ်က ကိုဟင်၏ မကြာသေးမီက စေ့စပ်မှုအကြောင်းကို မေးမြန်းရာတွင် မသင့်လျော်သည့် စကားကို ပြောဆိုခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354/",
    "published": "2027-01-01T05:55:27Z"
+  },
+  {
+   "id": "a-d3747858a92845",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+   "title_my": "ယူကရိန်းသမ္မတ ဇယ်လန်းစကီးက ရုရှားကို ရဲဝံ့စွာ ခုခံရန် တိုက်တွန်း",
+   "summary_my": "ယူကရိန်းသမ္မတ ဗိုလိုဒီမာ ဇယ်လန်းစကီးက ရုရှား၏ ကျူးကျော်မှုကို ဆက်လက်တိုက်ထုတ်သွားကြရန် ယူကရိန်းပြည်သူများကို တိုက်တွန်းခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "published": "2027-01-01T05:54:42Z"
   },
   {
    "id": "a-4d0263e0000347",
@@ -2940,66 +3000,6 @@
    "summary_my": "ဆန်းဒါးလန်းနှင့် နော်တင်ဟမ်ဖောရက်စ်အသင်းတို့ကို အနိုင်ရရှိခဲ့ခြင်းက အောက်ခြေတွင် ရုန်းကန်နေရသည့် မန်ချက်စတာယူနိုက်တက်အသင်းအား အဆင့် ၁၅ သို့ တက်လှမ်းနိုင်ရန် ကူညီပေးခဲ့သည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
    "published": "2026-12-31T07:10:20Z"
-  },
-  {
-   "id": "a-bd554ab7be2d09",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Shamans in Peru urge peace, warn of natural disasters in 2027",
-   "title_my": "ပီရူးနိုင်ငံမှ ရှာမန်ယုံကြည်သူများ ငြိမ်းချမ်းရေးအတွက် တိုက်တွန်းပြီး ၂၀၂၇ ခုနှစ်တွင် သဘာဝဘေးအန္တရာယ်များ ကျရောက်နိုင်ကြောင်း သတိပေး",
-   "summary_my": "ပီရူးနိုင်ငံရှိ ရှာမန်အုပ်စုတစ်စုက အထူးသဖြင့် အမေရိကန်ပြည်ထောင်စုနှင့် ကျူးဘားနိုင်ငံတို့အကြား ငြိမ်းချမ်းရေးအတွက် တောင်းဆိုခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
-   "published": "2026-12-31T07:07:48Z"
-  },
-  {
-   "id": "a-babed0597376a5",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "January transfer window 2027: what every Premier League club wants",
-   "title_my": "၂၀၂၇ ဇန်နဝါရီ ကစားသမားခေါ်ယူခွင့်ကာလ - ပရီးမီးယားလိဂ်ကလပ်တိုင်း လိုချင်နေသည့်အရာများ",
-   "summary_my": "မည်သူများ ဝင်ရောက်လာနိုင်ပြီး မည်သူများ ထွက်ခွာသွားနိုင်သည်ကို ကျွန်ုပ်တို့ လေ့လာသုံးသပ်ချက်တွင် လူငယ် EFL တိုက်စစ်မှူး၊ ရီးရဲလ်မက်ဒ్రిတ် တိုက်စစ်မှူးနှင့် အရပ် ၆ ပေ ၉ လက်မရှိ ဂိုးသမားတို့ ပါဝင်နေသည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
-   "published": "2026-12-31T07:00:46Z"
-  },
-  {
-   "id": "a-49ccf107e04524",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
-   "title_my": "Rehearsals for a Revolution သုံးသပ်ချက် - အီရန်သမိုင်းကြောင်း၏ ကိုယ်ရေးကိုယ်တာဆန်ဆန် အားကောင်းသော ပုံရိပ်များ",
-   "summary_my": "ပေဂါ အာဟန်ဂါရာနီသည် ၁၉၇၉ ခုနှစ်နောက်ပိုင်း ပျက်ပြားခဲ့ရသော အရေးအခင်းများကို ဗြိတိန်နိုင်ငံရှိ သူမ၏ လက်ရှိဘဝအထိ မိသားစုနှင့် ကိုယ်ပိုင်ဘဝမှ ထင်ရှားသည့် အခိုက်အတໍဲ ၅ ခုဖြင့် ဖော်ပြထားသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
-   "published": "2026-12-31T07:00:46Z"
-  },
-  {
-   "id": "a-f7c2854d7fbee7",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Best of 2026: the year in film, TV, music and pop culture | The Close Up",
-   "title_my": "2026 ခုနှစ်၏ အကောင်းဆုံးများ - ရုပ်ရှင်၊ ရုပ်သံ၊ ဂီတနှင့် ပေါ့ပ်ယဉ်ကျေးမှု",
-   "summary_my": "နှစ်ကုန်ပိုင်းသို့ ရောက်ရှိလာချိန်တွင် 2026 ခုနှစ်၏ ထူးခြားချက်များနှင့် အနုပညာရှင်များ၏ ဖြစ်ရပ်များကို ပြန်လည်သုံးသပ်ထားသည်။ Guardian ၏ ဝေဖန်ရေးဆရာများနှင့် အယ်ဒီတာများက ၎င်းတို့နှစ်သက်သည့် အခိုက်အတໍများကို မျှဝေထားကြသည်။",
-   "url": "https://www.theguardian.com/culture/video/2026/dec/23/best-of-2026-the-year-in-film-tv-music-and-pop-culture-the-close-up",
-   "published": "2026-12-31T07:00:45Z"
-  },
-  {
-   "id": "a-7af3c8f6ea6ef1",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "The Shame by Makenna Goodman review – a profound portrait of a woman’s inner life",
-   "title_my": "Makenna Goodman ၏ The Shame ဝတ္ထုသုံးသပ်ချက် - အမျိုးသမီးတစ်ဦး၏ အတွင်းစိတ်ဘဝကို နက်နက်နဲနဲ ပုံဖော်ထားခြင်း",
-   "summary_my": "Booker ဆန်ခါတင်စာရင်းဝင် စာရေးဆရာမ၏ ဤထူးခြားသည့် ပထမဆုံးလက်ရာတွင် ဇာတ်ကောင်သည် စိတ်ကူးယဉ်ပုံပြင်ဆန်သော သူမ၏ဘဝမှ ထွက်ခွာသွားခဲ့သည်။",
-   "url": "https://www.theguardian.com/books/2026/dec/31/the-shame-by-makenna-goodman-review-a-profound-portrait-of-a-womans-inner-life",
-   "published": "2026-12-31T07:00:44Z"
-  },
-  {
-   "id": "a-f13af7b9f2a00f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
-   "title_my": "ကိတ်ဗာဒီ၊ အန်တိုနယ်လီ၊ ဗယ်လ်ကီရီနှင့် အခြားအရာများ - ၂၀၂၆ ခုနှစ်၏ အကောင်းဆုံး အားကစား အခိုက်အတန့် ၆ ခု",
-   "summary_my": "ဘောလုံးနှင့် ဘတ်စကက်ဘောမှစ၍ အားကစားနှင့် ဖော်မြူလာဝမ်းအထိ၊ အယ်လ်ဂျာဇီးယားက လွန်ခဲ့သော ၁၂ လအတွင်း ၎င်း၏ အဓိက မှတ်တိုင်များကို ရွေးချယ်ဖော်ပြထားသည်။",
-   "url": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
-   "published": "2026-12-31T06:56:22Z"
   }
  ]
 }
