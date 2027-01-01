@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-01T01:33:34Z",
+ "updated": "2027-01-01T02:01:40Z",
  "articles": [
+  {
+   "id": "a-a7749593784f4e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "At least 60 dead after avalanche buries Kashmir village",
+   "title_my": "ကက်ရှ်မီးယားကျေးရွာတွင် နှင်းမုန်တိုင်းပြိုကျမှုကြောင့် လူ အနည်းဆုံး ၆၀ သေဆုံး",
+   "summary_my": "မိုးလေဝသ အလွန်ဆိုးရွားနေခြင်းကြောင့် ရုပ်အလောင်းများကို ရှာဖွေဖော်ထုတ်ရန် \"ခက်ခဲနေသည်\" ဟု ဝန်ကြီးတစ်ဦးက ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+   "published": "2027-01-01T01:43:18Z"
+  },
+  {
+   "id": "a-189cef34bf939c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump announces 15 percent tariff on copper imports to US",
+   "title_my": "အမေရိကန်သို့ တင်သွင်းသည့် ကြေးနီအပေါ် ၁၅ ရာခိုင်နှုန်း အခွန်ကောက်မည်ဟုသမ္မတ ထရမ့် ကြေညာ",
+   "summary_my": "အဆိုပါ အခွန်စည်းကြပ်မှုသည် သောကြာနေ့မှစတင် သက်ရောက်မည်ဖြစ်ပြီး ၂၀၂၈ ခုနှစ် ဇန်နဝါရီလတွင် ၃၀ ရာခိုင်နှုန်းသို့ နှစ်ဆတိုးမြှင့်မည်ဟု အိမ်ဖြူတော်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+   "published": "2027-01-01T01:41:26Z"
+  },
+  {
+   "id": "a-811af2b79d2216",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Will I get the £100 energy payment and when will I receive it?",
+   "title_my": "ပေါင် ၁၀၀ စွမ်းအင်ကြေး ငွေထုတ်ယူခွင့် ရရှိမည်လော နှင့် မည်သည့်အချိန်တွင် ရရှိမည်နည်း",
+   "summary_my": "ဇန်နဝါရီလမှစတင်၍ သန်းနှင့်ချီသော လူများ ရရှိမည့် အဆိုပါငွေကြေးပေးချေမှုနှင့် ပတ်သက်၍ သင်သိထားသင့်သည်များမှာ ဤတွင်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o",
+   "published": "2027-01-01T01:36:19Z"
+  },
+  {
+   "id": "a-6ee0a647046083",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Four things to consider as energy prices soar",
+   "title_my": "စွမ်းအင်ဈေးနှုန်းများ မြင့်တက်လာချိန်တွင် ထည့်သွင်းစဉ်းစားရမည့် အချက် ၄ ချက်",
+   "summary_my": "အိမ်ထောင်စု စွမ်းအင်ဘေလ်များ မြင့်တက်တော့မည်ဖြစ်သော်လည်း သင်၏ ကုန်ကျစရိတ်များကို ထိန်းချုပ်ရန် နည်းလမ်းများ ရှိနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+   "published": "2027-01-01T01:34:37Z"
+  },
+  {
+   "id": "a-f3b31d0d0f1dd8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Nigeria recalls UN ambassador over Cuba remarks",
+   "title_my": "ကျူးဘားနိုင်ငံနှင့် ပတ်သက်သော မှတ်ချက်များကြောင့် ကုလသမဂ္ဂဆိုင်ရာ သံအမတ်ကြီးကို නိုင်ဂျီးရီးယား ပြန်လည်ခေါ်ယူ",
+   "summary_my": "ကျူးဘားအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများကို ရှုတ်ချခဲ့သည့် ဂျီမို အီဘရာဟင်၏ မှတ်ချက်များနှင့်စပ်လျဉ်း၍ အဘူဂျာမြို့တော်က ၎င်းနှင့် သက်ဆိုင်ခြင်းမရှိကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+   "published": "2027-01-01T01:34:18Z"
+  },
   {
    "id": "a-af328af50ded9b",
    "source": "Variety",
@@ -20,6 +70,16 @@
    "summary_my": "Sutherland သည် ဟောလိဝုဒ်တွင် ဖြစ်ပွားခဲ့သော အဆိုပါဖြစ်ရပ်၌ မိမိကိုယ်ကို ကာကွယ်ရန်အတွက်သာ လုပ်ဆောင်ခဲ့ခြင်းဖြစ်ကြောင်း ယခင်က ငြင်းဆိုခဲ့ဖူးသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
    "published": "2027-01-01T01:08:55Z"
+  },
+  {
+   "id": "a-63975b2fbf2395",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "European leaders address war, economic challenges in New Year messages",
+   "title_my": "ဥရောပခေါင်းဆောင်များ နှစ်သစ်ကူးသဝဏ်လွှာတွင် စစ်ပွဲနှင့် စီးပွားရေးစိန်ခေါ်မှုများကို တိုက်တွန်းပြောကြား",
+   "summary_my": "ယူကရိန်းမှသည် အီတလီအထိ ခေါင်းဆောင်များသည် လုံခြုံရေး ပိုမိုခိုင်မာစေရန် တိုက်တွန်းခဲ့ကြပြီး အိမ်ထောင်စုများ ရင်ဆိုင်နေရသော ငွေကြေးဆိုင်ရာ ဖိအားများကို သုံးသပ်ပြောကြားခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+   "published": "2027-01-01T01:05:39Z"
   },
   {
    "id": "a-32b2aa975a82a9",
@@ -2940,66 +3000,6 @@
    "summary_my": "ကြာသပတေးနေ့ သတင်းစာများတွင် နှစ်သစ်ကူး ဂုဏ်ပြုဆုစာရင်းများက လွှမ်းမိုးနေပြီး Wallace & Gromit ကို ဖန်တီးသူ Nick Park ပါ ရှေ့စာမျက်နှာများစွာတွင် ပါဝင်လာသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c60mm917zvlxo",
    "published": "2026-12-31T03:00:20Z"
-  },
-  {
-   "id": "a-686b23e7f8dc84",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
-   "title_my": "ဒတ်ချ်တို့၏ အုပ်ချုပ်မှု ကုန်ဆုံးပြီး ဆယ်စုနှစ်များစွာကြာမှ အင်ဒိုနီးရှားနိုင်ငံ၏ პပူအာသည် 'အကြမ်းဖက်မှု လည်ပင်းကွင်းအတွင်း မိနေဆဲ'",
-   "summary_my": "ကိုလိုနီခေတ် ကုန်ဆုံးချိန်ကတည်းက ဖြစ်ပွားနေသော ပဋိပက္ခတွင် အဓိကရုဏ်းများကြောင့် လူ ၆၂ ဦးထက်မနည်း သေဆုံးခဲ့ပြီးနောက် ပပူအာ ခေါင်းဆောင်များက ငြိမ်းချမ်းရေးဆွေးနွေးပွဲများ ပြုလုပ်ရန် တောင်းဆိုလိုက်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-   "published": "2026-12-31T02:33:12Z"
-  },
-  {
-   "id": "a-1497b9879a6f12",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
-   "title_my": "ဘရာဇီးတရားရုံးချုပ် တရားသူကြီးက μπολσονάρο ၏ ပြစ်ဒဏ်လျှော့ပေါ့ပေးရန် တောင်းဆိုမှုကို ပယ်ချ",
-   "summary_my": "တရားသူကြီး Alexandre de Moraes က ဥပဒေအသစ်အရ ပြစ်ဒဏ်ကို ၂၇ နှစ်မှ ၂၂ နှစ်သို့ လျှော့ချပေးရန် တောင်းဆိုမှုကို ပယ်ချခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
-   "published": "2026-12-31T02:27:02Z"
-  },
-  {
-   "id": "a-bcb2dd2adc8eb9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
-   "title_my": "နယူးမက္ကဆီကိုရှိ Zorro Ranch တွင် Epstein ၏ အလွဲသုံးစားလုပ်မှုများကို ဖော်ပြသည့် အစီရင်ခံစာသစ် ထွက်ပေါ်လာ",
-   "summary_my": "New Mexico Survivors Truth Commission က Epstein စစ်ဆေးမှုမှ လွတ်မြောက်စေရန် အကူအညီဖြစ်စေခဲ့သော တရားဥပဒေစိုးမိုးရေး၏ ပျက်ကွက်မှုများကို ပြင်းပြင်းထန်ထန် ဝေဖန်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
-   "published": "2026-12-31T02:26:07Z"
-  },
-  {
-   "id": "a-84dd989fa8a57b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-   "title_my": "အကျဉ်းသားလဲလှယ်ပြီးနောက် ရုရှား-ယူကရိန်း အပစ်အခတ်ရပ်စဲရေး သက်ရောက်လာ",
-   "summary_my": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
-   "published": "2026-12-31T02:25:41Z"
-  },
-  {
-   "id": "a-ac55f5b04cf1e1",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
-   "title_my": "ယနေ့ည အရက်သောက်မည်ဆိုပါက ဗိုက်ထဲတွင် ဘာခံစားသင့်သနည်း - ဟန်းဂိုးပညာရှင်တစ်ဦး၏ အကြံပြုချက်",
-   "summary_my": "Alcohol Hangover Research Group ၏ အဖွဲ့ဝင် ဒေါက်တာ Andrew Scholey က အရက်ပြင်းပြင်း သောက်ပြီးနောက် မနက်ခင်းတွင် ဘာတွေစားသင့်ကြောင်း အကြံပြုထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo",
-   "published": "2026-12-31T02:10:25Z"
-  },
-  {
-   "id": "a-2781fd6d88cd7e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
-   "title_my": "သာမန်လူများနှင့် နာမည်ကျော် Traitors ကစားသမားများအကြား 'လုံးဝကွဲပြားခြားနားမှု' ရှိကြောင်း ကလောင်ဒီယာ ဝင့်ကယ်မန် ပြောကြား",
-   "summary_my": "တီဗီရှိုးတွင် ဆုငွေရရှိရေးအတွက် သာမန်ပါဝင်သူများ၏ ဇွဲလုံ့လသည် ၎င်းတို့၏ ကစားပုံအပေါ် သက်ရောက်မှုရှိကြောင်း အစီအစဉ် တင်ဆက်သူက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo",
-   "published": "2026-12-31T01:57:48Z"
   }
  ]
 }
