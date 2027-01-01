@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-01T18:31:51Z",
+ "updated": "2027-01-01T19:01:53Z",
  "articles": [
+  {
+   "id": "a-15fdbdd45b31c9",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Leeds United v Everton: Premier League – live",
+   "title_my": "Leeds United နှင့် Everton ပရီးမီးယားလိဂ် တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "GMT ည ٨ နာရီ ပွဲစတင်မှုမှစ၍ ပရီးမီးယားလိဂ် အပ်ဒိတ်များကို တင်ဆက်ပေးနေပါသည်။ တိုက်ရိုက်ရမှတ်များ၊ နောက်ဆုံးဇယားများနှင့် ထိပ်တန်းဂိုးသွင်းရှင်များကို ကြည့်ရှုနိုင်ပါသည်။",
+   "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+   "published": "2027-01-01T18:53:31Z"
+  },
+  {
+   "id": "a-6dd8beefb68a02",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
+   "title_my": "မိုးသည်းထန်စွာ ရွာသွန်းမှုကြောင့် Rose Bowl ပွဲစဉ်ကို ဇန်နဝါရီ ၂ ရက်သို့ ရွှေ့ဆိုင်း",
+   "summary_my": "တောင်ပိုင်း ကယ်လီဖိုးနီးယားတွင် မိုးသည်းထန်စွာ ရွာသွန်းနေမှုကြောင့် ၂၀၂၆ Rose Bowl ပွဲစဉ်ကို တရားဝင် ရွှေ့ဆိုင်းလိုက်ပြီ ဖြစ်သည်။ အွန်လိုင်းတွင် တင်ထားသော တရားဝင်ထုတ်ပြန်ချက်အရ အဆိုပါပွဲစဉ်ကို ဇန်နဝါရီ ၂ ရက် စနေနေ့တွင် ကျင်းပမည်ဖြစ်သည်။",
+   "url": "https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547/",
+   "published": "2027-01-01T18:53:21Z"
+  },
+  {
+   "id": "a-515c44bc179b4f",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Anne Hathaway Says She’s ‘So Down’ to Collaborate With Taylor Swift",
+   "title_my": "Taylor Swift နှင့် လက်တွဲလုပ်ကိုင်ရန် အသင့်ရှိကြောင်း Anne Hathaway ပြောကြား",
+   "summary_my": "အဆိုတော်မလေးသည် သူမ၏ ပွဲဦးထွက်ဇာတ်ကားကို ၂၀22 ခုနှစ်ကတည်းက ရိုက်ကူးရန် စီစဉ်ထားကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/anne-hathaway-taylor-swift-collaboration-interview-1235687381/",
+   "published": "2027-01-01T18:51:19Z"
+  },
+  {
+   "id": "a-d3e5371b5dfad1",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
+   "title_my": "“Small Town Trouble: Texas” ရုပ်သံအစီအစဉ်ကို Bravo နှင့် Peacock မှ ရုတ်တရက် ရုပ်သိမ်း",
+   "summary_my": "ပုံမှန်မဟုတ်သော လုပ်ဆောင်ချက်တစ်ခုအနေဖြင့် Bravo ၏ အသစ်ထွက်ရှိထားသော “Small Town Trouble: Texas” အစီအစဉ်ကို Peacock စ്ടຣီมင်းဆားဗစ်နှင့် Bravo on Demand တို့မှ ရှာမတွေ့နိုင်တော့ဘဲ ရုတ်တရက် ရုပ်သိမ်းလိုက်သည်။ ပုံမှန်အားဖြင့် Peacock ကြည့်ရှုသူများသည် ဖျက်သိမ်းလိုက်သည့် ရှိုးပွဲများကိုပင် ကြည့်ရှုနိုင်ကြသည်။",
+   "url": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/",
+   "published": "2027-01-01T18:46:00Z"
+  },
+  {
+   "id": "a-25677d7d2af22b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "What might happen if the global cost of living crisis continues?",
+   "title_my": "ကမ္ဘာ့လူနေမှုစရိတ် အကျပ်အတည်း ဆက်လက်ဖြစ်ပေါ်နေပါက မည်သို့ဖြစ်လာနိုင်သနည်း",
+   "summary_my": "အစိုးရများသည် နိုင်ငံတကာ အကျပ်အတည်းများ၏ ပြည်တွင်းသက်ရောက်မှုများကို ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+   "published": "2027-01-01T18:37:02Z"
+  },
   {
    "id": "a-18b58134792db9",
    "source": "BBC Sport",
@@ -2950,56 +3000,6 @@
    "summary_my": "ဟားဗားနားမြို့ရှိ ကျူးဘားနိုင်ငံသားများသည် ၎င်းတို့၏နိုင်ငံတွင် မည်ကဲ့သို့သော အပြောင်းအလဲကို မြင်တွေ့လိုကြသည်ကို BBC သို့ ပြောပြခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo",
    "published": "2026-12-31T17:51:20Z"
-  },
-  {
-   "id": "a-8b311c7adef584",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "GloRilla Indicted on Felony Drug Charge After Cops Called to Catch Burglars Focused on Marijuana",
-   "title_my": "အိမ်ဖောက်ထွင်းမှုအတွက် ရဲခေါ်ရာမှ မူးယစ်ဆေးဝါးမှုဖြင့် GloRilla တရားစွဲဆိုခံရ",
-   "summary_my": "အဆိုတော်၏ မိသားစုဝင်များက အိမ်ဖောက်ထွင်းခံရကြောင်း ရဲတပ်ဖွဲ့ထံ အကြောင်းကြားခဲ့ပြီးနောက် ရဲတပ်ဖွဲ့က သူမမရှိချိန်တွင် အိပ်ခန်းအတွင်းမှ မာရီဝါနာ ၃ ပေါင်နီးပါးကို ရှာဖွေတွေ့ရှိခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/glorilla-indicted-felony-drug-charge-burglary-marijuana-1235685812/",
-   "published": "2026-12-31T17:49:00Z"
-  },
-  {
-   "id": "a-905fb9097c7613",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
-   "title_my": "JJ Gabriel ကို Real Madrid ထံ ရောင်းချပြီးနောက် Manchester United လျော်ကြေးရရှိ",
-   "summary_my": "အသက် ၁၆ နှစ်အရွယ် တိုက်စစ်မှူး JJ Gabriel သည် စက်တင်ဘာလကတည်းက Manchester United မှ ထွက်ခွာခဲ့ပြီးနောက် Real Madrid အကယ်ဒမီသို့ ပြောင်းရွှေ့သွားပြီဖြစ်သည်။ Manchester United သည် FIFA စည်းမျဉ်းအရ ပေါင် ၃၀၀,၀၀၀ ထက်ပိုသော လျော်ကြေးငွေကို ရရှိခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
-   "published": "2026-12-31T17:43:10Z"
-  },
-  {
-   "id": "a-85c2f47689abf6",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Adéla Drops New Song and Video, ‘Nasty Dirty Gross,’ to Close Out Blockbuster 2026",
-   "title_my": "၂၀၂၆ ခုနှစ်ကို အဆုံးသတ်ရန် Adéla ၏ ‘Nasty Dirty Gross’ သီချင်းသစ်နှင့် ဗီဒီယိုထွက်ရှိ",
-   "summary_my": "နာမည်ကျော် ပေါ့ပ်အဆိုတော် Adéla သည် သူမ၏ အောင်မြင်သောနှစ်ကို အဆုံးသတ်ရန်အတွက် နှစ်သစ်ကူးအကြိုနေ့တွင် “Nasty Dirty Gross” သီချင်းသစ်နှင့် ဗီဒီယိုကို ထုတ်လွှင့်ခဲ့သည်။",
-   "url": "https://variety.com/2026/music/news/adela-drops-new-song-video-nasty-dirty-gross-1236987057/",
-   "published": "2026-12-31T17:39:38Z"
-  },
-  {
-   "id": "a-80503940035750",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials",
-   "title_my": "Netflix ၏ 'His & Hers' သည် 2026 ခုနှစ်တွင် လူကြည့်အများဆုံး ရုပ်မြင်သံကြားစီးရီး ဖြစ်လာပြီး 'Dick Clark’s New Year’s Rockin’ Eve' က အထူးအစီအစဉ်များတွင် ထိပ်ဆုံးမှရပ်တည်",
-   "summary_my": "Nielsen ၏ 35 ရက်တာ အချက်အလက်များအရ Netflix ၏ စိတ်ပိုင်းဆိုင်ရာ သည်းထึกရင်ဖိုဇာတ်လမ်းတွဲ 'His & Hers' သည် 2026 ခုနှစ်၏ ထိပ်တန်းဖျော်ဖြေရေးစီးရီး ဖြစ်လာခဲ့သည်။ ၎င်းဇာတ်လမ်းတွဲသည် ပရိသတ် 25.6 သန်းအထိ ဆွဲဆောင်နိုင်ခဲ့ပြီး စုစုပေါင်းကြည့်ရှုသူများထဲတွင် နံပါတ်တစ်နေရာ၌ ရပ်တည်နေသည်။",
-   "url": "https://variety.com/2026/tv/news/netflix-his-hers-most-watched-tv-series-2026-1236986410/",
-   "published": "2026-12-31T17:30:00Z"
-  },
-  {
-   "id": "a-b67940160d6ee1",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "A24 Buys Los Feliz Theatre in Los Angeles, Will Close for Renovations in 2027",
-   "title_my": "A24 သည် Los Angeles ရှိ Los Feliz Theatre ကို ဝယ်ယူခဲ့ပြီး 2027 ခုနှစ်တွင် ပြုပြင်မွမ်းမံရန် ပိတ်သိမ်းမည်",
-   "summary_my": "A24 သည် Los Angeles ရှိ သမိုင်းဝင် Los Feliz Theatre ကို ဝယ်ယူခြင်းဖြင့် ရုပ်ရှင်ပြသရေးလုပ်ငန်းများဆီသို့ ဆက်လက်တိုးချဲ့ဝင်ရောက်လာခဲ့သည်။ ဤလွတ်လပ်သော ဖျော်ဖြေရေးကုမ္ပဏီကြီးသည် 2023 ခုနှစ်ကတည်းက New York ရှိ Cherry Lane Theater ကိုလည်း ဝယ်ယူခဲ့ဖူးသည်။",
-   "url": "https://variety.com/2026/film/news/a24-buys-los-feliz-theatre-los-angeles-1236987044/",
-   "published": "2026-12-31T17:25:41Z"
   }
  ]
 }
