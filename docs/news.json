@@ -1,6 +1,86 @@
 {
- "updated": "2027-01-01T15:01:47Z",
+ "updated": "2027-01-01T15:31:47Z",
  "articles": [
+  {
+   "id": "a-b2985dc4568f21",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73",
+   "title_my": "Grammy ဆုရှင် Los Lobos အဖွဲ့၏ သودသီချင်းရေးဆعرနှင့် တူရိယာပညာရှင် Louis Pérez သည် အသက် 73 နှစ်အရွယ်တွင် ကွယ်လွန်",
+   "summary_my": "ထိုဂီတပညာရှင်သည် အယ်လ်ဘမ် 17 ခု ထုတ်လုပ်ခဲ့သည့် နာမည်ကျော် လက်တင်ဂီတအဖွဲ့ကို 1973 ခုနှစ်က Los Angeles မြို့တွင် ပူးတွဲတည်ထောင်ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/louis-perez-los-lobos-obituary-1235687334/",
+   "published": "2027-01-01T15:24:05Z"
+  },
+  {
+   "id": "a-07c35b44f1c17b",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "title_my": "ကက်ရှ်မီးယားတွင် နှင်းမုန်တိုင်းပြိုကျမှုကြောင့် အနည်းဆုံး 31 ဦး သေဆုံးပြီး ဒါဇင်နှင့်ချီ ပျောက်ဆုံးနေ",
+   "summary_my": "အစွန်အဖျားကျသော ကက်ရှ်မီးယားချိုင့်ဝှမ်းတစ်ခုတွင် ကြီးမားသည့် နှင်းမုန်တိုင်းပြိုကျမှု ဖြစ်ပွားခဲ့ပြီးနောက် ရှာဖွေကယ်ဆယ်ရေးလုပ်ငန်းများ ဆက်လက်လုပ်ဆောင်နေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+   "published": "2027-01-01T15:17:33Z"
+  },
+  {
+   "id": "a-397bc49ce89969",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Tens of thousands rally in Istanbul in support of Palestine",
+   "title_my": "ပါလက်စတိုင်းကို ထောက်ခံရန် လူပေါင်းသောင်းနှင့်ချီ အစ္စတန်ဘူလ်မြို့တွင် ဆန္ဒပြ",
+   "summary_my": "တူရကီနိုင်ငံ၌ စတုတ္ထမြောက် နှစ်သစ်ကူးနေ့ ဆန္ဒပြပွဲတွင် ဂါဇာကမ်းမြောင်ရှိ အစ္စရေး၏ လူမျိုးတုံးစစ်ပွဲကို ရပ်တန့်ရန် တောင်းဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+   "published": "2027-01-01T15:14:24Z"
+  },
+  {
+   "id": "a-0f53c35f6a4722",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Championship roundup: Millwall’s Mathis Servais adds to Wolves’ worries",
+   "title_my": "ချန်ပီယံရှစ် သုံးသပ်ချက် - Millwall အသင်းမှ Mathis Servais က Wolves အသင်း၏ စိုးရိမ်ပူပန်မှုများကို ပိုမိုဆိုးရွားစေ",
+   "summary_my": "Wolves အသင်းသည် 2-0 ဖြင့် ရှုံးနိမ့်ခဲ့ပြီးနောက် နိုင်ပွဲမရရှိသေးသည့် ပွဲစဉ် ငါးပွဲအထိ ရောက်ရှိသွားခဲ့သည်။ Millwall အသင်းက Wolves အသင်းကို 2-0 ဖြင့် အနိုင်ယူကာ ချန်ပီယံရှစ်ပြိုင်ပွဲတွင် ဆက်တိုက်နိုင်ပွဲ သုံးပွဲ ရရှိခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
+   "published": "2027-01-01T14:58:43Z"
+  },
+  {
+   "id": "a-a0071b49a6ec6d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+   "title_my": "နယ်သာလန်နိုင်ငံတွင် မီးရှူးမီးပန်းပိတ်ပင်မှုအပြီး ပထမဆုံး နှစ်သစ်ကူးည၌ ရှုပ်ထွေးမှုများ ဖြစ်ပွား",
+   "summary_my": "လူအများက ရဲတပ်ဖွဲ့ကို မီးရှူးမီးပန်းများဖြင့် တိုက်ခိုက်ခဲ့ကြရာ ရော့တာဒမ်မြို့တွင် နှစ်သစ်ကူးည၌ ဒါဇင်နှင့်ချီ ဖမ်းဆီးခံခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+   "published": "2027-01-01T14:57:25Z"
+  },
+  {
+   "id": "a-cd757636e75bdf",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+   "title_my": "အစ္စရေးကို UNICEF ဘုတ်အဖွဲ့အဖြစ် ခန့်အပ်ခြင်းအပေါ် နယ်စည်းမခြားဆရာဝန်များအဖွဲ့ ဝေဖန်",
+   "summary_my": "နယ်စည်းမခြားဆရာဝန်များအဖွဲ့ ဥက္ကဋ္ဌ Isabelle Defourny က UNICEF ၏ အנူတ္တရာအမှုဆောင်ဘုတ်အဖွဲ့သို့ အစ္စရေးကို ခန့်အပ်ခြင်းအပေါ် ဝေဖန်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
+   "published": "2027-01-01T14:51:36Z"
+  },
+  {
+   "id": "a-43ff3b48b7aa8f",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "Russ Winstanley obituary",
+   "title_my": "Russ Winstanley ၏ ဝမ်းနည်းဖွယ် မှတ်တမ်း",
+   "summary_my": "Wigan Casino ကို northern soul လှုပ်ရှားမှု၏ အဓိကဗဟိုချက်ဖြစ်လာစေရန် ညလုံးပေါက်ဂီတပွဲများကို စတင်ခဲ့သည့် ရှေ့ဆောင် DJ တစ်ဦး ဖြစ်သည်။ သူသည် Wigan Casino ကို အလုပ်သမားလူတန်းစား ဆယ်ကျော်သက်များ စုဝေးနိုင်သည့် နေရာတစ်ခုအဖြစ် ပြောင်းလဲပေးခဲ့ပြီး အသက် 74 နှစ်အရွယ်တွင် ကွယ်လွန်ခဲ့သည်။",
+   "url": "https://www.theguardian.com/music/2027/jan/01/russ-winstanley-obituary",
+   "published": "2027-01-01T14:47:39Z"
+  },
+  {
+   "id": "a-97ea3580afa756",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+   "title_my": "ဆန္ဒပြသူများကြောင့် စစ်သားနှင့် လုံခြုံရေးဝန်ထမ်း 24 ဦး ဒဏ်ရာရရှိခဲ့ကြောင်း လေဘနွန်ထုတ်ပြန်",
+   "summary_my": "ဘေရွတ်မြို့တွင် ကြာသပတေးနေ့က ဖြစ်ပွားခဲ့သော ဟစ်ဇိုဘိုလာ ဆန္ဒပြပွဲများနှင့် ပတ်သက်၍ လူနှစ်ဦးကို ဖမ်းဆီးထားကြောင်း လေဘနွန်စစ်တပ်က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+   "published": "2027-01-01T14:47:35Z"
+  },
   {
    "id": "a-2948dadf9111a8",
    "source": "Rolling Stone",
@@ -2920,86 +3000,6 @@
    "summary_my": "ကောလိပ်ဘောလုံးပွဲ ကွာတားဖိုင်နယ်အတွက် အသင်းများက ၎င်းတို့၏ အကောင်းဆုံးဒီဇိုင်းများကို ဝတ်ဆင်ကြမည်ဖြစ်ပြီး Utah နှင့် Wake Forest တို့၏ ယူနီဖောင်းဦးထုပ်များက ဦးဆောင်နေသည်။",
    "url": "https://www.espn.com/college-football/story/_/id/50913767/college-football-playoff-quarterfinal-uniforms",
    "published": "2026-12-31T14:12:18Z"
-  },
-  {
-   "id": "a-38b70532b14b32",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Rain on the roses: L.A. meteorologist explains rare Rose Bowl forecast",
-   "title_my": "နှင်းဆီပန်းများပေါ် မိုးရွာခြင်း- LA မိုးလေဝသပညာရှင်က ရှားပါးနှင်းဆီဖလား ရာသီဥတုခန့်မှန်းချက်ကို ရှင်းပြ",
-   "summary_my": "Los Angeles ၏ ဝါရင့်မိုးလေဝသပညာရှင် Dallas Raines က Pasadena ၏ ရှားပါးရာသီဥတုခန့်မှန်းချက်နောက်ကွယ်ရှိ အခြေအနေများနှင့် ပရိသတ်များ CFP ကွာတားဖိုင်နယ်တွင် မျှော်လင့်နိုင်သည့်အရာများကို ရှင်းပြခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50925872/rose-bowl-game-2026-meteorologist-breakdown",
-   "published": "2026-12-31T14:12:09Z"
-  },
-  {
-   "id": "a-d977900e99fe8f",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "‘I don’t feel any different’: Beau Greaves on becoming a female darts trailblazer",
-   "title_my": "‘ကျွန်မ ဘာမှ မပြောင်းလဲသွားပါဘူး’ - ဒတ်ဇ်အားကစား၏ ရှေ့ဆောင်လမ်းပြဖြစ်လာခြင်းအကြောင်း Beau Greaves ပြောကြား",
-   "summary_my": "Greaves သည် PDC ကမ္ဘာ့ဒတ်ဇ်ချန်ပီယံရှစ်ပြိုင်ပွဲ၏ နောက်ဆုံး ၁၆ ဦးစာရင်းသို့ ဝင်ရောက်နိုင်ခဲ့ပြီးနောက် သမိုင်းတစ်လျှောက် အကောင်းဆုံး အမျိုးသမီးကစားသမား ဖြစ်လာခဲ့သည်။ သူမသည် အဆိုပါအောင်မြင်မှုအတွက် ဂုဏ်ယူမိကြောင်းနှင့် လူငယ်မိန်းကလေးများအတွက် စံနမူနာကောင်းတစ်ခု ဖြစ်ရသည့်အတွက် ဝမ်းသာမိကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/31/beau-greaves-on-becoming-female-darts-trailblazer",
-   "published": "2026-12-31T14:09:59Z"
-  },
-  {
-   "id": "a-9bd8722e787fb7",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Connelly: Breaking down how Utah won the Fiesta Bowl",
-   "title_my": "ကွန်နယ်လ်- Utah အသင်း Fiesta ဖလားကို မည်သို့ဆွတ်ခူးခဲ့ကြောင်း သုံးသပ်ချက်",
-   "summary_my": "ကွာတားဖိုင်နယ်ပွဲစဉ်များတွင် အနိုင်မရဟု သတ်မှတ်ခံထားရသော အသင်းများ၊ ကစားဟုန်တိုက်ပွဲများနှင့် ကြယ်ပွင့်နောက်ခံလူများ ပါဝင်သည်။ ၎င်းတို့မည်သို့ ယှဉ်ပြိုင်နေကြပုံကို ဤနေရာတွင် ဖော်ပြထားသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
-   "published": "2026-12-31T14:09:52Z"
-  },
-  {
-   "id": "a-472e40a63c75f6",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
-   "title_my": "Leeds အသင်းတွင် ခြေစွမ်းပြနေသည့် Dominic Calvert-Lewin",
-   "summary_my": "Everton အသင်းမှ ထွက်ခွာလာပြီးနောက် ၎င်းသည် ခြေစွမ်းတည်ငြိမ်လာကာ အသက်မွေးဝမ်းကျောင်းဘဝကို ပြန်လည်ရှင်သန်စေခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
-   "published": "2026-12-31T14:06:04Z"
-  },
-  {
-   "id": "a-82a799901f51b1",
-   "source": "The Guardian",
-   "category": "entertainment",
-   "title_en": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
-   "title_my": "Stanley Kubrick နှင့် Full Metal Jacket ဇာတ်ညွှန်းရေးဆရာတို့ကြား အငြင်းပွားမှုကို ဖော်ပြသည့် စာများ",
-   "summary_my": "ယခုအခါ ၎င်းတို့နှစ်ဦးကြား မည်သို့သဘောထားကွဲလွဲခဲ့ကြသည်ကို ယခင်က မထုတ်ပြန်ခဲ့ရသေးသော ပုဂ္ဂိုလ်ရေးမှတ်စုများနှင့် စာများအရ သိရှိရသည်။",
-   "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
-   "published": "2026-12-31T14:00:54Z"
-  },
-  {
-   "id": "a-288b5aab7deb54",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "Guardian US’s best illustration of 2026",
-   "title_my": "Guardian US ၏ 2026 ခုနှစ်အတွက် အကောင်းဆုံးသရုပ်ဖော်ပုံများ",
-   "summary_my": "Guardian US ဒီဇိုင်းအဖွဲ့သည် 2026 ခုနှစ်အတွက် ၎င်းတို့အကြိုက်ဆုံး သရုပ်ဖော်ပုံလက်ရာများကို မျှဝေထားသည်။",
-   "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/31/the-guardian-us-best-illustrations",
-   "published": "2026-12-31T14:00:52Z"
-  },
-  {
-   "id": "a-6518716a7f79e8",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Lindsay Lou Had One Goal for Her New Album: Give Women in Bluegrass Their Due",
-   "title_my": "လင်ဆေးလူ၏ တေးអាဘမ်သစ် ရည်မှန်းချက်- ဘလူးဂရပ်စ်တေးဂီတလောကရှိ အမျိုးသမီးများ၏ အခန်းကဏ္ဍကို ဖော်ထုတ်ရန်",
-   "summary_my": "ဘလူးဂရပ်စ်တေးဂီတကို စတင်လေ့လာစဉ်က အမျိုးသားများကိုသာ အဓိကနားထောင်ခဲ့ရပြီး အမျိုးသမီးဆိုလို့ မိမိတစ်ဦးတည်းသာ ရှိတတ်သည်ဟု ဂရမ်မီဆန်ကာတင် စာရင်းဝင် Bluegrass Women ပရောဂျက်ကို ဖန်တီးသူ လူ က ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-features/lindsay-lou-bluegrass-women-interview-1235682869/",
-   "published": "2026-12-31T14:00:00Z"
-  },
-  {
-   "id": "a-e85d251f20cb35",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Farke signs new Leeds deal until 2029",
-   "title_my": "2029 ခုနှစ်အထိ Leeds နှင့် စာချုပ်သکتစ်ချုပ်ဆိုလိုက်သည့် Farke",
-   "summary_my": "Leeds United မန်နေဂျာ Daniel Farke သည် အသင်းနှင့်အတူ 2029 ခုနှစ်အထိ ဆက်လက်နေထိုင်ရန် စာချုပ်သစ် ချုပ်ဆိုလိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o",
-   "published": "2026-12-31T13:59:50Z"
   }
  ]
 }
