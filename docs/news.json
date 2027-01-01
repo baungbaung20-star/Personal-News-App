@@ -1,6 +1,16 @@
 {
- "updated": "2027-01-01T19:31:34Z",
+ "updated": "2027-01-01T20:01:54Z",
  "articles": [
+  {
+   "id": "a-a5aa793c540e84",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Nigel Farage marries long-term partner Laure Ferrari",
+   "title_my": "နိုင်ဂျယ် ဖာရေ့ဂ် က ၎င်း၏ ရေရှည်လက်တွဲဖော် လော်ရီ ဖာရယ်ရီ နှင့် လက်ထပ်",
+   "summary_my": "ယင်းစုံတွဲသည် နှစ်ပေါင်းများစွာ အတူတွဲခဲ့ကြသော်လည်း ၎င်းတို့၏ စေ့စပ်မှုကို ယခင်က လူသိရှင်ကြား မကြေညာခဲ့ကြပေ။",
+   "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo",
+   "published": "2027-01-01T19:33:30Z"
+  },
   {
    "id": "a-797fda36293904",
    "source": "Variety",
@@ -10,6 +20,16 @@
    "summary_my": "Mark Rober သည် မျိုးဆက်သစ်များကြားတွင် အထူးရေပန်းစားသော နာမည်ကျော် YouTuber တစ်ဦးဖြစ်သည်။ NASA ၏ သိပ္ပံပညာရှင်ဟောင်းတစ်ဦးဖြစ်ပြီး ယခုအခါ Subscribers 90 သန်းကျော်ရှိလာပြီဖြစ်သည်။",
    "url": "https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744/",
    "published": "2027-01-01T19:29:00Z"
+  },
+  {
+   "id": "a-43211e277d4f5b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+   "title_my": "ဂျေရုဆလင် နေ့စဉ်သတင်းစာ - እስသရေလ စစ်ကားတစ်စီး သတင်းထောက်များကို တိုက်ရန် ကြိုးပမ်း",
+   "summary_my": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+   "published": "2027-01-01T19:23:44Z"
   },
   {
    "id": "a-6e393017d0b10f",
@@ -2980,26 +3000,6 @@
    "summary_my": "Innuendo (I Get U) သီချင်းသည် March လတွင်ထွက်ရှိခဲ့ပြီး Rolling Stone ၏ 2026 ခုနှစ်အတွက် အကောင်းဆုံး ალဘမ် 100 စာရင်းတွင် ပါဝင်ခဲ့သော Underscores ၏ တတိယမြောက် ალဘမ် U တွင် ပါဝင်ပါသည်။",
    "url": "https://www.rollingstone.com/music/music-news/underscores-innuendo-i-get-u-music-video-1235685489/",
    "published": "2026-12-31T18:22:59Z"
-  },
-  {
-   "id": "a-25980d20115ca0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Trump signs law targeting Chinese vehicle technology over US security fears",
-   "title_my": "အမေရိကန်၏ လုံခြုံရေးစိုးရိမ်မှုများကြောင့် တရုတ်မော်တော်ယာဉ် နည်းပညာကို ပစ်မှတ်ထားသည့် ဥပဒေသစ်ကို Trump လက်မှတ်ရေးထိုး",
-   "summary_my": "ဥပဒေသစ်သည် အမေရိကန် မော်တော်ယာဉ်လုပ်ငန်းတွင် နိုင်ငံခြားသားများ ပါဝင်ပတ်သက်မှုကို ကန့်သတ်ချက်များ ပိုမိုတိုးမြှင့်လိုက်ပြီး ပေကျင်း၏ ဝေဖန်မှုကို ခံနေရသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-   "published": "2026-12-31T18:20:35Z"
-  },
-  {
-   "id": "a-e6705c51dd2c47",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cuba deploys military vehicle in Havana after US strike",
-   "title_my": "အမေရိကန်၏ တိုက်ခိုက်မှုအပြီး ဟာဗားနားတွင် ကျူးဘားက စစ်ယာဉ်များကို ဖြန့်ကြက်ချထား",
-   "summary_my": "အမေရိကန်က ရေတပ်သင်္ဘောကျင်းတစ်ခုကို တိုက်ခိုက်ခဲ့ပြီးနောက် ကျူးဘားစစ်သားများနှင့် သံချပ်ကာယာဉ်တစ်စီးကို ဟာဗားနားမြို့ရှိ တော်လှန်ရေးရင်ပြင်တွင် တွေ့ရှိခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-   "published": "2026-12-31T18:16:35Z"
   }
  ]
 }
