@@ -1,6 +1,16 @@
 {
- "updated": "2027-01-01T03:02:08Z",
+ "updated": "2027-01-01T03:31:31Z",
  "articles": [
+  {
+   "id": "a-10e678da25b45a",
+   "source": "NASA",
+   "category": "science",
+   "title_en": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+   "title_my": "ပါတီစုံသဘောတူညီချက်ပါရှိသည့် ၂၀၂၆ ခုနှစ် NASA ဥပဒေကြမ်းကို သမ္မတ ထရမ့် လက်မှတ်ရေးထိုးအတည်ပြုခြင်းအပေါ် NASA ချီးကျူး",
+   "summary_my": "ဒီဇင်ဘာလ ၃၀ ရက်နေ့တွင် သမ္မတ ဒေါ်နယ်ဂျေထရမ့်သည် ပါတီစုံသဘောတူညီချက်ပါရှိသော ၂၀၂၆ ခုနှစ် NASA အခွင့်အာဏာပေးဥပဒေကို လက်မှတ်ရေးထိုးခဲ့ပြီး ၂၀၂၇ ဘဏ္ဍာနှစ်အတွက် မူဝါဒနှင့် ရန်ပုံငွေများကို ထောက်ပံ့ပေးခဲ့သည်။ ဤဥပဒေသည် အမေရိကန်၏ အာကာသစူးစမ်းလေ့လာရေးနှင့် နည်းပညာဦးဆောင်မှုကို မြှင့်တင်ပေးသည်။",
+   "url": "https://www.nasa.gov/news-release/nasa/",
+   "published": "2027-01-01T03:02:03Z"
+  },
   {
    "id": "a-616f10f1997986",
    "source": "BBC News",
@@ -10,6 +20,26 @@
    "summary_my": "တောင်ပိုင်းကယ်လီဖိုးနီးယားပြည်နယ်သည် ဆက်လက်ဖြစ်ပေါ်နေသော မိုးသည်းထန်စွာရွာသွန်းမှု၊ လေပြင်းတိုက်ခတ်မှုနှင့် ဖြစ်နိုင်ချေရှိသော ရေကြီးရေလျှံမှုများကို ကြိုတင်ပြင်ဆင်လျက်ရှိသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
    "published": "2027-01-01T02:52:11Z"
+  },
+  {
+   "id": "a-8dfcec0aec29f3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+   "title_my": "အမေရိကန်၏ တိုက်ခိုက်မှုများနောက်ပိုင်းတွင် နိုင်ငံအချုပ်အခြာအာဏာကို ကာကွယ်ရန် ကျင်ဂျုံအွန်က ကျူးဘားကို တိုက်တွန်း",
+   "summary_my": "မြောက်ကိုရီးယားခေါင်းဆောင်သည် အမေရိကန်၏ တိုက်ခိုက်မှုအပြီးတွင် ဟာဗားနားကို ထောက်ခံကြောင်း ပြောကြားခဲ့ပြီး ပုံယန်၏ ဒုံးကျည်ကာကွယ်ရေး စွမ်းဆောင်ရည် တိုးတက်လာမှုကို ချီးကျူးခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+   "published": "2027-01-01T02:47:11Z"
+  },
+  {
+   "id": "a-d5653ea4956996",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Gaza families live in dire conditions as world ushers in New Year",
+   "title_my": "ကမ္ဘာကြီးက နှစ်သစ်သို့ ကူးပြောင်းချိန်တွင် ဂါဇာရှိ မိသားစုများ ဆိုးရွားလှသည့် အခြေအနေများတွင် နေထိုင်နေရ",
+   "summary_my": "ဂါဇာရှိ အိုးမဲ့အိမ်မဲ့ဖြစ်နေသော ပါလက်စတိုင်း မိသားစု ထောင်ပေါင်းများစွာသည် အလွန်အမင်း အကျပ်အတည်းဆိုက်နေသော အခြေအနေများတွင် ဆက်လက်ရှင်သန်နေထိုင်နေကြရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+   "published": "2027-01-01T02:45:44Z"
   },
   {
    "id": "a-bbe633368a7694",
@@ -209,6 +239,16 @@
    "title_my": "Los Lobos အဖွဲ့ကို တည်ထောင်သူ Louis Pérez သည် အသက် 73 နှစ်အရွယ်တွင် ကွယ်လွန်",
    "summary_my": "Los Lobos တေးဂီတအဖွဲ့၏ ဒရမ်သမား၊ အဆိုတော်နှင့် တူရိယာမျိုးစုံတီးခတ်သူ Louis Pérez သည် ကြာသပတေးနေ့တွင် ကွယ်လွန်သွားပြီဖြစ်ကြောင်း အဖွဲ့က လူမှုကွန်ရက်တွင် ကြေညာခဲ့သည်။ သေဆုံးရသည့်အကြောင်းရင်းကိုမူ ဖော်ပြထားခြင်းမရှိပေ။",
    "url": "https://variety.com/2026/music/news/los-lobos-louis-perez-dead-1236987295/",
+   "published": "2027-01-01T00:45:33Z"
+  },
+  {
+   "id": "a-27dbed68a78e5e",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Los Lobos Co-Founder Louis Pérez Dies at 73",
+   "title_my": "Los Lobos အဖွဲ့ကို တည်ထောင်သူများထဲမှ တစ်ဦးဖြစ်သည့် Louis Pérez သည် အသက် 73 နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "Los Lobos တေးဂီတအဖွဲ့ကို နှစ် 50 ကျော်ကြာ နိုင်ငံတကာတွင် ထင်ရှားကျော်ကြားလာစေရန် ဦးဆောင်ခဲ့သူ လူဝီပီရက်ဇ်သည် လေဖြတ်ခြင်းဝေဒနာ ခံစားရပြီးနောက် ကွယ်လွန်သွားခဲ့သည်။ သူသည် အသက် 73 နှစ်ရှိပြီ ဖြစ်သည်။",
+   "url": "https://variety.com/2026/music/obituaries-people-news/los-lobos-louis-perez-dead-1236987295/",
    "published": "2027-01-01T00:45:33Z"
   },
   {
@@ -2960,46 +3000,6 @@
    "summary_my": "2025 ခုနှစ်တွင် McLaren နှင့်အတူ ပထမဆုံး F1 ချန်ပီယံဆု ရရှိခဲ့သော နောရစ်သည် မော်တော်ဆိုင်ကယ်အားကစားနှင့် ပရဟိတလုပ်ငန်းများအတွက် MBE ဆု ချီးမြှင့်ခံခဲ့ရသည်။",
    "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
    "published": "2026-12-31T06:01:34Z"
-  },
-  {
-   "id": "a-60681a4a72ba65",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "AI in 2027: What experts and investment banks predict",
-   "title_my": "2027 ခုနှစ်တွင် AI: ကျွမ်းကျင်သူများနှင့် ရင်းနှီးမြှုပ်နှံမှု ဘဏ်များ၏ ခန့်မှန်းချက်များ",
-   "summary_my": "2027 ခုနှစ်တွင် AI သုံးစွဲမှုများ ဆက်လက် မြင့်တက်လာမည်ဖြစ်ပြီး လုပ်ငန်းခွင်အတွင်း AI အေးဂျင့်များ ပိုမိုပါဝင်လာကာ လုံခြုံရေးခြိမ်းခြောက်မှုများလည်း ကြီးမားလာမည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
-   "published": "2026-12-31T05:52:50Z"
-  },
-  {
-   "id": "a-e3a405086ccaaf",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Brazilian footballer Diogenes dies in speedboat accident",
-   "title_my": "ဘရာဇီးဘောလုံးသမား ဒီယိုဂျီးနက်စ် စပိဘုတ်မီးသင်္ဘော မတော်တဆမှုတွင် ကွယ်လွန်",
-   "summary_my": "ဘရာဇီးဂိုးသမား ဒီယိုဂျီးနက်စ် ဗီနီစီယက်စ်သည် ၎င်း၏မိခင်နှင့် ၁၁ လအရွယ် ရင်သွေးတို့နှင့်အတူ စပိဘုတ် မတော်တဆမှုတစ်ခုကြောင့် ကွယ်လွန်သွားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
-   "published": "2026-12-31T05:17:32Z"
-  },
-  {
-   "id": "a-36342a12f1a753",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Inside the US exit from UNESCO and the $757m left unpaid",
-   "title_my": "ယူအက်စ်နိုင်ငံယူနက်စကိုမှထွက်ခွာခြင်းနှင့် ပေးချေရန်ကျန်ရှိနေသော ဒေါ်လာ ၇၅၇ သန်း",
-   "summary_my": "ဝါရှင်တန်၏ထွက်ခွာမှုသည် တရုတ်နိုင်ငံ၏လွှမ်းမိုးမှုကိုတန်ပြန်ရန် ကုလသမဂ္ဂအေဂျင်စီသို့ ပြန်လည်ဝင်ရောက်ပြီး သုံးနှစ်အကြာတွင် ဖြစ်လာခြင်းဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
-   "published": "2026-12-31T05:07:34Z"
-  },
-  {
-   "id": "a-8337508a83b9e4",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "APOD: 2026 December 31 – A Year of Launches",
-   "title_my": "APOD: ၂၀၂၆ ဒီဇင်ဘာ ၃၁ - အာကာသလွှတ်တင်မှုများပြည့်နှက်နေသည့် တစ်နှစ်တာ",
-   "summary_my": "ယနေ့အတွက် အာကာသဓာတ်ပုံ (APOD) တွင် စကြဝဠာ၏ လှပသောပုံရိပ်များနှင့် နက္ခတ္တဗေဒပညာရှင်များ၏ ရှင်းလင်းချက်များကို နေ့စဉ်ဖော်ပြပေးနေပါသည်။",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-   "published": "2026-12-31T05:05:00Z"
   }
  ]
 }
