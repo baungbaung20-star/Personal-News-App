@@ -1,6 +1,66 @@
 {
- "updated": "2027-01-01T22:31:48Z",
+ "updated": "2027-01-01T23:02:01Z",
  "articles": [
+  {
+   "id": "a-b8e1f1fd3c57c4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "My family received death threats - Calvert-Lewin",
+   "title_my": "ငါ့မိသားစု သေဒဏ်ပေးမယ်လို့ ခြိမ်းခြောက်ခံခဲ့ရတယ်လို့ Calvert-Lewin ပြော",
+   "summary_my": "Leeds United တိုက်စစ်မှူး Dominic Calvert-Lewin က သူဟာ 2025 ခုနှစ်မှာ Everton ကနေ ထွက်ခွာလာစဉ်က သူ့မိသားစု သေဒဏ်ပေးမယ်လို့ ခြိမ်းခြောက်ခံခဲ့ရကြောင်း ပြောကြားခဲ့ပါတယ်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no",
+   "published": "2027-01-01T23:00:55Z"
+  },
+  {
+   "id": "a-1b6331a699fccf",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Everton have been in more difficult positions before - Moyes",
+   "title_my": "Everton ဟာ ယခင်က ဒီထက်ပိုခက်ခဲတဲ့ အနေအสถานတွေနဲ့ ရင်ဆိုင်ခဲ့ဖူးတယ်လို့ Moyes ပြော",
+   "summary_my": "Everton နည်းပြ David Moyes က သူ့ကလပ်အင်းဟာ Premier League မှာ ဆက်လက်ရပ်တည်ဖို့ တိုက်ပွဲဝင်မယ့် အခွင့်အရေးရှိနေဆဲဖြစ်ကြောင်းနဲ့ သူကိုယ်တိုင်ရော Everton ပါ ယခင်က ပိုခက်ခဲတဲ့ အနေအထားတွေကို ကျော်ဖြတ်ဖူးတယ်လို့ ဆိုပါတယ်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o",
+   "published": "2027-01-01T22:55:23Z"
+  },
+  {
+   "id": "a-1901c2b0aa43b2",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "UK migrant crossings fall to lowest level in six years in 2026",
+   "title_my": "ယူကေသို့ ရွှေ့ပြောင်းဝင်ရောက်သူများ 2026 ခုနှစ်တွင် ခြောက်နှစ်အတွင်း အနိမ့်ဆုံးသို့ ကျဆင်း",
+   "summary_my": "မှောင်ခိုသမားတွေက ရေယာဉ်ကြီးတွေနဲ့ လမ်းကြောင်းသစ်တွေကို အသုံးပြုလာကြတာကြောင့် လူပေါင်း 25,600 ခန့်သာ လှေငယ်တွေနဲ့ ဖြတ်ကူးခဲ့ပြီး ဒါဟာ 2025 ခုနှစ်ထက် 38 ရာခိုင်နှုန်း လျော့နည်းသွားတာ ဖြစ်ပါတယ်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+   "published": "2027-01-01T22:52:42Z"
+  },
+  {
+   "id": "a-7300cb0e9ddf23",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "I'm happy to have Calvert-Lewin - Farke",
+   "title_my": "Calvert-Lewin ကို ရရှိထားလို့ ကျွန်တော် ပျော်ပါတယ်။ - Farke",
+   "summary_my": "Leeds United နည်းပြ Daniel Farke ကတော့ ဟောင်းလောင်းပေါက်ဖြစ်နေတဲ့ အသင်းဟောင်း Everton နဲ့ပွဲမှာ ဂိုးသွင်းပြီး ဂိုးဖန်တီးမှု ပြုလုပ်ခဲ့တဲ့ Dominic Calvert-Lewin ရဲ့ ခြေစွမ်းကို ချီးကျူးခဲ့ပါတယ်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o",
+   "published": "2027-01-01T22:46:49Z"
+  },
+  {
+   "id": "a-ba0c712b8c2907",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Leeds beat struggling Everton to jump into top four",
+   "title_my": "ရုန်းကန်နေရတဲ့ Everton ကို အနိုင်ယူပြီး ထိပ်ဆုံးလေးနေရာကို တက်လှမ်းလာတဲ့ Leeds",
+   "summary_my": "Dominic Calvert-Lewin ဟာ အသင်းဟောင်း Everton ကို ဂိုးသွင်းယူခဲ့ပြီး Leeds United က ပွဲကို အသာစီးရယူကာ Premier League ရဲ့ အဆင့် 4 နေရာကို တက်လှမ်းနိုင်ခဲ့ပြီး နည်းပြ David Moyes ပေါ်မှာ ဖိအားတွေ ပိုတိုးလာစေခဲ့ပါတယ်။",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o",
+   "published": "2027-01-01T22:39:12Z"
+  },
+  {
+   "id": "a-debe8cc48d5856",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Did Iran supply Cuba with drones? What we know about US claims",
+   "title_my": "အီရန်က ကျူးဘားကို ဒရုန်းတွေ ထောက်ပံ့ပေးခဲ့တာလား။ အမေရိကန်ရဲ့ စွပ်စွဲချက်တွေအကြောင်း ကျွန်ုပ်တို့ သိရှိထားသမျှ",
+   "summary_my": "အီရန်နိုင်ငံကို ကျူးဘားရဲ့ ဒရုန်းအစီအစဉ်နဲ့ ဆက်စပ်တယ်လို့ စွပ်စွဲချက်တွေကတော့ 2025 ခုနှစ် ဇူလိုင်လက နိုင်ငံခြားရေးဌာနရဲ့ အစီရင်ခံစာကနေ စတင်ခဲ့တာ ဖြစ်ပါတယ်။",
+   "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+   "published": "2027-01-01T22:32:50Z"
+  },
   {
    "id": "a-19c9dcd23f1fce",
    "source": "BBC News",
@@ -90,6 +150,16 @@
    "summary_my": "နှစ်သစ်ကူးနေ့က မန်ဟက်တန်တွင် ကုန်တင်ထရပ်ကားတစ်စီး ပေါက်ကွဲခဲ့ရာ အနည်းဆုံး လူ ၈ ဦး ဒဏ်ရာရရှိခဲ့ပြီး ၂ ဦးမှာ ဒဏ်ရာပြင်းထန်သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
    "published": "2027-01-01T21:49:52Z"
+  },
+  {
+   "id": "a-7294442cce8789",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Five-year-old boy dies in parents' arms after developing sepsis",
+   "title_my": "သွေးဆိပ်တက်ရောဂါကြောင့် မိဘတွေရဲ့ရင်ခွင်ထဲမှာ သေဆုံးသွားတဲ့ အသက် 5 နှစ်အရွယ် ကောင်လေး",
+   "summary_my": "Wrexham မြို့မှ Archer Silver ဟာ အဖျားရောဂါအပေါစား ဖြစ်ပွားပြီးနောက် သွေးဆိပ်တက်ရောဂါနဲ့ အမျိုးအစား 1 ဆီးချိုရောဂါ ရှိနေကြောင်း စစ်ဆေးတွေ့ရှိခဲ့ရပါတယ်။",
+   "url": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko",
+   "published": "2027-01-01T21:48:58Z"
   },
   {
    "id": "a-30998ff896a464",
@@ -2930,76 +3000,6 @@
    "summary_my": "ဒီဇင်ဘာ ၂၇ ရက်က နှင်းကျပိတ်ဆို့မှုများ ဖြစ်ပွားခဲ့ပြီးနောက် အိန္ဒိယထိန်းချုပ်ရာ ကက်ရှ်မီးယားရှိ Gurez တောင်ကြားတွင် ကယ်ဆယ်ရေးလုပ်ငန်းများ ဆက်လက်လုပ်ဆောင်နေသည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
    "published": "2026-12-31T20:28:53Z"
-  },
-  {
-   "id": "a-e8af59b7626c5d",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "New Year’s Eve Streaming Guide: Where to Watch Tonight’s Best Specials and Countdowns Live Online",
-   "title_my": "နှစ်သစ်ကူးည တိုက်ရိုက်ထုတ်လွှင့်မှုများ လမ်းညွှန် - ယနေ့ည အကောင်းဆုံး အစီအစဉ်များနှင့် ရေတွက်မှုကို အွန်လိုင်းမှ ကြည့်ရှုနိုင်သည့်နေရာများ",
-   "summary_my": "ရိုင်ယန် ဆီခရက်စ်၊ အန်ឌာสัน ကိုပါနှင့် အန်ဒီ ကိုဟန်တို့အပါအဝင် နာမည်ကျော် အနုပညာရှင်များသည် ကြာသပတေးနေ့ညတွင် နှစ်သစ်ကူးအစီအစဉ်များဖြင့် ပါဝင်လာကြမည်ဖြစ်သည်။ ယခုနှစ်တွင် လေးနီ ဝီလ်ဆ的က Times Square အခမ်းအနားကို ဦးဆောင်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/shopping/news/new-years-eve-specials-2027-how-to-stream-live-online-1236987177/",
-   "published": "2026-12-31T20:26:00Z"
-  },
-  {
-   "id": "a-10337ef784550f",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "What to Watch on Disney+ in January 2027",
-   "title_my": "၂၀၂၇ ခုနှစ် ဇန်နဝါရီလတွင် Disney+ ၌ ကြည့်ရှုသင့်သည့် အစီအစဉ်များ",
-   "summary_my": "နှစ်သစ်တွင် တီဗီရှိုး၊ ပေါ့ဒ်ကတ် သို့မဟုတ် ရုပ်ရှင်အသစ်များနှင့်အတူ နှစ်သစ်ကူးခြင်းထက် ပိုကောင်းသည့်အရာ မရှိပါ။ Disney+ တွင် ကြည့်ရှုစရာအသစ်များစွာ ရှိနေပါသည်။",
-   "url": "https://variety.com/feature/whats-on-disney-plus-new-shows-movies-1203517920/",
-   "published": "2026-12-31T20:20:00Z"
-  },
-  {
-   "id": "a-3d7a537499796d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-   "title_my": "နှစ်သစ်ကူး အပစ်အခတ်ရပ်စဲရေးကာလတွင် ရုရှားနှင့် ယူကရိန်းတို့ အကျဉ်းသား ရာပေါင်းများစွာ ထပ်မံလဲလှယ်",
-   "summary_my": "၄၈ နာရီကြာ အပစ်အခတ်ရပ်စဲရေး ပထမရက်တွင် ယူကရိန်းနိုင်ငံ ခါကိဗ်မြို့၌ ရုရှား၏ ဒရုန်းတိုက်ခိုက်မှုကြောင့် ဆယ်ကျော်သက်တစ်ဦး သေဆုံးခဲ့ကြောင်း မြို့တော်ဝန်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-   "published": "2026-12-31T20:15:31Z"
-  },
-  {
-   "id": "a-57d80cd7b7ef72",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Cities across the world are welcoming 2027",
-   "title_my": "ကမ္ဘာတစ်ဝန်းရှိ မြို့ကြီးများတွင် ၂၀၂٧ ခုနှစ်ကို ကြိုဆိုနေကြ",
-   "summary_my": "ဆစ်ဒနီဆိပ်ကမ်းမှ မီးရှူးမီးပန်းများမှသည် ဂျပန်နိုင်ငံရှိ ခေါင်းလောင်းထိုးပွဲများအထိ လူတို့သည် ၂၀၂٧ ခုနှစ် ရောက်ရှိလာမှုကို ဆင်နွှဲနေကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-   "published": "2026-12-31T20:14:31Z"
-  },
-  {
-   "id": "a-9880fc40f6a681",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Everton to open talks with Espanyol striker Fernandez",
-   "title_my": "စပိန်တိုက်စစ်မှူး ဖာနန်เดဇ်ကို ခေါ်ယူရန် အဲဗာတန်အသင်း ဆွေးနွေးမှုများ စတင်မည်",
-   "summary_my": "ဇန်နဝါရီလ အပြောင်းအရွှေ့အတွက် တိုက်စစ်မှူး ရိုဘတ်တို ဖာနန်ဒက်ဇ်နှင့် ဆွေးနွေးရန် အဲဗာတန်အသင်းအား ესပန်ညོල්အသင်းက ခွင့်ပြုချက်ပေးလိုက်သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o",
-   "published": "2026-12-31T20:03:49Z"
-  },
-  {
-   "id": "a-460d5f59b9bcc0",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Palm Springs Film Awards: Emily Blunt to Present ‘The Odyssey’ Ensemble Performance Award to Elliot Page, Jon Bernthal and More (EXCLUSIVE)",
-   "title_my": "Palm Springs ရုပ်ရှင်ဆုပေးပွဲ - အမ်မလီဘလန့်က အဲလီယော့ပေ့ခ်ျ၊ ဂျွန်ဘားနာသယ်နှင့် အခြားအနုပညာရှင်များအား Ensemble Performance ဆု ပေးအပ်ချီးမြှင့်မည်",
-   "summary_my": "ခရစ်စတိုဖာနိုလန်၏ \"The Odyssey\" ရုပ်ရှင်အတွက် Ensemble Performance ဆုကို လက်ခံရယူရန်အတွက် ဂျွန်ဘားနာသယ်၊ လူပီတာနယွန်ဂို၊ အဲလီယော့ပေ့ခ်ျနှင့် ဟိုင်းမက်ရှ်ပတေးတို့သည် ဇန်နဝါရီ 7 ရက်နေ့တွင် ကျင်းပမည့် Palm Springs အပြည်ပြည်ဆိုင်ရာ ရုပ်ရှင်ဆုပေးပွဲသို့ တက်ရောက်မည်ဖြစ်သည်။ ၎င်းတို့သည် ယခင်က ကြေညာထားခဲ့သော သရုပ်ဆောင်များဖြစ်သည့် မတ်ဒေးမွန်၊ ဂျွန်လက်ဂီဇာမို၊ ဆမန်သာမော်တန်နှင့် ရုပ်ရှင်သရုပ်ဆောင်ရွေးချယ်ရေး ဒါရိုက်တာ ဂျွန်ပပ်ဆီဒယ်ရာတို့နှင့်အတူ ပူးပေါင်းပါဝင်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/the-odyssey-ensemble-performance-award-palm-springs-1236987060/",
-   "published": "2026-12-31T20:00:00Z"
-  },
-  {
-   "id": "a-32b7b6336c3f19",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-   "title_my": "ထိုင်းနိုင်ငံသားများ ၂၀၂၇ ခုနှစ်အတွက် ခေါင်းတוងအတွင်း သေခြင်းမှ ပြန်လည်မွေးဖွားခြင်း သင်္ကေတ ရੀတွယ်မှုကို လုပ်ဆောင်",
-   "summary_my": "ထိုင်းနိုင်ငံရှိ ဝပ်တาคီယန် ဘုန်းကြီးကျောင်းတွင် ကိုးကွယ်သူများ စုဝေးရောက်ရှိလာကြပြီး ဗုဒ္ဓဘာသာ နှစ်သစ်ကူး ရိုးရာဓလေ့အရ ခေါင်းတိုများအတွင်း လဲလျောင်းခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-   "published": "2026-12-31T19:53:38Z"
   }
  ]
 }
