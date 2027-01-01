@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-01T07:40:56Z",
+ "updated": "2027-01-01T08:01:39Z",
  "articles": [
+  {
+   "id": "a-f2327ce58e26dc",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "World Blitz chess organisers admit mistake in 11-year-old Sivanandan’s groundbreaking final",
+   "title_my": "ကမ္ဘာ့ကြိုးဝိုင်းစစ်တုရင်ပြိုင်ပွဲ စီစဉ်သူများက အသက် ၁၁ နှစ်အရွယ် ဆီဗာနန်ဒန်၏ အရေးပါသော ဗိုလ်လုပွဲတွင် မှားယွင်းခဲ့ကြောင်း ဝန်ခံ",
+   "summary_my": "အစ္စတန်ဘူမြို့တွင် ကျင်းပသည့် အမျိုးသမီးကမ္ဘာ့ကြိုးဝိုင်းစစ်တုရင်ပြိုင်ပွဲ၌ အင်္ဂလန်နိုင်ငံ၏ အကောင်းဆုံးအမျိုးသမီးကစားသမားဖြစ်သူ အသက် ၁၁ နှစ်အရွယ် ဘိုဒါနာ ဆီဗာနန်ဒန်သည် ထူးခြားသည့် မှတ်တမ်းကောင်းများကို စံချိန်တင်နိုင်ခဲ့သည်။ သို့သော် ပြိုင်ပွဲအဆုံးသတ်ပိုင်းတွင် အငြင်းပွားဖွယ် အခြေအနေများနှင့် ကြုံတွေ့ခဲ့ရသည်။",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/womens-world-blitz-chess-organisers-admit-mistake-11-year-old-bodhana-sivanandan-groundbreaking-final",
+   "published": "2027-01-01T07:50:13Z"
+  },
+  {
+   "id": "a-b130fdea09311f",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "The adventure of an unlikely GB team before the padel boom",
+   "title_my": "ပက်ဒယ်လ် အားကစား မပေါ်ပေါက်မီက ဗြိတိန်အသင်း၏ ထူးဆန်းသော စွန့်စားခန်း",
+   "summary_my": "စပိန်လူမျိုး နှစ်ဦးနှင့် အသက် ၈၀ နီးပါးရှိ ဗြိတိန်လူမျိုး တစ်ဦးတို့သည် လူအများစု မသိသေးချိန်က ဗြိတိန်နိုင်ငံကို ပက်ဒယ်လ် ကမ္ဘာ့ဖလားပြိုင်ပွဲသို့ မည်သို့ခေါ်ဆောင်သွားခဲ့ကြပုံကို ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/cm4ggd1pexdno",
+   "published": "2027-01-01T07:38:37Z"
+  },
   {
    "id": "a-33d0b272a2c0b6",
    "source": "BBC Sport",
@@ -2980,26 +3000,6 @@
    "summary_my": "ကျွန်ုပ်တို့၏ ပုံပါပဟေဠိဖြင့် အမှတ်တရဖြစ်ဖွယ် ဂိုးသွင်းယူမှုများနှင့် လွဲချော်မှုများကို သင်မည်မျှမှတ်မိကြောင်း စမ်းသပ်ကြည့်ပါ။",
    "url": "https://www.theguardian.com/football/2026/dec/31/back-of-the-net-can-you-identify-these-football-moments-from-behind-the-goal-quiz",
    "published": "2026-12-31T08:00:46Z"
-  },
-  {
-   "id": "a-8a804c1fe3251f",
-   "source": "The Guardian",
-   "category": "arts",
-   "title_en": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
-   "title_my": "ဖိလစ်ဂလပ်စ်၏ တေးဂီတကို နှစ်သက်မြတ်နိုးရင်း ကျွန်ုပ်၏ဘဝ အပိုင်းအခြားတစ်ခုကို ကုန်ဆုံးခဲ့သည်",
-   "summary_my": "အနိမ့်ဆုံးဝါဒကို ကျင့်သုံးသူ မာစတာသည် လာမည့်နှစ်တွင် အသက် ၉၀ ပြည့်မည်ဖြစ်သည်။ ရှုပ်ထွေးလှသော ကမ္ဘာကြီးတွင် သူ၏ တေးဂီတများသည် အဘယ်ကြောင့် နှလုံးသားကို နှစ်သိမ့်မှုပေးနိုင်သည်ကို သစ္စာရှိပရိသတ်တစ်ဦးက ရှင်းပြထားသည်။",
-   "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
-   "published": "2026-12-31T08:00:44Z"
-  },
-  {
-   "id": "a-723497f6da444b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-   "title_my": "မက္ကဆီကို၊ မက်ဒရစ်နှင့် မက်ကလာ့ဖ်ဖီး - BBC Sport ၏ ၂၀၂၆ ခုနှစ် ဘောလုံးပွဲ အထူးအသားပေးများ",
-   "summary_my": "၂၀၂၆ ခုနှစ်သည် ဘောလုံးလောကအတွက် မည်မျှအရေးပါခဲ့သည့် နှစ်တစ်နှစ်ဖြစ်ပါသနည်း။ ပြီးခဲ့သည့် ၁၂ လအတွင်း ဖြစ်ပျက်ခဲ့သော အထူးအသားပေးများကို BBC ကျွမ်းကျင်သူများကို ကျွန်ုပ်တို့ မေးမြန်းခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo",
-   "published": "2026-12-31T07:56:20Z"
   }
  ]
 }
