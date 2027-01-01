@@ -1,6 +1,46 @@
 {
- "updated": "2027-01-01T11:31:24Z",
+ "updated": "2027-01-01T12:01:50Z",
  "articles": [
+  {
+   "id": "a-1d093f2f9f9a18",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+   "title_my": "အင်ဒိုနီးရှားနိုင်ငံ ဆူလာဝေစီကျွန်းတွင် ရုတ်တရက် ရေကြီးမှုကြောင့် အနည်းဆုံး ၄ ဦး သေဆုံး",
+   "summary_my": "ပျောက်ဆုံးနေသူ ၁၃ ဦးကို ရှာဖွေကယ်ဆယ်ရေးအဖွဲ့များက ဆက်လက်ရှာဖွေနေသည်ဟု တာဝန်ရှိသူများက ပြောသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+   "published": "2027-01-01T11:50:58Z"
+  },
+  {
+   "id": "a-bd4e120ba6def0",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+   "title_my": "ရှင်ကျန်းတွင် မန်ဒရင်းတရုတ်စာကို ဦးစားပေးမည် - တရုတ်၏ စည်းမျဉ်းအသစ်များက ဝီဂါဘာသာစကားအပေါ် မည်သို့ သက်ရောက်မည်နည်း",
+   "summary_my": "ဘေဂျင်း၏ ယခုကဲ့သို့ နောက်ဆုံးဆောင်ရွက်ချက်ကြောင့် ရှင်ကျန်းဒေသအတွင်း ဝီဂါဘာသာစကား၏ တန်းတူအဆင့်အတန်း ဆုံးရှုံးသွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
+   "published": "2027-01-01T11:49:00Z"
+  },
+  {
+   "id": "a-bf219222a3ce3b",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Burrow & Chase inspire Bengals to win over Ravens",
+   "title_my": "ဘားရိုးနှင့် ချေ့စ်တို့၏ ဦးဆောင်မှုဖြင့် ဘင်္ဂါးလ်အသင်း ရေဗန်စ်ကို အနိုင်ယူ",
+   "summary_my": "NFL ပွဲစဉ်များ - ဆင်စင်နာတီ ဘင်္ဂါးလ် ၃၇-၃၀ បားလ်တီမိုး ရေဗန်စ်",
+   "url": "https://www.bbc.co.uk/sport/american-football/videos/c6x22jye7v7vo",
+   "published": "2027-01-01T11:39:16Z"
+  },
+  {
+   "id": "a-263d1e218cd4b7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Who did New Year best? The world welcomes 2027",
+   "title_my": "နှစ်သစ်ကူးပွဲကို မည်သူက အကောင်းဆုံး ကျင်းပခဲ့သနည်း၊ ကမ္ဘာကြီးက ၂၀၂၇ ခုနှစ်ကို ကြိုဆို",
+   "summary_my": "ခမ်းနားထည်ဝါသော မီးရှူးမီးပန်းများနှင့် ဒရုန်းပြပွဲများမှသည် လမ်းမများပေါ်တွင် ကခုန်ခြင်းအထိ ကမ္ဘာကြီးက ၂၀၂၇ ခုနှစ်ကို မည်သို့ ကြိုဆိုခဲ့ကြပုံကို ဖော်ပြထားသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+   "published": "2027-01-01T11:37:19Z"
+  },
   {
    "id": "a-a8ed3a17474338",
    "source": "BBC News",
@@ -10,6 +50,16 @@
    "summary_my": "အဆိုပါ အမေရိကန် အဆိုတော်သည် ၂၀၂٣ ခုနှစ်နောက်ပိုင်း ပထမဆုံး စတူဒီယို အခွေများဖြစ်မည့် သီချင်းစာရင်းများကိုပါ မျှဝေထားသည်။",
    "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo",
    "published": "2027-01-01T11:19:42Z"
+  },
+  {
+   "id": "a-0a23f37048cf7a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+   "title_my": "ခိုးယူခံရသည့် ကားများနှင့် ဆုံးရှုံးသွားသော ဘဝများ - ဆူဒန်နိုင်ငံသားများ စစ်ပွဲကြောင့် ဆုံးရှုံးမှုများကို ပြန်လည်ရယူရန် ကတိပြု",
+   "summary_my": "ဆူဒန်နိုင်ငံတွင် စစ်ပွဲကြောင့် အိုးအိမ်စွန့်ခွာထွက်ပြေးခဲ့ရသူများသည် ခိုးယူခံရသော မော်တော်ယာဉ်များကို ပြန်လည်ရယူရန် ကြိုးပမ်းစဉ် လိမ်လည်မှုများနှင့် ငွေညှစ်မှုများနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+   "published": "2027-01-01T11:15:34Z"
   },
   {
    "id": "a-94798143b5e3b4",
@@ -150,6 +200,16 @@
    "summary_my": "ဂျာမနီနိုင်ငံ ဘာလင်မြို့တွင် နှစ်သစ်ကူးညက လူနေရပ်ကွက်တစ်ခုမှ လူများကို အတင်းအကျပ် ဖယ်ရှားခဲ့မှုကြောင့် ဆန္ဒပြပွဲများ ပေါ်ပေါက်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
    "published": "2027-01-01T09:57:56Z"
+  },
+  {
+   "id": "a-e15edc07a762ec",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Lee Rigby killer accused of prison officer attack",
+   "title_my": "လီ ရစ်ဘီကို သတ်သူသည် အကျဉ်းထောင် အရာရှိအား တိုက်ခိုက်မှုဖြင့် စွပ်စွဲခံရ",
+   "summary_my": "မိုက်ကယ် အာဒီဘိုလာဂျိုသည် ယော့ခ်မြို့အနီးရှိ HMP ဖูล ဆัตတန် အကျဉ်းထောင်တွင် အရာရှိတစ်ဦးအား တိုက်ခိုက်မှုဖြင့် တရားရုံးတွင် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm177rljkx1qo",
+   "published": "2027-01-01T09:57:34Z"
   },
   {
    "id": "a-43b969d5cc7465",
@@ -2940,66 +3000,6 @@
    "summary_my": "အဆိုပါသတိပေးချက်သည် ကြာသပတေးနေ့ ဂျီအမ်တီ (GMT) စံတော်ချိန် ညနေ ၁၈:၀၀ နာရီတွင် စတင်သက်ရောက်မည်ဖြစ်ပြီး သောကြာနေ့ နံနက် ၁၁:၀၀ နာရီအထိ အတည်ဖြစ်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo",
    "published": "2026-12-31T11:20:21Z"
-  },
-  {
-   "id": "a-307b2171c948e4",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
-   "title_my": "ကာစထရို မိသားစုမှ သမ္မတ ဒီယက်ဇ်-ကာနယ် အထိ - ကျူးဘားနိုင်ငံတွင် မည်သူက အာဏာကို ကိုင်စွဲထားသနည်း",
-   "summary_my": "ထရပ်ပ် အစိုးရအဖွဲ့သည် ကျူးဘားခေါင်းဆောင်များနှင့် ဆွေးနွေးမှုများ ပြုလုပ်နေသည်ဟု ဆိုသော်လည်း မည်သူနှင့်ဖြစ်ကြောင်းကိုမူ အသေးစိတ် ထုတ်ဖော်ပြောဆိုခြင်း မရှိပေ။",
-   "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
-   "published": "2026-12-31T11:18:21Z"
-  },
-  {
-   "id": "a-5d0ddcdf960d77",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Spanish Box Office Soars 35% in 2026, Led by ‘La Bola Negra’ but Also Thanks to a Broad Range of Hits",
-   "title_my": "‘La Bola Negra’ ရုပ်ရှင်နှင့် လူကြိုက်များသော ဇာတ်ကားများကြောင့် ၂၀၂೬ ခုနှစ်တွင် စပိန်ရုပ်ရှင်ရုံ လက်မှတ်အရောင်းမြှင့်တင်မှု ၃၅ ရာခိုင်နှုန်း မြင့်တက်",
-   "summary_my": "Rentrak Spain ၏ ကြေညာချက်အရ စပိန်နိုင်ငံ၏ ရုပ်ရှင်လက်မှတ်အရောင်းသည် ၂၀၂၅ ခုနှစ်နှင့် နှိုင်းယှဉ်ပါက ယူရို ၆၁၃ သန်း (အမေရိကန်ဒေါ်လာ ၆၆၂.၀ သန်း) သို့မဟုတ် ၃၅ ရာခိုင်နှုန်းအထိ သိသိသာသာ မြင့်တက်လာခဲ့သည်။ စုစုပေါင်း ရုပ်ရှင်လာရောက်ကြည့်ရှုသူ အရေအတွက်မှာလည်း ၈၅.၅ သန်းအထိ ခုန်တက်သွားခဲ့ပြီး ၂၀၂၅ ခုနှစ်ထက် ၃၁ ရာခိုင်နှုန်း ပိုများလာသည်။",
-   "url": "https://variety.com/2026/film/global/spanish-box-office-2026-la-bola-negra-1236986832/",
-   "published": "2026-12-31T11:14:07Z"
-  },
-  {
-   "id": "a-2b455607f0551b",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "From ‘Midnight in Paris’ to ‘Emily in Paris,’ How Production Designer Anne Seibel Helped Create Hollywood’s Fantasy of the French Capital",
-   "title_my": "‘Midnight in Paris’ မှသည် ‘Emily in Paris’ အထိ၊ ထုတ်လုပ်ရေး ဒီဇိုင်နာ Anne Seibel က ပြင်သစ်မြို့တော်၏ ဟောလိဝုဒ် အိပ်မက်ဆန်မှုကို ဖန်တီးပေးခဲ့ပုံ",
-   "summary_my": "ဟောလိဝုဒ် ရုပ်ရှင် သို့မဟုတ် ရုပ်သံအစီအစဉ်ကို ကြည့်ပြီး ပဲရစ်မြို့သို့ ချက်ချင်းပြောင်းရွှေ့ချင်စိတ် ပေါ်လာဖူးသူတိုင်း Anne Seibel ကို အပြစ်တင်ရပေလိမ့်မည်။ ပြင်သစ်ထုတ်လုပ်ရေး ဒီဇိုင်နာတစ်ဦးဖြစ်သူ သူမသည် အဆိုပါမြို့ကို အိပ်မက်မက်နေကြသော အမေရိကန် ရုပ်ရှင်ဖန်တီးသူများအတွက် နတ်သမီးမိခင်တစ်ဦးသဖွယ် ဖြစ်နေသည်။",
-   "url": "https://variety.com/2026/tv/global/emily-in-paris-production-designer-anne-seibel-darren-star-1236985276/",
-   "published": "2026-12-31T11:04:18Z"
-  },
-  {
-   "id": "a-94841e86a474b8",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "What were the most-read Scottish sport stories of 2026?",
-   "title_my": "၂၀၂၆ ခုနှစ်တွင် အများဆုံးဖတ်ရှုခံရသော စကော့တလန် အားကစားသတင်းများက အဘယ်နည်း",
-   "summary_my": "စကော့တလန် အားကစားအတွက် အလုပ်များလှသော တစ်နှစ်တာ ကုန်ဆုံးသွားပြီဖြစ်ရာ ဘီဘီစီ စကော့တလန် (BBC Scotland) က ၂၀၂၆ ခုနှစ်အတွင်း အများဆုံးဖတ်ရှုခံရသော သတင်းများကို ပြန်လည်ဆန်းစစ်ထားသည်။",
-   "url": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o",
-   "published": "2026-12-31T11:04:13Z"
-  },
-  {
-   "id": "a-798d89d9370d86",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What happened to the year of peacemaking?",
-   "title_my": "ငြိမ်းချမ်းရေးတည်ဆောက်သည့်နှစ်ကို ဘာတွေဖြစ်သွားစေခဲ့သနည်း",
-   "summary_my": "ကမ္ဘာ့ခေါင်းဆောင်အချို့က ၂၀၂၆ ခုနှစ်ကို ငြိမ်းချမ်းရေးတည်ဆောက်သည့်နှစ် ဖြစ်လာလိမ့်မည်ဟု မျှော်လင့်ခဲ့ကြသည်။ သို့သော် ယင်းအစား မည်ကဲ့သို့ စစ်ပွဲများဖြစ်ပွားရာနှစ် ဖြစ်လာခဲ့ကြောင်းကို AJLabs က ဖော်ပြထားသည်။",
-   "url": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
-   "published": "2026-12-31T11:01:45Z"
-  },
-  {
-   "id": "a-02bc017524b7ca",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "New year flu surge possible in England after Christmas meet-ups, despite fall in cases",
-   "title_my": "ဗြိတိန်တွင် ရောဂါဖြစ်ပွားမှုနှုန်း ကျဆင်းနေသော်လည်း ခရစ္စမတ်ပွဲများအပြီး အင်္ဂလန်၌ နှစ်သစ်ကူး တုပ်ကွေးရောဂါ ကူးစက်မှု မြင့်တက်လာနိုင်",
-   "summary_my": "အင်္ဂလန်နိုင်ငံတွင် გასულပတ်က တုပ်ကွေးရောဂါဖြင့် ဆေးရုံတက်ရသူ အရေအတွက် လျော့နည်းသွားသော်လည်း ပွဲတော်အပြီးတွင် ရောဂါကူးစက်မှုများ ပြန်လည် မြင့်တက်လာနိုင်ကြောင်း ကျွမ်းကျင်သူများက ပြောသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro",
-   "published": "2026-12-31T10:50:55Z"
   }
  ]
 }
