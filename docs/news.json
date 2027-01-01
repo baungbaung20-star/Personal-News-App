@@ -1,6 +1,86 @@
 {
- "updated": "2027-01-01T09:06:51Z",
+ "updated": "2027-01-01T09:33:14Z",
  "articles": [
+  {
+   "id": "a-0b39a4c2540769",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Transfer window opens, full EFL programme, Premier League news and more: football – live",
+   "title_my": "ကစားသမားခေါ်ယူခွင့် ဖွင့်လှစ်ခြင်း၊ EFL အပြည့်အစုံ၊ ပရီးမီးယားလိဂ် သတင်းများနှင့် အခြားအရာများ- ဘောလုံးပွဲ- တိုက်ရိုက်",
+   "summary_my": "အားလုံးကို နှစ်သစ်မှာ မင်္ဂလာပါလို့ နှုတ်ဆက်ပါတယ်။ နောက်ဆုံးရ သတင်းများနှင့် အချက်အလက်များကို ဆက်လက်ဖတ်ရှုနိုင်ပါတယ်။",
+   "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+   "published": "2027-01-01T09:17:44Z"
+  },
+  {
+   "id": "a-5f6fd253ed6423",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Bengals beat Ravens in overtime to make play-offs",
+   "title_my": "ဘင်္ဂတီးလ်စ် အသင်းက ရေဗင်စ် အသင်းကို အချိန်ပိုတွင် အနိုင်ယူပြီး ပလေးအောဖ့်သို့ တက်ရောက်",
+   "summary_my": "ဂျိုး ဘာရိုး ဦးဆောင်သော စင်ဆီနာတီ ဘင်္ဂတီးလ်စ် အသင်းသည် ဘော်တီမိုး ရေဗင်စ် အသင်းကို အချိန်ပိုတွင် အနိုင်ယူကာ NFL ပလေးအောဖ့် နေရာကို ရယူနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o",
+   "published": "2027-01-01T09:14:52Z"
+  },
+  {
+   "id": "a-022ec2f8403bcc",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+   "title_my": "NFL ပလေးအောဖ့် ပြိုင်ပွဲ: ဘာ့စ် နှင့် လိုင်ယွန်စ် အသင်းတို့ NFC North တွင် အဆုံးအဖြတ်ပေးရမည့်ပွဲအတွက် ပြင်ဆင်နေ",
+   "summary_my": "ဘောလုံးလောက၏ အကောင်းဆုံး အုပ်စုပွဲစဉ်သည် တနင်္ဂနွေနေ့တွင် အထွတ်အထိပ်သို့ ရောက်ရှိမည်ဖြစ်ပြီး ရှီကာโก အသင်းက ရလဒ်ကောင်းကို ဆက်လက်ထိန်းသိမ်းရန် ကြိုးပမ်းနေကာ ဒီထရွိုက် အသင်းက လက်စားချေရန် ပြင်ဆင်နေသည်။",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north",
+   "published": "2027-01-01T09:00:17Z"
+  },
+  {
+   "id": "a-f23ea43a7e4fbd",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Biles comes back, Stephen A checks out and Taylor buys in: our bold sports predictions for 2027",
+   "title_my": "ဘိုင်းလ်စ် ပြန်လာခြင်း၊ စတီဖင် အေး ထွက်ခွာခြင်းနှင့် တေလာ ဝင်ရောက်လာခြင်း: ၂၀၂၇ ခုနှစ်အတွက် ကျွန်ုပ်တို့၏ အားကစား ခန့်မှန်းချက်များ",
+   "summary_my": "အံ့သြစရာများ ပြည့်နှက်နေသည့် အားကစားနှစ်တစ်ခု ကုန်ဆုံးပြီးနောက် Guardian US မှ ဝေဖန်ရေးသမားများက လာမည့်လများအတွက် ၎င်းတို့၏ ခန့်မှန်းချက်များကို တင်ပြထားသည်။",
+   "url": "https://www.theguardian.com/sport/2027/jan/01/bold-sports-predictions-2027",
+   "published": "2027-01-01T09:00:15Z"
+  },
+  {
+   "id": "a-1a73763e016168",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Will 2027 finally see a new name on the Rugby World Cup?",
+   "title_my": "၂၀၂၇ ခုနှစ်တွင် ရပ်ဘီ ကမ္ဘာ့ဖလားကို အသစ်စက်စက် အနိုင်ရရှိမည့်သူ ပေါ်ထွက်လာမည်လား",
+   "summary_my": "ရပ်ဘီ ကမ္ဘာ့ဖလား ပြိုင်ပွဲ ၁၀ ကြိမ်အတွင်း ချန်ပီယံ ၄ ဦးသာ ပေါ်ထွက်ခဲ့ပြီး မြောက်ကမ္ဘာခြမ်းမှ ၁ ဦးသာ ပါဝင်ခဲ့သည်။ ၂၀၂၇ ခုနှစ် ပြိုင်ပွဲတွင် ချန်ပီယံအသစ် ပေါ်ထွက်လာမည်လား။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno",
+   "published": "2027-01-01T08:54:41Z"
+  },
+  {
+   "id": "a-01f0a821038578",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Which striker is top priority? FPL gameweek 19 dilemmas",
+   "title_my": "မည်သည့် တိုက်စစ်မှူးသည် ထိပ်တန်း ဦးစားပေးဖြစ်သနည်း။ FPL ဂိမ်းသီတင်းပတ် ၁၉ ၏ စိန်ခေါ်မှုများ",
+   "summary_my": "BBC Sport ၏ FPL ကျွမ်းကျင်သူ Holly Shand က ဂိမ်းသီတင်းပတ် ၁၉ သို့ ဦးတည်နေသည့် Fantasy Premier League မန်နေဂျာများ ရင်ဆိုင်နေရသော အကြီးမားဆုံး စိန်ခေါ်မှုအချို့ကို သုံးသပ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo",
+   "published": "2027-01-01T08:50:27Z"
+  },
+  {
+   "id": "a-94239ae7f8b407",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The rising cost of running - are marathons worth it?",
+   "title_my": "ပြေးခုန်ပွဲစရိတ်များ မြင့်တက်လာခြင်း - မာရသွန်ပြိုင်ပွဲများက ငွေကြေးသုံးရတာ တန်ရဲ့လား",
+   "summary_my": "မာရသွန်ပြိုင်ပွဲဝင်ကြေးများ မြင့်တက်လာနေသည်။ ဤပြိုင်ပွဲများတွင် ပါဝင်သူများသည် 'အခမဲ့ အားကစား' ဟု လူအများယူဆကြသော အရာမှ စျေးနှုန်းကြီးမြင့်မှုကြောင့် ဖယ်ထုတ်ခံနေရခြင်း ရှိမရှိကို BBC Sport က လေ့လာဆန်းစစ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo",
+   "published": "2027-01-01T08:45:41Z"
+  },
+  {
+   "id": "a-c0d55c4f25e922",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Israeli attacks in Gaza kill 14, including two children",
+   "title_my": "ဂါဇာတွင် အစ္စရေး၏ တိုက်ခိုက်မှုများကြောင့် ကလေးငယ် ၂ ဦး အပါအဝင် ၁၄ ဦး သေဆုံး",
+   "summary_my": "သေဆုံးသူများထဲတွင် Al Jazeera သတင်းထောက်၏ ဆွေမျိုးတော်စပ်သူ တစ်ူတူပင်ဖြစ်သော မိသားစုဝင် ၇ ဦး ပါဝင်သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+   "published": "2027-01-01T08:36:29Z"
+  },
   {
    "id": "a-569c5a3477d12f",
    "source": "BBC Sport",
@@ -912,6 +992,16 @@
    "published": "2026-12-31T23:01:49Z"
   },
   {
+   "id": "a-f8cbddc3d04c26",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "Lana Del Rey announces two new albums in 2027: Stove and You’ve Got a Friend",
+   "title_my": "လာနာ ဒယ် ရေး သည် 2027 ခုနှစ်တွင် Stove နှင့် You've Got a Friend ဟူ၍ အခွေသစ် ၂ ခွေ ထွက်ရှိမည်ဟု ကြေညာ",
+   "summary_my": "၄ နှစ်အတွင်း သူမ၏ ပထမဆုံး အခွေများကို ပြီးမြောက်ခဲ့ရသည့်အတွက် အလွန်ဝမ်းမြောက်မိကြောင်း အဆိုတော်က ဆိုသည်။ ၎င်းအခွေနှစ်ခုစလုံးကို April 16 ရက်နေ့တွင် ဖြန့်ချိမည်ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/music/2027/jan/01/lana-del-rey-announces-two-new-albums-in-2027-stove-and-youve-got-a-friend",
+   "published": "2026-12-31T22:40:21Z"
+  },
+  {
    "id": "a-b1ff2501edfc2a",
    "source": "Al Jazeera",
    "category": "world",
@@ -1139,6 +1229,16 @@
    "title_my": "ဘီဘီစီ အင်ဆိုက် ဆိုင်းယင့်စ်",
    "summary_my": "2027 ခုနှစ်အတွက် သိပ္ပံပညာတွင် မည်သို့သော အရာများ စောင့်ကြိုနေသနည်း။",
    "url": "https://www.bbc.co.uk/sounds/play/w3ct978t",
+   "published": "2026-12-31T21:00:00Z"
+  },
+  {
+   "id": "a-d5b92102d01d5f",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "BBC Inside Science",
+   "title_my": "ဘီဘီစီ အင်ဆိုက် ဆိုင်းသိန်း",
+   "summary_my": "2027 ခုနှစ်အတွက် သိပ္ပံပညာလောကတွင် မည်သည့်အရာများ ရှိနေမည်နည်း။",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
    "published": "2026-12-31T21:00:00Z"
   },
   {
@@ -2900,106 +3000,6 @@
    "summary_my": "Kazuo Ishiguro၊ Ottessa Moshfegh နှင့် Percival Everett တို့၏ ဝတ္ထုအသစ်များသည် လာမည့်နှစ်အတွက် ထင်ရှားသည့် စာအုပ်များတွင် ပါဝင်သည်။",
    "url": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction",
    "published": "2026-12-31T09:00:47Z"
-  },
-  {
-   "id": "a-1e1a638b7cbd70",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "The best, worst and weirdest of American sports in 2026",
-   "title_my": "၂၀၂၆ ခုနှစ် အမေရိကန်အားကစားလောက၏ အကောင်းဆုံး၊ အဆိုးဆုံးနှင့် ထူးဆန်းဆုံး အဖြစ်အပျက်များ",
-   "summary_my": "Guardian US မှ ဝန်ထမ်းများသည် အမေရိကန်အားကစားလောက၏ မမေ့နိုင်စရာ ၁၂ လတာကာလအတွက် ထူးခြားချက်များကို တင်ဆက်ထားသည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
-   "published": "2026-12-31T09:00:45Z"
-  },
-  {
-   "id": "a-a0350d2916a131",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Can you beat BBC Sport's bumper sports quiz of 2026?",
-   "title_my": "၂၀၂၆ ခုနှစ် အားကစားဆိုင်ရာ ဘီဘီစီ၏ ဉာဏ်စမ်းပဟေဠိကို ဖြေဆိုနိုင်မလား",
-   "summary_my": "၂၀၂၆ ခုနှစ်၏ အားကစားဆိုင်ရာ အသိပညာဗဟုသုတများကို စမ်းသပ်ခြင်းဖြင့် ၂၀၂၇ ခုနှစ်ကို ကြိုဆိုခြင်းထက် ပိုကောင်းမည့်အရာ ရှိမည်မဟုတ်ပေ။",
-   "url": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo",
-   "published": "2026-12-31T09:00:18Z"
-  },
-  {
-   "id": "a-07c35b44f1c17b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Dozens feared dead after avalanche buries Kashmir village",
-   "title_my": "ကשမီးယားကျေးရွာတွင် နှင်းကျပိတ်ဆို့မှုကြောင့် လူဒါဇင်ပေါင်းများစွာ သေဆုံးနိုင်သည်ဟု စိုးရိမ်ရ",
-   "summary_my": "ကယ်ဆယ်ရေးလုပ်ငန်းများ ဆက်လက်လုပ်ဆောင်နေဆဲဖြစ်ပြီး သေဆုံးစာရင်းကို အတည်မပြုရသေးပါ။",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-   "published": "2026-12-31T08:48:16Z"
-  },
-  {
-   "id": "a-c950076526d0dc",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Oil prices spike after reports Trump considering new strikes on Iran",
-   "title_my": "အီရန်နိုင်ငံအပေါ် တိုက်ခိုက်မှုအသစ်များ လုပ်ဆောင်ရန် ထရမ့်က စဉ်းစားနေကြောင်း သတင်းများထွက်ပေါ်ပြီးနောက် ရေနံဈေးနှုန်းများ မြင့်တက်လာ",
-   "summary_my": "ထရမ့်အစိုးရအဖွဲ့က အဓိကတိုက်ခိုက်ရေးလုပ်ငန်းများကို ပြန်လည်စတင်နိုင်ခြေရှိကြောင်း သတင်းများထွက်ပေါ်လာပြီးနောက် ဘရင့်စည်ပိုင်း ရေနံဈေးနှုန်း ၄ ရာခိုင်နှုန်းကျော် မြင့်တက်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-   "published": "2026-12-31T08:39:21Z"
-  },
-  {
-   "id": "a-962243214704dc",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
-   "title_my": "ရောဘတ် အက်ဂါ့စ်၏ Werwulf ရုပ်ရှင်ကို အိန္ဒိယတွင် ပြသခွင့်ပိတ်ပင်ထားကြောင်း ဆင်ဆာအဖွဲ့ခေါင်းဆောင် အတည်ပြု",
-   "summary_my": "ရောဘတ် အက်ဂါ့စ်၏ ရုပ်ရှင်ကို ဆင်ဆာစည်းမျဉ်းစည်းကမ်းများစွာ ချိုးဖောက်မှုကြောင့် အိန္ဒိယနိုင်ငံ၏ ဗဟိုဆင်ဆာဘုတ်အဖွဲ့က လက်မှတ်ထုတ်ပေးရန် ငြင်းဆိုခဲ့သည်။ ၎င်းကြောင့် ဇန်နဝါရီ ၁ ရက်တွင် ရုပ်ရှင်ရုံတင်ရန် စီစဉ်ထားမှုကို တားဆီးခံခဲ့ရသည်။",
-   "url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/",
-   "published": "2026-12-31T08:37:07Z"
-  },
-  {
-   "id": "a-d703e32334df0c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah protesters block roads near Lebanon’s central bank",
-   "title_my": "လက်ဘနွန်နိုင်ငံ ဗဟိုဘဏ်အနီးတွင် ဟစ်ဇ်ဘိုလာ ဆန္ဒပြသူများ လမ်းပိတ်ဆို့",
-   "summary_my": "လက်ဘနွန်နိုင်ငံ ဗဟိုဘဏ်သည် ဟစ်ဇ်ဘိုလာအဖွဲ့နှင့် အစိုးရအကြား ဖြစ်ပွားနေသော အငြင်းပွားမှု၏ ဗဟိုချက်ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-   "published": "2026-12-31T08:36:54Z"
-  },
-  {
-   "id": "a-c6437b9e2df513",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Exhausted Cubans want lives to improve but question whether US strikes will help",
-   "title_my": "ဘဝများ တိုးတက်ကောင်းမွန်လာရန် မျှော်လင့်နေကြသော်လည်း အမေရိကန်၏ တိုက်ခိုက်မှုများသည် အထောက်အကူဖြစ်မည်ကို သံသယရှိနေကြသည့် ပင်ပန်းနွမ်းနယ်နေသော ကျူးဘားပြည်သူများ",
-   "summary_my": "ကျူးဘားနိုင်ငံပေါ်ရှိ အမေရိကန်၏ လေကြောင်းမှ တိုက်ခိုက်မှုများအပြီးတွင် ကျွန်းပေါ်ရှိပြည်သူများသည် ရှေ့ဆက်ဘာတွေဖြစ်လာမည်ကို စိုးရိမ်ပူပန်နေကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
-   "published": "2026-12-31T08:35:33Z"
-  },
-  {
-   "id": "a-1a6f6e0b5e6ee3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Dozens killed after tour bus plunges down slope in Turkiye",
-   "title_my": "တူရကီနိုင်ငံတွင် ခရီးသည်တင်ဘတ်စ်ကား ချောက်ထဲသို့ထိုးကျပြီး လူဒါဇင်နှင့်ချီ သေဆုံး",
-   "summary_my": "ရေခဲဖုံးလွှမ်းနေသော တောင်ပေါ်လမ်းမှ ချော်ထွက်သွားပြီး ချောက်ထဲသို့ထိုးကျသွားခဲ့သော ခရီးသည်တင်ဘတ်စ်ကားတစ်စီးကြောင့် လူ ၂၃ ဦး သေဆုံးကာ ၂၅ ဦး ဒဏ်ရာရရှိခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
-   "published": "2026-12-31T08:30:17Z"
-  },
-  {
-   "id": "a-4b11ea14a046ac",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-   "title_my": "ပွဲမတက်ရောက်နိုင်ခြင်းကြောင့် လူသေဆုံးသည်အထိ အဓိကရုဏ်းဖြစ်ပွားပြီးနောက် ပရိသတ်များကို တောင်းပန်လိုက်သည့် နိုင်ဂျီးရီးယားအဆိုတော် ဆီယီဗိုက်ဘက်ဇ်",
-   "summary_my": "နိုင်ဂျီးရီးယားနိုင်ငံတွင် ပွဲတော်ကာလအတွင်း လူအစုအဝေးနှင့်ပတ်သက်သော လူသေဆုံးမှုဖြစ်ရပ်များစွာ ရှိခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
-   "published": "2026-12-31T08:27:19Z"
-  },
-  {
-   "id": "a-8bd85bdd88e39b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Household energy bills forecast to fall in spring - but by just 1%",
-   "title_my": "နွေဦးရာသီတွင် အိမ်သုံးစွမ်းအင်ခများ ၁ ရာခိုင်နှုန်းသာ ကျဆင်းမည်ဟု ခန့်မှန်း",
-   "summary_my": "ဇန်နဝါရီလအတွင်း စွမ်းအင်ဈေးနှုန်းများ သိသိသာသာ မြင့်တက်ခဲ့ပြီးနောက် စရိတ်စကများသည် မြင့်မားလျက်ရှိနေမည်ဟု Cornwall Insight စွမ်းအင်ဆိုင်ရာ အကြံပေးအဖွဲ့က ခန့်မှန်းထားသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
-   "published": "2026-12-31T08:11:11Z"
   }
  ]
 }
