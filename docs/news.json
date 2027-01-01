@@ -1,6 +1,96 @@
 {
- "updated": "2027-01-01T07:01:39Z",
+ "updated": "2027-01-01T07:31:35Z",
  "articles": [
+  {
+   "id": "a-33d0b272a2c0b6",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "title_my": "ငါသည် မည်သူနည်း။ နှင့် ယနေ့၏ အခြားဉာဏ်စမ်းပဟေဠိများ",
+   "summary_my": "ယနေ့၏ ငါမည်သူနည်း၊ ငါးခုငါးခု နှင့် ဦးနှောက်စမ်းပဟေဠိများဖြင့် သင့်အားကစားဗဟုသုတကို စမ်းသပ်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cxj00292zr82o",
+   "published": "2027-01-01T07:24:19Z"
+  },
+  {
+   "id": "a-e99459efd8f61a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+   "title_my": "ချာလော့တ် ဟော်နက်စ်အသင်းကို အနိုင်ရသည့်ပွဲတွင် ဝမ်ဘန်ယာမာ San Antonio Spurs အသင်း၏ သိုင်းသမိုင်းဝင်စံချိန်တင်",
+   "summary_my": "NBA All-Star နှစ်ကြိမ်ရရှိထားသူ ဝမ်ဘန်ယာမာသည် ဟော်နက်စ်အသင်းနှင့်ပွဲတွင် ဂိုးပေါက်ရှေ့၌ အလွန်အစွမ်းထက်ပြခဲ့ပြီး ဘောလုံးကို ခြင်းတောင်းထဲသို့ အကြိမ်များစွာ အရှိန်အဟုန်ဖြင့် စိုက်သွင်းခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+   "published": "2027-01-01T07:19:03Z"
+  },
+  {
+   "id": "a-5678fe57068740",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Trust hopes to return wild beavers to county in 2027",
+   "title_my": "တောရိုင်းဖျံများကို ၂၀၂၇ ခုနှစ်တွင် ခရိုင်အတွင်းသို့ ပြန်လည်ပို့ဆောင်ရန် ယုံကြည်ချက်ရှိနေ",
+   "summary_my": "အရေးပါသော ရန်ပုံငွေရရှိမှုကြောင့် အဆိုပါစီမံကိန်းသည် ရှေ့ဆက်တိုးတက်နေပြီဖြစ်ကြောင်း Nottinghamshire Wildlife Trust က ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o",
+   "published": "2027-01-01T07:14:50Z"
+  },
+  {
+   "id": "a-e20e0e64371397",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Eisenkot is carrying on Netanyahu’s settlement project",
+   "title_my": "အိုင်ဆန်ကော့သည် നെတန်ယာဟု၏ အခြေချနေထိုင်ရေးစီမံကိန်းကို ဆက်လက်လုပ်ဆောင်နေ",
+   "summary_my": "အစ္စရေး၏ မဟာမိတ်များသည် ပါလက်စတိုင်းများအပေါ်ထားရှိသည့် မူဝါဒပြောင်းလဲရန် တောင်းဆိုခြင်းမရှိဘဲ ခေါင်းဆောင်မှုအပြောင်းအလဲအတွက်သာ ဆုလာဘ်ပေးနေကြသည်။",
+   "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+   "published": "2027-01-01T07:10:41Z"
+  },
+  {
+   "id": "a-dd97d186e8c7ae",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+   "title_my": "ဆူဒန်စစ်ပွဲသည် အီသီယိုးပီးယားနယ်စပ်သို့ ရွှေ့ပြောင်းလာသည်နှင့်အမျှ ပိုမိုကျယ်ပြန့်သော ပဋိပက္ခဖြစ်လာမည်ကို စိုးရိမ်မှုများ မြင့်တက်လာ",
+   "summary_my": "RSF က အီသီယိုးပီးယားနိုင်ငံဘက်မှနေ၍ ဒရုန်းဖြင့် တိုက်ခိုက်မှုများ ပြုလုပ်ခဲ့သည့် သက်သေအချက်အလက်များ ရှိကြောင်း ဆူဒန်က ပြောကြားခဲ့ရာ ပိုမိုကြီးမားသော ပဋိပက္ခဖြစ်လာမည်ကို စိုးရိမ်မှုများ မြင့်တက်လာစေခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+   "published": "2027-01-01T07:10:27Z"
+  },
+  {
+   "id": "a-2599e7978421f6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Nigerian capital welcomes 2027 with first New Year fireworks",
+   "title_my": "နိုက်ဂျီးရီးယားမြို့တော်တွင် ပထမဆုံးအကြိမ် နှစ်သစ်ကူးမီးရှူးမီးပန်းများဖြင့် ၂၀၂၇ ခုနှစ်ကို ကြိုဆို",
+   "summary_my": "နိုက်ဂျီးရီးယားမြို့တော် အာဘူဂျာတွင် ပထမဆုံးအကြိမ်အဖြစ် တရားဝင်နှစ်သစ်ကူးမီးရှူးမီးပန်းပစ်ဖောက်ပြပွဲဖြင့် ၂၀၂၇ ခုနှစ်ကို ကြိုဆိုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+   "published": "2027-01-01T07:08:24Z"
+  },
+  {
+   "id": "a-ef4444869779d9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Latin America’s failure to stand together on Cuba emboldens Trump",
+   "title_my": "ကျူးဘားအရေးနှင့်ပတ်သက်၍ လက်တင်အမေရိကနိုင်ငံများ စည်းလုံးညီညွတ်မှုမရှိခြင်းက ထရမ့်ကို အားတက်စေ",
+   "summary_my": "အမေရိကန်၏ စစ်ရေးစွက်ဖက်မှုကို လက်ခံလိုက်ခြင်းဖြင့် လက်တင်အမေရိကအစိုးရများသည် ၎င်းတို့၏ ကိုယ်ပိုင်အချုပ်အခြာအာဏာကို အန္တရာယ်ကျရောက်စေနေသည်။",
+   "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+   "published": "2027-01-01T07:06:38Z"
+  },
+  {
+   "id": "a-84ef51c4e9a2ad",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+   "title_my": "လက်နက်ဖြုတ်သိမ်းရေး လုပ်ဆောင်မှုများကြောင့် အီရတ်ဝန်ကြီးချုပ်နှင့် အဓိကရှီအာမဟာမိတ်အဖွဲ့တို့ကြား အက်ကြောင်းထင်မှု ပိုမိုနက်ရှိုင်းလာ",
+   "summary_my": "အီရန်၏ செல்ွှမ်းမှုကို ကန့်သတ်ရန် အလီ အယ်လ်ဇိုင်ဒီ၏ ကြိုးပမ်းမှုများသည် သူ၏ဝန်ကြီးချုပ်ဖြစ်လာရေးကို ထደံခံပေးခဲ့သော ပါတီများနှင့် ဆက်ဆံရေးတင်းမာလာစေသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
+   "published": "2027-01-01T07:04:16Z"
+  },
+  {
+   "id": "a-338e10a98f218c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+   "title_my": "ဘေרות်မြို့တွင် နှစ်သစ်ကူးည၌ ဟစ်ဇ်ဘိုလာကို ထောက်ခံသူများ လက်နက်ဖြုတ်သိမ်းမှုကို ကန့်ကွက်ဆန္ဒပြ",
+   "summary_my": "ဟစ်ဇ်ဘိုလာကို ထောက်ခံသူများသည် ဘေרות်မြို့နှင့် တောင်ပိုင်းဆင်ခြေဖုံးရပ်ကွက်များတစ်လျှောက် အဓိကလမ်းမကြီးများကို ပိတ်ဆို့ခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+   "published": "2027-01-01T06:48:22Z"
+  },
   {
    "id": "a-48fd16d525f361",
    "source": "BBC Business",
@@ -2910,96 +3000,6 @@
    "summary_my": "၂၀၂၆ ခုနှစ်သည် ဘောလုံးလောကအတွက် မည်မျှအရေးပါခဲ့သည့် နှစ်တစ်နှစ်ဖြစ်ပါသနည်း။ ပြီးခဲ့သည့် ၁၂ လအတွင်း ဖြစ်ပျက်ခဲ့သော အထူးအသားပေးများကို BBC ကျွမ်းကျင်သူများကို ကျွန်ုပ်တို့ မေးမြန်းခဲ့သည်။",
    "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo",
    "published": "2026-12-31T07:56:20Z"
-  },
-  {
-   "id": "a-813f5664078fce",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-   "title_my": "အွန်လိုင်းစုံစမ်းထောက်လှမ်းသူများက AI ဖြင့် ဖန်တီးထားသော လက်ရာများကို လိုက်လံရှာဖွေနေသဖြင့် စာပေလောကတွင် လှုပ်ခတ်မှုများဖြစ်ပေါ်",
-   "summary_my": "AI စစ်ဆေးသည့်ကိရိယာများသည် ဝတ္ထုတိုများနှင့် ကဗျာများစွာကို ဖော်ထုတ်နေပြီး စာပေအသိုင်းအဝိုင်းအတွင်း သဘောထားကွဲလွဲမှုများကို ဖြစ်ပေါ်စေလျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
-   "published": "2026-12-31T07:55:36Z"
-  },
-  {
-   "id": "a-1d54f63a0fcc6e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
-   "title_my": "အိန္ဒိယထိန်းချုပ်ရာ ကשမီးယားကျေးရွာတွင် နှင်းကျပိတ်ဆို့မှုကြောင့် လူဒါဇင်ပေါင်းများစွာ သေဆုံးနိုင်သည်ဟု စိုးရိမ်ရ",
-   "summary_my": "ဆယ်စုနှစ်များအတွင်း အပြင်းထန်ဆုံး နှင်းမုန်တိုင်း တိုက်ခတ်မှုကြောင့် လူအယောက် ၆၀ ထက်မနည်း နှင်းအောက်တွင် ပိတ်မိနေကြောင်း އိုမာ အဗ္ဗဒူလာက ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
-   "published": "2026-12-31T07:46:48Z"
-  },
-  {
-   "id": "a-72934873181932",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "'Disrespected': Knicks coach Brown restrained by team after ejection",
-   "title_my": "အသင်းမှ ထုတ်ပယ်ခံရပြီးနောက် နည်းပြ ဘရောင်း အသင်းသားများ၏ တားဆီးခြင်းကို ခံခဲ့ရ",
-   "summary_my": "ဗုဒ္ဓဟူးနေ့ညက ဂျက်ဇ်အသင်းကို ၁၁၅-၁၁၁ ဂိုးဖြင့် အနိုင်ရခဲ့သည့်ပွဲစဉ် တတိယပိုင်းပြီးရန် ၆ မိနစ်နှင့် ၅၃ စက္ကန့်အလိုတွင် နစ်ခ်စ်အသင်းနည်းပြ မိုက်ဘရောင်းသည် ပယ်ဖျက်ခံခဲ့ရသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50927438/knicks-coach-mike-brown-felt-disrespected-ejection-victory-jazz",
-   "published": "2026-12-31T07:28:19Z"
-  },
-  {
-   "id": "a-84b8591095a638",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "AD takes over Green's locker; Warriors expect Saturday debut, sources say",
-   "title_my": "ဝါရီယာ့စ်အသင်းတွင် ဂရင်း၏ လော့ကာကို အေဒီ နေရာယူခဲ့ပြီး စနေနေ့တွင် ပါဝင်ကစားမည်ဟု မျှော်လင့်ရ",
-   "summary_my": "ဝါရီယာ့စ်အသင်းသည် အန်တိုနီ ဒေးဗစ်ကို စနေနေ့တွင် နက်စ်အသင်းနှင့်ပွဲ၌ စတင်ထည့်သွင်းရန် မျှော်လင့်ထားပြီး စတီဖင် ကာရီလည်း ဒူးဒဏ်ရာမှ ပြန်လည်သက်သာလာနိုင်ချေရှိသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets",
-   "published": "2026-12-31T07:28:18Z"
-  },
-  {
-   "id": "a-00a8edc5898b90",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
-   "title_my": "ပရိုဘိုးလ် ကစားသမား ၁၀ ဦးဖြင့် NFL တွင် ဦးဆောင်နေသည့် 49ers၊ ပန်သာ့စ်အပါအဝင် ၇ သင်း ရွေးချယ်မခံရ",
-   "summary_my": "49ers အသင်း၏ ပရိုဘိုးလ် ကစားသမား ၁၀ ဦးအနက် ၉ ဦးမှာ NFC ၏ ပွဲထွက်ကစားသမားများအဖြစ် သတ်မှတ်ခံခဲ့ရပြီး ပန်သာ့စ်နှင့် ပေထရီယော့စ်အသင်းများ အပါအဝင် ၇ သင်းမှာမူ ပါဝင်ခွင့်မရခဲ့ပေ။",
-   "url": "https://www.espn.com/nfl/story/_/id/50925986/49ers-lead-nfl-10-pro-bowl-picks-bengals-land-seven",
-   "published": "2026-12-31T07:28:18Z"
-  },
-  {
-   "id": "a-af6328c4a1b196",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Scalley leads Utah into CFP semifinals 22 years after busting BCS as player",
-   "title_my": "ကစားသမားဘဝက BCS ကို ကျော်ဖြတ်နိုင်ခဲ့ပြီးနောက် နှစ်ပေါင်း ၂၂ ကြိမ်မြောက် CFP ဆီမီးဖိုင်နယ်သို့ ယူတားကို ပို့ဆောင်ပေးခဲ့သည့် စကယ်လီ",
-   "summary_my": "၂၀၀၄ ခုနှစ်က ယူတားအသင်း၏ ကစားသမားတစ်ဦးအနေဖြင့် ပါဝင်ခဲ့သူ မော်ဂန် စကယ်လီသည် CFP ကွာတားဖိုင်နယ်တွင် မိုင်ယာမီအသင်းကို အနိုင်ယူကာ ပထမဆုံးနှစ် FBS နည်းပြအဖြစ် ပွဲ ၁၄ ပွဲ အနိုင်ရရှိသူ ဖြစ်လာခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50927494/morgan-scalley-leads-utah-miami-cfp-semifinals",
-   "published": "2026-12-31T07:28:18Z"
-  },
-  {
-   "id": "a-88efcc2eef2b73",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Jaylen Brown rues Sixers' tame response to Booker's hard foul on Edgecombe",
-   "title_my": "ဘွတ်ကာ၏ ကြမ်းတမ်းသည့် ဖาวလ်လုပ်မှုအပေါ် ဆစ်ဇာ့စ်တို့၏ တုံ့ပြန်ပုံကို ဂျေလန် ဘရောင်း ဝေဖန်",
-   "summary_my": "ဆန်းစ်အသင်းနောက်ခံလူ ဒေဗင် ဘွတ်ကာ၏ VJ Edgecombe အပေါ် ကြမ်းတမ်းစွာ ဖาวလ်လုပ်ခဲ့မှုနှင့် ပတ်သက်၍ ဆစ်ဇာ့စ်အသင်းဘက်က ပိုမိုအားကောင်းစွာ တုံ့ပြန်နိုင်ခြင်း မရှိခဲ့ကြောင်း ဂျေလန် ဘရောင်းက ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50927691/jaylen-brown-rues-sixers-response-foul-vj-edgecombe",
-   "published": "2026-12-31T07:28:18Z"
-  },
-  {
-   "id": "a-1fc6c9460f5451",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "USC reels in another No. 1 women's recruit as Smith opts to stay close to home",
-   "title_my": "အိမ်ကွင်းနှင့် နီးသည့်နေရာတွင် ဆက်လက်နေထိုင်ရန် စမစ် ရွေးချယ်လိုက်ခြင်းကြောင့် USC က ထပ်မံ၍ နံပါတ် ၁ အမျိုးသမီး လူငယ်ကစားသမားကို ခေါ်ယူနိုင်ခဲ့",
-   "summary_my": "USC သည် ဗုဒ္ဓဟူးနေ့ညက ကာလီးနား စမစ်အား နည်းပြ လင်ဆေး ဂေါ့တလစ်နှင့် ထရိုဂျန်းစ်အသင်းတို့တွင် ပါဝင်ကစားရန် သဘောတူညီမှုရယူနိုင်ခဲ့ပြီး ငါးနှစ်အတွင်း နံပါတ် ၁ အမျိုးသမီး ဘတ်စကက်ဘော ကစားသမားလေးဦးကို ခေါ်ယူနိုင်ခဲ့ပြီဖြစ်သည်။",
-   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50926352/kaleena-smith-commits-usc-women-basketball-team",
-   "published": "2026-12-31T07:28:18Z"
-  },
-  {
-   "id": "a-d2276d4b945547",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Who can hold the US accountable for the Havana strike?",
-   "title_my": "ဟာဗားနား တိုက်ခိုက်မှုအတွက် US ကို မည်သူက တာဝန်ယူစေနိုင်မည်နည်း",
-   "summary_my": "လုံခြုံရေးကောင်စီ၏ အမြဲတမ်းအဖွဲ့ဝင်တစ်ဦးအနေဖြင့် ဗီတိုအာဏာကို ပြစ်ဒဏ်ကင်းလွတ်ခွင့်လိုင်စင်တစ်ခုကဲ့သို့ အသုံးချခွင့်ကို ကုလသမဂ္ဂအနေဖြင့် ခွင့်မပြုသင့်ပေ။",
-   "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
-   "published": "2026-12-31T07:24:23Z"
   }
  ]
 }
