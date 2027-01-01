@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-01T16:31:47Z",
+ "updated": "2027-01-01T17:02:07Z",
  "articles": [
+  {
+   "id": "a-5090f6b18d178f",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "SPACs are back, and robot makers are lining up to use them",
+   "title_my": "SPAC များ ပြန်လည်ရောက်ရှိလာပြီး ရိုဘော့ထုတ်လုပ်သူများ တန်းစီနေကြ",
+   "summary_my": "အထူးရည်ရွယ်ချက်ဖြင့် ကုမ္ပဏီများကို ဝယ်ယူခြင်းသည် 2026 ခုနှစ်တွင် အများပိုင်စျေးကွက်များသို့ ဝင်ရောက်ရန် လူကြိုက်များသော လမ်းကြောင်းတစ်ခု ဖြစ်လာခဲ့သည်။",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+   "published": "2027-01-01T17:00:00Z"
+  },
+  {
+   "id": "a-1ba169280367b6",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors",
+   "title_my": "The Odyssey ဇာတ်ကားအတွက် ဆုရရှိနိုင်ခြေ၊ Devil Wears Prada 3 ရုပ်ရှင်အကြောင်းနှင့် Taylor Swift ကို ဒါရိုက်တာစာရင်းတွင် ထည့်သွင်းလိုမှုတို့အကြောင်း အန်ဟတ်သဝေး ပြောကြား",
+   "summary_my": "အန်ဟတ်သဝေးသည် 2026 ခုနှစ်အတွင်း ရုပ်ရှင်လောကတွင် အောင်မြင်မှုကြီးကြီးမားမား ရရှိခဲ့သည်။ သူမ၏ အော်စကာဆုရရှိမှုနှင့်အတူ ရုပ်ရှင်ငါးကားကြောင့် စုစုပေါင်းလက်မှတ်ရောင်းရငွေ အမေရိကန်ဒေါ်လာ 3 ဘီလီယံနီးပါးအထိ မြင့်တက်လာခဲ့သည်။",
+   "url": "https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303/",
+   "published": "2027-01-01T17:00:00Z"
+  },
+  {
+   "id": "a-953292800cf8fe",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "title_my": "၎င်းတို့၏ ချတ်နှင့် တည်နေရာ အချက်အလက်များကို တတိယပါတီသို့ မရည်ရွယ်ဘဲ ပို့မိခဲ့ကြောင်း Anthropic ကုမ္ပဏီ ပြောကြား",
+   "summary_my": "Anthropic ကုမ္ပဏီသည် Claude ချတ်ခေါင်းစဉ်များနှင့် တည်နေရာ အချက်အလက်များကို L Fraud ကာကွယ်ရေး ပလပ်ဖောင်း Sift ထံသို့ နှစ်ပေါင်း 2 ကျော်ကြာ မရည်ရွယ်ဘဲ ပို့မိခဲ့ကြောင်း ဝန်ခံခဲ့သည်။ ဤအချက်အလက်များကို Sift အနေဖြင့် လိုအပ်ခြင်းမရှိဘဲ မိမိတို့လည်း ပို့ခဲ့သင့်ခြင်း မရှိကြောင်း ကုမ္ပဏီက သောကြာနေ့တွင် ထုတ်ပြန်ခဲ့သည်။",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "published": "2027-01-01T16:56:47Z"
+  },
+  {
+   "id": "a-73c9c555a9c2eb",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+   "title_my": "Mamelodi Sundowns အသင်းမှ ဘရာဇီးလ် တိုက်စစ်မှူး Arthur Sales လေ့ကျင့်ခန်းဆင်းစဉ် ထိခိုက်ဒဏ်ရာရရှိကာ အသက် 24 နှစ်အရွယ်တွင် ကွယ်လွန်",
+   "summary_my": "တောင်အာဖရိកကလပ်အသင်း၏ ကစားသမားတစ်ဦး ခေါင်းတွင် ဒဏ်ရာရရှိကာ ကွယ်လွန်သွားခဲ့သည့်အတွက် အသင်းက များစွာ ဝမ်းနည်းကြေကွဲလျက်ရှိသည်။ ဘရာဇီးလ် တိုက်စစ်မှူး Sales သည် ကာတာနိုင်ငံ၌ ကျင်းပခဲ့သော Intercontinental Cup ဗိုလ်လုပွဲတွင် ပါဝင်ကစားခဲ့သူ ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+   "published": "2027-01-01T16:51:59Z"
+  },
+  {
+   "id": "a-504fd25ab790fe",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "London’s New Year’s Eve Show Pays Tribute to Dolly Parton, Bonnie Tyler",
+   "title_my": "လန်ဒန်မြို့၏ နှစ်သစ်ကူး အကြိုည ဖျော်ဖြေပွဲတွင် Dolly Parton နှင့် Bonnie Tyler တို့ကို ဂုဏ်ပြု",
+   "summary_my": "နှစ်စဉ်ကျင်းပမြဲဖြစ်သော ဗြိတိန်နိုင်ငံ၏ မီးရှူးမီးပန်း ဖျော်ဖြေပွဲတွင် Michael Caine ကို ဂုဏ်ပြုမှုလည်း ပါဝင်ခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/london-new-years-eve-dolly-parton-bonnie-tyler-tribute-1235687344/",
+   "published": "2027-01-01T16:32:54Z"
+  },
   {
    "id": "a-240a642792426f",
    "source": "ESPN",
@@ -62,6 +112,16 @@
    "published": "2027-01-01T16:12:40Z"
   },
   {
+   "id": "a-cf64cb849d748d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Franklin expedition wreck dives paused: What it means for the mystery",
+   "title_my": "ဖရန်ကလင် အာကာသယာဉ်ပျက်ကျမှု ရှာဖွေရေးရေငုပ်ခြင်း လုပ်ငန်းများ ခေတ္တရပ်ဆိုင်း",
+   "summary_my": "မုန်တိုင်းများနှင့် ရေခဲများ ပါးလွှာလာခြင်းကြောင့် အာတိတ်သမုဒ္ဒရာအတွင်း ပျောက်ဆုံးနေသော သင်္ဘောများဆီသို့ ရေငုပ်ဆင်းရှာဖွေမှုကို ကናဒါနိုင်ငံက ခေတ္တရပ်ဆိုင်းလိုက်သည်။",
+   "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+   "published": "2027-01-01T16:00:13Z"
+  },
+  {
    "id": "a-537ff19e0e8da8",
    "source": "BBC Sport",
    "category": "sport",
@@ -112,6 +172,16 @@
    "published": "2027-01-01T15:42:13Z"
   },
   {
+   "id": "a-7bc98f1ced9592",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Man arrested over attempted rape of girl, 14",
+   "title_my": "အသက် 14 နှစ်အရွယ် မိန်းကလေးငယ်ကို မုဒိမ်းကျင့်ရန် ကြိုးပမ်းမှုဖြင့် အမျိုးသားတစ်ဦး ဖမ်းဆီးခံရ",
+   "summary_my": "စတော့ပို့ဒ်မြို့တွင် နံနက်စောစောပိုင်းက ဖြစ်ပွားခဲ့သော အဆိုပါ အဖြစ်အပျက်နှင့် ပတ်သက်၍ အသက် 30 ကျော်အရွယ် အမျိုးသားတစ်ဦးကို စုံစမ်းစစ်ဆေးရေးမှူးများက မေးမြန်းလျက်ရှိသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo",
+   "published": "2027-01-01T15:33:11Z"
+  },
+  {
    "id": "a-297b78062d6969",
    "source": "Al Jazeera",
    "category": "world",
@@ -130,6 +200,16 @@
    "summary_my": "ထိုဂီတပညာရှင်သည် အယ်လ်ဘမ် 17 ခု ထုတ်လုပ်ခဲ့သည့် နာမည်ကျော် လက်တင်ဂီတအဖွဲ့ကို 1973 ခုနှစ်က Los Angeles မြို့တွင် ပူးတွဲတည်ထောင်ခဲ့သည်။",
    "url": "https://www.rollingstone.com/music/music-news/louis-perez-los-lobos-obituary-1235687334/",
    "published": "2027-01-01T15:24:05Z"
+  },
+  {
+   "id": "a-29d361b3ca9cf6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "New Year's Day parade brings colour to London",
+   "title_my": "နှစ်သစ်ကူးနေ့ ချီတက်ပွဲက လန်ဒန်မြို့ကို အရောင်အသွေး စုံလင်စေ",
+   "summary_my": "နှစ်သစ်ကူးနေ့တွင် လန်ဒန်မြို့လယ်၌ တီးဝိုင်းများ၊ ဆမ်ဘားအကသမားများနှင့် Teletubbies ရုပ်သံဇာတ်ကောင်များ ချီတက်ခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro",
+   "published": "2027-01-01T15:23:04Z"
   },
   {
    "id": "a-c6ef5d2264da20",
@@ -2920,86 +3000,6 @@
    "summary_my": "စစ်မြေပြင်တစ်လျှောက် တိုက်ပွဲများ လျော့ကျသွားကြောင်း ရုရှားက သတင်းထုတ်ပြန်ခဲ့သော်လည်း စစ်ပွဲကို အဆုံးသတ်ရန် ကြိုးပမ်းမှုများမှာမူ တုံ့ဆိုင်းနေဆဲ ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
    "published": "2026-12-31T16:05:31Z"
-  },
-  {
-   "id": "a-2c1593c82207e6",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-   "title_my": "2026 ခုနှစ်၏ နောက်ဆုံးအကြိမ် ရုရှား-ယူကရိန်း အကျဉ်းသားလဲလှယ်မှုတွင် အကျဉ်းသား 700 ပြန်လွတ်မြောက်",
-   "summary_my": "ရုရှားနှင့် ယူကရိန်းတို့သည် စစ်သုံ့ပန်းလဲလှယ်မှုကို အဓိကထား လုပ်ဆောင်ခဲ့ပြီး နှစ်ရက်အတွင်း စစ်သည်တော် 700 ကို ပြန်လွှတ်ပေးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-   "published": "2026-12-31T16:03:24Z"
-  },
-  {
-   "id": "a-2e54891968f121",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "Nearly 190 new unicorns were minted in 2026 — here they are",
-   "title_my": "2026 ခုနှစ်တွင် ယူနီကွန်း စတာ့အပ်အသစ် 190 နီးပါး ပေါ်ထွက်လာခဲ့ - ယင်းတို့မှာ အောက်ပါအတိုင်း ဖြစ်သည်",
-   "summary_my": "2026 ခုနှစ်တွင် AI ကြောင့် ရင်းနှီးမြှုပ်နှံသူများကြား စိတ်အားထက်သန်မှု မြင့်တက်ခဲ့ပြီး လစဉ် စတာ့အပ်ကုမ္ပဏီ အမြောက်အမြား ယူနီကွန်းအဆင့်သို့ ရောက်ရှိခဲ့သည်။ ယခုနှစ်အတွင်း ယူနီကွန်းအဖြစ် စာရင်းဝင်ခဲ့သည့် စတာ့အပ်များ၏ စာရင်းအပြည့်အစုံကို ဖော်ပြပေးထားပါသည်။",
-   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
-   "published": "2026-12-31T16:00:00Z"
-  },
-  {
-   "id": "a-c0da21534d95f8",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Aston Villa launch appeal against Tyrone Mings’s red card in Liverpool game",
-   "title_my": "လီဗာပူးနှင့်ပွဲတွင် ထုတ်ပယ်ခံခဲ့ရသော တိုင်ရွန်မင်းစ်၏ အနီကတ်အတွက် အက်စတွန်ဗီလာ အယူခံဝင်",
-   "summary_my": "ဗီလာအသင်းသည် ၎င်းတို့၏နောက်ခံလူ တိုင်ရွန်မင်းစ်အား ဒိုင်လူကြီးက အနီကတ်ပြ ထုတ်ပယ်ခဲ့ခြင်းအပေါ် ဘောလုံးအသင်းချုပ်ထံ အယူခံဝင်ခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
-   "published": "2026-12-31T16:00:00Z"
-  },
-  {
-   "id": "a-c3def43dd99e1c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-   "title_my": "အစ္စရေးကို UNICEF ဘုတ်အဖွဲ့ဝင်အဖြစ် ခန့်အပ်ခြင်းသည် 'လက်ခံနိုင်စရာမရှိ' ဟု MSF ပြင်သစ် ဥက္ကဋ္ဌ ပြောကြား",
-   "summary_my": "အစ္စရေးသည် 1 နှစ်ကြာ တာဝန်ထမ်းဆောင်ရန် ပြင်ဆင်နေချိန်တွင် ယခုကဲ့သို့ ခန့်အပ်ခြင်းသည် ကုလသမဂ္ဂ၏ မစ်ရှင်နှင့် ဆန့်ကျင်ဘက်ဖြစ်သည်ဟု Isabelle Defourny က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-   "published": "2026-12-31T15:49:08Z"
-  },
-  {
-   "id": "a-badc2bed231585",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Palestinian-American detained by Israel on hunger strike, says family",
-   "title_my": "အစ္စရေး၏ ထိန်းသိမ်းခြင်းခံထားရသော ပါလက်စတိုင်း-အမေရိကန်နွယ်ဖွား အစာငတ်ခံဆန္ဒပြနေကြောင်း မိသားစုက ပြောကြား",
-   "summary_my": "Hatem Mohtaseb ၏ မိသားစုသည် တနင်္ဂနွေနေ့ကတည်းက သူနှင့် အဆက်အသွယ်မရရှိတော့ဘဲ မည်သည့်အချက်အလက်မှ မသိရှိရဘဲ ဖြစ်နေရသည်ဟု ပြောဆိုကြသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-   "published": "2026-12-31T15:44:30Z"
-  },
-  {
-   "id": "a-c26b22c7229c24",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Celebrities Who Have Died in 2026",
-   "title_my": "2026 ခုနှစ်အတွင်း ကွယ်လွန်သွားကြသော နာမည်ကျော်များ",
-   "summary_my": "ယခုနှစ်သည် ဟောလိဝုဒ်အတွက် ဆုံးရှုံးမှုများပြားခဲ့သည့် နှစ်တစ်နှစ်ဖြစ်ပြီး ပရိသတ်များက ရုပ်ရှင်၊ ရုပ်မြင်သံကြားနှင့် ဂီတလောကမှ ချစ်ခင်ရသူများစွာကို နှုတ်ဆက်ခဲ့ကြရသည်။",
-   "url": "https://variety.com/gallery/celebrities-who-died-2026/",
-   "published": "2026-12-31T15:40:36Z"
-  },
-  {
-   "id": "a-5b424e8697cd17",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "Artemis III SLS Short Stack Rolls Out",
-   "title_my": "Artemis III SLS ဒုံးပျံ တိုတောင်းသော ပုံစံဖြင့် စတင်ထုတ်ဖော်",
-   "summary_my": "2026 ခုနှစ် ဒီဇင်ဘာ 28 ရက်စွဲပါ ဓာတ်ပုံတွင် NASA ၏ Artemis III SLS (Space Launch System) ဒုံးပျံကို ဖလော်ရီဒါရှိ NASA Kennedy အာကာသစခန်းမှ Launch Complex 39B သို့ ထုတ်ယူစဉ် တိုတောင်းသော အစိတ်အပိုင်း ပုံစံဖြင့် တွေ့ရသည်။ ဒုံးပျံ၏ ပင်မအဆင့်နှင့် အမွှာ ဘူစတာများ ပါဝင်သော ၎င်းပုံစံကို တပ်ဆင်ရေးအဆောက်အအုံမှ ထုတ်ယူခဲ့ခြင်းဖြစ်သည်။",
-   "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
-   "published": "2026-12-31T15:38:20Z"
-  },
-  {
-   "id": "a-754d3ce5426589",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US unemployment claims rise slightly as states recover from system breaches",
-   "title_my": "ပြည်နယ်များ နည်းပညာစနစ် ကျူးကျော်ခံရမှုမှ ပြန်လည်ရုန်းထွက်နေစဉ် အမေရိကန်တွင် အလုပ်လက်မဲ့ ထောက်ပံ့ကြေး လျှောက်ထားသူ အနည်းငယ် မြင့်တက်",
-   "summary_my": "အမေရိကန်တွင် အလုပ်လက်မဲ့ ထောက်ပံ့ကြေး သစ်လျှောက်ထားသူ 6,000 တိုးလာပြီး 188,000 ထိ ရှိလာကာ ဆက်လက်လျှောက်ထားသူ ပမာဏမှာ 1.6 သန်းတွင် ဆက်လက်တည်ရှိနေသည်။",
-   "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
-   "published": "2026-12-31T15:36:57Z"
   }
  ]
 }
