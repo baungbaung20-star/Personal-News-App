@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-01T18:01:43Z",
+ "updated": "2027-01-01T18:31:51Z",
  "articles": [
+  {
+   "id": "a-18b58134792db9",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Forward struggles caught up with Wrexham - Parkinson",
+   "title_my": "ဝရက်ရှမ်အသင်း၏ တိုက်စစ်ပိုင်း ရုန်းကန်နေရမှုအပေါ် ပါကင်ဆန် ဖွင့်ဟ",
+   "summary_my": "ဝရက်ရှမ်အသင်းသည် 2027 ခုနှစ်ကို ဗိုလ်တန်ဝမ်ဒါရာ့စ်အသင်းအား ရှုံးပွဲဖြင့် စတင်ခဲ့ရပြီးနောက် လက်ရှိတွင် တိုက်စစ်ပိုင်း ရွေးချယ်စရာ အင်အားနည်းပါးနေခြင်းကို နည်းပြ ဖီးလ်ပါကင်ဆန်က စိတ်မကောင်းဖြစ်ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck8dd1gmpqmlo",
+   "published": "2027-01-01T18:20:33Z"
+  },
+  {
+   "id": "a-155d0ce4b682fb",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+   "title_my": "ယီမင်နိုင်ငံ တာ့ဇ်မြို့ရှိ ဗလီတစ်လုံးကို ဟူသီတို့ လက်နက်ကြီးဖြင့် ပစ်ခတ်ကြောင်း အစိုးရ စွပ်စွဲ",
+   "summary_my": "ယီမင်စစ်တပ်ကမူ တာ့ဇ်မြို့ကို လွှမ်းမိုးထားသော တောင်တန်းများရှိ မက်ရှ်ရာနှင့် ဟက်နန်ဒေသတို့တွင် တန်ပြန်တိုက်ခိုက်မှုများ စတင်ခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+   "published": "2027-01-01T18:19:04Z"
+  },
+  {
+   "id": "a-adb8371d262761",
+   "source": "Rolling Stone",
+   "category": "music",
+   "title_en": "Chappell Roan Says ‘Fun’ New Album is ‘80% Written’: ‘I’m Happy Again’",
+   "title_my": "သူ့၏ ပျော်စရာကောင်းသော တေးစီးရီးအသစ်မှာ 80 ရာခိုင်နှုန်း ပြီးစီးပြီဖြစ်ကြောင်း ချာပယ်လ် ရိုရန် ပြောကြား",
+   "summary_my": "ယင်းပေါ့ပ်စတားက 2026 ခုနှစ်သည် မိမိဘဝ၏ အဆိုးရွားဆုံးနှစ် ဖြစ်နိုင်ကြောင်း ပြောဆိုခဲ့သည်။",
+   "url": "https://www.rollingstone.com/music/music-news/chappell-roan-new-album-80-written-fan-letter-1235687366/",
+   "published": "2027-01-01T18:11:38Z"
+  },
+  {
+   "id": "a-4db02d5414d553",
+   "source": "The Verge",
+   "category": "tech",
+   "title_en": "Google raises Pixel 11 prices by up to $350",
+   "title_my": "ກူဂິල්က Pixel 11 ဖုန်းဈေးနှုန်းများကို ဒေါ်လာ 350 အထိ တိုးမြှင့်",
+   "summary_my": "Tom's Guide နှင့် Droid Life တို့၏ ဖော်ပြချက်အရ ဂူဂິල්သည် Pixel 11 ဖုန်းလိုင်းများ၏ ဈေးနှုန်းများကို တိုးမြှင့်ခဲ့ပြီး 512GB မော်ဒယ်လ်မှာ ဒေါ်လာ 1,019 မှ 1,099 သို့ ရောက်ရှိသွားကာ Pixel 11 Pro မော်ဒယ်လ်များတွင် ဈေးနှုန်းအတိုးအများဆုံး ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+   "published": "2027-01-01T18:03:32Z"
+  },
+  {
+   "id": "a-d85afa732e7ccd",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "The week around the world in 20 pictures",
+   "title_my": "ဓာတ်ပုံ 20 ဖြင့် ကမ္ဘာတစ်ဝန်း တစ်ပတ်တာမြင်ကွင်း",
+   "summary_my": "ဂါဇာဒေသရှိ နှစ်သစ်ကူးပွဲတော်၊ ကျူးဘားနိုင်ငံရှိ အမေရိကန်၏ လေကြောင်းတိုက်ခိုက်မှုများ၊ ကက်ရှ်မီးယားဒေသရှိ နှင်းကျမှုများနှင့် အဒင်ဘာ့ဂ်မြို့ရှိ Loony Dook ရေကူးပွဲတို့ကို ကမ္ဘာ့ထိပ်တန်း သတင်းဓာတ်ပုံဆရာများက မှတ်တမ်းတင်ခဲ့ကြသည်။",
+   "url": "https://www.theguardian.com/artanddesign/gallery/2027/jan/01/the-week-around-the-world-in-20-pictures",
+   "published": "2027-01-01T18:01:35Z"
+  },
   {
    "id": "a-141e9de5728617",
    "source": "TechCrunch",
@@ -10,6 +60,16 @@
    "summary_my": "ဆိုရှယ်မီဒီယာကို စွန့်လွှတ်ရန် မလွယ်ကူသော်လည်း ဖိဒ်များကို ငြီးငွေ့နေပြီး လုံးဝမစွန့်လွှတ်လိုပါက သင့်အတွက် အသုံးဝင်စေရန် နည်းလမ်းများ ရှိပါသည်။",
    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
    "published": "2027-01-01T18:00:00Z"
+  },
+  {
+   "id": "a-916ac3fdaf0e7b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Truck explosion in New York City injures at least three",
+   "title_my": "နူးယောက်မြို့တွင် ကုန်တင်ကား ပေါက်ကွဲမှုကြောင့် အနည်းဆုံး လူသုံးဦး ဒဏ်ရာရ",
+   "summary_my": "အဆိုပါ ပေါက်ကွဲမှုသည် နေ့လယ်ပိုင်းက အရှေ့ဗဟိုရပ်ကွက်တွင် ဖြစ်ပွားခဲ့ခြင်းဖြစ်ပြီး ရပ်ကွက်အများအပြားအထိ ကြားနိုင်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+   "published": "2027-01-01T17:52:19Z"
   },
   {
    "id": "a-a97fed93f81705",
@@ -2940,66 +3000,6 @@
    "summary_my": "A24 သည် Los Angeles ရှိ သမိုင်းဝင် Los Feliz Theatre ကို ဝယ်ယူခြင်းဖြင့် ရုပ်ရှင်ပြသရေးလုပ်ငန်းများဆီသို့ ဆက်လက်တိုးချဲ့ဝင်ရောက်လာခဲ့သည်။ ဤလွတ်လပ်သော ဖျော်ဖြေရေးကုမ္ပဏီကြီးသည် 2023 ခုနှစ်ကတည်းက New York ရှိ Cherry Lane Theater ကိုလည်း ဝယ်ယူခဲ့ဖူးသည်။",
    "url": "https://variety.com/2026/film/news/a24-buys-los-feliz-theatre-los-angeles-1236987044/",
    "published": "2026-12-31T17:25:41Z"
-  },
-  {
-   "id": "a-405021fb72b41c",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Atlanta Rapper Lil Tony Arrested on Felony Murder Charges",
-   "title_my": "Atlanta ရက်ပ်ပါ Lil Tony သည် လူသတ်မှုစွဲချက်ဖြင့် ဖမ်းဆီးခံရ",
-   "summary_my": "Tekai Key ဟု အမည်တွင်သည့် အသက် 22 နှစ်အရွယ် ရက်ပ်ပါသည် 2025 ခုနှစ် ဇွန်လအတွင်းက Atlanta ၌ ဖြစ်ပွားခဲ့သော သေစေနိုင်သည့် ပစ်ခတ်မှုနှင့်စပ်လျဉ်း၍ ပြင်းထန်သော တိုက်ခိုက်မှုနှင့် ရာဇဝတ်မှုကျူးလွန်စဉ် လက်နက်ကိုင်ဆောင်မှု စွဲချက်များကိုလည်း ရင်ဆိုင်နေရသည်။",
-   "url": "https://www.rollingstone.com/music/music-news/atlanta-rapper-lil-tony-arrested-felony-murder-charges-1235685804/",
-   "published": "2026-12-31T17:23:17Z"
-  },
-  {
-   "id": "a-d1fe6642cddd1f",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-   "title_my": "Grand Theft Auto 6 ဂိမ်းမှ ဇာတ်ကောင်နှင့် ပုံစံတူနေမှုကြောင့် သရုပ်ဆောင်တစ်ဦး တရားစွဲဆို",
-   "summary_my": "George Anthony Richardson က Boobie Ike ၏ ပုံရိပ်များသည် သူ၏ကိုယ်ပိုင်ပုံစံနှင့် သိသိသာသာ တူညီနေသည်ဟု ဆိုသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
-   "published": "2026-12-31T17:09:13Z"
-  },
-  {
-   "id": "a-2be14665fe191b",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "2026 in review: Wars, elections and the year’s biggest stories",
-   "title_my": "2026 ခုနှစ်သုံးသပ်ချက် - စစ်ပွဲများ၊ ရွေးကောက်ပွဲများနှင့် ထိုနှစ်၏ အကြီးမားဆုံးသတင်းများ",
-   "summary_my": "ဗင်နီဇွဲလားနိုင်ငံအတွင်း အမေရိကန်၏ စစ်ရေးအရ ဝင်ရောက်စီးနင်းမှုမှသည် ကျူးဘားနိုင်ငံကို တိုက်ခိုက်မှု၊ အီရန်ပါဝင်ပတ်သက်နေသော စစ်ပွဲ၊ ဂါဇာနှင့် ယူကရိန်းတို့တွင် ဖြစ်ပွားနေဆဲ လူမျိုးတုန်းသတ်ဖြတ်မှုများအထိ ပါဝင်သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-   "published": "2026-12-31T17:06:28Z"
-  },
-  {
-   "id": "a-2e0a9056305e16",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Everton aiming to have new owners by summer 2027",
-   "title_my": "Everton သည် 2027 ခုနှစ် နွေရာသီတွင် ပိုင်ရှင်သစ်ရရှိရန် ရည်မှန်းထား",
-   "summary_my": "ကလပ်အသင်းရောင်းချရေး ဆွေးနွေးပွဲများ တိုးတက်လာသည်နှင့်အမျှ Everton သည် 2027 ခုနှစ် နွေရာသီတွင် ပိုင်ရှင်သစ်များ ပိုင်ဆိုင်နိုင်မည်ဟု အကောင်းမြင်လျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo",
-   "published": "2026-12-31T17:01:59Z"
-  },
-  {
-   "id": "a-0d008652907508",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Adéla Pays Homage to Beyoncé With ‘Nasty Dirty Gross’ Video",
-   "title_my": "Adéla သည် 'Nasty Dirty Gross' ဗီဒီယိုဖြင့် Beyoncé ကို ဂုဏ်ပြု",
-   "summary_my": "အထူးလူသိများလာသည့် ပොပ်အဆိုတော်က သူမ၏ ပရိသတ်များကို ရူးသွပ်စရာကောင်းသော တစ်နှစ်တာအတွက် ကျေးဇူးတင်ရှိကြောင်း ပြောကြားခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/adela-beyonce-nasty-dirty-gross-video-1235684617/",
-   "published": "2026-12-31T17:01:47Z"
-  },
-  {
-   "id": "a-1f0c49c4f0f706",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘Dune: Part Three’ Opens Third in China After Dalai Lama Row, Leads Early New Year’s Day Sales",
-   "title_my": "ဒလိုင်းလာမား အငြင်းပွားမှု ဖြစ်ပွားပြီးနောက် တရုတ်နိုင်ငံတွင် တတိယနေရာဖြင့် ရုံတင်ပြသခဲ့သည့် Dune: Part Three က နှစ်သစ်ကူးနေ့ ရုံဝင်ငွေတွင် ဦးဆောင်နေ",
-   "summary_my": "Maoyan လက်မှတ် အရောင်းပလက်ဖောင်း၏ အချက်အလက်များအရ တရုတ်ပြည်မကြီးတွင် ဒီဇင်ဘာ ၃၁ ရက်က ရုံတင်ပြသခဲ့သည့် Dune: Part Three ရုပ်ရှင်သည် ဖွင့်ပွဲနေ့တွင် ယွမ် ၃၀.၉ သန်း (အမေရိကန်ဒေါ်လာ ၄.၆ သန်း) ကျော် ရရှိခဲ့သည်။ ဝတ်စုံဒီဇိုင်နာ Jacqueline West ၏ မှတ်ချက်များနှင့် ပတ်သက်၍ အငြင်းပွားမှုများ ဖြစ်ပေါ်ခဲ့ပြီးနောက် နှစ်ပတ်နီးပါးအကြာတွင် ၎င်းကို ရုံတင်ပြသနိုင်ခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/box-office/dune-part-three-opens-third-china-leads-new-years-day-presales-1236987020/",
-   "published": "2026-12-31T17:00:52Z"
   }
  ]
 }
