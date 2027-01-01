@@ -1,6 +1,36 @@
 {
- "updated": "2027-01-01T01:02:09Z",
+ "updated": "2027-01-01T01:33:34Z",
  "articles": [
+  {
+   "id": "a-af328af50ded9b",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
+   "title_my": "မင်းသား Kiefer Sutherland အပေါ် Los Angeles မြို့တော်ရှေ့နေက အကြမ်းဖက်မှုနှင့် တိုက်ခိုက်မှုတို့ဖြင့် စွဲချက်တင်",
+   "summary_my": "မင်းသား Kiefer Sutherland သည် ဟောလိဝုဒ်တွင် ဖြစ်ပွားခဲ့သော စီးနင်းခငှားရမ်းသည့်ကား မောင်းနှင်သူတစ်ဦးအား တိုက်ခိုက်ခဲ့သည်ဟူသော စွပ်စွဲချက်ဖြင့် ပြစ်မှုဆိုင်ရာ ခြိမ်းခြောက်မှုနှင့် တိုက်ခိုက်မှု စွဲချက်သုံးခု ရင်ဆိုင်နေရသည်။ ၎င်းကို ဇန်နဝါရီ ၁၂ ရက်က ဖမ်းဆီးခဲ့ခြင်းဖြစ်ပြီး Los Angeles ခရိုင်ရှေ့နေက တရားစွဲဆိုခဲ့ခြင်း ဖြစ်သည်။",
+   "url": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/",
+   "published": "2027-01-01T01:17:36Z"
+  },
+  {
+   "id": "a-504fad20672eba",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+   "title_my": "သရုပ်ဆောင် Kiefer Sutherland သည် Uber ယာဉ်မောင်းအား တိုက်ခိုက်ခဲ့သည်ဟူသော စွပ်စွဲချက်ဖြင့် စွဲချက်ရင်ဆိုင်နေရ",
+   "summary_my": "Sutherland သည် ဟောလိဝုဒ်တွင် ဖြစ်ပွားခဲ့သော အဆိုပါဖြစ်ရပ်၌ မိမိကိုယ်ကို ကာကွယ်ရန်အတွက်သာ လုပ်ဆောင်ခဲ့ခြင်းဖြစ်ကြောင်း ယခင်က ငြင်းဆိုခဲ့ဖူးသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
+   "published": "2027-01-01T01:08:55Z"
+  },
+  {
+   "id": "a-32b2aa975a82a9",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Betting on the Cuba strike: What we know",
+   "title_my": "ကျူးဘားတိုက်ခိုက်မှုအပေါ် လောင်းကစားခြင်း - ကျွန်ုပ်တို့ သိရှိထားသမျှ",
+   "summary_my": "အမေရိကန်ပြည်ထောင်စုသည် စစ်ပွဲများအပေါ် လောင်းကစားခြင်းကို တားမြစ်သည့် ဥပဒေအသစ်ကို ပြဋ္ဌာန်းခဲ့ပြီး ကျူးဘားတိုက်ခိုက်မှုအပြီး မိနစ်ပိုင်းအတွင်းမှာပင် Polymarket ကုန်သည်များက အမြတ်အစွန်းများ ထပ်မံရရှိခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+   "published": "2027-01-01T00:58:06Z"
+  },
   {
    "id": "a-3a67011e27cc26",
    "source": "Variety",
@@ -2970,36 +3000,6 @@
    "summary_my": "တီဗီရှိုးတွင် ဆုငွေရရှိရေးအတွက် သာမန်ပါဝင်သူများ၏ ဇွဲလုံ့လသည် ၎င်းတို့၏ ကစားပုံအပေါ် သက်ရောက်မှုရှိကြောင်း အစီအစဉ် တင်ဆက်သူက ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo",
    "published": "2026-12-31T01:57:48Z"
-  },
-  {
-   "id": "a-959c4f03e1231c",
-   "source": "BBC News",
-   "category": "tech",
-   "title_en": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-   "title_my": "ဆိုက်ဘာတိုက်ခိုက်မှုကြောင့် ဒေါ်လာ 647 သန်း ဆုံးရှုံးခဲ့ရဟု ဩစတြေးလျ စူပါမားကတ် ကုမ္ပဏီကြီး Woolworths ပြောကြား",
-   "summary_my": "ဟက်ကာများသည် ၎င်း၏ စနစ်များအတွင်းသို့ ဝင်ရောက်နိုင်ခဲ့ပြီးနောက် အဆိုပါ လက်လီရောင်းချရေး ကုမ္ပဏီသည် ဤလအစောပိုင်းတွင် ၎င်း၏ ဝက်ဘ်ဆိုက်ကို ပိတ်ထားခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
-   "published": "2026-12-31T01:52:39Z"
-  },
-  {
-   "id": "a-03f6ed59b78b13",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
-   "title_my": "အနုပညာအတွက် 'Tinder': မွန်ထရီရယ် ဂလဲရီတစ်ခုက စုဆောင်းသူများနှင့် အနုပညာရှင်များကို ချိတ်ဆက်ရန် ဆွတ်ပွတ်သည့်စနစ်ကို မည်သို့အသုံးပြုနေသနည်း",
-   "summary_my": "ဤကိရိယာသည် အနုပညာလက်ရာများ ဝယ်ယူခြင်းနှင့် ပုံစံတူမှာယူခြင်းတို့ကို ပိုမိုလွယ်ကူစေရန် ရည်ရွယ်ပြီး အနုပညာရှင်များအနေဖြင့် ပရိသတ်အသစ်များနှင့် ထိတွေ့နိုင်ရန် ကူညီပေးသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/crpddqddle68o",
-   "published": "2026-12-31T01:42:07Z"
-  },
-  {
-   "id": "a-817c8f80fdea7d",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
-   "title_my": "‘Avengers: Doomsday’ ရုပ်ရှင်နောက်ပိုင်း Black Widow ဂုဏ်ပြုဗီဒီယိုကို Marvel ထုတ်လွှင့်ခဲ့ပြီး Scarlett Johansson ကို ပြန်ခေါ်ပေးရန် ပရိသတ်များ တောင်းဆိုနေကြ",
-   "summary_my": "MCU တွင် Scarlett Johansson ၏ Black Widow သေဆုံးသွားခဲ့သော်လည်း ‘Avengers: Doomsday’ တွင် ပြသခဲ့သည့်အတိုင်း သူမ၏ အမှတ်တရများမှာ ဆက်လက်ရှင်သန်နေဆဲ ဖြစ်သည်။",
-   "url": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/",
-   "published": "2026-12-31T01:35:00Z"
   }
  ]
 }
