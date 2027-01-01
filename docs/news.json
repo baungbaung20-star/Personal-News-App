@@ -1,6 +1,66 @@
 {
- "updated": "2027-01-01T10:01:42Z",
+ "updated": "2027-01-01T10:31:24Z",
  "articles": [
+  {
+   "id": "a-e62388aba1db46",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Storm Eric brings snow and strong wind warnings for parts of UK",
+   "title_my": "အဲရစ် မုန်တိုင်းကြောင့် ဗြိတိန်နိုင်ငံ၏ အချို့ဒေသများတွင် နှင်းကျပြီး လေပြင်းတိုက်ခတ်မည့် သတိပေးချက်များ ထွက်ပေါ်",
+   "summary_my": "ယာဉ်မောင်းများအနေဖြင့် ခရီးမထွက်မီ ခရီးစဉ် သွားရန် တကယ်လိုအပ်ခြင်း ရှိမရှိ စဉ်းစားကြရန် တိုက်တွန်းထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+   "published": "2027-01-01T10:15:18Z"
+  },
+  {
+   "id": "a-b3c058fb6f3b88",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Basketball coach faces lengthy ban after 'impending violence' threat",
+   "title_my": "ဘတ်စကက်ဘော နည်းပြတစ်ဦး အကြမ်းဖက်မည်ဟု ခြိမ်းခြောက်မှုကြောင့် ကစားခွင့် ရေရှည် ပိတ်ပင်ခံရဖွယ်ရှိ",
+   "summary_my": "ဩစတြေးလျ ဘတ်စကက်ဘော နည်းပြတစ်ဦးသည် ဒိုင်လူကြီးကို ဆဲဆိုကြိမ်းမောင်းပြီးနောက် ပွဲတာဝန်ရှိသူအား အကြမ်းဖက်မည်ဟု ခြိမ်းခြောက်ခဲ့ခြင်းကြောင့် တစ်နှစ်တာ ကစားခွင့် ပိတ်ပင်ခံရဖွယ် ရှိနေသည်။",
+   "url": "https://www.bbc.co.uk/sport/basketball/articles/cm7006wplwjyo",
+   "published": "2027-01-01T10:05:17Z"
+  },
+  {
+   "id": "a-505c2c95f9ae47",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "The musicians you need to know in 2027: ‘Leeds-tronica’ duo Kiosk dance with the ghosts of Cabaret Voltaire",
+   "title_my": "2027 ခုနှစ်တွင် သိထားသင့်သည့် ဂီတပညာရှင်များ - Kiosk အဖွဲ့",
+   "summary_my": "ဗြိတိန်နိုင်ငံ Leeds မြို့မှ ထွက်ပေါ်လာသော ဤတေးဂီတအဖွဲ့သည် စမ်းသပ်ဆန်းသစ်သော လျှပ်စစ်ဂီတ အသံုးအနှုန်းများကို တင်ဆက်လျက်ရှိသည်။",
+   "url": "https://www.theguardian.com/culture/2027/jan/01/the-musicians-you-need-to-know-in-2027-leeds-tronica-duo-kiosk-dance-with-the-ghosts-of-cabaret-voltaire",
+   "published": "2027-01-01T10:00:18Z"
+  },
+  {
+   "id": "a-c7a4330a08c709",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "England face Ireland, France and Italy in World Cup warm-ups",
+   "title_my": "ဝေါ့ဖ်ကပ်စ် ခြေစမ်းပွဲများတွင် အင်္ဂလန်အသင်းသည် အိုင်ယာလန်၊ ပြင်သစ်၊ အီတလီတို့နှင့် ရင်ဆိုင်ရမည်",
+   "summary_my": "အင်္ဂလန်အသင်းသည် ဩစတြေးလျတွင် ကျင်းပမည့် 2027 ရဂ္ဂီ ကမ္ဘာ့ဖလားအတွက် ပြင်ဆင်သည့်အနေဖြင့် အိုင်ယာလန်၊ ပြင်သစ်နှင့် အီတလီတို့နှင့် ရင်ဆိုင်ကစားမည် ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo",
+   "published": "2027-01-01T10:00:07Z"
+  },
+  {
+   "id": "a-e6cf42876f4076",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+   "title_my": "Los Lobos တေးဂီတအဖွဲ့၏ ပူးတွဲတည်ထောင်သူ Louie Pérez အသက် 73 နှစ်တွင် ကွယ်လွန်",
+   "summary_my": "နာမည်ကျော် တေးဂီတအဖွဲ့က ၎င်းတို့၏ တေးရေးဆရာနှင့် ဂီတပညာရှင် ကွယ်လွန်သွားပြီဖြစ်ကြောင်း ကြေညာခဲ့သည်။",
+   "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+   "published": "2027-01-01T09:59:43Z"
+  },
+  {
+   "id": "a-1fd0178ce697ef",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "New Year protests erupt in Berlin over house evictions",
+   "title_my": "ဘာလင်မြို့တွင် အိမ်ရာများမှ ဖယ်ရှားခံရမှုကြောင့် နှစ်သစ်ကူး ဆန္ဒပြပွဲများ ဖြစ်ပွား",
+   "summary_my": "ဂျာမနီနိုင်ငံ ဘာလင်မြို့တွင် နှစ်သစ်ကူးညက လူနေရပ်ကွက်တစ်ခုမှ လူများကို အတင်းအကျပ် ဖယ်ရှားခဲ့မှုကြောင့် ဆန္ဒပြပွဲများ ပေါ်ပေါက်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+   "published": "2027-01-01T09:57:56Z"
+  },
   {
    "id": "a-43b969d5cc7465",
    "source": "The Guardian",
@@ -2940,66 +3000,6 @@
    "summary_my": "အတ္တလန္တာမြို့ကို အခြေစိုက်သည့် အသက် ၂၂ နှစ်အရွယ် အဆိုတော်မိန်းကလေးသည် လူကိုယ်တိုင်တွေ့ဆုံရာတွင် ရှက်တတ်သော်လည်း ကင်မရာရှေ့တွင်မူ သူမ၏ ဆွဲဆောင်မှုရှိသော ကိုယ်ပိုင်ဟန်ဖြင့် ပေါ်ထွက်လာတတ်သည်။",
    "url": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
    "published": "2026-12-31T10:00:47Z"
-  },
-  {
-   "id": "a-71a6bc4fbf0e35",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
-   "title_my": "နှစ်သစ်ကူး ပါလက်စတိုင်း ချီတက်ပွဲမတိုင်မီ အစ္စတန်ဘူလ်မြို့တွင် ဟန်ဒါလာ ပုံစံပူဖောင်း ထောင်ထား",
-   "summary_my": "ပါလက်စတိုင်းအတွက် နှစ်သစ်ကူးချီတက်ပွဲမတိုင်မီ အစ္စတန်ဘူလ်မြို့တွင် ၁၈ မီတာအမြင့်ရှိ ဟန်ဒါလာ ပူဖောင်းတစ်လုံးကို ထောင်ထားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
-   "published": "2026-12-31T09:56:24Z"
-  },
-  {
-   "id": "a-b5c05be538b621",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "What’s next for the global economy in 2027?",
-   "title_my": "၂၀27 ခုနှစ်အတွက် ကမ္ဘာ့စီးပွားရေး၏ ရှေ့ဆက်သွားမည့်အခြေအနေ",
-   "summary_my": "သမိုင်းဝင် ရေနံဈေးကွက်တုန်လှုပ်မှုနှင့် AI လုပ်ငန်းတိုးတက်မှုတို့က ၂၀26 ခုနှစ်ကို ပုံဖော်ပေးခဲ့ပြီး ကုန်ဈေးနှုန်းမြင့်တက်လာမှုနှင့် အကြွေးများပြားလာမှုတို့က ၂၀27 ခုနှစ်၏ အလားအလာကို ညှိုးမှိန်စေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-   "published": "2026-12-31T09:56:11Z"
-  },
-  {
-   "id": "a-10b93841f3b1f9",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Transfer rumors, news: Man United want Besiktas striker Vlahovic",
-   "title_my": "ကစားသမား အပြောင်းအရွှေ့ ကောလာဟလနှင့် သတင်းများ: မန်ယူနိုက်တက် ဘက်ရှ်တက်ရှ် တိုက်စစ်မှူး ဗလာဟိုဗစ်ကို လိုချင်နေ",
-   "summary_my": "မန်ချက်စတာ ယူနိုက်တက်အသင်းသည် ဘက်ရှ်တက်ရှ် တိုက်စစ်မှူး Dusan Vlahovic ကို ခေါ်ယူနိုင်ခြေ ရှိမရှိ မေးမြန်းထားသည်။ Transfer Talk က နောက်ဆုံးရ သတင်းများကို ဖော်ပြထားသည်။",
-   "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
-   "published": "2026-12-31T09:55:35Z"
-  },
-  {
-   "id": "a-d73b27e8fc6b40",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Which summer free agents should top clubs look to sign in January?",
-   "title_my": "ဇန်နဝါရီလတွင် ထိပ်တန်းကလပ်များအနေဖြင့် မည်သည့် နွေရာသီ အလွတ်ပြောင်းရွှေ့ကစားသမားများကို ခေါ်ယူရန် ပစ်မှတ်ထားသင့်သနည်း",
-   "summary_my": "အလွတ်ပြောင်းရွှေ့ကြေးဈေးကွက်ထဲသို့ ရောက်ရှိလာတော့မည့် ကြယ်ပွင့်များက မည်သူတွေလဲ၊ ဘယ်အသင်းတွေနဲ့ အကိုက်ညီဆုံး ဖြစ်မလဲ။",
-   "url": "https://www.espn.com/soccer/story/_/id/50894487/summer-free-agents-january-transfer-window",
-   "published": "2026-12-31T09:53:49Z"
-  },
-  {
-   "id": "a-8044a5b2f932f0",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Susan Boyle Says She Wants to Sing James Bond Theme",
-   "title_my": "ဂျိမ်းဘွန်း ရုပ်ရှင်ဇာတ်ဝင်သီချင်းကို သီဆိုချင်ကြောင်း ဆူဇန်ဘွိုင်း ပြော",
-   "summary_my": "ဒူယာ လစ်ပါ၊ ရေနှင့် အိုလဗီးယား ဒီန်းတို့က လက်ရှိ ရေပန်းစားနေသော်လည်း ဆူဇန်ဘွိုင်းကမူ နောက်လာမည့် ဂျိမ်းဘွန်းဇာတ်ဝင်သီချင်း သီဆိုရန် ပြိုင်ပွဲဝင်မည်ဟု ထုတ်ဖော်ပြောကြားခဲ့သည်။",
-   "url": "https://variety.com/2026/film/global/susan-boyle-wants-to-sing-james-bond-theme-1236986798/",
-   "published": "2026-12-31T09:53:14Z"
-  },
-  {
-   "id": "a-77b0856d9e2f5f",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
-   "title_my": "အစ္စရေး၏ စစ်ပွဲကာလများစွာပြီးနောက် ပါလက်စတိုင်းများ ငြိမ်းချမ်းရေးကို မျှော်လင့်နေ",
-   "summary_my": "ဂါဇာကမ်းမြောင်အပေါ် အစ္စရေး၏ လူမျိုးတုံးစစ်ပွဲ ၃ နှစ်ကျော်ကြာပြီးနောက် ၂၀27 ခုနှစ်တွင် ငြိမ်းချမ်းရေးနှင့် လုံခြုံရေး ရရှိလာမည်ဟု ပါလက်စတိုင်းများက မျှော်လင့်နေကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
-   "published": "2026-12-31T09:51:41Z"
   }
  ]
 }
