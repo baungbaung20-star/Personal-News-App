@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-01T11:01:44Z",
+ "updated": "2027-01-01T11:31:24Z",
  "articles": [
+  {
+   "id": "a-a8ed3a17474338",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Lana Del Rey reveals release date for two new albums",
+   "title_my": "လာနာ ဒယ် ရေး သည် အခွေသစ်နှစ်ခွေ ထွက်ရှိမည့်ရက်ကို ထုတ်ဖော်ပြသ",
+   "summary_my": "အဆိုပါ အမေရိကန် အဆိုတော်သည် ၂၀၂٣ ခုနှစ်နောက်ပိုင်း ပထမဆုံး စတူဒီယို အခွေများဖြစ်မည့် သီချင်းစာရင်းများကိုပါ မျှဝေထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo",
+   "published": "2027-01-01T11:19:42Z"
+  },
+  {
+   "id": "a-94798143b5e3b4",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Ten storylines to follow in Irish motorsport in 2027",
+   "title_my": "၂၀၂၇ ခုနှစ် အိုင်ယာလန် မော်တော်စပို့တွင် စောင့်ကြည့်ရမည့် ဇာတ်ကြောင်း ၁၀ ခု",
+   "summary_my": "အစပြုမှုအသစ်များမှသည် ထူးချွန်လာမည့် ကြယ်ပွင့်များအထိ၊ BBC Sport NI က ၂၀၂၇ ခုနှစ် အိုင်ယာလန် မော်တော်စပို့၏ အကြီးမားဆုံး ဖြစ်နိုင်ခြေရှိသော ဇာတ်ကြောင်းအချို့ကို သုံးသပ်တင်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/motorsport/articles/cm8xxlqkpqp9o",
+   "published": "2027-01-01T11:12:23Z"
+  },
+  {
+   "id": "a-f712e67b9f040c",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+   "title_my": "ဂါဇာတွင် အစ္စရေး၏ လေကြောင်းတိုက်ခိုက်မှုကြောင့် ပါလက်စတိုင်း ၁၃ ဦး သေဆုံးကြောင်း ကယ်ဆယ်ရေးသမားများ ပြော",
+   "summary_my": "အစ္စရေး ဝန်ကြီးချုပ် ဂါဒီ အီစင်ကော့တ်က ဟားမတ်စ် အုပ်ချုပ်မှုကို အဆုံးသတ်မည်ဟု ကတိပြုကာ တာဝန်ထွေးယူပြီးနောက်ပိုင်း နေ့စဉ်နီးပါး တိုက်ခိုက်မှုများ ရှိနေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+   "published": "2027-01-01T11:03:29Z"
+  },
+  {
+   "id": "a-bbcb128729f9f6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Cheltenham's New Year's Day meet abandoned after rain and snow",
+   "title_my": "မိုးနှင့်နှင်း ကျဆင်းမှုကြောင့် ချယ်လ်တင်ဟမ်၏ နှစ်သစ်ကူးနေ့ ပွဲစဉ် ဖျက်သိມား",
+   "summary_my": "ချယ်လ်တင်ဟမ်၏ လက်မှတ်အားလုံး ရောင်းချပြီးစီးခဲ့သော လူ ၄၆,၀၀၀ ပါဝင်မည့် နှစ်သစ်ကူးနေ့ ပွဲစဉ်ကို ရေဝပ်မှုကြောင့် ဖျက်သိမ်းခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o",
+   "published": "2027-01-01T11:01:11Z"
+  },
+  {
+   "id": "a-7a21209df9e944",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "MVP release 'hundreds' of fighters as PFL brand dropped",
+   "title_my": "PFL အမှတ်တံဆိပ်ကို ရုပ်သိမ်းလိုက်ပြီးနောက် MVP က တိုက်ခိုက်ရေးသမား ရာပေါင်းများစွာကို စာချုပ်မှ လွတ်မြောက်ခွင့်ပေး",
+   "summary_my": "Most Valuable Promotions သည် PFL အမှတ်တံဆိပ်ကို ဖယ်ရှားပြီးနောက် အဖွဲ့အစည်း၏ ကစားသမားစာရင်းကို ပြန်လည်ပြင်ဆင်နေစဉ် တိုက်ခိုက်ရေးသမား အများအပြားကို စာချုပ်မှ လွတ်မြောက်ခွင့်ပေးခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cw622vrdng14o",
+   "published": "2027-01-01T10:53:25Z"
+  },
   {
    "id": "a-672b8967dc4fa0",
    "source": "The Guardian",
@@ -10,6 +60,16 @@
    "summary_my": "အင်္ဂလန်တွင် ပရော်ဖက်ရှင်နယ် ဘောလုံးကစားခဲ့သည့် ပထမဆုံး အာဖရိကန်-အမေရိကန် နွယ်ဖွား စတိဗ် စတေစီ ကွယ်လွန်သွားခဲ့ပြီးနောက် ဂုဏ်ပြုလွှာများ ပေးပို့ခဲ့ကြသည်။ ဘရစ္စတိုမြို့တွင် မွေးဖွားခဲ့သော ၎င်းသည် Wrexham အသင်းအတွက် ပွဲပေါင်း 119 ပွဲ ပါဝင်ကစားခဲ့သည်။",
    "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
    "published": "2027-01-01T10:50:20Z"
+  },
+  {
+   "id": "a-a2f575b757619f",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Ukraine reports six civilians killed during new year truce with Russia",
+   "title_my": "ရုရှားနှင့် နှစ်သစ်ကူး အပစ်အခတ်ရပ်စဲရေးကာလအတွင်း အရပ်သား ၆ ဦး သေဆုံးခဲ့ကြောင်း ယူကရိန်း အစီရင်ခံ",
+   "summary_my": "ရှေ့တန်းနေရာအချို့တွင် တိုက်ပွဲများ ဆက်လက်ဖြစ်ပွားခဲ့သော်လည်း ယူကရိန်းနှင့် ရုရှားမြို့ကြီးများရှိ အရပ်သားများအတွက် အပစ်အခတ်ရပ်စဲရေးမှာ အများစု အကျုံးဝင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+   "published": "2027-01-01T10:43:59Z"
   },
   {
    "id": "a-be1b4c366e1763",
@@ -2940,66 +3000,6 @@
    "summary_my": "အင်္ဂလန်နိုင်ငံတွင် გასულပတ်က တုပ်ကွေးရောဂါဖြင့် ဆေးရုံတက်ရသူ အရေအတွက် လျော့နည်းသွားသော်လည်း ပွဲတော်အပြီးတွင် ရောဂါကူးစက်မှုများ ပြန်လည် မြင့်တက်လာနိုင်ကြောင်း ကျွမ်းကျင်သူများက ပြောသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro",
    "published": "2026-12-31T10:50:55Z"
-  },
-  {
-   "id": "a-e87850edd5d871",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Can Ireland bridge 12-year gap in 2027?",
-   "title_my": "အိုင်ယာလန်သည် ၂၀၂၇ ခုနှစ်တွင် ၁၂ နှစ်ကြာ ကွာဟချက်ကို ပေါင်းကူးနိုင်မည်လော။",
-   "summary_my": "၂၀၂၆ ခုနှစ်၏ မမေ့နိုင်သော ရက်အနည်းငယ်အပြီးတွင် BBC Sport NI သည် အိုင်ယာလန်ခရစ်ကက်အသင်း၏ လာမည့် ၁၂ လတာ အခြေအနေများကို ကြည့်ရှုတင်ပြထားပါသည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c3j4r7j1jyn1o",
-   "published": "2026-12-31T10:46:24Z"
-  },
-  {
-   "id": "a-056f33ca8e01ff",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Teen dies and eight in hospital after Dudley car and bus crash",
-   "title_my": "ဒัดလေမြို့တွင် ကားနှင့်ဘတ်စ်ကား တိုက်မိမှုဖြစ်ပွားပြီး ဆယ်ကျော်သက်တစ်ဦး သေဆုံးကာ ရှစ်ဦး ဆေးရုံရောက်ရှိ",
-   "summary_my": "ဒัดလေမြို့တွင် ဖြစ်ပွားခဲ့သော အဆိုပါ မတော်တဆမှုကြောင့် ဘတ်စ်ကားစီးလာသူ နှစ်ဦး ပြင်းထန်သော ဒဏ်ရာများဖြင့် ဆေးရုံသို့ ရောက်ရှိသွားကြောင်း ရဲတပ်ဖွဲ့က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo",
-   "published": "2026-12-31T10:43:36Z"
-  },
-  {
-   "id": "a-536a51c499c84b",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "‘The Odyssey’ and ‘Buen Camino’ Power Italy’s 2026 Box Office to $696 Million, Best Since 2016",
-   "title_my": "The Odyssey နှင့် Buen Camino တို့ကြောင့် ၂၀၂၆ ခုနှစ် အီတလီ ရုပ်ရှင်ရုံလက်မှတ် ဝင်ငွေ ဒေါ်လာ ၆၉၆ သန်းအထိ ရရှိခဲ့ကာ ၂၀၁၆ ခုနှစ်နောက်ပိုင်း အကောင်းဆုံးအဖြစ်သို့ ရောက်ရှိ",
-   "summary_my": "၂၀၂၆ ခုနှစ်တွင် အီတလီရုပ်ရှင်ရုံများသို့ လာရောက်ကြည့်ရှုသူ စုစုပေါင်း ၈၅.၅ သန်းကျော်ရှိခဲ့ပြီး ယူရို ၆၅၈ သန်း (အမေရိကန်ဒေါ်လာ ၆၉၆ သန်း) ခန့် ဝင်ငွေရရှိခဲ့ကာ ကပ်ရောဂါမဖြစ်ပွားမီ အခြေအနေသို့ ပြန်လည်ရောက်ရှိလာခဲ့သည်။ ရုပ်ရှင်လက်မှတ်ရောင်းအားသည် ၂၀၂૫ ခုနှစ်ထက် ၂၅ ရာခိုင်နှုန်းခန့် တိုးလာခဲ့ပြီး ၂၀၁၈ ခုနှစ် လူဦးရေတက်ရောက်မှု ရလဒ်များနှင့် အတူတူပင် ဖြစ်ပါသည်။",
-   "url": "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/",
-   "published": "2026-12-31T10:40:56Z"
-  },
-  {
-   "id": "a-95d2cbd54fe977",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Photos: New Year 2027 celebrations around the world",
-   "title_my": "ဓာတ်ပုံများ - ကမ္ဘာတစ်ဝှမ်းမှ ၂၀၂၇ နှစ်သစ်ကူး အထိမ်းအမှတ်ပွဲများ",
-   "summary_my": "ကမ္ဘာတစ်ဝှမ်းရှိ မြို့ကြီးများသည် ရင်သပ်ရှုမောဖွယ် မီးရှူးမီးပန်းများ၊ လှပတင့်တယ်သော မီးရောင်ပြပွဲများနှင့် လမ်းပေါ်ပွဲတော်များဖြင့် ၂၀၂၇ ခုနှစ်ကို ကြိုဆိုခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
-   "published": "2026-12-31T10:38:07Z"
-  },
-  {
-   "id": "a-a01619abe43b1e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
-   "title_my": "ဆူဒန်နိုင်ငံတွင် အယ်လ်ဂျာဇီးယား သတင်းထောက် သတ်ဖြတ်ခံရမှု - ကျဆုံးသွားခဲ့သော လုပ်ဖော်ကိုင်ဖက် ၂၅ ဦးကို အမှတ်ရနေဆဲ",
-   "summary_my": "အယ်လ်ဂျာဇီးယားသည် ၁၉၉၆ ခုနှစ်တွင် စတင်ထုတ်လွှင့်ခဲ့ချိန်မှစ၍ တာဝန်ထမ်းဆောင်ရင်း ကျဆုံးသွားခဲ့ရသည့် လုပ်ဖော်ကိုင်ဖက် ၂၅ ဦး ဆုံးရှုံးခဲ့ရသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
-   "published": "2026-12-31T10:37:01Z"
-  },
-  {
-   "id": "a-9e81b54172e932",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Dropped spinner Lyon in Australia plans for India",
-   "title_my": "နယူးဇီလန်နှင့်ပွဲစဉ်များမှ ချန်လှပ်ခံခဲ့ရသော်လည်း လိုင်ယန်ကို အိန္ဒိယခရီးစဉ်အတွက် သြစတြေးလျအသင်းတွင် ဆက်လက်ထည့်သွင်းစဉ်းစား",
-   "summary_my": "နသန် လိုင်ယန်သည် နယူးဇီလန်နှင့်ကစားမည့် စီးရီးအတွက် လူစာရင်းမှ ချန်လှပ်ခံခဲ့ရသော်လည်း အိန္ဒိယသို့ သွားရောက်မည့် Test ခရီးစဉ်အတွက် သြစတြေးလျအသင်း၏ အစီအစဉ်များတွင် ဆက်လက်ပါဝင်နေဆဲဖြစ်ကြောင်း နည်းပြချုပ် ඇਂดရျူး မက်ဒေါ်နယ်က ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o",
-   "published": "2026-12-31T10:29:16Z"
   }
  ]
 }
