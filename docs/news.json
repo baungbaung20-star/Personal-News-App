@@ -1,6 +1,126 @@
 {
- "updated": "2027-01-01T00:01:53Z",
+ "updated": "2027-01-01T00:31:28Z",
  "articles": [
+  {
+   "id": "a-212a22a6944063",
+   "source": "TechCrunch",
+   "category": "tech",
+   "title_en": "The government squeezes in one more startup stake before 2027",
+   "title_my": "အစိုးရသည် ၂၀၂၇ ခုနှစ် မတိုင်မီ စတארတပ်ကုမ္ပဏီတစ်ခုတွင် ရှယ်ယာများ ထပ်မံဝယ်ယူရန် လုပ်ဆောင်နေ",
+   "summary_my": "FAA သည် လေကြောင်းသွားလာမှုကို ရှင်းလင်းကူညီရန် ဤ AI စတארတပ်ကို ငွေကြေးပေးချေနေပြီး ယခုအခါ ၎င်း၏ ၁၀ ရာခိုင်နှုန်းအထိ ပိုင်ဆိုင်ခွင့် ရရှိလာပြီဖြစ်သည်။",
+   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+   "published": "2027-01-01T00:27:13Z"
+  },
+  {
+   "id": "a-bfdbbef3405d74",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Stop young people being 'left behind', archbishop to say in new year speech",
+   "title_my": "လူငယ်များ နောက်ကျကျန်ရစ်မနေစေရန် လုပ်ဆောင်ကြရန် နှစ်သစ်ကူးမိန့်ခွန်းတွင် ပုပ်ရဟန်းမကြီးက တိုက်တွန်းမည်",
+   "summary_my": "ကန်တာဘာရီ ပုပ်ရဟန်းမကြီး Dame Sarah Mullally သည် သူမ၏ နှစ်သစ်ကူးသဝဏ်လွှာတွင် တစ်ကိုယ်ရေဆန်မှုနှင့် အလုပ်လက်မဲ့ဖြစ်မှု အပါအဝင် လူငယ်များ ရင်ဆိုင်နေရသော ပြဿနာများကို ထა",
+   "url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo",
+   "published": "2027-01-01T00:23:20Z"
+  },
+  {
+   "id": "a-d6c575f0f591b7",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US raises tariffs on Canadian autos from 25 to 35 percent",
+   "title_my": "အမေရိကန်သည် ကနေဒားမော်တော်ယာဉ်များအပေါ် အကောက်ခွန်ကို ၂၅ ရာခိုင်နှုန်းမှ ၃၅ ရာခိုင်နှုန်းသို့ တိုးမြှင့်လိုက်သည်",
+   "summary_my": "ကနေဒားနိုင်ငံသည် ကျွန်ုပ်တို့ကို နှစ်ပေါင်းများစွာ လိမ်လည်လှည့်စားနေခဲ့သည်ဟု အိမ်နီးချင်း ကုန်သွယ်ဖက်နိုင်ငံနှင့် ကုန်သွယ်ရေးတင်းမာမှုများကို မြှင့်တင်နေစဉ်အတွင်း Trump က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+   "published": "2027-01-01T00:17:15Z"
+  },
+  {
+   "id": "a-3ba7fa6b4caebd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+   "title_my": "အမေရိကန်က နောက်တစ်ဆင့်တက်ရန် စဉ်းစားနေချိန်တွင် အီရန်နိုင်ငံခြားရေးဝန်ကြီးက تہران သည် စစ်ပွဲအတွက် 'အဆင်သင့်ဖြစ်နေပြီ' ဟု ဆို",
+   "summary_my": "အမေရိကန်နှင့် အီရန်တို့အကြား ရန်လိုမှုများ ပြန်လည်ဖြစ်ပွားမည်ကို စိုးရิมမှုများကြောင့် ဒေသတွင်း သံတမန်ရေးရာ ကြိုးပမ်းအားထုတ်မှုများ မြင့်တက်လာနေသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+   "published": "2027-01-01T00:16:17Z"
+  },
+  {
+   "id": "a-6beaa681c1774a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+   "title_my": "စီးပွားရေးလုပ်ငန်းများသည် မလိုလားအပ်သော စာရင်းသွင်းမှုများကို ဖျက်သိမ်းရန် ယခုအခါ ပိုမိုလွယ်ကူအောင် လုပ်ဆောင်ရမည် - ဤတွင် နည်းလမ်းဖြစ်သည်",
+   "summary_my": "ကုမ္ပဏီများသည် သက်တမ်းတိုးငွေပေးချေရန် လိုအပ်သည့်အခါတိုင်း သုံးစွဲသူများအား သတိပေးရမည်ဖြစ်ပြီး စာချုပ်ကို ရပ်စဲရန် ဆုံးဖြတ်ရန် အချိန်ပေးရမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
+   "published": "2027-01-01T00:15:13Z"
+  },
+  {
+   "id": "a-94155a41a0524e",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Danes brave icy North Sea for New Year’s Eve swim",
+   "title_my": "ဒိန်းမတ်လူမျိုးများသည် နှစ်သစ်ကူးညတွင် ရေခဲမိုးနေသော မြောက်ပင်လယ်ထဲသို့ ရဲဝံ့စွာ ရေကူးဆင်းကြ",
+   "summary_my": "ဒိန်းမတ်နိုင်ငံ အနောက်ဘက်ကမ်းရိုးတန်းရှိ Sondervig တွင် နှစ်စဉ်ကျင်းပမြဲဖြစ်သော နှစ်သစ်ကူးည မြောက်ပင်လယ်ရေကူးပွဲအတွက် လူပေါင်းထောင်နှင့်ချီ စုဝေးခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+   "published": "2027-01-01T00:06:57Z"
+  },
+  {
+   "id": "a-7ed4dc0b066fcd",
+   "source": "Variety",
+   "category": "entertainment",
+   "title_en": "Chappell Roan Says She Got Past ‘Hell’ of Writer’s Block and Her Second Album Is ‘80% Written’: ‘I’m Happy Again, Therefore It’s So Much Easier to Make Fun Songs’",
+   "title_my": "စာရေးဆရာ၏ စိတ်ကူးပိတ်ဆို့ခြင်း 'ငရဲခန်း' ကို ကျော်ဖြတ်နိုင်ခဲ့ပြီး သူမ၏ ဒုတိယမြောက် တေးစီးရီးမှာ '၈၀ ရာခိုင်နှုန်း ပြီးစီးပြီ' ဟု Chappell Roan က ဆို",
+   "summary_my": "Chappell Roan သည် နှစ်စဉ်နှစ်တိုင်း သူမ၏ ပရိသတ်များထံ သတင်းလွှာတစ်စောင် ရေးသားပေးပို့လေ့ရှိသည်။ ၂၀၂၅ ခုနှစ် ကုန်ဆုံးခါနီးတွင် သူမသည် အကောင်းဆုံး စိတ်နေသဘောထားဖြင့် ရှိနေပုံမပေါ်ပေ။",
+   "url": "https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275/",
+   "published": "2027-01-01T00:06:04Z"
+  },
+  {
+   "id": "a-9b5a1a8e0d4413",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Energy bills rise for millions as new price cap kicks in",
+   "title_my": "စျေးနှုန်းအသစ် ကန့်သတ်ချက် စတင်သက်ရောက်လာသည်နှင့်အမျှ သန်းပေါင်းများစွာသော လူများအတွက် စွမ်းအင်ဘေလ်များ မြင့်တက်လာ",
+   "summary_my": "ကုန်ကျစရိတ်များ ၂၆ ရာခိုင်နှုန်း မြင့်တက်လာသော်လည်း အိမ်ထောင်စု ၂၀ သန်းကျော်သည် တစ်ကြိမ်တည်း ပေးချေမည့် ပေါင် ၁၀၀ ထောက်ပံ့ကြေးကို ရရှိမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+   "published": "2027-01-01T00:03:35Z"
+  },
+  {
+   "id": "a-f4db245343f5e0",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Lifelong smoking ban for under-18s starts in UK",
+   "title_my": "ယူကေတွင် အသက် ၁၈ နှစ်အောက်များအတွက် တစ်သက်တာ ဆေးလိပ်ရောင်းချမှု တားမြစ်ချက် စတင်",
+   "summary_my": "အစိုးရအနေဖြင့် ဆေးလိပ်မသောက်သည့် မျိုးဆက်တစ်ခုကို ဖန်တီးရန် ရည်ရွယ်ထားပြီး သောကြာနေ့မှစ၍ အသက် ၁၈ နှစ်ပြည့်မည့်သူတိုင်းအား စီးကရနှင့် ဆေးလိပ်များကို တရားဝင် ရောင်းချပေးမည် မဟုတ်ပါ။",
+   "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo",
+   "published": "2027-01-01T00:03:29Z"
+  },
+  {
+   "id": "a-dd21b3e1f4f50b",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Premier League: 10 things to look out for this weekend",
+   "title_my": "ပရီးမီးယားလိဂ် - ယခုသီတင်းပတ်ကုန်တွင် စောင့်ကြည့်ရမည့် အချက် ၁၀ ချက်",
+   "summary_my": "ဘရိုက်တန်အတွက် အဓိကကစားသမားအဖြစ် ဆက်လက်ရှိနေဆဲဖြစ်သော ဂရော့စ်၊ အာဆင်နယ်၏ ဂိုးမပေးရသည့် ပွဲထွက်ကစားကွက်နှင့် အာဘီယိုလာတို့၏ အခြေအနေများကို စောင့်ကြည့်ရမည် ဖြစ်သည်။",
+   "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+   "published": "2027-01-01T00:00:05Z"
+  },
+  {
+   "id": "a-caf50487939594",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+   "title_my": "ဘောလုံးကစားသမား အပြောင်းအရွှေ့ ကောလာဟလများ - မန်ချက်စတာယူနိုက်တက်က クوانဆာ သို့မဟုတ် စတုန်းစ်ကို ခေါ်ယူမည်လား။",
+   "summary_my": "ဇန်နဝါရီ အပြောင်းအရွှေ့ဈေးကွက် ပြန်လည်ရောက်ရှိလာပြီဖြစ်ကာ မန်ချက်စတာယူနိုက်တက်အသင်းက ၎င်းတို့၏ စိတ်ကြိုက်ကစားသမားများကို ခေါ်ယူရန် ကြိုးပမ်းလျက်ရှိသည်။",
+   "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+   "published": "2027-01-01T00:00:05Z"
+  },
+  {
+   "id": "a-cc9654d36856ac",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း - ထရမ့်က တိုက်ခိုက်မှုများကို စဉ်းစားနေချိန်တွင် တီဟီရန်က ချက်ချင်း တုံ့ပြန်မည်ဟု သတိပေး",
+   "summary_my": "အီရန်နိုင်ငံအနေဖြင့် မည်သည့်ရန်စမှုမျိုးကိုမဆို ကန့်သတ်ချက်မရှိဘဲ ချက်ချင်းတုံ့ပြန်သွားမည်ဖြစ်ကြောင်း သတိပေးလိုက်ပြီး အကန့်အသတ်ရှိသော စစ်ပွဲဟူသမျှကို ငြင်းပယ်လိုက်သည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+   "published": "2027-01-01T00:00:00Z"
+  },
   {
    "id": "a-f67262775d63e1",
    "source": "Variety",
@@ -80,6 +200,16 @@
    "summary_my": "ကြေးစားကစားသမားကြီးလေးသော အကျင့်ပျက်ခြစားမှုဖြင့် ကွင်းလယ်လူကို စာချုပ်မှ လွှတ်ပေးခဲ့ပြီး Neal မှာ ဒီဇင်ဘာလအစောပိုင်းကတည်းက ဆိုင်းငံ့ခံထားရသူဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
    "published": "2026-12-31T22:14:30Z"
+  },
+  {
+   "id": "a-2e1a358072262d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
+   "title_my": "အီဂျစ်သို့ အလည်အပတ်သွားရောက်စဉ် E. coli ပိုးဝင်ခဲ့သဖြင့် အမျိုးသမီးတစ်ဦး ဝမ်းဗိုက်တွင် အိတ်တပ်ဆင်ထားရ",
+   "summary_my": "လီရန် ကနေဒီသည် Sharm el Sheikh သို့ အားလပ်ရက် အလည်အပတ် သွားရောက်စဉ် ရောဂါလက္ခဏာများ စတင်ခံစားခဲ့ရခြင်း ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxv22ky815o",
+   "published": "2026-12-31T22:07:12Z"
   },
   {
    "id": "a-1232e95a7b85f2",
@@ -2870,136 +3000,6 @@
    "summary_my": "သူ့တင်ပါးတွင် အရိုးသေးသေးထိခိုက်ဒဏ်ရာ ရရှိထားသည်ဟု ပြောကြားခဲ့သော Lions အသင်း၏ RB Jahmyr Gibbs သည် တနင်္ဂနွေနေ့တွင် Bears အသင်းနှင့် ယှဉ်ပြိုင်မည့် NFC North ချန်ပီယံဆုပွဲစဉ်တွင် ပါဝင်ကစားရန် ရှိနေသည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
    "published": "2026-12-31T00:47:37Z"
-  },
-  {
-   "id": "a-dffe61157d4a5e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-   "title_my": "လက်ဘနွန်မြောက်ပိုင်းတွင် ဆီးရီးယားခရီးသည်တင်ဘတ်စ်ကားကို အစ္စရေးဒရုန်းဖြင့် တိုက်ခိုက်",
-   "summary_my": "လက်ဘနွန်မြောက်ပိုင်းတွင် ဟစ်ဇ်ဘိုလာအဖွဲ့အတွက် ရည်ရွယ်သည့် လက်နက်များ တင်ဆောင်လာသည်ဟု ယူဆရသော ဆီးရီးယားခရီးသည်တင်ဘတ်စ်ကားတစ်စီးကို အစ္စရေးဒရုန်းက တိုက်ခိုက်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-   "published": "2026-12-31T00:45:45Z"
-  },
-  {
-   "id": "a-d82ed01335235d",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-   "title_my": "ဆူဒန်အရှေ့ပိုင်းရှိ ဟိုတယ်တစ်ခုကို ဒရုန်းဖြင့်တိုက်ခိုက်မှုကြောင့် Al Jazeera ကင်မရာသမား သေဆုံး",
-   "summary_my": "ဤသည်မှာ နောက်ဆုံးရသတင်းဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-   "published": "2026-12-31T00:40:46Z"
-  },
-  {
-   "id": "a-8794a4496316d8",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "California hit with record breaking storm, impacting millions",
-   "title_my": "စံချိန်တင်မိုးလေဝសဆိုးရွားမှုဒဏ်ကြောင့် လူသန်းပေါင်းများစွာ ထိခိုက်ခံစားနေရသော ကယ်လီဖိုးနီးယား",
-   "summary_my": "အစွမ်းထက်သော ဆောင်းရာသီ မုန်တိုင်းတစ်ခုသည် ကယ်လီဖိုးနီးယားကို ဝင်ရောက်တိုက်ခတ်နေပြီး နှင်းမုန်တိုင်းများနှင့် ရုတ်တရက် ရေကြီးမှုများကို ဖြစ်ပေါ်စေလျက်ရှိသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
-   "published": "2026-12-31T00:30:02Z"
-  },
-  {
-   "id": "a-143c0eda83aee6",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "England's record-breaking coastal path facing rerouting in battle with sea",
-   "title_my": "စံချိန်တင် အင်္ဂလန်ကမ်းရိုးတန်းလမ်းကြောင်းသည် ပင်လယ်ရေတိုက်စားမှုကြောင့် လမ်းကြောင်းပြောင်းရန် ရင်ဆိုင်နေရ",
-   "summary_my": "ကမ္ဘာ့အရှည်ဆုံး စီမံခန့်ခွဲထားသည့် ကမ်းရိုးတန်းလမ်းကြောင်းသည် သဘာဝဘေးဒဏ်ကြောင့် ကုန်းတွပိုင်းသို့ ပြောင်းရွှေ့ရတော့မည် ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o",
-   "published": "2026-12-31T00:10:50Z"
-  },
-  {
-   "id": "a-2caa6a6cd47323",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Who has made Troy's Premier League team of the week?",
-   "title_my": "Troy ၏ ပရီးမီးယားလိဂ် တစ်ပတ်တာအကောင်းဆုံးလူစာရင်းတွင် မည်သူများပါဝင်သနည်း",
-   "summary_my": "ပရီးမီးယားလိဂ်ပွဲစဉ်တိုင်းအပြီးတွင် Troy Deeney က တစ်ပတ်တာအကောင်းဆုံးလူစာရင်းကို ရွေးချယ်ပေးသည်။ သူ၏ရွေးချယ်မှုကို သင်လက်ခံပါသလား။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo",
-   "published": "2026-12-31T00:09:06Z"
-  },
-  {
-   "id": "a-ade26e4f6c985b",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Why Man Utd's January agenda hangs on Rashford's future",
-   "title_my": "မန်ယူအသင်း၏ ဇန်နဝါရီအစီအစဉ်သည် Rashford ၏ အနာဂတ်အပေါ် ဘာကြောင့်မူတည်နေသနည်း",
-   "summary_my": "Marcus Rashford ၏ လတ်တလောခြေစွမ်းက သူ၏အခြေအနေကို ပြောင်းလဲစေခဲ့ပြီး မန်ချက်စတာယူအသင်းတွင် ဆက်ရှိမရှိက ၎င်းတို့၏ ဇန်နဝါရီ မဟာဗျူဟာကို ဆုံးဖြတ်ပေးလိမ့်မည်။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
-   "published": "2026-12-31T00:08:49Z"
-  },
-  {
-   "id": "a-e086d230e163d8",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "title_my": "ကုန်ကျစရိတ် မြင့်တက်လာခြင်းနှင့် မီးပျက်မည်ကို စိုးရိမ်နေကြခြင်း - ဗြိတိန်၏ မီးလင်းရေးကို ထိန်းသိမ်းရန် ကြိုးပမ်းမှု",
-   "summary_my": "ဗြိတိန်၏ စွမ်းအင်လုံခြုံရေးနှင့် စနစ်၏ ကုန်ကျစရိတ် မြင့်မားလာမှုအပေါ် မေးခွန်းထုတ်မှုများ ရှိနေသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
-   "published": "2026-12-31T00:07:05Z"
-  },
-  {
-   "id": "a-8e0ced9457c868",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
-   "title_my": "ဂိုးသမား၏ အမှားလား၊ ဒိုင်လူကြီး၏ ရှင်းလင်းမှုမရှိခြင်းလား - Dundee အသင်း၏ ထူးဆန်းသော Ibrox အနီက cartão ကို ဆန်းစစ်ခြင်း",
-   "summary_my": "Dundee ဂိုးသမား Owen Goodman သည် ဗုဒ္ဓဟူးနေ့က Ibrox တွင် ထူးဆန်းသော အခြေအနေဖြင့် အနီကဒ်ပြ ထုတ်ပယ်ခံခဲ့ရသော်လည်း ဆက်သွယ်ရေး အလွဲအချော်ကြောင့် ဖြစ်သွားခြင်းလော။",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo",
-   "published": "2026-12-31T00:06:24Z"
-  },
-  {
-   "id": "a-9ee2fe3d001c29",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Why does Gadarif matter in Sudan’s war?",
-   "title_my": "ဆူဒန်စစ်ပွဲတွင် Gadarif က ဘာကြောင့် အရေးပါသနည်း",
-   "summary_my": "၎င်း၏ စိုက်ခင်းများ၊ ကောက်ပဲသီးနှံ သိုလှောင်ရုံများနှင့် နယ်စပ်တည်နေရာတို့က Gadarif ကို စီးပွားရေးနှင့် စစ်ရေးအရ အလွန်အရေးပါစေသည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-   "published": "2026-12-31T00:06:23Z"
-  },
-  {
-   "id": "a-680376aacef99d",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "Match of the Day: Premier League highlights",
-   "title_my": "Match of the Day: ပရီးမီးယားလိဂ် သုံးသပ်ချက်",
-   "summary_my": "2026 ခုနှစ် ပရီးမီးယားလိဂ်နောက်ဆုံးအသုတ် ပွဲစဉ်များမှ သွင်းဂူးအားလုံး။",
-   "url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm",
-   "published": "2026-12-31T00:06:04Z"
-  },
-  {
-   "id": "a-5c38029cc3501a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The dogs that survived a house of 'horror' and found loving homes",
-   "title_my": "ကြောက်မက်ဖွယ် အိမ်တစ်หลังမှ လွတ်မြောက်လာပြီး မေတ္တာအပြည့်ရှိသော အိမ်များကို ရှာတွေ့ခဲ့သည့် ခွေးများ",
-   "summary_my": "Tickhill ရှိ အိမ်တစ်หลังမှ ကယ်တင်ခဲ့သော ခွေး ၈၃ ကောင်အနက် ၁၀ ကောင်သည် Bawtry တွင် အထူးဆုံတွေ့ ကစားခဲ့ကြသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o",
-   "published": "2026-12-31T00:03:27Z"
-  },
-  {
-   "id": "a-b4e14c2210eafd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hong Kong lights up skies with its largest-ever drone show",
-   "title_my": "ဟောင်ကောင်သည် ၎င်း၏ အကြီးဆုံးဒရုန်းပြပွဲဖြင့် မိုးကောင်းကင်ကို လင်းထိန်စေခဲ့",
-   "summary_my": "ဟောင်ကောင်သည် Victoria Harbour ကမ်းနားရှိ မိုးကောင်းကင်တွင် စံချိန်တင် ဒရုန်း ၅၀၀၀ ဖြင့် ပြသခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-   "published": "2026-12-31T00:00:45Z"
-  },
-  {
-   "id": "a-bdfc6f5e807ee2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်ထုတ်လွှင့်မှု - ဟོርမုဇ်ရေလက်ကြားရှိ မိုင်းများကို တိုက်မိပြီးနောက် ရေနံတင်သင်္ဘောများ ထပ်မံမီးလောင်",
-   "summary_my": "အီရန်တိုက်ခိုက်ရေးဆိုင်ရာ အဖွဲ့နှင့် သမ္မတ တွေ့ဆုံရန် ပြင်ဆင်နေချိန်တွင် ဟོర్မုဇ်ရေလက်ကြား၌ မိုင်းထိပြီး ရေနံတင်သင်္ဘောများ ထပ်မံမီးလောင်ခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-   "published": "2026-12-31T00:00:00Z"
   }
  ]
 }
