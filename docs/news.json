@@ -1,6 +1,36 @@
 {
- "updated": "2027-01-02T10:02:44Z",
+ "updated": "2027-01-02T10:07:20Z",
  "articles": [
+  {
+   "id": "a-bc3e4108a9980a",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Colombia’s president says strike on drug trafficking group kills 31",
+   "title_my": "မူးယစ်ဆေးဝါးမှောင်ခိုဂိုဏ်းအား တိုက်ခိုက်မှုကြောင့် 31 ဦး သေဆုံးကြောင်း ကိုလံဘီယာသမ္မတ ပြောကြား",
+   "summary_my": "မြောက်ပိုင်း လာဂွာဟီရာ ခရိုင်ရှိ မူးယစ်ဆေးဝါးမှောင်ခိုဂိုဏ်းတစ်ခုအား ပစ်မှတ်ထားတိုက်ခိုက်ခဲ့ခြင်းဖြစ်ကြောင်း သမ္မတ အာဘဲလာဒို ဒီလာ အက်စပရီယဲလာ က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+   "published": "2027-01-02T09:48:13Z"
+  },
+  {
+   "id": "a-6bb41275339558",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+   "title_my": "တိုင်းပြည်အနေဖြင့် ‘ထိပ်တိုက်တွေ့ဆုံမှု’ သစ်အတွင်းသို့ ဆွဲသွင်းမခံနိုင်ကြောင်း လေဘနွန်သမ္မတ သတိပေး",
+   "summary_my": "အမေရိကန်နှင့် အစ္စရေးတို့က အီရန်ကို ထပ်မံတိုက်ခိုက်ချိန်တွင် အခြားသူများ၏ စစ်ပွဲများအတွင်း 'လေဘနွန်ကို ဆွဲမသွင်းကြရန်' သမ္မတ ဂျိုးဇက် အောင်း က ပြည်သူများအား တိုက်တွန်းထားသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+   "published": "2027-01-02T09:43:48Z"
+  },
+  {
+   "id": "a-6a481fc7b9d600",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Brighton vs Manchester United LIVE: Premier League",
+   "title_my": "ဘရိုက်တန် နှင့် မန်ချက်စတာယူနိုက်တက် တိုက်ရိုက်ထုတ်လွှင့်မှု - ပရီးမီးယားလိဂ်",
+   "summary_my": "ဘရူနို ဖာနန်ဒက်စ် ခေါင်းစီးပါဝင်လာသည့် ကျွန်ုပ်တို့၏ တိုက်ရိုက်စာသားဝေဖန်သုံးသပ်မှုမှတစ်ဆင့် ပွဲကြိုပြင်ဆင်မှုများနှင့် အသင်းသတင်းများ အပါအဝင် နောက်ဆုံးရအခြေအနေများကို စောင့်ကြည့်လိုက်ပါ။",
+   "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+   "published": "2027-01-02T09:32:50Z"
+  },
   {
    "id": "a-3629424fbd5d3e",
    "source": "BBC Sport",
@@ -16,8 +46,8 @@
    "source": "BBC News",
    "category": "world",
    "title_en": "Arrests after 52 dogs stolen from research site",
-   "title_my": "သုတေသနနေရာမှ ခွေး ၅၂ ကောင် ခိုးခံရပြီးနောက် ဖမ်းဆီးမှုများပြုလုပ်",
-   "summary_my": "စမ်းသပ်မှုများအတွက် ဘီဂယ်ခွေးမျိုးစိတ်များကို မွေးမြူသည့် ကုမ္ပဏီတစ်ခုမှ ခွေးများ ခိုးယူခံရပြီးနောက် ရဲတပ်ဖွဲ့က လူခုနစ်ဦးကို ဖမ်းဆီးခဲ့သည်။",
+   "title_my": "သုတေသနစခန်းတစ်ခုမှ ခွေး 52 ကောင် ခိုးယူခံရပြီးနောက် လူအချို့ကို ဖမ်းဆီး",
+   "summary_my": "စမ်းသပ်မှုများအတွက် ဘီဂဲလ် (beagle) မျိုးစိတ် ခွေးများကို မွေးမြူသည့် ကုမ္ပဏီတစ်ခုမှ ခွေးများ ပါသွားခဲ့ပြီးနောက် ရဲတပ်ဖွဲ့က လူ 7 ဦးကို ထိန်းသိမ်းလိုက်သည်။",
    "url": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po",
    "published": "2027-01-02T09:15:18Z"
   },
@@ -86,8 +116,8 @@
    "source": "Al Jazeera",
    "category": "world",
    "title_en": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
-   "title_my": "ထရမ့်၏ အီရန်အပေါ် တိုက်ခိုက်မှုကို အဗ္ဗဒူ အယ်လ်-ဆေယက် ရှုတ်ချပြီး စစ်ပွဲရပ်စဲရန် တောင်းဆို",
-   "summary_my": "အမေရိကန် ဆီးနိတ်အမတ်သစ် အဗ္ဗဒူ အယ်လ်-ဆေယက်က ထရမ့်အစိုးရ၏ အီရန်နိုင်ငံအပေါ် စစ်ရေးအရ လှုပ်ရှားမှုများကို ရှုတ်ချခဲ့သည်။",
+   "title_my": "အဗ္ဗဒူ အယ်လ်-ဆာယက်က ထရန့်၏ အီရန်တိုက်ခိုက်မှုများကို ဝေဖန်ပြီး စစ်ပွဲ ရပ်တန့်ရန် တောင်းဆို",
+   "summary_my": "အမေရိကန် အထက်လွှတ်တော်အမတ်အဖြစ် ရွေးချယ်ခံရသူ အဗ္ဗဒူ အယ်လ်-ဆာယက် က ထရန့်အစိုးရ၏ အီရန်၌ စစ်ရေးလှုပ်ရှားမှုများကို ဝေဖန်ပြစ်တင်ခဲ့သည်။",
    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
    "published": "2027-01-02T08:32:40Z"
   },
@@ -946,8 +976,8 @@
    "source": "BBC News",
    "category": "science",
    "title_en": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-   "title_my": "လော့စ်အိန်ဂျလိစ်တွင် မုန်တိုင်းနှင့် မိုးသည်းထန်စွာရွာသွန်းမှုကြောင့် ရို့စ်ဘိုး ပွဲစဉ်သမိုင်းတစ်လျှောက် ပထမဆုံးအကြိမ် ရပ်ဆိုင်း",
-   "summary_my": "ရေကြီးခြင်း၊ လူရွှေ့ပြောင်းခြင်းနှင့် ရာသီဥတုဆိုးရွားခြင်းတို့ကြောင့် နှစ်ပေါင်း ၁၀၀ ကျော်သမိုင်းတွင် နှစ်သစ်ကူးနေ့ ပွဲစဉ်ကို ပထမဆုံးအကြိမ်အဖြစ် ရွှေ့ဆိုင်းခဲ့ရသည်။",
+   "title_my": "လော့စ်အိန်ဂျလစ်တွင် တိုနေဒိုမုန်တိုင်းနှင့် မိုးသည်းထန်စွာရွာသွန်းမှုကြောင့် Rose Bowl ပွဲစဉ်ကို သမိုင်းတွင် ပထမဆုံးအကြိမ် ရပ်ဆိုင်းခဲ့ရ",
+   "summary_my": "ရေကြီးရေလျှံမှုများ၊ ဘေးလွတ်ရာသို့ ရွှေ့ပြောင်းရမှုများနှင့် တိုနေဒိုမုန်တိုင်း အန္တရာယ်တို့ကြောင့် နှစ် 100 ကျော် သမိုင်းတစ်လျှောက်တွင် ပထမဆုံးအကြိမ်အဖြစ် နှစ်သစ်ကူးနေ့ ပွဲစဉ်ကို ရွှေ့ဆိုင်းခဲ့ရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
    "published": "2027-01-01T21:48:47Z"
   },
@@ -2970,36 +3000,6 @@
    "summary_my": "ရာထူးမှထွက်တော့မည့် အာဏာပိုင်သည် အကျဉ်းသား ၅၄၈ ဦးစလုံး၏ ပြစ်ဒဏ်များကို လျှော့ပေါ့ပေးရန် ကြိုးပမ်းခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
    "published": "2027-01-01T04:47:57Z"
-  },
-  {
-   "id": "a-c05720252a1875",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’",
-   "title_my": "Taylor Swift သည် 'Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest' အစီအစဉ်တွင် ပရိသတ်များအတွက် အံ့အားသင့်စရာ သတင်းစကား ပါး",
-   "summary_my": "Taylor Swift သည် အိမ်တွင်နေခဲ့သော်လည်း ABC ၏ နှစ်သစ်ကူး အထူးအစီအစဉ်တွင် ပါဝင်ခဲ့သည်။ သူမသည် နှစ်သစ်ကူး အစီအစဉ်အတွက် ကြိုတင်ရိုက်ကူးထားသည့် သတင်းစကားကို ပေးပို့ခဲ့သည်။",
-   "url": "https://variety.com/2026/music/news/taylor-swift-dick-clarks-new-years-rockin-eve-seacrest-1236987136/",
-   "published": "2027-01-01T04:41:15Z"
-  },
-  {
-   "id": "a-0d52b9088627b2",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’",
-   "title_my": "Taylor Swift သည် 'New Year’s Rockin’ Eve' အစီအစဉ်တွင် အံ့အားသင့်စရာ သတင်းစကား ပါး",
-   "summary_my": "နှစ်သစ်ကူးပွဲတော်ကို ကြိုဆိုရန်အတွက် အဆိုတော်သည် အစီအစဉ်တွင် ခဏတာ ပါဝင်လာခဲ့သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/taylor-swift-surprise-message-new-years-rockin-eve-1235685995/",
-   "published": "2027-01-01T04:37:08Z"
-  },
-  {
-   "id": "a-fb75d77eeb7793",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Ringing in the new year: Kahleah Copper, Michaela Mabrey announce engagement",
-   "title_my": "နှစ်သစ်ကူးပွဲကို ကြိုဆိုခြင်း - Kahleah Copper နှင့် Michaela Mabrey တို့ လက်ထပ်မည့်အကြောင်း ကြေညာ",
-   "summary_my": "Phoenix Mercury အသင်းမှ ဂတ်နှင့် Notre Dame အမျိုးသမီး ဘတ်စကက်ဘော ကြယ်ပွင့်ဟောင်းတို့က ကြာသပတေးနေ့တွင် ဤသတင်းကို အတူတကွ ကြေညာခဲ့သည်။",
-   "url": "https://www.espn.com/wnba/story/_/id/50935192/kahleah-copper-michaela-mabrey-engagement",
-   "published": "2027-01-01T04:36:56Z"
   }
  ]
 }
