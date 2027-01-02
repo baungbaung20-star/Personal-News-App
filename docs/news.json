@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-02T11:31:32Z",
+ "updated": "2027-01-02T12:02:09Z",
  "articles": [
+  {
+   "id": "a-4866fa4e9487c3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran’s top security official vows retaliation",
+   "title_my": "အီရန်၏ ထိပ်တန်းလုံခြုံရေးအရာရှိက လက်တုံ့ပြန်မည်ဟု ကတိပြု",
+   "summary_my": "ကျွန်ုပ်တို့ အပြင်းအထန် တိုက်ခိုက်မည်ဟု အီရန်၏ ထိပ်တန်းလုံခြုံရေးအရာရှိက အမေရိကန်နှင့် အစ္စရေးတို့၏ တိုက်ခိုက်မှုများအပေါ် မကြုံစဖူး တုံ့ပြန်သွားမည်ဟု ကတိပြုပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+   "published": "2027-01-02T11:38:43Z"
+  },
+  {
+   "id": "a-0b208485b8b0af",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Raducanu makes winning return in United Cup",
+   "title_my": "ယူနိုက်တက်ဖလားပြိုင်ပွဲတွင် အမ်မာရာဒူကန်နူ အနိုင်ဖြင့် ပြန်လည်စတင်",
+   "summary_my": "ဒဏ်ရာကြောင့် ၇ လနီးပါး အနားယူခဲ့ရပြီးနောက် ဆစ်ဒနီမြို့တွင် ကျင်းပသည့် ယူနိုက်တက်ဖလားပြိုင်ပွဲ၌ ပြင်သစ်နိုင်ငံမှ ဒိုင်ယာနီ ပါရီကို ၇-၅၊ ၆-၄ ဖြင့် အနိုင်ရရှိခဲ့သည့် အမ်မာရာဒူကန်နူ၏ ပွဲစဉ်အနှစ်ချုပ်များ ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/sport/tennis/videos/cq4gg60x6gyjo",
+   "published": "2027-01-02T11:34:29Z"
+  },
   {
    "id": "a-5f489fd89c00e3",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "အီရန်၏ செல்ွှမ်းမှုကို ကန့်သတ်ရန် အလီ အယ်လ်ဇိုင်ဒီ၏ ကြိုးပမ်းမှုများသည် သူ၏ဝန်ကြီးချုပ်ဖြစ်လာရေးကို ထደံခံပေးခဲ့သော ပါတီများနှင့် ဆက်ဆံရေးတင်းမာလာစေသည်။",
    "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
    "published": "2027-01-01T07:04:16Z"
-  },
-  {
-   "id": "a-338e10a98f218c",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
-   "title_my": "ဘေרות်မြို့တွင် နှစ်သစ်ကူးည၌ ဟစ်ဇ်ဘိုလာကို ထောက်ခံသူများ လက်နက်ဖြုတ်သိမ်းမှုကို ကန့်ကွက်ဆန္ဒပြ",
-   "summary_my": "ဟစ်ဇ်ဘိုလာကို ထောက်ခံသူများသည် ဘေרות်မြို့နှင့် တောင်ပိုင်းဆင်ခြေဖုံးရပ်ကွက်များတစ်လျှောက် အဓိကလမ်းမကြီးများကို ပိတ်ဆို့ခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
-   "published": "2027-01-01T06:48:22Z"
-  },
-  {
-   "id": "a-48fd16d525f361",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Why it's getting easier to end your subscriptions",
-   "title_my": "သင့်ရဲ့ စာရင်းပေးသွင်းမှုများကို ဖျက်သိမ်းရန် အဘယ်ကြောင့် ပိုမိုလွယ်ကူလာသနည်း",
-   "summary_my": "",
-   "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo",
-   "published": "2027-01-01T06:41:47Z"
   }
  ]
 }
