@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-02T03:31:23Z",
+ "updated": "2027-01-02T04:01:45Z",
  "articles": [
+  {
+   "id": "a-a2c324bd1b5112",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "What we know about US and Israel's latest strikes on Iran",
+   "title_my": "အမေရိကန်နှင့် အစ္စရေးတို့၏ အီရန်နိုင်ငံအပေါ် နောက်ဆုံး လေကြောင်းတိုက်ခိုက်မှုများနှင့် ပတ်သက်၍ ကျွန်ုပ်တို့ သိရှိရသမျှ",
+   "summary_my": "အမေရိကန်သည် ၎င်းတို့၏ အားအကောင်းဆုံး နူကလီးယားမဟုတ်သော ဗုံးဟု သတင်းထွက်နေသည့် Mother of All Bombs ကို အီရန်နိုင်ငံပေါ်သို့ ကြဲချခဲ့ကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+   "published": "2027-01-02T03:30:48Z"
+  },
+  {
+   "id": "a-e6033463de46e2",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "title_my": "ဆန်းစစ်ချက် - ထရမ့်သည် အီရန်စစ်ပွဲကို ပြန်လည်မီးမွှေးပြီး ကွန်ဂရက်လွှတ်တော်နှင့် တိုက်ပွဲဝင်ရန် ပြင်ဆင်နေ",
+   "summary_my": "ဒီမိုကရက်တစ်ပါတီက ကွန်ဂရက်လွှတ်တော်ကို ထိန်းချုပ်တော့မည့်ရက်အနည်းငယ်အလိုတွင် သမ္မတသည် ကျူးဘားနှင့် အီရန်တို့တွင် အဓိက စစ်ရေးလှုပ်ရှားမှုများကို စတင်ခဲ့ကြောင်း Anthony Zurcher က ရေးသားထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+   "published": "2027-01-02T03:28:53Z"
+  },
   {
    "id": "a-ddc9c12f34a448",
    "source": "Al Jazeera",
@@ -20,6 +40,16 @@
    "summary_my": "မန်ယူနိုက်တက်သည် ပရီးမီးယားလိဂ်တွင် ဆက်တိုက်နိုင်ပွဲရရှိထားမှုကို ချဲ့ထွင်ရန်အတွက် အံ့အားသင့်ဖွယ် ချန်ပီယံဆုအတွက် ပစ်မှတ်ထားနေသော ဘရိုက်တန်အသင်းထံသို့ သွားရောက်ကစားမည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
    "published": "2027-01-02T02:43:38Z"
+  },
+  {
+   "id": "a-b3602edd062ae5",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "title_my": "မြန်မာနိုင်ငံတွင် စစ်အာဏာသိမ်းပြီးနောက်ပိုင်း အကြီးဆုံး ဖျော်ဖြေရေးဖြစ်သည့် K-pop အဆိုတော် Rain ဖြင့် နှစ်သစ်ကို ကြိုဆို",
+   "summary_my": "မြန်မာ့အစိုးရသည် နှစ်ပေါင်းများစွာ အထီးကျန်ဆန်နေခဲ့ရသဖြင့် ယခုဖျော်ဖြေပွဲသည် အငြင်းပွားဖွယ်ရာများကို ဖြစ်ပေါ်စေခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo",
+   "published": "2027-01-02T02:33:52Z"
   },
   {
    "id": "a-0199e3713870df",
@@ -2970,36 +3000,6 @@
    "summary_my": "ရန်လိုမှုများ ရပ်စဲခြင်းဖြင့် အီဘိုလာဗိုင်းရပ်စ်ကြောင့် ပျက်စီးခဲ့ရသော ဒေသများသို့ လိုအပ်လှသည့် လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အကူအညီများ ပေးပို့နိုင်မည်ဖြစ်သည်။",
    "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
    "published": "2026-12-31T23:45:46Z"
-  },
-  {
-   "id": "a-37fccb05a123ed",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
-   "title_my": "သတင်းစာများ - 'ကြောက်မက်ဖွယ်အဲရစ်' နှင့် 'ኑထိုင်မှုစရိတ် ၁,၁၀၀ ပေါင် မြင့်တက်လာခြင်း'",
-   "summary_my": "နှစ်သစ်ကူးနေ့ သတင်းစာမျက်နှာဖုံးများတွင် ဆောင်းတွင်းအအေးလှိုင်းဒဏ်နှင့် မိသားစုစရိတ်များ မြင့်တက်လာမှုတို့ ပါဝင်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do",
-   "published": "2026-12-31T23:12:11Z"
-  },
-  {
-   "id": "a-cdb3afd26adc96",
-   "source": "BBC News",
-   "category": "entertainment",
-   "title_en": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore?",
-   "title_my": "Ian Charleson - ကျော်ကြားသည့် ရုပ်ရှင်ကားသစ် Elsinore ကို စိတ်ဓာတ်လှုံ့ဆော်ပေးခဲ့သူမှာ မည်သူနည်း",
-   "summary_my": "အဒင်ဘတ်မြို့တွင် မွေးဖွားခဲ့ပြီး ၁၉၉၀ ပြည့်နှစ်တွင် အေအိုင်ဒီအက်စ် (Aids) ရောဂါဝေဒနာဖြင့် ကွယ်လွန်ခဲ့သော ဤသရုပ်ဆောင်၏ သရုပ်ဆောင်ချက်အတွက် Andrew Scott သည် အော်စကာဆုအတွက် ရေပန်းစားလျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmrly355k56ko",
-   "published": "2026-12-31T23:01:49Z"
-  },
-  {
-   "id": "a-f8cbddc3d04c26",
-   "source": "The Guardian",
-   "category": "music",
-   "title_en": "Lana Del Rey announces two new albums in 2027: Stove and You’ve Got a Friend",
-   "title_my": "လာနာ ဒယ် ရေး သည် 2027 ခုနှစ်တွင် Stove နှင့် You've Got a Friend ဟူ၍ အခွေသစ် ၂ ခွေ ထွက်ရှိမည်ဟု ကြေညာ",
-   "summary_my": "၄ နှစ်အတွင်း သူမ၏ ပထမဆုံး အခွေများကို ပြီးမြောက်ခဲ့ရသည့်အတွက် အလွန်ဝမ်းမြောက်မိကြောင်း အဆိုတော်က ဆိုသည်။ ၎င်းအခွေနှစ်ခုစလုံးကို April 16 ရက်နေ့တွင် ဖြန့်ချိမည်ဖြစ်သည်။",
-   "url": "https://www.theguardian.com/music/2027/jan/01/lana-del-rey-announces-two-new-albums-in-2027-stove-and-youve-got-a-friend",
-   "published": "2026-12-31T22:40:21Z"
   }
  ]
 }
