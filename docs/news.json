@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-02T04:31:31Z",
+ "updated": "2027-01-02T05:02:31Z",
  "articles": [
+  {
+   "id": "a-802fda94a895dc",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US and Israel attack Iran again: What we know so far",
+   "title_my": "အမေရိကန်နှင့် အစ္စရေးတို့ အီရန်ကို ထပ်မံတိုက်ခိုက်- ကျွန်ုပ်တို့ သိရှိထားသမျှ",
+   "summary_my": "တီဟီရန်မြို့က ဒုံးကျည်များပစ်ခတ်ပြီး ပင်လယ်ကွေ့နိုင်ငံများက တိုက်ခိုက်မှုများကို ကြိုတင်ပြင်ဆင်နေချိန်တွင် အစ္စရေးက အီရန်၏ အမြင့်ဆုံးခေါင်းဆောင်ကို လုပ်ကြံရန် ကြိုးပမ်းခဲ့သည်ဟု သတင်းထွက်ပေါ်နေသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+   "published": "2027-01-02T04:35:53Z"
+  },
+  {
+   "id": "a-64929fbb6aa08d",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Travis Head makes Australia captaincy call, Starc remains on track for Sydney Test",
+   "title_my": "သြစတြေးလျအသင်းခေါင်းဆောင်ရာထူးနှင့်ပတ်သက်၍ ထရီဗစ်ဟက် လေသံပွတ်၊ စတาร์ခ် ဆစ်ဒနီပွဲစဉ်အတွက် အသင့်ရှိနေ",
+   "summary_my": "အသင်းခေါင်းဆောင်ရာထူးကို ရေရှည်တာဝန်ယူလိုခြင်းမရှိကြောင်း အဖွင့်ဘက်စ်မန်းက အရိပ်အမြွက်ပြောကြားခဲ့ပြီး စတาร์ခ်က စနေနေ့က လေ့ကျင့်ခန်းတွင် အိုဗာ ၈ နီးပါး ပစ်ခတ်ခဲ့သည်။ ပက်ကမင်းစ်၏နေရာတွင် ဆက်ခံမည့်သူနှင့်ပတ်သက်၍ ယခုနွေရာသီတွင် စကားစမြည်ပြောဆိုစရာ ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.theguardian.com/sport/2027/jan/02/travis-head-makes-australia-test-captaincy-call",
+   "published": "2027-01-02T04:21:53Z"
+  },
   {
    "id": "a-2f426653ef5195",
    "source": "Al Jazeera",
@@ -2042,6 +2062,16 @@
    "published": "2027-01-01T09:32:49Z"
   },
   {
+   "id": "a-cdb3afd26adc96",
+   "source": "BBC News",
+   "category": "entertainment",
+   "title_en": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore?",
+   "title_my": "အင်ယားချားလ်ဆန်- ဝေဖန်ရေးဆရာတို့၏ ချီးကျူးမှုကိုခံရသည့် Elsinore ရုပ်ရှင်သစ်အတွက် လှုံ့ဆော်ပေးခဲ့သူမှာ မည်သူနည်း",
+   "summary_my": "၁၉၉၀ ခုနှစ်တွင် အိတ်ချ်အိုင်ဗွီ/အိတ်ဒ်ရောဂါ နောက်ဆက်တွဲဆိုးကျူးများဖြင့် ကွယ်လွန်ခဲ့သော အေဒင်ဘာ့ဂ်ဇာတိ သရုပ်ဆောင်၏ သရုပ်ဆောင်ချက်အတွက် အန်ดရူးစကော့တ်သည် အော်စကာဆုအတွက် ရေပန်းစားနေသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmrly355k56ko",
+   "published": "2027-01-01T09:22:34Z"
+  },
+  {
    "id": "a-0b39a4c2540769",
    "source": "The Guardian",
    "category": "sport",
@@ -2970,36 +3000,6 @@
    "summary_my": "ဘရိုက်တန်အတွက် အဓိကကစားသမားအဖြစ် ဆက်လက်ရှိနေဆဲဖြစ်သော ဂရော့စ်၊ အာဆင်နယ်၏ ဂိုးမပေးရသည့် ပွဲထွက်ကစားကွက်နှင့် အာဘီယိုလာတို့၏ အခြေအနေများကို စောင့်ကြည့်ရမည် ဖြစ်သည်။",
    "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
    "published": "2027-01-01T00:00:05Z"
-  },
-  {
-   "id": "a-caf50487939594",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
-   "title_my": "ဘောလုံးကစားသမား အပြောင်းအရွှေ့ ကောလာဟလများ - မန်ချက်စတာယူနိုက်တက်က クوانဆာ သို့မဟုတ် စတုန်းစ်ကို ခေါ်ယူမည်လား။",
-   "summary_my": "ဇန်နဝါရီ အပြောင်းအရွှေ့ဈေးကွက် ပြန်လည်ရောက်ရှိလာပြီဖြစ်ကာ မန်ချက်စတာယူနိုက်တက်အသင်းက ၎င်းတို့၏ စိတ်ကြိုက်ကစားသမားများကို ခေါ်ယူရန် ကြိုးပမ်းလျက်ရှိသည်။",
-   "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
-   "published": "2027-01-01T00:00:05Z"
-  },
-  {
-   "id": "a-cc9654d36856ac",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း - ထရမ့်က တိုက်ခိုက်မှုများကို စဉ်းစားနေချိန်တွင် တီဟီရန်က ချက်ချင်း တုံ့ပြန်မည်ဟု သတိပေး",
-   "summary_my": "အီရန်နိုင်ငံအနေဖြင့် မည်သည့်ရန်စမှုမျိုးကိုမဆို ကန့်သတ်ချက်မရှိဘဲ ချက်ချင်းတုံ့ပြန်သွားမည်ဖြစ်ကြောင်း သတိပေးလိုက်ပြီး အကန့်အသတ်ရှိသော စစ်ပွဲဟူသမျှကို ငြင်းပယ်လိုက်သည်။",
-   "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-   "published": "2027-01-01T00:00:00Z"
-  },
-  {
-   "id": "a-f67262775d63e1",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
-   "title_my": "ရှိုးပွဲကို မကြည့်ဘဲ ဝေဖန်ခဲ့ခြင်းကြောင့် ဝေဖန်ခံရပြီးနောက် ဝေဖန်ရေးဆရာက Rotten Tomatoes မှ ဟယ်ရီပေါ်တာ ညံ့ဖျင်းကြောင်း သုံးသပ်ချက်ကို ဖယ်ရှားလိုက်သည်",
-   "summary_my": "X နှင့် YouTube တွင် Jessie Gender ဟုလူသိများသော YouTuber နှင့် ဝေဖန်ရေးဆရာ Jessie Earl သည် သူမသည် ရှိုးပွဲကို မကြည့်ခဲ့ကြောင်း ဝန်ခံခဲ့ခြင်းကြောင့် ဆိုရှယ်မီဒီယာအသုံးပြုသူများက တိုင်ကြားခဲ့ကြပြီးနောက် Rotten Tomatoes မှ HBO ၏ “Harry Potter” စီးရီးအသစ်အတွက် သူမ၏ ညံ့ဖျင်းကြောင်း သုံးသပ်ချက်ကို ဖယ်ရှားခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/",
-   "published": "2026-12-31T23:49:45Z"
   }
  ]
 }
