@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-02T07:31:22Z",
+ "updated": "2027-01-02T08:01:39Z",
  "articles": [
+  {
+   "id": "a-f96cba1b85d02c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+   "title_my": "အမေရိကန်-အစ္စရေးတို့၏ ရက်စက်ကြမ်းကြုတ်သော ကျူးကျော်မှုက အირ່ານကို အညံ့ခံခိုင်းနိုင်မည်မဟုတ်ဟု ပီဇက်ရှ်ကီယန် ပြော",
+   "summary_my": "သမ္မတ မာဆูด် ပီဇက်ရှ်ကီယန်က အირ່ານတစ်ဝန်းရှိ အမေရိကန်နှင့် အစ္စရေးတို့၏ တိုက်ခိုက်မှုအသစ်များကို ရှုတ်ချလိုက်ပြီး ပြင်းထန်သော တုံ့ပြန်မှုပေးမည်ဟု ကတိပြုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+   "published": "2027-01-02T07:40:24Z"
+  },
+  {
+   "id": "a-ceb79c953e67d3",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Babysitters & nappy-changing owner - England captain's rugby return",
+   "title_my": "ကလေးထိန်းခြင်းနှင့် အနှီးလဲလှယ်ရသည့်ဘဝ - အင်္ဂလန်လက်ရွေးစင်အသင်းခေါင်းဆောင်၏ ရပ်ဘီကစားကွက်သို့ ပြန်လည်ရောက်ရှိလာမှု",
+   "summary_my": "သမီးဖြစ်သူကို မွေးဖွားပြီး ၁၁ ပတ်အကြာတွင် ဇိုစထရပ်ဖို့ဒ်သည် ရပ်ဘီကစားသမားဘဝသို့ ပြန်လည်ဝင်ရောက်ရန်နှင့် Sale Sharks အသင်းအတွက် ပွဲဦးထွက်ကစားရန် ပြင်ဆင်နေသည်။",
+   "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o",
+   "published": "2027-01-02T07:31:00Z"
+  },
+  {
+   "id": "a-3b02d47192a691",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Four new year wildlife walks in Lincolnshire",
+   "title_my": "လင်ကွန်ရှိုင်းယားတွင် နှစ်သစ်ကူး တောရိုင်းတိရစ္ဆာန် လမ်းလျှောက်ခရီးစဉ် လေးခု",
+   "summary_my": "ကမ်းရိုးတန်း ရွှံ့နွံများမှသည် သစ်တောလမ်းကြောင်းများအထိ ဆောင်းရာသီ တောရိုင်းတိရစ္ဆာန်များကို တွေ့မြင်နိုင်မည့် အခွင့်အလမ်းများစွာ ရှိပါသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o",
+   "published": "2027-01-02T07:25:34Z"
+  },
+  {
+   "id": "a-37d5735d75adb1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+   "title_my": "Spurs အသင်း ရှစ်ပွဲဆက်တိုက် အနိုင်ရရှိစဉ် ဝမ်ဘန်ယာမာ တောက်ပနေပြီး လီဘרון အင်န်ဘီအေ သိုင်းသမိုင်းဝင် မှတ်တမ်းတင်",
+   "summary_my": "ဝမ်ဘန်ယာမာက ၂၄ မှတ် သွင်းယူကာ Spurs အသင်းက Wizards အသင်းကို ဂိုးပြတ်အနိုင်ယူခဲ့ပြီး 76ers က Bucks အသင်းကို အနိုင်ရသည့်ပွဲတွင် လီဘרוןသည် ၎င်း၏လိဂ်စံချိန်ကို ကိုယ်တိုင်ချိုးဖျက်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+   "published": "2027-01-02T07:13:47Z"
+  },
+  {
+   "id": "a-4a78d1d770fbc8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+   "title_my": "အမေရိကန်-အစ္စရေး စစ်ပွဲကြားမှ အირ່ານ၏ အမြင့်ဆုံးခေါင်းဆောင် မိုဂျ်တဘာ ခါမေနီ ဆိုသည်မှာ မည်သူနည်း",
+   "summary_my": "မိုဂျ်တဘာ ခါမေနီသည် အမေရိကန်နှင့် အစ္စရေးတို့၏ ပူးတွဲတိုက်ခိုက်မှုကြောင့် လုပ်ကြံသတ်ဖြတ်ခံခဲ့ရသော ဖခင်ဖြစ်သူ အယာတိုလာ အလီ ခါမေနီ၏နေရာကို ဆက်ခံခဲ့သည်။",
+   "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+   "published": "2027-01-02T07:00:26Z"
+  },
   {
    "id": "a-ccc7d987da4783",
    "source": "Al Jazeera",
@@ -2950,56 +3000,6 @@
    "summary_my": "ကျူးဘားအပေါ် အမေရိကန်၏ တိုက်ခိုက်မှုများကို ရှုတ်ချခဲ့သည့် ဂျီမို အီဘရာဟင်၏ မှတ်ချက်များနှင့်စပ်လျဉ်း၍ အဘူဂျာမြို့တော်က ၎င်းနှင့် သက်ဆိုင်ခြင်းမရှိကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
    "published": "2027-01-01T01:34:18Z"
-  },
-  {
-   "id": "a-af328af50ded9b",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
-   "title_my": "မင်းသား Kiefer Sutherland အပေါ် Los Angeles မြို့တော်ရှေ့နေက အကြမ်းဖက်မှုနှင့် တိုက်ခိုက်မှုတို့ဖြင့် စွဲချက်တင်",
-   "summary_my": "မင်းသား Kiefer Sutherland သည် ဟောလိဝုဒ်တွင် ဖြစ်ပွားခဲ့သော စီးနင်းခငှားရမ်းသည့်ကား မောင်းနှင်သူတစ်ဦးအား တိုက်ခိုက်ခဲ့သည်ဟူသော စွပ်စွဲချက်ဖြင့် ပြစ်မှုဆိုင်ရာ ခြိမ်းခြောက်မှုနှင့် တိုက်ခိုက်မှု စွဲချက်သုံးခု ရင်ဆိုင်နေရသည်။ ၎င်းကို ဇန်နဝါရီ ၁၂ ရက်က ဖမ်းဆီးခဲ့ခြင်းဖြစ်ပြီး Los Angeles ခရိုင်ရှေ့နေက တရားစွဲဆိုခဲ့ခြင်း ဖြစ်သည်။",
-   "url": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/",
-   "published": "2027-01-01T01:17:36Z"
-  },
-  {
-   "id": "a-504fad20672eba",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "title_my": "သရုပ်ဆောင် Kiefer Sutherland သည် Uber ယာဉ်မောင်းအား တိုက်ခိုက်ခဲ့သည်ဟူသော စွပ်စွဲချက်ဖြင့် စွဲချက်ရင်ဆိုင်နေရ",
-   "summary_my": "Sutherland သည် ဟောလိဝုဒ်တွင် ဖြစ်ပွားခဲ့သော အဆိုပါဖြစ်ရပ်၌ မိမိကိုယ်ကို ကာကွယ်ရန်အတွက်သာ လုပ်ဆောင်ခဲ့ခြင်းဖြစ်ကြောင်း ယခင်က ငြင်းဆိုခဲ့ဖူးသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
-   "published": "2027-01-01T01:08:55Z"
-  },
-  {
-   "id": "a-63975b2fbf2395",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "European leaders address war, economic challenges in New Year messages",
-   "title_my": "ဥရောပခေါင်းဆောင်များ နှစ်သစ်ကူးသဝဏ်လွှာတွင် စစ်ပွဲနှင့် စီးပွားရေးစိန်ခေါ်မှုများကို တိုက်တွန်းပြောကြား",
-   "summary_my": "ယူကရိန်းမှသည် အီတလီအထိ ခေါင်းဆောင်များသည် လုံခြုံရေး ပိုမိုခိုင်မာစေရန် တိုက်တွန်းခဲ့ကြပြီး အိမ်ထောင်စုများ ရင်ဆိုင်နေရသော ငွေကြေးဆိုင်ရာ ဖိအားများကို သုံးသပ်ပြောကြားခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-   "published": "2027-01-01T01:05:39Z"
-  },
-  {
-   "id": "a-32b2aa975a82a9",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Betting on the Cuba strike: What we know",
-   "title_my": "ကျူးဘားတိုက်ခိုက်မှုအပေါ် လောင်းကစားခြင်း - ကျွန်ုပ်တို့ သိရှိထားသမျှ",
-   "summary_my": "အမေရိကန်ပြည်ထောင်စုသည် စစ်ပွဲများအပေါ် လောင်းကစားခြင်းကို တားမြစ်သည့် ဥပဒေအသစ်ကို ပြဋ္ဌာန်းခဲ့ပြီး ကျူးဘားတိုက်ခိုက်မှုအပြီး မိနစ်ပိုင်းအတွင်းမှာပင် Polymarket ကုန်သည်များက အမြတ်အစွန်းများ ထပ်မံရရှိခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-   "published": "2027-01-01T00:58:06Z"
-  },
-  {
-   "id": "a-3a67011e27cc26",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Los Lobos Cofounder Louis Pérez Dies at 73",
-   "title_my": "Los Lobos အဖွဲ့ကို တည်ထောင်သူ Louis Pérez သည် အသက် 73 နှစ်အရွယ်တွင် ကွယ်လွန်",
-   "summary_my": "Los Lobos တေးဂီတအဖွဲ့၏ ဒရမ်သမား၊ အဆိုတော်နှင့် တူရိယာမျိုးစုံတီးခတ်သူ Louis Pérez သည် ကြာသပတေးနေ့တွင် ကွယ်လွန်သွားပြီဖြစ်ကြောင်း အဖွဲ့က လူမှုကွန်ရက်တွင် ကြေညာခဲ့သည်။ သေဆုံးရသည့်အကြောင်းရင်းကိုမူ ဖော်ပြထားခြင်းမရှိပေ။",
-   "url": "https://variety.com/2026/music/news/los-lobos-louis-perez-dead-1236987295/",
-   "published": "2027-01-01T00:45:33Z"
   }
  ]
 }
