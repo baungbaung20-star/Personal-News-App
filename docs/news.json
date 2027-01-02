@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-02T00:31:48Z",
+ "updated": "2027-01-02T01:01:38Z",
  "articles": [
+  {
+   "id": "a-a691f70374026e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
+   "title_my": "ဂျေရုဆလမ်မြို့တွင် ဆင်ရန်သံများ ကြားနေရကြောင်း BBC သတင်းထောက် ပြော",
+   "summary_my": "အစ္စရေးနိုင်ငံအတွင်းရှိ လူများထံသို့ ဒုံးကျည်များ ဝင်ရောက်လာနိုင်ခြေရှိကြောင်း သတိပေးချက်များ ပို့ထားသည်ဟု BBC မှ Shaimaa Khalil က ပြောသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo",
+   "published": "2027-01-02T00:42:46Z"
+  },
+  {
+   "id": "a-258c9fcee13c8d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Explosions reported in Tel Aviv and Jerusalem",
+   "title_my": "တယ်လ်အဗစ်နှင့် ဂျေရုဆလမ်မြို့တို့တွင် ပေါက်ကွဲမှုများ ဖြစ်ပွားကြောင်း သတင်းရရှိ",
+   "summary_my": "အမေရိကန်နှင့် အစ္စရေးတို့က အီရန်နိုင်ငံအပေါ် တိုက်ခိုက်မှုများကို ပြန်လည်စတင်ပြီးနောက် တယ်လ်အဗစ်နှင့် ဂျေရုဆလမ်မြို့တို့တွင် ကျယ်လောင်သော ပေါက်ကွဲသံများကို ကြားခဲ့ရသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "published": "2027-01-02T00:24:43Z"
+  },
   {
    "id": "a-fed5ab096a8e8d",
    "source": "The Guardian",
@@ -2980,26 +3000,6 @@
    "summary_my": "နယူးယောက်မြို့၊ Times Square တွင် ကျင်းပမည့် နှစ်သစ်ကူးပွဲတော်ကို အင်တာနက်မှ အခမဲ့ တိုက်ရိုက်ကြည့်ရှုနိုင်မည့် လမ်းညွှန်ချက်ဖြစ်ပါသည်။ ကျော်ကြားလှသော ဘောလုံးကျဆင်းသည့် အခမ်းအနားနှင့် တေးဂီတဖျော်ဖြေပွဲများကို ကြည့်ရှုနိုင်မည်ဖြစ်ပါသည်။",
    "url": "https://variety.com/2026/tv/news/watch-new-years-eve-ball-drop-live-online-1236985519/",
    "published": "2026-12-31T21:30:00Z"
-  },
-  {
-   "id": "a-117c7cf34344a5",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Tony Popovic named head coach of South Korean club after Socceroos exit",
-   "title_my": "Socceroos အသင်းမှ ထွက်ခွာပြီးနောက် တောင်ကိုရီးယားကလပ်အသင်း၏ နည်းပြချုပ်အဖြစ် Tony Popovic ခန့်အပ်ခံရ",
-   "summary_my": "Popovic သည် ယူဇာကွန်ဖရင့်နှင့် ကမ္ဘာ့ဖလားပြိုင်ပွဲများတွင် ဩစတြေးလျအသင်းကို ကိုင်တွယ်ခဲ့ပြီးနောက် တောင်ကိုရီးယားကလပ် Ulsan HD အသင်း၏ နည်းပြချုပ်အဖြစ် ခန့်အပ်ခံခဲ့ရသည်။",
-   "url": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
-   "published": "2026-12-31T21:28:55Z"
-  },
-  {
-   "id": "a-87350b338230b1",
-   "source": "CNBC",
-   "category": "business",
-   "title_en": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-   "title_my": "AI ကုမ္ပဏီ Air Space Intelligence တွင် ရှယ်ယာပါဝင်ရန် FAA သဘောတူညီချက်ရရှိ",
-   "summary_my": "လေကြောင်းခရီးသွားလာမှုကို တိုးတက်ကောင်းမွန်စေရန်နှင့် လက်ရှိအဆောက်အအုံများကို ခေတ်မီအောင်ပြုလုပ်ရန် လေကြောင်း AI ကုမ္ပဏီတစ်ခုနှင့် သဘောတူညီချက်ရရှိခဲ့ကြောင်း FAA က ကြေညာခဲ့သည်။",
-   "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-   "published": "2026-12-31T21:18:13Z"
   }
  ]
 }
