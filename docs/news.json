@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-02T10:07:20Z",
+ "updated": "2027-01-02T10:31:23Z",
  "articles": [
+  {
+   "id": "a-de09219690e02c",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "What lies ahead in the 2027 GAA inter-county season?",
+   "title_my": "2027 GAA အားကစားရာသီတွင် မည်သည့်အရာများ ဆက်လက်ဖြစ်ပေါ်လာမည်နည်း",
+   "summary_my": "GAA ရာသီ ပြန်လည်စတင်လာသည်နှင့်အမျှ BBC Sport NI က ယှဉ်ပြိုင်မှုများ မစတင်မီ ဆွေးနွေးစရာ အချက်အချို့ကို သုံးသပ်ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/articles/ckn8897lqqx1o",
+   "published": "2027-01-02T10:12:17Z"
+  },
+  {
+   "id": "a-c2edb55f5f2b05",
+   "source": "The Guardian",
+   "category": "music",
+   "title_en": "Lyricist Bernie Taupin: ‘After surviving my youth, nothing scares me about ageing’",
+   "title_my": "သီချင်းစာရေးဆရာ Bernie Taupin - ကျွန်ုပ်၏ ငယ်ဘဝကို ဖြတ်ကျော်လာနိုင်ပြီးနောက် အိုမင်းခြင်းကို မည်သည့်အရာကမျှ မကြောက်တော့ပါ",
+   "summary_my": "Elton John နှင့် လက်တွဲလုပ်ကိုင်ခဲ့သူက ရေနစ်ခြင်းမှ လွတ်မြောက်ခဲ့ရပုံ၊ X-ray မြင်နိုင်စွမ်းနှင့် Princess Margaret ရှေ့တွင် ဘောင်းဘီကွဲသွားခဲ့ရပုံတို့ကို ပြောကြားခဲ့သည်။",
+   "url": "https://www.theguardian.com/lifeandstyle/2027/jan/02/bernie-taupin-lyricist-elton-john-collaborator-album-sea-has-no-mercy",
+   "published": "2027-01-02T10:00:45Z"
+  },
   {
    "id": "a-bc3e4108a9980a",
    "source": "Al Jazeera",
@@ -2980,26 +3000,6 @@
    "summary_my": "ဆိုင်ကလုန်းမုန်တိုင်းများ၊ ကျောက်ဆောင်များ၊ အနည်အနှစ်များနှင့် ဆီးနှင်းများသည် နှစ်သစ်ကို ကြိုဆိုနေကြပြီး ၎င်းတို့ကိုယ်ပိုင် အမှတ်အသားပြု ကိန်းဂဏန်းအချို့ကို ယူဆောင်လာကြသည်။",
    "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
    "published": "2027-01-01T05:00:00Z"
-  },
-  {
-   "id": "a-561dd0195aeb61",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Joe Burrow’s Bengals clinch AFC North as Ravens suffer another late collapse",
-   "title_my": "Ravens အသင်း နောက်ကျမှ ထပ်မံရှုံးနိမ့်မှုနှင့် ကြုံရချိန်တွင် Joe Burrow ၏ Bengals အသင်း AFC North ကို အနိုင်ယူ",
-   "summary_my": "Joe Burrow သည် 410 Yards နှင့် Touchdown 4 ကြိမ် ရရှိအောင် ပစ်ပေးခဲ့ပြီး Cincinnati Bengals အသင်းသည် Baltimore Ravens အသင်းကို အချိန်ပိုတွင် 37-30 ဖြင့် အနိုင်ယူကာ AFC North ဗိုလ်လုပွဲကို ဆွတ်ခူးခဲ့သည်။",
-   "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble",
-   "published": "2027-01-01T04:57:47Z"
-  },
-  {
-   "id": "a-5c06a71ac53e1e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
-   "title_my": "သေဒဏ်အားလုံးကို ပြစ်ဒဏ်လျှော့ပေါ့ပေးရန် Newsom ၏ ကြိုးပမ်းမှုကို ကယ်လီဖೋರ್เนีย တရားရုံးချုပ် ပိတ်ပင်",
-   "summary_my": "ရာထူးမှထွက်တော့မည့် အာဏာပိုင်သည် အကျဉ်းသား ၅၄၈ ဦးစလုံး၏ ပြစ်ဒဏ်များကို လျှော့ပေါ့ပေးရန် ကြိုးပမ်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
-   "published": "2027-01-01T04:47:57Z"
   }
  ]
 }
