@@ -1,6 +1,36 @@
 {
- "updated": "2027-01-02T04:01:45Z",
+ "updated": "2027-01-02T04:31:31Z",
  "articles": [
+  {
+   "id": "a-2f426653ef5195",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Eyewitness captures moment US-Israel strike hits Iran",
+   "title_my": "အမေရိကန်နှင့် အစ္စရေးတို့၏ တိုက်ခိုက်မှု အირန်နိုင်ငံကို ထိမှန်သည့် အခိုက်အတໍ့်ကို မျက်မြင်သက်သေက မှတ်တမ်းတင်ရိုက်ကူး",
+   "summary_my": "အირန်နိုင်ငံ အရှေ့မြောက်ပိုင်း မက်ရှတ်မြို့မှ မျက်မြင်သက်သေ ဗီဒီယိုဖိုင်တွင် အမေရိကန်နှင့် အစ္စရေးတို့၏ တိုက်ခိုက်မှု အირန်ကို ထိမှန်သည့် အခိုက်အတန့်ကို ဖမ်းယူထားသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+   "published": "2027-01-02T04:03:12Z"
+  },
+  {
+   "id": "a-8a89fd69910d80",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Emma Raducanu passes fitness test on return from injury in United Cup victory",
+   "title_my": "ယူနိုက်တက်ကပ်ပြိုင်ပွဲတွင် ဒဏ်ရာမှ ပြန်လည်သက်သာလာပြီးနောက် အမ်မာ ရာဒူကានု ကြံ့ခိုင်မှုစမ်းသပ်မှုကို အောင်မြင်",
+   "summary_my": "ရာဒူကានုသည် ခြောက်လအတွင်း ပထမဆုံးပွဲစဉ်တွင် Diane Parry ကို အနိုင်ယူခဲ့ပြီး ဗြိတိန်အသင်းက ပြင်သစ်အသင်းကို အနိုင်ယူကာ အစပျိုးနိုင်ခဲ့သည်။ ခြောက်လအတွင်း ပထမဆုံး ယှဉ်ပြိုင်ကစားရသည့် တင်းနစ်ပွဲစဉ်တွင် သူမသည် ဘောလုံးကို လိုက်လံဖမ်းဆီးရန် ရုန်းကန်ခဲ့ရသည်။",
+   "url": "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury",
+   "published": "2027-01-02T03:59:28Z"
+  },
+  {
+   "id": "a-e4f9e28fcd30ad",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
+   "title_my": "အမေရိကန်နှင့် အစ္စရေးတို့၏ တိုက်ခိုက်မှုများသည် အირန်၏ အမြင့်ဆုံးခေါင်းဆောင်နှင့် အခြားအရာရှိများကို ပစ်မှတ်ထားဟု သတင်းများထွက်ပေါ်",
+   "summary_my": "အირန်၏ နူကလီးယားဆိုင်ရာ ဆွေးနွေးပွဲမှ အကြီးအကဲဟောင်း Saeed Jalili သည် အမေရိကန်နှင့် အစ္စရေးတို့၏ ထပ်မံတိုက်ခိုက်မှုအတွင်း သေဆုံးသွားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+   "published": "2027-01-02T03:52:07Z"
+  },
   {
    "id": "a-a2c324bd1b5112",
    "source": "BBC News",
@@ -2970,36 +3000,6 @@
    "summary_my": "X နှင့် YouTube တွင် Jessie Gender ဟုလူသိများသော YouTuber နှင့် ဝေဖန်ရေးဆရာ Jessie Earl သည် သူမသည် ရှိုးပွဲကို မကြည့်ခဲ့ကြောင်း ဝန်ခံခဲ့ခြင်းကြောင့် ဆိုရှယ်မီဒီယာအသုံးပြုသူများက တိုင်ကြားခဲ့ကြပြီးနောက် Rotten Tomatoes မှ HBO ၏ “Harry Potter” စီးရီးအသစ်အတွက် သူမ၏ ညံ့ဖျင်းကြောင်း သုံးသပ်ချက်ကို ဖယ်ရှားခဲ့သည်။",
    "url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/",
    "published": "2026-12-31T23:49:45Z"
-  },
-  {
-   "id": "a-24809cbc963cae",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "title_my": "ထရမ့်သည် ကုန်သွယ်ရေးစစ်ပွဲ ပြင်းထန်လာမှုတွင် ကနေဒါနိုင်ငံအပေါ် အမေရိကန် မော်တော်ကားအခွန်နှုန်းထားများကို တိုးမြှင့်လိုက်သည်",
-   "summary_my": "ယခုကဲ့သို့ အခွန်ကောက်ခံမှုများသည် တရုတ်ပြီးလျှင် ကမ္ဘာပေါ်တွင် ဒုတိယအကြီးဆုံးဖြစ်သော မြောက်အမေရိက၏ မော်တော်ကားကဏ္ဍကို ထိခိုက်စေနိုင်ကြောင်း ကျွမ်းကျင်သူများက ပြောကြားခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-   "published": "2026-12-31T23:49:15Z"
-  },
-  {
-   "id": "a-87a8158abe55e5",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-   "title_my": "တရုတ်သမ္မတ ရှီကျင့်ဖျင်သည် နှစ်သစ်ကူးမိန့်ခွန်းတွင် တိုင်ဝန်းပြည်သူများအား 'ပြန်လည်ပေါင်းစည်းရေး' ကို ထောက်ခံကြရန် တိုက်တွန်းခဲ့သည်",
-   "summary_my": "ရှီကျင့်ဖျင်၏ ယခုကဲ့သို့ တိုက်တွန်းချက်သည် တိုင်ဝန်းသည် တရုတ်နိုင်ငံ၏ အစိတ်အပိုင်းဖြစ်သည်ဟု ထရမ့်က အကြံပြုပြောဆိုပြီး ရက်ပိုင်းအကြာတွင် ထွက်ပေါ်လာခြင်းဖြစ်ပြီး အမေရိကန်၏ မူဝါဒအပေါ် တိုင်ပေမြို့တွင် စိုးရိမ်မှုများ မြင့်တက်လာစေခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-   "published": "2026-12-31T23:47:25Z"
-  },
-  {
-   "id": "a-986330f993f6c0",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-   "title_my": "ကွန်ဂိုဒီမိုကရက်တစ်သမ္မတနိုင်ငံနှင့် သူပုန်မဟာမိတ်အဖွဲ့တို့ တိုက်ပွဲများတွင် 'လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အပစ်အခတ်ရပ်စဲရေး' ကို ကြေညာ",
-   "summary_my": "ရန်လိုမှုများ ရပ်စဲခြင်းဖြင့် အီဘိုလာဗိုင်းရပ်စ်ကြောင့် ပျက်စီးခဲ့ရသော ဒေသများသို့ လိုအပ်လှသည့် လူသားချင်းစာနာထောက်ထားမှုဆိုင်ရာ အကူအညီများ ပေးပို့နိုင်မည်ဖြစ်သည်။",
-   "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-   "published": "2026-12-31T23:45:46Z"
   }
  ]
 }
