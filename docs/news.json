@@ -1,6 +1,96 @@
 {
- "updated": "2027-01-02T11:01:59Z",
+ "updated": "2027-01-02T11:31:32Z",
  "articles": [
+  {
+   "id": "a-5f489fd89c00e3",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "World reacts to renewed US-Israeli attacks on Iran",
+   "title_my": "အမေရိကန်နှင့် အစ္စရေးတို့၏ အီရန်အပေါ် ထပ်မံတိုက်ခိုက်မှုများကို ကမ္ဘာ့နိုင်ငံများ တုံ့ပြန်",
+   "summary_my": "အမေရိကန်နှင့် အစ္စရေးတို့၏ တိုက်ခိုက်မှုအသစ်များကြောင့် အီရန်၏ တုံ့ပြန်မှုကို ဖြစ်ပေါ်စေခဲ့ပြီးနောက် ကမ္ဘာတစ်ဝန်းမှ နိုင်ငံများက ထိန်းထိန်းသိမ်းသိမ်း လုပ်ဆောင်ကြရန် တောင်းဆိုနေကြသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+   "published": "2027-01-02T11:19:59Z"
+  },
+  {
+   "id": "a-c0a8e87350886d",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Benitez appointed new Ipswich boss",
+   "title_my": "ဘင်နီတက်ဇ်သည် Ipswich ၏ မန်နေဂျာအသစ်အဖြစ် ခန့်အပ်ခံရ",
+   "summary_my": "ရာဖေးလ် ဘင်နီတက်ဇ်သည် Ipswich Town အသင်း၏ မန်နေဂျာအသစ်အဖြစ် 2029 ခုနှစ် နွေရာသီအထိ သဘောတူညီချက်ဖြင့် ခန့်အပ်ခံခဲ့ရသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o",
+   "published": "2027-01-02T11:19:28Z"
+  },
+  {
+   "id": "a-d6f84f5f4b962b",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Brighton v Manchester United: Premier League – live",
+   "title_my": "Brighton နှင့် Manchester United: Premier League တိုက်ရိုက်ထုတ်လွှင့်မှု",
+   "summary_my": "Premier League ပွဲစဉ်များနှင့် ပတ်သက်သည့် အချက်အလက်များကို တင်ဆက်ပေးနေပါသည်။",
+   "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+   "published": "2027-01-02T11:19:28Z"
+  },
+  {
+   "id": "a-bb47332573b069",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Rafael Benítez makes shock return after taking Ipswich Town manager’s job",
+   "title_my": "Ipswich Town မန်နေဂျာအဖြစ် တာဝန်ယူရန် ရာဖေးလ် ဘင်နီတက်ဇ် အံ့အားသင့်ဖွယ် ပြန်လည်ရောက်ရှိလာ",
+   "summary_my": "စပိန်လူမျိုး မန်နေဂျာသည် Portman Road တွင် 2029 ခုနှစ်အထိ စာချုပ်ချုပ်ဆိုခဲ့သည်။",
+   "url": "https://www.theguardian.com/football/2027/jan/02/rafael-benitez-makes-shock-return-after-taking-ipswich-town-manager-job",
+   "published": "2027-01-02T11:16:33Z"
+  },
+  {
+   "id": "a-b6693f0574f23b",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Watch: Why have the US and Israel launched fresh strikes on Iran?",
+   "title_my": "ကြည့်ရှုရန်: အမေရိကန်နှင့် အစ္စရေးတို့ အဘယ်ကြောင့် အီရန်အပေါ် တိုက်ခိုက်မှုအသစ်များ ပြုလုပ်ခဲ့သနည်း",
+   "summary_my": "ဒူဘိုင်း၊ ကာတာ၊ ဘာရိန်းနှင့် ဆော်ဒီအာရေဗียတို့တွင် ပေါက်ကွဲသံများ ကြားရပြီး အစ္စရေး၊ ဂျော်ဒန်နှင့် ကူဝိတ်တို့က ဒုံးကျارခြိမ်းခြောက်မှုများကို တုံ့ပြန်နေကြသည်။",
+   "url": "https://www.bbc.co.uk/news/videos/c699915z3329o",
+   "published": "2027-01-02T11:15:04Z"
+  },
+  {
+   "id": "a-f14c679bd67d17",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Ipswich reject Forest's bid for defender Davis",
+   "title_my": "နောက်ခံလူ Davis အတွက် Forest ၏ ကမ်းလှမ်းမှုကို Ipswich ငြင်းပယ်",
+   "summary_my": "Ipswich Town အသင်းသည် နောက်ခံလူ Leif Davis အတွက် Nottingham Forest ၏ ပေါင် သန်း 20 ကျော် တန်ဖိုးရှိ ကမ်းလှမ်းမှုကို ငြင်းပယ်ခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo",
+   "published": "2027-01-02T11:11:40Z"
+  },
+  {
+   "id": "a-ac6e9db618160a",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Dangerous drivers who kill could face lifetime driving ban",
+   "title_my": "လူသေဆုံးစေသည့် မဆင်မခြင် မောင်းနှင်သူများသည် တစ်သက်တာ မောင်းနှင်ခွင့် ပိတ်ပင်ခံရနိုင်",
+   "summary_my": "သယ်ယူပို့ဆောင်ရေးဝန်ကြီး Heidi Alexander က ရှိနှင့်ပြီးသား ဥပဒေများအရ ပြစ်ဒဏ်ကျခံရသူများအနေဖြင့် ကားပြန်မောင်းခွင့် ရနေခြင်းသည် တရားမျှတမှု မရှိကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c9144kmm5emyo",
+   "published": "2027-01-02T11:11:36Z"
+  },
+  {
+   "id": "a-5e273736c9015b",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "America’s military supremacy is exposing the limits of its power",
+   "title_my": "အမေရိကန်၏ စစ်ရေးအသာစီးရမှုသည် ၎င်း၏ အာဏာစက် ကန့်သတ်ချက်များကို ဖော်ပြနေ",
+   "summary_my": "ကျူးဘားမှ အီရန်အထိ ဝါရှင်တန်သည် ၎င်းလိုချင်သော နိုင်ငံရေးရလဒ်များကို ဖန်တီးရန်ထက် ဖျက်ဆီးနိုင်စွမ်းကိုသာ ပြသနေသည်။",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+   "published": "2027-01-02T11:02:26Z"
+  },
+  {
+   "id": "a-5bb5fa976a76c5",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Three little birds, three sisters who seldom see each other: Susan Fowler’s best phone picture",
+   "title_my": "ငှက်ငယ်လေးသုံးကောင်နှင့် ရှားရှားပါးပါးသာ ဆုံဖြစ်ကြသော ညီအစ်မသုံးဦး- Susan Fowler ၏ အကောင်းဆုံး ဖုန်းဓာတ်ပုံ",
+   "summary_my": "ဆော်ဒီအာရေဗျနိုင်ငံတွင် ညီအစ်မများ ရှားရှားပါးပါး နေ့လယ်စာစားပွဲ၌ ဆုံတွေ့ခဲ့ကြစဉ် ဥယျာဉ်တွင်းရှိ စာငှက်လေးများ၏ ပုံစံမျိုးကို တွေ့ရှိခဲ့ရသည်။ သူတို့သည် အလုပ်များပြီး မိသားစုတာဝန်ဝတ္တရားများနှင့် ရှုပ်ထွေးနေကြသော မိခင်များ ဖြစ်ကြသည်။",
+   "url": "https://www.theguardian.com/lifeandstyle/2027/jan/02/susan-fowler-best-phone-picture-three-sparrows-sisters",
+   "published": "2027-01-02T11:00:46Z"
+  },
   {
    "id": "a-12a4e98161965a",
    "source": "BBC News",
@@ -10,6 +100,16 @@
    "summary_my": "အမေရိကန်၊ အစ္စရေးနှင့် အီရန်တို့ကြား နောက်ဆုံးဖြစ်ပွားနေသော တင်းမာမှုများ ဆက်လက်ဖြစ်ပေါ်နေပါက စွမ်းအင်ကုန်ကျစရိတ်နှင့် အိမ်ငှားခနှုန်းထားများ မြင့်တက်လာခြင်းသည် \"ရှောင်လွှဲ၍မရနိုင်ခြေရှိသည်\" ဟု ပါမောက္ခ Mohamed El-Erian က ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o",
    "published": "2027-01-02T10:51:56Z"
+  },
+  {
+   "id": "a-e933cc84edc532",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "New wave of US-Iran strikes disrupts air travel across Middle East",
+   "title_my": "အမေရိကန်နှင့် အီရန်တို့အကြား တိုက်ခိုက်မှုအသစ်များကြောင့် အရှေ့အလယ်ပိုင်း လေကြောင်းခရီးစဉ်များ ထိခိုက်ရ",
+   "summary_my": "ပင်လယ်ကွေ့နှင့် ကမ္ဘာ့လေကြောင်းလိုင်းများသည် အဆိုပါဒေသတွင်းသို့ ထွက်ခွာမည့်၊ ရောက်ရှိလာမည့်နှင့် ဒေသတွင်း ပျံသန်းမည့် ခရီးစဉ်များကို နှောင့်နှေးကြန့်ကြာမှုများပြုလုပ်ကာ ဖျက်သိမ်းခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+   "published": "2027-01-02T10:43:57Z"
   },
   {
    "id": "a-de09219690e02c",
@@ -2900,106 +3000,6 @@
    "summary_my": "",
    "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo",
    "published": "2027-01-01T06:41:47Z"
-  },
-  {
-   "id": "a-821b8daf66fa81",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "Meteor shower to light up sky",
-   "title_my": "ကောင်းကင်ယံကို တောက်ပစေမည့် ഉာဏ်ကျယ်မိုးပွင့်များ",
-   "summary_my": "ഉာဏ်ကျယ်မိုးပွင့်များက ကောင်းကင်ယံကို တောက်ပစေပါသည်။",
-   "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o",
-   "published": "2027-01-01T06:39:03Z"
-  },
-  {
-   "id": "a-4838e8e1b047d2",
-   "source": "BBC Business",
-   "category": "business",
-   "title_en": "Could you be entitled to a £100 energy payment?",
-   "title_my": "Energy 100 ပေါင် ထောက်ပံ့ကြေးကို သင် ရရှိနိုင်ပါသလား။",
-   "summary_my": "အင်္ဂလန်နိုင်ငံရှိ အိမ်ထောင်စု သန်း ၂၀ ခန့်သည် ဤလအတွင်း စွမ်းအင်ဘေလ်များအတွက် ထောက်ပံ့ငွေ ၁၀၀ ပေါင် ရရှိမည်ဖြစ်သည်။ ဇန်နဝါရီလမှစတင်၍ သာမန်စွမ်းအင်ဘေလ်မှာ ၂၆ ရာခိုင်နှုန်း တိုးလာမည်ဖြစ်သောကြောင့် လူအများစုမှာ ထောက်ပံ့ငွေရရှိသော်လည်း ငွေကြေးကျပ်တည်းမှုကို ဆက်လက်ခံစားကြရဦးမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo",
-   "published": "2027-01-01T06:18:08Z"
-  },
-  {
-   "id": "a-053b0877ad491d",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "title_my": "အီရန်အပေါ် တိုက်ခိုက်မှုများ ပြုလုပ်ရန် စဉ်းစားနေကြောင်း သတင်းများထွက်ပေါ်ပြီးနောက် အီရန်အပေါ် လက်ငင်းလုပ်ဆောင်မည့်အစီအစဉ် မရှိသေးကြောင်း Trump ပြောကြား",
-   "summary_my": "မည်သည့်ရန်လိုမှုမျိုးကိုမဆို ရင်ဆိုင်ရန် အသင့်ရှိနေကြောင်း တီဟီရန်က ပြောကြားခဲ့ပြီးနောက် သမ္မတ Trump က အီရန်ကို စည်းကမ်းဖောက်ဖျနေသည်ဟု စွပ်စွဲလိုက်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
-   "published": "2027-01-01T06:13:43Z"
-  },
-  {
-   "id": "a-0e8207069b4a4e",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Two arrested after man dies in Slough triple stabbing",
-   "title_my": "Slough မြို့တွင် လူသုံးဦး ဓားဖြင့်ထိုးခံရမှုကြောင့် အမျိုးသားတစ်ဦး သေဆုံးပြီး လူနှစ်ဦး ဖမ်းဆီးခံရ",
-   "summary_my": "ရဲတပ်ဖွဲ့၏ ထုတ်ပြန်ချက်အရ အခြားအမျိုးသားတစ်ဦးမှာ ဆေးရုံတွင် အခြေအနေ ဆိုးရွားလျက်ရှိပြီး အမျိုးသားတစ်ဦးမှာ လက်တွင် ဒဏ်ရာများ ရရှိခဲ့သည်ဟု သိရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o",
-   "published": "2027-01-01T06:07:09Z"
-  },
-  {
-   "id": "a-938bc3343cac03",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-   "title_my": "အသက် ၁၆ နှစ်အရွယ် လူငယ်စတား JJ Gabriel သည် Man United မှ ထွက်ခွာပြီးနောက် Real Madrid သို့ ပြောင်းရွှေ့",
-   "summary_my": "အနာဂတ် စူပါစတားတစ်ဦးဖြစ်လာမည်ဟု မျှော်လင့်ရသူ Gabriel သည် တတိယတန်းတွင် ကစားနေသည့် Real Madrid ၏ အရန်အသင်းသို့ ဝင်ရောက်ရန် ရှိနေသည်။",
-   "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-   "published": "2027-01-01T06:02:08Z"
-  },
-  {
-   "id": "a-250edab489e496",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Putin hails war effort as Russians wish for peace",
-   "title_my": "ရုရှားနိုင်ငံသားများ ငြိမ်းချမ်းရေးကို လိုလားနေချိန်တွင် ပူတင်က စစ်ရေးကြိုးပမ်းမှုကို ချီးကျူး",
-   "summary_my": "ရုရှားသမ္မတ ဗလာဒီမာပူတင်က ယူကရိန်းစစ်ပွဲကို ထောက်ပံ့ပေးနေသည့် ပြည်သူများကို ကျေးဇူးတင်ရှိကြောင်း ပြောကြားခဲ့ပြီး အနိုင်ရရှိမည်ဟု ကတိပြုခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-   "published": "2027-01-01T06:01:15Z"
-  },
-  {
-   "id": "a-382e4f1702ccd2",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Photos: World welcomes 2027 with fireworks, music and tradition",
-   "title_my": "ဓာတ်ပုံများ - ကမ္ဘာတစ်ဝန်းတွင် မီးရှူးမီးပန်းများ၊ တေးဂီတများနှင့် အစဉ်အလာများဖြင့် ၂၀၂၇ ခုနှစ်ကို ကြိုဆို",
-   "summary_my": "အော့ကလန်နှင့် ဆစ်ဒနီမှစတင်ကာ ဟောင်ကောင်၊ အစ္စတန်ဘူလ်၊ ဘာလင်၊ လန်ဒန်နှင့် နယူးယောက်မြို့များအထိ လူတို့သည် မီးရှူးမီးပန်းများဖြင့် ၂၀၂၇ ခုနှစ်ကို ကြိုဆိုနေကြသည်။",
-   "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-   "published": "2027-01-01T05:59:38Z"
-  },
-  {
-   "id": "a-72275ea4143a8f",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’",
-   "title_my": "New Year’s Eve Live အစီအစဉ်တွင် ဒေ့ဗ် ချာပယ်လ်က ඇންဒီ ကိုဟင်၏ စေ့စပ်မှုကို လိင်တူချစ်သူများကို မထီလေးစားပြုသည့် ဟာသဖြင့် နောက်ပြောင်ခဲ့",
-   "summary_my": "ဒီဇင်ဘာ 31 ရက်နေ့က CNN ၏ New Year’s Eve Live အစီအစဉ်တွင် အန်ဒီ ကိုဟင်နှင့် အန်ဒါဆန် കൂပါတို့ကဟာသပညာရှင် ဒေ့ဗ် ချာပယ်လ်ကို အင်တာဗျူးနေစဉ် ချာပယ်လ်က ကိုဟင်၏ မကြာသေးမီက စေ့စပ်မှုအကြောင်းကို မေးမြန်းရာတွင် မသင့်လျော်သည့် စကားကို ပြောဆိုခဲ့သည်။",
-   "url": "https://variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354/",
-   "published": "2027-01-01T05:55:27Z"
-  },
-  {
-   "id": "a-d3747858a92845",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-   "title_my": "ယူကရိန်းသမ္မတ ဇယ်လန်းစကီးက ရုရှားကို ရဲဝံ့စွာ ခုခံရန် တိုက်တွန်း",
-   "summary_my": "ယူကရိန်းသမ္မတ ဗိုလိုဒီမာ ဇယ်လန်းစကီးက ရုရှား၏ ကျူးကျော်မှုကို ဆက်လက်တိုက်ထုတ်သွားကြရန် ယူကရိန်းပြည်သူများကို တိုက်တွန်းခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
-   "published": "2027-01-01T05:54:42Z"
-  },
-  {
-   "id": "a-4d0263e0000347",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
-   "title_my": "Alicia Keys သည် 2020 ခုနှစ်နောက်ပိုင်း ပထမဆုံးအကြိမ်အဖြစ် Grammy ပွဲကို တင်ဆက်ရန် ပြန်လည်ရောက်ရှိလာမည်",
-   "summary_my": "ယခင်က Grammy ပွဲကို နှစ်ကြိမ်တိုင် တင်ဆက်ခဲ့ဖူးသော Alicia Keys သည် 2027 ခုနှစ် အခမ်းအနားအတွက် တင်ဆက်သူအဖြစ် တတိယအကြိမ် ပြန်လည်လာရောက်မည်ဖြစ်ပြီး ယင်းပြဲသည် ABC ရုပ်သံသို့ ဆယ်စုနှစ်များစွာအတွင်း ပထမဆုံးအကြိမ် ပြန်လည်ရောက်ရှိလာခြင်း ဖြစ်သည်။",
-   "url": "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254/",
-   "published": "2027-01-01T05:20:00Z"
   }
  ]
 }
