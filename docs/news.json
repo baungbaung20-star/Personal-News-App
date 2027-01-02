@@ -1,6 +1,46 @@
 {
- "updated": "2027-01-02T06:31:26Z",
+ "updated": "2027-01-02T07:01:53Z",
  "articles": [
+  {
+   "id": "a-b8bd73f62f7ce3",
+   "source": "BBC News",
+   "category": "science",
+   "title_en": "Turbulent times for farming and environment - but what's ahead?",
+   "title_my": "စိုက်ပျိုးရေးနှင့် ပတ်ဝန်းကျင်အတွက် ခက်ခဲသောကာလများ - သို့သော် ရှေ့ဆက်ဘာတွေဖြစ်လာမလဲ",
+   "summary_my": "စမ်းသပ်မှုများပြည့်နှက်နေသော တစ်နှစ်တာကို ဖြတ်သန်းပြီးနောက် အဆိုပါကဏ္ဍများမှ အချို့က 2027 ခုနှစ်အတွက် မျှော်လင့်ချက်များနှင့် မျှော်မှန်းချက်များကို ထုတ်ဖော်ပြသခဲ့ကြသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo",
+   "published": "2027-01-02T06:50:25Z"
+  },
+  {
+   "id": "a-d7c0ef0aa8304e",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "The sidearm men - meet England's secret weapons",
+   "title_my": "ဘေးထွက်လက်နက် ကျွမ်းကျင်သူများ - အင်္ဂလန်အသင်း၏ လျှို့ဝှက်လက်နက်များနှင့် တွေ့ဆုံခြင်း",
+   "summary_my": "ဘေးထွက်လက်နက် အထူးကု ဆော်ရက် အမ်ဘတ်ကာနှင့် အာလင် အန်ဆာရီတို့က အင်္ဂလန်အသင်းကို Test ခရီးစဉ်တွင် ပထမဆုံးအကြိမ် ကူညီပေးနေပုံကို ဖော်ပြထားသည်။",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo",
+   "published": "2027-01-02T06:41:20Z"
+  },
+  {
+   "id": "a-c3c53ab6364bec",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "Who am I? Plus today's other quizzes",
+   "title_my": "ငါဟာ ဘယ်သူလဲ။ နှင့် ယနေ့ခေတ် အခြားသော ပဟေဠိများ",
+   "summary_my": "ယနေ့၏ Who Am I?၊ Five in Five နှင့် Brainteaser တို့နှင့်အတူ သင်၏ဘောလုံးဗဟုသုတကို စမ်းသပ်ပါ။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo",
+   "published": "2027-01-02T06:37:08Z"
+  },
+  {
+   "id": "a-d6f995fe24c023",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+   "title_my": "'ကျွန်တော်က အိပ်မက်မက်သူတစ်ယောက်ပါ' - ආဆင်နယ် လူငယ်လေးမှသည် စိတ်လှုပ်ရှားဖွယ် နည်းပြတစ်ဦးအဖြစ် ဖာဘရီဂတ်စ်၏ ထွန်းကားလာမှု",
+   "summary_my": "စက်စက်ကြယ်သော ကစားသမားဘဝ၏ အစဖြစ်သည့် အာဆင်နယ်အသင်းသို့ စက်ဖာဘရီဂတ်စ် ရောက်ရှိလာချိန်က အသက် 16 နှစ်သာ ရှိသေးသည်။ ယခုအခါ သူသည် ဥရောပ၏ အကောင်းဆုံး လူငယ်နည်းပြများထဲမှ တစ်ဦး ဖြစ်လာခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o",
+   "published": "2027-01-02T06:33:31Z"
+  },
   {
    "id": "a-8c59a08e2890a6",
    "source": "BBC News",
@@ -10,6 +50,16 @@
    "summary_my": "ဗြိတိန်၏ နိုင်ငံခြားရေးဝန်ကြီးဟောင်းက အမေရိကန်၏ ကျူးဘားအပေါ် တိုက်ခိုက်မှုနှင့် ရုရှား၏ ယူကရိန်းကို ကျူးကျော်မှုကို ထောက်ပြကာ လက်ရှိတွင် မည်သူကမျှ အမှန်တကယ် ဦးဆောင်ကွပ်ကဲနေခြင်း မရှိဟု ပြောကြားခဲ့သည်။",
    "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
    "published": "2027-01-02T06:01:22Z"
+  },
+  {
+   "id": "a-c33b9f84840868",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "title_my": "အီရန်အပေါ် အမေရိကန်-အစ္စရေး၏ တိုက်ခိုက်မှုအသစ်များကို ဆန့်ကျင်ရန် ဒီမိုကရက်တစ်များ ကတိပြု",
+   "summary_my": "ကွန်ဂရက်က စစ်ရေးရန်ပုံငွေကို ပိတ်ပင်ရန် စဉ်းစားနေချိန်တွင် ကိုယ်စားလှယ်များဖြစ်ကြသော ခါနာနှင့် ဂွန်ဇာလက်စ်-တော်ရက်စ်တို့က ရာထူးမှ ဖယ်ရှားရေးဆိုင်ရာ အဆိုပြုချက်များကို တင်သွင်းမည်ဖြစ်သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+   "published": "2027-01-02T06:01:19Z"
   },
   {
    "id": "a-da1d5d3a03fb53",
@@ -30,6 +80,16 @@
    "summary_my": "အရှေ့လန်ဒန် ရိုက်ကူးရေးစတူဒီယိုတွင် ရော့ခ်စတားပုံစံ လှုပ်ရှားနေသည့် အသက် 36 နှစ်အရွယ် သရုပ်ဆောင် ဂျက်ခ် အိုကွန်နယ်သည် ၎င်း၏ အနုပညာခရီးလမ်းနှင့် လူတန်းစားအခက်အခဲများကို ပြောပြခဲ့သည်။",
    "url": "https://www.theguardian.com/film/2027/jan/02/jack-oconnell-on-class-career-choices-larry-lamb-ink",
    "published": "2027-01-02T06:00:40Z"
+  },
+  {
+   "id": "a-c33e5952675b3c",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+   "title_my": "Mamelodi Sundowns မှ အာသာ ဆေးလ်စ်သည် လေ့ကျင့်ရေးကွင်း ထိခိုက်ဒဏ်ရာရမှုကြောင့် အသက် 24 နှစ်အရွယ်တွင် ကွယ်လွန်",
+   "summary_my": "ဆေးလ်စ်သည် ပြီးခဲ့သည့်လက ကာတာနိုင်ငံ၌ ကျင်းပပြုလုပ်ခဲ့သော Intercontinental Cup ပြိုင်ပွဲတွင် Sundowns အသင်းက PSG ကို 2-0 ဖြင့် ရှုံးနိမ့်ခဲ့သည့်ပွဲတွင် နောက်ဆုံးအကြိမ် ပါဝင်ကစားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+   "published": "2027-01-02T05:59:33Z"
   },
   {
    "id": "a-c41eb783e8ac09",
@@ -1982,6 +2042,16 @@
    "published": "2027-01-01T10:43:59Z"
   },
   {
+   "id": "a-9b5a1a8e0d4413",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "Energy bills rise for millions as price cap jumps by 26%",
+   "title_my": "စျေးနှုန်းကန့်သတ်ချက် 26 ရာခိုင်နှုန်း မြင့်တက်လာခြင်းကြောင့် သန်းပေါင်းများစွာသော လူများအတွက် စွမ်းအင်သုံးစွဲခများ တက်လာ",
+   "summary_my": "ရာသီဥတု ပိုအေးလာသည်နှင့်အမျှ ဓာတ်ငွေ့နှင့် လျှပ်စစ်ဓာတ်အားခများ မြင့်တက်လာသော်လည်း အိမ်ထောင်စု သန်း 20 က ပေါင် 100 ထောက်ပံ့ကြေး ရရှိမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+   "published": "2027-01-01T10:43:50Z"
+  },
+  {
    "id": "a-be1b4c366e1763",
    "source": "Al Jazeera",
    "category": "world",
@@ -2190,6 +2260,16 @@
    "summary_my": "အံ့သြစရာများ ပြည့်နှက်နေသည့် အားကစားနှစ်တစ်ခု ကုန်ဆုံးပြီးနောက် Guardian US မှ ဝေဖန်ရေးသမားများက လာမည့်လများအတွက် ၎င်းတို့၏ ခန့်မှန်းချက်များကို တင်ပြထားသည်။",
    "url": "https://www.theguardian.com/sport/2027/jan/01/bold-sports-predictions-2027",
    "published": "2027-01-01T09:00:15Z"
+  },
+  {
+   "id": "a-6beaa681c1774a",
+   "source": "BBC Business",
+   "category": "business",
+   "title_en": "It's now easier to end a subscription - here's how to do it",
+   "title_my": "စာရင်းသွင်းမှု ရပ်စဲရန် ယခုအခါ ပိုမိုလွယ်ကူလာပါပြီ - လုပ်ဆောင်ရမည့် နည်းလမ်းများ",
+   "summary_my": "သက်တမ်းတိုးငွေပေးချေရမည့်အချိန် ရောက်ရှိလာသည့်အခါ ကုမ္ပဏီများက သုံးစွဲသူများအား သတိပေးရမည်ဖြစ်ပြီး စာချုပ်ကို ရပ်စဲမည် သို့မဟုတ် ဆက်လက်လုပ်ဆောင်မည်ကို ဆုံးဖြတ်ရန် အချိန်ပေးရမည်ဖြစ်သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
+   "published": "2027-01-01T08:59:50Z"
   },
   {
    "id": "a-1a73763e016168",
@@ -2920,86 +3000,6 @@
    "summary_my": "ရန်ပုံငွေ အလွန်အမင်း နည်းပါးလာခြင်းကြောင့် ဒုက္ခသည် 625,000 ကျော်မှာ အစားအစာ အကူအညီ ဆုံးရှုံးရမည့်အရေးနှင့် ရင်ဆိုင်နေရသည်။",
    "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
    "published": "2027-01-01T00:32:37Z"
-  },
-  {
-   "id": "a-690006b16eab27",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: 49ers expected to be without McCaffrey vs. Eagles due to kidney issue",
-   "title_my": "သတင်းရင်းမြစ်များအရ 49ers အသင်းသည် ကျောက်ကပ်ပြဿနာကြောင့် Eagles နှင့်ပွဲတွင် McCaffrey ကို ထည့်သွင်းကစားနိုင်မည်မဟုတ်ဟု ဆို",
-   "summary_my": "Christian McCaffrey သည် တနင်္ဂနွေနေ့တွင် Eagles အသင်းနှင့် ယှဉ်ပြိုင်ရမည့်ပွဲကို လွဲချော်ဖွယ်ရှိကြောင်း NFL Network မှ Ian Rapoport ကို သတင်းရင်းမြစ်များက ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
-   "published": "2027-01-01T00:27:26Z"
-  },
-  {
-   "id": "a-5ff2b2fff47e2b",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Porzingis to forgo nearly $20M in buyout; Green in limbo with Wizards",
-   "title_my": "သတင်းရင်းမြစ်များ - Porzingis သည် စာချုပ်ဖျက်သိမ်းမှုတွင် ဒေါ်လာ သန်း 20 နီးပါး စွန့်လွှတ်မည်၊ Wizards တွင် Green ၏ အရေးမှာ မသေချာသေး",
-   "summary_my": "Kristaps Porzingis သည် Wizards အသင်းနှင့် စာချုပ်ဖျက်သိမ်းရာတွင် ဒေါ်လာ သန်း 20 နီးပါး စွန့်လွှတ်ရန် ရှိနေကြောင်း သတင်းရင်းမြစ်များက ESPN သို့ ပြောကြားခဲ့ပြီး ချန်ပီယံဆုအတွက် ရည်မှန်းထားသည့် အသင်းများစွာကလည်း Draymond Green ၏ အခြေအနေကို စောင့်ကြည့်နေကြသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
-   "published": "2027-01-01T00:27:26Z"
-  },
-  {
-   "id": "a-bbd3a1b406e93f",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "WashU coach Stone hit by vehicle, suffers potentially life-threatening injuries",
-   "title_my": "WashU နည်းပြ Stone ကားတိုက်ခံရပြီး အသက်အန္တရာယ် စိုးရိမ်ရသည့် ဒဏ်ရာများရရှိ",
-   "summary_my": "Lisa Stone သည် ဗုဒ္ဓဟူးနေ့နံနက်ပိုင်းက Las Vegas တွင် အပြေးလေ့ကျင့်နေစဉ် ကားတိုက်ခံရမှုကြောင့် အသက်အန္တရာယ် စိုးရိမ်ရသည့် ဒဏ်ရာများဖြင့် ဆေးရုံတင်ထားရသည်။",
-   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50932789/washu-lisa-stone-hit-vehicle-jogging-hospital",
-   "published": "2027-01-01T00:27:26Z"
-  },
-  {
-   "id": "a-68abe338404ac7",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "'Forever grateful' Warriors plan to retire Green's No. 23",
-   "title_my": "\"ထာဝရ ကျေးဇူးတင်ရှိမည်\" ဟုဆိုကာ Warriors အသင်းက Green ၏ နံပါတ် 23 ማာဆေ့ကို အနားပေးမည်",
-   "summary_my": "Warriors အသင်းသည် Draymond Green ဝတ်ဆင်ခဲ့သည့် နံပါတ် 23 ဂျာစီကို အနားပေးမည်ဖြစ်ပြီး အဓိကရှယ်ယာရှင် Joe Lacob ကလည်း \"သူ့ရဲ့ ပံ့ပိုးမှုတွေအတွက် ထာဝရ ကျေးဇူးတင်ရှိပါတယ်\" ဟု ပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey",
-   "published": "2027-01-01T00:27:26Z"
-  },
-  {
-   "id": "a-212a22a6944063",
-   "source": "TechCrunch",
-   "category": "tech",
-   "title_en": "The government squeezes in one more startup stake before 2027",
-   "title_my": "အစိုးရသည် ၂၀၂၇ ခုနှစ် မတိုင်မီ စတארတပ်ကုမ္ပဏီတစ်ခုတွင် ရှယ်ယာများ ထပ်မံဝယ်ယူရန် လုပ်ဆောင်နေ",
-   "summary_my": "FAA သည် လေကြောင်းသွားလာမှုကို ရှင်းလင်းကူညီရန် ဤ AI စတארတပ်ကို ငွေကြေးပေးချေနေပြီး ယခုအခါ ၎င်း၏ ၁၀ ရာခိုင်နှုန်းအထိ ပိုင်ဆိုင်ခွင့် ရရှိလာပြီဖြစ်သည်။",
-   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-   "published": "2027-01-01T00:27:13Z"
-  },
-  {
-   "id": "a-bfdbbef3405d74",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Stop young people being 'left behind', archbishop to say in new year speech",
-   "title_my": "လူငယ်များ နောက်ကျကျန်ရစ်မနေစေရန် လုပ်ဆောင်ကြရန် နှစ်သစ်ကူးမိန့်ခွန်းတွင် ပုပ်ရဟန်းမကြီးက တိုက်တွန်းမည်",
-   "summary_my": "ကန်တာဘာရီ ပုပ်ရဟန်းမကြီး Dame Sarah Mullally သည် သူမ၏ နှစ်သစ်ကူးသဝဏ်လွှာတွင် တစ်ကိုယ်ရေဆန်မှုနှင့် အလုပ်လက်မဲ့ဖြစ်မှု အပါအဝင် လူငယ်များ ရင်ဆိုင်နေရသော ပြဿနာများကို ထა",
-   "url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo",
-   "published": "2027-01-01T00:23:20Z"
-  },
-  {
-   "id": "a-d6c575f0f591b7",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "US raises tariffs on Canadian autos from 25 to 35 percent",
-   "title_my": "အမေရိကန်သည် ကနေဒားမော်တော်ယာဉ်များအပေါ် အကောက်ခွန်ကို ၂၅ ရာခိုင်နှုန်းမှ ၃၅ ရာခိုင်နှုန်းသို့ တိုးမြှင့်လိုက်သည်",
-   "summary_my": "ကနေဒားနိုင်ငံသည် ကျွန်ုပ်တို့ကို နှစ်ပေါင်းများစွာ လိမ်လည်လှည့်စားနေခဲ့သည်ဟု အိမ်နီးချင်း ကုန်သွယ်ဖက်နိုင်ငံနှင့် ကုန်သွယ်ရေးတင်းမာမှုများကို မြှင့်တင်နေစဉ်အတွင်း Trump က ပြောကြားခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-   "published": "2027-01-01T00:17:15Z"
-  },
-  {
-   "id": "a-3ba7fa6b4caebd",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-   "title_my": "အမေရိကန်က နောက်တစ်ဆင့်တက်ရန် စဉ်းစားနေချိန်တွင် အီရန်နိုင်ငံခြားရေးဝန်ကြီးက تہران သည် စစ်ပွဲအတွက် 'အဆင်သင့်ဖြစ်နေပြီ' ဟု ဆို",
-   "summary_my": "အမေရိကန်နှင့် အီရန်တို့အကြား ရန်လိုမှုများ ပြန်လည်ဖြစ်ပွားမည်ကို စိုးရิมမှုများကြောင့် ဒေသတွင်း သံတမန်ရေးရာ ကြိုးပမ်းအားထုတ်မှုများ မြင့်တက်လာနေသည်။",
-   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-   "published": "2027-01-01T00:16:17Z"
   }
  ]
 }
