@@ -1,6 +1,46 @@
 {
- "updated": "2027-01-02T01:01:38Z",
+ "updated": "2027-01-02T01:31:44Z",
  "articles": [
+  {
+   "id": "a-e3bb41139dbba4",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "title_my": "နောက်ထပ် နေကြတ်ခြင်းတစ်ခုလား။ ၂၀၂၇ ခုနှစ်တွင် စောင့်မျှော်ကြည့်ရှုရမည့် ကောင်းကင်ယံ အထူးအဆန်း ၅ ခု",
+   "summary_my": "ထူးခြားသော နေကြတ်ခြင်း၊ နွေရာသီ ကြယ်ပစ်ခြင်းများနှင့် ထူးထူးဆန်းဆန်း နိမ့်ကျသည့် လပြည့်ဝန်းတို့သည် ၂၀၂၇ ခုနှစ်၏ နက္ခတ္တဗေဒဆိုင်ရာ အဓိက အထူးအဆန်းများတွင် ပါဝင်သည်။",
+   "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo",
+   "published": "2027-01-02T01:17:07Z"
+  },
+  {
+   "id": "a-8638662d4b2dd3",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "I kept my new year's resolution all year - here's how I did it",
+   "title_my": "ကျွန်ုပ်၏ နှစ်သစ်ကူး ဆုံးဖြတ်ချက်ကို တစ်နှစ်ပတ်လုံး ထိန်းသိမ်းနိုင်ခဲ့သည် - ၎င်းကို ကျွန်ုပ်မည်ကဲ့သို့ လုပ်ဆောင်ခဲ့သနည်း",
+   "summary_my": "ယခုနှစ်အစတွင် ရည်မှန်းချက်များချမှတ်ပြီး ၎င်းတို့ကို အကောင်အထည်ဖော်နိုင်ခဲ့ကြသူ ၄ ဦးက ၎င်းတို့ မည်သို့လုပ်ဆောင်ခဲ့ကြသည်ကို ထုတ်ဖော်ပြောပြထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o",
+   "published": "2027-01-02T01:12:28Z"
+  },
+  {
+   "id": "a-39b6e8fd2f75dd",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "How Pepsi lost its fizz in the soda wars",
+   "title_my": "ဆိုဒါစစ်ပွဲများတွင် Pepsi သည် ၎င်း၏ ရေပန်းစားမှုကို မည်သို့ ဆုံးရှုံးခဲ့ရသနည်း",
+   "summary_my": "အဆိုပါ ကုန်အမှတ်တံဆိပ်သည် အဓိက စာချုပ်များ ဆုံးရှုံးခြင်း၊ စားသုံးသူများ၏ အလေ့အထ ပြောင်းလဲခြင်းနှင့် အိမ်ထောင်စု လူနေမှုစရိတ် ဖိအားများနှင့် ရင်ဆိုင်နေရသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o",
+   "published": "2027-01-02T01:07:52Z"
+  },
+  {
+   "id": "a-056aea1532aa77",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Uganda’s Mount Elgon families fight to keep their land",
+   "title_my": "ယူဂန်းဒါနိုင်ငံရှိ Mount Elgon မိသားစုများသည် ၎င်းတို့၏ မြေယာကို ဆက်လက်ထိန်းသိမ်းရန် တိုက်ပွဲဝင်နေကြ",
+   "summary_my": "မြေပြိုကျနိုင်ခြေ အန္တရာယ်ကြောင့် ဖယ်ရှားခံရမည့် အရေးနှင့် ရင်ဆိုင်နေရသော ဒေသခံများက အစိုးရ၏ လျော်ကြေးငွေမှာ အသစ်ပြန်စရန်အတွက် အလွန်နည်းပါးလွန်းသည်ဟု ပြောဆိုကြသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+   "published": "2027-01-02T00:55:24Z"
+  },
   {
    "id": "a-a691f70374026e",
    "source": "BBC News",
@@ -2960,46 +3000,6 @@
    "summary_my": "ReliaQuest Bowl ပြိုင်ပွဲတွင် Nebraska အသင်းက Florida ကို 22-18 ဖြင့် အနိုင်ရရှိခဲ့ပြီး ပွဲပြီးရန် 1 မိနစ်နှင့် 16 စက္ကန့်အလိုတွင် Anthony Colandrea က Quinn Clark ထံသို့ 35 Yards အကွာအဝေးမှ Touchdown ဘောလုံးပေးပို့နိုင်ခဲ့သည်။",
    "url": "https://www.espn.com/college-football/story/_/id/50932218/cornhuskers-rally-late-top-gators-reliaquest-bowl",
    "published": "2026-12-31T21:53:39Z"
-  },
-  {
-   "id": "a-1e69ff4d14f155",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sixers' Maxey defends response to flagrant foul against teammate",
-   "title_my": "အသင်းဖော်အပေါ် ကြမ်းတမ်းစွာဖาวကျူးလွန်မှုကို တုံ့ပြန်ပုံနှင့်ပတ်သက်၍ Sixers မှ Maxey ခုခံပြောကြား",
-   "summary_my": "Sixers အသင်း၏ ဂတ်စ်ကစားသမား Tyrese Maxey သည် Devin Booker ၏ VJ Edgecombe အပေါ် ကြမ်းတမ်းစွာဖาวကျူးမှုအပေါ် လုံလောက်စွာ မတုံ့ပြန်ခဲ့ခြင်းအတွက် ဝေဖန်မှုများနှင့် ရင်ဆိုင်ရပြီးနောက် ဆိုရှယ်မီဒီယာတွင် သူ့ကိုယ်သူ ခုခံပြောကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50931878/sixers-tyrese-maxey-defends-response-devin-booker-foul",
-   "published": "2026-12-31T21:53:39Z"
-  },
-  {
-   "id": "a-51e7d945427aa2",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Trump says US working to get stranded Americans out of Cuba",
-   "title_my": "ကျူးဘားတွင် ပိတ်မိနေသော အမေရိကန်များကို ပြန်လည်ခေါ်ဆောင်ရန် လုပ်ဆောင်နေကြောင်း ထမ့်ပ် ပြောကြား",
-   "summary_my": "ကျူးဘားနိုင်ငံသည် ဖလော်ရီဒါရှိ သူ၏အိမ်ခြံမြေကို ပစ်မှတ်ထားနိုင်သည်ဆိုသည့် အစ္စရေးထောက်လှမ်းရေး အချက်အလက်များကို တင်ပြခဲ့ရကြောင်း အမေရိကန်သမ္မတက ပြောကြားခဲ့သော်လည်း အစ္စရေးဝန်ကြီးချုပ်ဟောင်းကမူ ၎င်းကို မသိရှိကြောင်း ငြင်းဆိုခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
-   "published": "2026-12-31T21:46:27Z"
-  },
-  {
-   "id": "a-261da8544337c7",
-   "source": "Rolling Stone",
-   "category": "music",
-   "title_en": "Lana Del Rey Details New ‘You’ve Got a Friend’ Single and Why It’s Her ‘Personal Favorite’",
-   "title_my": "Lana Del Rey ၏ 'You've Got a Friend' သီချင်းအသစ်နှင့် ၎င်း၏ 'အကြိုက်ဆုံး' ဖြစ်ရသည့် အကြောင်းရင်း",
-   "summary_my": "Stove ၏ တွဲဖက်အယ်လ်ဘမ်ပါ အဓိကသီချင်းကို ဇန်နဝါရီ 14 ရက်နေ့တွင် ထွက်ရှိမည်ဖြစ်သည်။",
-   "url": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-details-youve-got-a-friend-single-1235685943/",
-   "published": "2026-12-31T21:34:24Z"
-  },
-  {
-   "id": "a-3685c28fa197bd",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "How to Watch New Year’s Eve Times Square Ball Drop Live Online for Free",
-   "title_my": "အင်တာနက်မှ အခမဲ့ တိုက်ရိုက်ကြည့်ရှုနိုင်မည့် New Year’s Eve Times Square Ball Drop",
-   "summary_my": "နယူးယောက်မြို့၊ Times Square တွင် ကျင်းပမည့် နှစ်သစ်ကူးပွဲတော်ကို အင်တာနက်မှ အခမဲ့ တိုက်ရိုက်ကြည့်ရှုနိုင်မည့် လမ်းညွှန်ချက်ဖြစ်ပါသည်။ ကျော်ကြားလှသော ဘောလုံးကျဆင်းသည့် အခမ်းအနားနှင့် တေးဂီတဖျော်ဖြေပွဲများကို ကြည့်ရှုနိုင်မည်ဖြစ်ပါသည်။",
-   "url": "https://variety.com/2026/tv/news/watch-new-years-eve-ball-drop-live-online-1236985519/",
-   "published": "2026-12-31T21:30:00Z"
   }
  ]
 }
