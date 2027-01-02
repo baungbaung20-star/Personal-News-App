@@ -1,6 +1,36 @@
 {
- "updated": "2027-01-02T01:31:44Z",
+ "updated": "2027-01-02T02:01:34Z",
  "articles": [
+  {
+   "id": "a-b279fb5bce26b9",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "title_my": "ကနေဒါနိုင်ငံက Trump ကို ဘယ်လို တုံ့ပြန်နေလဲ",
+   "summary_my": "ကနေဒါနိုင်ငံအနေဖြင့် အိမ်နီးချင်းနိုင်ငံ၏ ဖိအားများကို ခုခံနိုင်မည်လောဟု Lyse Doucet က မေးခွန်းထုတ်ထားသည်။",
+   "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo",
+   "published": "2027-01-02T01:47:25Z"
+  },
+  {
+   "id": "a-28e9294cff5010",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "title_my": "အီရန်နိုင်ငံ၏ အဓိကခေါင်းဆောင်ကို လုပ်ကြံရန် இஸ்ரவேல் ကြိုးပမ်းခဲ့ကြောင်း အမေရိကန်မီဒီယာများ ဖော်ပြ",
+   "summary_my": "ഇஸ்ரவேல்၏ နောက်ဆုံးတိုက်ခိုက်မှုများသည် အီရန်နိုင်ငံ၏ အဓိကခေါင်းဆောင်ကို လုပ်ကြံရန် ကြိုးပမ်းခဲ့ခြင်းဖြစ်ကြောင်း Fox News နှင့် Axios တို့က ဖော်ပြနေသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "published": "2027-01-02T01:30:16Z"
+  },
+  {
+   "id": "a-b26c846dca4d22",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "title_my": "အမေရိကန်နှင့် இஸ்ரவேல்တို့၏ တိုက်ခိုက်မှုကို လက်တုံ့ပြန်သည့်အနေဖြင့် အီရန်က இஸ்ரவேல்ဘက်သို့ ဒုံးကျည်များ ပစ်ခတ်",
+   "summary_my": "အမေရိကန်နှင့် இஸ்ரவேல்တို့၏ တိုက်ခိုက်မှုများ ပြန်လည်စတင်လာချိန်တွင် အီရန်က இஸ்ரவேல்ဘက်သို့ ဒုံးကျည်များ ပစ်ခတ်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "published": "2027-01-02T01:29:08Z"
+  },
   {
    "id": "a-e3bb41139dbba4",
    "source": "BBC News",
@@ -30,6 +60,16 @@
    "summary_my": "အဆိုပါ ကုန်အမှတ်တံဆိပ်သည် အဓိက စာချုပ်များ ဆုံးရှုံးခြင်း၊ စားသုံးသူများ၏ အလေ့အထ ပြောင်းလဲခြင်းနှင့် အိမ်ထောင်စု လူနေမှုစရိတ် ဖိအားများနှင့် ရင်ဆိုင်နေရသည်။",
    "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o",
    "published": "2027-01-02T01:07:52Z"
+  },
+  {
+   "id": "a-d5149438be8260",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "California hit by flash floods on New Year’s Day",
+   "title_my": "နှစ်သစ်ကူးနေ့တွင် ကယ်လီဖိုးနီးယား၌ မိုးသည်းထန်စွာရွာသွန်းပြီး ရေကြီးရေလျှံမှုများ ဖြစ်ပွား",
+   "summary_my": "အင်အားပြင်း ဆောင်းရာသီမုန်တိုင်းတစ်ခုကြောင့် ကယ်လီဖိုးနီးယားတစ်ဝန်းတွင် အကျပ်အတည်းများ ဖြစ်ပေါ်နေပြီး Los Angeles မြို့တွင် လမ်းများရေနစ်မြုပ်ကာ မြေပြိုမှုများ ဖြစ်ပွားလျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+   "published": "2027-01-02T01:07:09Z"
   },
   {
    "id": "a-056aea1532aa77",
@@ -2959,46 +2999,6 @@
    "title_my": "အသင်းဖော် Smith နှင့် နှစ်ကြိမ်ရန်ဖြစ်ခဲ့ပြီးနောက် Falcons အသင်း Pearce ကို စာချုပ်ဖျက်သိမ်း",
    "summary_my": "Falcons အသင်းသည် အသင်းလေ့ကျင့်ရေးကွင်းတွင် Za'Darius Smith နှင့် နှစ်ကြိမ်တိုင်တိုင် ရန်ဖြစ်ခဲ့သည့် ခံစစ်ကစားသမား James Pearce Jr. ကို အသင်းမှ ထုတ်ပယ်လိုက်သည်။",
    "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
-   "published": "2026-12-31T21:53:39Z"
-  },
-  {
-   "id": "a-effbf8106face5",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Vikings waive QB Wentz; Murray, Brosmer to back up Cousins",
-   "title_my": "Vikings အသင်း QB Wentz ကို စာချုပ်ဖျက်သိမ်း၊ Cousins ကို အရန်အဖြစ် Murray နှင့် Brosmer က ကူညီမည်",
-   "summary_my": "Vikings အသင်းသည် အသင်း၏ 53 ဦးပါ လူစာရင်းတွင် ရပ်တည်မှုများပြားနေမှုကို ဖြေရှင်းရန်အတွက် ဝါရင့် quarterback Carson Wentz ကို အသင်းမှ လွှတ်ပေးခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50931510/vikings-glut-qbs-waive-veteran-carson-wentz",
-   "published": "2026-12-31T21:53:39Z"
-  },
-  {
-   "id": "a-b41f5aecad5ac8",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Pickens applauds support from Dak, Jones but mum on Schottenheimer relationship",
-   "title_my": "Dak နှင့် Jones တို့၏ အားပေးမှုကို Pickens ကျေးဇူးတင်သော်လည်း Schottenheimer နှင့် ပတ်သက်၍ မှတ်ချက်မပေး",
-   "summary_my": "George Pickens သည် Dak Prescott နှင့် Jerry Jones တို့၏ အားပေးမှုကို ကျေးဇူးတင်ရှိခဲ့သည်။ သို့သော် Brian Schottenheimer နှင့် သူ၏ဆက်ဆံရေးအကြောင်း မေးမြန်းသည့်အခါတွင်မူ \"နောက်မေးခွန်းတစ်ခုပါ\" ဟုသာ ဖြေကြားခဲ့သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50932344/george-pickens-talks-punctuality-status-cowboys",
-   "published": "2026-12-31T21:53:39Z"
-  },
-  {
-   "id": "a-25f7dbfcc2090e",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Sources: Kushner, Iger sign Lakers purchase agreement for full $12.5 billion",
-   "title_my": "Kushner နှင့် Iger တို့ ဒေါ်လာ 12.5 ဘီလီယံဖြင့် Lakers အသင်းကို ဝယ်ယူရန် သဘောတူညီချက် လက်မှတ်ရေးထိုး",
-   "summary_my": "စီးပွားရေးလုပ်ငန်းရှင်များဖြစ်ကြသော Josh Kushner နှင့် Bob Iger တို့သည် ထွက်ခွာတော့မည့် ပိုင်ရှင် Mark Walter ထံမှ Lakers အသင်းကို အပြီးအပြတ်ဝယ်ယူရန် သဘောတူညီချက်ကို လက်မှတ်ရေးထိုးခဲ့ကြကြောင်း ESPN သတင်းရင်းမြစ်များက ဆိုသည်။",
-   "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
-   "published": "2026-12-31T21:53:39Z"
-  },
-  {
-   "id": "a-ece210ddde81aa",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Cornhuskers rally in 4th quarter, top Gators in ReliaQuest Bowl",
-   "title_my": "ReliaQuest Bowl ပြိုင်ပွဲတွင် 4 ပိုင်းမြောက်၌ အနိုင်ယူကာ Cornhuskers အသင်း အနိုင်ရရှိ",
-   "summary_my": "ReliaQuest Bowl ပြိုင်ပွဲတွင် Nebraska အသင်းက Florida ကို 22-18 ဖြင့် အနိုင်ရရှိခဲ့ပြီး ပွဲပြီးရန် 1 မိနစ်နှင့် 16 စက္ကန့်အလိုတွင် Anthony Colandrea က Quinn Clark ထံသို့ 35 Yards အကွာအဝေးမှ Touchdown ဘောလုံးပေးပို့နိုင်ခဲ့သည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50932218/cornhuskers-rally-late-top-gators-reliaquest-bowl",
    "published": "2026-12-31T21:53:39Z"
   }
  ]
