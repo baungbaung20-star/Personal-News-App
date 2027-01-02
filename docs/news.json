@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-02T00:02:08Z",
+ "updated": "2027-01-02T00:31:48Z",
  "articles": [
+  {
+   "id": "a-fed5ab096a8e8d",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "Concrete giants: New Zealand’s divisive brutalist buildings – in pictures",
+   "title_my": "ကွန်ကရစ်ဧရာမများ - နယူးဇီလန်နိုင်ငံ၏ သဘောထားကွဲလွဲစရာ ဘရူတလစ်ဇမ် ဗိသုကာလက်ရာများ - ဓာတ်ပုံများ",
+   "summary_my": "စစ်ပြီးခေတ် အကောင်းမြင်ဝါဒ၏ သင်္ကေတများဖြစ်ခဲ့သော ဤရိုးရှင်းခမ်းနားသည့် ဒီဇိုင်းများသည် နယူးဇီလန်တွင် ဒေသတွင်း ပစ္စည်းများကို အသုံးပြု၍ တိုးတက်ပြောင်းလဲလာခဲ့သည်။ ဗိသုကာပညာရှင် Sir Miles Warren သည် ၁၉၅၀ ပြည့်လွန်နှစ်များအစောပိုင်းက လန်ဒန်တွင် အလုပ်လုပ်ကိုင်နေစဉ်အတွင်း သစ်စ အသစ်ဖြစ်သော brutalism လှုပ်ရှားမှုကြောင့် စိတ်ကူးစိတ်သန်းများ ရရှိခဲ့သည်။",
+   "url": "https://www.theguardian.com/world/2027/jan/02/concrete-giants-new-zealands-divisive-brutalist-buildings-in-pictures",
+   "published": "2027-01-02T00:10:33Z"
+  },
+  {
+   "id": "a-b66063ef195ff6",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+   "title_my": "အီရန်စစ်ပွဲ တိုက်ရိုက်သတင်း - အမေရိကန်နှင့် အစ္စရေးတို့က လေကြောင်းမှ အသစ်တဖန် တိုက်ခိုက်မှုများ ပြုလုပ်ခဲ့ပြီး အီရန်တွင် ပေါက်ကွဲမှုများ ဖြစ်ပွား",
+   "summary_my": "တီဟီရန်မြို့ အပါအဝင် နိုင်ငံတစ်ဝန်းရှိ မြို့များတွင် ပေါက်ကွဲမှုများ ဖြစ်ပွားနေစဉ် အမေရိကန်နှင့် အစ္စရေးတို့က အီရန်နိုင်ငံအပေါ် လေကြောင်းမှ တိုက်ခိုက်မှု အသစ်များကို စတင်ခဲ့သည်။",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "published": "2027-01-02T00:00:00Z"
+  },
   {
    "id": "a-15d6f51bf0e20d",
    "source": "BBC News",
@@ -40,6 +60,46 @@
    "summary_my": "အန်သိုနီ ဒေးဗစ်က စနေနေ့တွင် ဝါရီယာ့စ်အသင်းအတွက် ပထမဆုံးပွဲဦးထွက်ကစားရန် စောင့်မျှော်မနေနိုင်တော့ကြောင်းနှင့် ဂိုးလ်ဒนစတိတ်နှင့်အတူ ထူးခြားသည့်အရာတစ်ခုကို လုပ်ဆောင်ရန် စိတ်လှုပ်ရှားနေကြောင်း ပြောကြားခဲ့သည်။",
    "url": "https://www.espn.com/nba/story/_/id/50940995/anthony-davis-aiming-do-special-warriors",
    "published": "2027-01-01T23:43:41Z"
+  },
+  {
+   "id": "a-4f87dada43595c",
+   "source": "ESPN",
+   "category": "sport",
+   "title_en": "Wizards coach hasn't spoken with Draymond Green since trade",
+   "title_my": "ဝီဇာ့ဒ်စ်အသင်း နည်းပြသည် ကုန်သွယ်မှုပြုလုပ်ပြီးကတည်းက Draymond Green နှင့် စကားမပြောရသေး",
+   "summary_my": "ဝီဇာ့ဒ်စ် ကြားဖြတ်နည်းပြ Adam Caporn က ဝါရှင်တန်သို့ အလွှဲအပြောင်းလုပ်ခံရပြီးနောက် အခြေအနေမှာ ရှင်းလင်းမှုမရှိသေးသည့် Draymond Green နှင့် စကားမပြောရသေးကြောင်း ပြောကြားခဲ့သည်။",
+   "url": "https://www.espn.com/nba/story/_/id/50940715/wizards-coach-spoken-draymond-green-trade",
+   "published": "2027-01-01T23:43:41Z"
+  },
+  {
+   "id": "a-48ac70c1c111ec",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Trump says US and Israel have resumed strikes on Iran",
+   "title_my": "အမေရိကန်နှင့် အစ္စရေးတို့သည် အီရန်နိုင်ငံအပေါ် တိုက်ခိုက်မှုများကို ပြန်လည်စတင်ခဲ့ပြီဖြစ်ကြောင်း Trump ပြောကြား",
+   "summary_my": "အမေရိကန်နှင့် အစ္စရေးတို့သည် အီရန်နိုင်ငံအပေါ် တိုက်ခိုက်မှုများကို ပြန်လည်စတင်ခဲ့ပြီဖြစ်ကြောင်း အမေရိကန်သမ္မတ Donald Trump က ပြောကြားခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+   "published": "2027-01-01T23:42:40Z"
+  },
+  {
+   "id": "a-f2224ab3d19299",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+   "title_my": "နှစ်သစ်ကူး အပစ်အခတ်ရပ်စဲရေး ပြီးဆုံးသွားပြီးနောက် ယူကရိန်းတစ်ဝန်း ဒုံးကျည်သတိပေးချက်များ ထုတ်ပြန်",
+   "summary_my": "ရုရှားနှင့် ယူကရိန်း နှစ်ဖက်စလုံးသည် အမေရိကန် मध्यဝင်ဖျန်ဖြေပေးခဲ့သော အပစ်အခတ်ရပ်စဲရေးကို အကြိမ်ထောင်ပေါင်းများစွာ ချိုးဖောက်ခဲ့ကြသည်ဟု အتبစ်ပြုကြသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+   "published": "2027-01-01T23:37:25Z"
+  },
+  {
+   "id": "a-da899d9f3a29e1",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+   "title_my": "ကျူးဘားနိုင်ငံ၏ တော်လှန်ရေးနှစ်ပတ်လည်နေ့တွင် အထိမ်းအမှတ်ပွဲများနှင့် စိုးရိမ်မှုများ ရောထွေးနေ",
+   "summary_my": "ကျူးဘားပြည်သူများသည် စီးပွားရေးအခက်အခဲများ၊ အမေရိကန်၏ ဒဏ်ခတ်ပိတ်ဆို့မှုများနှင့် နောက်ထပ်တိုက်ခိုက်မှုများ ဖြစ်လာမည်ကို စိုးရိမ်နေကြသည့်ကြားမှ ၁٩၅၉ ခုနှစ် တော်လှန်ရေးနှစ်ပတ်လည်နေ့ကို ကျင်းပခဲ့ကြသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+   "published": "2027-01-01T23:32:57Z"
   },
   {
    "id": "a-a1ae068b7b15f4",
@@ -2940,66 +3000,6 @@
    "summary_my": "လေကြောင်းခရီးသွားလာမှုကို တိုးတက်ကောင်းမွန်စေရန်နှင့် လက်ရှိအဆောက်အအုံများကို ခေတ်မီအောင်ပြုလုပ်ရန် လေကြောင်း AI ကုမ္ပဏီတစ်ခုနှင့် သဘောတူညီချက်ရရှိခဲ့ကြောင်း FAA က ကြေညာခဲ့သည်။",
    "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
    "published": "2026-12-31T21:18:13Z"
-  },
-  {
-   "id": "a-09a05b91faa1de",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-   "title_my": "ဆူဒန်နိုင်ငံတွင် Al Jazeera ရိုက်ကူးရေးပညာရှင် သေဆုံးခဲ့သည့် ဒရုန်းတိုက်ခိုက်မှုကို ကုလသမဂ္ဂ ရှုတ်ချ",
-   "summary_my": "ဆူဒန်နိုင်ငံရှိ ဟိုတယ်တစ်ခုကို ဒရုန်းဖြင့် တိုက်ခိုက်ခဲ့မှုကြောင့် Al Jazeera ရိုက်ကူးရေးပညာရှင် သေဆုံးခဲ့ရခြင်းအပေါ် ကုလသမဂ္ဂ ပြောရေးဆိုခွင့်ရှိသူ Stephane Dujarric က ရှုတ်ချခဲ့သည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-   "published": "2026-12-31T21:17:56Z"
-  },
-  {
-   "id": "a-2d7e900fdcba5c",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Murder arrest as Battersea stab victim named",
-   "title_my": "ဘက်တာဆီး ထိုးသတ်ခံရသူ၏ အမည်ကို ထုတ်ပြန်ပြီး လူသတ်မှုဖြင့် ဖမ်းဆီး",
-   "summary_my": "သხვားခံရသူကို ဂျေဆန်အယ်လင်တန် ဟု အမည်ဖော်ပြထားသည်။ သူ့ကို ဘက်တာဆီးဒေသတွင် ထိုးသွင်းဒဏ်ရာများနှင့်အတူ တွေ့ရှိခဲ့ရသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo",
-   "published": "2026-12-31T21:08:31Z"
-  },
-  {
-   "id": "a-54df4d532318a3",
-   "source": "BBC Sport",
-   "category": "sport",
-   "title_en": "'Ronnie O'Sullivan of racing' Loughnane caps record year with five-timer",
-   "title_my": "မြင်းစီးပြိုင်ပွဲ၏ Ronnie O'Sullivan ဟု တင်စားခံရသော Loughnane သည် တစ်နေ့တည်း ၅ ပွဲနိုင်ဖြင့် စံချိန်တင်နှစ်ကို အဆုံးသတ်",
-   "summary_my": "ဂျော်ကီ Billy Loughnane သည် Lingfield ပြိုင်ပွဲတွင် အံ့မခန်း ၅ ပွဲနိုင်ဖြင့် ၂၀၂૬ ခုနှစ်ကို အောင်မြင်စွာ အဆုံးသတ်ခဲ့ပြီး တစ်နှစ်တာအတွက် အနိုင်ရရှိမှု ၃၁၂ ပွဲအထိ ရှိလာခဲ့သည်။",
-   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo",
-   "published": "2026-12-31T21:02:04Z"
-  },
-  {
-   "id": "a-1f0a31a2cbc066",
-   "source": "The Guardian",
-   "category": "sport",
-   "title_en": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
-   "title_my": "Espanyol မှ ရိုဘာတို ဖာနန်ဒက်စ်အတွက် ပေါင် ၂၉ သန်းဖြင့် အဲဗာတန်အသင်း ကမ်းလှမ်း",
-   "summary_my": "စပိန်တိုက်စစ်မှူး ရိုဘာတို ဖာနန်ဒက်စ်နှင့် ဆွေးနွေးခွင့်ရရှိထားပြီး အဲဗာတန်အသင်းသည် ၎င်း၏ စာချုပ်ဖျက်သိမ်းကြေးကို ပေးချေခဲ့သည်။",
-   "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
-   "published": "2026-12-31T21:00:19Z"
-  },
-  {
-   "id": "a-1dfee72cf89aa2",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Anderson Cooper and Andy Cohen’s New Year’s Eve Special: How to Watch the CNN Countdown Live Online",
-   "title_my": "Anderson Cooper နှင့် Andy Cohen တို့၏ နှစ်သစ်ကူးအထူးအစီအစဉ် - CNN တိုက်ရိုက်ထုတ်လွှင့်မှုကို အွန်လိုင်းမှ မည်သို့ကြည့်ရှုမည်နည်း",
-   "summary_my": "Anderson Cooper နှင့် Andy Cohen တို့သည် ကြာသပတေးနေ့ညတွင် Times Square မှနေ၍ CNN ၏ နှစ်စဉ်နှစ်သစ်ကူးထုတ်လွှင့်မှုကို ၁၀ နှစ်ဆက်တိုက် အတူတကွ တင်ဆက်ကြမည်ဖြစ်သည်။ ယင်းအစီအစဉ်ကို ဒီဇင်ဘာ ၃၁ ရက် ကြာသပတေးနေ့ညပိုင်းတွင် CNN ၌ ထုတ်လွှင့်မည်ဖြစ်သည်။",
-   "url": "https://variety.com/2026/shopping/news/andy-cohen-anderson-cooper-new-years-special-stream-live-1236987191/",
-   "published": "2026-12-31T21:00:00Z"
-  },
-  {
-   "id": "a-845ef86cc9add4",
-   "source": "BBC News",
-   "category": "science",
-   "title_en": "BBC Inside Science",
-   "title_my": "ဘီဘီစီ၏ အင်စိုက် ဆိုင်းယင့်စ်",
-   "summary_my": "၂၀၂၇ ခုနှစ်တွင် သိပ္ပံပညာလောက၌ မည်သို့သော အပြောင်းအလဲများ ဖြစ်လာမည်နည်း။",
-   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa",
-   "published": "2026-12-31T21:00:00Z"
   }
  ]
 }
