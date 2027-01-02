@@ -1,6 +1,16 @@
 {
- "updated": "2027-01-02T02:01:34Z",
+ "updated": "2027-01-02T02:31:25Z",
  "articles": [
+  {
+   "id": "a-b624b4f4109b6d",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "title_my": "မကြုံစဖူး မုန်တိုင်း Eric ကြောင့် ပြင်သစ်တွင် လူပေါင်း ၅၅၀,၀၀၀ လျှပ်စစ်မီး ပြတ်တောက်",
+   "summary_my": "ပြင်းထန်သော လေပြင်း၊ မိုးသည်းထန်စွာ ရွာသွန်းမှုနှင့် နှင်းကျဆင်းမှုတို့ကြောင့် လူ ၃ ဦး ဒဏ်ရာရရှိခဲ့ပြီး ၂ ဦးမှာ ဒဏ်ရာပြင်းထန်သည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+   "published": "2027-01-02T02:06:00Z"
+  },
   {
    "id": "a-b279fb5bce26b9",
    "source": "BBC News",
@@ -2990,16 +3000,6 @@
    "summary_my": "အာရပ်စော်ဘွားများပြည်ထောင်စု (UAE) အပါအဝင် အာရှနှင့် အရှေ့အလယ်ပိုင်း ဒေသအများအပြားသည် 2027 ခုနှစ်ကို ကြိုဆိုခဲ့ကြသည်။",
    "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
    "published": "2026-12-31T22:01:34Z"
-  },
-  {
-   "id": "a-e42726011e9855",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Falcons release Pearce after 2 fights with teammate Smith",
-   "title_my": "အသင်းဖော် Smith နှင့် နှစ်ကြိမ်ရန်ဖြစ်ခဲ့ပြီးနောက် Falcons အသင်း Pearce ကို စာချုပ်ဖျက်သိမ်း",
-   "summary_my": "Falcons အသင်းသည် အသင်းလေ့ကျင့်ရေးကွင်းတွင် Za'Darius Smith နှင့် နှစ်ကြိမ်တိုင်တိုင် ရန်ဖြစ်ခဲ့သည့် ခံစစ်ကစားသမား James Pearce Jr. ကို အသင်းမှ ထုတ်ပယ်လိုက်သည်။",
-   "url": "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
-   "published": "2026-12-31T21:53:39Z"
   }
  ]
 }
