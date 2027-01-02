@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-02T09:01:35Z",
+ "updated": "2027-01-02T09:32:14Z",
  "articles": [
+  {
+   "id": "a-3629424fbd5d3e",
+   "source": "BBC Sport",
+   "category": "sport",
+   "title_en": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+   "title_my": "ကလပ်အသင်းများက သင်၏အဓိကကစားသမားကို ပစ်မှတ်ထားချိန်တွင် အသင်းအတွင်း မတည်မငြိမ်ဖြစ်မှုများ ဖြစ်ပေါ်လာပုံ",
+   "summary_my": "ဇန်နဝါရီလတွင် အခြားအသင်းများက သင့်အဓိကကစားသမားများကို ပစ်မှတ်ထားလာသည့်အခါ ရောင်းချရန်ဆန္ဒမရှိလျှင်တောင် အသင်းအတွင်းရှိ လူတိုင်း မည်သို့စိတ်မချမ်းမသာ ဖြစ်လာရကြောင်း Tony Pulis က ရှင်းပြသည်။",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o",
+   "published": "2027-01-02T09:26:07Z"
+  },
+  {
+   "id": "a-9b600d45441880",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Iran pledges military response after new US-Israel attacks on key officials",
+   "title_my": "အဓိကအရာရှိများအပေါ် အမေရိကန်နှင့် အစ္စရေးတို့၏ တိုက်ခိုက်မှုအသစ်များအပြီးတွင် အီရန်က စစ်ရေးဖြင့် တုံ့ပြန်မည်ဟု ကတိပြု",
+   "summary_my": "အီရန်နိုင်ငံတွင် အင်တာနက်လိုင်းများ ပြတ်တောက်နေစဉ်အတွင်း အဆင့်မြင့်အရာရှိများ၊ စက်ရုံများနှင့် အရပ်ဘက် အခြေခံအဆောက်အအုံများ ထပ်မံတိုက်ခိုက်ခံနေရသည်။",
+   "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+   "published": "2027-01-02T09:03:12Z"
+  },
+  {
+   "id": "a-b17e3e605334ab",
+   "source": "The Guardian",
+   "category": "sport",
+   "title_en": "Could Guantánamo Bay be next for Donald Trump and the UFC after the White House?",
+   "title_my": "အိမ်ဖြူတော်ပြီးနောက် ဒေါ်နယ်ထရမ့်နှင့် UFC တို့အတွက် ဂွမ်တာနာမိုဘေးသည် နောက်ထပ်နေရာ ဖြစ်လာနိုင်ပါသလား",
+   "summary_my": "ဒေါ်နယ်ထရမ့်က စစ်စခန်းများတွင် UFC လက်ဝှေ့ပွဲများ ကျင်းပလိုနေသည်။ ယူအက်စ်တပ်ဖွဲ့များ ကျူးဘားကို တိုက်ခိုက်ပြီးနောက် ယင်းပွဲကို ဂွမ်တာနာမိုဘေးသို့ သယ်ဆောင်သွားနိုင်ပါသလား။",
+   "url": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+   "published": "2027-01-02T09:00:44Z"
+  },
+  {
+   "id": "a-5d1769c5b1cfe8",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Photos: Iranians rally against new wave of US and Israeli strikes",
+   "title_my": "ဓာတ်ပုံများ- အမေရိကန်နှင့် အစ္စရေးတို့၏ တိုက်ခိုက်မှုအသစ်များကို ဆန့်ကျင်သည့် အီရန်ပြည်သူများ၏ ဆန္ဒပြပွဲများ",
+   "summary_my": "လတ်တလော တိုက်ခိုက်မှုများသည် အီရန်၏ အချုပ်အခြာအာဏାကို ချိုးဖောက်နေသည်ဟု စွပ်စွဲကာ တီဟီရန်မြို့တစ်ဝန်းတွင် ဆန္ဒပြပွဲများ ပေါ်ပေါက်လျက်ရှိသည်။",
+   "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+   "published": "2027-01-02T08:57:50Z"
+  },
+  {
+   "id": "a-8eecc4f2ea45dd",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+   "title_my": "အမေရိကန်က အီရန်အပေါ် 'Mother of All Bombs' ဗုံးကို အသုံးပြုရသည့် အကြောင်းရင်း ၃ ချက်",
+   "summary_my": "အမေရိကန်သည် ဟော်မုဇ်ရေလက်ကြားရှိ အီရန်ကျွန်းတစ်ကျွန်းအပေါ် ၎င်း၏ အကြီးဆုံး နူကလီးယားမဟုတ်သော ဗုံးကို အသုံးပြုခဲ့သည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+   "published": "2027-01-02T08:48:47Z"
+  },
   {
    "id": "a-c4143cef37b485",
    "source": "Al Jazeera",
@@ -2950,56 +3000,6 @@
    "summary_my": "ကောလိပ် ဘောလုံးကစားသမား ပြောင်းရွှေ့မှုပေါ်တယ်ကို ဇန်နဝါရီ ၄ ရက်တွင် ဖွင့်လှစ်မည်ဖြစ်သည်။ ကုန်ကျစရိတ်များ မြင့်တက်လာရန် မျှော်လင့်ထားသည်။",
    "url": "https://www.espn.com/college-football/story/_/id/50922318/transfer-portal-preview-60-million-rosters",
    "published": "2027-01-01T04:07:35Z"
-  },
-  {
-   "id": "a-d627d1faa21c62",
-   "source": "ESPN",
-   "category": "sport",
-   "title_en": "Best available in the portal: Where All-American Jesse Legree lands",
-   "title_my": "ပေါ်တယ်တွင် ရရှိနိုင်သည့် အကောင်းဆုံးကစားသမား: Jesse Legree ၏ အပြောင်းအရွှေ့နေရာ",
-   "summary_my": "က transferência ပေါ်တယ် မကြာမီ ဖွင့်လှစ်တော့မည်ဖြစ်သည်။ မိမိတို့၏ အစီအစဉ်များကို ကြေညာထားသူများကို ကျွန်ုပ်တို့ စောင့်ကြည့်နေပါသည်။",
-   "url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
-   "published": "2027-01-01T04:07:35Z"
-  },
-  {
-   "id": "a-10e678da25b45a",
-   "source": "NASA",
-   "category": "science",
-   "title_en": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
-   "title_my": "ပါတီစုံသဘောတူညီချက်ပါရှိသည့် ၂၀၂၆ ခုနှစ် NASA ဥပဒေကြမ်းကို သမ္မတ ထရမ့် လက်မှတ်ရေးထိုးအတည်ပြုခြင်းအပေါ် NASA ချီးကျူး",
-   "summary_my": "ဒီဇင်ဘာလ ၃၀ ရက်နေ့တွင် သမ္မတ ဒေါ်နယ်ဂျေထရမ့်သည် ပါတီစုံသဘောတူညီချက်ပါရှိသော ၂၀၂၆ ခုနှစ် NASA အခွင့်အာဏာပေးဥပဒေကို လက်မှတ်ရေးထိုးခဲ့ပြီး ၂၀၂၇ ဘဏ္ဍာနှစ်အတွက် မူဝါဒနှင့် ရန်ပုံငွေများကို ထောက်ပံ့ပေးခဲ့သည်။ ဤဥပဒေသည် အမေရိကန်၏ အာကာသစူးစမ်းလေ့လာရေးနှင့် နည်းပညာဦးဆောင်မှုကို မြှင့်တင်ပေးသည်။",
-   "url": "https://www.nasa.gov/news-release/nasa/",
-   "published": "2027-01-01T03:02:03Z"
-  },
-  {
-   "id": "a-616f10f1997986",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "title_my": "ကယ်လီဖိုးနီးယားတွင် အပြင်းအထန် မုန်တိုင်းတိုက်ခတ်ပြီး နှစ်သစ်ကူးပွဲတော်များကို ထိခိုက်စေကာ LA ကို ဆိုင်ကလုန်းမုန်တိုင်း ဝင်ရောက်",
-   "summary_my": "တောင်ပိုင်းကယ်လီဖိုးနီးယားပြည်နယ်သည် ဆက်လက်ဖြစ်ပေါ်နေသော မိုးသည်းထန်စွာရွာသွန်းမှု၊ လေပြင်းတိုက်ခတ်မှုနှင့် ဖြစ်နိုင်ချေရှိသော ရေကြီးရေလျှံမှုများကို ကြိုတင်ပြင်ဆင်လျက်ရှိသည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-   "published": "2027-01-01T02:52:11Z"
-  },
-  {
-   "id": "a-8dfcec0aec29f3",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-   "title_my": "အမေရိကန်၏ တိုက်ခိုက်မှုများနောက်ပိုင်းတွင် နိုင်ငံအချုပ်အခြာအာဏာကို ကာကွယ်ရန် ကျင်ဂျုံအွန်က ကျူးဘားကို တိုက်တွန်း",
-   "summary_my": "မြောက်ကိုရီးယားခေါင်းဆောင်သည် အမေရိကန်၏ တိုက်ခိုက်မှုအပြီးတွင် ဟာဗားနားကို ထောက်ခံကြောင်း ပြောကြားခဲ့ပြီး ပုံယန်၏ ဒုံးကျည်ကာကွယ်ရေး စွမ်းဆောင်ရည် တိုးတက်လာမှုကို ချီးကျူးခဲ့သည်။",
-   "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-   "published": "2027-01-01T02:47:11Z"
-  },
-  {
-   "id": "a-d5653ea4956996",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Gaza families live in dire conditions as world ushers in New Year",
-   "title_my": "ကမ္ဘာကြီးက နှစ်သစ်သို့ ကူးပြောင်းချိန်တွင် ဂါဇာရှိ မိသားစုများ ဆိုးရွားလှသည့် အခြေအနေများတွင် နေထိုင်နေရ",
-   "summary_my": "ဂါဇာရှိ အိုးမဲ့အိမ်မဲ့ဖြစ်နေသော ပါလက်စတိုင်း မိသားစု ထောင်ပေါင်းများစွာသည် အလွန်အမင်း အကျပ်အတည်းဆိုက်နေသော အခြေအနေများတွင် ဆက်လက်ရှင်သန်နေထိုင်နေကြရသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
-   "published": "2027-01-01T02:45:44Z"
   }
  ]
 }
