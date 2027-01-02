@@ -1,6 +1,46 @@
 {
- "updated": "2027-01-02T06:04:02Z",
+ "updated": "2027-01-02T06:31:26Z",
  "articles": [
+  {
+   "id": "a-8c59a08e2890a6",
+   "source": "BBC News",
+   "category": "world",
+   "title_en": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+   "title_my": "2027 ခုနှစ်သည် အန္တရာယ်ကြီးမားသည့် နှစ်တစ်နှစ် ဖြစ်လာနိုင်ကြောင်း  ডেဗစ် မီလီဘန်း ပြောကြား",
+   "summary_my": "ဗြိတိန်၏ နိုင်ငံခြားရေးဝန်ကြီးဟောင်းက အမေရိကန်၏ ကျူးဘားအပေါ် တိုက်ခိုက်မှုနှင့် ရုရှား၏ ယူကရိန်းကို ကျူးကျော်မှုကို ထောက်ပြကာ လက်ရှိတွင် မည်သူကမျှ အမှန်တကယ် ဦးဆောင်ကွပ်ကဲနေခြင်း မရှိဟု ပြောကြားခဲ့သည်။",
+   "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
+   "published": "2027-01-02T06:01:22Z"
+  },
+  {
+   "id": "a-da1d5d3a03fb53",
+   "source": "The Guardian",
+   "category": "arts",
+   "title_en": "From Werwulf to The Pitt: your complete entertainment guide to the week ahead",
+   "title_my": "Werwulf မှ The Pitt အထိ - လာမည့်တစ်ပတ်အတွက် သင်၏ ဖျော်ဖြေရေးလမ်းညွှန်အပြည့်အစုံ",
+   "summary_my": "ဒါရိုက်တာ Robert Eggers သည် စူပါနာချူရယ် ဒဏ္ဍာရီဇာတ်လမ်းသစ်တစ်ခုကို တင်ဆက်လာပြီး ဆေးဘက်ဆိုင်ရာ ဒရာမာဇာတ်လမ်းတွဲလည်း တတိယရာသီဖြင့် ပြန်လည်ရောက်ရှိလာသည်။",
+   "url": "https://www.theguardian.com/culture/2027/jan/02/going-out-staying-in-werwulf-beethoven-complete-entertainment-guide-week-ahead",
+   "published": "2027-01-02T06:00:42Z"
+  },
+  {
+   "id": "a-6d5560882990e4",
+   "source": "The Guardian",
+   "category": "entertainment",
+   "title_en": "Jack O’Connell on class, career choices and channelling a legendary tabloid editor: ‘The intoxication of money and power is very addictive’",
+   "title_my": "လူတန်းစား၊ အသက်မွေးဝမ်းကျောင်း ရွေးချယ်မှုများနှင့် ကျော်ကြားသော တက်ဘွိုက် တည်းဖြတ်သူတစ်ဦးအကြောင်း ပြောပြသည့် ဂျက်ခ် အိုကွန်နယ်",
+   "summary_my": "အရှေ့လန်ဒန် ရိုက်ကူးရေးစတူဒီယိုတွင် ရော့ခ်စတားပုံစံ လှုပ်ရှားနေသည့် အသက် 36 နှစ်အရွယ် သရုပ်ဆောင် ဂျက်ခ် အိုကွန်နယ်သည် ၎င်း၏ အနုပညာခရီးလမ်းနှင့် လူတန်းစားအခက်အခဲများကို ပြောပြခဲ့သည်။",
+   "url": "https://www.theguardian.com/film/2027/jan/02/jack-oconnell-on-class-career-choices-larry-lamb-ink",
+   "published": "2027-01-02T06:00:40Z"
+  },
+  {
+   "id": "a-c41eb783e8ac09",
+   "source": "Al Jazeera",
+   "category": "world",
+   "title_en": "Why did Trump attack Iran now?",
+   "title_my": "ထရမ့်သည် အီရန်ကို အဘယ်ကြောင့် ယခုအချိန်တွင် တိုက်ခိုက်ခဲ့သနည်း။",
+   "summary_my": "အယ်လ်ဂျာဇီးယားမှ ဂျွန် ဟိုလ်မန်က ထရမ့်၏ အီရန်အပေါ် နောက်ဆုံး တိုက်ခိုက်မှုအချိန်ကိုက် ဖြစ်ပေါ်လာရသည့် ဖြစ်နိုင်ခြေရှိသော အကြောင်းရင်းများကို ဆန်းစစ်တင်ပြထားသည်။",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+   "published": "2027-01-02T05:47:36Z"
+  },
   {
    "id": "a-05cdfc4381c465",
    "source": "Al Jazeera",
@@ -2960,46 +3000,6 @@
    "summary_my": "အမေရိကန်နှင့် အီရန်တို့အကြား ရန်လိုမှုများ ပြန်လည်ဖြစ်ပွားမည်ကို စိုးရิมမှုများကြောင့် ဒေသတွင်း သံတမန်ရေးရာ ကြိုးပမ်းအားထုတ်မှုများ မြင့်တက်လာနေသည်။",
    "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
    "published": "2027-01-01T00:16:17Z"
-  },
-  {
-   "id": "a-6beaa681c1774a",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
-   "title_my": "စီးပွားရေးလုပ်ငန်းများသည် မလိုလားအပ်သော စာရင်းသွင်းမှုများကို ဖျက်သိမ်းရန် ယခုအခါ ပိုမိုလွယ်ကူအောင် လုပ်ဆောင်ရမည် - ဤတွင် နည်းလမ်းဖြစ်သည်",
-   "summary_my": "ကုမ္ပဏီများသည် သက်တမ်းတိုးငွေပေးချေရန် လိုအပ်သည့်အခါတိုင်း သုံးစွဲသူများအား သတိပေးရမည်ဖြစ်ပြီး စာချုပ်ကို ရပ်စဲရန် ဆုံးဖြတ်ရန် အချိန်ပေးရမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
-   "published": "2027-01-01T00:15:13Z"
-  },
-  {
-   "id": "a-94155a41a0524e",
-   "source": "Al Jazeera",
-   "category": "world",
-   "title_en": "Danes brave icy North Sea for New Year’s Eve swim",
-   "title_my": "ဒိန်းမတ်လူမျိုးများသည် နှစ်သစ်ကူးညတွင် ရေခဲမိုးနေသော မြောက်ပင်လယ်ထဲသို့ ရဲဝံ့စွာ ရေကူးဆင်းကြ",
-   "summary_my": "ဒိန်းမတ်နိုင်ငံ အနောက်ဘက်ကမ်းရိုးတန်းရှိ Sondervig တွင် နှစ်စဉ်ကျင်းပမြဲဖြစ်သော နှစ်သစ်ကူးည မြောက်ပင်လယ်ရေကူးပွဲအတွက် လူပေါင်းထောင်နှင့်ချီ စုဝေးခဲ့ကြသည်။",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-   "published": "2027-01-01T00:06:57Z"
-  },
-  {
-   "id": "a-7ed4dc0b066fcd",
-   "source": "Variety",
-   "category": "entertainment",
-   "title_en": "Chappell Roan Says She Got Past ‘Hell’ of Writer’s Block and Her Second Album Is ‘80% Written’: ‘I’m Happy Again, Therefore It’s So Much Easier to Make Fun Songs’",
-   "title_my": "စာရေးဆရာ၏ စိတ်ကူးပိတ်ဆို့ခြင်း 'ငရဲခန်း' ကို ကျော်ဖြတ်နိုင်ခဲ့ပြီး သူမ၏ ဒုတိယမြောက် တေးစီးရီးမှာ '၈၀ ရာခိုင်နှုန်း ပြီးစီးပြီ' ဟု Chappell Roan က ဆို",
-   "summary_my": "Chappell Roan သည် နှစ်စဉ်နှစ်တိုင်း သူမ၏ ပရိသတ်များထံ သတင်းလွှာတစ်စောင် ရေးသားပေးပို့လေ့ရှိသည်။ ၂၀၂၅ ခုနှစ် ကုန်ဆုံးခါနီးတွင် သူမသည် အကောင်းဆုံး စိတ်နေသဘောထားဖြင့် ရှိနေပုံမပေါ်ပေ။",
-   "url": "https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275/",
-   "published": "2027-01-01T00:06:04Z"
-  },
-  {
-   "id": "a-9b5a1a8e0d4413",
-   "source": "BBC News",
-   "category": "world",
-   "title_en": "Energy bills rise for millions as new price cap kicks in",
-   "title_my": "စျေးနှုန်းအသစ် ကန့်သတ်ချက် စတင်သက်ရောက်လာသည်နှင့်အမျှ သန်းပေါင်းများစွာသော လူများအတွက် စွမ်းအင်ဘေလ်များ မြင့်တက်လာ",
-   "summary_my": "ကုန်ကျစရိတ်များ ၂၆ ရာခိုင်နှုန်း မြင့်တက်လာသော်လည်း အိမ်ထောင်စု ၂၀ သန်းကျော်သည် တစ်ကြိမ်တည်း ပေးချေမည့် ပေါင် ၁၀၀ ထောက်ပံ့ကြေးကို ရရှိမည်ဖြစ်သည်။",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "published": "2027-01-01T00:03:35Z"
   }
  ]
 }
